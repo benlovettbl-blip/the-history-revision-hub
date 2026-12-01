@@ -1755,10 +1755,18 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             }
               </div>
               <div style="display: flex; flex-direction: column; gap: 8px;">
-                <a href="units/${unitData.id || window.currentUnitId}/${mock.id}.html" target="_blank" style="display: block; text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 16px; font-size: 0.9rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">
-                  Open Question Paper
+                <a href="${mock.paper_pdf_url || `units/${unitData.id || window.currentUnitId}/${mock.id}.html`}" target="_blank" style="display: block; text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 16px; font-size: 0.9rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">
+                  ${mock.paper_pdf_url ? 'Exam Paper PDF' : 'Open Question Paper'}
                 </a>
-                ${mock.has_mark_scheme ||
+                ${mock.model_answers_pdf_url
+              ? `
+                <a href="${mock.model_answers_pdf_url}" target="_blank" style="display: block; text-align: center; text-decoration: none; background: #ecfdf5; color: #065f46; border: 2px solid #059669; padding: 9px 16px; font-size: 0.88rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">
+                  Model Answers PDF
+                </a>
+                `
+              : ''
+            }
+                ${!mock.model_answers_pdf_url && (mock.has_mark_scheme ||
               (mock.section_b &&
                 mock.section_b.questions &&
                 mock.section_b.questions.some(
@@ -1771,9 +1779,9 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
                   (q) =>
                     q.model_answer ||
                     (q.type === 'essay_choice' && q.options?.some((opt) => opt.model_answer)),
-                ))
+                )))
               ? `
-                <a href="units/${unitData.id || window.currentUnitId}/${mock.id}_mark_scheme.html" target="_blank" style="display: block; text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 2px solid #000000; padding: 9px 16px; font-size: 0.88rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">
+                <a href="units/${unitData.id || window.currentUnitId}/${mock.mark_scheme_url || `${mock.id}_mark_scheme.html`}" target="_blank" style="display: block; text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 2px solid #000000; padding: 9px 16px; font-size: 0.88rem; border-radius: 4px; font-weight: 800; transition: background 0.15s ease;">
                   Teacher Mark Scheme
                 </a>
                 `

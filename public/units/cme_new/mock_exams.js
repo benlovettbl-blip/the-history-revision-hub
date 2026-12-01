@@ -2,9 +2,13 @@ export const mock_exams = [
   {
     id: 'cme_mock_a',
     title: 'Predicted Mock Paper A',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
+    paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_a_model_answers.pdf',
+    has_mark_scheme: true,
+    mark_scheme_url: 'cme_mock_a_model_answers.html',
     questions: [
       {
         num: '1 (a)',

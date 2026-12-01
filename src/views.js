@@ -3383,6 +3383,8 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     const msFileName =
       mock.mark_scheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
     const fullMsUrl = msFileName.startsWith('/') ? msFileName : `/units/${unitId}/${msFileName}`;
+    const paperPdfUrl = mock.paper_pdf_url || '';
+    const modelAnswersPdfUrl = mock.model_answers_pdf_url || '';
 
     const hasSeparateBooklets =
       unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain';
@@ -3463,10 +3465,19 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               <a href="${fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 9px 6px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#27272a';" onmouseout="this.style.background='#000000';" title="Open interactive exam simulator with timer">
                 <i class="fa-solid fa-laptop"></i> Interactive
               </a>
-              <a href="${fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 2px solid #000000; padding: 9px 6px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#f4f4f5';" onmouseout="this.style.background='#ffffff';" title="Open printable A4 Question Paper">
-                <i class="fa-solid fa-file-lines" style="color: #dc2626;"></i> Paper View
+              <a href="${paperPdfUrl || fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #000000; border: 2px solid #000000; padding: 9px 6px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#f4f4f5';" onmouseout="this.style.background='#ffffff';" title="${paperPdfUrl ? 'Open printable A4 Exam Paper PDF' : 'Open printable A4 Question Paper'}">
+                <i class="fa-solid ${paperPdfUrl ? 'fa-file-pdf' : 'fa-file-lines'}" style="color: #dc2626;"></i> ${paperPdfUrl ? 'Exam Paper PDF' : 'Paper View'}
               </a>
             </div>
+            ${
+              modelAnswersPdfUrl
+                ? `
+            <a href="${modelAnswersPdfUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ecfdf5; color: #065f46; border: 2px solid #059669; padding: 9px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.15s ease;" onmouseover="this.style.background='#d1fae5';" onmouseout="this.style.background='#ecfdf5';" title="Open printable A4 Model Answers &amp; Mark Scheme PDF">
+              <i class="fa-solid fa-file-pdf" style="color: #059669;"></i> Model Answers PDF
+            </a>
+            `
+                : ''
+            }
           `
           }
 

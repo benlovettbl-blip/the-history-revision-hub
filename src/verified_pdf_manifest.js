@@ -548,6 +548,7 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/mocks/aqa_germany/aqa_germany_mock_3_markscheme.pdf",
   "/pdfs/mocks/aqa_germany/aqa_germany_mock_3_paper.pdf",
   "/pdfs/mocks/cme_new/cme_mock_a.pdf",
+  "/pdfs/mocks/cme_new/cme_mock_a_model_answers.pdf",
   "/pdfs/mocks/cme_new/cme_mock_b.pdf",
   "/pdfs/mocks/cme_new/cme_mock_c.pdf",
   "/pdfs/mocks/cme_new/cme_mock_d.pdf",
