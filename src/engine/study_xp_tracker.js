@@ -57,7 +57,6 @@ async function postSingleStudyLessonToCloud(passport, lessonKey, unitId) {
       body: JSON.stringify({
         action: 'study_submit',
         callsign: passport.callsign || '',
-        initials: passport.initials,
         yearGroup: passport.yearGroup,
         house: passport.house,
         claimPin: passport.claimPin,
@@ -73,7 +72,7 @@ async function postSingleStudyLessonToCloud(passport, lessonKey, unitId) {
 
 export async function flushPendingStudyXpToCloud() {
   const passport = loadUnifiedPupilPassport();
-  if (!checkSafeThreeInitials(passport.initials).valid || !/^\d{4}$/.test(passport.claimPin)) {
+  if (!passport.callsign || !/^\d{4}$/.test(passport.claimPin)) {
     return;
   }
   const log = readDailyStudyLog();
@@ -83,8 +82,7 @@ export async function flushPendingStudyXpToCloud() {
   for (const item of log.pendingCloud) {
     const [uId] = String(item || '').split('__');
     upsertLocalSchoolMirror({
-      callsign: passport.callsign || '',
-      initials: passport.initials,
+      callsign: passport.callsign,
       yearGroup: passport.yearGroup,
       house: passport.house,
       source: 'study',
@@ -258,12 +256,11 @@ export function initStudyXpTracker() {
       } catch (_) {}
 
       const passport = loadUnifiedPupilPassport();
-      const hasPassport = checkSafeThreeInitials(passport.initials).valid && /^\d{4}$/.test(passport.claimPin);
+      const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
 
       if (hasPassport) {
         upsertLocalSchoolMirror({
-          callsign: passport.callsign || '',
-          initials: passport.initials,
+          callsign: passport.callsign,
           yearGroup: passport.yearGroup,
           house: passport.house,
           source: 'study',

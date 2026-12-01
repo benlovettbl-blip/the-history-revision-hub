@@ -166,8 +166,8 @@ function mergeBoards(localB, remoteB) {
   if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
   const map = new Map();
   for (const item of [...(localB.entries || []), ...(remoteB.entries || [])]) {
-    if (!item || !checkSafeThreeInitials(item.initials).valid || !SIEGE_HOUSES[item.house]) continue;
-    const key = item.pinTag || `${item.initials}_${item.yearGroup}_${item.house}`;
+    if (!item || !item.callsign || !SIEGE_HOUSES[item.house]) continue;
+    const key = item.pinTag || `${item.callsign.toLowerCase()}_${item.yearGroup}_${item.house}`;
     const prev = map.get(key);
     const curPts = Number(item.seasonPts ?? item.score) || 0;
     const prevPts = prev ? Number(prev.seasonPts ?? prev.score) || 0 : -1;
@@ -210,7 +210,6 @@ export async function fetchSiegeLeaderboard() {
 
 export async function submitSiegeScore({
   callsign = '',
-  initials,
   house,
   yearGroup,
   claimPin,
@@ -219,25 +218,23 @@ export async function submitSiegeScore({
   accuracy,
   unitId,
 }) {
-  const check = checkSafeThreeInitials(initials);
-  if (!check.valid) return { ok: false, error: check.reason };
+  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
+  if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
   if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please pick your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
   if (!/^\d{4}$/.test(cleanPin)) {
     return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829).' };
   }
-  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
 
   const rewards = computeRunRewards(score, wave, accuracy);
   if (!rewards.eligible) {
     return { ok: false, error: 'Reach at least 60% quiz accuracy to earn Season Ladder & House Points!' };
   }
 
-  const cleanInitials = check.clean;
-  savePupilProfile({ callsign: cleanCallsign, initials: cleanInitials, house, yearGroup, claimPin: cleanPin });
+  savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
 
   const local = readLocalBoard();
-  const localTag = `${cleanInitials}_${yearGroup}_${house}_${cleanPin}`;
+  const localTag = `${cleanCallsign.toLowerCase()}_${yearGroup}_${house}_${cleanPin}`;
   const dayKey = new Date().toISOString().slice(0, 10);
   const dailyRuns = local.dailyRuns && typeof local.dailyRuns === 'object' ? { ...local.dailyRuns } : {};
   const runKey = `${dayKey}:${localTag}`;
@@ -254,7 +251,6 @@ export async function submitSiegeScore({
         body: JSON.stringify({
           action: 'siege_submit',
           callsign: cleanCallsign,
-          initials: cleanInitials,
           house,
           yearGroup,
           claimPin: cleanPin,
@@ -271,7 +267,6 @@ export async function submitSiegeScore({
       if (remote && remote.ok) {
         upsertLocalSchoolMirror({
           callsign: cleanCallsign,
-          initials: cleanInitials,
           yearGroup,
           house,
           source: 'siege',
@@ -292,7 +287,6 @@ export async function submitSiegeScore({
 
   upsertLocalSchoolMirror({
     callsign: cleanCallsign,
-    initials: cleanInitials,
     yearGroup,
     house,
     source: 'siege',
@@ -313,7 +307,7 @@ export async function submitSiegeScore({
     const nextPts = (Number(prev.seasonPts) || 0) + grantedLadderPts;
     local.entries[existingIdx] = {
       ...prev,
-      callsign: cleanCallsign || prev.callsign || '',
+      callsign: cleanCallsign,
       seasonPts: nextPts,
       score: nextPts,
       wave: Math.max(Number(prev.wave) || 1, wave),
@@ -326,7 +320,6 @@ export async function submitSiegeScore({
       id: `sd_${Date.now()}`,
       pinTag: localTag,
       callsign: cleanCallsign,
-      initials: cleanInitials,
       house,
       yearGroup,
       seasonPts: grantedLadderPts,
@@ -391,7 +384,7 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
             return `
               <div class="sd-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span class="sd-lb-rank">${rankBadge}</span>
-                <span class="sd-lb-init" title="${e.callsign || e.initials}">${e.callsign ? `${e.callsign} (${e.initials})` : e.initials}</span>
+                <span class="sd-lb-init" title="${e.callsign || 'Historical Scholar'}">${e.callsign || 'Historical Scholar'}</span>
                 <span class="sd-lb-year">${e.yearGroup}</span>
                 <span class="sd-lb-house" style="background:${h.badgeBg};border-color:${h.border};color:${h.text};">
                   ${h.icon} ${h.name}
@@ -414,7 +407,7 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
     <div class="sd-lb-table">
       <div class="sd-lb-head">
         <span>Rank</span>
-        <span>Initials</span>
+        <span>Callsign</span>
         <span>Year</span>
         <span>House</span>
         <span>Best</span>

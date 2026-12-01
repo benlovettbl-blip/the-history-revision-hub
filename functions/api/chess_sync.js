@@ -489,11 +489,8 @@ export async function handleChessSyncRequest(request, env) {
     return map[yg] || 'GRADUATED';
   }
 
-  function computePassportSlotKey(callsign, initials, yearGroup, house) {
-    if (callsign) {
-      return `cs:${callsign.toLowerCase()}::${yearGroup}`;
-    }
-    return `in:${initials}::${yearGroup}::${house}`;
+  function computePassportSlotKey(callsign, yearGroup) {
+    return `cs:${String(callsign || '').trim().toLowerCase()}::${yearGroup}`;
   }
 
   function performYearUpPromotion(board, targetAcademicYear, currentWeekKey) {
@@ -505,8 +502,7 @@ export async function handleChessSyncRequest(request, env) {
       .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
       .slice(0, 10)
       .map((e) => ({
-        callsign: e.callsign || '',
-        initials: e.initials || '',
+        callsign: e.callsign || 'Historical Scholar',
         house: e.house || 'victory',
         seasonPts: Number(e.seasonPts) || 0,
         graduatedYear: board.academicYear || targetAcademicYear,
@@ -514,12 +510,13 @@ export async function handleChessSyncRequest(request, env) {
 
     const promotedEntries = [];
     for (const item of prevEntries) {
-      if (!item) continue;
+      if (!item || !item.callsign) continue;
       const nextYg = advanceYearGroupOneStep(item.yearGroup);
-      if (nextYg === 'GRADUATED') continue; // Frees all outgoing Y11 Callsigns & Initials!
-      const nextSlot = computePassportSlotKey(item.callsign || '', item.initials || '', nextYg, item.house || 'victory');
+      if (nextYg === 'GRADUATED') continue; // Frees all outgoing Y11 Callsigns!
+      const nextSlot = computePassportSlotKey(item.callsign, nextYg);
+      const { initials: _dropInit, ...cleanItem } = item;
       promotedEntries.push({
-        ...item,
+        ...cleanItem,
         yearGroup: nextYg,
         slotKey: nextSlot,
         seasonPts: 0,
@@ -587,13 +584,15 @@ export async function handleChessSyncRequest(request, env) {
   }
 
   function sanitizeSchoolEntriesForPublic(entries) {
-    return (Array.isArray(entries) ? entries : []).map((e) => {
-      const { pinHash, ...rest } = e || {};
-      return {
-        ...rest,
-        pinLocked: Boolean(pinHash),
-      };
-    });
+    return (Array.isArray(entries) ? entries : [])
+      .filter((e) => e && e.callsign)
+      .map((e) => {
+        const { pinHash, initials, ...rest } = e || {};
+        return {
+          ...rest,
+          pinLocked: Boolean(pinHash),
+        };
+      });
   }
 
   async function getReservedChessCallsignsList() {
@@ -623,7 +622,6 @@ export async function handleChessSyncRequest(request, env) {
 
   async function upsertUnifiedSchoolEntry({
     callsign = '',
-    initials,
     yearGroup,
     house,
     rawPin,
@@ -638,14 +636,17 @@ export async function handleChessSyncRequest(request, env) {
     unitId = '',
     extraBoardUpdates = null,
   }) {
+    if (!callsign || !ALLOWED_JOIN_CALLSIGNS.has(callsign)) {
+      return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
+    }
     const board = await readAndNormalizeSchoolBoard();
     const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
-    const slotKey = computePassportSlotKey(callsign, initials, yearGroup, house);
+    const slotKey = computePassportSlotKey(callsign, yearGroup);
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
 
     // Locate matching identity slot (also merges ::UNSET Chess Club rows regardless of placeholder Year Group!)
     let existingIdx = entries.findIndex((e) => e && e.slotKey === slotKey);
-    if (existingIdx < 0 && callsign) {
+    if (existingIdx < 0) {
       existingIdx = entries.findIndex(
         (e) =>
           e &&
@@ -659,7 +660,7 @@ export async function handleChessSyncRequest(request, env) {
     const isCurrentlyLocked = Boolean(existingEntry && existingEntry.pinHash);
 
     // Reserved Chess Club Protection: unclaimed club handles can ONLY be locked while the 10-Min Claim Window is open!
-    if (callsign && !isCurrentlyLocked && (await isReservedChessClubHandle(callsign))) {
+    if (!isCurrentlyLocked && (await isReservedChessClubHandle(callsign))) {
       const windowUntil = Number(board.chessClaimWindowUntil || 0);
       if (Date.now() > windowUntil) {
         return {
@@ -677,9 +678,7 @@ export async function handleChessSyncRequest(request, env) {
         return {
           ok: false,
           pinLocked: true,
-          error: callsign
-            ? `"${callsign}" (${yearGroup}) is already locked with a 4-digit PIN. Enter your PIN if this is you, or choose another Historical Callsign!`
-            : `${initials} (${yearGroup}) is already locked with a different 4-digit PIN.`,
+          error: `"${callsign}" (${yearGroup}) is already locked with a 4-digit PIN. Enter your PIN if this is you, or choose another Historical Callsign!`,
         };
       }
 
@@ -688,13 +687,13 @@ export async function handleChessSyncRequest(request, env) {
         (Number(prev.blitzPts) || 0) + (Number(prev.siegePts) || 0) + (Number(prev.studyPts) || 0);
       const nextSeason = prevAcademicSeason + grantedPts;
       const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedPts;
+      const { initials: _dropOldInit, ...prevClean } = prev;
 
       entries[existingIdx] = {
-        ...prev,
+        ...prevClean,
         slotKey,
         pinHash,
-        callsign: callsign || prev.callsign || '',
-        initials: initials || prev.initials,
+        callsign,
         house,
         yearGroup,
         seasonPts: nextSeason,
@@ -717,8 +716,7 @@ export async function handleChessSyncRequest(request, env) {
         id: `sr_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
         slotKey,
         pinHash,
-        callsign: callsign || '',
-        initials,
+        callsign,
         house,
         yearGroup,
         seasonPts: grantedPts,
@@ -2393,22 +2391,15 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Self-Service Pupil Passport Claim & PIN Verification (Zero Teacher Admin)
+    // Public Self-Service Pupil Passport Claim & PIN Verification (100% Callsign-Only — Zero PII)
     if (effectiveAction === 'passport_claim') {
-      const initials = validateSafeInitials(parsedPayload.initials);
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
       const house = String(parsedPayload.house || '').trim().toLowerCase();
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
 
-      if (!initials) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters (A–Z) for your initials.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (rawCallsign && !callsign) {
+      if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
           { status: 400, headers: secHeaders },
@@ -2435,7 +2426,6 @@ export async function handleChessSyncRequest(request, env) {
 
       const claimRes = await upsertUnifiedSchoolEntry({
         callsign,
-        initials,
         yearGroup,
         house,
         rawPin,
@@ -2464,7 +2454,6 @@ export async function handleChessSyncRequest(request, env) {
 
     // Public Anti-Spam Active Reader / Study XP Submission (25s+ active lesson engagement, max 8 unique lessons/day)
     if (effectiveAction === 'study_submit') {
-      const initials = validateSafeInitials(parsedPayload.initials);
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
       const house = String(parsedPayload.house || '').trim().toLowerCase();
@@ -2473,9 +2462,9 @@ export async function handleChessSyncRequest(request, env) {
       const lessonKey = sanitizeLabel(parsedPayload.lessonKey || '', 72);
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
-      if (!initials || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !lessonKey) {
+      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !lessonKey) {
         return new Response(
-          JSON.stringify({ ok: false, error: 'Valid Pupil Passport & lesson key required for Study XP.' }),
+          JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport & lesson key required for Study XP.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -2487,7 +2476,7 @@ export async function handleChessSyncRequest(request, env) {
         if (!k.startsWith(todayKey + ':')) delete rawLedger[k];
       }
 
-      const slotKey = computePassportSlotKey(callsign, initials, yearGroup, house);
+      const slotKey = computePassportSlotKey(callsign, yearGroup);
       const daySlotKey = `${todayKey}:${slotKey}`;
       const prevRec = rawLedger[daySlotKey] || { lessons: [] };
       const seenLessons = Array.isArray(prevRec.lessons) ? [...prevRec.lessons] : [];
@@ -2512,7 +2501,6 @@ export async function handleChessSyncRequest(request, env) {
 
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
-        initials,
         yearGroup,
         house,
         rawPin,
@@ -2541,9 +2529,8 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Safeguarding-Validated Siege Defense Season Ladder Submission (with 4-digit Claim PIN)
+    // Public Safeguarding-Validated Siege Defense Season Ladder Submission (100% Callsign-Only + 4-digit Claim PIN)
     if (effectiveAction === 'siege_submit') {
-      const initials = validateSafeInitials(parsedPayload.initials);
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
       const house = String(parsedPayload.house || '').trim().toLowerCase();
@@ -2554,9 +2541,9 @@ export async function handleChessSyncRequest(request, env) {
       const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
-      if (!initials) {
+      if (!callsign) {
         return new Response(
-          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters for your initials.' }),
+          JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -2590,7 +2577,7 @@ export async function handleChessSyncRequest(request, env) {
 
       const maxPlausibleScore = wave * 4500 + 2500;
       const clampedScore = Math.min(score, maxPlausibleScore);
-      const pinDigest = await computeDigest(`siege_pin:${initials}:${yearGroup}:${house}:${rawPin}`);
+      const pinDigest = await computeDigest(`siege_pin:${callsign.toLowerCase()}:${yearGroup}:${house}:${rawPin}`);
       const pinTag = pinDigest.slice(0, 10);
 
       const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
@@ -2650,7 +2637,6 @@ export async function handleChessSyncRequest(request, env) {
           id: `sd_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
           pinTag,
           callsign,
-          initials,
           house,
           yearGroup,
           seasonPts: grantedLadderPts,
@@ -2668,7 +2654,6 @@ export async function handleChessSyncRequest(request, env) {
       // Verify First-Claim PIN Lock & mirror points into Whole-School Unified Rankings
       const schoolSync = await upsertUnifiedSchoolEntry({
         callsign,
-        initials,
         yearGroup,
         house,
         rawPin,
@@ -2709,9 +2694,8 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Safeguarding-Validated Recall Blitz Leaderboard Submission (Weekly League + Season + Year Group + 4-digit PIN)
+    // Public Safeguarding-Validated Recall Blitz Leaderboard Submission (100% Callsign-Only + 4-digit PIN)
     if (effectiveAction === 'recall_submit') {
-      const initials = validateSafeInitials(parsedPayload.initials);
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
       const house = String(parsedPayload.house || '').trim().toLowerCase();
@@ -2723,9 +2707,9 @@ export async function handleChessSyncRequest(request, env) {
       const relicsCount = Math.max(0, Math.min(20, Math.round(Number(parsedPayload.relicsCount) || 0)));
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
-      if (!initials) {
+      if (!callsign) {
         return new Response(
-          JSON.stringify({ ok: false, error: 'Please enter 3 valid letters for your initials.' }),
+          JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -2757,7 +2741,7 @@ export async function handleChessSyncRequest(request, env) {
         );
       }
 
-      const pinDigest = await computeDigest(`recall_pin:${initials}:${yearGroup}:${house}:${rawPin}`);
+      const pinDigest = await computeDigest(`recall_pin:${callsign.toLowerCase()}:${yearGroup}:${house}:${rawPin}`);
       const pinTag = pinDigest.slice(0, 10);
 
       const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
@@ -2832,7 +2816,6 @@ export async function handleChessSyncRequest(request, env) {
           id: `rb_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
           pinTag,
           callsign,
-          initials,
           house,
           yearGroup,
           seasonPts: grantedLadderPts,
@@ -2851,7 +2834,6 @@ export async function handleChessSyncRequest(request, env) {
       // Verify First-Claim PIN Lock & mirror points into Whole-School Unified Rankings
       const schoolSync = await upsertUnifiedSchoolEntry({
         callsign,
-        initials,
         yearGroup,
         house,
         rawPin,

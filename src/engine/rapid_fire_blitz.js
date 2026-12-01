@@ -247,8 +247,8 @@ function mergeRecallBoards(localB, remoteB) {
   if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
   const map = new Map();
   for (const item of [...(localB.entries || []), ...(remoteB.entries || [])]) {
-    if (!item || !checkSafeThreeInitials(item.initials).valid || !SIEGE_HOUSES[item.house]) continue;
-    const key = `${item.initials}_${item.yearGroup}_${item.house}`;
+    if (!item || !item.callsign || !SIEGE_HOUSES[item.house]) continue;
+    const key = `${item.callsign.toLowerCase()}_${item.yearGroup}_${item.house}`;
     const prev = map.get(key);
     const curSeason = Number(item.seasonPts) || 0;
     const prevSeason = prev ? Number(prev.seasonPts) || 0 : -1;
@@ -313,7 +313,6 @@ export async function fetchRecallLeaderboard() {
 
 export async function submitRecallBlitzScore({
   callsign = '',
-  initials,
   house,
   yearGroup,
   claimPin,
@@ -323,24 +322,22 @@ export async function submitRecallBlitzScore({
   relicsCount,
   unitId,
 }) {
-  const check = checkSafeThreeInitials(initials);
-  if (!check.valid) return { ok: false, error: check.reason };
+  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
+  if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
   if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please select your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
   if (!/^\d{4}$/.test(cleanPin)) {
     return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829) so only you can update your score.' };
   }
-  const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(callsign) ? callsign : '';
   const rewards = computeBlitzLadderRewards(cardsMastered, maxCombo, accuracy);
   if (!rewards.eligible) {
     return { ok: false, error: 'Score at least 60% first-try accuracy to post to the Leaderboard!' };
   }
 
-  const cleanInitials = check.clean;
-  savePupilProfile({ callsign: cleanCallsign, initials: cleanInitials, house, yearGroup, claimPin: cleanPin });
+  savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
 
   const local = readLocalRecallBoard();
-  const localTag = `${cleanInitials}_${yearGroup}_${house}_${cleanPin}`;
+  const localTag = `${cleanCallsign.toLowerCase()}_${yearGroup}_${house}_${cleanPin}`;
   const dayKey = new Date().toISOString().slice(0, 10);
   const dailyRuns = local.dailyRuns && typeof local.dailyRuns === 'object' ? { ...local.dailyRuns } : {};
   const runKey = `${dayKey}:${localTag}`;
@@ -359,7 +356,6 @@ export async function submitRecallBlitzScore({
         body: JSON.stringify({
           action: 'recall_submit',
           callsign: cleanCallsign,
-          initials: cleanInitials,
           house,
           yearGroup,
           claimPin: cleanPin,
@@ -380,7 +376,6 @@ export async function submitRecallBlitzScore({
         const newRelics = evaluateNewRelics(stats);
         upsertLocalSchoolMirror({
           callsign: cleanCallsign,
-          initials: cleanInitials,
           yearGroup,
           house,
           source: 'blitz',
@@ -407,14 +402,14 @@ export async function submitRecallBlitzScore({
   }
 
   const existingIdx = local.entries.findIndex(
-    (e) => e.pinTag === localTag || `${e.initials}_${e.yearGroup}_${e.house}` === `${cleanInitials}_${yearGroup}_${house}`,
+    (e) => e.pinTag === localTag || `${(e.callsign || '').toLowerCase()}_${e.yearGroup}` === `${cleanCallsign.toLowerCase()}_${yearGroup}`,
   );
   if (existingIdx >= 0) {
     const prev = local.entries[existingIdx];
     local.entries[existingIdx] = {
       ...prev,
       pinTag: localTag,
-      callsign: cleanCallsign || prev.callsign || '',
+      callsign: cleanCallsign,
       seasonPts: (Number(prev.seasonPts) || 0) + grantedLadderPts,
       weeklyPts: (Number(prev.weeklyPts) || 0) + grantedLadderPts,
       maxCombo: Math.max(Number(prev.maxCombo) || 1, maxCombo),
@@ -429,7 +424,6 @@ export async function submitRecallBlitzScore({
       id: `rb_${Date.now()}`,
       pinTag: localTag,
       callsign: cleanCallsign,
-      initials: cleanInitials,
       house,
       yearGroup,
       seasonPts: grantedLadderPts,
@@ -452,7 +446,6 @@ export async function submitRecallBlitzScore({
   const newRelics = evaluateNewRelics(stats);
   upsertLocalSchoolMirror({
     callsign: cleanCallsign,
-    initials: cleanInitials,
     yearGroup,
     house,
     source: 'blitz',
@@ -934,9 +927,7 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
             const rowKey = `${e.initials}_${e.yearGroup}_${e.house}`;
             const isMe = meKey && rowKey === meKey;
             const pts = timeframe === 'weekly' ? Number(e.weeklyPts ?? e.seasonPts) || 0 : Number(e.seasonPts) || 0;
-            const handleHtml = e.callsign
-              ? `${escapeHtml(e.callsign)} <span style="color:#94a3b8;font-size:0.72rem;">(${escapeHtml(e.initials)})</span>`
-              : escapeHtml(e.initials);
+            const handleHtml = escapeHtml(e.callsign || 'Historical Scholar');
             return `
               <div class="rfb-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span style="font-weight:900;">${rankStr}</span>
@@ -999,7 +990,7 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
       <div class="rfb-lb-table">
         <div class="rfb-lb-head">
           <span>Rank</span>
-          <span>Callsign / Initials</span>
+          <span>Historical Callsign</span>
           <span>Year</span>
           <span>House</span>
           <span class="rfb-lb-col-combo">Combo</span>
@@ -1067,21 +1058,17 @@ function renderEndSummaryHTML() {
         }
         <div class="rfb-field" style="margin-top:8px;">
           <label for="rfb-inp-callsign">
-            Historical Callsign (${MASTER_HISTORICAL_CALLSIGNS.length} KS3–GCSE Names)
+            Historical Callsign (100% Anonymous — Zero Real Names or Initials)
             <button type="button" onclick="window.wsrRollRandomCallsign && window.wsrRollRandomCallsign('rfb-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.68rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>
           </label>
           <div style="display:grid;grid-template-columns:150px 1fr;gap:6px;">
             <input type="search" placeholder="🔍 Search name…" oninput="window.wsrFilterCallsignSelect && window.wsrFilterCallsignSelect(this.value, 'rfb-inp-callsign');" />
-            <select id="rfb-inp-callsign">
+            <select id="rfb-inp-callsign" required>
               ${renderCallsignSelectOptionsHTML(profile.callsign, '', blitzState.unitId)}
             </select>
           </div>
         </div>
         <form class="rfb-form-row" onsubmit="event.preventDefault(); window.rfbSubmitLeaderboardForm();">
-          <div class="rfb-field">
-            <label for="rfb-inp-initials">3 Initials</label>
-            <input id="rfb-inp-initials" type="text" maxlength="3" placeholder="JSM" value="${escapeHtml(profile.initials)}" required style="text-transform:uppercase;" />
-          </div>
           <div class="rfb-field">
             <label for="rfb-inp-year">Year Group</label>
             <select id="rfb-inp-year">
@@ -1493,7 +1480,6 @@ if (typeof window !== 'undefined') {
   window.rfbSubmitLeaderboardForm = async function () {
     if (!blitzState) return;
     const callsign = document.getElementById('rfb-inp-callsign')?.value || '';
-    const initials = document.getElementById('rfb-inp-initials')?.value || '';
     const yearGroup = document.getElementById('rfb-inp-year')?.value || 'Y11';
     const house = document.getElementById('rfb-inp-house')?.value || 'victory';
     const claimPin = document.getElementById('rfb-inp-pin')?.value || '';
@@ -1509,7 +1495,6 @@ if (typeof window !== 'undefined') {
 
     const res = await submitRecallBlitzScore({
       callsign,
-      initials,
       house,
       yearGroup,
       claimPin,

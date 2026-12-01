@@ -1233,10 +1233,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
             </label>
           </div>
           <div class="sd-submit-row">
-            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;">
-              3 Initials:
-              <input type="text" id="sd-init-inp" class="sd-initials-input" maxlength="3" placeholder="ABC" autocomplete="off" spellcheck="false" value="${saved.initials}" />
-            </label>
             <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;" title="Keep this 4-digit PIN to stack points across devices & claim the Chocolate Bar">
               Claim PIN:
               <input type="text" id="sd-pin-inp" class="sd-pin-input" maxlength="4" inputmode="numeric" value="${currentPin}" />
@@ -1352,16 +1348,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       const postBtn = modalEl.querySelector('#sd-post-score-btn');
       if (postBtn) {
         postBtn.onclick = async () => {
-          const rawVal = inp ? inp.value : '';
-          const check = checkSafeThreeInitials(rawVal);
           const errEl = modalEl.querySelector('#sd-submit-err');
-          if (!check.valid) {
-            if (errEl) errEl.textContent = check.reason;
-            if (inp) {
-              inp.classList.remove('shake');
-              void inp.offsetWidth;
-              inp.classList.add('shake');
-            }
+          if (!pickedCallsign) {
+            if (errEl) errEl.textContent = 'Please choose an official Historical Callsign from the list.';
             arcadeAudio.wrong();
             return;
           }
@@ -1369,7 +1358,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           postBtn.textContent = 'Banking...';
           const res = await submitSiegeScore({
             callsign: pickedCallsign,
-            initials: check.clean,
             house: pickedHouse,
             yearGroup: pickedYear,
             claimPin: currentPin,
@@ -1391,7 +1379,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           const msg = res.dailyCapped
             ? `✅ Run logged! (You've reached today's 3-run Season cap — come back tomorrow to stack more!)`
             : `✅ Banked +${res.grantedLadderPts} Season Pts & +${res.grantedHousePts} House Pts! (PIN: ${currentPin})`;
-          renderEndModal(`${check.clean}_${pickedYear}_${pickedHouse}`, msg);
+          renderEndModal(`${pickedCallsign}_${pickedYear}_${pickedHouse}`, msg);
         };
       }
 

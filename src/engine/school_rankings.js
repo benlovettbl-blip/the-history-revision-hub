@@ -98,7 +98,6 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
     const rawLegacy = JSON.parse(localStorage.getItem(LEGACY_SIEGE_PROFILE_KEY) || 'null');
     const src = rawPassport || rawLegacy || {};
 
-    const initCheck = checkSafeThreeInitials(src.initials || '');
     const callsign = MASTER_HISTORICAL_CALLSIGNS.includes(src.callsign) ? src.callsign : '';
     const house = SIEGE_HOUSES[src.house] ? src.house : 'victory';
     const yearGroup = ALL_VALID_YEAR_GROUPS.includes(src.yearGroup) ? src.yearGroup : defaultYear;
@@ -106,7 +105,6 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
 
     return {
       callsign,
-      initials: initCheck.valid ? initCheck.clean : '',
       yearGroup,
       house,
       claimPin,
@@ -114,7 +112,6 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
   } catch (_) {
     return {
       callsign: '',
-      initials: '',
       yearGroup: defaultYear,
       house: 'victory',
       claimPin: generateFourDigitPin(),
@@ -125,9 +122,6 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
 export function saveUnifiedPupilPassport(passport) {
   const clean = {
     callsign: MASTER_HISTORICAL_CALLSIGNS.includes(passport?.callsign) ? passport.callsign : '',
-    initials: checkSafeThreeInitials(passport?.initials || '').valid
-      ? checkSafeThreeInitials(passport.initials).clean
-      : '',
     yearGroup: ALL_VALID_YEAR_GROUPS.includes(passport?.yearGroup) ? passport.yearGroup : 'Y10',
     house: SIEGE_HOUSES[passport?.house] ? passport.house : 'victory',
     claimPin: /^\d{4}$/.test(String(passport?.claimPin || ''))
@@ -136,7 +130,6 @@ export function saveUnifiedPupilPassport(passport) {
   };
   try {
     localStorage.setItem(PASSPORT_STORAGE_KEY, JSON.stringify(clean));
-    // Keep legacy Siege profile key 100% synchronized so Siege Defense & Rapid Blitz share one state
     localStorage.setItem(LEGACY_SIEGE_PROFILE_KEY, JSON.stringify(clean));
   } catch (_) {}
   return clean;
@@ -268,15 +261,15 @@ export async function fetchWholeSchoolRankings() {
 
 export async function claimPupilPassportOnCloud(passport) {
   const saved = saveUnifiedPupilPassport(passport);
-  const check = checkSafeThreeInitials(saved.initials);
-  if (!check.valid) return { ok: false, error: check.reason };
+  if (!saved.callsign) {
+    return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
+  }
   if (!/^\d{4}$/.test(saved.claimPin)) {
     return { ok: false, error: 'Choose a 4-digit Claim PIN (e.g. 4829).' };
   }
 
   const localBoard = upsertLocalSchoolMirror({
     callsign: saved.callsign,
-    initials: saved.initials,
     yearGroup: saved.yearGroup,
     house: saved.house,
     source: 'passport',
@@ -294,7 +287,6 @@ export async function claimPupilPassportOnCloud(passport) {
       body: JSON.stringify({
         action: 'passport_claim',
         callsign: saved.callsign,
-        initials: saved.initials,
         yearGroup: saved.yearGroup,
         house: saved.house,
         claimPin: saved.claimPin,
@@ -461,12 +453,10 @@ function renderWholeSchoolModalDOM() {
           .map((e, i) => {
             const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
             const rankLbl = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
-            const isMe =
-              (passport.callsign && e.callsign && e.callsign === passport.callsign && e.yearGroup === passport.yearGroup) ||
-              (!e.callsign && passport.initials && e.initials === passport.initials && e.yearGroup === passport.yearGroup);
-            const displayHandle = e.callsign
-              ? `${escapeHtml(e.callsign)}${e.initials ? ` <span style="color:#94a3b8;font-size:0.73rem;">(${escapeHtml(e.initials)})</span>` : ''}`
-              : `<span style="letter-spacing:0.05em;">${escapeHtml(e.initials || '---')}</span>`;
+            const isMe = Boolean(
+              passport.callsign && e.callsign && e.callsign === passport.callsign && e.yearGroup === passport.yearGroup,
+            );
+            const displayHandle = escapeHtml(e.callsign || 'Historical Scholar');
             const lockIcon = e.pinLocked
               ? '<span title="Protected by 4-digit PIN" style="font-size:0.68rem;color:#34d399;">🔒</span>'
               : '<span title="Unclaimed Club PIN — claim above to lock!" style="font-size:0.68rem;color:#fbbf24;">🔓</span>';
@@ -511,10 +501,8 @@ function renderWholeSchoolModalDOM() {
           .join('');
 
   const passportSummaryLabel = passport.callsign
-    ? `${escapeHtml(passport.callsign)} (${escapeHtml(passport.initials || 'Set Initials')} • ${escapeHtml(passport.yearGroup)})`
-    : passport.initials
-      ? `${escapeHtml(passport.initials)} • ${escapeHtml(passport.yearGroup)} (Pick a Callsign!)`
-      : 'Set up your Callsign, Year Group & 4-Digit PIN';
+    ? `${escapeHtml(passport.callsign)} • ${escapeHtml(passport.yearGroup)}`
+    : 'Choose your Historical Callsign, Year Group & 4-Digit PIN';
 
   backdrop.innerHTML = `
     <div class="wsr-modal" role="dialog" aria-modal="true" aria-label="Whole-School Rankings and House Cup" onclick="event.stopPropagation();">
@@ -574,33 +562,29 @@ function renderWholeSchoolModalDOM() {
               : ''
         }
 
-        <details class="wsr-passport-box" ${modalState.passportOpen || !passport.initials ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
+        <details class="wsr-passport-box" ${modalState.passportOpen || !passport.callsign ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
           <summary class="wsr-passport-summary">
             <div>
               <strong style="color:#38bdf8;font-size:0.86rem;">🪪 My Unified Pupil Passport:</strong>
               <span style="color:#f8fafc;font-weight:700;font-size:0.84rem;margin-left:6px;">${passportSummaryLabel}</span>
             </div>
             <span style="font-size:0.74rem;font-weight:800;color:#7dd3fc;">
-              ${passport.initials ? `PIN: ${escapeHtml(passport.claimPin)} • Edit ▾` : 'Claim Handle & PIN ▾'}
+              ${passport.callsign ? `PIN: ${escapeHtml(passport.claimPin)} • Edit ▾` : 'Claim Handle & PIN ▾'}
             </span>
           </summary>
 
           <form class="wsr-passport-grid" onsubmit="event.preventDefault(); window.wsrSaveAndLockPassport();">
             <div class="wsr-field wsr-span-full">
               <label for="wsr-inp-callsign">
-                Historical Callsign (${MASTER_HISTORICAL_CALLSIGNS.length} KS3–GCSE Names)
+                Historical Callsign (100% Anonymous — Zero Real Names or Initials)
                 <button type="button" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.68rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>
               </label>
               <div style="display:grid;grid-template-columns:160px 1fr;gap:6px;">
                 <input type="search" placeholder="🔍 Filter names…" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-inp-callsign');" style="font-size:16px;padding:8px 10px;" />
-                <select id="wsr-inp-callsign">
+                <select id="wsr-inp-callsign" required>
                   ${renderCallsignSelectOptionsHTML(passport.callsign)}
                 </select>
               </div>
-            </div>
-            <div class="wsr-field">
-              <label for="wsr-inp-initials">3 Initials</label>
-              <input id="wsr-inp-initials" type="text" maxlength="3" placeholder="JSM" value="${escapeHtml(passport.initials)}" required style="text-transform:uppercase;" />
             </div>
             <div class="wsr-field">
               <label for="wsr-inp-year">Year Group</label>
@@ -663,7 +647,7 @@ function renderWholeSchoolModalDOM() {
         <div class="wsr-table ${staffOn ? 'is-staff' : ''}">
           <div class="wsr-t-head">
             <span>Rank</span>
-            <span>Callsign / Initials</span>
+            <span>Historical Callsign</span>
             <span>Year</span>
             <span>House</span>
             <span class="wsr-col-split">Breakdown</span>
@@ -748,7 +732,6 @@ if (typeof window !== 'undefined') {
 
   window.wsrSaveAndLockPassport = async function () {
     const callsign = document.getElementById('wsr-inp-callsign')?.value || '';
-    const initials = (document.getElementById('wsr-inp-initials')?.value || '').toUpperCase().replace(/[^A-Z]/g, '');
     const yearGroup = document.getElementById('wsr-inp-year')?.value || 'Y10';
     const house = document.getElementById('wsr-inp-house')?.value || 'victory';
     const claimPin = (document.getElementById('wsr-inp-pin')?.value || '').replace(/\D/g, '');
@@ -759,7 +742,7 @@ if (typeof window !== 'undefined') {
       btn.textContent = 'Locking…';
     }
 
-    const res = await claimPupilPassportOnCloud({ callsign, initials, yearGroup, house, claimPin });
+    const res = await claimPupilPassportOnCloud({ callsign, yearGroup, house, claimPin });
     if (res.ok) {
       modalState.board = res.board || modalState.board;
       if (typeof window.hhFlushPendingStudyXp === 'function') {

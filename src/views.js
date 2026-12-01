@@ -75,9 +75,9 @@ export function renderDashboard() {
   try {
     savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
   } catch (_) {}
-  const hasPassportClaimed = Boolean(savedPassport && savedPassport.initials);
+  const hasPassportClaimed = Boolean(savedPassport && savedPassport.callsign);
   const passportLabel = hasPassportClaimed
-    ? `${savedPassport.callsign ? `${savedPassport.callsign} (${savedPassport.initials})` : savedPassport.initials} • ${savedPassport.yearGroup || ''}`
+    ? `${savedPassport.callsign} • ${savedPassport.yearGroup || ''}`
     : '';
 
   const termChallengeStripHtml = `
