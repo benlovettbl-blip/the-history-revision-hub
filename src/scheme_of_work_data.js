@@ -4736,5 +4736,241 @@ export const SCHEMES_OF_WORK_DATA = {
         "vocabulary": ["Inspector Abberline", "City of London Police", "Goulston Street graffito", "Whitechapel Vigilance Committee", "Bertillon system", "Charles Booth’s survey", "Coroners’ reports & Census returns"]
       }
     ]
+  },
+  "aqa_health_people": {
+    "unitId": "aqa_health_people",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Britain: Health and the People, c1000 to the Present Day",
+    "specCode": "AQA Paper 2 Sec A (8145/2A/A)",
+    "overarchingEnquiry": "How and why did medicine, surgery, and public health in Britain change across a thousand years from c1000 to the present day?",
+    "textbookPdf": "/pdfs/aqa_health_people_textbook_medieval.pdf",
+    "workbookPdf": "/pdfs/aqa_health_people_pupil_workbook_medieval.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Supernatural & Natural Beliefs: Hippocrates, Galen, Four Humours & Medieval Doctors",
+        "enquiryQuestion": "Why did ancient Greek and Roman theories dominate medieval British medicine for five centuries?",
+        "keyTopic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
+        "stages": [
+          "Supernatural Beliefs: God & Astrology",
+          "Hippocrates & the Four Humours",
+          "Galen’s Theory of Opposites & Miasma",
+          "Training Medieval Doctors & Diagnosis",
+          "Humoral Treatments: Bloodletting & Purging"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Medieval Surgery, Barber-Surgeons, John of Arderne & Islamic Medicine",
+        "enquiryQuestion": "How far did Islamic scholarship and skilled medieval surgeons overcome the dangers of medieval surgery?",
+        "keyTopic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
+        "stages": [
+          "Islamic Medicine: Rhazes & Avicenna",
+          "Abulcasis & Knowledge Reaching Europe",
+          "Barber-Surgeons, Cauterisation & Wound Men",
+          "John of Arderne: England’s Master Surgeon",
+          "Apothecaries, Wise Women & Herbal Remedies"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Medieval Public Health: Monasteries vs Towns & the Christian Church",
+        "enquiryQuestion": "Why were medieval monasteries so much cleaner than medieval English towns?",
+        "keyTopic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
+        "stages": [
+          "Christianity: Helping & Hindering Medicine",
+          "Christian Hospitals: Care, Not Cure",
+          "Monastic Hygiene Systems & Clean Water",
+          "Medieval Towns: Cesspits, Water & Rakers",
+          "Limits of Town Councils & King’s Ordinances"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q3: Cross-Period Comparison (8m)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Black Death in Britain (1348–1350): Beliefs, Treatments & Consequences",
+        "enquiryQuestion": "Why were medieval Britons powerless to stop the Black Death, and how did it change society?",
+        "keyTopic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
+        "stages": [
+          "Arrival & Symptoms of the Black Death",
+          "Beliefs About Causes: God, Planets & Miasma",
+          "Supernatural Responses: Flagellants & Prayer",
+          "Treatments & Prevention: Posies & Quarantine",
+          "Social, Economic & Public Health Impact"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Challenging Galen: Vesalius, Ambroise Paré & William Harvey’s Circulation of Blood",
+        "enquiryQuestion": "Why did Renaissance breakthroughs transform medical knowledge faster than everyday medical cures?",
+        "keyTopic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
+        "stages": [
+          "Renaissance, Print & the Royal Society",
+          "Andreas Vesalius & the Anatomical Revolution",
+          "Ambroise Paré & Battlefield Surgery",
+          "William Harvey & Blood Circulation",
+          "Limits of Renaissance Change on Everyday Care"
+        ],
+        "examFocus": "AQA Paper 2A Q2: Significance Over Time (8m) • AQA Paper 2A Q3: Cross-Period Comparison (8m)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Dealing with Disease: Great Plague of 1665, Quackery & Voluntary Hospitals (Thomas Coram)",
+        "enquiryQuestion": "How much had everyday medical treatments and hospitals really changed between 1348 and the 1750s?",
+        "keyTopic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
+        "stages": [
+          "Traditional vs New Treatments & Sydenham",
+          "Quackery & Patent Medicines",
+          "The Great Plague of London (1665)",
+          "The Lord Mayor’s Orders & Strict Quarantine",
+          "Voluntary Hospitals: Guy’s & Foundling Hospital"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q3: Cross-Period Comparison (8m)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Scientific Surgery & Enlightenment Practice: John Hunter & Changing Medical Training",
+        "enquiryQuestion": "How did John Hunter turn eighteenth-century surgery from a rough craft into a respected science?",
+        "keyTopic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
+        "stages": [
+          "Rising Status & Training of Surgeons",
+          "John Hunter’s Scientific Surgery",
+          "Hunter’s Anatomical Collections & Cadavers",
+          "Training a Generation of British Surgeons",
+          "Limits of 18th-Century Surgery & Exclusion"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Prevention of Disease: Edward Jenner, Smallpox Vaccination & Public Opposition",
+        "enquiryQuestion": "Why did Edward Jenner’s smallpox vaccine face fierce opposition before transforming global health?",
+        "keyTopic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
+        "stages": [
+          "Smallpox & Lady Mary Wortley Montagu",
+          "Edward Jenner’s 1796 Cowpox Vaccination",
+          "Opposition to Vaccination: Doctors & Fear",
+          "Parliament & the Royal Jennerian Society",
+          "1853 Compulsory Act & Global Legacy"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Fighting Pain & Infection: James Simpson (Chloroform), Joseph Lister & Aseptic Surgery",
+        "enquiryQuestion": "Why did painless anaesthetics initially make Victorian surgery more deadly until Joseph Lister fought infection?",
+        "keyTopic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
+        "stages": [
+          "Three Surgical Barriers & Early Anaesthetics",
+          "Simpson, Chloroform, Greener & Victoria",
+          "Joseph Lister & Carbolic Acid Antiseptics",
+          "Opposition to Joseph Lister’s Methods",
+          "Aseptic Operating Theatres & Women Doctors"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich & Magic Bullets",
+        "enquiryQuestion": "Why was the discovery of Germ Theory the greatest intellectual turning point in the history of medicine?",
+        "keyTopic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
+        "stages": [
+          "Louis Pasteur’s Germ Theory (1861)",
+          "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "New Vaccines & Acceptance in Britain",
+          "Paul Ehrlich & the First Magic Bullet",
+          "Why Germ Theory Was a Turning Point — & Its Limits"
+        ],
+        "examFocus": "AQA Paper 2A Q2: Significance Over Time (8m) • AQA Paper 2A Q3: Cross-Period Comparison (8m)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Industrial Towns, Cholera & John Snow’s Broad Street Pump (1854)",
+        "enquiryQuestion": "Why did Victorian governments resist cleaning industrial slums even after Chadwick and John Snow proved the danger?",
+        "keyTopic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
+        "stages": [
+          "Overcrowding & Back-to-Back Housing",
+          "Cholera Epidemics & Laissez-Faire Attitudes",
+          "Edwin Chadwick’s 1842 Sanitary Report",
+          "The 1848 Public Health Act & Its Limits",
+          "John Snow & the Broad Street Pump (1854)"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Public Health Reform: The Great Stink, Joseph Bazalgette & the 1875 Public Health Act",
+        "enquiryQuestion": "What finally forced the British government to abandon laissez-faire and clean Britain’s cities by 1875?",
+        "keyTopic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
+        "stages": [
+          "The Great Stink of London (1858)",
+          "Joseph Bazalgette’s London Sewer Network",
+          "Germ Theory & the 1867 Reform Act",
+          "The Compulsory 1875 Public Health Act",
+          "The End of Laissez-Faire & Turning Point"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin & Antibiotic Resistance",
+        "enquiryQuestion": "How did chance, teamwork, and the Second World War turn penicillin into a global medical revolution?",
+        "keyTopic": "Part 4 (KT4): Modern Medicine & the NHS, c1900–Present",
+        "stages": [
+          "Alexander Fleming’s Chance Discovery (1928)",
+          "Howard Florey, Ernst Chain & the Oxford Team",
+          "US Wartime Mass Production & D-Day",
+          "The Pharmaceutical Industry & Drug Safety",
+          "Antibiotic Resistance & Alternative Treatments"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q2: Significance Over Time (8m)"
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Impact of War & Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA & Keyhole Surgery",
+        "enquiryQuestion": "How did two world wars and modern technology transform diagnosis, surgery, and human survival?",
+        "keyTopic": "Part 4 (KT4): Modern Medicine & the NHS, c1900–Present",
+        "stages": [
+          "WWI Surgery: X-Rays, Blood Banks & Shell Shock",
+          "Plastic Surgery: Harold Gillies & Archibald McIndoe",
+          "DNA, Genetics & Targeted Medicine",
+          "Diagnostic Scanners & Radiation Therapy",
+          "Transplants, Keyhole & Robotic Surgery"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: Welfare State Origins: Booth & Rowntree, Liberal Social Reforms (1906–11) & Beveridge Report (1942)",
+        "enquiryQuestion": "How did poverty surveys and two world wars shift Britain from laissez-faire to the Welfare State?",
+        "keyTopic": "Part 4 (KT4): Modern Medicine & the NHS, c1900–Present",
+        "stages": [
+          "Booth, Rowntree & the Boer War Crisis",
+          "Liberal Reforms: School Meals & Pensions",
+          "The 1911 National Insurance Act & Its Limits",
+          "Impact of the Second World War on Welfare",
+          "The 1942 Beveridge Report & the Five Giants"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q3: Cross-Period Comparison (8m)"
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors",
+        "enquiryQuestion": "How did the NHS transform British life after 1948, and which AQA factors shaped health most since c1000?",
+        "keyTopic": "Part 4 (KT4): Modern Medicine & the NHS, c1900–Present",
+        "stages": [
+          "Aneurin Bevan, BMA Opposition & the NHS",
+          "Immediate Impact of the NHS on British Health",
+          "Rising Healthcare Costs & Ageing Population",
+          "Modern Public Health: Smoking, Obesity & Epidemics",
+          "Weighing AQA’s 7 Factors Across 1,000 Years"
+        ],
+        "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
+      }
+    ]
   }
 };

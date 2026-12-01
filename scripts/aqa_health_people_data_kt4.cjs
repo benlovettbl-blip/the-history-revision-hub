@@ -676,7 +676,7 @@ const KT4_LESSONS = [
     prefix: 'KT 4.3',
     thematic_strand: 'Public Health',
     title: 'KT 4.3: Welfare State Origins: Booth & Rowntree, Liberal Social Reforms (1906–11) & Beveridge Report (1942)',
-    enquiry: 'How did poverty surveys and two wars transform British expectations of the state from laissez-faire to the Welfare State?',
+    enquiry: 'How did poverty surveys and two world wars shift Britain from laissez-faire to the Welfare State?',
     datesBadge: '1889–1945',
     topicLabel: 'Part 4 (KT4): Modern Medicine, c1900–Present',
     specification_anchor:

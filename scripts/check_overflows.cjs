@@ -6,6 +6,7 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
 (async () => {
   const args = process.argv.slice(2);
   const isStrict = args.includes('--strict') || args.includes('--ci') || Boolean(process.env.CI);
+  const enforceCoverLegibility = !args.includes('--no-cover-font-gate');
   const maxDeadSpaceArg = args.find((a) => a.startsWith('--max-dead-space='));
   const maxAllowedDeadSpace = maxDeadSpaceArg ? parseInt(maxDeadSpaceArg.split('=')[1], 10) : 150; // User specification: >150px dead space is blocked
 
@@ -116,10 +117,18 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
       page = await browser.newPage();
       await page.setViewport({ width: 1200, height: 1600 });
       await page.goto(localUrl, { waitUntil: 'domcontentloaded', timeout: 300000 });
-      await new Promise((r) => setTimeout(r, 600));
+      await page.evaluateHandle('document.fonts.ready').catch(() => {});
+      await page
+        .evaluate(() => {
+          if (typeof window.autoFitCoverTypography === 'function') window.autoFitCoverTypography();
+          if (typeof window.autoFillWritingLines === 'function') window.autoFillWritingLines();
+        })
+        .catch(() => {});
+      await new Promise((r) => setTimeout(r, 200));
 
       const audit = await auditPageBudget(page, {
         underflowThresholdPx: docName.includes('quiz_pack') ? 35 : 60,
+        enforceCoverLegibility: isStrict && enforceCoverLegibility,
         pageSelector: '.a5-page, .page, .page-landscape, .a4-page, .sheet-page, .textbook-page',
       });
 
@@ -128,6 +137,9 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
       const overflowPages = audit.results.filter((r) => r.isOverflow);
       const textClippedPages = audit.results.filter((r) => r.isTextClipped);
       const backCoverVoidPages = audit.results.filter((r) => r.isVoidBackCover);
+      const coverLegibilityPages = audit.results.filter(
+        (r) => r.isCoverFontTooSmall || r.isCoverBlurbVoid || r.isChecklistTruncated,
+      );
       const linePitchPages = audit.results.filter(
         (r) => r.isLinePitchDistorted || r.isLinePitchMismatched,
       );
@@ -144,8 +156,34 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
               r.isVoidInternalProse ||
               r.isVoidFooter ||
               r.isVoidInterTask ||
-              r.isClutterError)),
+              r.isClutterError ||
+              (enforceCoverLegibility &&
+                (r.isCoverFontTooSmall || r.isCoverBlurbVoid || r.isChecklistTruncated)))),
       );
+
+      if (isStrict && enforceCoverLegibility && coverLegibilityPages.length > 0) {
+        coverLegibilityPages.forEach((p) => {
+          if (p.isCoverFontTooSmall) {
+            (p.smallCoverFonts || []).forEach((v) => {
+              console.error(
+                `  ❌ Cover Legibility Gate: ${p.pageId} [${v.role}] ${v.pt}pt < ${v.minPt}pt ("${v.text}")`,
+              );
+            });
+          }
+          if (p.isCoverBlurbVoid) {
+            console.error(
+              `  ❌ Cover Legibility Gate: ${p.pageId} has ${p.coverBlurbVoidPx}px dead space below overview blurb!`,
+            );
+          }
+          if (p.isChecklistTruncated) {
+            (p.truncatedChecklistItems || []).forEach((t) => {
+              console.error(
+                `  ❌ Cover Legibility Gate: ${p.pageId} truncated spec item ("${t.text}")!`,
+              );
+            });
+          }
+        });
+      }
 
       if (linePitchPages.length > 0) {
         linePitchPages.forEach((p) => {

@@ -2874,6 +2874,136 @@ function renderMasterKs3FrontCover({
 const { renderVersoLessonQr } = require('./render_verso_lesson_qr.cjs');
 const { renderStandardSpinePage } = require('./render_standard_spine.cjs');
 
+function getCoverAutoFitScript() {
+  return `
+    function autoFitCoverTypography() {
+      // 1. Auto-size Front Cover Overview Blurb (Lora serif 9.0pt-11.4pt)
+      document.querySelectorAll('[data-cover-hero-right]').forEach(function (heroRight) {
+        var blurbBox = heroRight.querySelector('[data-cover-blurb-box]');
+        var kqBox = heroRight.querySelector('[data-cover-key-question]');
+        var heading = heroRight.querySelector('.cover-overview-heading');
+        var paras = Array.from(heroRight.querySelectorAll('.cover-blurb-p'));
+        if (!blurbBox || paras.length === 0 || heroRight.clientHeight <= 0) return;
+
+        for (var pt = 11.4; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
+          var drop = 11.4 - pt;
+          var headPt = Math.max(11.2, 13.2 - drop * 0.65);
+          var lh = Math.max(1.30, 1.44 - drop * 0.045);
+          var mb = Math.max(3.5, 6.5 - drop * 1.1);
+          var kqPt = Math.max(7.8, 8.4 - drop * 0.25);
+
+          if (heading) {
+            heading.style.fontSize = headPt.toFixed(2) + 'pt';
+            heading.style.marginBottom = Math.max(3, mb - 1).toFixed(1) + 'px';
+          }
+          paras.forEach(function (pEl, idx) {
+            pEl.style.fontSize = pt.toFixed(2) + 'pt';
+            pEl.style.lineHeight = lh.toFixed(2);
+            pEl.style.marginBottom = idx < paras.length - 1 ? mb.toFixed(1) + 'px' : '0px';
+          });
+          if (kqBox) {
+            kqBox.style.fontSize = kqPt.toFixed(2) + 'pt';
+            kqBox.style.lineHeight = '1.30';
+          }
+          if (heroRight.scrollHeight <= heroRight.clientHeight + 1 && blurbBox.scrollHeight <= blurbBox.clientHeight + 1) {
+            break;
+          }
+        }
+      });
+
+      // 2. Auto-size Front Cover Official Spec Topic Checklist (zero ellipsis, full vertical balance)
+      document.querySelectorAll('[data-cover-checklist-box]').forEach(function (box) {
+        var table = box.querySelector('[data-cover-checklist-table]');
+        if (!table || box.clientHeight <= 0) return;
+
+        table.style.height = 'auto';
+        var items = Array.from(table.querySelectorAll('td.spec-chk-item'));
+        var subHdrs = Array.from(table.querySelectorAll('td.spec-chk-subhdr'));
+        var subRows = Array.from(table.querySelectorAll('tr.spec-chk-subrow'));
+        var checks = Array.from(table.querySelectorAll('.spec-chk-box'));
+        var theadThs = Array.from(table.querySelectorAll('thead th'));
+        var count = items.length;
+        if (count === 0) {
+          table.style.height = '100%';
+          return;
+        }
+
+        var isDense = count >= 8;
+        var maxPt = isDense ? 9.1 : 10.3;
+        var minPt = isDense ? 7.8 : 8.8;
+        var fitted = false;
+
+        function applyChecklistStyle(pt, vPad, lh, subPadY, hdrPadY) {
+          var subPt = Math.max(7.5, pt - 0.55);
+          var chkPx = pt >= 9.0 ? 12.5 : 11;
+          items.forEach(function (td) {
+            td.style.fontSize = pt.toFixed(2) + 'pt';
+            td.style.lineHeight = lh.toFixed(2);
+            td.style.padding = vPad.toFixed(2) + 'px 9px';
+          });
+          subHdrs.forEach(function (td) {
+            td.style.fontSize = subPt.toFixed(2) + 'pt';
+            td.style.padding = subPadY.toFixed(2) + 'px 9px';
+          });
+          subRows.forEach(function (tr) {
+            tr.style.height = 'auto';
+          });
+          checks.forEach(function (cBox) {
+            cBox.style.width = chkPx + 'px';
+            cBox.style.height = chkPx + 'px';
+          });
+          theadThs.forEach(function (th) {
+            th.style.padding = hdrPadY.toFixed(2) + 'px 8px';
+          });
+        }
+
+        for (var pt = maxPt; pt >= minPt; pt = Math.round((pt - 0.15) * 100) / 100) {
+          var vPad = pt >= 9.4 ? 4.5 : pt >= 8.4 ? 2.8 : 1.7;
+          var lh = pt >= 9.2 ? 1.28 : 1.18;
+          var subPadY = isDense ? 2.1 : 3.4;
+          var hdrPadY = isDense ? 3.0 : 4.0;
+          applyChecklistStyle(pt, vPad, lh, subPadY, hdrPadY);
+          if (table.getBoundingClientRect().height <= box.clientHeight - 1) {
+            fitted = true;
+            break;
+          }
+        }
+
+        if (!fitted) {
+          var compactConfigs = [
+            { pt: minPt, vPad: 1.4, lh: 1.15, subPadY: 1.7, hdrPadY: 2.5 },
+            { pt: minPt, vPad: 1.15, lh: 1.12, subPadY: 1.4, hdrPadY: 2.0 },
+            { pt: 7.8, vPad: 1.0, lh: 1.10, subPadY: 1.2, hdrPadY: 1.8 },
+          ];
+          for (var c = 0; c < compactConfigs.length; c++) {
+            var cfg = compactConfigs[c];
+            applyChecklistStyle(cfg.pt, cfg.vPad, cfg.lh, cfg.subPadY, cfg.hdrPadY);
+            if (table.getBoundingClientRect().height <= box.clientHeight - 1) {
+              break;
+            }
+          }
+        }
+
+        table.style.height = '100%';
+      });
+
+      // 3. Auto-calibrate Back Cover DIRT writing line heights so 0px overflow holds
+      document.querySelectorAll('[data-backcover-page]').forEach(function (bcPage) {
+        var dirtLines = Array.from(bcPage.querySelectorAll('[data-dirt-line]'));
+        if (dirtLines.length === 0) return;
+        for (var h = 7.8; h >= 6.2; h = Math.round((h - 0.2) * 100) / 100) {
+          dirtLines.forEach(function (dl) {
+            dl.style.height = h.toFixed(2) + 'mm';
+          });
+          if (bcPage.scrollHeight <= bcPage.clientHeight + 1) {
+            break;
+          }
+        }
+      });
+    }
+  `;
+}
+
 module.exports = {
   renderStandardFrontCover,
   renderStandardBackCover,
@@ -2886,4 +3016,5 @@ module.exports = {
   detectArtworkAspectRatio,
   generateQrSvg,
   renderVersoLessonQr,
+  getCoverAutoFitScript,
 };

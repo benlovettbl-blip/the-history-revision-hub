@@ -74,6 +74,7 @@ const CANONICAL_UNITS = [
   'ocr_foundations_of_rome',
   'aqa_germany',
   'aqa_conflict_interwar',
+  'aqa_health_people',
 ];
 
 function stripHtmlNormalized(html) {

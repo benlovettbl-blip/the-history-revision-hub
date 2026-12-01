@@ -183,8 +183,7 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2A/A",
       "specFile": "aqa_8145_health_people.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "aqa_elizabethan_england": {
       "examBoard": "AQA GCSE (9-1) History (8145)",

@@ -231,6 +231,18 @@ export const unitSynopses = {
       'Appeasement, Munich, Nazi-Soviet Pact & War (1938–39)',
     ],
   },
+  aqa_health_people: {
+    period: 'c1000 – Present (AQA 8145/2A/A)',
+    synopsis:
+      'Trace a thousand years of British medicine, surgery, and public health across AQA’s seven factors—from Hippocrates, Galen, Islamic scholarship, monastic waterworks, and the 1348 Black Death through Vesalius, Paré, Harvey, John Hunter, and Edward Jenner’s smallpox vaccine to Simpson’s chloroform, Lister’s antiseptics, Pasteur and Koch’s Germ Theory, John Snow’s Broad Street pump, Bazalgette’s sewers, penicillin, wartime plastic surgery, the 1942 Beveridge Report, and Aneurin Bevan’s 1948 NHS.',
+    tags: [
+      'Part 1: Medicine Stands Still (c1000–c1500)',
+      'Part 2: Beginnings of Change (c1500–c1800)',
+      'Part 3: Revolution in Medicine (c1800–c1900)',
+      'Part 4: Modern Medicine, Penicillin & 1948 NHS',
+      'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
+    ],
+  },
   migrants_britain: {
     period: 'c800 – Present & Notting Hill (c1948–70)',
     synopsis:
@@ -560,6 +572,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace fifty-five years of German upheaval from Kaiser Wilhelm II’s empire through World War One and the Weimar Republic. Examine how Depression brought Hitler to power and how terror, propaganda, war, and resistance shaped life under Nazi rule.',
   aqa_conflict_interwar:
     'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
+  aqa_health_people:
+    'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
   migrants_britain:
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   henry_viii_ministers:

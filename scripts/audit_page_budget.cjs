@@ -119,6 +119,7 @@ async function auditPageBudget(page, options = {}) {
     minUtilizationPct = 80,
     maxGapAboveFooterPx = 25,
     maxInterTaskGapPx = 35,
+    enforceCoverLegibility = true,
     pageSelector = '.a5-page, .page, .page-landscape, .a4-page, .textbook-page',
   } = options;
 
@@ -136,6 +137,7 @@ async function auditPageBudget(page, options = {}) {
       minUtilizationPct,
       maxGapAboveFooterPx,
       maxInterTaskGapPx,
+      enforceCoverLegibility,
       bannedList,
     }) => {
       const pageNodes = document.querySelectorAll(pageSelector);
@@ -473,6 +475,132 @@ async function auditPageBudget(page, options = {}) {
             }
           }
 
+          // 8. Front & Back Cover Legibility, Blurb-Void & Checklist Truncation Gate
+          const isFrontCover = pageNum === 1 && pageNodes.length >= 4;
+          const isBackCover = pageNum === pageNodes.length && pageNodes.length >= 4;
+          const smallCoverFonts = [];
+          const truncatedChecklistItems = [];
+          let coverBlurbVoidPx = 0;
+
+          if (isFrontCover || isBackCover) {
+            // 8a. Checklist Truncation Check (Front Cover)
+            if (isFrontCover) {
+              const chkCells = Array.from(
+                p.querySelectorAll('[data-cover-checklist-box] td, table tbody td'),
+              );
+              chkCells.forEach((td) => {
+                const txt = (td.innerText || td.textContent || '').replace(/\s+/g, ' ').trim();
+                if (txt.length >= 20 && (txt.endsWith('…') || txt.endsWith('...'))) {
+                  truncatedChecklistItems.push({ text: txt.slice(0, 60) });
+                }
+              });
+            }
+
+            // 8b. Blurb paragraph font size floor (>= 9.0pt / 12.0px) + Blurb dead-void check
+            const blurbBox = p.querySelector('[data-cover-blurb-box]');
+            const blurbParas = Array.from(
+              p.querySelectorAll('[data-cover-blurb-box] p, .cover-blurb-p'),
+            );
+            let minBlurbPt = 99;
+            blurbParas.forEach((bp) => {
+              const txt = (bp.innerText || bp.textContent || '').replace(/\s+/g, ' ').trim();
+              if (!txt) return;
+              const px = parseFloat(window.getComputedStyle(bp).fontSize) || 0;
+              const pt = px * 0.75;
+              if (pt < minBlurbPt) minBlurbPt = pt;
+              if (pt < 8.95) {
+                smallCoverFonts.push({
+                  role: 'cover-blurb',
+                  pt: Number(pt.toFixed(2)),
+                  minPt: 9.0,
+                  text: txt.slice(0, 45),
+                });
+              }
+            });
+
+            if (blurbBox && blurbParas.length > 0) {
+              const lastP = blurbParas[blurbParas.length - 1];
+              const lastPBottom = lastP.getBoundingClientRect().bottom;
+              const keyQEl = blurbBox.parentElement
+                ? blurbBox.parentElement.querySelector('[data-cover-key-question]')
+                : null;
+              const nextTop = keyQEl
+                ? keyQEl.getBoundingClientRect().top
+                : blurbBox.getBoundingClientRect().bottom;
+              const gap = Math.round(nextTop - lastPBottom);
+              if (gap > 52 && minBlurbPt < 10.8) {
+                coverBlurbVoidPx = gap;
+              }
+            }
+
+            // 8c. Spec Checklist item font size floor (8.8pt for <= 7 items, 7.8pt for >= 8 items)
+            const checklistBox = p.querySelector('[data-cover-checklist-box]');
+            if (checklistBox) {
+              const specTds = Array.from(
+                checklistBox.querySelectorAll('td.spec-chk-item, tbody td'),
+              ).filter((td) => {
+                if (td.classList.contains('spec-chk-subhdr')) return false;
+                const txt = (td.innerText || td.textContent || '').replace(/\s+/g, ' ').trim();
+                return txt.length >= 15;
+              });
+              const checklistRowCount = specTds.length;
+              const reqMinPt = checklistRowCount <= 7 ? 8.8 : 7.8;
+              specTds.forEach((td) => {
+                if (smallCoverFonts.length >= 8) return;
+                const txt = (td.innerText || td.textContent || '').replace(/\s+/g, ' ').trim();
+                const px = parseFloat(window.getComputedStyle(td).fontSize) || 0;
+                const pt = px * 0.75;
+                if (pt < reqMinPt - 0.05) {
+                  smallCoverFonts.push({
+                    role: 'spec-checklist',
+                    pt: Number(pt.toFixed(2)),
+                    minPt: reqMinPt,
+                    text: txt.slice(0, 45),
+                  });
+                }
+              });
+            }
+
+            // 8d. General Readable Cover / Back-Cover Body Copy (>= 7.5pt / 10.0px)
+            const bodyCandidates = Array.from(
+              p.querySelectorAll('[data-cover-readable], [data-backcover-readable], p, td, div, span'),
+            );
+            const seenTexts = new Set();
+            for (const el of bodyCandidates) {
+              if (smallCoverFonts.length >= 8) break;
+              if (
+                el.closest('.page-footer-strip, footer, [data-qr-caption], svg') ||
+                el.tagName === 'SVG' ||
+                el.style.display === 'none'
+              ) {
+                continue;
+              }
+              if (el.closest('[data-cover-checklist-box]')) continue;
+              if (el.matches('[data-cover-blurb-box] p, .cover-blurb-p')) continue;
+              const hasBlockChild = Array.from(el.children).some(
+                (ch) => !['STRONG', 'EM', 'SPAN', 'B', 'I'].includes(ch.tagName),
+              );
+              if (hasBlockChild) continue;
+              const txt = (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim();
+              if (txt.length < 28 || seenTexts.has(txt)) continue;
+              seenTexts.add(txt);
+              const px = parseFloat(window.getComputedStyle(el).fontSize) || 0;
+              const pt = px * 0.75;
+              if (pt < 7.45) {
+                smallCoverFonts.push({
+                  role: isFrontCover ? 'front-cover-text' : 'back-cover-text',
+                  pt: Number(pt.toFixed(2)),
+                  minPt: 7.5,
+                  text: txt.slice(0, 45),
+                });
+              }
+            }
+          }
+
+          const isCoverFontTooSmall = smallCoverFonts.length > 0;
+          const isCoverBlurbVoid = coverBlurbVoidPx > 52;
+          const isChecklistTruncated = truncatedChecklistItems.length > 0;
+
           const utilizationPct =
             clientH > 0
               ? Math.min(100, Math.max(0, Math.round(((clientH - unusedBottom) / clientH) * 100)))
@@ -503,7 +631,9 @@ async function auditPageBudget(page, options = {}) {
             isTextClipped ||
             isCroppedSource ||
             isLinePitchDistorted ||
-            isLinePitchMismatched
+            isLinePitchMismatched ||
+            (enforceCoverLegibility &&
+              (isCoverFontTooSmall || isCoverBlurbVoid || isChecklistTruncated))
           ) {
             hasErrors = true;
           }
@@ -551,6 +681,12 @@ async function auditPageBudget(page, options = {}) {
             maxLineHeightMm,
             minLineHeightMm,
             linePitchVarianceMm,
+            isCoverFontTooSmall,
+            smallCoverFonts,
+            isCoverBlurbVoid,
+            coverBlurbVoidPx,
+            isChecklistTruncated,
+            truncatedChecklistItems,
             pageId: p.id || `Page ${pageNum}`,
           });
         });
@@ -594,6 +730,7 @@ async function auditPageBudget(page, options = {}) {
       minUtilizationPct,
       maxGapAboveFooterPx,
       maxInterTaskGapPx,
+      enforceCoverLegibility,
       bannedList,
     },
   );
@@ -660,6 +797,21 @@ function printSpaceAuditReport(audit, title = 'DOCUMENT') {
     }
     if (res.isVoidBackCover) {
       issues.push(`❌ BACK COVER BOTTOM VOID (${res.backCoverBottomVoid}px > 35px max)`);
+    }
+    if (res.isCoverFontTooSmall) {
+      const sample = (res.smallCoverFonts || [])
+        .slice(0, 3)
+        .map((s) => `${s.role} ${s.pt}pt<${s.minPt}pt "${s.text}"`)
+        .join('; ');
+      issues.push(`❌ COVER FONT TOO SMALL [${sample}]`);
+    }
+    if (res.isCoverBlurbVoid) {
+      issues.push(`❌ COVER BLURB VOID (${res.coverBlurbVoidPx}px dead space above Key Question)`);
+    }
+    if (res.isChecklistTruncated) {
+      issues.push(
+        `❌ CHECKLIST TRUNCATED (${(res.truncatedChecklistItems || []).length} item(s) end with ellipsis)`,
+      );
     }
     if (res.isUnderflow && !res.isVoidFooter) {
       issues.push(`⚠️ UNDERFLOW (${res.utilizationPct}% utilized, ${res.unusedBottom}px gap)`);

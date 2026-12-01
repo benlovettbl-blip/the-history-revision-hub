@@ -553,6 +553,48 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_health_people: {
+    unitTitle: 'Britain: Health and the People, c1000 to the Present Day',
+    shortTitle: 'AQA Health & the People (c1000–Present)',
+    unitCode: 'AQA Paper 2 Sec A (8145/2A/A)',
+    badgeColor: '#0f284e',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Medicine Stands Still (c1000–c1500)',
+        shortTitle: 'Part 1: Medieval (12p)',
+        period: 'c1000–c1500',
+        htmlUrl: '/units/aqa_health_people/textbook_medieval.html',
+        pdfUrl: '/pdfs/aqa_health_people_textbook_medieval.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: The Beginnings of Change (c1500–c1800)',
+        shortTitle: 'Part 2: Renaissance (12p)',
+        period: 'c1500–c1800',
+        htmlUrl: '/units/aqa_health_people/textbook_renaissance.html',
+        pdfUrl: '/pdfs/aqa_health_people_textbook_renaissance.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: A Revolution in Medicine (c1800–c1900)',
+        shortTitle: 'Part 3: 19th Century (12p)',
+        period: 'c1800–c1900',
+        htmlUrl: '/units/aqa_health_people/textbook_nineteenth.html',
+        pdfUrl: '/pdfs/aqa_health_people_textbook_nineteenth.pdf',
+      },
+      KT4: {
+        id: 'KT4',
+        title: 'Part 4: Modern Medicine & the NHS (c1900–Present)',
+        shortTitle: 'Part 4: Modern (12p)',
+        period: 'c1900–Present',
+        htmlUrl: '/units/aqa_health_people/textbook_modern.html',
+        pdfUrl: '/pdfs/aqa_health_people_textbook_modern.pdf',
+      },
+    },
+  },
+
   migrants_britain: {
     unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     shortTitle: 'Migrants in Britain',

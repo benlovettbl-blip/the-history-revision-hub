@@ -95,6 +95,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_health_people',
+    slug: 'aqa-gcse-health-and-the-people-c1000-present',
+    aliases: ['aqa-health-and-the-people', 'aqa-8145-health-people', 'britain-health-and-the-people'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/A)',
+    heading: 'Britain: Health and the People, c1000 to the Present Day',
+    seoTitle:
+      'AQA GCSE Britain: Health & the People (c1000–Present) | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AA (8145/2A/A) revision and classroom lessons for Britain: Health and the People, c1000–Present: Hippocrates, Galen, Islamic medicine, Black Death, Vesalius, Paré, Harvey, John Hunter, Edward Jenner, Simpson, Lister, Pasteur, Koch, John Snow, Bazalgette, 1875 Act, Penicillin, Liberal Reforms, Beveridge, and the 1948 NHS.',
+    priority: '0.9',
+  },
+  {
     unitId: 'migrants_britain',
     slug: 'gcse-migrants-in-britain-notting-hill',
     aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],

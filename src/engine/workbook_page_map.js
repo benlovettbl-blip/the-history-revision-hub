@@ -2508,5 +2508,135 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     booklet: 'Workbook',
     label: spreadLabel,
     shortLabel: spreadLabel,
-  };
+  "aqa_health_people": {
+    "lesson_1": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 1: Medicine Stands Still (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 0
+    },
+    "lesson_2": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 1: Medicine Stands Still (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 1
+    },
+    "lesson_3": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 1: Medicine Stands Still (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 2
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 1: Medicine Stands Still (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 3
+    },
+    "lesson_5": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 2: Beginnings of Change (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 4
+    },
+    "lesson_6": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 2: Beginnings of Change (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 5
+    },
+    "lesson_7": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 2: Beginnings of Change (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 6
+    },
+    "lesson_8": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 2: Beginnings of Change (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 7
+    },
+    "lesson_9": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 3: Revolution in Medicine (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 8
+    },
+    "lesson_10": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 3: Revolution in Medicine (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 9
+    },
+    "lesson_11": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 3: Revolution in Medicine (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 10
+    },
+    "lesson_12": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 3: Revolution in Medicine (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 11
+    },
+    "lesson_13": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Part 4: Modern Medicine & NHS (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 12
+    },
+    "lesson_14": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Part 4: Modern Medicine & NHS (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 13
+    },
+    "lesson_15": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Part 4: Modern Medicine & NHS (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 14
+    },
+    "lesson_16": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Part 4: Modern Medicine & NHS (16p)",
+      "unitId": "aqa_health_people",
+      "lessonIndex": 15
+    }
+  }
+};
 }

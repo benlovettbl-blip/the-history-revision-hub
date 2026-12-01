@@ -54,6 +54,7 @@ import { OCR_FOUNDATIONS_OF_ROME_CORNERS } from './arena_corners/ocr_foundations
 import { OCR_CLEOPATRA_CORNERS } from './arena_corners/ocr_cleopatra.js';
 import { AQA_GERMANY_CORNERS } from './arena_corners/aqa_germany.js';
 import { AQA_CONFLICT_INTERWAR_CORNERS } from './arena_corners/aqa_conflict_interwar.js';
+import { AQA_HEALTH_PEOPLE_CORNERS } from './arena_corners/aqa_health_people.js';
 
 export const ARENA_CORNERS_REGISTRY = {
   cme_new: CME_NEW_CORNERS,
@@ -97,6 +98,7 @@ export const ARENA_CORNERS_REGISTRY = {
   ocr_cleopatra: OCR_CLEOPATRA_CORNERS,
   aqa_germany: AQA_GERMANY_CORNERS,
   aqa_conflict_interwar: AQA_CONFLICT_INTERWAR_CORNERS,
+  aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
 };
 
 /**

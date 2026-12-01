@@ -706,7 +706,7 @@ const KT3_LESSONS = [
     prefix: 'KT 3.3',
     thematic_strand: 'Public Health',
     title: 'KT 3.3: Industrial Towns, Cholera & John Snow’s Broad Street Pump (1854)',
-    enquiry: 'Why did Victorian governments refuse to clean deadly industrial slums even after Edwin Chadwick and John Snow proved the danger?',
+    enquiry: 'Why did Victorian governments resist cleaning industrial slums even after Chadwick and John Snow proved the danger?',
     datesBadge: 'c1800–1854',
     topicLabel: 'Part 3 (KT3): A Revolution in Medicine, c1800–c1900',
     specification_anchor:

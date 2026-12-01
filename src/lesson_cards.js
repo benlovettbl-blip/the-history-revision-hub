@@ -239,6 +239,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'gcse_cold_war' ||
     currentUnitId === 'aqa_germany' ||
     currentUnitId === 'aqa_conflict_interwar' ||
+    currentUnitId === 'aqa_health_people' ||
     currentUnitId === 'ocr_persian_empire' ||
     currentUnitId === 'ocr_alexander' ||
     currentUnitId === 'ocr_foundations_of_rome' ||
@@ -948,6 +949,49 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg',
           bgPos: 'center 30%',
           enquiry: 'How did Hitler’s foreign policy, appeasement at Munich, and the Nazi-Soviet Pact lead Europe to war?',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_health_people') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Medicine Stands Still (c1000–c1500)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#d97706',
+          image: '/images/aqa_health_people/cover_era1_medieval.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Why did ancient Greek and Roman ideas dominate medieval British medicine, and how did monasteries, towns, and the 1348 Black Death test them?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: The Beginnings of Change (c1500–c1800)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_health_people/cover_unit_health_people.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Vesalius, Paré, Harvey, John Hunter, and Edward Jenner challenge ancient authority while everyday cures changed far more slowly?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: A Revolution in Medicine (c1800–c1900)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_health_people/cover_era3_nineteenth.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did Germ Theory, Simpson’s chloroform, Lister’s antiseptics, John Snow, and the 1875 Act transform Victorian surgery and public health?',
+        },
+        {
+          id: 'KT4',
+          title: 'Part 4: Modern Medicine & the NHS (c1900–Present)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #4c1d95, #7c3aed)',
+          border: '#8b5cf6',
+          image: '/images/aqa_health_people/cover_era4_modern.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did penicillin, two world wars, modern technology, Beveridge, and the 1948 NHS transform British healthcare across AQA’s seven factors?',
         },
       ];
     }
