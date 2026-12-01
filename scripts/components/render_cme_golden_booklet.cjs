@@ -62,10 +62,10 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
     .map((st, idx) => {
       const pillText = isThematic ? st.theme || st.date || st.dates || '' : st.date || st.dates || '';
       return `
-            <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.24; border-bottom: ${idx < cfg.stages.length - 1 ? '0.65px dotted #94a3b8' : 'none'}; padding-bottom: ${idx < cfg.stages.length - 1 ? '1.8px' : '0'};">
-              <span style="font-weight: 900; font-size: 7.7pt; min-width: 18px; color: #1e3a8a;">Q${st.step}.</span>
-              <span style="font-weight: 800; font-size: 7.4pt; min-width: 66px; color: #9a3412; white-space: nowrap;">${esc(pillText)}</span>
-              <span style="font-weight: 700; color: #0f172a; flex: 1;">${st.questionHeading}</span>
+            <div style="display: flex; align-items: baseline; gap: 6px; font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.24; border-bottom: ${idx < cfg.stages.length - 1 ? '0.65px dotted #71717a' : 'none'}; padding-bottom: ${idx < cfg.stages.length - 1 ? '1.8px' : '0'};">
+              <span style="font-weight: 900; font-size: 7.7pt; min-width: 18px; color: #000000;">Q${st.step}.</span>
+              <span style="font-weight: 800; font-size: 7.4pt; min-width: 66px; color: #000000; white-space: nowrap;">${esc(pillText)}</span>
+              <span style="font-weight: 700; color: #000000; flex: 1;">${st.questionHeading}</span>
             </div>`;
     })
     .join('\n');
@@ -168,31 +168,31 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
   <!-- ====================================================================
        PAGE ${leftPageNum} (LEFT / VERSO): ${cfg.code} LESSON NOTES
        ==================================================================== -->
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 4.5mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
 
       <!-- Verso Header with Textbook Page Badge + Verified Lesson QR -->
       ${
         isKt3FirstEmpireVerso
           ? `
-      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #0f284e; color: #ffffff; border-radius: 5px; padding: 6px 9px; margin-bottom: 4px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 3px; flex-wrap: wrap;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #d97706; color: #ffffff; padding: 1.2px 6.5px; border-radius: 2.5px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${cfg.code} &bull; Start Here
             </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 800; color: #ffffff; border: 1px solid rgba(255,255,255,0.45); padding: 0.8px 5.5px; border-radius: 2.5px; background: rgba(255,255,255,0.12);">
+            <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">
               Textbook ${cfg.textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.8pt; color: #ffffff; margin: 0 0 1.5px 0; font-weight: 900; line-height: 1.15;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.8pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.15;">
             ${cfg.inquiryQuestion}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #dbeafe; line-height: 1.15;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #000000; line-height: 1.15;">
             ${cfg.subTitle}
           </div>
         </div>
-        <div style="background: #ffffff; color: #000000; padding: 2px 3px 1.5px 3px; border-radius: 3px; flex-shrink: 0;">
+        <div style="flex-shrink: 0;">
           ${renderVersoLessonQr({
             unitId: 'cme_new',
             lessonId: cfg.lessonSlug,
@@ -233,21 +233,21 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       ${
         isKt3FirstEmpireVerso
           ? `
-      <!-- First-Empire-Style Top 5-Stage Narrative Questions Roadmap Box -->
-      <div style="border: 1.4px solid #1e3a8a; border-radius: 3.5px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
-        <div style="background: #1e3a8a; color: #ffffff; padding: 2.5px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
+      <!-- Top Narrative Questions 1-5 Roadmap Box (Pure Monochrome) -->
+      <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
+        <div style="background: #000000; color: #ffffff; padding: 2.5px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
           <span>Narrative Questions 1–5</span>
-          <span style="color: #fde68a;">Jot Q1–Q5 &amp; Dates in Margin &bull; Write Notes Below</span>
+          <span style="color: #ffffff;">Jot Q1–Q5 &amp; Dates in Margin &bull; Write Notes Below</span>
         </div>
         <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
           ${kt3RoadmapRowsHtml}
         </div>
       </div>
 
-      <!-- Clean Open Block of Blank Ruled Note-Taking Lines (@ Exact 8.5mm Pitch) -->
-      <div style="flex: 1; min-height: 0; border: 1.4px solid #0f284e; border-radius: 3.5px; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3px; position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 22mm; width: 1.2px; background: #1e3a8a; pointer-events: none; z-index: 2;"></div>
-        <div data-auto-lines data-line-height="8.5" data-fixed-pitch="true" ${kt3WorkedLine1Attr} style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      <!-- Clean Open Block of Blank Ruled Note-Taking Lines (>= 8.5mm Pitch, Edge-to-Edge Fill) -->
+      <div style="flex: 1; min-height: 0; border: 1.4px solid #000000; border-radius: 3px; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3px; position: relative;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
+        <div data-auto-lines data-line-height="8.5" data-trim-lines="2" data-bordered-box="true" ${kt3WorkedLine1Attr} style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
       </div>`
           : `
       <!-- 5 Full-Width Chronological Stages -->
@@ -257,10 +257,10 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       }
 
       <!-- Shuffled 2x5 Specification Vocabulary Checklist -->
-      <div style="border: 1.3px solid ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'}; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'}; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms &bull; Tick Each Term Used in Your Stage Notes</span>
-          <span style="color: ${isKt3FirstEmpireVerso ? '#fde68a' : '#ffffff'};">10 Core Terms</span>
+      <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
+        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+          <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
+          <span style="color: #ffffff;">10 Core Terms</span>
         </div>
         <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 6px;">
           ${vocabItemsHtml}
@@ -278,50 +278,50 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
 
       <!-- Recto Running Header -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: ${isKt3FirstEmpireVerso ? '2.2px solid #1e3a8a' : '2px solid #000000'}; padding-bottom: ${isKt3FirstEmpireVerso ? '3px' : '2px'}; margin-bottom: 4px; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; ${isKt3FirstEmpireVerso ? 'background: #1e3a8a; color: #ffffff; padding: 1.5px 7px; border-radius: 2.5px;' : ''}">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
           ${cfg.code} &bull; Paper 2 Exam Practice
         </span>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase; color: ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'};">
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
           12 Marks Total &bull; 17 Minutes
         </span>
       </div>
 
       <!-- Question 1: One Consequence [4 marks] -->
-      <div style="border: 1.3px solid ${isKt3FirstEmpireVerso ? '#1e3a8a' : '#000000'}; ${isKt3FirstEmpireVerso ? 'border-left: 3.5px solid #1e3a8a;' : ''} border-radius: 3px; padding: 3.5px 7px; margin-bottom: 4px; background: #ffffff; flex-shrink: 0;">
+      <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3.5px 7px; margin-bottom: 4px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: ${isKt3FirstEmpireVerso ? '#1e3a8a' : '#000000'};">
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #000000;">
             Question 1 &bull; Explain One Consequence (5 mins)
           </strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3FirstEmpireVerso ? '#1e3a8a' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3FirstEmpireVerso ? '#eff6ff' : '#f4f4f5'}; color: ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'}; white-space: nowrap;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; color: #000000; white-space: nowrap;">
             Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
           </span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'}; line-height: 1.18; margin-bottom: 2px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px;">
           ${cfg.q1.question}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; color: #000000; margin-bottom: 2px; border-top: 0.8px dashed ${isKt3FirstEmpireVerso ? '#94a3b8' : '#000000'}; padding-top: 1.5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; color: #000000; margin-bottom: 2px; border-top: 0.8px dashed #000000; padding-top: 1.5px;">
           <strong>Method:</strong> State one clear consequence &rarr; add a specific date, name, or fact &rarr; explain what this directly led to.
         </div>
         <div class="task-line" style="height: ${isKt3FirstEmpireVerso ? '8.5mm' : '7.0mm'};"></div>
         <div class="task-line" style="height: ${isKt3FirstEmpireVerso ? '8.5mm' : '7.0mm'};"></div>
         <div class="task-line" style="height: ${isKt3FirstEmpireVerso ? '8.5mm' : '7.0mm'};"></div>
         <div class="task-line" style="height: ${isKt3FirstEmpireVerso ? '8.5mm' : '7.0mm'};"></div>
-        ${isKt3FirstEmpireVerso ? '' : '<div class="task-line" style="height: 7.0mm;"></div>'}
+        <div class="task-line" style="height: ${isKt3FirstEmpireVerso ? '8.5mm' : '7.0mm'};"></div>
       </div>
 
       <!-- Question 2 or Question 3 [8 marks] -->
-      <div style="border: 1.3px solid ${isKt3FirstEmpireVerso ? '#9a3412' : '#000000'}; ${isKt3FirstEmpireVerso ? 'border-left: 3.5px solid #9a3412;' : ''} border-radius: 3px; overflow: hidden; margin-bottom: 3px; background: #ffffff; flex-shrink: 0;">
-        <div style="padding: 3.5px 7px; border-bottom: 1px solid ${isKt3FirstEmpireVerso ? '#9a3412' : '#000000'}; background: #ffffff;">
+      <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 3px; background: #ffffff; flex-shrink: 0;">
+        <div style="padding: 3.5px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: ${isKt3FirstEmpireVerso ? '#9a3412' : '#000000'};">
+            <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #000000;">
               ${rx.tariff}
             </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid ${isKt3FirstEmpireVerso ? '#9a3412' : '#000000'}; padding: 1px 6px; border-radius: 2px; background: ${isKt3FirstEmpireVerso ? '#fff7ed' : '#f4f4f5'}; color: ${isKt3FirstEmpireVerso ? '#9a3412' : '#000000'}; white-space: nowrap;">
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 6px; border-radius: 2px; background: #f4f4f5; color: #000000; white-space: nowrap;">
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8
             </span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 800; color: ${isKt3FirstEmpireVerso ? '#0f284e' : '#000000'}; line-height: 1.18;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 800; color: #000000; line-height: 1.18;">
             ${rx.stem}
           </div>
           ${stimulusHtml}
@@ -329,8 +329,8 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
         ${methodStripHtml}
       </div>
 
-      <!-- Full Remaining Page Auto-Calibrated Writing Lines -->
-      <div data-auto-lines data-line-height="${isKt3FirstEmpireVerso ? '8.5' : '7.5'}" ${isKt3FirstEmpireVerso ? 'data-fixed-pitch="true"' : ''} style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: ${isKt3FirstEmpireVerso ? 'flex-start' : 'space-between'}; margin: 1px 0 3px 0;"></div>
+      <!-- Full Remaining Page Auto-Calibrated Writing Lines (>= 8.5mm Pitch, Edge-to-Edge Fill) -->
+      <div data-auto-lines data-line-height="${isKt3FirstEmpireVerso ? '8.5' : '7.5'}" data-trim-lines="2" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 3px 0;"></div>
 
       ${renderClassicFooter(rightPageNum, booklet, totalPages)}
     </div>
@@ -342,7 +342,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
   const timelineQrSvg = generateQrSvg(cf.qrUrl);
   const mockLeftPage = totalPages - 2;
   const mockRightPage = totalPages - 1;
-  const isKt3Colour = true;
+  const isKt3Colour = false;
 
   const renderNodes = (boxes) =>
     boxes
@@ -370,7 +370,7 @@ function renderCentrefoldTimeline(booklet, leftPageNum = 8, rightPageNum = 9, to
   <!-- ====================================================================
        PAGE ${leftPageNum} (CENTREFOLD LEFT / VERSO): OPEN CENTER-SPINE MIND-MAP CANVAS (PART 1)
        ==================================================================== -->
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 4.5mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; position: relative;">
       <div style="border-bottom: 2.2px solid ${isKt3Colour ? '#0f284e' : '#000000'}; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
@@ -490,6 +490,10 @@ function renderKt1WorkoutSpread(booklet, totalPages = 16) {
     )
     .join('\n');
 
+  const drills = [wk.drill1, wk.drill2, wk.drill3].filter(Boolean);
+  const totalDrillMarks = drills.length * 4;
+  const totalDrillMins = drills.length * 5;
+
   return `
   <!-- ====================================================================
        PAGE 12 (LEFT / VERSO): KT1 CHRONOLOGY & CAUSE-CONSEQUENCE WORKOUT
@@ -557,7 +561,7 @@ function renderKt1WorkoutSpread(booklet, totalPages = 16) {
             Key Topic ${booklet.keyTopicNum} Exam Workout &bull; Unexamined Spec Focus
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase;">
-            8 Marks Total &bull; 10 Minutes
+            ${totalDrillMarks} Marks Total &bull; ${totalDrillMins} Minutes
           </span>
         </div>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.15;">
@@ -565,11 +569,11 @@ function renderKt1WorkoutSpread(booklet, totalPages = 16) {
         </h2>
       </div>
 
-      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 6px; margin-bottom: 3px;">
-        ${[wk.drill1, wk.drill2]
+      <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 5px; margin-bottom: 3px;">
+        ${drills
           .map(
             (dr, idx) => `
-        <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
+        <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 4.5px 8px; display: flex; flex-direction: column; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; flex-shrink: 0;">
             <strong style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">
               Consequence Drill ${idx + 1} (5 mins)
@@ -578,13 +582,13 @@ function renderKt1WorkoutSpread(booklet, totalPages = 16) {
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
             </span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.1pt; font-weight: 800; color: #000000; line-height: 1.2; margin-bottom: 2px; flex-shrink: 0;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px; flex-shrink: 0;">
             ${dr.question}
           </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; color: #000000; border-top: 0.8px dashed #000000; padding-top: 2px; margin-bottom: 3px; flex-shrink: 0;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.4pt; color: #000000; border-top: 0.8px dashed #000000; padding-top: 1.5px; margin-bottom: 2px; flex-shrink: 0;">
             <strong>Checklist:</strong> &#9633; Clear consequence stated &nbsp;&bull;&nbsp; &#9633; Specific date/detail included &nbsp;&bull;&nbsp; &#9633; Direct historical outcome explained
           </div>
-          <div data-auto-lines data-line-height="7.6" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between;"></div>
+          <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
         </div>`,
           )
           .join('\n')}
@@ -595,15 +599,56 @@ function renderKt1WorkoutSpread(booklet, totalPages = 16) {
   </div>`;
 }
 
+function renderContinuationSpread(booklet, leftPageNum = 14, rightPageNum = 15, totalPages = 16) {
+  const renderPage = (pageNum, sideClass, headingRight) => `
+  <!-- ====================================================================
+       PAGE ${pageNum}: CONTINUATION & DIRT WRITING SPACE
+       ==================================================================== -->
+  <div class="page page-container ${sideClass} interior-monochrome" id="page-${pageNum}" style="padding: 4mm 4.5mm;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
+          Continuation &amp; DIRT Writing Space
+        </span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; text-transform: uppercase; color: #000000;">
+          ${headingRight}
+        </span>
+      </div>
+
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 4px 10px; background: #ffffff; display: grid; grid-template-columns: 1fr 1.6fr; gap: 12px; align-items: center; margin-bottom: 4px; flex-shrink: 0; font-family: 'Inter', sans-serif;">
+        <div style="display: flex; align-items: baseline; gap: 5px;">
+          <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Lesson:</span>
+          <div style="flex: 1; height: 14px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline; gap: 5px;">
+          <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Question / Focus:</span>
+          <div style="flex: 1; height: 14px;"></div>
+        </div>
+      </div>
+
+      <div style="flex: 1; min-height: 0; border: 1.4px solid #000000; border-radius: 3px; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3px;">
+        <div data-auto-lines data-line-height="8.5" data-trim-lines="2" data-bordered-box="true" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+      </div>
+
+      ${renderClassicFooter(pageNum, booklet, totalPages)}
+    </div>
+  </div>`;
+
+  return (
+    renderPage(leftPageNum, 'verso-page', 'Extra Lines for Exam Answers &amp; Green-Pen Redrafts') +
+    renderPage(rightPageNum, 'recto-page', 'Extra Lines for Exam Answers &amp; Green-Pen Redrafts')
+  );
+}
+
 function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, totalPages = 16) {
   const mm = booklet.miniMock;
-  const isKt3Colour = true;
+  const isKt3Colour = false;
 
   return `
   <!-- ====================================================================
        PAGE ${leftPageNum} (LEFT / VERSO): COLD END-OF-TOPIC MINI-MOCK — PART 1 (Q1 [8m])
        ==================================================================== -->
-  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}" style="padding: 4mm 4.5mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
 
       <!-- Exam Conditions Masthead (Zero QR Code) -->
@@ -637,7 +682,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
             </span>
           </div>
-          <div data-auto-lines data-line-height="7.8" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between;"></div>
+          <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
         </div>
 
         <div style="flex: 1; min-height: 0; border: 1.3px solid ${isKt3Colour ? '#1e3a8a' : '#000000'}; ${isKt3Colour ? 'border-left: 3.5px solid #1e3a8a;' : ''} border-radius: 3px; padding: 5px 8px; display: flex; flex-direction: column; background: #ffffff;">
@@ -649,7 +694,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
               Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4
             </span>
           </div>
-          <div data-auto-lines data-line-height="7.8" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between;"></div>
+          <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
         </div>
       </div>
 
@@ -679,7 +724,7 @@ function renderColdMiniMockSpread(booklet, leftPageNum = 14, rightPageNum = 15, 
       </div>
 
       <!-- Full Exam Response Lines -->
-      <div data-auto-lines data-line-height="7.6" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; margin: 1px 0 4px 0;"></div>
+      <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 1px 0 4px 0;"></div>
 
       <!-- Compact Post-Mock Green-Pen DIRT Reflection & Redraft Box -->
       <div style="border: 1.4px solid ${isKt3Colour ? '#0f284e' : '#000000'}; border-radius: 3px; padding: 3.5px 8px; background: ${isKt3Colour ? '#eff6ff' : '#f4f4f5'}; margin-bottom: 2px; flex-shrink: 0;">
@@ -873,6 +918,7 @@ function buildCmeGoldenBookletHtml(booklet) {
     },
     footerQuip: `${booklet.runningFooterLeft} • ${booklet.runningFooterRight}`,
     totalPageCount: totalPages,
+    hideMiniMock: booklet.keyTopicNum === 3,
     renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
   });
 
@@ -900,7 +946,11 @@ function buildCmeGoldenBookletHtml(booklet) {
     } else {
       html += renderKt1WorkoutSpread(booklet, totalPages);
     }
-    html += renderColdMiniMockSpread(booklet, 14, 15, totalPages);
+    if (booklet.keyTopicNum === 3) {
+      html += renderContinuationSpread(booklet, 14, 15, totalPages);
+    } else {
+      html += renderColdMiniMockSpread(booklet, 14, 15, totalPages);
+    }
   }
 
   // PAGE 12 or 16: Outside Back Cover
@@ -910,6 +960,7 @@ function buildCmeGoldenBookletHtml(booklet) {
     enquiries: booklet.backCoverRows,
     footerQuip: booklet.runningFooterLeft,
     totalPageCount: totalPages,
+    hideMiniMock: booklet.keyTopicNum === 3,
     renderFooterStrip: (p, _q, tot) => renderClassicFooter(p, booklet, tot),
   });
 
@@ -921,18 +972,22 @@ function buildCmeGoldenBookletHtml(booklet) {
         var availablePx = el.clientHeight;
         var lineHMm = parseFloat(el.dataset.lineHeight || '7.5');
         var lineHPx = lineHMm * (96 / 25.4);
-        var count = Math.max(2, Math.floor(availablePx / lineHPx));
+        var trimLines = parseInt(el.dataset.trimLines || '0', 10) || 0;
+        var count = Math.max(2, Math.floor(availablePx / lineHPx) - trimLines);
         var isFixedPitch = el.dataset.fixedPitch === 'true';
+        var isBorderedBox = el.dataset.borderedBox === 'true';
         var workedCue = el.dataset.workedCue || '';
         var workedNote = el.dataset.workedNote || '';
         var rows = [];
         for (var i = 0; i < count; i++) {
+          var isLastInBox = isBorderedBox && i === count - 1;
+          var borderCss = isLastInBox ? 'border-bottom: none;' : 'border-bottom: 1.0px solid #000000;';
           if (i === 0 && workedNote) {
             rows.push(
-              '<div class="task-line" style="height: ' +
-                lineHMm +
-                'mm; flex-shrink: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box; display: flex; align-items: center; font-family: Inter, sans-serif; font-style: italic; color: #334155;">' +
-                '<span style="width: 22mm; flex-shrink: 0; padding: 0 3px; font-size: 6.5pt; font-weight: 800;">' +
+              '<div class="task-line" style="flex: 1; min-height: 0; ' +
+                borderCss +
+                ' box-sizing: border-box; display: flex; align-items: center; font-family: Inter, sans-serif; font-style: italic; color: #404040;">' +
+                '<span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px; font-size: 5.9pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">' +
                 workedCue +
                 '</span>' +
                 '<span style="flex: 1; padding: 0 6px; font-size: 6.9pt; font-weight: 600; white-space: nowrap; overflow: hidden;">' +
@@ -943,11 +998,15 @@ function buildCmeGoldenBookletHtml(booklet) {
             rows.push(
               '<div class="task-line" style="height: ' +
                 lineHMm +
-                'mm; flex-shrink: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div>',
+                'mm; flex-shrink: 0; ' +
+                borderCss +
+                ' box-sizing: border-box;"></div>',
             );
           } else {
             rows.push(
-              '<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>',
+              '<div class="task-line" style="flex: 1; min-height: 0; ' +
+                borderCss +
+                ' box-sizing: border-box;"></div>',
             );
           }
         }

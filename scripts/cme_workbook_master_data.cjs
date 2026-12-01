@@ -1507,7 +1507,7 @@ const CME_BOOKLETS = {
     ],
     "kt1Workout": {
       "titleLeft": "Key Topic 3 Chronology & Cause-Consequence Consolidation (1974–95)",
-      "titleRight": "High-Yield Consequence Drills: Oil Crisis (1973–74) & Jordan Treaty (1994)",
+      "titleRight": "High-Yield Consequence Drills: Oil Crisis (1973–74), Lebanon (1982) & Jordan Treaty (1994)",
       "chronologyItems": [
         {
           "letter": "A",
@@ -1585,6 +1585,10 @@ const CME_BOOKLETS = {
         "wagoll": "One major consequence of the 1973–74 OPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975."
       },
       "drill2": {
+        "question": "Explain one consequence of the 1982 Israeli invasion of Lebanon. [4 marks]",
+        "wagoll": "One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon."
+      },
+      "drill3": {
         "question": "Explain one consequence of the Israel–Jordan peace treaty (1994). [4 marks]",
         "wagoll": "One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan."
       }

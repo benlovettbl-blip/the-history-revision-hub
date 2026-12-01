@@ -65,6 +65,7 @@ function renderStandardFrontCover({
   },
   footerQuip = '',
   totalPageCount = 16,
+  hideMiniMock = false,
   renderFooterStrip = null,
 }) {
   const isPaper3 = unitId === 'weimar_nazi_germany' || unitId === 'usa';
@@ -305,15 +306,15 @@ function renderStandardFrontCover({
         <div style="display: grid; grid-template-columns: 2.3fr 1fr 1.3fr; gap: 14px; font-family: 'Inter', sans-serif; font-size: 7.8pt;">
           <div style="display: flex; align-items: baseline; gap: 5px;">
             <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Name:</strong>
-            <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 14px;"></div>
+            <div style="flex: 1; height: 14px;"></div>
           </div>
           <div style="display: flex; align-items: baseline; gap: 5px;">
             <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Class:</strong>
-            <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 14px;"></div>
+            <div style="flex: 1; height: 14px;"></div>
           </div>
           <div style="display: flex; align-items: baseline; gap: 5px;">
             <strong style="text-transform: uppercase; font-size: 7.4pt; color: #000000; font-weight: 900;">Teacher:</strong>
-            <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 14px;"></div>
+            <div style="flex: 1; height: 14px;"></div>
           </div>
         </div>
       </div>
@@ -326,7 +327,7 @@ function renderStandardFrontCover({
               Key Topic ${keyTopicNum} &bull; ${dateRange}
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase; letter-spacing: 0.4px;">
-              ${totalPageCount}-Page Booklet &bull; Notes, Timeline &amp; Mini-Mock
+              ${totalPageCount}-Page Booklet &bull; ${hideMiniMock ? 'Notes, Timeline &amp; Exam Practice' : 'Notes, Timeline &amp; Mini-Mock'}
             </span>
           </div>
           <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.2pt; margin: 0; font-weight: 900; line-height: 1.14; color: #ffffff;">
@@ -439,7 +440,7 @@ function renderStandardFrontCover({
                 Pearson Edexcel (1HI0) Topic Checklist &bull; Key Topic ${keyTopicNum}
               </th>
               <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
-                Taught
+                Learnt
               </th>
               <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">
                 Revised
@@ -1228,6 +1229,7 @@ function renderStandardBackCover({
   qrLessons = [],
   footerQuip = '',
   totalPageCount = 16,
+  hideMiniMock = false,
   renderFooterStrip = null,
 }) {
   const isPaper3 = unitId === 'weimar_nazi_germany' || unitId === 'usa';
@@ -1251,11 +1253,11 @@ function renderStandardBackCover({
       : 'Parents / Carers: Point your phone camera at the QR code to quiz your child (20 questions: this lesson + prior topics), record their score &amp; sign.';
     const commentLineHeightMm = enquiries.length <= 3 ? '7.4' : '6.3';
     const q1ColHeader = isEEE
-      ? `Q1<span style="font-size: 5.9pt; color: #fde68a;">(/2)</span>`
-      : `Q1<span style="font-size: 5.9pt; color: #fde68a;">(/4)</span>`;
+      ? `Q1<span style="font-size: 5.9pt; color: #ffffff;">(/2)</span>`
+      : `Q1<span style="font-size: 5.9pt; color: #ffffff;">(/4)</span>`;
     const extColHeader = isEEE
-      ? `Q2 / Q3<span style="font-size: 5.9pt; color: #fde68a;">(/12&bull;16)</span>`
-      : `Q2 / Q3<span style="font-size: 5.9pt; color: #fde68a;">(/8)</span>`;
+      ? `Q2 / Q3<span style="font-size: 5.9pt; color: #ffffff;">(/12&bull;16)</span>`
+      : `Q2 / Q3<span style="font-size: 5.9pt; color: #ffffff;">(/8)</span>`;
     const q1RowLabel = isEEE ? 'Q1 Feat' : 'Q1 Conseq';
     const defaultQ1Marks = isEEE ? 2 : 4;
     const defaultExtMarks = isEEE ? 12 : 8;
@@ -1351,11 +1353,11 @@ function renderStandardBackCover({
                   ${enq.enquiryQuestion ? `<div style="font-family: 'Georgia', serif; font-size: 7.0pt; color: #000000; font-style: italic; margin-top: 1px; line-height: 1.15;">&ldquo;${enq.enquiryQuestion}&rdquo;</div>` : ''}
                 </div>
 
-                <div style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; padding: 3px 0; margin-top: 2.5px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; color: #000000;">
-                  <span style="white-space: nowrap;">Parent Quiz Score: <span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 9mm; margin: 0 2px;">&nbsp;</span><strong>/ ${parentQuizCount}</strong></span>
-                  <div style="flex: 1; display: flex; align-items: baseline; gap: 4px; min-width: 0;">
+                <div style="border-top: 1px solid #000000; border-bottom: 1px solid #000000; padding: 6px 0; margin-top: 2.5px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; color: #000000;">
+                  <span style="white-space: nowrap;">Parent Quiz Score: <span style="display: inline-block; width: 10mm; margin: 0 2px;">&nbsp;</span><strong>/ ${parentQuizCount}</strong></span>
+                  <div style="flex: 1; display: flex; align-items: center; gap: 4px; min-width: 0;">
                     <span style="white-space: nowrap;">Parent / Carer Sign:</span>
-                    <div style="flex: 1; border-bottom: 1.3px solid #000000; height: 11px;"></div>
+                    <div style="flex: 1; height: 15px;"></div>
                   </div>
                 </div>
 
@@ -1367,23 +1369,14 @@ function renderStandardBackCover({
                 </div>
               </div>
 
-              <!-- Col 3: Do Now Starter -->
-              <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">Do Now</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.doNowMarks || 10}</strong></span>
-              </div>
+              <!-- Col 3: Do Now Starter (Clean Blank Marking Box) -->
+              <div style="padding: 3px 2px; border-right: 1.4px solid #000000;"></div>
 
-              <!-- Col 4: Q1 -->
-              <div style="padding: 3px 2px; border-right: 1.4px solid #000000; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${q1RowLabel}</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 7.5mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.q1aMarks || defaultQ1Marks}</strong></span>
-              </div>
+              <!-- Col 4: Q1 (Clean Blank Marking Box) -->
+              <div style="padding: 3px 2px; border-right: 1.4px solid #000000;"></div>
 
-              <!-- Col 5: Q2 / Q3 -->
-              <div style="padding: 3px 2px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; white-space: nowrap;">
-                <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; color: #000000; margin-bottom: 2px;">${enq.extLabel || fallbackExtLabel}</div>
-                <span style="font-family: 'Inter', sans-serif; font-size: 8.8pt; font-weight: 900; color: #000000;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8mm; margin-right: 2px;">&nbsp;</span><strong>/ ${enq.extMarks || defaultExtMarks}</strong></span>
-              </div>
+              <!-- Col 5: Q2 / Q3 (Clean Blank Marking Box) -->
+              <div style="padding: 3px 2px;"></div>
             </div>`;
       })
       .join('\n');
@@ -1406,46 +1399,41 @@ function renderStandardBackCover({
     <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 3px;">
 
       <!-- 1. Top Neutral Department Header -->
-      <div style="border-bottom: 2px solid #0f284e; padding-bottom: 2px;" data-department-name="The History Department">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px;" data-department-name="The History Department">
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
           <span class="school-brand-target" style="font-family: 'Inter', sans-serif; font-size: 10.6pt; font-weight: 900; letter-spacing: 1.6px; text-transform: uppercase; color: #000000;">The History Department</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #0f284e;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; color: #000000;">
             Key Topic ${keyTopicNum} &bull; Marking, Parent Quiz &amp; Homework Record
           </span>
         </div>
       </div>
 
-      <!-- 2. Pupil Name, Target Grade & Cold Mini-Mock Headline Bar -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 3px; padding: 4px 8px; background: #ffffff; display: grid; grid-template-columns: 1.75fr 0.65fr 0.85fr 1.55fr; gap: 8px; align-items: center; flex-shrink: 0;">
+      <!-- 2. Pupil Name, Class & Target Grade Bar (Open Unlined Strip) -->
+      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4px 10px; background: #ffffff; display: grid; grid-template-columns: 2.2fr 1fr 1fr; gap: 12px; align-items: center; flex-shrink: 0;">
         <div style="display: flex; align-items: baseline; gap: 5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Name:</span>
-          <div style="border-bottom: 1.3px solid #000000; flex: 1; height: 13px;"></div>
+          <div style="flex: 1; height: 14px;"></div>
         </div>
-        <div style="display: flex; align-items: baseline; gap: 4px;">
+        <div style="display: flex; align-items: baseline; gap: 5px;">
           <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Class:</span>
-          <div style="border-bottom: 1.3px solid #000000; flex: 1; height: 13px;"></div>
+          <div style="flex: 1; height: 14px;"></div>
         </div>
-        <div style="display: flex; align-items: center; justify-content: center; gap: 4px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; text-transform: uppercase; color: #000000;">Target:</span>
-          <div style="border: 1.4px solid #000000; border-radius: 2px; width: 24px; height: 18px;"></div>
-        </div>
-        <div style="background: #eff6ff; border: 1.4px solid #0f284e; border-radius: 2.5px; padding: 2px 6px; display: flex; align-items: center; justify-content: space-between; gap: 5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Mini-Mock (pp. ${totalPageCount - 2}–${totalPageCount - 1}):</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap;"><span style="display: inline-block; border-bottom: 1.3px solid #000000; width: 8mm; margin-right: 2px;">&nbsp;</span>/ 16</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Gr: <span style="display: inline-block; border: 1.2px solid #000000; width: 18px; height: 15px; vertical-align: middle; background: #ffffff;"></span></span>
+        <div style="display: flex; align-items: baseline; gap: 5px;">
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000;">Target:</span>
+          <div style="flex: 1; height: 14px;"></div>
         </div>
       </div>
 
-      <!-- 3. Per-Lesson Homework QR, Parent 20-Q Quiz Sign-Off, Teacher Comments & Exam Practice Marking Grid -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 3px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column; font-family: 'Inter', sans-serif;">
+      <!-- 3. Per-Lesson Homework QR, Parent Quiz Sign-Off, Teacher Comments & Exam Practice Marking Grid -->
+      <div style="border: 1.5px solid #000000; border-radius: 3px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column; font-family: 'Inter', sans-serif;">
         <!-- Grid Header -->
-        <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; border-bottom: 1.5px solid #0f284e; background: #0f284e; color: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: 26mm 1fr 18mm 17mm 21mm; border-bottom: 1.5px solid #000000; background: #000000; color: #ffffff; flex-shrink: 0;">
           <div style="padding: 4px 2px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">HW &amp; Quiz QR</div>
           <div style="padding: 4px 7px; border-right: 1px solid rgba(255,255,255,0.25);">
             <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; line-height: 1.14;">${parentQuizHeaderTitle}</div>
-            <div style="font-size: 6.0pt; font-weight: 700; color: #fde68a; line-height: 1.15; margin-top: 1px;">${parentQuizHeaderSub}</div>
+            <div style="font-size: 6.0pt; font-weight: 700; color: #ffffff; line-height: 1.15; margin-top: 1px;">${parentQuizHeaderSub}</div>
           </div>
-          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Do Now<span style="font-size: 5.9pt; color: #fde68a;">(/10)</span></div>
+          <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Do Now<span style="font-size: 5.9pt; color: #ffffff;">(/10)</span></div>
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">${q1ColHeader}</div>
           <div style="padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">${extColHeader}</div>
         </div>
@@ -1454,6 +1442,25 @@ function renderStandardBackCover({
           ${cmeRowsHtml}
         </div>
       </div>
+
+      ${
+        hideMiniMock
+          ? ''
+          : `
+      <!-- 4. Cold Mini-Mock Summary Strip (Bottom of Sheet) -->
+      <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 5px 10px; background: #f4f4f5; display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 12px; align-items: center; flex-shrink: 0; font-family: 'Inter', sans-serif;">
+        <span style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">End-of-Topic Mini-Mock (pp. ${totalPageCount - 2}–${totalPageCount - 1})</span>
+        <div style="display: flex; align-items: baseline; gap: 6px;">
+          <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Mark:</span>
+          <div style="flex: 1; height: 14px;"></div>
+          <span style="font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap;">/ 16</span>
+        </div>
+        <div style="display: flex; align-items: baseline; gap: 6px;">
+          <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #000000; white-space: nowrap;">Grade:</span>
+          <div style="flex: 1; height: 14px;"></div>
+        </div>
+      </div>`
+      }
 
       ${cmeFooterHtml}
     </div>
