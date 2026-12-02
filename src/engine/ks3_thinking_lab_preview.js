@@ -91,6 +91,34 @@ const KS3_TLAB_PREVIEW_CSS = `
         flex-wrap: wrap;
         flex-shrink: 0;
       }
+      .ks3-tlab-pdf-btn {
+        background: #ffffff;
+        color: #1e3a8a;
+        border: 1.5px solid #93c5fd;
+        border-radius: 7px;
+        padding: 6.5px 11px;
+        font-size: 0.77rem;
+        font-weight: 800;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+      }
+      .ks3-tlab-pdf-btn:hover {
+        background: #eff6ff;
+        border-color: #3b82f6;
+      }
+      .ks3-tlab-pdf-btn--secondary {
+        color: #166534;
+        border-color: #86efac;
+      }
+      .ks3-tlab-pdf-btn--secondary:hover {
+        background: #f0fdf4;
+        border-color: #22c55e;
+      }
       .ks3-tlab-body {
         padding: 14px 16px;
         background: #ffffff;
@@ -551,7 +579,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
   }
 
   const showLiveLabCta = hasLiveThinkingLab(lesson);
+  const hasPdfLinks = Boolean(anchor.lessonPdf || anchor.unitPdf);
   const spreadArg = esc(anchor.taskSpread);
+  const pgCount = anchor.lessonPageCount || 4;
 
   return `
     ${emitKs3ThinkingLabStylesOnce()}
@@ -570,18 +600,38 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
           }
         </div>
         ${
-          showLiveLabCta
+          showLiveLabCta || hasPdfLinks
             ? `<div class="ks3-tlab-live-actions no-print">
                  ${
-                   isStaff
+                   anchor.lessonPdf
+                     ? `<a href="${esc(anchor.lessonPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn no-print" title="Print this ${pgCount}-page enquiry (${esc(anchor.spread)}) — or print Page 3 only for exercise books">
+                          <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i>
+                          <span>This Lesson (${pgCount}p PDF)</span>
+                        </a>`
+                     : ''
+                 }
+                 ${
+                   anchor.unitPdf
+                     ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full 32-page unit pupil workbook PDF">
+                          <i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i>
+                          <span>Full 32p Booklet</span>
+                        </a>`
+                     : ''
+                 }
+                 ${
+                   showLiveLabCta && isStaff
                      ? `<button type="button" class="btn-launch-tlab-host" onclick="window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${esc(unitId)}', ${lessonIndex}, '${spreadArg}')" style="background: #d97706; color: #ffffff; border: 1px solid #b45309; border-radius: 7px; padding: 7px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
                           <i class="fa-solid fa-tower-broadcast"></i> Launch Live Class Lab
                         </button>`
                      : ''
                  }
-                 <button type="button" onclick="window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()" style="background: #0284c7; color: #ffffff; border: 1px solid #0369a1; border-radius: 7px; padding: 7px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-                   <i class="fa-solid fa-key"></i> Join Lab Code
-                 </button>
+                 ${
+                   showLiveLabCta
+                     ? `<button type="button" onclick="window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()" style="background: #0284c7; color: #ffffff; border: 1px solid #0369a1; border-radius: 7px; padding: 7px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+                          <i class="fa-solid fa-key"></i> Join Lab Code
+                        </button>`
+                     : ''
+                 }
                </div>`
             : ''
         }

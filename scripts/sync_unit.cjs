@@ -571,7 +571,7 @@ async function runSync(preferDataJs = false) {
         });
       }
       if (unitId === 'first_british_empire') {
-        console.log(`\n📚 Compiling 20-page pupil workbook for [first_british_empire]...`);
+        console.log(`\n📚 Compiling 32-page pupil workbook for [first_british_empire]...`);
         execSync(`node scripts/render_first_british_empire_workbook.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,

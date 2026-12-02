@@ -972,6 +972,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 5,
       "taskSpread": "pp. 4–5",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_01_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 0
     },
@@ -984,6 +986,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 9,
       "taskSpread": "pp. 8–9",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_02_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 1
     },
@@ -996,6 +1000,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 13,
       "taskSpread": "pp. 12–13",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_03_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 2
     },
@@ -1008,6 +1014,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 17,
       "taskSpread": "pp. 16–17",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_04_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 3
     },
@@ -1020,6 +1028,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 21,
       "taskSpread": "pp. 20–21",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_05_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 4
     },
@@ -1032,6 +1042,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 25,
       "taskSpread": "pp. 24–25",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_06_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 5
     },
@@ -1044,6 +1056,8 @@ export const WORKBOOK_PAGE_MAP = {
       "writingPage": 29,
       "taskSpread": "pp. 28–29",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_07_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 6
     }
@@ -2828,5 +2842,8 @@ export function getWorkbookTaskAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     writingPage,
     taskSpread,
     booklet: entry.booklet || 'Workbook',
+    lessonPdf: entry.lessonPdf || null,
+    unitPdf: entry.unitPdf || null,
+    lessonPageCount: endPage - page + 1,
   };
 }

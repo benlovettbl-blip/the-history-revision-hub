@@ -32,6 +32,7 @@ const {
   assertPdfPageCount,
 } = require('./components/render_ks3_centrefold_spine.cjs');
 const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
+const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 const ATLANTIC_MAP = require('./components/atlantic_triangular_map_svg.json');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -1436,6 +1437,26 @@ async function main() {
 
   await assertPdfPageCount(outPdfPath, TOTAL_PAGES);
   console.log(`\n[SUCCESS] Verified 32-page Skia PDF compiled cleanly to: ${outPdfPath}`);
+
+  const unitData = JSON.parse(
+    fs.readFileSync(path.join(ROOT_DIR, 'data', 'first_british_empire.json'), 'utf8'),
+  );
+  const sliceLessons = (unitData.lessons || []).map((lesson, idx) => {
+    const startPage = 2 + idx * 4;
+    return {
+      lessonId: lesson.id || `lesson_${idx + 1}`,
+      lessonNum: idx + 1,
+      startPage,
+      endPage: startPage + 3,
+      title: lesson.title,
+    };
+  });
+  await sliceWorkbookLessons({
+    masterPdfPath: outPdfPath,
+    unitId: 'first_british_empire',
+    titlePrefix: 'The First British Empire (1600–1838)',
+    lessons: sliceLessons,
+  });
 }
 
 main().catch((err) => {

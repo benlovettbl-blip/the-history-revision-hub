@@ -10,7 +10,7 @@
 
 import { UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
-import { getWorkbookPageAnchor } from './workbook_page_map.js';
+import { getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
 import { resolveAudioUrl } from './assets.js';
 import {
   getLessonTextbookLocator,
@@ -262,6 +262,38 @@ export function injectClassroomLocatorAndSpotlightStyles() {
     .cdl-pill-wb:hover {
       background: #fef3c7;
       color: #78350f;
+    }
+    .cdl-pill-group-wb {
+      border-color: #fde68a;
+      background: #fffbeb;
+    }
+    .cdl-pill-wb-main {
+      background: #fffbeb;
+      color: #92400e;
+      border: none;
+      border-radius: 0;
+    }
+    .cdl-pill-wb-main:hover {
+      background: #fef3c7;
+      color: #78350f;
+    }
+    .cdl-pill-wb-full {
+      background: #ffffff;
+      color: #78350f;
+      border: none;
+      border-left: 1px solid #fde68a;
+      padding: 4px 8px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .cdl-pill-wb-full:hover {
+      background: #fef3c7;
+      color: #451a03;
     }
 
     .cdl-pill-ws {
@@ -555,6 +587,7 @@ export function renderClassroomDeskLocatorHTML({
   const safeIdx = Math.max(0, Number(currentIndex) || 0);
   const tbLoc = getLessonTextbookLocator(unitId, safeIdx, lesson);
   const wbAnchor = getWorkbookPageAnchor(unitId, lesson, safeIdx);
+  const wbTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, safeIdx);
   const wbUrl = resolveWorkbookPdfForLesson(unitId, tbLoc);
 
   if (!tbLoc && !wbAnchor) return '';
@@ -599,14 +632,31 @@ export function renderClassroomDeskLocatorHTML({
       : wbUrl;
 
   const wbHtml =
-    wbAnchor && wbHref
+    wbAnchor && wbTaskAnchor?.lessonPdf
       ? `
+        <span class="cdl-pill-group cdl-pill-group-wb">
+          <a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="cdl-pill-btn cdl-pill-wb-main" title="Open printable ${wbTaskAnchor.lessonPageCount || 4}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)}) — print 1 folded A3 sheet, or Page 3 only for exercise books">
+            <i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i>
+            <span>${escHtml(wbDisplayLabel)}</span>
+            <span style="font-size: 0.66rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 1px 5px; border-radius: 4px; margin-left: 2px;">${wbTaskAnchor.lessonPageCount || 4}p PDF</span>
+          </a>
+          ${
+            wbHref
+              ? `<a href="${wbHref}" target="_blank" rel="noopener" class="cdl-pill-wb-full" title="Open full unit Pupil Workbook PDF at ${escHtml(wbAnchor.label)}">
+                  <i class="fa-solid fa-book-bookmark" style="color: #92400e;"></i> Full 32p
+                </a>`
+              : ''
+          }
+        </span>
+      `
+      : wbAnchor && wbHref
+        ? `
         <a href="${wbHref}" target="_blank" rel="noopener" class="cdl-pill-btn cdl-pill-wb" title="Open Pupil Workbook at ${escHtml(wbAnchor.label)}">
           <i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i>
           <span>${escHtml(wbDisplayLabel)}</span>
         </a>
       `
-      : '';
+        : '';
 
   const wsHtml =
     isKs2 && lesson && lesson.id

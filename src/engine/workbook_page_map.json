@@ -613,6 +613,8 @@
       "writingPage": 5,
       "taskSpread": "pp. 4–5",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_01_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 0
     },
@@ -625,6 +627,8 @@
       "writingPage": 9,
       "taskSpread": "pp. 8–9",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_02_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 1
     },
@@ -637,6 +641,8 @@
       "writingPage": 13,
       "taskSpread": "pp. 12–13",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_03_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 2
     },
@@ -649,6 +655,8 @@
       "writingPage": 17,
       "taskSpread": "pp. 16–17",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_04_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 3
     },
@@ -661,6 +669,8 @@
       "writingPage": 21,
       "taskSpread": "pp. 20–21",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_05_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 4
     },
@@ -673,6 +683,8 @@
       "writingPage": 25,
       "taskSpread": "pp. 24–25",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_06_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 5
     },
@@ -685,6 +697,8 @@
       "writingPage": 29,
       "taskSpread": "pp. 28–29",
       "booklet": "Pupil Workbook (32p)",
+      "lessonPdf": "/pdfs/first_british_empire/first_british_empire_lesson_07_workbook.pdf",
+      "unitPdf": "/pdfs/first_british_empire_pupil_workbook.pdf",
       "unitId": "first_british_empire",
       "lessonIndex": 6
     }

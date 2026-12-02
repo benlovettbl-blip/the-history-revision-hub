@@ -2941,9 +2941,11 @@ img::after {
 .sticky-lesson-actions {
   display: flex;
   gap: 8px;
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 100%;
   flex-wrap: wrap;
-  /* allow buttons to wrap if needed */
+  /* allow buttons to wrap cleanly inside header */
 }
 
 /* Classroom Tools Dropdown */
