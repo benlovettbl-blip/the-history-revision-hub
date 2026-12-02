@@ -16,6 +16,12 @@ const path = require('path');
 const vm = require('vm');
 const puppeteer = require('puppeteer');
 const pdf = require('pdf-parse');
+const {
+  KS2_ENGINE_META_TAG,
+  KS2_WORKSHEET_FONT_LINK,
+  getKs2Ww2PrimaryOverridesCss,
+  resolveChromeExecutablePath,
+} = require('./components/ks2_worksheet_engine.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const PUB_WS_DIR = path.join(ROOT, 'public/units/ks2_ww2/worksheets');
@@ -695,10 +701,10 @@ function buildWorksheetHtml(ws, lesson) {
 <html lang="en-GB">
 <head>
   <meta charset="UTF-8">
+  ${KS2_ENGINE_META_TAG}
   <title>KS2 History Worksheet • Lesson ${num}: ${esc(ws.h1)}</title>
   <link rel="icon" href="data:,">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  ${KS2_WORKSHEET_FONT_LINK}
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -1518,6 +1524,7 @@ function buildWorksheetHtml(ws, lesson) {
       padding: 1.8mm 2.8mm;
       flex-shrink: 0;
     }
+    ${getKs2Ww2PrimaryOverridesCss()}
   </style>
 </head>
 <body>
@@ -1783,9 +1790,10 @@ async function main() {
   }
 
   // 2. Render all 11 PDFs via Headless Chrome + verify 0px overflow & exact physical page count
+  const chromePath = resolveChromeExecutablePath();
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    ...(chromePath ? { executablePath: chromePath } : {}),
     args: ['--no-sandbox'],
   });
 
@@ -1802,6 +1810,7 @@ async function main() {
 
       const fileUrl = 'file:///' + htmlPath.replace(/\\/g, '/');
       await page.goto(fileUrl, { waitUntil: 'networkidle0' });
+      await page.evaluateHandle('document.fonts.ready');
 
       const domCheck = await page.evaluate(() => {
         const sheets = [...document.querySelectorAll('.worksheet-page')];

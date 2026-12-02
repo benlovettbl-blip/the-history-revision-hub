@@ -7,6 +7,7 @@
 import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
+import { getCanonicalUnitTitle } from './data/unit_titles.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -171,35 +172,7 @@ function damerauLevenshtein(a, b) {
  * Normalizes and cleans unit titles for clear visual presentation.
  */
 function getCleanUnitTitle(unitId, unitData) {
-  if (unitData && unitData.title) {
-    return unitData.title.replace(/^(?:Paper \d+:?|KS3:?|GCSE[^:]*:?)\s*/i, '').trim();
-  }
-  const titles = {
-    water_and_sanitation: 'Water and Sanitation Through Time',
-    medieval_england: 'Medieval England & The Norman Conquest',
-    monarchy_religion_power: 'Monarchy, Religion & Power (1509–1745)',
-    first_british_empire: 'The First British Empire & Atlantic World',
-    industrialisation_and_empire: 'The Industrial Revolution (1750–1872)',
-    second_british_empire: 'The Second British Empire & Imperialism',
-    australia: 'Claiming Australia & The Pacific',
-    great_war: 'Causes of the Great War (1890–1914)',
-    great_war_part2: 'The Great War (1914–1919)',
-    the_shoah: 'The Holocaust & Nazi Persecution',
-    cold_war: 'The Cold War & Global Flashpoints',
-    post_war_britain: 'Post-War Britain (1945–Present)',
-    crime_punishment: 'Crime & Punishment in Britain (c1000–present)',
-    edexcel_medicine: 'Medicine Through Time (c.1250–present)',
-    migrants_britain: 'Migrants in Britain (c800–present & Notting Hill)',
-    anglo_saxon_norman: 'Anglo-Saxon & Norman England (c1060–88)',
-    henry_viii_ministers: 'Henry VIII & his Ministers (1509–40)',
-    eee: 'Early Elizabethan England (1558–1588)',
-    american_west: 'The American West (c1835–c1895)',
-    gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
-    weimar_nazi_germany: 'Weimar & Nazi Germany (1918–1939)',
-    cme_new: 'Conflict in the Middle East (1945–1995)',
-    usa: 'Conflict at Home & Abroad: USA (1954–1975)',
-  };
-  return titles[unitId] || unitId.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  return getCanonicalUnitTitle(unitId, unitData && unitData.title);
 }
 
 /**

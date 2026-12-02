@@ -1,0 +1,828 @@
+/**
+ * scripts/components/ks2_worksheet_engine.cjs
+ *
+ * THE HISTORY REVISION HUB — UNIFIED KS2 PRIMARY WORKSHEET ENGINE (`ks2-primary-v2`)
+ *
+ * Single source of truth for ALL 12 KS2 units (77 worksheets: 66 standard + 11 WW2 bespoke):
+ *  - Primary-calibrated Lexend typography (single-storey 'a', open counters, zero Cinzel all-caps, zero italic prompts)
+ *  - Primary exercise-book handwriting lines (solid #64748b, 9.8mm–10.5mm on standard units; crisp solid calibrated lines on WW2)
+ *  - Photocopier-safe B&W white headers with unit-colour left accent bar & large pencil Name/Date box
+ *  - Dashed exercise-book cut-out guide on single-lesson worksheets (omitted on bound 16p workbooks)
+ *  - Tickable Key Words & Word Banks (☐), inline vector SVG icons (zero emoji), 3-line Task 2b + inline starter,
+ *    ★ Challenge extension line, and My Check self-assessment bar
+ *  - Headless Chrome font-embedded PDF printer with strict 0px DOM overflow + pdf-parse exact page count gate
+ */
+
+const fs = require('fs');
+const path = require('path');
+const pdfParse = require('pdf-parse');
+
+const KS2_WORKSHEET_ENGINE_VERSION = 'ks2-primary-v2';
+
+const KS2_WORKSHEET_FONT_LINK =
+  '<link rel="preconnect" href="https://fonts.googleapis.com">\n' +
+  '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
+  '  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">';
+
+const KS2_ENGINE_META_TAG = `<meta name="ks2-worksheet-engine" content="${KS2_WORKSHEET_ENGINE_VERSION}">`;
+
+const SVG_SCISSORS =
+  '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1.5px;margin-right:3px;flex-shrink:0;"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>';
+
+const SVG_SPEECH =
+  '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
+
+function esc(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function renderRuledLines(count, extraClass = '') {
+  const cls = extraClass ? `ruled-line ${extraClass}` : 'ruled-line';
+  return Array.from({ length: count }, () => `<div class="${cls}"></div>`).join('\n          ');
+}
+
+function renderTickableWordBank(words) {
+  const clean = (Array.isArray(words) ? words : [])
+    .map((w) => String(w || '').trim())
+    .filter(Boolean)
+    .slice(0, 4);
+  if (!clean.length) return '';
+  return clean
+    .map((w) => `<span class="wb-chip"><span class="wb-box"></span>${esc(w)}</span>`)
+    .join(' ');
+}
+
+function resolveChromeExecutablePath() {
+  return (
+    process.env.PUPPETEER_EXECUTABLE_PATH ||
+    [
+      'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+      'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+      'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+    ].find((p) => fs.existsSync(p)) ||
+    undefined
+  );
+}
+
+/**
+ * Shared Primary Gold Standard CSS for standard KS2 worksheets & 16-page pupil workbooks.
+ */
+function getKs2WorksheetCss({
+  accent = '#065f46',
+  accentDark = '#0f172a',
+  challengeAccent = '#3730a3',
+  toolbarAccent = '#f59e0b',
+} = {}) {
+  return `
+  :root {
+    --ks2-accent: ${accent};
+    --ks2-dark: ${accentDark};
+    --ks2-challenge: ${challengeAccent};
+    --ks2-toolbar-accent: ${toolbarAccent};
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  svg g { opacity: 1 !important; }
+  @page { size: 210mm 297mm; margin: 0; }
+  body {
+    background: #cbd5e1;
+    font-family: 'Lexend', 'Segoe UI', Arial, sans-serif;
+    color: #0f172a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    letter-spacing: 0.008em;
+  }
+  .screen-toolbar {
+    width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 2px solid var(--ks2-toolbar-accent); position: sticky; top: 0; z-index: 50; gap: 12px; flex-wrap: wrap;
+  }
+  .screen-toolbar a, .screen-toolbar button {
+    background: var(--ks2-accent); color: #fff; border: 1px solid rgba(255,255,255,0.35); padding: 5px 12px; border-radius: 5px;
+    font-family: 'Lexend', sans-serif; font-size: 8.4pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px;
+  }
+  .screen-toolbar button.ws-print-btn {
+    background: #f59e0b; color: #0f172a; border-color: #f59e0b;
+  }
+
+  .worksheet-page, .wb-page {
+    width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto;
+    padding: 6.5mm 7.5mm 6mm 7.5mm; display: flex; flex-direction: column;
+    overflow: hidden; page-break-after: always; break-after: page; page-break-inside: avoid; break-inside: avoid;
+    box-shadow: 0 8px 24px rgba(15,23,42,0.15);
+  }
+  .wb-page {
+    padding: 8.5mm 10.5mm 8mm 10.5mm;
+    justify-content: space-between;
+    gap: 2.6mm;
+  }
+  @media print {
+    body { background: #fff; }
+    .screen-toolbar { display: none !important; }
+    .worksheet-page, .wb-page { margin: 0; box-shadow: none !important; }
+    .worksheet-page:last-of-type, .wb-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
+  }
+
+  .cut-guide-top {
+    display: flex; align-items: center; justify-content: center; gap: 4px;
+    font-size: 6.8pt; font-weight: 700; color: #64748b; letter-spacing: 0.05em; text-transform: uppercase;
+    margin-bottom: 1.4mm; flex-shrink: 0;
+  }
+  .exercise-book-cutline {
+    width: 100%; flex: 1; min-height: 0;
+    border: 1.4px dashed #94a3b8; border-radius: 6px;
+    padding: 3.4mm 4.4mm 3mm 4.4mm;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 2.4mm;
+  }
+
+  /* Photocopier-safe crisp header */
+  .ws-hdr {
+    display: grid; grid-template-columns: 1fr 54mm; gap: 3.2mm; align-items: stretch;
+    border: 1.8px solid #0f172a; border-left: 5.5px solid var(--ks2-accent); border-radius: 7px;
+    padding: 2.4mm 3.4mm; background: #ffffff; flex-shrink: 0;
+  }
+  .ws-kicker {
+    font-size: 7.4pt; font-weight: 700; color: var(--ks2-accent); letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .ws-hdr h1 {
+    font-size: 12.2pt; font-weight: 800; color: #0f172a; line-height: 1.18; margin: 0.6mm 0 0.8mm 0;
+  }
+  .ws-eq {
+    font-size: 8.9pt; font-weight: 600; color: #1e293b; line-height: 1.28;
+    background: #f8fafc; border-left: 3px solid var(--ks2-accent); padding: 0.8mm 2mm; border-radius: 3px;
+  }
+  .ws-name-box {
+    border: 1.4px solid #475569; border-radius: 5px; padding: 1.6mm 2.5mm; background: #ffffff;
+    display: flex; flex-direction: column; justify-content: space-between;
+    font-size: 8.8pt; font-weight: 700; color: #0f172a;
+  }
+  .name-row { display: flex; align-items: flex-end; gap: 1.4mm; padding-top: 1mm; }
+  .name-line { flex: 1; border-bottom: 1.2px solid #475569; height: 5mm; }
+
+  /* Tickable Key Words Strip */
+  .kw-strip {
+    border: 1.4px solid #334155; border-radius: 6px; padding: 1.5mm 2.6mm; background: #f8fafc;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 1.2mm 2mm;
+    font-size: 8.4pt; line-height: 1.26; flex-shrink: 0;
+  }
+  .kw-label {
+    font-size: 8.1pt; font-weight: 800; color: var(--ks2-accent); text-transform: uppercase;
+    letter-spacing: 0.03em; margin-right: 0.8mm;
+  }
+  .kw-pill {
+    display: inline-flex; align-items: center; gap: 1.2mm; background: #ffffff;
+    border: 1.1px solid #94a3b8; border-radius: 4px; padding: 0.5mm 1.8mm; font-size: 8.3pt; color: #0f172a;
+  }
+  .kw-chk {
+    width: 3mm; height: 3mm; border: 1.2px solid #0f172a; border-radius: 2px;
+    display: inline-block; background: #fff; flex-shrink: 0;
+  }
+  .kw-syl { color: #475569; font-size: 7.7pt; font-weight: 500; }
+
+  /* Task Boxes */
+  .task-box {
+    border: 1.5px solid #334155; border-radius: 7px; padding: 2.3mm 3.2mm; background: #ffffff;
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  .task-box.challenge {
+    border: 1.8px solid #0f172a; border-left: 5.5px solid var(--ks2-challenge);
+  }
+  .flex-grow-card { flex: 1; }
+  .flex-grow-card-lg { flex: 1.25; }
+
+  .task-title {
+    font-size: 9.8pt; font-weight: 800; color: #0f172a; margin-bottom: 1.5mm;
+    display: flex; align-items: center; gap: 2mm; flex-shrink: 0;
+    border-bottom: 1px solid #e2e8f0; padding-bottom: 1mm;
+  }
+  .t-badge {
+    background: #0f172a; color: #ffffff; font-size: 7.8pt; font-weight: 800;
+    padding: 0.6mm 2.1mm; border-radius: 4px; letter-spacing: 0.03em; flex-shrink: 0;
+  }
+  .t-badge.accent { background: var(--ks2-accent); }
+  .t-badge.amber { background: #92400e; }
+  .t-badge.green { background: #065f46; }
+  .t-badge.pink { background: #1e293b; }
+  .t-badge.purple { background: var(--ks2-challenge); }
+
+  /* Task 1: Source Detective */
+  .src-grid {
+    display: grid; grid-template-columns: 62mm 1fr; gap: 3.4mm; align-items: stretch; flex: 1; min-height: 0;
+  }
+  .src-img-box {
+    border: 1.2px solid #94a3b8; border-radius: 6px; background: #f8fafc; padding: 1.8mm;
+    display: flex; flex-direction: column; justify-content: flex-start; gap: 1.6mm; min-height: 0;
+  }
+  .src-img-box img {
+    width: 100%; flex: 1; min-height: 30mm; max-height: 58mm; object-fit: contain;
+    background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; display: block;
+  }
+  .src-dual-imgs {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm; flex: 1; min-height: 0; align-items: stretch;
+  }
+  .src-dual-card {
+    display: flex; flex-direction: column; gap: 1mm; min-height: 0;
+  }
+  .src-dual-card img {
+    width: 100%; flex: 1; min-height: 26mm; max-height: 46mm; object-fit: contain;
+    background: #ffffff; border: 1px solid #cbd5e1; border-radius: 4px; display: block;
+  }
+  .src-dual-cap {
+    font-size: 7pt; font-weight: 700; line-height: 1.18; color: #0f172a; text-align: center; flex-shrink: 0;
+  }
+  .archival-caption {
+    font-size: 7.8pt; font-weight: 700; line-height: 1.22; color: #0f172a; text-align: center; flex-shrink: 0;
+  }
+  .src-clue-note {
+    font-size: 7.4pt; line-height: 1.24; color: #1e293b; background: #ffffff;
+    border: 1.1px solid #94a3b8; border-left: 3.2px solid var(--ks2-accent); border-radius: 4px;
+    padding: 1.1mm 1.7mm; flex-shrink: 0;
+  }
+  .src-quote-gloss {
+    margin-top: 0.7mm; color: #475569; font-size: 7.1pt;
+  }
+  .src-q-col { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+
+  .q-item {
+    font-size: 9.4pt; font-weight: 600; line-height: 1.32; color: #0f172a; margin-bottom: 1.3mm; flex-shrink: 0;
+  }
+  .q-inline-starter {
+    font-weight: 500; font-size: 8.6pt; color: #334155;
+  }
+  .starter-hint, .scaffold-bar {
+    font-size: 8.4pt; line-height: 1.32; color: #1e293b; background: #f8fafc;
+    border: 1px solid #cbd5e1; border-left: 3.2px solid #475569; border-radius: 4px;
+    padding: 1.3mm 2.1mm; margin-bottom: 1.3mm; flex-shrink: 0;
+  }
+  .scaffold-bar { border-left-color: var(--ks2-challenge); }
+  .wb-row {
+    margin-top: 0.9mm; display: flex; flex-wrap: wrap; align-items: center; gap: 1mm 1.6mm;
+  }
+  .wb-chip {
+    display: inline-flex; align-items: center; gap: 1mm; background: #ffffff;
+    border: 1px solid #94a3b8; border-radius: 3px; padding: 0.25mm 1.4mm;
+    font-size: 8.1pt; font-weight: 600; color: #0f172a;
+  }
+  .wb-box {
+    width: 2.7mm; height: 2.7mm; border: 1.1px solid #334155; border-radius: 1.5px; display: inline-block;
+  }
+
+  /* Primary 10mm–10.5mm solid ruled writing lines */
+  .lines-stack {
+    display: flex; flex-direction: column; flex: 1; justify-content: space-evenly; min-height: 0;
+  }
+  .ruled-line {
+    height: 9.8mm; border-bottom: 1.2px solid #64748b; width: 100%; flex-shrink: 0;
+  }
+  .lines-stack .ruled-line {
+    flex: 1; height: auto; min-height: 8.8mm; max-height: 11mm;
+  }
+  .ruled-line.compact-line {
+    height: 9.2mm;
+  }
+
+  /* Task 2: Chronology Challenge */
+  .chrono-grid { display: flex; flex-direction: column; gap: 1.5mm; flex-shrink: 0; }
+  .chrono-row {
+    display: flex; align-items: center; gap: 2.6mm; font-size: 8.8pt; font-weight: 500; line-height: 1.26;
+    background: #f8fafc; border: 1.1px solid #cbd5e1; border-radius: 5px; padding: 1.3mm 2.2mm;
+  }
+  .order-box {
+    width: 7.4mm; height: 7.4mm; border: 1.7px solid #0f172a; border-radius: 4px;
+    background: #ffffff; flex-shrink: 0; display: inline-block;
+  }
+
+  /* Page 2 running header */
+  .ws-subhdr {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1.8px solid #0f172a; padding-bottom: 1.2mm;
+    font-size: 8pt; font-weight: 800; color: var(--ks2-accent); letter-spacing: 0.03em; flex-shrink: 0;
+  }
+
+  /* Task 4: Thinking Heads */
+  .heads-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .head-card {
+    border: 1.3px solid #64748b; border-left: 4px solid #0f172a; border-radius: 6px;
+    padding: 1.8mm 2.4mm; background: #ffffff;
+  }
+  .head-name {
+    display: flex; align-items: center; gap: 1.5mm; font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 0.7mm;
+  }
+  .head-prompt {
+    font-size: 8.4pt; font-weight: 500; color: #1e293b; line-height: 1.28; margin-bottom: 0.8mm;
+  }
+
+  /* Star Challenge + Primary Self-Check Bar */
+  .star-line-wrap {
+    display: flex; align-items: flex-end; gap: 2mm; margin-top: 1.1mm; flex-shrink: 0;
+  }
+  .star-tag {
+    font-size: 8.2pt; font-weight: 800; color: var(--ks2-challenge); white-space: nowrap; padding-bottom: 0.6mm;
+  }
+  .self-check-bar {
+    margin-top: 1.6mm; padding: 1.2mm 2.4mm; background: #f8fafc;
+    border: 1.1px solid #94a3b8; border-radius: 5px;
+    display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    font-size: 8pt; font-weight: 700; color: #0f172a; flex-shrink: 0;
+  }
+  .chk-item { display: inline-flex; align-items: center; gap: 1.2mm; }
+
+  .ws-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1.1px solid #94a3b8; padding-top: 1.3mm; font-size: 7.6pt; color: #475569; font-weight: 600; flex-shrink: 0;
+  }
+  .ws-pg {
+    background: #0f172a; color: #ffffff; padding: 0.6mm 2.5mm; border-radius: 4px; font-weight: 800; font-size: 7.6pt;
+  }
+`;
+}
+
+function formatSourceNoteHtml(rawText, fallbackNote, useFallback) {
+  const clean = String(rawText || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const isRealQuote = Boolean(
+    clean && (clean.includes('"') || clean.includes('“') || !/^(?:Artefact|Photograph|Map|Painting|Manuscript|Document|Visual)\s+note:/i.test(clean))
+  );
+
+  if (isRealQuote) {
+    const plainIdx = clean.indexOf('In plain words:');
+    const quotePart = plainIdx >= 0 ? clean.slice(0, plainIdx).trim() : clean;
+    const glossPart = plainIdx >= 0 ? clean.slice(plainIdx).trim() : '';
+    const colonIdx = quotePart.indexOf(':');
+    let leadHtml = '';
+    if (colonIdx > 0 && colonIdx < 65) {
+      leadHtml = `<strong>${esc(quotePart.slice(0, colonIdx + 1))}</strong> ${esc(quotePart.slice(colonIdx + 1).trim())}`;
+    } else {
+      leadHtml = esc(quotePart);
+    }
+    const showGloss = glossPart && quotePart.length + glossPart.length <= 310;
+    return `<div class="src-clue-note">${leadHtml}${showGloss ? `<div class="src-quote-gloss">${esc(glossPart)}</div>` : ''}</div>`;
+  }
+
+  const strippedNote = clean.replace(/^(?:Artefact|Photograph|Map|Painting|Manuscript|Document|Visual)\s+note:\s*/i, '').trim();
+  const chosen = useFallback && fallbackNote ? String(fallbackNote).trim() : strippedNote;
+  if (!chosen) return '';
+  if (/^[^:]{1,42}\bClue\s*(?:\([^)]*\))?:/i.test(chosen)) {
+    const cIdx = chosen.indexOf(':');
+    return `<div class="src-clue-note"><strong>${esc(chosen.slice(0, cIdx + 1))}</strong> ${esc(chosen.slice(cIdx + 1).trim())}</div>`;
+  }
+  return `<div class="src-clue-note"><strong>Clue:</strong> ${esc(chosen)}</div>`;
+}
+
+function formatSourceCaption(src, fallbackLabel) {
+  const cleanCaption = src.title || fallbackLabel || 'Source A';
+  const captionHasDate = /\([^)]*\d/.test(cleanCaption);
+  const cleanDateText = src.date ? String(src.date).replace(/\s*\(([^)]+)\)/g, ', $1') : '';
+  const srcDateSuffix = !captionHasDate && cleanDateText ? ` (${esc(cleanDateText)})` : '';
+  return `${esc(cleanCaption)}${srcDateSuffix}`;
+}
+
+/**
+ * Renders the 2-Page Primary Enquiry Spread (shared by single-lesson worksheets and 16-page pupil workbooks).
+ */
+function renderKs2TwoPageMissionHtml({
+  unitKickerPrefix,
+  lesson,
+  idx,
+  totalLessons = 6,
+  pageNumStart = 1,
+  totalPages = 2,
+  pageClass = 'worksheet-page',
+  srcImg = '',
+  resolveImage = null,
+  chronoItems = [],
+  heads = { headA: 'Eyewitness A', promptA: 'What did you see?', headB: 'Historian', promptB: 'Why did this matter?' },
+  srcClueNote = '',
+  srcStarter = 'Looking closely at Source A, I can spot...',
+  compactTitle = '',
+  quickExplainPrompt = 'Which of these four events changed history the most, and why?',
+}) {
+  const isStandaloneWorksheet = pageClass === 'worksheet-page';
+  const task1 = (lesson.tasks && lesson.tasks[0]) || {};
+  const task2 = (lesson.tasks && lesson.tasks[1]) || {};
+  const task3 =
+    (lesson.tasks || []).find((t) => t.type === 'big_question') || (lesson.tasks && lesson.tasks[2]) || {};
+
+  const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
+  const t1Question = String(task1.question || sources[0]?.question || 'What historical clues can you spot in Source A?');
+  const refMatches = [...t1Question.matchAll(/Source\s+([A-E])/gi)].map((m) => m[1].toUpperCase());
+  const uniqRefs = [...new Set(refMatches)];
+
+  const primaryIdx = uniqRefs.length ? uniqRefs[0].charCodeAt(0) - 65 : 0;
+  const primarySrc = sources[primaryIdx] || sources[0] || {};
+  const secondaryIdx = uniqRefs.length > 1 ? uniqRefs[1].charCodeAt(0) - 65 : -1;
+  const secondarySrc = secondaryIdx >= 0 && sources[secondaryIdx] ? sources[secondaryIdx] : null;
+
+  const getImg = (srcObj, fallback = '') => {
+    const rel = srcObj?.image || srcObj?.src || '';
+    if (!rel) return fallback;
+    return typeof resolveImage === 'function' ? resolveImage(rel) : rel;
+  };
+
+  const primaryImg = getImg(primarySrc, srcImg || (typeof resolveImage === 'function' ? resolveImage(lesson.narrative_blocks?.[0]?.image) : ''));
+  const secondaryImg = secondarySrc ? getImg(secondarySrc, '') : '';
+
+  const vocabPills = (lesson.vocab || [])
+    .slice(0, 5)
+    .map((v) => {
+      const term = String(v.term || '').trim();
+      const syl = String(v.syllables || '').trim();
+      const showSyl = Boolean(syl && syl.toLowerCase() !== term.toLowerCase());
+      return `<span class="kw-pill"><span class="kw-chk"></span><strong>${esc(term)}</strong>${showSyl ? ` <span class="kw-syl">(${esc(syl)})</span>` : ''}</span>`;
+    })
+    .join(' ');
+
+  const task1Wb = renderTickableWordBank(task1.word_bank || task1.key_terms || []);
+  const task2Wb = renderTickableWordBank(task2.word_bank || task2.key_terms || []);
+  const task3Wb = renderTickableWordBank(task3.word_bank || task3.key_terms || []);
+
+  const primaryLetter = uniqRefs[0] || 'A';
+  const primaryCap = formatSourceCaption(primarySrc, `Source ${primaryLetter}`);
+  const primaryText = primarySrc.text || primarySrc.extract || primarySrc.quote || primarySrc.content || '';
+  const sourceNoteHtml = formatSourceNoteHtml(primaryText, srcClueNote, primaryIdx === 0);
+
+  const sourceVisualBoxHtml =
+    secondarySrc && secondaryImg
+      ? `<div class="src-dual-imgs">
+          <div class="src-dual-card">
+            <img src="${primaryImg}" alt="${primaryCap}" />
+            <div class="src-dual-cap">${primaryCap}</div>
+          </div>
+          <div class="src-dual-card">
+            <img src="${secondaryImg}" alt="${formatSourceCaption(secondarySrc, `Source ${uniqRefs[1]}`)}" />
+            <div class="src-dual-cap">${formatSourceCaption(secondarySrc, `Source ${uniqRefs[1]}`)}</div>
+          </div>
+        </div>`
+      : `<img src="${primaryImg}" alt="${primaryCap}" />
+        <div class="archival-caption">${primaryCap}</div>`;
+
+  const rawTitle = compactTitle || String(lesson.title || `Lesson ${idx + 1}`).replace(/^Enquiry\s*\d+:\s*/i, '').trim();
+  const displayH1 = `Lesson ${idx + 1}: ${rawTitle}`;
+  const subHdrTitle = rawTitle.split('—')[0].trim().toUpperCase();
+  const enquiryQ = lesson.enquiryQuestion || lesson.enquiry || 'What can historical clues tell us about this period?';
+
+  const wrapPageInner = (innerHtml) => {
+    if (!isStandaloneWorksheet) return innerHtml;
+    return `
+    <div class="cut-guide-top">${SVG_SCISSORS}Cut along dashed line to stick neatly into exercise book</div>
+    <div class="exercise-book-cutline">
+      ${innerHtml}
+    </div>`;
+  };
+
+  const page1Inner = `
+    <div class="ws-hdr">
+      <div>
+        <div class="ws-kicker">${esc(unitKickerPrefix)} • LESSON ${idx + 1} OF ${totalLessons} • PRIMARY HISTORY</div>
+        <h1>${esc(displayH1)}</h1>
+        <div class="ws-eq">Big Question: ${esc(enquiryQ)}</div>
+      </div>
+      <div class="ws-name-box">
+        <div class="name-row"><span>Name:</span><span class="name-line"></span></div>
+        <div class="name-row"><span>Date:</span><span class="name-line"></span></div>
+      </div>
+    </div>
+
+    <div class="kw-strip">
+      <span class="kw-label">Tick Key Words Used:</span> ${vocabPills}
+    </div>
+
+    <!-- TASK 1: SOURCE DETECTIVE -->
+    <div class="task-box flex-grow-card">
+      <div class="task-title"><span class="t-badge accent">TASK 1</span> Source Detective — Inspect the Clue</div>
+      <div class="src-grid">
+        <div class="src-img-box">
+          ${sourceVisualBoxHtml}
+          ${sourceNoteHtml}
+        </div>
+        <div class="src-q-col">
+          <p class="q-item"><strong>1.</strong> ${esc(t1Question)}</p>
+          <div class="starter-hint">
+            <div><strong>Sentence Starter:</strong> "${esc(task1.starter || srcStarter)}"</div>
+            ${task1Wb ? `<div class="wb-row"><strong>Word Bank:</strong> ${task1Wb}</div>` : ''}
+          </div>
+          <div class="lines-stack">
+            ${renderRuledLines(4)}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TASK 2: CHRONOLOGY CHALLENGE (3 LINES + INLINE STARTER ON 2b) -->
+    <div class="task-box">
+      <div class="task-title"><span class="t-badge amber">TASK 2</span> Put History in Order — Number 1 (Earliest) to 4 (Latest)</div>
+      <div class="chrono-grid">
+        ${chronoItems
+          .map(
+            (c) => `
+          <div class="chrono-row">
+            <span class="order-box"></span>
+            <span>${esc(c)}</span>
+          </div>`
+          )
+          .join('')}
+      </div>
+      <p class="q-item" style="margin-top:1.8mm;margin-bottom:0.4mm;"><strong>2b. Quick Explain:</strong> ${esc(quickExplainPrompt)} <span class="q-inline-starter">(Start with: "I think... because...")</span></p>
+      ${renderRuledLines(3, 'compact-line')}
+    </div>
+
+    <div class="ws-foot">
+      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span class="ws-pg">Page ${pageNumStart} of ${totalPages}</span>
+    </div>`;
+
+  const page2Inner = `
+    <div class="ws-subhdr">
+      <span>LESSON ${idx + 1} CONTINUED • ${esc(subHdrTitle)}</span>
+      <span>KEY STAGE 2 HISTORY</span>
+    </div>
+
+    <!-- TASK 3: CAUSE & CONSEQUENCE -->
+    <div class="task-box flex-grow-card">
+      <div class="task-title"><span class="t-badge green">TASK 3</span> Why Did It Matter? — Cause &amp; Consequence</div>
+      <p class="q-item">${esc(task2.question || 'Explain why this historical development mattered so much.')}</p>
+      <div class="starter-hint">
+        <div><strong>Sentence Starter:</strong> "${esc(task2.starter || 'This mattered to people at the time because...')}"</div>
+        ${task2Wb ? `<div class="wb-row"><strong>Word Bank:</strong> ${task2Wb}</div>` : ''}
+      </div>
+      <div class="lines-stack">
+        ${renderRuledLines(3)}
+      </div>
+    </div>
+
+    <!-- TASK 4: THINKING HEADS -->
+    <div class="task-box">
+      <div class="task-title"><span class="t-badge pink">TASK 4</span> Two Points of View — Thinking Heads</div>
+      <div class="heads-grid">
+        <div class="head-card">
+          <div class="head-name">${SVG_SPEECH} ${esc(heads.headA)}</div>
+          <div class="head-prompt">${esc(heads.promptA)}</div>
+          ${renderRuledLines(3, 'compact-line')}
+        </div>
+        <div class="head-card">
+          <div class="head-name">${SVG_SPEECH} ${esc(heads.headB)}</div>
+          <div class="head-prompt">${esc(heads.promptB)}</div>
+          ${renderRuledLines(3, 'compact-line')}
+        </div>
+      </div>
+    </div>
+
+    <!-- TASK 5: BIG QUESTION CHALLENGE -->
+    <div class="task-box challenge flex-grow-card-lg">
+      <div class="task-title"><span class="t-badge purple">TASK 5</span> Big Question Challenge — Show What You Know</div>
+      <p class="q-item">${esc(enquiryQ)}</p>
+      <div class="scaffold-bar">
+        <div><strong>Sentence Starter:</strong> "${esc(task3.starter || 'Historical evidence shows that...')}"</div>
+        ${task3Wb ? `<div class="wb-row"><strong>Word Bank:</strong> ${task3Wb}</div>` : ''}
+      </div>
+      <div class="lines-stack">
+        ${renderRuledLines(4)}
+      </div>
+      <div class="star-line-wrap">
+        <span class="star-tag">★ Challenge (extra fact or date):</span>
+        <div class="ruled-line" style="height:8.2mm;flex:1;"></div>
+      </div>
+      <div class="self-check-bar">
+        <span>My Check:</span>
+        <span class="chk-item"><span class="kw-chk"></span>Used a Key Word</span>
+        <span class="chk-item"><span class="kw-chk"></span>Capital letters &amp; full stops</span>
+        <span class="chk-item"><span class="kw-chk"></span>Used a clue or date</span>
+      </div>
+    </div>
+
+    <div class="ws-foot">
+      <span>The History Revision Hub • Key Stage 2 Primary History</span>
+      <span class="ws-pg">Page ${pageNumStart + 1} of ${totalPages}</span>
+    </div>`;
+
+  return `
+  <!-- MISSION ${idx + 1} PAGE A -->
+  <div class="${pageClass}">
+    ${wrapPageInner(page1Inner)}
+  </div>
+
+  <!-- MISSION ${idx + 1} PAGE B -->
+  <div class="${pageClass}">
+    ${wrapPageInner(page2Inner)}
+  </div>`;
+}
+
+/**
+ * Wraps a single 2-page KS2 worksheet in a complete HTML document with v2 engine meta tag & screen toolbar.
+ */
+function buildKs2SingleWorksheetDocument({
+  title,
+  toolbarLabel,
+  unitId,
+  pdfUrl,
+  css,
+  bodyHtml,
+}) {
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  ${KS2_ENGINE_META_TAG}
+  <title>${esc(title)}</title>
+  <link rel="icon" href="data:,">
+  ${KS2_WORKSHEET_FONT_LINK}
+  <style>${css}</style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div style="font-size:9pt;font-weight:700;">${esc(toolbarLabel)}</div>
+    <div>
+      <a href="/?view=lessons&unit=${esc(unitId)}">← Back to Unit</a>
+      <a href="${esc(pdfUrl)}" download>⬇ Download PDF</a>
+      <button class="ws-print-btn" onclick="window.print()">🖨 Print Worksheet</button>
+    </div>
+  </div>
+  ${bodyHtml}
+</body>
+</html>`;
+}
+
+/**
+ * Non-destructive Primary Gold Standard typography & line-clarity layer for ks2_ww2.
+ * Preserves 100% of WW2's bespoke Carbon SVGs, dual sources, 3-col timelines, and Page 3 suitcase crafts,
+ * while unifying font family (Lexend), eliminating Cinzel/italics, boosting legibility, and crisping ruled lines.
+ */
+function getKs2Ww2PrimaryOverridesCss() {
+  return `
+    /* === UNIFIED KS2 PRIMARY ENGINE (${KS2_WORKSHEET_ENGINE_VERSION}) OVERRIDES FOR KS2 WW2 === */
+    body,
+    .screen-toolbar a,
+    .screen-toolbar button,
+    .bg-text,
+    .hero-eq,
+    .ws-hero-banner h1,
+    .mission-starter {
+      font-family: 'Lexend', 'Segoe UI', Arial, sans-serif !important;
+      font-style: normal !important;
+    }
+    .ws-hero-banner h1 {
+      font-size: 11.4pt !important;
+      letter-spacing: 0.01em !important;
+      line-height: 1.2 !important;
+    }
+    .hero-eq {
+      font-size: 8.6pt !important;
+      font-weight: 500 !important;
+      font-style: normal !important;
+    }
+    .bg-text {
+      font-size: 8.4pt !important;
+      line-height: 1.38 !important;
+    }
+    .q-item {
+      font-size: 8.5pt !important;
+      line-height: 1.26 !important;
+    }
+    .timeline-step-title {
+      font-size: 8pt !important;
+    }
+    .timeline-step-desc,
+    .timeline-step-q,
+    .task3-q-prompt,
+    .head-prompt,
+    .mission-starter {
+      font-size: 7.7pt !important;
+      line-height: 1.26 !important;
+    }
+    .mission-starter em {
+      font-style: normal !important;
+    }
+    .ruled-line {
+      border-bottom: 1.15px solid #64748b !important;
+    }
+    .ruled-lines-box .ruled-line {
+      min-height: 5.4mm;
+      max-height: 8.8mm;
+    }
+    .task-heading {
+      font-size: 9.2pt !important;
+    }
+    .source-caption {
+      font-size: 7.4pt !important;
+      line-height: 1.25 !important;
+    }
+  `;
+}
+
+/**
+ * Shared Headless Chrome auto-fit (overflow-only), DOM 0px verification, PDF print, and pdf-parse page count gate.
+ */
+async function auditAndPrintKs2Pdf(browser, htmlContent, htmlPaths, pdfPaths, pageSelector, expectedPages = null) {
+  for (const hp of htmlPaths) {
+    fs.mkdirSync(path.dirname(hp), { recursive: true });
+    fs.writeFileSync(hp, htmlContent, 'utf8');
+  }
+  const page = await browser.newPage();
+  await page.setContent(htmlContent, { waitUntil: 'networkidle0', timeout: 60000 });
+  await page.evaluateHandle('document.fonts.ready');
+
+  if (pageSelector) {
+    if (pageSelector === '.worksheet-page' || pageSelector === '.wb-page') {
+      const adjusted = await page.evaluate((sel) => {
+        let didAdjust = false;
+        const pages = [...document.querySelectorAll(sel)];
+        pages.forEach((pg) => {
+          let guard = 0;
+          while (pg.scrollHeight > pg.clientHeight && guard < 12) {
+            didAdjust = true;
+            guard++;
+            const cut = pg.querySelector('.exercise-book-cutline') || pg;
+            cut.style.gap = `${Math.max(1.2, 2.4 - guard * 0.15).toFixed(2)}mm`;
+            if (guard >= 2) {
+              pg.querySelectorAll('.ruled-line.compact-line').forEach((rl) => {
+                rl.style.height = `${Math.max(8.0, 9.2 - (guard - 1) * 0.2).toFixed(2)}mm`;
+              });
+              pg.querySelectorAll('.lines-stack .ruled-line').forEach((rl) => {
+                rl.style.minHeight = `${Math.max(7.6, 8.8 - (guard - 1) * 0.2).toFixed(2)}mm`;
+              });
+            }
+            if (guard >= 4) {
+              pg.querySelectorAll('.task-box').forEach((tb) => {
+                tb.style.padding = `${Math.max(1.5, 2.3 - (guard - 3) * 0.12).toFixed(2)}mm 3mm`;
+              });
+              pg.querySelectorAll('.chrono-row').forEach((cr) => {
+                cr.style.padding = `${Math.max(0.8, 1.3 - (guard - 3) * 0.1).toFixed(2)}mm 2mm`;
+                cr.style.fontSize = `${Math.max(8.2, 8.8 - (guard - 3) * 0.1).toFixed(2)}pt`;
+              });
+            }
+            if (guard >= 7) {
+              pg.querySelectorAll('.src-img-box img').forEach((im) => {
+                im.style.maxHeight = `${Math.max(46, 66 - (guard - 6) * 4)}mm`;
+              });
+              pg.querySelectorAll('.q-item').forEach((qi) => {
+                qi.style.fontSize = `${Math.max(8.6, 9.4 - (guard - 6) * 0.15).toFixed(2)}pt`;
+              });
+              pg.querySelectorAll('.starter-hint, .scaffold-bar').forEach((sh) => {
+                sh.style.fontSize = `${Math.max(7.8, 8.4 - (guard - 6) * 0.12).toFixed(2)}pt`;
+              });
+            }
+          }
+        });
+        return didAdjust;
+      }, pageSelector);
+
+      if (adjusted) {
+        const calibratedHtml = await page.content();
+        for (const hp of htmlPaths) fs.writeFileSync(hp, calibratedHtml, 'utf8');
+      }
+    }
+
+    const overflows = await page.evaluate((sel) => {
+      const els = [...document.querySelectorAll(sel)];
+      return els.map((el, i) => ({
+        page: i + 1,
+        clientH: el.clientHeight,
+        scrollH: el.scrollHeight,
+        diff: el.scrollHeight - el.clientHeight,
+      }));
+    }, pageSelector);
+
+    const bad = overflows.filter((o) => o.diff > 0);
+    if (bad.length > 0) {
+      console.error(`❌ Overflow detected on ${path.basename(pdfPaths[0])}:`, bad);
+      throw new Error(`Page overflow on ${path.basename(pdfPaths[0])}`);
+    }
+    console.log(`   ✅ 0px overflow verified across all ${overflows.length} pages (${path.basename(pdfPaths[0])})`);
+  }
+
+  const pdfBuf = await page.pdf({
+    format: 'A4',
+    landscape: false,
+    printBackground: true,
+    margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
+  });
+
+  if (expectedPages !== null) {
+    const parsed = await pdfParse(pdfBuf);
+    if (parsed.numpages !== expectedPages) {
+      throw new Error(
+        `Skia PDF Spillover Gate FAILED on ${path.basename(pdfPaths[0])}: expected ${expectedPages} pages, got ${parsed.numpages}`
+      );
+    }
+  }
+
+  for (const pp of pdfPaths) {
+    fs.mkdirSync(path.dirname(pp), { recursive: true });
+    fs.writeFileSync(pp, pdfBuf);
+  }
+  await page.close();
+}
+
+module.exports = {
+  KS2_WORKSHEET_ENGINE_VERSION,
+  KS2_WORKSHEET_FONT_LINK,
+  KS2_ENGINE_META_TAG,
+  getKs2WorksheetCss,
+  renderKs2TwoPageMissionHtml,
+  buildKs2SingleWorksheetDocument,
+  getKs2Ww2PrimaryOverridesCss,
+  auditAndPrintKs2Pdf,
+  resolveChromeExecutablePath,
+};

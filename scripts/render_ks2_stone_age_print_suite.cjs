@@ -16,6 +16,14 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const {
+  KS2_WORKSHEET_FONT_LINK,
+  getKs2WorksheetCss,
+  renderKs2TwoPageMissionHtml,
+  buildKs2SingleWorksheetDocument,
+  auditAndPrintKs2Pdf,
+  resolveChromeExecutablePath,
+} = require('./components/ks2_worksheet_engine.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT_DIR, 'data', 'ks2_stone_to_iron_age.json');
@@ -524,248 +532,38 @@ function buildTextbookHtml(unitData) {
 // ============================================================================
 // 2. RENDER 2-PAGE MISSION SPREAD (SHARED BY WORKSHEETS & 16-PAGE WORKBOOK)
 // ============================================================================
-function renderLines(count) {
-  return Array.from({ length: count }, () => '<div class="ruled-line"></div>').join('\n          ');
-}
-
 function renderTwoPageMissionHtml(lesson, idx, pageNumStart, totalPages, pageClass) {
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
-  const vocabPills = (lesson.vocab || [])
-    .slice(0, 5)
-    .map((v) => `<span class="kw-pill"><strong>${escapeHtml(v.term)}</strong> <em>(${escapeHtml(v.syllables || v.term)})</em></span>`)
-    .join(' ');
-
-  const task1 = (lesson.tasks && lesson.tasks[0]) || {};
-  const task2 = (lesson.tasks && lesson.tasks[1]) || {};
-  const task3 = (lesson.tasks || []).find((t) => t.type === 'big_question') || (lesson.tasks && lesson.tasks[2]) || {};
-  const chronoItems = CHRONO_TASKS[idx] || [];
-  const heads = THINKING_HEADS[idx];
-  const task1Wb = (task1.word_bank || task1.key_terms || []).slice(0, 4).join('  •  ');
-  const task2Wb = (task2.word_bank || task2.key_terms || []).slice(0, 4).join('  •  ');
-  const wordBank = (task3.word_bank || task3.key_terms || []).slice(0, 4).join('  •  ');
-  const cleanCaption = srcA.title || 'Source A';
-  const captionHasDate = /\([^)]*\d/.test(cleanCaption);
-  const srcDateSuffix = !captionHasDate && srcA.date ? ` (${escapeHtml(srcA.date)})` : '';
-  const srcClueNote = SOURCE_A_CLUE_NOTES[idx] || '';
-  const srcStarter = SOURCE_A_STARTERS[idx] || 'Looking closely at Source A, I can spot...';
-
-  return `
-  <!-- MISSION ${idx + 1} PAGE A -->
-  <div class="${pageClass}">
-    <div class="ws-hdr">
-      <div>
-        <div class="ws-kicker">KS2 STONE AGE TO IRON AGE • MISSION ${String(idx + 1).padStart(2, '0')} OF 06 • KEY STAGE 2 PRIMARY HISTORY</div>
-        <h1>${escapeHtml(lesson.title)}</h1>
-        <div class="ws-eq">Big Question: ${escapeHtml(lesson.enquiryQuestion)}</div>
-      </div>
-      <div class="ws-name-box">
-        <div>Name: _______________________</div>
-        <div style="margin-top:2mm;">Date: ________________________</div>
-      </div>
-    </div>
-
-    <div class="kw-strip">
-      <span class="kw-label">KEY WORDS:</span> ${vocabPills}
-    </div>
-
-    <!-- TASK 1: SOURCE DETECTIVE -->
-    <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge">TASK 1</span> Archaeological Evidence Detective • Inspect the Clue</div>
-      <div class="src-grid">
-        <div class="src-img-box">
-          <img src="${srcImg}" alt="${escapeHtml(cleanCaption)}" />
-          <div class="archival-caption"><strong>${escapeHtml(cleanCaption)}</strong>${srcDateSuffix}</div>
-          ${srcClueNote ? `<div class="src-clue-note">${escapeHtml(srcClueNote)}</div>` : ''}
-        </div>
-        <div class="src-q-col">
-          <p class="q-item"><strong>1a.</strong> ${escapeHtml(task1.question || srcA.question || 'What clues can you spot in Source A?')}</p>
-          <div class="starter-hint"><strong>Starter:</strong> <em>"${escapeHtml(task1.starter || srcStarter)}"</em>${task1Wb ? `<br><strong>Word Bank:</strong> ${escapeHtml(task1Wb)}` : ''}</div>
-          <div class="lines-stack">
-            ${renderLines(5)}
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- TASK 2: CHRONOLOGY CHALLENGE -->
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">TASK 2</span> Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)</div>
-      <div class="chrono-grid">
-        ${chronoItems
-          .map(
-            (c) => `
-          <div class="chrono-row">
-            <span class="order-box"></span>
-            <span>${escapeHtml(c)}</span>
-          </div>`
-          )
-          .join('')}
-      </div>
-      <p class="q-item" style="margin-top:2mm;"><strong>2b. Quick Explain:</strong> Which of these four events changed people's lives the most, and why?</p>
-      ${renderLines(2)}
-    </div>
-
-    <div class="ws-foot">
-      <span>✂ Trim along border if sticking into A4 exercise books • The History Revision Hub</span>
-      <span class="ws-pg">Page ${pageNumStart} of ${totalPages}</span>
-    </div>
-  </div>
-
-  <!-- MISSION ${idx + 1} PAGE B -->
-  <div class="${pageClass}">
-    <div class="ws-subhdr">
-      <span>MISSION ${String(idx + 1).padStart(2, '0')} CONTINUED • ${escapeHtml(lesson.title.toUpperCase())}</span>
-      <span>PRIMARY RULED WRITING LINES</span>
-    </div>
-
-    <!-- TASK 3: HISTORICAL EXPLANATION -->
-    <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Historical Investigation • Change, Cause &amp; Consequence</div>
-      <p class="q-item">${escapeHtml(task2.question || 'Explain why this prehistoric change mattered so much in Britain.')}</p>
-      <div class="starter-hint"><strong>Starter:</strong> <em>"${escapeHtml(task2.starter || 'This changed life in Britain because...')}"</em>${task2Wb ? ` &bull; <strong>Word Bank:</strong> ${escapeHtml(task2Wb)}` : ''}</div>
-      <div class="lines-stack">
-        ${renderLines(4)}
-      </div>
-    </div>
-
-    <!-- TASK 4: THINKING HEADS -->
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge pink">TASK 4</span> "Thinking Heads" • Two Different Viewpoints</div>
-      <div class="heads-grid">
-        <div class="head-card">
-          <div class="head-name">🗣 Person A: ${escapeHtml(heads.headA)}</div>
-          <div class="head-prompt">${escapeHtml(heads.promptA)}</div>
-          ${renderLines(4)}
-        </div>
-        <div class="head-card">
-          <div class="head-name">🗣 Person B: ${escapeHtml(heads.headB)}</div>
-          <div class="head-prompt">${escapeHtml(heads.promptB)}</div>
-          ${renderLines(4)}
-        </div>
-      </div>
-    </div>
-
-    <!-- TASK 5: MISSION CHALLENGE (UNIVERSAL HISTORIAN SCAFFOLD) -->
-    <div class="task-box challenge flex-grow-card-lg">
-      <div class="task-title"><span class="t-badge purple">TASK 5</span> Mission Challenge • Answer Today's Big Enquiry Question</div>
-      <p class="q-item"><strong>${escapeHtml(lesson.enquiryQuestion)}</strong></p>
-      <div class="scaffold-bar">
-        <div><strong>Starter:</strong> <em>"${escapeHtml(task3.starter || 'Historical evidence shows that...')}"</em></div>
-        <div style="margin-top:0.6mm;"><strong>Historian Word Bank:</strong> ${escapeHtml(wordBank)}</div>
-      </div>
-      <div class="lines-stack">
-        ${renderLines(7)}
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History Companion</span>
-      <span class="ws-pg">Page ${pageNumStart + 1} of ${totalPages}</span>
-    </div>
-  </div>`;
+  return renderKs2TwoPageMissionHtml({
+    unitKickerPrefix: 'KS2 STONE AGE TO IRON AGE',
+    lesson,
+    idx,
+    totalLessons: 6,
+    pageNumStart,
+    totalPages,
+    pageClass,
+    srcImg,
+    resolveImage: getBase64Asset,
+    chronoItems: CHRONO_TASKS[idx] || [],
+    heads: THINKING_HEADS[idx],
+    srcClueNote: SOURCE_A_CLUE_NOTES[idx] || '',
+    srcStarter: SOURCE_A_STARTERS[idx] || 'Looking closely at Source A, I can spot...',
+    quickExplainPrompt: "Which of these four events changed people's lives the most, and why?",
+  });
 }
 
-const SHARED_WORKSHEET_CSS = `
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  @page { size: 210mm 297mm; margin: 0; }
-  body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-  .screen-toolbar {
-    width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center;
-    border-bottom: 2px solid #f59e0b; position: sticky; top: 0; z-index: 50;
-  }
-  .screen-toolbar a, .screen-toolbar button {
-    background: #78350f; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px;
-    font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px;
-  }
-  .worksheet-page, .wb-page {
-    width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto;
-    padding: 8.5mm 11mm 8mm 11mm; display: flex; flex-direction: column; justify-content: space-between; gap: 2.2mm;
-    overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15);
-  }
-  @media print {
-    body { background: #fff; }
-    .screen-toolbar { display: none !important; }
-    .worksheet-page, .wb-page { margin: 0; box-shadow: none !important; }
-    .worksheet-page:last-of-type, .wb-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-  }
-  .ws-hdr {
-    display: flex; justify-content: space-between; align-items: stretch; gap: 4mm; flex-shrink: 0;
-    background: linear-gradient(135deg, #292524 0%, #78350f 100%); color: #fff;
-    padding: 3mm 4mm; border-radius: 6px; border-bottom: 2.5px solid #f59e0b;
-  }
-  .ws-kicker { font-size: 6.7pt; font-weight: 800; color: #fde68a; letter-spacing: 0.06em; }
-  .ws-hdr h1 { font-family: 'Cinzel', serif; font-size: 10.2pt; font-weight: 800; margin: 0.6mm 0; line-height: 1.18; }
-  .ws-eq { font-family: 'Lora', serif; font-style: italic; font-size: 8pt; color: #fef3c7; }
-  .ws-name-box {
-    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.3); border-radius: 4px;
-    padding: 1.8mm 2.8mm; font-size: 7.5pt; font-weight: 700; white-space: nowrap; display: flex; flex-direction: column; justify-content: center;
-  }
-  .ws-subhdr {
-    display: flex; justify-content: space-between; border-bottom: 1.5px solid #78350f; padding-bottom: 1.2mm;
-    font-size: 7.1pt; font-weight: 800; color: #78350f; letter-spacing: 0.04em; flex-shrink: 0;
-  }
-  .kw-strip {
-    background: #fffbeb; border: 1px solid #fcd34d; border-radius: 5px; padding: 1.6mm 2.8mm; font-size: 7.4pt; line-height: 1.35; flex-shrink: 0;
-  }
-  .kw-label { font-weight: 900; color: #78350f; margin-right: 4px; }
-  .kw-pill { display: inline-block; background: #ffffff; border: 1px solid #fde68a; border-radius: 4px; padding: 0.5px 5px; margin: 0.5px 2px; }
-  .task-box {
-    border: 1.2px solid #cbd5e1; border-radius: 6px; padding: 2.4mm 3.2mm; background: #ffffff; display: flex; flex-direction: column; min-height: 0;
-  }
-  .flex-grow-card { flex: 1; }
-  .flex-grow-card-lg { flex: 1.35; }
-  .task-box.challenge { background: #fdfbf7; border-color: #c4b5fd; border-left: 4px solid #6d28d9; }
-  .task-title { font-size: 8.3pt; font-weight: 800; color: #0f172a; margin-bottom: 1.4mm; display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-  .t-badge { background: #1d4ed8; color: #fff; font-size: 6.8pt; font-weight: 800; padding: 1px 6px; border-radius: 3px; }
-  .t-badge.amber { background: #b45309; }
-  .t-badge.green { background: #15803d; }
-  .t-badge.pink { background: #be185d; }
-  .t-badge.purple { background: #6d28d9; }
-  .src-grid { display: grid; grid-template-columns: 62mm 1fr; gap: 3.2mm; align-items: stretch; flex: 1; min-height: 0; }
-  .src-img-box { border: 1px solid #cbd5e1; border-radius: 5px; overflow: hidden; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 1.4mm; padding: 1.5mm; }
-  .src-img-box img { width: 100%; flex: 1; min-height: 42mm; max-height: 62mm; object-fit: contain; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 3px; display: block; }
-  .archival-caption { font-size: 6.8pt; line-height: 1.22; color: #0f172a; text-align: center; flex-shrink: 0; }
-  .src-clue-note { font-family: 'Lora', serif; font-size: 6.9pt; line-height: 1.3; color: #334155; background: #fffbeb; border: 1px solid #fde68a; border-left: 2.5px solid #78350f; border-radius: 3px; padding: 1.4mm 1.8mm; flex-shrink: 0; }
-  .src-q-col { display: flex; flex-direction: column; flex: 1; min-height: 0; }
-  .lines-stack { display: flex; flex-direction: column; flex: 1; justify-content: space-evenly; min-height: 0; }
-  .q-item { font-size: 8.1pt; line-height: 1.3; color: #0f172a; margin-bottom: 1mm; flex-shrink: 0; }
-  .starter-hint { font-size: 7.3pt; line-height: 1.28; color: #475569; background: #f8fafc; border-left: 3px solid #94a3b8; padding: 1mm 2mm; margin-bottom: 1mm; flex-shrink: 0; }
-  .scaffold-bar { font-size: 7.2pt; line-height: 1.28; background: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 4px; padding: 1.4mm 2.2mm; margin-bottom: 1mm; flex-shrink: 0; }
-  .ruled-line { height: 7.8mm; border-bottom: 1.2px dashed #94a3b8; width: 100%; }
-  .lines-stack .ruled-line { flex: 1; height: auto; min-height: 6.8mm; max-height: 9.2mm; }
-  .chrono-grid { display: flex; flex-direction: column; gap: 1.5mm; }
-  .chrono-row { display: flex; align-items: center; gap: 2.8mm; font-size: 7.8pt; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 1.3mm 2.2mm; }
-  .order-box { width: 6.6mm; height: 6.6mm; border: 1.5px solid #475569; border-radius: 4px; background: #fff; flex-shrink: 0; display: inline-block; }
-  .heads-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.8mm; }
-  .head-card { border: 1px solid #cbd5e1; border-radius: 5px; padding: 1.8mm 2.4mm; background: #fdf2f8; }
-  .head-name { font-size: 7.6pt; font-weight: 800; color: #9d174d; margin-bottom: 0.5mm; }
-  .head-prompt { font-size: 7.1pt; color: #334155; line-height: 1.22; margin-bottom: 0.8mm; }
-  .ws-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #94a3b8; padding-top: 1.4mm; font-size: 7.1pt; color: #64748b; font-weight: 600; flex-shrink: 0; }
-  .ws-pg { background: #0f172a; color: #fff; padding: 1px 7px; border-radius: 3px; font-weight: 800; }
-`;
+const SHARED_WORKSHEET_CSS = getKs2WorksheetCss({ accent: '#78350f', accentDark: '#292524', toolbarAccent: '#f59e0b' });
 
 function buildSingleWorksheetHtml(lesson, idx) {
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 History Worksheet • ${escapeHtml(lesson.title)}</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${SHARED_WORKSHEET_CSS}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 Stone Age to Iron Age • Lesson ${idx + 1} Enquiry Worksheet</div>
-    <div>
-      <a href="/?view=lessons&unit=ks2_stone_to_iron_age">← Back to Unit</a>
-      <a href="/pdfs/ks2_stone_to_iron_age/${WORKSHEET_SLUGS[idx]}.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Worksheet</button>
-    </div>
-  </div>
-  ${renderTwoPageMissionHtml(lesson, idx, 1, 2, 'worksheet-page')}
-</body>
-</html>`;
+  return buildKs2SingleWorksheetDocument({
+    title: `KS2 History Worksheet • ${lesson.title}`,
+    toolbarLabel: `KS2 Stone Age to Iron Age • Lesson ${idx + 1} Enquiry Worksheet`,
+    unitId: 'ks2_stone_to_iron_age',
+    pdfUrl: `/pdfs/ks2_stone_to_iron_age/${WORKSHEET_SLUGS[idx]}.pdf`,
+    css: SHARED_WORKSHEET_CSS,
+    bodyHtml: renderTwoPageMissionHtml(lesson, idx, 1, 2, 'worksheet-page'),
+  });
 }
 
 // ============================================================================
@@ -783,7 +581,8 @@ function buildMasterWorkbookHtml(unitData) {
 <head>
   <meta charset="UTF-8">
   <title>KS2 Stone Age to Iron Age • 16-Page Master Pupil Workbook (c. 800,000 BC–AD 43)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  ${KS2_WORKSHEET_FONT_LINK}
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <style>${SHARED_WORKSHEET_CSS}</style>
 </head>
 <body>
@@ -1409,16 +1208,14 @@ async function auditAndPrintPdf(browser, htmlContent, htmlPaths, pdfPaths, pageS
 
 async function main() {
   const unitData = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
+  require('./components/resolve_unit_enquiries.cjs').normalizeUnitLessonEnquiries(unitData);
   const rightsDb = JSON.parse(fs.readFileSync(RIGHTS_DB_PATH, 'utf8'));
-  const CHROME_EXEC_PATH = process.env.PUPPETEER_EXECUTABLE_PATH || [
-  'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-  'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
-  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-].find((p) => fs.existsSync(p));
+  const CHROME_EXEC_PATH = resolveChromeExecutablePath();
   const browser = await puppeteer.launch({ headless: 'new', ...(CHROME_EXEC_PATH ? { executablePath: CHROME_EXEC_PATH } : {}), args: ['--no-sandbox'] });
 
   const buildAll = process.argv.includes('--all');
   const textbookOnly = process.argv.includes('--textbook-only');
+  const worksheetsOnly = process.argv.includes('--worksheets-only');
   try {
     if (buildAll || textbookOnly) {
       console.log('🖨️  1/6 Compiling 12-Page Classroom Textbook...');
@@ -1435,14 +1232,16 @@ async function main() {
     console.log('🖨️  Compiling 6 × 2-Page Primary Enquiry Worksheets (ks2_stone_to_iron_age)...');
     for (let i = 0; i < unitData.lessons.length; i++) {
       const slug = WORKSHEET_SLUGS[i];
-      await auditAndPrintPdf(
+      await auditAndPrintKs2Pdf(
         browser,
         buildSingleWorksheetHtml(unitData.lessons[i], i),
-        [path.join(PUB_WS_DIR, `${slug}.html`)],
+        [path.join(PUB_WS_DIR, `${slug}.html`), path.join(SRC_WS_DIR, `${slug}.html`)],
         [path.join(PUB_STONE_PDF_DIR, `${slug}.pdf`)],
-        '.worksheet-page'
+        '.worksheet-page',
+        2
       );
     }
+    if (worksheetsOnly) return;
 
     console.log('🖨️  Compiling 16-Page Master Pupil Workbook (ks2_stone_to_iron_age)...');
     await auditAndPrintPdf(

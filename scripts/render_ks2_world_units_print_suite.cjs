@@ -21,6 +21,14 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const {
+  KS2_WORKSHEET_FONT_LINK,
+  getKs2WorksheetCss,
+  renderKs2TwoPageMissionHtml,
+  buildKs2SingleWorksheetDocument,
+  auditAndPrintKs2Pdf,
+  resolveChromeExecutablePath,
+} = require('./components/ks2_worksheet_engine.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const RIGHTS_DB_PATH = path.join(ROOT_DIR, 'scripts', 'master_rights_database.json');
@@ -1696,247 +1704,44 @@ function renderLines(count) {
 }
 
 function makeWorksheetCss(spec) {
-  return `
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  @page { size: 210mm 297mm; margin: 0; }
-  body { background: #cbd5e1; font-family: 'Inter', sans-serif; color: #0f172a; display: flex; flex-direction: column; align-items: center; }
-  .screen-toolbar {
-    width: 100%; background: #0f172a; color: #fff; padding: 9px 20px; display: flex; justify-content: space-between; align-items: center;
-    border-bottom: 2px solid ${spec.themeAccent}; position: sticky; top: 0; z-index: 50;
-  }
-  .screen-toolbar a, .screen-toolbar button {
-    background: ${spec.themePrimary}; color: #fff; border: 1px solid #fbbf24; padding: 5px 12px; border-radius: 5px;
-    font-size: 8.5pt; font-weight: 700; text-decoration: none; cursor: pointer; margin-left: 6px;
-  }
-  .worksheet-page, .wb-page {
-    width: 210mm; height: 297mm; max-height: 297mm; background: #ffffff; margin: 8mm auto;
-    padding: 8mm 10.5mm 7.5mm 10.5mm; display: flex; flex-direction: column; justify-content: space-between; gap: 2mm;
-    overflow: hidden; page-break-after: always; break-after: page; box-shadow: 0 8px 24px rgba(15,23,42,0.15);
-  }
-  @media print {
-    body { background: #fff; }
-    .screen-toolbar { display: none !important; }
-    .worksheet-page, .wb-page { margin: 0; box-shadow: none !important; }
-    .worksheet-page:last-of-type, .wb-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-  }
-  .ws-hdr {
-    display: flex; justify-content: space-between; align-items: stretch; gap: 3.5mm; flex-shrink: 0;
-    background: linear-gradient(135deg, ${spec.themeDark} 0%, ${spec.themePrimary} 100%); color: #fff;
-    padding: 2.6mm 3.8mm; border-radius: 6px; border-bottom: 2.5px solid ${spec.themeAccent};
-  }
-  .ws-kicker { font-size: 6.5pt; font-weight: 800; color: #fde68a; letter-spacing: 0.05em; }
-  .ws-hdr h1 { font-family: 'Cinzel', serif; font-size: 9.6pt; font-weight: 800; margin: 0.5mm 0; line-height: 1.16; }
-  .ws-eq { font-family: 'Lora', serif; font-style: italic; font-size: 7.7pt; color: #fef3c7; }
-  .ws-name-box {
-    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.3); border-radius: 4px;
-    padding: 1.6mm 2.6mm; font-size: 7.3pt; font-weight: 700; white-space: nowrap; display: flex; flex-direction: column; justify-content: center;
-  }
-  .ws-subhdr {
-    display: flex; justify-content: space-between; border-bottom: 1.5px solid ${spec.themePrimary}; padding-bottom: 1.1mm;
-    font-size: 6.9pt; font-weight: 800; color: ${spec.themePrimary}; letter-spacing: 0.03em; flex-shrink: 0; gap: 6px;
-  }
-  .kw-strip {
-    background: #fffbeb; border: 1px solid #fcd34d; border-radius: 5px; padding: 1.4mm 2.6mm; font-size: 7.2pt; line-height: 1.32; flex-shrink: 0;
-  }
-  .kw-label { font-weight: 900; color: ${spec.themePrimary}; margin-right: 4px; }
-  .kw-pill { display: inline-block; background: #ffffff; border: 1px solid #fde68a; border-radius: 4px; padding: 0.5px 5px; margin: 0.5px 2px; }
-  .task-box {
-    border: 1.2px solid #cbd5e1; border-radius: 6px; padding: 2.2mm 3mm; background: #ffffff; display: flex; flex-direction: column; min-height: 0;
-  }
-  .flex-grow-card { flex: 1; }
-  .flex-grow-card-lg { flex: 1.32; }
-  .task-box.challenge { background: #fdfbf7; border-color: #c4b5fd; border-left: 4px solid #6d28d9; }
-  .task-title { font-size: 8.1pt; font-weight: 800; color: #0f172a; margin-bottom: 1.2mm; display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-  .t-badge { background: #1d4ed8; color: #fff; font-size: 6.7pt; font-weight: 800; padding: 1px 6px; border-radius: 3px; }
-  .t-badge.amber { background: #b45309; }
-  .t-badge.green { background: #15803d; }
-  .t-badge.pink { background: #be185d; }
-  .t-badge.purple { background: #6d28d9; }
-  .src-grid { display: grid; grid-template-columns: 60mm 1fr; gap: 3mm; align-items: stretch; flex: 1; min-height: 0; }
-  .src-img-box { border: 1px solid #cbd5e1; border-radius: 5px; overflow: hidden; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 1.2mm; padding: 1.4mm; }
-  .src-img-box img { width: 100%; flex: 1; min-height: 38mm; max-height: 58mm; object-fit: contain; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 3px; display: block; }
-  .archival-caption { font-size: 6.6pt; line-height: 1.2; color: #0f172a; text-align: center; flex-shrink: 0; }
-  .src-clue-note { font-family: 'Lora', serif; font-size: 6.7pt; line-height: 1.26; color: #334155; background: #fffbeb; border: 1px solid #fde68a; border-left: 2.5px solid ${spec.themePrimary}; border-radius: 3px; padding: 1.2mm 1.6mm; flex-shrink: 0; }
-  .src-q-col { display: flex; flex-direction: column; flex: 1; min-height: 0; }
-  .lines-stack { display: flex; flex-direction: column; flex: 1; justify-content: space-evenly; min-height: 0; }
-  .q-item { font-size: 7.9pt; line-height: 1.28; color: #0f172a; margin-bottom: 0.9mm; flex-shrink: 0; }
-  .starter-hint { font-size: 7.1pt; line-height: 1.25; color: #475569; background: #f8fafc; border-left: 3px solid #94a3b8; padding: 0.9mm 1.8mm; margin-bottom: 0.9mm; flex-shrink: 0; }
-  .scaffold-bar { font-size: 7pt; line-height: 1.25; background: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 4px; padding: 1.2mm 2mm; margin-bottom: 0.9mm; flex-shrink: 0; }
-  .ruled-line { height: 7.2mm; border-bottom: 1.2px dashed #94a3b8; width: 100%; }
-  .lines-stack .ruled-line { flex: 1; height: auto; min-height: 6.2mm; max-height: 8.8mm; }
-  .chrono-grid { display: flex; flex-direction: column; gap: 1.3mm; }
-  .chrono-row { display: flex; align-items: center; gap: 2.5mm; font-size: 7.5pt; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 4px; padding: 1.1mm 2mm; }
-  .order-box { width: 6.2mm; height: 6.2mm; border: 1.5px solid #475569; border-radius: 4px; background: #fff; flex-shrink: 0; display: inline-block; }
-  .heads-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm; }
-  .head-card { border: 1px solid #cbd5e1; border-radius: 5px; padding: 1.6mm 2.2mm; background: #fdf2f8; }
-  .head-name { font-size: 7.4pt; font-weight: 800; color: #9d174d; margin-bottom: 0.4mm; }
-  .head-prompt { font-size: 6.9pt; color: #334155; line-height: 1.2; margin-bottom: 0.6mm; }
-  .ws-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed #94a3b8; padding-top: 1.2mm; font-size: 7pt; color: #64748b; font-weight: 600; flex-shrink: 0; }
-  .ws-pg { background: #0f172a; color: #fff; padding: 1px 7px; border-radius: 3px; font-weight: 800; }
-`;
+  return getKs2WorksheetCss({
+    accent: spec.themePrimary,
+    accentDark: spec.themeDark,
+    toolbarAccent: spec.themeAccent || '#f59e0b',
+  });
 }
 
 function renderTwoPageMissionHtml(spec, lesson, idx, pageNumStart, totalPages, pageClass) {
   const srcA = (lesson.sources && lesson.sources[0]) || {};
   const srcImg = getBase64Asset(srcA.image || srcA.src || lesson.narrative_blocks?.[0]?.image);
-  const vocabPills = (lesson.vocab || [])
-    .slice(0, 5)
-    .map((v) => `<span class="kw-pill"><strong>${escapeHtml(v.term)}</strong> <em>(${escapeHtml(v.syllables || v.term)})</em></span>`)
-    .join(' ');
-
-  const task1 = (lesson.tasks && lesson.tasks[0]) || {};
-  const task2 = (lesson.tasks && lesson.tasks[1]) || {};
-  const task3 = (lesson.tasks || []).find((t) => t.type === 'big_question') || (lesson.tasks && lesson.tasks[2]) || {};
-  const chronoItems = spec.chronoTasks[idx] || [];
-  const heads = spec.thinkingHeads[idx];
-  const task1Wb = (task1.word_bank || task1.key_terms || []).slice(0, 4).join('  •  ');
-  const task2Wb = (task2.word_bank || task2.key_terms || []).slice(0, 4).join('  •  ');
-  const wordBank = (task3.word_bank || task3.key_terms || []).slice(0, 4).join('  •  ');
-  const cleanCaption = srcA.title || 'Source A';
-  const captionHasDate = cleanCaption.includes('(');
-  const cleanDateText = srcA.date ? String(srcA.date).replace(/\s*\(([^)]+)\)/g, ', $1') : '';
-  const srcDateSuffix = !captionHasDate && cleanDateText ? ` (${escapeHtml(cleanDateText)})` : '';
-  const srcClueNote = spec.sourceClueNotes[idx] || '';
-  const srcStarter = spec.sourceStarters[idx] || 'Looking closely at Source A, I can spot...';
-  const compactTitle = shortLessonTitle(lesson.title);
-
-  return `
-  <!-- MISSION ${idx + 1} PAGE A -->
-  <div class="${pageClass}">
-    <div class="ws-hdr">
-      <div>
-        <div class="ws-kicker">KS2 ${escapeHtml(spec.shortUpper)} • MISSION ${String(idx + 1).padStart(2, '0')} OF 06 • KEY STAGE 2 PRIMARY HISTORY</div>
-        <h1>Enquiry ${idx + 1}: ${escapeHtml(compactTitle)}</h1>
-        <div class="ws-eq">Big Question: ${escapeHtml(lesson.enquiryQuestion)}</div>
-      </div>
-      <div class="ws-name-box">
-        <div>Name: _______________________</div>
-        <div style="margin-top:2mm;">Date: ________________________</div>
-      </div>
-    </div>
-
-    <div class="kw-strip">
-      <span class="kw-label">KEY WORDS:</span> ${vocabPills}
-    </div>
-
-    <!-- TASK 1: SOURCE DETECTIVE -->
-    <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge">TASK 1</span> Historical Evidence Detective • Inspect the Clue</div>
-      <div class="src-grid">
-        <div class="src-img-box">
-          <img src="${srcImg}" alt="${escapeHtml(cleanCaption)}" />
-          <div class="archival-caption"><strong>${escapeHtml(cleanCaption)}</strong>${srcDateSuffix}</div>
-          ${srcClueNote ? `<div class="src-clue-note">${escapeHtml(srcClueNote)}</div>` : ''}
-        </div>
-        <div class="src-q-col">
-          <p class="q-item"><strong>1a.</strong> ${escapeHtml(task1.question || srcA.question || 'What clues can you spot in Source A?')}</p>
-          <div class="starter-hint"><strong>Starter:</strong> <em>"${escapeHtml(task1.starter || srcStarter)}"</em>${task1Wb ? `<br><strong>Word Bank:</strong> ${escapeHtml(task1Wb)}` : ''}</div>
-          <div class="lines-stack">
-            ${renderLines(5)}
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- TASK 2: CHRONOLOGY CHALLENGE -->
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge amber">TASK 2</span> Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)</div>
-      <div class="chrono-grid">
-        ${chronoItems
-          .map(
-            (c) => `
-          <div class="chrono-row">
-            <span class="order-box"></span>
-            <span>${escapeHtml(c)}</span>
-          </div>`
-          )
-          .join('')}
-      </div>
-      <p class="q-item" style="margin-top:1.6mm;"><strong>2b. Quick Explain:</strong> Which of these four events mattered most, and why?</p>
-      ${renderLines(2)}
-    </div>
-
-    <div class="ws-foot">
-      <span>✂ Trim along border if sticking into A4 exercise books • The History Revision Hub</span>
-      <span class="ws-pg">Page ${pageNumStart} of ${totalPages}</span>
-    </div>
-  </div>
-
-  <!-- MISSION ${idx + 1} PAGE B -->
-  <div class="${pageClass}">
-    <div class="ws-subhdr">
-      <span>MISSION ${String(idx + 1).padStart(2, '0')} CONTINUED • ${escapeHtml(compactTitle.split('—')[0].trim().toUpperCase())}</span>
-      <span>KEY STAGE 2 RULED WRITING LINES</span>
-    </div>
-
-    <!-- TASK 3: HISTORICAL EXPLANATION -->
-    <div class="task-box flex-grow-card">
-      <div class="task-title"><span class="t-badge green">TASK 3</span> Historical Investigation • Cause, Consequence &amp; Significance</div>
-      <p class="q-item">${escapeHtml(task2.question || 'Explain why this historical development mattered so much.')}</p>
-      <div class="starter-hint"><strong>Starter:</strong> <em>"${escapeHtml(task2.starter || 'This mattered to people at the time because...')}"</em>${task2Wb ? ` &bull; <strong>Word Bank:</strong> ${escapeHtml(task2Wb)}` : ''}</div>
-      <div class="lines-stack">
-        ${renderLines(4)}
-      </div>
-    </div>
-
-    <!-- TASK 4: THINKING HEADS -->
-    <div class="task-box">
-      <div class="task-title"><span class="t-badge pink">TASK 4</span> "Thinking Heads" • Two Different Viewpoints</div>
-      <div class="heads-grid">
-        <div class="head-card">
-          <div class="head-name">🗣 Person A: ${escapeHtml(heads.headA)}</div>
-          <div class="head-prompt">${escapeHtml(heads.promptA)}</div>
-          ${renderLines(4)}
-        </div>
-        <div class="head-card">
-          <div class="head-name">🗣 Person B: ${escapeHtml(heads.headB)}</div>
-          <div class="head-prompt">${escapeHtml(heads.promptB)}</div>
-          ${renderLines(4)}
-        </div>
-      </div>
-    </div>
-
-    <!-- TASK 5: MISSION CHALLENGE (UNIVERSAL HISTORIAN SCAFFOLD) -->
-    <div class="task-box challenge flex-grow-card-lg">
-      <div class="task-title"><span class="t-badge purple">TASK 5</span> Mission Challenge • Answer Today's Big Enquiry Question</div>
-      <p class="q-item"><strong>${escapeHtml(lesson.enquiryQuestion)}</strong></p>
-      <div class="scaffold-bar">
-        <div><strong>Starter:</strong> <em>"${escapeHtml(task3.starter || 'Historical evidence shows that...')}"</em></div>
-        <div style="margin-top:0.6mm;"><strong>Historian Word Bank:</strong> ${escapeHtml(wordBank)}</div>
-      </div>
-      <div class="lines-stack">
-        ${renderLines(7)}
-      </div>
-    </div>
-
-    <div class="ws-foot">
-      <span>The History Revision Hub • Key Stage 2 Primary History Companion</span>
-      <span class="ws-pg">Page ${pageNumStart + 1} of ${totalPages}</span>
-    </div>
-  </div>`;
+  return renderKs2TwoPageMissionHtml({
+    unitKickerPrefix: `KS2 ${spec.shortUpper}`,
+    lesson,
+    idx,
+    totalLessons: 6,
+    pageNumStart,
+    totalPages,
+    pageClass,
+    srcImg,
+    resolveImage: getBase64Asset,
+    chronoItems: spec.chronoTasks[idx] || [],
+    heads: spec.thinkingHeads[idx],
+    srcClueNote: spec.sourceClueNotes[idx] || '',
+    srcStarter: spec.sourceStarters[idx] || 'Looking closely at Source A, I can spot...',
+    compactTitle: shortLessonTitle(lesson.title),
+    quickExplainPrompt: 'Which of these four events mattered most, and why?',
+  });
 }
 
 function buildSingleWorksheetHtml(spec, lesson, idx) {
-  return `<!DOCTYPE html>
-<html lang="en-GB">
-<head>
-  <meta charset="UTF-8">
-  <title>KS2 History Worksheet • ${escapeHtml(lesson.title)}</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <style>${makeWorksheetCss(spec)}</style>
-</head>
-<body>
-  <div class="screen-toolbar">
-    <div style="font-size:9pt;font-weight:700;">KS2 ${escapeHtml(spec.shortTitle)} • Lesson ${idx + 1} Enquiry Worksheet</div>
-    <div>
-      <a href="/?view=lessons&unit=${spec.unitId}">← Back to Unit</a>
-      <a href="/pdfs/${spec.unitId}/${spec.worksheetSlugs[idx]}.pdf" download>⬇ Download PDF</a>
-      <button onclick="window.print()" style="background:#f59e0b;color:#0f172a;border-color:#f59e0b;">🖨 Print Worksheet</button>
-    </div>
-  </div>
-  ${renderTwoPageMissionHtml(spec, lesson, idx, 1, 2, 'worksheet-page')}
-</body>
-</html>`;
+  return buildKs2SingleWorksheetDocument({
+    title: `KS2 History Worksheet • ${lesson.title}`,
+    toolbarLabel: `KS2 ${spec.shortTitle} • Lesson ${idx + 1} Enquiry Worksheet`,
+    unitId: spec.unitId,
+    pdfUrl: `/pdfs/${spec.unitId}/${spec.worksheetSlugs[idx]}.pdf`,
+    css: makeWorksheetCss(spec),
+    bodyHtml: renderTwoPageMissionHtml(spec, lesson, idx, 1, 2, 'worksheet-page'),
+  });
 }
 
 function buildMasterWorkbookHtml(spec, unitData) {
@@ -1953,7 +1758,8 @@ function buildMasterWorkbookHtml(spec, unitData) {
 <head>
   <meta charset="UTF-8">
   <title>KS2 ${escapeHtml(spec.shortTitle)} • 16-Page Master Pupil Workbook</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  ${KS2_WORKSHEET_FONT_LINK}
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <style>${makeWorksheetCss(spec)}</style>
 </head>
 <body>
@@ -2576,11 +2382,7 @@ async function auditAndPrintPdf(browser, htmlContent, htmlPaths, pdfPaths, pageS
 async function main() {
   const targetFilter = process.argv.slice(2).find((a) => !a.startsWith('--')) || null;
   const rightsDb = JSON.parse(fs.readFileSync(RIGHTS_DB_PATH, 'utf8'));
-  const CHROME_EXEC_PATH = process.env.PUPPETEER_EXECUTABLE_PATH || [
-  'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-  'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
-  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-].find((p) => fs.existsSync(p));
+  const CHROME_EXEC_PATH = resolveChromeExecutablePath();
   const browser = await puppeteer.launch({ headless: 'new', ...(CHROME_EXEC_PATH ? { executablePath: CHROME_EXEC_PATH } : {}), args: ['--no-sandbox'] });
 
   try {
@@ -2588,10 +2390,11 @@ async function main() {
       if (targetFilter && spec.unitId !== targetFilter) continue;
 
       console.log(`\n======================================================================`);
-      console.log(`📚 COMPILING 11-PDF PRINT SUITE FOR: ${spec.unitId}`);
+      console.log(`📚 COMPILING PRINT SUITE FOR: ${spec.unitId}`);
       console.log(`======================================================================`);
 
       const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', `${spec.unitId}.json`), 'utf8'));
+      require('./components/resolve_unit_enquiries.cjs').normalizeUnitLessonEnquiries(unitData);
       const pubUnitDir = path.join(ROOT_DIR, 'public', 'units', spec.unitId);
       const srcUnitDir = path.join(ROOT_DIR, 'units', spec.unitId);
       const pubWsDir = path.join(pubUnitDir, 'worksheets');
@@ -2600,7 +2403,8 @@ async function main() {
 
       const buildAll = process.argv.includes('--all');
       const textbookOnly = process.argv.includes('--textbook-only');
-      [pubUnitDir, srcUnitDir, pubWsDir, PUB_PDF_DIR, pubUnitPdfDir].forEach((d) =>
+      const worksheetsOnly = process.argv.includes('--worksheets-only');
+      [pubUnitDir, srcUnitDir, pubWsDir, srcWsDir, PUB_PDF_DIR, pubUnitPdfDir].forEach((d) =>
         fs.mkdirSync(d, { recursive: true })
       );
 
@@ -2619,14 +2423,16 @@ async function main() {
       console.log(`🖨️  6 × 2-Page Primary Enquiry Worksheets (${spec.unitId})...`);
       for (let i = 0; i < unitData.lessons.length; i++) {
         const slug = spec.worksheetSlugs[i];
-        await auditAndPrintPdf(
+        await auditAndPrintKs2Pdf(
           browser,
           buildSingleWorksheetHtml(spec, unitData.lessons[i], i),
-          [path.join(pubWsDir, `${slug}.html`)],
+          [path.join(pubWsDir, `${slug}.html`), path.join(srcWsDir, `${slug}.html`)],
           [path.join(pubUnitPdfDir, `${slug}.pdf`)],
-          '.worksheet-page'
+          '.worksheet-page',
+          2
         );
       }
+      if (worksheetsOnly) continue;
 
       console.log(`🖨️  16-Page Master Pupil Workbook (${spec.unitId})...`);
       await auditAndPrintPdf(

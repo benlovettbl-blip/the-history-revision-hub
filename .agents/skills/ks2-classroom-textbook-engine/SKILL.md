@@ -80,4 +80,12 @@ All 12 `ks2_*` units in the interactive web application must enforce primary-cal
    - **History Games Arcade (`src/arcade_zone.js`, `src/arcade/games/*.js`):** *Secret Word Detective* (vowels + first letter pre-revealed, 9 tries, free topic hint, `Say Word` button), *90s Clock Challenge* (90s timer, +5s streak bonus, zero `"❌ Freeze!"` penalty), *True or Trick?*, and *4×4 Topic Match*.
    - **Story Timeline & 3-Ring Mind Map (`src/universal_living_timeline.js`, `src/true_mindmap_engine.js`):** Unify KS2 timeline naming to **`Story Timeline`** (tucking quote + detective check into `<details>`), and default KS2 Mind Maps to a **3-Ring Simple View** with a 1-tap `🔍 Extra Clues` toggle for Rings 4–5.
 
+---
+
+## 6. Unified KS2 Primary Worksheet Engine (`ks2-primary-v2`)
+All 12 `ks2_*` units (`77` single-lesson worksheets: `66` standard + `11` WW2 bespoke) MUST compile through the single shared engine **`scripts/components/ks2_worksheet_engine.cjs`**:
+1. **Primary-Calibrated Readability & Ergonomics:** Uses **`Lexend`** (single-storey `a`, zero `Cinzel` all-caps, zero italic prompts), photocopier-safe crisp white headers with unit-colour left accent bars, dashed exercise-book cut-out borders, tickable `☐` Key Words and Word Banks, solid `#64748b` writing lines (`9.8mm`–`10.5mm` on standard units), inline vector SVGs (zero raw emoji), 3 ruled lines + inline starter on Task 2b, `★ Challenge` extension line, and `My Check:` bar.
+2. **`ks2_ww2` Integration:** `scripts/render_ks2_ww2_worksheets.cjs` imports `getKs2Ww2PrimaryOverridesCss()` from the shared engine so all 11 WW2 worksheets inherit `Lexend` + crisp solid lines while preserving 100% of their bespoke Carbon SVGs, dual sources, and Page 3 suitcase crafts.
+3. **One-Command Build & Drift Gate:** Always recompile via **`npm run build:ks2:worksheets`** (or `--worksheets-only` on individual suites) and verify `77/77 PASS` (HTML mirror parity between `public/units/` and `units/`, `0px` DOM overflow, `pdf-parse` exact page count, and `src/verified_pdf_manifest.js` sync) via **`npm run audit:ks2:worksheets`**.
+
 
