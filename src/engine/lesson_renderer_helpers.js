@@ -101,6 +101,7 @@ export function getWbThinStripStylesHTML() {
     <style id="wb-thin-strip-styles">
       .wb-unified-station {
         margin: 18px 0 !important;
+        scroll-margin-top: 120px;
         border: 1.5px solid #cbd5e1 !important;
         border-radius: 12px !important;
         background: #ffffff !important;

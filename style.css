@@ -3522,6 +3522,7 @@ img::after {
 
   /* Mobile Action Tray & Compact Hero (Recommendation 2) */
   .sticky-lesson-header {
+    margin-top: 0 !important;
     flex-direction: column !important;
     align-items: stretch !important;
     gap: 6px !important;

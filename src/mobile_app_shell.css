@@ -272,6 +272,9 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='openTaskWhiteboard'],
   body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='selfQuizToggleWhiteboard'],
   body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='window.print'],
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) [onclick*='openExamCardProjector'],
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-exam-card-projector,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) [data-action='reveal-all-models'],
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .teacher-only-plenary-btn,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-teacher-guidance-launcher,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .teacher-only-guidance-drawer,
@@ -521,6 +524,14 @@
   .wb-unified-header {
     flex-wrap: wrap !important;
     gap: 8px !important;
+  }
+
+  .wb-station-header > div:last-child,
+  .wb-station-actions {
+    flex-shrink: 1 !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
   }
 }
 

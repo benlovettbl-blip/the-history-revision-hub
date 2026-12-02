@@ -627,8 +627,8 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
                  }
                  ${
                    showLiveLabCta
-                     ? `<button type="button" onclick="window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()" style="background: #0284c7; color: #ffffff; border: 1px solid #0369a1; border-radius: 7px; padding: 7px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
-                          <i class="fa-solid fa-key"></i> Join Lab Code
+                     ? `<button type="button" onclick="window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()" style="background: #ffffff; color: #0369a1; border: 1.5px solid #7dd3fc; border-radius: 7px; padding: 6.5px 11px; font-size: 0.77rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="In class? Enter the 4-digit room code on your teacher's board to vote live with the class">
+                          <i class="fa-solid fa-key"></i> In Class? Join Live Code
                         </button>`
                      : ''
                  }

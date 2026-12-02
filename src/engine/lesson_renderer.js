@@ -844,9 +844,22 @@ export function renderLesson(lesson) {
                   `
         : (() => {
             const topWbAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
-            if (!topWbAnchor?.lessonPdf) return '';
-            const pgCount = topWbAnchor.lessonPageCount || 4;
-            return `<a href="${topWbAnchor.lessonPdf}" target="_blank" rel="noopener" class="btn btn-lesson-workbook-pdf no-print" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; text-decoration: none; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open printable ${pgCount}-page Lesson Workbook (${topWbAnchor.spread}) — print all ${pgCount} pages as 1 folded A3 sheet, or Page 3 only for exercise books"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></a>`;
+            const hasWorkbookStation = Boolean(
+              lesson.workbook_recto || (Array.isArray(lesson.tasks) && lesson.tasks.length) || lesson.exam_practice,
+            );
+            const pgCount = topWbAnchor?.lessonPageCount || 4;
+            const pdfBtnHtml = topWbAnchor?.lessonPdf
+              ? `<a href="${topWbAnchor.lessonPdf}" target="_blank" rel="noopener" class="btn btn-lesson-workbook-pdf no-print" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; text-decoration: none; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open printable ${pgCount}-page Lesson Workbook (${topWbAnchor.spread}) — print all ${pgCount} pages as 1 folded A3 sheet, or Page 3 only for exercise books"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></a>`
+              : '';
+            const jumpLabel = topWbAnchor?.taskSpread
+              ? `Workbook (${topWbAnchor.taskSpread})`
+              : isGCSE
+                ? 'Exam Practice'
+                : 'Workbook Tasks';
+            const jumpBtnHtml = hasWorkbookStation
+              ? `<button type="button" class="btn btn-workbook-jump no-print" onclick="const ws = document.querySelector('.wb-unified-station'); if (ws) { ws.scrollIntoView({ behavior: 'instant', block: 'start' }); [120, 350, 750].forEach(d => setTimeout(() => { const w = document.querySelector('.wb-unified-station'); if (w && Math.abs(w.getBoundingClientRect().top) > 130) w.scrollIntoView({ behavior: 'instant', block: 'start' }); }, d)); }" style="padding: 6px 12px; font-size: 0.86rem; background: #ecfdf5; color: #065f46; border: 1.5px solid #6ee7b7; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Jump straight to your Workbook &amp; Thinking Lab tasks"><i class="fa-solid fa-pen-to-square" style="color: #059669;"></i> <span>${jumpLabel}</span></button>`
+              : '';
+            return `${pdfBtnHtml}${jumpBtnHtml}`;
           })()
       }
               ${grEntry
@@ -870,7 +883,8 @@ export function renderLesson(lesson) {
         if (!hasLiveThinkingLab(lesson)) return '';
         const topTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
         const topSpreadArg = topTaskAnchor?.taskSpread || `pp. ${4 + currentIndex * 4}–${5 + currentIndex * 4}`;
-        return `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Launch or Join Live Collaborative Workbook Thinking Lab"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${isStaffModeActive() ? 'Live Thinking Lab' : 'Join Thinking Lab'}</span></button>`;
+        const staffNow = isStaffModeActive();
+        return `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${staffNow ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="${staffNow ? 'Launch Live Collaborative Workbook Thinking Lab' : "In class? Enter your teacher's 4-digit Live Lab code"}"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${staffNow ? 'Live Thinking Lab' : 'Live Lab Code'}</span></button>`;
       })()}
               <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch the 7-Game Revision Arcade for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Arcade</span></button>
               ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
@@ -3753,7 +3767,8 @@ export function renderLesson(lesson) {
               ${mapBlock.shelfmark ? `<span style="font-family: monospace; font-size: 0.68rem; color: #94a3b8; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1);">${mapBlock.shelfmark}</span>` : ''}
               <button type="button" class="hotspot-whiteboard-btn no-print" id="${mapId}-whiteboard-btn" title="Open Fullscreen Classroom Whiteboard Mode">
                 <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
-                <span>Enlarge Whiteboard Map</span>
+                <span class="lp-lbl-desktop">Enlarge Whiteboard Map</span>
+                <span class="lp-lbl-mobile">Zoom Map</span>
               </button>
             </div>
           </div>
@@ -6979,7 +6994,7 @@ export function renderLesson(lesson) {
                   <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : lesson.workbook_recto ? `Part 1 Thinking Lab &amp; Part 2 Extended Judgement${stationNotesHint}` : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
                 </div>
               </div>
-              <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 0;">
+              <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
                 <span class="wb-origin-pill wb-origin-green">
                   <i class="fa-solid fa-book-open"></i> ${isKs2 ? `${lesson.tasks.length} Writing Challenges` : stationSpreadBadge ? stationSpreadBadge : `${lesson.tasks.length} in Workbook`}
                 </span>
@@ -8270,7 +8285,7 @@ export function renderLesson(lesson) {
                   <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${paperCodeSub}</div>
                 </div>
               </div>
-              <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 0;">
+              <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
                 __WB_COUNT_PILLS_PLACEHOLDER__
                 <button type="button" class="btn btn-pedagogy btn-pedagogy-sm btn-pedagogy-model" data-action="reveal-all-models" style="padding: 5px 10px; font-size: 0.78rem;"><i class="fa-solid fa-magnifying-glass"></i> Reveal Models</button>
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
@@ -11421,7 +11436,7 @@ export function renderLesson(lesson) {
                 <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">Select any workbook strip below to open interactive maps, writing space &amp; reference keys</div>
               </div>
             </div>
-            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 0;">
+            <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
               <span class="wb-origin-pill wb-origin-green">
                 <i class="fa-solid fa-book-open"></i> ${gcseStripItems.length} in Workbook
               </span>
