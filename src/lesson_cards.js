@@ -1150,9 +1150,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
             cardPos = String(cardPos || 'center 22%').replace(/\bcentre\b/gi, 'center');
 
             topMediaHTML = `
-              <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #0a101f; flex-shrink: 0;">
-                <div style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; background-image: url('${imgUrl}'); background-size: cover; background-position: center; filter: blur(14px) brightness(0.34); opacity: 0.72; transform: scale(1.12);"></div>
-                <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" onload="if(this.naturalHeight > this.naturalWidth * 0.72){this.style.objectFit='contain';this.style.objectPosition='center center';this.style.filter='drop-shadow(0 3px 10px rgba(0,0,0,0.52))';}else{this.style.objectFit='cover';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
+              <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
+                <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
                 <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
                   ${overlayBadge}
                 </span>
@@ -1265,9 +1264,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           const hasExplicitCardPos = Boolean(lesson.card_position || lesson.card_image_position);
 
           topMediaHTML = `
-            <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #0a101f; flex-shrink: 0;">
-              <div style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; background-image: url('${imgUrl}'); background-size: cover; background-position: center; filter: blur(14px) brightness(0.34); opacity: 0.72; transform: scale(1.12);"></div>
-              <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" onload="if(this.naturalHeight > this.naturalWidth * 0.82){this.style.objectFit='contain';this.style.objectPosition='center center';this.style.filter='drop-shadow(0 3px 10px rgba(0,0,0,0.52))';}else{this.style.objectFit='cover';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
+            <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
+              <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: cover; object-position: ${cardPos}${hasExplicitCardPos ? ' !important' : ''}; display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
               <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.84); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
                 ${overlayBadge}
               </span>
