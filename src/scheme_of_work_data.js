@@ -4496,7 +4496,7 @@ export const SCHEMES_OF_WORK_DATA = {
       "priorLearning": "Builds on KS2 Crime & Punishment Through Time and KS3 Medieval England (1066 Conquest, Henry II & Becket, 1215 Magna Carta, 1351 Statute of Labourers), Crown, Church & Parliament (Reformation heresy/treason, 1605 Plot, Civil War), Water & Sanitation / Industrialisation (Victorian slums, laissez-faire, Booth’s poverty maps), The Great War (1916 conscription), and Post-War Britain (Race Relations Acts & 1960s social reforms).",
       "futureLinks": "Reinforces GCSE Paper 2 Option B1 (Anglo-Saxon & Norman England: tithings, shire reeves, Forest Laws, Murdrum fines) and Paper 3 source provenance evaluation, feeding directly into A-Level History, Law, Politics, Sociology, and Criminology."
     },
-    "sendAndInclusionSummary": "Every enquiry pairs a 6-card Visual Story Sheet, Studio Audio / en-GB read-aloud, Single-Card Concept Widget Steppers, 5-Era Interactive Britain & Whitechapel Street Atlas, Classroom Spotlight zero-spoiler hints, and uniform 8.5mm monochrome Workbook Verso 5-Stage Chronological Spines (with worked Cornell shorthand on KT1 Enquiry 1 Page 2).",
+    "sendAndInclusionSummary": "Every enquiry pairs a 6-card Visual Story Sheet, Studio Audio / en-GB read-aloud, Single-Card Concept Widget Steppers, a Section B Living Timeline plus Whitechapel Historic Environment Street & Booth 1889 Explorer (Section A), Classroom Spotlight zero-spoiler hints, and uniform 8.5mm monochrome Workbook Verso 5-Stage Chronological Spines (with worked Cornell shorthand on KT1 Enquiry 1 Page 2).",
     "deliveryRoutes": {
       "routeA": {
         "label": "Route A: Chronological Era Spine + Historic Environment (KT1 → KT2 → KT3 → KT4 → KT5 • 40 × 50-min Lessons)",

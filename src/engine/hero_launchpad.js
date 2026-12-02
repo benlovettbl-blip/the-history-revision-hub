@@ -568,9 +568,9 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               </button>`
                 : unitId === 'crime_punishment'
                   ? `
-              <button type="button" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: 0 })" style="background: #312e81; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive 5-Era Britain &amp; Whitechapel Atlas (M)">
+              <button type="button" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: 16 })" style="background: #312e81; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (M)">
                 <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
-                <span>Britain &amp; Whitechapel Atlas</span>
+                <span>Whitechapel Street Map</span>
               </button>`
                   : ''
             }

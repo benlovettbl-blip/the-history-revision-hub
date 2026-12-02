@@ -536,35 +536,35 @@
       "matchSourceIds": [
         "cp_lesson_2_1_source_d"
       ],
-      "title": "Mapping Early Modern Crime — Rebellions, Stakes and Enclosures (c1500–1700)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EARLY MODERN ENGLAND",
-      "image": "/images/crime_punishment/atlas/cp_atlas_era_2_early_modern_1500_1700.svg",
-      "credit": "The History Revision Hub Cartography Studio • Early Modern Crime & Punishment Reference Atlas, c1500–c1700 (Natural Earth 10m Public Domain GIS)",
-      "styleSuffix": "speaking with crisp geographical command and clear exam synthesis",
+      "title": "Edward VI Presenting the Bridewell Royal Charter (1553)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • TUDOR CROWN & CIVIC ORDER",
+      "image": "/images/crime_punishment/q09_cp_edward_vi_bridewell_charter.jpg",
+      "credit": "Bridewell Royal Hospital / Guildhall Art Gallery Collection • 16th-Century Oil Painting (Public Domain)",
+      "styleSuffix": "speaking with crisp visual precision and historical authority",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Northern Treason Rising",
+          "label": "1. Royal Supremacy Enthroned",
           "scale": 2.05,
-          "originX": 62,
-          "originY": 36,
-          "text": "Start in Yorkshire at the crimson 1569 marker, where Catholic Northern Earls rose against Elizabeth I and faced mass hangings for high treason."
+          "originX": 50,
+          "originY": 38,
+          "text": "Look first to the crimson canopy and royal arms above young King Edward the Sixth, enthroned with his sceptre to stamp royal authority directly onto London justice."
         },
         {
           "id": "b2",
-          "label": "2. Capital Stakes and Scaffolds",
-          "scale": 2,
-          "originX": 58,
-          "originY": 76,
-          "text": "Drop south to Westminster and London, where Smithfield heresy burnings under Mary I gave way to Elizabethan priest executions and ending church sanctuary in 1623."
+          "label": "2. Church & Civic Allies",
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 42,
+          "text": "Left of the throne stands Archbishop Cranmer beside kneeling scarlet-robed City aldermen, showing how Protestant Reformation bishops and London magistrates joined forces."
         },
         {
           "id": "b3",
-          "label": "3. Enclosed Midlands Roads",
+          "label": "3. The 1553 Bridewell Charter",
           "scale": 2,
-          "originX": 42,
-          "originY": 60,
-          "text": "West across the amber Midlands pin, rural enclosures and tough poaching laws like the 1671 Game Act protected wealthy landowners’ estates."
+          "originX": 46,
+          "originY": 56,
+          "text": "Edward places the sealed royal charter into the Lord Mayor’s hands, turning Bridewell Palace into England’s first House of Correction to reform vagrants through hard labour."
         }
       ]
     },
@@ -856,35 +856,35 @@
       "matchSourceIds": [
         "cp_lesson_2_4_source_d"
       ],
-      "title": "Mapping Matthew Hopkins’s East Anglian Circuit (1645–1647)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PARLIAMENTARIAN EAST ANGLIA",
-      "image": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg",
-      "credit": "The History Revision Hub Cartography Studio • Early Modern East Anglian Witch-Hunt Circuit Map, 1645–1647 (Natural Earth 10m Public Domain GIS)",
-      "styleSuffix": "speaking with clear geographical precision and crisp causal reasoning",
+      "title": "The Leominster Ducking Stool — Parish Shaming vs Hopkins’s Ordeal",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • EARLY MODERN PUNISHMENT",
+      "image": "/units/ks2_crime_and_punishment/assets/medieval_tudor_ducking_stool.jpg",
+      "credit": "Leominster Priory Heritage Record • Surviving Early Modern Wheeled Ducking Stool (Public Domain)",
+      "styleSuffix": "speaking with clear comparative precision",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Launch at Manningtree",
-          "scale": 2.1,
-          "originX": 76,
-          "originY": 70,
-          "text": "Begin on the Essex coast at Manningtree and Chelmsford, where lawyer’s son Matthew Hopkins and John Stearne started charging parishes in March 1645."
+          "label": "1. Wheeled Timber Carriage",
+          "scale": 2,
+          "originX": 28,
+          "originY": 74,
+          "text": "Start at the heavy oak wheeled carriage on the left: parishes rolled this frame right down to the town river or pond for public community punishments."
         },
         {
           "id": "b2",
-          "label": "2. Eighteen Hanged at Bury",
+          "label": "2. The Pivoted Seesaw Chair",
           "scale": 2.1,
-          "originX": 75,
-          "originY": 62,
-          "text": "Track north into Suffolk to Bury St Edmunds, where a special August 1645 assize hanged eighteen convicted suspects on a single day."
+          "originX": 74,
+          "originY": 68,
+          "text": "Follow the long timber beam across to the wooden chair on the right, where dishonest bakers or accused scolds were strapped and briefly ducked for public humiliation."
         },
         {
           "id": "b3",
-          "label": "3. Why East Anglia Alone?",
-          "scale": 2,
-          "originX": 74,
-          "originY": 52,
-          "text": "Notice how the purple witch-hunt zone hugs Norfolk and Suffolk: zealous Puritan preaching, Civil War turmoil, and disrupted assize courts converged right here."
+          "label": "3. Contrast With Hopkins’s Swim",
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 56,
+          "text": "Unlike this traditional parish shaming chair, Matthew Hopkins bound suspected witches’ thumbs to toes and dragged them across ponds in an illegal swimming test before assize hangings."
         }
       ]
     },
@@ -1664,35 +1664,35 @@
       "matchSourceIds": [
         "cp_lesson_4_3_source_e"
       ],
-      "title": "Mapping Modern Penal Reform — CO Camps, 1902 Borstal and Open Prisons",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • REHABILITATION ACROSS BRITAIN",
-      "image": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg",
-      "credit": "The History Revision Hub Cartography Studio • Modern Britain Penal Reform & Conscientious Objector Reference Map (Natural Earth 10m Public Domain GIS)",
-      "styleSuffix": "speaking with crisp geographical clarity and clear exam connections",
+      "title": "John Howard (c1789) — From Gaol Inspection to Modern Open Prisons",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • PENAL REFORM CONTINUITY",
+      "image": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
+      "credit": "National Portrait Gallery / Wikimedia Commons • Oil Portrait of John Howard, c1789 (Public Domain)",
+      "styleSuffix": "speaking with calm analytical clarity across eras",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Wartime Camps at Dartmoor",
-          "scale": 2.1,
-          "originX": 30,
-          "originY": 79,
-          "text": "Down in Devon sits the purple Dartmoor camp marker, where First World War objectors broke granite before Second World War tribunals favoured farm and ambulance service."
+          "label": "1. The High Sheriff Reformer",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 36,
+          "text": "Meet Bedfordshire High Sheriff John Howard, whose 1777 inspection report exposed filthy, fee-ridden county gaols and sparked Britain’s first statutory prison reforms."
         },
         {
           "id": "b2",
-          "label": "2. 1902 Borstal in Kent",
-          "scale": 2.1,
-          "originX": 76,
-          "originY": 75,
-          "text": "Swing east to Borstal near Rochester, opened in 1902 to keep teenage boys out of adult prisons through trade classes, discipline, and early release."
+          "label": "2. Cleanliness Without Cruelty",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 58,
+          "text": "Howard pressed magistrates to separate prisoners, end gaoler extortion, and provide clean water and medical care so prisons would stop breeding worse criminality."
         },
         {
           "id": "b3",
-          "label": "3. Open Prisons and Tags",
-          "scale": 2.1,
-          "originX": 48,
-          "originY": 86,
-          "text": "On the south coast sits Ford Open Prison, reflecting Alexander Paterson’s 1930s belief that prisoners came for punishment, not as punishment, alongside modern community orders."
+          "label": "3. Legacy Into the 1930s",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 50,
+          "text": "Twentieth-century Commissioner Alexander Paterson carried that humanitarian baton forward—rejecting Victorian hard labour to open unlocked farm prisons like New Hall in 1933."
         }
       ]
     },
@@ -1989,15 +1989,15 @@
       ],
       "title": "Mapping Whitechapel’s Communities — Docks, Brick Lane and Berner Street",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WHITECHAPEL GEOGRAPHY, c1870–1900",
-      "image": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg",
-      "credit": "The History Revision Hub Cartography Studio • Whitechapel Street & Community Geography Reference Map, c1870–c1900 (Ordnance Survey & Booth Data)",
+      "image": "/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg",
+      "credit": "The History Revision Hub Cartography Studio • Whitechapel Street & Community Geography Map, c1870–c1900 (London Borough GIS & Historic Street Grid)",
       "styleSuffix": "speaking with crisp spatial clarity and balanced historical sensitivity",
       "beats": [
         {
           "id": "b1",
           "label": "1. Casual Labour at the Docks",
           "scale": 2.05,
-          "originX": 34,
+          "originX": 60,
           "originY": 86,
           "text": "Begin down by the River Thames and London Docks, where Irish and English navvies queued at dawn gates while Special Branch watched for Fenian bombers."
         },
@@ -2006,15 +2006,15 @@
           "label": "2. Jewish Refuge Around Brick Lane",
           "scale": 2.1,
           "originX": 48,
-          "originY": 20,
+          "originY": 22,
           "text": "Shift north to Brick Lane and Spitalfields, where Russian and Polish Jewish families fleeing post-1881 pogroms worked long hours in cramped tailoring sweatshops."
         },
         {
           "id": "b3",
           "label": "3. Radical Clubs on Berner Street",
           "scale": 2.1,
-          "originX": 74,
-          "originY": 74,
+          "originX": 70,
+          "originY": 66,
           "text": "South-east at Berner Street met Jewish and international socialist clubs, where language barriers, press stereotyping, and economic strain sparked ugly 1888 street tensions."
         }
       ]

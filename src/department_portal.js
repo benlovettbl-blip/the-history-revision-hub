@@ -456,7 +456,7 @@ const UNIT_HEALTH_DATA = [
     hours: '36 Hours',
     workbookText: 'Consumable Pupil Workbooks (KT1–5) + 80p Master',
     textbookText: '5-Era Textbooks (12p) + 28p Master',
-    mapText: '5-Era Britain & Whitechapel Street Atlas',
+    mapText: 'Whitechapel Street Explorer (GIS + Booth 1889)',
     workbookPdf: '/pdfs/crime_punishment_pupil_workbook_KT1.pdf',
     textbookPdf: '/pdfs/crime_punishment_textbook.pdf',
   },

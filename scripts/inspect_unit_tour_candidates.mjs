@@ -77,11 +77,11 @@ export function resolveHeroImage(unitId, unitData, lesson, iconicOverride = null
       else if (ktMatch[1].startsWith('2')) heroImage = '/assets/cme_new_kt2_cover.png';
       else if (ktMatch[1].startsWith('3')) heroImage = '/assets/cme_new_kt3_cover.png';
     } else if (unitId === 'crime_punishment' && ktMatch) {
-      if (ktMatch[1].startsWith('1')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg';
-      else if (ktMatch[1].startsWith('2')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg';
-      else if (ktMatch[1].startsWith('3')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg';
-      else if (ktMatch[1].startsWith('4')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg';
-      else if (ktMatch[1].startsWith('5')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg';
+      if (ktMatch[1].startsWith('1')) heroImage = '/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg';
+      else if (ktMatch[1].startsWith('2')) heroImage = '/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg';
+      else if (ktMatch[1].startsWith('3')) heroImage = '/images/crime_punishment/kt3_bow_street_public_office.jpg';
+      else if (ktMatch[1].startsWith('4')) heroImage = '/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg';
+      else if (ktMatch[1].startsWith('5')) heroImage = '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg';
     } else if (unitId === 'edexcel_medicine' && ktMatch) {
       if (ktMatch[1].startsWith('1')) heroImage = '/images/banner_medicine_medieval.jpg';
       else if (ktMatch[1].startsWith('2')) heroImage = '/images/banner_medicine_renaissance.jpg';

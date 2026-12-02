@@ -49658,7 +49658,7 @@
       "key_stage": "GCSE (Key Stage 4)",
       "exam_board": "Pearson Edexcel GCSE (9–1) History Paper 1 Option 10 (1HI0/10)",
       "total_lessons": 20,
-      "total_sources": 134,
+      "total_sources": 112,
       "sources": [
         {
           "lesson_num": 0,
@@ -50013,20 +50013,6 @@
         {
           "lesson_num": 2,
           "lesson_title": "KT 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
-          "source_id": "Cartographic 2.3",
-          "artifact_title": "Key Topic 1 Cartographic Hook Map: Medieval Law Enforcement, Norman Forest Laws & Church Sanctuary Across England (c1000–c1500)",
-          "date": "2026 (Historical Map: c1000–c1500)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT1",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg"
-        },
-        {
-          "lesson_num": 2,
-          "lesson_title": "KT 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
           "source_id": "Plate 2.5",
           "artifact_title": "Domesday Book (1086): First Folio Listing Land Holdings of Baldwin the Sheriff ('TERRA BALDVINI VICECOMITIS') in Devonshire ('DEVENESCIRE')",
           "date": "1086",
@@ -50065,20 +50051,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg",
           "asset_path": "/units/ks2_crime_and_punishment/assets/tower_of_london_traitors_gate.jpg"
-        },
-        {
-          "lesson_num": 3,
-          "lesson_title": "KT 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs, 1154–1500",
-          "source_id": "Banner Plate",
-          "artifact_title": "Era 1 Britain Historical GIS Atlas: Anglo-Saxon Tithings, Norman Forest Laws, Royal Assize Courts & Cathedral Sanctuary (c1000–c1500)",
-          "date": "2026 (Historical Map: c1000–c1500)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA1",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_1_medieval_1000_1500.svg"
         },
         {
           "lesson_num": 3,
@@ -50209,20 +50181,6 @@
         {
           "lesson_num": 4,
           "lesson_title": "KT 1.4: Case Study — The Church: Sanctuary, Benefit of Clergy & Ending Ordeal (1215)",
-          "source_id": "Source A Map",
-          "artifact_title": "Era 1 Britain Historical GIS Atlas: Anglo-Saxon Tithings, Norman Forest Laws, Royal Assize Courts & Cathedral Sanctuary (c1000–c1500)",
-          "date": "2026 (Historical Map: c1000–c1500)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA1",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_1_medieval_1000_1500.svg"
-        },
-        {
-          "lesson_num": 4,
-          "lesson_title": "KT 1.4: Case Study — The Church: Sanctuary, Benefit of Clergy & Ending Ordeal (1215)",
           "source_id": "Source D",
           "artifact_title": "Historical Engraving of a Prisoner Locked Upright in a Wooden Street Pillory Before a Crowd",
           "date": "Historical Archive",
@@ -50275,48 +50233,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:The_Shambles_Overhangs.jpg",
           "asset_path": "/units/ks2_crime_and_punishment/assets/tudor_timber_street_england.jpg"
-        },
-        {
-          "lesson_num": 5,
-          "lesson_title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster, c1500–1623",
-          "source_id": "Cartographic 5.5",
-          "artifact_title": "Key Topic 2 Cartographic Hook Map: Early Modern Heresy, Vagabondage, Bridewell & East Anglian Witch Trials (c1500–c1700)",
-          "date": "2026 (Historical Map: c1500–c1700)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT2",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg"
-        },
-        {
-          "lesson_num": 5,
-          "lesson_title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster, c1500–1623",
-          "source_id": "Source D Map",
-          "artifact_title": "Era 2 Britain Historical GIS Atlas: Tudor Heresy & Treason, Vagabondage, Gunpowder Plotters & East Anglian Witch-Hunts (c1500–c1700)",
-          "date": "2026 (Historical Map: c1500–c1700)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA2",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_2_early_modern_1500_1700.svg"
-        },
-        {
-          "lesson_num": 6,
-          "lesson_title": "KT 2.2: Vagabondage, Tudor Poor Laws, Town Watchmen & Bridewells",
-          "source_id": "Banner Plate",
-          "artifact_title": "Key Topic 2 Cartographic Hook Map: Early Modern Heresy, Vagabondage, Bridewell & East Anglian Witch Trials (c1500–c1700)",
-          "date": "2026 (Historical Map: c1500–c1700)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT2",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg"
         },
         {
           "lesson_num": 6,
@@ -50461,20 +50377,6 @@
         {
           "lesson_num": 8,
           "lesson_title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts, 1645–47",
-          "source_id": "Banner Plate",
-          "artifact_title": "Era 2 Britain Historical GIS Atlas: Tudor Heresy & Treason, Vagabondage, Gunpowder Plotters & East Anglian Witch-Hunts (c1500–c1700)",
-          "date": "2026 (Historical Map: c1500–c1700)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA2",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_2_early_modern_1500_1700.svg"
-        },
-        {
-          "lesson_num": 8,
-          "lesson_title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts, 1645–47",
           "source_id": "Plate 8.1",
           "artifact_title": "London Title Page of King James I’s Witchcraft Treatise 'Daemonologie, In Forme of a Dialogue, Divided into Three Books' (1603 Edition)",
           "date": "1603 (first published Edinburgh, 1597)",
@@ -50513,34 +50415,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Neuwalt_1584.JPG",
           "asset_path": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg"
-        },
-        {
-          "lesson_num": 8,
-          "lesson_title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts, 1645–47",
-          "source_id": "Source D Map",
-          "artifact_title": "Key Topic 2 Cartographic Hook Map: Early Modern Heresy, Vagabondage, Bridewell & East Anglian Witch Trials (c1500–c1700)",
-          "date": "2026 (Historical Map: c1500–c1700)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT2",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg"
-        },
-        {
-          "lesson_num": 9,
-          "lesson_title": "KT 3.1: Highway Robbery, Poaching & Smuggling in 18th-Century Britain",
-          "source_id": "Banner Plate",
-          "artifact_title": "Key Topic 3 Cartographic Hook Map: Industrial-Era Highway Robbery, Coastal Smuggling, Tolpuddle & Victorian Policing (c1700–c1900)",
-          "date": "2026 (Historical Map: c1700–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT3",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg"
         },
         {
           "lesson_num": 9,
@@ -50629,20 +50503,6 @@
         {
           "lesson_num": 10,
           "lesson_title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
-          "source_id": "Cartographic 10.1",
-          "artifact_title": "Key Topic 3 Cartographic Hook Map: Industrial-Era Highway Robbery, Coastal Smuggling, Tolpuddle & Victorian Policing (c1700–c1900)",
-          "date": "2026 (Historical Map: c1700–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT3",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg"
-        },
-        {
-          "lesson_num": 10,
-          "lesson_title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
           "source_id": "Plate 10.3",
           "artifact_title": "Tolpuddle Martyrs’ Museum and TUC Memorial Cottages in Tolpuddle, Dorset, Commemorating the Six Farm Labourers Transported in 1834",
           "date": "1 November 2011",
@@ -50681,20 +50541,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Prison_hulks_Thames.jpg",
           "asset_path": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg"
-        },
-        {
-          "lesson_num": 11,
-          "lesson_title": "KT 3.3: Case Study — The Fielding Brothers, Robert Peel’s Met (1829) & Rise of CID",
-          "source_id": "Banner Plate",
-          "artifact_title": "Era 3 Britain Historical GIS Atlas: Turnpike Highwaymen, Smuggling Coasts, Tolpuddle, Peel’s 1829 Met & Pentonville Prison (c1700–c1900)",
-          "date": "2026 (Historical Map: c1700–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA3",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_3_industrial_1700_1900.svg"
         },
         {
           "lesson_num": 11,
@@ -50867,20 +50713,6 @@
         {
           "lesson_num": 13,
           "lesson_title": "KT 4.1: Modern Theft, Smuggling, Terrorism and Changing Crime Definitions",
-          "source_id": "Cartographic 13.1",
-          "artifact_title": "Key Topic 4 Cartographic Hook Map: Modern Britain Forensics, Neighbourhood Watch, Wartime Tribunals & Penal Reform (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg"
-        },
-        {
-          "lesson_num": 13,
-          "lesson_title": "KT 4.1: Modern Theft, Smuggling, Terrorism and Changing Crime Definitions",
           "source_id": "Plate 13.3",
           "artifact_title": "The 7 July Memorial in Hyde Park, London: Fifty-Two Stainless-Steel Stelae Commemorating Victims of the 7 July 2005 Bombings",
           "date": "18 October 2010",
@@ -50905,20 +50737,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Police_cars.jpg",
           "asset_path": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg"
-        },
-        {
-          "lesson_num": 13,
-          "lesson_title": "KT 4.1: Modern Theft, Smuggling, Terrorism and Changing Crime Definitions",
-          "source_id": "Source A Map",
-          "artifact_title": "Era 4 Britain Historical GIS Atlas: Cybercrime, 1982 Mollington Neighbourhood Watch, 1984 Leicester DNA, Conscientious Objectors & Abolition of Hanging (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg"
         },
         {
           "lesson_num": 13,
@@ -51049,20 +50867,6 @@
         {
           "lesson_num": 15,
           "lesson_title": "KT 4.3: Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences",
-          "source_id": "Cartographic 15.3",
-          "artifact_title": "Era 4 Britain Historical GIS Atlas: Cybercrime, 1982 Mollington Neighbourhood Watch, 1984 Leicester DNA, Conscientious Objectors & Abolition of Hanging (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg"
-        },
-        {
-          "lesson_num": 15,
-          "lesson_title": "KT 4.3: Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences",
           "source_id": "Plate 15.4",
           "artifact_title": "Victorian Brick Gatehouse and Perimeter Walls of HM Prison Wandsworth on Heathfield Road, South-West London",
           "date": "25 October 2008",
@@ -51089,20 +50893,6 @@
           "asset_path": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg"
         },
         {
-          "lesson_num": 15,
-          "lesson_title": "KT 4.3: Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences",
-          "source_id": "Source E Map",
-          "artifact_title": "Key Topic 4 Cartographic Hook Map: Modern Britain Forensics, Neighbourhood Watch, Wartime Tribunals & Penal Reform (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg"
-        },
-        {
           "lesson_num": 16,
           "lesson_title": "KT 4.4: The Derek Bentley Case (1952–53) and Abolition of the Death Penalty",
           "source_id": "Banner Plate",
@@ -51115,20 +50905,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg",
           "asset_path": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg"
-        },
-        {
-          "lesson_num": 16,
-          "lesson_title": "KT 4.4: The Derek Bentley Case (1952–53) and Abolition of the Death Penalty",
-          "source_id": "Cartographic 16.1",
-          "artifact_title": "Key Topic 4 Cartographic Hook Map: Modern Britain Forensics, Neighbourhood Watch, Wartime Tribunals & Penal Reform (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg"
         },
         {
           "lesson_num": 16,
@@ -51171,34 +50947,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Justice,_Central_Criminal_Court,_London,_UK,_on_a_cloudy_day_-_20130916.jpg",
           "asset_path": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg"
-        },
-        {
-          "lesson_num": 16,
-          "lesson_title": "KT 4.4: The Derek Bentley Case (1952–53) and Abolition of the Death Penalty",
-          "source_id": "Source E Map",
-          "artifact_title": "Era 4 Britain Historical GIS Atlas: Cybercrime, 1982 Mollington Neighbourhood Watch, 1984 Leicester DNA, Conscientious Objectors & Abolition of Hanging (c1900–Present)",
-          "date": "2026 (Historical Map: c1900–Present)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA4",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_4_modern_1900_present.svg"
-        },
-        {
-          "lesson_num": 17,
-          "lesson_title": "KT 5.1: Whitechapel’s Environment — Rookeries, the Peabody Estate & Workhouses",
-          "source_id": "Banner Plate",
-          "artifact_title": "Section A Cartographic Hook Map: Whitechapel Street Grid, Rookery Courts, Peabody Buildings & Police Jurisdictions (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg"
         },
         {
           "lesson_num": 17,
@@ -51301,20 +51049,6 @@
         {
           "lesson_num": 18,
           "lesson_title": "KT 5.2: Whitechapel’s Inhabitants — Lodging Houses, Irish & Jewish Migration",
-          "source_id": "Cartographic 18.3",
-          "artifact_title": "Era 5 Whitechapel Inner-City GIS Street Atlas: H Division Leman Street HQ, Rookeries, 1881 Peabody Estate, Workhouses & 1888 City Police Border (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_5_whitechapel_1870_1900.svg"
-        },
-        {
-          "lesson_num": 18,
-          "lesson_title": "KT 5.2: Whitechapel’s Inhabitants — Lodging Houses, Irish & Jewish Migration",
           "source_id": "Plate 18.4",
           "artifact_title": "Charles Booth’s Descriptive Poverty Map of Whitechapel and Spitalfields ('Labour and Life of the People', Vol. 1, 1889), Shading Rookeries Black ('Lowest Class: Vicious, Semi-Criminal')",
           "date": "1889",
@@ -51339,34 +51073,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Dorset-street-1902.jpg",
           "asset_path": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg"
-        },
-        {
-          "lesson_num": 18,
-          "lesson_title": "KT 5.2: Whitechapel’s Inhabitants — Lodging Houses, Irish & Jewish Migration",
-          "source_id": "Source D Map",
-          "artifact_title": "Section A Cartographic Hook Map: Whitechapel Street Grid, Rookery Courts, Peabody Buildings & Police Jurisdictions (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg"
-        },
-        {
-          "lesson_num": 19,
-          "lesson_title": "KT 5.3: Policing Whitechapel — Sir Charles Warren, H Division & Beat Constables",
-          "source_id": "Banner Plate",
-          "artifact_title": "Era 5 Whitechapel Inner-City GIS Street Atlas: H Division Leman Street HQ, Rookeries, 1881 Peabody Estate, Workhouses & 1888 City Police Border (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_5_whitechapel_1870_1900.svg"
         },
         {
           "lesson_num": 19,
@@ -51399,20 +51105,6 @@
         {
           "lesson_num": 19,
           "lesson_title": "KT 5.3: Policing Whitechapel — Sir Charles Warren, H Division & Beat Constables",
-          "source_id": "Cartographic 19.4",
-          "artifact_title": "Section A Cartographic Hook Map: Whitechapel Street Grid, Rookery Courts, Peabody Buildings & Police Jurisdictions (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg"
-        },
-        {
-          "lesson_num": 19,
-          "lesson_title": "KT 5.3: Policing Whitechapel — Sir Charles Warren, H Division & Beat Constables",
           "source_id": "Source A",
           "artifact_title": "Punch Satirical Cartoon 'Blind-Man’s Buff (As Played by the Police)' Showing a Blindfolded Metropolitan Police Constable Surrounded by East Enders",
           "date": "22 September 1888",
@@ -51441,20 +51133,6 @@
         {
           "lesson_num": 20,
           "lesson_title": "KT 5.4: Investigative Policing in 1888, Police Rivalry, Media & Archival Sources",
-          "source_id": "Banner Plate",
-          "artifact_title": "Section A Cartographic Hook Map: Whitechapel Street Grid, Rookery Courts, Peabody Buildings & Police Jurisdictions (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-HOOK-KT5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg"
-        },
-        {
-          "lesson_num": 20,
-          "lesson_title": "KT 5.4: Investigative Policing in 1888, Police Rivalry, Media & Archival Sources",
           "source_id": "Plate 20.1",
           "artifact_title": "Contemporary Line-Engraved Portrait of Detective Inspector Frederick George Abberline (1843–1929) of H Division and Scotland Yard CID",
           "date": "7 January 1888",
@@ -51465,20 +51143,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Frederick_Abberline.jpg",
           "asset_path": "/images/crime_punishment/kt5_frederick_abberline_portrait.jpg"
-        },
-        {
-          "lesson_num": 20,
-          "lesson_title": "KT 5.4: Investigative Policing in 1888, Police Rivalry, Media & Archival Sources",
-          "source_id": "Cartographic 20.2",
-          "artifact_title": "Era 5 Whitechapel Inner-City GIS Street Atlas: H Division Leman Street HQ, Rookeries, 1881 Peabody Estate, Workhouses & 1888 City Police Border (c1870–c1900)",
-          "date": "2026 (Historical Map: c1870–c1900)",
-          "creator": "The History Revision Hub Cartography Studio (d3-geo Natural Earth 10m Public Domain + Open Historical Street Data)",
-          "repository": "The History Revision Hub Cartography Studio",
-          "accession_id": "HRH-CP-ATLAS-ERA5",
-          "rights_status": "Public Domain / Original Hub IP (100% Commercial Cleared)",
-          "commercial_use_permitted": true,
-          "source_url": "https://historyrevisionhub.co.uk",
-          "asset_path": "/images/crime_punishment/atlas/cp_atlas_era_5_whitechapel_1870_1900.svg"
         },
         {
           "lesson_num": 20,
@@ -51535,6 +51199,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg",
           "asset_path": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg"
+        },
+        {
+          "lesson_num": 19,
+          "lesson_title": "KT 5.3–5.4: Whitechapel Historic Environment, Policing & Jurisdiction",
+          "source_id": "Cartographic Section A",
+          "artifact_title": "Whitechapel Historic Environment Street & Policing Atlas (c1870–c1900): Rookery Alleys, Peabody Estate (1881), H Division HQ & City of London Police Border",
+          "date": "2026 (Historical Map: c1870–c1900)",
+          "creator": "The History Revision Hub Cartography Studio (d3-geo Official London Boroughs GIS [OGL v3.0] & Historic 1888–94 Street Centrelines)",
+          "repository": "The History Revision Hub Cartography Studio",
+          "accession_id": "HRH-CP-WHITECHAPEL-ATLAS",
+          "rights_status": "Original Hub IP / Open Government Licence v3.0 (100% Commercial Cleared)",
+          "commercial_use_permitted": true,
+          "source_url": "https://historyrevisionhub.co.uk",
+          "asset_path": "/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster, c1500–1623",
+          "source_id": "Source D",
+          "artifact_title": "King Edward VI Presenting the Royal Charter of Bridewell Hospital to London’s Lord Mayor and Aldermen (1553)",
+          "date": "16th Century (c. 1553–1570)",
+          "creator": "Anonymous 16th-Century English School (formerly attributed to Hans Holbein / Guillim Scrots)",
+          "repository": "Bridewell Royal Hospital / Guildhall Art Gallery / Wikimedia Commons",
+          "accession_id": "Bridewell-Charter-1553",
+          "rights_status": "Public Domain (16th-Century Oil Painting — Term Expired)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Edward_VI_presenting_the_charter_of_Bridewell_Hospital.jpg",
+          "asset_path": "/images/crime_punishment/q09_cp_edward_vi_bridewell_charter.jpg"
         }
       ]
     },

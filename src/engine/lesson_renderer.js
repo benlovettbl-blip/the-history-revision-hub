@@ -669,11 +669,11 @@ export function renderLesson(lesson) {
       else if (ktMatch[1].startsWith('2')) heroImage = '/assets/cme_new_kt2_cover.png';
       else if (ktMatch[1].startsWith('3')) heroImage = '/assets/cme_new_kt3_cover.png';
     } else if (window.currentUnitId === 'crime_punishment' && ktMatch) {
-      if (ktMatch[1].startsWith('1')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt1_medieval_1000_1500.svg';
-      else if (ktMatch[1].startsWith('2')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt2_early_modern_1500_1700.svg';
-      else if (ktMatch[1].startsWith('3')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt3_industrial_1700_1900.svg';
-      else if (ktMatch[1].startsWith('4')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt4_modern_1900_present.svg';
-      else if (ktMatch[1].startsWith('5')) heroImage = '/images/crime_punishment/atlas/cp_hook_kt5_whitechapel_1870_1900.svg';
+      if (ktMatch[1].startsWith('1')) heroImage = '/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg';
+      else if (ktMatch[1].startsWith('2')) heroImage = '/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg';
+      else if (ktMatch[1].startsWith('3')) heroImage = '/images/crime_punishment/kt3_bow_street_public_office.jpg';
+      else if (ktMatch[1].startsWith('4')) heroImage = '/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg';
+      else if (ktMatch[1].startsWith('5')) heroImage = '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg';
     } else if (window.currentUnitId === 'edexcel_medicine' && ktMatch) {
       if (ktMatch[1].startsWith('1')) heroImage = '/images/banner_medicine_medieval.jpg';
       else if (ktMatch[1].startsWith('2')) heroImage = '/images/banner_medicine_renaissance.jpg';
@@ -855,8 +855,9 @@ export function renderLesson(lesson) {
         ? `<button type="button" class="btn btn-empire-atlas-launcher no-print" onclick="window.openFbeEmpireAtlasModal && window.openFbeEmpireAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 7-Era First British Empire Historical Atlas &amp; Living Timeline (Shortcut: M)"><i class="fa-solid fa-earth-americas" style="color: #0284c7;"></i> <span>Empire Atlas</span></button>`
         : unitId === 'american_west' || (typeof window !== 'undefined' && window.currentUnitId === 'american_west')
           ? `<button type="button" class="btn btn-frontier-atlas-launcher no-print" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fcd34d; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 3-Era Chronological American West Atlas &amp; Dual-Naming Guide (Shortcut: M)"><i class="fa-solid fa-compass" style="color: #b45309;"></i> <span>Frontier Era Atlas</span></button>`
-          : unitId === 'crime_punishment' || (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')
-            ? `<button type="button" class="btn btn-cp-atlas-launcher no-print" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(49, 46, 129, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open 5-Era Britain &amp; Whitechapel Interactive Atlas (Shortcut: M)"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Britain &amp; Whitechapel Atlas</span></button>`
+          : (unitId === 'crime_punishment' || (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')) &&
+              (currentIndex >= 16 || /KT\s*5/i.test(lesson.title || ''))
+            ? `<button type="button" class="btn btn-cp-atlas-launcher no-print" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(49, 46, 129, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (Shortcut: M)"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Whitechapel Street Map</span></button>`
             : ''
       }
               ${lesson.workbook_recto
@@ -2245,9 +2246,13 @@ export function renderLesson(lesson) {
               : unitId === 'crime_punishment' ||
                   (typeof window !== 'undefined' && window.currentUnitId === 'crime_punishment')
                 ? `
-              <button type="button" class="btn btn-atlas-spine-jump no-print" onclick="event.stopPropagation(); if(window.openCpBritainAtlasModal){window.openCpBritainAtlasModal({ lessonIndex: ${lIdx} });}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; color: #312e81; background: #eef2ff; border: 1.2px solid #a5b4fc; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Open 5-Era Britain &amp; Whitechapel Atlas synced to this Key Topic (Shortcut: M)">
-                <i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> Era Map &amp; Atlas
-              </button>
+              ${
+                lIdx >= 16
+                  ? `<button type="button" class="btn btn-atlas-spine-jump no-print" onclick="event.stopPropagation(); if(window.openCpBritainAtlasModal){window.openCpBritainAtlasModal({ lessonIndex: ${lIdx} });}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; color: #312e81; background: #eef2ff; border: 1.2px solid #a5b4fc; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (Shortcut: M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> Whitechapel Street Map
+              </button>`
+                  : ''
+              }
               <button type="button" class="btn btn-timeline-jump no-print" onclick="event.stopPropagation(); if(typeof window.saveUnitReturnOrigin==='function'){window.saveUnitReturnOrigin();} if(typeof window.switchView==='function'){window.switchView('timeline', 'crime_punishment');}else if(typeof window.navigateTo==='function'){window.navigateTo('timeline');}" style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; color: #1e3a8a; background: #eff6ff; border: 1.2px solid #bfdbfe; padding: 3px 12px; border-radius: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease;" title="Jump to Chronological &amp; Factor Living Timeline (c1000–present)">
                 <i class="fa-solid fa-clock-rotate-left" style="color: #2563eb;"></i> Living Timeline &rarr;
               </button>
@@ -2864,6 +2869,7 @@ export function renderLesson(lesson) {
       } else if (wType === 'stepper_cards') {
         const steps = Array.isArray(cwBlock.steps) ? cwBlock.steps : [];
         if (!steps.length) return;
+        const stack = rootEl.querySelector('[data-sc-stack]');
         const cards = rootEl.querySelectorAll('[data-sc-card]');
         const pills = rootEl.querySelectorAll('[data-sc-pill]');
         const showAllBtn = rootEl.querySelector('[data-sc-show-all]');
@@ -2874,8 +2880,31 @@ export function renderLesson(lesson) {
         let showAll = false;
 
         const syncCards = () => {
+          if (stack) {
+            if (showAll) {
+              stack.style.display = 'flex';
+              stack.style.flexDirection = 'column';
+            } else {
+              stack.style.display = 'grid';
+              stack.style.gridTemplateColumns = 'minmax(0, 1fr)';
+              stack.style.flexDirection = '';
+            }
+          }
           cards.forEach((c, ci) => {
-            c.style.display = showAll || ci === curIdx ? 'block' : 'none';
+            const visible = showAll || ci === curIdx;
+            c.style.display = 'flex';
+            c.style.flexDirection = 'column';
+            c.style.gridArea = showAll ? 'auto' : '1 / 1';
+            c.style.visibility = visible ? 'visible' : 'hidden';
+            c.style.opacity = visible ? '1' : '0';
+            c.style.pointerEvents = visible ? 'auto' : 'none';
+            c.style.zIndex = showAll ? 'auto' : visible ? '1' : '0';
+            if (showAll) {
+              c.removeAttribute('aria-hidden');
+            } else {
+              c.setAttribute('aria-hidden', visible ? 'false' : 'true');
+            }
+            c.inert = !visible;
             const hint = c.querySelector('.sc-tap-hint');
             if (hint) hint.style.display = showAll ? 'none' : 'inline';
             c.style.cursor = showAll ? 'default' : 'pointer';
@@ -2897,6 +2926,7 @@ export function renderLesson(lesson) {
         cards.forEach((c) => {
           c.addEventListener('click', () => {
             if (showAll) return;
+            if (window.getSelection && String(window.getSelection()).length > 0) return;
             curIdx = (curIdx + 1) % steps.length;
             syncCards();
           });
@@ -3363,7 +3393,7 @@ export function renderLesson(lesson) {
         </div>
         ${cwBlock.title ? `<div style="font-family:'Playfair Display',Georgia,serif;font-size:${isEnlarged ? '1.22rem' : '1.05rem'};font-weight:800;color:#0f172a;margin-bottom:${cwBlock.archive_source ? '6px' : '10px'};line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
         ${cwBlock.archive_source ? `<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:6px;padding:5px 10px;margin-bottom:10px;font-size:0.76rem;color:#92400e;font-weight:700;"><i class="fa-solid fa-building-columns" style="margin-right:5px;"></i>Archive: ${escHtmlSafe(cwBlock.archive_source)}</div>` : ''}
-        <div style="display:flex;flex-direction:column;gap:10px;">
+        <div data-sc-stack="1" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;">
           ${steps
             .map((st, idx) => {
               const factsHtml =
@@ -3407,7 +3437,7 @@ export function renderLesson(lesson) {
                 : '';
               const bodyText = st.body || st.prose || st.summary || '';
               return `
-            <div data-sc-card="${idx}" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:${isEnlarged ? '18px 20px' : '15px 17px'};cursor:pointer;transition:border-color 0.15s ease;">
+            <div data-sc-card="${idx}" aria-hidden="${idx === 0 ? 'false' : 'true'}"${idx === 0 ? '' : ' inert'} style="display:flex;flex-direction:column;grid-area:1/1;visibility:${idx === 0 ? 'visible' : 'hidden'};opacity:${idx === 0 ? '1' : '0'};pointer-events:${idx === 0 ? 'auto' : 'none'};z-index:${idx === 0 ? '1' : '0'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:${isEnlarged ? '18px 20px' : '15px 17px'};cursor:pointer;transition:border-color 0.15s ease,opacity 0.15s ease;">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
                 <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
                   Step ${idx + 1} of ${total}${st.kicker || st.date ? ` &bull; ${escHtmlSafe(st.kicker || st.date)}` : ''}

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-02T01:18:24.218Z",
+  "updatedAt": "2026-12-02T13:23:31.293Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -19569,11 +19569,11 @@
       "uploadedAt": "2026-11-30T09:23:54.082Z"
     },
     "audio/source_tours/cp_l2_1_src.mp3": {
-      "sha256": "ef7bd967756248ce75126f4417ac718dd97abd93766ba1f8b580c9da1bf370be",
-      "md5": "aa1c86a5dbe8b5a62c8c5ad7ace30bdb",
-      "bytes": 218684,
-      "mtimeMs": 1795972759910,
-      "uploadedAt": "2026-11-30T09:23:54.104Z"
+      "sha256": "aee03d0fb9ff5633448c29c75daecf6fb615ac11d13bb0989787dd982ffa41fc",
+      "md5": "77858781f2443fe956992c8288d08ec3",
+      "bytes": 233372,
+      "mtimeMs": 1796217783876,
+      "uploadedAt": "2026-12-02T13:23:31.293Z"
     },
     "audio/source_tours/cp_l1_4_src.mp3": {
       "sha256": "1bb0fb7f609b944bb3900d10818939860c70c0e5127eee71d04845ac64d9a699",
@@ -19653,11 +19653,11 @@
       "uploadedAt": "2026-11-30T09:23:54.340Z"
     },
     "audio/source_tours/cp_l2_4_src.mp3": {
-      "sha256": "d72c7c3f02d85a358a4b5213ee6a381b84f93a6ae5c95dc3db7729e3f0c2bb2b",
-      "md5": "930e09d9363033a1f4905fb90613751a",
-      "bytes": 220124,
-      "mtimeMs": 1795972762021,
-      "uploadedAt": "2026-11-30T09:23:54.352Z"
+      "sha256": "bf93e70f740f0cb0e895b9bd8eb22535f9d00bb8e166d57a6b92c7098aadfe39",
+      "md5": "8a2bb32aef6b753f245796a0fd4cd997",
+      "bytes": 210332,
+      "mtimeMs": 1796217782907,
+      "uploadedAt": "2026-12-02T13:23:31.161Z"
     },
     "audio/source_tours/cp_l3_1_cameo.mp3": {
       "sha256": "7cbc401abc2a96a7b14cde8306be892b6eef2e389f014a92333068e0aef7081d",
@@ -19807,11 +19807,11 @@
       "uploadedAt": "2026-11-30T09:23:55.135Z"
     },
     "audio/source_tours/cp_l4_3_src.mp3": {
-      "sha256": "2c3dfe719b53b940aa0b9ce27176b2c8f2266b992f96f076344cd0926296301f",
-      "md5": "09e8d5039eb830ca6b74e7b24e805907",
-      "bytes": 214076,
-      "mtimeMs": 1795972898227,
-      "uploadedAt": "2026-11-30T09:23:55.149Z"
+      "sha256": "3aae85750c4194e7f4aea16b1d2fb5788194cd6a98329b5b6f2c037da31f7ae0",
+      "md5": "4b3833df371c5e6ef2ec6c683a42345b",
+      "bytes": 240428,
+      "mtimeMs": 1796217783462,
+      "uploadedAt": "2026-12-02T13:23:30.753Z"
     },
     "audio/source_tours/cp_l5_1_banner.mp3": {
       "sha256": "30f9e581d68e4f72a404d64ac8199fbdc1a94304357dd0aee2b8520823d99bec",
