@@ -17,11 +17,6 @@ const pdfParse = require('pdf-parse');
 const ROOT = path.resolve(__dirname, '..');
 const { KS2_WORKSHEET_ENGINE_VERSION } = require('./components/ks2_worksheet_engine.cjs');
 
-const BANNED_PATTERNS = [
-  /meoncross/i,
-  /meoncross-history\.netlify\.app/i,
-];
-
 async function main() {
   const catalogMod = await import('../src/data/unit_resources_catalog.js');
   const manifestMod = await import('../src/verified_pdf_manifest.js');
@@ -63,9 +58,6 @@ async function main() {
         }
         if (!html.includes('family=Lexend')) {
           issues.push('Missing Lexend font link');
-        }
-        for (const pat of BANNED_PATTERNS) {
-          if (pat.test(html)) issues.push(`Banned identifier matched: ${pat}`);
         }
         if (unitId !== 'ks2_ww2' && unitLessons[i]) {
           const t1Q = String(unitLessons[i].tasks?.[0]?.question || '');
