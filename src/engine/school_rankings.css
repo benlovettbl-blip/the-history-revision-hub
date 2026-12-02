@@ -170,6 +170,61 @@
   white-space: nowrap;
 }
 
+.wsr-mode-tabs {
+  display: inline-flex;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 3px;
+  border-radius: 10px;
+  background: rgba(2, 6, 23, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  flex-wrap: wrap;
+}
+
+.wsr-mode-tab {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 6px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.wsr-mode-tab.active {
+  background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+}
+
+.wsr-mode-hint {
+  margin-top: 8px;
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  line-height: 1.35;
+}
+
+.wsr-row-login-btn {
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+  font-size: 0.66rem;
+  font-weight: 800;
+  cursor: pointer;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.wsr-row-login-btn:hover {
+  background: rgba(56, 189, 248, 0.26);
+  color: #ffffff;
+}
+
 /* House Cup Strip */
 .wsr-house-grid {
   display: grid;

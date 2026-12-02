@@ -131,6 +131,9 @@ export function saveUnifiedPupilPassport(passport) {
   try {
     localStorage.setItem(PASSPORT_STORAGE_KEY, JSON.stringify(clean));
     localStorage.setItem(LEGACY_SIEGE_PROFILE_KEY, JSON.stringify(clean));
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('hh-passport-updated', { detail: clean }));
+    }
   } catch (_) {}
   return clean;
 }
@@ -167,6 +170,9 @@ export function readLocalSchoolBoard() {
 export function writeLocalSchoolBoard(board) {
   try {
     localStorage.setItem(LOCAL_SCHOOL_BOARD_KEY, JSON.stringify(board));
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('hh-rankings-updated'));
+    }
   } catch (_) {}
 }
 
@@ -338,6 +344,8 @@ let modalState = {
   timeframe: 'season', // 'season' | 'weekly'
   yearFilter: 'ALL',
   passportOpen: false,
+  passportMode: 'new', // 'new' | 'login'
+  loginPrefill: null, // { callsign, yearGroup, house }
   statusMsg: null, // { ok, text }
 };
 
@@ -471,11 +479,16 @@ function renderWholeSchoolModalDOM() {
               if (e.siegePts) splitParts.push(`🏰${e.siegePts}`);
             }
 
+            const quickLoginBtn =
+              !isMe && e.callsign
+                ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${escapeHtml(e.callsign).replace(/'/g, "\\'")}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
+                : '';
+
             return `
               <div class="wsr-t-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span style="font-weight:900;">${rankLbl}</span>
                 <span style="font-weight:800;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">
-                  ${displayHandle} ${lockIcon}
+                  ${displayHandle} ${lockIcon}${quickLoginBtn}
                 </span>
                 <span style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup || '—')}</span>
                 <span>
@@ -503,6 +516,12 @@ function renderWholeSchoolModalDOM() {
   const passportSummaryLabel = passport.callsign
     ? `${escapeHtml(passport.callsign)} • ${escapeHtml(passport.yearGroup)}`
     : 'Choose your Historical Callsign, Year Group & 4-Digit PIN';
+
+  const isLoginMode = modalState.passportMode === 'login';
+  const formCallsign = modalState.loginPrefill?.callsign || passport.callsign || '';
+  const formYear = modalState.loginPrefill?.yearGroup || passport.yearGroup || passportYearChoices[0];
+  const formHouse = modalState.loginPrefill?.house || passport.house || 'victory';
+  const formPinValue = isLoginMode ? '' : passport.claimPin;
 
   backdrop.innerHTML = `
     <div class="wsr-modal" role="dialog" aria-modal="true" aria-label="Whole-School Rankings and House Cup" onclick="event.stopPropagation();">
@@ -562,27 +581,47 @@ function renderWholeSchoolModalDOM() {
               : ''
         }
 
-        <details class="wsr-passport-box" ${modalState.passportOpen || !passport.callsign ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
+        <details class="wsr-passport-box" id="wsr-passport-box" ${modalState.passportOpen || !passport.callsign ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
           <summary class="wsr-passport-summary">
             <div>
               <strong style="color:#38bdf8;font-size:0.86rem;">🪪 My Unified Pupil Passport:</strong>
               <span style="color:#f8fafc;font-weight:700;font-size:0.84rem;margin-left:6px;">${passportSummaryLabel}</span>
             </div>
             <span style="font-size:0.74rem;font-weight:800;color:#7dd3fc;">
-              ${passport.callsign ? `PIN: ${escapeHtml(passport.claimPin)} • Edit ▾` : 'Claim Handle & PIN ▾'}
+              ${passport.callsign ? `PIN: ${escapeHtml(passport.claimPin)} • Switch / Edit ▾` : 'Claim Handle or Log In ▾'}
             </span>
           </summary>
+
+          <div class="wsr-mode-tabs" role="tablist" aria-label="Pupil Passport Mode">
+            <button type="button" role="tab" aria-selected="${!isLoginMode}" class="wsr-mode-tab ${!isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('new');">
+              ✨ New Player (Claim Handle)
+            </button>
+            <button type="button" role="tab" aria-selected="${isLoginMode}" class="wsr-mode-tab ${isLoginMode ? 'active' : ''}" onclick="window.wsrSetPassportMode('login');">
+              🔑 Returning Player (Log In)
+            </button>
+          </div>
+          <div class="wsr-mode-hint">
+            ${
+              isLoginMode
+                ? 'Logging in on a new device? Pick your Callsign &amp; Year Group (or tap <strong>Log in</strong> next to your name on the board below) and type your 4-digit PIN.'
+                : 'First time? Pick an anonymous Historical Callsign, your Year Group, House, and a 4-digit PIN you will remember.'
+            }
+          </div>
 
           <form class="wsr-passport-grid" onsubmit="event.preventDefault(); window.wsrSaveAndLockPassport();">
             <div class="wsr-field wsr-span-full">
               <label for="wsr-inp-callsign">
                 Historical Callsign (100% Anonymous — Zero Real Names or Initials)
-                <button type="button" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.68rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>
+                ${
+                  !isLoginMode
+                    ? `<button type="button" onclick="window.wsrRollRandomCallsign('wsr-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.68rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>`
+                    : ''
+                }
               </label>
               <div style="display:grid;grid-template-columns:160px 1fr;gap:6px;">
                 <input type="search" placeholder="🔍 Filter names…" oninput="window.wsrFilterCallsignSelect(this.value, 'wsr-inp-callsign');" style="font-size:16px;padding:8px 10px;" />
                 <select id="wsr-inp-callsign" required>
-                  ${renderCallsignSelectOptionsHTML(passport.callsign)}
+                  ${renderCallsignSelectOptionsHTML(formCallsign)}
                 </select>
               </div>
             </div>
@@ -590,24 +629,28 @@ function renderWholeSchoolModalDOM() {
               <label for="wsr-inp-year">Year Group</label>
               <select id="wsr-inp-year">
                 ${passportYearChoices
-                  .map((yg) => `<option value="${yg}" ${passport.yearGroup === yg ? 'selected' : ''}>${yg}</option>`)
+                  .map((yg) => `<option value="${yg}" ${formYear === yg ? 'selected' : ''}>${yg}</option>`)
                   .join('')}
               </select>
             </div>
+            ${
+              !isLoginMode
+                ? `<div class="wsr-field">
+                    <label for="wsr-inp-house">House</label>
+                    <select id="wsr-inp-house">
+                      ${Object.values(SIEGE_HOUSES)
+                        .map((h) => `<option value="${h.id}" ${formHouse === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
+                        .join('')}
+                    </select>
+                  </div>`
+                : `<input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />`
+            }
             <div class="wsr-field">
-              <label for="wsr-inp-house">House</label>
-              <select id="wsr-inp-house">
-                ${Object.values(SIEGE_HOUSES)
-                  .map((h) => `<option value="${h.id}" ${passport.house === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
-                  .join('')}
-              </select>
-            </div>
-            <div class="wsr-field">
-              <label for="wsr-inp-pin" title="Pick 4 digits only you know so nobody can pretend to be you!">My 4-Digit PIN</label>
-              <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(passport.claimPin)}" required />
+              <label for="wsr-inp-pin" title="${isLoginMode ? 'Enter the 4-digit PIN you chose when you first claimed your handle' : 'Pick 4 digits only you know so nobody can pretend to be you!'}">${isLoginMode ? 'Your 4-Digit PIN' : 'My 4-Digit PIN'}</label>
+              <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="${isLoginMode ? 'Enter 4 digits' : '4829'}" value="${escapeHtml(formPinValue)}" required />
             </div>
             <button type="submit" class="wsr-save-btn wsr-span-full" id="wsr-btn-lock">
-              🔒 Save &amp; Lock Handle
+              ${isLoginMode ? '🔓 Log In to My Handle' : '🔒 Save &amp; Lock Handle'}
             </button>
           </form>
           ${
@@ -696,6 +739,37 @@ if (typeof window !== 'undefined') {
     modalState.passportOpen = Boolean(isOpen);
   };
 
+  window.wsrSetPassportMode = function (mode) {
+    modalState.passportMode = mode === 'login' ? 'login' : 'new';
+    modalState.passportOpen = true;
+    modalState.statusMsg = null;
+    if (modalState.passportMode === 'new') {
+      modalState.loginPrefill = null;
+    }
+    renderWholeSchoolModalDOM();
+  };
+
+  window.wsrQuickLoginFromRow = function (callsign, yearGroup, house) {
+    modalState.passportMode = 'login';
+    modalState.passportOpen = true;
+    modalState.loginPrefill = {
+      callsign: callsign || '',
+      yearGroup: yearGroup || 'Y10',
+      house: house || 'victory',
+    };
+    modalState.statusMsg = {
+      ok: true,
+      text: `🔑 Selected ${callsign} (${yearGroup}) — enter your 4-digit PIN below and press Log In!`,
+    };
+    renderWholeSchoolModalDOM();
+    setTimeout(() => {
+      const box = document.getElementById('wsr-passport-box');
+      if (box) box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      const pinInput = document.getElementById('wsr-inp-pin');
+      if (pinInput) pinInput.focus();
+    }, 40);
+  };
+
   window.wsrRollRandomCallsign = function (targetSelectId = 'wsr-inp-callsign') {
     const sel = document.getElementById(targetSelectId);
     if (!sel) return;
@@ -733,17 +807,29 @@ if (typeof window !== 'undefined') {
   window.wsrSaveAndLockPassport = async function () {
     const callsign = document.getElementById('wsr-inp-callsign')?.value || '';
     const yearGroup = document.getElementById('wsr-inp-year')?.value || 'Y10';
-    const house = document.getElementById('wsr-inp-house')?.value || 'victory';
+    let house = document.getElementById('wsr-inp-house')?.value || 'victory';
     const claimPin = (document.getElementById('wsr-inp-pin')?.value || '').replace(/\D/g, '');
+    const wasLoginMode = modalState.passportMode === 'login';
+
+    // In Returning Player login mode, automatically inherit their existing House from the board if present
+    if (wasLoginMode && modalState.board && Array.isArray(modalState.board.entries)) {
+      const existing = modalState.board.entries.find(
+        (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase() && e.yearGroup === yearGroup,
+      );
+      if (existing && existing.house && SIEGE_HOUSES[existing.house]) {
+        house = existing.house;
+      }
+    }
 
     const btn = document.getElementById('wsr-btn-lock');
     if (btn) {
       btn.disabled = true;
-      btn.textContent = 'Locking…';
+      btn.textContent = wasLoginMode ? 'Logging in…' : 'Locking…';
     }
 
     const res = await claimPupilPassportOnCloud({ callsign, yearGroup, house, claimPin });
     if (res.ok) {
+      modalState.loginPrefill = null;
       modalState.board = res.board || modalState.board;
       if (typeof window.hhFlushPendingStudyXp === 'function') {
         await window.hhFlushPendingStudyXp();
@@ -751,7 +837,9 @@ if (typeof window !== 'undefined') {
       }
       modalState.statusMsg = {
         ok: true,
-        text: `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — it works across Rapid Blitz, Active Reading, Siege Defense & Chess.`,
+        text: wasLoginMode
+          ? `✅ Logged in as ${callsign} (${yearGroup})! Your points & handle are now live on this device.`
+          : `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — it works across Rapid Blitz, Active Reading, Siege Defense & Chess.`,
       };
     } else {
       modalState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };

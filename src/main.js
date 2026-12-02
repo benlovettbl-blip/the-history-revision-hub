@@ -49,6 +49,110 @@ if (typeof window !== 'undefined') {
     window.openSchoolRankingsModal = mod.openSchoolRankingsModal;
     return mod.openSchoolRankingsModal(...args);
   };
+
+  const escapePillHtml = (val) =>
+    String(val ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+
+  window.refreshHeaderPupilPill = function refreshHeaderPupilPill({ pulse = false } = {}) {
+    if (typeof document === 'undefined') return;
+    const btn = document.getElementById('btn-header-pupil-pill');
+    const textEl = document.getElementById('hh-header-pupil-pill-text');
+    if (!btn || !textEl) return;
+
+    let passport = null;
+    try {
+      passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+    } catch (_) {}
+
+    let gami = { xp: 0, streak: 0 };
+    try {
+      const rawG = JSON.parse(localStorage.getItem('hh_gamification_v1') || 'null');
+      if (rawG && typeof rawG === 'object') {
+        gami.xp = Math.max(0, Math.floor(Number(rawG.xp) || 0));
+        gami.streak = Math.max(0, Math.floor(Number(rawG.streak) || 0));
+      } else {
+        const rawLeg = JSON.parse(localStorage.getItem('hh_revision_streak_v1') || 'null');
+        if (rawLeg && typeof rawLeg === 'object') {
+          gami.streak = Math.max(0, Math.floor(Number(rawLeg.streak) || 0));
+        }
+      }
+    } catch (_) {}
+
+    const hasHandle = Boolean(passport && passport.callsign);
+    const streakHtml =
+      gami.streak > 0 ? ` <span class="hh-hp-streak">🔥 ${gami.streak}d</span>` : '';
+
+    if (hasHandle) {
+      let seasonPts = 0;
+      try {
+        const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
+        const entries = Array.isArray(board?.entries) ? board.entries : [];
+        const match = entries.find(
+          (e) =>
+            e &&
+            e.callsign &&
+            e.callsign.toLowerCase() === String(passport.callsign).toLowerCase() &&
+            e.yearGroup === passport.yearGroup,
+        );
+        if (match) {
+          seasonPts = Math.max(
+            0,
+            Math.floor(
+              (Number(match.blitzPts) || 0) +
+                (Number(match.siegePts) || 0) +
+                (Number(match.studyPts) || 0),
+            ),
+          );
+        }
+      } catch (_) {}
+
+      const displayPts = seasonPts > 0 ? seasonPts : gami.xp;
+      const ptsSuffix = seasonPts > 0 ? 'pts' : 'XP';
+
+      btn.classList.add('is-logged-in');
+      btn.title = `Logged in as ${passport.callsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
+      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(passport.callsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()} ${ptsSuffix}</span>${streakHtml ? ` &middot;${streakHtml}` : ''}`;
+    } else {
+      btn.classList.remove('is-logged-in');
+      if (gami.xp > 0 || gami.streak > 0) {
+        btn.title = `Local progress: ${gami.xp} XP${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to Log In or Claim Handle for School Rankings`;
+        textEl.innerHTML = `<span class="hh-hp-pts">${gami.xp.toLocaleString()} XP</span>${streakHtml ? ` &middot;${streakHtml}` : ''}<span class="hh-hp-callsign"> &middot; Log In</span>`;
+      } else {
+        btn.title = 'Log in with your Historical Callsign & 4-digit PIN, or claim a new handle for School Rankings';
+        textEl.innerHTML = `Log In<span class="hh-hp-callsign"> / Rankings</span>`;
+      }
+    }
+
+    if (pulse) {
+      btn.classList.remove('hh-hp-pop');
+      void btn.offsetWidth;
+      btn.classList.add('hh-hp-pop');
+      setTimeout(() => btn.classList.remove('hh-hp-pop'), 550);
+    }
+  };
+
+  window.addEventListener('hh-gamification-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
+  window.addEventListener('hh-rankings-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
+  window.addEventListener('hh-passport-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
+  window.addEventListener('storage', (ev) => {
+    if (
+      ev.key === 'hh_pupil_passport_v1' ||
+      ev.key === 'hh_school_rankings_v1' ||
+      ev.key === 'hh_gamification_v1'
+    ) {
+      window.refreshHeaderPupilPill();
+    }
+  });
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => window.refreshHeaderPupilPill(), { once: true });
+  } else {
+    window.refreshHeaderPupilPill();
+  }
   setTimeout(() => {
     import('./engine/study_xp_tracker.js')
       .then((mod) => mod.initStudyXpTracker?.())

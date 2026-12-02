@@ -725,6 +725,13 @@ export function awardXp({ amount = 15, source = 'quiz', unitId = '', lessonId = 
   }
 
   saveGamificationState(current);
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(
+      new CustomEvent('hh-gamification-updated', {
+        detail: { amount: cleanAmount, xp: current.xp, streak: current.streak, source: srcNorm },
+      }),
+    );
+  }
 
   const { rank, nextRankXp, progressPct } = computeRankInfo(current.xp);
   const rankUpTitle = rank !== prevRank ? rank : '';
@@ -988,6 +995,13 @@ function restoreFromBackupCodeString(rawCode) {
       localStorage.setItem(STORAGE_KEY_GAMIFICATION, JSON.stringify(cleanGami));
       if (cleanGami.lastActiveDate && cleanGami.streak > 0) {
         syncLegacyStreakKey(cleanGami.streak, cleanGami.lastActiveDate);
+      }
+      if (typeof window !== 'undefined') {
+        window.dispatchEvent(
+          new CustomEvent('hh-gamification-updated', {
+            detail: { xp: cleanGami.xp, streak: cleanGami.streak, source: 'restore' },
+          }),
+        );
       }
     }
 
