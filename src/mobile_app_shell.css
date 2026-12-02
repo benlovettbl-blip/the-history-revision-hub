@@ -286,11 +286,23 @@
     display: none !important;
   }
 
-  /* 4 Clean >= 42x42px Mobile Pupil Top Header Controls: [☰] [← Back] ... [🔍] [🌙/☀️] */
+  /* Compact Single-Row Mobile Pupil Top Header: fits 360px–430px with zero clipping */
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .app-header {
-    padding: 6px 10px !important;
+    padding: 6px 8px !important;
     min-height: 52px !important;
-    gap: 8px !important;
+    gap: 5px !important;
+  }
+
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-left {
+    gap: 5px !important;
+    min-width: 0 !important;
+    flex-shrink: 1 !important;
+  }
+
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-mobile-brand {
+    font-size: 0.78rem !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #sidebar-toggle-btn,
@@ -298,29 +310,37 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    min-width: 42px !important;
-    width: 42px !important;
-    min-height: 42px !important;
-    height: 42px !important;
+    min-width: 36px !important;
+    width: 36px !important;
+    min-height: 36px !important;
+    height: 36px !important;
     padding: 0 !important;
-    border-radius: 10px !important;
-    font-size: 1rem !important;
+    border-radius: 9px !important;
+    font-size: 0.94rem !important;
     flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-back-btn {
-    min-height: 40px !important;
-    padding: 6px 11px !important;
-    border-radius: 10px !important;
-    font-size: 0.8rem !important;
+    min-height: 36px !important;
+    padding: 5px 8px !important;
+    border-radius: 9px !important;
+    font-size: 0.76rem !important;
+    max-width: 112px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar {
-    min-width: 42px !important;
-    min-height: 40px !important;
-    padding: 6px 11px !important;
-    border-radius: 10px !important;
+    min-width: 36px !important;
+    width: 36px !important;
+    min-height: 36px !important;
+    height: 36px !important;
+    padding: 0 !important;
+    justify-content: center !important;
+    border-radius: 9px !important;
     margin-left: auto !important;
+    flex-shrink: 0 !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-search-bar .search-placeholder {
@@ -329,19 +349,38 @@
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-accessibility-bar {
     margin: 0 !important;
-    gap: 6px !important;
+    gap: 5px !important;
+    flex-wrap: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-join-live-code {
+    min-width: 34px !important;
+    width: 34px !important;
+    min-height: 36px !important;
+    height: 36px !important;
+    padding: 0 !important;
+    justify-content: center !important;
   }
 
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill {
     display: inline-flex !important;
-    min-height: 38px !important;
-    padding: 5px 10px !important;
-    font-size: 0.74rem !important;
-    max-width: 152px !important;
+    min-height: 36px !important;
+    height: 36px !important;
+    padding: 4px 8px !important;
+    font-size: 0.72rem !important;
+    gap: 4px !important;
+    max-width: 116px !important;
   }
 
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-callsign {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-callsign,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-unit {
     display: none !important;
+  }
+
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-pupil-pill .hh-hp-sep {
+    margin: 0 1px !important;
+    font-size: 0.68rem !important;
   }
 
   /* Zero-PDF Mobile Unit Study Strip */
@@ -1367,4 +1406,36 @@
   .hh-header-pupil-pill .hh-hp-callsign {
     max-width: 96px;
   }
+}
+
+/* Course Picker Modal Key-Stage Jump Pills */
+.hh-pin-stage-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+  flex-shrink: 0;
+}
+
+.hh-pin-stage-pill {
+  flex: 1 1 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-pin-stage-pill.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
 }

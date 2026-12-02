@@ -747,9 +747,9 @@ export function renderMobileHomeHeroHTML(units = []) {
               <i class="fa-solid fa-bullseye" style="color:#6366f1;"></i>
               <span>1 Exam Q</span>
             </button>`
-          : `<button type="button" class="hh-quick-chip gapfill" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'cloze' })">
-              <i class="fa-solid fa-puzzle-piece" style="color:#0284c7;"></i>
-              <span>Gap Fill</span>
+          : `<button type="button" class="hh-quick-chip flashcards" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'flashcards' })">
+              <i class="fa-solid fa-clone" style="color:#7c3aed;"></i>
+              <span>Flashcards</span>
             </button>`
       }
       ${
@@ -896,25 +896,27 @@ export function openPinUnitsModal(options = {}) {
     const list = CANONICAL_COURSES.filter((c) => (filterFn ? filterFn(c) : c.group === groupKey));
     if (list.length === 0) return '';
     return `
-      <div class="hh-modal-group-title">
-        <span>${escapeHtml(groupTitle)}</span>
-        <span>${list.length} Courses</span>
-      </div>
-      <div class="hh-pin-options-grid">
-        ${list
-          .map((c) => {
-            const checked = selectedSet.has(c.id);
-            return `
-              <label class="hh-pin-option ${checked ? 'is-checked' : ''}" data-unit-option="${escapeHtml(c.id)}">
-                <input type="checkbox" value="${escapeHtml(c.id)}" ${checked ? 'checked' : ''} />
-                <span style="min-width:0;flex:1;line-height:1.25;">
-                  <span style="display:block;font-size:0.65rem;text-transform:uppercase;color:#64748b;font-weight:800;">${escapeHtml(c.badge)}</span>
-                  <span>${escapeHtml(c.title)}</span>
-                </span>
-              </label>
-            `;
-          })
-          .join('')}
+      <div class="hh-pin-stage-section" data-stage="${escapeHtml(groupKey)}">
+        <div class="hh-modal-group-title">
+          <span>${escapeHtml(groupTitle)}</span>
+          <span>${list.length} Courses</span>
+        </div>
+        <div class="hh-pin-options-grid">
+          ${list
+            .map((c) => {
+              const checked = selectedSet.has(c.id);
+              return `
+                <label class="hh-pin-option ${checked ? 'is-checked' : ''}" data-unit-option="${escapeHtml(c.id)}">
+                  <input type="checkbox" value="${escapeHtml(c.id)}" ${checked ? 'checked' : ''} />
+                  <span style="min-width:0;flex:1;line-height:1.25;">
+                    <span style="display:block;font-size:0.65rem;text-transform:uppercase;color:#64748b;font-weight:800;">${escapeHtml(c.badge)}</span>
+                    <span>${escapeHtml(c.title)}</span>
+                  </span>
+                </label>
+              `;
+            })
+            .join('')}
+        </div>
       </div>
     `;
   };
@@ -945,6 +947,13 @@ export function openPinUnitsModal(options = {}) {
         <button type="button" id="hh-pin-modal-close" aria-label="Close modal" style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:50%;width:36px;height:36px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:#334155;font-size:0.95rem;flex-shrink:0;">
           <i class="fa-solid fa-xmark"></i>
         </button>
+      </div>
+
+      <div class="hh-pin-stage-bar" role="tablist" aria-label="Filter courses by Key Stage">
+        <button type="button" role="tab" aria-selected="true" class="hh-pin-stage-pill active" data-stage-filter="all">All</button>
+        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="gcse">GCSE</button>
+        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks3">KS3</button>
+        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks2">KS2</button>
       </div>
 
       <div class="hh-modal-body">
@@ -1001,6 +1010,23 @@ export function openPinUnitsModal(options = {}) {
   const updateCountUI = () => {
     if (countLabel) countLabel.textContent = `${selectedSet.size} selected`;
   };
+
+  backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((pillBtn) => {
+    pillBtn.addEventListener('click', () => {
+      const targetStage = pillBtn.getAttribute('data-stage-filter') || 'all';
+      backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((b) => {
+        const isAct = b === pillBtn;
+        b.classList.toggle('active', isAct);
+        b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      });
+      backdrop.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
+        const st = sec.getAttribute('data-stage');
+        sec.style.display = targetStage === 'all' || st === targetStage ? '' : 'none';
+      });
+      const bodyEl = backdrop.querySelector('.hh-modal-body');
+      if (bodyEl) bodyEl.scrollTop = 0;
+    });
+  });
 
   backdrop.querySelectorAll('.hh-pin-option input[type="checkbox"]').forEach((cb) => {
     cb.addEventListener('change', () => {

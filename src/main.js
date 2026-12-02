@@ -149,6 +149,18 @@ if (typeof window !== 'undefined') {
       btn.classList.add('hh-hp-pop');
       setTimeout(() => btn.classList.remove('hh-hp-pop'), 550);
     }
+
+    // Keep Dashboard Term Challenge strip in sync immediately after login/claim (zero page reload needed)
+    const termStrip = document.querySelector('.hh-term-challenge-strip');
+    if (termStrip && hasHandle) {
+      const copyEl = termStrip.querySelector('div > div');
+      const ctaSpan = termStrip.querySelector('button span');
+      if (copyEl) {
+        const lbl = `${escapePillHtml(passport.callsign)} • ${escapePillHtml(passport.yearGroup || '')}`;
+        copyEl.innerHTML = `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${lbl}</strong> &mdash; earn Academic points via <strong>Rapid Blitz</strong>, <strong>Reading Lessons</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`;
+      }
+      if (ctaSpan) ctaSpan.textContent = 'View School Rankings';
+    }
   };
 
   window.addEventListener('hh-gamification-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
