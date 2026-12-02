@@ -795,7 +795,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
     let chaseHint = 'Complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to earn your first points!';
     if (myIdx === 0 && mySeason > 0) {
       chaseHint = '👑 You currently hold #1 on the Whole-School Academic Ladder!';
-    } else if (myIdx > 0) {
+    } else if (myIdx > 0 && mySeason > 0) {
       const above = allAcademic[myIdx - 1];
       const gap = Math.max(1, getAcademicSeasonTotal(above) - mySeason);
       chaseHint = `Only <strong>${gap.toLocaleString()} pts</strong> behind <strong>#${myIdx}</strong> (${escapeHtml(above.callsign)}) — keep climbing!`;
@@ -815,7 +815,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
         </div>
         <div class="wsr-my-standing-metrics">
           <div class="wsr-my-metric">
-            <strong>${myIdx >= 0 ? `#${myIdx + 1}` : '—'}</strong>
+            <strong>${myIdx >= 0 && mySeason > 0 ? `#${myIdx + 1}` : '—'}</strong>
             <span>School Rank</span>
           </div>
           <div class="wsr-my-metric">
@@ -963,7 +963,7 @@ function buildHouseCupHtml(board, isKs2) {
                 ${
                   idx === 0 && pts > 0
                     ? '<span style="font-size:0.66rem;font-weight:900;color:#fde68a;">👑 #1 LEADING</span>'
-                    : `<span style="font-size:0.68rem;font-weight:800;opacity:0.85;">#${idx + 1}</span>`
+                    : `<span style="font-size:0.68rem;font-weight:800;opacity:0.85;">${pts > 0 ? `#${idx + 1}` : '—'}</span>`
                 }
               </div>
               <div class="wsr-house-card-pts">
@@ -1027,10 +1027,11 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
     `
     : '';
 
-  // Top-3 Podium Showcase (full page when >= 2 scholars and not text-searching)
+  // Top-3 Podium Showcase (full page when >= 2 scored scholars and not text-searching)
   let podiumHtml = '';
-  if (showPodium && allMatches.length >= 2 && !rankingsState.searchQuery.trim()) {
-    const topThree = allMatches.slice(0, 3);
+  const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
+  if (showPodium && scoredMatches.length >= 2 && !rankingsState.searchQuery.trim()) {
+    const topThree = scoredMatches.slice(0, 3);
     const medals = ['🥇 #1', '🥈 #2', '🥉 #3'];
     podiumHtml = `
       <div class="wsr-podium" aria-label="Top ranked scholars">
@@ -1107,7 +1108,16 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
               ${visibleRows
                 .map((e, i) => {
                   const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
-                  const rankLbl = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
+                  const hasScore = rankingsState.pillar === 'alumni' || e.displayPts > 0;
+                  const rankLbl = !hasScore
+                    ? '<span style="color:#64748b;font-weight:700;" title="Score points to earn a rank">—</span>'
+                    : i === 0
+                      ? '🥇 #1'
+                      : i === 1
+                        ? '🥈 #2'
+                        : i === 2
+                          ? '🥉 #3'
+                          : `#${i + 1}`;
                   const isMe = Boolean(
                     passport.callsign &&
                       e.callsign &&
@@ -1132,7 +1142,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
                           : e.displayPts.toLocaleString();
 
                   return `
-                    <tr class="${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
+                    <tr class="${hasScore && i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
                       <td data-label="Rank" style="font-weight:900;white-space:nowrap;">${rankLbl}</td>
                       <th scope="row">
                         <span>${displayHandle}</span>${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
