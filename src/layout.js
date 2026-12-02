@@ -53,6 +53,40 @@ export function bindEvents() {
     navDashboard.addEventListener('click', () => switchView('dashboard'));
   }
 
+  // Make clickable <div class="nav-item"> sidebar controls keyboard-accessible (Tab + Enter/Space)
+  const sidebarEl = document.getElementById('app-sidebar');
+  if (sidebarEl && !sidebarEl.dataset.a11yNavBound) {
+    sidebarEl.dataset.a11yNavBound = '1';
+    const syncNavItemTabindex = () => {
+      sidebarEl.querySelectorAll('div.nav-item').forEach((item) => {
+        if (!item.hasAttribute('role')) item.setAttribute('role', 'button');
+        if (!item.hasAttribute('tabindex')) item.setAttribute('tabindex', '0');
+      });
+    };
+    syncNavItemTabindex();
+    if (typeof MutationObserver !== 'undefined') {
+      const obs = new MutationObserver(() => syncNavItemTabindex());
+      obs.observe(sidebarEl, { childList: true, subtree: true });
+    }
+    sidebarEl.addEventListener('keydown', (e) => {
+      const item = e.target && e.target.closest ? e.target.closest('div.nav-item[role="button"]') : null;
+      if (!item) return;
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        item.click();
+      } else if (e.key === ' ') {
+        e.preventDefault();
+      }
+    });
+    sidebarEl.addEventListener('keyup', (e) => {
+      const item = e.target && e.target.closest ? e.target.closest('div.nav-item[role="button"]') : null;
+      if (!item) return;
+      if (e.key === ' ') {
+        item.click();
+      }
+    });
+  }
+
   // Bind Compact Mobile Bottom Navigation Bar (Home, Units, Quizzing)
   const mobNavHome = document.getElementById('mob-nav-home');
   if (mobNavHome) {
@@ -107,6 +141,20 @@ export function bindEvents() {
     } catch (e) {}
   };
 
+  const supportsNativePopover =
+    typeof HTMLElement !== 'undefined' && Object.hasOwn(HTMLElement.prototype, 'popover');
+
+  const hideHeaderPopover = (el) => {
+    if (!el) return;
+    if (supportsNativePopover && typeof el.hidePopover === 'function') {
+      try {
+        if (el.matches(':popover-open')) el.hidePopover();
+      } catch (_) {}
+    } else {
+      el.style.display = 'none';
+    }
+  };
+
   // Bind theme selector clicks (both sidebar dots and header popover)
   document.querySelectorAll('.theme-btn').forEach((btn) => {
     btn.addEventListener('click', (e) => {
@@ -122,28 +170,29 @@ export function bindEvents() {
         .forEach((b) => b.classList.add('active'));
 
       // Close the popover after selection and update label
-      const popover = document.getElementById('theme-popover');
-      if (popover) popover.style.display = 'none';
+      hideHeaderPopover(document.getElementById('theme-popover'));
       const label = document.getElementById('theme-toggle-label');
       const names = { primary: 'Theme', desert: 'Sand', space: 'Space', coral: 'Coral' };
       if (label) label.textContent = names[themeName] || 'Theme';
     });
   });
 
-  // Wire up the header palette toggle button
+  // Wire up the header palette toggle button (native popovertarget handles toggle/light-dismiss/Esc)
   const themeToggleBtn = document.getElementById('theme-toggle-btn');
   const themePopover = document.getElementById('theme-popover');
   if (themeToggleBtn && themePopover) {
-    themeToggleBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      themePopover.style.display = themePopover.style.display === 'none' ? 'block' : 'none';
-    });
-    // Close on outside click
-    document.addEventListener('click', (e) => {
-      if (!themeToggleBtn.contains(e.target) && !themePopover.contains(e.target)) {
-        themePopover.style.display = 'none';
-      }
-    });
+    if (!supportsNativePopover) {
+      themePopover.style.display = 'none';
+      themeToggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        themePopover.style.display = themePopover.style.display === 'none' ? 'block' : 'none';
+      });
+      document.addEventListener('click', (e) => {
+        if (!themeToggleBtn.contains(e.target) && !themePopover.contains(e.target)) {
+          themePopover.style.display = 'none';
+        }
+      });
+    }
     // Set initial label based on saved theme
     const savedTheme = safeGetStorage('history_theme', 'primary') || 'primary';
     const names = { primary: 'Theme', desert: 'Sand', space: 'Space', coral: 'Coral' };
@@ -249,28 +298,29 @@ export function bindEvents() {
   applyReadingOverlay(savedOverlay, false);
 
   if (overlayBtn && overlayPopover) {
-    // Open/close popover
-    overlayBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const isVisible = overlayPopover.style.display === 'block';
-      overlayPopover.style.display = isVisible ? 'none' : 'block';
-      const themePopover = document.getElementById('theme-popover');
-      if (themePopover) themePopover.style.display = 'none';
-    });
-
-    // Close on outside click
-    document.addEventListener('click', (e) => {
-      if (!overlayBtn.contains(e.target) && !overlayPopover.contains(e.target)) {
-        overlayPopover.style.display = 'none';
-      }
-    });
+    // Native popover="auto" handles toggle, outside-click light-dismiss, Esc, and closing sibling popovers.
+    // Fallback strictly for legacy pre-2023 browsers without Popover API support.
+    if (!supportsNativePopover) {
+      overlayPopover.style.display = 'none';
+      overlayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isVisible = overlayPopover.style.display === 'block';
+        overlayPopover.style.display = isVisible ? 'none' : 'block';
+        hideHeaderPopover(document.getElementById('theme-popover'));
+      });
+      document.addEventListener('click', (e) => {
+        if (!overlayBtn.contains(e.target) && !overlayPopover.contains(e.target)) {
+          overlayPopover.style.display = 'none';
+        }
+      });
+    }
 
     // Option buttons inside popover
     document.querySelectorAll('.overlay-option-btn').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         const overlayId = e.currentTarget.getAttribute('data-overlay');
         applyReadingOverlay(overlayId, true);
-        overlayPopover.style.display = 'none';
+        hideHeaderPopover(overlayPopover);
       });
     });
   }

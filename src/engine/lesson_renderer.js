@@ -997,11 +997,14 @@ export function renderLesson(lesson) {
   const heroCursorRule = bannerTour ? ' cursor: pointer;' : resolvedHeroImage ? ' cursor: zoom-in;' : '';
 
   const heroContainerStyle = isKs2
-    ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
-    : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat; margin-bottom: 0.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
+    ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
+    : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
+  const heroBgImgHtml = resolvedHeroImage
+    ? `<img class="lesson-hero-bg-img" src="${resolvedHeroImage}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: ${bannerPosition}; pointer-events: none; z-index: 0;" />`
+    : '';
   const heroOverlayStyle = isKs2
-    ? `position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,23,42,0.86) 0%, rgba(15,23,42,0.46) 54%, rgba(15,23,42,0.08) 100%), linear-gradient(to top, rgba(15,23,42,0.78) 0%, rgba(15,23,42,0.18) 55%, rgba(15,23,42,0.04) 100%);`
-    : `position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,23,42,0.88) 0%, rgba(15,23,42,0.48) 54%, rgba(15,23,42,0.08) 100%), linear-gradient(to top, rgba(15,23,42,0.80) 0%, rgba(15,23,42,0.20) 55%, rgba(15,23,42,0.04) 100%);`;
+    ? `position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(15,23,42,0.86) 0%, rgba(15,23,42,0.46) 54%, rgba(15,23,42,0.08) 100%), linear-gradient(to top, rgba(15,23,42,0.78) 0%, rgba(15,23,42,0.18) 55%, rgba(15,23,42,0.04) 100%);`
+    : `position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(15,23,42,0.88) 0%, rgba(15,23,42,0.48) 54%, rgba(15,23,42,0.08) 100%), linear-gradient(to top, rgba(15,23,42,0.80) 0%, rgba(15,23,42,0.20) 55%, rgba(15,23,42,0.04) 100%);`;
   const heroContentPadding = isKs2
     ? '0.75rem 1.75rem 1.6rem 1.75rem'
     : '0.65rem 1.5rem 1.55rem 1.5rem';
@@ -1063,6 +1066,7 @@ export function renderLesson(lesson) {
 
   html += `
       <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}${hasHeroCameo ? ' has-hero-cameo' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
+        ${heroBgImgHtml}
         <div style="${heroOverlayStyle}"></div>
         <div class="lesson-hero-content" style="position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; padding: ${heroContentPadding}; box-sizing: border-box; pointer-events: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
@@ -1320,7 +1324,7 @@ export function renderLesson(lesson) {
                       return `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                   <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                    <img src="${sourceImgUrl}" alt="${displayTitle}" data-action="${imgAction}" ${tourAttr} data-src="${sourceImgUrl}" class="archival-image" style="cursor: ${sourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                    <img src="${sourceImgUrl}" alt="${displayTitle}" loading="lazy" fetchpriority="low" decoding="async" data-action="${imgAction}" ${tourAttr} data-src="${sourceImgUrl}" class="archival-image" style="cursor: ${sourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
                     ${tourOverlay}
                   </div>
                   ${tourCtaBtn}
@@ -1399,7 +1403,7 @@ export function renderLesson(lesson) {
               <div class="archival-source-split-layout">
                 <div class="archival-source-media-col${isKs2 ? ' ks2-source-media-col' : ''}">
                   <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                    <img src="${getAssetUrl(source.image || source.src || source.source)}" alt="${source.title || 'Source Image'}" data-action="open-modal" data-src="${getAssetUrl(source.image || source.src || source.source)}" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: ${isKs2 ? '380px' : '280px'}; object-fit: contain; display: block; border-radius: 6px;">
+                    <img src="${getAssetUrl(source.image || source.src || source.source)}" alt="${source.title || 'Source Image'}" loading="lazy" fetchpriority="low" decoding="async" data-action="open-modal" data-src="${getAssetUrl(source.image || source.src || source.source)}" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: ${isKs2 ? '380px' : '280px'}; object-fit: contain; display: block; border-radius: 6px;">
                   </div>
                 </div>
                 <div class="archival-source-details-col">
@@ -1492,7 +1496,7 @@ export function renderLesson(lesson) {
           ? `
                 <div style="display: inline-flex; flex-direction: column; position: relative; max-width: 100%; text-align: left; margin: 15px 0;">
                   <div style="position: relative;">
-                    <img src="${getAssetUrl(source.image || source.src || source.source)}" alt="Source Image" style="max-width: 100%; max-height: 400px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in; display: block;" data-action="open-modal" data-src="${getAssetUrl(source.image || source.src || source.source)}">
+                    <img src="${getAssetUrl(source.image || source.src || source.source)}" alt="Source Image" loading="lazy" decoding="async" style="max-width: 100%; max-height: 400px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in; display: block;" data-action="open-modal" data-src="${getAssetUrl(source.image || source.src || source.source)}">
                   </div>
                   ${source.caption
             ? `
@@ -2669,8 +2673,8 @@ export function renderLesson(lesson) {
           </div>
           <div class="slide-compare-viewport">
             <div class="slide-compare-stage" tabindex="0" role="slider" aria-label="${escAttrSafe(scTitle)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" title="Drag curtain left/right or press ArrowLeft / ArrowRight">
-              <img src="${afterUrl}" alt="${escAttrSafe(afterLabel)}" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
-              <img src="${beforeUrl}" alt="${escAttrSafe(beforeLabel)}" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 50% 0 0); -webkit-clip-path: inset(0 50% 0 0);" />
+              <img src="${afterUrl}" alt="${escAttrSafe(afterLabel)}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-after-img" draggable="false" />
+              <img src="${beforeUrl}" alt="${escAttrSafe(beforeLabel)}" loading="lazy" decoding="async" class="archival-image slide-compare-img slide-compare-before-img" draggable="false" style="clip-path: inset(0 50% 0 0); -webkit-clip-path: inset(0 50% 0 0);" />
               <span class="sc-stage-pill is-left no-print">LEFT: ${escHtmlSafe(beforeShort)}</span>
               <span class="sc-stage-pill is-right no-print">RIGHT: ${escHtmlSafe(afterShort)}</span>
               <div class="slide-compare-divider no-print" style="left: 50%;">
@@ -4684,7 +4688,7 @@ export function renderLesson(lesson) {
                       return `
                              <div class="archival-source-split-layout">
                                <div class="archival-source-media-col">
-                                 <img src="${imgSrc}" alt="${displayCaption}" style="width: 100%; max-height: 380px; object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.08); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
+                                 <img src="${imgSrc}" alt="${displayCaption}" loading="lazy" fetchpriority="low" decoding="async" style="width: 100%; max-height: 380px; object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.08); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
                                  ${!isKs2
                           ? `<div class="archival-media-provenance" style="margin-top: 10px; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 8px; font-size: 0.74rem; line-height: 1.35; color: #94a3b8; text-align: left;">
                                    <strong style="color: #cbd5e1;">Accession:</strong> Edexcel GCSE Paper 3 Primary Visual Evidence
@@ -4717,7 +4721,7 @@ export function renderLesson(lesson) {
                 return `
                      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch; justify-content: center; margin: 20px 0; width: 100%; grid-column: 1 / -1;">
                        <div style="flex: 1 1 300px; text-align: center; display: flex; flex-direction: column; justify-content: center;">
-                         <img src="${getAssetUrl(img.src || img.image)}" alt="${img.alt || img.image_alt || 'Narrative Image'}" style="width: 100%; max-height: 400px; object-fit: contain; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
+                         <img src="${getAssetUrl(img.src || img.image)}" alt="${img.alt || img.image_alt || 'Narrative Image'}" loading="lazy" decoding="async" style="width: 100%; max-height: 400px; object-fit: contain; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
                          ${img.caption || img.image_caption || img.alt || img.image_alt ? `<div class="narrative-plate-caption" style="font-size: 0.82rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.45;">${formatVisualPlateCaption(img.caption || img.image_caption || img.alt || img.image_alt, img.source_letter)}</div>` : ''}
                        </div>
                        <div style="flex: 1 1 300px; background: #f8fafc; padding: 20px; border-radius: 8px; border-left: 4px solid #f59e0b; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: center;">
@@ -4733,7 +4737,7 @@ export function renderLesson(lesson) {
               } else {
                 return `
                      <div class="narrative-image-container" style="text-align: center;">
-                       <img src="${getAssetUrl(img.src || img.image)}" alt="${img.alt || img.image_alt || 'Narrative Image'}" style="width: 100%; max-height: 400px; object-fit: contain; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
+                       <img src="${getAssetUrl(img.src || img.image)}" alt="${img.alt || img.image_alt || 'Narrative Image'}" loading="lazy" decoding="async" style="width: 100%; max-height: 400px; object-fit: contain; background: #fff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in;" data-action="open-gallery" data-gallery="${galleryData}" data-index="${idx}">
                        ${img.caption || img.image_caption || img.alt || img.image_alt ? `<div class="narrative-plate-caption" style="font-size: 0.82rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.45;">${formatVisualPlateCaption(img.caption || img.image_caption || img.alt || img.image_alt, img.source_letter)}</div>` : ''}
                      </div>
                    `;
@@ -4766,7 +4770,7 @@ export function renderLesson(lesson) {
         imageHtml = `
              <div class="narrative-image-container" style="${containerStyle}">
                <div style="${imgWrapperStyle}">
-                 <img src="${getAssetUrl(block.image)}" alt="${block.image_alt || 'Narrative Image'}" style="max-width: 100%; max-height: 240px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in; display: block; margin: 0 auto;" data-action="open-modal" data-src="${getAssetUrl(block.image)}">
+                 <img src="${getAssetUrl(block.image)}" alt="${block.image_alt || 'Narrative Image'}" loading="lazy" decoding="async" style="max-width: 100%; max-height: 240px; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #cbd5e1; cursor: zoom-in; display: block; margin: 0 auto;" data-action="open-modal" data-src="${getAssetUrl(block.image)}">
                  ${block.caption || block.image_caption || block.image_alt ? `<div class="narrative-plate-caption" style="font-size: 0.82rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.45;">${formatVisualPlateCaption(block.caption || block.image_caption || block.image_alt, block.source_letter)}</div>` : ''}
 
                </div>
@@ -5022,7 +5026,7 @@ export function renderLesson(lesson) {
                         const pSideTour = getSourceTourForAsset(sImgUrl, side.id || rawSource?.id);
                         return `
                   <div class="perspective-card-thumb-wrap" style="position: relative;">
-                    <img src="${sImgUrl}" alt="${escAttrSafe(sAlt)}" class="archival-image perspective-card-thumb" data-action="${pSideTour ? 'open-source-tour' : 'open-modal'}" ${pSideTour ? `data-tour-id="${pSideTour.id}"` : ''} data-src="${sImgUrl}" />
+                    <img src="${sImgUrl}" alt="${escAttrSafe(sAlt)}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image perspective-card-thumb" data-action="${pSideTour ? 'open-source-tour' : 'open-modal'}" ${pSideTour ? `data-tour-id="${pSideTour.id}"` : ''} data-src="${sImgUrl}" />
                     ${pSideTour ? `<div style="margin-top: 6px; text-align: center;"><button type="button" data-action="open-source-tour" data-tour-id="${pSideTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
                   </div>
                 `;
@@ -5050,7 +5054,7 @@ export function renderLesson(lesson) {
             ? `
               <div class="perspective-shared-media">
                 <div class="perspective-shared-img-wrap" style="position: relative; text-align: center;">
-                  <img src="${rawSourceImgUrl}" alt="${escAttrSafe(rawSource.image_alt || sourceTitle || 'Historical Source')}" class="archival-image perspective-shared-img" data-action="${sharedMediaTour ? 'open-source-tour' : 'open-modal'}" ${sharedMediaTour ? `data-tour-id="${sharedMediaTour.id}"` : ''} data-src="${rawSourceImgUrl}" />
+                  <img src="${rawSourceImgUrl}" alt="${escAttrSafe(rawSource.image_alt || sourceTitle || 'Historical Source')}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image perspective-shared-img" data-action="${sharedMediaTour ? 'open-source-tour' : 'open-modal'}" ${sharedMediaTour ? `data-tour-id="${sharedMediaTour.id}"` : ''} data-src="${rawSourceImgUrl}" />
                   ${sharedMediaTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${sharedMediaTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Watch Guided Source Tour</button></div>` : ''}
                 </div>
               </div>
@@ -5117,7 +5121,7 @@ export function renderLesson(lesson) {
                           ${plate.label || `PLATE ${pIdx + 1}`}
                         </div>
                         <div style="display: flex; justify-content: center;">
-                          <img src="${plateImgUrl}" alt="${plate.title || `Plate ${pIdx + 1}`}" data-action="open-modal" data-src="${plateImgUrl}" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: 240px; object-fit: contain; display: block; border-radius: 4px;">
+                          <img src="${plateImgUrl}" alt="${plate.title || `Plate ${pIdx + 1}`}" loading="lazy" fetchpriority="low" decoding="async" data-action="open-modal" data-src="${plateImgUrl}" style="cursor: zoom-in; width: auto; max-width: 100%; max-height: 240px; object-fit: contain; display: block; border-radius: 4px;">
                         </div>
                       </div>
                     `;
@@ -5138,7 +5142,7 @@ export function renderLesson(lesson) {
             mediaCleanHtml = `
               <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 10px; text-align: center;">
                 <div style="position: relative; width: 100%; display: flex; justify-content: center;">
-                  <img src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" data-action="${rawImgAction}" ${rawTourAttr} data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: ${rawSourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
+                  <img src="${rawSourceImgUrl}" alt="${sourceTitle || 'Source'}" loading="lazy" fetchpriority="low" decoding="async" data-action="${rawImgAction}" ${rawTourAttr} data-src="${rawSourceImgUrl}" ${rawSource.default_zoom || rawSource.defaultZoom || (rawSourceImgUrl && rawSourceImgUrl.includes('vesalius_fabrica_frontispiece')) ? `data-default-zoom="${rawSource.default_zoom || rawSource.defaultZoom || '2x'}"` : ''} class="archival-image" style="cursor: ${rawSourceTour ? 'pointer' : 'zoom-in'}; width: auto; max-width: 100%; max-height: ${isKs2 ? '360px' : '350px'}; object-fit: contain; display: block; border-radius: 6px;">
                   ${rawTourOverlay}
                 </div>
                 ${rawTourCtaBtn}
@@ -5714,7 +5718,7 @@ export function renderLesson(lesson) {
         const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
         const visualPlatePaneHtml = `
           <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
             ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
             ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
@@ -5793,7 +5797,7 @@ export function renderLesson(lesson) {
         const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
         const visualPlateHtml = `
           <div class="${plateClass}" style="flex: 0 0 ${plateFlexBasis}; max-width: ${plateMaxWidth}; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: ${platePadding}; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
             ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
             ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
@@ -10805,7 +10809,7 @@ export function renderLesson(lesson) {
               content.toLowerCase().endsWith('.jpeg') ||
               content.toLowerCase().endsWith('.webp'));
           const renderedA = isImageA
-            ? `<div style="text-align: center;"><img src="${getAssetUrl(content)}" style="max-width: 100%; max-height: 480px; object-fit: contain; border-radius: 6px; border: 1.5px solid #cbd5e1;" alt="Source A"></div>`
+            ? `<div style="text-align: center;"><img src="${getAssetUrl(content)}" loading="lazy" decoding="async" style="max-width: 100%; max-height: 480px; object-fit: contain; border-radius: 6px; border: 1.5px solid #cbd5e1;" alt="Source A"></div>`
             : content.replace(/\n/g, '<br>');
           sourceHtml += `
                <div style="flex: 1 1 250px; display: flex; flex-direction: column; font-size: 0.95rem; line-height: 1.5;">
@@ -10830,7 +10834,7 @@ export function renderLesson(lesson) {
               content.toLowerCase().endsWith('.jpeg') ||
               content.toLowerCase().endsWith('.webp'));
           const renderedB = isImageB
-            ? `<div style="text-align: center;"><img src="${getAssetUrl(content)}" style="max-width: 100%; max-height: 480px; object-fit: contain; border-radius: 6px; border: 1.5px solid #cbd5e1;" alt="Source B"></div>`
+            ? `<div style="text-align: center;"><img src="${getAssetUrl(content)}" loading="lazy" decoding="async" style="max-width: 100%; max-height: 480px; object-fit: contain; border-radius: 6px; border: 1.5px solid #cbd5e1;" alt="Source B"></div>`
             : content.replace(/\n/g, '<br>');
           sourceHtml += `
                <div style="flex: 1 1 250px; display: flex; flex-direction: column; font-size: 0.95rem; line-height: 1.5;">
@@ -10916,7 +10920,7 @@ export function renderLesson(lesson) {
                     <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Google Maps Satellite
                   </a>
                 </div>
-                <div style="text-align: center;"><img src="${getAssetUrl(lesson.extended.answer_image)}" style="max-width: 100%; max-height: 520px; object-fit: contain; border-radius: 6px; border: 1px solid #86efac;" /></div>
+                <div style="text-align: center;"><img src="${getAssetUrl(lesson.extended.answer_image)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: 520px; object-fit: contain; border-radius: 6px; border: 1px solid #86efac;" /></div>
               </div>
             `
           : ''

@@ -19,6 +19,47 @@ let isHydratingFullDb = false;
 
 const RECENT_SEARCHES_KEY = 'hh_recent_searches_v1';
 
+const SEARCH_STOPWORDS = new Set([
+  'the',
+  'of',
+  'and',
+  'in',
+  'to',
+  'a',
+  'an',
+  'for',
+  'on',
+  'at',
+  'by',
+  'with',
+  'from',
+  'vs',
+  'or',
+  'as',
+  'is',
+  'was',
+  'were',
+  'how',
+  'why',
+  'what',
+  'did',
+]);
+
+/**
+ * Normalizes text for accent-, ligature-, and apostrophe-insensitive search matching
+ * (e.g. "Æthelflæd" -> "aethelflaed", "L’Ouverture" -> "l'ouverture").
+ */
+function normalizeSearchText(str) {
+  if (!str) return '';
+  return String(str)
+    .toLowerCase()
+    .replace(/æ/g, 'ae')
+    .replace(/œ/g, 'oe')
+    .replace(/[’‘`]/g, "'")
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
 const HISTORICAL_ALIASES = {
   ww1: ['great war', 'first world war', 'western front', '1914'],
   wwi: ['great war', 'first world war', 'western front', '1914'],
@@ -53,6 +94,11 @@ const HISTORICAL_ALIASES = {
   anaesthetic: ['james simpson', 'chloroform', 'ether', 'surgery'],
   'civil rights': ['martin luther king', 'rosa parks', 'malcolm x', 'selma', 'birmingham'],
   vietnam: ['gulf of tonkin', 'tet offensive', 'my lai', 'vietcong'],
+  hastings: ['battle of hastings', 'harold godwinson', 'william the conqueror', 'stamford bridge'],
+  '1066': ['hastings', 'battle of hastings', 'harold godwinson', 'stamford bridge'],
+  boudica: ['boudicca', 'iceni'],
+  boudicca: ['boudica', 'iceni'],
+  blitz: ['air raid', 'evacuation', 'anderson shelter', 'battle of britain'],
 };
 
 function getActiveUnitId() {
@@ -160,7 +206,8 @@ function getCleanUnitTitle(unitId, unitData) {
  * Computes year stage badge for each unit.
  */
 function getYearStageBadge(unitId) {
-  if (unitId === 'ks2_ww2' || String(unitId || '').startsWith('ks2')) return 'Key Stage 2';
+  const id = String(unitId || '');
+  if (id === 'ks2_ww2' || id.startsWith('ks2')) return 'Key Stage 2';
   if (
     [
       'water_and_sanitation',
@@ -175,10 +222,25 @@ function getYearStageBadge(unitId) {
       'the_shoah',
       'cold_war',
       'post_war_britain',
-    ].includes(unitId)
+    ].includes(id)
   )
     return 'Key Stage 3';
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'anglo_saxon_norman', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'weimar_nazi_germany', 'cme_new', 'usa'].includes(unitId))
+  if (
+    /^(?:aqa|ocr|edexcel|eduqas|igcse|gcse)_/i.test(id) ||
+    [
+      'crime_punishment',
+      'edexcel_medicine',
+      'migrants_britain',
+      'anglo_saxon_norman',
+      'henry_viii_ministers',
+      'eee',
+      'american_west',
+      'gcse_cold_war',
+      'weimar_nazi_germany',
+      'cme_new',
+      'usa',
+    ].includes(id)
+  )
     return 'GCSE';
   return 'Curriculum';
 }
@@ -422,7 +484,7 @@ export function buildKeywordSearchIndex(db) {
         }
       });
 
-      // Index Lesson Title, Subtitle, & Enquiry Question
+      // Index Lesson Title, Subtitle, & Enquiry Question (with full lesson searchText for body discovery)
       index.push({
         type: 'lesson',
         title: lessonTitle,
@@ -434,6 +496,7 @@ export function buildKeywordSearchIndex(db) {
         lessonIndex: idx,
         lessonTitle,
         definition: enquiry ? `Enquiry: ${enquiry}` : '',
+        searchText: lessonBlobs[idx]?.bodyLower || '',
       });
 
       // Index Narrative Block Themes / Section Headings
@@ -563,24 +626,36 @@ export function buildKeywordSearchIndex(db) {
   for (const [unitId, cat] of Object.entries(UNIT_RESOURCES_CATALOG)) {
     const unitTitle = cat.unitTitle || getCleanUnitTitle(unitId, {});
     const stageBadge = getYearStageBadge(unitId);
+    const unitData = db?.[unitId]?.data || db?.[unitId] || {};
+    const unitLessons = Array.isArray(unitData.lessons)
+      ? unitData.lessons
+      : Array.isArray(unitData.subtopics)
+        ? unitData.subtopics
+        : [];
+    const unitLessonBlobs = buildLessonSearchBlobs(unitLessons);
 
-    const pushDoc = (doc, categoryLabel, pillarType, staffOnly = false, customTitle = '') => {
+    const pushDoc = (doc, categoryLabel, pillarType, staffOnly = false, customTitle = '', extra = {}) => {
       if (!doc || (!doc.pdfUrl && !doc.htmlUrl)) return;
       const pdfUrl = doc.pdfUrl && isVerifiedPdf(doc.pdfUrl) ? doc.pdfUrl : '';
-      const titleText = customTitle || doc.title || doc.label || `${unitTitle} — ${categoryLabel}`;
+      const titleText = customTitle || doc.title || doc.label || categoryLabel;
+      const subtitleText = `${categoryLabel}${doc.pages ? ' • ' + doc.pages : ''}${staffOnly || doc.staffOnly ? ' • Staff Only' : ''}`;
+      const visibleSnippet = extra.snippet || doc.desc || subtitleText;
+      const searchText = `${titleText} ${doc.desc || ''} ${unitTitle} ${categoryLabel} PDF booklet printable download ${extra.searchExtra || ''}`.trim();
       index.push({
         type: 'resource',
         resourceKind: 'booklet',
         pillarType,
         staffOnly: Boolean(staffOnly || doc.staffOnly),
         term: titleText,
-        subtitle: `${categoryLabel}${doc.pages ? ' • ' + doc.pages : ''}${staffOnly || doc.staffOnly ? ' • Staff Only' : ''}`,
-        definition: `${doc.desc || ''} ${unitTitle} ${categoryLabel} PDF booklet printable download`.trim(),
+        subtitle: subtitleText,
+        definition: visibleSnippet,
+        searchText,
         htmlUrl: doc.htmlUrl || '',
         pdfUrl,
         unitId,
         unitTitle,
         stageBadge,
+        ...(extra.lessonIndex !== undefined ? { lessonIndex: extra.lessonIndex } : {}),
       });
 
       if (doc.markSchemePdfUrl || doc.markSchemeHtmlUrl) {
@@ -590,9 +665,10 @@ export function buildKeywordSearchIndex(db) {
           resourceKind: 'booklet',
           pillarType: 'MARK_SCHEME',
           staffOnly: true,
-          term: `${unitTitle} — Workbook Mark Scheme`,
+          term: 'Workbook Mark Scheme',
           subtitle: 'Workbook Mark Scheme • Staff Only',
-          definition: `${unitTitle} teacher mark scheme model answers WAGOLLs PDF`.trim(),
+          definition: 'Teacher mark scheme, model answers & WAGOLLs (PDF)',
+          searchText: `${unitTitle} workbook teacher mark scheme model answers WAGOLLs PDF`.trim(),
           htmlUrl: doc.markSchemeHtmlUrl || '',
           pdfUrl: msPdf,
           unitId,
@@ -609,9 +685,10 @@ export function buildKeywordSearchIndex(db) {
             resourceKind: 'booklet',
             pillarType,
             staffOnly: Boolean(staffOnly || doc.staffOnly),
-            term: `${unitTitle} — ${ed.label} (${categoryLabel})`,
+            term: `${ed.label} (${categoryLabel})`,
             subtitle: `${categoryLabel}${ed.pages ? ' • ' + ed.pages : ''}`,
-            definition: `${ed.label} ${unitTitle} ${categoryLabel} PDF booklet printable`.trim(),
+            definition: `${categoryLabel}${ed.pages ? ' • ' + ed.pages : ''} — ${ed.label}`,
+            searchText: `${ed.label} ${unitTitle} ${categoryLabel} PDF booklet printable`.trim(),
             htmlUrl: ed.htmlUrl || '',
             pdfUrl: edPdf,
             unitId,
@@ -625,9 +702,10 @@ export function buildKeywordSearchIndex(db) {
               resourceKind: 'booklet',
               pillarType: 'MARK_SCHEME',
               staffOnly: true,
-              term: `${unitTitle} — ${ed.id} Workbook Mark Scheme`,
+              term: `${ed.id} Workbook Mark Scheme`,
               subtitle: 'Workbook Mark Scheme • Staff Only',
-              definition: `${ed.label} ${unitTitle} mark scheme model answers WAGOLLs PDF`.trim(),
+              definition: `${ed.label} teacher mark scheme & model answers (PDF)`,
+              searchText: `${ed.label} ${ed.id} ${unitTitle} mark scheme model answers WAGOLLs PDF`.trim(),
               htmlUrl: ed.msHtmlUrl || '',
               pdfUrl: edMsPdf,
               unitId,
@@ -643,13 +721,27 @@ export function buildKeywordSearchIndex(db) {
     pushDoc(cat.workbook, 'Pupil Workbook', 'WORKBOOK');
     pushDoc(cat.spineWorkbook, 'Structured Spine Pupil Workbook (KS3-Style B&W)', 'WORKBOOK');
     pushDoc(cat.retrieval, 'Retrieval Companion', 'RETRIEVAL');
+    pushDoc(cat.quickStoryPack, 'Guided Quick Story Pack', 'QUICK_STORY_PACK');
+    pushDoc(cat.literaryAnthology, 'Literary Companion Anthology', 'LITERARY_COMPANION');
     pushDoc(cat.revisionGuide, 'Condensed Revision Guide', 'REVISION_GUIDE');
     pushDoc(cat.masteryExamPack, 'Mastery Exam Pack', 'MASTERY_PACK');
     pushDoc(cat.schemeOfWork, 'Teacher Guide & Scheme of Work', 'SOW', true);
 
     if (Array.isArray(cat.worksheets)) {
-      cat.worksheets.forEach((ws) => {
-        pushDoc(ws, 'Lesson Worksheet', 'WORKSHEET', false, `${unitTitle} — ${ws.label} Worksheet`);
+      cat.worksheets.forEach((ws, wsIdx) => {
+        const idNumMatch = String(ws.id || '').match(/(\d+)/);
+        const lessonIdx = idNumMatch ? Math.max(0, parseInt(idNumMatch[1], 10) - 1) : wsIdx;
+        const matchedLesson = unitLessons[lessonIdx] || null;
+        const matchedBlob = unitLessonBlobs[lessonIdx]?.bodyLower || '';
+        const wsTitle = ws.label || `Lesson ${lessonIdx + 1} Worksheet`;
+        const wsSnippet =
+          (matchedLesson && matchedLesson.enquiry) ||
+          'Printable lesson worksheet (PDF)';
+        pushDoc(ws, 'Lesson Worksheet', 'WORKSHEET', false, wsTitle, {
+          snippet: wsSnippet,
+          searchExtra: `${ws.id || ''} lesson worksheet ${matchedBlob}`.trim(),
+          lessonIndex: lessonIdx,
+        });
       });
     }
 
@@ -710,12 +802,16 @@ export function buildKeywordSearchIndex(db) {
   // Pre-compute normalized lowercase strings, words, and dedupe keys once per index build
   for (let i = 0; i < index.length; i++) {
     const it = index[i];
-    const termLower = (it.term || it.title || '').toLowerCase();
-    const defLower = (it.definition || it.enquiry || it.subtitle || '').toLowerCase();
+    const termLower = normalizeSearchText(it.term || it.title || '');
+    const defLower = normalizeSearchText(
+      it.searchText || it.definition || it.enquiry || it.subtitle || '',
+    );
+    const fullTextLower = it.fullText ? normalizeSearchText(it.fullText) : '';
     it._termLower = termLower;
     it._defLower = defLower;
+    it._fullTextLower = fullTextLower;
     it._termWords = termLower.split(/[^a-z0-9]+/).filter(Boolean);
-    it._dedupeKey = `${it.unitId}:${it.type}:${termLower.replace(/[^a-z0-9]/g, '')}`;
+    it._dedupeKey = `${it.unitId}:${it.type}:${it.pillarType || ''}:${termLower.replace(/[^a-z0-9]/g, '')}`;
   }
 
   return index;
@@ -734,15 +830,23 @@ function escapeRegex(str) {
  */
 function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, activeUnit = null) {
   let score = 0;
-  const termOrTitle = item._termLower ?? (item.term || item.title || '').toLowerCase();
-  const defOrEnquiry = item._defLower ?? (item.definition || item.enquiry || item.subtitle || '').toLowerCase();
+  let hasDirectMatch = false;
+  let worstFuzzyDist = 0;
+
+  const termOrTitle = item._termLower ?? normalizeSearchText(item.term || item.title || '');
+  const defOrEnquiry =
+    item._defLower ??
+    normalizeSearchText(item.searchText || item.definition || item.enquiry || item.subtitle || '');
+  const fullText = item._fullTextLower ?? (item.fullText ? normalizeSearchText(item.fullText) : '');
   const termWords = item._termWords ?? termOrTitle.split(/[^a-z0-9]+/).filter(Boolean);
 
   // 1. Exact full phrase match in term or title
   if (termOrTitle === q) {
     score += 360;
+    hasDirectMatch = true;
   } else if (termOrTitle.startsWith(q + ' ') || termOrTitle.endsWith(' ' + q)) {
     score += 230;
+    hasDirectMatch = true;
   }
 
   let allTokensMatched = true;
@@ -750,34 +854,57 @@ function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, a
   for (let tIdx = 0; tIdx < qTokens.length; tIdx++) {
     const tok = qTokens[tIdx];
     const wordBoundaryRegex = tokenRegexes[tIdx];
+    const isShortToken = tok.length <= 2;
     const isSubMatch = termOrTitle.includes(tok);
+    const isWordBoundaryMatch = isSubMatch && wordBoundaryRegex.test(termOrTitle);
 
-    if (isSubMatch && wordBoundaryRegex.test(termOrTitle)) {
+    if (isWordBoundaryMatch) {
       score += 160;
-    } else if (isSubMatch) {
+      hasDirectMatch = true;
+    } else if (isSubMatch && !isShortToken) {
       score += 75;
+      hasDirectMatch = true;
     } else {
-      // Check typo / fuzzy match on term words only when token is 4+ chars and length is close
-      let foundFuzzy = false;
-      if (tok.length >= 4) {
-        const maxDist = tok.length <= 6 ? 1 : 2;
-        for (let wIdx = 0; wIdx < termWords.length; wIdx++) {
-          const w = termWords[wIdx];
-          if (w.length >= 4 && Math.abs(tok.length - w.length) <= maxDist) {
+      // Check definition / enquiry & source fullText before fuzzy fallback so direct text beats typos
+      let matchedDirect = false;
+      if (defOrEnquiry.includes(tok)) {
+        if (wordBoundaryRegex.test(defOrEnquiry)) {
+          score += 45;
+          matchedDirect = true;
+          hasDirectMatch = true;
+        } else if (!isShortToken) {
+          score += 25;
+          matchedDirect = true;
+          hasDirectMatch = true;
+        }
+      } else if (fullText && fullText.includes(tok) && wordBoundaryRegex.test(fullText)) {
+        score += 20;
+        matchedDirect = true;
+        hasDirectMatch = true;
+      }
+
+      if (!matchedDirect) {
+        // Guarded typo / fuzzy match on term words (5+ chars, matching first letter or first-2 transposition)
+        let foundFuzzy = false;
+        if (tok.length >= 5) {
+          const maxDist = tok.length <= 7 ? 1 : 2;
+          for (let wIdx = 0; wIdx < termWords.length; wIdx++) {
+            const w = termWords[wIdx];
+            if (w.length < 5 || Math.abs(tok.length - w.length) > maxDist) continue;
+            const sameStart =
+              tok[0] === w[0] || (tok[0] === w[1] && tok[1] === w[0]);
+            if (!sameStart) continue;
+
             const dist = damerauLevenshtein(tok, w);
             if (dist <= maxDist) {
-              score += dist === 1 ? 110 : 70;
+              score += dist === 1 ? 110 : 65;
+              if (dist > worstFuzzyDist) worstFuzzyDist = dist;
               foundFuzzy = true;
               break;
             }
           }
         }
-      }
-      if (!foundFuzzy) {
-        // Fall back to definition match
-        if (defOrEnquiry.includes(tok)) {
-          score += wordBoundaryRegex.test(defOrEnquiry) ? 45 : 25;
-        } else {
+        if (!foundFuzzy) {
           allTokensMatched = false;
         }
       }
@@ -795,6 +922,7 @@ function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, a
       const syn = matchedAliasSynonyms[sIdx];
       if (termOrTitle.includes(syn) || defOrEnquiry.includes(syn)) {
         score += 75;
+        hasDirectMatch = true;
         break;
       }
     }
@@ -808,7 +936,7 @@ function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, a
     else if (item.type === 'source') score += 20;
     else if (item.type === 'exam') score += 18;
     else if (item.type === 'timeline') score += 15;
-    else if (item.type === 'resource') score += 12;
+    else if (item.type === 'resource') score += item.pillarType === 'WORKSHEET' ? 16 : 12;
 
     // Active Unit priority boost
     if (activeUnit && item.unitId === activeUnit) {
@@ -816,7 +944,7 @@ function scoreSearchItem(item, q, qTokens, tokenRegexes, matchedAliasSynonyms, a
     }
   }
 
-  return score;
+  return { score, hasDirectMatch, worstFuzzyDist };
 }
 
 /**
@@ -842,15 +970,32 @@ function searchCurriculumWithCounts(
   };
   if (!query || !query.trim()) return { results: [], counts: emptyCounts };
 
-  const q = query.toLowerCase().trim();
-  const qTokens = q.split(/\s+/).filter(Boolean);
+  const q = normalizeSearchText(query).trim();
+  const rawTokens = q.split(/\s+/).filter(Boolean);
+  const contentTokens = rawTokens.filter((tok) => !SEARCH_STOPWORDS.has(tok));
+  const qTokens = contentTokens.length > 0 ? contentTokens : rawTokens;
   const tokenRegexes = qTokens.map((tok) => new RegExp('\\b' + escapeRegex(tok) + '\\b', 'i'));
   const activeUnit = getActiveUnitId();
 
-  // Pre-compute matching aliases ONCE per query instead of per item
+  // Pre-compute matching aliases ONCE per query instead of per item (including 1-edit typo match for 5+ char tokens)
   const matchedAliasSynonyms = [];
   for (const [aliasKey, synonyms] of Object.entries(HISTORICAL_ALIASES)) {
-    if (q.includes(aliasKey) || qTokens.includes(aliasKey)) {
+    let aliasHit = q.includes(aliasKey) || rawTokens.includes(aliasKey);
+    if (!aliasHit && !aliasKey.includes(' ') && aliasKey.length >= 5) {
+      for (let tIdx = 0; tIdx < rawTokens.length; tIdx++) {
+        const tok = rawTokens[tIdx];
+        if (tok.length >= 5 && Math.abs(tok.length - aliasKey.length) <= 1) {
+          const sameStart =
+            tok[0] === aliasKey[0] || (tok[0] === aliasKey[1] && tok[1] === aliasKey[0]);
+          if (sameStart && damerauLevenshtein(tok, aliasKey) === 1) {
+            aliasHit = true;
+            break;
+          }
+        }
+      }
+    }
+    if (aliasHit) {
+      matchedAliasSynonyms.push(aliasKey);
       for (const syn of synonyms) matchedAliasSynonyms.push(syn);
     }
   }
@@ -883,7 +1028,8 @@ function searchCurriculumWithCounts(
   const isKs2PortalActive =
     isLocked && (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
 
-  const scored = [];
+  const directScored = [];
+  const fuzzyScored = [];
 
   for (let i = 0; i < index.length; i++) {
     const item = index[i];
@@ -910,7 +1056,7 @@ function searchCurriculumWithCounts(
       if (item.stageBadge !== stageFilter) continue;
     }
 
-    const score = scoreSearchItem(
+    const { score, hasDirectMatch, worstFuzzyDist } = scoreSearchItem(
       item,
       q,
       qTokens,
@@ -919,7 +1065,22 @@ function searchCurriculumWithCounts(
       activeUnit,
     );
     if (score > 0) {
-      scored.push({ item, score });
+      if (hasDirectMatch) {
+        directScored.push({ item, score });
+      } else {
+        fuzzyScored.push({ item, score, worstFuzzyDist });
+      }
+    }
+  }
+
+  // Only include fuzzy-only matches when direct matches are absent (or dist=1 when very sparse)
+  let scored = directScored;
+  if (directScored.length === 0) {
+    scored = fuzzyScored;
+  } else if (directScored.length < 3 && fuzzyScored.length > 0) {
+    const closeFuzzy = fuzzyScored.filter((f) => f.worstFuzzyDist === 1);
+    if (closeFuzzy.length > 0) {
+      scored = directScored.concat(closeFuzzy);
     }
   }
 
@@ -972,19 +1133,21 @@ function highlightMatch(text, query) {
   if (!text) return '';
   if (!query || !query.trim()) return escapeHtml(text);
 
-  const tokens = query
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean)
-    .map((t) => escapeRegex(t));
-  if (tokens.length === 0) return escapeHtml(text);
+  const rawTokens = query.trim().split(/\s+/).filter(Boolean);
+  const contentTokens = rawTokens.filter((t) => !SEARCH_STOPWORDS.has(t.toLowerCase()));
+  const activeTokens = contentTokens.length > 0 ? contentTokens : rawTokens;
+  const escapedTokens = activeTokens.map((t) => escapeRegex(t));
+  if (escapedTokens.length === 0) return escapeHtml(text);
 
-  const pattern = new RegExp(`(${tokens.join('|')})`, 'gi');
+  const tokenPatterns = escapedTokens.map((t, idx) =>
+    activeTokens[idx].length <= 2 ? `\\b${t}\\b` : t,
+  );
+  const pattern = new RegExp(`(${tokenPatterns.join('|')})`, 'gi');
   const parts = text.split(pattern);
 
   return parts
-    .map((part) => {
-      if (tokens.some((t) => new RegExp(`^${t}$`, 'i').test(part))) {
+    .map((part, idx) => {
+      if (idx % 2 === 1) {
         return `<mark class="search-match-highlight">${escapeHtml(part)}</mark>`;
       }
       return escapeHtml(part);
@@ -1008,7 +1171,7 @@ function ensureModalDOM() {
   if (document.getElementById('keyword-search-modal')) return;
 
   const modalHtml = `
-    <div id="keyword-search-modal" class="search-modal-backdrop" style="display: none;" role="dialog" aria-modal="true" aria-label="Search curriculum">
+    <dialog id="keyword-search-modal" class="search-modal-backdrop" closedby="any" aria-label="Search curriculum">
       <div class="search-modal-window">
         <!-- Search Header -->
         <div class="search-modal-header">
@@ -1020,6 +1183,7 @@ function ensureModalDOM() {
             placeholder="Search people, key terms, lessons, or dates..." 
             autocomplete="off" 
             spellcheck="false"
+            autofocus
             aria-label="Search curriculum keywords, historical figures and lessons"
           />
           <span id="keyword-search-status" class="search-modal-status" style="display: none;" aria-live="polite">
@@ -1087,25 +1251,47 @@ function ensureModalDOM() {
           <span class="search-footer-brand">The History Revision Hub</span>
         </div>
       </div>
-    </div>
+    </dialog>
   `;
 
   document.body.insertAdjacentHTML('beforeend', modalHtml);
 
   // Bind modal-level events
   const modal = document.getElementById('keyword-search-modal');
+  const modalWindow = modal.querySelector('.search-modal-window');
   const input = document.getElementById('keyword-search-input');
   const clearBtn = document.getElementById('keyword-search-clear-btn');
   const closeBtn = document.getElementById('keyword-search-close-btn');
   const stageSelect = document.getElementById('keyword-search-stage-select');
   const resultsContainer = document.getElementById('keyword-search-results');
 
-  // Backdrop click to close
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) {
-      closeKeywordSearch();
+  // Cleanup debounce timer whenever dialog closes (Esc, mobile Back gesture, closedby="any", or close())
+  modal.addEventListener('close', () => {
+    if (searchDebounceTimer) {
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = null;
     }
+    document.body.classList.remove('search-modal-open');
   });
+
+  // Safari fallback for closedby="any" light-dismiss: require both pointerdown & pointerup outside modal window
+  if (typeof HTMLDialogElement !== 'undefined' && !('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutsideWindow = (e) => {
+      if (!modalWindow) return e.target === modal;
+      const r = modalWindow.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    modal.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutsideWindow(e);
+    });
+    modal.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutsideWindow(e)) {
+        closeKeywordSearch();
+      }
+      pressedOutside = false;
+    });
+  }
 
   // Close button
   closeBtn.addEventListener('click', () => closeKeywordSearch());
@@ -1159,12 +1345,9 @@ function ensureModalDOM() {
     }, 120);
   });
 
-  // Keyboard navigation within modal
+  // Keyboard navigation within modal (Escape handled natively by <dialog> with focus return)
   input.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      closeKeywordSearch();
-    } else if (e.key === 'ArrowDown') {
+    if (e.key === 'ArrowDown') {
       e.preventDefault();
       moveSelection(1);
     } else if (e.key === 'ArrowUp') {
@@ -1424,7 +1607,12 @@ function renderResultItemHTML(item, globalIndex, query) {
     iconHtml = '<i class="fa-solid fa-bullseye"></i>';
   } else if (isResource) {
     typeClass = 'is-resource';
-    typeLabel = item.resourceKind === 'infographic' ? 'Quick Story' : 'PDF';
+    typeLabel =
+      item.resourceKind === 'infographic'
+        ? 'Quick Story'
+        : item.pillarType === 'WORKSHEET'
+          ? 'Worksheet'
+          : 'PDF';
     iconHtml =
       item.resourceKind === 'infographic'
         ? '<i class="fa-solid fa-image"></i>'
@@ -1808,8 +1996,11 @@ export function openKeywordSearch(initialQuery = '') {
     }
   }
 
-  modal.style.display = 'flex';
-  document.body.classList.add('search-modal-open');
+  if (typeof modal.showModal === 'function') {
+    if (!modal.open) modal.showModal();
+  } else {
+    modal.setAttribute('open', '');
+  }
 
   if (initialQuery) {
     input.value = initialQuery;
@@ -1838,7 +2029,7 @@ export function openKeywordSearch(initialQuery = '') {
           })
           .finally(() => {
             setHydrationStatus(false);
-            if (modal.style.display === 'flex') {
+            if (modal.open) {
               renderSearchResults(input.value);
             }
           });
@@ -1851,7 +2042,7 @@ export function openKeywordSearch(initialQuery = '') {
           })
           .finally(() => {
             setHydrationStatus(false);
-            if (modal.style.display === 'flex') {
+            if (modal.open) {
               renderSearchResults(input.value);
             }
           });
@@ -1865,7 +2056,7 @@ export function openKeywordSearch(initialQuery = '') {
         })
         .finally(() => {
           setHydrationStatus(false);
-          if (modal.style.display === 'flex') {
+          if (modal.open) {
             renderSearchResults(input.value);
           }
         });
@@ -1892,7 +2083,11 @@ export function closeKeywordSearch() {
   }
   const modal = document.getElementById('keyword-search-modal');
   if (modal) {
-    modal.style.display = 'none';
+    if (typeof modal.close === 'function') {
+      if (modal.open) modal.close();
+    } else {
+      modal.removeAttribute('open');
+    }
   }
   document.body.classList.remove('search-modal-open');
 }
@@ -1927,7 +2122,7 @@ export function initKeywordSearch(db = null, { deferIndex = false } = {}) {
       if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
         e.preventDefault();
         const modal = document.getElementById('keyword-search-modal');
-        if (modal && modal.style.display === 'flex') {
+        if (modal && modal.open) {
           closeKeywordSearch();
         } else {
           openKeywordSearch();

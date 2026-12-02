@@ -1231,12 +1231,67 @@ export function handleBrandClick() {
 }
 window.handleBrandClick = handleBrandClick;
 
+function routeFocusToMainContent() {
+  if (typeof document === 'undefined') return;
+  const active = document.activeElement;
+  if (
+    active &&
+    (active.closest?.('dialog[open]') || ['INPUT', 'TEXTAREA', 'SELECT'].includes(active.tagName))
+  ) {
+    return;
+  }
+  const mainEl = document.getElementById('main-content');
+  if (mainEl && typeof mainEl.focus === 'function') {
+    try {
+      mainEl.focus({ preventScroll: true });
+    } catch (_) {}
+  }
+}
+
 export async function switchView(viewName, param = null, skipHistory = false, options = {}) {
   // Gracefully handle calls passing options object as 3rd parameter
   if (typeof skipHistory === 'object' && skipHistory !== null) {
     options = skipHistory;
     skipHistory = false;
   }
+
+  const curtain = typeof document !== 'undefined' ? document.getElementById('page-curtain') : null;
+  const isInitialCurtainUp = Boolean(curtain && !curtain.classList.contains('hidden'));
+  const prefersReducedMotion =
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canUseViewTransition =
+    typeof document !== 'undefined' &&
+    typeof document.startViewTransition === 'function' &&
+    !isInitialCurtainUp &&
+    !prefersReducedMotion &&
+    !(options && options.skipTransition);
+
+  if (!canUseViewTransition) {
+    await executeSwitchView(viewName, param, skipHistory, options);
+    if (!(options && options.skipFocusRoute) && !isInitialCurtainUp) {
+      routeFocusToMainContent();
+    }
+    return;
+  }
+
+  const transition = document.startViewTransition(async () => {
+    await executeSwitchView(viewName, param, skipHistory, options);
+  });
+
+  try {
+    await transition.updateCallbackDone;
+  } catch (_) {}
+
+  if (!(options && options.skipFocusRoute)) {
+    transition.finished.finally(() => {
+      routeFocusToMainContent();
+    });
+  }
+}
+
+async function executeSwitchView(viewName, param = null, skipHistory = false, options = {}) {
 
   // Comprehensive view alias normalization for QR codes, links, and direct URLs
   let rawView = (viewName || '').toLowerCase().trim();

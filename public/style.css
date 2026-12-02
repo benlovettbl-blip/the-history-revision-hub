@@ -2196,6 +2196,11 @@ body.sen-mode .narrative-block span[style*="font-family: 'Playfair Display'"] {
   pointer-events: none;
 }
 
+.modal-overlay[style*="opacity: 0"],
+.modal-overlay[style*="opacity:0"] {
+  pointer-events: none !important;
+}
+
 .curtain-logo {
   font-size: 4rem;
   color: var(--primary);
@@ -2574,6 +2579,22 @@ img::after {
     white-space: nowrap !important;
   }
 
+  dialog.search-modal-backdrop::backdrop {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  dialog.search-modal-backdrop {
+    margin: 16px auto auto auto !important;
+    width: calc(100vw - 20px) !important;
+    padding: 0 !important;
+  }
+
+  .search-modal-input,
+  .search-scope-select {
+    font-size: 16px !important;
+  }
+
   .search-modal-filters {
     overflow-x: auto !important;
     -webkit-overflow-scrolling: touch !important;
@@ -2584,26 +2605,18 @@ img::after {
     display: none !important;
   }
 
-  .search-modal-stage-filters {
-    -webkit-overflow-scrolling: touch !important;
-  }
-
   .search-footer-shortcuts,
   .cme-desktop-shortcuts {
     display: none !important;
   }
 
   .overlay-popover {
-    right: 0 !important;
-    left: auto !important;
     max-width: calc(100vw - 24px) !important;
     min-width: 220px !important;
     box-sizing: border-box !important;
   }
 
   #theme-popover {
-    right: 0 !important;
-    left: auto !important;
     max-width: calc(100vw - 24px) !important;
     box-sizing: border-box !important;
   }
@@ -3766,34 +3779,28 @@ img::after {
    AMBIENT VOCABULARY LENS & GLOSSARY (SCHOLARLY EDITION STANDARD)
    ========================================================================== */
 
-/* Ambient Vocabulary Lens (Literacy Engine v2):
-   Crisp sky-slate dotted underline highlights barrier Tier-2/3 words across narrative
-   and primary sources with plain-English phonetic & audio tooltips. */
+/* Ambient Vocabulary Lens (Always Active by Default)
+   Subtle slate dotted underlines (capped at 1–2 per paragraph) highlight
+   barrier words for developing readers, with rich phonetic/audio tooltips. */
 .vocab-word,
 .vocab-lens-term {
   position: relative;
-  border-bottom: 1.5px dotted #64748b;
+  border-bottom: 1.5px dotted #94a3b8;
   cursor: pointer;
   color: inherit;
   font-weight: inherit;
-  padding: 0 2px 1px;
-  border-radius: 3px;
-  transition:
-    border-color 0.2s ease,
-    background-color 0.2s ease,
-    color 0.2s ease;
+  padding: 0 1px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
 }
 
 .vocab-word:hover,
-.vocab-word:focus-visible,
 .vocab-word.active,
 .vocab-lens-term:hover,
-.vocab-lens-term:focus-visible,
 .vocab-lens-term.active {
   border-bottom-color: #0284c7;
-  background-color: rgba(224, 242, 254, 0.6);
+  background-color: rgba(224, 242, 254, 0.55);
   color: #0369a1;
-  outline: none;
 }
 
 /* In print, preserve 100% clean typography */
@@ -4080,15 +4087,18 @@ img::after {
     0 12px 30px rgba(0, 0, 0, 0.35),
     0 0 0 1px rgba(255, 255, 255, 0.1);
   pointer-events: none;
+  visibility: hidden;
   opacity: 0;
   transform: translateY(8px) scale(0.96);
   transition:
     opacity 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
-    transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    visibility 0.2s ease;
 }
 
 #global-glossary-popover.visible {
   pointer-events: auto;
+  visibility: visible;
   opacity: 1;
   transform: translateY(0) scale(1);
 }
@@ -10358,85 +10368,69 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
    Search Modal Window & Backdrop
    ========================================================================== */
 
-body.search-modal-open {
-  overflow: hidden;
-}
-
-.search-modal-backdrop {
+dialog.search-modal-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 999999;
-  background: rgba(15, 23, 42, 0.65);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding: 60px 16px 20px 16px;
-  animation: searchFadeIn 0.18s ease-out;
+  width: min(700px, calc(100vw - 32px));
+  max-width: 700px;
+  max-height: 82vh;
+  margin: 56px auto auto auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: visible;
 }
 
-@keyframes searchFadeIn {
-  from {
-    opacity: 0;
-  }
+dialog.search-modal-backdrop[open] {
+  display: block;
+}
 
-  to {
-    opacity: 1;
-  }
+dialog.search-modal-backdrop::backdrop {
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
 }
 
 .search-modal-window {
   width: 100%;
-  max-width: 760px;
+  max-width: 700px;
   background: var(--bg-card, #ffffff);
   border: 1.5px solid var(--border-glass, #e2e8f0);
   border-radius: 16px;
   box-shadow:
-    0 20px 45px -10px rgba(0, 0, 0, 0.35),
+    0 20px 45px -10px rgba(0, 0, 0, 0.32),
     0 0 0 1px rgba(255, 255, 255, 0.1);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  max-height: 80vh;
-  animation: searchSlideDown 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-@keyframes searchSlideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-16px) scale(0.98);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+  max-height: 82vh;
 }
 
 /* Modal Search Header */
 .search-modal-header {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 14px 18px;
-  border-bottom: 1.5px solid var(--border-glass, #e2e8f0);
+  gap: 10px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border-glass, #e2e8f0);
   background: var(--bg-card, #ffffff);
 }
 
 .search-modal-icon {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   color: var(--primary, #2563eb);
-  opacity: 0.9;
+  opacity: 0.85;
+  flex-shrink: 0;
 }
 
 .search-modal-input {
   flex: 1;
+  min-width: 0;
   border: none;
   outline: none;
   background: transparent;
   font-family: inherit;
-  font-size: 1.12rem;
+  font-size: 1.05rem;
   font-weight: 500;
   color: var(--text-main, #0f172a);
 }
@@ -10444,6 +10438,20 @@ body.search-modal-open {
 .search-modal-input::placeholder {
   color: var(--text-muted, #94a3b8);
   font-weight: 400;
+}
+
+.search-modal-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--primary, #2563eb);
+  background: rgba(37, 99, 235, 0.08);
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .search-modal-clear-btn {
@@ -10459,6 +10467,7 @@ body.search-modal-open {
   justify-content: center;
   font-size: 0.9rem;
   transition: all 0.15s;
+  flex-shrink: 0;
 }
 
 .search-modal-clear-btn:hover {
@@ -10471,11 +10480,12 @@ body.search-modal-open {
   border: none;
   cursor: pointer;
   padding: 0;
+  flex-shrink: 0;
 }
 
 .search-modal-close-btn kbd {
   font-family: inherit;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   background: var(--bg-app, #f1f5f9);
   border: 1px solid var(--border-glass, #cbd5e1);
@@ -10485,31 +10495,47 @@ body.search-modal-open {
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 
-/* Modal Filters Bar */
+/* Unified Single Filter & Scope Toolbar */
+.search-modal-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--bg-app, #f8fafc);
+  border-bottom: 1px solid var(--border-glass, #e2e8f0);
+}
+
 .search-modal-filters {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  background: var(--bg-app, #f8fafc);
-  border-bottom: 1px solid var(--border-glass, #e2e8f0);
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
   overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.search-modal-filters::-webkit-scrollbar {
+  display: none;
 }
 
 .search-filter-chip {
   background: transparent;
   border: 1px solid transparent;
   color: var(--text-muted, #64748b);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  padding: 4px 12px;
-  border-radius: 20px;
+  padding: 4px 10px;
+  border-radius: 999px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  transition: all 0.15s ease;
+  gap: 5px;
+  transition: background 0.12s ease, color 0.12s ease;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .search-filter-chip:hover {
@@ -10520,26 +10546,54 @@ body.search-modal-open {
 .search-filter-chip.active {
   background: var(--primary, #1e3a8a);
   color: #ffffff;
-  box-shadow: 0 2px 6px rgba(30, 58, 138, 0.2);
 }
 
 .search-filter-count {
-  font-size: 0.7rem;
-  opacity: 0.75;
+  font-size: 0.68rem;
+  font-weight: 700;
+  opacity: 0.78;
+}
+
+.search-filter-count:empty {
+  display: none;
+}
+
+.search-scope-wrap {
+  flex-shrink: 0;
+  padding-left: 8px;
+  border-left: 1px solid var(--border-glass, #e2e8f0);
+}
+
+.search-scope-select {
+  appearance: auto;
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-glass, #cbd5e1);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-main, #334155);
+  cursor: pointer;
+  outline: none;
+}
+
+.search-scope-select:focus {
+  border-color: var(--primary, #2563eb);
 }
 
 /* Results Container */
 .search-modal-results {
   flex: 1;
   overflow-y: auto;
-  padding: 12px 16px;
-  min-height: 240px;
-  max-height: 480px;
+  padding: 10px 14px;
+  min-height: 220px;
+  max-height: 520px;
 }
 
 /* Results Grouping */
 .search-results-group {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
 
 .search-results-group:last-child {
@@ -10550,59 +10604,66 @@ body.search-modal-open {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   color: var(--text-muted, #64748b);
-  padding: 6px 8px 8px 8px;
+  padding: 2px 6px 6px 6px;
 }
 
-.search-group-count {
-  font-weight: 600;
-  opacity: 0.8;
+.search-group-scope {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #047857;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .search-group-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
-/* Result Item Card */
+/* Result Item Card (Clean 2-Line Layout) */
 .search-result-item {
   display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 12px 14px;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 12px;
   border-radius: 10px;
   border: 1px solid transparent;
   background: var(--bg-card, #ffffff);
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: background 0.12s ease, border-color 0.12s ease;
 }
 
 .search-result-item:hover,
 .search-result-item.selected {
   background: rgba(37, 99, 235, 0.06);
   border-color: rgba(37, 99, 235, 0.25);
-  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08);
 }
 
 .search-result-item.selected {
   outline: 2px solid var(--primary, #2563eb);
+  outline-offset: -1px;
 }
 
 .search-result-icon {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   flex-shrink: 0;
-  margin-top: 2px;
+}
+
+.search-result-item.is-lesson .search-result-icon {
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
 .search-result-item.is-vocab .search-result-icon {
@@ -10615,31 +10676,33 @@ body.search-modal-open {
   color: #7c3aed;
 }
 
+.search-result-item.is-source .search-result-icon {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
 .search-result-item.is-timeline .search-result-icon {
   background: #ecfdf5;
   color: #059669;
 }
 
+.search-result-item.is-exam .search-result-icon {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.search-result-item.is-resource .search-result-icon {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
 .search-result-avatar {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   object-fit: cover;
   flex-shrink: 0;
-  margin-top: 1px;
-  border: 1.5px solid rgba(124, 58, 237, 0.3);
-}
-
-.search-result-subtitle {
-  font-size: 0.76rem;
-  color: #7c3aed;
-  font-weight: 600;
-  margin-bottom: 2px;
-}
-
-.search-result-item.is-lesson .search-result-icon {
-  background: #eff6ff;
-  color: #1d4ed8;
+  border: 1px solid rgba(124, 58, 237, 0.25);
 }
 
 .search-result-body {
@@ -10647,120 +10710,169 @@ body.search-modal-open {
   min-width: 0;
 }
 
-.search-result-header {
+.search-result-top {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 4px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
 }
 
 .search-result-title {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--text-main, #0f172a);
-}
-
-.search-result-badges {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-.search-stage-pill {
-  font-size: 0.65rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  padding: 2px 7px;
-  border-radius: 10px;
-}
-
-.search-stage-pill.year7 {
-  background: #eff6ff;
-  color: #1d4ed8;
-  border: 1px solid #bfdbfe;
-}
-
-.search-stage-pill.year8 {
-  background: #f0fdf4;
-  color: #15803d;
-  border: 1px solid #bbf7d0;
-}
-
-.search-stage-pill.year9 {
-  background: #faf5ff;
-  color: #7e22ce;
-  border: 1px solid #e9d5ff;
-}
-
-.search-stage-pill.gcse {
-  background: #fef3c7;
-  color: #92400e;
-  border: 1px solid #fde68a;
-}
-
-.search-stage-pill.fieldwork {
-  background: #ede9fe;
-  color: #5b21b6;
-  border: 1px solid #ddd6fe;
-}
-
-.search-stage-pill.curriculum {
-  background: #f1f5f9;
-  color: #475569;
-  border: 1px solid #cbd5e1;
-}
-
-.search-unit-pill {
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--text-muted, #64748b);
-  max-width: 200px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0;
 }
 
-.search-lesson-pill {
-  font-size: 0.7rem;
-  color: var(--text-muted, #94a3b8);
-  font-weight: 500;
+.search-type-tag {
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1px 6px;
+  border-radius: 5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.search-type-tag.is-lesson {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.search-type-tag.is-vocab {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.search-type-tag.is-figure {
+  background: #f3e8ff;
+  color: #6d28d9;
+}
+
+.search-type-tag.is-source {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.search-type-tag.is-timeline {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.search-type-tag.is-exam {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.search-type-tag.is-resource {
+  background: #e0f2fe;
+  color: #0369a1;
 }
 
 .search-result-snippet {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--text-muted, #475569);
-  line-height: 1.4;
+  line-height: 1.35;
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 1;
   -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 3px;
+}
+
+.search-result-meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  color: var(--text-muted, #64748b);
+  white-space: nowrap;
   overflow: hidden;
 }
 
-.search-result-action {
-  align-self: center;
+.search-meta-current {
+  font-weight: 700;
+  color: #047857;
+  background: #ecfdf5;
+  padding: 0 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.search-meta-stage {
+  font-weight: 700;
+  color: var(--text-muted, #64748b);
+  flex-shrink: 0;
+}
+
+.search-meta-unit {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.search-meta-lesson {
+  flex-shrink: 0;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.search-meta-sep {
+  opacity: 0.45;
+  flex-shrink: 0;
+}
+
+.search-result-actions {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--primary, #2563eb);
-  padding: 6px 10px;
-  border-radius: 6px;
-  background: rgba(37, 99, 235, 0.08);
-  opacity: 0;
-  transform: translateX(-4px);
-  transition: all 0.15s ease;
-  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.search-result-item:hover .search-result-action,
-.search-result-item.selected .search-result-action {
+.search-result-chevron {
+  font-size: 0.75rem;
+  color: var(--primary, #2563eb);
+  opacity: 0.25;
+  transition: opacity 0.12s ease, transform 0.12s ease;
+}
+
+.search-result-item:hover .search-result-chevron,
+.search-result-item.selected .search-result-chevron {
   opacity: 1;
-  transform: translateX(0);
+  transform: translateX(2px);
+}
+
+.search-preview-prov {
+  font-size: 0.74rem;
+  color: #64748b;
+  margin-top: 3px;
+}
+
+.search-preview-quote {
+  margin-top: 6px;
+  font-style: italic;
+  border-left: 2px solid #fdba74;
+  padding-left: 8px;
+}
+
+.search-expand-all-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid #3b82f6;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 /* Match Highlight */
@@ -10794,23 +10906,23 @@ body.search-modal-open {
 }
 
 .search-quick-tags-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 18px;
+  margin-bottom: 8px;
 }
 
 .search-quick-tag {
   background: var(--bg-app, #f8fafc);
   border: 1px solid var(--border-glass, #e2e8f0);
-  border-radius: 8px;
-  padding: 8px 12px;
+  border-radius: 999px;
+  padding: 6px 12px;
   cursor: pointer;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   text-align: left;
-  transition: all 0.15s ease;
+  transition: all 0.14s ease;
 }
 
 .search-quick-tag:hover {
@@ -11090,23 +11202,25 @@ body.search-modal-open {
 /* In-Search Quick Preview Drawer */
 .search-preview-btn {
   background: transparent;
-  border: 1px solid var(--border-glass, #cbd5e1);
-  border-radius: 6px;
-  font-size: 0.72rem;
-  font-weight: 600;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 0.78rem;
   color: var(--text-muted, #64748b);
-  padding: 4px 8px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: all 0.15s ease;
+  justify-content: center;
+  transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
 }
 
-.search-preview-btn:hover {
+.search-preview-btn:hover,
+.search-preview-btn.active {
   background: var(--bg-app, #f1f5f9);
   color: var(--primary, #2563eb);
-  border-color: var(--primary, #2563eb);
+  border-color: var(--border-glass, #cbd5e1);
 }
 
 .search-result-preview-drawer {
@@ -16130,39 +16244,6 @@ body.lesson-full-width .btn-fullwidth-staff-toggle:not(.staff-hidden) {
   pointer-events: auto;
 }
 
-.btn-banner-inspect {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: rgba(15, 23, 42, 0.78);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  border: 1px solid rgba(251, 191, 36, 0.45);
-  color: #f8fafc;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1.2;
-  cursor: zoom-in;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-  transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
-  white-space: nowrap;
-}
-
-.btn-banner-inspect i {
-  color: #fbbf24;
-  font-size: 0.74rem;
-}
-
-.btn-banner-inspect:hover {
-  background: rgba(15, 23, 42, 0.94);
-  border-color: #fde047;
-  transform: translateY(-1px);
-}
-
 .lesson-banner-tooltip {
   position: absolute;
   bottom: calc(100% + 8px);
@@ -16196,9 +16277,8 @@ body.lesson-full-width .btn-fullwidth-staff-toggle:not(.staff-hidden) {
 }
 
 @media (hover: hover) {
-  .btn-banner-inspect:hover ~ .lesson-banner-tooltip,
   .lesson-hero:hover:not(:has(.lesson-hero-cameo:hover)):not(:has(.spec-anchor-btn:hover)):not(:has(.btn-banner-gallery:hover)) .lesson-banner-tooltip,
-  .hero-container:hover:not(:has(.hero-curricular-launchpad:hover)):not(:has(button:not(.btn-banner-inspect):hover)):not(:has(a:hover)) .hero-unit-tooltip {
+  .hero-container:hover:not(:has(.hero-curricular-launchpad:hover)):not(:has(button:hover)):not(:has(a:hover)) .hero-unit-tooltip {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -16217,11 +16297,523 @@ body.lesson-full-width .btn-fullwidth-staff-toggle:not(.staff-hidden) {
     bottom: 8px;
     left: 12px;
   }
-  .btn-banner-inspect {
-    padding: 3px 8px;
-    font-size: 0.68rem;
-  }
   .lesson-banner-tooltip {
     display: none !important;
+  }
+}
+
+/* =========================================================================
+   KS2 Child-Friendly UI, Click-Only Popups & Calm Reading Mode
+   ========================================================================= */
+body.ks2-mode-active .lesson-banner-tooltip,
+body.ks2-mode-active .lesson-hero-cameo[data-cameo-clue]::after {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+#keyword-search-modal.ks2-safeguard-search [data-filter="exam"],
+#keyword-search-modal.ks2-safeguard-search [data-stage="Key Stage 3"],
+#keyword-search-modal.ks2-safeguard-search [data-stage="GCSE"] {
+  display: none !important;
+}
+
+.launchpad-calm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.launchpad-calm-btn i {
+  color: #0d9488;
+}
+
+.launchpad-calm-btn:hover {
+  border-color: #0d9488;
+  background: #f0fdfa;
+  color: #0f766e;
+}
+
+.launchpad-calm-btn.is-active {
+  background: #ccfbf1 !important;
+  border-color: #0d9488 !important;
+  color: #115e59 !important;
+  box-shadow: 0 1px 4px rgba(13, 148, 136, 0.22);
+}
+
+body.hh-calm-reading-mode .key-individual-inline-link {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-weight: 700 !important;
+}
+
+body.hh-calm-reading-mode .key-individual-inline-link i {
+  display: none !important;
+}
+
+body.hh-calm-reading-mode .vocab-word,
+body.hh-calm-reading-mode .vocab-lens-term {
+  border-bottom-color: transparent !important;
+  text-decoration: none !important;
+  background: transparent !important;
+}
+
+body.ks2-mode-active .narrative-plate-caption .plate-caption-credit {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.68rem;
+  color: #64748b;
+  opacity: 0.82;
+}
+
+.ks2-museum-credit-toggle {
+  display: inline-block;
+  margin-left: 6px;
+  vertical-align: baseline;
+  font-size: 0.75rem;
+}
+
+.ks2-museum-credit-toggle > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 0.72rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ks2-museum-credit-toggle > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ks2-museum-credit-toggle[open] > span {
+  display: block;
+  margin-top: 4px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 0.74rem;
+}
+
+.ult-ks2-extra-clues {
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  padding: 7px 11px;
+}
+
+.ult-ks2-extra-clues > summary {
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 0.84rem;
+  color: #1e40af;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ult-ks2-extra-clues > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* =========================================================================
+   Modern Web Performance: Below-the-Fold CSS Containment (content-visibility)
+   Strictly scoped to off-screen sections so above-the-fold LCP is untouched.
+   ========================================================================= */
+.module-card:nth-child(n + 9) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 260px;
+}
+
+.standard-narrative-container:nth-of-type(n + 2) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+details.cme-source-drawer:not([open]) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 56px;
+}
+
+@media print {
+  .module-card:nth-child(n + 9),
+  .standard-narrative-container:nth-of-type(n + 2),
+  details.cme-source-drawer:not([open]) {
+    content-visibility: visible !important;
+    contain-intrinsic-size: none !important;
+  }
+}
+
+/* =========================================================================
+   Modern Web UI: Native Scroll Containment, Popover API, Top-Layer
+   Animations (@starting-style), and Smooth <details> Drawers
+   ========================================================================= */
+
+/* 1. Native modal scroll containment (prevents background scroll chaining without mutating body overflow) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.modal-overlay {
+  overscroll-behavior: contain;
+}
+
+/* 2. Header Native Popovers (#overlay-popover & #theme-popover) */
+.header-native-popover[popover] {
+  background: var(--bg-card, #ffffff);
+  border: 1.5px solid var(--border-glass, #e2e8f0);
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  min-width: 225px;
+  color: var(--text-primary, #1e293b);
+  max-width: calc(100vw - 24px);
+  box-sizing: border-box;
+  margin: 0;
+}
+
+#theme-popover.header-native-popover[popover] {
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  min-width: 170px;
+}
+
+@supports (position-area: block-end) {
+  .header-native-popover[popover] {
+    inset: auto;
+    margin: 8px 0 0 0;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-inline, flip-block, flip-block flip-inline;
+  }
+}
+
+@supports not (position-area: block-end) {
+  .header-native-popover[popover] {
+    position: fixed;
+    inset: 58px 12px auto auto;
+    margin: 0;
+  }
+}
+
+@supports not selector(:popover-open) {
+  .header-native-popover[popover] {
+    position: absolute;
+    inset: calc(100% + 8px) 0 auto auto;
+    z-index: 99999;
+  }
+}
+
+/* 3. Top-Layer Entry & Exit Animations (@starting-style + allow-discrete) */
+dialog.search-modal-backdrop,
+.header-native-popover[popover] {
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.18s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.search-modal-backdrop,
+  .header-native-popover[popover] {
+    transform: translateY(-6px) scale(0.98);
+  }
+}
+
+dialog.search-modal-backdrop[open],
+.header-native-popover[popover]:popover-open {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.search-modal-backdrop[open],
+  .header-native-popover[popover]:popover-open {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@starting-style {
+  dialog.search-modal-backdrop[open],
+  .header-native-popover[popover]:popover-open {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @starting-style {
+    dialog.search-modal-backdrop[open],
+    .header-native-popover[popover]:popover-open {
+      transform: translateY(-6px) scale(0.98);
+    }
+  }
+}
+
+dialog.search-modal-backdrop::backdrop {
+  background: rgba(15, 23, 42, 0);
+  transition-property: background-color, display, overlay;
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.search-modal-backdrop[open]::backdrop {
+  background: rgba(15, 23, 42, 0.58);
+}
+
+@starting-style {
+  dialog.search-modal-backdrop[open]::backdrop {
+    background: rgba(15, 23, 42, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.search-modal-backdrop,
+  dialog.search-modal-backdrop::backdrop,
+  .header-native-popover[popover] {
+    transition-duration: 0.08s;
+  }
+}
+
+/* 4. Smooth <details> Drawer Height Animation (::details-content + interpolate-size) */
+details.cme-source-drawer::details-content,
+details.archival-drawer::details-content,
+details.key-individual-drawer::details-content,
+details.spotlight-drawer::details-content,
+details.proto-stage-check-drawer::details-content,
+details.ult-ks2-extra-clues::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+details.cme-source-drawer:not([open])::details-content,
+details.archival-drawer:not([open])::details-content,
+details.key-individual-drawer:not([open])::details-content,
+details.spotlight-drawer:not([open])::details-content,
+details.proto-stage-check-drawer:not([open])::details-content,
+details.ult-ks2-extra-clues:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  details.cme-source-drawer::details-content,
+  details.archival-drawer::details-content,
+  details.key-individual-drawer::details-content,
+  details.spotlight-drawer::details-content,
+  details.proto-stage-check-drawer::details-content,
+  details.ult-ks2-extra-clues::details-content {
+    transition-property: block-size, content-visibility;
+    transition-duration: 0.26s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+@media print {
+  details.cme-source-drawer::details-content,
+  details.archival-drawer::details-content,
+  details.key-individual-drawer::details-content,
+  details.spotlight-drawer::details-content,
+  details.proto-stage-check-drawer::details-content,
+  details.ult-ks2-extra-clues::details-content {
+    overflow: visible !important;
+    block-size: auto !important;
+  }
+}
+
+/* =========================================================================
+   Modern Web Typography, Reading Comfort & Accessibility
+   ========================================================================= */
+
+/* 1. Native Browser UI Color Scheme & Accent Color */
+:root {
+  color-scheme: light;
+  accent-color: var(--primary, #2563eb);
+}
+
+:root[data-theme='space'],
+body.dark-mode,
+body.hh-mobile-dark {
+  color-scheme: dark;
+  accent-color: #818cf8;
+}
+
+/* 2. Balanced Headings & Orphan-Free Narrative Prose */
+h1,
+h2,
+h3,
+.lesson-hero h2,
+.module-card h4,
+.narrative-heading {
+  text-wrap: balance;
+}
+
+.narrative-chunk p,
+.narrative-text p,
+.archival-source-body p,
+.standard-narrative-container p,
+blockquote {
+  text-wrap: pretty;
+}
+
+/* 3. Visually Hidden Utility & Skip-to-Content Link */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000001;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  outline: 3px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+#main-content:focus {
+  outline: none;
+}
+
+/* 4. Consistent High-Contrast Keyboard Focus Indicators */
+:where(a:any-link, button, summary, input, select, textarea, [role='button'], [tabindex='0']):focus-visible {
+  outline: 3px solid var(--primary, #2563eb);
+  outline-offset: 2px;
+}
+
+.app-sidebar :where(a:any-link, button, [role='button'], [tabindex='0']):focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* 5. High-Contrast Mode & Windows Forced Colors Support */
+@media (prefers-contrast: more) {
+  :root {
+    --scrollbar-thumb: #000000;
+    --scrollbar-track: #ffffff;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  :root[data-theme='space'],
+  body.dark-mode,
+  body.hh-mobile-dark {
+    --scrollbar-thumb: #ffffff;
+    --scrollbar-track: #000000;
+  }
+
+  .module-card,
+  .narrative-chunk,
+  .header-native-popover[popover],
+  details.cme-source-drawer,
+  .header-tool-btn {
+    border-width: 2px !important;
+  }
+
+  :where(a:any-link, button, summary, input, select, textarea, [role='button'], [tabindex='0']):focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(a:any-link, button, summary, input, select, textarea, [role='button'], [tabindex='0']):focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .module-card,
+  .header-native-popover[popover],
+  details.cme-source-drawer,
+  dialog.search-modal-backdrop .search-modal-window {
+    border: 1px solid CanvasText !important;
+  }
+}
+
+/* 6. Global Reduced-Motion Safety (SEND / Motion Sensitivity) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .module-card,
+  .narrative-chunk,
+  .source-card,
+  .modal-overlay,
+  .lesson-hero-cameo {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .module-card:hover,
+  .lesson-hero-cameo:hover {
+    transform: none !important;
+  }
+}
+
+/* =========================================================================
+   Modern Web Navigation: Same-Document View Transitions (#main-content)
+   ========================================================================= */
+#main-content {
+  view-transition-name: main-view-stage;
+}
+
+::view-transition-old(main-view-stage),
+::view-transition-new(main-view-stage) {
+  animation-duration: 0.18s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }

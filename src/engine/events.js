@@ -32,6 +32,59 @@ export function initEventDelegation() {
   };
   window.resetVocabSelection = resetVocabSelection;
 
+  // Intent-based unit JSON prefetching (120ms hover/focus delay, low priority, respects Data Saver)
+  const prefetchedUnits = new Set();
+  let prefetchTimer = null;
+  let prefetchTargetUnit = null;
+
+  const scheduleUnitPrefetch = (el) => {
+    if (!el || !el.closest) return;
+    if (typeof navigator !== 'undefined' && navigator.connection && navigator.connection.saveData) {
+      return;
+    }
+    const card = el.closest('[data-action="launch-subapp"][data-unit], .module-card[data-unit]');
+    if (!card) return;
+    const unitId = (card.getAttribute('data-unit') || '').trim();
+    if (!unitId || prefetchedUnits.has(unitId)) return;
+    if (prefetchTimer && prefetchTargetUnit === unitId) return;
+    if (prefetchTimer) clearTimeout(prefetchTimer);
+    prefetchTargetUnit = unitId;
+    prefetchTimer = setTimeout(() => {
+      prefetchTimer = null;
+      prefetchTargetUnit = null;
+      if (prefetchedUnits.has(unitId)) return;
+      prefetchedUnits.add(unitId);
+      import('../storage.js')
+        .then(({ ensureUnitLoaded }) => ensureUnitLoaded(unitId, { priority: 'low' }))
+        .catch(() => {
+          prefetchedUnits.delete(unitId);
+        });
+    }, 120);
+  };
+
+  document.body.addEventListener(
+    'pointerenter',
+    (e) => scheduleUnitPrefetch(e.target),
+    true,
+  );
+  document.body.addEventListener(
+    'pointerleave',
+    (e) => {
+      if (
+        prefetchTimer &&
+        e.target &&
+        e.target.closest &&
+        e.target.closest('[data-action="launch-subapp"][data-unit], .module-card[data-unit]')
+      ) {
+        clearTimeout(prefetchTimer);
+        prefetchTimer = null;
+        prefetchTargetUnit = null;
+      }
+    },
+    true,
+  );
+  document.body.addEventListener('focusin', (e) => scheduleUnitPrefetch(e.target));
+
   // Digital Cloze Challenge Handler
   document.body.addEventListener('change', (e) => {
     const select = e.target.closest('.cloze-blank-select');

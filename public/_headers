@@ -1,149 +1,155 @@
 # Edge Cache Rules (Cloudflare Pages & Netlify Compatible)
 
 /
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /index.html
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /sw.js
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /schools*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /edexcel-medicine*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /early-elizabethan-england*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-cold-war-1941-1991*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /conflict-in-the-middle-east*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /weimar-nazi-germany*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /usa-1954-1975*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-crime-punishment-c1000-present*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-anglo-saxon-norman-england-1060-1088*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-american-west-1835-1895*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-migrants-in-britain-notting-hill*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /gcse-henry-viii-and-his-ministers-1509-1540*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-germany-1890-1945*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /aqa-gcse-conflict-interwar-1918-1939*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-health-and-the-people-c1000-present*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-elizabethan-england-c1568-1603*
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /reading/*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ocr-persian-empire*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ocr-alexander-the-great*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ocr-foundations-of-rome*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ocr-cleopatra*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /medieval-england*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /tudors-stuarts-parliament*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /water-and-sanitation*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /first-british-empire*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /industrial-revolution*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /second-british-empire*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /history-of-australia*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /causes-of-world-war-1*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /first-world-war-1914-1919*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /the-holocaust-shoah*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /cold-war-1945-1991*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /post-war-britain*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-world-war-2*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-stone-age-to-iron-age*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-romans-in-britain*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-anglo-saxons-and-vikings*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-ancient-egypt*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-ancient-greece*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-early-islamic-civilisation-baghdad*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-ancient-maya-civilisation*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-crime-and-punishment*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-kingdom-of-benin*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-victorian-britain*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-local-history-detective*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
 
 /chess*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
   X-Robots-Tag: noindex, nofollow
 
 /competitions*
-  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Cache-Control: no-cache, must-revalidate, max-age=0
   X-Robots-Tag: noindex, nofollow
 
 /database.json

@@ -3,6 +3,7 @@
  */
 
 import { state } from './state.js';
+import { yieldToMain } from './engine/yield_helper.js';
 
 export function initData() {
   // Load state from local storage
@@ -271,7 +272,7 @@ export async function loadDatabaseIndex() {
   return ensureFullDatabaseLoaded();
 }
 
-export async function ensureUnitLoaded(unitId) {
+export async function ensureUnitLoaded(unitId, options = {}) {
   if (!unitId || unitId === 'all') return null;
 
   const existing = state.db && state.db[unitId];
@@ -290,11 +291,14 @@ export async function ensureUnitLoaded(unitId) {
       const isLocalDev =
         typeof window !== 'undefined' &&
         (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+      const fetchOpts = {};
+      if (isLocalDev) fetchOpts.cache = 'no-store';
+      if (options && options.priority === 'low') fetchOpts.priority = 'low';
       const raw =
         (!isLocalDev && preflight) ||
         (await fetch(
           `/data/${encodeURIComponent(unitId)}.json`,
-          isLocalDev ? { cache: 'no-store' } : undefined,
+          Object.keys(fetchOpts).length ? fetchOpts : undefined,
         ).then((r) => (r.ok ? r.json() : null)));
 
       if (raw && typeof raw === 'object') {
@@ -352,9 +356,12 @@ export async function ensureFullDatabaseLoaded() {
       const unitIds = Object.keys(state.db || {}).filter(
         (k) => state.db[k] && state.db[k]._isIndexStub,
       );
-      const BATCH_SIZE = 8;
+      const BATCH_SIZE = 6;
       for (let i = 0; i < unitIds.length; i += BATCH_SIZE) {
-        await Promise.all(unitIds.slice(i, i + BATCH_SIZE).map((id) => ensureUnitLoaded(id)));
+        await Promise.all(
+          unitIds.slice(i, i + BATCH_SIZE).map((id) => ensureUnitLoaded(id, { priority: 'low' })),
+        );
+        await yieldToMain();
       }
       isFullDbHydrated = true;
       if (typeof window !== 'undefined') {

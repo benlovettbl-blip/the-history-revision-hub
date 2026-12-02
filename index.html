@@ -247,7 +247,7 @@
         true,
       );
     </script>
-    <link rel="stylesheet" href="style.css?v=20261122a" />
+    <link rel="stylesheet" href="style.css?v=20261202c" />
 
     <!-- Leaflet CSS & JS for Interactive Maps (non-render-blocking) -->
     <link
@@ -309,6 +309,8 @@
     <!-- Coloured Reading Overlay Acetate Screen for Visual Stress / Dyslexia -->
     <div id="reading-overlay-screen" class="reading-overlay-screen" aria-hidden="true"></div>
 
+    <a href="#main-content" class="skip-link visually-hidden no-print">Skip to main content</a>
+
     <div class="app-layout">
       <!-- Sidebar Navigation -->
       <aside class="app-sidebar" id="app-sidebar">
@@ -340,7 +342,7 @@
           </button>
         </div>
 
-        <nav class="sidebar-nav">
+        <nav class="sidebar-nav" aria-label="Sidebar">
           <!-- Global Navigation Mode (Visible on Dashboard / Global Views) -->
           <div id="sidebar-global-nav" style="display: flex; flex-direction: column; gap: 4px">
             <div class="nav-item active" id="nav-dashboard">
@@ -863,7 +865,7 @@
         </header>
 
         <!-- Target container for views -->
-        <div class="content-container" id="main-content">
+        <div class="content-container" id="main-content" tabindex="-1">
           <!-- Dashboard / Quiz / Booklets render here -->
         </div>
 
