@@ -7,6 +7,7 @@ import {
   generateQuestionId,
 } from './storage.js';
 import { state } from './state.js';
+import { recordRetrievalXp } from './engine/study_xp_tracker.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
@@ -776,6 +777,15 @@ export function renderQuizZone(container, unitData) {
 
   function renderResults(score, total, fromLevels) {
     const percentage = Math.round((score / total) * 100);
+    if (total >= 3 && percentage >= 60) {
+      recordRetrievalXp({
+        mode: 'quiz',
+        accuracy: percentage,
+        score,
+        total,
+        unitId: curUnit,
+      });
+    }
     let message = '';
     let color = '';
     let icon = '';
@@ -1061,6 +1071,15 @@ export function renderQuizZone(container, unitData) {
     }
 
     function renderFlashcardResults() {
+      if (sessionQuestions.length >= 4) {
+        recordRetrievalXp({
+          mode: 'flashcards',
+          accuracy: 100,
+          score: sessionQuestions.length,
+          total: sessionQuestions.length,
+          unitId: curUnit,
+        });
+      }
       let resHtml = `
                 <div style="background: white; border-radius: 12px; padding: 40px 30px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); text-align: center;">
                     <div style="font-size: 4rem; color: #f59e0b; margin-bottom: 10px;"><i class="fa-solid fa-bolt"></i></div>

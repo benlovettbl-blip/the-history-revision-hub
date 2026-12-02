@@ -1399,6 +1399,36 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     renderEndModal();
     updateHud();
+
+    // Auto-bank eligible 60%+ Siege runs automatically if pupil is already logged in with their Callsign & PIN
+    const isStaff =
+      typeof document !== 'undefined' && Boolean(document.body?.classList.contains('staff-mode-active'));
+    if (
+      !isStaff &&
+      rewards.eligible &&
+      !hasSubmittedThisRun &&
+      pickedCallsign &&
+      /^\d{4}$/.test(String(currentPin || ''))
+    ) {
+      const autoRes = await submitSiegeScore({
+        callsign: pickedCallsign,
+        house: pickedHouse,
+        yearGroup: pickedYear,
+        claimPin: currentPin,
+        score,
+        wave: Math.max(1, wave),
+        accuracy: acc,
+        unitId: ctx.unitId,
+      });
+      if (!destroyed && autoRes.ok) {
+        hasSubmittedThisRun = true;
+        cachedBoard = autoRes.board;
+        const msg = autoRes.dailyCapped
+          ? `✅ Run logged! (You've reached today's 3-run Siege cap — try Quizzing or Rapid Blitz to stack more!)`
+          : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts & +${autoRes.grantedHousePts} House Pts to School Rankings!`;
+        renderEndModal(`${pickedCallsign}_${pickedYear}_${pickedHouse}`, msg);
+      }
+    }
   }
 
   // Canvas Input

@@ -23,7 +23,11 @@ import {
 } from '../arcade/games/siege_leaderboard.js';
 import { getScopedChessEndpoint } from './staff_auth.js';
 import { MASTER_HISTORICAL_CALLSIGNS } from '../data/historical_callsigns.js';
-import { renderCallsignSelectOptionsHTML, upsertLocalSchoolMirror } from './school_rankings.js';
+import {
+  renderCallsignSelectOptionsHTML,
+  upsertLocalSchoolMirror,
+  loadUnifiedPupilPassport,
+} from './school_rankings.js';
 
 const RELICS_STORAGE_KEY = 'hh_blitz_relics_v1';
 const LOCAL_RECALL_BOARD_KEY = 'hh_recall_leaderboard_v1';
@@ -818,6 +822,47 @@ function finalizeBlitzRunIfNeeded() {
     playBlitzTone('combo');
   }
 
+  // Auto-bank eligible 60%+ runs immediately for pupils already logged in with their Callsign & PIN (zero extra clicks!)
+  const isStaff =
+    typeof document !== 'undefined' && Boolean(document.body?.classList.contains('staff-mode-active'));
+  const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
+  if (
+    !isStaff &&
+    accuracy >= 60 &&
+    savedPassport.callsign &&
+    /^\d{4}$/.test(savedPassport.claimPin) &&
+    !blitzState.lastSubmitStatus?.ok
+  ) {
+    submitRecallBlitzScore({
+      callsign: savedPassport.callsign,
+      yearGroup: savedPassport.yearGroup,
+      house: savedPassport.house,
+      claimPin: savedPassport.claimPin,
+      score: blitzState.xpEarned,
+      accuracy,
+      maxCombo: blitzState.maxCombo,
+      relicsCount: (stats.unlockedRelics || []).length,
+      unitId: blitzState.unitId,
+    }).then((res) => {
+      if (!blitzState) return;
+      if (res.ok) {
+        blitzState.lastSubmitStatus = {
+          ok: true,
+          autoBanked: true,
+          grantedLadderPts: res.grantedLadderPts,
+          grantedHousePts: res.grantedHousePts,
+          dailyCapped: res.dailyCapped,
+        };
+        if (res.board) blitzState.cachedBoard = res.board;
+      } else {
+        blitzState.lastSubmitStatus = { ok: false, error: res.error || '' };
+      }
+      if (blitzState.cursor >= blitzState.queue.length || blitzState.tab === 'leaderboard') {
+        renderSoloBlitzIntoStage();
+      }
+    });
+  }
+
   // Refresh live leaderboard in background for instant comparison
   fetchRecallLeaderboard().then((board) => {
     if (blitzState) {
@@ -1034,11 +1079,11 @@ function renderEndSummaryHTML() {
     const st = blitzState.lastSubmitStatus;
     submitBlockHtml = `
       <div class="rfb-feedback-box correct" style="margin:12px 0;">
-        <strong>✅ Score Posted to Leaderboard!</strong>
+        <strong>✅ ${st.autoBanked ? 'Automatically Banked to School Rankings!' : 'Score Posted to Leaderboard!'}</strong>
         ${
           st.dailyCapped
-            ? 'Daily 5-run point cap reached for today — great extra practice!'
-            : `Earned <strong>+${st.grantedLadderPts} Blitz Pts</strong> &amp; <strong>+${st.grantedHousePts} House Pts</strong>!`
+            ? 'Daily point cap reached for today — great extra practice!'
+            : `Earned <strong>+${st.grantedLadderPts} Academic Blitz Pts</strong> &amp; <strong>+${st.grantedHousePts} House Pts</strong>!`
         }
       </div>
     `;

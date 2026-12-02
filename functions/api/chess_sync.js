@@ -523,6 +523,8 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: 0,
         blitzPts: 0,
         siegePts: 0,
+        quizPts: 0,
+        quizzesCompleted: 0,
         studyPts: 0,
         lessonsRead: 0,
         chessPts: 0,
@@ -536,6 +538,7 @@ export async function handleChessSyncRequest(request, env) {
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
+      quizDailyLedger: {},
       chessClaimWindowUntil: 0,
       alumniHall: [...graduatedY11, ...prevAlumni].slice(0, 20),
       updatedAt: Date.now(),
@@ -626,10 +629,11 @@ export async function handleChessSyncRequest(request, env) {
     house,
     rawPin,
     mode = '', // '' | 'new' | 'login'
-    source = 'blitz', // 'blitz' | 'siege' | 'study' | 'passport'
+    source = 'blitz', // 'blitz' | 'siege' | 'quiz' | 'study' | 'passport'
     grantedPts = 0,
     grantedHousePts = 0,
     lessonsIncrement = 0,
+    quizzesIncrement = 0,
     maxCombo = 0,
     wave = 0,
     accuracy = 0,
@@ -719,7 +723,10 @@ export async function handleChessSyncRequest(request, env) {
 
       // Academic Revision Season & Weekly Points strictly exclude Chess XP!
       const prevAcademicSeason =
-        (Number(prev.blitzPts) || 0) + (Number(prev.siegePts) || 0) + (Number(prev.studyPts) || 0);
+        (Number(prev.blitzPts) || 0) +
+        (Number(prev.siegePts) || 0) +
+        (Number(prev.quizPts) || 0) +
+        (Number(prev.studyPts) || 0);
       const nextSeason = prevAcademicSeason + grantedPts;
       const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedPts;
       const { initials: _dropOldInit, ...prevClean } = prev;
@@ -735,6 +742,8 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: nextWeekly,
         blitzPts: (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0),
         siegePts: (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0),
+        quizPts: (Number(prev.quizPts) || 0) + (source === 'quiz' ? grantedPts : 0),
+        quizzesCompleted: (Number(prev.quizzesCompleted) || 0) + quizzesIncrement,
         studyPts: (Number(prev.studyPts) || 0) + (source === 'study' ? grantedPts : 0),
         lessonsRead: (Number(prev.lessonsRead) || 0) + lessonsIncrement,
         chessPts: Number(prev.chessPts) || 0,
@@ -758,6 +767,8 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: grantedPts,
         blitzPts: source === 'blitz' ? grantedPts : 0,
         siegePts: source === 'siege' ? grantedPts : 0,
+        quizPts: source === 'quiz' ? grantedPts : 0,
+        quizzesCompleted: quizzesIncrement,
         studyPts: source === 'study' ? grantedPts : 0,
         lessonsRead: lessonsIncrement,
         chessPts: 0,
@@ -2571,6 +2582,120 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
+    // Public Anti-Spam Active Retrieval Submission (Quizzing, Flashcards, Cloze & Term Match — 60%+ accuracy, 100 pts/day cap)
+    if (effectiveAction === 'quiz_submit') {
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const mode = sanitizeLabel(parsedPayload.mode || 'quiz', 24).toLowerCase();
+      const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
+      const totalItems = Math.max(1, Math.min(100, Math.round(Number(parsedPayload.total) || 5)));
+      const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
+      const sessionId = sanitizeLabel(parsedPayload.sessionId || '', 64);
+
+      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport & 4-digit PIN required.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      if (accuracy < 60) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            belowThreshold: true,
+            error: 'Score at least 60% accuracy to earn School Rankings points!',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const DAILY_QUIZ_CAP = 100;
+      const board = await readAndNormalizeSchoolBoard();
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const rawLedger =
+        board.quizDailyLedger && typeof board.quizDailyLedger === 'object' ? { ...board.quizDailyLedger } : {};
+      for (const k of Object.keys(rawLedger)) {
+        if (!k.startsWith(todayKey + ':')) delete rawLedger[k];
+      }
+
+      const daySlotKey = `${todayKey}:${callsign.toLowerCase()}`;
+      const prevRec = rawLedger[daySlotKey] || { pts: 0, sessions: [] };
+      const seenSessions = Array.isArray(prevRec.sessions) ? [...prevRec.sessions] : [];
+      const usedToday = Math.max(0, Number(prevRec.pts) || 0);
+
+      if (sessionId && seenSessions.includes(sessionId)) {
+        return new Response(
+          JSON.stringify({ ok: true, duplicate: true, grantedPts: 0, grantedHousePts: 0, dailyTotal: usedToday }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      // Server-computed points (prevents client-side tampering)
+      let basePts = 15;
+      if (mode === 'flashcards') {
+        basePts = totalItems >= 10 ? 20 : 15;
+      } else if (accuracy >= 95) {
+        basePts = 25;
+      } else if (accuracy >= 80) {
+        basePts = 20;
+      }
+
+      const remaining = Math.max(0, DAILY_QUIZ_CAP - usedToday);
+      const grantedPts = Math.min(basePts, remaining);
+      const nextDailyTotal = usedToday + grantedPts;
+      const dailyCapped = remaining <= 0;
+
+      // Award +1 House Point at 50 pts and 100 pts daily milestones (max +2 House Pts/day from quizzing)
+      const prevHouseMilestones = Math.floor(usedToday / 50);
+      const nextHouseMilestones = Math.floor(nextDailyTotal / 50);
+      const grantedHousePts = Math.max(0, nextHouseMilestones - prevHouseMilestones);
+
+      if (sessionId) seenSessions.push(sessionId);
+      rawLedger[daySlotKey] = { pts: nextDailyTotal, sessions: seenSessions.slice(-30) };
+
+      const syncRes = await upsertUnifiedSchoolEntry({
+        callsign,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'quiz',
+        grantedPts,
+        grantedHousePts,
+        quizzesIncrement: grantedPts > 0 ? 1 : 0,
+        accuracy,
+        unitId,
+        extraBoardUpdates: { quizDailyLedger: rawLedger },
+      });
+
+      if (!syncRes.ok) {
+        return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
+      }
+
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          grantedPts,
+          grantedHousePts,
+          dailyCapped,
+          dailyTotal: nextDailyTotal,
+          dailyCap: DAILY_QUIZ_CAP,
+          academicYear: syncRes.board.academicYear,
+          weekKey: syncRes.board.weekKey,
+          chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
+          entries: syncRes.board.entries,
+          houseTotals: syncRes.board.houseTotals,
+          alumniHall: Array.isArray(syncRes.board.alumniHall) ? syncRes.board.alumniHall : [],
+          updatedAt: syncRes.board.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     // Public Safeguarding-Validated Siege Defense Season Ladder Submission (100% Callsign-Only + 4-digit Claim PIN)
     if (effectiveAction === 'siege_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
@@ -3075,6 +3200,8 @@ export async function handleChessSyncRequest(request, env) {
         weeklyPts: 0,
         blitzPts: 0,
         siegePts: 0,
+        quizPts: 0,
+        quizzesCompleted: 0,
         studyPts: 0,
         lessonsRead: 0,
         chessPts: 0,
@@ -3084,6 +3211,7 @@ export async function handleChessSyncRequest(request, env) {
         ...board,
         entries: nextEntries,
         studyDailyLedger: {},
+        quizDailyLedger: {},
         houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
         updatedAt: Date.now(),
       };

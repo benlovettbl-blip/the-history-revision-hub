@@ -87,8 +87,8 @@ export function renderDashboard() {
           <div style="font-size: 0.8rem; line-height: 1.35; color: #78350f;">
             ${
               hasPassportClaimed
-                ? `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${passportLabel}</strong> &mdash; earn Academic points via <strong>Rapid Blitz</strong>, <strong>Reading Lessons</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`
-                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Rapid Blitz</strong>, <strong>Reading</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win a <strong>Large Chocolate Bar</strong>!`
+                ? `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${passportLabel}</strong> &mdash; earn Academic points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`
+                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win a <strong>Large Chocolate Bar</strong>!`
             }
           </div>
         </div>

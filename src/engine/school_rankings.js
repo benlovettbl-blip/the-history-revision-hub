@@ -265,10 +265,11 @@ export function upsertLocalSchoolMirror({
   initials = '',
   yearGroup = 'Y10',
   house = 'victory',
-  source = 'blitz', // 'blitz' | 'siege' | 'study' | 'passport'
+  source = 'blitz', // 'blitz' | 'siege' | 'quiz' | 'study' | 'passport'
   grantedPts = 0,
   grantedHousePts = 0,
   lessonsIncrement = 0,
+  quizzesIncrement = 0,
   maxCombo = 0,
   wave = 0,
 }) {
@@ -281,6 +282,7 @@ export function upsertLocalSchoolMirror({
     const prev = entries[idx];
     const nextBlitz = (Number(prev.blitzPts) || 0) + (source === 'blitz' ? grantedPts : 0);
     const nextSiege = (Number(prev.siegePts) || 0) + (source === 'siege' ? grantedPts : 0);
+    const nextQuiz = (Number(prev.quizPts) || 0) + (source === 'quiz' ? grantedPts : 0);
     const nextStudy = (Number(prev.studyPts) || 0) + (source === 'study' ? grantedPts : 0);
     entries[idx] = {
       ...prev,
@@ -288,10 +290,12 @@ export function upsertLocalSchoolMirror({
       initials: initials || prev.initials || '',
       house,
       yearGroup,
-      seasonPts: nextBlitz + nextSiege + nextStudy, // Pure Academic Revision (excludes Chess XP)
+      seasonPts: nextBlitz + nextSiege + nextQuiz + nextStudy, // Pure Academic Revision (excludes Chess XP)
       weeklyPts: (Number(prev.weeklyPts) || 0) + grantedPts,
       blitzPts: nextBlitz,
       siegePts: nextSiege,
+      quizPts: nextQuiz,
+      quizzesCompleted: (Number(prev.quizzesCompleted) || 0) + quizzesIncrement,
       studyPts: nextStudy,
       lessonsRead: (Number(prev.lessonsRead) || 0) + lessonsIncrement,
       maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
@@ -311,6 +315,8 @@ export function upsertLocalSchoolMirror({
       weeklyPts: grantedPts,
       blitzPts: source === 'blitz' ? grantedPts : 0,
       siegePts: source === 'siege' ? grantedPts : 0,
+      quizPts: source === 'quiz' ? grantedPts : 0,
+      quizzesCompleted: quizzesIncrement,
       studyPts: source === 'study' ? grantedPts : 0,
       lessonsRead: lessonsIncrement,
       chessPts: 0,
@@ -486,7 +492,7 @@ const PILLAR_META = {
     shortLabel: 'Academic',
     unitLabel: 'Academic Pts',
     description:
-      'Combined Season Academic Revision points (Rapid Blitz + Active Reading + Siege Defense). Counts toward the End-of-Term Prize.',
+      'Combined Season Active Retrieval points (Quizzing & Flashcards + Rapid Blitz + Siege Defense — 60%+ accuracy required). Counts toward the End-of-Term Prize.',
   },
   weekly: {
     id: 'weekly',
@@ -496,6 +502,14 @@ const PILLAR_META = {
     description:
       'Live 7-day sprint leaderboard (resets every Monday) — gives every scholar a fresh shot at #1 each week.',
   },
+  quiz: {
+    id: 'quiz',
+    label: '🧠 Quizzing & Flashcards',
+    shortLabel: 'Quizzing',
+    unitLabel: 'Quiz Pts',
+    description:
+      'Auto-banked points from 60%+ Quizzes, Flashcard decks, Gap Fills & Term Match across every unit (100 pts/day cap).',
+  },
   blitz: {
     id: 'blitz',
     label: '⚡ Rapid Blitz',
@@ -503,14 +517,6 @@ const PILLAR_META = {
     unitLabel: 'Blitz Pts',
     description:
       'Points earned from 60%+ accuracy Lesson Rapid Blitz retrieval runs, plus highest combo streaks.',
-  },
-  study: {
-    id: 'study',
-    label: '📖 Active Readers',
-    shortLabel: 'Reading',
-    unitLabel: 'Reading Pts',
-    description:
-      'Points earned by actively reading lessons, checking comprehension stages, and banking Study Mastery.',
   },
   siege: {
     id: 'siege',
@@ -637,20 +643,28 @@ export function renderCallsignSelectOptionsHTML(
 }
 
 function getAcademicSeasonTotal(entry) {
-  const sum = (Number(entry.blitzPts) || 0) + (Number(entry.siegePts) || 0) + (Number(entry.studyPts) || 0);
+  const sum =
+    (Number(entry.blitzPts) || 0) +
+    (Number(entry.siegePts) || 0) +
+    (Number(entry.quizPts) || 0) +
+    (Number(entry.studyPts) || 0);
   return sum > 0 ? sum : Math.max(0, (Number(entry.seasonPts) || 0) - (Number(entry.chessPts) || 0));
 }
 
-function getLessonsReadCount(entry) {
-  const explicit = Number(entry.lessonsRead) || 0;
+function getQuizTotalPts(entry) {
+  return (Number(entry.quizPts) || 0) + (Number(entry.studyPts) || 0);
+}
+
+function getQuizzesCompletedCount(entry) {
+  const explicit = Number(entry.quizzesCompleted) || 0;
   if (explicit > 0) return explicit;
-  return Math.round((Number(entry.studyPts) || 0) / 10);
+  return Math.round(getQuizTotalPts(entry) / 20);
 }
 
 function getPointsForEntry(entry, pillar) {
   if (pillar === 'weekly') return Number(entry.weeklyPts) || 0;
+  if (pillar === 'quiz' || pillar === 'study') return getQuizTotalPts(entry);
   if (pillar === 'blitz') return Number(entry.blitzPts) || 0;
-  if (pillar === 'study') return Number(entry.studyPts) || 0;
   if (pillar === 'siege') return Number(entry.siegePts) || 0;
   if (pillar === 'chess') return Number(entry.chessPts) || 0;
   if (pillar === 'alumni') return Number(entry.seasonPts) || getAcademicSeasonTotal(entry);
@@ -659,7 +673,7 @@ function getPointsForEntry(entry, pillar) {
 
 function getSortMetric(entry, pillar, sortBy) {
   if (sortBy === 'weekly') return Number(entry.weeklyPts) || 0;
-  if (sortBy === 'lessons') return getLessonsReadCount(entry);
+  if (sortBy === 'quizzes' || sortBy === 'lessons') return getQuizzesCompletedCount(entry);
   if (sortBy === 'combo') return Number(entry.maxCombo) || 0;
   if (sortBy === 'wave') return Number(entry.bestWave) || 0;
   return getPointsForEntry(entry, pillar);
@@ -724,10 +738,11 @@ function computeFilteredEntries(board, isKs2) {
 
 function buildBreakdownHtml(e, pillar) {
   const parts = [];
+  const quizPts = getQuizTotalPts(e);
   if (pillar === 'chess') {
     parts.push(`♟️ ${(Number(e.chessPts) || 0).toLocaleString()} Chess XP`);
-  } else if (pillar === 'study') {
-    parts.push(`📖 ${getLessonsReadCount(e)} lessons`);
+  } else if (pillar === 'quiz' || pillar === 'study') {
+    parts.push(`🧠 ${getQuizzesCompletedCount(e)} rounds`);
     if (e.weeklyPts) parts.push(`🔥 ${e.weeklyPts} wk`);
   } else if (pillar === 'blitz') {
     parts.push(`⚡ ${(Number(e.blitzPts) || 0).toLocaleString()} pts`);
@@ -737,12 +752,12 @@ function buildBreakdownHtml(e, pillar) {
     if (Number(e.bestWave) > 0) parts.push(`🌊 Wave ${e.bestWave}`);
   } else if (pillar === 'alumni') {
     if (e.academicYear) parts.push(`🎓 Class of ${escapeHtml(e.academicYear)}`);
+    if (quizPts) parts.push(`🧠${quizPts}`);
     if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
-    if (e.studyPts) parts.push(`📖${e.studyPts}`);
     if (e.siegePts) parts.push(`🏰${e.siegePts}`);
   } else {
+    if (quizPts) parts.push(`🧠${quizPts}`);
     if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
-    if (e.studyPts) parts.push(`📖${e.studyPts}`);
     if (e.siegePts) parts.push(`🏰${e.siegePts}`);
     if (pillar === 'weekly' && Number(e.maxCombo) > 0) parts.push(`🔥${e.maxCombo}×`);
   }
@@ -777,7 +792,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
     const mySeason = myEntry ? getAcademicSeasonTotal(myEntry) : 0;
     const myWeekly = myEntry ? Number(myEntry.weeklyPts) || 0 : 0;
 
-    let chaseHint = 'Complete a lesson or play Rapid Blitz / Siege Defense to earn your first points!';
+    let chaseHint = 'Complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to earn your first points!';
     if (myIdx === 0 && mySeason > 0) {
       chaseHint = '👑 You currently hold #1 on the Whole-School Academic Ladder!';
     } else if (myIdx > 0) {
@@ -991,7 +1006,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
   if (rankingsState.sortBy !== 'points') {
     const sortNames = {
       weekly: 'Sorted by Weekly Momentum',
-      lessons: 'Sorted by Lessons Read',
+      quizzes: 'Sorted by Quizzes & Flashcards Completed',
       combo: 'Sorted by Best Blitz Streak',
       wave: 'Sorted by Best Siege Wave',
     };
@@ -1048,8 +1063,8 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
   }
 
   const ptsHeader =
-    rankingsState.sortBy === 'lessons'
-      ? 'Lessons'
+    rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+      ? 'Rounds'
       : rankingsState.sortBy === 'combo'
         ? 'Best Streak'
         : rankingsState.sortBy === 'wave'
@@ -1067,7 +1082,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
           ${
             hasFilters
               ? `<button type="button" class="wsr-clear-btn" style="margin-top:10px;" onclick="window.wsrClearFilters();">Clear Filters to See Everyone</button>`
-              : 'Claim your Callsign above or complete a lesson / 60%+ Rapid Blitz / Siege Defense round to take <strong>#1</strong>!'
+              : 'Claim your Callsign above and complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to take <strong>#1</strong>!'
           }
         </div>
       `
@@ -1108,8 +1123,8 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
                       ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${escapeHtml(e.callsign).replace(/'/g, "\\'")}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
                       : '';
                   const metricDisplay =
-                    rankingsState.sortBy === 'lessons'
-                      ? `${getLessonsReadCount(e)}`
+                    rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
+                      ? `${getQuizzesCompletedCount(e)}`
                       : rankingsState.sortBy === 'combo'
                         ? `${Number(e.maxCombo) || 0}×`
                         : rankingsState.sortBy === 'wave'
@@ -1174,7 +1189,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
 function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium = true } = {}) {
   const yearTabs = getAvailableYearTabs(board, isKs2);
   const hasAlumni = Array.isArray(board.alumniHall) && board.alumniHall.length > 0;
-  const tabKeys = ['academic', 'weekly', 'blitz', 'study', 'siege', 'chess'];
+  const tabKeys = ['academic', 'weekly', 'quiz', 'blitz', 'siege', 'chess'];
   if (hasAlumni) tabKeys.push('alumni');
 
   if (!tabKeys.includes(rankingsState.pillar)) {
@@ -1253,7 +1268,7 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
             >
               <option value="points" ${rankingsState.sortBy === 'points' ? 'selected' : ''}>Sort: Category Rank</option>
               <option value="weekly" ${rankingsState.sortBy === 'weekly' ? 'selected' : ''}>Sort: This Week</option>
-              <option value="lessons" ${rankingsState.sortBy === 'lessons' ? 'selected' : ''}>Sort: Lessons Read</option>
+              <option value="quizzes" ${rankingsState.sortBy === 'quizzes' ? 'selected' : ''}>Sort: Quizzes Completed</option>
               <option value="combo" ${rankingsState.sortBy === 'combo' ? 'selected' : ''}>Sort: Best Blitz Streak</option>
               <option value="wave" ${rankingsState.sortBy === 'wave' ? 'selected' : ''}>Sort: Best Siege Wave</option>
             </select>
@@ -1373,7 +1388,7 @@ function renderSchoolRankingsPageDOM() {
           </div>
           <h1>🏆 School Rankings &amp; House Cup</h1>
           <p class="wsr-hero-sub">
-            Live whole-school leaderboards across <strong>Rapid Blitz</strong>, <strong>Active Lesson Reading</strong>, <strong>Siege Defense</strong>, and <strong>Chess Club</strong> — 100% anonymous Historical Callsigns protected by your own 4-digit PIN.
+            Live whole-school leaderboards across <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong>, <strong>Siege Defense</strong>, and <strong>Chess Club</strong> — 100% anonymous Historical Callsigns protected by your own 4-digit PIN.
           </p>
         </div>
 
@@ -1404,7 +1419,7 @@ function renderSchoolRankingsPageDOM() {
       <div class="wsr-prize-banner">
         <span class="choc-emoji">🍫</span>
         <div>
-          <strong style="color:#fde68a;">END-OF-TERM ACADEMIC REVISION PRIZE:</strong> Whoever holds <strong>#1 on the Academic Overall Rankings on the last day of term</strong> (Rapid Blitz + Active Reading + Siege Defense) wins a <strong>Large Chocolate Bar</strong> from their teacher! Chess Club is ranked on its own dedicated tab.
+          <strong style="color:#fde68a;">END-OF-TERM ACADEMIC REVISION PRIZE:</strong> Whoever holds <strong>#1 on the Academic Overall Rankings on the last day of term</strong> (Quizzing &amp; Flashcards + Rapid Blitz + Siege Defense, 60%+ accuracy required) wins a <strong>Large Chocolate Bar</strong> from their teacher! Chess Club is ranked on its own dedicated tab.
         </div>
       </div>
 
@@ -1430,7 +1445,7 @@ function renderSchoolRankingsPageDOM() {
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
             <strong>🎓 Academic Overall vs Chess Club</strong>
-            Your Academic score combines <strong>Rapid Blitz</strong> (60%+ accuracy runs), <strong>Active Reading</strong> (completing lesson stages), and <strong>Siege Defense</strong>. Chess Club XP lives on its own tab so revision effort always wins the term prize.
+            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong> (100 pts/day cap), <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab so active revision always wins the term prize.
           </div>
           <div class="wsr-guide-item">
             <strong>🔒 100% Anonymous &amp; PIN-Protected</strong>
@@ -1880,7 +1895,7 @@ if (typeof window !== 'undefined') {
         ok: true,
         text: wasLoginMode
           ? `✅ Logged in as ${callsign} (${finalYear})! Your points & handle are now live on this device.`
-          : `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — it works across Rapid Blitz, Active Reading, Siege Defense & Chess.`,
+          : `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — your Quizzing, Flashcards, Rapid Blitz, Siege Defense & Chess scores now bank automatically.`,
       };
     } else {
       if (res.board) rankingsState.board = res.board;

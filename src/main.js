@@ -119,6 +119,7 @@ if (typeof window !== 'undefined') {
             Math.floor(
               (Number(match.blitzPts) || 0) +
                 (Number(match.siegePts) || 0) +
+                (Number(match.quizPts) || 0) +
                 (Number(match.studyPts) || 0),
             ),
           );
