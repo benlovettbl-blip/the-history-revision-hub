@@ -31,6 +31,7 @@ import {
   CURRICULAR_PILLARS_CATALOG,
 } from './engine/hero_launchpad.js';
 import { getUnitCatalogEntry, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getCleanPathForLesson as buildCleanLessonPath } from './data/seo_routes.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import './engine/modals.js'; // Side-effect: registers window.renderQuizQuestion, openGallery, etc.
@@ -192,53 +193,6 @@ export function renderDashboard() {
     .filter((u) => gcseOrder.includes(u.id))
     .sort((a, b) => gcseOrder.indexOf(a.id) - gcseOrder.indexOf(b.id));
 
-  const unitCanonicalTitles = {
-    ks2_stone_to_iron_age: 'Stone Age to Iron Age (c. 800,000 BC–AD 43)',
-    ks2_romans: 'The Romans in Britain (55 BC–AD 410)',
-    ks2_anglo_saxons_vikings: 'Anglo-Saxons & Vikings (AD 410–1066)',
-    ks2_ww2: 'World War II & The Home Front (1933–1945)',
-    ks2_ancient_egypt: 'Ancient Egypt (c. 3100–30 BC)',
-    ks2_ancient_greece: 'Ancient Greece (c. 800–146 BC)',
-    ks2_early_islamic_baghdad: 'Early Islamic Baghdad (c. AD 750–1258)',
-    ks2_maya_civilisation: 'The Ancient Maya (c. 2000 BC–AD 1500)',
-    ks2_kingdom_of_benin: 'The Kingdom of Benin (c. AD 900–1897)',
-    ks2_victorian_britain: 'Victorian Britain (1837–1901)',
-    ks2_crime_and_punishment: 'Crime & Punishment Through Time (AD 43–Present)',
-    ks2_local_history_detective: 'History on Our Doorstep: Local Detective Study',
-    water_and_sanitation: 'Water & Sanitation (1250–Present)',
-    medieval_england: 'Medieval England (1066–1485)',
-    monarchy_religion_power: 'Crown, Church & Parliament (1517–1689)',
-    first_british_empire: 'The First British Empire (1600–1838)',
-    industrialisation_and_empire: 'The Industrial Revolution (1750–1872)',
-    second_british_empire: 'The Second British Empire (1783–1914)',
-    australia: 'Invasion & Survival in Australia',
-    great_war: 'Causes of the Great War (1890–1914)',
-    great_war_part2: 'The Great War (1914–1919)',
-    the_shoah: 'The Shoah (1933–1948)',
-    cold_war: 'The Cold War (1945–1991)',
-    american_west: 'The American West (c1835–c1895)',
-    anglo_saxon_norman: 'Anglo-Saxon and Norman England (c1060–88)',
-    henry_viii_ministers: 'Henry VIII and his Ministers (1509–40)',
-    gcse_cold_war: 'Superpower Relations & the Cold War (1941–1991)',
-    second_world_war: 'The Second World War',
-    post_war_britain: 'Rights, Protest & Post-War Britain',
-    cme_new: 'Conflict in the Middle East (1945–1995)',
-    weimar_nazi_germany: 'Weimar & Nazi Germany (1918–1939)',
-    crime_punishment: 'Crime & Punishment in Britain (c1000–Present)',
-    migrants_britain: 'Migrants in Britain (c800–Present & Notting Hill)',
-    edexcel_medicine: 'Medicine Through Time (c.1250–Present)',
-    eee: 'Early Elizabethan England (1558–1588)',
-    usa: 'USA: Conflict at Home & Abroad (1954–1975)',
-    ocr_persian_empire: 'The Persian Empire (559–465 BC)',
-    ocr_alexander: 'Alexander the Great (356–323 BC)',
-    ocr_foundations_of_rome: 'The Foundations of Rome (753–440 BC)',
-    ocr_cleopatra: 'Cleopatra: Rome & Egypt (69–30 BC)',
-    aqa_germany: 'Germany: Democracy & Dictatorship (1890–1945)',
-    aqa_conflict_interwar: 'Conflict & Tension: Inter-War Years (1918–1939)',
-    aqa_health_people: 'Britain: Health & the People (c1000–Present)',
-    aqa_elizabethan_england: 'Elizabethan England (c1568–1603)',
-  };
-
   // AQA GCSE History (8145) Grouping — Auto-Displayed Only When AQA Units Are Present
   const aqaGcseMeta = {
     aqa_germany: {
@@ -313,8 +267,7 @@ export function renderDashboard() {
     const rawImageUrl = unit.homepage_background || unit.cover_image || '';
     const imageUrl = rawImageUrl ? getAssetUrl(rawImageUrl, unit.id) : '';
 
-    const displayTitle =
-      unitCanonicalTitles[unit.id] || rawTitle.replace(/^(KS3:\s*|Paper\s*\d+:\s*)/i, '').trim();
+    const displayTitle = getCanonicalUnitTitle(unit.id, rawTitle);
 
     let displayEnquiry =
       unit.enquiry_question ||

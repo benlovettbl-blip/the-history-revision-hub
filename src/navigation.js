@@ -20,6 +20,7 @@ import {
   renderMarkingView,
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import { getCanonicalUnitTitle, getSidebarUnitTitle } from './data/unit_titles.js';
 import {
   getCleanPathForUnit,
   getCleanPathForLesson,
@@ -989,38 +990,8 @@ export function updateBreadcrumbs(customTrail = null) {
 
   const getUnitName = (id) => {
     if (!id) return '';
-    if (id === 'ks2_stone_to_iron_age') return 'Stone Age to Iron Age';
-    if (id === 'ks2_romans') return 'The Romans in Britain';
-    if (id === 'ks2_anglo_saxons_vikings') return 'Anglo-Saxons & Vikings';
-    if (id === 'ks2_ww2') return 'World War II & The Home Front';
-    if (id === 'ks2_ancient_egypt') return 'Ancient Egypt';
-    if (id === 'ks2_ancient_greece') return 'Ancient Greece';
-    if (id === 'ks2_early_islamic_baghdad') return 'Baghdad c. AD 900';
-    if (id === 'ks2_maya_civilisation') return 'The Ancient Maya';
-    if (id === 'ks2_kingdom_of_benin') return 'Kingdom of Benin';
-    if (id === 'ks2_victorian_britain') return 'Victorian Britain';
-    if (id === 'ks2_crime_and_punishment') return 'Crime & Punishment';
-    if (id === 'ks2_local_history_detective') return 'Local History Study';
     const activeUnit = unitData?.title ? unitData : appStore.state.activeUnitData || {};
-    if (activeUnit && activeUnit.shortTitle) return activeUnit.shortTitle;
-    if (activeUnit && activeUnit.title) {
-      const clean = activeUnit.title.replace(/^(?:Paper \d+:?|KS2:?|KS3:?|GCSE[^:]*:?)\s*/i, '').trim();
-      if (clean) return clean;
-    }
-    if (id === 'cme_new') return 'Conflict in the Middle East (1945–1995)';
-    if (id === 'american_west') return 'The American West (c1835–c1895)';
-    if (id === 'anglo_saxon_norman') return 'Anglo-Saxon and Norman England (c1060–88)';
-    if (id === 'henry_viii_ministers') return 'Henry VIII and his Ministers (1509–40)';
-    if (id === 'gcse_cold_war') return 'Superpower Relations & the Cold War (1941–1991)';
-    if (id === 'crime_punishment') return 'Crime & Punishment in Britain (c1000–present)';
-    if (id === 'edexcel_medicine') return 'Medicine Through Time';
-    if (id === 'migrants_britain') return 'Migrants in Britain (c800–Present)';
-    if (id === 'eee') return 'Early Elizabethan England (1558–1588)';
-    if (id === 'weimar_nazi_germany') return 'Weimar and Nazi Germany (1918–1939)';
-    if (id === 'usa') return 'Conflict at Home and Abroad: USA (1954–75)';
-    if (id === 'great_war') return 'Causes of the Great War';
-    if (id === 'ks2_ww2') return 'World War II & The Home Front (1933–1945)';
-    return id.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+    return getCanonicalUnitTitle(id, activeUnit?.title || '');
   };
 
   if (Array.isArray(customTrail) && customTrail.length > 0) {
@@ -2036,10 +2007,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       state.activeUnitData.lessons[options.lessonIndex];
 
     if (!hasOpenLesson) {
-      const unitTitleClean =
-        state.activeUnitData && state.activeUnitData.title
-          ? state.activeUnitData.title.replace(/^(?:Paper \d+:?|KS3:?|GCSE[^:]*:?)\s*/i, '').trim()
-          : '';
+      const activeId = state.selectedUnitId || (state.activeUnitData && state.activeUnitData.id) || '';
+      const unitTitleClean = activeId
+        ? getCanonicalUnitTitle(activeId, state.activeUnitData && state.activeUnitData.title)
+        : '';
       if (viewName === 'dashboard') {
         document.title = 'The History Revision Hub';
       } else if (viewName === 'schools') {
@@ -2332,8 +2303,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   // Set Unit Title
   if (unitTitleEl) {
-    const title = unitData.title || (unitData.meta && unitData.meta.title) || 'Unit Scheme of Work';
-    unitTitleEl.textContent = title;
+    const rawTitle = unitData.title || (unitData.meta && unitData.meta.title) || 'Unit Scheme of Work';
+    unitTitleEl.textContent = getSidebarUnitTitle(unitId, rawTitle);
   }
 
   // Wire Unit Card click handler (Smart Hybrid Navigation)

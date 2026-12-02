@@ -16,6 +16,7 @@ import { PEDAGOGY_RESEARCH_BANK } from './pedagogy_data.js';
 import { SCHEMES_OF_WORK_DATA } from './scheme_of_work_data.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { renderSequenceView } from './curriculum_map.js';
 
 let activePortalTab = 'tracker';
@@ -642,7 +643,7 @@ const UNIT_HEALTH_DATA = [
     workbookPdf: '/pdfs/usa_pupil_workbook_KT1.pdf',
     textbookPdf: '/pdfs/usa_textbook_KT1.pdf',
   },
-];
+].map((row) => ({ ...row, name: getCanonicalUnitTitle(row.uid, row.name) }));
 
 export async function renderDepartmentPortal(targetTab = 'tracker') {
   if (!isStaffModeActive()) {

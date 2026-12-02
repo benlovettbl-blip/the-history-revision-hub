@@ -25,6 +25,7 @@ import { mountFactOrFallacy } from './arcade/games/fact_or_fallacy.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
+import { getBoardQualifiedUnitTitle } from './data/unit_titles.js';
 
 const ARCADE_COURSE_DIRECTORY = [
   { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'GCSE' },
@@ -70,7 +71,7 @@ const ARCADE_COURSE_DIRECTORY = [
   { id: 'ks2_victorian_britain', title: 'Victorian Britain (1837–1901)', group: 'KS2' },
   { id: 'ks2_crime_and_punishment', title: 'Crime & Punishment Through Time', group: 'KS2' },
   { id: 'ks2_local_history_detective', title: 'History on Our Doorstep (Local Study)', group: 'KS2' },
-];
+].map((c) => ({ ...c, title: getBoardQualifiedUnitTitle(c.id, c.title) }));
 
 const COURSE_LOOKUP = new Map(ARCADE_COURSE_DIRECTORY.map((c) => [c.id, c]));
 

@@ -8,6 +8,7 @@ import './mobile_app_shell.css';
 import { state } from './state.js';
 import { getWeakSpots, ensureUnitLoaded } from './storage.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { getCanonicalUnitTitle } from './data/unit_titles.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -65,7 +66,7 @@ export const CANONICAL_COURSES = [
   { id: 'ks2_early_islamic_baghdad', title: 'Early Islamic Baghdad (c. AD 750–1258)', group: 'ks2', badge: 'KS2 World AD 900' },
   { id: 'ks2_kingdom_of_benin', title: 'The Kingdom of Benin (c. AD 900–1897)', group: 'ks2', badge: 'KS2 World AD 900' },
   { id: 'ks2_maya_civilisation', title: 'The Ancient Maya (c. 2000 BC–AD 1500)', group: 'ks2', badge: 'KS2 World AD 900' },
-];
+].map((c) => ({ ...c, title: getCanonicalUnitTitle(c.id, c.title) }));
 
 const COURSE_MAP = new Map(CANONICAL_COURSES.map((c) => [c.id, c]));
 

@@ -6,6 +6,7 @@ import { getUnits } from './views.js';
 import { state } from './state.js';
 import { switchView } from './navigation.js';
 import { renderSidebarVideoBadgeHTML } from './engine/video_utils.js';
+import { getSidebarUnitTitle } from './data/unit_titles.js';
 
 export function bindEvents() {
   // Back button click handler delegates exclusively to navigation.js's unified handleHeaderBackClick
@@ -458,7 +459,8 @@ export function bindEvents() {
           }
         });
 
-        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.7; width: 20px; text-align: center;"></i> <span style="font-size: 0.85rem; line-height: 1.2;">${unit.title || 'Untitled Unit'}</span>`;
+        const sidebarLabel = getSidebarUnitTitle(unit.id, unit.title);
+        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.7; width: 20px; text-align: center;"></i> <span style="font-size: 0.85rem; line-height: 1.2;">${sidebarLabel}</span>`;
         link.addEventListener('click', () => {
           if (window.launchSubApp) window.launchSubApp(unit.id);
         });

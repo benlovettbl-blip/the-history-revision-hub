@@ -8,6 +8,8 @@
  *   • Key Stage 4 Pearson Edexcel GCSE 9–1 (6 Courses • Ages 14–16)
  */
 
+import { getCanonicalUnitTitle } from './data/unit_titles.js';
+
 export const MASTER_DISCIPLINARY_STRANDS = [
   {
     id: 'sovereignty_state_power',
@@ -96,7 +98,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
   { unitId: 'weimar_nazi_germany', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Weimar & Nazi Germany (1918–1939)' },
   { unitId: 'usa', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'The USA: Civil Rights & Vietnam (1954–1975)' },
-];
+].map((u) => ({ ...u, displayTitle: getCanonicalUnitTitle(u.unitId, u.displayTitle) }));
 
 export const UNIT_THEMATIC_STRANDS = {
   // =============================================================
