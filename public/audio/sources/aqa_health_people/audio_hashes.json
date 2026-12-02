@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_14_sE": {
+      "hash": "a266019608206dbb",
+      "bytes": 111308,
+      "voiceKey": "male_historian",
+      "badge": "RAF Pilot Richard Hillary Recall…",
+      "updatedAt": "2026-12-02T00:18:10.358Z"
+    },
+    "lesson_16_sD": {
+      "hash": "6850c4bd1b70493f",
+      "bytes": 88748,
+      "voiceKey": "male_historian",
+      "badge": "British Medical Association Lead…",
+      "updatedAt": "2026-12-02T00:18:10.955Z"
+    },
+    "lesson_12_sE": {
+      "hash": "1ff0ee440d25c257",
+      "bytes": 114668,
+      "voiceKey": "female_historian",
+      "badge": "The Illustrated London News Desc…",
+      "updatedAt": "2026-12-02T00:18:12.769Z"
+    },
+    "lesson_13_sE": {
+      "hash": "bc4051b7b3468521",
+      "bytes": 110540,
+      "voiceKey": "female_historian",
+      "badge": "British Medical Association Stat…",
+      "updatedAt": "2026-12-02T00:18:13.115Z"
+    },
+    "lesson_15_sA": {
+      "hash": "db0994ceb8cadea8",
+      "bytes": 114476,
+      "voiceKey": "female_historian",
+      "badge": "Seebohm Rowntree’s Poverty Surve…",
+      "updatedAt": "2026-12-02T00:18:13.662Z"
+    },
+    "lesson_15_sE": {
+      "hash": "1e7cf699224a15fc",
+      "bytes": 111020,
+      "voiceKey": "female_historian",
+      "badge": "A Country Host Mother Recalls Wa…",
+      "updatedAt": "2026-12-02T00:18:14.085Z"
+    },
+    "lesson_9_sC": {
+      "hash": "97a022a2f0365f42",
+      "bytes": 101804,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Lister Reports His First…",
+      "updatedAt": "2026-12-02T00:18:17.341Z"
+    },
+    "lesson_10_sD": {
+      "hash": "9c181ada1788f26e",
+      "bytes": 99116,
+      "voiceKey": "male_historian",
+      "badge": "Dr Henry Bastian Defends Spontan…",
+      "updatedAt": "2026-12-02T00:18:17.717Z"
+    },
+    "lesson_10_sE": {
+      "hash": "6954992c41e02c81",
+      "bytes": 85676,
+      "voiceKey": "male_historian",
+      "badge": "Paul Ehrlich Explains the Concep…",
+      "updatedAt": "2026-12-02T00:18:18.074Z"
+    },
+    "lesson_11_sB": {
+      "hash": "553fd169c8bb9566",
+      "bytes": 104012,
+      "voiceKey": "male_historian",
+      "badge": "Edwin Chadwick’s 1842 Sanitary R…",
+      "updatedAt": "2026-12-02T00:18:18.742Z"
+    },
+    "lesson_11_sE": {
+      "hash": "ff6206d15adc11f4",
+      "bytes": 88076,
+      "voiceKey": "male_historian",
+      "badge": "The Times Newspaper Attacks Edwi…",
+      "updatedAt": "2026-12-02T00:18:19.081Z"
+    },
+    "lesson_12_sD": {
+      "hash": "ea9dc1565eef3d6c",
+      "bytes": 94988,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from the Compulsory Pub…",
+      "updatedAt": "2026-12-02T00:18:19.451Z"
+    },
+    "lesson_13_sC": {
+      "hash": "e9e11397de5b985c",
+      "bytes": 104492,
+      "voiceKey": "male_historian",
+      "badge": "Howard Florey Reflects on Why US…",
+      "updatedAt": "2026-12-02T00:18:19.817Z"
+    },
+    "lesson_13_sD": {
+      "hash": "787180de9919e3ce",
+      "bytes": 74540,
+      "voiceKey": "male_historian",
+      "badge": "Alexander Fleming’s Nobel Prize…",
+      "updatedAt": "2026-12-02T00:18:20.175Z"
+    },
+    "lesson_1_sE": {
+      "hash": "55fca5fca127de8f",
+      "bytes": 111692,
+      "voiceKey": "male_historian",
+      "badge": "Geoffrey Chaucer Describes a Med…",
+      "updatedAt": "2026-12-02T00:18:25.457Z"
+    },
+    "lesson_3_sE": {
+      "hash": "4b456c9faf58d1f9",
+      "bytes": 101036,
+      "voiceKey": "male_historian",
+      "badge": "King Edward III’s Ordinance on L…",
+      "updatedAt": "2026-12-02T00:18:25.846Z"
+    },
+    "lesson_4_sB": {
+      "hash": "fdf084cb1de513a8",
+      "bytes": 121196,
+      "voiceKey": "male_historian",
+      "badge": "Henry Knighton’s Chronicle on th…",
+      "updatedAt": "2026-12-02T00:18:26.257Z"
+    },
+    "lesson_4_sE": {
+      "hash": "f8a0b55788077ebb",
+      "bytes": 118508,
+      "voiceKey": "male_historian",
+      "badge": "Report of the Paris Medical Facu…",
+      "updatedAt": "2026-12-02T00:18:26.704Z"
+    },
+    "lesson_6_sB": {
+      "hash": "acab05bfe61dcdc6",
+      "bytes": 126572,
+      "voiceKey": "male_historian",
+      "badge": "Samuel Pepys Describes the Great…",
+      "updatedAt": "2026-12-02T00:18:27.116Z"
+    },
+    "lesson_7_sA": {
+      "hash": "bf28fe9665fa3522",
+      "bytes": 77516,
+      "voiceKey": "male_historian",
+      "badge": "John Hunter’s Letter to His Form…",
+      "updatedAt": "2026-12-02T00:18:27.785Z"
+    },
+    "lesson_8_sD": {
+      "hash": "0c7cb209d506eb9f",
+      "bytes": 101996,
+      "voiceKey": "male_historian",
+      "badge": "Petition Against the Compulsory…",
+      "updatedAt": "2026-12-02T00:18:28.349Z"
+    },
+    "lesson_9_sB": {
+      "hash": "a6f56835259a8f41",
+      "bytes": 86540,
+      "voiceKey": "male_historian",
+      "badge": "Dr John Hall Opposes Chloroform…",
+      "updatedAt": "2026-12-02T00:18:28.700Z"
+    },
+    "lesson_2_sC": {
+      "hash": "73dd157835f29532",
+      "bytes": 93068,
+      "voiceKey": "female_historian",
+      "badge": "John of Arderne Advises Fellow S…",
+      "updatedAt": "2026-12-02T00:18:30.724Z"
+    },
+    "lesson_5_sE": {
+      "hash": "04ed2ad9cc65b09f",
+      "bytes": 120332,
+      "voiceKey": "female_historian",
+      "badge": "Ambroise Paré Recalls Running Ou…",
+      "updatedAt": "2026-12-02T00:18:31.159Z"
+    },
+    "lesson_7_sC": {
+      "hash": "0e686b8bec031690",
+      "bytes": 121868,
+      "voiceKey": "female_historian",
+      "badge": "Account of John Hunter’s 1785 Po…",
+      "updatedAt": "2026-12-02T00:18:31.554Z"
+    },
+    "lesson_7_sD": {
+      "hash": "48a3c73885898fa5",
+      "bytes": 106796,
+      "voiceKey": "female_historian",
+      "badge": "Midwife Elizabeth Nihell Critici…",
+      "updatedAt": "2026-12-02T00:18:31.948Z"
+    },
+    "lesson_8_sA": {
+      "hash": "186ba01321b029cb",
+      "bytes": 126284,
+      "voiceKey": "female_historian",
+      "badge": "Lady Mary Wortley Montagu Descri…",
+      "updatedAt": "2026-12-02T00:18:32.371Z"
+    },
+    "lesson_8_sE": {
+      "hash": "25ddfee5ebff509e",
+      "bytes": 117068,
+      "voiceKey": "female_historian",
+      "badge": "Dr William Woodville Reports Ear…",
+      "updatedAt": "2026-12-02T00:18:32.786Z"
+    },
+    "lesson_9_sE": {
+      "hash": "822c22073b1585f6",
+      "bytes": 115340,
+      "voiceKey": "female_historian",
+      "badge": "A British Surgeon Recalls Operat…",
+      "updatedAt": "2026-12-02T00:18:33.168Z"
+    },
+    "lesson_12_sC": {
+      "hash": "46e013f8bc6173e2",
+      "bytes": 127148,
+      "voiceKey": "female_historian",
+      "badge": "Benjamin Disraeli’s \"Sanitas San…",
+      "updatedAt": "2026-12-02T00:18:33.646Z"
+    }
+  }
+}

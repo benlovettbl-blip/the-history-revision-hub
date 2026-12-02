@@ -1,0 +1,798 @@
+{
+  "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg": {
+    "artifact_title": "The Armada Portrait of Queen Elizabeth I (Woburn Abbey Version)",
+    "date": "c. 1588",
+    "creator": "English School (formerly attributed to George Gower)",
+    "repository": "Woburn Abbey Collection (now Royal Museums Greenwich)",
+    "accession_id": "RMG ZBA7769 (Woburn Armada Portrait)",
+    "rights_status": "Public Domain (Pre-1900 Fine Art)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(Armada_Portrait).jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg": {
+    "artifact_title": "Queen Elizabeth I in her cloth-of-gold Coronation robes (c. 1600 copy of lost 1559 original)",
+    "date": "c. 1559 / c. 1600",
+    "creator": "Unknown English Artist",
+    "repository": "National Portrait Gallery, London / Wikimedia Commons",
+    "accession_id": "NPG 5175 (Commons: Elizabeth I in coronation robes detail.jpg)",
+    "rights_status": "Public Domain (16th/17th-century work)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_in_coronation_robes_detail.jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_darnley_portrait.jpg": {
+    "artifact_title": "The Darnley Portrait of Queen Elizabeth I",
+    "date": "c. 1575",
+    "creator": "Unknown Netherlandish or English Court Artist",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 2082",
+    "rights_status": "Public Domain (Pre-1900 16th-Century Oil Panel — Copyright Expired Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_pelican_portrait.jpg": {
+    "artifact_title": "The Pelican Portrait of Queen Elizabeth I",
+    "date": "c. 1575",
+    "creator": "Attributed to Nicholas Hilliard",
+    "repository": "Walker Art Gallery, National Museums Liverpool",
+    "accession_id": "WAG 2996",
+    "rights_status": "Public Domain (Pre-1900 16th-Century Oil Panel — Copyright Expired Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nicholas_Hilliard_Elizabeth_I_The_Pelican_Portrait.jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_ermine_portrait.jpg": {
+    "artifact_title": "The Ermine Portrait of Queen Elizabeth I",
+    "date": "1585",
+    "creator": "Attributed to William Segar (formerly attributed to Nicholas Hilliard)",
+    "repository": "Hatfield House Collection (Marquess of Salisbury), Hertfordshire",
+    "accession_id": "Hatfield House Inv. 1585",
+    "rights_status": "Public Domain (Pre-1900 16th-Century Oil Painting — Copyright Expired Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth1England.jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_sieve_portrait.jpg": {
+    "artifact_title": "Queen Elizabeth I (\"The Sieve Portrait\")",
+    "date": "1583",
+    "creator": "Quentin Metsys the Younger",
+    "repository": "Pinacoteca Nazionale di Siena",
+    "accession_id": "Siena Inv. 454",
+    "rights_status": "Public Domain (Pre-1900 Fine Art)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Metsys_the_Younger_Elizabeth_I_of_England_(The_Sieve_Portrait)_1583_(2404_%C3%97_3210).jpg"
+  },
+  "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg": {
+    "artifact_title": "Queen Elizabeth in Royal Procession Surrounded by Nobles (1601)",
+    "date": "c. 1601",
+    "creator": "Robert Peake the Elder",
+    "repository": "Sherborne Castle, Dorset",
+    "accession_id": "WDC-DIGBY-1601",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.sherbornecastle.com"
+  },
+  "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg": {
+    "artifact_title": "Tudor West Front and Great Gatehouse of Hampton Court Palace, Richmond upon Thames",
+    "date": "23 August 2023 (Tudor Palace constructed c. 1515–1540)",
+    "creator": "Tilman2007",
+    "repository": "Wikimedia Commons",
+    "accession_id": "Commons: Hampton Court Palace, West Front Richmond upon Thames 1193127 20230823 0047.jpg",
+    "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0047.jpg"
+  },
+  "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg": {
+    "artifact_title": "Palatium Regis prope Londinum, vulgo White-hall (Royal Palace of Whitehall from the Thames)",
+    "date": "c. 1647",
+    "creator": "Wenceslaus Hollar (1607–1677)",
+    "repository": "Metropolitan Museum of Art, New York / Wikimedia Commons",
+    "accession_id": "MET DP823333 (17.50.18-167)",
+    "rights_status": "CC0 1.0 Universal / Public Domain (Pre-1900 Etching)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palatium_Regis_prope_Londinum,_vulgo_White-hall_(Royal_Palace_of_Whitehall,_London)_MET_DP823333.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_william_cecil.jpg": {
+    "artifact_title": "Sir William Cecil, Lord Burghley, Elizabeth’s Chief Minister",
+    "date": "c. 1585",
+    "creator": "Marcus Gheeraerts the Elder or Studio",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 362",
+    "rights_status": "Public Domain (Pre-1900 Art)",
+    "source_url": "https://www.npg.org.uk/collections/search/portrait/mw00889/William-Cecil-1st-Baron-Burghley"
+  },
+  "/images/aqa_elizabethan_england/ki_walsingham.jpg": {
+    "artifact_title": "Portrait of Sir Francis Walsingham (c. 1532–1590), Principal Secretary to Queen Elizabeth I",
+    "date": "c. 1585",
+    "creator": "John de Critz the Elder",
+    "repository": "National Portrait Gallery, London / Wikimedia Commons",
+    "accession_id": "NPG 1807",
+    "rights_status": "Public Domain (Created c. 1585 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_de_Critz_-_Sir_Francis_Walsingham_-_Google_Art_Project.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_robert_dudley.jpg": {
+    "artifact_title": "Portrait of Robert Dudley, 1st Earl of Leicester (1532–1588)",
+    "date": "c. 1564",
+    "creator": "Attributed to Steven van der Meulen",
+    "repository": "The Rothschild Collection, Waddesdon Manor (National Trust)",
+    "accession_id": "Waddesdon Acc. 3289",
+    "rights_status": "Public Domain (Created c. 1564 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Dudley,_1st_Earl_of_Leicester,_Collection_of_Waddesdon_Manor.jpg"
+  },
+  "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg": {
+    "artifact_title": "Palatium Regium in Angliae Regno Appellatum Nonciutz (Nonsuch Palace, Surrey)",
+    "date": "1582 (published 1598)",
+    "creator": "Joris Hoefnagel (in Braun & Hogenberg, Civitates Orbis Terrarum, Vol. V)",
+    "repository": "British Museum / Wikimedia Commons",
+    "accession_id": "Civitates Orbis Terrarum Vol. V, Plate 1",
+    "rights_status": "Public Domain (Published 1598 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nonsuch_Palace_by_Joris_Hoefnagel.jpg"
+  },
+  "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg": {
+    "artifact_title": "Engraving of the House of Lords Passing the 1559 Settlement",
+    "date": "1559",
+    "creator": "Unknown London Engraver",
+    "repository": "British Museum, London",
+    "accession_id": "BM 1868,0808.3276",
+    "rights_status": "Public Domain (Engraving)",
+    "source_url": "https://www.britishmuseum.org/collection/object/P_1868-0808-3276"
+  },
+  "/images/aqa_elizabethan_england/l02_great_seal_parchment.jpg": {
+    "artifact_title": "Elizabethan Vellum Royal Deed Bearing the Wax Great Seal of Queen Elizabeth I (Designed by Nicholas Hilliard)",
+    "date": "c. 1586–1603 (Second Great Seal of Elizabeth I)",
+    "creator": "Nicholas Hilliard (Seal Die Designer) / Photograph by Terrance Lindall",
+    "repository": "Wikimedia Commons / Private Tudor Manuscript Collection",
+    "accession_id": "Commons: Wax Seal of Elizabeth by Hilliard.jpg",
+    "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wax_Seal_of_Elizabeth_by_Hilliard.jpg"
+  },
+  "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg": {
+    "artifact_title": "Anglia — Map of England and Wales from An Atlas of England and Wales",
+    "date": "1579",
+    "creator": "Christopher Saxton (c. 1540–c. 1610), engraved by Augustine Ryther",
+    "repository": "British Library, London (via Wikimedia Commons)",
+    "accession_id": "BL-Maps-C.7.c.1-Anglia-1579",
+    "rights_status": "Public Domain / CC0 1.0 Universal",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anglia_Atlas.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_philip_ii.jpg": {
+    "artifact_title": "King Philip II of Spain Wearing the Order of the Golden Fleece",
+    "date": "1565 (reworked 1573)",
+    "creator": "Sofonisba Anguissola",
+    "repository": "Museo Nacional del Prado, Madrid",
+    "accession_id": "Prado P001036",
+    "rights_status": "Public Domain (Pre-1900 Fine Art)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:King_Philip_II_of_Spain,_by_Sofonisba_Anguissola_(Museo_del_Prado,_Madrid).jpg"
+  },
+  "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg": {
+    "artifact_title": "West Elevation of Hardwick Hall, Derbyshire (Built 1590–1597 for Bess of Hardwick)",
+    "date": "1590–1597 (photographed 2026)",
+    "creator": "Robert Smythson (architect) / Photograph by Tilman2007",
+    "repository": "National Trust (Hardwick Hall, Grade I Listed #1051617) / Wikimedia Commons",
+    "accession_id": "NHLE 1051617 (Commons: Hardwick Hall exterior W 0015)",
+    "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1051617_I_HARDWICK_HALL,_exterior,_seen_from_W_Ault_Hucknall_20260603_0015.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg": {
+    "artifact_title": "Portrait of Elizabeth Talbot (“Bess of Hardwick”), Countess of Shrewsbury",
+    "date": "c. 1590",
+    "creator": "Unidentified English Court Painter (associated with Rowland Lockey)",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 203",
+    "rights_status": "Public Domain (Pre-1900 2D Portrait — Public Domain Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Talbot,_Countess_of_Shrewsbury_from_NPG.jpg"
+  },
+  "/images/aqa_elizabethan_england/l05_tudor_schoolroom_woodcut.jpg": {
+    "artifact_title": "Early Modern English Grammar Schoolroom Woodcut (Roxburghe Ballads)",
+    "date": "Early 17th century",
+    "creator": "Unknown English Woodcut Artist",
+    "repository": "British Library, Roxburghe Ballads Collection (via Wikimedia Commons)",
+    "accession_id": "BL-Roxburghe-Schoolroom",
+    "rights_status": "Public Domain (Pre-1900 Woodcut)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Woodcut_Schoolroom.jpg"
+  },
+  "/images/aqa_elizabethan_england/l05_oxford_college_1675.jpg": {
+    "artifact_title": "Collegium Jesu (Jesus College, Oxford), from Oxonia Illustrata",
+    "date": "1675",
+    "creator": "David Loggan (1634–1692)",
+    "repository": "Bodleian Libraries, University of Oxford / Oxonia Illustrata (via Wikimedia Commons)",
+    "accession_id": "Oxonia-Illustrata-1675-Jesus-College",
+    "rights_status": "Public Domain (Author Life + 70 Years Expired)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Engraving_Jesus_College_1675.jpg"
+  },
+  "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg": {
+    "artifact_title": "Bankside Southwark Open-Air Playhouse View (after Wenceslaus Hollar)",
+    "date": "c. 1644–1647 (1916 archival reproduction)",
+    "creator": "After Wenceslaus Hollar (1607–1677)",
+    "repository": "Internet Archive / Folger Shakespeare Library Print Tradition (via Wikimedia Commons)",
+    "accession_id": "IA-shakespeareplaye00carg-14783087703",
+    "rights_status": "Public Domain (No Known Copyright Restrictions / Author Life + 70 Years Expired)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare_the_player,_and_other_papers_illustrative_of_Shakespeare%27s_individuality_(1916)_(14783087703).jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_shakespeare.jpg": {
+    "artifact_title": "The Chandos Portrait of William Shakespeare",
+    "date": "c. 1600–1610",
+    "creator": "Attributed to John Taylor (d. 1651)",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 1",
+    "rights_status": "Public Domain (Pre-1900 2D Portrait — Public Domain Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg"
+  },
+  "/images/aqa_elizabethan_england/l06_swan_theatre_drawing.jpg": {
+    "artifact_title": "Contemporary Ink Sketch of the Interior of the Swan Theatre, Bankside, London ('Deetze van het Zwaan Theater')",
+    "date": "c. 1596",
+    "creator": "Arend van Buchell (after eyewitness drawing by Johannes de Witt)",
+    "repository": "Utrecht University Library",
+    "accession_id": "Utrecht University Library MS Var. 355 (MS 842), fol. 132r",
+    "rights_status": "Public Domain (16th-Century Manuscript Drawing)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Swan_Theatre.jpg"
+  },
+  "/images/aqa_elizabethan_england/l06_southwark_bear_baiting.jpg": {
+    "artifact_title": "Bear-Baiting at Bankside",
+    "date": "c. 19th–20th Century",
+    "creator": "Official Archival Record / Contemporary Artist",
+    "repository": "The National Archives, Kew / Wikimedia Commons",
+    "accession_id": "COMMONS-PD",
+    "rights_status": "Public Domain (Life of author + 70 years / Pre-1976 Crown Copyright Expired)",
+    "source_url": "https://commons.wikimedia.org"
+  },
+  "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg": {
+    "artifact_title": "The Harvesters (Oil on Wood)",
+    "date": "1565",
+    "creator": "Pieter Bruegel the Elder (c. 1525–1569)",
+    "repository": "The Metropolitan Museum of Art, New York (Rogers Fund, 1919)",
+    "accession_id": "Met 19.164",
+    "rights_status": "Public Domain / CC0 1.0 (Metropolitan Museum of Art Open Access)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg"
+  },
+  "/images/aqa_elizabethan_england/l07_silver_shilling.jpg": {
+    "artifact_title": "Hammered Silver Shilling of Queen Elizabeth I, Third Issue (Obverse & Reverse, Cropped)",
+    "date": "1590–1592 (Third Issue, 1583–1603)",
+    "creator": "Tower Mint, London / Photograph by Susie White (National Museums Liverpool)",
+    "repository": "Portable Antiquities Scheme / National Museums Liverpool",
+    "accession_id": "PAS FindID 755981 (LVPL-F3DC05)",
+    "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International — cropped to coin faces)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Silver_shilling_of_Elizabeth_I_(coin_1_of_9_found_together)_(FindID_755981).jpg"
+  },
+  "/images/aqa_elizabethan_england/l07_sturdy_beggar_woodcut.jpg": {
+    "artifact_title": "Sixteenth-Century English Woodcut of an Armed Sturdy Beggar (“Upright Man”) on the Highway",
+    "date": "c. 1570s (reproduced 1887)",
+    "creator": "Anonymous Tudor Woodcutter (reproduced in C. J. Ribton-Turner, A History of Vagrants and Vagrancy, London, 1887)",
+    "repository": "Internet Archive / University of North Carolina Library Rare Book Collection",
+    "accession_id": "IA historyofvagrant00ribt p.660 (Flickr 14595618977)",
+    "rights_status": "Public Domain (16th-century woodcut reproduced 1887 — No Known Copyright Restrictions)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_history_of_vagrants_and_vagrancy,_and_beggars_and_begging;_(1887)_(14595618977).jpg"
+  },
+  "/images/aqa_elizabethan_england/l07_harman_vagabonds_1567.jpg": {
+    "artifact_title": "Title Page of A Caveat or Warening for Commen Cursetors Vulgarely Called Vagabones",
+    "date": "1567",
+    "creator": "Thomas Harman (fl. 1547–1567), printed by William Griffith, London",
+    "repository": "British Library, London",
+    "accession_id": "BL-STC-12787-Harman-1567",
+    "rights_status": "Public Domain (Pre-1900 Print)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Caveat_or_Warning_for_Common_Cursitors_(1567).png"
+  },
+  "/images/aqa_elizabethan_england/l07_spenser_shepherds_1579.jpg": {
+    "artifact_title": "Pastoral Shepherds and Enclosed Pasture Woodcut (September), The Shepheardes Calender",
+    "date": "1579",
+    "creator": "Edmund Spenser (author) & Hugh Singleton (printer), Unknown Tudor Woodcut Artist",
+    "repository": "Folger Shakespeare Library / British Library (via Wikimedia Commons)",
+    "accession_id": "STC-23089-Shepheardes-Calender-Sept-1579",
+    "rights_status": "Public Domain (Pre-1900 Woodcut)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Shepheardes_Calender_-_Spenser_(1579)_-_September_woodcut.jpg"
+  },
+  "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg": {
+    "artifact_title": "Lord Burghley’s Hospital (Burghley Almshouses), Stamford, Founded 1597",
+    "date": "1597 (photographed 19 May 2024)",
+    "creator": "Founded by William Cecil, 1st Baron Burghley / Photograph by Tilman2007",
+    "repository": "Historic England Listed Building Register / Wikimedia Commons",
+    "accession_id": "NHLE 1360415 (Commons: Stamford 20240519 0012)",
+    "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1360415_Burghley_Almshouses_(Lord_Burghley's_Hospital),_seen_from_the_Northeast_Stamford_20240519_0012_DxO.jpg"
+  },
+  "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg": {
+    "artifact_title": "Mauritius — Detail from The Sailing of a Number of East Indiamen",
+    "date": "c. 1600",
+    "creator": "Hendrick Cornelisz Vroom (1562–1640)",
+    "repository": "Rijksmuseum, Amsterdam",
+    "accession_id": "SK-A-2858 (detail)",
+    "rights_status": "Public Domain / CC0 1.0 (Rijksmuseum Open Data)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mauritius_-_Detail_uit_Het_uitzeilen_van_een_aantal_Oost-Indi%C3%ABvaarders_van_Hendrick_Cornelisz_Vroom_(1600).jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_john_hawkins.jpg": {
+    "artifact_title": "Sir John Hawkins, Naval Commander and Atlantic Privateer",
+    "date": "1581",
+    "creator": "Unknown English Artist",
+    "repository": "National Maritime Museum, Greenwich",
+    "accession_id": "BHC2755",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-14068"
+  },
+  "/images/aqa_elizabethan_england/ki_francis_drake.jpg": {
+    "artifact_title": "Franciscus Draeck Nobilissimus Eques Angliae (Portrait of Sir Francis Drake, Aged 43)",
+    "date": "c. 1583 (completed by George Vertue)",
+    "creator": "Jodocus Hondius I",
+    "repository": "Wikimedia Commons Historical Print Archive",
+    "accession_id": "Commons:1583_portrait_of_Sir_Francis_Drake.jpg",
+    "rights_status": "Public Domain (Pre-1900 Copperplate Engraving)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1583_portrait_of_Sir_Francis_Drake.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_walter_raleigh.jpg": {
+    "artifact_title": "Portrait of Sir Walter Raleigh Inscribed “AMOR ET VIRTUTE” and “AETATIS SUAE 34 AN 1588”",
+    "date": "1588",
+    "creator": "Attributed to the “H” Monogrammist (English Court School)",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 7",
+    "rights_status": "Public Domain (Pre-1900 2D Portrait — Public Domain Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Walter_Ralegh_by_'H'_monogrammist.jpg"
+  },
+  "/images/aqa_elizabethan_england/l08_ortelius_world_map_1570.jpg": {
+    "artifact_title": "Typus Orbis Terrarum, from Theatrum Orbis Terrarum",
+    "date": "1570",
+    "creator": "Abraham Ortelius (1527–1598), engraved by Frans Hogenberg",
+    "repository": "Plantin-Moretus Museum / Library of Congress (via Wikimedia Commons)",
+    "accession_id": "Ortelius-1570-Typus-Orbis-Terrarum",
+    "rights_status": "Public Domain (Author Life + 70 Years Expired)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:OrteliusWorldMap.jpeg"
+  },
+  "/images/aqa_elizabethan_england/l08_drake_nova_albion.jpg": {
+    "artifact_title": "Sir Francis Drake Greeted and Crowned by the Indigenous People of Nova Albion",
+    "date": "1599 (depicting June 1579)",
+    "creator": "Theodor de Bry (1528–1598), Americae Pars VIII",
+    "repository": "John Carter Brown Library / Library of Congress (via Wikimedia Commons)",
+    "accession_id": "DeBry-Americae-VIII-Nova-Albion-1599",
+    "rights_status": "Public Domain (Author Life + 70 Years Expired)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Drake_CA_1590.jpg"
+  },
+  "/images/aqa_elizabethan_england/l08_john_white_croatoan.jpg": {
+    "artifact_title": "CROATOAN — The Lost Colony (Governor John White Returning to Roanoke, August 1590)",
+    "date": "1876 (depicting August 1590)",
+    "creator": "William Ludwell Sheppard (1833–1912), engraved by William James Linton (1812–1897)",
+    "repository": "Bryant & Gay, A Popular History of the United States (1876) / Library of Congress (via Wikimedia Commons)",
+    "accession_id": "Bryant-Gay-1876-Croatoan",
+    "rights_status": "Public Domain (Author Life + 70 Years Expired / Pre-1900 Engraving)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_Ludwell_Sheppard_%26_William_James_Linton_-_CROATOAN,_The_Lost_Colony_(John_White).jpg"
+  },
+  "/images/aqa_elizabethan_england/l08_roanoke_colony_chart.jpg": {
+    "artifact_title": "La Virginea Pars: Watercolour Coastal Map of Virginia and the Outer Banks Around Roanoke Island",
+    "date": "1585–1586",
+    "creator": "John White (Governor and Expedition Artist)",
+    "repository": "British Museum, London",
+    "accession_id": "BM 1906,0509.1.3",
+    "rights_status": "Public Domain (16th-Century Watercolour Chart)",
+    "source_url": "https://www.britishmuseum.org/collection/object/P_1906-0509-1-3"
+  },
+  "/images/aqa_elizabethan_england/l08_golden_hind_cacafuego.jpg": {
+    "artifact_title": "Sir Francis Drake's Golden Hind Capturing the Spanish Treasure Galleon Cacafuego ('Caca Fogo', March 1579)",
+    "date": "1626 (depicting March 1579)",
+    "creator": "Levinus Hulsius (Sechster Theil, kurtze, warhafftige Relation)",
+    "repository": "John Carter Brown Library / Wikimedia Commons",
+    "accession_id": "Commons: Capture_Of_Cacafuego.jpg",
+    "rights_status": "Public Domain (Published 1626 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Capture_Of_Cacafuego.jpg"
+  },
+  "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg": {
+    "artifact_title": "The Coronation Procession of Queen Elizabeth I through London on 14 January 1559",
+    "date": "c. 1559",
+    "creator": "Contemporary English Heraldic Artist",
+    "repository": "British Library, London / Wikimedia Commons",
+    "accession_id": "BL Egerton MS 3320",
+    "rights_status": "Public Domain (16th-Century Manuscript Drawing)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coronation_Procession_of_Elizabeth_I_of_England_1559.jpg"
+  },
+  "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg": {
+    "artifact_title": "Hand-Coloured Vellum Title Page of The Bishops’ Bible Depicting Queen Elizabeth I Enthroned",
+    "date": "1569 (First edition 1568)",
+    "creator": "Richard Jugge (Printer to the Queen’s Majesty) / Franciscus Hogenberg (Engraver)",
+    "repository": "British Library, London",
+    "accession_id": "BL G.12188",
+    "rights_status": "CC0 1.0 / Public Domain (British Library Digital Collections — 16th-Century Imprint)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Title_page_-_The_Bishops_Bible_(1569),_title_page_-_BL.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_matthew_parker.jpg": {
+    "artifact_title": "Portrait of Matthew Parker (1504–1575), Archbishop of Canterbury",
+    "date": "c. 1570",
+    "creator": "English Tudor School",
+    "repository": "Lambeth Palace Collection, London / Wikimedia Commons",
+    "accession_id": "Lambeth Palace Collection No. 49",
+    "rights_status": "Public Domain (16th-Century Portrait Painting)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_younger_(c.1497-1543)_(follower_of)_-_Matthew_Parker_(1504%E2%80%931575),_Archbishop_of_Canterbury_-_49_-_Lambeth_Palace.jpg"
+  },
+  "/images/aqa_elizabethan_england/l09_durham_cathedral.jpg": {
+    "artifact_title": "Exterior View of the Three Towers of Durham Cathedral",
+    "date": "1093–1490 (Photographed July 2024)",
+    "creator": "Benjamin Smith",
+    "repository": "Wikimedia Commons",
+    "accession_id": "Commons: Durham - Cathedral - Exterior - 13.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_13.jpg"
+  },
+  "/images/aqa_elizabethan_england/l09_pope_pius_v.jpg": {
+    "artifact_title": "Portrait of Pope Pius V (Antonio Michele Ghislieri, r. 1566–1572)",
+    "date": "c. 1566–1572",
+    "creator": "Bartolomeo Passarotti and workshop",
+    "repository": "The Walters Art Museum, Baltimore",
+    "accession_id": "Walters 37.453",
+    "rights_status": "Public Domain (CC0 / Walters Art Museum Open Access & Pre-1900 Art)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Passarotti_-_Portrait_of_Pope_Pius_V_-_Walters_37453.jpg"
+  },
+  "/images/aqa_elizabethan_england/l09_regnans_in_excelsis_1570.jpg": {
+    "artifact_title": "Papal Bull Regnans in Excelsis Excommunicating Elizabeth (1570)",
+    "date": "25 February 1570",
+    "creator": "Pope Pius V",
+    "repository": "Vatican Apostolic Archive, Rome",
+    "accession_id": "Reg. Vat. 2011",
+    "rights_status": "Public Domain (Papal State Document)",
+    "source_url": "https://www.vatican.va/content/pius-v/la.html"
+  },
+  "/images/aqa_elizabethan_england/ki_edmund_campion.jpg": {
+    "artifact_title": "Contemporary Woodcut of Father Edmund Campion SJ at the Tyburn Gallows (1581)",
+    "date": "1582",
+    "creator": "Unknown Catholic Engraver",
+    "repository": "British Library, London",
+    "accession_id": "4705.c.15",
+    "rights_status": "Public Domain (Martyrology Woodcut)",
+    "source_url": "https://www.bl.uk"
+  },
+  "/images/aqa_elizabethan_england/l09_cardinal_william_allen.jpg": {
+    "artifact_title": "Portrait of Cardinal William Allen (1532–1594), Founder of the English College at Douai",
+    "date": "c. 1830 (after 16th-Century Portrait)",
+    "creator": "Joseph John Jenkins (1811–1885)",
+    "repository": "National Library of Wales / Wikimedia Commons",
+    "accession_id": "NLW PA07975",
+    "rights_status": "Public Domain (19th-Century Stipple Engraving; Author Died 1885)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cardinal_Allen,_PA07975.jpg"
+  },
+  "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg": {
+    "artifact_title": "The Iconoclastic Fury (Beeldenstorm) in Antwerp on 20 August 1566",
+    "date": "c. 1566–1570",
+    "creator": "Frans Hogenberg (1535–1590)",
+    "repository": "Rijksmuseum, Amsterdam / Wikimedia Commons",
+    "accession_id": "RP-P-OB-78.784-90 (Hogenberg Serie 5)",
+    "rights_status": "Public Domain (16th-Century Historical Engraving)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beeldenstorm_(Iconoclastic_Fury)_in_Antwerpen_1566_Frans_Hogenberg.jpg"
+  },
+  "/images/aqa_elizabethan_england/l10_latimer_preaching_woodcut.jpg": {
+    "artifact_title": "Bishop Hugh Latimer Preaching in Plain Clerical Gown From an Outdoor Pulpit Before King Edward VI at Westminster",
+    "date": "1563",
+    "creator": "John Day (Printer) / John Foxe, Actes and Monuments",
+    "repository": "British Library / Rare Book Collection (Actes and Monuments, 1563 ed.)",
+    "accession_id": "STC 11222 (Foxe 1563)",
+    "rights_status": "Public Domain (1563 Tudor Woodcut Print — Copyright Expired Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Latimer_Edward_VI_Foxe_Westminster.jpg"
+  },
+  "/images/aqa_elizabethan_england/l10_john_calvin_portrait.jpg": {
+    "artifact_title": "Sixteenth-Century Portrait of Protestant Reformer John Calvin (1509–1564)",
+    "date": "c. 1540–1560",
+    "creator": "16th-Century Flemish / Franco-Swiss School",
+    "repository": "Bibliothèque de Genève / Wikimedia Commons",
+    "accession_id": "Commons: John Calvin - Young.jpg",
+    "rights_status": "Public Domain (16th-Century Oil Portrait)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Calvin_-_Young.jpg"
+  },
+  "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg": {
+    "artifact_title": "Panoramic Aerial View of Lochleven Castle on Castle Island, Loch Leven, Kinross-shire",
+    "date": "14 September 2017",
+    "creator": "Gunther Tschuch",
+    "repository": "Wikimedia Commons",
+    "accession_id": "Commons: Lochleven Castle Pan.jpg",
+    "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lochleven_Castle_Pan.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg": {
+    "artifact_title": "Portrait Miniature of Mary, Queen of Scots in Crimson and Gold Court Dress",
+    "date": "c. 1558–1560",
+    "creator": "François Clouet",
+    "repository": "Royal Collection Trust, Windsor Castle",
+    "accession_id": "RCIN 401229",
+    "rights_status": "Public Domain (Pre-1900 16th-Century Watercolour on Vellum — Copyright Expired Worldwide)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Clouet_-_Mary,_Queen_of_Scots_(1542-87)_-_Google_Art_Project.jpg"
+  },
+  "/images/aqa_elizabethan_england/l11_duke_of_norfolk.jpg": {
+    "artifact_title": "Thomas Howard, 4th Duke of Norfolk, Executed for the 1571 Ridolfi Plot",
+    "date": "1565",
+    "creator": "Hans Eworth or Follower",
+    "repository": "National Portrait Gallery, London",
+    "accession_id": "NPG 840",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.npg.org.uk/collections/search/portrait/mw04702/Thomas-Howard-4th-Duke-of-Norfolk"
+  },
+  "/images/aqa_elizabethan_england/l11_francis_throckmorton.jpg": {
+    "artifact_title": "Francis Throckmorton and the 1583 Catholic Conspiracy",
+    "date": "1583",
+    "creator": "Crown Trial Records",
+    "repository": "The National Archives, Kew",
+    "accession_id": "SP 12/163",
+    "rights_status": "Open Government Licence / Public Domain",
+    "source_url": "https://discovery.nationalarchives.gov.uk"
+  },
+  "/images/aqa_elizabethan_england/l11_anthony_babington.jpg": {
+    "artifact_title": "Anthony Babington and the 1586 Conspiracy",
+    "date": "1586",
+    "creator": "Contemporary London Engraver",
+    "repository": "British Museum, London",
+    "accession_id": "BM Prints 1586",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.britishmuseum.org"
+  },
+  "/images/aqa_elizabethan_england/l11_babington_cipher.jpg": {
+    "artifact_title": "Walsingham and Phelippes' Intercepted Babington Cipher Postscript (1586)",
+    "date": "July 1586",
+    "creator": "Thomas Phelippes",
+    "repository": "The National Archives, Kew",
+    "accession_id": "SP 53/19",
+    "rights_status": "Open Government Licence / Public Domain",
+    "source_url": "https://discovery.nationalarchives.gov.uk/details/r/C3729983"
+  },
+  "/images/aqa_elizabethan_england/l11_fotheringhay_execution_1587.jpg": {
+    "artifact_title": "The Execution of Mary, Queen of Scots at Fotheringhay Castle (1587)",
+    "date": "1587",
+    "creator": "Contemporary Northern European / Dutch Protestant engraver",
+    "repository": "National Portrait Gallery, London / Scottish National Portrait Gallery",
+    "accession_id": "SNPG SP II 102.1",
+    "rights_status": "Public Domain (Created 1587 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Queen_of_Scots_Execution.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg": {
+    "artifact_title": "De Spaanse Armada voor de Engelse Kust (The Spanish Armada off the English Coast in 1588)",
+    "date": "c. 1620–1625",
+    "creator": "Cornelis Claesz van Wieringen",
+    "repository": "Rijksmuseum, Amsterdam",
+    "accession_id": "SK-A-1629",
+    "rights_status": "CC0 1.0 Universal Public Domain Dedication (Rijksmuseum Open Data)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:De_Spaanse_Armada_voor_de_Engelse_kust,_SK-A-1629.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_siege_of_antwerp_1585.jpg": {
+    "artifact_title": "Het Belegh der Stadt Antwerpen in den Jaeren MDLXXXIV en MDLXXXV (The Siege of Antwerp, 1584–1585)",
+    "date": "1679 (depicting 1584–1585)",
+    "creator": "Jan Luyken",
+    "repository": "Amsterdam Museum / Rijksmuseum",
+    "accession_id": "RP-P-1896-A-19368-333",
+    "rights_status": "Public Domain (Published 1679 / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Siege_of_Antwerp_1584-1585_-_Het_belegh_der_stadt_Antwerpen_in_den_jaeren_MDLXXXIV_en_MDLXXXV_(Jan_Luyken,_1679).jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_william_of_orange.jpg": {
+    "artifact_title": "Portrait of William I, Prince of Orange ('William the Silent', 1533–1584)",
+    "date": "1579",
+    "creator": "Adriaen Thomasz. Key",
+    "repository": "Rijksmuseum, Amsterdam",
+    "accession_id": "SK-A-3148",
+    "rights_status": "Public Domain / Rijksmuseum CC0 Open Data",
+    "source_url": "https://commons.wikimedia.org/wiki/File:William_I,_Prince_of_Orange_by_Adriaen_Thomasz._Key_Rijksmuseum_Amsterdam_SK-A-3148.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg": {
+    "artifact_title": "Sir Francis Drake Singeing the King of Spain's Beard at Cadiz (April 1587)",
+    "date": "17th Century",
+    "creator": "British naval historical painter",
+    "repository": "National Maritime Museum, Greenwich, London",
+    "accession_id": "NMM BHC0262",
+    "rights_status": "Public Domain (Created 17th Century / Term Expired — CDPA 1988)",
+    "source_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-11667"
+  },
+  "/images/aqa_elizabethan_england/ki_charles_howard.jpg": {
+    "artifact_title": "Charles Howard, 1st Earl of Nottingham, Lord High Admiral of England",
+    "date": "17th/18th Century Engraving (depicting Admiral of the 1588 Fleet)",
+    "creator": "Historical Portrait Engraver (KU Leuven Portrait Archive)",
+    "repository": "KU Leuven Libraries",
+    "accession_id": "PA07916",
+    "rights_status": "Public Domain (Pre-1900 Engraving)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Howard_Earl_of_Nottingham,_PA07916.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_duke_of_parma.jpg": {
+    "artifact_title": "Parma’s Army of Flanders Assembled on the Coast of Dunkirk (1588)",
+    "date": "c. 1588",
+    "creator": "Dutch School Engraver",
+    "repository": "Rijksmuseum, Amsterdam",
+    "accession_id": "RP-P-OB-78.784",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.rijksmuseum.nl"
+  },
+  "/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg": {
+    "artifact_title": "The Spanish Armada in Crescent Formation off Plymouth Engaged by the English Fleet (House of Lords Armada Tapestry Series, Plate II)",
+    "date": "24 June 1739 (after 1590 tapestry cartoons)",
+    "creator": "John Pine & Clement Lemprière after Hendrick Cornelisz Vroom and Robert Adams",
+    "repository": "Metropolitan Museum of Art, New York",
+    "accession_id": "MET 60.576.2 (DP148570)",
+    "rights_status": "CC0 1.0 Universal Public Domain Dedication (Met Open Access)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Tapestry_Hangings_of_the_House_of_Lords_Representing_the_Several_Engagements_Between_the_English_and_Spanish_Fleets..._MET_DP148570.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg": {
+    "artifact_title": "The Spanish Armada Anchored off Calais Opposite Dover (House of Lords Armada Tapestry Series, Plate X)",
+    "date": "24 June 1739 (after 1590 tapestry cartoons)",
+    "creator": "John Pine & Clement Lemprière after Hendrick Cornelisz Vroom and Robert Adams",
+    "repository": "Rijksmuseum, Amsterdam",
+    "accession_id": "RP-P-1987-34-16",
+    "rights_status": "Public Domain / Rijksmuseum CC0 Open Data",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Spaanse_Armada_(29-31_juli),_John_Pine,_Clement_Lempri%C3%A8re,_Fran%C3%A7ois_Spiering,_Hendrik_Cornelisz._Vroom,_RP-P-1987-34-16.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg": {
+    "artifact_title": "English Ships and the Spanish Armada, August 1588",
+    "date": "Late 16th Century (c. 1588–1600)",
+    "creator": "Anonymous English School",
+    "repository": "Royal Museums Greenwich (National Maritime Museum)",
+    "accession_id": "BHC0262",
+    "rights_status": "Public Domain (Created Late 16th Century / Term Expired — CDPA 1988)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:English_Ships_and_the_Spanish_Armada,_August_1588_RMG_BHC0262.jpg"
+  },
+  "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg": {
+    "artifact_title": "Queen Elizabeth I Addressing the Troops at Tilbury (August 1588)",
+    "date": "1588",
+    "creator": "Eyewitness account / Engraving",
+    "repository": "British Museum, London",
+    "accession_id": "BM 1848,0911.233",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.britishmuseum.org"
+  },
+  "/images/aqa_elizabethan_england/l12_armada_thanksgiving_st_pauls.jpg": {
+    "artifact_title": "Queen Elizabeth in Triumphal Procession to St Paul's Cathedral (1588)",
+    "date": "November 1588",
+    "creator": "London Printmaker",
+    "repository": "Society of Antiquaries of London",
+    "accession_id": "SAL-ELIZ-1588",
+    "rights_status": "Public Domain",
+    "source_url": "https://www.sal.org.uk"
+  },
+  "/images/aqa_elizabethan_england/l12_el_escorial.jpg": {
+    "artifact_title": "Aerial Panorama of the Royal Monastery and Palace of San Lorenzo de El Escorial, Spain",
+    "date": "22 July 2018 (depicting 16th-Century Habsburg Royal Palace-Monastery, built 1563–1584)",
+    "creator": "Zvonimir Stamenov",
+    "repository": "Wikimedia Commons",
+    "accession_id": "Commons:Monasterio_de_El_Escorial_en_Madrid.jpg",
+    "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg": {
+    "artifact_title": "Portrait of Robert Devereux, 2nd Earl of Essex (1565–1601)",
+    "date": "1596",
+    "creator": "After Marcus Gheeraerts the Younger",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Robert Devereux, 2nd Earl of Essex by Marcus Gheeraerts the Younger.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Devereux,_2nd_Earl_of_Essex_by_Marcus_Gheeraerts_the_Younger.jpg",
+    "commons_desc": "File:Robert Devereux, 2nd Earl of Essex by Marcus Gheeraerts the Younger.jpg"
+  },
+  "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg": {
+    "artifact_title": "Portrait of Robert Cecil, 1st Earl of Salisbury (1563–1612)",
+    "date": "1602",
+    "creator": "After John de Critz",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Robert Cecil, 1st Earl of Salisbury by John De Critz the Elder (2).jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Cecil,_1st_Earl_of_Salisbury_by_John_De_Critz_the_Elder_(2).jpg",
+    "commons_desc": "Robert Cecil was born around 1563 as the son of William Cecil, who was queen Elizabeth’s primary advisor. Robert followed in his fathers footsteps. He became Secretary of State under Elizabeth and stayed on under her suc"
+  },
+  "/images/aqa_elizabethan_england/l01_christopher_hatton.jpg": {
+    "artifact_title": "Portrait of Sir Christopher Hatton (1540–1591), Lord Chancellor",
+    "date": "between 1588 and 1591date QS:P,+1550-00-00T00:00:00Z/7,P1319,+1588-00-00T00:00:0",
+    "creator": "Unidentified painter",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Sir Christopher Hatton from NPG.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Christopher_Hatton_from_NPG.jpg",
+    "commons_desc": "File:Sir Christopher Hatton from NPG.jpg"
+  },
+  "/images/aqa_elizabethan_england/l03_ditchley_portrait_elizabeth.jpg": {
+    "artifact_title": "The Ditchley Portrait of Queen Elizabeth I by Marcus Gheeraerts the Younger (c. 1592)",
+    "date": "1592",
+    "creator": "Marcus Gheeraerts the Younger",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Queen Elizabeth I ('The Ditchley portrait') by Marcus Gheeraerts the Younger.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_I_(%27The_Ditchley_portrait%27)_by_Marcus_Gheeraerts_the_Younger.jpg",
+    "commons_desc": "Queen Elizabeth I standing on a map of England."
+  },
+  "/images/aqa_elizabethan_england/l04_essex_house_strand_hollar.jpg": {
+    "artifact_title": "Archival View of Tudor London and Essex House along the Strand",
+    "date": "circa 1677date QS:P,+1677-00-00T00:00:00Z/9,P1480,Q5727902",
+    "creator": "Hollar",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Plan of Arundel and Essex Houses.gif",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_Arundel_and_Essex_Houses.gif",
+    "commons_desc": "Plan of Arundel and Essex Houses from an original Etching by Hollar, published in Ogilby and Morgan's Twenty-Sheet Plan of London."
+  },
+  "/images/aqa_elizabethan_england/l05_bess_hardwick_chamber_interior.jpg": {
+    "artifact_title": "Hardwick Hall, Derbyshire — High Great Chamber Built for Bess of Hardwick (1590s)",
+    "date": "2014-08-07",
+    "creator": "Jeff Buck",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:The High Great Chamber at Hardwick Hall - geograph.org.uk - 4111866.jpg",
+    "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_High_Great_Chamber_at_Hardwick_Hall_-_geograph.org.uk_-_4111866.jpg",
+    "commons_desc": "The High Great Chamber at Hardwick Hall"
+  },
+  "/images/aqa_elizabethan_england/l06_globe_theatre_hollar_1647.jpg": {
+    "artifact_title": "Wenceslaus Hollar Engraving of the Globe Theatre and Southwark Bankside",
+    "date": "1647",
+    "creator": "en:Wenceslaus Hollar",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wenceslaus-Hollar-The-second-Globe-playhouse-detail.png",
+    "commons_desc": "The second en:Globe Theatre—preliminary sketch for inclusion in Hollar's en:Long View of London from Bankside"
+  },
+  "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg": {
+    "artifact_title": "Norwich Guildhall — Seat of Tudor Municipal Poor Relief and Census Schemes (1570)",
+    "date": "2022-11-19 15:50:06",
+    "creator": "Diego Delso",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Guildhall, Norwich, Inglaterra, 2022-11-19, DD 28.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guildhall,_Norwich,_Inglaterra,_2022-11-19,_DD_28.jpg",
+    "commons_desc": "Guildhall, Norwich, England"
+  },
+  "/images/aqa_elizabethan_england/l10_archbishop_john_whitgift.jpg": {
+    "artifact_title": "Portrait of Archbishop John Whitgift (c. 1530–1604), Enforcer of Anglican Conformity",
+    "date": "Probably early 17th centurydate QS:P571,+1650-00-00T00:00:00Z/7",
+    "creator": "Unidentified painter",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:John Whitgift from NPG.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Whitgift_from_NPG.jpg",
+    "commons_desc": "File:John Whitgift from NPG.jpg"
+  },
+  "/images/aqa_elizabethan_england/l10_archbishop_edmund_grindal.jpg": {
+    "artifact_title": "Portrait of Archbishop Edmund Grindal (1519–1583), Defender of Puritan Prophesyings",
+    "date": "1580date QS:P571,+1580-00-00T00:00:00Z/9",
+    "creator": "Attributed to Dirk Vos / Follower of Dirk Vos",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Edmund Grindal.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edmund_Grindal.jpg",
+    "commons_desc": "Edmund Grindal (1519-1583), Archbishop of Canterbury. Contemporary (16th Century) portrait."
+  },
+  "/images/aqa_elizabethan_england/l11_medina_sidonia_armada.jpg": {
+    "artifact_title": "Portrait of Alonso Pérez de Guzmán, 7th Duke of Medina Sidonia (Commander of the 1588 Armada)",
+    "date": "1612date QS:P571,+1612-00-00T00:00:00Z/9",
+    "creator": "Francesco Giannetti",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Alonso Pérez de Guzmán.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alonso_P%C3%A9rez_de_Guzm%C3%A1n.jpg",
+    "commons_desc": "File:Alonso Pérez de Guzmán.jpg"
+  },
+  "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg": {
+    "artifact_title": "Kenilworth Castle, Warwickshire — Leicester’s Building and Elizabethan Renaissance Windows",
+    "date": "2016-02-20",
+    "creator": "DeFacto",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Kenilworth Castle, Leicester's Building 2016.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kenilworth_Castle,_Leicester%27s_Building_2016.jpg",
+    "commons_desc": "The ruins of Leicester's Building in Kenilworth Castle, built in 1571. This is part of a Grade I listed building in England."
+  },
+  "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_historic.jpg": {
+    "artifact_title": "Lord Burghley’s Hospital (Burghley’s Almshouses), Stamford Bridge, Lincolnshire (Founded 1597)",
+    "date": "2018-09-04 12:08:29",
+    "creator": "Nicola K. Reiss",
+    "repository": "Wikimedia Commons / British Museum / National Portrait Gallery",
+    "accession_id": "File:Burghley Almshouses, Stamford, UK.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Burghley_Almshouses,_Stamford,_UK.jpg",
+    "commons_desc": "Burghley Almshouses Lord Burghley's Hospital\n.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color"
+  },
+  "/images/aqa_elizabethan_england/l03_duke_of_anjou_valois.jpg": {
+    "artifact_title": "l03 duke of anjou valois",
+    "date": "Historical Archival Plate",
+    "creator": "Wikimedia Commons Archival Collection",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:François, Duke of Anjou NGA.jpg",
+    "rights_status": "Public domain (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois,_Duke_of_Anjou_NGA.jpg"
+  },
+  "/images/aqa_elizabethan_england/l08_east_india_company_charter.jpg": {
+    "artifact_title": "l08 east india company charter",
+    "date": "Historical Archival Plate",
+    "creator": "Wikimedia Commons Archival Collection",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Coat of arms of East India Company 1600-1709.jpg",
+    "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_East_India_Company_1600-1709.jpg"
+  },
+  "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg": {
+    "artifact_title": "he 2028 kenilworth castle plan",
+    "date": "Historical Archival Plate",
+    "creator": "Wikimedia Commons Archival Collection",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Kenilworth aerial view, 2018.jpg",
+    "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kenilworth_aerial_view,_2018.jpg"
+  },
+  "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg": {
+    "artifact_title": "he 2028 kenilworth castle aerial",
+    "date": "Historical Archival Plate",
+    "creator": "Wikimedia Commons Archival Collection",
+    "repository": "Wikimedia Commons",
+    "accession_id": "File:Thomas Jeavons - Kenilworth Castle, Warwickshire - B1977.14.7031 - Yale Center for British Art.jpg",
+    "rights_status": "CC0 (Commercial Use Permitted)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Jeavons_-_Kenilworth_Castle,_Warwickshire_-_B1977.14.7031_-_Yale_Center_for_British_Art.jpg"
+  }
+}

@@ -1,0 +1,1453 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Elizabethan England, c1568–1603",
+  "eyebrow": "AQA GCSE 8145/2B/C (PAPER 2B) • BRITISH DEPTH STUDY TIMELINE & 2027–2029 SITES • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Context / Historical Catalyst",
+    "turningPoint": "2. Crucial Turning Point / Action",
+    "impact": "3. Political, Social & Religious Impact",
+    "bridgeBadge": "🔗 Causal Chain Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "court_governance",
+      "label": "Court, Parliament & Governance"
+    },
+    {
+      "id": "society_culture",
+      "label": "Golden Age, Poverty & Sailors"
+    },
+    {
+      "id": "religion_threats",
+      "label": "Religion, Mary Stuart & Spain"
+    },
+    {
+      "id": "historic_env",
+      "label": "Historic Environment (2027–29)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Court & Parliament",
+      "title": "Part 1: Elizabeth’s Court and Parliament, c1568–1603",
+      "color": "#92400e",
+      "accent": "#b45309",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Life in Elizabethan Times",
+      "title": "Part 2: Life in Elizabethan Times",
+      "color": "#0369a1",
+      "accent": "#0284c7",
+      "softBg": "#f0f9ff",
+      "softBorder": "#bae6fd"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Troubles Home & Abroad",
+      "title": "Part 3: Troubles at Home and Abroad",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt4",
+      "code": "Part 4",
+      "badge": "PART 4 (KT4)",
+      "pillLabel": "Part 4: Historic Environment",
+      "title": "Part 4: Historic Environment Sites (2027 · 2028 · 2029)",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_elizabethan_england_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "1558–1573",
+      "shortDate": "1558–73",
+      "shortTitle": "Court, Patronage & Ministers",
+      "title": "Elizabeth’s Court Life, Royal Patronage & Key Ministers",
+      "specTag": "Part 1.1 • Court & Ministers",
+      "factorTags": [
+        "Patronage",
+        "Privy Council",
+        "Royal Progresses"
+      ],
+      "q3Compare": "Account for how Elizabeth combined William Cecil, Walsingham, Leicester, and Hatton to rule securely.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l01_christopher_hatton.jpg",
+      "image": "/images/aqa_elizabethan_england/l01_christopher_hatton.jpg",
+      "caption": "Portrait of Sir Christopher Hatton holding the Great Seal purse as Lord Chancellor alongside his golden hind emblem (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "Surviving childhood threats under Henry VIII and Mary I taught Elizabeth I caution and fierce personal control.",
+      "turningPoint": "Elizabeth bound nobles via court patronage and summer progresses while balancing cautious Burghley against Leicester and Walsingham (1573).",
+      "impact": "Secured smooth governance without a standing army while keeping the casting vote strictly in the Queen’s hands.",
+      "bridgeToNext": "Daily administration ran through the streamlined Privy Council, Parliament, and local officials.",
+      "keyAgents": [
+        "Elizabeth I",
+        "William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham"
+      ],
+      "keyTerms": [
+        {
+          "term": "Patronage",
+          "definition": "The royal system of rewarding loyal subjects with Crown jobs, titles, land grants, and trade monopolies."
+        },
+        {
+          "term": "Royal progress",
+          "definition": "Summer tours when Elizabeth I travelled with her court to stay at noble houses and be seen by ordinary subjects."
+        },
+        {
+          "term": "Privy Council",
+          "definition": "The small group of senior ministers chosen by Elizabeth to advise her and run daily government."
+        },
+        {
+          "term": "William Cecil",
+          "definition": "Created Lord Burghley in 1571; Elizabeth’s cautious Secretary of State and Lord Treasurer for forty years."
+        }
+      ],
+      "vocabTerms": [
+        "Patronage",
+        "Royal progress",
+        "Privy Council",
+        "William Cecil"
+      ],
+      "stageQuestion": "Why were William Cecil and Sir Christopher Hatton indispensable to Elizabeth I?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "1576 & 1593",
+      "shortDate": "1576",
+      "shortTitle": "Parliament & Free Speech",
+      "title": "The Privy Council, Peter Wentworth & Clashes Over Freedom of Speech",
+      "specTag": "Part 1.2 • Parliament & Prerogative",
+      "factorTags": [
+        "Parliament",
+        "Prerogative",
+        "Local Government"
+      ],
+      "q3Compare": "Account for why Elizabeth summoned Parliament only 13 times yet jailed defiant MPs like Wentworth.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "image": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "caption": "Contemporary engraving showing Queen Elizabeth I enthroned before the House of Lords and Commons at Westminster (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "Wars drained Crown income, forcing Elizabeth to summon MPs for subsidies while barring religion and succession debate.",
+      "turningPoint": "Puritan MP Peter Wentworth challenged royal limits on freedom of speech in 1576 and 1593, ending in Tower imprisonment.",
+      "impact": "Proved MPs held tax leverage yet accepted royal prerogative on religion and marriage, while Lords Lieutenant and JPs ruled counties.",
+      "bridgeToNext": "Parliament’s sharpest marriage and succession pleas occurred during Elizabeth’s first twenty years.",
+      "keyAgents": [
+        "Peter Wentworth",
+        "Sir Christopher Hatton",
+        "Lords Lieutenant & JPs"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal prerogative",
+          "definition": "Powers belonging exclusively to the monarch—including marriage, succession, war, and Church rule—that Parliament could not debate uninvited."
+        },
+        {
+          "term": "Freedom of speech",
+          "definition": "The parliamentary privilege allowing MPs to debate public bills openly, fiercely contested when touching royal prerogative."
+        },
+        {
+          "term": "Peter Wentworth",
+          "definition": "Outspoken Puritan MP repeatedly imprisoned in the Tower of London for demanding free parliamentary debate on succession and religion."
+        },
+        {
+          "term": "Justice of the Peace",
+          "definition": "Unpaid local gentleman magistrate (JP) enforcing Crown laws, judging crimes, and organising poor relief in shires."
+        }
+      ],
+      "vocabTerms": [
+        "Royal prerogative",
+        "Freedom of speech",
+        "Peter Wentworth",
+        "Justice of the Peace"
+      ],
+      "stageQuestion": "Why did clashes erupt between Elizabeth I and MPs over freedom of speech?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "1562–1581",
+      "shortDate": "1562–81",
+      "shortTitle": "Marriage Dilemma & Anjou",
+      "title": "The Virgin Queen Dilemma, 1562 Smallpox & French Anjou Talks",
+      "specTag": "Part 1.3 • Marriage & Succession",
+      "factorTags": [
+        "Marriage Diplomacy",
+        "Succession Crisis",
+        "Propaganda"
+      ],
+      "q3Compare": "Account for how Elizabeth’s refusal to marry created danger yet strengthened her foreign diplomacy.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_elizabethan_england/ki_philip_ii.jpg",
+      "image": "/images/aqa_elizabethan_england/ki_philip_ii.jpg",
+      "caption": "King Philip II of Spain by Sofonisba Anguissola, widower of Mary I who unsuccessfully proposed marriage to Elizabeth I in 1559 (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "Near-fatal smallpox in 1562 exposed England’s lack of a named heir, yet marriage risked a foreign husband or factional civil war.",
+      "turningPoint": "Rejecting Philip II, Robert Dudley, and the Catholic Duke of Anjou (1579–81), Elizabeth crafted the mystical \"Virgin Queen\" image.",
+      "impact": "Twenty-three years of courtship talks divided Spain and France while leaving the succession unresolved until 1603.",
+      "bridgeToNext": "In the 1590s, deaths of old councillors triggered sharper court faction and open monopolies rebellion.",
+      "keyAgents": [
+        "Elizabeth I",
+        "Duke of Anjou",
+        "John Stubbs"
+      ],
+      "keyTerms": [
+        {
+          "term": "Female ruler",
+          "definition": "A reigning queen in a patriarchal age that doubted women’s capacity to command soldiers or govern men alone."
+        },
+        {
+          "term": "Duke of Anjou",
+          "definition": "French Catholic prince courted by Elizabeth between 1578 and 1581 to win French protection against Spain."
+        },
+        {
+          "term": "Royal propaganda",
+          "definition": "Portraits, coins, pageants, and Accession Day festivals designed to inspire awe, unity, and obedience."
+        }
+      ],
+      "vocabTerms": [
+        "Female ruler",
+        "Duke of Anjou",
+        "Royal propaganda"
+      ],
+      "stageQuestion": "Why did Elizabeth reject early marriage offers from Philip II and Robert Dudley?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "Feb & Nov 1601",
+      "shortDate": "1601",
+      "shortTitle": "Essex & the Golden Speech",
+      "title": "Robert Cecil vs Earl of Essex, 1601 Rebellion & Golden Speech",
+      "specTag": "Part 1.4 • Late Authority",
+      "factorTags": [
+        "Faction",
+        "Monopolies",
+        "Golden Speech"
+      ],
+      "q3Compare": "Account for how Elizabeth crushed Essex’s 1601 rising and charmed MPs weeks before her peaceful 1603 legacy.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
+      "image": "/images/aqa_elizabethan_england/ki_robert_devereux_essex.jpg",
+      "caption": "Robert Devereux, 2nd Earl of Essex by Marcus Gheeraerts the Younger—Elizabeth’s fallen favourite executed for treason after his 1601 rebellion (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "Four bad harvests (1594–97), Irish war, and Cecil’s promotion stripped desperate Earl of Essex of his sweet wines monopoly.",
+      "turningPoint": "Essex staged Richard II and marched into London on 8 Feb 1601 with zero citizen help; on 30 Nov Elizabeth’s Golden Speech cancelled hated monopolies.",
+      "impact": "Proved Crown authority held strong until 1603 despite late strain, ensuring peaceful succession to James VI.",
+      "bridgeToNext": "Behind high politics, economic and cultural shifts were transforming Tudor homes, fashions, and towns.",
+      "keyAgents": [
+        "Robert Cecil",
+        "Earl of Essex",
+        "Elizabeth I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Robert Cecil",
+          "definition": "Lord Burghley’s disciplined son, Secretary of State from 1596, who steered late Elizabethan government and the 1603 succession."
+        },
+        {
+          "term": "Earl of Essex",
+          "definition": "Robert Devereux; dashing military favourite whose rivalry with Robert Cecil and 1599 Irish failure ended in his 1601 rebellion."
+        },
+        {
+          "term": "Essex’s Rebellion",
+          "definition": "Brief armed uprising in London on 8 February 1601 led by the Earl of Essex, crushed within hours with zero popular support."
+        },
+        {
+          "term": "Golden Speech",
+          "definition": "Elizabeth I’s celebrated address on 30 November 1601 revoking hated monopolies and winning back parliamentary devotion."
+        }
+      ],
+      "vocabTerms": [
+        "Robert Cecil",
+        "Earl of Essex",
+        "Essex’s Rebellion",
+        "Golden Speech"
+      ],
+      "stageQuestion": "Why did Essex’s Rebellion of February 1601 collapse within twelve hours?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "1558–1603",
+      "shortDate": "1558–1603",
+      "shortTitle": "Lords Lieutenant & JPs",
+      "title": "Local County Control Through Lords Lieutenant & Unpaid JPs",
+      "specTag": "Part 1.2 • Local Government",
+      "factorTags": [
+        "Local Government",
+        "Gentry",
+        "Militias"
+      ],
+      "q3Compare": "Account for how unpaid gentry JPs kept Tudor villages orderly without a standing police force.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg",
+      "image": "/images/aqa_elizabethan_england/l07_norwich_guildhall_tudor.jpg",
+      "caption": "Norwich Guildhall, one of England’s finest Tudor civic halls where local magistrates and Justices of the Peace enforced Crown laws and poor relief (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "The Tudor Crown had no salaried national bureaucracy or permanent army to enforce laws outside Westminster.",
+      "turningPoint": "Noble Lords Lieutenant ran county militias and coastal beacons while unpaid gentry JPs judged crimes and fixed prices at Quarter Sessions.",
+      "impact": "Bound county gentlemen directly to Crown stability while lowering taxes and enabling national poor relief.",
+      "bridgeToNext": "Country gentlemen simultaneously drove England’s social and architectural \"Golden Age\".",
+      "keyAgents": [
+        "Lords Lieutenant",
+        "Justices of the Peace",
+        "County Gentry"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lord Lieutenant",
+          "definition": "Leading nobleman appointed in each county to command trained-band militias and inspect coastal defences."
+        },
+        {
+          "term": "Justice of the Peace",
+          "definition": "Unpaid local gentleman magistrate (JP) enforcing Crown laws, judging crimes, and organising poor relief in shires."
+        },
+        {
+          "term": "Quarter Sessions",
+          "definition": "County courts held four times a year where JPs tried local offences, regulated prices, and enforced statutes."
+        }
+      ],
+      "vocabTerms": [
+        "Lord Lieutenant",
+        "Justice of the Peace",
+        "Quarter Sessions"
+      ],
+      "stageQuestion": "How did Lords Lieutenant and JPs keep order in local government?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "court_governance",
+      "date": "1597–1601",
+      "shortDate": "1597–1601",
+      "shortTitle": "The Monopolies Crisis",
+      "title": "War Taxation, Courtier Patents & Parliament’s Monopolies Protest",
+      "specTag": "Part 1.2 / 1.4 • Monopolies",
+      "factorTags": [
+        "Parliament",
+        "Patronage",
+        "Golden Speech"
+      ],
+      "q3Compare": "Account for why royal monopolies threatened Elizabethan harmony and how the Queen defused anger.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "image": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "caption": "Contemporary engraving showing Queen Elizabeth I enthroned before the House of Lords and Commons at Westminster (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
+      "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
+      "catalyst": "Short of cash during Irish and Spanish wars, Elizabeth rewarded courtiers with sole licences over everyday salt, starch, and vinegar.",
+      "turningPoint": "Outraged Commons MPs shouted down patent lists in November 1601 until Elizabeth swiftly cancelled abusive grants.",
+      "impact": "Preserved MPs’ goodwill and secured vital war taxation while proving late-reign Crown flexibility.",
+      "bridgeToNext": "Meanwhile, wider society experienced both glittering elite display and widening poverty.",
+      "keyAgents": [
+        "House of Commons",
+        "Robert Cecil",
+        "Elizabeth I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Subsidies",
+          "definition": "Extraordinary taxes voted by Parliament to help the Crown pay for expensive wars and emergencies."
+        },
+        {
+          "term": "Freedom of speech",
+          "definition": "The parliamentary privilege allowing MPs to debate public bills openly, fiercely contested when touching royal prerogative."
+        },
+        {
+          "term": "Monopolies",
+          "definition": "Exclusive royal licences granting a courtier sole control over selling a product, inflating prices in the 1590s."
+        }
+      ],
+      "vocabTerms": [
+        "Subsidies",
+        "Freedom of speech",
+        "Monopolies"
+      ],
+      "stageQuestion": "Why did royal monopolies spark a major clash with Parliament in 1597 and 1601?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1570–1597",
+      "shortDate": "1597",
+      "shortTitle": "Gentry & Hardwick Hall",
+      "title": "Rise of the Gentry, Fashions & Bess of Hardwick’s Hardwick Hall",
+      "specTag": "Part 2.1 • Golden Age & Architecture",
+      "factorTags": [
+        "Gentry Rise",
+        "Great Rebuilding",
+        "Inequality"
+      ],
+      "q3Compare": "Account for how ex-monastic lands and peace transformed noble houses while wages for the poor fell.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l05_bess_hardwick_chamber_interior.jpg",
+      "image": "/images/aqa_elizabethan_england/l05_bess_hardwick_chamber_interior.jpg",
+      "caption": "The High Great Chamber at Hardwick Hall, demonstrating Renaissance symmetry, plasterwork decoration, and huge glass windows during the Great Rebuilding (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "Buying former monastic estates and selling wool and food enriched gentry squires beneath the Great Chain of Being.",
+      "turningPoint": "Bess of Hardwick and Robert Smythson built Hardwick Hall (\"more glass than wall\", 1590–97) while 70+ grammar schools expanded male literacy.",
+      "impact": "Created dazzling Renaissance display for elites even as food inflation halved real wages for farm labourers.",
+      "bridgeToNext": "Just as mansions dazzled countryside estates, permanent playhouses transformed Bankside London.",
+      "keyAgents": [
+        "Bess of Hardwick",
+        "Robert Smythson",
+        "Labouring Poor"
+      ],
+      "keyTerms": [
+        {
+          "term": "Gentry",
+          "definition": "Wealthy untitled landowners below the nobility who grew rich from ex-monastic lands, farming, and local office."
+        },
+        {
+          "term": "Great Rebuilding",
+          "definition": "The boom in building comfortable glass-windowed gentry mansions and brick-chimneyed farmhouses under Elizabeth."
+        },
+        {
+          "term": "Hardwick Hall",
+          "definition": "Famed Derbyshire prodigy house built 1590–97 for Bess of Hardwick, celebrated for having \"more glass than wall\"."
+        },
+        {
+          "term": "Bess of Hardwick",
+          "definition": "Elizabeth Talbot; shrewd Derbyshire gentlewoman who rose to become England’s wealthiest woman after the Queen."
+        }
+      ],
+      "vocabTerms": [
+        "Gentry",
+        "Great Rebuilding",
+        "Hardwick Hall",
+        "Bess of Hardwick"
+      ],
+      "stageQuestion": "What did Hardwick Hall and the Great Rebuilding show about changing society?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1576 & 1599",
+      "shortDate": "1599",
+      "shortTitle": "The Theatre & The Globe",
+      "title": "From Bankside Bear-Baiting to Shakespeare’s Globe & Puritan Critics",
+      "specTag": "Part 2.1 • Elizabethan Theatre",
+      "factorTags": [
+        "Theatre",
+        "Court Support",
+        "Puritan Opposition"
+      ],
+      "q3Compare": "Account for why permanent playhouses flourished under royal patronage despite City bans and Puritan attacks.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_elizabethan_england/l06_globe_theatre_hollar_1647.jpg",
+      "image": "/images/aqa_elizabethan_england/l06_globe_theatre_hollar_1647.jpg",
+      "caption": "Wenceslaus Hollar’s etching of the Globe theatre on Bankside (mislabeled due to engraving mix-up with Bear Garden, still preserving the authentic round Bankside exterior) (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "London City Council banned inn-yard plays inside walls in 1574 over plague, apprentice truancy, and crowd disorder.",
+      "turningPoint": "James Burbage opened The Theatre (1576) outside London walls, rebuilt in 1599 as the Globe for Shakespeare’s Lord Chamberlain’s Men.",
+      "impact": "Protected by noble patrons and the Master of the Revels, drama bridged penny groundlings and Whitehall nobility.",
+      "bridgeToNext": "Beyond Southwark playhouses, rising prices pushed urban streets and villages into acute hardship.",
+      "keyAgents": [
+        "James Burbage",
+        "William Shakespeare",
+        "Philip Stubbes & London Mayor"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Globe",
+          "definition": "Famous open-air polygonal playhouse erected in Southwark in 1599 by Shakespeare’s company."
+        },
+        {
+          "term": "Groundlings",
+          "definition": "Ordinary working playgoers who paid one penny to stand in the open yard around the stage."
+        },
+        {
+          "term": "Patron",
+          "definition": "A wealthy nobleman or Queen who licensed and legally protected an acting company from vagrancy arrest."
+        },
+        {
+          "term": "William Shakespeare",
+          "definition": "Actor, Globe shareholder, and England’s greatest playwright, author of Hamlet and Henry V."
+        }
+      ],
+      "vocabTerms": [
+        "The Globe",
+        "Groundlings",
+        "Patron",
+        "William Shakespeare"
+      ],
+      "stageQuestion": "Why did acting move into permanent buildings like the Globe?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1567–1572",
+      "shortDate": "1570",
+      "shortTitle": "Norwich Census vs Vagabonds",
+      "title": "Inflation, Enclosure, Thomas Harman & Norwich’s 1570 Census",
+      "specTag": "Part 2.2 • Causes & Attitudes",
+      "factorTags": [
+        "Poverty Causes",
+        "Attitudes",
+        "Norwich Reform"
+      ],
+      "q3Compare": "Account for how Norwich’s 1570 survey challenged Harman’s fearful stereotypes of idle vagabonds.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l07_sturdy_beggar_woodcut.jpg",
+      "image": "/images/aqa_elizabethan_england/l07_sturdy_beggar_woodcut.jpg",
+      "caption": "Sixteenth-century Tudor woodcut of a ragged wandering beggar; wealthy observers often blamed unemployment on idleness rather than inflation (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "Population rising past 4 million, enclosure for sheep, Antwerp cloth slumps, and closed monasteries swelled poverty.",
+      "turningPoint": "Harman’s 1567 book fuelled the harsh 1572 Vagabonds Act (whipping/ear-boring), whereas Norwich’s 1570 Census proved widows needed honest work.",
+      "impact": "Pioneered local compulsory poor taxes and yarn spinning schemes in Norwich, Ipswich, and York.",
+      "bridgeToNext": "Famine harvests in 1594–97 finally turned pioneering town experiments into nationwide law.",
+      "keyAgents": [
+        "Thomas Harman",
+        "Agnes Hargrave (Norwich)",
+        "Civic Magistrates"
+      ],
+      "keyTerms": [
+        {
+          "term": "Inflation",
+          "definition": "Sustained steep rise in everyday prices—especially grain and bread—while workers’ daily pay lagged behind."
+        },
+        {
+          "term": "Enclosure",
+          "definition": "Landlords fencing open common fields into private sheep pastures, cutting rural jobs for ploughmen."
+        },
+        {
+          "term": "Vagabondage",
+          "definition": "Wandering from parish to parish without settled work or a master, feared as dangerous idleness and crime."
+        },
+        {
+          "term": "Norwich Census",
+          "definition": "Groundbreaking 1570 city survey showing poor citizens needed work and relief rather than simple whipping."
+        }
+      ],
+      "vocabTerms": [
+        "Inflation",
+        "Enclosure",
+        "Vagabondage",
+        "Norwich Census"
+      ],
+      "stageQuestion": "Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1597–1601",
+      "shortDate": "1601",
+      "shortTitle": "1601 Elizabethan Poor Law",
+      "title": "1590s Famine Crisis & Parliament’s Landmark 1601 Poor Law",
+      "specTag": "Part 2.2 • Government Action",
+      "factorTags": [
+        "Poor Law",
+        "Overseers",
+        "Deserving vs Idle"
+      ],
+      "q3Compare": "Account for why the serious 1590s crisis compelled Parliament to enact mandatory parish welfare in 1601.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+      "image": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+      "caption": "Pieter Bruegel’s 1565 painting The Harvesters, capturing seasonal rural grain labour whose failure triggered widespread hunger in Tudor Europe (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "Four consecutive failed harvests (1594–97), war taxation, and Oxfordshire unrest exposed the failure of voluntary charity.",
+      "turningPoint": "The 1601 Poor Law appointed parish Overseers to collect compulsory poor rates, feed deserving elders, supply work flax, and punish refusers.",
+      "impact": "Established England’s first permanent nationwide welfare framework, lasting cleanly until 1834.",
+      "bridgeToNext": "While home parishes tackled want, daring English seamen crossed Atlantic and Asian oceans.",
+      "keyAgents": [
+        "Parliament",
+        "Overseers of the Poor",
+        "Deserving & Able Poor"
+      ],
+      "keyTerms": [
+        {
+          "term": "Deserving poor",
+          "definition": "People unable to work through age, sickness, blindness, or infancy whom Tudors judged worthy of parish help."
+        },
+        {
+          "term": "Idle poor",
+          "definition": "Fit able-bodied people without work, often blamed unjustly as lazy tricksters or sent to Houses of Correction."
+        },
+        {
+          "term": "Overseers of the Poor",
+          "definition": "Unpaid parish householders appointed under the 1601 Poor Law to collect poor rates and distribute aid."
+        },
+        {
+          "term": "1601 Poor Law",
+          "definition": "Landmark national law taxing parishes to relieve the helpless poor, employ the jobless, and punish refusers."
+        }
+      ],
+      "vocabTerms": [
+        "Deserving poor",
+        "Idle poor",
+        "Overseers of the Poor",
+        "1601 Poor Law"
+      ],
+      "stageQuestion": "Why did the government act, and how did the 1601 Elizabethan Poor Law work?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1562–1580",
+      "shortDate": "1577–80",
+      "shortTitle": "Hawkins & Drake 1577–80",
+      "title": "John Hawkins’s Slave Trade & Francis Drake’s Circumnavigation",
+      "specTag": "Part 2.3 • English Sailors",
+      "factorTags": [
+        "Navigation",
+        "Slave Trade",
+        "Privateering"
+      ],
+      "q3Compare": "Account for how Hawkins’s Caribbean slaving and Drake’s 1577–80 voyage transformed trade and angered Spain.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l08_golden_hind_cacafuego.jpg",
+      "image": "/images/aqa_elizabethan_england/l08_golden_hind_cacafuego.jpg",
+      "caption": "Francis Drake’s Golden Hind intercepting the Spanish silver treasure galleon Cacafuego in the Pacific during his 1577–80 circumnavigation (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "Blocked Antwerp cloth ports, astrolabes, Ortelius maps, and race-built galleons pushed sailors beyond European coasts.",
+      "turningPoint": "Hawkins forced England into the transatlantic slave trade (1562–68), before Drake circled the globe (1577–80) looting £400,000 aboard Golden Hind.",
+      "impact": "Won 4,700% investor profits and a 1581 knighthood that helped push Philip II toward open conflict.",
+      "bridgeToNext": "From piracy and slaving, Elizabethans next turned toward permanent settlement and chartered trade.",
+      "keyAgents": [
+        "John Hawkins",
+        "Francis Drake",
+        "Matthew Baker"
+      ],
+      "keyTerms": [
+        {
+          "term": "Race-built galleon",
+          "definition": "Fast, low-decked English warship designed by Matthew Baker with heavy broadside guns and sharp manoeuvrability."
+        },
+        {
+          "term": "Transatlantic slave trade",
+          "definition": "Brutal forced capture and sale of enslaved Africans across the Atlantic, pioneered for England by John Hawkins."
+        },
+        {
+          "term": "Privateering",
+          "definition": "Royally encouraged raiding of enemy ships and ports for treasure during undeclared sea war."
+        },
+        {
+          "term": "Circumnavigation",
+          "definition": "Sailing completely around the globe, first achieved by an Englishman under Francis Drake in 1577–80."
+        }
+      ],
+      "vocabTerms": [
+        "Race-built galleon",
+        "Transatlantic slave trade",
+        "Privateering",
+        "Circumnavigation"
+      ],
+      "stageQuestion": "Why did Drake’s 1577–1580 circumnavigation provoke King Philip II?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "society_culture",
+      "date": "1584–1600",
+      "shortDate": "1600",
+      "shortTitle": "Roanoke & East India Co.",
+      "title": "Walter Raleigh’s Roanoke Colonies & the 1600 East India Company",
+      "specTag": "Part 2.3 • Colonisation & Trade",
+      "factorTags": [
+        "Roanoke",
+        "East India Company",
+        "Trade Shift"
+      ],
+      "q3Compare": "Account for why Roanoke failed while joint-stock Asian charters transformed global English commerce.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
+      "image": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
+      "caption": "Hendrick Cornelisz Vroom’s maritime painting showing heavily gunned Tudor-era galleons manoeuvring across the open Atlantic Ocean (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_2_society_voyages.svg",
+      "mapCaption": "Reference Map: Life in Elizabethan Times — Norwich, Stamford Almshouses, Hardwick Hall, Stratford, Bankside Globe & Plymouth.",
+      "catalyst": "Raleigh won a 1584 patent to plant \"Virginia\", while London merchants sought direct eastern spices past Dutch rivals.",
+      "turningPoint": "Roanoke (1585–87) collapsed after English grain raids killed Secotan chief Wingina and Armada delays stranded White; Elizabeth chartered East India Co. in 1600.",
+      "impact": "Left zero permanent colonies by 1603 yet laid enduring commercial routes across Russia, the Levant, and Asia.",
+      "bridgeToNext": "Meanwhile, sharpening Catholic and Puritan religious tensions tested England’s unity at home.",
+      "keyAgents": [
+        "Walter Raleigh",
+        "Chief Wingina",
+        "East India Merchants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Walter Raleigh",
+          "definition": "Courtier and writer who funded and organised England’s first Virginia colonies at Roanoke Island."
+        },
+        {
+          "term": "Roanoke",
+          "definition": "Failed 1585–90 English settlement off Carolina where 115 colonists vanished leaving \"CROATOAN\" carved."
+        },
+        {
+          "term": "East India Company",
+          "definition": "Chartered joint-stock trading giant founded on 31 December 1600 to control English spice trade in Asia."
+        }
+      ],
+      "vocabTerms": [
+        "Walter Raleigh",
+        "Roanoke",
+        "East India Company"
+      ],
+      "stageQuestion": "How did joint-stock companies and the 1600 East India Co. shift trade?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1559–1569",
+      "shortDate": "1569",
+      "shortTitle": "Middle Way & North Revolt",
+      "title": "The 1559 Middle Way & the 1569 Northern Rebellion at Durham",
+      "specTag": "Part 3.1 • Settlement & Rebellion",
+      "factorTags": [
+        "Middle Way",
+        "Northern Rebellion",
+        "Catholic Threat"
+      ],
+      "q3Compare": "Account for how Elizabeth’s 1559 religious compromise cracked during the 1569 Northern Rebellion.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_elizabethan_england/l09_durham_cathedral.jpg",
+      "image": "/images/aqa_elizabethan_england/l09_durham_cathedral.jpg",
+      "caption": "Durham Cathedral, seized by Catholic rebels in November 1569 who tore up the English Prayer Book and restored Latin Mass before royal troops arrived (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Restoring English worship under \"Supreme Governor\" Elizabeth angered northern Catholic earls losing court patronage.",
+      "turningPoint": "Northumberland and Westmorland led 4,000 men into Durham Cathedral in Nov 1569 to hear Latin Mass before fleeing loyal forces.",
+      "impact": "Ended in 450 rebel hangings and proved southern Catholics would not rise automatically against their Queen.",
+      "bridgeToNext": "Within months, Rome turned private Catholic faith into an international loyalty crisis.",
+      "keyAgents": [
+        "Elizabeth I",
+        "Earls of Northumberland & Westmorland",
+        "Duke of Norfolk"
+      ],
+      "keyTerms": [
+        {
+          "term": "Middle Way",
+          "definition": "Elizabeth’s 1559 compromise settlement combining Protestant theology with traditional bishops and robes."
+        },
+        {
+          "term": "Northern Rebellion",
+          "definition": "Failed November 1569 Catholic uprising led by the Earls of Northumberland and Westmorland at Durham Cathedral."
+        }
+      ],
+      "vocabTerms": [
+        "Middle Way",
+        "Northern Rebellion"
+      ],
+      "stageQuestion": "Why did the 1569 Northern Rebellion break out, and why did it fail?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1570–1586",
+      "shortDate": "1580–85",
+      "shortTitle": "Papal Bull & Jesuits",
+      "title": "1570 Papal Bull, Campion’s Jesuits & £20 Recusancy Crackdown",
+      "specTag": "Part 3.1 • Excommunication & Missionaries",
+      "factorTags": [
+        "Papal Bull",
+        "Jesuits",
+        "Recusancy"
+      ],
+      "q3Compare": "Account for why Pius V’s 1570 Bull and 1580 Jesuit missions led directly to the 1585 Priests Act.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_elizabethan_england/ki_edmund_campion.jpg",
+      "image": "/images/aqa_elizabethan_england/ki_edmund_campion.jpg",
+      "caption": "Jesuit missionary Edmund Campion, secretly smuggled into England in 1580 to preach to hidden Catholic families before his capture and execution in 1581 (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Pope Pius V excommunicated Elizabeth (1570), while Douai priests (1574) and Jesuits (1580) revived manor worship in priest holes.",
+      "turningPoint": "Edmund Campion was executed at Tyburn (1581) as fines leaped to £20/month and the 1585 Priests Act made priesthood high treason.",
+      "impact": "Confined open recusants below 2% (hanging 180+ priests and protectors like Margaret Clitherow), yet most Catholics stayed loyal in 1588.",
+      "bridgeToNext": "At the opposite extreme, Protestant Puritans pushed persistently to strip Bishops and Prayer Book robes away.",
+      "keyAgents": [
+        "Pope Pius V",
+        "Edmund Campion",
+        "Margaret Clitherow"
+      ],
+      "keyTerms": [
+        {
+          "term": "Excommunication",
+          "definition": "Official expulsion from the Catholic Church—pronounced on Elizabeth by Pope Pius V’s 1570 Papal Bull."
+        },
+        {
+          "term": "Douai seminary",
+          "definition": "Catholic college founded in 1568 by William Allen in the Netherlands to train English missionary priests."
+        },
+        {
+          "term": "Jesuits",
+          "definition": "Militant Catholic missionary order sent into England from 1580 under Edmund Campion and Robert Persons."
+        },
+        {
+          "term": "Edmund Campion",
+          "definition": "Charismatic Jesuit priest captured in 1581 and executed at Tyburn despite claiming purely spiritual aims."
+        }
+      ],
+      "vocabTerms": [
+        "Excommunication",
+        "Douai seminary",
+        "Jesuits",
+        "Edmund Campion"
+      ],
+      "stageQuestion": "Why did Douai priests and Jesuits like Campion alarm the government?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1566–1577",
+      "shortDate": "1577",
+      "shortTitle": "Vestments & Grindal Fall",
+      "title": "Parker’s Vestments Clash & Archbishop Grindal’s 1577 Suspension",
+      "specTag": "Part 3.1 • Puritan Challenge",
+      "factorTags": [
+        "Vestments",
+        "Prophesyings",
+        "Royal Prerogative"
+      ],
+      "q3Compare": "Account for why Elizabeth crushed vestments resistance in 1566 and suspended her own Archbishop in 1577.",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l10_archbishop_edmund_grindal.jpg",
+      "image": "/images/aqa_elizabethan_england/l10_archbishop_edmund_grindal.jpg",
+      "caption": "Archbishop Edmund Grindal, placed under house arrest in 1577 after writing to Queen Elizabeth refusing to suppress popular clergy Bible meetings called prophesyings (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Exiles returning from Calvin’s Geneva hated white surplices as \"popish\" and held lively clergy Bible prophesyings.",
+      "turningPoint": "Parker’s 1566 Advertisements sacked 37 London ministers; in 1576 Archbishop Grindal refused Elizabeth’s ban on prophesyings and suffered 6-year suspension.",
+      "impact": "Showed Elizabeth’s iron determination to shield her 1559 Church settlement against bishops and MPs alike.",
+      "bridgeToNext": "In 1583 Elizabeth appointed an iron-fisted disciplinarian to break Presbyterianism completely.",
+      "keyAgents": [
+        "Matthew Parker",
+        "Edmund Grindal",
+        "Elizabeth I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Puritans",
+          "definition": "Strict English Protestants wishing to purify Elizabeth’s Church of lingering Catholic robes, organs, and ceremonies."
+        },
+        {
+          "term": "Vestments",
+          "definition": "Traditional clerical robes such as white linen surplices demanded by Elizabeth and hated as Catholic relics by Puritans."
+        },
+        {
+          "term": "Prophesyings",
+          "definition": "Clergy Bible-discussion and sermon-training meetings defended by Grindal and banned by Elizabeth in 1576."
+        },
+        {
+          "term": "Edmund Grindal",
+          "definition": "Archbishop of Canterbury suspended from 1577 to 1583 after refusing Elizabeth’s order to ban prophesyings."
+        }
+      ],
+      "vocabTerms": [
+        "Puritans",
+        "Vestments",
+        "Prophesyings",
+        "Edmund Grindal"
+      ],
+      "stageQuestion": "Why did Elizabeth suspend Archbishop Edmund Grindal over prophesyings?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1583–1593",
+      "shortDate": "1583–93",
+      "shortTitle": "Whitgift’s Three Articles",
+      "title": "Archbishop Whitgift, Marprelate Tracts & 1593 Separatist Containment",
+      "specTag": "Part 3.1 • Limits of Puritans",
+      "factorTags": [
+        "Whitgift",
+        "High Commission",
+        "Puritan Limits"
+      ],
+      "q3Compare": "Account for why the Puritan threat collapsed cleanly by 1593 despite strong sympathy in Parliament.",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
+      "image": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
+      "caption": "16th-century European print illustrating plain Reformed Protestant preaching and scripture teaching—ideals English Puritans wanted inside Elizabeth’s Church (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Presbyterian Thomas Cartwright wanted bishops abolished, threatening Elizabeth’s royal supremacy over the Church.",
+      "turningPoint": "Whitgift’s 1583 Three Articles suspended 300+ refusers; vulgar 1588–89 Marprelate Tracts and deaths of Leicester/Walsingham led to 1593 execution of Separatists.",
+      "impact": "Demonstrated severe limits on Puritanism as loyal moderates waited peacefully until 1603.",
+      "bridgeToNext": "Far deadlier than domestic preaching disputes was the captive Catholic queen inside England’s castles.",
+      "keyAgents": [
+        "John Whitgift",
+        "Henry Barrow",
+        "Lord Burghley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Presbyterians",
+          "definition": "Stricter Puritans (led by Thomas Cartwright) wanting elected elders to replace Queen-appointed bishops."
+        },
+        {
+          "term": "John Whitgift",
+          "definition": "Hardline Archbishop (1583–1604) whose Three Articles and High Commission broke Presbyterian networks."
+        },
+        {
+          "term": "Separatists",
+          "definition": "Tiny radical Protestant minority (such as Brownists and Barrowists) rejecting the national Church entirely."
+        }
+      ],
+      "vocabTerms": [
+        "Presbyterians",
+        "John Whitgift",
+        "Separatists"
+      ],
+      "stageQuestion": "Why did Puritans fail to topple Elizabeth’s settlement by 1593?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1568–1585",
+      "shortDate": "1571–84",
+      "shortTitle": "Mary Stuart, Ridolfi & 1583",
+      "title": "Mary’s 1568 Arrival, Ridolfi Plot (1571), Throckmorton (1583) & Bond",
+      "specTag": "Part 3.2 • Mary Stuart Threat",
+      "factorTags": [
+        "Dynastic Threat",
+        "Ridolfi & Throckmorton",
+        "Bond of Association"
+      ],
+      "q3Compare": "Account for how escalating foreign-backed plots around Mary Stuart stripped away her royal legal immunity by 1585.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/l11_francis_throckmorton.jpg",
+      "image": "/images/aqa_elizabethan_england/l11_francis_throckmorton.jpg",
+      "caption": "Sir Francis Throckmorton, tortured and executed in 1584 after Walsingham exposed his role linking Mary Stuart to French and Spanish invasion plans (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Fleeing Lochleven in 1568, legitimate Catholic cousin Mary became magnet for foreign invasion plots against Elizabeth.",
+      "turningPoint": "Norfolk died for Ridolfi (1571–72); Throckmorton (1583) expelled Ambassador Mendoza and spurred the 1584–85 Bond of Association.",
+      "impact": "Closed legal shields protecting anointed Mary while turning Parliament overwhelmingly against her life.",
+      "bridgeToNext": "Spymaster Walsingham now needed one undeniable document in Mary’s own words.",
+      "keyAgents": [
+        "Mary, Queen of Scots",
+        "Duke of Norfolk",
+        "Francis Throckmorton"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mary, Queen of Scots",
+          "definition": "Elizabeth’s Catholic cousin and strong throne claimant imprisoned in England from 1568 until execution in 1587."
+        },
+        {
+          "term": "Ridolfi Plot",
+          "definition": "1571 conspiracy by Italian banker Roberto Ridolfi to land Spanish troops, murder Elizabeth, and wed Mary to Norfolk."
+        },
+        {
+          "term": "Throckmorton Plot",
+          "definition": "1583 plot uncovered by Walsingham linking Francis Throckmorton, French Duke of Guise, and Spanish Ambassador Mendoza."
+        },
+        {
+          "term": "Bond of Association",
+          "definition": "1584–85 loyalty pact and law stating any rival claimant on whose behalf a murder plot occurred lost life and title."
+        }
+      ],
+      "vocabTerms": [
+        "Mary, Queen of Scots",
+        "Ridolfi Plot",
+        "Throckmorton Plot",
+        "Bond of Association"
+      ],
+      "stageQuestion": "How did the 1583 Throckmorton Plot lead to Parliament’s Bond of Association?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1586–1587",
+      "shortDate": "1587",
+      "shortTitle": "Babington & Fotheringhay 1587",
+      "title": "Walsingham’s Beer-Barrel Sting & Mary’s 1587 Execution at Fotheringhay",
+      "specTag": "Part 3.2 • Babington & Execution",
+      "factorTags": [
+        "Walsingham",
+        "Babington Plot",
+        "Fotheringhay 1587"
+      ],
+      "q3Compare": "Account for why Walsingham’s 1586 cipher sting ended nineteen years of royal hesitation at Fotheringhay.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/l11_fotheringhay_execution_1587.jpg",
+      "image": "/images/aqa_elizabethan_england/l11_fotheringhay_execution_1587.jpg",
+      "caption": "Rare contemporary sketch of Mary, Queen of Scots’s execution inside Fotheringhay Castle Great Hall on 8 February 1587, watched by Privy Council witnesses (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Elizabeth refused to execute a sister queen without written proof tying Mary directly to assassination plans.",
+      "turningPoint": "Chartley beer-barrel double agents let Phelippes decode Mary’s 17 July 1586 assent to Babington; she was beheaded on 8 February 1587.",
+      "impact": "Ended domestic Catholic claimant plots (as Mary willed England to Philip II, not James VI) while firing Spain’s Armada launch.",
+      "bridgeToNext": "With Mary dead and English troops in the Netherlands, war with Philip II exploded in the Channel.",
+      "keyAgents": [
+        "Sir Francis Walsingham",
+        "Anthony Babington",
+        "William Davison"
+      ],
+      "keyTerms": [
+        {
+          "term": "Babington Plot",
+          "definition": "1586 plot trapped via Walsingham’s beer-barrel letter sting proving Mary backed Anthony Babington’s plan to kill Elizabeth."
+        },
+        {
+          "term": "Thomas Phelippes",
+          "definition": "Walsingham’s brilliant cryptographer who cracked Mary’s ciphers and added a tiny gallows symbol to decoded proof."
+        },
+        {
+          "term": "Fotheringhay Castle",
+          "definition": "Northamptonshire fortress where Mary Stuart was tried in October 1586 and beheaded on 8 February 1587."
+        },
+        {
+          "term": "William Davison",
+          "definition": "Privy Council clerk scapegoated and jailed by Elizabeth after Burghley rushed Mary’s signed warrant north."
+        }
+      ],
+      "vocabTerms": [
+        "Babington Plot",
+        "Thomas Phelippes",
+        "Fotheringhay Castle",
+        "William Davison"
+      ],
+      "stageQuestion": "What was the political impact of Mary’s 1587 execution?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "1585–1587",
+      "shortDate": "1585–87",
+      "shortTitle": "Nonsuch & Cadiz Raid",
+      "title": "1585 Treaty of Nonsuch & Drake’s 1587 Raid on Cadiz Harbour",
+      "specTag": "Part 3.2 • Conflict with Spain",
+      "factorTags": [
+        "Treaty of Nonsuch",
+        "Cadiz 1587",
+        "Naval Readiness"
+      ],
+      "q3Compare": "Account for why England intervened in the Netherlands in 1585 and how Cadiz crippled Armada rations.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
+      "image": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
+      "caption": "Francis Drake’s daring April 1587 strike on Cadiz harbour (\"singeing the King of Spain’s beard\"), destroying ships and vital timber for water casks (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Parma’s 1585 capture of Antwerp terrified England, prompting Elizabeth’s Treaty of Nonsuch sending Dudley and 7,000 troops to aid Dutch rebels.",
+      "turningPoint": "In April 1587 Drake burned 30 Spanish vessels and seasoned oak barrel staves at Cadiz (\"singeing the King’s beard\").",
+      "impact": "Delayed Philip II’s fleet by a full year and forced Spain’s 1588 crews to rely on green, leaking food and water barrels.",
+      "bridgeToNext": "Despite Cadiz, 130 Spanish ships entered the English Channel in July 1588.",
+      "keyAgents": [
+        "King Philip II",
+        "Francis Drake",
+        "Duke of Parma"
+      ],
+      "keyTerms": [
+        {
+          "term": "Treaty of Nonsuch",
+          "definition": "August 1585 pact committing England to send 7,000 soldiers under Robert Dudley to defend Dutch Protestants against Spain."
+        },
+        {
+          "term": "Cadiz raid",
+          "definition": "Francis Drake’s April 1587 surprise attack (\"singeing the King’s beard\") burning 30 ships and barrel timber."
+        },
+        {
+          "term": "Medina Sidonia",
+          "definition": "Cautious, seasick Spanish Duke chosen by Philip II to lead the 130-ship 1588 Armada toward Dunkirk."
+        }
+      ],
+      "vocabTerms": [
+        "Treaty of Nonsuch",
+        "Cadiz raid",
+        "Medina Sidonia"
+      ],
+      "stageQuestion": "How did Drake’s 1587 Cadiz raid and ship design aid England?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "religion_threats",
+      "date": "Jul–Sept 1588",
+      "shortDate": "1588",
+      "shortTitle": "Fireships, Gravelines & Storms",
+      "title": "Channel Crescent, Calais Fireships, Gravelines & North Sea Victory",
+      "specTag": "Part 3.2 • Defeat of Armada",
+      "factorTags": [
+        "Calais Fireships",
+        "Gravelines",
+        "Tilbury & Storms"
+      ],
+      "q3Compare": "Account for how English tactics, fireships, Spanish errors, and gales combined to defeat the 1588 Armada.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
+      "image": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
+      "caption": "Detail of English long-range race-built warships unloading rapid broadsides at close range into scattered Spanish vessels during the Battle of Gravelines, 8 August 1588 (Public Domain).",
+      "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_3_troubles_armada.svg",
+      "mapCaption": "Reference Map: Troubles at Home & Abroad — Durham Cathedral, Chartley Hall, Fotheringhay, Plymouth, Calais & Gravelines.",
+      "catalyst": "Medina Sidonia’s disciplined seven-mile crescent repelled Channel gunfire until anchoring off Calais near blockaded Dunkirk.",
+      "turningPoint": "Eight midnight fireships (7 Aug) cut Spanish anchors; agile race-built galleons shattered ships at Gravelines while Elizabeth rallied Tilbury.",
+      "impact": "Atlantic storms wrecked half Spain’s fleet around Scotland and Ireland, boosting English pride even though war lasted till 1604.",
+      "bridgeToNext": "AQA Paper 2B Question 4 turns straight to the physical environments shaping 1588, Kenilworth, and Stamford.",
+      "keyAgents": [
+        "Lord Charles Howard",
+        "Medina Sidonia",
+        "Elizabeth I at Tilbury"
+      ],
+      "keyTerms": [
+        {
+          "term": "Channel crescent",
+          "definition": "Tight defensive half-moon fleet formation keeping heavy Spanish warships guarding slow troop transports."
+        },
+        {
+          "term": "Calais fireships",
+          "definition": "Eight blazing unmanned English hulks floated into Spain’s anchorage on 7 August 1588, forcing captains to cut anchors."
+        },
+        {
+          "term": "Battle of Gravelines",
+          "definition": "Decisive 8 August 1588 sea battle where faster English four-wheeled guns hammered scattered Spanish ships."
+        },
+        {
+          "term": "Tilbury speech",
+          "definition": "Queen Elizabeth’s stirring August 1588 address rallying English land soldiers against threatened Spanish invasion."
+        },
+        {
+          "term": "Lord Charles Howard",
+          "definition": "Calm, effective Lord High Admiral commanding England’s 1588 Armada fleet alongside Francis Drake."
+        }
+      ],
+      "vocabTerms": [
+        "Channel crescent",
+        "Calais fireships",
+        "Battle of Gravelines",
+        "Tilbury speech",
+        "Lord Charles Howard"
+      ],
+      "stageQuestion": "How did Gravelines and Atlantic storms defeat Spain in 1588?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2027 Prescribed Site",
+      "shortDate": "2027 HE",
+      "shortTitle": "2027: The Spanish Armada",
+      "title": "2027 Historic Environment: The English Channel, Calais & Gravelines (1588)",
+      "specTag": "Part 4.1 • 2027 Exam Site",
+      "factorTags": [
+        "Channel Geography",
+        "Race-Built Galleons",
+        "Tactics vs Weather"
+      ],
+      "q3Compare": "2027 Q4 Forecast: Weigh English tactics and ship technology against Spanish planning flaws and Channel storms.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+      "image": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+      "caption": "2027 Historic Environment battle route map: English Channel headlands, warning beacons, and coastal harbours that aided fast English resupply during July–August 1588 (Hub Cartography).",
+      "mapUrl": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+      "mapCaption": "Reference Map: Historic Environment Focus — Calais Fireships (2027), Kenilworth Castle (2028) & Stamford Almshouses (2029).",
+      "catalyst": "Philip II ordered Medina Sidonia up the narrow Channel without a deep harbour to meet Parma’s flat-bottomed Dunkirk barges.",
+      "turningPoint": "English coastal supply ports, Baker’s nimble warships, four-wheeled gunnery, Calais fireships, and northern gales destroyed half Spain’s fleet.",
+      "impact": "Shows how maritime location, warship design, and human leadership converged to defend Protestant England.",
+      "bridgeToNext": "Compare military sea-defence at Gravelines with courtly stone display inside Kenilworth Castle.",
+      "keyAgents": [
+        "Lord Charles Howard",
+        "Francis Drake",
+        "Matthew Baker"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "A specific named battlefield, monument, or building studied through location, function, structure, and wider context for Q4."
+        },
+        {
+          "term": "Spanish Armada (2027)",
+          "definition": "AQA’s 2027 maritime site study examining Channel geography, race-built galleons, Calais fireships, and Gravelines."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Spanish Armada (2027)"
+      ],
+      "stageQuestion": "How did coastal terrain and ship structure shape the 1588 Armada?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2028 Prescribed Site",
+      "shortDate": "2028 HE",
+      "shortTitle": "2028: Kenilworth Castle",
+      "title": "2028 Historic Environment: Kenilworth Castle & the 1575 Royal Progress",
+      "specTag": "Part 4.1 • 2028 Exam Site",
+      "factorTags": [
+        "Patronage",
+        "Leicester’s Building",
+        "Great Rebuilding"
+      ],
+      "q3Compare": "2028 Q4 Forecast: Weigh Robert Dudley’s personal ambition against Great Rebuilding fashions and royal politics.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
+      "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
+      "caption": "2028 Historic Environment plate: Leicester’s Building at Kenilworth Castle (1571–75), raised by Robert Dudley solely to house Queen Elizabeth’s private suite in abundant sunlight (CC BY-SA 3.0).",
+      "mapUrl": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+      "mapCaption": "Reference Map: Historic Environment Focus — Calais Fireships (2027), Kenilworth Castle (2028) & Stamford Almshouses (2029).",
+      "catalyst": "Granted Kenilworth in 1563, favourite Robert Dudley rebuilt a Norman castle to host and court Elizabeth during her 1575 progress.",
+      "turningPoint": "Master mason William Spicer raised soaring four-storey glazed Leicester’s Building, a stone Gatehouse, and gardens for 19 days of pageants.",
+      "impact": "Embodies both peak Renaissance gentry display and the political tension surrounding Elizabeth’s refusal to marry.",
+      "bridgeToNext": "Contrast Dudley’s luxury suite with dying Lord Burghley’s practical stone welfare at Stamford.",
+      "keyAgents": [
+        "Robert Dudley (Leicester)",
+        "William Spicer",
+        "Queen Elizabeth I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kenilworth Castle (2028)",
+          "definition": "AQA’s 2028 site study of Robert Dudley’s red-sandstone Warwickshire palace built for Elizabeth’s 1575 progress."
+        },
+        {
+          "term": "Leicester’s Building",
+          "definition": "Soaring four-storey glazed residential tower added at Kenilworth solely for Elizabeth I’s private rooms."
+        },
+        {
+          "term": "William Spicer",
+          "definition": "Master mason who converted medieval Kenilworth Castle into a Renaissance palace between 1563 and 1575."
+        }
+      ],
+      "vocabTerms": [
+        "Kenilworth Castle (2028)",
+        "Leicester’s Building",
+        "William Spicer"
+      ],
+      "stageQuestion": "What does Kenilworth Castle reveal about patronage and court politics?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2029 Prescribed Site",
+      "shortDate": "2029 HE",
+      "shortTitle": "2029: Burghley Almshouses",
+      "title": "2029 Historic Environment: Lord Burghley’s Almshouses, Stamford (1597)",
+      "specTag": "Part 4.1 • 2029 Exam Site",
+      "factorTags": [
+        "Deserving Poor",
+        "Burghley Prestige",
+        "1601 Poor Law Link"
+      ],
+      "q3Compare": "2029 Q4 Forecast: Weigh genuine Christian care against social order fears and Cecil family status.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
+      "image": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
+      "caption": "2029 Historic Environment plate: Lord Burghley’s Almshouses (St Martin’s Hospital, Stamford), rebuilt in neat limestone in 1597 to house twelve deserving elderly townsmen (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+      "mapCaption": "Reference Map: Historic Environment Focus — Calais Fireships (2027), Kenilworth Castle (2028) & Stamford Almshouses (2029).",
+      "catalyst": "Four terrible 1594–97 harvests deepened poverty just as ageing chief minister William Cecil rebuilt St Martin’s Hospital in 1597.",
+      "turningPoint": "Neat Stamford limestone chambers housed 12 virtuous, church-going local bedesmen over 60 in blue Cecil livery with weekly coin pay.",
+      "impact": "Mirrored exact deserving-versus-idle principles codified in Parliament’s 1597–1601 Poor Laws while showcasing Cecil generosity.",
+      "bridgeToNext": "Mastery of Q4 combines physical evidence from all three sites with comparative causal judgement.",
+      "keyAgents": [
+        "William Cecil (Burghley)",
+        "Twelve Elderly Bedesmen",
+        "Warden"
+      ],
+      "keyTerms": [
+        {
+          "term": "Burghley’s Almshouses (2029)",
+          "definition": "AQA’s 2029 site study of William Cecil’s 1597 limestone refuge in Stamford sheltering twelve deserving elderly bedesmen."
+        },
+        {
+          "term": "Bedesmen",
+          "definition": "Twelve settled virtuous elderly poor men over sixty housed, clothed in blue livery, and paid weekly at Stamford."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay evaluating one stated factor against rival causes using physical site evidence (0 SPaG)."
+        }
+      ],
+      "vocabTerms": [
+        "Burghley’s Almshouses (2029)",
+        "Bedesmen",
+        "Paper 2B Question 4"
+      ],
+      "stageQuestion": "How do Burghley’s Almshouses reflect attitudes to the deserving poor?"
+    },
+    {
+      "id": "aqa_elizabethan_england_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "Exam Synthesis",
+      "shortDate": "Q4 Method",
+      "shortTitle": "Five Lenses for Q4 (16m)",
+      "title": "Connecting Location, Function, Structure & People to Wider Society",
+      "specTag": "Part 4.1 • 16-Mark Technique",
+      "factorTags": [
+        "Location",
+        "Function & Structure",
+        "Sustained Judgement"
+      ],
+      "q3Compare": "Compare three factors systematically on Q4 (16m, 0 SPaG) without writing descriptive guidebook prose.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
+      "image": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
+      "caption": "Natural Earth retreat map of the 1588 Armada rounding Scotland and Ireland—illustrating how physical geography and weather interacted with English tactics in Q4 arguments (Hub Cartography).",
+      "mapUrl": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+      "mapCaption": "Reference Map: Historic Environment Focus — Calais Fireships (2027), Kenilworth Castle (2028) & Stamford Almshouses (2029).",
+      "catalyst": "AQA Paper 2B Q4 tests whether candidates can convert architectural or maritime specifics into causal argument.",
+      "turningPoint": "High-scoring essays link named physical evidence first to the prompt factor, then weigh two alternative factors cleanly.",
+      "impact": "Earns Level 4 (13–16 marks, 10% of full GCSE) with zero wasted time on provenance or SPaG padding.",
+      "bridgeToNext": "Every historic site ties directly back to Elizabeth’s court, society, religion, and Spanish war.",
+      "keyAgents": [
+        "Paper 2B Candidates",
+        "State Builders",
+        "Naval Architects"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "A specific named battlefield, monument, or building studied through location, function, structure, and wider context for Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay evaluating one stated factor against rival causes using physical site evidence (0 SPaG)."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4"
+      ],
+      "stageQuestion": "How do you structure a Level 4 answer to Paper 2B Question 4?"
+    }
+  ]
+}

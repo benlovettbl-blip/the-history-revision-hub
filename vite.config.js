@@ -1067,6 +1067,11 @@ export default defineConfig({
               priority: 71,
             },
             {
+              name: 'arena-corners-aqa',
+              test: /src[\\/]engine[\\/]arena_corners[\\/]aqa_/,
+              priority: 70.6,
+            },
+            {
               name: 'arena-corners-p1',
               test: /src[\\/]engine[\\/]arena_corners[\\/](crime_punishment|edexcel_medicine)\.js/,
               priority: 70.5,
@@ -1115,6 +1120,11 @@ export default defineConfig({
               name: 'classroom-reader-tools',
               test: /src[\\/](digital_textbook_reader|live_war_room|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
               priority: 45,
+            },
+            {
+              name: 'sow-data',
+              test: /src[\\/]scheme_of_work_data\.js/,
+              priority: 44,
             },
             {
               name: 'lesson-modes',

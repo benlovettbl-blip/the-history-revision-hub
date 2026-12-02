@@ -595,6 +595,48 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_elizabethan_england: {
+    unitTitle: 'Elizabethan England, c1568–1603',
+    shortTitle: 'AQA Elizabethan England (c1568–1603)',
+    unitCode: 'AQA Paper 2 Sec B (8145/2B/C)',
+    badgeColor: '#6b1d2f',
+    lessonPageType: 'gcse_kt_3',
+    keyTopics: {
+      MASTER: {
+        id: 'MASTER',
+        title: 'Complete 28-Page Master Classroom Textbook (Parts 1–3)',
+        shortTitle: '28p Master Textbook',
+        period: 'c1568–1603',
+        htmlUrl: '/units/aqa_elizabethan_england/textbook.html',
+        pdfUrl: '/pdfs/aqa_elizabethan_england_textbook.pdf',
+      },
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: Elizabeth’s Court and Parliament (c1568–1603)',
+        shortTitle: 'Part 1: Court & Parliament (12p)',
+        period: 'c1568–1603',
+        htmlUrl: '/units/aqa_elizabethan_england/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_elizabethan_england_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Life in Elizabethan Times',
+        shortTitle: 'Part 2: Life & Theatre (12p)',
+        period: 'c1568–1603',
+        htmlUrl: '/units/aqa_elizabethan_england/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_elizabethan_england_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Troubles at Home and Abroad (c1568–1603)',
+        shortTitle: 'Part 3: Troubles & Armada (12p)',
+        period: 'c1568–1603',
+        htmlUrl: '/units/aqa_elizabethan_england/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_elizabethan_england_textbook_KT3.pdf',
+      },
+    },
+  },
+
   migrants_britain: {
     unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     shortTitle: 'Migrants in Britain',

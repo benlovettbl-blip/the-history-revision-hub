@@ -240,6 +240,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'aqa_germany' ||
     currentUnitId === 'aqa_conflict_interwar' ||
     currentUnitId === 'aqa_health_people' ||
+    currentUnitId === 'aqa_elizabethan_england' ||
     currentUnitId === 'ocr_persian_empire' ||
     currentUnitId === 'ocr_alexander' ||
     currentUnitId === 'ocr_foundations_of_rome' ||
@@ -992,6 +993,49 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_health_people/cover_era4_modern.jpg',
           bgPos: 'center 30%',
           enquiry: 'How did penicillin, two world wars, modern technology, Beveridge, and the 1948 NHS transform British healthcare across AQA’s seven factors?',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_elizabethan_england') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: Elizabeth’s Court & Parliament, c1568–1603',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #2d0c18, #6b1d2f)',
+          border: '#b45309',
+          image: '/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Elizabeth I use her court, Privy Council, Parliament, marriage diplomacy, and patronage to maintain authority from 1568 to 1603?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Life in Elizabethan Times',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #064e3b, #047857)',
+          border: '#10b981',
+          image: '/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Was Elizabeth’s reign really a ‘Golden Age’ across gentry houses, London theatres, rising poverty, the 1601 Poor Law, and ocean voyages?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Troubles at Home & Abroad, c1568–1603',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f172a, #1e3a5f)',
+          border: '#3b82f6',
+          image: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Elizabeth I survive Catholic and Puritan challenges, Mary Queen of Scots’s conspiracies, and the 1588 Spanish Armada?',
+        },
+        {
+          id: 'KT4',
+          title: 'Part 4: Historic Environment Rotating Sites (2027 · 2028 · 2029)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#f59e0b',
+          image: '/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg',
+          bgPos: 'center 40%',
+          enquiry: 'Master the 16-mark Question 4 specified site study: 2027 The Spanish Armada, 2028 Kenilworth Castle, and 2029 Lord Burghley’s Almshouses.',
         },
       ];
     }

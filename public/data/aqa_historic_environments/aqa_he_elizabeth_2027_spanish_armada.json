@@ -1,0 +1,388 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "siteId": "aqa_he_elizabeth_2027_spanish_armada",
+  "siteName": "The Spanish Armada (1588)",
+  "examYear": "2027",
+  "paperCode": "AQA 8145/2B/C • Question 4 (16 Marks · 0 SPaG)",
+  "mode": "battle",
+  "summary": "Explore the physical geography of the English Channel, shallow Flemish shoals, Calais Roads, and Atlantic coastlines—and test how ship design, fireships, leadership, Dutch allies, and weather combined to defeat Philip II's 1588 invasion fleet.",
+  "packPdfUrl": "/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf",
+  "visual": {
+    "imageUrl": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+    "imageAlt": "Natural Earth d3-geo tactical map of the English Channel showing the Spanish Armada crescent formation and English pursuit from Plymouth (July–August 1588)",
+    "caption": "Natural Earth tactical campaign map: Plymouth to Gravelines and the storm retreat around Scotland and Ireland (July–September 1588)."
+  },
+  "phases": [
+    {
+      "id": "phase_1",
+      "label": "Phase 1: Channel Crescent (29 Jul–4 Aug)",
+      "date": "29 July – 4 August 1588",
+      "imageUrl": "/images/aqa_elizabethan_england/armada_phase1_channel_crescent.svg",
+      "imageAlt": "Tactical map of the English Channel showing Plymouth breakout, Portland Bill, and Isle of Wight",
+      "summary": "English ships warped out of Plymouth to seize the upwind weather gauge against Medina Sidonia's 7-mile crescent.",
+      "hotspots": [
+        {
+          "id": "plymouth_breakout",
+          "label": "Plymouth Sound & Weather Gauge",
+          "xPct": 30,
+          "yPct": 55,
+          "physicalFeature": "On 30 July Howard and Drake hauled ships out of Plymouth at night against the tide to sail upwind behind Spain.",
+          "widerContextLink": "Holding the 'weather gauge' proved Hawkins's sleek 'race-built' galleons could dictate range against tall Spanish transports."
+        },
+        {
+          "id": "crescent_formation",
+          "label": "7-Mile Spanish Crescent",
+          "xPct": 45,
+          "yPct": 48,
+          "physicalFeature": "Medina Sidonia formed 130 ships into a tight crescent off Portland Bill, shielding slow supply hulks inside.",
+          "widerContextLink": "The convoy shape reflects Philip II's strategy: escorting Parma's Flanders army rather than hunting English warships."
+        },
+        {
+          "id": "isle_of_wight",
+          "label": "Isle of Wight Repulse (3–4 Aug)",
+          "xPct": 57,
+          "yPct": 45,
+          "physicalFeature": "On 3–4 August Medina Sidonia probed sheltered Solent waters near the Isle of Wight for a temporary base.",
+          "widerContextLink": "English broadsides drove Spain into the Dover Strait, exposing the lack of a friendly northern deep-water port."
+        }
+      ]
+    },
+    {
+      "id": "phase_2",
+      "label": "Phase 2: Calais & Fireships (6–8 Aug)",
+      "date": "6–8 August 1588",
+      "imageUrl": "/images/aqa_elizabethan_england/armada_phase2_calais_fireships.svg",
+      "imageAlt": "Tactical map of Dover Strait showing Calais anchorage, Dunkirk shoals, and midnight fireships",
+      "summary": "Anchored off Calais without Parma's army, the Armada broke formation when eight English fireships drifted downwind at midnight.",
+      "hotspots": [
+        {
+          "id": "calais_fireships",
+          "label": "Calais Fireships (7–8 Aug)",
+          "xPct": 46,
+          "yPct": 56,
+          "physicalFeature": "Just after midnight on 7–8 August, eight pitch-soaked English hulks drifted downwind into Spain's crowded Calais anchorage.",
+          "widerContextLink": "No Spanish ship burned, yet panicked captains hacked anchor cables—shattering the crescent and losing heavy storm anchors."
+        },
+        {
+          "id": "dutch_blockade",
+          "label": "Flemish Shoals & Dunkirk Blockade",
+          "xPct": 59,
+          "yPct": 46,
+          "physicalFeature": "Shallow coastal sandbanks blocked deep Spanish galleons while Justin of Nassau's flat-bottomed Dutch flyboats patrolled Dunkirk.",
+          "widerContextLink": "Elizabeth's 1585 Treaty of Nonsuch alliance with Dutch rebels trapped Parma's 17,000 troops ashore with no rendezvous."
+        }
+      ]
+    },
+    {
+      "id": "phase_3",
+      "label": "Phase 3: Gravelines & Storms (8 Aug–Sept)",
+      "date": "8 August – September 1588",
+      "imageUrl": "/images/aqa_elizabethan_england/armada_phase3_gravelines_storm_route.svg",
+      "imageAlt": "Tactical map showing Battle of Gravelines, Tilbury militia, and Atlantic storm wrecks around Scotland and Ireland",
+      "summary": "English rapid-fire culverin broadsides battered scattered Spanish galleons at Gravelines before Atlantic gales wrecked dozens off Ireland.",
+      "hotspots": [
+        {
+          "id": "gravelines_broadsides",
+          "label": "Battle of Gravelines (8 Aug)",
+          "xPct": 66,
+          "yPct": 80,
+          "physicalFeature": "Off Gravelines sands, English crews closed range and reloaded rapidly using compact four-wheeled naval gun carriages.",
+          "widerContextLink": "Superior gunnery speed outmatched heavy Spanish siege carriages, sinking or beaching five ships and ending invasion hopes."
+        },
+        {
+          "id": "tilbury_militia",
+          "label": "Tilbury Fort & Thames Militia",
+          "xPct": 61,
+          "yPct": 77,
+          "physicalFeature": "At Tilbury on the narrow Thames estuary, Leicester rallied 16,000 militia behind earthworks and a river chain boom.",
+          "widerContextLink": "Elizabeth's 9 August Tilbury speech turned coastal defence into Protestant royal propaganda uniting the realm."
+        },
+        {
+          "id": "irish_storm_wrecks",
+          "label": "Atlantic Storms & Irish Wrecks",
+          "xPct": 35,
+          "yPct": 60,
+          "physicalFeature": "Fleeing north round Scotland without spare anchors, over 24 Spanish vessels smashed ashore in September gales off western Ireland.",
+          "widerContextLink": "Roughly a third of the fleet and half its 30,000 men perished, celebrated on English 'Flavit Jehovah' medals."
+        }
+      ]
+    }
+  ],
+  "five_lenses": [
+    {
+      "lens": "Location",
+      "headline": "Channel Bottlenecks, Shallow Flemish Sands & No Northern Port",
+      "analysis": "Geography dictated every stage of the campaign. The narrow Strait of Dover forced the Armada close to English home ports, while shallow sandbanks off Dunkirk prevented deep-hulled Spanish galleons from closing with Parma's invasion barges. Without a single friendly deep-water harbour between Lisbon and Antwerp, Medina Sidonia had nowhere safe to refit once driven past Calais."
+    },
+    {
+      "lens": "Function",
+      "headline": "Spanish Invasion Escort vs English Mobile Coastal Defence",
+      "analysis": "Philip II designed the Armada not as a pure battle fleet but as a floating bridge to shield Parma's 17,000 troops crossing from Flanders. By contrast, Elizabeth's Privy Council built a lean, defensive Channel fleet backed by shore beacons and Tilbury's Thames militia—meaning Spain had to conquer, whereas England only had to disrupt the rendezvous."
+    },
+    {
+      "lens": "Structure & Design",
+      "headline": "Race-Built Galleons & Four-Wheeled Gun Carriages vs Floating Fortresses",
+      "analysis": "Treasurers like Sir John Hawkins redesigned English warships ('race-built' galleons such as Ark Royal and Revenge) with lower castles, longer keels, and sleek lines to sail closer to the wind. Inside, compact four-wheeled truck carriages let English gunners haul cannon back, swab, and reload three times faster than Spanish crews using heavy two-wheeled siege carriages."
+    },
+    {
+      "lens": "Key People",
+      "headline": "Howard, Drake, Hawkins & Nassau vs Medina Sidonia & Parma",
+      "analysis": "Lord Admiral Charles Howard balanced cautious aristocratic authority with aggressive seadogs Francis Drake and Martin Frobisher, while Dutch admiral Justin of Nassau bottled Parma inside Dunkirk. On the Spanish side, Duke Medina Sidonia kept remarkable discipline across the Channel despite seasickness and rigid orders from Philip II, yet poor communication with Parma doomed the timetable."
+    },
+    {
+      "lens": "Culture & Values",
+      "headline": "Religious Crusade, Tilbury Propaganda & 'Protestant Wind'",
+      "analysis": "Both monarchs framed 1588 as a holy trial of faith. Philip II sailed under Papal blessing to restore Catholicism after Mary Queen of Scots's 1587 execution, while Elizabeth's Tilbury speech and celebratory 'Flavit Jehovah' ('God blew and they were scattered') medals projected divine Protestant favour and personal courage across Europe."
+    }
+  ],
+  "feature_linker": [
+    {
+      "feature": "Low-riding English 'race-built' galleons with sleeker hulls and fewer top-heavy castles",
+      "widerContext": "Demonstrated Hawkins's 1570s–80s naval modernisation, enabling England to seize the upwind weather gauge and outmanoeuvre Spanish troop transports."
+    },
+    {
+      "feature": "Compact four-wheeled naval gun carriages inside English gun decks",
+      "widerContext": "Allowed faster reloading at Gravelines compared with Spanish land-style carriages, proving technological adaptation outweighed fleet size."
+    },
+    {
+      "feature": "Shallow Flemish sandbanks off Dunkirk and flat-bottomed Dutch flyboats",
+      "widerContext": "Proved the strategic importance of Elizabeth's 1585 Treaty of Nonsuch alliance with Dutch rebels, trapping Parma's veteran invasion army ashore."
+    },
+    {
+      "feature": "Cut anchor cables left behind at Calais after the midnight fireship attack",
+      "widerContext": "Showed how aggressive English tactics broke Spanish discipline and left the retreating Armada helpless against rocky Atlantic anchorages."
+    },
+    {
+      "feature": "September storm shipwrecks along the jagged western coasts of Scotland and Ireland",
+      "widerContext": "Explains why weather and lack of a northern supply port inflicted Spain's heaviest losses—which English propaganda hailed as divine Protestant providence."
+    },
+    {
+      "feature": "Coastal beacon warning chains and Tilbury Thames estuary earthworks",
+      "widerContext": "Reflected Privy Council central coordination by Burghley and Walsingham, turning local JPs and county militias into rapid national defence."
+    }
+  ],
+  "inspector_missions": [
+    {
+      "id": "seal_1",
+      "targetHotspotId": "plymouth_breakout",
+      "clue": "Locate the deep south-western harbour where Howard and Drake warped their ships out against the tide to steal the upwind 'weather gauge'.",
+      "contextPrompt": "Why did seizing the weather gauge off Plymouth matter in wider Elizabethan naval strategy?",
+      "contextOptions": [
+        {
+          "text": "Plymouth harbour had narrow granite piers and deep tidewaters facing southwest.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! That only describes harbour geography without linking it to naval tactics or English ship design."
+        },
+        {
+          "text": "Sitting upwind let nimble race-built galleons control range and prevent slow Spanish ships from boarding.",
+          "isCorrect": true
+        },
+        {
+          "text": "Spanish ships carried gold bullion from Cadiz that Drake wanted to steal in Plymouth.",
+          "isCorrect": false,
+          "feedback": "Not quite—Drake attacked Cadiz in 1587, whereas the Armada sailed as an invasion escort."
+        }
+      ]
+    },
+    {
+      "id": "seal_2",
+      "targetHotspotId": "calais_fireships",
+      "clue": "Find the northern French anchorage where eight blazing English hulks sent downwind at midnight forced Spanish captains to cut their anchors.",
+      "contextPrompt": "How did the midnight fireships at Calais change the strategic balance of 1588?",
+      "contextOptions": [
+        {
+          "text": "The fireships burned over fifty Spanish galleons to the waterline inside Calais harbour.",
+          "isCorrect": false,
+          "feedback": "Careful on the facts! Not a single Spanish ship burned—the real damage was panic and lost anchors."
+        },
+        {
+          "text": "Breaking the crescent forced scattered galleons into open water at Gravelines without spare anchors for later storms.",
+          "isCorrect": true
+        },
+        {
+          "text": "Calais had strong tidal currents flowing east into the North Sea after midnight.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Tide direction alone does not explain the wider military turning point."
+        }
+      ]
+    },
+    {
+      "id": "seal_3",
+      "targetHotspotId": "dutch_blockade",
+      "clue": "Switch to Phase 2 and locate the shallow Flemish sandbanks where flat-bottomed rebel warships penned Parma's 17,000 troops inside port.",
+      "contextPrompt": "What wider foreign-policy link does the blockade off Dunkirk prove?",
+      "contextOptions": [
+        {
+          "text": "Elizabeth's 1585 Treaty of Nonsuch alliance with Dutch Protestants directly prevented Spain's invasion link-up.",
+          "isCorrect": true
+        },
+        {
+          "text": "Dunkirk lay near sandy dunes and shallow coastal waters in Flanders.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Explain the wider political alliance with Dutch rebels, not just sandbanks."
+        },
+        {
+          "text": "Sir Francis Drake commanded the Dutch flyboats directly from London.",
+          "isCorrect": false,
+          "feedback": "Check the commander: Dutch admiral Justin of Nassau led the rebel flyboats off Dunkirk."
+        }
+      ]
+    },
+    {
+      "id": "seal_4",
+      "targetHotspotId": "gravelines_broadsides",
+      "clue": "Switch to Phase 3 and locate the coastal battle off Flanders where English four-wheeled gun carriages out-fired heavy Spanish ordnance.",
+      "contextPrompt": "How did Gravelines connect English naval engineering to Spain's failure?",
+      "contextOptions": [
+        {
+          "text": "English cannon were made of cast iron and mounted on wooden wheels.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Mentioning materials without linking to rapid reloading and combat outcome stays at Level 1–2."
+        },
+        {
+          "text": "Compact carriages and race-built hulls let English crews deliver rapid close-range broadsides that crippled Spanish ships.",
+          "isCorrect": true
+        },
+        {
+          "text": "Medina Sidonia landed Parma's troops safely at Gravelines before sailing home.",
+          "isCorrect": false,
+          "feedback": "No Spanish troops ever landed in England!"
+        }
+      ]
+    },
+    {
+      "id": "seal_5",
+      "targetHotspotId": "irish_storm_wrecks",
+      "clue": "Locate the jagged Atlantic coast in Phase 3 where September gales shattered retreating Spanish vessels lacking anchors and charts.",
+      "contextPrompt": "How did the Irish shipwrecks shape both Spanish defeat and Elizabethan domestic politics?",
+      "contextOptions": [
+        {
+          "text": "Autumn Atlantic gales blow fiercely against rocky western Irish headlands.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Link the storm losses to Elizabeth's Protestant propaganda and Spain's strategic flaw."
+        },
+        {
+          "text": "Wrecks turned tactical repulse into catastrophic loss of ships and men, celebrated across England as God's Protestant wind.",
+          "isCorrect": true
+        },
+        {
+          "text": "Ireland was ruled directly by Philip II as a Spanish naval base in 1588.",
+          "isCorrect": false,
+          "feedback": "Ireland was under the English Crown (though restless); Spanish sailors wrecked there faced hostile English garrisons."
+        }
+      ]
+    }
+  ],
+  "essay_sandbox": {
+    "statements": [
+      {
+        "statement": "‘The main reason for the defeat of the Spanish Armada was superior English ship design and gunnery.’ How far does a study of the Spanish Armada support this statement?",
+        "cards": [
+          {
+            "text": "Hawkins's low, sleek 'race-built' galleons sailed faster and closer to the wind than tall Spanish troop transports, letting Howard hold the Channel weather gauge.",
+            "bucket": "supports",
+            "explanation": "Directly links English hull engineering (Structure & Design) to tactical control across the Channel."
+          },
+          {
+            "text": "Compact four-wheeled naval gun carriages let English crews reload rapid broadsides at Gravelines while Spanish land-style carriages jammed after single shots.",
+            "bucket": "supports",
+            "explanation": "Shows how English ordnance design turned close-range combat off Gravelines decisively in England's favour."
+          },
+          {
+            "text": "Shallow Flemish sandbanks and Justin of Nassau's flat-bottomed Dutch flyboats blockaded Parma's 17,000 troops inside Dunkirk, ruining Spain's rendezvous.",
+            "bucket": "other",
+            "explanation": "A vital alternative factor: geography and England's 1585 Dutch alliance broke Spain's core strategy before fighting peaked."
+          },
+          {
+            "text": "Howard and Drake's bold decision to send eight midnight fireships into Calais Roads broke Spain's tight crescent and forced captains to cut irreplaceable anchors.",
+            "bucket": "other",
+            "explanation": "Highlights English leadership and aggressive tactics at a decisive geographic bottleneck."
+          },
+          {
+            "text": "Philip II's rigid orders gave Medina Sidonia no deep-water northern port and poor communications with Parma across hostile waters.",
+            "bucket": "other",
+            "explanation": "Demonstrates Spanish strategic planning flaws independent of English warship design."
+          },
+          {
+            "text": "September Atlantic gales wrecked over twenty-four anchorless Spanish galleons off Scotland and western Ireland on the long retreat home.",
+            "bucket": "other",
+            "explanation": "Shows weather turned defeat into catastrophe—though English tactics at Calais had already stripped Spain of its anchors."
+          }
+        ],
+        "modelJudgement": "Superior English ship design and gunnery were indispensable because race-built galleons and four-wheeled carriages enabled Howard and Drake to seize the weather gauge, survive the Channel running fight, and cripple Spanish ships at Gravelines. However, English engineering alone did not defeat the Armada: without the Dutch blockade trapping Parma behind shallow Flemish sandbanks, without the bold tactical shock of midnight fireships at Calais, and without Philip II's fatal lack of a friendly northern port, Spain might still have landed troops. Ultimately, English naval design and tactics created the crisis at Calais and Gravelines, while Dutch geography and September Atlantic storms converted tactical repulse into catastrophic Spanish ruin."
+      },
+      {
+        "statement": "‘Spanish mistakes and bad leadership were the main reason the Armada failed.’ How far does a study of the Spanish Armada support this statement?",
+        "cards": [
+          {
+            "text": "Philip II ordered two separated forces—Medina Sidonia's fleet from Lisbon and Parma's army in Flanders—to meet without a safe deep-water port or fast courier link.",
+            "bucket": "supports",
+            "explanation": "Shows how Philip's inflexible strategic plan created an impossible rendezvous off Calais."
+          },
+          {
+            "text": "Spanish commanders mounted heavy cannon on bulky two-wheeled land carriages meant for siege warfare after landing, crippling reload speed at Gravelines.",
+            "bucket": "supports",
+            "explanation": "Links Spanish planning assumptions directly to poor naval firepower on 8 August."
+          },
+          {
+            "text": "Spain sailed with mismatched cannonball calibres, rotting food casks after Drake's 1587 Cadiz raid destroyed seasoned barrel staves, and reluctant commander Medina Sidonia.",
+            "bucket": "supports",
+            "explanation": "Demonstrates logistical and command flaws before the Armada even entered the English Channel."
+          },
+          {
+            "text": "English commanders used aggressive night tactics—warping out of Plymouth and launching eight Calais fireships—plus nimble race-built galleons.",
+            "bucket": "other",
+            "explanation": "Credits English initiative and ship engineering for actively exploiting Spanish vulnerabilities."
+          },
+          {
+            "text": "Justin of Nassau's Dutch flyboats patrolled shallow Dunkirk channels to prevent Parma's flat-bottomed barges from putting to sea.",
+            "bucket": "other",
+            "explanation": "Proves allied naval power and coastal geography, not only Spanish errors, sealed Dunkirk."
+          },
+          {
+            "text": "Fierce September Atlantic gales battered retreating, anchorless vessels along unmapped rocky Irish shores.",
+            "bucket": "other",
+            "explanation": "Highlights uncontrollable North Atlantic weather as the destroyer of Spain's returning fleet."
+          }
+        ],
+        "modelJudgement": "Spanish planning mistakes—above all Philip II's rigid two-pronged plan with no northern deep-water port and slow land-style gun carriages—laid the groundwork for failure. Yet Medina Sidonia actually held his 7-mile crescent intact all the way up the Channel until English leaders actively broke it with midnight fireships at Calais, backed by Hawkins's race-built warships and Dutch rebel control of the Flemish shallows. Therefore, Spanish errors only became fatal because skilled English tactics, superior gunnery, and allied Dutch blockaders exploited those weaknesses before Atlantic gales completed the destruction."
+      },
+      {
+        "statement": "‘Weather and geography played a greater part than English military tactics in defeating the Spanish Armada.’ How far does a study of the Spanish Armada support this statement?",
+        "cards": [
+          {
+            "text": "Prevailing south-westerly winds, narrow Dover Strait bottlenecks, and shallow Flemish sandbanks shaped every engagement from Plymouth to Calais.",
+            "bucket": "supports",
+            "explanation": "Shows physical marine geography constrained where the Armada could anchor or meet Parma."
+          },
+          {
+            "text": "September North Atlantic gales drove retreating galleons onto rocky Scottish and western Irish cliffs, inflicting Spain's worst losses.",
+            "bucket": "supports",
+            "explanation": "Weather turned a blocked invasion into the destruction of roughly a third of the fleet."
+          },
+          {
+            "text": "Without any deep-water Spanish port in northern Europe, damaged ships had no safe shelter after Gravelines.",
+            "bucket": "supports",
+            "explanation": "Highlights political geography as a decisive structural disadvantage for Spain."
+          },
+          {
+            "text": "English commanders actively harnessed the wind—hauling out of Plymouth at night to win the weather gauge and drifting fireships into Calais Roads.",
+            "bucket": "other",
+            "explanation": "Demonstrates that wind only became a weapon because of superior English seamanship and tactics."
+          },
+          {
+            "text": "English gunners crippled Spanish hulls and rigging at Gravelines with rapid broadsides from four-wheeled carriages before the gales struck.",
+            "bucket": "other",
+            "explanation": "Proves combat tactics damaged Spanish seaworthiness prior to the northern storm retreat."
+          },
+          {
+            "text": "Dutch Sea Beggars under Justin of Nassau blockaded Dunkirk so Parma's barges could never use calm days to cross.",
+            "bucket": "other",
+            "explanation": "Credits allied naval blockade rather than storms for halting the invasion force on land."
+          }
+        ],
+        "modelJudgement": "Geography and Atlantic weather were powerful forces in 1588: shallow Flemish sandbanks stopped deep Spanish galleons reaching Parma, and September gales off Scotland and Ireland sank far more ships than English cannon. However, weather and geography do not outweigh English and Dutch military tactics, because it was human skill that turned environment into victory. Howard and Drake used seamanship to seize the upwind weather gauge off Plymouth, deliberately used tidal currents to float fireships into Calais, forced Spanish captains to cut their anchors, and battered hulls at Gravelines—meaning Atlantic storms merely finished off a fleet already tactically defeated and stripped of its anchors."
+      }
+    ]
+  }
+}

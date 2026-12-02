@@ -4972,5 +4972,199 @@ export const SCHEMES_OF_WORK_DATA = {
         "examFocus": "AQA Paper 2A Q1: Source Utility (8m) • AQA Paper 2A Q4: Factor Evaluation Essay (16m + 4 SPaG)"
       }
     ]
+  },
+  "aqa_elizabethan_england": {
+    "unitId": "aqa_elizabethan_england",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Elizabethan England, c1568–1603",
+    "specCode": "AQA Paper 2 Sec B (8145/2B/C)",
+    "overarchingEnquiry": "How effectively did Queen Elizabeth I govern England, manage social and economic change, and overcome religious and foreign crises between c1568 and 1603?",
+    "textbookPdf": "/pdfs/aqa_elizabethan_england_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_elizabethan_england_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Elizabeth I’s Background, Royal Court, Patronage & Key Ministers",
+        "enquiryQuestion": "How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+        "keyTopic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+        "stages": [
+          "Elizabeth’s Background & Character",
+          "Court Life, Patronage & Royal Progresses",
+          "William Cecil (Lord Burghley) & Christopher Hatton",
+          "Francis Walsingham & Robert Dudley (Earl of Leicester)",
+          "Controlled Balance Among Ministers"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The Privy Council, Parliament & Local Government",
+        "enquiryQuestion": "How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+        "keyTopic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+        "stages": [
+          "The Privy Council’s Role & Daily Government",
+          "Elizabeth & Parliament: Taxation & Cooperation",
+          "Clashes Over Freedom of Speech & Royal Prerogative",
+          "The Monopolies Crisis & Parliament’s Growing Voice",
+          "Local Government: Lords Lieutenant & Justices of the Peace"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Difficulties of a Female Ruler: Marriage, Suitors & Propaganda",
+        "enquiryQuestion": "Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+        "keyTopic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+        "stages": [
+          "The Difficulties of a Female Ruler & Succession Fear",
+          "Early Suitors: Philip II of Spain & Robert Dudley",
+          "The French Courtship: Francis, Duke of Anjou",
+          "The Virgin Queen & Royal Propaganda",
+          "Turning Marriage Diplomacy into Foreign Leverage"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule",
+        "enquiryQuestion": "Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+        "keyTopic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+        "stages": [
+          "Declining Prestige & Loss of the Old Ministers",
+          "Factional Rivalry: Robert Cecil vs Earl of Essex",
+          "Disaster in Ireland & Loss of Sweet Wines Monopoly",
+          "Essex’s Rebellion (February 1601)",
+          "The Golden Speech & Strength of Late Elizabethan Authority"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding",
+        "enquiryQuestion": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+        "keyTopic": "Part 2 (KT2): Life in Elizabethan Times",
+        "stages": [
+          "The Great Chain of Being & Living Standards",
+          "Growing Prosperity, Fashions & the Rise of the Gentry",
+          "The Great Rebuilding, Robert Smythson & Hardwick Hall",
+          "Education, Grammar Schools & Expanding Universities",
+          "The ‘Golden Age’ Debate: Myth vs Reality"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Culture, Pastimes & the Elizabethan Theatre",
+        "enquiryQuestion": "Why did the Elizabethan theatre flourish despite fierce opposition?",
+        "keyTopic": "Part 2 (KT2): Life in Elizabethan Times",
+        "stages": [
+          "Everyday Pastimes, Music & Blood Sports",
+          "Birth of Permanent Theatres & the Globe",
+          "Inside the Theatre: Stagecraft & Affordable Audiences",
+          "William Shakespeare, Acting Companies & Noble Patrons",
+          "Attitudes to the Theatre: Court Support vs Bitter Opposition"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Poverty, Attitudes to the Poor & the 1601 Poor Law",
+        "enquiryQuestion": "Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+        "keyTopic": "Part 2 (KT2): Life in Elizabethan Times",
+        "stages": [
+          "Population Growth, Inflation & Bad Harvests",
+          "Enclosure, Cloth Troubles & the Dissolution Legacy",
+          "Attitudes to the Poor: Vagabondage, Pamphlets & Fear",
+          "Local Innovation: Norwich, Ipswich & Private Charity",
+          "Government Action & the 1601 Elizabethan Poor Law"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: English Sailors: Hawkins, Drake, Raleigh & Global Trade",
+        "enquiryQuestion": "What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+        "keyTopic": "Part 2 (KT2): Life in Elizabethan Times",
+        "stages": [
+          "Motives, Printing & Improved Ship Technology",
+          "John Hawkins & England’s Entry into the Transatlantic Slave Trade",
+          "Francis Drake’s Circumnavigation (1577–1580) & Privateering",
+          "Walter Raleigh & the Failed Roanoke Colonies",
+          "Global Trading Companies & the East India Company (1600)"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Religious Matters: The Middle Way, Jesuits & Catholic Threat",
+        "enquiryQuestion": "How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+        "keyTopic": "Part 3 (KT3): Troubles at Home and Abroad",
+        "stages": [
+          "Elizabeth’s ‘Middle Way’ Religious Settlement",
+          "The Northern Rebellion (1569) & Durham Cathedral",
+          "Elizabeth’s Excommunication: The 1570 Papal Bull",
+          "Seminary Priests & Jesuit Missionaries: Edmund Campion",
+          "Recusancy Fines, Repression & Divided Catholic Loyalties"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: The Puritan Challenge: Grindal, Whitgift & Limits of Dissent",
+        "enquiryQuestion": "Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+        "keyTopic": "Part 3 (KT3): Troubles at Home and Abroad",
+        "stages": [
+          "Puritan Beliefs & Demands",
+          "Early Clashes: Vestments Controversy & Matthew Parker",
+          "Prophesyings & the Suspension of Archbishop Grindal",
+          "Archbishop John Whitgift’s Crackdown & Three Articles",
+          "Separatists, Marprelate Tracts & Limits of the Puritan Threat"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution",
+        "enquiryQuestion": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+        "keyTopic": "Part 3 (KT3): Troubles at Home and Abroad",
+        "stages": [
+          "Mary’s Arrival in England & Elizabeth’s Terrible Dilemma",
+          "The Ridolfi Plot (1571) & Execution of Norfolk",
+          "The Throckmorton Plot (1583) & Bond of Association",
+          "Walsingham’s Trap & the Babington Plot (1586)",
+          "Trial, Execution at Fotheringhay (1587) & Impact"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Conflict with Spain & the Spanish Armada (1585–1588)",
+        "enquiryQuestion": "Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+        "keyTopic": "Part 3 (KT3): Troubles at Home and Abroad",
+        "stages": [
+          "Reasons for Conflict: Trade, Religion & the Netherlands",
+          "Philip II’s Invasion Plan & Drake’s Cadiz Raid (1587)",
+          "Channel Crescent Formation & the Calais Fireships",
+          "Battle of Gravelines, Tilbury Speech & Atlantic Storms",
+          "Why England Won & Significance of Victory"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses",
+        "enquiryQuestion": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+        "keyTopic": "Part 4 (KT4): The Historic Environment of Elizabethan England",
+        "stages": [
+          "Mastering the Five Historic Environment Lenses",
+          "2027 Specified Site: The Spanish Armada (English Channel & North Sea)",
+          "2028 Specified Site: Kenilworth Castle (Warwickshire)",
+          "2029 Specified Site: Lord Burghley’s Almshouses (Stamford)",
+          "Answering Paper 2B Question 4 & Launching the Interactive Studio"
+        ],
+        "examFocus": "AQA Paper 2B Q4: Historic Environment Specified Site Essay (16m, 0 SPaG: 2027 Armada / 2028 Kenilworth / 2029 Burghley)"
+      }
+    ]
   }
 };

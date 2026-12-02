@@ -1,0 +1,342 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "siteId": "aqa_he_elizabeth_2028_kenilworth_castle",
+  "siteName": "Kenilworth Castle (Warwickshire)",
+  "examYear": "2028",
+  "paperCode": "AQA 8145/2B/C • Question 4 (16 Marks · 0 SPaG)",
+  "mode": "building",
+  "summary": "Investigate how Robert Dudley, Earl of Leicester transformed a medieval stone fortress in Warwickshire into a glittering Renaissance pleasure palace for Queen Elizabeth I's legendary 19-day 1575 Royal Progress—linking glass windows, gardens, and waterworks to court patronage and marriage politics.",
+  "packPdfUrl": "/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2028_kenilworth_castle_pack.pdf",
+  "visual": {
+    "imageUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_plan.jpg",
+    "imageAlt": "Aerial view of Kenilworth Castle in Warwickshire showing the Norman Keep, Great Hall, Leicester's Building, Gatehouse, and surrounding Great Mere hollow",
+    "caption": "Kenilworth Castle, Warwickshire: medieval defensive keep fused with Robert Dudley's towering Renaissance apartments and artificial Great Mere (CC BY-SA 2.0)."
+  },
+  "hotspots": [
+    {
+      "id": "leicesters_building",
+      "label": "Leicester’s Building (1571 State Tower)",
+      "xPct": 64,
+      "yPct": 58,
+      "physicalFeature": "Rising four storeys in warm red Warwickshire sandstone on the south-east corner of the inner court, Leicester's Building broke through old defensive walls with vast grids of shimmering clear glass mullioned bay windows.",
+      "widerContextLink": "Replacing arrow slits with fragile luxury glass proves Elizabethan England's relative domestic peace and the 'Great Rebuilding': Robert Dudley spent roughly £60,000 turning defence into royal display to woo Elizabeth's favour."
+    },
+    {
+      "id": "leicesters_gatehouse",
+      "label": "Leicester’s Twin-Turreted Gatehouse",
+      "xPct": 69,
+      "yPct": 59,
+      "physicalFeature": "Dudley erected a grand new northern Gatehouse crowned with tall octagonal turrets, ornamental battlements, and his carved ragged-staff badge, turning the castle's old rear wall into a dramatic processional entrance from Coventry.",
+      "widerContextLink": "Reversing the castle's approach signalled courtly patronage and gentry status: Dudley wanted Queen Elizabeth's royal cortege to ride smoothly into a Renaissance showpiece rather than cross a cramped military moat."
+    },
+    {
+      "id": "great_mere",
+      "label": "The Great Mere & Tiltyard Causeway",
+      "xPct": 44,
+      "yPct": 71,
+      "physicalFeature": "A huge artificial lake (roughly half a mile wide) held back by a fortified stone dam and 140-metre Tiltyard causeway along the southern and western flanks, where mechanical barges and costumed sea-nymphs floated during 1575.",
+      "widerContextLink": "During the 19-day July 1575 Royal Progress, Dudley staged elaborate water pageants on the Great Mere portraying Arthurian legends and marriage symbolism—attempting one last romantic bid for Elizabeth's hand while demonstrating royal majesty."
+    },
+    {
+      "id": "norman_keep",
+      "label": "Norman Great Tower (Caesar’s Tower)",
+      "xPct": 57,
+      "yPct": 51,
+      "physicalFeature": "Built in the twelfth century with four-metre-thick red sandstone walls, the massive Norman Keep still anchored the core of the castle—though Dudley inserted tall Tudor stone-mullioned windows into its south and east faces.",
+      "widerContextLink": "Preserving ancient Norman stonework alongside fashionable Renaissance glass projected deep ancestral legitimacy: Dudley, whose father and grandfather had been executed for treason, used medieval chivalry to anchor his place at Elizabeth's court."
+    },
+    {
+      "id": "great_hall",
+      "label": "John of Gaunt’s Great Hall & State Rooms",
+      "xPct": 51,
+      "yPct": 57,
+      "physicalFeature": "Standing at the heart of the inner bailey, the towering Gothic Great Hall featured vaulted timber ceilings, soaring traceried windows, and grand ceremonial stairs leading into Tudor banqueting chambers.",
+      "widerContextLink": "Banquets, masques, and Privy Council business inside the Great Hall demonstrate how Elizabethan governance travelled with the Queen on summer progresses—binding local Warwickshire gentry and nobles directly to the Crown."
+    },
+    {
+      "id": "privy_garden",
+      "label": "The Elizabethan Privy Garden",
+      "xPct": 56,
+      "yPct": 48,
+      "physicalFeature": "Laid out immediately below the Queen's first-floor windows along a raised terrace outside the castle walls, featuring symmetrical gravel walks, geometric knot beds, an ornate marble fountain, and a gilded aviary.",
+      "widerContextLink": "The private garden reflects Renaissance fashion and the intimate politics of access at court: only Elizabeth and trusted courtiers could walk this enclosed space, symbolising order, wealth, and royal control."
+    }
+  ],
+  "five_lenses": [
+    {
+      "lens": "Location",
+      "headline": "Warwickshire Heartland on the Royal Progress Corridor",
+      "analysis": "Sitting near Coventry in the wealthy English Midlands, Kenilworth lay far enough from London's summer plague to offer Elizabeth I healthy hunting forests yet close enough for Privy Councillors and ambassadors to ride between court and capital. Its natural low-lying valleys made it easy to dam streams into the half-mile Great Mere."
+    },
+    {
+      "lens": "Function",
+      "headline": "From Medieval Fortress to Elizabethan Pleasure Palace & Political Stage",
+      "analysis": "Granted to Robert Dudley by Elizabeth I in 1563, Kenilworth shifted from military stronghold to courtly stage. Its dual purpose during the nineteen-day July 1575 Royal Progress was to dazzle Elizabeth with chivalric banquets, hunting, and fireworks while reminding rival courtiers like William Cecil of Dudley's unrivalled intimacy with the Queen."
+    },
+    {
+      "lens": "Structure & Design",
+      "headline": "Vast Glass Bay Windows, Gatehouse & Symmetrical Privy Garden",
+      "analysis": "Dudley's master masons transformed Kenilworth in warm red sandstone: Leicester's Building offered private royal suites flooded with costly clear glass, a grand new Gatehouse welcomed visitors from the north, and a terraced Privy Garden showcased geometric Renaissance symmetry. Replacing narrow arrow slits with brittle windowpanes proved internal stability under Tudor rule."
+    },
+    {
+      "lens": "Key People",
+      "headline": "Robert Dudley (Earl of Leicester), Queen Elizabeth I & Master Craftsmen",
+      "analysis": "Kenilworth embodies the ambition of Robert Dudley—Elizabeth's Master of the Horse, royal favourite, and 1585 Netherlands commander—whose 1575 entertainment allegedly cost £1,000 a day. Alongside him stood Privy Councillors like William Cecil, local Warwickshire gentry, and dozens of stonemasons, gardeners, and playwrights (possibly glimpsed by young William Shakespeare from nearby Stratford)."
+    },
+    {
+      "lens": "Culture & Values",
+      "headline": "Patronage, Courtship Propaganda & The Great Rebuilding",
+      "analysis": "Kenilworth exemplifies the 'Golden Age' Great Rebuilding, where noblemen displayed loyalty and taste through Renaissance architecture, French-style gardens, and classical Arthurian pageants. Water-borne masques featuring the Lady of the Lake flattered Elizabeth as sovereign of peace while subtly urging her either to marry Dudley or reward his lifelong service."
+    }
+  ],
+  "feature_linker": [
+    {
+      "feature": "Huge multi-storey clear glass bay windows built into Leicester's Building (1571)",
+      "widerContext": "Demonstrated both soaring noble wealth ('Great Rebuilding') and confidence that civil war no longer required thick defensive walls."
+    },
+    {
+      "feature": "The half-mile artificial Great Mere and floating mechanical sea-pageants of July 1575",
+      "widerContext": "Reflected Royal Progress propaganda and Dudley's last personal effort to press his marriage suit through Arthurian drama."
+    },
+    {
+      "feature": "Leicester's grand twin-turreted northern Gatehouse reversing the castle entrance",
+      "widerContext": "Showed how courtly display replaced medieval siege defence as royal favourites competed for prestige and patronage."
+    },
+    {
+      "feature": "The enclosed terraced Privy Garden with marble fountain and geometric knot beds",
+      "widerContext": "Mirrored Renaissance cultural fashion and strict Elizabethan court hierarchy controlling who gained private access to the monarch."
+    },
+    {
+      "feature": "Preservation of the 12th-century Norman Keep alongside new Tudor state apartments",
+      "widerContext": "Linked Dudley's new title (Earl of Leicester, 1564) to ancient medieval chivalry to overcome his family's past treason taint."
+    },
+    {
+      "feature": "Lavish banquets and council chambers inside John of Gaunt's Great Hall",
+      "widerContext": "Illustrated how Elizabeth's summer progresses brought royal government into the provinces and bound county gentry to the Crown."
+    }
+  ],
+  "inspector_missions": [
+    {
+      "id": "seal_1",
+      "targetHotspotId": "leicesters_building",
+      "clue": "Locate the tall red sandstone apartment tower on the right of the inner courtyard pierced by vast grids of luxury glass windows.",
+      "contextPrompt": "What does the massive expanse of clear glass on Leicester's Building prove about Elizabethan England?",
+      "contextOptions": [
+        {
+          "text": "Red sandstone from nearby Warwickshire quarries was easy to carve into square panes.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Explain why builders risked fragile glass instead of defensive stone walls."
+        },
+        {
+          "text": "Replacing narrow arrow slits with expensive glass proves growing noble wealth and confidence in domestic peace.",
+          "isCorrect": true
+        },
+        {
+          "text": "Leicester's Building was constructed as an artillery battery to repel the 1588 Spanish Armada.",
+          "isCorrect": false,
+          "feedback": "Check the site's function: inland Kenilworth was redesigned as a royal pleasure palace, not a coastal fort."
+        }
+      ]
+    },
+    {
+      "id": "seal_2",
+      "targetHotspotId": "great_mere",
+      "clue": "Find the broad low-lying meadow in the foreground that Dudley flooded into a half-mile artificial lake beside the Tiltyard.",
+      "contextPrompt": "How did Dudley use the Great Mere to influence Elizabethan court politics in 1575?",
+      "contextOptions": [
+        {
+          "text": "It supplied drinking water and carp for local Warwickshire poor relief parishes.",
+          "isCorrect": false,
+          "feedback": "Although stocked with fish, its dramatic 1575 political purpose was royal spectacle and courtship."
+        },
+        {
+          "text": "Floating water-pageants on the lake flattered Elizabeth's majesty while making a final theatrical bid for her hand in marriage.",
+          "isCorrect": true
+        },
+        {
+          "text": "The lake was held back by an earthen dam and stone causeway along the south side.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Physical description alone stays in Level 1–2."
+        }
+      ]
+    },
+    {
+      "id": "seal_3",
+      "targetHotspotId": "leicesters_gatehouse",
+      "clue": "Locate the twin-turreted entrance building on the far right edge of the castle walls facing the road from Coventry.",
+      "contextPrompt": "Why does building a decorative Gatehouse across old moat defences matter for AQA Context?",
+      "contextOptions": [
+        {
+          "text": "It reflects the shift from feudal military defence to Renaissance hospitality, status, and royal patronage.",
+          "isCorrect": true
+        },
+        {
+          "text": "It had two tall octagonal towers made of local red sandstone.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Always explain what the architectural shift reveals about society and politics."
+        },
+        {
+          "text": "Parliament forced Robert Dudley to pay for a toll gate under the 1601 Poor Law.",
+          "isCorrect": false,
+          "feedback": "Incorrect—Dudley died in 1588 and built the gatehouse voluntarily to impress the Queen."
+        }
+      ]
+    },
+    {
+      "id": "seal_4",
+      "targetHotspotId": "privy_garden",
+      "clue": "Find the sheltered terrace beside the northern inner wall directly beneath Elizabeth's royal apartments.",
+      "contextPrompt": "What does the enclosed Privy Garden reveal about power and culture at Elizabeth's court?",
+      "contextOptions": [
+        {
+          "text": "Italian and French geometric gardens showcased elite Renaissance taste and controlled private access to the Queen.",
+          "isCorrect": true
+        },
+        {
+          "text": "It contained gravel paths, an aviary, and a fountain carved from white marble.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Connect the garden layout to elite court culture and private royal access."
+        },
+        {
+          "text": "Puritans designed the garden to ban theatre performances in Warwickshire.",
+          "isCorrect": false,
+          "feedback": "Puritans disliked courtly extravagance and masques; Dudley loved theatre and patronised Leicester's Men."
+        }
+      ]
+    },
+    {
+      "id": "seal_5",
+      "targetHotspotId": "norman_keep",
+      "clue": "Locate the massive ancient square stone tower in the upper centre of the complex that Dudley carefully preserved.",
+      "contextPrompt": "Why did Robert Dudley keep the 12th-century Norman Keep beside his brand-new Renaissance rooms?",
+      "contextOptions": [
+        {
+          "text": "Its walls were four metres thick and difficult to demolish quickly.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Dudley deliberately glazed and showcased the keep for political prestige."
+        },
+        {
+          "text": "Pairing ancient chivalric stone with modern luxury gave Dudley—son of an executed traitor—ancestral legitimacy at court.",
+          "isCorrect": true
+        },
+        {
+          "text": "Mary, Queen of Scots was imprisoned inside Caesar's Tower throughout 1586.",
+          "isCorrect": false,
+          "feedback": "Careful! Mary was briefly kept at nearby Tutbury and Chartley, not Kenilworth in 1586."
+        }
+      ]
+    }
+  ],
+  "essay_sandbox": {
+    "statements": [
+      {
+        "statement": "‘The main change demonstrated by Kenilworth Castle was the desire of Elizabethan nobles to display wealth and status.’ How far does a study of Kenilworth Castle support this statement?",
+        "cards": [
+          {
+            "text": "Dudley spent roughly £60,000 adding four-storey Leicester's Building with dazzling sheets of clear glass and a new twin-turreted Gatehouse.",
+            "bucket": "supports",
+            "explanation": "Proves conspicuous architectural expenditure characteristic of the Elizabethan Great Rebuilding."
+          },
+          {
+            "text": "The terraced Privy Garden with marble fountain, gilded aviary, and geometric beds showcased fashionable continental Renaissance taste.",
+            "bucket": "supports",
+            "explanation": "Links garden design directly to elite cultural prestige and status display."
+          },
+          {
+            "text": "Nineteen days of 1575 banquets, fireworks, and hunting allegedly costing £1,000 a day advertised Dudley's unmatched wealth before the whole court.",
+            "bucket": "supports",
+            "explanation": "Connects hospitality at the castle to noble competition for status."
+          },
+          {
+            "text": "Kenilworth also served hard political goals: Dudley staged water pageants on the Great Mere to press his royal marriage suit and counter rivals like William Cecil.",
+            "bucket": "other",
+            "explanation": "Shows political courtship and court faction, not mere vanity, drove the 1575 transformations."
+          },
+          {
+            "text": "Replacing defensive arrow slits with glass and opening up the Gatehouse reflected growing political stability and internal peace under Tudor rule.",
+            "bucket": "other",
+            "explanation": "Demonstrates wider national security, allowing fortresses to become domestic palaces."
+          },
+          {
+            "text": "Hosting Privy Council meetings and regional Warwickshire gentry during the 1575 Royal Progress reinforced Crown authority in the Midlands.",
+            "bucket": "other",
+            "explanation": "Illustrates practical Elizabethan governance on progress, binding provincial elites to the Queen."
+          }
+        ],
+        "modelJudgement": "Kenilworth Castle strongly supports the view that noblemen rebuilt properties to flaunt staggering wealth and status—seen clearly in the costly glass windows of Leicester's Building, the ornate Privy Garden, and the £1,000-a-day 1575 hospitality. Yet reducing Kenilworth purely to status display overlooks two deeper historical changes shown by its walls. First, piercing medieval stone defences with glass and bridging old moats with a ceremonial Gatehouse was only possible because Tudor rule had brought greater domestic peace. Second, Kenilworth functioned as an active political instrument: Dudley staged Arthurian pageants on the Great Mere to advance his marriage ambitions and strengthen his faction against William Cecil while Elizabeth governed the Midlands on progress. Thus, status display was the visible medium, but political ambition and Tudor stability were the decisive driving forces."
+      },
+      {
+        "statement": "‘The main function of Kenilworth Castle in Elizabethan England was to win political influence with the Queen.’ How far does a study of Kenilworth Castle support this statement?",
+        "cards": [
+          {
+            "text": "Dudley built Leicester's Building specifically as private luxury apartments tailored to host Queen Elizabeth I and her Privy Council.",
+            "bucket": "supports",
+            "explanation": "Shows the physical architecture itself was designed around royal access and influence."
+          },
+          {
+            "text": "During the 1575 progress, elaborate pageants on the Great Mere flatteringly cast Elizabeth as sovereign of peace while urging her favour toward Dudley.",
+            "bucket": "supports",
+            "explanation": "Directly connects the castle's waterworks to courtship and courtier-monarch politics."
+          },
+          {
+            "text": "Hosting the Queen cemented Dudley's standing as foremost royal favourite despite opposition from Burghley's Privy Council faction.",
+            "bucket": "supports",
+            "explanation": "Demonstrates how royal progresses acted as battlegrounds for patronage."
+          },
+          {
+            "text": "Retaining the 12th-century Norman Keep alongside fashionable Renaissance rooms projected Dudley's personal pride and noble lineage.",
+            "bucket": "other",
+            "explanation": "Reflects wider social prestige and overcoming family taint beyond short-term royal visits."
+          },
+          {
+            "text": "The castle's transformation into an unfortified glass showcase reflected the wider 'Great Rebuilding' fuelled by gentry and noble prosperity.",
+            "bucket": "other",
+            "explanation": "Links Kenilworth to broader economic and architectural trends across peaceful Elizabethan England."
+          },
+          {
+            "text": "Kenilworth served Elizabeth's own government needs—giving the monarch cheap summer lodging away from London plague while impressing Warwickshire gentry.",
+            "bucket": "other",
+            "explanation": "Proves the Queen used noble houses for her own royal propaganda and provincial control."
+          }
+        ],
+        "modelJudgement": "Winning royal favour and political influence was undeniably the immediate catalyst behind Dudley's £60,000 overhaul of Kenilworth: Leicester's Building, the terraced Privy Garden, and the 1575 Great Mere pageants were engineered specifically to court Elizabeth I and outshine rival councillors. However, Kenilworth also served wider social and governmental functions beyond one courtier's ambition. It allowed Elizabeth herself to project royal majesty cheaply across the Midlands on summer progress, while its glass towers and gardens embodied the wider 'Great Rebuilding' made possible by peace and booming noble rents. Overall, Dudley's pursuit of political influence shaped Kenilworth's finest additions, though only within a wider Elizabethan culture of peace, royal progress, and noble display."
+      },
+      {
+        "statement": "‘Kenilworth Castle shows how peaceful and stable Elizabethan society had become.’ How far does a study of Kenilworth Castle support this statement?",
+        "cards": [
+          {
+            "text": "Knock-throughs in the ancient Norman Keep and fragile four-storey bay windows on Leicester's Building abandoned military defence for light and comfort.",
+            "bucket": "supports",
+            "explanation": "Directly proves builders no longer feared domestic civil war or baronial sieges."
+          },
+          {
+            "text": "Replacing fortified drawbridges with Leicester's ceremonial northern Gatehouse and an open terraced Privy Garden outside the curtain wall prioritised beauty over defence.",
+            "bucket": "supports",
+            "explanation": "Highlights architectural confidence in internal Tudor peace."
+          },
+          {
+            "text": "Elizabeth I travelled freely into the Midlands for nineteen days in 1575 surrounded by celebratory hunting and drama.",
+            "bucket": "supports",
+            "explanation": "Shows royal mobility and loyal county gentry after the 1569 Northern Rebellion."
+          },
+          {
+            "text": "Even at Kenilworth, Dudley kept the towering Norman Keep, battlements, and Tiltyard—showing warrior prestige remained vital to Tudor nobility.",
+            "bucket": "other",
+            "explanation": "Demonstrates cultural continuity with military chivalry despite real domestic peace."
+          },
+          {
+            "text": "Kenilworth's £1,000-a-day splendour masked deep tensions at court over Elizabeth's refusal to marry or name an heir during the 1570s.",
+            "bucket": "other",
+            "explanation": "Links the 1575 marriage pageants directly to underlying succession anxiety."
+          },
+          {
+            "text": "Massive noble spending on pleasure palaces sharpened the contrast between rising gentry luxury and deepening rural poverty elsewhere in England.",
+            "bucket": "other",
+            "explanation": "Connects elite building booms to social inequality during the 'Golden Age'."
+          }
+        ],
+        "modelJudgement": "Physically, Kenilworth provides compelling evidence of growing domestic stability: only a confident ruling class in a largely peaceful kingdom would gut medieval battlements for four storeys of brittle clear glass and plant open gardens outside the walls. Yet that architectural peace did not mean Elizabethan England was free of tension. Underneath the 1575 Great Mere masques lay fierce factional rivalry and anxious court debate over Elizabeth's unmarried status and uncertain succession, while Kenilworth's £60,000 luxury stood in sharp contrast to rural hardship that soon demanded national Poor Laws. Thus, Kenilworth demonstrates genuine military peace inside England alongside persistent political and social anxieties."
+      }
+    ]
+  }
+}

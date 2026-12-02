@@ -7913,5 +7913,267 @@
         "Stage 6 (AQA 8145/2A/A • KT 4.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)"
       ]
     }
+  ],
+  "aqa_elizabethan_england": [
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_1",
+      "slug": "aqa_elizabethan_england_l01_visual_story_sheet",
+      "title": "Elizabeth I’s Background, Royal Court, Patronage & Key Ministers (c1568–1590s)",
+      "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1533–1568): Background & Character — 6 Languages • Tower Survivor (1554)",
+        "Stage 2 (1558–1603): Court, Patronage & Progresses — Whitehall, Hampton Court & Summer Progresses",
+        "Stage 3 (1558–1598): William Cecil (Lord Burghley) & — 40 Years Service • Burghley & Hatton",
+        "Stage 4 (1568–1590): Francis Walsingham & Robert Dudley — 50+ European Spies • Leicester’s Favour",
+        "Stage 5 (1568–1590s): Controlled Balance Among Ministers — Divide & Rule • Final Royal Vote",
+        "Exam Link (c1568–1590s): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_2",
+      "slug": "aqa_elizabethan_england_l02_visual_story_sheet",
+      "title": "The Privy Council, Parliament & Local Government (c1568–1601)",
+      "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1603): The Privy Council’s Role & Daily — 12–19 Councillors • Met Almost Daily",
+        "Stage 2 (1559–1601): Elizabeth & Parliament: Taxation & — 13 Sessions in 44 Years • War Subsidies",
+        "Stage 3 (1566–1593): Clashes Over Freedom of Speech & — 1576 & 1593 • Wentworth Imprisoned",
+        "Stage 4 (1597–1601): 1597–1601 Monopolies Crisis — Salt, Soap & Vinegar • 1601 Retreat",
+        "Stage 5 (1558–1603): Lords Lieutenant & County JPs — Unpaid County Elites • Militias & Courts",
+        "Exam Link (c1568–1601): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_3",
+      "slug": "aqa_elizabethan_england_l03_visual_story_sheet",
+      "title": "Difficulties of a Female Ruler: Marriage, Suitors & Propaganda (c1558–1592)",
+      "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1566): The Difficulties of a Female Ruler & — 1562 Smallpox Scare • No Named Heir",
+        "Stage 2 (1559–1575): Early Suitors: Philip II of Spain & — 1559 Philip Offer • 1560 Amy Robsart",
+        "Stage 3 (1578–1581): The French Courtship: Francis, Duke — 1578–81 • Last Serious Suitor",
+        "Stage 4 (1575–1603): The Virgin Queen & Royal Propaganda — 17 Nov Accession Day • Portrait Control",
+        "Stage 5 (1558–1592): Turning Marriage Diplomacy into — 23 Years of Suitors • Sovereign Crown",
+        "Exam Link (c1558–1592): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_4",
+      "slug": "aqa_elizabethan_england_l04_visual_story_sheet",
+      "title": "Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule (1590–1603)",
+      "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1588–1598): Declining Prestige & Loss of the Old — 1594–97 Famine • War Costs Soar",
+        "Stage 2 (1591–1599): Factional Rivalry: Robert Cecil vs — Cecil (Desk Control) vs Essex (War Glory)",
+        "Stage 3 (1599–1600): Disaster in Ireland & Loss of Sweet — 1599 Irish Truce • Sweet Wines Lost",
+        "Stage 4 (Feb 1601): Essex’s Rebellion (February 1601) — 8 Feb 1601 • Zero Citizens Joined",
+        "Stage 5 (Nov 1601–1603): The Golden Speech & Strength of Late — 30 Nov 1601 • Peaceable 1603 Transition",
+        "Exam Link (1590–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_5",
+      "slug": "aqa_elizabethan_england_l05_visual_story_sheet",
+      "title": "A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding (c1568–1603)",
+      "topic": "Part 2 (KT2): Life in Elizabethan Times",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1603): Great Chain & Living Standards — Top 5% Wealth • Bread & Pottage Diet",
+        "Stage 2 (1560s–1590s): Rise of Gentry & Fashions — Ex-Abbey Lands • Starch Ruffs & Silk",
+        "Stage 3 (1570–1597): Smythson & Hardwick Hall — 1590–1597 • “More Glass Than Wall”",
+        "Stage 4 (1560s–1603): Grammar Schools & Universities — 72+ New Schools • Latin & Law",
+        "Stage 5 (1590s–1603): Golden Age: Myth vs Reality — Culture vs Hardship • 1590s Crisis",
+        "Exam Link (c1568–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_6",
+      "slug": "aqa_elizabethan_england_l06_visual_story_sheet",
+      "title": "Culture, Pastimes & the Elizabethan Theatre (1576–1603)",
+      "topic": "Part 2 (KT2): Life in Elizabethan Times",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1603): Pastimes, Music & Blood Sports — Hunting vs Bear-Baiting • Bankside",
+        "Stage 2 (1576–1599): The Theatre & 1599 Globe — 1576 The Theatre • 1599 The Globe",
+        "Stage 3 (1587–1603): Inside the Globe Playhouse — 1d Groundlings • 3,000 Capacity",
+        "Stage 4 (1588–1603): Shakespeare & Acting Patrons — 1572 Licensing • 38+ Plays",
+        "Stage 5 (1574–1603): Court Backing vs Puritan Critics — Privy Council vs City & Puritans",
+        "Exam Link (1576–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_7",
+      "slug": "aqa_elizabethan_england_l07_visual_story_sheet",
+      "title": "Poverty, Attitudes to the Poor & the 1601 Poor Law (1563–1601)",
+      "topic": "Part 2 (KT2): Life in Elizabethan Times",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1597): Population, Inflation & Harvests — 3M → 4.2M People • 4x Failed Harvests",
+        "Stage 2 (1536–1590s): Enclosure & Lost Abbeys — Sheep Over Men • Closed Abbeys",
+        "Stage 3 (1567–1598): Vagabondage & Harman’s Fear — 1572 Whip & Ear-Boring • Deserving vs Idle",
+        "Stage 4 (1570–1599): Norwich, Ipswich & Charity — Norwich 1570 • Local Poor Taxes",
+        "Stage 5 (1597–1601): The 1601 Elizabethan Poor Law — 1601 Act • 4 Categories • Lasted to 1834",
+        "Exam Link (1563–1601): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_8",
+      "slug": "aqa_elizabethan_england_l08_visual_story_sheet",
+      "title": "English Sailors: Hawkins, Drake, Raleigh & Global Trade (1562–1600)",
+      "topic": "Part 2 (KT2): Life in Elizabethan Times",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1558–1580): New Maps & Race-Built Galleons — Astrolabes • Printed Atlases • Galleons",
+        "Stage 2 (1562–1569): Hawkins & the Slave Trade — 1562–68 Voyages • San Juan de Ulúa",
+        "Stage 3 (1577–1580): Drake Circumnavigates 1577–80 — 1577–80 Voyage • 4,700% Profit",
+        "Stage 4 (1584–1590): Raleigh & Lost Roanoke — 1585 & 1587 • “CROATOAN” Mystery",
+        "Stage 5 (1555–1600): 1600 East India Company — 1555 Muscovy • 1600 East India Co.",
+        "Exam Link (1562–1600): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_9",
+      "slug": "aqa_elizabethan_england_l09_visual_story_sheet",
+      "title": "Religious Matters: The Middle Way, Jesuits & Catholic Threat (1559–1588)",
+      "topic": "Part 3 (KT3): Troubles at Home and Abroad",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1559–1568): The 1559 Middle Way — 1559 Acts • Supreme Governor",
+        "Stage 2 (Nov–Dec 1569): 1569 Northern Rebellion — Nov 1569 • 450 Rebels Executed",
+        "Stage 3 (1570): 1570 Papal Bull Excommunication — 1570 Bull • Obedience Torn",
+        "Stage 4 (1574–1585): Douai Priests & Edmund Campion — 1574 Douai • 1580 Jesuits",
+        "Stage 5 (1581–1603): £20 Fines & Divided Loyalties — £20/Month Fine • <2% Recusants",
+        "Exam Link (1559–1588): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_10",
+      "slug": "aqa_elizabethan_england_l10_visual_story_sheet",
+      "title": "The Puritan Challenge: Grindal, Whitgift & Limits of Dissent (1563–1603)",
+      "topic": "Part 3 (KT3): Troubles at Home and Abroad",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1559–1568): Geneva Exiles & Puritans — 1559 Exiles • Plain Bible Focus",
+        "Stage 2 (1563–1572): Parker & Vestments Row — 1566 Book of Advertisements • 37 Sacked",
+        "Stage 3 (1576–1583): Grindal & 1576 Prophesyings — 1576–77 • Archbishop Suspended",
+        "Stage 4 (1583–1593): Whitgift & 1583 Three Articles — 1583 Three Articles • ~300 Suspended",
+        "Stage 5 (1588–1603): Separatists & Puritan Limits — Divided Ranks • 1593 Sedition Act",
+        "Exam Link (1563–1603): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_11",
+      "slug": "aqa_elizabethan_england_l11_visual_story_sheet",
+      "title": "Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution (1568–1587)",
+      "topic": "Part 3 (KT3): Troubles at Home and Abroad",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1568): 1568 Arrival & Royal Dilemma — 16 May 1568 • 19 Years Captive",
+        "Stage 2 (1571): 1571 Ridolfi Plot & Norfolk — 1571 Ridolfi Plot • Norfolk Executed",
+        "Stage 3 (1583–1585): 1583 Throckmorton & 1584 Bond — 1583 Plot • 1584 Bond of Association",
+        "Stage 4 (1586): Beer Barrels & Babington 1586 — Beer Barrels • Decoded July 1586",
+        "Stage 5 (1586–1587): Fotheringhay 1587 & Impact — 8 Feb 1587 • End of Domestic Plots",
+        "Exam Link (1568–1587): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_12",
+      "slug": "aqa_elizabethan_england_l12_visual_story_sheet",
+      "title": "Conflict with Spain & the Spanish Armada (1585–1588) (1585–1588)",
+      "topic": "Part 3 (KT3): Troubles at Home and Abroad",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1568–1585): Road to War & 1585 Nonsuch — 1585 Treaty of Nonsuch • 7,000 Troops",
+        "Stage 2 (1587–July 1588): Cadiz 1587 & Medina Sidonia — 1587 Cadiz • 130 Spanish Ships",
+        "Stage 3 (July–7 Aug 1588): Crescent & Calais Fireships — 29 July–7 Aug • 8 Fireships",
+        "Stage 4 (8 Aug–Sept 1588): Gravelines, Tilbury & Storms — 8 Aug Gravelines • ~60 Ships Lost",
+        "Stage 5 (1588–1604): Why England Won 1588 — Tactics + Tech + Storms • 1588 Pride",
+        "Exam Link (1585–1588): AQA Paper 2B Exam & Judgement — 8m Stems · Zero SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_elizabethan_england",
+      "lessonId": "lesson_13",
+      "slug": "aqa_elizabethan_england_l13_visual_story_sheet",
+      "title": "Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses (2027–2029 Exam Sites)",
+      "topic": "Part 4 (KT4): The Historic Environment of Elizabethan England",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
+      "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (2027–2029 Sites): 5 Historic Environment Lenses — 16 Marks • 10% of Total GCSE",
+        "Stage 2 (2027 Site · July–Sept 1588): 2027: The Spanish Armada — 2027 Exam • Channel to Ireland",
+        "Stage 3 (2028 Site · 1563–1575): 2028: Kenilworth Castle — 2028 Exam • 19-Day Progress (1575)",
+        "Stage 4 (2029 Site · 1597–1603): 2029: Burghley’s Almshouses — 2029 Exam • 12 Bedesmen (1597)",
+        "Stage 5 (Exam Mastery): Q4 16-Mark Mastery & Studio — Level 4 Target • 3+ Balanced Factors",
+        "Exam Link (2027–2029 Exam Sites): AQA Paper 2B Q4 Site Mastery — 2027 · 2028 · 2029 Sites"
+      ]
+    }
   ]
 }

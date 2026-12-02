@@ -45,6 +45,7 @@ const ARCADE_COURSE_DIRECTORY = [
   { id: 'aqa_germany', title: 'AQA Paper 1A: Germany (1890–1945)', group: 'GCSE' },
   { id: 'aqa_conflict_interwar', title: 'AQA Paper 1B: Conflict & Tension (1918–1939)', group: 'GCSE' },
   { id: 'aqa_health_people', title: 'AQA Paper 2A: Britain: Health & the People (c1000–Present)', group: 'GCSE' },
+  { id: 'aqa_elizabethan_england', title: 'AQA Paper 2B: Elizabethan England (c1568–1603)', group: 'GCSE' },
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3' },
   { id: 'monarchy_religion_power', title: 'Crown, Church & Parliament (1517–1689)', group: 'KS3' },

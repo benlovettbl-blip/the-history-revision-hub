@@ -75,6 +75,7 @@ const CANONICAL_UNITS = [
   'aqa_germany',
   'aqa_conflict_interwar',
   'aqa_health_people',
+  'aqa_elizabethan_england',
 ];
 
 function stripHtmlNormalized(html) {

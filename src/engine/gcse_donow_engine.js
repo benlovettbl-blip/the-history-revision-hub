@@ -67,6 +67,7 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'aqa_germany', label: 'AQA Germany', title: 'AQA Paper 1A: Germany, 1890–1945 — Democracy & Dictatorship', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_conflict_interwar', label: 'AQA Inter-War', title: 'AQA Paper 1B: Conflict & Tension — The Inter-War Years, 1918–1939', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_health_people', label: 'AQA Health & People', title: 'AQA Paper 2A: Britain — Health and the People, c1000–Present', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
+  { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },
 ];
 
 export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...OCR_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];

@@ -1,0 +1,2436 @@
+{
+  "unit_id": "aqa_elizabethan_england",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "9fb203067d",
+        "question_hash": "e8e071dd14",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Her father, King Henry VIII, executed her mother Anne Boleyn when Elizabeth was two, and later declared his daughter illegitimate"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Court Life, Patronage & Royal Progresses → How did court life, patronage, and royal progresses strengthen Elizabeth’s rule?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 1.1",
+            "bullet": "Anchor exact names, dates, and causal terms from 1533–1568 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned dangerous childhood survival into sharp political caution, personal charm, and fierce independence on the throne.",
+        "prose_fp": "8d69662e"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "dd1586f8c0",
+        "question_hash": "49bec120a5",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "William Cecil & Christopher Hatton → Why were William Cecil and Sir Christopher Hatton indispensable to Elizabeth I?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Elizabeth’s Background & Character → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Bound ambitious landowners directly to the Queen’s goodwill in London and across English counties.",
+        "prose_fp": "9d6766b7"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "808d21254a",
+        "question_hash": "9e43dde18b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Foremost among them stood William Cecil, created Lord Burghley in 1571"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Francis Walsingham & Robert Dudley → How did Sir Francis Walsingham and Robert Dudley serve contrasting roles at court?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Court Life, Patronage & Royal Progresses → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Gave Elizabeth reliable financial discipline, loyal Parliament management, and legal expertise across four decades.",
+        "prose_fp": "914aae66"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "99f60645c2",
+        "question_hash": "e5eeda8f29",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Using personal funds, he paid informers, cryptographers, and double agents across Rome, Paris, and Madrid"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Controlled Balance Among Ministers → Why did Elizabeth deliberately balance rival ministers against one another?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to William Cecil & Christopher Hatton → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Protected Elizabeth’s life through relentless intelligence work while expressing militant Protestant pressure at Council.",
+        "prose_fp": "c8579901"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e2eea6ec89",
+        "question_hash": "8841d84c30",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Careful evidence proves the Queen stayed firmly in command"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.2",
+            "bullet": "KT 1.2 → How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Francis Walsingham & Robert Dudley → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Prevented any single minister from dominating the Privy Council and kept final decisions firmly in Elizabeth’s hands.",
+        "prose_fp": "6ab2869c"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "a6ef1b3061",
+        "question_hash": "0aa1116444",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Elizabeth cut Mary I’s sprawling council down to between twelve and nineteen trusted nobles and lawyers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Elizabeth & Parliament: Taxation & Cooperation → Why did Elizabeth I summon Parliament only thirteen times across 44 years?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 1.2",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1603 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Coordinated national defence, tax collection, religion, and trade while keeping final sovereign authority in Elizabeth’s hands.",
+        "prose_fp": "e92dc4fe"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "82dcddde56",
+        "question_hash": "2d0d1969df",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Across forty-four years Elizabeth summoned just thirteen sessions, lasting barely three years altogether"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Clashes Over Freedom of Speech & → Why did clashes erupt between Elizabeth I and MPs over freedom of speech?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to The Privy Council’s Role & Daily → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Forced the Crown to bargain with gentry MPs whenever foreign crises exhausted ordinary royal income.",
+        "prose_fp": "1b7ecbaa"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f35da81bb1",
+        "question_hash": "5db23a0d24",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Elizabeth accepted free debate on trade, roads, and poor relief, yet insisted foreign policy, religion, marriage, and the succession belonged strictly to her royal prerogative"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Monopolies Crisis & Parliament’s Growing → Why did royal monopolies spark a major clash with Parliament in 1597 and 1601?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Elizabeth & Parliament: Taxation & Cooperation → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Exposed sharp limits on parliamentary independence whenever Commons debates touched forbidden royal topics.",
+        "prose_fp": "f463c684"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "951da7ffa3",
+        "question_hash": "19871642b7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Unable to afford cash rewards, Elizabeth handed courtiers exclusive licences to produce or sell everyday goods—including salt, starch, iron, glass, and vinegar"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Local Government: Lords Lieutenant & Justices → How did Lords Lieutenant and JPs keep order in local government?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Clashes Over Freedom of Speech & → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Proved MPs could force even an ageing Tudor queen to cancel unpopular grants when taxes were needed for war.",
+        "prose_fp": "8b2f0645"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ea30c98122",
+        "question_hash": "6d74c640cf",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Each shire was headed by a nobleman named Lord Lieutenant, usually a Privy Councillor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.3",
+            "bullet": "KT 1.3 → Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to The Monopolies Crisis & Parliament’s Growing → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Linked Privy Council commands directly to English villages without expensive royal officials or soldiers.",
+        "prose_fp": "e9c5852b"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "60c471005a",
+        "question_hash": "18c7bf6608",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Preachers like John Knox claimed female rule defied nature, while courtiers doubted a woman could command soldiers or outwit foreign kings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Early Suitors: Philip II of Spain → Why did Elizabeth reject early marriage offers from Philip II and Robert Dudley?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 1.3",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1566 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Convinced nobles and MPs that an unmarried queen risked Catholic takeover or bloody civil war upon her death.",
+        "prose_fp": "f7b5319f"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "30b7d31cf1",
+        "question_hash": "9ab7ccbaff",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Her late sister’s husband, King Philip II of Spain, offered marriage in 1559 to keep England Catholic and allied against France"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The French Courtship: Francis, Duke of → Why did Elizabeth’s courtship with the French Duke of Anjou divide England?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to The Difficulties of a Female Ruler → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Showed that every available husband threatened either England’s Protestant independence or court unity.",
+        "prose_fp": "123c325d"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "49287323c2",
+        "question_hash": "546a25e27c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Though Anjou was twenty-two years younger and Catholic, Elizabeth nicknamed him her \"Frog\", kissed him publicly at Greenwich, and dangled marriage to pull France into resisting Philip II"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Virgin Queen & Royal Propaganda → How did Elizabeth I use royal propaganda to project female authority?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Early Suitors: Philip II of Spain → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Used marriage diplomacy one final time to deter Spain before Elizabeth embraced permanent single rule.",
+        "prose_fp": "7e7e8096"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b10027d48a",
+        "question_hash": "766ced3be9",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "She declared herself already married—to the Kingdom of England—and presented herself as the radiant Virgin Queen, \"Gloriana\", and protector of true Protestant faith"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Turning Marriage Diplomacy into Foreign Leverage → Did Elizabeth’s refusal to marry ultimately strengthen or weaken her reign?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to The French Courtship: Francis, Duke of → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Transformed potential female weakness into mystical royal majesty celebrated in paintings, coins, and Accession Day.",
+        "prose_fp": "f93e2ba0"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "6ad4c4d24a",
+        "question_hash": "94985c28b2",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever danger threatened"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 1.4",
+            "bullet": "KT 1.4 → Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to The Virgin Queen & Royal Propaganda → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of turning marriage diplomacy into foreign leverage was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Demonstrated how Elizabeth converted European gender expectations into a flexible shield protecting England’s sovereignty.",
+        "prose_fp": "4e53a2d6"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "b42af6e077",
+        "question_hash": "507a3bbf09",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Within ten years, death stripped away her trusted inner circle: Robert Dudley in 1588, Sir Francis Walsingham in 1590, Sir Christopher Hatton in 1591, and faithful Lord Burghley in 1598"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Factional Rivalry: Robert Cecil vs Earl → Why did fierce factional rivalry erupt between Robert Cecil and the Earl of Essex?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 1.4",
+            "bullet": "Anchor exact names, dates, and causal terms from 1588–1598 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Left an ageing queen surrounded by sharper, hungrier young rivals competing for dwindling Crown wealth.",
+        "prose_fp": "67da4a43"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "932aaa2172",
+        "question_hash": "e490817ffb",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Short, hunchbacked Robert Cecil was Lord Burghley’s brilliantly organised son, mastering paperwork and winning appointment as Secretary of State in 1596"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Disaster in Ireland & Loss of → How did the 1599 Irish campaign and loss of monopolies destroy Essex’s career?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Declining Prestige & Loss of the → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Broke Elizabeth’s old balance of factions because Essex refused to share power peacefully with the Cecils.",
+        "prose_fp": "38d361ec"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "9d82a4c85f",
+        "question_hash": "d4e5e97b8a",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Ignoring direct royal orders, he agreed a private truce with Irish rebel leader Hugh O’Neill, knighted dozens of officers, and rode straight back to London uninvited"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Essex’s Rebellion → Why did Essex’s Rebellion of February 1601 collapse within twelve hours?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Factional Rivalry: Robert Cecil vs Earl → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Cut off Essex’s money, followers, and royal access, pushing him from proud courtier toward treason.",
+        "prose_fp": "b5f0448a"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8ae676e19d",
+        "question_hash": "5e07dcbe45",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "After paying Shakespeare’s company at the Globe to perform Richard II —a play about toppling a weak monarch—Essex acted on 8 February 1601"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Golden Speech & Strength of → How strong was Elizabeth I’s royal authority at the end of her reign?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Disaster in Ireland & Loss of → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Proved ordinary Londoners and county elites remained fiercely loyal to Elizabeth despite 1590s hardship.",
+        "prose_fp": "3a0f9bd4"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "769965ec82",
+        "question_hash": "70a36a78f1",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate cancellation of hated patents"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.1",
+            "bullet": "KT 2.1 → Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Essex’s Rebellion → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Showed that despite 1590s fatigue and court faction, Elizabeth kept supreme public affection until her 1603 death.",
+        "prose_fp": "ab4d951e"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "fa6b04bf64",
+        "question_hash": "c7267e2466",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "At the peak sat the Queen and roughly fifty titled noble families"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Growing Prosperity, Fashions & the Rise → Why did the gentry grow richer and more powerful under Elizabeth I?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 2.1",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1603 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Created vast gaps in diet, housing, and comfort between rich landowners and ordinary wage earners.",
+        "prose_fp": "9d794ba7"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "0fc91f4f01",
+        "question_hash": "e1e10e6127",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Unlike older titled barons, gentry families held no noble peerages, yet they bought former church estates sold off after Henry VIII closed monasteries"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Great Rebuilding, Robert Smythson & → What did Hardwick Hall and the Great Rebuilding show about changing society?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to The Great Chain of Being & → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shifted real wealth and local leadership away from old medieval barons toward educated country squires.",
+        "prose_fp": "4a781e20"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8b76f2c9bd",
+        "question_hash": "e5ccf2946c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Medieval barons had built thick defensive castles with narrow arrow slits"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Education, Grammar Schools & Expanding Universities → Who benefited from the expansion of grammar schools and universities?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Growing Prosperity, Fashions & the Rise → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the great rebuilding, robert smythson & hardwick hall was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned elite architecture from defensive stone forts into bright display palaces celebrating Tudor peace.",
+        "prose_fp": "9d215c94"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c3a6d8a11c",
+        "question_hash": "2dd232d593",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Towns and charitable merchants founded over seventy new grammar schools across England, teaching Latin, Greek, debating, and Bible study from six in the morning until late afternoon"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The ‘Golden Age’ Debate: Myth vs → Why do modern historians question calling Elizabeth I’s reign a ‘Golden Age’?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to The Great Rebuilding, Robert Smythson & → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of education, grammar schools & expanding universities was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Equipped middling and gentry sons for royal administration while excluding almost all poor children and girls.",
+        "prose_fp": "fdd8e24a"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "3df0b4cdbe",
+        "question_hash": "5f2e2b9f56",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as \"Gloriana\", bringing harmony after Mary I’s burnings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.2",
+            "bullet": "KT 2.2 → Why did the Elizabethan theatre flourish despite fierce opposition?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Education, Grammar Schools & Expanding Universities → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Shows the \"Golden Age\" label fit wealthy patrons and playwrights far better than struggling day-labourers.",
+        "prose_fp": "801428d1"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "a57d96d8a9",
+        "question_hash": "bb21ef8b71",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Nobles and gentry filled private estates with costly deer hunts, falconry, fencing, real tennis, and evening lute music"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Birth of Permanent Theatres & the → Why did acting move into permanent buildings like the Globe?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 2.2",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1603 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Built lively commercial Bankside entertainment districts where the first permanent playhouses soon stood.",
+        "prose_fp": "368201f5"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "76d2a4a2ca",
+        "question_hash": "e78f532de7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in 1574"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Inside the Theatre: Stagecraft & Affordable → How were playhouses like the Globe shared by rich and poor?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Everyday Pastimes, Music & Blood Sports → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned roaming street players into wealthy shareholders running commercial stages for thousands daily.",
+        "prose_fp": "5a6bc73d"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "ba46f6a157",
+        "question_hash": "6451b0252c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Dropping one penny into a box let servants, soldiers, and market women enter the pit as groundlings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "William Shakespeare, Acting Companies & Noble → Why did actors need noble patrons, and what did Shakespeare achieve?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Birth of Permanent Theatres & the → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Mixed nobles, craftsmen, and apprentices inside one dramatic space, making playwrights write for every taste.",
+        "prose_fp": "1f2d05b2"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "95ed4b41d7",
+        "question_hash": "4169852193",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Attitudes to the Theatre: Court Support → Why were attitudes to the theatre split between court and city?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Inside the Theatre: Stagecraft & Affordable → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Gave playwrights steady incomes and court audiences while rewarding England with timeless English drama.",
+        "prose_fp": "e50ab7d8"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "00bb3f1181",
+        "question_hash": "e237495c84",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Playhouses survived only through decisive support from court"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.3",
+            "bullet": "KT 2.3 → Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to William Shakespeare, Acting Companies & Noble → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Kept Southwark stages packed and profitable only because Privy Council backing outweighed local opposition.",
+        "prose_fp": "fb29e6c5"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "460bc14b78",
+        "question_hash": "c36808354f",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Enclosure, Cloth Troubles & the Dissolution → How did enclosure, cloth slumps, and closed monasteries worsen poverty?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 2.3",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1597 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Left more mouths competing for fewer jobs while weekly farm wages bought half as much bread.",
+        "prose_fp": "362645b9"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "38f9084dca",
+        "question_hash": "890ecc8233",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called enclosure —and replaced crops with sheep"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Attitudes to the Poor: Vagabondage, Pamphlets → Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Population Growth, Inflation & Bad Harvests → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Stripped rural villages of both jobs and traditional monastery charity during hard winters.",
+        "prose_fp": "8b7b4f2d"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d122409c71",
+        "question_hash": "dc6ec8b0de",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Most Elizabethans accepted helping the \"impotent\" or deserving poor —elderly widows, orphans, blind neighbours, and injured folk too weak to labour"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Local Innovation: Norwich, Ipswich & Private → How did towns like Norwich and York pioneer smarter responses to poverty?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Enclosure, Cloth Troubles & the Dissolution → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+          },
+          {
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Separated deserving poor widows and orphans from idle vagabonds whipped under the 1572 Vagabonds Act.",
+        "prose_fp": "57885308"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "24fa0ec342",
+        "question_hash": "d383210bd7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1570, Norwich magistrates carried out a house-by-house Census of the Poor"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Government Action & the 1601 Elizabethan → Why did the government act, and how did the 1601 Elizabethan Poor Law work?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Attitudes to the Poor: Vagabondage, Pamphlets → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Built real municipal blueprints that Parliament later copied directly into national law.",
+        "prose_fp": "a5107f04"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "8d7ef55c63",
+        "question_hash": "b7a1851095",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Four bad harvests doubled wheat prices, wounded veterans begged along highways, and food riots broke out in Oxfordshire in 1596"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 2.4",
+            "bullet": "KT 2.4 → What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Local Innovation: Norwich, Ipswich & Private → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Made the state permanently responsible for parish poverty relief for more than two hundred years.",
+        "prose_fp": "016abeab"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "7ac98ad38e",
+        "question_hash": "899a8a740b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "When disputes with Catholic Spain disrupted Netherlands ports in the 1560s, London merchants urgently backed new voyages of discovery and trade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "John Hawkins & England’s Entry into → What was John Hawkins’s role in the slave trade and Spanish tension?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 2.4",
+            "bullet": "Anchor exact names, dates, and causal terms from 1558–1580 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned island sailors locked out of Europe’s ports into ocean explorers chasing spices and silver.",
+        "prose_fp": "8d1f2703"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "194b686086",
+        "question_hash": "d11de42091",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Between 1562 and 1568, Hawkins led three armed slaving raids along West Africa’s Guinea coast"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Francis Drake’s Circumnavigation & Privateering → Why did Drake’s 1577–1580 circumnavigation provoke King Philip II?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Motives, Printing & Improved Ship Technology → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of john hawkins & england’s entry into the transatlantic slave trade was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Drew England into brutal human trafficking while igniting violent naval conflict with Spain.",
+        "prose_fp": "3ede489f"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "54efbbb98a",
+        "question_hash": "8b3b515de6",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Queen Elizabeth and Walsingham secretly backed his anti-Spanish privateering —state-approved raiding against rival shipping"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Walter Raleigh & the Failed Roanoke → What was the role of Walter Raleigh, and why did his Roanoke colonies fail?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to John Hawkins & England’s Entry into → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Multiplied Elizabeth’s royal treasury forty-seven times for investors while provoking Philip II toward war.",
+        "prose_fp": "4d7c265c"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3decbab7d4",
+        "question_hash": "a25facc904",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Elizabeth granted him a 1584 patent to plant a royal colony named \"Virginia\""
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Global Trading Companies & the East → How did joint-stock companies and the 1600 East India Co. shift trade?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Francis Drake’s Circumnavigation & Privateering → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of walter raleigh & the failed roanoke colonies was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Taught English planners brutal lessons about food supplies and Indigenous diplomacy before later Virginia settlements.",
+        "prose_fp": "71fd8d66"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "2d36465ea6",
+        "question_hash": "4373014f5f",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Because single voyages risked ruin, London investors formed joint-stock companies sharing costs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.1",
+            "bullet": "KT 3.1 → How serious a threat did English and foreign Catholics pose to Elizabeth I?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Walter Raleigh & the Failed Roanoke → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Laid commercial foundations for England’s worldwide trading empire far outlasting privateering raids.",
+        "prose_fp": "16f63225"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "785c767e6a",
+        "question_hash": "7ec80f4a33",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Her 1559 Act of Supremacy named her \"Supreme Governor\" of the Church of England"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Northern Rebellion & Durham Cathedral → Why did the 1569 Northern Rebellion break out, and why did it fail?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 3.1",
+            "bullet": "Anchor exact names, dates, and causal terms from 1559–1568 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Won quiet outward conformity from most ordinary subjects during Elizabeth’s crucial first decade.",
+        "prose_fp": "262bb6fc"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f166016e6d",
+        "question_hash": "0271ad0a6c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Angry at losing border influence—and stirred by schemes to wed Mary, Queen of Scots to Norfolk—four thousand horsemen marched into Durham Cathedral"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Elizabeth’s Excommunication: The 1570 Papal Bull → How did Pope Pius V’s 1570 Papal Bull change the position of English Catholics?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Elizabeth’s ‘Middle Way’ Religious Settlement → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Proved northern armed Catholic rising lacked broad national backing yet rattled Protestant councillors badly.",
+        "prose_fp": "a353163b"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "49d434506b",
+        "question_hash": "29bd0c9353",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "His Latin decree Regnans in Excelsis pronounced Elizabeth’s excommunication, calling her a pretended queen"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Seminary Priests & Jesuit Missionaries: Edmund → Why did Douai priests and Jesuits like Campion alarm the government?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to The Northern Rebellion & Durham Cathedral → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned loyal English Catholics overnight into suspected traitors in the eyes of Privy Councillors.",
+        "prose_fp": "bb27e29e"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "498007fe9b",
+        "question_hash": "a1e85d1ccf",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Instead, exiled scholar William Allen opened a seminary at Douai in 1568"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Recusancy Fines, Repression & Divided Catholic → How effectively did recusancy laws break open Catholic resistance by 1600?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Elizabeth’s Excommunication: The 1570 Papal Bull → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Kept devout Catholic gentry loyal to Rome despite fierce royal hunts and public trials.",
+        "prose_fp": "389bd07d"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "19b8c107d4",
+        "question_hash": "4d6a9a8594",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.2",
+            "bullet": "KT 3.2 → Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Seminary Priests & Jesuit Missionaries: Edmund → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Proved relentless state pressure crippled public Catholic worship while loyalist Catholics rejected foreign invasion.",
+        "prose_fp": "f7a3cf90"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "59f19a3590",
+        "question_hash": "e01ebd6f04",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Many had fled Mary I’s burnings to Geneva under Swiss reformer John Calvin"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Early Clashes: Vestments Controversy & Matthew → Why did Archbishop Matthew Parker clash with Puritans over vestments?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 3.2",
+            "bullet": "Anchor exact names, dates, and causal terms from 1559–1568 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of puritan beliefs & demands was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Pushed godly clergy and sympathetic MPs to campaign tirelessly for plainer worship inside the English Church.",
+        "prose_fp": "c45c4f79"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3fa313155b",
+        "question_hash": "b7b1f59afe",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Elizabeth insisted priests wear clean white surplices and square caps to command parish respect"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Prophesyings & the Suspension of Archbishop → Why did Elizabeth suspend Archbishop Edmund Grindal over prophesyings?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Puritan Beliefs & Demands → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Revealed Elizabeth’s iron determination not to bend her 1559 settlement for either priests or MPs.",
+        "prose_fp": "fbd065d8"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "aaa316671a",
+        "question_hash": "83a910d06b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Instead, a bitter clash exploded over prophesyings"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Archbishop John Whitgift’s Crackdown & Three → How did Archbishop John Whitgift crush Presbyterians after 1583?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Early Clashes: Vestments Controversy & Matthew → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Stopped Canterbury discipline for six years while showing how furiously Elizabeth defended her royal authority.",
+        "prose_fp": "2f4a0882"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "a7e7f4acc6",
+        "question_hash": "948aa2a33d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Whitgift banned unauthorised preaching exercises immediately and issued his strict Three Articles"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Separatists, Marprelate Tracts & Limits of → Why did Puritans fail to topple Elizabeth’s settlement by 1593?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Prophesyings & the Suspension of Archbishop → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Forced hundreds of doubtful clergy to sign full obedience or lose their parish income permanently.",
+        "prose_fp": "b19e3365"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ef8209b55f",
+        "question_hash": "a671a6e043",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Extreme Separatists —first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.3",
+            "bullet": "KT 3.3 → Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Archbishop John Whitgift’s Crackdown & Three → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Left Elizabeth’s 1559 settlement intact until her death while extreme Separatists went underground or abroad.",
+        "prose_fp": "61a22cd0"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "f57de5af95",
+        "question_hash": "1f90d0f79b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "The Ridolfi Plot & Execution of → What did the 1571 Ridolfi Plot plan for Elizabeth and Mary?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 3.3",
+            "bullet": "Anchor exact names, dates, and causal terms from 1568 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE PROBLEM",
+            "stem": "Faced with serious challenges over ____________, leaders could not ignore..."
+          },
+          {
+            "badge": "CHAIN OF CONSEQUENCE",
+            "stem": "Allowing ____________ to continue threatened to spark ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the backdrop of ____________, this problem grew even sharper because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned Elizabeth’s nearest anointed cousin into an inescapable magnet for every Catholic rebellion.",
+        "prose_fp": "f3e09c59"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "2708fedac8",
+        "question_hash": "9dc785db7d",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "In 1571 Florentine banker Roberto Ridolfi carried coded plans approved by Mary, Rome, and Madrid"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Throckmorton Plot & Bond of → How did the 1583 Throckmorton Plot lead to Parliament’s Bond of Association?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Mary’s Arrival in England & Elizabeth’s → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of the ridolfi plot & execution of norfolk was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Cost England’s highest duke his head while Elizabeth stubbornly spared Mary herself once again.",
+        "prose_fp": "41c7c370"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "15e6979d81",
+        "question_hash": "1f45d57ac7",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Under Rack interrogation, Throckmorton confessed acting as courier between Mary Stuart, Mary’s French cousin the Duke of Guise, and Spanish Ambassador Bernardino de Mendoza"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Walsingham’s Trap & the Babington Plot → How did Sir Francis Walsingham use the 1586 Babington Plot to seal Mary’s fate?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to The Ridolfi Plot & Execution of → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Closed legal loopholes so Mary could now lose her own head even if assassins acted without her signature.",
+        "prose_fp": "ef32e8f4"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f8cb854029",
+        "question_hash": "4637d3dcfe",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Double agent Gilbert Gifford smuggled Mary’s mail inside hollow corks tucked into weekly beer barrels"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Trial, Execution at Fotheringhay & Impact → What was the political impact of Mary’s 1587 execution?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to The Throckmorton Plot & Bond of → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Gave Elizabeth unmistakable written proof in Mary’s own words approving Elizabeth’s murder.",
+        "prose_fp": "b26efb8b"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "484344500d",
+        "question_hash": "f04167845c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Still Elizabeth stalled until signing the warrant on 1 February 1587, which Burghley and William Davison rushed north"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 3.4",
+            "bullet": "KT 3.4 → Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Walsingham’s Trap & the Babington Plot → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of trial, execution at fotheringhay & impact was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Eliminated every domestic English Catholic figurehead while handing Philip II final religious excuse for the 1588 Armada.",
+        "prose_fp": "677a0964"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "2c0427be43",
+        "question_hash": "8fad5bfd94",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized Spanish pay-gold in 1568"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Philip II’s Invasion Plan & Drake’s → How did Drake’s 1587 Cadiz raid and ship design aid England?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 3.4",
+            "bullet": "Anchor exact names, dates, and causal terms from 1568–1585 without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Convinced Catholic Philip II that conquering England was the only way to save his Spanish Netherlands empire.",
+        "prose_fp": "11e5933f"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4e4696ccb8",
+        "question_hash": "9989d20e15",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Yet in April 1587 Francis Drake’s raids struck Cadiz harbour"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Channel Crescent Formation & the Calais → Why were the 1588 Calais fireships the turning point against Spain?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Reasons for Conflict: Trade, Religion & → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Sabotaged Spain’s food barrels and forced cautious, seasick Medina Sidonia into flawed Channel command.",
+        "prose_fp": "ef9f72b9"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "cc819e0ade",
+        "question_hash": "f12492d390",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Heavy front-line ships shielded transports cleanly along the course up past Plymouth and Portland"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Battle of Gravelines, Tilbury Speech & → How did Gravelines and Atlantic storms defeat Spain in 1588?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to Philip II’s Invasion Plan & Drake’s → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
+          },
+          {
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Broke Spain’s unbreakable defensive shell cleanly without boarding a single ship.",
+        "prose_fp": "a4ed6269"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "03f0c1ecb2",
+        "question_hash": "3aa5c5ab98",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Closing to pistol range without risking boarding, English four-wheeled cannons reloaded three times faster than Spanish two-wheeled carts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why England Won & Significance of → Why did England defeat the Spanish Armada, and what was the significance of 1588?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to Channel Crescent Formation & the Calais → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
+          },
+          {
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turned tactical English blockade into crushing strategic ruin across treacherous Scottish and Irish rocks.",
+        "prose_fp": "cd123c37"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1610921810",
+        "question_hash": "faf045057f",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before Gravelines broadsides crippled hulls"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Bridges to KT 4.1",
+            "bullet": "KT 4.1 → How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to Battle of Gravelines, Tilbury Speech & → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+          },
+          {
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Made Elizabeth an immortal Protestant hero even though sea war with Spain dragged quietly on past 1603.",
+        "prose_fp": "e384ecc5"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "prose_hash": "2885d80b27",
+        "question_hash": "4d4c6d0c0c",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Rather than writing a tourist guidebook, students evaluate a named site using five clear lenses"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "2027 Specified Site: The Spanish Armada → How did coastal terrain and ship structure shape the 1588 Armada?"
+          },
+          {
+            "hint": "AQA Paper 2B KT 4.1",
+            "bullet": "Anchor exact names, dates, and causal terms from 2027–2029 Sites without Q1 provenance"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Turns architectural details, landscapes, and naval geography into sharp arguments about Elizabethan power and values.",
+        "prose_fp": "3ec35f81"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "efce3a3630",
+        "question_hash": "1f9eace116",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "It stretches from Plymouth past Calais and Gravelines to rocky Scottish and Irish coasts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "2028 Specified Site: Kenilworth Castle → What does Kenilworth Castle reveal about patronage and court politics?"
+          },
+          {
+            "hint": "Builds on Stage 1",
+            "bullet": "Connects back to Mastering the Five Historic Environment Lenses → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
+          },
+          {
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Connects Matthew Baker’s ship design and coastal beacon systems straight into Protestant survival.",
+        "prose_fp": "de00f262"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c80ea8e289",
+        "question_hash": "e65f521656",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Elizabeth gifted the royal stronghold to favourite Robert Dudley, Earl of Leicester, in 1563"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "2029 Specified Site: Lord Burghley’s Almshouses → How do Burghley’s Almshouses reflect attitudes to the deserving poor?"
+          },
+          {
+            "hint": "Builds on Stage 2",
+            "bullet": "Connects back to 2027 Specified Site: The Spanish Armada → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEFINING FEATURE",
+            "stem": "A central feature of 2028 specified site: kenilworth castle was ____________, which led to..."
+          },
+          {
+            "badge": "HISTORICAL IMPACT",
+            "stem": "As a consequence of ____________, ____________ changed markedly."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Showcases Tudor patronage, marriage ambition, and the transition from castle warfare to Renaissance display.",
+        "prose_fp": "9327fd7c"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7c8b7054cf",
+        "question_hash": "63ddbc5c7b",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "Sitting beside the River Welland bridge on London’s Great North Road, this medieval hospice survived Henry VIII’s abbey closures"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Answering Paper 2B Question 4 & → How do you structure a Level 4 answer to Paper 2B Question 4?"
+          },
+          {
+            "hint": "Builds on Stage 3",
+            "bullet": "Connects back to 2028 Specified Site: Kenilworth Castle → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
+          },
+          {
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Links Great Rebuilding stonework directly to Tudor attitudes separating worthy local elders from idle vagabonds.",
+        "prose_fp": "8adeebe0"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0cee045c1a",
+        "question_hash": "ce5995a690",
+        "passage": [
+          {
+            "hint": "Key point 1",
+            "bullet": "You will never earn top marks by writing a flat tour-guide description"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Historic Environment Synthesis",
+            "bullet": "Links 2027 Armada, 2028 Kenilworth Castle & 2029 Burghley’s Almshouses directly to 16m Q4 arguments"
+          },
+          {
+            "hint": "Builds on Stage 4",
+            "bullet": "Connects back to 2029 Specified Site: Lord Burghley’s Almshouses → explain change and political effect"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
+          },
+          {
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
+          },
+          {
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
+          }
+        ],
+        "watch_out": "Link facts directly to the question: Unlocks full access below to interactive 2027, 2028, and 2029 site tours, maps, and 16-mark essays.",
+        "prose_fp": "c82adc6a"
+      }
+    ]
+  }
+}

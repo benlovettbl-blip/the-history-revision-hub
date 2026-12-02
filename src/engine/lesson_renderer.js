@@ -3287,6 +3287,8 @@ export function renderLesson(lesson) {
                 .filter((tr) => tr && (tr.category || tr.value))
                 .map((tr) => ({ label: tr.category || '', value: tr.value || '' }))
             : [],
+          so_what: st.takeaway || st.so_what || '',
+          so_what_label: 'Why this matters:',
         }));
         return base;
       }

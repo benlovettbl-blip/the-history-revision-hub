@@ -2449,65 +2449,7 @@ export const WORKBOOK_PAGE_MAP = {
     "lesson_5_2": { "page": 8, "endPage": 11, "spread": "pp. 8–11", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 17 },
     "lesson_5_3": { "page": 12, "endPage": 15, "spread": "pp. 12–15", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 18 },
     "lesson_5_4": { "page": 16, "endPage": 19, "spread": "pp. 16–19", "booklet": "Key Topic 5 Booklet (20p)", "unitId": "crime_punishment", "lessonIndex": 19 }
-  }
-};
-
-export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
-  if (!unitId) return null;
-  const unitMap = WORKBOOK_PAGE_MAP[unitId];
-  if (!unitMap) return null;
-
-  let lessonKey = '';
-  if (typeof lessonOrId === 'string') {
-    lessonKey = lessonOrId;
-  } else if (lessonOrId && lessonOrId.id) {
-    lessonKey = lessonOrId.id;
-  } else {
-    lessonKey = 'lesson_' + (fallbackIdx + 1);
-  }
-
-  let entry = unitMap[lessonKey];
-  if (!entry) {
-    // Try finding by lessonIndex
-    entry = Object.values(unitMap).find((e) => e.lessonIndex === fallbackIdx);
-  }
-
-  if (!entry) return null;
-
-  const isMultiBooklet = [
-    'american_west',
-    'anglo_saxon_norman',
-    'cme_new',
-    'crime_punishment',
-    'edexcel_medicine',
-    'eee',
-    'gcse_cold_war',
-    'usa',
-    'weimar_nazi_germany',
-  ].includes(unitId);
-  const spreadLabel =
-    entry.spread ||
-    (entry.endPage && entry.endPage !== entry.page
-      ? `pp. ${entry.page}–${entry.endPage}`
-      : `Page ${entry.page}`);
-
-  if (isMultiBooklet && entry.booklet) {
-    return {
-      page: entry.page,
-      endPage: entry.endPage || entry.page,
-      spread: spreadLabel,
-      booklet: entry.booklet,
-      label: `${spreadLabel} (${entry.booklet})`,
-      shortLabel: spreadLabel,
-    };
-  }
-  return {
-    page: entry.page,
-    endPage: entry.endPage || entry.page,
-    spread: spreadLabel,
-    booklet: 'Workbook',
-    label: spreadLabel,
-    shortLabel: spreadLabel,
+  },
   "aqa_health_people": {
     "lesson_1": {
       "page": 4,
@@ -2637,6 +2579,170 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
       "unitId": "aqa_health_people",
       "lessonIndex": 15
     }
+  },
+  "aqa_elizabethan_england": {
+      "lesson_1": {
+          "page": 2,
+          "endPage": 3,
+          "spread": "pp. 2–3",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 0
+      },
+      "lesson_2": {
+          "page": 4,
+          "endPage": 5,
+          "spread": "pp. 4–5",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 1
+      },
+      "lesson_3": {
+          "page": 6,
+          "endPage": 7,
+          "spread": "pp. 6–7",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 2
+      },
+      "lesson_4": {
+          "page": 8,
+          "endPage": 9,
+          "spread": "pp. 8–9",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 3
+      },
+      "lesson_5": {
+          "page": 10,
+          "endPage": 11,
+          "spread": "pp. 10–11",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 4
+      },
+      "lesson_6": {
+          "page": 12,
+          "endPage": 13,
+          "spread": "pp. 12–13",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 5
+      },
+      "lesson_7": {
+          "page": 14,
+          "endPage": 15,
+          "spread": "pp. 14–15",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 6
+      },
+      "lesson_8": {
+          "page": 16,
+          "endPage": 17,
+          "spread": "pp. 16–17",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 7
+      },
+      "lesson_9": {
+          "page": 18,
+          "endPage": 19,
+          "spread": "pp. 18–19",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 8
+      },
+      "lesson_10": {
+          "page": 20,
+          "endPage": 21,
+          "spread": "pp. 20–21",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 9
+      },
+      "lesson_11": {
+          "page": 22,
+          "endPage": 23,
+          "spread": "pp. 22–23",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 10
+      },
+      "lesson_12": {
+          "page": 24,
+          "endPage": 25,
+          "spread": "pp. 24–25",
+          "booklet": "Elizabethan England Workbook (32p)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 11
+      },
+      "lesson_13": {
+          "page": 1,
+          "endPage": 8,
+          "spread": "pp. 1–8",
+          "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
+          "unitId": "aqa_elizabethan_england",
+          "lessonIndex": 12
+      }
   }
 };
+
+export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
+  if (!unitId) return null;
+  const unitMap = WORKBOOK_PAGE_MAP[unitId];
+  if (!unitMap) return null;
+
+  let lessonKey = '';
+  if (typeof lessonOrId === 'string') {
+    lessonKey = lessonOrId;
+  } else if (lessonOrId && lessonOrId.id) {
+    lessonKey = lessonOrId.id;
+  } else {
+    lessonKey = 'lesson_' + (fallbackIdx + 1);
+  }
+
+  let entry = unitMap[lessonKey];
+  if (!entry) {
+    // Try finding by lessonIndex
+    entry = Object.values(unitMap).find((e) => e.lessonIndex === fallbackIdx);
+  }
+
+  if (!entry) return null;
+
+  const isMultiBooklet = [
+    'american_west',
+    'anglo_saxon_norman',
+    'cme_new',
+    'crime_punishment',
+    'edexcel_medicine',
+    'eee',
+    'gcse_cold_war',
+    'usa',
+    'weimar_nazi_germany',
+  ].includes(unitId);
+  const spreadLabel =
+    entry.spread ||
+    (entry.endPage && entry.endPage !== entry.page
+      ? `pp. ${entry.page}–${entry.endPage}`
+      : `Page ${entry.page}`);
+
+  if (isMultiBooklet && entry.booklet) {
+    return {
+      page: entry.page,
+      endPage: entry.endPage || entry.page,
+      spread: spreadLabel,
+      booklet: entry.booklet,
+      label: `${spreadLabel} (${entry.booklet})`,
+      shortLabel: spreadLabel,
+    };
+  }
+  return {
+    page: entry.page,
+    endPage: entry.endPage || entry.page,
+    spread: spreadLabel,
+    booklet: 'Workbook',
+    label: spreadLabel,
+    shortLabel: spreadLabel,
+  };
 }

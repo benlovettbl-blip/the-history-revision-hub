@@ -108,6 +108,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_elizabethan_england',
+    slug: 'aqa-gcse-elizabethan-england-c1568-1603',
+    aliases: ['aqa-elizabethan-england', 'aqa-8145-elizabethan-england', 'elizabethan-england-c1568-1603'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 2 Sec B • 8145/2B/C)',
+    heading: 'Elizabethan England, c1568–1603',
+    seoTitle:
+      'AQA GCSE Elizabethan England (c1568–1603) | Revision, Lessons & Historic Environment | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 2 Section B Option BC (8145/2B/C) revision, lessons, and Historic Environment site packs for Elizabethan England, c1568–1603: Court & Privy Council, Parliament & Monopolies, Essex’s Rebellion, Hardwick Hall & Theatre, 1601 Poor Law, Drake & Hawkins, Catholic Plots, Mary Queen of Scots, 1588 Spanish Armada, Kenilworth Castle (2028), and Burghley’s Almshouses (2029).',
+    priority: '0.9',
+  },
+  {
     unitId: 'migrants_britain',
     slug: 'gcse-migrants-in-britain-notting-hill',
     aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],

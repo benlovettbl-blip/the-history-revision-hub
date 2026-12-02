@@ -243,6 +243,18 @@ export const unitSynopses = {
       'AQA 7-Factor Thematic Evaluation (Q1–Q4)',
     ],
   },
+  aqa_elizabethan_england: {
+    period: 'c1568 – 1603 (AQA 8145/2B/C)',
+    synopsis:
+      'Explore Queen Elizabeth I’s final thirty-five years from royal court patronage and Burghley’s Privy Council to parliamentary monopolies, Essex’s 1601 Rebellion, and the Golden Speech. Weigh whether Elizabethan England was a true ‘Golden Age’ across Hardwick Hall, Shakespeare’s Globe, the 1601 Poor Law, and Hawkins, Drake, and Raleigh’s global voyages; examine the Northern Rebellion, Jesuits, Puritan challenges, Mary Queen of Scots, and the 1588 Armada alongside all three rotating Historic Environment Specified Sites (2027 Spanish Armada, 2028 Kenilworth Castle, 2029 Burghley’s Almshouses).',
+    tags: [
+      'Part 1: Court, Parliament & Essex’s Rebellion',
+      'Part 2: ‘Golden Age’, Theatre, Poor Law & Voyages',
+      'Part 3: Catholics, Puritans, Mary Stuart & Armada',
+      'Part 4: 2027 Armada · 2028 Kenilworth · 2029 Burghley',
+      'AQA Paper 2B Skills (Q1 Plausibility–Q4 16m HE)',
+    ],
+  },
   migrants_britain: {
     period: 'c800 – Present & Notting Hill (c1948–70)',
     synopsis:
@@ -574,6 +586,8 @@ export const UNIT_HOME_HOOKS = {
     'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
   aqa_health_people:
     'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
+  aqa_elizabethan_england:
+    'Examine Elizabeth I’s court, Parliament, gentry ‘Golden Age’, Shakespeare’s theatre, 1601 Poor Law, voyages, Catholic plots, Mary Stuart, and the 1588 Armada—plus full interactive 2027, 2028 & 2029 Historic Environment site packs.',
   migrants_britain:
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   henry_viii_ministers:

@@ -1,0 +1,335 @@
+{
+  "unit_id": "aqa_elizabethan_england",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 2 Section B Option BC: Elizabethan England, c1568–1603 (8145/2B/C).",
+    "disciplinary_threads": "Strict AQA Paper 2B Tariffs (40 marks, 50 mins, 0 SPaG marks): Q1 How convincing is Interpretation A? (8m — zero provenance!), Q2 Explain what was important about X (8m), Q3 Write an account of... (8m), Q4 Historic Environment Site Study (16m — 2027 Spanish Armada, 2028 Kenilworth Castle, 2029 Burghley’s Almshouses).",
+    "non_specialist_summary": "Covers 12 permanent lessons across Court & Parliament (KT1), Life in Elizabethan Times (KT2), Troubles Home & Abroad (KT3), plus Lesson 13 Interactive Historic Environment Hub (KT4)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Elizabeth I and her court: Elizabeth I’s background and character; court life including patronage and royal progresses; key ministers including William Cecil (Lord Burghley), Sir Francis Walsingham, Robert Dudley (Earl of Leicester), and Sir Christopher Hatton.",
+      "discussion_question": "How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+      "discussion_guidance": "By pitting cautious moderates like Burghley and Hatton against zealous Protestants like Dudley and Walsingham, Elizabeth ensured she heard competing advice and held the final casting vote on religion, marriage, and war.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I. Class Discussion: What were the advantages—and hidden dangers—of ruling \"by faction and parties\" once older ministers died?",
+        "Source B": "Whitehall stretched across twenty-three acres beside Westminster, housing the Privy Council, banqueting halls, and tilt-yard. Class Discussion: Why did noblemen spend fortunes maintaining townhouses near Whitehall rather than staying on their rural estates?",
+        "Source C": "Margaret Hoby managed a large northern estate, oversaw medical care for villagers, and tracked court news from London. Class Discussion: Why is a gentry woman’s private diary valuable evidence alongside official court portraits?",
+        "Source D": "Walsingham often clashed respectfully with Elizabeth when she delayed money for intelligence or European Protestants. Class Discussion: Why did Elizabeth’s caution frustrate Protestant councillors like Walsingham yet often protect England from bankruptcy?",
+        "Source E": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires. Class Discussion: Why might a glowing eyewitness account omit the financial burden progresses placed on towns and hosts?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 The Privy Council, Parliament, and local government: relations between Elizabeth I, the Privy Council, and Parliament (monopolies, taxation, freedom of speech); role of Lords Lieutenant and Justices of the Peace (JPs) in local government.",
+      "discussion_question": "How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+      "discussion_guidance": "In local government, noble Lords Lieutenant commanded county militias and beacons during invasion scares, while unpaid gentry Justices of the Peace (JPs) enforced laws, fixed wages, collected poor rates, and ran Quarter Sessions courts.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him. Class Discussion: Why did fellow MPs—not just the Queen—stop Wentworth mid-speech in 1576?",
+        "Source B": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch. Class Discussion: Why did Elizabeth choose to surrender on monopolies in 1601 rather than jail protesters as she had jailed Wentworth?",
+        "Source C": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets. Class Discussion: What happened if wealthy local JPs were themselves grain farmers who disliked capping corn prices?",
+        "Source D": "Burghley annotated Saxton’s county maps personally with notes on defensive coasts and local Catholic families. Class Discussion: Why was reliable geography vital for both local government and national security after 1570?",
+        "Source E": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter. Class Discussion: How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 The difficulties of a female ruler: relations with Parliament, the problem of marriage and the succession (suitors including Philip II, Robert Dudley, and Duke of Anjou); the Virgin Queen image and royal propaganda.",
+      "discussion_question": "Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+      "discussion_guidance": "Remaining unmarried kept England’s throne dangerously exposed to an unclear succession until 1603, yet twenty years of flexible marriage diplomacy prevented Catholic powers uniting against England while safeguarding royal authority.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Camden compiled his Annals using Burghley’s state papers, though writing early in James I’s reign. Class Discussion: Why was presenting herself as \"married to the kingdom\" cleverer than simply telling MPs to mind their own business?",
+        "Source B": "Sir Henry Lee hung this huge portrait in Oxfordshire during Elizabeth’s 1592 progress to regain royal favour. Class Discussion: How does the Ditchley Portrait hide Elizabeth’s actual age of nearly sixty in 1592—and why did court art always show her ageless?",
+        "Source C": "Furious at Stubbs’s public attack on her marriage plans, Elizabeth had his right hand severed by a butcher’s cleaver in Westminster. Class Discussion: Why did Elizabeth punish Stubbs so savagely even though she herself broke off the Anjou match two years later?",
+        "Source D": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals. Class Discussion: If ambassadors suspected Elizabeth would never marry, why did European kings still keep sending marriage proposals?",
+        "Source E": "By 1596, sixty-three-year-old Elizabeth adopted Nicholas Hilliard’s youthful \"Mask of Youth\" pattern across all new portraits. Class Discussion: Why did strict control over portraits become even more important in the 1590s than in the 1560s?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 Factional rivalry and the late Elizabethan court: rivalry between Robert Cecil and Robert Devereux (Earl of Essex) in the 1590s; declining prestige, monopolies crisis, Essex’s Rebellion (1601), the Golden Speech, and strength of Elizabeth’s authority at the end of her reign.",
+      "discussion_question": "Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+      "discussion_guidance": "Although 1590s economic distress and court faction dented royal prestige, the total collapse of Essex’s 1601 rising and Parliament’s tearful response to the 1601 Golden Speech proved Elizabeth’s authority remained unbroken until 1603.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Elizabeth ordered copies of the Golden Speech printed immediately so subjects across England could read her words. Class Discussion: Was the Golden Speech genuine maternal emotion, calculated political theatre—or both?",
+        "Source B": "The painting was commissioned by Edward Somerset, Earl of Worcester—who had personally been locked inside Essex House during the 1601 rising. Class Discussion: Why would a nobleman who witnessed Essex’s rebellion want himself painted shoulder-to-shoulder beside loyal courtiers?",
+        "Source C": "By late 1600 Essex owed over £16,000 and lost his sweet wines patent worth around £5,000 a year. Class Discussion: Why did Essex still pretend his rising aimed to \"rescue\" Elizabeth from Cecil rather than overthrow the Queen?",
+        "Source D": "London merchants feared street looting and civil war far more than royal monopolies. Class Discussion: What does London’s refusal to support Essex tell us about the real difference between grumbling at policy and rebelling against the monarch?",
+        "Source E": "Harington wrote frankly to friends away from court, contrasting private royal frailty with public majesty. Class Discussion: Why do historians need private eyewitness letters like Source E alongside official speeches and paintings?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 A ‘Golden Age’: living standards and fashions; growing prosperity and the rise of the gentry; the Elizabethan theatre and its achievements; attitudes to the theatre.",
+      "discussion_question": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+      "discussion_guidance": "While literature, drama, and gentry architecture flourished, historians question the ‘Golden Age’ myth because royal propaganda masked persecution of Catholics, rising inflation, deadly plague outbreaks, and severe 1590s famine.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "William Harrison was a country parson in Essex who observed everyday Tudor houses, furniture, and meals closely. Class Discussion: Why is an observant rural parson’s description useful alongside grand noble portraits when measuring living standards?",
+        "Source B": "School days lasted from six in the morning until five in the evening, six days a week, using corporal punishment regularly. Class Discussion: Why did Elizabethan towns exclude girls from grammar schools even though England was ruled by a highly educated queen?",
+        "Source C": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages. Class Discussion: Why did ambitious Elizabethan gentry spend fortunes on huge glass windows instead of defensive castle battlements?",
+        "Source D": "A single gilded gown in Elizabeth’s wardrobe could cost more than an ordinary farm labourer earned in twenty years. Class Discussion: Why did Elizabeth pass strict sumptuary laws punishing subjects who wore fabrics above their social rank?",
+        "Source E": "Historians use thousands of parish probate inventories to test whether rising prosperity reached ordinary cottages. Class Discussion: How do ordinary household lists like Source E change our verdict on the \"Golden Age\"?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.1 A ‘Golden Age’: living standards and fashions; growing prosperity and the rise of the gentry; the Elizabethan theatre and its achievements; attitudes to the theatre.",
+      "discussion_question": "Why did the Elizabethan theatre flourish despite fierce opposition?",
+      "discussion_guidance": "The theatre enjoyed vital support from court and Queen Elizabeth, who hired actors for royal holidays and taxed them lightly, while facing intense opposition from Puritans warning of sin and London authorities fearing plague, riots, and pickpockets.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why did the Elizabethan theatre flourish despite fierce opposition?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Platter also noted the proximity of taverns, bear-baiting pits, and ferry boats carrying thousands daily across the Thames to Bankside. Class Discussion: Why is a foreign visitor’s private diary often less biased about English theatres than either a court poet or a Puritan sermon?",
+        "Source B": "Stubbes wrote repeatedly against dancing, Sunday sports, bear-baiting, and flashy ruffs as signs of national sin. Class Discussion: Why did Puritan writers link playgoing to London’s terrible plague outbreaks in the 1590s?",
+        "Source C": "Four years later, Essex’s supporters indeed paid the Globe forty shillings to stage Richard II right before their 1601 rebellion. Class Discussion: How did the geography of Southwark allow acting companies to dodge the London Mayor’s rules?",
+        "Source D": "By narrowing public licences to two elite companies, ministers satisfied court tastes while calming City fears of uncontrolled troupes. Class Discussion: Who held more practical power over theatre survival in 1598: London’s Mayor or the Privy Council?",
+        "Source E": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting. Class Discussion: Why do working-class perspectives like Source E prove that Tudor theatres were genuine mass culture rather than elite entertainment?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.2 Poverty: the reasons for the increase in poverty; attitudes and responses to poverty; the reasons for government action and the seriousness of the problem.",
+      "discussion_question": "Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+      "discussion_guidance": "Frightened by the seriousness of 1594–97 famine, bread riots, and rising vagrancy, Parliament united earlier experiments in the 1601 Elizabethan Poor Law, taxing every parish via Overseers to aid the deserving, employ the able-bodied, and punish the idle.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act. Class Discussion: Why did wealthy magistrates prefer blaming tricksters and laziness rather than enclosure or low wages?",
+        "Source B": "Cheap illustrated tracts spread southern English fears rapidly to country gentlemen and London shopkeepers. Class Discussion: Why can printed cartoons or woodcuts sway politicians more powerfully than dry census numbers?",
+        "Source C": "Norwich’s 1570 survey interviewed over 2,300 poor residents individually, reshaping civic policy across Tudor England. Class Discussion: Why did carrying out house-by-house interviews change how Norwich magistrates treated poor citizens?",
+        "Source D": "Sir Thomas More had famously complained earlier in the century that sheep were \"eating up men\" across fenced estates. Class Discussion: Why did landlords fence fields for sheep even though they knew village farmworkers would lose employment?",
+        "Source E": "Parliament acted in 1601 partly out of pity and partly out of real alarm following 1590s famine and unrest. Class Discussion: Why was it significant that the 1601 Act created both work for the able-bodied and relief for the elderly rather than relying only on whipping?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.3 English sailors: Hawkins and Drake; circumnavigation 1577–1580, voyages and trade; the role of Raleigh.",
+      "discussion_question": "What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+      "discussion_guidance": "Merchants pooled huge capital into royal monopoly companies trading furs with Russia, silk with Turkey, and spices via the 1600 East India Company—shifting England from coastal wool exports toward permanent Asian and global commerce.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+      "safeguarding_impartiality": "Teach John Hawkins’s 1562–68 transatlantic slave trade and Roanoke clashes (murder of Secotan chief Wingina) calmly with non-sensationalised historical empathy and African/Indigenous agency.",
+      "source_context": {
+        "Source A": "Hawkins teamed briefly with Portuguese renegades and rival local kings, capturing over 1,200 people across three voyages. Class Discussion: Why is it vital for historians to read accounts of African victims’ experiences alongside royal investors’ profit ledgers?",
+        "Source B": "Drake spent five weeks repairing the Golden Hind in California in 1579 before crossing the vast Pacific Ocean. Class Discussion: Why must historians be careful when using European drawings of non-European peoples’ ceremonies?",
+        "Source C": "Ralph Lane murdered Secotan leader Wingina in 1586, destroying local alliances before Drake rescued the starving 1585 garrison. Class Discussion: How does Source C change the traditional mystery story of the \"Lost Colony\" into a clearer explanation of English mistakes?",
+        "Source D": "Subscribers raised over £68,000 for the Company’s first 1601 voyage under Captain James Lancaster. Class Discussion: Why did merchants need a signed Royal Charter with Queen Elizabeth’s seal rather than simply sailing east independently?",
+        "Source E": "Elizabeth actually got the French ambassador to tap Drake’s shoulder with the sword—a clever diplomatic wink that still enraged Philip II. Class Discussion: Why did privateering make open war with Spain almost unavoidable by the mid-1580s?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 Religious matters: the question of religion, English Catholicism and Protestantism; the Northern Rebellion; Elizabeth’s excommunication; the missionaries; Catholic plots and the threat to the Elizabethan settlement.",
+      "discussion_question": "How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+      "discussion_guidance": "Parliament crushed Catholic numbers via £20 monthly recusancy fines (1581) and the 1585 Priests Act making Catholic priesthood treason, leaving less than two per cent practising openly while most Catholics stayed loyal in 1588.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+      "safeguarding_impartiality": "Present sixteenth-century executions (450 Northern Rebellion rebels, Edmund Campion, Margaret Clitherow, Mary Queen of Scots) strictly in objective historical context without graphic gore.",
+      "source_context": {
+        "Source A": "Elizabeth famously refused to \"make windows into men’s souls\" so long as subjects attended parish church outwardly. Class Discussion: Why did Elizabeth work so hard to avoid upsetting either moderate Catholics or returning Protestants in 1559?",
+        "Source B": "Pius V did not consult France or Spain beforehand, accidentally endangering peaceful English Catholics without sending real military rescue. Class Discussion: Did the 1570 Papal Bull actually strengthen or weaken Catholicism inside England?",
+        "Source C": "Even after brutal Tower torture, Campion amazed London spectators by praying for Elizabeth on the Tyburn scaffold. Class Discussion: Why did Walsingham refuse to trust promises like Source C once Pope Pius V’s 1570 Bull existed?",
+        "Source D": "Between 1574 and 1603 over four hundred seminary priests trained by Allen entered England secretly. Class Discussion: How did Cardinal Allen’s political support for Spain hurt peaceful Catholics living inside England?",
+        "Source E": "Clitherow ran a secret upstairs Mass room in York’s Shambles while her husband remained outwardly conforming Anglican. Class Discussion: Why do ordinary non-elite voices like Clitherow’s matter alongside noble rebellions when studying Elizabethan religion?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.1 Religious matters: the question of religion, English Catholicism and Protestantism; Puritanism and the Elizabethan settlement.",
+      "discussion_question": "Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+      "discussion_guidance": "The Puritan threat remained limited because Puritans split between moderates and radical Separatists, mocking Marprelate Tracts (1588–89) backfired in public opinion, Leicester and Walsingham died (1588–90), and most Puritans stayed loyal against Spain.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Foxe’s Book of Martyrs sat chained beside English Bibles in cathedral churches, reminding Protestants of Mary I’s burnings. Class Discussion: Why did Elizabeth distrust enthusiastic mass preaching meetings like prophesyings even though she was a Protestant queen?",
+        "Source B": "Only Grindal’s high reputation saved him from full dismissal, though Elizabeth blocked him from governance until 1583. Class Discussion: Was Grindal bravely defending poor parish education or foolishly undermining his Queen’s religious peace?",
+        "Source C": "Whitgift followed up with a twenty-four-question High Commission oath forcing clergy to testify against fellow radicals. Class Discussion: Why did even Protestant Lord Burghley criticise Whitgift’s interrogation methods in 1584?",
+        "Source D": "Unlike moderate Puritans, Barrow and John Greenwood were hanged at Tyburn in April 1593 under sedition laws. Class Discussion: Why did mainstream Puritans distance themselves sharply from Separatists like Barrow?",
+        "Source E": "Backed quietly by Burghley and Leicester, many ministers reached local compromises allowing preaching while keeping order. Class Discussion: Which proved a harder test for Elizabeth’s 1559 settlement overall: Catholic plots or Puritan reform demands?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.2 Foreign and domestic troubles: Mary Queen of Scots: background, Elizabeth and Parliament’s treatment of Mary; the challenge posed by Mary; plots; execution and its impact.",
+      "discussion_question": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "discussion_guidance": "Tried at Fotheringhay Castle under the 1585 Act, Mary was beheaded on 8 February 1587; her execution permanently ended domestic Catholic replacement plots—as Philip II lacked an English heir—while pushing Scotland and Spain into brief fury before the 1588 Armada.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "safeguarding_impartiality": "Present sixteenth-century executions (450 Northern Rebellion rebels, Edmund Campion, Margaret Clitherow, Mary Queen of Scots) strictly in objective historical context without graphic gore.",
+      "source_context": {
+        "Source A": "Parliament pleaded repeatedly in 1572 and 1586 for \"answer without answer\" while Elizabeth tried to stay clear of direct regicide. Class Discussion: Did Elizabeth’s reluctance show weak indecisiveness or wise political caution about protecting monarchy itself?",
+        "Source B": "Babington had actually served briefly as a teenage page in Mary’s household at Sheffield Manor years earlier. Class Discussion: Why could small gentry conspiracies like Babington’s be far more dangerous to a monarch than noisy popular riots?",
+        "Source C": "Mary’s captured secretaries Nau and Curle confirmed under oath in London that she dictated the main letter itself. Class Discussion: Did Walsingham’s secret beer-barrel sting cross the line from catching treason to encouraging it?",
+        "Source D": "Allowed no defence lawyer or access to her captured private papers, Mary still held thirty-six noble judges off balance for two days. Class Discussion: Why did Burghley’s 1585 Act make Mary’s claim of royal immunity legally irrelevant inside England?",
+        "Source E": "Walsingham spent thousands of pounds of his own money funding spies across Paris, Antwerp, Rome, and Madrid. Class Discussion: Could Elizabeth have survived the 1580s without Walsingham’s intelligence service?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.2 Foreign and domestic troubles: conflict with Spain: reasons; events; naval warfare, including tactics and technology; the defeat of the Spanish Armada.",
+      "discussion_question": "Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+      "discussion_guidance": "English victory stemmed from agile race-built galleons, superior four-wheeled gun carriages, fireships at Calais, flawed Spanish rendezvous plans, and Atlantic storms—boosting English Protestant pride even though war with Spain lasted until 1604.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Medina Sidonia warned Philip honestly beforehand that his ships lacked deep-water rendezvous harbours and good provisions. Class Discussion: Why do historians blame Philip II’s micro-management from El Escorial more than Admiral Medina Sidonia himself?",
+        "Source B": "Standing at Tilbury, Elizabeth declared: \"I know I have the body of a weak and feeble woman; but I have the heart and stomach of a king.\" Class Discussion: Why did Elizabeth later keep an edited painting of Tilbury and her Armada Portrait on proud public display?",
+        "Source C": "Shipwrecked Captain Francisco de Cuéllar survived seven months hiding across western Ireland before reaching Spain via Scotland. Class Discussion: Why is a survivor’s view from the losing Spanish side essential when testing proud English victory legends?",
+        "Source D": "Lord Admiral Howard originally commissioned these huge woven tapestries after 1588 to commemorate English captains. Class Discussion: Why does Source D prove the Calais fireship strike was so essential on 7 August?",
+        "Source E": "Many hungry English sailors actually died of typhus and food poisoning aboard port ships weeks after the victory parades. Class Discussion: How do frontline dispatches like Source E overturn simple textbook claims that Elizabeth’s victory was inevitable?"
+      }
+    },
+    "lesson_13": {
+      "curriculum_link": "4.1 The historic environment of Elizabethan England: location, function, structure, design, people connected with the site, how the site reflects the culture, values and fashions of the time, and how the site connects to wider Elizabethan England (2027 The Spanish Armada; 2028 Kenilworth Castle; 2029 Burghley’s Almshouses).",
+      "discussion_question": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+      "discussion_guidance": "Top Level 4 Question 4 essays sustain direct evaluation of the stated factor (such as religion, patronage, tactics, or charity) using precise physical site details first, weigh two clear alternative factors second, and conclude how those factors interacted.",
+      "misconceptions": [
+        {
+          "misconception": "Writing provenance paragraphs (\"author motive / date reliability\") inside AQA Paper 2B Question 1 Interpretation answers.",
+          "correction": "Drill pupils that Q1 asks \"How convincing is Interpretation A?\" based ONLY on testing its historical claims against contextual facts—zero provenance evaluation."
+        },
+        {
+          "misconception": "Turning AQA Paper 2B Question 4 Historic Environment essays into descriptive site guidebooks without comparative causal debate.",
+          "correction": "Insist pupils weigh the stated factor first using physical site evidence alongside two competing factors to reach Level 4."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet alongside the Single-Card Concept Stepper. Guide pupils through the open ruled Verso spine using Spotlight cues before extended Recto writing.",
+      "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall. Class Discussion: Why did noblemen like Robert Dudley spend crippling fortunes building palaces like Leicester’s Building for a single royal visit?",
+        "Source B": "The long causeway doubled cleanly as an open tiltyard for chivalric jousting watched by Elizabeth from garden balconies. Class Discussion: Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?",
+        "Source C": "Medina Sidonia obeyed Philip II’s rigid Dunkirk instructions loyally while vomiting from severe seasickness throughout. Class Discussion: In a 2027 Q4 essay on the Armada, how can comparing Medina Sidonia with Lord Charles Howard sharpen your judgement?",
+        "Source D": "Just months later, Burghley’s Parliament incorporated this exact deserving-versus-idle principle into the national 1597–1601 Poor Law. Class Discussion: Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?",
+        "Source E": "Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect. Class Discussion: How far could tiny twelve-man almshouses like Stamford’s solve national 1590s poverty without the 1601 Poor Law?"
+      }
+    }
+  }
+}

@@ -51,6 +51,7 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'aqa_germany',
   'aqa_conflict_interwar',
   'aqa_health_people',
+  'aqa_elizabethan_england',
   'gcse_cold_war',
   'cme_new',
   'cold_war',
@@ -104,6 +105,7 @@ const UNIT_COHORT_CONFIG = {
   aqa_germany: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   aqa_conflict_interwar: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   aqa_health_people: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  aqa_elizabethan_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
 };
 
 const DEMONYM_AND_BROAD_EQUIVALENTS = {

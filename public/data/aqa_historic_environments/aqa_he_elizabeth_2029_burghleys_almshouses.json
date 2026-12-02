@@ -1,0 +1,342 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "siteId": "aqa_he_elizabeth_2029_burghleys_almshouses",
+  "siteName": "Lord Burghley’s Almshouses (Stamford)",
+  "examYear": "2029",
+  "paperCode": "AQA 8145/2B/C • Question 4 (16 Marks · 0 SPaG)",
+  "mode": "building",
+  "summary": "Examine how William Cecil, Lord Burghley's 1597 stone hospital beside Stamford Bridge embodied Elizabethan attitudes to the 'deserving poor', Protestant civic charity, paternalism, and social order on the eve of the landmark 1601 Elizabethan Poor Law.",
+  "packPdfUrl": "/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2029_burghleys_almshouses_pack.pdf",
+  "visual": {
+    "imageUrl": "/images/aqa_elizabethan_england/he_2029_burghleys_almshouses_exterior.jpg",
+    "imageAlt": "Exterior photograph of Lord Burghley's Almshouses (1597) alongside the stone bridge parapet over the River Welland at Stamford, Lincolnshire",
+    "caption": "Lord Burghley's Hospital (Almshouses), Stamford (1597): solid limestone range beside Stamford Bridge built for a Warden and twelve aged poor men (CC BY-SA 4.0)."
+  },
+  "hotspots": [
+    {
+      "id": "stamford_bridge_site",
+      "label": "Stamford Bridge & River Welland Crossing",
+      "xPct": 42,
+      "yPct": 78,
+      "physicalFeature": "Built right beside the stone town bridge over the River Welland on the busy Great North Road linking London to York, replacing an older medieval hospital that had decayed after the Dissolution of the Monasteries.",
+      "widerContextLink": "Replacing a vanished monastic hospital highlights why Elizabethan poverty worsened: Henry VIII's 1530s Dissolution stripped away medieval religious charity just as population growth and the 1590s harvest crises hit."
+    },
+    {
+      "id": "almshouse_gabled_end",
+      "label": "Banded Limestone Gable & Warden’s Quarters",
+      "xPct": 16,
+      "yPct": 46,
+      "physicalFeature": "Constructed in durable Barnack ashlar and coursed limestone rubble with a prominent gabled wing housing a salaried Warden who supervised daily prayers, rations, and strict behaviour inside the hospital.",
+      "widerContextLink": "Placing a resident Warden in charge reflects Elizabethan paternalism and fear of disorder: even charitable help for the 'deserving poor' came wrapped in tight moral discipline and hierarchical supervision."
+    },
+    {
+      "id": "tall_stone_chimneys",
+      "label": "Row of Tall Stone Chimneys",
+      "xPct": 37,
+      "yPct": 34,
+      "physicalFeature": "A distinctive row of six tall stone chimney stacks rises cleanly above the Collyweston slate roof, providing private hearths and warmth across the individual bedsmen's chambers.",
+      "widerContextLink": "Individual fireplaces—a hallmark of the Elizabethan 'Great Rebuilding'—show Burghley wanted respectable elderly men to live with modest dignity, warmth, and cleanliness rather than beg in ragged hovels."
+    },
+    {
+      "id": "stone_mullioned_windows",
+      "label": "Mullioned Casement Windows & Durable Stone",
+      "xPct": 52,
+      "yPct": 72,
+      "physicalFeature": "Regularly spaced two- and three-light stone-mullioned windows flood the ground and upper rooms with daylight, carved in the same crisp Northamptonshire limestone used at Burghley House nearby.",
+      "widerContextLink": "Using lasting estate stone advertised Cecil family prestige and civic duty: as Elizabeth's Lord High Treasurer, Burghley used enduring architecture to model how wealthy gentlemen should stabilise local towns."
+    },
+    {
+      "id": "bedsmen_rooms_row",
+      "label": "Twelve Bedsmen’s Chambers & Conduct Ordinances",
+      "xPct": 74,
+      "yPct": 52,
+      "physicalFeature": "The long range housed exactly twelve poor elderly men (plus the Warden—symbolising the thirteen at the Last Supper), each given a private room, two shillings and fourpence weekly, blue livery gowns, and strict chapel ordinances.",
+      "widerContextLink": "Burghley's 1597 charter carefully screened out 'idle vagabonds' and admitted only honest local elderly men aged over sixty who attended Church of England prayers—mirroring the 1597–1601 Poor Law split between deserving poor and rogues."
+    },
+    {
+      "id": "gardens_and_river_meadow",
+      "label": "Courtyard Gardens & Endowed Estate Income",
+      "xPct": 85,
+      "yPct": 68,
+      "physicalFeature": "Behind the riverside range lay sheltered courtyard gardens for growing food alongside land endowments in nearby parishes whose annual rents funded pensions, firewood, and gowns permanently.",
+      "widerContextLink": "Funded during the terrible 1594–97 harvest failures when wheat prices trebled, Burghley's permanent endowment bridged private noble philanthropy and the state's compulsory parish poor rates under the 1601 Poor Law."
+    }
+  ],
+  "five_lenses": [
+    {
+      "lens": "Location",
+      "headline": "Stamford Bridge on the Great North Road Near Burghley House",
+      "analysis": "Perched visibly beside the River Welland crossing in Stamford, the almshouses greeted every traveller riding the Great North Road—and sat barely a mile from Burghley House, William Cecil's vast country seat. Rebuilding on the exact site of an ancient medieval hospital reminded onlookers that Protestant gentlemen could replace lost monastic charity."
+    },
+    {
+      "lens": "Function",
+      "headline": "Regulated Relief for the ‘Deserving Poor’ During the 1590s Crisis",
+      "analysis": "Founded in 1597 amid four straight bad harvests (1594–97), soaring food inflation, and acute rural unemployment, Burghley's Hospital provided shelter, 2s 4d weekly cash, firewood, and blue woollen gowns to twelve vetted local men over sixty—strictly excluding vagrants, beggars, and anyone accused of immorality or absenteeism from church."
+    },
+    {
+      "lens": "Structure & Design",
+      "headline": "Solid Limestone Craftsmanship, Private Hearths & Warden Supervision",
+      "analysis": "Unlike flimsy cottages, the hospital boasted Collyweston stone slates, tall chimneys warming every chamber, stone-mullioned windows, and a prominent Warden's house anchoring one end. The layout balanced dignity (private rooms rather than shared medieval halls) with visible surveillance over residents' comings and goings."
+    },
+    {
+      "lens": "Key People",
+      "headline": "William Cecil (Lord Burghley), the Warden & Twelve Stamford Bedsmen",
+      "analysis": "Commissioned near the end of his forty-year career as Queen Elizabeth's chief minister and Lord High Treasurer, the hospital expressed William Cecil's personal Protestantism and sense of social duty. Alongside him stood the town bailiffs, local parishioners who nominated deserving neighbours, the salaried Warden, and the twelve elderly former labourers or craftsmen inside."
+    },
+    {
+      "lens": "Culture & Values",
+      "headline": "Protestant Paternalism, Social Order & The Road to the 1601 Poor Law",
+      "analysis": "Burghley's 1597 ordinances banned swearing, drunkenness, and missing Anglican church services—illustrating how Tudor leaders linked poverty relief to Protestant godliness and social obedience. Designed by the very minister guiding Parliament's 1597–98 Poor Relief statutes, Stamford served as a brick-and-mortar blueprint for the 1601 Elizabethan Poor Law."
+    }
+  ],
+  "feature_linker": [
+    {
+      "feature": "Site beside Stamford Bridge replacing an abandoned medieval monastic hospital",
+      "widerContext": "Demonstrated how the 1530s Dissolution of the Monasteries left an institutional charity gap that Protestant nobles later sought to repair."
+    },
+    {
+      "feature": "Charter limiting places strictly to 12 honest local elderly men over sixty + 1 Warden",
+      "widerContext": "Mirrored the central Elizabethan distinction between 'impotent / deserving poor' worthy of aid and 'idle vagabonds' facing harsh punishment."
+    },
+    {
+      "feature": "Blue woollen livery gowns with silver Cecil crest and mandatory Church of England prayers",
+      "widerContext": "Revealed Protestant paternalism and gentry prestige: charity advertised the Cecil name while enforcing religious conformity."
+    },
+    {
+      "feature": "Six tall limestone chimneys giving private fireplaces to individual bedsmen's rooms",
+      "widerContext": "Reflected 'Great Rebuilding' living standards applied modestly to respectable elderly labourers during the 1590s inflation crisis."
+    },
+    {
+      "feature": "Permanent land endowments generating 2s 4d weekly pensions during 1594–97 famine years",
+      "widerContext": "Showed Burghley experimenting locally with sustainable relief just as Parliament drafted the 1597–98 and 1601 national Poor Laws."
+    },
+    {
+      "feature": "Warden's supervising quarters guarding the street entrance and curfew",
+      "widerContext": "Highlighted elite Tudor anxiety over lower-class disorder, insisting that welfare must promote discipline and hierarchy."
+    }
+  ],
+  "inspector_missions": [
+    {
+      "id": "seal_1",
+      "targetHotspotId": "stamford_bridge_site",
+      "clue": "Locate the stone river crossing in the foreground where the new 1597 hospital replaced a decayed medieval religious house.",
+      "contextPrompt": "Why does building over a vanished medieval hospital site help explain Elizabethan poverty?",
+      "contextOptions": [
+        {
+          "text": "The bridge over the River Welland carried wagons of Barnack stone.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Link the vanished medieval hospital to Henry VIII's Dissolution of the Monasteries."
+        },
+        {
+          "text": "It reflects how the Dissolution of the Monasteries closed traditional Catholic relief just as inflation and population growth spiked.",
+          "isCorrect": true
+        },
+        {
+          "text": "Stamford was bombed during the 1588 Spanish Armada campaign.",
+          "isCorrect": false,
+          "feedback": "Incorrect—Stamford is an inland Lincolnshire market town far from coastal fighting."
+        }
+      ]
+    },
+    {
+      "id": "seal_2",
+      "targetHotspotId": "bedsmen_rooms_row",
+      "clue": "Find the long stone range housing twelve elderly men under strict conduct rules, blue gowns, and Anglican prayer attendance.",
+      "contextPrompt": "How did Burghley's selection rules reflect wider Elizabethan attitudes to the poor?",
+      "contextOptions": [
+        {
+          "text": "They strictly separated the honest 'deserving poor' worthy of care from 'idle rogues' punished under vagabondage laws.",
+          "isCorrect": true
+        },
+        {
+          "text": "Each resident received two shillings and fourpence every Saturday inside a limestone building.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Explain the wider Elizabethan divide between deserving and idle poor."
+        },
+        {
+          "text": "Burghley welcomed wandering sturdy beggars from London without checking their background.",
+          "isCorrect": false,
+          "feedback": "Quite the opposite—Burghley demanded local residence, good character, and age over sixty."
+        }
+      ]
+    },
+    {
+      "id": "seal_3",
+      "targetHotspotId": "almshouse_gabled_end",
+      "clue": "Locate the gabled left wing where the salaried Warden lived to inspect curfews, manners, and church attendance.",
+      "contextPrompt": "What does the Warden's supervisory role reveal about Elizabethan elite anxieties?",
+      "contextOptions": [
+        {
+          "text": "Gentry and Privy Councillors saw charity as a way to preserve moral discipline, Protestantism, and the Great Chain of Being.",
+          "isCorrect": true
+        },
+        {
+          "text": "The gabled wing had leaded glass casement windows facing Stamford High Street.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Connect the Warden's house to social control and paternalism."
+        },
+        {
+          "text": "The Warden was elected by the bedsmen under democratic town rules.",
+          "isCorrect": false,
+          "feedback": "The Cecil family and Stamford officials appointed the Warden under strict hierarchical statutes."
+        }
+      ]
+    },
+    {
+      "id": "seal_4",
+      "targetHotspotId": "tall_stone_chimneys",
+      "clue": "Find the row of six tall stone chimney stacks rising along the roof to warm individual sleeping chambers.",
+      "contextPrompt": "Why were private chimneys in an almshouse historically significant in 1597?",
+      "contextOptions": [
+        {
+          "text": "They brought Great Rebuilding domestic comforts to respected elderly poor rather than herding them into cold medieval wards.",
+          "isCorrect": true
+        },
+        {
+          "text": "The chimneys were carved from pale limestone with neat moulded stone caps.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Connect the physical chimneys to 16th-century housing changes and dignity for the aged."
+        },
+        {
+          "text": "Chimneys were banned in Lincolnshire towns after the 1594 bad harvests.",
+          "isCorrect": false,
+          "feedback": "No such ban existed; chimneys actually spread rapidly across late Tudor England."
+        }
+      ]
+    },
+    {
+      "id": "seal_5",
+      "targetHotspotId": "gardens_and_river_meadow",
+      "clue": "Locate the courtyard gardens and endowed riverside grounds on the right that funded weekly food and pensions after 1597.",
+      "contextPrompt": "How did Burghley's 1597 Stamford endowment connect to national Elizabethan government policy?",
+      "contextOptions": [
+        {
+          "text": "As Elizabeth's chief minister during the 1594–97 famine, Burghley linked private paternalism with the 1597 and 1601 Poor Laws.",
+          "isCorrect": true
+        },
+        {
+          "text": "Fresh herbs and vegetables grew well beside the River Welland meadows.",
+          "isCorrect": false,
+          "feedback": "Tour-Guide Trap! Connect the endowment directly to the 1590s crisis and the 1601 Poor Law."
+        },
+        {
+          "text": "The 1601 Poor Law abolished all private almshouses across England.",
+          "isCorrect": false,
+          "feedback": "False—the 1601 Poor Law worked alongside private almshouses, adding compulsory parish poor rates."
+        }
+      ]
+    }
+  ],
+  "essay_sandbox": {
+    "statements": [
+      {
+        "statement": "‘The main reason for building Lord Burghley’s Almshouses was genuine Christian concern for the poor.’ How far does a study of Burghley’s Almshouses support this statement?",
+        "cards": [
+          {
+            "text": "Burghley founded the hospital in 1597 during four devastating harvest failures (1594–97) when starvation and soaring bread prices hit elderly workers hardest.",
+            "bucket": "supports",
+            "explanation": "Demonstrates urgent humanitarian relief targeted at vulnerable elderly townspeople."
+          },
+          {
+            "text": "Six tall chimneys, private heated rooms, courtyard gardens, and 2s 4d weekly pensions offered genuine comfort and dignity beyond bare survival.",
+            "bucket": "supports",
+            "explanation": "Links physical living standards directly to compassionate Protestant charity."
+          },
+          {
+            "text": "Christian symbolism—twelve bedsmen plus one Warden mirroring the Last Supper—anchored the foundation in Protestant duty to 'love thy neighbour'.",
+            "bucket": "supports",
+            "explanation": "Reflects authentic religious motivation behind Tudor charitable foundations."
+          },
+          {
+            "text": "Strict statutes requiring blue gowns bearing the Cecil silver badge and placing the building beside the Great North Road advertised Burghley's personal status and family legacy.",
+            "bucket": "other",
+            "explanation": "Reveals noble prestige and dynastic display as major secondary motives."
+          },
+          {
+            "text": "Mandatory Anglican church attendance, Warden supervision, and exclusion of 'idle vagabonds' reflected elite fear of social disorder and riot in the 1590s.",
+            "bucket": "other",
+            "explanation": "Shows welfare was used to enforce moral conformity and protect social hierarchy."
+          },
+          {
+            "text": "Built in the exact year Parliament passed the 1597 Poor Relief Act, the hospital acted as a practical model for compulsory parish relief finalised in 1601.",
+            "bucket": "other",
+            "explanation": "Connects the site to state policy-making and government stability rather than private piety alone."
+          }
+        ],
+        "modelJudgement": "Lord Burghley's Almshouses clearly reflect genuine Protestant Christian compassion: built during the catastrophic 1594–97 harvest failures, its private chimneyed rooms, weekly 2s 4d pensions, and religious symbolism brought real dignity to twelve elderly men unable to work. Yet charity was never Burghley's sole motive. Positioning the fine stone range right beside Stamford Bridge on the Great North Road—and dressing residents in blue gowns bearing the Cecil crest—publicly projected Cecil family wealth and noble paternalism. Just as importantly, strict Warden supervision, compulsory Church of England prayers, and the total exclusion of 'idle vagabonds' reveal deep elite anxiety about social disorder during the 1590s crisis. Ultimately, sincere Protestant duty combined closely with family prestige and the desire to maintain social order on the eve of the 1601 Poor Law."
+      },
+      {
+        "statement": "‘Lord Burghley’s Almshouses show that Elizabethan attitudes to poverty were driven mainly by fear of social disorder.’ How far does a study of Burghley’s Almshouses support this statement?",
+        "cards": [
+          {
+            "text": "A salaried Warden lived in the gabled wing to police curfews, ban swearing or drunkenness, and expel anyone breaking conduct ordinances.",
+            "bucket": "supports",
+            "explanation": "Directly shows institutional surveillance and control built into the floorplan."
+          },
+          {
+            "text": "Admission was restricted strictly to honest, settled Stamford men over sixty—reinforcing harsh legal barriers against wandering 'sturdy beggars'.",
+            "bucket": "supports",
+            "explanation": "Connects the hospital's selective rules to Elizabethan fear of vagrants and riots."
+          },
+          {
+            "text": "Founded amid 1590s food riots and the Oxfordshire Rising (1596), giving steady relief helped calm desperate townsfolk.",
+            "bucket": "supports",
+            "explanation": "Places the 1597 foundation inside a decade of acute government anxiety over unrest."
+          },
+          {
+            "text": "Individual fireplaces, stone-mullioned windows, and warm blue gowns provided generous comfort far exceeding cheap deterrence.",
+            "bucket": "other",
+            "explanation": "Proves Burghley invested heavily in human comfort, showing genuine empathy alongside order."
+          },
+          {
+            "text": "Rebuilding over a decayed medieval monastic hospital aimed to restore Christian civic charity lost since the 1530s Dissolution.",
+            "bucket": "other",
+            "explanation": "Highlights religious responsibility and civic duty in Protestant England."
+          },
+          {
+            "text": "Estate-quality Barnack stone matching nearby Burghley House celebrated William Cecil's forty years as Elizabeth's chief minister.",
+            "bucket": "other",
+            "explanation": "Demonstrates aristocratic pride and visible philanthropy along a national highway."
+          }
+        ],
+        "modelJudgement": "Fear of social disorder certainly shaped how Burghley's Almshouses operated: built amid the hungry 1590s, the hospital stationed a resident Warden at the gate, mandated Anglican prayers, and strictly excluded wandering vagrants so only obedient local elderly men received help. However, fear of unrest does not explain the building's generous physical quality. If Burghley wanted merely to police the poor, cheap wooden workhouses would have sufficed; instead, six stone chimneys, bright mullioned windows, and permanent land endowments offered real comfort rooted in Protestant duty and aristocratic paternalism. Therefore, while maintaining hierarchy and social order clearly governed the rules inside, Christian charity and Cecil family prestige equally drove the stone design."
+      },
+      {
+        "statement": "‘The main historical significance of Lord Burghley’s Almshouses lies in what they reveal about noble wealth and prestige rather than poor relief.’ How far does a study of Burghley’s Almshouses support this statement?",
+        "cards": [
+          {
+            "text": "Crafted in the same fine Barnack limestone and Collyweston slate as nearby Burghley House, the hospital stood proudly on the Great North Road.",
+            "bucket": "supports",
+            "explanation": "Shows architectural continuity between Cecil's grand palace and his public monument."
+          },
+          {
+            "text": "Bedsmen wore blue livery bearing silver Cecil badges and prayed for their noble patron, cementing Burghley's lifelong local authority.",
+            "bucket": "supports",
+            "explanation": "Links charitable patronage directly to noble reputation and county deference."
+          },
+          {
+            "text": "As Elizabeth's richest veteran minister, Burghley spent estate rents to leave an enduring family legacy before his 1598 death.",
+            "bucket": "supports",
+            "explanation": "Demonstrates how Tudor nobles converted political office into lasting monuments."
+          },
+          {
+            "text": "The hospital directly tackled the 1594–97 inflation and famine crisis by providing permanent housing, fuel, and 2s 4d weekly pensions.",
+            "bucket": "other",
+            "explanation": "Proves practical poor relief during acute economic distress was central to the site."
+          },
+          {
+            "text": "Created by the architect of government policy just as Parliament debated the 1597 Poor Relief Act, it helped pioneer the 1601 Elizabethan Poor Law.",
+            "bucket": "other",
+            "explanation": "Connects Stamford directly to national legislative change in poor relief."
+          },
+          {
+            "text": "By sorting 'impotent' elderly townsmen from 'idle' beggars, the site embodies the core shift from medieval monastery handouts to regulated civic welfare.",
+            "bucket": "other",
+            "explanation": "Highlights its wider significance in the long-term evolution of English social policy."
+          }
+        ],
+        "modelJudgement": "Lord Burghley's Almshouses unmistakably advertised noble wealth and prestige: built in matching estate limestone on a prime highway and dressed with Cecil silver badges, the hospital served as a lasting monument to Queen Elizabeth's great minister. Yet treating prestige as its main significance misses its vital place in Elizabethan social policy. Founded in 1597 at the peak of famine and inflation by the statesman guiding Parliament's welfare bills, Stamford's careful distinction between vetted deserving bedsmen and excluded vagrants—backed by sustainable financial maintenance—directly foreshadowed the landmark 1601 Elizabethan Poor Law. Thus, while noble prestige explains its fine stone architecture, its enduring historical significance lies in how it bridged private Tudor charity and national poor relief."
+      }
+    ]
+  }
+}
