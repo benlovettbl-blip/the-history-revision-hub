@@ -625,6 +625,7 @@ export async function handleChessSyncRequest(request, env) {
     yearGroup,
     house,
     rawPin,
+    mode = '', // '' | 'new' | 'login'
     source = 'blitz', // 'blitz' | 'siege' | 'study' | 'passport'
     grantedPts = 0,
     grantedHousePts = 0,
@@ -644,20 +645,28 @@ export async function handleChessSyncRequest(request, env) {
     const slotKey = computePassportSlotKey(callsign, yearGroup);
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
 
-    // Locate matching identity slot (also merges ::UNSET Chess Club rows regardless of placeholder Year Group!)
+    // Enforce school-wide uniqueness per Historical Callsign: locate ANY existing row with this Callsign
     let existingIdx = entries.findIndex((e) => e && e.slotKey === slotKey);
     if (existingIdx < 0) {
       existingIdx = entries.findIndex(
         (e) =>
           e &&
           e.callsign &&
-          e.callsign.toLowerCase() === callsign.toLowerCase() &&
-          (e.yearGroup === yearGroup || String(e.slotKey || '').endsWith('::UNSET')),
+          e.callsign.toLowerCase() === callsign.toLowerCase(),
       );
     }
 
     const existingEntry = existingIdx >= 0 ? entries[existingIdx] : null;
     const isCurrentlyLocked = Boolean(existingEntry && existingEntry.pinHash);
+
+    // Returning Player login against an unclaimed handle
+    if (mode === 'login' && !existingEntry) {
+      return {
+        ok: false,
+        notFound: true,
+        error: `"${callsign}" hasn't been claimed yet! Switch to "New Player (Claim Handle)" above to register it.`,
+      };
+    }
 
     // Reserved Chess Club Protection: unclaimed club handles can ONLY be locked while the 10-Min Claim Window is open!
     if (!isCurrentlyLocked && (await isReservedChessClubHandle(callsign))) {
@@ -673,14 +682,40 @@ export async function handleChessSyncRequest(request, env) {
 
     if (existingIdx >= 0) {
       const prev = entries[existingIdx];
-      // First-Claim Lock: if prev already has a pinHash, require exact match; if reset/unclaimed (''), lock to new PIN!
-      if (prev.pinHash && prev.pinHash !== pinHash) {
-        return {
-          ok: false,
-          pinLocked: true,
-          error: `"${callsign}" (${yearGroup}) is already locked with a 4-digit PIN. Enter your PIN if this is you, or choose another Historical Callsign!`,
-        };
+      const prevYear = prev.yearGroup || '';
+      const isPlaceholderUnset = String(prev.slotKey || '').endsWith('::UNSET');
+      const isDifferentYear = Boolean(prevYear && !isPlaceholderUnset && prevYear !== yearGroup);
+
+      // First-Claim Lock: if prev already has a pinHash, reject New Player claims & wrong PINs with plain-English messages
+      if (prev.pinHash) {
+        if (mode === 'new') {
+          return {
+            ok: false,
+            alreadyTaken: true,
+            pinLocked: true,
+            takenYear: prevYear,
+            error: `"${callsign}" is already taken${prevYear ? ` (${prevYear})` : ''}! Please pick a different Historical Callsign from the list — or switch to "Returning Player (Log In)" if this is your handle.`,
+          };
+        }
+        if (prev.pinHash !== pinHash) {
+          return {
+            ok: false,
+            alreadyTaken: isDifferentYear,
+            wrongPin: !isDifferentYear,
+            pinLocked: true,
+            takenYear: prevYear,
+            error: isDifferentYear
+              ? `"${callsign}" is already taken by a scholar in ${prevYear}! Pick a different Historical Callsign — or select ${prevYear} with your 4-digit PIN if that is you.`
+              : `Wrong 4-digit PIN for "${callsign}" (${prevYear || yearGroup}). If this handle belongs to someone else, pick another Historical Callsign — or ask your teacher to unlock the PIN if you forgot it.`,
+          };
+        }
+        // Correct PIN entered in Returning Player login or score sync: preserve their registered Year Group if different
+        if (isDifferentYear && mode === 'login') {
+          yearGroup = prevYear;
+        }
       }
+
+      const resolvedSlotKey = computePassportSlotKey(callsign, yearGroup);
 
       // Academic Revision Season & Weekly Points strictly exclude Chess XP!
       const prevAcademicSeason =
@@ -691,7 +726,7 @@ export async function handleChessSyncRequest(request, env) {
 
       entries[existingIdx] = {
         ...prevClean,
-        slotKey,
+        slotKey: resolvedSlotKey,
         pinHash,
         callsign,
         house,
@@ -2424,11 +2459,15 @@ export async function handleChessSyncRequest(request, env) {
         );
       }
 
+      const claimMode =
+        parsedPayload.mode === 'new' || parsedPayload.mode === 'login' ? parsedPayload.mode : '';
+
       const claimRes = await upsertUnifiedSchoolEntry({
         callsign,
         yearGroup,
         house,
         rawPin,
+        mode: claimMode,
         source: 'passport',
         grantedPts: 0,
         grantedHousePts: 0,
@@ -2438,14 +2477,17 @@ export async function handleChessSyncRequest(request, env) {
         return new Response(JSON.stringify(claimRes), { status: 409, headers: secHeaders });
       }
 
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
         JSON.stringify({
           ok: true,
           academicYear: claimRes.board.academicYear,
           weekKey: claimRes.board.weekKey,
           chessClaimWindowUntil: Number(claimRes.board.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
           entries: claimRes.board.entries,
           houseTotals: claimRes.board.houseTotals,
+          alumniHall: Array.isArray(claimRes.board.alumniHall) ? claimRes.board.alumniHall : [],
           updatedAt: claimRes.board.updatedAt,
         }),
         { status: 200, headers: secHeaders },

@@ -18,7 +18,7 @@
       content="Interactive UK History lessons, primary source enquiries, audio read-aloud companions, and retrieval quizzes for KS2, KS3, and GCSE History (Edexcel, AQA &amp; OCR)."
     />
     <meta property="og:url" content="https://historyrevisionhub.co.uk/" />
-    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="cache-control" content="no-cache, must-revalidate" />
     <meta http-equiv="pragma" content="no-cache" />
     <meta http-equiv="expires" content="0" />
 
@@ -260,6 +260,7 @@
     />
     <script
       defer
+      fetchpriority="low"
       src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
       integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
       crossorigin=""
@@ -349,7 +350,7 @@
             <div
               class="nav-item"
               id="nav-school-rankings"
-              onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal()"
+              onclick="window.switchView && window.switchView('rankings')"
             >
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
               <span>School Rankings</span>
@@ -467,7 +468,7 @@
             <div
               class="nav-item"
               id="nav-unit-school-rankings"
-              onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal()"
+              onclick="window.switchView && window.switchView('rankings')"
             >
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
               <span>School Rankings</span>
@@ -605,6 +606,7 @@
                 type="button"
                 id="btn-overlay-toggle"
                 class="header-tool-btn btn-overlay"
+                popovertarget="overlay-popover"
                 title="Coloured Page Tint (Blue, Yellow, Mint, Peach)"
                 aria-label="Toggle Coloured Page Tint"
               >
@@ -614,20 +616,8 @@
               </button>
               <div
                 id="overlay-popover"
-                class="overlay-popover"
-                style="
-                  display: none;
-                  position: absolute;
-                  top: calc(100% + 8px);
-                  right: 0;
-                  background: var(--bg-card, #fff);
-                  border: 1.5px solid var(--border-glass, #e2e8f0);
-                  border-radius: 12px;
-                  padding: 12px 14px;
-                  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-                  z-index: 99999;
-                  min-width: 225px;
-                "
+                class="overlay-popover header-native-popover"
+                popover="auto"
               >
                 <div
                   style="
@@ -746,7 +736,7 @@
               type="button"
               id="btn-header-pupil-pill"
               class="header-tool-btn hh-header-pupil-pill"
-              onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal()"
+              onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'))"
               title="School Rankings &amp; Pupil Handle — Log in or view your live points &amp; streak"
               aria-label="Open School Rankings and Pupil Handle"
             >
@@ -806,7 +796,9 @@
             <!-- Persistent Theme Toggle (always visible in header) -->
             <div id="header-theme-toggle" style="position: relative">
               <button
+                type="button"
                 id="theme-toggle-btn"
+                popovertarget="theme-popover"
                 title="Change Theme"
                 style="
                   background: var(--bg-card, #f8fafc);
@@ -830,19 +822,8 @@
               </button>
               <div
                 id="theme-popover"
-                style="
-                  display: none;
-                  position: absolute;
-                  top: calc(100% + 8px);
-                  right: 0;
-                  background: var(--bg-card, #fff);
-                  border: 1.5px solid var(--border-glass, #e2e8f0);
-                  border-radius: 10px;
-                  padding: 10px 14px;
-                  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-                  z-index: 9999;
-                  min-width: 170px;
-                "
+                class="header-native-popover"
+                popover="auto"
               >
                 <p
                   style="
@@ -986,7 +967,7 @@
       }, 3500);
     </script>
 
-    <script src="/knowledge_bank.js"></script>
+    <script defer fetchpriority="low" src="/knowledge_bank.js"></script>
     <script type="module" src="/src/main.js"></script>
     <script>
       if ('serviceWorker' in navigator) {

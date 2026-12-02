@@ -92,7 +92,7 @@ export function renderDashboard() {
             }
           </div>
         </div>
-        <button type="button" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();" style="background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 14px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(234, 88, 12, 0.3);">
+        <button type="button" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());" style="background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 14px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(234, 88, 12, 0.3);">
           <i class="fa-solid fa-trophy"></i>
           <span>${hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
         </button>
@@ -385,11 +385,18 @@ export function renderDashboard() {
             ? '#4f46e5'
             : '#2563eb';
 
-    const imgLoadingAttr = isGcse || isAqaGcse || isOcrAncient || index >= 8 ? ' loading="lazy" decoding="async"' : ' decoding="async"';
+    const isAboveFoldCard = !isGcse && !isAqaGcse && !isOcrAncient && index < 8;
+    const isLcpHeroCard = !isGcse && !isAqaGcse && !isOcrAncient && index < 2;
+    const imgLoadingAttr = isLcpHeroCard
+      ? ' fetchpriority="high" decoding="async"'
+      : isAboveFoldCard
+        ? ' decoding="async"'
+        : ' loading="lazy" decoding="async"';
+    const bgLoadingAttr = isAboveFoldCard ? ' decoding="async"' : ' loading="lazy" decoding="async"';
     const cardImgHtml = imageUrl
       ? `
         <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
-          <div style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; background-image: url('${imageUrl}'); background-size: cover; background-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1);"></div>
+          <img src="${imageUrl}" alt="" aria-hidden="true"${bgLoadingAttr} style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
           <img src="${imageUrl}" alt="${displayTitle}"${imgLoadingAttr} onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
         </div>
       `

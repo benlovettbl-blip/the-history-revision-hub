@@ -33,6 +33,7 @@ import {
 } from './data/seo_routes.js';
 import { initShareUtilsGlobals } from './engine/share_utils.js';
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
+import { yieldToMain } from './engine/yield_helper.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
@@ -48,6 +49,19 @@ if (typeof window !== 'undefined') {
     const mod = await import('./engine/school_rankings.js');
     window.openSchoolRankingsModal = mod.openSchoolRankingsModal;
     return mod.openSchoolRankingsModal(...args);
+  };
+  window.openSchoolRankingsPage = async (opts = {}) => {
+    const isAlreadyOnRankings =
+      (window.currentView === 'rankings' || document.getElementById('wsr-page-root')) &&
+      typeof window.wsrOpenPassportEditor === 'function';
+    if (isAlreadyOnRankings && opts?.openPassport) {
+      window.wsrOpenPassportEditor();
+      return;
+    }
+    if (typeof window.switchView === 'function') {
+      return window.switchView('rankings', null, false, opts || {});
+    }
+    return window.openSchoolRankingsModal(opts?.year || 'ALL');
   };
 
   const escapePillHtml = (val) =>
@@ -85,7 +99,7 @@ if (typeof window !== 'undefined') {
 
     const hasHandle = Boolean(passport && passport.callsign);
     const streakHtml =
-      gami.streak > 0 ? ` <span class="hh-hp-streak">🔥 ${gami.streak}d</span>` : '';
+      gami.streak > 0 ? `<span class="hh-hp-streak">🔥${gami.streak}d</span>` : '';
 
     if (hasHandle) {
       let seasonPts = 0;
@@ -116,12 +130,12 @@ if (typeof window !== 'undefined') {
 
       btn.classList.add('is-logged-in');
       btn.title = `Logged in as ${passport.callsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
-      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(passport.callsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()} ${ptsSuffix}</span>${streakHtml ? ` &middot;${streakHtml}` : ''}`;
+      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(passport.callsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}`;
     } else {
       btn.classList.remove('is-logged-in');
       if (gami.xp > 0 || gami.streak > 0) {
         btn.title = `Local progress: ${gami.xp} XP${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to Log In or Claim Handle for School Rankings`;
-        textEl.innerHTML = `<span class="hh-hp-pts">${gami.xp.toLocaleString()} XP</span>${streakHtml ? ` &middot;${streakHtml}` : ''}<span class="hh-hp-callsign"> &middot; Log In</span>`;
+        textEl.innerHTML = `<span class="hh-hp-pts">${gami.xp.toLocaleString()}<span class="hh-hp-unit"> XP</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}<span class="hh-hp-callsign"> &middot; Log In</span>`;
       } else {
         btn.title = 'Log in with your Historical Callsign & 4-digit PIN, or claim a new handle for School Rankings';
         textEl.innerHTML = `Log In<span class="hh-hp-callsign"> / Rankings</span>`;
@@ -758,6 +772,16 @@ const bootHistoryHubApp = async () => {
     } else if (normView === 'arena' || normView === 'competitions' || normView === 'competitions_zone') {
       normView = 'competitions';
     } else if (
+      normView === 'rankings' ||
+      normView === 'school-rankings' ||
+      normView === 'school_rankings' ||
+      normView === 'leaderboard' ||
+      normView === 'house-cup' ||
+      normView === 'house_cup'
+    ) {
+      normView = 'rankings';
+      normUnit = null;
+    } else if (
       normView === 'revision_guides' ||
       normView === 'revision-guides' ||
       normView === 'exam_technique' ||
@@ -1255,28 +1279,54 @@ const bootHistoryHubApp = async () => {
       headerSearchEl.addEventListener('focus', warmSearchOnce, { passive: true });
     }
 
-    // Hydrate secondary popovers & atlas hotkeys right after first paint (keeps cold-boot bundle tiny on iPhones)
-    setTimeout(() => {
-      import('./engine/narrative_annotator.js').then((m) => m.initDossierPopover?.());
-      import('./cme_theater_map.js').then((m) => {
-        m.initCmeMapHotkeys?.();
-        m.renderFloatingCmeMapButton?.();
-      });
-      import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.());
-      import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.());
-      import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.());
-      import('./live_war_room.js').then((m) => m.registerLiveWarRoomGlobals?.());
-      import('./live_thinking_lab.js').then((m) => m.registerLiveThinkingLabGlobals?.());
-      import('./ocr_prescribed_sources_vault.js');
+    // Hydrate secondary popovers & atlas hotkeys right after first paint,
+    // yielding to the main thread between chunks so pupil taps stay under the 50ms INP budget.
+    setTimeout(async () => {
+      const secondaryHydrators = [
+        () => import('./engine/narrative_annotator.js').then((m) => m.initDossierPopover?.()),
+        () =>
+          import('./cme_theater_map.js').then((m) => {
+            m.initCmeMapHotkeys?.();
+            m.renderFloatingCmeMapButton?.();
+          }),
+        () => import('./fbe_empire_atlas.js').then((m) => m.initFbeEmpireAtlasHotkeys?.()),
+        () => import('./aw_frontier_atlas.js').then((m) => m.initAwFrontierAtlasHotkeys?.()),
+        () => import('./cp_britain_whitechapel_atlas.js').then((m) => m.initCpBritainAtlasHotkeys?.()),
+        () => import('./live_war_room.js').then((m) => m.registerLiveWarRoomGlobals?.()),
+        () => import('./live_thinking_lab.js').then((m) => m.registerLiveThinkingLabGlobals?.()),
+        () => import('./ocr_prescribed_sources_vault.js'),
+      ];
+      let deadline = performance.now() + 50;
+      for (const hydrate of secondaryHydrators) {
+        try {
+          await hydrate();
+        } catch (_) {}
+        if (performance.now() >= deadline) {
+          await yieldToMain();
+          deadline = performance.now() + 50;
+        }
+      }
     }, 150);
 
     // Schedule lightweight UI tool chunks after page settles (never auto-downloads 20.7 MB database.json)
-    const runIdleWarmup = () => {
-      import('./engine/lesson_renderer.js');
-      import('./infographic_viewer.js');
-      import('./digital_textbook_reader.js');
-      import('./engine/ks2_guidance.js');
-      import('./langemarck_myth.js');
+    const runIdleWarmup = async () => {
+      const idleChunks = [
+        () => import('./engine/lesson_renderer.js'),
+        () => import('./infographic_viewer.js'),
+        () => import('./digital_textbook_reader.js'),
+        () => import('./engine/ks2_guidance.js'),
+        () => import('./langemarck_myth.js'),
+      ];
+      let deadline = performance.now() + 50;
+      for (const loadChunk of idleChunks) {
+        try {
+          await loadChunk();
+        } catch (_) {}
+        if (performance.now() >= deadline) {
+          await yieldToMain();
+          deadline = performance.now() + 50;
+        }
+      }
     };
     setTimeout(() => {
       if (typeof window.requestIdleCallback === 'function') {

@@ -615,6 +615,10 @@ const UNLISTED_PATH_MAP = new Map([
   ['competitions', 'competitions'],
   ['awards', 'competitions'],
   ['young-historians', 'competitions'],
+  ['rankings', 'rankings'],
+  ['school-rankings', 'rankings'],
+  ['house-cup', 'rankings'],
+  ['leaderboard', 'rankings'],
 ]);
 
 /**

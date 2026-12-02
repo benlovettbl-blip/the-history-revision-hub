@@ -53,13 +53,16 @@ const DEFAULT_META_DESCRIPTION =
 function syncDynamicSeoMetadata(viewName, unitId) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
+  const isRankings = viewName === 'rankings';
   const route =
-    !isSchools && viewName !== 'dashboard' && unitId ? getSeoRouteForUnit(unitId) : null;
+    !isSchools && !isRankings && viewName !== 'dashboard' && unitId ? getSeoRouteForUnit(unitId) : null;
   const nextTitle = isSchools
     ? SCHOOLS_SEO_PAGE.seoTitle
-    : route
-      ? route.seoTitle
-      : DEFAULT_DOCUMENT_TITLE;
+    : isRankings
+      ? 'School Rankings & House Cup | The History Revision Hub'
+      : route
+        ? route.seoTitle
+        : DEFAULT_DOCUMENT_TITLE;
   const nextDesc = isSchools
     ? SCHOOLS_SEO_PAGE.metaDescription
     : route
@@ -107,6 +110,7 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
   const isGlobalHubView =
     activeView === 'dashboard' ||
     activeView === 'schools' ||
+    activeView === 'rankings' ||
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
@@ -857,10 +861,19 @@ export function initNavigationUI() {
     });
     const isUnitBookletActive =
       viewName === 'booklet' && (state.selectedUnitId || window.currentUnitId);
-    const activeNavId = isUnitBookletActive ? 'nav-unit-booklet' : `nav-${viewName}`;
+    const activeNavId =
+      viewName === 'rankings'
+        ? 'nav-school-rankings'
+        : isUnitBookletActive
+          ? 'nav-unit-booklet'
+          : `nav-${viewName}`;
     const navItem =
       document.getElementById(activeNavId) || document.getElementById(`nav-${viewName}`);
     if (navItem) navItem.classList.add('active');
+    if (viewName === 'rankings') {
+      const unitRankNav = document.getElementById('nav-unit-school-rankings');
+      if (unitRankNav) unitRankNav.classList.add('active');
+    }
 
     // Update active mobile bottom nav item
     document.querySelectorAll('.mobile-bottom-nav .mob-nav-item').forEach((item) => {
@@ -1055,6 +1068,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
+    else if (viewName === 'rankings') currentSectionLabel = 'School Rankings & House Cup';
     else if (viewName === 'decisions') currentSectionLabel = 'Decisions Game';
     else if (viewName === 'taboo') currentSectionLabel = 'Taboo Recall';
     else if (viewName === 'individuals') {
@@ -1299,6 +1313,15 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     viewName = 'curriculum';
   } else if (rawView === 'arena' || rawView === 'competitions' || rawView === 'competitions_zone') {
     viewName = 'competitions';
+  } else if (
+    rawView === 'rankings' ||
+    rawView === 'school-rankings' ||
+    rawView === 'school_rankings' ||
+    rawView === 'leaderboard' ||
+    rawView === 'house-cup' ||
+    rawView === 'house_cup'
+  ) {
+    viewName = 'rankings';
   } else if (
     rawView === 'revision_guides' ||
     rawView === 'revision-guides' ||
@@ -1719,15 +1742,19 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     } catch (e) {}
   }
 
-  // Always close any open Middle East regional map modal on view transitions
+  // Always close any open Middle East regional map or School Rankings quick-peek modal on view transitions
   if (typeof window.closeCmeTheaterMapModal === 'function') {
     window.closeCmeTheaterMapModal();
+  }
+  if (typeof window.closeSchoolRankingsModal === 'function') {
+    window.closeSchoolRankingsModal();
   }
 
   // Clean up unit-specific sidebar navigation on global views
   const isGlobalView =
     viewName === 'dashboard' ||
     viewName === 'schools' ||
+    viewName === 'rankings' ||
     viewName === 'profile' ||
     viewName === 'curriculum' ||
     viewName === 'department-portal' ||
@@ -1884,6 +1911,9 @@ export async function switchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'chess') {
     const { renderChessHubView } = await import('./chess_zone.js');
     renderChessHubView();
+  } else if (viewName === 'rankings') {
+    const { renderSchoolRankingsPage } = await import('./engine/school_rankings.js');
+    await renderSchoolRankingsPage(options || {});
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await ensureFullDatabaseLoaded();
     await renderMasterpieceView();
