@@ -1839,7 +1839,7 @@
               ]
             },
             "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Supernatural Beliefs: God & Astrology</strong> through to <strong>Humoral Treatments: Bloodletting & Purging</strong> using AQA’s 7 factors and exact dates.",
+            "html": "Link <strong>Supernatural Beliefs: God & Astrology</strong> through to Humoral Treatments: <strong>Bloodletting</strong> & Purging using AQA’s 7 factors and exact dates.",
             "spoken": "Exam Link for KT 1.1. Link Supernatural Beliefs: God & Astrology through to Humoral Treatments: Bloodletting & Purging using AQA's seven factors and exact dates."
           }
         ],
@@ -1873,7 +1873,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_01_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_01_visual_story.html",
+        "num": "01"
       },
       "four_corners": {
         "prompt": "Which belief held the strongest grip over how medieval English people understood disease between c1000 and c1500?",
@@ -3235,7 +3236,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_02_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_02_visual_story.html",
+        "num": "02"
       },
       "four_corners": {
         "prompt": "Who made the greatest practical difference to surviving illness or injury in the medieval world?",
@@ -3299,12 +3301,12 @@
           "heading": "c1000–1500: Christianity: Helping & Hindering Medicine",
           "date": "c1000–1500",
           "title": "Christianity: Helping & Hindering Medicine",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk <strong>Roger Bacon</strong> argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk Roger Bacon argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>",
           "prose_hash": "74eba2d397",
           "image": "/images/aqa_health_people/l03_b1_monastic_scriptorium.jpg",
           "image_alt": "Illuminated medieval miniature showing a scholar writing and copying bound manuscripts in a monastic scriptorium",
           "caption": "A medieval scholar copying books by hand inside a monastic scriptorium, preserving medical knowledge before printing (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk <strong>Roger Bacon</strong> argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Assessing the contribution of <strong>Christianity</strong> to medieval medical progress reveals sharp contradictions. On the positive side, monks preserved ancient Greek and Arabic medical books by copying manuscripts painstakingly by hand in abbey libraries. The Church also founded Europe’s earliest universities and taught that caring for the sick and poor was a sacred Christian duty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Yet Church authority also slowed scientific discovery. Because Galen’s ideas fitted Christian belief in one Creator, universities taught his books as unchallengeable fact. For centuries the Church restricted human dissection, insisting bodies stay intact for Judgement Day. When the English monk Roger Bacon argued in the 1260s that doctors should perform independent experiments rather than trust old books, Church leaders imprisoned him.</p>"
         },
         {
           "id": "aqa_health_people_l3_b2",
@@ -4587,7 +4589,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_03_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_03_visual_story.html",
+        "num": "03"
       },
       "four_corners": {
         "prompt": "What was the single biggest reason medieval English towns stayed so much dirtier than monasteries?",
@@ -4741,12 +4744,12 @@
           "heading": "1349–1381: Social, Economic & Public Health Impact",
           "date": "1349–1381",
           "title": "Social, Economic & Public Health Impact",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>\n<p><span class=\"para-ref\">[5.2]</span> Resentment over frozen wages and war taxes helped ignite the <strong>Peasants’ Revolt of 1381</strong>. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>\n<p><span class=\"para-ref\">[5.2]</span> Resentment over frozen wages and war taxes helped ignite the Peasants’ Revolt of 1381. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>",
           "prose_hash": "b43a7334e7",
           "image": "/images/aqa_health_people/l04_b5_tournai_burial_1349.jpg",
           "image_alt": "1349 illuminated chronicle miniature showing citizens of Tournai burying stacks of wooden coffins during the Black Death",
           "caption": "Citizens of Tournai burying wooden coffins in 1349—capturing the staggering scale of mortality across Europe (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>\n<p><span class=\"para-ref\">[5.2]</span> Resentment over frozen wages and war taxes helped ignite the <strong>Peasants’ Revolt of 1381</strong>. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By 1350 the Black Death had killed between thirty and forty per cent of Britain’s population—around one and a half to two million people. Whole villages stood abandoned, crops rotted in unharvested fields, and surviving farmworkers suddenly held rare bargaining power. Peasants demanded double wages and better food, weakening strict feudal serfdom despite Parliament passing the 1351 Statute of Labourers to freeze pay.</p>\n<p><span class=\"para-ref\">[5.2]</span> Resentment over frozen wages and war taxes helped ignite the Peasants’ Revolt of 1381. Meanwhile, public health saw brief royal action as Edward III and later Parliament passed street-cleaning ordinances—including the 1388 Statute of Cambridge—to fight supposed miasma. Yet in medical theory, the Black Death brought almost no breakthrough: bewildered survivors still blamed God, stars, and humours for another three hundred years.</p>"
         }
       ],
       "workbook_stages": [
@@ -4838,7 +4841,7 @@
           "level_4": "Killing 30–40% of Britain’s population caused severe labour shortages, higher peasant wages, the 1351 Statute of Labourers, the 1381 Peasants’ Revolt, and temporary royal clean-up laws—yet medical beliefs barely changed.",
           "spec_focus": "30–40% population loss • labour shortages • rising wages • 1351 Statute of Labourers • 1381 Peasants’ Revolt • street ordinances",
           "heading": "What were the social, economic, and public health consequences of the Black Death?",
-          "prose_hash": "b43a7334e7"
+          "prose_hash": "7d952145ab"
         }
       ],
       "causal_domino_spine": {
@@ -4908,7 +4911,7 @@
             "summary": "Killing 30–40% of Britain’s population caused severe labour shortages, higher peasant wages, the 1351 Statute of Labourers, the 1381 Peasants’ Revolt, and temporary royal clean-up laws—yet medical beliefs barely changed.",
             "connective": "Shook England’s social order and sparked temporary royal clean-up rules, yet left Galenic medical theory completely intact.",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "b43a7334e7"
+            "prose_hash": "7d952145ab"
           }
         ]
       },
@@ -5942,7 +5945,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_04_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_04_visual_story.html",
+        "num": "04"
       },
       "four_corners": {
         "prompt": "What was the most significant consequence of the Black Death (1348–1350) for Britain?",
@@ -7293,7 +7297,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_05_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_05_visual_story.html",
+        "num": "05"
       },
       "four_corners": {
         "prompt": "Which Renaissance pioneer made the biggest contribution to breaking ancient Galenic authority?",
@@ -7409,12 +7414,12 @@
           "heading": "1720–1760: Voluntary Hospitals: Guy’s & Foundling Hospital",
           "date": "1720–1760",
           "title": "Voluntary Hospitals: Guy’s & Foundling Hospital",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> When King Henry VIII closed England’s monasteries in the 1530s, almost every medieval hospital vanished overnight, leaving only five London hospitals surviving by royal charter. During the 1700s, however, wealthy merchants and Enlightenment philanthropists launched a wave of new <strong>voluntary hospitals</strong> funded by private subscriptions. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), while provincial cities like Bristol and Edinburgh followed.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s famous <strong>Foundling Hospital</strong> to rescue abandoned babies left dying on streets, giving them nursing, food, and schooling. Unlike medieval infirmaries offering prayer alone, voluntary hospitals employed doctors and surgeons to treat and cure the deserving poor. They also became vital medical schools where students observed hundreds of real cases on hospital wards.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> When King Henry VIII closed England’s monasteries in the 1530s, almost every medieval hospital vanished overnight, leaving only five London hospitals surviving by royal charter. During the 1700s, however, wealthy merchants and Enlightenment philanthropists launched a wave of new <strong>voluntary hospitals</strong> funded by private subscriptions. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), while provincial cities like Bristol and Edinburgh followed.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain Thomas Coram opened London’s famous <strong>Foundling Hospital</strong> to rescue abandoned babies left dying on streets, giving them nursing, food, and schooling. Unlike medieval infirmaries offering prayer alone, voluntary hospitals employed doctors and surgeons to treat and cure the deserving poor. They also became vital medical schools where students observed hundreds of real cases on hospital wards.</p>",
           "prose_hash": "0dad6a90ff",
           "image": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
           "image_alt": "Eighteenth-century architectural engraving titled A View of the Foundling Hospital showing Thomas Coram large brick London hospital courtyard",
           "caption": "Eighteenth-century engraving of Thomas Coram’s Foundling Hospital in London (opened 1741), caring for abandoned infants and children (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> When King Henry VIII closed England’s monasteries in the 1530s, almost every medieval hospital vanished overnight, leaving only five London hospitals surviving by royal charter. During the 1700s, however, wealthy merchants and Enlightenment philanthropists launched a wave of new <strong>voluntary hospitals</strong> funded by private subscriptions. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), while provincial cities like Bristol and Edinburgh followed.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s famous <strong>Foundling Hospital</strong> to rescue abandoned babies left dying on streets, giving them nursing, food, and schooling. Unlike medieval infirmaries offering prayer alone, voluntary hospitals employed doctors and surgeons to treat and cure the deserving poor. They also became vital medical schools where students observed hundreds of real cases on hospital wards.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> When King Henry VIII closed England’s monasteries in the 1530s, almost every medieval hospital vanished overnight, leaving only five London hospitals surviving by royal charter. During the 1700s, however, wealthy merchants and Enlightenment philanthropists launched a wave of new <strong>voluntary hospitals</strong> funded by private subscriptions. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), while provincial cities like Bristol and Edinburgh followed.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain Thomas Coram opened London’s famous <strong>Foundling Hospital</strong> to rescue abandoned babies left dying on streets, giving them nursing, food, and schooling. Unlike medieval infirmaries offering prayer alone, voluntary hospitals employed doctors and surgeons to treat and cure the deserving poor. They also became vital medical schools where students observed hundreds of real cases on hospital wards.</p>"
         }
       ],
       "workbook_stages": [
@@ -8614,7 +8619,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_06_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_06_visual_story.html",
+        "num": "06"
       },
       "four_corners": {
         "prompt": "Which development between 1500 and 1760 made the biggest real difference to ordinary patients’ lives?",
@@ -9939,7 +9945,7 @@
               ]
             },
             "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Rising Status & Training of Surgeons</strong> through to <strong>Limits of 18th-Century Surgery & Exclusion</strong> using AQA’s 7 factors and exact dates.",
+            "html": "Link <strong>Rising Status & Training of Surgeons</strong> through to Limits of 18th-Century <strong>Surgery</strong> & Exclusion using AQA’s 7 factors and exact dates.",
             "spoken": "Exam Link for KT 2.3. Link Rising Status & Training of Surgeons through to Limits of 18th-Century Surgery & Exclusion using AQA's seven factors and exact dates."
           }
         ],
@@ -9959,8 +9965,8 @@
             "def": "Basing operations on careful anatomical knowledge, observation, and repeatable experiments rather than guesswork or habit."
           },
           {
-            "term": "Popliteal aneurysm",
-            "def": "A dangerous swelling of the artery behind the knee which John Hunter cured in 1785 by tying the thigh artery instead of amputating."
+            "term": "Surgical Training",
+            "def": "Rising standards of anatomy, observation, and structured training for eighteenth-century British surgeons."
           },
           {
             "term": "Hunterian Museum",
@@ -9973,7 +9979,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_07_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_07_visual_story.html",
+        "num": "07"
       },
       "four_corners": {
         "prompt": "What was John Hunter’s single greatest legacy to British medicine?",
@@ -10050,12 +10057,12 @@
           "heading": "14 May 1796: Edward Jenner’s 1796 Cowpox Vaccination",
           "date": "14 May 1796",
           "title": "Edward Jenner’s 1796 Cowpox Vaccination",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire country doctor <strong>Edward Jenner</strong>—trained in London by John Hunter—noticed local folklore claiming milkmaids who caught harmless cowpox from cows never caught deadly smallpox. Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold experiment on 14 May 1796. He took mild cowpox pus from blisters on milkmaid <strong>Sarah Nelmes’s</strong> hand and scratched it into the arm of eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps developed a mild fever and quickly recovered. Six weeks later, Jenner deliberately exposed Phipps to live smallpox pus—and repeated the test months later. The boy never caught smallpox. After testing twenty-three more cases (including his own baby son), Jenner published his findings in 1798, coining the word <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire country doctor <strong>Edward Jenner</strong>—trained in London by John Hunter—noticed local folklore claiming milkmaids who caught harmless cowpox from cows never caught deadly smallpox. Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold experiment on 14 May 1796. He took mild cowpox pus from blisters on milkmaid Sarah Nelmes’s hand and scratched it into the arm of eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps developed a mild fever and quickly recovered. Six weeks later, Jenner deliberately exposed Phipps to live smallpox pus—and repeated the test months later. The boy never caught smallpox. After testing twenty-three more cases (including his own baby son), Jenner published his findings in 1798, coining the word <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>",
           "prose_hash": "c83a3f99f6",
           "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
           "image_alt": "1798 hand-coloured engraving from Edward Jenner Inquiry showing cowpox pustules on the hand of Gloucestershire milkmaid Sarah Nelmes",
           "caption": "Plate from Edward Jenner’s 1798 Inquiry depicting cowpox blisters on the hand of milkmaid Sarah Nelmes, source of the 1796 vaccination matter (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire country doctor <strong>Edward Jenner</strong>—trained in London by John Hunter—noticed local folklore claiming milkmaids who caught harmless cowpox from cows never caught deadly smallpox. Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold experiment on 14 May 1796. He took mild cowpox pus from blisters on milkmaid <strong>Sarah Nelmes’s</strong> hand and scratched it into the arm of eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps developed a mild fever and quickly recovered. Six weeks later, Jenner deliberately exposed Phipps to live smallpox pus—and repeated the test months later. The boy never caught smallpox. After testing twenty-three more cases (including his own baby son), Jenner published his findings in 1798, coining the word <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire country doctor <strong>Edward Jenner</strong>—trained in London by John Hunter—noticed local folklore claiming milkmaids who caught harmless cowpox from cows never caught deadly smallpox. Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold experiment on 14 May 1796. He took mild cowpox pus from blisters on milkmaid Sarah Nelmes’s hand and scratched it into the arm of eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps developed a mild fever and quickly recovered. Six weeks later, Jenner deliberately exposed Phipps to live smallpox pus—and repeated the test months later. The boy never caught smallpox. After testing twenty-three more cases (including his own baby son), Jenner published his findings in 1798, coining the word <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>"
         },
         {
           "id": "aqa_health_people_l8_b3",
@@ -10063,12 +10070,12 @@
           "heading": "1798–1820: Opposition to Vaccination: Doctors & Fear",
           "date": "1798–1820",
           "title": "Opposition to Vaccination: Doctors & Fear",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Despite its brilliance, Jenner’s breakthrough met intense <strong>opposition to vaccination</strong>. First, London’s wealthy smallpox inoculators launched bitter attacks because cheap cowpox threatened to wipe out their lucrative businesses. Second, religious critics protested that injecting animal disease into God’s human creation was unnatural and sinful. In 1802, satirist <strong>James Gillray</strong> captured public terror in a famous cartoon showing vaccinated patients sprouting tiny cows from their arms and noses.</p>\n<p><span class=\"para-ref\">[3.2]</span> Scientific doubts ran deep too. The prestigious Royal Society initially refused to publish Jenner’s paper because he was a mere country doctor who could not explain <em>why</em> cowpox stopped smallpox. Microbes remained undiscovered for another sixty years. Worse still, early doctors occasionally mixed up cowpox with live smallpox or used dirty lancets, causing accidental deaths that fuelled public distrust.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Despite its brilliance, Jenner’s breakthrough met intense <strong>opposition to vaccination</strong>. First, London’s wealthy smallpox inoculators launched bitter attacks because cheap cowpox threatened to wipe out their lucrative businesses. Second, religious critics protested that injecting animal disease into God’s human creation was unnatural and sinful. In 1802, satirist James Gillray captured public terror in a famous cartoon showing vaccinated patients sprouting tiny cows from their arms and noses.</p>\n<p><span class=\"para-ref\">[3.2]</span> Scientific doubts ran deep too. The prestigious Royal Society initially refused to publish Jenner’s paper because he was a mere country doctor who could not explain <em>why</em> cowpox stopped smallpox. Microbes remained undiscovered for another sixty years. Worse still, early doctors occasionally mixed up cowpox with live smallpox or used dirty lancets, causing accidental deaths that fuelled public distrust.</p>",
           "prose_hash": "9a5ad7bc6d",
           "image": "/images/aqa_health_people/l08_b3_gillray_cow_pock_1802.jpg",
           "image_alt": "1802 satirical hand-coloured etching by James Gillray titled The Cow-Pock showing Dr Edward Jenner vaccinating terrified patients from whom miniature cows sprout",
           "caption": "James Gillray, \"The Cow-Pock—or—the Wonderful Effects of the New Inoculation!\" (1802), lampooning public fears of injecting animal matter (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Despite its brilliance, Jenner’s breakthrough met intense <strong>opposition to vaccination</strong>. First, London’s wealthy smallpox inoculators launched bitter attacks because cheap cowpox threatened to wipe out their lucrative businesses. Second, religious critics protested that injecting animal disease into God’s human creation was unnatural and sinful. In 1802, satirist <strong>James Gillray</strong> captured public terror in a famous cartoon showing vaccinated patients sprouting tiny cows from their arms and noses.</p>\n<p><span class=\"para-ref\">[3.2]</span> Scientific doubts ran deep too. The prestigious Royal Society initially refused to publish Jenner’s paper because he was a mere country doctor who could not explain <em>why</em> cowpox stopped smallpox. Microbes remained undiscovered for another sixty years. Worse still, early doctors occasionally mixed up cowpox with live smallpox or used dirty lancets, causing accidental deaths that fuelled public distrust.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Despite its brilliance, Jenner’s breakthrough met intense <strong>opposition to vaccination</strong>. First, London’s wealthy smallpox inoculators launched bitter attacks because cheap cowpox threatened to wipe out their lucrative businesses. Second, religious critics protested that injecting animal disease into God’s human creation was unnatural and sinful. In 1802, satirist James Gillray captured public terror in a famous cartoon showing vaccinated patients sprouting tiny cows from their arms and noses.</p>\n<p><span class=\"para-ref\">[3.2]</span> Scientific doubts ran deep too. The prestigious Royal Society initially refused to publish Jenner’s paper because he was a mere country doctor who could not explain <em>why</em> cowpox stopped smallpox. Microbes remained undiscovered for another sixty years. Worse still, early doctors occasionally mixed up cowpox with live smallpox or used dirty lancets, causing accidental deaths that fuelled public distrust.</p>"
         },
         {
           "id": "aqa_health_people_l8_b4",
@@ -11263,7 +11270,7 @@
               ]
             },
             "stat": "AQA 2A • Q1 Utility (8m) + Q4 Factors (16+4)",
-            "html": "Link <strong>Smallpox & Lady Mary Wortley Montagu</strong> through to <strong>1853 Compulsory Act & Global Legacy</strong> using AQA’s 7 factors and exact dates.",
+            "html": "Link <strong>Smallpox & Lady Mary Wortley Montagu</strong> through to <strong>1853</strong> Compulsory Act & Global Legacy using AQA’s 7 factors and exact dates.",
             "spoken": "Exam Link for KT 2.4. Link Smallpox & Lady Mary Wortley Montagu through to 1853 Compulsory Act & Global Legacy using AQA's seven factors and exact dates."
           }
         ],
@@ -11297,7 +11304,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_08_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_08_visual_story.html",
+        "num": "08"
       },
       "four_corners": {
         "prompt": "Which factor mattered most in turning smallpox vaccination from a country experiment into a national triumph?",
@@ -11387,12 +11395,12 @@
           "heading": "1865–1867: Joseph Lister & Carbolic Acid Antiseptics",
           "date": "1865–1867",
           "title": "Joseph Lister & Carbolic Acid Antiseptics",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> The answer to surgical infection came from Glasgow Royal Infirmary surgeon <strong>Joseph Lister</strong>. Horrified that almost half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes caused rotting flesh just as they soured beer. Knowing towns sprayed <strong>carbolic acid</strong> on sewage to stop smells, Lister decided to test it as a germ-killing <strong>antiseptic</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August 1865, eleven-year-old <strong>Jamie Greenlees</strong> arrived with a crushed leg bone poking through dirty skin—an injury that normally meant amputation or death. Lister soaked the wound and bandages in carbolic acid; six weeks later the boy walked out with his leg intact. Lister introduced carbolic hand-washing, sterile catgut ligatures, and a brass mist spray. Published in <em>The Lancet</em>, his method slashed ward deaths from 46% to 15% by 1867.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> The answer to surgical infection came from Glasgow Royal Infirmary surgeon <strong>Joseph Lister</strong>. Horrified that almost half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes caused rotting flesh just as they soured beer. Knowing towns sprayed <strong>carbolic acid</strong> on sewage to stop smells, Lister decided to test it as a germ-killing <strong>antiseptic</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August 1865, eleven-year-old Jamie Greenlees arrived with a crushed leg bone poking through dirty skin—an injury that normally meant amputation or death. Lister soaked the wound and bandages in carbolic acid; six weeks later the boy walked out with his leg intact. Lister introduced carbolic hand-washing, sterile catgut ligatures, and a brass mist spray. Published in <em>The Lancet</em>, his method slashed ward deaths from 46% to 15% by 1867.</p>",
           "prose_hash": "6aff9cb3b3",
           "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
           "image_alt": "1882 medical engraving from Cheyne Antiseptic Surgery showing surgeons operating beneath a mist from Joseph Lister brass carbolic acid spray",
           "caption": "Surgeons operating under Joseph Lister’s carbolic acid steam spray (from W. Watson Cheyne’s 1882 manual; Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The answer to surgical infection came from Glasgow Royal Infirmary surgeon <strong>Joseph Lister</strong>. Horrified that almost half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes caused rotting flesh just as they soured beer. Knowing towns sprayed <strong>carbolic acid</strong> on sewage to stop smells, Lister decided to test it as a germ-killing <strong>antiseptic</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August 1865, eleven-year-old <strong>Jamie Greenlees</strong> arrived with a crushed leg bone poking through dirty skin—an injury that normally meant amputation or death. Lister soaked the wound and bandages in carbolic acid; six weeks later the boy walked out with his leg intact. Lister introduced carbolic hand-washing, sterile catgut ligatures, and a brass mist spray. Published in <em>The Lancet</em>, his method slashed ward deaths from 46% to 15% by 1867.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> The answer to surgical infection came from Glasgow Royal Infirmary surgeon <strong>Joseph Lister</strong>. Horrified that almost half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes caused rotting flesh just as they soured beer. Knowing towns sprayed <strong>carbolic acid</strong> on sewage to stop smells, Lister decided to test it as a germ-killing <strong>antiseptic</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August 1865, eleven-year-old Jamie Greenlees arrived with a crushed leg bone poking through dirty skin—an injury that normally meant amputation or death. Lister soaked the wound and bandages in carbolic acid; six weeks later the boy walked out with his leg intact. Lister introduced carbolic hand-washing, sterile catgut ligatures, and a brass mist spray. Published in <em>The Lancet</em>, his method slashed ward deaths from 46% to 15% by 1867.</p>"
         },
         {
           "id": "aqa_health_people_l9_b4",
@@ -12592,7 +12600,7 @@
               ]
             },
             "stat": "AQA 2A • Q1 Utility (8m) + Q2 Significance (8m)",
-            "html": "Link <strong>Three Surgical Barriers & Early Anaesthetics</strong> through to <strong>Aseptic Operating Theatres & Women Doctors</strong> using AQA’s 7 factors and exact dates.",
+            "html": "Link Three Surgical Barriers & Early <strong>Anaesthetics</strong> through to <strong>Aseptic Operating Theatres & Women Doctors</strong> using AQA’s 7 factors and exact dates.",
             "spoken": "Exam Link for KT 3.1. Link Three Surgical Barriers & Early Anaesthetics through to Aseptic Operating Theatres & Women Doctors using AQA's seven factors and exact dates."
           }
         ],
@@ -12626,7 +12634,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_09_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_09_visual_story.html",
+        "num": "09"
       },
       "four_corners": {
         "prompt": "Which breakthrough was the bigger turning point for Victorian surgical survival?",
@@ -12729,12 +12738,12 @@
           "heading": "1890–1909: Paul Ehrlich & the First Magic Bullet",
           "date": "1890–1909",
           "title": "Paul Ehrlich & the First Magic Bullet",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Vaccines prevented disease, yet doctors still lacked drugs to cure patients already infected with deadly bacteria. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, noticed that industrial dyes attached selectively to certain germs while leaving surrounding cells untouched. He dreamed of finding chemical <strong>\"magic bullets\"</strong>—drugs that would race through the bloodstream, target a single killer microbe, and leave healthy human tissue unharmed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic-based chemical compounds against the sexually transmitted killer <strong>syphilis</strong>, Ehrlich’s team failed 605 times. In 1909, Japanese bacteriologist <strong>Sahachiro Hata</strong> joined the lab, re-tested the 606th compound, and discovered it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it was medicine’s first targeted chemical cure—though arsenic side-effects meant doctors had to dose it very carefully.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Vaccines prevented disease, yet doctors still lacked drugs to cure patients already infected with deadly bacteria. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, noticed that industrial dyes attached selectively to certain germs while leaving surrounding cells untouched. He dreamed of finding chemical <strong>\"magic bullets\"</strong>—drugs that would race through the bloodstream, target a single killer microbe, and leave healthy human tissue unharmed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic-based chemical compounds against the sexually transmitted killer <strong>syphilis</strong>, Ehrlich’s team failed 605 times. In 1909, Japanese bacteriologist Sahachiro Hata joined the lab, re-tested the 606th compound, and discovered it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it was medicine’s first targeted chemical cure—though arsenic side-effects meant doctors had to dose it very carefully.</p>",
           "prose_hash": "8cf6517f98",
           "image": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
           "image_alt": "Archival portrait photograph of German scientist Paul Ehrlich and Japanese bacteriologist Sahachiro Hata standing together",
           "caption": "Paul Ehrlich (left) and Sahachiro Hata (right), whose teamwork produced Salvarsan 606 in 1909—the world’s first chemical magic bullet against syphilis (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Vaccines prevented disease, yet doctors still lacked drugs to cure patients already infected with deadly bacteria. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, noticed that industrial dyes attached selectively to certain germs while leaving surrounding cells untouched. He dreamed of finding chemical <strong>\"magic bullets\"</strong>—drugs that would race through the bloodstream, target a single killer microbe, and leave healthy human tissue unharmed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic-based chemical compounds against the sexually transmitted killer <strong>syphilis</strong>, Ehrlich’s team failed 605 times. In 1909, Japanese bacteriologist <strong>Sahachiro Hata</strong> joined the lab, re-tested the 606th compound, and discovered it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it was medicine’s first targeted chemical cure—though arsenic side-effects meant doctors had to dose it very carefully.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Vaccines prevented disease, yet doctors still lacked drugs to cure patients already infected with deadly bacteria. German scientist <strong>Paul Ehrlich</strong>, a former colleague of Robert Koch, noticed that industrial dyes attached selectively to certain germs while leaving surrounding cells untouched. He dreamed of finding chemical <strong>\"magic bullets\"</strong>—drugs that would race through the bloodstream, target a single killer microbe, and leave healthy human tissue unharmed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Testing hundreds of arsenic-based chemical compounds against the sexually transmitted killer <strong>syphilis</strong>, Ehrlich’s team failed 605 times. In 1909, Japanese bacteriologist Sahachiro Hata joined the lab, re-tested the 606th compound, and discovered it cured syphilis completely. Named <strong>Salvarsan 606</strong>, it was medicine’s first targeted chemical cure—though arsenic side-effects meant doctors had to dose it very carefully.</p>"
         },
         {
           "id": "aqa_health_people_l10_b5",
@@ -13978,7 +13987,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_10_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_10_visual_story.html",
+        "num": "10"
       },
       "four_corners": {
         "prompt": "Which nineteenth-century laboratory breakthrough did the most to save human lives in the long run?",
@@ -15311,7 +15321,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_11_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_11_visual_story.html",
+        "num": "11"
       },
       "four_corners": {
         "prompt": "What was the single biggest obstacle preventing clean Victorian towns before 1858?",
@@ -15388,12 +15399,12 @@
           "heading": "1858–1865: Joseph Bazalgette’s London Sewer Network",
           "date": "1858–1865",
           "title": "Joseph Bazalgette’s London Sewer Network",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the giant task to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette designed an extraordinary gravity-fed <strong>London sewer network</strong> using 318 million bricks and newly invented waterproof Portland cement. Workers excavated 1,100 miles of street drains feeding into 83 miles of giant oval brick interceptor sewers hidden beneath the brand-new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Monumental steam pumping stations at <strong>Abbey Mills</strong> and <strong>Crossness</strong> lifted sewage eastward so outgoing tides carried it safely out to sea, away from London’s drinking supplies. With brilliant foresight, Bazalgette built his tunnels twice as wide as 1858 experts demanded—so they still carry London’s waste today. After an 1866 East End outbreak struck the last unconnected stretch, cholera never returned to London again.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the giant task to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette designed an extraordinary gravity-fed <strong>London sewer network</strong> using 318 million bricks and newly invented waterproof Portland cement. Workers excavated 1,100 miles of street drains feeding into 83 miles of giant oval brick interceptor sewers hidden beneath the brand-new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Monumental steam pumping stations at <strong>Abbey Mills</strong> and Crossness lifted sewage eastward so outgoing tides carried it safely out to sea, away from London’s drinking supplies. With brilliant foresight, Bazalgette built his tunnels twice as wide as 1858 experts demanded—so they still carry London’s waste today. After an 1866 East End outbreak struck the last unconnected stretch, cholera never returned to London again.</p>",
           "prose_hash": "c8b18d4192",
           "image": "/images/aqa_health_people/l12_b2_bazalgette_sewers_1859.jpg",
           "image_alt": "1859 Illustrated London News engraving showing workmen building Sir Joseph Bazalgette giant brick tunnel interceptor sewers at Old Ford, London",
           "caption": "Construction of Sir Joseph Bazalgette’s massive oval brick interceptor sewers in East London (1859)—built twice the size required so they still serve London today (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the giant task to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette designed an extraordinary gravity-fed <strong>London sewer network</strong> using 318 million bricks and newly invented waterproof Portland cement. Workers excavated 1,100 miles of street drains feeding into 83 miles of giant oval brick interceptor sewers hidden beneath the brand-new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Monumental steam pumping stations at <strong>Abbey Mills</strong> and <strong>Crossness</strong> lifted sewage eastward so outgoing tides carried it safely out to sea, away from London’s drinking supplies. With brilliant foresight, Bazalgette built his tunnels twice as wide as 1858 experts demanded—so they still carry London’s waste today. After an 1866 East End outbreak struck the last unconnected stretch, cholera never returned to London again.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Parliament handed the giant task to chief engineer <strong>Joseph Bazalgette</strong> of the Metropolitan Board of Works. Bazalgette designed an extraordinary gravity-fed <strong>London sewer network</strong> using 318 million bricks and newly invented waterproof Portland cement. Workers excavated 1,100 miles of street drains feeding into 83 miles of giant oval brick interceptor sewers hidden beneath the brand-new Victoria, Albert, and Chelsea Embankments.</p>\n<p><span class=\"para-ref\">[2.2]</span> Monumental steam pumping stations at <strong>Abbey Mills</strong> and Crossness lifted sewage eastward so outgoing tides carried it safely out to sea, away from London’s drinking supplies. With brilliant foresight, Bazalgette built his tunnels twice as wide as 1858 experts demanded—so they still carry London’s waste today. After an 1866 East End outbreak struck the last unconnected stretch, cholera never returned to London again.</p>"
         },
         {
           "id": "aqa_health_people_l12_b3",
@@ -15414,12 +15425,12 @@
           "heading": "1875: The Compulsory 1875 Public Health Act",
           "date": "1875",
           "title": "The Compulsory 1875 Public Health Act",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on a pledge of \"sanitary reform,\" Conservative Prime Minister <strong>Benjamin Disraeli</strong> passed the landmark <strong>compulsory 1875 Public Health Act</strong>. Unlike the weak voluntary law of 1848, the 1875 Act legally forced <em>every</em> town council across Britain to act. Councils had to provide clean piped water, underground sewers, paved and lit streets, rubbish collection, public toilets, and lodging-house inspections.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a qualified <strong>Medical Officer of Health</strong> and paid sanitary inspectors to enforce the law permanently. In the same year, Disraeli passed two vital partner laws. The <strong>Artisans’ Dwellings Act (1875)</strong> let councils demolish and replace rotting slums, as Mayor Joseph Chamberlain pioneered in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act (1875)</strong> banned chalk in bread and watered-down milk.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on a pledge of \"sanitary reform,\" Conservative Prime Minister Benjamin Disraeli passed the landmark <strong>compulsory 1875 Public Health Act</strong>. Unlike the weak voluntary law of 1848, the 1875 Act legally forced <em>every</em> town council across Britain to act. Councils had to provide clean piped water, underground sewers, paved and lit streets, rubbish collection, public toilets, and lodging-house inspections.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a qualified <strong>Medical Officer of Health</strong> and paid sanitary inspectors to enforce the law permanently. In the same year, Disraeli passed two vital partner laws. The Artisans’ Dwellings Act (1875) let councils demolish and replace rotting slums, as Mayor Joseph Chamberlain pioneered in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act (1875)</strong> banned chalk in bread and watered-down milk.</p>",
           "prose_hash": "c8a5e7c54e",
           "image": "/images/aqa_health_people/l12_b4_disraeli_portrait.jpg",
           "image_alt": "Oil portrait of British Conservative Prime Minister Benjamin Disraeli by John Everett Millais",
           "caption": "Prime Minister Benjamin Disraeli, whose Conservative ministry passed the compulsory 1875 Public Health Act, Artisans’ Dwellings Act, and Food and Drugs Act (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on a pledge of \"sanitary reform,\" Conservative Prime Minister <strong>Benjamin Disraeli</strong> passed the landmark <strong>compulsory 1875 Public Health Act</strong>. Unlike the weak voluntary law of 1848, the 1875 Act legally forced <em>every</em> town council across Britain to act. Councils had to provide clean piped water, underground sewers, paved and lit streets, rubbish collection, public toilets, and lodging-house inspections.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a qualified <strong>Medical Officer of Health</strong> and paid sanitary inspectors to enforce the law permanently. In the same year, Disraeli passed two vital partner laws. The <strong>Artisans’ Dwellings Act (1875)</strong> let councils demolish and replace rotting slums, as Mayor Joseph Chamberlain pioneered in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act (1875)</strong> banned chalk in bread and watered-down milk.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Winning the 1874 election on a pledge of \"sanitary reform,\" Conservative Prime Minister Benjamin Disraeli passed the landmark <strong>compulsory 1875 Public Health Act</strong>. Unlike the weak voluntary law of 1848, the 1875 Act legally forced <em>every</em> town council across Britain to act. Councils had to provide clean piped water, underground sewers, paved and lit streets, rubbish collection, public toilets, and lodging-house inspections.</p>\n<p><span class=\"para-ref\">[4.2]</span> Every council also had to appoint a qualified <strong>Medical Officer of Health</strong> and paid sanitary inspectors to enforce the law permanently. In the same year, Disraeli passed two vital partner laws. The Artisans’ Dwellings Act (1875) let councils demolish and replace rotting slums, as Mayor Joseph Chamberlain pioneered in Birmingham. Meanwhile, the Sale of <strong>Food and Drugs Act (1875)</strong> banned chalk in bread and watered-down milk.</p>"
         },
         {
           "id": "aqa_health_people_l12_b5",
@@ -16659,7 +16670,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_12_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_12_visual_story.html",
+        "num": "12"
       },
       "four_corners": {
         "prompt": "What was the decisive turning point that finally ended Victorian laissez-faire in public health?",
@@ -17993,7 +18005,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_13_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_13_visual_story.html",
+        "num": "13"
       },
       "four_corners": {
         "prompt": "Which AQA factor was most decisive in turning penicillin into a life-saving wonder drug by 1944?",
@@ -19319,7 +19332,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_14_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_14_visual_story.html",
+        "num": "14"
       },
       "four_corners": {
         "prompt": "Which twentieth-century medical advance has done the most to extend modern British lifespans?",
@@ -20647,7 +20661,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_15_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_15_visual_story.html",
+        "num": "15"
       },
       "four_corners": {
         "prompt": "Which turning point did the most to convince Britain that the state owed every citizen healthcare?",
@@ -22012,7 +22027,8 @@
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_16_visual_story.html"
+        "htmlUrl": "/units/aqa_health_people/visual_sheets/lesson_16_visual_story.html",
+        "num": "16"
       },
       "four_corners": {
         "prompt": "Across the entire thousand years from c1000 to the present, which single AQA factor shaped British health the most?",

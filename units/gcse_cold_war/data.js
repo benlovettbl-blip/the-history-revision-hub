@@ -518,8 +518,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> By the **Yalta Conference** in Crimea in February 1945, Nazi defeat was imminent and Red Army troops already occupied Poland. Roosevelt, Churchill, and Stalin agreed to divide both defeated Germany and Berlin into **four Allied occupation zones**, even though Berlin lay deep inside the Soviet zone. Run by the USA, Britain, France, and the USSR, Germany also faced $20 billion in reparations, with half going to Moscow.",
             "<span class=\"para-ref\">[3.2]</span> Stalin signed the **Declaration on Liberated Europe**, promising democratic free elections across formerly Nazi-occupied countries, and confirmed Soviet entry against Japan within three months of German surrender. Yet Poland exposed sharp division over Eastern Europe’s political future. Stalin demanded recognition for the pro-Soviet **Lublin Poles** to secure a friendly buffer zone, whereas Churchill backed the democratic London Poles in exile."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the **Yalta Conference** in Crimea in February 1945, Nazi defeat was imminent and Red Army troops already occupied Poland. Roosevelt, Churchill, and Stalin agreed to divide both defeated Germany and Berlin into **four Allied occupation zones**, even though Berlin lay deep inside the Soviet zone. Run by the USA, Britain, France, and the USSR, Germany also faced $20 billion in reparations, with half going to Moscow.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Stalin signed the **Declaration on Liberated Europe**, promising democratic free elections across formerly Nazi-occupied countries, and confirmed Soviet entry against Japan within three months of German surrender. Yet Poland exposed sharp division over Eastern Europe’s political future. Stalin demanded recognition for the pro-Soviet **Lublin Poles** to secure a friendly buffer zone, whereas Churchill backed the democratic London Poles in exile.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the **Yalta Conference** in Crimea in February 1945, Nazi defeat was imminent and Red Army troops already occupied Poland. Roosevelt, Churchill, and Stalin agreed to divide both defeated Germany and Berlin into **four Allied occupation zones**, even though Berlin lay deep inside the Soviet zone. Run by the USA, Britain, France, and the USSR, Germany also faced $20 billion in reparations, with half going to Moscow.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Stalin signed the **Declaration on Liberated Europe**, promising democratic free elections across formerly Nazi-occupied countries, and confirmed Soviet entry against Japan within three months of German surrender. Yet Poland exposed sharp division over Eastern Europe’s political future. Stalin demanded recognition for the pro-Soviet **Lublin Poles** to secure a friendly buffer zone, whereas Churchill backed the democratic London Poles in exile.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the **Yalta Conference** in Crimea in February 1945, Nazi defeat was imminent and Red Army troops already occupied Poland. Roosevelt, Churchill, and Stalin agreed to divide both defeated Germany and Berlin into four Allied occupation zones, even though Berlin lay deep inside the Soviet zone. Run by the USA, Britain, France, and the USSR, Germany also faced $20 billion in reparations, with half going to Moscow.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Stalin signed the **Declaration on Liberated Europe**, promising democratic free elections across formerly Nazi-occupied countries, and confirmed Soviet entry against Japan within three months of German surrender. Yet Poland exposed sharp division over Eastern Europe’s political future. Stalin demanded recognition for the pro-Soviet Lublin Poles to secure a friendly buffer zone, whereas Churchill backed the democratic London Poles in exile.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the **Yalta Conference** in Crimea in February 1945, Nazi defeat was imminent and Red Army troops already occupied Poland. Roosevelt, Churchill, and Stalin agreed to divide both defeated Germany and Berlin into four Allied occupation zones, even though Berlin lay deep inside the Soviet zone. Run by the USA, Britain, France, and the USSR, Germany also faced $20 billion in reparations, with half going to Moscow.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Stalin signed the **Declaration on Liberated Europe**, promising democratic free elections across formerly Nazi-occupied countries, and confirmed Soviet entry against Japan within three months of German surrender. Yet Poland exposed sharp division over Eastern Europe’s political future. Stalin demanded recognition for the pro-Soviet Lublin Poles to secure a friendly buffer zone, whereas Churchill backed the democratic London Poles in exile.</p>",
           "stage_hook_map": {
             "id": "cw-l1-germany-four-zones-map",
             "title": "Allied Division of Germany & Four-Sector Berlin (1945)",
@@ -715,8 +715,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> On 16 July 1945, the day before Potsdam opened, US scientists successfully tested the world’s first **atomic bomb** in New Mexico. Confident that America no longer needed Red Army troops against Japan, Truman told Stalin on 24 July that Washington possessed a weapon of \"<em>unusual destructive force</em>\". Yet Soviet spies inside the **Manhattan Project** had already kept Stalin informed.",
             "<span class=\"para-ref\">[5.2]</span> America then dropped atomic bombs on **Hiroshima** on 6 August and **Nagasaki** on 9 August 1945, forcing Japan’s surrender without Soviet help. Far from making Moscow compliant, the development of the atomic bomb poisoned US–Soviet relations. Viewing the blasts as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Lavrentiy Beria’s scientists to build a Soviet atomic bomb, tested in 1949. With Nazi Germany defeated, the wartime marriage of convenience dissolved into mutual fear."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 16 July 1945, the day before Potsdam opened, US scientists successfully tested the world’s first **atomic bomb** in New Mexico. Confident that America no longer needed Red Army troops against Japan, Truman told Stalin on 24 July that Washington possessed a weapon of \"<em>unusual destructive force</em>\". Yet Soviet spies inside the **Manhattan Project** had already kept Stalin informed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> America then dropped atomic bombs on **Hiroshima** on 6 August and **Nagasaki** on 9 August 1945, forcing Japan’s surrender without Soviet help. Far from making Moscow compliant, the development of the atomic bomb poisoned US–Soviet relations. Viewing the blasts as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Lavrentiy Beria’s scientists to build a Soviet atomic bomb, tested in 1949. With Nazi Germany defeated, the wartime marriage of convenience dissolved into mutual fear.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 16 July 1945, the day before Potsdam opened, US scientists successfully tested the world’s first **atomic bomb** in New Mexico. Confident that America no longer needed Red Army troops against Japan, Truman told Stalin on 24 July that Washington possessed a weapon of \"<em>unusual destructive force</em>\". Yet Soviet spies inside the **Manhattan Project** had already kept Stalin informed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> America then dropped atomic bombs on **Hiroshima** on 6 August and **Nagasaki** on 9 August 1945, forcing Japan’s surrender without Soviet help. Far from making Moscow compliant, the development of the atomic bomb poisoned US–Soviet relations. Viewing the blasts as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Lavrentiy Beria’s scientists to build a Soviet atomic bomb, tested in 1949. With Nazi Germany defeated, the wartime marriage of convenience dissolved into mutual fear.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 16 July 1945, the day before Potsdam opened, US scientists successfully tested the world’s first **atomic bomb** in New Mexico. Confident that America no longer needed Red Army troops against Japan, Truman told Stalin on 24 July that Washington possessed a weapon of \"<em>unusual destructive force</em>\". Yet Soviet spies inside the Manhattan Project had already kept Stalin informed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> America then dropped atomic bombs on **Hiroshima** on 6 August and Nagasaki on 9 August 1945, forcing Japan’s surrender without Soviet help. Far from making Moscow compliant, the development of the atomic bomb poisoned US–Soviet relations. Viewing the blasts as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Lavrentiy Beria’s scientists to build a Soviet atomic bomb, tested in 1949. With Nazi Germany defeated, the wartime marriage of convenience dissolved into mutual fear.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 16 July 1945, the day before Potsdam opened, US scientists successfully tested the world’s first **atomic bomb** in New Mexico. Confident that America no longer needed Red Army troops against Japan, Truman told Stalin on 24 July that Washington possessed a weapon of \"<em>unusual destructive force</em>\". Yet Soviet spies inside the Manhattan Project had already kept Stalin informed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> America then dropped atomic bombs on **Hiroshima** on 6 August and Nagasaki on 9 August 1945, forcing Japan’s surrender without Soviet help. Far from making Moscow compliant, the development of the atomic bomb poisoned US–Soviet relations. Viewing the blasts as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Lavrentiy Beria’s scientists to build a Soviet atomic bomb, tested in 1949. With Nazi Germany defeated, the wartime marriage of convenience dissolved into mutual fear.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
           "image_alt": "High-speed Los Alamos photograph capturing the expanding 200-metre fireball dome 0.016 seconds after detonation during the Trinity atomic test in New Mexico, 16 July 1945",
           "caption": "The world’s first atomic explosion (Trinity Test, New Mexico, 16 July 1945 — the day before Potsdam opened), photographed at 0.016 seconds by Berlyn Brixner; US nuclear monopoly hardened Truman’s diplomacy and spurred Stalin’s crash atomic project."
@@ -799,7 +799,7 @@ export default {
             }
           ],
           "model_sentence": "At <strong>Yalta</strong> in February 1945, the Big Three agreed on <strong>four occupation zones</strong> and <strong>free elections</strong>, yet clashed over whether Communist <strong>Lublin Poles</strong> or democratic <strong>London Poles</strong> would govern Poland.",
-          "prose_hash": "2f2fa6638b"
+          "prose_hash": "ecc2f4cd31"
         },
         {
           "step": 4,
@@ -851,7 +851,7 @@ export default {
             }
           ],
           "model_sentence": "Rather than intimidating <strong>Stalin</strong> into concessions, the August 1945 atomic bombings of <strong>Hiroshima</strong> and <strong>Nagasaki</strong> prompted Moscow to tighten its Eastern European buffer zone and test its own atomic bomb in <strong>1949</strong>.",
-          "prose_hash": "c0b6dad648"
+          "prose_hash": "6646887aea"
         }
       ],
       "causal_domino_spine": {
@@ -897,7 +897,7 @@ export default {
             "connective": "Once Germany surrendered and Roosevelt died, those Polish disagreements exploded into the open...",
             "exam_link": "Q3 Importance: Established four-zone division of Germany and Berlin while exposing the clash over Poland.",
             "question": "What did Roosevelt, Churchill, and Stalin agree and dispute at Yalta in 1945?",
-            "prose_hash": "2f2fa6638b"
+            "prose_hash": "ecc2f4cd31"
           },
           {
             "step": 4,
@@ -925,7 +925,7 @@ export default {
             "connective": "By early 1946, wartime alliance had dissolved into mutual telegram warnings and rival spheres.",
             "exam_link": "Q3 Importance: Triggered the superpower nuclear arms race and deepened Stalin’s determination to hold Eastern Europe.",
             "question": "In what ways did the US atomic bomb reshape superpower relations in 1945?",
-            "prose_hash": "c0b6dad648"
+            "prose_hash": "6646887aea"
           }
         ]
       },
@@ -1857,7 +1857,7 @@ export default {
             "img": "/images/cold_war/yalta_conference_1945.jpg",
             "mode": "contain",
             "stat": "4 Occupation Zones • $20bn Reparations",
-            "html": "At <strong>Yalta</strong>, the Big Three split Germany and Berlin into <strong>four zones</strong> and pledged free elections, but clashed over <strong>Lublin vs London Poles</strong>.",
+            "html": "At <strong>Yalta</strong>, the Big Three split Germany and Berlin into <strong>four zones</strong> and pledged free elections, but clashed over Lublin vs <strong>London Poles</strong>.",
             "spoken": "At Yalta in February 1945, the Big Three split Germany and Berlin into four zones and pledged free elections, but clashed over the Lublin and London Poles."
           },
           {
@@ -1904,7 +1904,7 @@ export default {
             "img": "/images/cold_war/hiroshima_atomic_cloud_1945.jpg",
             "mode": "contain",
             "stat": "16 July Test • 6 & 9 Aug Bombings",
-            "html": "US atomic bombings of <strong>Hiroshima and Nagasaki</strong> ended the war without Soviet help, convincing Stalin that Washington was using <strong>atomic intimidation</strong>.",
+            "html": "US atomic bombings of <strong>Hiroshima</strong> and Nagasaki ended the war without Soviet help, convincing Stalin that Washington was using <strong>atomic</strong> intimidation.",
             "spoken": "American atomic bombings of Hiroshima and Nagasaki in August 1945 ended the war without Soviet help, convincing Stalin that Washington was using atomic intimidation."
           },
           {
@@ -1941,8 +1941,8 @@ export default {
             "def": "Allied invasion of France promised at Tehran to relieve the Red Army."
           },
           {
-            "term": "Lublin Poles",
-            "def": "Pro-Soviet Communist Polish committee backed by Stalin against London exiles."
+            "term": "Free Elections",
+            "def": "Yalta pledge for democratic postwar governments in Eastern Europe."
           },
           {
             "term": "Reparations",
@@ -3349,7 +3349,7 @@ export default {
             "img": "/images/cold_war/george_kennan_portrait_1947.jpg",
             "mode": "caviglioli_svg",
             "stat": "Kennan (Feb) vs Novikov (Sept)",
-            "html": "Kennan’s <strong>Long Telegram</strong> urged firm containment of Soviet expansion, while Moscow’s <strong>Novikov Telegram</strong> accused the USA of seeking <strong>world supremacy</strong>.",
+            "html": "Kennan’s <strong>Long Telegram</strong> urged firm containment of Soviet expansion, while Moscow’s <strong>Novikov Telegram</strong> accused the USA of seeking <strong>world</strong> supremacy.",
             "spoken": "How did Europe split into two rival political and economic blocs? In 1946, George Kennan’s Long Telegram urged firm containment of Soviet expansion, while Moscow’s Novikov Telegram accused the United States of seeking world supremacy.",
             "svgConfig": {
               "type": "pact",
@@ -3409,7 +3409,7 @@ export default {
             "img": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
             "mode": "caviglioli_svg",
             "stat": "Poland, Romania, Bulgaria & Hungary",
-            "html": "Using police intimidation and <strong>salami tactics</strong>, Stalin installed one-party Communist regimes across <strong>Poland, Romania, Bulgaria, and Hungary</strong> by 1947.",
+            "html": "Using police intimidation and salami <strong>tactics</strong>, Stalin installed one-party Communist regimes across <strong>Poland, Romania, Bulgaria, and Hungary</strong> by 1947.",
             "spoken": "Using police intimidation and salami tactics, Stalin installed one-party Communist regimes across Poland, Romania, Bulgaria, and Hungary by 1947.",
             "svgConfig": {
               "type": "gauge",
@@ -3430,7 +3430,7 @@ export default {
             "img": "/images/cold_war/truman_doctrine_speech_1947.jpg",
             "mode": "contain",
             "stat": "$400m for Greece & Turkey",
-            "html": "When bankrupt Britain pulled back, <strong>Truman</strong> pledged <strong>$400m</strong> to Greece and Turkey—ending US isolationism and making <strong>containment</strong> official policy.",
+            "html": "When bankrupt Britain pulled back, <strong>Truman</strong> pledged $400m to Greece and Turkey—ending US isolationism and making <strong>containment</strong> official policy.",
             "spoken": "When bankrupt Britain pulled back in March 1947, President Truman pledged 400 million dollars to Greece and Turkey, ending isolationism and making containment official policy."
           },
           {
@@ -3440,7 +3440,7 @@ export default {
             "img": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
             "mode": "contain",
             "stat": "$13bn+ Across 16 Western States",
-            "html": "After the <strong>Feb 1948 Czech coup</strong> pushed Congress to act, Marshall sent over <strong>$13 billion</strong> to Western Europe; Stalin banned satellites from <strong>dollar imperialism</strong>.",
+            "html": "After the <strong>Feb 1948 Czech coup</strong> pushed Congress to act, <strong>Marshall</strong> sent over $13 billion to <strong>Western Europe</strong>; Stalin banned satellites from dollar imperialism.",
             "spoken": "Secretary of State George Marshall supplied over 13 billion dollars to rebuild 16 Western European states. Stalin denounced dollar imperialism and barred his satellites from taking aid."
           },
           {
@@ -3579,8 +3579,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Following Germany’s 1945 defeat, the Allied **division into zones** left four-power Berlin 100 miles inside Soviet-occupied eastern Germany. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into **Bizonia** in January 1947. France joined them to create Trizonia in 1948, channelling Marshall Plan aid into western German recovery.",
             "<span class=\"para-ref\">[1.2]</span> The **Berlin Crisis** of 1948–49 erupted in June 1948 when Britain, France, and America introduced a new currency, the **Deutschmark**, into Trizonia and West Berlin without Stalin’s consent. Alarmed by a prosperous capitalist outpost inside his zone, Stalin cut all road, rail, and canal links on 24 June 1948. His blockade aimed to force the Western Allies to abandon West Berlin by starving its population of around 2.1 million."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Germany’s 1945 defeat, the Allied **division into zones** left four-power Berlin 100 miles inside Soviet-occupied eastern Germany. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into **Bizonia** in January 1947. France joined them to create Trizonia in 1948, channelling Marshall Plan aid into western German recovery.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> The **Berlin Crisis** of 1948–49 erupted in June 1948 when Britain, France, and America introduced a new currency, the **Deutschmark**, into Trizonia and West Berlin without Stalin’s consent. Alarmed by a prosperous capitalist outpost inside his zone, Stalin cut all road, rail, and canal links on 24 June 1948. His blockade aimed to force the Western Allies to abandon West Berlin by starving its population of around 2.1 million.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Germany’s 1945 defeat, the Allied **division into zones** left four-power Berlin 100 miles inside Soviet-occupied eastern Germany. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into **Bizonia** in January 1947. France joined them to create Trizonia in 1948, channelling Marshall Plan aid into western German recovery.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> The **Berlin Crisis** of 1948–49 erupted in June 1948 when Britain, France, and America introduced a new currency, the **Deutschmark**, into Trizonia and West Berlin without Stalin’s consent. Alarmed by a prosperous capitalist outpost inside his zone, Stalin cut all road, rail, and canal links on 24 June 1948. His blockade aimed to force the Western Allies to abandon West Berlin by starving its population of around 2.1 million.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Germany’s 1945 defeat, the Allied **division into zones** left four-power Berlin 100 miles inside Soviet-occupied eastern Germany. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into Bizonia in January 1947. France joined them to create Trizonia in 1948, channelling Marshall Plan aid into western German recovery.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> The **Berlin Crisis** of 1948–49 erupted in June 1948 when Britain, France, and America introduced a new currency, the Deutschmark, into Trizonia and West Berlin without Stalin’s consent. Alarmed by a prosperous capitalist outpost inside his zone, Stalin cut all road, rail, and canal links on 24 June 1948. His blockade aimed to force the Western Allies to abandon West Berlin by starving its population of around 2.1 million.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Germany’s 1945 defeat, the Allied **division into zones** left four-power Berlin 100 miles inside Soviet-occupied eastern Germany. While Stalin stripped eastern factories for reparations, Britain and the USA merged their zones economically into Bizonia in January 1947. France joined them to create Trizonia in 1948, channelling Marshall Plan aid into western German recovery.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> The **Berlin Crisis** of 1948–49 erupted in June 1948 when Britain, France, and America introduced a new currency, the Deutschmark, into Trizonia and West Berlin without Stalin’s consent. Alarmed by a prosperous capitalist outpost inside his zone, Stalin cut all road, rail, and canal links on 24 June 1948. His blockade aimed to force the Western Allies to abandon West Berlin by starving its population of around 2.1 million.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l3_b0_wahrungsreform_essen_june_1948.jpg",
           "image_alt": "Long queue of West German citizens waiting outside the Sparkasse bank in Essen to exchange Reichsmarks for the new Deutsche Mark in June 1948",
           "caption": "West German citizens queuing outside an Essen Sparkasse during the June 1948 currency reform introducing the new Deutschmark across Trizonia and West Berlin — the immediate trigger for Stalin’s Berlin Blockade on 24 June 1948."
@@ -3597,8 +3597,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> President Truman refused to abandon West Berlin because retreat would ruin containment. Yet driving armed convoys across Soviet-held roads risked igniting World War Three. On 26 June 1948, America and Britain instead launched the **Berlin Airlift**, codenamed **Operation Vittles** by the US and Operation Plainfare by the UK. Unarmed Allied aircraft flew along three agreed 20-mile air corridors, since stopping them would require Stalin to shoot them down.",
             "<span class=\"para-ref\">[2.2]</span> Over 11 months, Western crews flew over **275,000 flights** into Tempelhof, Gatow, and newly built Tegel airports. Landing every 90 seconds at the peak, planes delivered up to 13,000 tons of coal, flour, and fuel daily. Because the Berlin Airlift proved the **blockade** had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> President Truman refused to abandon West Berlin because retreat would ruin containment. Yet driving armed convoys across Soviet-held roads risked igniting World War Three. On 26 June 1948, America and Britain instead launched the **Berlin Airlift**, codenamed **Operation Vittles** by the US and Operation Plainfare by the UK. Unarmed Allied aircraft flew along three agreed 20-mile air corridors, since stopping them would require Stalin to shoot them down.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 11 months, Western crews flew over **275,000 flights** into Tempelhof, Gatow, and newly built Tegel airports. Landing every 90 seconds at the peak, planes delivered up to 13,000 tons of coal, flour, and fuel daily. Because the Berlin Airlift proved the **blockade** had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> President Truman refused to abandon West Berlin because retreat would ruin containment. Yet driving armed convoys across Soviet-held roads risked igniting World War Three. On 26 June 1948, America and Britain instead launched the **Berlin Airlift**, codenamed **Operation Vittles** by the US and Operation Plainfare by the UK. Unarmed Allied aircraft flew along three agreed 20-mile air corridors, since stopping them would require Stalin to shoot them down.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 11 months, Western crews flew over **275,000 flights** into Tempelhof, Gatow, and newly built Tegel airports. Landing every 90 seconds at the peak, planes delivered up to 13,000 tons of coal, flour, and fuel daily. Because the Berlin Airlift proved the **blockade** had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> President Truman refused to abandon West Berlin because retreat would ruin containment. Yet driving armed convoys across Soviet-held roads risked igniting World War Three. On 26 June 1948, America and Britain instead launched the **Berlin Airlift**, codenamed Operation Vittles by the US and Operation Plainfare by the UK. Unarmed Allied aircraft flew along three agreed 20-mile air corridors, since stopping them would require Stalin to shoot them down.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 11 months, Western crews flew over **275,000 flights** into Tempelhof, Gatow, and newly built Tegel airports. Landing every 90 seconds at the peak, planes delivered up to 13,000 tons of coal, flour, and fuel daily. Because the Berlin Airlift proved the **blockade** had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> President Truman refused to abandon West Berlin because retreat would ruin containment. Yet driving armed convoys across Soviet-held roads risked igniting World War Three. On 26 June 1948, America and Britain instead launched the **Berlin Airlift**, codenamed Operation Vittles by the US and Operation Plainfare by the UK. Unarmed Allied aircraft flew along three agreed 20-mile air corridors, since stopping them would require Stalin to shoot them down.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 11 months, Western crews flew over **275,000 flights** into Tempelhof, Gatow, and newly built Tegel airports. Landing every 90 seconds at the peak, planes delivered up to 13,000 tons of coal, flour, and fuel daily. Because the Berlin Airlift proved the **blockade** had failed and turned world opinion against Moscow, Stalin reopened land routes on 12 May 1949.</p>"
         },
         {
           "act": 3,
@@ -3624,8 +3624,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> The Berlin Blockade ended any realistic prospect of reunifying Germany as one four-power state. On 23 May 1949, eleven days after the blockade ended, Britain, France, and the USA merged Trizonia into the **Federal Republic of Germany** (FRG), or West Germany. Establishing its capital at Bonn, West German voters elected Christian Democrat **Konrad Adenauer** as their first democratic Chancellor.",
             "<span class=\"para-ref\">[4.2]</span> Stalin answered five months later in October 1949 by turning the Soviet zone into the **German Democratic Republic** (GDR), or East Germany. Governed from East Berlin under Communist leader **Walter Ulbricht**, the GDR operated as a one-party socialist state. West Berlin survived as a prosperous capitalist outpost deep inside East Germany, tempting growing numbers of eastern citizens to flee westward."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> The Berlin Blockade ended any realistic prospect of reunifying Germany as one four-power state. On 23 May 1949, eleven days after the blockade ended, Britain, France, and the USA merged Trizonia into the **Federal Republic of Germany** (FRG), or West Germany. Establishing its capital at Bonn, West German voters elected Christian Democrat **Konrad Adenauer** as their first democratic Chancellor.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Stalin answered five months later in October 1949 by turning the Soviet zone into the **German Democratic Republic** (GDR), or East Germany. Governed from East Berlin under Communist leader **Walter Ulbricht**, the GDR operated as a one-party socialist state. West Berlin survived as a prosperous capitalist outpost deep inside East Germany, tempting growing numbers of eastern citizens to flee westward.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> The Berlin Blockade ended any realistic prospect of reunifying Germany as one four-power state. On 23 May 1949, eleven days after the blockade ended, Britain, France, and the USA merged Trizonia into the **Federal Republic of Germany** (FRG), or West Germany. Establishing its capital at Bonn, West German voters elected Christian Democrat **Konrad Adenauer** as their first democratic Chancellor.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Stalin answered five months later in October 1949 by turning the Soviet zone into the **German Democratic Republic** (GDR), or East Germany. Governed from East Berlin under Communist leader **Walter Ulbricht**, the GDR operated as a one-party socialist state. West Berlin survived as a prosperous capitalist outpost deep inside East Germany, tempting growing numbers of eastern citizens to flee westward.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> The Berlin Blockade ended any realistic prospect of reunifying Germany as one four-power state. On 23 May 1949, eleven days after the blockade ended, Britain, France, and the USA merged Trizonia into the **Federal Republic of Germany** (FRG), or West Germany. Establishing its capital at Bonn, West German voters elected Christian Democrat Konrad Adenauer as their first democratic Chancellor.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Stalin answered five months later in October 1949 by turning the Soviet zone into the **German Democratic Republic** (GDR), or East Germany. Governed from East Berlin under Communist leader Walter Ulbricht, the GDR operated as a one-party socialist state. West Berlin survived as a prosperous capitalist outpost deep inside East Germany, tempting growing numbers of eastern citizens to flee westward.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> The Berlin Blockade ended any realistic prospect of reunifying Germany as one four-power state. On 23 May 1949, eleven days after the blockade ended, Britain, France, and the USA merged Trizonia into the **Federal Republic of Germany** (FRG), or West Germany. Establishing its capital at Bonn, West German voters elected Christian Democrat Konrad Adenauer as their first democratic Chancellor.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Stalin answered five months later in October 1949 by turning the Soviet zone into the **German Democratic Republic** (GDR), or East Germany. Governed from East Berlin under Communist leader Walter Ulbricht, the GDR operated as a one-party socialist state. West Berlin survived as a prosperous capitalist outpost deep inside East Germany, tempting growing numbers of eastern citizens to flee westward.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l3_b2_gdr_founding_pieck_grotewohl_1949.jpg",
           "image_alt": "Walter Ulbricht, Wilhelm Pieck, and Otto Grotewohl applauding at the founding session of the German Democratic Republic (GDR) in East Berlin, 7 October 1949",
           "caption": "Walter Ulbricht (left), Wilhelm Pieck, and Otto Grotewohl at the founding of the German Democratic Republic (GDR) in East Berlin in October 1949, five months after the Western Allies established the Federal Republic of Germany (FRG)."
@@ -3826,7 +3826,7 @@ export default {
             }
           ],
           "model_sentence": "Angered by the creation of <strong>Trizonia</strong> and the introduction of the <strong>Deutschmark</strong> in June 1948, <strong>Stalin</strong> blockaded road, rail, and canal routes into <strong>West Berlin</strong>.",
-          "prose_hash": "33a53fc7d9"
+          "prose_hash": "2e8d293ccb"
         },
         {
           "step": 2,
@@ -3852,7 +3852,7 @@ export default {
             }
           ],
           "model_sentence": "Through the 11-month <strong>Berlin Airlift</strong> (<strong>Operation Vittles</strong>), over <strong>275,000 flights</strong> kept West Berlin supplied until <strong>Stalin</strong> lifted the blockade on <strong>12 May 1949</strong>.",
-          "prose_hash": "06959e9434"
+          "prose_hash": "70f84291d8"
         },
         {
           "step": 3,
@@ -3904,7 +3904,7 @@ export default {
             }
           ],
           "model_sentence": "The 1948–49 crisis split Germany into two separate states: the democratic <strong>Federal Republic of Germany (FRG)</strong> in May 1949 and the Communist <strong>German Democratic Republic (GDR)</strong> in October 1949.",
-          "prose_hash": "dd29f30924"
+          "prose_hash": "9d6ccccac3"
         },
         {
           "step": 5,
@@ -3948,7 +3948,7 @@ export default {
             "connective": "Refusing either to retreat or start a shooting war, Truman and Britain took to the skies...",
             "exam_link": "Q2 Narrative: Opening trigger linking Bizonia/Trizonia and the Deutschmark directly to 24 June 1948.",
             "question": "Why did Stalin blockade West Berlin in June 1948?",
-            "prose_hash": "33a53fc7d9"
+            "prose_hash": "2e8d293ccb"
           },
           {
             "step": 2,
@@ -3962,7 +3962,7 @@ export default {
             "connective": "Even before the blockade ended, Western fears produced a permanent transatlantic military alliance...",
             "exam_link": "Q1 Consequence: Humiliated Stalin peacefully while proving US resolve to defend Western outposts.",
             "question": "How did Truman and Britain sustain West Berlin without triggering war?",
-            "prose_hash": "06959e9434"
+            "prose_hash": "70f84291d8"
           },
           {
             "step": 3,
@@ -3990,7 +3990,7 @@ export default {
             "connective": "When West Germany joined NATO in 1955 alongside escalating H-bomb tests, Moscow forged its own pact...",
             "exam_link": "Q1 Consequence: Formalised the 41-year division of Germany into FRG (West) and GDR (East).",
             "question": "What resulted for Germany’s political future when the blockade ended in 1949?",
-            "prose_hash": "dd29f30924"
+            "prose_hash": "9d6ccccac3"
           },
           {
             "step": 5,
@@ -4887,7 +4887,7 @@ export default {
             "img": "/images/cold_war/berlin_blockade_air_corridors_map.png",
             "mode": "caviglioli_svg",
             "stat": "West Berlin 100 Miles Inside Soviet Zone",
-            "html": "When the Allies merged <strong>Trizonia</strong> and launched the <strong>Deutschmark</strong>, Stalin cut all land and canal links to <strong>2.1m West Berliners</strong> on 24 June 1948.",
+            "html": "When the Allies merged Trizonia and launched the Deutschmark, <strong>Stalin</strong> cut all land and canal links to <strong>2.1m West Berliners</strong> on 24 June 1948.",
             "spoken": "How did the Berlin Crisis produce two Germanys and two nuclear alliances? When the Allies merged Trizonia and launched the Deutschmark in June 1948, Stalin cut all land and canal links to West Berlin.",
             "svgConfig": {
               "type": "flow",
@@ -4924,7 +4924,7 @@ export default {
             "img": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
             "mode": "contain",
             "stat": "275,000+ Flights • 3 Air Corridors",
-            "html": "In <strong>Operation Vittles &amp; Plainfare</strong>, US and British planes delivered thousands of tons daily until Stalin lifted the blockade on <strong>12 May 1949</strong>.",
+            "html": "In Operation Vittles &amp; <strong>Plainfare</strong>, US and British planes delivered thousands of tons daily until Stalin lifted the blockade on <strong>12 May 1949</strong>.",
             "spoken": "In Operation Vittles and Plainfare, American and British planes flew over 275,000 flights down three air corridors until Stalin lifted the blockade on the twelfth of May 1949."
           },
           {
@@ -5021,8 +5021,8 @@ export default {
         "spokenTakeaway": "Stalin’s failed Berlin Blockade backfired completely: West Berlin stayed free, Germany split into West and East Germany, and Europe hardened into two nuclear-armed alliances, NATO and the Warsaw Pact.",
         "vocab": [
           {
-            "term": "Deutschmark",
-            "def": "June 1948 Western German currency that triggered Stalin’s blockade."
+            "term": "New Currency",
+            "def": "Western zones’ 1948 currency reform that triggered the Berlin Blockade."
           },
           {
             "term": "FRG & GDR",
@@ -5150,8 +5150,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Khrushchev could accept limited internal reform, but losing Hungary from the **Warsaw Pact** was unacceptable to Moscow. Neutrality in Budapest threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia. Furthermore, Kremlin hardliners and Chinese Communist leader **Mao Zedong** demanded decisive force to defend communism against anti-Soviet rebellion.",
             "<span class=\"para-ref\">[3.2]</span> Khrushchev’s response came at dawn on 4 November 1956 with **Operation Whirlwind**, launching the **Soviet invasion of Hungary** as over 1,000 tanks roared into Budapest. Armed mainly with rifles and petrol bombs, Hungarian workers, students, and soldiers fought fiercely for two weeks. Around 2,500 Hungarians and 700 Soviet soldiers were killed, 20,000 were wounded, and 200,000 refugees fled to Austria."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could accept limited internal reform, but losing Hungary from the **Warsaw Pact** was unacceptable to Moscow. Neutrality in Budapest threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia. Furthermore, Kremlin hardliners and Chinese Communist leader **Mao Zedong** demanded decisive force to defend communism against anti-Soviet rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Khrushchev’s response came at dawn on 4 November 1956 with **Operation Whirlwind**, launching the **Soviet invasion of Hungary** as over 1,000 tanks roared into Budapest. Armed mainly with rifles and petrol bombs, Hungarian workers, students, and soldiers fought fiercely for two weeks. Around 2,500 Hungarians and 700 Soviet soldiers were killed, 20,000 were wounded, and 200,000 refugees fled to Austria.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could accept limited internal reform, but losing Hungary from the **Warsaw Pact** was unacceptable to Moscow. Neutrality in Budapest threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia. Furthermore, Kremlin hardliners and Chinese Communist leader **Mao Zedong** demanded decisive force to defend communism against anti-Soviet rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Khrushchev’s response came at dawn on 4 November 1956 with **Operation Whirlwind**, launching the **Soviet invasion of Hungary** as over 1,000 tanks roared into Budapest. Armed mainly with rifles and petrol bombs, Hungarian workers, students, and soldiers fought fiercely for two weeks. Around 2,500 Hungarians and 700 Soviet soldiers were killed, 20,000 were wounded, and 200,000 refugees fled to Austria.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could accept limited internal reform, but losing Hungary from the **Warsaw Pact** was unacceptable to Moscow. Neutrality in Budapest threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia. Furthermore, Kremlin hardliners and Chinese Communist leader **Mao Zedong** demanded decisive force to defend communism against anti-Soviet rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Khrushchev’s response came at dawn on 4 November 1956 with Operation Whirlwind, launching the **Soviet invasion of Hungary** as over 1,000 tanks roared into Budapest. Armed mainly with rifles and petrol bombs, Hungarian workers, students, and soldiers fought fiercely for two weeks. Around 2,500 Hungarians and 700 Soviet soldiers were killed, 20,000 were wounded, and 200,000 refugees fled to Austria.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could accept limited internal reform, but losing Hungary from the **Warsaw Pact** was unacceptable to Moscow. Neutrality in Budapest threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia. Furthermore, Kremlin hardliners and Chinese Communist leader **Mao Zedong** demanded decisive force to defend communism against anti-Soviet rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Khrushchev’s response came at dawn on 4 November 1956 with Operation Whirlwind, launching the **Soviet invasion of Hungary** as over 1,000 tanks roared into Budapest. Armed mainly with rifles and petrol bombs, Hungarian workers, students, and soldiers fought fiercely for two weeks. Around 2,500 Hungarians and 700 Soviet soldiers were killed, 20,000 were wounded, and 200,000 refugees fled to Austria.</p>"
         },
         {
           "act": 4,
@@ -5261,7 +5261,7 @@ export default {
             }
           ],
           "model_sentence": "Fearing the collapse of the Eastern Bloc buffer zone, <strong>Khrushchev</strong> sent over <strong>1,000 Soviet tanks</strong> into Budapest on <strong>4 November 1956</strong>, killing ~<strong>2,500 Hungarians</strong> and driving <strong>200,000 refugees</strong> into Austria.",
-          "prose_hash": "3f1d52314d"
+          "prose_hash": "dc9c05db3f"
         },
         {
           "step": 4,
@@ -5359,7 +5359,7 @@ export default {
             "connective": "As Soviet tanks crushed Budapest, Nagy’s desperate radio appeals to the West met with sympathy—but zero military help...",
             "exam_link": "Q1 Consequence: Crushed Hungarian democracy and proved Warsaw Pact membership was irreversible by force.",
             "question": "Why could Khrushchev not allow Hungary to leave the Warsaw Pact?",
-            "prose_hash": "3f1d52314d"
+            "prose_hash": "dc9c05db3f"
           },
           {
             "step": 4,
@@ -6501,8 +6501,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Throughout the 1950s, Marshall Plan aid turned West Berlin into a prosperous capitalist \"window to the West\" deep inside Communist East Germany (GDR). Unpopular GDR leader **Walter Ulbricht** enforced low wages, farm collectivisation, and surveillance by the feared Stasi secret police. Because sector crossings stayed open, dissatisfied citizens walked into West Berlin and flew out to West Germany.",
             "<span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** in Berlin saw 2.7 to 3 million citizens leave East Germany. Losing young doctors, engineers, and skilled workers created a crippling \"brain drain\". On 27 November 1958, Soviet leader Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to leave and make West Berlin a demilitarised \"free city\"."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Throughout the 1950s, Marshall Plan aid turned West Berlin into a prosperous capitalist \"window to the West\" deep inside Communist East Germany (GDR). Unpopular GDR leader **Walter Ulbricht** enforced low wages, farm collectivisation, and surveillance by the feared Stasi secret police. Because sector crossings stayed open, dissatisfied citizens walked into West Berlin and flew out to West Germany.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** in Berlin saw 2.7 to 3 million citizens leave East Germany. Losing young doctors, engineers, and skilled workers created a crippling \"brain drain\". On 27 November 1958, Soviet leader Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to leave and make West Berlin a demilitarised \"free city\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Throughout the 1950s, Marshall Plan aid turned West Berlin into a prosperous capitalist \"window to the West\" deep inside Communist East Germany (GDR). Unpopular GDR leader **Walter Ulbricht** enforced low wages, farm collectivisation, and surveillance by the feared Stasi secret police. Because sector crossings stayed open, dissatisfied citizens walked into West Berlin and flew out to West Germany.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** in Berlin saw 2.7 to 3 million citizens leave East Germany. Losing young doctors, engineers, and skilled workers created a crippling \"brain drain\". On 27 November 1958, Soviet leader Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to leave and make West Berlin a demilitarised \"free city\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Throughout the 1950s, Marshall Plan aid turned West Berlin into a prosperous capitalist \"window to the West\" deep inside Communist East Germany (GDR). Unpopular GDR leader Walter Ulbricht enforced low wages, farm collectivisation, and surveillance by the feared Stasi secret police. Because sector crossings stayed open, dissatisfied citizens walked into West Berlin and flew out to West Germany.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** in Berlin saw 2.7 to 3 million citizens leave East Germany. Losing young doctors, engineers, and skilled workers created a crippling \"brain drain\". On 27 November 1958, Soviet leader Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to leave and make West Berlin a demilitarised \"free city\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Throughout the 1950s, Marshall Plan aid turned West Berlin into a prosperous capitalist \"window to the West\" deep inside Communist East Germany (GDR). Unpopular GDR leader Walter Ulbricht enforced low wages, farm collectivisation, and surveillance by the feared Stasi secret police. Because sector crossings stayed open, dissatisfied citizens walked into West Berlin and flew out to West Germany.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** in Berlin saw 2.7 to 3 million citizens leave East Germany. Losing young doctors, engineers, and skilled workers created a crippling \"brain drain\". On 27 November 1958, Soviet leader Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to leave and make West Berlin a demilitarised \"free city\".</p>",
           "stage_hook_map": {
             "id": "cw-l5-berlin-wall-sectors-map",
             "title": "Divided Berlin, The Refugee Crisis & Construction of the Berlin Wall (1958–63)",
@@ -6711,8 +6711,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> When over 40,000 refugees crossed during the first twelve days of August 1961, Ulbricht urged Khrushchev to seal the border immediately. Both leaders calculated that barriers built inside East Berlin, sparing West Berlin itself, would halt the exodus without prompting Kennedy to fight. Before dawn on 13 August 1961, East German troops began the **construction of the Berlin Wall** with barbed wire. Engineers soon built a 3.6-metre concrete wall, watchtowers, and a mined \"**Death Strip**\".",
             "<span class=\"para-ref\">[4.2]</span> Danger peaked on 27 October 1961 at **Checkpoint Charlie**, where US and Soviet tanks stood 100 metres apart for 18 hours. Quiet diplomacy allowed Kennedy and Khrushchev to withdraw them tank by tank without firing a shot. Meanwhile, East German border guards shot citizens trying to escape, including 18-year-old bricklayer **Peter Fechter**, who bled to death beside the wire in August 1962."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When over 40,000 refugees crossed during the first twelve days of August 1961, Ulbricht urged Khrushchev to seal the border immediately. Both leaders calculated that barriers built inside East Berlin, sparing West Berlin itself, would halt the exodus without prompting Kennedy to fight. Before dawn on 13 August 1961, East German troops began the **construction of the Berlin Wall** with barbed wire. Engineers soon built a 3.6-metre concrete wall, watchtowers, and a mined \"**Death Strip**\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Danger peaked on 27 October 1961 at **Checkpoint Charlie**, where US and Soviet tanks stood 100 metres apart for 18 hours. Quiet diplomacy allowed Kennedy and Khrushchev to withdraw them tank by tank without firing a shot. Meanwhile, East German border guards shot citizens trying to escape, including 18-year-old bricklayer **Peter Fechter**, who bled to death beside the wire in August 1962.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When over 40,000 refugees crossed during the first twelve days of August 1961, Ulbricht urged Khrushchev to seal the border immediately. Both leaders calculated that barriers built inside East Berlin, sparing West Berlin itself, would halt the exodus without prompting Kennedy to fight. Before dawn on 13 August 1961, East German troops began the **construction of the Berlin Wall** with barbed wire. Engineers soon built a 3.6-metre concrete wall, watchtowers, and a mined \"**Death Strip**\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Danger peaked on 27 October 1961 at **Checkpoint Charlie**, where US and Soviet tanks stood 100 metres apart for 18 hours. Quiet diplomacy allowed Kennedy and Khrushchev to withdraw them tank by tank without firing a shot. Meanwhile, East German border guards shot citizens trying to escape, including 18-year-old bricklayer **Peter Fechter**, who bled to death beside the wire in August 1962.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When over 40,000 refugees crossed during the first twelve days of August 1961, Ulbricht urged Khrushchev to seal the border immediately. Both leaders calculated that barriers built inside East Berlin, sparing West Berlin itself, would halt the exodus without prompting Kennedy to fight. Before dawn on 13 August 1961, East German troops began the **construction of the Berlin Wall** with barbed wire. Engineers soon built a 3.6-metre concrete wall, watchtowers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Danger peaked on 27 October 1961 at Checkpoint Charlie, where US and Soviet tanks stood 100 metres apart for 18 hours. Quiet diplomacy allowed Kennedy and Khrushchev to withdraw them tank by tank without firing a shot. Meanwhile, East German border guards shot citizens trying to escape, including 18-year-old bricklayer Peter Fechter, who bled to death beside the wire in August 1962.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When over 40,000 refugees crossed during the first twelve days of August 1961, Ulbricht urged Khrushchev to seal the border immediately. Both leaders calculated that barriers built inside East Berlin, sparing West Berlin itself, would halt the exodus without prompting Kennedy to fight. Before dawn on 13 August 1961, East German troops began the **construction of the Berlin Wall** with barbed wire. Engineers soon built a 3.6-metre concrete wall, watchtowers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Danger peaked on 27 October 1961 at Checkpoint Charlie, where US and Soviet tanks stood 100 metres apart for 18 hours. Quiet diplomacy allowed Kennedy and Khrushchev to withdraw them tank by tank without firing a shot. Meanwhile, East German border guards shot citizens trying to escape, including 18-year-old bricklayer Peter Fechter, who bled to death beside the wire in August 1962.</p>"
         },
         {
           "act": 5,
@@ -6755,7 +6755,7 @@ export default {
             }
           ],
           "model_sentence": "To halt the crippling <strong>\"brain drain\"</strong> of millions of skilled East Germans fleeing through prosperous <strong>West Berlin</strong>, <strong>Khrushchev</strong> issued his <strong>November 1958 Berlin Ultimatum</strong> demanding Western troops withdraw within six months.",
-          "prose_hash": "135eb5149c"
+          "prose_hash": "09b403e9ca"
         },
         {
           "step": 2,
@@ -6833,7 +6833,7 @@ export default {
             }
           ],
           "model_sentence": "Facing 40,000 refugees fleeing in early August 1961 while <strong>Kennedy</strong> defended West Berlin, <strong>East Germany</strong> sealed the border on <strong>13 August 1961</strong> and built the concrete <strong>Berlin Wall</strong>, sparking an 18-hour tank standoff at <strong>Checkpoint Charlie</strong>.",
-          "prose_hash": "84cd6d33af"
+          "prose_hash": "a42c4008d3"
         },
         {
           "step": 5,
@@ -6877,7 +6877,7 @@ export default {
             "connective": "Refusing to abandon West Berlin yet keen to avoid nuclear war, Western leaders opened summit negotiations...",
             "exam_link": "Q1 Consequence / Q2 Narrative: Explains the underlying economic and ideological trigger of the 1958–61 Berlin Crisis.",
             "question": "Why did Khrushchev issue his Berlin Ultimatum in November 1958?",
-            "prose_hash": "135eb5149c"
+            "prose_hash": "09b403e9ca"
           },
           {
             "step": 2,
@@ -6919,7 +6919,7 @@ export default {
             "connective": "Once the tanks pulled back from Checkpoint Charlie, Berlin’s Cold War role shifted dramatically...",
             "exam_link": "Q2 Narrative / Q3 Importance: Physical solidification of the Iron Curtain in Berlin.",
             "question": "What caused East Germany to build the Berlin Wall in August 1961?",
-            "prose_hash": "84cd6d33af"
+            "prose_hash": "a42c4008d3"
           },
           {
             "step": 5,
@@ -7874,7 +7874,7 @@ export default {
             "img": "/units/usa/assets/sources/portraits/eisenhower.jpg",
             "mode": "caviglioli_svg",
             "stat": "2.7–3m GDR Refugees • 6-Month Ultimatum",
-            "html": "After issuing his <strong>November 1958 Berlin Ultimatum</strong> to stop East Germany’s <strong>\"brain drain\"</strong>, Khrushchev withdrew the deadline after meeting <strong>Eisenhower</strong> at Camp David.",
+            "html": "After issuing his <strong>November 1958 Berlin Ultimatum</strong> to stop East Germany’s \"brain drain\", Khrushchev withdrew the deadline after meeting <strong>Eisenhower</strong> at Camp David.",
             "spoken": "Why did Khrushchev build the Berlin Wall in August 1961? After issuing his November 1958 Berlin Ultimatum to stop East Germany’s brain drain, Khrushchev temporarily withdrew the deadline after meeting President Eisenhower at Camp David in September 1959.",
             "svgConfig": {
               "type": "gauge",
@@ -7895,7 +7895,7 @@ export default {
             "img": "/images/cold_war/gary_powers_moscow_trial_1960.jpg",
             "mode": "caviglioli_svg",
             "stat": "Gary Powers Captured Alive",
-            "html": "When Soviet missiles shot down CIA pilot <strong>Francis Gary Powers</strong>’s <strong>U-2 spy plane</strong> and Eisenhower refused to apologise, Khrushchev stormed out of the <strong>Paris Summit</strong>.",
+            "html": "When Soviet missiles shot down CIA pilot Francis <strong>Gary Powers</strong>’s <strong>U-2 spy plane</strong> and Eisenhower refused to apologise, Khrushchev stormed out of the <strong>Paris Summit</strong>.",
             "spoken": "On 1 May 1960, Soviet missiles shot down Francis Gary Powers’s American U-2 spy plane, and when Eisenhower refused to apologise, Khrushchev stormed out of the Paris Summit.",
             "svgConfig": {
               "type": "flow",
@@ -7965,7 +7965,7 @@ export default {
             "img": "/images/checkpoint_charlie_tanks_1961.jpg",
             "mode": "contain",
             "stat": "18-Hour Standoff • 100 Metres Apart",
-            "html": "US M48 and Soviet T-55 tanks faced off at <strong>Checkpoint Charlie</strong> for 18 hours before <strong>Kennedy and Khrushchev</strong> quietly pulled back tank by tank.",
+            "html": "US M48 and Soviet T-55 <strong>tanks</strong> faced off at Checkpoint Charlie for 18 hours before <strong>Kennedy and Khrushchev</strong> quietly pulled back tank by tank.",
             "spoken": "In October 1961, American and Soviet tanks faced off just 100 metres apart at Checkpoint Charlie for 18 hours before Kennedy and Khrushchev quietly agreed to pull back."
           },
           {
@@ -7975,7 +7975,7 @@ export default {
             "img": "/images/gcse_cold_war/kennedy_west_berlin_1963.jpg",
             "mode": "caviglioli_svg",
             "stat": "120,000 Cheering West Berliners",
-            "html": "While construction of the Wall stabilised <strong>US–Soviet relations</strong> over Berlin, <strong>Kennedy’s 1963 speech</strong> won a lasting <strong>propaganda triumph</strong> for Western freedom.",
+            "html": "While construction of the Wall stabilised <strong>US–Soviet relations</strong> over Berlin, <strong>Kennedy’s 1963 speech</strong> won a lasting <strong>propaganda</strong> triumph for Western freedom.",
             "spoken": "While construction of the Wall stabilised US–Soviet relations in Europe, Kennedy’s June 1963 visit to West Berlin won a lasting propaganda victory for Western freedom.",
             "svgConfig": {
               "type": "balance",
@@ -8008,8 +8008,8 @@ export default {
         "spokenTakeaway": "Unable to force Western troops out of West Berlin without nuclear war, Khrushchev built the Berlin Wall in August 1961, halting East Germany’s collapse and stabilising Europe at immense propaganda cost.",
         "vocab": [
           {
-            "term": "Brain Drain",
-            "def": "Flight of 2.7–3m mostly young skilled East Germans via West Berlin by 1961."
+            "term": "Refugee Crisis",
+            "def": "Skilled East Germans fleeing to West Berlin via open city borders."
           },
           {
             "term": "Berlin Ultimatum",
@@ -8020,8 +8020,8 @@ export default {
             "def": "1 May 1960 downing of CIA pilot Gary Powers that wrecked the Paris Summit."
           },
           {
-            "term": "Checkpoint Charlie",
-            "def": "Berlin crossing where US and Soviet tanks stood 100m apart in October 1961."
+            "term": "Berlin Wall",
+            "def": "1961 barrier built to stop East Germans escaping into West Berlin."
           }
         ]
       },
@@ -8121,8 +8121,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> Inheriting a covert CIA plan devised under Eisenhower, President Kennedy authorised 1,400 CIA-trained Cuban exiles (**Brigade 2506**) to land in Cuba on 17 April 1961. Washington hoped to topple Castro while hiding direct US military involvement. Instead, the **Bay of Pigs** incident failed within 72 hours as Kennedy withheld air support, Cubans backed Castro, and 20,000 Cuban troops defeated the exiles.",
             "<span class=\"para-ref\">[2.2]</span> Rather than removing Castro, the fiasco pushed him to declare Cuba **Communist** (Marxist-Leninist) in December 1961 and ask Moscow for military protection. In May 1962, Khrushchev secretly agreed to place medium-range nuclear missiles on Cuba. Stationing missiles in the Caribbean defended Cuba while balancing **US Jupiter missiles** aimed at the USSR from Turkey and Italy."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inheriting a covert CIA plan devised under Eisenhower, President Kennedy authorised 1,400 CIA-trained Cuban exiles (**Brigade 2506**) to land in Cuba on 17 April 1961. Washington hoped to topple Castro while hiding direct US military involvement. Instead, the **Bay of Pigs** incident failed within 72 hours as Kennedy withheld air support, Cubans backed Castro, and 20,000 Cuban troops defeated the exiles.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rather than removing Castro, the fiasco pushed him to declare Cuba **Communist** (Marxist-Leninist) in December 1961 and ask Moscow for military protection. In May 1962, Khrushchev secretly agreed to place medium-range nuclear missiles on Cuba. Stationing missiles in the Caribbean defended Cuba while balancing **US Jupiter missiles** aimed at the USSR from Turkey and Italy.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inheriting a covert CIA plan devised under Eisenhower, President Kennedy authorised 1,400 CIA-trained Cuban exiles (**Brigade 2506**) to land in Cuba on 17 April 1961. Washington hoped to topple Castro while hiding direct US military involvement. Instead, the **Bay of Pigs** incident failed within 72 hours as Kennedy withheld air support, Cubans backed Castro, and 20,000 Cuban troops defeated the exiles.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rather than removing Castro, the fiasco pushed him to declare Cuba **Communist** (Marxist-Leninist) in December 1961 and ask Moscow for military protection. In May 1962, Khrushchev secretly agreed to place medium-range nuclear missiles on Cuba. Stationing missiles in the Caribbean defended Cuba while balancing **US Jupiter missiles** aimed at the USSR from Turkey and Italy.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inheriting a covert CIA plan devised under Eisenhower, President Kennedy authorised 1,400 CIA-trained Cuban exiles (Brigade 2506) to land in Cuba on 17 April 1961. Washington hoped to topple Castro while hiding direct US military involvement. Instead, the **Bay of Pigs** incident failed within 72 hours as Kennedy withheld air support, Cubans backed Castro, and 20,000 Cuban troops defeated the exiles.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rather than removing Castro, the fiasco pushed him to declare Cuba **Communist** (Marxist-Leninist) in December 1961 and ask Moscow for military protection. In May 1962, Khrushchev secretly agreed to place medium-range nuclear missiles on Cuba. Stationing missiles in the Caribbean defended Cuba while balancing US Jupiter **missiles** aimed at the USSR from Turkey and Italy.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inheriting a covert CIA plan devised under Eisenhower, President Kennedy authorised 1,400 CIA-trained Cuban exiles (Brigade 2506) to land in Cuba on 17 April 1961. Washington hoped to topple Castro while hiding direct US military involvement. Instead, the **Bay of Pigs** incident failed within 72 hours as Kennedy withheld air support, Cubans backed Castro, and 20,000 Cuban troops defeated the exiles.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rather than removing Castro, the fiasco pushed him to declare Cuba **Communist** (Marxist-Leninist) in December 1961 and ask Moscow for military protection. In May 1962, Khrushchev secretly agreed to place medium-range nuclear missiles on Cuba. Stationing missiles in the Caribbean defended Cuba while balancing US Jupiter **missiles** aimed at the USSR from Turkey and Italy.</p>"
         },
         {
           "act": 3,
@@ -8133,8 +8133,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> On 14 October 1962, a US U-2 spy plane photographed Soviet R-12 nuclear missile sites at San Cristóbal in Cuba, sparking the **Cuban Missile Crisis**. Convening his crisis advisers, **ExComm**, Kennedy weighed stark options. Attacking Cuba with airstrikes or invasion risked killing Soviet troops and triggering nuclear war, whereas diplomatic protest alone left missiles minutes from US cities.",
             "<span class=\"para-ref\">[3.2]</span> On 22 October 1962, Kennedy revealed the sites on television, raised US military readiness to **DEFCON 2**, and ordered a 500-mile naval \"**quarantine**\" around Cuba. He avoided calling it a blockade because a blockade was legally an act of war. On 24 October, Soviet missile ships stopped short of US Navy warships and turned back."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 14 October 1962, a US U-2 spy plane photographed Soviet R-12 nuclear missile sites at San Cristóbal in Cuba, sparking the **Cuban Missile Crisis**. Convening his crisis advisers, **ExComm**, Kennedy weighed stark options. Attacking Cuba with airstrikes or invasion risked killing Soviet troops and triggering nuclear war, whereas diplomatic protest alone left missiles minutes from US cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, Kennedy revealed the sites on television, raised US military readiness to **DEFCON 2**, and ordered a 500-mile naval \"**quarantine**\" around Cuba. He avoided calling it a blockade because a blockade was legally an act of war. On 24 October, Soviet missile ships stopped short of US Navy warships and turned back.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 14 October 1962, a US U-2 spy plane photographed Soviet R-12 nuclear missile sites at San Cristóbal in Cuba, sparking the **Cuban Missile Crisis**. Convening his crisis advisers, **ExComm**, Kennedy weighed stark options. Attacking Cuba with airstrikes or invasion risked killing Soviet troops and triggering nuclear war, whereas diplomatic protest alone left missiles minutes from US cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, Kennedy revealed the sites on television, raised US military readiness to **DEFCON 2**, and ordered a 500-mile naval \"**quarantine**\" around Cuba. He avoided calling it a blockade because a blockade was legally an act of war. On 24 October, Soviet missile ships stopped short of US Navy warships and turned back.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 14 October 1962, a US U-2 spy plane photographed Soviet R-12 nuclear missile sites at San Cristóbal in Cuba, sparking the **Cuban Missile Crisis**. Convening his crisis advisers, ExComm, Kennedy weighed stark options. Attacking Cuba with airstrikes or invasion risked killing Soviet troops and triggering nuclear war, whereas diplomatic protest alone left missiles minutes from US cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, Kennedy revealed the sites on television, raised US military readiness to DEFCON 2, and ordered a 500-mile naval \"**quarantine**\" around Cuba. He avoided calling it a blockade because a blockade was legally an act of war. On 24 October, Soviet missile ships stopped short of US Navy warships and turned back.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 14 October 1962, a US U-2 spy plane photographed Soviet R-12 nuclear missile sites at San Cristóbal in Cuba, sparking the **Cuban Missile Crisis**. Convening his crisis advisers, ExComm, Kennedy weighed stark options. Attacking Cuba with airstrikes or invasion risked killing Soviet troops and triggering nuclear war, whereas diplomatic protest alone left missiles minutes from US cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, Kennedy revealed the sites on television, raised US military readiness to DEFCON 2, and ordered a 500-mile naval \"**quarantine**\" around Cuba. He avoided calling it a blockade because a blockade was legally an act of war. On 24 October, Soviet missile ships stopped short of US Navy warships and turned back.</p>",
           "stage_hook_map": {
             "id": "cw-l6-cuban-missile-crisis-map",
             "title": "The Cuban Missile Crisis: Missile Ranges & US Naval Quarantine",
@@ -8316,8 +8316,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Crisis danger still climbed because missile sites already inside Cuba neared operational readiness. On 26 October, Khrushchev sent a first letter offering to remove the missiles if America promised never to invade Cuba. On 27 October, a harsher second letter demanded removal of **US Jupiter missiles** from Turkey, just as a Soviet missile shot down U-2 pilot **Major Rudolf Anderson**.",
             "<span class=\"para-ref\">[4.2]</span> Rejecting calls from US generals for airstrikes, President Kennedy followed Attorney General **Robert Kennedy**’s back-channel plan. Washington publicly accepted the first letter while Robert Kennedy privately promised Ambassador Anatoly Dobrynin secret Turkish missile withdrawal within months. On 28 October 1962, Khrushchev ended the standoff in return for a public **non-invasion pledge** and secret Turkish missile withdrawal."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crisis danger still climbed because missile sites already inside Cuba neared operational readiness. On 26 October, Khrushchev sent a first letter offering to remove the missiles if America promised never to invade Cuba. On 27 October, a harsher second letter demanded removal of **US Jupiter missiles** from Turkey, just as a Soviet missile shot down U-2 pilot **Major Rudolf Anderson**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rejecting calls from US generals for airstrikes, President Kennedy followed Attorney General **Robert Kennedy**’s back-channel plan. Washington publicly accepted the first letter while Robert Kennedy privately promised Ambassador Anatoly Dobrynin secret Turkish missile withdrawal within months. On 28 October 1962, Khrushchev ended the standoff in return for a public **non-invasion pledge** and secret Turkish missile withdrawal.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crisis danger still climbed because missile sites already inside Cuba neared operational readiness. On 26 October, Khrushchev sent a first letter offering to remove the missiles if America promised never to invade Cuba. On 27 October, a harsher second letter demanded removal of **US Jupiter missiles** from Turkey, just as a Soviet missile shot down U-2 pilot **Major Rudolf Anderson**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rejecting calls from US generals for airstrikes, President Kennedy followed Attorney General **Robert Kennedy**’s back-channel plan. Washington publicly accepted the first letter while Robert Kennedy privately promised Ambassador Anatoly Dobrynin secret Turkish missile withdrawal within months. On 28 October 1962, Khrushchev ended the standoff in return for a public **non-invasion pledge** and secret Turkish missile withdrawal.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crisis danger still climbed because missile sites already inside Cuba neared operational readiness. On 26 October, Khrushchev sent a first letter offering to remove the missiles if America promised never to invade Cuba. On 27 October, a harsher second letter demanded removal of US Jupiter **missiles** from Turkey, just as a Soviet missile shot down U-2 pilot Major Rudolf Anderson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rejecting calls from US generals for airstrikes, President Kennedy followed Attorney General Robert **Kennedy**’s back-channel plan. Washington publicly accepted the first letter while Robert Kennedy privately promised Ambassador Anatoly Dobrynin secret Turkish missile withdrawal within months. On 28 October 1962, Khrushchev ended the standoff in return for a public **non-invasion pledge** and secret Turkish missile withdrawal.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Crisis danger still climbed because missile sites already inside Cuba neared operational readiness. On 26 October, Khrushchev sent a first letter offering to remove the missiles if America promised never to invade Cuba. On 27 October, a harsher second letter demanded removal of US Jupiter **missiles** from Turkey, just as a Soviet missile shot down U-2 pilot Major Rudolf Anderson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rejecting calls from US generals for airstrikes, President Kennedy followed Attorney General Robert **Kennedy**’s back-channel plan. Washington publicly accepted the first letter while Robert Kennedy privately promised Ambassador Anatoly Dobrynin secret Turkish missile withdrawal within months. On 28 October 1962, Khrushchev ended the standoff in return for a public **non-invasion pledge** and secret Turkish missile withdrawal.</p>"
         },
         {
           "act": 5,
@@ -8386,7 +8386,7 @@ export default {
             }
           ],
           "model_sentence": "When Castro’s troops crushed the CIA-backed <strong>Bay of Pigs</strong> landing in <strong>April 1961</strong>, the humiliation strengthened Castro and pushed him to accept <strong>Khrushchev</strong>’s secret nuclear missiles to deter America and match US missiles in <strong>Turkey</strong>.",
-          "prose_hash": "32e8c97268"
+          "prose_hash": "c6a13e34d4"
         },
         {
           "step": 3,
@@ -8412,7 +8412,7 @@ export default {
             }
           ],
           "model_sentence": "After <strong>U-2</strong> photos exposed Soviet missile bases on <strong>14 October 1962</strong>, <strong>Kennedy</strong> and <strong>ExComm</strong> rejected immediate invasion in favour of a <strong>500-mile naval quarantine</strong>, prompting Soviet missile ships to turn back on 24 October.",
-          "prose_hash": "2d52d87488"
+          "prose_hash": "1abdb6f48a"
         },
         {
           "step": 4,
@@ -8438,7 +8438,7 @@ export default {
             }
           ],
           "model_sentence": "After Rudolf Anderson’s U-2 shootdown brought nuclear war hours away, <strong>Kennedy</strong> and <strong>Khrushchev</strong> compromised on <strong>28 October 1962</strong> through a public Soviet missile withdrawal and US non-invasion pledge paired with a secret deal removing US missiles from <strong>Turkey</strong>.",
-          "prose_hash": "ec9af04d08"
+          "prose_hash": "3b5292a070"
         },
         {
           "step": 5,
@@ -8496,7 +8496,7 @@ export default {
             "connective": "Five months later, high-altitude American cameras caught the secret missile sites before completion...",
             "exam_link": "Q1 Consequence / Q3 Importance: Pivotal US failure that directly caused Soviet nuclear deployment on Cuba.",
             "question": "How did the April 1961 Bay of Pigs fiasco backfire on Kennedy?",
-            "prose_hash": "32e8c97268"
+            "prose_hash": "c6a13e34d4"
           },
           {
             "step": 3,
@@ -8510,7 +8510,7 @@ export default {
             "connective": "Yet missiles already ashore in Cuba were still racing toward launch readiness...",
             "exam_link": "Q2 Narrative: Crucial calibrated response avoiding immediate invasion while halting further Soviet warhead deliveries.",
             "question": "What options did Kennedy weigh after U-2 photos in October 1962?",
-            "prose_hash": "2d52d87488"
+            "prose_hash": "1abdb6f48a"
           },
           {
             "step": 4,
@@ -8524,7 +8524,7 @@ export default {
             "connective": "Terrified by how close the world had come to annihilation, both capitals sought lasting safeguards...",
             "exam_link": "Q2 Narrative: Climax of the Thirteen Days showing how secret diplomacy averted nuclear catastrophe.",
             "question": "What caused Kennedy and Khrushchev to compromise on 28 October 1962?",
-            "prose_hash": "ec9af04d08"
+            "prose_hash": "3b5292a070"
           },
           {
             "step": 5,
@@ -9515,7 +9515,7 @@ export default {
             "img": "/images/gcse_cold_war/bay_of_pigs_captured_brigade_1961.jpg",
             "mode": "caviglioli_svg",
             "stat": "1,400 Exiles Defeated in 72 Hours",
-            "html": "Castro’s troops crushed CIA-backed <strong>Brigade 2506</strong> at the <strong>Bay of Pigs</strong>, driving Castro to declare Communism and welcome <strong>Soviet nuclear missiles</strong>.",
+            "html": "Castro’s troops crushed CIA-backed Brigade 2506 at the <strong>Bay of Pigs</strong>, driving Castro to declare Communism and welcome <strong>Soviet nuclear missiles</strong>.",
             "spoken": "In April 1961, Castro’s troops crushed the CIA-backed Bay of Pigs landing within 72 hours, driving Castro to declare Cuba Communist and welcome Soviet nuclear missiles.",
             "svgConfig": {
               "type": "gauge",
@@ -9546,7 +9546,7 @@ export default {
             "img": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
             "mode": "contain",
             "stat": "DEFCON 2 • Soviet Ships Turn Back",
-            "html": "Rejecting immediate invasion, <strong>Kennedy and ExComm</strong> ordered a <strong>500-mile naval quarantine</strong>, prompting Soviet missile freighters to turn back on 24 October.",
+            "html": "Rejecting immediate invasion, <strong>Kennedy</strong> and ExComm ordered a 500-mile naval quarantine, prompting <strong>Soviet missile</strong> freighters to turn back on <strong>24 October</strong>.",
             "spoken": "Rejecting calls for immediate airstrikes, Kennedy and ExComm ordered a 500-mile naval quarantine on 22 October, prompting Soviet missile ships to turn back two days later."
           },
           {
@@ -9556,7 +9556,7 @@ export default {
             "img": "/units/usa/assets/sources/portraits/kennedy.jpg",
             "mode": "caviglioli_svg",
             "stat": "Cuban Pullout + Secret Turkey Deal",
-            "html": "Through <strong>Robert Kennedy’s back-channel</strong>, Khrushchev removed Cuban missiles on <strong>28 October</strong> for a US non-invasion pledge and secret removal of <strong>Turkish Jupiters</strong>.",
+            "html": "Through Robert <strong>Kennedy’s</strong> back-channel, Khrushchev removed Cuban missiles on <strong>28 October</strong> for a US non-invasion pledge and secret removal of <strong>Turkish</strong> Jupiters.",
             "spoken": "Through Robert Kennedy’s secret diplomacy on 27 and 28 October, Khrushchev withdrew all missiles from Cuba in return for a US non-invasion pledge and secret removal of US missiles from Turkey.",
             "svgConfig": {
               "type": "pact",
@@ -9616,12 +9616,12 @@ export default {
             "def": "Failed April 1961 CIA-backed exile landing defeated by Castro in 72 hours."
           },
           {
-            "term": "ExComm",
-            "def": "Kennedy’s secret crisis committee during the October 1962 Thirteen Days."
+            "term": "Missiles in Cuba",
+            "def": "October 1962 nuclear standoff over Soviet nuclear missiles stationed in Cuba."
           },
           {
-            "term": "Naval Quarantine",
-            "def": "500-mile US Navy zone halting Soviet missile deliveries without declaring war."
+            "term": "Naval Blockade",
+            "def": "US Navy blockade halting Soviet missile ships heading to Cuba."
           },
           {
             "term": "Limited Test Ban",
@@ -9736,8 +9736,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.",
             "<span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist **Ludvík Vaculík** published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist **Ludvík Vaculík** published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist **Ludvík Vaculík** published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist Ludvík Vaculík published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Remembering how Soviet tanks had crushed **Imre Nagy** in Hungary in 1956, Dubček worked hard to reassure Moscow over security. Throughout spring 1968, he repeatedly guaranteed that Czechoslovakia would stay inside the **Warsaw Pact** and pledged continued membership of Comecon. Unlike Nagy, he vowed Czechoslovakia would never declare Cold War neutrality and preserved the Communist Party’s leading political role.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once censorship ended, however, reform surged beyond Dubček’s cautious control. Uncensored television debates exposed Stalinist crimes, non-communist clubs like **KAN** (Club of Committed Non-Party Members) emerged, and writers discussed future multi-party democracy. On 27 June 1968, journalist Ludvík Vaculík published his <em>Two Thousand Words</em> manifesto, urging citizens to press Communist hardliners out of office.</p>",
           "concept_widget": {
             "type": "spectrum_slider",
             "eyebrow": "Interactive Reform Spectrum",
@@ -9848,8 +9848,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Uncensored Prague broadcasts and Vaculík’s manifesto triggered deep alarm across neighbouring capitals in summer 1968. East German leader **Walter Ulbricht** (GDR) and Polish leader Władysław Gomułka, who already faced student protests in Warsaw, urged Soviet leader **Leonid Brezhnev** to halt the reforms. Both dictators feared uncensored Czech newspapers would inspire anti-Communist protests across East Germany and Poland. Smuggled Prague papers already circulated eagerly among Polish and East German readers.",
             "<span class=\"para-ref\">[4.2]</span> Central European geography heightened Kremlin strategic fears. Czechoslovakia shared vital frontiers with both Soviet allies and capitalist **West Germany** (FRG) and Austria. Brezhnev feared that if anti-Soviet reformers gained control in Prague, **NATO** influence and West German trade loans would split the Warsaw Pact defensive buffer right through its industrial centre."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Uncensored Prague broadcasts and Vaculík’s manifesto triggered deep alarm across neighbouring capitals in summer 1968. East German leader **Walter Ulbricht** (GDR) and Polish leader Władysław Gomułka, who already faced student protests in Warsaw, urged Soviet leader **Leonid Brezhnev** to halt the reforms. Both dictators feared uncensored Czech newspapers would inspire anti-Communist protests across East Germany and Poland. Smuggled Prague papers already circulated eagerly among Polish and East German readers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Central European geography heightened Kremlin strategic fears. Czechoslovakia shared vital frontiers with both Soviet allies and capitalist **West Germany** (FRG) and Austria. Brezhnev feared that if anti-Soviet reformers gained control in Prague, **NATO** influence and West German trade loans would split the Warsaw Pact defensive buffer right through its industrial centre.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Uncensored Prague broadcasts and Vaculík’s manifesto triggered deep alarm across neighbouring capitals in summer 1968. East German leader **Walter Ulbricht** (GDR) and Polish leader Władysław Gomułka, who already faced student protests in Warsaw, urged Soviet leader **Leonid Brezhnev** to halt the reforms. Both dictators feared uncensored Czech newspapers would inspire anti-Communist protests across East Germany and Poland. Smuggled Prague papers already circulated eagerly among Polish and East German readers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Central European geography heightened Kremlin strategic fears. Czechoslovakia shared vital frontiers with both Soviet allies and capitalist **West Germany** (FRG) and Austria. Brezhnev feared that if anti-Soviet reformers gained control in Prague, **NATO** influence and West German trade loans would split the Warsaw Pact defensive buffer right through its industrial centre.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Uncensored Prague broadcasts and Vaculík’s manifesto triggered deep alarm across neighbouring capitals in summer 1968. East German leader Walter Ulbricht (GDR) and Polish leader Władysław Gomułka, who already faced student protests in Warsaw, urged Soviet leader **Leonid Brezhnev** to halt the reforms. Both dictators feared uncensored Czech newspapers would inspire anti-Communist protests across East Germany and Poland. Smuggled Prague papers already circulated eagerly among Polish and East German readers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Central European geography heightened Kremlin strategic fears. Czechoslovakia shared vital frontiers with both Soviet allies and capitalist **West Germany** (FRG) and Austria. Brezhnev feared that if anti-Soviet reformers gained control in Prague, **NATO** influence and West German trade loans would split the Warsaw Pact defensive buffer right through its industrial centre.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Uncensored Prague broadcasts and Vaculík’s manifesto triggered deep alarm across neighbouring capitals in summer 1968. East German leader Walter Ulbricht (GDR) and Polish leader Władysław Gomułka, who already faced student protests in Warsaw, urged Soviet leader **Leonid Brezhnev** to halt the reforms. Both dictators feared uncensored Czech newspapers would inspire anti-Communist protests across East Germany and Poland. Smuggled Prague papers already circulated eagerly among Polish and East German readers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Central European geography heightened Kremlin strategic fears. Czechoslovakia shared vital frontiers with both Soviet allies and capitalist **West Germany** (FRG) and Austria. Brezhnev feared that if anti-Soviet reformers gained control in Prague, **NATO** influence and West German trade loans would split the Warsaw Pact defensive buffer right through its industrial centre.</p>"
         },
         {
           "act": 5,
@@ -9860,8 +9860,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Seeking to intimidate Prague without immediate invasion, Moscow staged Warsaw Pact military exercises inside Czechoslovakia in June 1968 and delayed withdrawing Soviet units. On 15 July 1968, the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern **Warsaw Letter**, warning that Prague’s reforms endangered every socialist state. **Dubček** politely defended his programme and declined to attend Warsaw.",
             "<span class=\"para-ref\">[5.2]</span> At tense summits in **Čierna nad Tisou** in late July and **Bratislava** on 3 August 1968, Dubček promised loyalty to socialism yet refused to restore censorship. Days later, Prague crowds cheered visiting leaders Josip Broz Tito of Yugoslavia and Nicolae Ceaușescu of Romania, and Brezhnev’s 13 August phone warning brought no retreat. Three nights later, white-striped tanks rolled across every Czechoslovak frontier."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Seeking to intimidate Prague without immediate invasion, Moscow staged Warsaw Pact military exercises inside Czechoslovakia in June 1968 and delayed withdrawing Soviet units. On 15 July 1968, the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern **Warsaw Letter**, warning that Prague’s reforms endangered every socialist state. **Dubček** politely defended his programme and declined to attend Warsaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At tense summits in **Čierna nad Tisou** in late July and **Bratislava** on 3 August 1968, Dubček promised loyalty to socialism yet refused to restore censorship. Days later, Prague crowds cheered visiting leaders Josip Broz Tito of Yugoslavia and Nicolae Ceaușescu of Romania, and Brezhnev’s 13 August phone warning brought no retreat. Three nights later, white-striped tanks rolled across every Czechoslovak frontier.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Seeking to intimidate Prague without immediate invasion, Moscow staged Warsaw Pact military exercises inside Czechoslovakia in June 1968 and delayed withdrawing Soviet units. On 15 July 1968, the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern **Warsaw Letter**, warning that Prague’s reforms endangered every socialist state. **Dubček** politely defended his programme and declined to attend Warsaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At tense summits in **Čierna nad Tisou** in late July and **Bratislava** on 3 August 1968, Dubček promised loyalty to socialism yet refused to restore censorship. Days later, Prague crowds cheered visiting leaders Josip Broz Tito of Yugoslavia and Nicolae Ceaușescu of Romania, and Brezhnev’s 13 August phone warning brought no retreat. Three nights later, white-striped tanks rolled across every Czechoslovak frontier.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Seeking to intimidate Prague without immediate invasion, Moscow staged Warsaw Pact military exercises inside Czechoslovakia in June 1968 and delayed withdrawing Soviet units. On 15 July 1968, the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern **Warsaw Letter**, warning that Prague’s reforms endangered every socialist state. **Dubček** politely defended his programme and declined to attend Warsaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At tense summits in Čierna nad Tisou in late July and **Bratislava** on 3 August 1968, Dubček promised loyalty to socialism yet refused to restore censorship. Days later, Prague crowds cheered visiting leaders Josip Broz Tito of Yugoslavia and Nicolae Ceaușescu of Romania, and Brezhnev’s 13 August phone warning brought no retreat. Three nights later, white-striped tanks rolled across every Czechoslovak frontier.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Seeking to intimidate Prague without immediate invasion, Moscow staged Warsaw Pact military exercises inside Czechoslovakia in June 1968 and delayed withdrawing Soviet units. On 15 July 1968, the USSR, East Germany, Poland, Hungary, and Bulgaria issued the stern **Warsaw Letter**, warning that Prague’s reforms endangered every socialist state. **Dubček** politely defended his programme and declined to attend Warsaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> At tense summits in Čierna nad Tisou in late July and **Bratislava** on 3 August 1968, Dubček promised loyalty to socialism yet refused to restore censorship. Days later, Prague crowds cheered visiting leaders Josip Broz Tito of Yugoslavia and Nicolae Ceaușescu of Romania, and Brezhnev’s 13 August phone warning brought no retreat. Three nights later, white-striped tanks rolled across every Czechoslovak frontier.</p>",
           "image": "/images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg",
           "image_alt": "Archival black-and-white photograph of Yugoslav President Marshal Josip Broz Tito wearing glasses and a dark overcoat shaking hands beside an official state car during a diplomatic visit",
           "caption": "Yugoslav leader Marshal Josip Broz Tito, whose enthusiastic welcome alongside Romania’s Nicolae Ceaușescu in Prague in August 1968 deepened Brezhnev’s determination to intervene."
@@ -9944,7 +9944,7 @@ export default {
             }
           ],
           "model_sentence": "Learning from Imre Nagy’s 1956 mistake in Hungary, <strong>Dubček</strong> pledged firm loyalty to the <strong>Warsaw Pact</strong> and <strong>Comecon</strong>, yet Vaculík’s <strong>Two Thousand Words</strong> manifesto pushed reform further.",
-          "prose_hash": "4e41947006"
+          "prose_hash": "b2a08aaea4"
         },
         {
           "step": 4,
@@ -9970,7 +9970,7 @@ export default {
             }
           ],
           "model_sentence": "<strong>Leonid Brezhnev</strong>, <strong>Walter Ulbricht</strong>, and <strong>Władysław Gomułka</strong> feared uncensored <strong>Prague</strong> reforms would spark anti-communist contagion across Poland and East Germany and expose the <strong>West German</strong> frontier.",
-          "prose_hash": "53ad2bb721"
+          "prose_hash": "d2aa081010"
         },
         {
           "step": 5,
@@ -9996,7 +9996,7 @@ export default {
             }
           ],
           "model_sentence": "<strong>Brezhnev</strong> kept <strong>Warsaw Pact</strong> troops on manoeuvres, issued the five-party <strong>Warsaw Letter</strong>, and pressed <strong>Dubček</strong> at <strong>Čierna nad Tisou</strong>, <strong>Bratislava</strong>, and by telephone on 13 August to restore censorship.",
-          "prose_hash": "bfedd20537"
+          "prose_hash": "52eaef7bfd"
         }
       ],
       "causal_domino_spine": {
@@ -10042,7 +10042,7 @@ export default {
             "connective": "Neighbouring Communist dictators immediately demanded Moscow stamp out Prague’s example before it spread...",
             "exam_link": "Q3 Importance: Shows why Warsaw Pact loyalty pledges failed once free speech threatened one-party Communist monopoly.",
             "question": "What promises did Dubček make to reassure the Warsaw Pact in 1968?",
-            "prose_hash": "4e41947006"
+            "prose_hash": "b2a08aaea4"
           },
           {
             "step": 4,
@@ -10056,7 +10056,7 @@ export default {
             "connective": "Throughout June, July, and early August 1968, Moscow escalated military and diplomatic intimidation...",
             "exam_link": "Q3 Importance: Explains how Eastern Bloc contagion fears and Cold War geography turned domestic Czech reform into an alliance crisis.",
             "question": "What caused Leonid Brezhnev and Warsaw Pact allies to fear Prague in 1968?",
-            "prose_hash": "53ad2bb721"
+            "prose_hash": "d2aa081010"
           },
           {
             "step": 5,
@@ -10070,7 +10070,7 @@ export default {
             "connective": "Three nights later, half a million Warsaw Pact troops rolled across Czechoslovakia’s borders.",
             "exam_link": "Q2 Narrative: Climax of pre-invasion escalation linking failed summer summits directly to the 20–21 August invasion.",
             "question": "In what ways did Brezhnev pressure Dubček during July and August 1968?",
-            "prose_hash": "bfedd20537"
+            "prose_hash": "52eaef7bfd"
           }
         ]
       },
@@ -11109,7 +11109,7 @@ export default {
             "img": "/images/gcse_cold_war/leonid_brezhnev_portrait.jpg",
             "mode": "contain",
             "stat": "Ulbricht & Gomułka Demand Action",
-            "html": "<strong>Leonid Brezhnev</strong>, East Germany’s <strong>Ulbricht</strong>, and Poland’s <strong>Gomułka</strong> feared uncensored Czech ideas would infect neighbours and expose the <strong>West German</strong> border.",
+            "html": "<strong>Leonid Brezhnev</strong>, East Germany’s Ulbricht, and Poland’s Gomułka feared uncensored Czech ideas would infect neighbours and expose the <strong>West German</strong> border.",
             "spoken": "Leonid Brezhnev, East Germany’s Ulbricht, and Poland’s Gomułka feared uncensored Czech ideas would infect their own citizens and expose Czechoslovakia’s border with West Germany."
           },
           {
@@ -11119,7 +11119,7 @@ export default {
             "img": "/images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png",
             "mode": "caviglioli_svg",
             "stat": "15 July Warning • Čierna & Bratislava",
-            "html": "Five allies sent the <strong>Warsaw Letter</strong> and confronted Dubček at <strong>Čierna nad Tisou</strong>, <strong>Bratislava</strong>, and by phone on <strong>13 August</strong> when censorship stayed lifted.",
+            "html": "Five allies sent the <strong>Warsaw Letter</strong> and confronted Dubček at Čierna nad Tisou, <strong>Bratislava</strong>, and by phone on <strong>13 August</strong> when censorship stayed lifted.",
             "spoken": "Five Eastern Bloc allies sent the July Warsaw Letter and confronted Dubček at Čierna nad Tisou, Bratislava, and by phone on 13 August when censorship remained lifted.",
             "svgConfig": {
               "type": "pact",
@@ -11255,8 +11255,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> After the Čierna nad Tisou and Bratislava talks, Soviet Politburo leaders concluded that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers. Voting on 17 August 1968 for armed intervention, Moscow launched an invasion overnight on 20–21 August 1968. Around **500,000 troops** from the **Warsaw Pact**—drawn from the USSR, Poland, Hungary, and Bulgaria—entered Czechoslovakia.",
             "<span class=\"para-ref\">[1.2]</span> Soviet paratroopers seized Prague’s Ruzyňe Airport while columns of white-striped tanks rolled into the capital’s main squares. Kremlin state media claimed unnamed local Communists had requested \"**fraternal assistance**\" against counter-revolution, though no senior Prague leader had signed such an appeal. To avoid slaughter, President **Ludvík Svoboda** ordered the army to remain in barracks and offer no armed resistance."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the Čierna nad Tisou and Bratislava talks, Soviet Politburo leaders concluded that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers. Voting on 17 August 1968 for armed intervention, Moscow launched an invasion overnight on 20–21 August 1968. Around **500,000 troops** from the **Warsaw Pact**—drawn from the USSR, Poland, Hungary, and Bulgaria—entered Czechoslovakia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soviet paratroopers seized Prague’s Ruzyňe Airport while columns of white-striped tanks rolled into the capital’s main squares. Kremlin state media claimed unnamed local Communists had requested \"**fraternal assistance**\" against counter-revolution, though no senior Prague leader had signed such an appeal. To avoid slaughter, President **Ludvík Svoboda** ordered the army to remain in barracks and offer no armed resistance.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the Čierna nad Tisou and Bratislava talks, Soviet Politburo leaders concluded that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers. Voting on 17 August 1968 for armed intervention, Moscow launched an invasion overnight on 20–21 August 1968. Around **500,000 troops** from the **Warsaw Pact**—drawn from the USSR, Poland, Hungary, and Bulgaria—entered Czechoslovakia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soviet paratroopers seized Prague’s Ruzyňe Airport while columns of white-striped tanks rolled into the capital’s main squares. Kremlin state media claimed unnamed local Communists had requested \"**fraternal assistance**\" against counter-revolution, though no senior Prague leader had signed such an appeal. To avoid slaughter, President **Ludvík Svoboda** ordered the army to remain in barracks and offer no armed resistance.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the Čierna nad Tisou and Bratislava talks, Soviet Politburo leaders concluded that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers. Voting on 17 August 1968 for armed intervention, Moscow launched an invasion overnight on 20–21 August 1968. Around **500,000 troops** from the **Warsaw Pact**—drawn from the USSR, Poland, Hungary, and Bulgaria—entered Czechoslovakia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soviet paratroopers seized Prague’s Ruzyňe Airport while columns of white-striped tanks rolled into the capital’s main squares. Kremlin state media claimed unnamed local Communists had requested \"**fraternal assistance**\" against counter-revolution, though no senior Prague leader had signed such an appeal. To avoid slaughter, President Ludvík Svoboda ordered the army to remain in barracks and offer no armed resistance.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the Čierna nad Tisou and Bratislava talks, Soviet Politburo leaders concluded that Alexander Dubček would never reimpose censorship or silence anti-Soviet newspapers. Voting on 17 August 1968 for armed intervention, Moscow launched an invasion overnight on 20–21 August 1968. Around **500,000 troops** from the **Warsaw Pact**—drawn from the USSR, Poland, Hungary, and Bulgaria—entered Czechoslovakia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soviet paratroopers seized Prague’s Ruzyňe Airport while columns of white-striped tanks rolled into the capital’s main squares. Kremlin state media claimed unnamed local Communists had requested \"**fraternal assistance**\" against counter-revolution, though no senior Prague leader had signed such an appeal. To avoid slaughter, President Ludvík Svoboda ordered the army to remain in barracks and offer no armed resistance.</p>",
           "stage_hook_map": {
             "id": "cw-l8-czechoslovakia-1968-map",
             "title": "Prague Spring & Warsaw Pact Invasion of Czechoslovakia",
@@ -11445,8 +11445,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Flown under arrest to Russia, Dubček was forced to sign the **Moscow Protocol** on 26 August 1968, restoring censorship, banning non-communist clubs, and accepting Soviet garrisons. As despair deepened under occupation, 20-year-old history student **Jan Palach** set himself alight in Prague’s Wenceslas Square on 16 January 1969 to protest public resignation to Soviet control.",
             "<span class=\"para-ref\">[4.2]</span> In April 1969, Moscow replaced Dubček with loyal hardliner **Gustáv Husák**, demoting Dubček to Ambassador to Turkey and then forestry clerk. Husák restored strict Soviet control over Czechoslovakia through twenty years of \"**normalisation**\". He purged nearly 500,000 reformists from the Party, pushed thousands of teachers and journalists into manual work, and restored StB police surveillance across silent cities."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Flown under arrest to Russia, Dubček was forced to sign the **Moscow Protocol** on 26 August 1968, restoring censorship, banning non-communist clubs, and accepting Soviet garrisons. As despair deepened under occupation, 20-year-old history student **Jan Palach** set himself alight in Prague’s Wenceslas Square on 16 January 1969 to protest public resignation to Soviet control.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In April 1969, Moscow replaced Dubček with loyal hardliner **Gustáv Husák**, demoting Dubček to Ambassador to Turkey and then forestry clerk. Husák restored strict Soviet control over Czechoslovakia through twenty years of \"**normalisation**\". He purged nearly 500,000 reformists from the Party, pushed thousands of teachers and journalists into manual work, and restored StB police surveillance across silent cities.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Flown under arrest to Russia, Dubček was forced to sign the **Moscow Protocol** on 26 August 1968, restoring censorship, banning non-communist clubs, and accepting Soviet garrisons. As despair deepened under occupation, 20-year-old history student **Jan Palach** set himself alight in Prague’s Wenceslas Square on 16 January 1969 to protest public resignation to Soviet control.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In April 1969, Moscow replaced Dubček with loyal hardliner **Gustáv Husák**, demoting Dubček to Ambassador to Turkey and then forestry clerk. Husák restored strict Soviet control over Czechoslovakia through twenty years of \"**normalisation**\". He purged nearly 500,000 reformists from the Party, pushed thousands of teachers and journalists into manual work, and restored StB police surveillance across silent cities.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Flown under arrest to Russia, Dubček was forced to sign the Moscow Protocol on 26 August 1968, restoring censorship, banning non-communist clubs, and accepting Soviet garrisons. As despair deepened under occupation, 20-year-old history student Jan Palach set himself alight in Prague’s Wenceslas Square on 16 January 1969 to protest public resignation to Soviet control.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In April 1969, Moscow replaced Dubček with loyal hardliner Gustáv Husák, demoting Dubček to Ambassador to Turkey and then forestry clerk. Husák restored strict Soviet control over Czechoslovakia through twenty years of \"**normalisation**\". He purged nearly 500,000 reformists from the Party, pushed thousands of teachers and journalists into manual work, and restored StB police surveillance across silent cities.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Flown under arrest to Russia, Dubček was forced to sign the Moscow Protocol on 26 August 1968, restoring censorship, banning non-communist clubs, and accepting Soviet garrisons. As despair deepened under occupation, 20-year-old history student Jan Palach set himself alight in Prague’s Wenceslas Square on 16 January 1969 to protest public resignation to Soviet control.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In April 1969, Moscow replaced Dubček with loyal hardliner Gustáv Husák, demoting Dubček to Ambassador to Turkey and then forestry clerk. Husák restored strict Soviet control over Czechoslovakia through twenty years of \"**normalisation**\". He purged nearly 500,000 reformists from the Party, pushed thousands of teachers and journalists into manual work, and restored StB police surveillance across silent cities.</p>",
           "image": "/images/gcse_cold_war/kt2/cw_l8_b2_gustav_husak_1969.jpg",
           "image_alt": "Black-and-white archival photograph taken on 21 February 1969 showing Czechoslovak politician Gustáv Husák seated in profile in a dark suit examining an official presentation volume",
           "caption": "Hardliner Gustáv Husák photographed in February 1969, two months before Moscow installed him to enforce twenty years of rigid \"normalisation\" and StB purges across Czechoslovakia.",
@@ -11493,7 +11493,7 @@ export default {
             }
           ],
           "model_sentence": "Overnight on 20–21 August 1968, roughly <strong>500,000 Warsaw Pact</strong> troops from the USSR, Poland, Hungary, and Bulgaria seized <strong>Czechoslovakia</strong> while its army remained inside barracks.",
-          "prose_hash": "927b89faa2"
+          "prose_hash": "4ee0a0480b"
         },
         {
           "step": 2,
@@ -11571,7 +11571,7 @@ export default {
             }
           ],
           "model_sentence": "After the <strong>Moscow Protocol</strong>, <strong>Gustáv Husák</strong> replaced Dubček in April 1969 and enforced <strong>\"normalisation\"</strong>, purging nearly <strong>500,000</strong> Party members and restoring strict <strong>StB</strong> censorship.",
-          "prose_hash": "8daa4b814c"
+          "prose_hash": "02ca3ace03"
         },
         {
           "step": 5,
@@ -11615,7 +11615,7 @@ export default {
             "connective": "On the streets of Prague, unarmed civilians answered Soviet armour with non-violent defiance...",
             "exam_link": "Q2 Narrative: Opening military action showing coordinated Warsaw Pact suppression (minus Romania).",
             "question": "How did Warsaw Pact forces seize Czechoslovakia in August 1968?",
-            "prose_hash": "927b89faa2"
+            "prose_hash": "4ee0a0480b"
           },
           {
             "step": 2,
@@ -11658,7 +11658,7 @@ export default {
             "connective": "Outside the Soviet bloc, Washington reacted cautiously while rival Communist parties erupted in protest...",
             "exam_link": "Q1 Consequence: Restored hardline StB censorship and purged reformists from public life until 1989.",
             "question": "What changes did Gustáv Husák enforce across Czechoslovakia from 1969?",
-            "prose_hash": "8daa4b814c",
+            "prose_hash": "02ca3ace03",
             "dates": "1968–1970"
           },
           {
@@ -12673,7 +12673,7 @@ export default {
             "img": "/images/gcse_cold_war/alexander_dubcek_portrait.png",
             "mode": "caviglioli_svg",
             "stat": "Jan Palach (1969) • ~500,000 Purged",
-            "html": "Forced to sign the <strong>Moscow Protocol</strong>, Dubček was replaced in April 1969 by <strong>Gustáv Husák</strong>, whose 20-year <strong>\"normalisation\"</strong> restored strict StB control.",
+            "html": "Forced to sign the <strong>Moscow</strong> Protocol, <strong>Dubček</strong> was replaced in April 1969 by Gustáv Husák, whose 20-year \"normalisation\" restored strict StB control.",
             "spoken": "Forced to sign the Moscow Protocol, Dubček was replaced in April 1969 by hardliner Gustáv Husák, whose twenty-year normalisation purged half a million reformers.",
             "svgConfig": {
               "type": "gauge",
@@ -12750,12 +12750,12 @@ export default {
         "spokenTakeaway": "The August 1968 invasion and Brezhnev Doctrine locked Eastern Europe under one-party rule until 1989: international reaction brought no US military action, yet fractured world communism.",
         "vocab": [
           {
-            "term": "Passive Resistance",
-            "def": "Non-violent Czech street defiance in August 1968 keeping deaths below 100."
+            "term": "Prague Invasion",
+            "def": "August 1968 Warsaw Pact military intervention crushing Czech reforms."
           },
           {
-            "term": "Normalisation",
-            "def": "Gustáv Husák’s post-1969 purges and restoration of hardline StB censorship."
+            "term": "Brezhnev Doctrine (Key Term)",
+            "def": "1968 Soviet policy claiming the right to crush satellite-state threats."
           },
           {
             "term": "Brezhnev Doctrine",
@@ -13039,8 +13039,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Reciprocal summit diplomacy expanded steadily between 1973 and July 1975. Brezhnev visited Washington in **June 1973** to sign pacts on trade, agriculture, and preventing nuclear war. Nixon returned to Moscow in June 1974 shortly before the Watergate scandal forced his resignation and made **Gerald Ford** president. Meanwhile, millions of tonnes of American grain arrived in Soviet ports and eased severe food shortages.",
             "<span class=\"para-ref\">[3.2]</span> Televised warmth peaked in space on 17 July 1975 during the joint **Apollo–Soyuz** mission, as an American Apollo craft docked in orbit with a Soviet Soyuz capsule. US commander **Thomas Stafford** shook hands through the hatch with cosmonaut Alexei Leonov, symbolising partnership even while covert superpower competition persisted across the Middle East."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Reciprocal summit diplomacy expanded steadily between 1973 and July 1975. Brezhnev visited Washington in **June 1973** to sign pacts on trade, agriculture, and preventing nuclear war. Nixon returned to Moscow in June 1974 shortly before the Watergate scandal forced his resignation and made **Gerald Ford** president. Meanwhile, millions of tonnes of American grain arrived in Soviet ports and eased severe food shortages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Televised warmth peaked in space on 17 July 1975 during the joint **Apollo–Soyuz** mission, as an American Apollo craft docked in orbit with a Soviet Soyuz capsule. US commander **Thomas Stafford** shook hands through the hatch with cosmonaut Alexei Leonov, symbolising partnership even while covert superpower competition persisted across the Middle East.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Reciprocal summit diplomacy expanded steadily between 1973 and July 1975. Brezhnev visited Washington in **June 1973** to sign pacts on trade, agriculture, and preventing nuclear war. Nixon returned to Moscow in June 1974 shortly before the Watergate scandal forced his resignation and made **Gerald Ford** president. Meanwhile, millions of tonnes of American grain arrived in Soviet ports and eased severe food shortages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Televised warmth peaked in space on 17 July 1975 during the joint **Apollo–Soyuz** mission, as an American Apollo craft docked in orbit with a Soviet Soyuz capsule. US commander **Thomas Stafford** shook hands through the hatch with cosmonaut Alexei Leonov, symbolising partnership even while covert superpower competition persisted across the Middle East.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Reciprocal summit diplomacy expanded steadily between 1973 and July 1975. Brezhnev visited Washington in **June 1973** to sign pacts on trade, agriculture, and preventing nuclear war. Nixon returned to Moscow in June 1974 shortly before the Watergate scandal forced his resignation and made **Gerald Ford** president. Meanwhile, millions of tonnes of American grain arrived in Soviet ports and eased severe food shortages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Televised warmth peaked in space on 17 July 1975 during the joint **Apollo–Soyuz** mission, as an American Apollo craft docked in orbit with a Soviet Soyuz capsule. US commander Thomas Stafford shook hands through the hatch with cosmonaut Alexei Leonov, symbolising partnership even while covert superpower competition persisted across the Middle East.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Reciprocal summit diplomacy expanded steadily between 1973 and July 1975. Brezhnev visited Washington in **June 1973** to sign pacts on trade, agriculture, and preventing nuclear war. Nixon returned to Moscow in June 1974 shortly before the Watergate scandal forced his resignation and made **Gerald Ford** president. Meanwhile, millions of tonnes of American grain arrived in Soviet ports and eased severe food shortages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Televised warmth peaked in space on 17 July 1975 during the joint **Apollo–Soyuz** mission, as an American Apollo craft docked in orbit with a Soviet Soyuz capsule. US commander Thomas Stafford shook hands through the hatch with cosmonaut Alexei Leonov, symbolising partnership even while covert superpower competition persisted across the Middle East.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l9_b2_apollo_soyuz_docked_1975.jpg",
           "image_alt": "Official 1975 NASA cutaway illustration by Davis Meltzer showing the American Apollo spacecraft docked in Earth orbit with the Soviet Soyuz capsule and astronauts meeting inside the docking module",
           "caption": "Official 1975 NASA cutaway artwork showing the American Apollo and Soviet Soyuz spacecraft docked in Earth orbit during the July 1975 Apollo–Soyuz Test Project."
@@ -13154,7 +13154,7 @@ export default {
             }
           ],
           "model_sentence": "Between 1973 and July 1975, regular summits expanded American grain trade to the USSR and culminated in the televised <strong>Apollo–Soyuz</strong> orbital handshake between <strong>Stafford</strong> and <strong>Leonov</strong>.",
-          "prose_hash": "e04ac2a534"
+          "prose_hash": "0072334c27"
         },
         {
           "step": 4,
@@ -13252,7 +13252,7 @@ export default {
             "connective": "Two weeks after the orbital handshake, 35 leaders gathered in Finland to sign the broadest accord of the decade...",
             "exam_link": "Q2 Narrative: Bridging high-water mark linking SALT 1 to the August 1975 Helsinki summit.",
             "question": "In what ways did superpower cooperation deepen between 1973 and July 1975?",
-            "prose_hash": "e04ac2a534"
+            "prose_hash": "0072334c27"
           },
           {
             "step": 4,
@@ -14248,7 +14248,7 @@ export default {
             "img": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
             "mode": "contain",
             "stat": "2 ABM Sites • 5-Yr ICBM/SLBM Freeze",
-            "html": "In Moscow, Nixon and Brezhnev signed <strong>SALT 1</strong>—capping <strong>ABM shields</strong> and freezing missile launchers, though leaving <strong>MIRVs</strong> uncapped.",
+            "html": "In Moscow, Nixon and Brezhnev signed <strong>SALT 1</strong>—capping ABM shields and freezing missile launchers, though leaving <strong>MIRVs</strong> uncapped.",
             "spoken": "At the Moscow Summit in May 1972, Nixon and Brezhnev signed SALT 1, capping Anti-Ballistic Missile shields and freezing missile launchers, though leaving multi-warhead MIRVs uncapped."
           },
           {
@@ -14453,8 +14453,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> In April 1978, Afghanistan’s pro-Soviet Communist PDPA seized power in Kabul during the **Saur Revolution** under Nur Muhammad Taraki. Radical land and secular reforms quickly provoked armed rebellion from Islamic fighters called the **Mujahideen**. In September 1979, Prime Minister Hafizullah Amin overthrew and murdered Taraki, while Iran’s neighbouring Islamic Revolution alarmed Moscow over its 30 million Central Asian Muslims.",
             "<span class=\"para-ref\">[1.2]</span> Suspecting **Hafizullah Amin** of seeking US links, Leonid Brezhnev invoked the Brezhnev Doctrine to preserve a bordering Communist state. Between 24 and 27 December 1979, the **Soviet invasion of Afghanistan** sent Red Army paratroopers and tanks into Kabul, killing Amin and installing loyalist Babrak Karmal. Instead of a quick victory, Moscow became bogged down in a ten-year war."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In April 1978, Afghanistan’s pro-Soviet Communist PDPA seized power in Kabul during the **Saur Revolution** under Nur Muhammad Taraki. Radical land and secular reforms quickly provoked armed rebellion from Islamic fighters called the **Mujahideen**. In September 1979, Prime Minister Hafizullah Amin overthrew and murdered Taraki, while Iran’s neighbouring Islamic Revolution alarmed Moscow over its 30 million Central Asian Muslims.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Suspecting **Hafizullah Amin** of seeking US links, Leonid Brezhnev invoked the Brezhnev Doctrine to preserve a bordering Communist state. Between 24 and 27 December 1979, the **Soviet invasion of Afghanistan** sent Red Army paratroopers and tanks into Kabul, killing Amin and installing loyalist Babrak Karmal. Instead of a quick victory, Moscow became bogged down in a ten-year war.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In April 1978, Afghanistan’s pro-Soviet Communist PDPA seized power in Kabul during the **Saur Revolution** under Nur Muhammad Taraki. Radical land and secular reforms quickly provoked armed rebellion from Islamic fighters called the **Mujahideen**. In September 1979, Prime Minister Hafizullah Amin overthrew and murdered Taraki, while Iran’s neighbouring Islamic Revolution alarmed Moscow over its 30 million Central Asian Muslims.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Suspecting **Hafizullah Amin** of seeking US links, Leonid Brezhnev invoked the Brezhnev Doctrine to preserve a bordering Communist state. Between 24 and 27 December 1979, the **Soviet invasion of Afghanistan** sent Red Army paratroopers and tanks into Kabul, killing Amin and installing loyalist Babrak Karmal. Instead of a quick victory, Moscow became bogged down in a ten-year war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In April 1978, Afghanistan’s pro-Soviet Communist PDPA seized power in Kabul during the Saur Revolution under Nur Muhammad Taraki. Radical land and secular reforms quickly provoked armed rebellion from Islamic fighters called the **Mujahideen**. In September 1979, Prime Minister Hafizullah Amin overthrew and murdered Taraki, while Iran’s neighbouring Islamic Revolution alarmed Moscow over its 30 million Central Asian Muslims.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Suspecting **Hafizullah Amin** of seeking US links, Leonid Brezhnev invoked the Brezhnev Doctrine to preserve a bordering Communist state. Between 24 and 27 December 1979, the **Soviet invasion of Afghanistan** sent Red Army paratroopers and tanks into Kabul, killing Amin and installing loyalist Babrak Karmal. Instead of a quick victory, Moscow became bogged down in a ten-year war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In April 1978, Afghanistan’s pro-Soviet Communist PDPA seized power in Kabul during the Saur Revolution under Nur Muhammad Taraki. Radical land and secular reforms quickly provoked armed rebellion from Islamic fighters called the **Mujahideen**. In September 1979, Prime Minister Hafizullah Amin overthrew and murdered Taraki, while Iran’s neighbouring Islamic Revolution alarmed Moscow over its 30 million Central Asian Muslims.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Suspecting **Hafizullah Amin** of seeking US links, Leonid Brezhnev invoked the Brezhnev Doctrine to preserve a bordering Communist state. Between 24 and 27 December 1979, the **Soviet invasion of Afghanistan** sent Red Army paratroopers and tanks into Kabul, killing Amin and installing loyalist Babrak Karmal. Instead of a quick victory, Moscow became bogged down in a ten-year war.</p>",
           "stage_hook_map": {
             "id": "cw-l10-afghanistan-1979-map",
             "title": "Soviet Invasion of Afghanistan & The Carter Doctrine",
@@ -14640,8 +14640,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> Calling the Afghan invasion the gravest threat to peace since 1945, President Jimmy Carter ended Détente in January 1980. In his 23 January 1980 address, he proclaimed the **Carter Doctrine**, vowing military force if needed to block Soviet control of the oil-rich **Persian Gulf**. Washington also formed a mobile Rapid Deployment Force and raised defence spending by 5 per cent.",
             "<span class=\"para-ref\">[2.2]</span> Carter simultaneously shelved **SALT 2** in the US Senate and imposed a punishing grain embargo alongside banning computer and oil-drilling technology exports to the USSR. Under CIA **Operation Cyclone**, Washington also launched covert pipelines through Pakistan to funnel cash and weapons to arm the Afghan Mujahideen. Every diplomatic bridge built during the 1970s froze almost overnight."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Calling the Afghan invasion the gravest threat to peace since 1945, President Jimmy Carter ended Détente in January 1980. In his 23 January 1980 address, he proclaimed the **Carter Doctrine**, vowing military force if needed to block Soviet control of the oil-rich **Persian Gulf**. Washington also formed a mobile Rapid Deployment Force and raised defence spending by 5 per cent.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Carter simultaneously shelved **SALT 2** in the US Senate and imposed a punishing grain embargo alongside banning computer and oil-drilling technology exports to the USSR. Under CIA **Operation Cyclone**, Washington also launched covert pipelines through Pakistan to funnel cash and weapons to arm the Afghan Mujahideen. Every diplomatic bridge built during the 1970s froze almost overnight.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Calling the Afghan invasion the gravest threat to peace since 1945, President Jimmy Carter ended Détente in January 1980. In his 23 January 1980 address, he proclaimed the **Carter Doctrine**, vowing military force if needed to block Soviet control of the oil-rich **Persian Gulf**. Washington also formed a mobile Rapid Deployment Force and raised defence spending by 5 per cent.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Carter simultaneously shelved **SALT 2** in the US Senate and imposed a punishing grain embargo alongside banning computer and oil-drilling technology exports to the USSR. Under CIA **Operation Cyclone**, Washington also launched covert pipelines through Pakistan to funnel cash and weapons to arm the Afghan Mujahideen. Every diplomatic bridge built during the 1970s froze almost overnight.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Calling the Afghan invasion the gravest threat to peace since 1945, President Jimmy Carter ended Détente in January 1980. In his 23 January 1980 address, he proclaimed the **Carter Doctrine**, vowing military force if needed to block Soviet control of the oil-rich **Persian Gulf**. Washington also formed a mobile Rapid Deployment Force and raised defence spending by 5 per cent.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Carter simultaneously shelved **SALT 2** in the US Senate and imposed a punishing grain embargo alongside banning computer and oil-drilling technology exports to the USSR. Under CIA Operation Cyclone, Washington also launched covert pipelines through Pakistan to funnel cash and weapons to arm the Afghan Mujahideen. Every diplomatic bridge built during the 1970s froze almost overnight.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Calling the Afghan invasion the gravest threat to peace since 1945, President Jimmy Carter ended Détente in January 1980. In his 23 January 1980 address, he proclaimed the **Carter Doctrine**, vowing military force if needed to block Soviet control of the oil-rich **Persian Gulf**. Washington also formed a mobile Rapid Deployment Force and raised defence spending by 5 per cent.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Carter simultaneously shelved **SALT 2** in the US Senate and imposed a punishing grain embargo alongside banning computer and oil-drilling technology exports to the USSR. Under CIA Operation Cyclone, Washington also launched covert pipelines through Pakistan to funnel cash and weapons to arm the Afghan Mujahideen. Every diplomatic bridge built during the 1970s froze almost overnight.</p>"
         },
         {
           "act": 3,
@@ -14715,7 +14715,7 @@ export default {
             }
           ],
           "model_sentence": "<strong>Brezhnev</strong> invaded <strong>Afghanistan</strong> in <strong>December 1979</strong> to replace unstable leader <strong>Hafizullah Amin</strong> with <strong>Babrak Karmal</strong> and stop <strong>Mujahideen</strong> Islamism spreading into Soviet Central Asia.",
-          "prose_hash": "3af472061a"
+          "prose_hash": "25a9fe43db"
         },
         {
           "step": 2,
@@ -14741,7 +14741,7 @@ export default {
             }
           ],
           "model_sentence": "In <strong>January 1980</strong>, <strong>Jimmy Carter</strong> issued the <strong>Carter Doctrine</strong> over the Persian Gulf, withdrew <strong>SALT 2</strong>, imposed grain and technology embargoes, and armed the <strong>Mujahideen</strong>.",
-          "prose_hash": "eecc8b2b67"
+          "prose_hash": "7c56c336b4"
         },
         {
           "step": 3,
@@ -14837,7 +14837,7 @@ export default {
             "connective": "Outraged by Moscow’s first military invasion outside the Warsaw Pact since WWII, President Carter retaliated immediately...",
             "exam_link": "Q3 Importance: Destroyed Détente overnight and trapped the USSR in a draining decade-long war.",
             "question": "Why did Brezhnev order the Soviet invasion of Afghanistan in December 1979?",
-            "prose_hash": "3af472061a"
+            "prose_hash": "25a9fe43db"
           },
           {
             "step": 2,
@@ -14851,7 +14851,7 @@ export default {
             "connective": "To punish Moscow visibly on the world stage, Carter next targeted the Kremlin’s proudest summer spectacle...",
             "exam_link": "Q1 Consequence: Ended SALT 2 ratification, choked Soviet grain/tech imports, and militarised Gulf containment.",
             "question": "How did Jimmy Carter retaliate against the USSR in January 1980?",
-            "prose_hash": "eecc8b2b67"
+            "prose_hash": "7c56c336b4"
           },
           {
             "step": 3,
@@ -15838,7 +15838,7 @@ export default {
             "img": "/images/gcse_cold_war/soviet_troops_helicopter_afghanistan.jpg",
             "mode": "contain",
             "stat": "Amin Killed • Babrak Karmal Installed",
-            "html": "Fearing <strong>Mujahideen</strong> Islamism spreading north, <strong>Brezhnev</strong> invaded <strong>Afghanistan</strong>, killing Hafizullah Amin and installing <strong>Babrak Karmal</strong>.",
+            "html": "Fearing <strong>Mujahideen</strong> Islamism spreading north, <strong>Brezhnev</strong> invaded <strong>Afghanistan</strong>, killing Hafizullah Amin and installing <strong>Babrak</strong> Karmal.",
             "spoken": "Why did Détente collapse into a dangerous Second Cold War between 1979 and 1985? Fearing Mujahideen Islamism spreading north, Brezhnev invaded Afghanistan in December 1979, killing Hafizullah Amin and installing Babrak Karmal."
           },
           {
@@ -16179,8 +16179,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> Crucially, Gorbachev was a committed Marxist whose \"**New Thinking**\" aimed to modernise and save communism, not abolish it. Under **Perestroika** (<em>economic restructuring</em>), Moscow relaxed rigid state quotas, legalised small private and cooperative businesses in 1987–88, and welcomed foreign joint ventures. Cutting nuclear arms budgets was essential so funds could rebuild civilian industry.",
             "<span class=\"para-ref\">[2.2]</span> Alongside economic reform, **Glasnost** (<em>political openness</em>) tackled party corruption and loosened censorship. That need grew urgent after the April 1986 **Chernobyl** nuclear explosion in Ukraine exposed technological decay and state cover-ups. Newspapers soon investigated Stalinist crimes and economic waste, while exiled dissident Andrei Sakharov walked free in December 1986. By 1989, voters contested multi-candidate elections to a new Congress of People’s Deputies."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crucially, Gorbachev was a committed Marxist whose \"**New Thinking**\" aimed to modernise and save communism, not abolish it. Under **Perestroika** (<em>economic restructuring</em>), Moscow relaxed rigid state quotas, legalised small private and cooperative businesses in 1987–88, and welcomed foreign joint ventures. Cutting nuclear arms budgets was essential so funds could rebuild civilian industry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside economic reform, **Glasnost** (<em>political openness</em>) tackled party corruption and loosened censorship. That need grew urgent after the April 1986 **Chernobyl** nuclear explosion in Ukraine exposed technological decay and state cover-ups. Newspapers soon investigated Stalinist crimes and economic waste, while exiled dissident Andrei Sakharov walked free in December 1986. By 1989, voters contested multi-candidate elections to a new Congress of People’s Deputies.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crucially, Gorbachev was a committed Marxist whose \"**New Thinking**\" aimed to modernise and save communism, not abolish it. Under **Perestroika** (<em>economic restructuring</em>), Moscow relaxed rigid state quotas, legalised small private and cooperative businesses in 1987–88, and welcomed foreign joint ventures. Cutting nuclear arms budgets was essential so funds could rebuild civilian industry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside economic reform, **Glasnost** (<em>political openness</em>) tackled party corruption and loosened censorship. That need grew urgent after the April 1986 **Chernobyl** nuclear explosion in Ukraine exposed technological decay and state cover-ups. Newspapers soon investigated Stalinist crimes and economic waste, while exiled dissident Andrei Sakharov walked free in December 1986. By 1989, voters contested multi-candidate elections to a new Congress of People’s Deputies.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crucially, Gorbachev was a committed Marxist whose \"**New Thinking**\" aimed to modernise and save communism, not abolish it. Under **Perestroika** (<em>economic restructuring</em>), Moscow relaxed rigid state quotas, legalised small private and cooperative businesses in 1987–88, and welcomed foreign joint ventures. Cutting nuclear arms budgets was essential so funds could rebuild civilian industry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside economic reform, **Glasnost** (<em>political openness</em>) tackled party corruption and loosened censorship. That need grew urgent after the April 1986 Chernobyl nuclear explosion in Ukraine exposed technological decay and state cover-ups. Newspapers soon investigated Stalinist crimes and economic waste, while exiled dissident Andrei Sakharov walked free in December 1986. By 1989, voters contested multi-candidate elections to a new Congress of People’s Deputies.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crucially, Gorbachev was a committed Marxist whose \"**New Thinking**\" aimed to modernise and save communism, not abolish it. Under **Perestroika** (<em>economic restructuring</em>), Moscow relaxed rigid state quotas, legalised small private and cooperative businesses in 1987–88, and welcomed foreign joint ventures. Cutting nuclear arms budgets was essential so funds could rebuild civilian industry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Alongside economic reform, **Glasnost** (<em>political openness</em>) tackled party corruption and loosened censorship. That need grew urgent after the April 1986 Chernobyl nuclear explosion in Ukraine exposed technological decay and state cover-ups. Newspapers soon investigated Stalinist crimes and economic waste, while exiled dissident Andrei Sakharov walked free in December 1986. By 1989, voters contested multi-candidate elections to a new Congress of People’s Deputies.</p>"
         },
         {
           "act": 3,
@@ -16210,8 +16210,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> In February 1987, Soviet scientists judged **SDI** unproven and counterable at fractionally lower cost, persuading Gorbachev to uncouple missile treaties from Star Wars. Four months later, in June 1987, Reagan spoke before West Berlin’s **Brandenburg Gate** and urged: \"<em>Mr. Gorbachev, tear down this wall!</em>\" Both capitals now moved rapidly toward a landmark nuclear disarmament agreement.",
             "<span class=\"para-ref\">[4.2]</span> At the Washington Summit on 8 December 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces (**INF Treaty**). Unlike SALT 1, which only capped launchers, the INF Treaty eliminated all land-based nuclear and conventional missiles with ranges of **500 to 5,500 km**. Over 2,600 Soviet SS-20 and US Pershing II and Cruise missiles were destroyed under strict on-site inspections."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In February 1987, Soviet scientists judged **SDI** unproven and counterable at fractionally lower cost, persuading Gorbachev to uncouple missile treaties from Star Wars. Four months later, in June 1987, Reagan spoke before West Berlin’s **Brandenburg Gate** and urged: \"<em>Mr. Gorbachev, tear down this wall!</em>\" Both capitals now moved rapidly toward a landmark nuclear disarmament agreement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At the Washington Summit on 8 December 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces (**INF Treaty**). Unlike SALT 1, which only capped launchers, the INF Treaty eliminated all land-based nuclear and conventional missiles with ranges of **500 to 5,500 km**. Over 2,600 Soviet SS-20 and US Pershing II and Cruise missiles were destroyed under strict on-site inspections.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In February 1987, Soviet scientists judged **SDI** unproven and counterable at fractionally lower cost, persuading Gorbachev to uncouple missile treaties from Star Wars. Four months later, in June 1987, Reagan spoke before West Berlin’s **Brandenburg Gate** and urged: \"<em>Mr. Gorbachev, tear down this wall!</em>\" Both capitals now moved rapidly toward a landmark nuclear disarmament agreement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At the Washington Summit on 8 December 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces (**INF Treaty**). Unlike SALT 1, which only capped launchers, the INF Treaty eliminated all land-based nuclear and conventional missiles with ranges of **500 to 5,500 km**. Over 2,600 Soviet SS-20 and US Pershing II and Cruise missiles were destroyed under strict on-site inspections.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In February 1987, Soviet scientists judged **SDI** unproven and counterable at fractionally lower cost, persuading Gorbachev to uncouple missile treaties from Star Wars. Four months later, in June 1987, Reagan spoke before West Berlin’s Brandenburg Gate and urged: \"<em>Mr. Gorbachev, tear down this wall!</em>\" Both capitals now moved rapidly toward a landmark nuclear disarmament agreement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At the Washington Summit on 8 December 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces (**INF Treaty**). Unlike SALT 1, which only capped launchers, the INF Treaty eliminated all land-based nuclear and conventional missiles with ranges of **500 to 5,500 km**. Over 2,600 Soviet SS-20 and US Pershing II and Cruise missiles were destroyed under strict on-site inspections.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In February 1987, Soviet scientists judged **SDI** unproven and counterable at fractionally lower cost, persuading Gorbachev to uncouple missile treaties from Star Wars. Four months later, in June 1987, Reagan spoke before West Berlin’s Brandenburg Gate and urged: \"<em>Mr. Gorbachev, tear down this wall!</em>\" Both capitals now moved rapidly toward a landmark nuclear disarmament agreement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At the Washington Summit on 8 December 1987, Reagan and Gorbachev signed the Intermediate-Range Nuclear Forces (**INF Treaty**). Unlike SALT 1, which only capped launchers, the INF Treaty eliminated all land-based nuclear and conventional missiles with ranges of **500 to 5,500 km**. Over 2,600 Soviet SS-20 and US Pershing II and Cruise missiles were destroyed under strict on-site inspections.</p>"
         },
         {
           "act": 5,
@@ -16280,7 +16280,7 @@ export default {
             }
           ],
           "model_sentence": "Intended to save Soviet socialism, <strong>Perestroika</strong> introduced limited cooperatives while <strong>Glasnost</strong>—accelerated by the April 1986 <strong>Chernobyl</strong> disaster—loosened censorship, freed <strong>Andrei Sakharov</strong>, and brought contested elections.",
-          "prose_hash": "1978133d53"
+          "prose_hash": "4e15de9660"
         },
         {
           "step": 3,
@@ -16332,7 +16332,7 @@ export default {
             }
           ],
           "model_sentence": "After Gorbachev uncoupled talks from <strong>SDI</strong>, the December 1987 <strong>INF Treaty</strong> became the first agreement to eliminate an entire class of nuclear missiles (<strong>500–5,500 km</strong>) backed by intrusive <strong>on-site inspections</strong>.",
-          "prose_hash": "9be54fc6d9"
+          "prose_hash": "ac095942a9"
         },
         {
           "step": 5,
@@ -16391,7 +16391,7 @@ export default {
             "connective": "Seeking breathing space to pay for Perestroika, Gorbachev sat down directly with Ronald Reagan...",
             "exam_link": "Q1 Consequence: Opened public criticism inside the USSR and drove Gorbachev to seek arms cuts.",
             "question": "How did Gorbachev try to reform communism through Perestroika and Glasnost?",
-            "prose_hash": "1978133d53"
+            "prose_hash": "4e15de9660"
           },
           {
             "step": 3,
@@ -16419,7 +16419,7 @@ export default {
             "connective": "Armed with genuine nuclear verification, Gorbachev dismantled the remaining pillars of Soviet confrontation...",
             "exam_link": "Q3 Importance: Eliminated over 2,600 SS-20, Pershing II, and Cruise missiles and proved mutual verification worked.",
             "question": "What caused the December 1987 INF Treaty to mark a historic breakthrough?",
-            "prose_hash": "9be54fc6d9"
+            "prose_hash": "ac095942a9"
           },
           {
             "step": 5,
@@ -17401,7 +17401,7 @@ export default {
             "img": "/images/cold_war/mikhail_gorbachev_kremlin_1991.jpg",
             "mode": "caviglioli_svg",
             "stat": "Chernobyl (Apr 1986) Spurred Openness",
-            "html": "To modernise communism, <strong>Perestroika</strong> allowed small cooperatives while the <strong>April 1986 Chernobyl</strong> disaster spurred <strong>Glasnost</strong>, loosening censorship and freeing <strong>Andrei Sakharov</strong>.",
+            "html": "To modernise communism, <strong>Perestroika</strong> allowed small cooperatives while the <strong>April 1986</strong> Chernobyl disaster spurred <strong>Glasnost</strong>, loosening censorship and freeing <strong>Andrei Sakharov</strong>.",
             "spoken": "To modernise communism rather than destroy it, Perestroika allowed small cooperatives while the April 1986 Chernobyl nuclear disaster spurred Glasnost, loosening censorship and freeing dissident Andrei Sakharov.",
             "svgConfig": {
               "type": "balance",
@@ -17446,7 +17446,7 @@ export default {
             "img": "/images/gcse_cold_war/reagan_gorbachev_inf_treaty_1987.jpg",
             "mode": "contain",
             "stat": "\"Tear Down This Wall!\" • 2,600+ Missiles Cut",
-            "html": "After Reagan urged Gorbachev at the <strong>Brandenburg Gate (June 1987)</strong> to tear down the wall, both signed the December 1987 <strong>INF Treaty</strong> destroying over <strong>2,600 missiles</strong>.",
+            "html": "After Reagan urged Gorbachev at the Brandenburg Gate (<strong>June 1987</strong>) to tear down the wall, both signed the December 1987 <strong>INF Treaty</strong> destroying over <strong>2,600 missiles</strong>.",
             "spoken": "After Ronald Reagan challenged Gorbachev at the Brandenburg Gate in June 1987, both leaders signed the December 1987 INF Treaty destroying over 2,600 intermediate-range missiles."
           },
           {
@@ -17456,7 +17456,7 @@ export default {
             "img": "/images/gcse_cold_war/soviet_withdrawal_afghanistan_1989.jpg",
             "mode": "caviglioli_svg",
             "stat": "$8bn/yr & 15,000 Soviet Dead Ended",
-            "html": "Calling Afghanistan a <strong>\"bleeding wound\"</strong>, Gorbachev withdrew all Soviet troops by <strong>February 1989</strong> and cut <strong>500,000 Red Army</strong> soldiers at the UN.",
+            "html": "Calling Afghanistan a \"bleeding <strong>wound</strong>\", Gorbachev withdrew all Soviet troops by <strong>February 1989</strong> and cut <strong>500,000 Red Army</strong> soldiers at the UN.",
             "spoken": "Calling Afghanistan a bleeding wound, Gorbachev withdrew all Soviet troops by February 1989 and announced cuts of 500,000 Red Army soldiers at the United Nations.",
             "svgConfig": {
               "type": "flow",
@@ -17493,7 +17493,7 @@ export default {
             "img": "/images/cold_war/reagan_gorbachev_geneva_summit_1985.jpg",
             "mode": "caviglioli_svg",
             "stat": "Dec 1989 Malta Summit • Rivalry Over",
-            "html": "Having exited Afghanistan and renounced force at the UN, <strong>Gorbachev</strong> and US President <strong>George H. W. Bush</strong> met at the <strong>Malta Summit (Dec 1989)</strong> to declare the Cold War over.",
+            "html": "Having exited Afghanistan and renounced force at the UN, <strong>Gorbachev</strong> and US President <strong>George H. W. Bush</strong> met at the Malta Summit (Dec <strong>1989</strong>) to declare the Cold War over.",
             "spoken": "Having exited Afghanistan and renounced force at the United Nations, Mikhail Gorbachev and President George Bush met at the Malta Summit in December 1989 to declare the Cold War over.",
             "svgConfig": {
               "type": "pact",
@@ -17526,8 +17526,8 @@ export default {
             "def": "Dec 1987 US–Soviet pact destroying all land missiles of 500–5,500 km range."
           },
           {
-            "term": "Malta Summit",
-            "def": "Dec 1989 summit where Bush and Gorbachev declared the Cold War over."
+            "term": "INF Treaty (1987)",
+            "def": "Reagan–Gorbachev agreement eliminating intermediate-range nuclear missiles."
           }
         ]
       },
@@ -17610,8 +17610,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Gorbachev’s \"**New Thinking**\" transformed the bloc once Moscow abandoned the 1968 Brezhnev Doctrine. In October 1989, Soviet spokesman Gennady Gerasimov jokingly called this policy the \"**Sinatra Doctrine**\", because Warsaw Pact states were free to \"<em>do it their way</em>\". Without Red Army tanks to rescue unpopular rulers, this loosening Soviet grip on Eastern Europe let Communist regimes crumble rapidly.",
             "<span class=\"para-ref\">[1.2]</span> In Poland, mass strikes forced General Wojciech Jaruzelski to re-legalise Lech Wałęsa’s independent trade union **Solidarity** and hold semi-free elections in June 1989. Solidarity won 99 of 100 Senate seats, making **Tadeusz Mazowiecki** the bloc’s first non-communist Prime Minister since 1948. True to Gorbachev’s promise, Moscow stayed silent while Hungary dismantled its barbed-wire border fence with neutral Austria between May and September 1989."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Gorbachev’s \"**New Thinking**\" transformed the bloc once Moscow abandoned the 1968 Brezhnev Doctrine. In October 1989, Soviet spokesman Gennady Gerasimov jokingly called this policy the \"**Sinatra Doctrine**\", because Warsaw Pact states were free to \"<em>do it their way</em>\". Without Red Army tanks to rescue unpopular rulers, this loosening Soviet grip on Eastern Europe let Communist regimes crumble rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In Poland, mass strikes forced General Wojciech Jaruzelski to re-legalise Lech Wałęsa’s independent trade union **Solidarity** and hold semi-free elections in June 1989. Solidarity won 99 of 100 Senate seats, making **Tadeusz Mazowiecki** the bloc’s first non-communist Prime Minister since 1948. True to Gorbachev’s promise, Moscow stayed silent while Hungary dismantled its barbed-wire border fence with neutral Austria between May and September 1989.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Gorbachev’s \"**New Thinking**\" transformed the bloc once Moscow abandoned the 1968 Brezhnev Doctrine. In October 1989, Soviet spokesman Gennady Gerasimov jokingly called this policy the \"**Sinatra Doctrine**\", because Warsaw Pact states were free to \"<em>do it their way</em>\". Without Red Army tanks to rescue unpopular rulers, this loosening Soviet grip on Eastern Europe let Communist regimes crumble rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In Poland, mass strikes forced General Wojciech Jaruzelski to re-legalise Lech Wałęsa’s independent trade union **Solidarity** and hold semi-free elections in June 1989. Solidarity won 99 of 100 Senate seats, making **Tadeusz Mazowiecki** the bloc’s first non-communist Prime Minister since 1948. True to Gorbachev’s promise, Moscow stayed silent while Hungary dismantled its barbed-wire border fence with neutral Austria between May and September 1989.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Gorbachev’s \"**New Thinking**\" transformed the bloc once Moscow abandoned the 1968 Brezhnev Doctrine. In October 1989, Soviet spokesman Gennady Gerasimov jokingly called this policy the \"**Sinatra Doctrine**\", because Warsaw Pact states were free to \"<em>do it their way</em>\". Without Red Army tanks to rescue unpopular rulers, this loosening Soviet grip on Eastern Europe let Communist regimes crumble rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In Poland, mass strikes forced General Wojciech Jaruzelski to re-legalise Lech Wałęsa’s independent trade union Solidarity and hold semi-free elections in June 1989. Solidarity won 99 of 100 Senate seats, making Tadeusz Mazowiecki the bloc’s first non-communist Prime Minister since 1948. True to Gorbachev’s promise, Moscow stayed silent while Hungary dismantled its barbed-wire border fence with neutral Austria between May and September 1989.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Gorbachev’s \"**New Thinking**\" transformed the bloc once Moscow abandoned the 1968 Brezhnev Doctrine. In October 1989, Soviet spokesman Gennady Gerasimov jokingly called this policy the \"**Sinatra Doctrine**\", because Warsaw Pact states were free to \"<em>do it their way</em>\". Without Red Army tanks to rescue unpopular rulers, this loosening Soviet grip on Eastern Europe let Communist regimes crumble rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In Poland, mass strikes forced General Wojciech Jaruzelski to re-legalise Lech Wałęsa’s independent trade union Solidarity and hold semi-free elections in June 1989. Solidarity won 99 of 100 Senate seats, making Tadeusz Mazowiecki the bloc’s first non-communist Prime Minister since 1948. True to Gorbachev’s promise, Moscow stayed silent while Hungary dismantled its barbed-wire border fence with neutral Austria between May and September 1989.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l12_b0_polish_round_table_1989.jpg",
           "image_alt": "Solidarity leaders Tadeusz Mazowiecki and Lech Wałęsa walking side by side past television cameras at the close of the Polish Round Table Talks on 5 April 1989",
           "caption": "Polish Solidarity leaders Tadeusz Mazowiecki (centre-left, in light trench coat) and Lech Wałęsa (centre-right) at the close of the Polish Round Table Talks on 5 April 1989, paving the way for free elections in June 1989."
@@ -17628,8 +17628,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> Tens of thousands of East Germans quickly escaped westward through Hungary’s open border with Austria. Hardline GDR leader Erich Honecker favoured force, but in October 1989 Gorbachev warned that Soviet troops stationed in East Germany would stay in their barracks. Peaceful Monday marches of over 70,000 protesters in **Leipzig** forced the Politburo to replace Honecker with **Egon Krenz**.",
             "<span class=\"para-ref\">[2.2]</span> Hoping orderly exit permits would calm public anger, Krenz’s government drafted new travel rules on 9 November 1989. At an evening press briefing, unprepared spokesman **Günter Schabowski** fumbled his notes and announced that citizens could cross borders \"<em>immediately, without delay</em>\". Crowds flooded the checkpoints, guards opened the gates, and jubilant citizens began the **fall of the Berlin Wall**."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tens of thousands of East Germans quickly escaped westward through Hungary’s open border with Austria. Hardline GDR leader Erich Honecker favoured force, but in October 1989 Gorbachev warned that Soviet troops stationed in East Germany would stay in their barracks. Peaceful Monday marches of over 70,000 protesters in **Leipzig** forced the Politburo to replace Honecker with **Egon Krenz**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping orderly exit permits would calm public anger, Krenz’s government drafted new travel rules on 9 November 1989. At an evening press briefing, unprepared spokesman **Günter Schabowski** fumbled his notes and announced that citizens could cross borders \"<em>immediately, without delay</em>\". Crowds flooded the checkpoints, guards opened the gates, and jubilant citizens began the **fall of the Berlin Wall**.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tens of thousands of East Germans quickly escaped westward through Hungary’s open border with Austria. Hardline GDR leader Erich Honecker favoured force, but in October 1989 Gorbachev warned that Soviet troops stationed in East Germany would stay in their barracks. Peaceful Monday marches of over 70,000 protesters in **Leipzig** forced the Politburo to replace Honecker with **Egon Krenz**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping orderly exit permits would calm public anger, Krenz’s government drafted new travel rules on 9 November 1989. At an evening press briefing, unprepared spokesman **Günter Schabowski** fumbled his notes and announced that citizens could cross borders \"<em>immediately, without delay</em>\". Crowds flooded the checkpoints, guards opened the gates, and jubilant citizens began the **fall of the Berlin Wall**.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tens of thousands of East Germans quickly escaped westward through Hungary’s open border with Austria. Hardline GDR leader Erich Honecker favoured force, but in October 1989 Gorbachev warned that Soviet troops stationed in East Germany would stay in their barracks. Peaceful Monday marches of over 70,000 protesters in Leipzig forced the Politburo to replace Honecker with Egon Krenz.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping orderly exit permits would calm public anger, Krenz’s government drafted new travel rules on 9 November 1989. At an evening press briefing, unprepared spokesman Günter Schabowski fumbled his notes and announced that citizens could cross borders \"<em>immediately, without delay</em>\". Crowds flooded the checkpoints, guards opened the gates, and jubilant citizens began the **fall of the Berlin Wall**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Tens of thousands of East Germans quickly escaped westward through Hungary’s open border with Austria. Hardline GDR leader Erich Honecker favoured force, but in October 1989 Gorbachev warned that Soviet troops stationed in East Germany would stay in their barracks. Peaceful Monday marches of over 70,000 protesters in Leipzig forced the Politburo to replace Honecker with Egon Krenz.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping orderly exit permits would calm public anger, Krenz’s government drafted new travel rules on 9 November 1989. At an evening press briefing, unprepared spokesman Günter Schabowski fumbled his notes and announced that citizens could cross borders \"<em>immediately, without delay</em>\". Crowds flooded the checkpoints, guards opened the gates, and jubilant citizens began the **fall of the Berlin Wall**.</p>"
         },
         {
           "act": 3,
@@ -17640,8 +17640,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> The fall of the Berlin Wall sparked rapid revolutions across Eastern Europe in late 1989. In Czechoslovakia, crowds jingled keys in Prague squares during November’s peaceful **Velvet Revolution**, carrying dissident playwright Václav Havel into the presidency. Bulgaria removed veteran Communist leader Todor Zhivkov, while a violent December uprising in **Romania** overthrew and executed hated dictator Nicolae Ceaușescu.",
             "<span class=\"para-ref\">[3.2]</span> Meanwhile, public pressure to unite democratic West Germany and collapsing East Germany grew unstoppable. West German Chancellor **Helmut Kohl** won Gorbachev’s consent by backing formal **German reunification** with generous Western financial loans for the struggling Soviet economy. On 3 October 1990, Germany reunited peacefully as a single democratic member of NATO. Four decades after 1949, two rival German states became one nation again."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The fall of the Berlin Wall sparked rapid revolutions across Eastern Europe in late 1989. In Czechoslovakia, crowds jingled keys in Prague squares during November’s peaceful **Velvet Revolution**, carrying dissident playwright Václav Havel into the presidency. Bulgaria removed veteran Communist leader Todor Zhivkov, while a violent December uprising in **Romania** overthrew and executed hated dictator Nicolae Ceaușescu.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Meanwhile, public pressure to unite democratic West Germany and collapsing East Germany grew unstoppable. West German Chancellor **Helmut Kohl** won Gorbachev’s consent by backing formal **German reunification** with generous Western financial loans for the struggling Soviet economy. On 3 October 1990, Germany reunited peacefully as a single democratic member of NATO. Four decades after 1949, two rival German states became one nation again.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The fall of the Berlin Wall sparked rapid revolutions across Eastern Europe in late 1989. In Czechoslovakia, crowds jingled keys in Prague squares during November’s peaceful **Velvet Revolution**, carrying dissident playwright Václav Havel into the presidency. Bulgaria removed veteran Communist leader Todor Zhivkov, while a violent December uprising in **Romania** overthrew and executed hated dictator Nicolae Ceaușescu.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Meanwhile, public pressure to unite democratic West Germany and collapsing East Germany grew unstoppable. West German Chancellor **Helmut Kohl** won Gorbachev’s consent by backing formal **German reunification** with generous Western financial loans for the struggling Soviet economy. On 3 October 1990, Germany reunited peacefully as a single democratic member of NATO. Four decades after 1949, two rival German states became one nation again.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The fall of the Berlin Wall sparked rapid revolutions across Eastern Europe in late 1989. In Czechoslovakia, crowds jingled keys in Prague squares during November’s peaceful Velvet Revolution, carrying dissident playwright Václav Havel into the presidency. Bulgaria removed veteran Communist leader Todor Zhivkov, while a violent December uprising in **Romania** overthrew and executed hated dictator Nicolae Ceaușescu.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Meanwhile, public pressure to unite democratic West Germany and collapsing East Germany grew unstoppable. West German Chancellor Helmut Kohl won Gorbachev’s consent by backing formal **German reunification** with generous Western financial loans for the struggling Soviet economy. On 3 October 1990, Germany reunited peacefully as a single democratic member of NATO. Four decades after 1949, two rival German states became one nation again.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The fall of the Berlin Wall sparked rapid revolutions across Eastern Europe in late 1989. In Czechoslovakia, crowds jingled keys in Prague squares during November’s peaceful Velvet Revolution, carrying dissident playwright Václav Havel into the presidency. Bulgaria removed veteran Communist leader Todor Zhivkov, while a violent December uprising in **Romania** overthrew and executed hated dictator Nicolae Ceaușescu.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Meanwhile, public pressure to unite democratic West Germany and collapsing East Germany grew unstoppable. West German Chancellor Helmut Kohl won Gorbachev’s consent by backing formal **German reunification** with generous Western financial loans for the struggling Soviet economy. On 3 October 1990, Germany reunited peacefully as a single democratic member of NATO. Four decades after 1949, two rival German states became one nation again.</p>",
           "stage_hook_map": {
             "id": "cw-l12-collapse-eastern-bloc-ussr-map",
             "title": "Collapse of the Eastern Bloc (1989–90) & Dissolution of the USSR (1991)",
@@ -17836,8 +17836,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Although Gorbachev returned to Moscow, real authority shifted to Boris Yeltsin, who suspended the Communist Party in Russia. Following **Ukraine**’s 90% independence vote on 1 December 1991, the presidents of Russia, Ukraine, and Belarus signed an accord on 8 December 1991. They dissolved the USSR and formed a **Commonwealth of Independent States** (CIS), joined by eight more republics on 21 December.",
             "<span class=\"para-ref\">[5.2]</span> Left as a president without a country, Mikhail Gorbachev resigned on live television on Christmas night, 25 December 1991. Minutes later, the Soviet flag came down over the Kremlin, completing the **collapse of the Soviet Union** into 15 independent states and leaving the USA sole superpower. Forty-six years after Allied leaders divided defeated Berlin into four zones, the **Cold War** ended without a superpower battle in Europe."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although Gorbachev returned to Moscow, real authority shifted to Boris Yeltsin, who suspended the Communist Party in Russia. Following **Ukraine**’s 90% independence vote on 1 December 1991, the presidents of Russia, Ukraine, and Belarus signed an accord on 8 December 1991. They dissolved the USSR and formed a **Commonwealth of Independent States** (CIS), joined by eight more republics on 21 December.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Left as a president without a country, Mikhail Gorbachev resigned on live television on Christmas night, 25 December 1991. Minutes later, the Soviet flag came down over the Kremlin, completing the **collapse of the Soviet Union** into 15 independent states and leaving the USA sole superpower. Forty-six years after Allied leaders divided defeated Berlin into four zones, the **Cold War** ended without a superpower battle in Europe.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although Gorbachev returned to Moscow, real authority shifted to Boris Yeltsin, who suspended the Communist Party in Russia. Following **Ukraine**’s 90% independence vote on 1 December 1991, the presidents of Russia, Ukraine, and Belarus signed an accord on 8 December 1991. They dissolved the USSR and formed a **Commonwealth of Independent States** (CIS), joined by eight more republics on 21 December.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Left as a president without a country, Mikhail Gorbachev resigned on live television on Christmas night, 25 December 1991. Minutes later, the Soviet flag came down over the Kremlin, completing the **collapse of the Soviet Union** into 15 independent states and leaving the USA sole superpower. Forty-six years after Allied leaders divided defeated Berlin into four zones, the **Cold War** ended without a superpower battle in Europe.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although Gorbachev returned to Moscow, real authority shifted to Boris Yeltsin, who suspended the Communist Party in Russia. Following Ukraine’s 90% independence vote on 1 December 1991, the presidents of Russia, Ukraine, and Belarus signed an accord on 8 December 1991. They dissolved the USSR and formed a Commonwealth of Independent States (CIS), joined by eight more republics on 21 December.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Left as a president without a country, Mikhail Gorbachev resigned on live television on Christmas night, 25 December 1991. Minutes later, the Soviet flag came down over the Kremlin, completing the **collapse of the Soviet Union** into 15 independent states and leaving the USA sole superpower. Forty-six years after Allied leaders divided defeated Berlin into four zones, the **Cold War** ended without a superpower battle in Europe.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Although Gorbachev returned to Moscow, real authority shifted to Boris Yeltsin, who suspended the Communist Party in Russia. Following Ukraine’s 90% independence vote on 1 December 1991, the presidents of Russia, Ukraine, and Belarus signed an accord on 8 December 1991. They dissolved the USSR and formed a Commonwealth of Independent States (CIS), joined by eight more republics on 21 December.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Left as a president without a country, Mikhail Gorbachev resigned on live television on Christmas night, 25 December 1991. Minutes later, the Soviet flag came down over the Kremlin, completing the **collapse of the Soviet Union** into 15 independent states and leaving the USA sole superpower. Forty-six years after Allied leaders divided defeated Berlin into four zones, the **Cold War** ended without a superpower battle in Europe.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l12_b4_belavezha_accords_cis_1991.jpg",
           "image_alt": "Ukrainian President Leonid Kravchuk, Belarusian Chairman Stanislav Shushkevich, and Russian President Boris Yeltsin standing together after signing the Belavezha Accords on 8 December 1991",
           "caption": "Ukrainian President Leonid Kravchuk (left), Belarusian leader Stanislav Shushkevich (second left), and Russian President Boris Yeltsin (third left) after signing the Belavezha Accords on 8 December 1991 dissolving the USSR."
@@ -17868,7 +17868,7 @@ export default {
             }
           ],
           "model_sentence": "Protected by Gorbachev’s <strong>Sinatra Doctrine</strong>, <strong>Solidarity</strong> won Poland’s June 1989 elections under <strong>Tadeusz Mazowiecki</strong> while <strong>Hungary</strong> opened its border fence with neutral <strong>Austria</strong>.",
-          "prose_hash": "b73587ac74"
+          "prose_hash": "35ba01d6b2"
         },
         {
           "step": 2,
@@ -17894,7 +17894,7 @@ export default {
             }
           ],
           "model_sentence": "After mass <strong>Leipzig</strong> protests toppled Honecker, <strong>Günter Schabowski</strong>’s bungled televised announcement on <strong>9 November 1989</strong> sent crowds surging to checkpoints where guards opened the <strong>Berlin Wall</strong>.",
-          "prose_hash": "19ddd67fdd"
+          "prose_hash": "99269c4df6"
         },
         {
           "step": 3,
@@ -17920,7 +17920,7 @@ export default {
             }
           ],
           "model_sentence": "Following Czechoslovakia’s <strong>Velvet Revolution</strong> and Romania’s uprising, <strong>Helmut Kohl</strong> and Gorbachev agreed to formal <strong>German reunification</strong> inside NATO on <strong>3 October 1990</strong>.",
-          "prose_hash": "1b393a08a7"
+          "prose_hash": "51b1b9da64"
         },
         {
           "step": 4,
@@ -17972,7 +17972,7 @@ export default {
             }
           ],
           "model_sentence": "After Russia, Ukraine, and Belarus formed the <strong>Commonwealth of Independent States (CIS)</strong>, <strong>Mikhail Gorbachev</strong> resigned on <strong>25 December 1991</strong>, splitting the <strong>USSR</strong> into fifteen republics and ending the <strong>Cold War</strong>.",
-          "prose_hash": "05e29d3d06"
+          "prose_hash": "51d94e0a47"
         }
       ],
       "causal_domino_spine": {
@@ -17990,7 +17990,7 @@ export default {
             "connective": "Tens of thousands of East Germans poured through Hungary’s open border, igniting crisis inside the GDR...",
             "exam_link": "Q2 Narrative: Opening domino showing how ending the Brezhnev Doctrine triggered Poland and Hungary.",
             "question": "Why did Poland and Hungary break from Communist control during 1989?",
-            "prose_hash": "b73587ac74"
+            "prose_hash": "35ba01d6b2"
           },
           {
             "step": 2,
@@ -18004,7 +18004,7 @@ export default {
             "connective": "Watching Berliners dismantle the Wall without a single Soviet shot inspired revolutions across the remaining bloc...",
             "exam_link": "Q3 Importance: Shattered the physical and psychological division of Berlin and accelerated German reunification.",
             "question": "How did protests and Schabowski bring down the Berlin Wall in 1989?",
-            "prose_hash": "19ddd67fdd"
+            "prose_hash": "99269c4df6"
           },
           {
             "step": 3,
@@ -18018,7 +18018,7 @@ export default {
             "connective": "With Eastern Europe free and Soviet garrisons ordered out, the Warsaw Pact collapsed alongside rising nationalism inside the USSR...",
             "exam_link": "Q1 Consequence: Ended Europe’s 45-year military division and left NATO without its rival alliance.",
             "question": "What transformed Eastern Europe and Germany between 1989 and October 1990?",
-            "prose_hash": "1b393a08a7",
+            "prose_hash": "51b1b9da64",
             "dates": "Nov 1989–Oct 1990"
           },
           {
@@ -18047,7 +18047,7 @@ export default {
             "connective": "Forty-six years after Yalta and Potsdam, ideological superpower rivalry had come to an end.",
             "exam_link": "Q3 Importance: Formally ended both the Soviet state established in 1922 and the global Cold War.",
             "question": "In what ways did December 1991 events dissolve the USSR and Cold War?",
-            "prose_hash": "05e29d3d06"
+            "prose_hash": "51d94e0a47"
           }
         ]
       },
@@ -18993,7 +18993,7 @@ export default {
             "img": "/images/cold_war/cold_war_global_alliances_map_1980.svg",
             "mode": "caviglioli_svg",
             "stat": "Solidarity Wins • Hungary Opens Border",
-            "html": "<strong>The loosening Soviet grip on Eastern Europe</strong> under the Sinatra Doctrine saw <strong>Solidarity</strong> win Polish elections (June 1989) and <strong>Hungary</strong> open its Austrian border.",
+            "html": "<strong>The loosening Soviet grip on Eastern Europe</strong> under the Sinatra Doctrine saw Solidarity win Polish elections (June 1989) and <strong>Hungary</strong> open its Austrian border.",
             "spoken": "Why did the Berlin Wall fall and the Soviet Union collapse by 1991? The loosening Soviet grip on Eastern Europe under the Sinatra Doctrine saw Solidarity win Polish elections in June 1989 and Hungary open its border with neutral Austria.",
             "svgConfig": {
               "type": "flow",
@@ -19030,7 +19030,7 @@ export default {
             "img": "/images/cold_war/schabowski_press_conference_1989.jpg",
             "mode": "caviglioli_svg",
             "stat": "\"Immediately, Without Delay\"",
-            "html": "After huge <strong>Leipzig</strong> protests toppled Honecker, GDR spokesman <strong>Günter Schabowski</strong> mistakenly announced on live TV that Berlin travel rules applied immediately.",
+            "html": "After huge Leipzig <strong>protests</strong> toppled Honecker, GDR spokesman Günter Schabowski mistakenly announced on live TV that <strong>Berlin</strong> travel rules applied immediately.",
             "spoken": "After huge Leipzig protests toppled Erich Honecker, East German spokesman Günter Schabowski mistakenly announced on live television on 9 November 1989 that travel rules applied immediately.",
             "svgConfig": {
               "type": "gauge",
@@ -19061,7 +19061,7 @@ export default {
             "img": "/images/gcse_cold_war/reagan_brandenburg_gate_1987.jpg",
             "mode": "caviglioli_svg",
             "stat": "Velvet Revolution • 3 Oct 1990 Unity",
-            "html": "Following Czechoslovakia’s <strong>Velvet Revolution</strong> and Romania’s uprising, Germany reunified peacefully inside NATO on <strong>3 October 1990</strong>.",
+            "html": "Following Czechoslovakia’s Velvet <strong>Revolution</strong> and Romania’s uprising, Germany reunified peacefully inside NATO on <strong>3 October 1990</strong>.",
             "spoken": "Following Czechoslovakia’s Velvet Revolution and Romania’s uprising, Germany reunified peacefully inside NATO on 3 October 1990.",
             "svgConfig": {
               "type": "balance",
@@ -19131,8 +19131,8 @@ export default {
             "def": "1989 Soviet policy letting Warsaw Pact states choose their own path."
           },
           {
-            "term": "Solidarity",
-            "def": "Polish trade union whose June 1989 victory formed a non-communist government."
+            "term": "Sinatra Doctrine (Key Term)",
+            "def": "1989 Soviet policy letting Eastern Bloc nations choose their own path."
           },
           {
             "term": "Gang of Eight",

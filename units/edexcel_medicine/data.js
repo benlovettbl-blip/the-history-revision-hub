@@ -849,8 +849,8 @@ export default {
           "act_title": "Scriptoria & Church Monopoly on Learning — How did church scriptoria prevent new medical ideas from spreading?",
           "theme": "Divine Retribution and Original Sin",
           "title": "Divine Retribution and Original Sin",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, the **Roman Catholic Church** held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to **supernatural** and religious explanations whenever sudden disease struck. Rooted in Christian teachings on **original sin**, sickness was widely accepted as divine punishment for sin sent by God to test faith or purge wickedness.</p><p><span class=\"para-ref\">[1.2]</span> Because bodily suffering was viewed as spiritual judgment, medieval communities turned to religious devotion before earthly medicine. Parish priests taught that enduring illness patiently on earth shortened a soul's painful cleansing in **Purgatory**. Whenever deadly epidemics arrived, townspeople relied on prayer and **repentance**, strict fasting, solemn confessions, and barefoot **penitential street processions** before seeking herbal cures.</p>",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, the **Roman Catholic Church** held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to **supernatural** and religious explanations whenever sudden disease struck. Rooted in Christian teachings on **original sin**, sickness was widely accepted as divine punishment for sin sent by God to test faith or purge wickedness.</p><p><span class=\"para-ref\">[1.2]</span> Because bodily suffering was viewed as spiritual judgment, medieval communities turned to religious devotion before earthly medicine. Parish priests taught that enduring illness patiently on earth shortened a soul's painful cleansing in **Purgatory**. Whenever deadly epidemics arrived, townspeople relied on prayer and **repentance**, strict fasting, solemn confessions, and barefoot **penitential street processions** before seeking herbal cures.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, the **Roman Catholic Church** held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to **supernatural** and religious explanations whenever sudden disease struck. Rooted in Christian teachings on **original sin**, sickness was widely accepted as divine punishment for sin sent by God to test faith or purge wickedness.</p><p><span class=\"para-ref\">[1.2]</span> Because bodily suffering was viewed as spiritual judgment, medieval communities turned to religious devotion before earthly medicine. Parish priests taught that enduring illness patiently on earth shortened a soul's painful cleansing in Purgatory. Whenever deadly epidemics arrived, townspeople relied on prayer and **repentance**, strict fasting, solemn confessions, and barefoot **penitential street processions** before seeking herbal cures.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, the **Roman Catholic Church** held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to **supernatural** and religious explanations whenever sudden disease struck. Rooted in Christian teachings on **original sin**, sickness was widely accepted as divine punishment for sin sent by God to test faith or purge wickedness.</p><p><span class=\"para-ref\">[1.2]</span> Because bodily suffering was viewed as spiritual judgment, medieval communities turned to religious devotion before earthly medicine. Parish priests taught that enduring illness patiently on earth shortened a soul's painful cleansing in Purgatory. Whenever deadly epidemics arrived, townspeople relied on prayer and **repentance**, strict fasting, solemn confessions, and barefoot **penitential street processions** before seeking herbal cures.</p>",
           "image": "/images/medieval_church_interior.jpg",
           "caption": "The Doom Painting at St Thomas's Church, Salisbury (c.1475): Towering directly above the chancel arch, Christ sits in judgement while angels welcome the redeemed into heaven and demons drag unrepentant sinners into hell, visually reinforcing Church teaching that physical pestilence and suffering were divine warnings against sin.",
           "image_alt": "Medieval Doom Painting of the Last Judgement above the chancel arch at St Thomas's Church, Salisbury (c.1475)",
@@ -932,8 +932,8 @@ export default {
           "act_title": "Christian Astrology & Planetary Conjunction — How did the Church reconcile astrology with Christian doctrine?",
           "theme": "Astrological Influences and the Zodiac Man",
           "title": "Astrological Influences and the Zodiac Man",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Alongside God's wrath, medieval healers used **astrology**, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated **Arabic scholarship**, university doctors believed heavenly bodies directly ruled human flesh. Illustrated **Zodiac Man** parchment charts mapped star signs onto specific organs, teaching that astrological timing governed organs, humours, and blood flow.</p><p><span class=\"para-ref\">[3.2]</span> Physicians always checked planetary alignments before ordering risky **bloodletting** or surgery. Cutting an organ under an unfavourable sign, they feared, would kill the patient. When the Black Death struck Europe in 1348, University of Paris scholars blamed a **1345 planetary conjunction**. They claimed an ominous alignment of Mars, Saturn, and Jupiter in **Aquarius** had poisoned the air.</p>",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Alongside God's wrath, medieval healers used **astrology**, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated **Arabic scholarship**, university doctors believed heavenly bodies directly ruled human flesh. Illustrated **Zodiac Man** parchment charts mapped star signs onto specific organs, teaching that astrological timing governed organs, humours, and blood flow.</p><p><span class=\"para-ref\">[3.2]</span> Physicians always checked planetary alignments before ordering risky **bloodletting** or surgery. Cutting an organ under an unfavourable sign, they feared, would kill the patient. When the Black Death struck Europe in 1348, University of Paris scholars blamed a **1345 planetary conjunction**. They claimed an ominous alignment of Mars, Saturn, and Jupiter in **Aquarius** had poisoned the air.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Alongside God's wrath, medieval healers used **astrology**, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated Arabic scholarship, university doctors believed heavenly bodies directly ruled human flesh. Illustrated **Zodiac Man** parchment charts mapped star signs onto specific organs, teaching that astrological timing governed organs, humours, and blood flow.</p><p><span class=\"para-ref\">[3.2]</span> Physicians always checked planetary alignments before ordering risky **bloodletting** or surgery. Cutting an organ under an unfavourable sign, they feared, would kill the patient. When the Black Death struck Europe in 1348, University of Paris scholars blamed a **1345 planetary conjunction**. They claimed an ominous alignment of Mars, Saturn, and Jupiter in **Aquarius** had poisoned the air.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Alongside God's wrath, medieval healers used **astrology**, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated Arabic scholarship, university doctors believed heavenly bodies directly ruled human flesh. Illustrated **Zodiac Man** parchment charts mapped star signs onto specific organs, teaching that astrological timing governed organs, humours, and blood flow.</p><p><span class=\"para-ref\">[3.2]</span> Physicians always checked planetary alignments before ordering risky **bloodletting** or surgery. Cutting an organ under an unfavourable sign, they feared, would kill the patient. When the Black Death struck Europe in 1348, University of Paris scholars blamed a **1345 planetary conjunction**. They claimed an ominous alignment of Mars, Saturn, and Jupiter in **Aquarius** had poisoned the air.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -975,8 +975,8 @@ export default {
           "act_title": "Purgatory, Saints & Holy Relics — Why did sick people turn to pilgrimage shrines rather than doctors?",
           "theme": "Spiritual Intercession, Relics, and Miracle Cures",
           "title": "Spiritual Intercession, Relics, and Miracle Cures",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to **Canterbury** Cathedral to pray at murdered Archbishop **Thomas Becket's tomb**, or journeyed to Walsingham. There, pilgrims sought miracles by kissing or touching **holy relics** of saints, believing saintly bones channelled divine healing grace to desperate sufferers.</p><p><span class=\"para-ref\">[4.2]</span> Wealthy medieval families funded perpetual **chantry masses** and bought papal **indulgences**, paying parish priests to hasten recovery and purge sins. During outbreaks of pestilence, monks carried **jewelled reliquaries**, ornate caskets holding saints' bones, through crowded town streets. Across rich manors and poor cottages alike, healing remained an act of Christian devotion before physical treatment.</p>",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to **Canterbury** Cathedral to pray at murdered Archbishop **Thomas Becket's tomb**, or journeyed to Walsingham. There, pilgrims sought miracles by kissing or touching **holy relics** of saints, believing saintly bones channelled divine healing grace to desperate sufferers.</p><p><span class=\"para-ref\">[4.2]</span> Wealthy medieval families funded perpetual **chantry masses** and bought papal **indulgences**, paying parish priests to hasten recovery and purge sins. During outbreaks of pestilence, monks carried **jewelled reliquaries**, ornate caskets holding saints' bones, through crowded town streets. Across rich manors and poor cottages alike, healing remained an act of Christian devotion before physical treatment.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to Canterbury Cathedral to pray at murdered Archbishop Thomas Becket's tomb, or journeyed to Walsingham. There, pilgrims sought miracles by kissing or touching **holy relics** of saints, believing saintly bones channelled divine healing grace to desperate sufferers.</p><p><span class=\"para-ref\">[4.2]</span> Wealthy medieval families funded perpetual **chantry masses** and bought papal **indulgences**, paying parish priests to hasten recovery and purge sins. During outbreaks of pestilence, monks carried **jewelled reliquaries**, ornate caskets holding saints' bones, through crowded town streets. Across rich manors and poor cottages alike, healing remained an act of Christian devotion before physical treatment.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to Canterbury Cathedral to pray at murdered Archbishop Thomas Becket's tomb, or journeyed to Walsingham. There, pilgrims sought miracles by kissing or touching **holy relics** of saints, believing saintly bones channelled divine healing grace to desperate sufferers.</p><p><span class=\"para-ref\">[4.2]</span> Wealthy medieval families funded perpetual **chantry masses** and bought papal **indulgences**, paying parish priests to hasten recovery and purge sins. During outbreaks of pestilence, monks carried **jewelled reliquaries**, ornate caskets holding saints' bones, through crowded town streets. Across rich manors and poor cottages alike, healing remained an act of Christian devotion before physical treatment.</p>",
           "image": "/images/edexcel_medicine/kt12/med_l1_1_b3_shrine_miracle_curing_1420_wellcome.jpg",
           "caption": "Seeking a Miracle Cure at an English Saint’s Shrine (c.1420 stained-glass panel, York Minster, Wellcome Collection M0005439): Convinced illness stemmed from sin or divine trial, medieval pilgrims travelled to shrines such as St Thomas Becket’s at Canterbury and St William’s at York to pray beside holy relics.",
           "image_alt": "Early fifteenth-century English stained-glass panel (c.1420) depicting a bearded pilgrim kneeling and touching his afflicted face before the pinnacled Gothic stone feretory shrine of St William in York Minster",
@@ -1018,8 +1018,8 @@ export default {
           "act_title": "Censorship & The Ban on Dissection — Why did church enforcement of Galen prevent medical progress?",
           "theme": "Monastic Scriptoria, Galen and Church Censorship",
           "title": "Monastic Scriptoria, Galen and Church Censorship",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Although monks saved ancient medical books by hand-copying Latin manuscripts in **monastic scriptoria**, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the second-century Roman physician **Claudius Galen** because Galen's doctrine promoted a single purposeful creator matching Christian scripture. Questioning Galen's anatomical accuracy was condemned as **heresy**, a grave crime against God's design.</p><p><span class=\"para-ref\">[5.2]</span> Across European universities, Church officials crushed independent testing in favour of repeating ancient Latin books. Around **1277**, Franciscan superiors imprisoned the English friar **Roger Bacon** for urging direct scientific experiment and observation, intimidating scholars into silent conformity. Between parish Doom paintings and locked monastery libraries, questioning how sickness struck meant risking an immortal soul.</p>",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Although monks saved ancient medical books by hand-copying Latin manuscripts in **monastic scriptoria**, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the second-century Roman physician **Claudius Galen** because Galen's doctrine promoted a single purposeful creator matching Christian scripture. Questioning Galen's anatomical accuracy was condemned as **heresy**, a grave crime against God's design.</p><p><span class=\"para-ref\">[5.2]</span> Across European universities, Church officials crushed independent testing in favour of repeating ancient Latin books. Around **1277**, Franciscan superiors imprisoned the English friar **Roger Bacon** for urging direct scientific experiment and observation, intimidating scholars into silent conformity. Between parish Doom paintings and locked monastery libraries, questioning how sickness struck meant risking an immortal soul.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Although monks saved ancient medical books by hand-copying Latin manuscripts in **monastic scriptoria**, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the second-century Roman physician **Claudius Galen** because Galen's doctrine promoted a single purposeful creator matching Christian scripture. Questioning Galen's anatomical accuracy was condemned as **heresy**, a grave crime against God's design.</p><p><span class=\"para-ref\">[5.2]</span> Across European universities, Church officials crushed independent testing in favour of repeating ancient Latin books. Around **1277**, Franciscan superiors imprisoned the English friar Roger Bacon for urging direct scientific experiment and observation, intimidating scholars into silent conformity. Between parish Doom paintings and locked monastery libraries, questioning how sickness struck meant risking an immortal soul.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Although monks saved ancient medical books by hand-copying Latin manuscripts in **monastic scriptoria**, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the second-century Roman physician **Claudius Galen** because Galen's doctrine promoted a single purposeful creator matching Christian scripture. Questioning Galen's anatomical accuracy was condemned as **heresy**, a grave crime against God's design.</p><p><span class=\"para-ref\">[5.2]</span> Across European universities, Church officials crushed independent testing in favour of repeating ancient Latin books. Around **1277**, Franciscan superiors imprisoned the English friar Roger Bacon for urging direct scientific experiment and observation, intimidating scholars into silent conformity. Between parish Doom paintings and locked monastery libraries, questioning how sickness struck meant risking an immortal soul.</p>",
           "image": "/images/monastic_scriptorium.jpg",
           "caption": "A Medieval Scriptorium (Late 15th century, British Library, Royal MS 14 E I, f. 3r): Seated at an angled lectern surrounded by bound volumes, a scribe painstakingly copies a Latin manuscript—illustrating how Church control over book production preserved Hippocrates and Galen while censoring challenges to orthodox medical authority.",
           "image_alt": "Fifteenth-century illuminated manuscript miniature showing scribe Jean Miélot copying Latin texts at a lectern in a monastic scriptorium",
@@ -1389,7 +1389,7 @@ export default {
           "model_sentence": "Rooted in <strong>Original sin & human fallen state</strong>, ordinary people accepted sickness as <strong>Divine punishment for sin</strong>, relying on <strong>Prayer & repentance as primary cure</strong>.",
           "question": "Why did medieval Christians view epidemic disease as punishment from God?",
           "questionHeading": "Why did medieval Christians view epidemic disease as punishment from God?",
-          "prose_hash": "b7aa984e4e",
+          "prose_hash": "726d51cf27",
           "theme": "Divine Punishment"
         },
         {
@@ -1455,7 +1455,7 @@ export default {
           "model_sentence": "Medieval physicians consulted <strong>Zodiac Man parchment wheels</strong>, blaming the fateful <strong>1345 planetary conjunction</strong> and <strong>Mars, Saturn & Jupiter alignment</strong> for corrupting the air.",
           "question": "How did physicians use Zodiac Man charts and the 1345 alignment?",
           "questionHeading": "How did physicians use Zodiac Man charts and the 1345 alignment?",
-          "prose_hash": "4c750ea6fb",
+          "prose_hash": "5e37410d73",
           "theme": "Astrology & Zodiac"
         },
         {
@@ -1488,7 +1488,7 @@ export default {
           "model_sentence": "Seeking miraculous cures, pilgrims undertook the <strong>Arduous pilgrimage to Canterbury</strong>, reverently <strong>Kissing holy relics of saints</strong> and funding <strong>Chantry masses & sale of indulgences</strong>.",
           "question": "Why did sick people turn to pilgrimage shrines rather than doctors?",
           "questionHeading": "Why did sick people turn to pilgrimage shrines rather than doctors?",
-          "prose_hash": "4f116591f1",
+          "prose_hash": "cc2ab1cb03",
           "theme": "Prayers & Pilgrimage"
         },
         {
@@ -1521,7 +1521,7 @@ export default {
           "model_sentence": "Through <strong>Monastic scriptoria Latin copying</strong> and enforcing <strong>Galen purposeful creator dogma</strong>, the Church suppressed empirical science, leaving <strong>Roger Bacon imprisoned for heresy (1277)</strong>.",
           "question": "Why did church enforcement of Galen prevent medical progress?",
           "questionHeading": "Why did church enforcement of Galen prevent medical progress?",
-          "prose_hash": "99549c01cf",
+          "prose_hash": "37f7504d17",
           "theme": "Church Censorship"
         }
       ],
@@ -1540,7 +1540,7 @@ export default {
             "desc": "Rooted in Christian teachings on original sin, the Catholic Church taught that God sent epidemic sickness as divine punishment for sin or to shorten Purgatory.",
             "connective": "Communities relied on prayer, repentance, fasting, and penitential street processions rather than physical science.",
             "question": "Why did medieval Christians view epidemic disease as punishment from God?",
-            "prose_hash": "b7aa984e4e",
+            "prose_hash": "726d51cf27",
             "theme": "Divine Punishment",
             "dates": "Divine Punishment"
           },
@@ -1570,7 +1570,7 @@ export default {
             "desc": "Scholars integrated astrology into Christian theology, viewing the cosmos as God’s grand clockwork mechanism dictating bodily humours.",
             "connective": "Led the University of Paris in 1348 to blame the Black Death on a 1345 planetary alignment of Saturn, Jupiter, and Mars in Aquarius, reinforcing supernatural causation.",
             "question": "How did physicians use Zodiac Man charts and the 1345 alignment?",
-            "prose_hash": "4c750ea6fb",
+            "prose_hash": "5e37410d73",
             "theme": "Astrology & Zodiac",
             "dates": "Astrology & Zodiac"
           },
@@ -1585,7 +1585,7 @@ export default {
             "desc": "Believing illness was punishment for sin or time in Purgatory, sick medieval people undertook long pilgrimages to holy cathedral shrines like Thomas Becket at Canterbury.",
             "connective": "Kissed holy bone relics, lit expensive beeswax candles, and purchased paper indulgences from pardoner priests in desperate hopes of miraculous divine cure.",
             "question": "Why did sick people turn to pilgrimage shrines rather than doctors?",
-            "prose_hash": "4f116591f1",
+            "prose_hash": "cc2ab1cb03",
             "theme": "Prayers & Pilgrimage",
             "dates": "Prayers & Pilgrimage"
           },
@@ -1600,7 +1600,7 @@ export default {
             "desc": "The Church canonised Galen’s teleological treatises because he argued the body was crafted with perfection by a single benevolent Creator, perfectly matching Genesis.",
             "connective": "Outlawed human dissection and imprisoned questioning scholars like Friar Roger Bacon (1277) for fourteen years, freezing anatomical inquiry for two centuries.",
             "question": "Why did church enforcement of Galen prevent medical progress?",
-            "prose_hash": "99549c01cf",
+            "prose_hash": "37f7504d17",
             "theme": "Church Censorship",
             "dates": "Church Censorship"
           }
@@ -2236,7 +2236,7 @@ export default {
             "img": "/images/becket_pilgrim_badge.jpg",
             "mode": "caviglioli_svg",
             "stat": "Shrine of St Thomas Becket at Canterbury",
-            "html": "Sick pilgrims travelled to <strong>Canterbury Cathedral</strong> to touch <strong>holy saint relics</strong> for miracles, while wealthy families paid priests for <strong>special prayers</strong> and masses.",
+            "html": "Sick pilgrims travelled to Canterbury <strong>Cathedral</strong> to touch <strong>holy saint relics</strong> for miracles, while wealthy families paid priests for <strong>special prayers</strong> and masses.",
             "spoken": "Supernatural causes demanded supernatural cures. <short pause> Sick pilgrims travelled to Canterbury Cathedral to touch holy saint relics for miracles, while wealthy families paid priests for special prayers and masses.",
             "paired_prose_hash": "5ac736f696",
             "connective": "Supernatural causes demanded supernatural cures.",
@@ -2261,7 +2261,7 @@ export default {
             "img": "/images/monastic_scriptorium.jpg",
             "mode": "contain-light",
             "stat": "Friar Roger Bacon Imprisoned c1277",
-            "html": "Monks copied ancient medical books by hand inside <strong>Church monasteries</strong> and backed <strong>Galen’s single Creator</strong>. Friar <strong>Roger Bacon</strong> was jailed around 1277 for urging live experiments.",
+            "html": "Monks copied ancient medical books by hand inside <strong>Church monasteries</strong> and backed <strong>Galen</strong>’s single Creator. Friar Roger Bacon was jailed around 1277 for urging live experiments.",
             "spoken": "Control over books let the Church police medical ideas. <short pause> Monks copied ancient medical books by hand inside Church monasteries and backed Galen’s single Creator . Friar Roger Bacon was jailed around 1277 for urging live experiments.",
             "paired_prose_hash": "51538ca1ca",
             "connective": "Control over books let the Church police medical ideas."
@@ -2274,7 +2274,7 @@ export default {
             "img": "/images/med_stage_sacrobosco_spheres.jpg",
             "mode": "caviglioli_svg",
             "stat": "Questioning Galen Treated as Heresy",
-            "html": "Because the Church controlled <strong>universities, libraries, and worship</strong>, questioning Galen risked heresy. Medical science stayed <strong>frozen for centuries</strong> without new cures.",
+            "html": "Because the Church controlled <strong>universities, libraries, and worship</strong>, questioning Galen risked heresy. Medical science stayed frozen <strong>for centuries</strong> without new cures.",
             "spoken": "As a result, new scientific inquiry stalled completely. <short pause> Because the Church controlled universities, libraries, and worship , questioning Galen risked heresy. Medical science stayed frozen for centuries without new cures.",
             "connective": "As a result, new scientific inquiry stalled completely.",
             "svgConfig": {
@@ -3947,7 +3947,7 @@ export default {
             "img": "/images/hippocrates_portrait.jpg",
             "mode": "contain-light",
             "stat": "Hippocratic Oath & Secular Observation",
-            "html": "Medieval English universities revered the inherited texts of <strong>Hippocrates</strong>, which rejected angry gods, championed <strong>bedside observation</strong> of symptoms, and set the ethical <strong>Hippocratic Oath</strong>.",
+            "html": "Medieval English universities revered the inherited texts of <strong>Hippocrates</strong>, which rejected angry gods, championed bedside <strong>observation</strong> of symptoms, and set the ethical <strong>Hippocratic Oath</strong>.",
             "spoken": "How did the Four Humours explain every medieval illness? <short pause> Medieval English universities revered the inherited texts of Hippocrates , which rejected angry gods, championed bedside observation of symptoms, and set the ethical Hippocratic Oath .",
             "paired_prose_hash": "ec860e3bc7",
             "connective": "How did the Four Humours explain every medieval illness?"
@@ -4023,7 +4023,7 @@ export default {
             "img": "/images/medieval_urine_wheel_diagram.jpg",
             "mode": "contain-light",
             "stat": "Smell, Taste & Colour Checked on Charts",
-            "html": "Physicians checked a patient’s <strong>urine in a glass flask</strong> for colour, smell, and taste, matching samples to a <strong>shaded urine chart</strong> and <strong>Zodiac chart</strong> to diagnose humours.",
+            "html": "Physicians checked a patient’s <strong>urine</strong> in a glass flask for colour, smell, and taste, matching samples to a shaded <strong>urine chart</strong> and <strong>Zodiac chart</strong> to diagnose humours.",
             "spoken": "Medieval physicians used these ideas to diagnose without surgery. <short pause> Physicians checked a patient’s urine in a glass flask for colour, smell, and taste, matching samples to a shaded urine chart and Zodiac chart to diagnose humours.",
             "paired_prose_hash": "0098130d37",
             "connective": "Medieval physicians used these ideas to diagnose without surgery."
@@ -4035,7 +4035,7 @@ export default {
             "img": "/images/medieval_court_roll_manuscript.png",
             "mode": "caviglioli_svg",
             "stat": "Town Courts Fined Open Sewage & Offal",
-            "html": "To explain sudden epidemics, doctors blamed <strong>miasma (poisonous bad air)</strong> rising from swamps, corpses, and <strong>cesspool stenches</strong>, prompting towns to fine street dumpers.",
+            "html": "To explain sudden epidemics, doctors blamed <strong>miasma (poisonous bad air)</strong> rising from swamps, corpses, and cesspool <strong>stenches</strong>, prompting towns to fine street dumpers.",
             "spoken": "Bad air explained why whole towns fell sick at once. <short pause> To explain sudden epidemics, doctors blamed miasma (poisonous bad air) rising from swamps, corpses, and cesspool stenches , prompting towns to fine street dumpers.",
             "paired_prose_hash": "056dfc8fbf",
             "connective": "Bad air explained why whole towns fell sick at once.",
@@ -5752,7 +5752,7 @@ export default {
             "img": "/images/med_banner_kt1_3_bloodletting.jpg",
             "mode": "contain-light",
             "stat": "Cutting a Vein, Leeches & Heated Cups",
-            "html": "To drain “excess” blood (<strong>bloodletting</strong>), barber-surgeons <strong>cut into an arm vein</strong>, applied <strong>freshwater leeches</strong>, or placed <strong>heated cups</strong> over cuts—leaving patients weak.",
+            "html": "To drain “excess” blood (<strong>bloodletting</strong>), barber-surgeons <strong>cut into an arm vein</strong>, applied <strong>freshwater leeches</strong>, or placed <strong>heated</strong> cups over cuts—leaving patients weak.",
             "spoken": "Physical cures aimed to drain supposedly corrupt fluids. <short pause> To drain “excess” blood ( bloodletting ), barber-surgeons cut into an arm vein , applied freshwater leeches , or placed heated cups over cuts, leaving patients weak.",
             "paired_prose_hash": "f03ba1e8c1",
             "connective": "Physical cures aimed to drain supposedly corrupt fluids."
@@ -5825,7 +5825,7 @@ export default {
             "img": "/images/traditional_phlebotomy_man.jpg",
             "mode": "caviglioli_svg",
             "stat": "Zero Cure for Deadly Bacterial Infections",
-            "html": "While honey and herbs eased mild aches, aggressive <strong>bleeding and purging</strong> robbed victims of blood and water—<strong>hastening death</strong> during lethal epidemics.",
+            "html": "While honey and herbs eased mild aches, aggressive <strong>bleeding and purging</strong> robbed victims of blood and water—hastening <strong>death</strong> during lethal epidemics.",
             "spoken": "Overall, humoral treatments harmed more than they healed. <short pause> While honey and herbs eased mild aches, aggressive bleeding and purging robbed victims of blood and water, hastening death during lethal epidemics.",
             "connective": "Overall, humoral treatments harmed more than they healed.",
             "svgConfig": {
@@ -6379,8 +6379,8 @@ export default {
           "act_title": "Monastic Hospitals: Care Not Cure — Why did monastic hospitals deliberately avoid medical treatment?",
           "theme": "Monastic Hospitals: The Philosophy of 'Care Not Cure'",
           "title": "Monastic Hospitals: The Philosophy of 'Care Not Cure'",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> By 1500, Catholic monks and nuns ran over 1,100 **monastic charity hospitals** across England, valuing immortal souls above physical cures. Famous London foundations like **St Bartholomew's** and **St Thomas'** admitted weary travellers, elderly pilgrims, and the destitute poor. Contagious leprosy or plague victims were strictly barred so monastic hospitals remained safe refuges rather than clinics.</p><p><span class=\"para-ref\">[4.2]</span> Inside the wards, monks and nuns followed a strict religious ethos of **care not cure**. Nuns washed bed linen, served wholesome warm broth, and kept wards quiet and clean while trusting divine grace to heal. Hospital chapels stood in full view of the beds so patients could observe the **elevation of the Host** and prepare their souls.</p>",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> By 1500, Catholic monks and nuns ran over 1,100 **monastic charity hospitals** across England, valuing immortal souls above physical cures. Famous London foundations like **St Bartholomew's** and **St Thomas'** admitted weary travellers, elderly pilgrims, and the destitute poor. Contagious leprosy or plague victims were strictly barred so monastic hospitals remained safe refuges rather than clinics.</p><p><span class=\"para-ref\">[4.2]</span> Inside the wards, monks and nuns followed a strict religious ethos of **care not cure**. Nuns washed bed linen, served wholesome warm broth, and kept wards quiet and clean while trusting divine grace to heal. Hospital chapels stood in full view of the beds so patients could observe the **elevation of the Host** and prepare their souls.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> By 1500, Catholic monks and nuns ran over 1,100 **monastic charity hospitals** across England, valuing immortal souls above physical cures. Famous London foundations like **St Bartholomew's** and **St Thomas'** admitted weary travellers, elderly pilgrims, and the destitute poor. Contagious leprosy or plague victims were strictly barred so monastic hospitals remained safe refuges rather than clinics.</p><p><span class=\"para-ref\">[4.2]</span> Inside the wards, monks and nuns followed a strict religious ethos of **care not cure**. Nuns washed bed linen, served wholesome warm broth, and kept wards quiet and clean while trusting divine grace to heal. Hospital chapels stood in full view of the beds so patients could observe the elevation of the Host and prepare their souls.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> By 1500, Catholic monks and nuns ran over 1,100 **monastic charity hospitals** across England, valuing immortal souls above physical cures. Famous London foundations like **St Bartholomew's** and **St Thomas'** admitted weary travellers, elderly pilgrims, and the destitute poor. Contagious leprosy or plague victims were strictly barred so monastic hospitals remained safe refuges rather than clinics.</p><p><span class=\"para-ref\">[4.2]</span> Inside the wards, monks and nuns followed a strict religious ethos of **care not cure**. Nuns washed bed linen, served wholesome warm broth, and kept wards quiet and clean while trusting divine grace to heal. Hospital chapels stood in full view of the beds so patients could observe the elevation of the Host and prepare their souls.</p>",
           "image": "/images/upgraded/gcse-med-eee/med_l1_4_hotel_dieu_paris_nuns.jpg",
           "caption": "A Ward of the Hôtel-Dieu, Paris (16th-century woodcut, Wellcome Collection V0014307): Religious sisters nurse patients lying two to a bed beneath an altar crucifix while nuns sew burial shrouds in the foreground—embodying the medieval monastic ethos of spiritual care rather than surgical cure.",
           "image_alt": "Early sixteenth-century woodcut interior of a ward at the Hôtel-Dieu hospital in Paris showing religious sisters tending patients two to a bed beneath a chapel crucifix while nuns sew burial shrouds in the foreground",
@@ -6907,7 +6907,7 @@ export default {
           "dates": "Monastic Hospitals",
           "question": "Why did monastic hospitals deliberately avoid medical treatment?",
           "questionHeading": "Why did monastic hospitals deliberately avoid medical treatment?",
-          "prose_hash": "c257833b12",
+          "prose_hash": "a73c4cda80",
           "theme": "Monastic Hospitals"
         },
         {
@@ -7004,7 +7004,7 @@ export default {
             "desc": "Over 1,200 hospitals were founded in medieval England by religious orders, providing warm beds, clean linens, and daily meals to elderly pilgrims and the destitute.",
             "connective": "Emphasised \"care not cure\": wards faced chapel altars so patients could witness Mass, while infectious victims of leprosy and plague were strictly barred.",
             "question": "Why did monastic hospitals deliberately avoid medical treatment?",
-            "prose_hash": "c257833b12",
+            "prose_hash": "a73c4cda80",
             "theme": "Monastic Hospitals",
             "dates": "Monastic Hospitals"
           },
@@ -7674,7 +7674,7 @@ export default {
             "img": "/images/hotel_dieu_hospital.jpg",
             "mode": "contain",
             "stat": "Over 1,100 Monastic Hospitals Across England",
-            "html": "Monks and nuns ran over <strong>1,100 charity hospitals</strong> like St Bartholomew’s on a <strong>“care not cure”</strong> rule: warm soup, clean sheets, and <strong>chapel prayer</strong>, barring infectious lepers.",
+            "html": "Monks and nuns ran over <strong>1,100 charity hospitals</strong> like St Bartholomew’s on a <strong>“care not cure”</strong> rule: warm soup, clean sheets, and chapel <strong>prayer</strong>, barring infectious lepers.",
             "spoken": "Institutional shelter came almost entirely from the Church. <short pause> Monks and nuns ran over 1,100 charity hospitals like St Bartholomew’s on a “care not cure” rule: warm soup, clean sheets, and chapel prayer , barring infectious lepers.",
             "paired_prose_hash": "63cfda4ebd",
             "connective": "Institutional shelter came almost entirely from the Church."
@@ -8034,7 +8034,7 @@ export default {
           "id": "block_1",
           "decimal": "[1.5.1]",
           "title": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** arrived at **Melcombe Regis** in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates carried black rats and Oriental rat fleas infected with **<em>Yersinia pestis</em>** bacteria. Neither sailors nor dockworkers guessed that tiny flea bites spread lethal disease.</p><p><span class=\"para-ref\">[1.2]</span> As dockers unloaded cargo onto crowded Dorset quaysides, infected rats escaped into timber houses and narrow waterfront alleys. Open rubbish heaps, filthy street drains, and river barges multiplied rodents rapidly along southern trade arteries. Within weeks, the pestilence swept inland through **Bristol** and Gloucester before reaching overcrowded **London** by autumn 1348.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** arrived at Melcombe Regis in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates carried black rats and Oriental rat fleas infected with <em>Yersinia pestis</em> bacteria. Neither sailors nor dockworkers guessed that tiny flea bites spread lethal disease.</p><p><span class=\"para-ref\">[1.2]</span> As dockers unloaded cargo onto crowded Dorset quaysides, infected rats escaped into timber houses and narrow waterfront alleys. Open rubbish heaps, filthy street drains, and river barges multiplied rodents rapidly along southern trade arteries. Within weeks, the pestilence swept inland through Bristol and Gloucester before reaching overcrowded **London** by autumn 1348.</p>",
           "image": "/images/edexcel_medicine/maps/med_map_kt1_black_death_spread_britain_1347_50.svg",
           "image_alt": "Two-panel historical GIS atlas map charting the maritime and overland spread of the Black Death (1347–1350) from Genoese galleys at Messina, Genoa, and Marseille via Bordeaux and Calais to Melcombe Regis in Dorset (June 1348), Bristol, London (East Smithfield mass pits), East Anglia, Wales, unpartitioned Ireland, York, and the Kingdom of Scotland",
           "caption": "Reference Map: Arrival and spread of the Black Death from Mediterranean galley ports (1347) and Gascon trade cogs into Melcombe Regis (June 1348), Bristol, London, unpartitioned Ireland, Wales, York, and Scotland (1348–1350).",
@@ -8070,7 +8070,7 @@ export default {
           ],
           "act": 1,
           "theme": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** arrived at **Melcombe Regis** in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates carried black rats and Oriental rat fleas infected with **<em>Yersinia pestis</em>** bacteria. Neither sailors nor dockworkers guessed that tiny flea bites spread lethal disease.</p><p><span class=\"para-ref\">[1.2]</span> As dockers unloaded cargo onto crowded Dorset quaysides, infected rats escaped into timber houses and narrow waterfront alleys. Open rubbish heaps, filthy street drains, and river barges multiplied rodents rapidly along southern trade arteries. Within weeks, the pestilence swept inland through **Bristol** and Gloucester before reaching overcrowded **London** by autumn 1348.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** arrived at Melcombe Regis in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates carried black rats and Oriental rat fleas infected with <em>Yersinia pestis</em> bacteria. Neither sailors nor dockworkers guessed that tiny flea bites spread lethal disease.</p><p><span class=\"para-ref\">[1.2]</span> As dockers unloaded cargo onto crowded Dorset quaysides, infected rats escaped into timber houses and narrow waterfront alleys. Open rubbish heaps, filthy street drains, and river barges multiplied rodents rapidly along southern trade arteries. Within weeks, the pestilence swept inland through Bristol and Gloucester before reaching overcrowded **London** by autumn 1348.</p>",
           "stage_hook_map": {
             "id": "med-kt1-black-death-spread-1347-50-map",
             "title": "Arrival & Spread of the Black Death: Europe to Medieval Britain (1347–50)",
@@ -8287,7 +8287,7 @@ export default {
           "id": "block_5",
           "decimal": "[1.5.5]",
           "title": "Demographic Collapse: Mass Graves and Feudal Transformation",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at **East Smithfield**, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of England's people—roughly **1.5 to 2 million** people—perished across town and countryside. Hundreds of manors were left desperate for surviving farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute labour shortages enabled surviving peasants to demand higher wages and leave lords' manors for rival estates offering cash pay. Parliament's harsh **1351 Statute of Labourers** tried freezing wages at pre-plague levels, fuelling deep anger before the **1381 Peasants' Revolt**. Medicine had failed against the plague from Gascony, yet the scarcity of survivors reshaped village life forever.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at East Smithfield, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of England's people—roughly **1.5 to 2 million** people—perished across town and countryside. Hundreds of manors were left desperate for surviving farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute labour shortages enabled surviving peasants to demand higher wages and leave lords' manors for rival estates offering cash pay. Parliament's harsh 1351 Statute of Labourers tried freezing wages at pre-plague levels, fuelling deep anger before the 1381 Peasants' Revolt. Medicine had failed against the plague from Gascony, yet the scarcity of survivors reshaped village life forever.</p>",
           "image": "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
           "image_alt": "Fourteenth-century illuminated miniature by Pierart dou Tielt (1349) showing two hooded gravediggers lowering a wooden coffin on carrying poles into an open burial trench beside a shovel and grave slab",
           "caption": "Burying the Black Death Victims of Tournai (Illuminated miniature by Pierart dou Tielt in Gilles Li Muisis’s Chronicles, 1349, Royal Library of Belgium MS 13076–77, f. 24v): Overwhelmed churchyards gave way to mass plague trenches, triggering severe rural labour shortages across England.",
@@ -8323,7 +8323,7 @@ export default {
           ],
           "act": 5,
           "theme": "Demographic Collapse: Mass Graves and Feudal Transformation",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at **East Smithfield**, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of England's people—roughly **1.5 to 2 million** people—perished across town and countryside. Hundreds of manors were left desperate for surviving farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute labour shortages enabled surviving peasants to demand higher wages and leave lords' manors for rival estates offering cash pay. Parliament's harsh **1351 Statute of Labourers** tried freezing wages at pre-plague levels, fuelling deep anger before the **1381 Peasants' Revolt**. Medicine had failed against the plague from Gascony, yet the scarcity of survivors reshaped village life forever.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at East Smithfield, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of England's people—roughly **1.5 to 2 million** people—perished across town and countryside. Hundreds of manors were left desperate for surviving farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute labour shortages enabled surviving peasants to demand higher wages and leave lords' manors for rival estates offering cash pay. Parliament's harsh 1351 Statute of Labourers tried freezing wages at pre-plague levels, fuelling deep anger before the 1381 Peasants' Revolt. Medicine had failed against the plague from Gascony, yet the scarcity of survivors reshaped village life forever.</p>"
         }
       ],
       "sources": [
@@ -8679,7 +8679,7 @@ export default {
           "dates": "June 1348",
           "question": "How did trade routes unwittingly bring the plague to England?",
           "questionHeading": "How did trade routes unwittingly bring the plague to England?",
-          "prose_hash": "321a90e007"
+          "prose_hash": "dc6d213dab"
         },
         {
           "step": 2,
@@ -8807,7 +8807,7 @@ export default {
           "dates": "1349–1350",
           "question": "How did losing a third of England’s people weaken feudal serfdom?",
           "questionHeading": "How did losing a third of England’s people weaken feudal serfdom?",
-          "prose_hash": "b0db7707d9"
+          "prose_hash": "6ed94a174b"
         }
       ],
       "causal_domino_spine": {
@@ -8825,7 +8825,7 @@ export default {
             "desc": "In late June 1348, a merchant cog from Gascony carrying wine casks docked at Melcombe Regis in Dorset, carrying black rats infested with Xenopsylla cheopis fleas.",
             "connective": "Unwittingly introduced Yersinia pestis into southern England, spreading like wildfire along trade roads toward Bristol, Gloucester, and London.",
             "question": "How did trade routes unwittingly bring the plague to England?",
-            "prose_hash": "321a90e007"
+            "prose_hash": "dc6d213dab"
           },
           {
             "step": 2,
@@ -8877,7 +8877,7 @@ export default {
             "desc": "Churchyards overflowed within months, forcing London authorities to open vast emergency mass trenches at East Smithfield to bury thousands of stacked corpses.",
             "connective": "Wiped out 30% to 50% of England’s total population, creating severe agricultural labour shortages and sparking the long-term breakdown of the feudal system.",
             "question": "How did losing a third of England’s people weaken feudal serfdom?",
-            "prose_hash": "b0db7707d9"
+            "prose_hash": "6ed94a174b"
           }
         ]
       },
@@ -9431,7 +9431,7 @@ export default {
             "img": "/images/medieval_trading_cog_ship.jpg",
             "mode": "caviglioli_svg",
             "stat": "1348 Plague Spread by Black Rats & Fleas",
-            "html": "In June 1348, merchant trading ships brought <strong>black rats and fleas</strong> carrying deadly <strong>bubonic plague</strong> into <strong>Melcombe Regis</strong>, Dorset, spreading rapidly along trade routes.",
+            "html": "In June 1348, merchant trading ships brought <strong>black rats and fleas</strong> carrying deadly <strong>bubonic plague</strong> into Melcombe <strong>Regis</strong>, Dorset, spreading rapidly along trade routes.",
             "spoken": "Why was medieval England powerless to stop the Black Death? <short pause> In June 1348, merchant trading ships brought black rats and fleas carrying deadly bubonic plague into Melcombe Regis , Dorset, spreading rapidly along trade routes.",
             "paired_prose_hash": "63c5c01c22",
             "connective": "Why was medieval England powerless to stop the Black Death?",
@@ -9470,7 +9470,7 @@ export default {
             "img": "/images/plague_toggenburg_wide.jpg",
             "mode": "caviglioli_svg",
             "stat": "Pneumonic Victims Died Within 3 Days",
-            "html": "Flea bites raised painful black <strong>groin and armpit buboes</strong>, while airborne <strong>pneumonic plague</strong> attacked the lungs—causing bloody coughing and <strong>death in three days</strong>.",
+            "html": "Flea bites raised painful black <strong>groin and armpit buboes</strong>, while airborne pneumonic <strong>plague</strong> attacked the lungs—causing bloody coughing and <strong>death in three days</strong>.",
             "spoken": "Once ashore, the pestilence struck in two terrifying forms. <short pause> Flea bites raised painful black groin and armpit buboes , while airborne pneumonic plague attacked the lungs, causing bloody coughing and death in three days .",
             "paired_prose_hash": "c64196f879",
             "connective": "Once ashore, the pestilence struck in two terrifying forms.",
@@ -9519,7 +9519,7 @@ export default {
             "img": "/images/med_stage_medieval_sanitation_orders.jpg",
             "mode": "caviglioli_svg",
             "stat": "King Edward III Ordered Street Cleaning",
-            "html": "Towns locked sick households in <strong>quarantine</strong>, burned <strong>sulphur smoke barriers</strong>, and obeyed <strong>Edward III’s orders</strong> to clear butcher offal—yet fleas still thrived.",
+            "html": "Towns locked sick households in <strong>quarantine</strong>, burned sulphur <strong>smoke</strong> barriers, and obeyed <strong>Edward III’s orders</strong> to clear butcher offal—yet fleas still thrived.",
             "spoken": "Royal and town authorities fought bad smells instead of rats. <short pause> Towns locked sick households in quarantine , burned sulphur smoke barriers , and obeyed Edward III’s orders to clear butcher offal, yet fleas still thrived.",
             "paired_prose_hash": "6cfbc40192",
             "connective": "Royal and town authorities fought bad smells instead of rats.",
@@ -9544,7 +9544,7 @@ export default {
             "img": "/images/plague_burial.jpg",
             "mode": "contain",
             "stat": "1/3 to 1/2 of England’s Population Died",
-            "html": "With churchyards full, corpses filled <strong>East Smithfield mass trenches</strong>. Losing <strong>up to half the population</strong> caused a labour shortage that forced <strong>peasant wages</strong> upward.",
+            "html": "With churchyards full, corpses filled East Smithfield <strong>mass trenches</strong>. Losing <strong>up to half the population</strong> caused a labour shortage that forced peasant <strong>wages</strong> upward.",
             "spoken": "By 1350, the death toll reshaped English society. <short pause> With churchyards full, corpses filled East Smithfield mass trenches . Losing up to half the population caused a labour shortage that forced peasant wages upward.",
             "paired_prose_hash": "548abd23d9",
             "connective": "By 1350, the death toll reshaped English society."
@@ -9899,7 +9899,7 @@ export default {
       "narrative_blocks": [
         {
           "theme": "The Printing Press and the Information Revolution (c1440–c1500)",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith **Johannes Gutenberg** invented his movable metal-type **printing press** for rapid book production. Followed by English merchant **William Caxton** opening Westminster's first commercial press in 1476, secular print workshops ended slow hand-copying inside Catholic monastic scriptoria.</p><p><span class=\"para-ref\">[1.2]</span> Mechanical printing soon reshaped how European universities debated **disease** and human illness. Because identical printed editions eliminated copyist transcription errors made by tired monk scribes, accurate **woodcut** anatomy diagrams circulated in thousands of copies across borders. Affordable printed textbooks permanently broke monastery control over which medical ideas could spread across Europe.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith **Johannes Gutenberg** invented his movable metal-type **printing press** for rapid book production. Followed by English merchant William Caxton opening Westminster's first commercial press in 1476, secular print workshops ended slow hand-copying inside Catholic monastic scriptoria.</p><p><span class=\"para-ref\">[1.2]</span> Mechanical printing soon reshaped how European universities debated **disease** and human illness. Because identical printed editions eliminated copyist transcription errors made by tired monk scribes, accurate **woodcut** anatomy diagrams circulated in thousands of copies across borders. Affordable printed textbooks permanently broke monastery control over which medical ideas could spread across Europe.</p>",
           "sources": [
             {
               "id": "med_l6_source_a",
@@ -9925,7 +9925,7 @@ export default {
               "hinge_question": "Why did the rapid dissemination of medical books by printing presses sometimes reinforce old Galenic errors as well as spreading new anatomical ideas?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith **Johannes Gutenberg** invented his movable metal-type **printing press** for rapid book production. Followed by English merchant **William Caxton** opening Westminster's first commercial press in 1476, secular print workshops ended slow hand-copying inside Catholic monastic scriptoria.</p><p><span class=\"para-ref\">[1.2]</span> Mechanical printing soon reshaped how European universities debated **disease** and human illness. Because identical printed editions eliminated copyist transcription errors made by tired monk scribes, accurate **woodcut** anatomy diagrams circulated in thousands of copies across borders. Affordable printed textbooks permanently broke monastery control over which medical ideas could spread across Europe.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith **Johannes Gutenberg** invented his movable metal-type **printing press** for rapid book production. Followed by English merchant William Caxton opening Westminster's first commercial press in 1476, secular print workshops ended slow hand-copying inside Catholic monastic scriptoria.</p><p><span class=\"para-ref\">[1.2]</span> Mechanical printing soon reshaped how European universities debated **disease** and human illness. Because identical printed editions eliminated copyist transcription errors made by tired monk scribes, accurate **woodcut** anatomy diagrams circulated in thousands of copies across borders. Affordable printed textbooks permanently broke monastery control over which medical ideas could spread across Europe.</p>",
           "theme_heading": "The Printing Press and the Information Revolution (c1440–c1500)",
           "title": "The Printing Press and the Information Revolution (c1440–c1500)",
           "act": 1,
@@ -9939,7 +9939,7 @@ export default {
         },
         {
           "theme": "Renaissance Humanism: Questioning Ancient Authority",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Alongside printing, **Renaissance Humanism** prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the **fall of Constantinople** in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p><p><span class=\"para-ref\">[2.2]</span> Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through **direct human dissection** rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a **scientific approach** to medicine.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Alongside printing, **Renaissance Humanism** prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the fall of Constantinople in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p><p><span class=\"para-ref\">[2.2]</span> Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through **direct human dissection** rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a **scientific approach** to medicine.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -9966,7 +9966,7 @@ export default {
               "hinge_question": "Why did university medical faculties resist humanist reforms for decades even when errors in ancient translations were clearly proven?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Alongside printing, **Renaissance Humanism** prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the **fall of Constantinople** in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p><p><span class=\"para-ref\">[2.2]</span> Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through **direct human dissection** rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a **scientific approach** to medicine.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Alongside printing, **Renaissance Humanism** prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the fall of Constantinople in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p><p><span class=\"para-ref\">[2.2]</span> Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through **direct human dissection** rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a **scientific approach** to medicine.</p>",
           "theme_heading": "Renaissance Humanism: Questioning Ancient Authority",
           "title": "Renaissance Humanism: Questioning Ancient Authority",
           "act": 2,
@@ -10117,7 +10117,7 @@ export default {
         },
         {
           "theme": "Philosophical Transactions and Empirical Peer Review (1665)",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> To share new findings beyond London, energetic Royal Society secretary **Henry Oldenburg** launched **<em>Philosophical Transactions</em>** in **1665**. Serving as the world's first continuous scientific journal, it created a regular printed channel for European research. Written in clear English and Latin, the monthly periodical sped up the transmission of ideas far faster than heavy, costly folio textbooks.</p><p><span class=\"para-ref\">[4.2]</span> Oldenburg also raised scientific rigour by submitting papers to independent expert committees for **peer evaluation** before publication to filter out untested claims. Early issues printed detailed laboratory trials on **blood transfusions**, respiration, and microscopic tissue structures, letting distant European scholars replicate experiments within weeks. Open print debate steadily replaced isolated medieval secrecy across Europe.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> To share new findings beyond London, energetic Royal Society secretary Henry Oldenburg launched **<em>Philosophical Transactions</em>** in **1665**. Serving as the world's first continuous scientific journal, it created a regular printed channel for European research. Written in clear English and Latin, the monthly periodical sped up the transmission of ideas far faster than heavy, costly folio textbooks.</p><p><span class=\"para-ref\">[4.2]</span> Oldenburg also raised scientific rigour by submitting papers to independent expert committees for **peer evaluation** before publication to filter out untested claims. Early issues printed detailed laboratory trials on **blood transfusions**, respiration, and microscopic tissue structures, letting distant European scholars replicate experiments within weeks. Open print debate steadily replaced isolated medieval secrecy across Europe.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -10144,7 +10144,7 @@ export default {
               "hinge_question": "How did the introduction of peer-reviewed scientific journals encourage researchers to publish their work rather than guarding trade secrets?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> To share new findings beyond London, energetic Royal Society secretary **Henry Oldenburg** launched **<em>Philosophical Transactions</em>** in **1665**. Serving as the world's first continuous scientific journal, it created a regular printed channel for European research. Written in clear English and Latin, the monthly periodical sped up the transmission of ideas far faster than heavy, costly folio textbooks.</p><p><span class=\"para-ref\">[4.2]</span> Oldenburg also raised scientific rigour by submitting papers to independent expert committees for **peer evaluation** before publication to filter out untested claims. Early issues printed detailed laboratory trials on **blood transfusions**, respiration, and microscopic tissue structures, letting distant European scholars replicate experiments within weeks. Open print debate steadily replaced isolated medieval secrecy across Europe.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> To share new findings beyond London, energetic Royal Society secretary Henry Oldenburg launched **<em>Philosophical Transactions</em>** in **1665**. Serving as the world's first continuous scientific journal, it created a regular printed channel for European research. Written in clear English and Latin, the monthly periodical sped up the transmission of ideas far faster than heavy, costly folio textbooks.</p><p><span class=\"para-ref\">[4.2]</span> Oldenburg also raised scientific rigour by submitting papers to independent expert committees for **peer evaluation** before publication to filter out untested claims. Early issues printed detailed laboratory trials on **blood transfusions**, respiration, and microscopic tissue structures, letting distant European scholars replicate experiments within weeks. Open print debate steadily replaced isolated medieval secrecy across Europe.</p>",
           "theme_heading": "Philosophical Transactions and Empirical Peer Review (1665)",
           "title": "Philosophical Transactions and Empirical Peer Review (1665)",
           "act": 4,
@@ -10876,7 +10876,7 @@ export default {
           "dates": "c1440–1476",
           "question": "Why did printing break the clerical monopoly on medical learning?",
           "questionHeading": "Why did printing break the clerical monopoly on medical learning?",
-          "prose_hash": "c2f3d13d57"
+          "prose_hash": "2325ca512a"
         },
         {
           "step": 2,
@@ -10908,7 +10908,7 @@ export default {
           "dates": "c1500",
           "question": "How did humanism inspire physicians to challenge Galen?",
           "questionHeading": "How did humanism inspire physicians to challenge Galen?",
-          "prose_hash": "7a1f98103f"
+          "prose_hash": "4fb117d2f8"
         },
         {
           "step": 3,
@@ -10972,7 +10972,7 @@ export default {
           "dates": "1665",
           "question": "How did scientific journals speed up the exchange of medical knowledge?",
           "questionHeading": "How did scientific journals speed up the exchange of medical knowledge?",
-          "prose_hash": "ed50b173f2"
+          "prose_hash": "91e93aa703"
         },
         {
           "step": 5,
@@ -11022,7 +11022,7 @@ export default {
             "desc": "Johannes Gutenberg in Mainz (c.1440) and William Caxton in Westminster (1476) introduced movable metal type, allowing identical medical treatises to be produced in weeks rather than years of manual transcription.",
             "connective": "Bypassed monastic scriptoria and church censorship, breaking the clerical monopoly over the reproduction and distribution of medical texts.",
             "question": "Why did printing break the clerical monopoly on medical learning?",
-            "prose_hash": "c2f3d13d57"
+            "prose_hash": "2325ca512a"
           },
           {
             "step": 2,
@@ -11035,7 +11035,7 @@ export default {
             "desc": "Humanist scholars translated original ancient Greek manuscripts directly, discovering that medieval monk copyists had introduced centuries of translation errors into Galen’s Latin editions.",
             "connective": "Encouraged natural philosophers to question traditional dogma and demand empirical, observable proof from nature rather than blind textual deference.",
             "question": "How did humanism inspire physicians to challenge Galen?",
-            "prose_hash": "7a1f98103f"
+            "prose_hash": "4fb117d2f8"
           },
           {
             "step": 3,
@@ -11061,7 +11061,7 @@ export default {
             "desc": "Royal Society secretary Henry Oldenburg published Philosophical Transactions, establishing the world’s first regular, peer-reviewed scientific journal.",
             "connective": "Created an international communications network enabling European researchers to verify, replicate, and debate discoveries, permanently democratising scientific inquiry.",
             "question": "How did scientific journals speed up the exchange of medical knowledge?",
-            "prose_hash": "ed50b173f2"
+            "prose_hash": "91e93aa703"
           },
           {
             "step": 5,
@@ -11295,7 +11295,7 @@ export default {
             "img": "/images/renaissance_printing_house_stradanus.jpg",
             "mode": "contain-light",
             "stat": "Broke the Church Monopoly on Books",
-            "html": "<strong>Johannes Gutenberg’s press</strong> (c1440) and Caxton’s 1476 London shop used <strong>movable metal type</strong> to mass-print exact books—ending <strong>monastic control</strong> over medical texts.",
+            "html": "<strong>Johannes Gutenberg’s press</strong> (c1440) and Caxton’s 1476 London shop used <strong>movable metal type</strong> to mass-print exact books—ending monastic <strong>control</strong> over medical texts.",
             "spoken": "How did printing and the Royal Society challenge old medical dogma? <short pause> Johannes Gutenberg’s press (around 1440) and Caxton’s 1476 London shop used movable metal type to mass-print exact books, ending monastic control over medical texts.",
             "paired_prose_hash": "00140e5f43",
             "connective": "How did printing and the Royal Society challenge old medical dogma?"
@@ -11371,7 +11371,7 @@ export default {
             "img": "/images/med_stage_phil_trans_1665.jpg",
             "mode": "caviglioli_svg",
             "stat": "World’s First Scientific Journal (1665)",
-            "html": "Secretary <strong>Henry Oldenburg</strong> launched <strong><em>Philosophical Transactions</em></strong> in 1665, speeding the <strong>transmission of ideas</strong> as European scientists shared and <strong>debated experiments</strong> in print.",
+            "html": "Secretary <strong>Henry</strong> Oldenburg launched <strong><em>Philosophical Transactions</em></strong> in 1665, speeding the <strong>transmission of ideas</strong> as European scientists shared and <strong>debated experiments</strong> in print.",
             "spoken": "New discoveries now spread rapidly through printed journals. <short pause> Secretary Henry Oldenburg launched Philosophical Transactions in 1665, speeding the transmission of ideas as European scientists shared and debated experiments in print.",
             "paired_prose_hash": "a1a7d262d9",
             "connective": "New discoveries now spread rapidly through printed journals.",
@@ -13049,7 +13049,7 @@ export default {
             "img": "/images/thomas_sydenham_portrait.jpg",
             "mode": "contain",
             "stat": "Hands-On Symptom Logs Over Latin Books",
-            "html": "London doctor <strong>Thomas Sydenham</strong> told physicians to leave dusty libraries for the sickbed, keeping <strong>detailed bedside logs</strong> of pulse, rash, and fever across hundreds of cases.",
+            "html": "London doctor <strong>Thomas Sydenham</strong> told physicians to leave dusty libraries for the sickbed, keeping <strong>detailed</strong> bedside logs of pulse, rash, and fever across hundreds of cases.",
             "spoken": "How did Thomas Sydenham transform bedside diagnosis? <short pause> London doctor Thomas Sydenham told physicians to leave dusty libraries for the sickbed, keeping detailed bedside logs of pulse, rash, and fever across hundreds of cases.",
             "paired_prose_hash": "dcbf6c7f3b",
             "connective": "How did Thomas Sydenham transform bedside diagnosis?"
@@ -13061,7 +13061,7 @@ export default {
             "img": "/images/cinchona_bark_specimen.jpg",
             "mode": "caviglioli_svg",
             "stat": "Cinchona Quinine Targeted Ague Fevers",
-            "html": "Ignoring humoral rules, Sydenham prescribed South American <strong>cinchona bark (quinine)</strong> to halt <strong>malaria (ague)</strong> and mixed <strong>laudanum</strong> for pain—proving specific drugs beat bleeding.",
+            "html": "Ignoring humoral rules, Sydenham prescribed South American <strong>cinchona bark (quinine)</strong> to halt <strong>malaria (ague)</strong> and mixed laudanum for pain—proving specific drugs beat bleeding.",
             "spoken": "Grouping specific diseases pointed toward specific remedies. <short pause> Ignoring humoral rules, Sydenham prescribed South American cinchona bark (quinine) to halt malaria (ague) and mixed laudanum for pain, proving specific drugs beat bleeding.",
             "paired_prose_hash": "2b97a42c9f",
             "connective": "Grouping specific diseases pointed toward specific remedies.",
@@ -13137,7 +13137,7 @@ export default {
             "img": "/images/sydenham_observationes_medicae_titlepage.jpg",
             "mode": "contain-light",
             "stat": "Separated Measles From Scarlet Fever",
-            "html": "In <strong><em>Observationes Medicae</em> (1676)</strong>, Sydenham grouped illnesses into <strong>distinct species</strong> like plants—separating <strong>measles from scarlet fever</strong> instead of blaming personal humours.",
+            "html": "In <strong><em>Observationes Medicae</em> (1676)</strong>, Sydenham grouped illnesses into distinct <strong>species</strong> like plants—separating <strong>measles from scarlet fever</strong> instead of blaming personal humours.",
             "spoken": "Careful case notes revealed that diseases follow set patterns. <short pause> In Observationes Medicae (1676) , Sydenham grouped illnesses into distinct species like plants, separating measles from scarlet fever instead of blaming personal humours.",
             "paired_prose_hash": "d05807ae1f",
             "connective": "Careful case notes revealed that diseases follow set patterns."
@@ -13568,7 +13568,7 @@ export default {
           "id": "block_2",
           "decimal": "[2.3.2]",
           "title": "De Humani Corporis Fabrica: A Printing Masterpiece (1543)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In **1543**, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, **<em>De Humani Corporis Fabrica</em>**, or <em>On the Fabric of the Human Body</em>. Printed in Swiss Basel by master humanist printer **Johannes Oporinus**, the folio volume reproduced identical, error-free anatomical plates across Europe. Detailed Latin commentary linked directly to numbered diagrams so students anywhere could study accurate human anatomy.</p><p><span class=\"para-ref\">[2.2]</span> Inside stood **over two hundred** woodcuts drafted by skilled Renaissance artists from Venetian painter **Titian's studio**, showing layered muscles, nerves, and bones with lifelike precision. Dissected musclemen posed upright against Italian hills, peeling back skin and tendons stage by stage. Combining fine art, human dissection, and print set a permanent visual benchmark for Renaissance medical training.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In **1543**, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, **<em>De Humani Corporis Fabrica</em>**, or <em>On the Fabric of the Human Body</em>. Printed in Swiss Basel by master humanist printer Johannes Oporinus, the folio volume reproduced identical, error-free anatomical plates across Europe. Detailed Latin commentary linked directly to numbered diagrams so students anywhere could study accurate human anatomy.</p><p><span class=\"para-ref\">[2.2]</span> Inside stood **over two hundred** woodcuts drafted by skilled Renaissance artists from Venetian painter Titian's studio, showing layered muscles, nerves, and bones with lifelike precision. Dissected musclemen posed upright against Italian hills, peeling back skin and tendons stage by stage. Combining fine art, human dissection, and print set a permanent visual benchmark for Renaissance medical training.</p>",
           "image": "/images/edexcel_medicine/kt12/med_l2_3_b1_vesalius_third_muscle_man_wellcome.jpg",
           "image_alt": "Full-page 1543 anatomical woodcut inscribed AND. VESALII DE CORPORIS TERTIA MUSCULORUM TABULA showing an écorché human figure displaying superficial and deep muscles standing in an Italianate landscape",
           "caption": "The \"Muscle Men\" of De Humani Corporis Fabrica (Book II, Tabula III, Basel, 1543, Wellcome Collection L0001646): Combining Paduan human dissection with Renaissance perspective art and movable-type printing, Vesalius set a new benchmark for anatomical accuracy.",
@@ -13604,7 +13604,7 @@ export default {
           ],
           "act": 2,
           "theme": "De Humani Corporis Fabrica: A Printing Masterpiece (1543)",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In **1543**, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, **<em>De Humani Corporis Fabrica</em>**, or <em>On the Fabric of the Human Body</em>. Printed in Swiss Basel by master humanist printer **Johannes Oporinus**, the folio volume reproduced identical, error-free anatomical plates across Europe. Detailed Latin commentary linked directly to numbered diagrams so students anywhere could study accurate human anatomy.</p><p><span class=\"para-ref\">[2.2]</span> Inside stood **over two hundred** woodcuts drafted by skilled Renaissance artists from Venetian painter **Titian's studio**, showing layered muscles, nerves, and bones with lifelike precision. Dissected musclemen posed upright against Italian hills, peeling back skin and tendons stage by stage. Combining fine art, human dissection, and print set a permanent visual benchmark for Renaissance medical training.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In **1543**, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, **<em>De Humani Corporis Fabrica</em>**, or <em>On the Fabric of the Human Body</em>. Printed in Swiss Basel by master humanist printer Johannes Oporinus, the folio volume reproduced identical, error-free anatomical plates across Europe. Detailed Latin commentary linked directly to numbered diagrams so students anywhere could study accurate human anatomy.</p><p><span class=\"para-ref\">[2.2]</span> Inside stood **over two hundred** woodcuts drafted by skilled Renaissance artists from Venetian painter Titian's studio, showing layered muscles, nerves, and bones with lifelike precision. Dissected musclemen posed upright against Italian hills, peeling back skin and tendons stage by stage. Combining fine art, human dissection, and print set a permanent visual benchmark for Renaissance medical training.</p>"
         },
         {
           "id": "block_3",
@@ -13750,7 +13750,7 @@ export default {
           "id": "block_4",
           "decimal": "[2.3.4]",
           "title": "Academic Backlash and Resignation from Padua (1544)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Challenging fifteen centuries of revered classical texts unleashed fierce **Galenist** attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor **Jacobus Sylvius** condemned twenty-eight-year-old Vesalius for arrogant heresy. Refusing to admit Galen erred, Sylvius stubbornly claimed human anatomy had degenerated since Roman times.</p><p><span class=\"para-ref\">[4.2]</span> Exhausted by relentless academic slander and personal hostility from conservative colleagues, an embittered Vesalius resigned from Padua and burned many unpublished research notes in **1544**. Leaving university dissection halls behind for good, he became royal court physician to Holy Roman **Emperor Charles V** in Madrid. There he spent his remaining career treating imperial courtiers rather than publishing new anatomical treatises.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Challenging fifteen centuries of revered classical texts unleashed fierce Galenist attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor Jacobus Sylvius condemned twenty-eight-year-old Vesalius for arrogant heresy. Refusing to admit Galen erred, Sylvius stubbornly claimed human anatomy had degenerated since Roman times.</p><p><span class=\"para-ref\">[4.2]</span> Exhausted by relentless academic slander and personal hostility from conservative colleagues, an embittered Vesalius resigned from Padua and burned many unpublished research notes in **1544**. Leaving university dissection halls behind for good, he became royal court physician to Holy Roman **Emperor Charles V** in Madrid. There he spent his remaining career treating imperial courtiers rather than publishing new anatomical treatises.</p>",
           "theme_heading": "Academic Backlash and Resignation from Padua (1544)",
           "sources": [
             {
@@ -13798,7 +13798,7 @@ export default {
           ],
           "act": 4,
           "theme": "Academic Backlash and Resignation from Padua (1544)",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Challenging fifteen centuries of revered classical texts unleashed fierce **Galenist** attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor **Jacobus Sylvius** condemned twenty-eight-year-old Vesalius for arrogant heresy. Refusing to admit Galen erred, Sylvius stubbornly claimed human anatomy had degenerated since Roman times.</p><p><span class=\"para-ref\">[4.2]</span> Exhausted by relentless academic slander and personal hostility from conservative colleagues, an embittered Vesalius resigned from Padua and burned many unpublished research notes in **1544**. Leaving university dissection halls behind for good, he became royal court physician to Holy Roman **Emperor Charles V** in Madrid. There he spent his remaining career treating imperial courtiers rather than publishing new anatomical treatises.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Challenging fifteen centuries of revered classical texts unleashed fierce Galenist attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor Jacobus Sylvius condemned twenty-eight-year-old Vesalius for arrogant heresy. Refusing to admit Galen erred, Sylvius stubbornly claimed human anatomy had degenerated since Roman times.</p><p><span class=\"para-ref\">[4.2]</span> Exhausted by relentless academic slander and personal hostility from conservative colleagues, an embittered Vesalius resigned from Padua and burned many unpublished research notes in **1544**. Leaving university dissection halls behind for good, he became royal court physician to Holy Roman **Emperor Charles V** in Madrid. There he spent his remaining career treating imperial courtiers rather than publishing new anatomical treatises.</p>",
           "image": "/images/vesalius_skeleton_leaning.jpg",
           "caption": "Anatomical woodcut from Andreas Vesalius’s De Humani Corporis Fabrica (1543, p. 164) showing a human skeleton contemplating a skull above the motto \"Vivitur ingenio\"."
         },
@@ -13806,7 +13806,7 @@ export default {
           "id": "block_5",
           "decimal": "[2.3.5]",
           "title": "English Dissemination: Thomas Geminus and Surgical Training",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver **Thomas Geminus** copied Vesalius's illustrations onto sharp **engraved copperplates** in his manual <em>Compendiosa</em>, spreading affordable, accurate diagrams across Tudor London. In 1553, scholar **Nicholas Udall** translated the text into English so non-Latinate barber-surgeons could study human anatomy.</p><p><span class=\"para-ref\">[5.2]</span> Backed by **King Henry VIII**, who united London's **Company of Barber-Surgeons** in 1540, Vesalian plates guided annual public dissections of executed felons for London trainees. Although accurate anatomy did not cure infectious fevers overnight, surgical knowledge advanced steadily. Stepping down from the Padua lecture chair to hold the scalpel himself, Vesalius proved even Galen answered to human evidence.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver Thomas Geminus copied Vesalius's illustrations onto sharp **engraved copperplates** in his manual <em>Compendiosa</em>, spreading affordable, accurate diagrams across Tudor London. In 1553, scholar Nicholas Udall translated the text into English so non-Latinate barber-surgeons could study human anatomy.</p><p><span class=\"para-ref\">[5.2]</span> Backed by **King Henry VIII**, who united London's **Company of Barber-Surgeons** in 1540, Vesalian plates guided annual public dissections of executed felons for London trainees. Although accurate anatomy did not cure infectious fevers overnight, surgical knowledge advanced steadily. Stepping down from the Padua lecture chair to hold the scalpel himself, Vesalius proved even Galen answered to human evidence.</p>",
           "theme_heading": "English Dissemination: Thomas Geminus and Surgical Training",
           "sources": [
             {
@@ -13839,7 +13839,7 @@ export default {
           ],
           "act": 5,
           "theme": "English Dissemination: Thomas Geminus and Surgical Training",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver **Thomas Geminus** copied Vesalius's illustrations onto sharp **engraved copperplates** in his manual <em>Compendiosa</em>, spreading affordable, accurate diagrams across Tudor London. In 1553, scholar **Nicholas Udall** translated the text into English so non-Latinate barber-surgeons could study human anatomy.</p><p><span class=\"para-ref\">[5.2]</span> Backed by **King Henry VIII**, who united London's **Company of Barber-Surgeons** in 1540, Vesalian plates guided annual public dissections of executed felons for London trainees. Although accurate anatomy did not cure infectious fevers overnight, surgical knowledge advanced steadily. Stepping down from the Padua lecture chair to hold the scalpel himself, Vesalius proved even Galen answered to human evidence.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver Thomas Geminus copied Vesalius's illustrations onto sharp **engraved copperplates** in his manual <em>Compendiosa</em>, spreading affordable, accurate diagrams across Tudor London. In 1553, scholar Nicholas Udall translated the text into English so non-Latinate barber-surgeons could study human anatomy.</p><p><span class=\"para-ref\">[5.2]</span> Backed by **King Henry VIII**, who united London's **Company of Barber-Surgeons** in 1540, Vesalian plates guided annual public dissections of executed felons for London trainees. Although accurate anatomy did not cure infectious fevers overnight, surgical knowledge advanced steadily. Stepping down from the Padua lecture chair to hold the scalpel himself, Vesalius proved even Galen answered to human evidence.</p>",
           "image": "/images/holbein_barber_surgeons.jpg",
           "caption": "Hans Holbein the Younger, Henry VIII and the Barber-Surgeons (c. 1541–43), commemorating the 1540 royal charter uniting London’s Barbers and Surgeons."
         }
@@ -14559,7 +14559,7 @@ export default {
           "dates": "1543",
           "question": "Why was The Fabrica considered a masterpiece of Renaissance science?",
           "questionHeading": "Why was The Fabrica considered a masterpiece of Renaissance science?",
-          "prose_hash": "7d3ae26912"
+          "prose_hash": "4dc22b4d1f"
         },
         {
           "step": 3,
@@ -14623,7 +14623,7 @@ export default {
           "dates": "1544",
           "question": "Why did Galenist attacks drive Vesalius to resign from Padua in 1544?",
           "questionHeading": "Why did Galenist attacks drive Vesalius to resign from Padua in 1544?",
-          "prose_hash": "bf6f5663b7"
+          "prose_hash": "2abb84cfb5"
         },
         {
           "step": 5,
@@ -14655,7 +14655,7 @@ export default {
           "dates": "1545–1553",
           "question": "How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?",
           "questionHeading": "How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?",
-          "prose_hash": "5c4398d9e1"
+          "prose_hash": "53890267da"
         }
       ],
       "causal_domino_spine": {
@@ -14686,7 +14686,7 @@ export default {
             "desc": "In 1543, Vesalius published De Humani Corporis Fabrica in Basel, illustrated with over 200 breathtaking woodcuts by Titian’s Venetian workshop.",
             "connective": "Provided European medical students with their first identical, anatomically accurate visual reference text, setting a permanent publishing standard.",
             "question": "Why was The Fabrica considered a masterpiece of Renaissance science?",
-            "prose_hash": "7d3ae26912"
+            "prose_hash": "4dc22b4d1f"
           },
           {
             "step": 3,
@@ -14712,7 +14712,7 @@ export default {
             "desc": "Outraged Galenists like Jacobus Sylvius attacked Vesalius as a madman and claimed human anatomy had degenerated since Roman times.",
             "connective": "Stung by academic slander, Vesalius resigned from Padua in 1544, burned unpublished notes, and became court physician to Emperor Charles V.",
             "question": "Why did Galenist attacks drive Vesalius to resign from Padua in 1544?",
-            "prose_hash": "bf6f5663b7"
+            "prose_hash": "2abb84cfb5"
           },
           {
             "step": 5,
@@ -14725,7 +14725,7 @@ export default {
             "desc": "Thomas Geminus engraved copperplate copies of Vesalius’s illustrations in London (1545), translated into English by Nicholas Udall in 1553.",
             "connective": "Disseminated cutting-edge anatomical science directly to English barber-surgeons who could not read Latin, improving battlefield and trauma wound care.",
             "question": "How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?",
-            "prose_hash": "5c4398d9e1"
+            "prose_hash": "53890267da"
           }
         ]
       },
@@ -14939,7 +14939,7 @@ export default {
             "img": "/images/vesalius_fabrica_frontispiece.jpg",
             "mode": "contain-light",
             "stat": "Stepped Down From the Professor’s Pulpit",
-            "html": "At <strong>Padua University</strong> in 1537, <strong>Andreas Vesalius</strong> broke medieval custom by dissecting <strong>human cadavers himself</strong> before packed students—exposing Galen’s animal errors.",
+            "html": "At <strong>Padua University</strong> in 1537, <strong>Andreas Vesalius</strong> broke medieval custom by dissecting human cadavers himself before packed students—exposing Galen’s animal errors.",
             "spoken": "How did Andreas Vesalius overturn fourteen hundred years of Galenic anatomy? <short pause> At Padua University in 1537, Andreas Vesalius broke medieval custom by dissecting human cadavers himself before packed students, exposing Galen’s animal errors.",
             "paired_prose_hash": "95492fe3b0",
             "connective": "How did Andreas Vesalius overturn fourteen hundred years of Galenic anatomy?"
@@ -14990,7 +14990,7 @@ export default {
             "img": "/images/vesalius_dissection_wide.jpg",
             "mode": "caviglioli_svg",
             "stat": "Proved Heart Septum Had Zero Invisible Pores",
-            "html": "Vesalius corrected <strong>over 300 Galenic errors</strong>: humans have one fused jawbone, a three-part breastbone, and a <strong>solid heart septum</strong> with <strong>zero invisible pores</strong>.",
+            "html": "Vesalius corrected <strong>over 300 Galenic errors</strong>: humans have one fused jawbone, a three-part breastbone, and a <strong>solid heart</strong> septum with zero <strong>invisible pores</strong>.",
             "spoken": "Direct human dissection proved Galen had relied on animals. <short pause> Vesalius corrected over 300 Galenic errors : humans have one fused jawbone, a three-part breastbone, and a solid heart septum with zero invisible pores .",
             "paired_prose_hash": "1270aa269d",
             "connective": "Direct human dissection proved Galen had relied on animals.",
@@ -15013,7 +15013,7 @@ export default {
             "img": "/images/galen_portrait.jpg",
             "mode": "caviglioli_svg",
             "stat": "Sylvius Claimed Human Bodies Had Changed!",
-            "html": "Traditionalists like <strong>Jacobus Sylvius</strong> called Vesalius a madman, claiming human bodies had shrunk since Galen’s day! Stung by slander, Vesalius <strong>quit Padua in 1544</strong> to serve Charles V.",
+            "html": "Traditionalists like Jacobus Sylvius called Vesalius a madman, claiming human bodies had shrunk since <strong>Galen</strong>’s day! Stung by slander, Vesalius <strong>quit Padua in 1544</strong> to serve Charles V.",
             "spoken": "Conservative professors fought furiously to defend Galen. <short pause> Traditionalists like Jacobus Sylvius called Vesalius a madman, claiming human bodies had shrunk since Galen’s day! Stung by slander, Vesalius quit Padua in 1544 to serve Charles V.",
             "paired_prose_hash": "245052ed30",
             "connective": "Conservative professors fought furiously to defend Galen.",
@@ -15039,7 +15039,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "1545 London Prints Trained Barber-Surgeons",
-            "html": "Vesalius’s anatomical drawings were copied onto <strong>copperplates in London in 1545</strong>, training <strong>English barber-surgeons</strong> using real <strong>human dissections</strong> rather than Galen.",
+            "html": "Vesalius’s anatomical drawings were copied onto copperplates in London in 1545, training <strong>English barber-surgeons</strong> using real <strong>human dissections</strong> rather than Galen.",
             "spoken": "Even after he resigned, print carried his work to England. <short pause> Vesalius’s anatomical drawings were copied onto copperplates in London in 1545 , training English barber-surgeons using real human dissections rather than Galen.",
             "paired_prose_hash": "adba7fbd88",
             "connective": "Even after he resigned, print carried his work to England.",
@@ -15094,8 +15094,8 @@ export default {
             "Cutting open human corpses in person, exposing over 300 of Galen’s animal errors."
           ],
           [
-            "3. Solid Heart Septum",
-            "Vesalius’s proof that the heart wall had no invisible pores, refuting Galen."
+            "3. Human Dissection (Key Term)",
+            "Cutting open corpses to discover real anatomical structure."
           ]
         ]
       },
@@ -15489,7 +15489,7 @@ export default {
         },
         {
           "theme": "De Motu Cordis (1628) and the Tourniquet Experiment",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In **1628**, Harvey published his landmark Latin treatise **<em>De Motu Cordis</em>** in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature **tourniquet test** to demonstrate arterial and venous flow on a living arm. Tying a tight cord round a volunteer's upper arm cut deep arterial flow until the hand became cold and pulse-less.</p><p><span class=\"para-ref\">[3.2]</span> Loosening the ligature slightly let arterial blood rush into the forearm while blocking surface veins, causing forearm veins to swell visibly. Harvey then pressed a finger backward along a swollen arm vein away from the heart. **Venous valves** blocked blood from flowing backward, proving visibly to every witness that veins carried blood solely toward the central heart.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In **1628**, Harvey published his landmark Latin treatise <em>De Motu Cordis</em> in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature **tourniquet test** to demonstrate arterial and venous flow on a living arm. Tying a tight cord round a volunteer's upper arm cut deep arterial flow until the hand became cold and pulse-less.</p><p><span class=\"para-ref\">[3.2]</span> Loosening the ligature slightly let arterial blood rush into the forearm while blocking surface veins, causing forearm veins to swell visibly. Harvey then pressed a finger backward along a swollen arm vein away from the heart. **Venous valves** blocked blood from flowing backward, proving visibly to every witness that veins carried blood solely toward the central heart.</p>",
           "sources": [
             {
               "id": "med_l9_source_a",
@@ -15515,7 +15515,7 @@ export default {
               "hinge_question": "How does Malpighi’s discovery illustrate that medical breakthroughs often depend on the development of new technological instruments?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> In **1628**, Harvey published his landmark Latin treatise **<em>De Motu Cordis</em>** in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature **tourniquet test** to demonstrate arterial and venous flow on a living arm. Tying a tight cord round a volunteer's upper arm cut deep arterial flow until the hand became cold and pulse-less.</p><p><span class=\"para-ref\">[3.2]</span> Loosening the ligature slightly let arterial blood rush into the forearm while blocking surface veins, causing forearm veins to swell visibly. Harvey then pressed a finger backward along a swollen arm vein away from the heart. **Venous valves** blocked blood from flowing backward, proving visibly to every witness that veins carried blood solely toward the central heart.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In **1628**, Harvey published his landmark Latin treatise <em>De Motu Cordis</em> in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature **tourniquet test** to demonstrate arterial and venous flow on a living arm. Tying a tight cord round a volunteer's upper arm cut deep arterial flow until the hand became cold and pulse-less.</p><p><span class=\"para-ref\">[3.2]</span> Loosening the ligature slightly let arterial blood rush into the forearm while blocking surface veins, causing forearm veins to swell visibly. Harvey then pressed a finger backward along a swollen arm vein away from the heart. **Venous valves** blocked blood from flowing backward, proving visibly to every witness that veins carried blood solely toward the central heart.</p>",
           "theme_heading": "De Motu Cordis (1628) and the Tourniquet Experiment",
           "title": "De Motu Cordis (1628) and the Tourniquet Experiment",
           "act": 3,
@@ -15584,7 +15584,7 @@ export default {
         },
         {
           "theme": "Completing the Circulatory Puzzle: Marcello Malpighi (1661)",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through **capillaries**. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p><p><span class=\"para-ref\">[5.2]</span> In **1661**, four years after Harvey's death, Italian anatomist **Marcello Malpighi** examined thin living frog lungs under a new compound microscope. There he observed delicate **microscopic capillary vessels** connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through **capillaries**. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p><p><span class=\"para-ref\">[5.2]</span> In **1661**, four years after Harvey's death, Italian anatomist Marcello Malpighi examined thin living frog lungs under a new compound microscope. There he observed delicate **microscopic capillary vessels** connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>",
           "sources": [
             {
               "id": "med_l9_source_c",
@@ -15610,7 +15610,7 @@ export default {
               "hinge_question": "Why did Galenist doctors view the human body as fragile and easily unbalanced rather than resilient and self-regulating?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through **capillaries**. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p><p><span class=\"para-ref\">[5.2]</span> In **1661**, four years after Harvey's death, Italian anatomist **Marcello Malpighi** examined thin living frog lungs under a new compound microscope. There he observed delicate **microscopic capillary vessels** connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through **capillaries**. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p><p><span class=\"para-ref\">[5.2]</span> In **1661**, four years after Harvey's death, Italian anatomist Marcello Malpighi examined thin living frog lungs under a new compound microscope. There he observed delicate **microscopic capillary vessels** connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>",
           "theme_heading": "Completing the Circulatory Puzzle: Marcello Malpighi (1661)",
           "title": "Completing the Circulatory Puzzle: Marcello Malpighi (1661)",
           "act": 5,
@@ -16369,7 +16369,7 @@ export default {
           "dates": "1628",
           "question": "How did Harvey’s 1628 forearm ligature test prove one-way venous flow?",
           "questionHeading": "How did Harvey’s 1628 forearm ligature test prove one-way venous flow?",
-          "prose_hash": "9bbae282fc"
+          "prose_hash": "5295dda850"
         },
         {
           "step": 4,
@@ -16433,7 +16433,7 @@ export default {
           "dates": "1661",
           "question": "Why was the discovery of capillaries the final proof Harvey was right?",
           "questionHeading": "Why was the discovery of capillaries the final proof Harvey was right?",
-          "prose_hash": "1ef677419b"
+          "prose_hash": "e96cbaced3"
         }
       ],
       "causal_domino_spine": {
@@ -16477,7 +16477,7 @@ export default {
             "desc": "Harvey conducted his famous arm tourniquet experiment, proving blood flows only towards the heart through vein valves, publishing De Motu Cordis in 1628.",
             "connective": "Delivered definitive, repeatable physical proof of blood circulation, sparking a scientific revolution in mechanical physiology across Europe.",
             "question": "How did Harvey’s 1628 forearm ligature test prove one-way venous flow?",
-            "prose_hash": "9bbae282fc"
+            "prose_hash": "5295dda850"
           },
           {
             "step": 4,
@@ -16503,7 +16503,7 @@ export default {
             "desc": "Using improved microscopes in 1661, Marcello Malpighi discovered microscopic capillaries connecting arteries to veins in a frog’s lung, confirming Harvey’s closed circulatory circuit.",
             "connective": "Supplied the missing anatomical link Harvey could never see, confirming circulation beyond doubt though bloodletting continued for another two centuries.",
             "question": "Why was the discovery of capillaries the final proof Harvey was right?",
-            "prose_hash": "1ef677419b"
+            "prose_hash": "e96cbaced3"
           }
         ]
       },
@@ -16763,7 +16763,7 @@ export default {
             "img": "/images/william_harvey_npg.jpg",
             "mode": "contain-light",
             "stat": "Over 500 Pints Pumped Every Single Hour",
-            "html": "Calculating that the heart pumps <strong>over 500 pints an hour</strong>, Harvey proved the liver could never make fresh blood that fast—refuting <strong>Galen’s liver theory</strong> with a <strong>mechanical pump</strong>.",
+            "html": "Calculating that the heart pumps over 500 pints <strong>an hour</strong>, Harvey proved the liver could never make fresh blood that fast—refuting <strong>Galen’s liver theory</strong> with a <strong>mechanical pump</strong>.",
             "spoken": "Simple mathematics demolished Galen’s ancient liver theory. <short pause> Calculating that the heart pumps over 500 pints an hour , Harvey proved the liver could never make fresh blood that fast, refuting Galen’s liver theory with a mechanical pump .",
             "paired_prose_hash": "244e9633e3",
             "connective": "Simple mathematics demolished Galen’s ancient liver theory."
@@ -16775,7 +16775,7 @@ export default {
             "img": "/images/harvey_de_motu_cordis_valves.jpg",
             "mode": "contain-light",
             "stat": "Forearm Cord Proved One-Way Venous Flow",
-            "html": "Publishing his <strong>discovery of the circulation of the blood</strong> in <strong><em>De Motu Cordis</em> (1628)</strong>, Harvey’s <strong>forearm ligature</strong> proved vein valves direct blood solely toward the heart.",
+            "html": "Publishing his <strong>discovery of the circulation of the blood</strong> in <em>De Motu Cordis</em> (1628), Harvey’s forearm ligature proved vein valves direct blood solely toward the <strong>heart</strong>.",
             "spoken": "In 1628, he published an experiment anyone could test. <short pause> Publishing his discovery of the circulation of the blood in De Motu Cordis (1628) , Harvey’s forearm ligature proved vein valves direct blood solely toward the heart.",
             "paired_prose_hash": "c50fac8dab",
             "connective": "In 1628, he published an experiment anyone could test."
@@ -16812,7 +16812,7 @@ export default {
             "img": "/images/malpighi_capillaries_microscope.jpg",
             "mode": "caviglioli_svg",
             "stat": "1661 Microscope Closed Harvey’s One Gap",
-            "html": "Lacking strong lenses, Harvey could not see how arteries joined veins. Four years after his death, <strong>Marcello Malpighi (1661)</strong> used a microscope to spot <strong>capillaries</strong> in frog lungs.",
+            "html": "Lacking strong lenses, Harvey could not see how arteries joined veins. Four years after his death, Marcello Malpighi (<strong>1661)</strong> used a microscope to spot <strong>capillaries</strong> in frog lungs.",
             "spoken": "New microscopes finally supplied the missing link. <short pause> Lacking strong lenses, Harvey could not see how arteries joined veins. Four years after his death, Marcello Malpighi (1661) used a microscope to spot capillaries in frog lungs.",
             "paired_prose_hash": "94abdf92ca",
             "connective": "New microscopes finally supplied the missing link.",
@@ -16836,7 +16836,7 @@ export default {
             "img": "/images/med_stage_marcello_malpighi.jpg",
             "mode": "caviglioli_svg",
             "stat": "Cornerstone of Modern Heart & Blood Science",
-            "html": "Harvey’s <strong>experiments and maths</strong> overturned 1,400 years of Galen, founding <strong>modern physiology</strong>—even though safe <strong>blood transfusions</strong> had to wait until 1901.",
+            "html": "Harvey’s <strong>experiments</strong> and maths overturned 1,400 years of Galen, founding <strong>modern physiology</strong>—even though safe <strong>blood transfusions</strong> had to wait until 1901.",
             "spoken": "Circulation became the bedrock of modern heart medicine. <short pause> Harvey’s experiments and maths overturned 1,400 years of Galen, founding modern physiology, even though safe blood transfusions had to wait until 1901.",
             "connective": "Circulation became the bedrock of modern heart medicine.",
             "svgConfig": {
@@ -16870,8 +16870,8 @@ export default {
         "spokenTakeaway": "Here is the big story in one sentence. <short pause> Using cold-blooded dissections, blood-volume maths, and forearm tourniquets in De Motu Cordis (1628), William Harvey proved blood circulates, completed by Malpighi’s capillaries in 1661.",
         "vocab": [
           [
-            "1. De Motu Cordis (1628)",
-            "Harvey’s book proving the heart pumps blood continuously around a closed loop."
+            "1. Circulation of Blood",
+            "William Harvey’s 1628 discovery that the heart pumps blood around the body."
           ],
           [
             "2. Vein Valves",
@@ -17204,7 +17204,7 @@ export default {
       "narrative_blocks": [
         {
           "theme": "The Great Plague Strikes London: St Giles and Royal Flight (1665)",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In spring **1665**, bubonic pestilence struck England's capital again in the **Great Plague in London**. Starting in overcrowded timber slums in **St Giles parish** outside the city walls, raw sewage and uncollected street rubbish bred black rats carrying plague-infected fleas. Sweltering summer heat rapidly turned the impoverished suburban outbreak into a terrifying city-wide disaster.</p><p><span class=\"para-ref\">[1.2]</span> To escape urban contagion as weekly deaths climbed, **King Charles II** and his courtiers fled with wealthy merchants to rural estates in **Oxford and Salisbury**. Over thirty qualified physicians and parish priests abandoned London too. Trapped inside guarded city gates, over four hundred thousand poor Londoners were left behind to face the epidemic without medical care.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In spring **1665**, bubonic pestilence struck England's capital again in the **Great Plague in London**. Starting in overcrowded timber slums in **St Giles parish** outside the city walls, raw sewage and uncollected street rubbish bred black rats carrying plague-infected fleas. Sweltering summer heat rapidly turned the impoverished suburban outbreak into a terrifying city-wide disaster.</p><p><span class=\"para-ref\">[1.2]</span> To escape urban contagion as weekly deaths climbed, **King Charles II** and his courtiers fled with wealthy merchants to rural estates in Oxford and Salisbury. Over thirty qualified physicians and parish priests abandoned London too. Trapped inside guarded city gates, over four hundred thousand poor Londoners were left behind to face the epidemic without medical care.</p>",
           "sources": [
             {
               "id": "med_l10_source_a",
@@ -17230,7 +17230,7 @@ export default {
               "hinge_question": "Why did the mass flight of wealthy citizens and doctors in 1665 cause intense social resentment among the trapped poor?"
             }
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In spring **1665**, bubonic pestilence struck England's capital again in the **Great Plague in London**. Starting in overcrowded timber slums in **St Giles parish** outside the city walls, raw sewage and uncollected street rubbish bred black rats carrying plague-infected fleas. Sweltering summer heat rapidly turned the impoverished suburban outbreak into a terrifying city-wide disaster.</p><p><span class=\"para-ref\">[1.2]</span> To escape urban contagion as weekly deaths climbed, **King Charles II** and his courtiers fled with wealthy merchants to rural estates in **Oxford and Salisbury**. Over thirty qualified physicians and parish priests abandoned London too. Trapped inside guarded city gates, over four hundred thousand poor Londoners were left behind to face the epidemic without medical care.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In spring **1665**, bubonic pestilence struck England's capital again in the **Great Plague in London**. Starting in overcrowded timber slums in **St Giles parish** outside the city walls, raw sewage and uncollected street rubbish bred black rats carrying plague-infected fleas. Sweltering summer heat rapidly turned the impoverished suburban outbreak into a terrifying city-wide disaster.</p><p><span class=\"para-ref\">[1.2]</span> To escape urban contagion as weekly deaths climbed, **King Charles II** and his courtiers fled with wealthy merchants to rural estates in Oxford and Salisbury. Over thirty qualified physicians and parish priests abandoned London too. Trapped inside guarded city gates, over four hundred thousand poor Londoners were left behind to face the epidemic without medical care.</p>",
           "theme_heading": "The Great Plague Strikes London: St Giles and Royal Flight (1665)",
           "title": "The Great Plague Strikes London: St Giles and Royal Flight (1665)",
           "act": 1,
@@ -18252,7 +18252,7 @@ export default {
           "dates": "Spring 1665",
           "question": "Why did the rich flee London while the poor suffered catastrophic mortality?",
           "questionHeading": "Why did the rich flee London while the poor suffered catastrophic mortality?",
-          "prose_hash": "d7b55e6c55"
+          "prose_hash": "4918b154b8"
         },
         {
           "step": 2,
@@ -18398,7 +18398,7 @@ export default {
             "desc": "Plague broke out in the crowded slums of St Giles-in-the-Fields in spring 1665, triggering the mass flight of King Charles II, royal courtiers, and wealthy physicians to the countryside.",
             "connective": "Left impoverished Londoners trapped behind city gates to face an escalating death toll that peaked at over 7,000 casualties per week in September.",
             "question": "Why did the rich flee London while the poor suffered catastrophic mortality?",
-            "prose_hash": "d7b55e6c55"
+            "prose_hash": "4918b154b8"
           },
           {
             "step": 2,
@@ -18671,7 +18671,7 @@ export default {
             "img": "/images/great_plague_1665_broadside.jpg",
             "mode": "caviglioli_svg",
             "stat": "Charles II, Court & Rich Doctors Fled",
-            "html": "Bubonic plague erupted in crowded <strong>St Giles slums</strong> in spring 1665. As summer heat bred rat fleas, <strong>King Charles II</strong>, nobles, and over 30 physicians <strong>fled London</strong>.",
+            "html": "Bubonic plague erupted in crowded <strong>St Giles slums</strong> in spring 1665. As summer heat bred rat fleas, <strong>King Charles II</strong>, nobles, and over 30 physicians fled <strong>London</strong>.",
             "spoken": "What did the Great Plague of 1665 reveal about Renaissance medicine? <short pause> Bubonic plague erupted in crowded St Giles slums in spring 1665. As summer heat bred rat fleas, King Charles II , nobles, and over 30 physicians fled London .",
             "paired_prose_hash": "177795d672",
             "connective": "What did the Great Plague of 1665 reveal about Renaissance medicine?",
@@ -18785,7 +18785,7 @@ export default {
             "img": "/images/night_plague_burials_1665.jpg",
             "mode": "caviglioli_svg",
             "stat": "Over 8,000 Deaths a Week at Sept Peak",
-            "html": "With churchyards full and weekly deaths topping 8,000, <strong>midnight dead carts</strong> rang bells crying <em>“Bring out your dead!”</em> and tipped corpses into <strong>Aldgate mass pits</strong>.",
+            "html": "With churchyards full and weekly deaths topping 8,000, <strong>midnight dead carts</strong> rang bells crying <em>“Bring out your dead!”</em> and tipped corpses into Aldgate <strong>mass pits</strong>.",
             "spoken": "By September, weekly deaths overwhelmed parish churchyards. <short pause> With churchyards full and weekly deaths topping 8,000, midnight dead carts rang bells crying “Bring out your dead!” and tipped corpses into Aldgate mass pits .",
             "paired_prose_hash": "f3172283f1",
             "connective": "By September, weekly deaths overwhelmed parish churchyards.",
@@ -19329,7 +19329,7 @@ export default {
           "act": 3,
           "title": "British Medical Scepticism and John Tyndall (1867–1876)",
           "theme_heading": "British Medical Scepticism and John Tyndall (1867–1876)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician **Dr Charlton Bastian** defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to traditional miasma orthodoxy rather than overturn careers built on bad air. Opinion shifted in the 1870s after physicist **John Tyndall** staged dusty light-beam lectures at the Royal Society proving airborne particles carried microbes, countering Bastian. Meanwhile, Scottish surgeon **Joseph Lister** cut ward infections using antiseptic surgery, winning younger doctors over.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician Dr Charlton Bastian defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to traditional miasma orthodoxy rather than overturn careers built on bad air. Opinion shifted in the 1870s after physicist **John Tyndall** staged dusty light-beam lectures at the Royal Society proving airborne particles carried microbes, countering Bastian. Meanwhile, Scottish surgeon **Joseph Lister** cut ward infections using antiseptic surgery, winning younger doctors over.</p>",
           "sources": [
             {
               "id": "med_l11_source_tyndall_vs_bastian",
@@ -19370,7 +19370,7 @@ export default {
               "hinge_question": "Why did British doctors initially view laboratory experiments on liquids and animals as irrelevant to human hospital patients?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician **Dr Charlton Bastian** defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to traditional miasma orthodoxy rather than overturn careers built on bad air. Opinion shifted in the 1870s after physicist **John Tyndall** staged dusty light-beam lectures at the Royal Society proving airborne particles carried microbes, countering Bastian. Meanwhile, Scottish surgeon **Joseph Lister** cut ward infections using antiseptic surgery, winning younger doctors over.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician Dr Charlton Bastian defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p><p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to traditional miasma orthodoxy rather than overturn careers built on bad air. Opinion shifted in the 1870s after physicist **John Tyndall** staged dusty light-beam lectures at the Royal Society proving airborne particles carried microbes, countering Bastian. Meanwhile, Scottish surgeon **Joseph Lister** cut ward infections using antiseptic surgery, winning younger doctors over.</p>",
           "theme": "British Medical Scepticism and John Tyndall (1867–1876)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician **Dr Charlton Bastian** defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p>",
@@ -19936,7 +19936,7 @@ export default {
           "dates": "1867–1876",
           "question": "Why did British doctors refuse to believe germs caused human illness?",
           "questionHeading": "Why did British doctors refuse to believe germs caused human illness?",
-          "prose_hash": "007c6208e1"
+          "prose_hash": "439cc50735"
         },
         {
           "step": 4,
@@ -20044,7 +20044,7 @@ export default {
             "desc": "Prominent London physicians led by Dr Henry Bastian vehemently rejected Pasteur’s findings, dismissing him as a mere chemist and insisting germs were harmless bystanders in human tissue.",
             "connective": "Delayed British acceptance until physicist John Tyndall delivered lectures demonstrating airborne bacterial dust, bridging French chemistry and British medical pathology.",
             "question": "Why did British doctors refuse to believe germs caused human illness?",
-            "prose_hash": "007c6208e1"
+            "prose_hash": "439cc50735"
           },
           {
             "step": 4,
@@ -20607,7 +20607,7 @@ export default {
             "img": "/images/pasteur_actual_flask.jpg",
             "mode": "contain",
             "stat": "Curved Glass Neck Trapped Airborne Germs",
-            "html": "French chemist <strong>Louis Pasteur</strong> boiled broth in <strong>swan-neck flasks (1861)</strong>: liquid stayed pure until the neck snapped, proving <strong>airborne germs</strong> cause decay (<em>Germ Theory</em>).",
+            "html": "French chemist <strong>Louis Pasteur</strong> boiled broth in swan-neck flasks (<strong>1861</strong>): liquid stayed pure until the neck snapped, proving airborne <strong>germs</strong> cause decay (<em>Germ Theory</em>).",
             "spoken": "In 1861, a French chemist shattered spontaneous generation. <short pause> French chemist Louis Pasteur boiled broth in swan-neck flasks (1861) : liquid stayed pure until the neck snapped, proving airborne germs cause decay ( Germ Theory ).",
             "paired_prose_hash": "8f2b6449bd",
             "connective": "In 1861, a French chemist shattered spontaneous generation."
@@ -20657,7 +20657,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "TB (1882) & Waterborne Cholera (1883)",
-            "html": "Koch isolated the <strong>tuberculosis germ (1882)</strong> and comma-shaped <strong>cholera germ (1883)</strong>, using <strong>microphotography</strong> to prove John Snow right and kill miasma forever.",
+            "html": "Koch isolated the <strong>tuberculosis germ (1882)</strong> and comma-shaped <strong>cholera germ (1883)</strong>, using microphotography to prove John Snow right and kill miasma forever.",
             "spoken": "Armed with dyes and cameras, Koch unmasked humanity’s worst killers. <short pause> Koch isolated the tuberculosis germ (1882) and comma-shaped cholera germ (1883) , using microphotography to prove John Snow right and kill miasma forever.",
             "paired_prose_hash": "fe381544a1",
             "connective": "Armed with dyes and cameras, Koch unmasked humanity’s worst killers.",
@@ -21044,7 +21044,7 @@ export default {
           "act": 1,
           "title": "The Scourge of Smallpox and Suttonian Inoculation (1721–1795)",
           "theme_heading": "The Scourge of Smallpox and Suttonian Inoculation (1721–1795)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller **Lady Mary Wortley Montagu** introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p><p><span class=\"para-ref\">[1.2]</span> By the 1760s, commercial doctors charged steep **Suttonian method** fees for weeks of isolation, excluding working-class families completely. Worse still, variolation rubbed **live smallpox matter** into open skin and left inoculated patients actively contagious. Consequently, live smallpox matter killed 2–3% of patients and sparked fresh epidemics whenever treated people walked through unimmunised urban slums.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller Lady Mary Wortley Montagu introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p><p><span class=\"para-ref\">[1.2]</span> By the 1760s, commercial doctors charged steep Suttonian method fees for weeks of isolation, excluding working-class families completely. Worse still, variolation rubbed **live smallpox matter** into open skin and left inoculated patients actively contagious. Consequently, live smallpox matter killed 2–3% of patients and sparked fresh epidemics whenever treated people walked through unimmunised urban slums.</p>",
           "sources": [
             {
               "id": "med_l12_source_montagu_1717",
@@ -21070,7 +21070,7 @@ export default {
               "hinge_question": "How did visual satires like Gillray's both reflect genuine public horror and advertise Jenner's breakthrough to thousands of Londoners?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller **Lady Mary Wortley Montagu** introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p><p><span class=\"para-ref\">[1.2]</span> By the 1760s, commercial doctors charged steep **Suttonian method** fees for weeks of isolation, excluding working-class families completely. Worse still, variolation rubbed **live smallpox matter** into open skin and left inoculated patients actively contagious. Consequently, live smallpox matter killed 2–3% of patients and sparked fresh epidemics whenever treated people walked through unimmunised urban slums.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller Lady Mary Wortley Montagu introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p><p><span class=\"para-ref\">[1.2]</span> By the 1760s, commercial doctors charged steep Suttonian method fees for weeks of isolation, excluding working-class families completely. Worse still, variolation rubbed **live smallpox matter** into open skin and left inoculated patients actively contagious. Consequently, live smallpox matter killed 2–3% of patients and sparked fresh epidemics whenever treated people walked through unimmunised urban slums.</p>",
           "theme": "The Scourge of Smallpox and Suttonian Inoculation (1721–1795)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller **Lady Mary Wortley Montagu** introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p>",
@@ -21084,7 +21084,7 @@ export default {
           "act": 2,
           "title": "Edward Jenner and the James Phipps Vaccination (1796)",
           "theme_heading": "Edward Jenner and the James Phipps Vaccination (1796)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1796 in Gloucestershire, observant country physician **Edward Jenner** investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox pus from hand blisters on milkmaid **Sarah Nelmes**. He rubbed that matter into small arm scratches on healthy eight-year-old **James Phipps**, his gardener's young son.</p><p><span class=\"para-ref\">[2.2]</span> Six weeks later, Jenner exposed Phipps repeatedly to live smallpox matter to test whether immunity truly held, and the boy stayed completely healthy. Repeating trials across twenty-three further cases before publishing privately in 1798, Jenner turned rural folklore into repeatable evidence. Naming his breakthrough **vaccination** from the Latin **<em>vacca</em>**, meaning cow, he opened a safe new approach to prevention.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1796 in Gloucestershire, observant country physician **Edward Jenner** investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox pus from hand blisters on milkmaid Sarah Nelmes. He rubbed that matter into small arm scratches on healthy eight-year-old **James Phipps**, his gardener's young son.</p><p><span class=\"para-ref\">[2.2]</span> Six weeks later, Jenner exposed Phipps repeatedly to live smallpox matter to test whether immunity truly held, and the boy stayed completely healthy. Repeating trials across twenty-three further cases before publishing privately in 1798, Jenner turned rural folklore into repeatable evidence. Naming his breakthrough **vaccination** from the Latin **<em>vacca</em>**, meaning cow, he opened a safe new approach to prevention.</p>",
           "image": "/images/jenner_vaccinating_phipps.jpg",
           "image_alt": "Nineteenth-century historical painting by Eugène-Ernest Hillemacher (1884) depicting Edward Jenner vaccinating a young child in a Gloucestershire barn beside a milkmaid with a bandaged hand",
           "caption": "Edward Jenner Performing the First Vaccination (Oil on canvas by Eugène-Ernest Hillemacher, 1884, Wellcome Collection): Painted nearly ninety years after 1796, Hillemacher’s romanticised cottage scene shows Jenner inoculating a young child held by his mother while countryfolk look on.",
@@ -21115,7 +21115,7 @@ export default {
               "hinge_question": "Why did Jenner's inability to explain *why* cowpox worked make conservative physicians doubt his empirical evidence?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1796 in Gloucestershire, observant country physician **Edward Jenner** investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox pus from hand blisters on milkmaid **Sarah Nelmes**. He rubbed that matter into small arm scratches on healthy eight-year-old **James Phipps**, his gardener's young son.</p><p><span class=\"para-ref\">[2.2]</span> Six weeks later, Jenner exposed Phipps repeatedly to live smallpox matter to test whether immunity truly held, and the boy stayed completely healthy. Repeating trials across twenty-three further cases before publishing privately in 1798, Jenner turned rural folklore into repeatable evidence. Naming his breakthrough **vaccination** from the Latin **<em>vacca</em>**, meaning cow, he opened a safe new approach to prevention.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1796 in Gloucestershire, observant country physician **Edward Jenner** investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox pus from hand blisters on milkmaid Sarah Nelmes. He rubbed that matter into small arm scratches on healthy eight-year-old **James Phipps**, his gardener's young son.</p><p><span class=\"para-ref\">[2.2]</span> Six weeks later, Jenner exposed Phipps repeatedly to live smallpox matter to test whether immunity truly held, and the boy stayed completely healthy. Repeating trials across twenty-three further cases before publishing privately in 1798, Jenner turned rural folklore into repeatable evidence. Naming his breakthrough **vaccination** from the Latin **<em>vacca</em>**, meaning cow, he opened a safe new approach to prevention.</p>",
           "theme": "Edward Jenner and the James Phipps Vaccination (1796)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> In 1796 in Gloucestershire, observant country physician **Edward Jenner** investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox pus from hand blisters on milkmaid **Sarah Nelmes**. He rubbed that matter into small arm scratches on healthy eight-year-old **James Phipps**, his gardener's young son.</p>",
@@ -21126,7 +21126,7 @@ export default {
           "act": 3,
           "title": "Scepticism, Caricatures and Anti-Vaccination Backlash (1798–1810s)",
           "theme_heading": "Scepticism, Caricatures and Anti-Vaccination Backlash (1798–1810s)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> When Jenner sent his paper to London in 1798, the **Royal Society** refused to publish it. Jenner could not explain biologically how **cowpox vaccination** worked to confer immunity because Germ Theory lay sixty-three years away. Meanwhile, variolation inoculators whose lucrative businesses were threatened and religious preachers condemned mixing beast matter with human flesh.</p><p><span class=\"para-ref\">[3.2]</span> Popular satirist **James Gillray** fuelled public alarm with his famous 1802 anti-vaccine cartoon showing terrified clinic patients sprouting miniature cow heads. Early public trust suffered further when clumsy doctors reused dirty lancets or mixed smallpox matter by mistake. Those botched vaccinations using **dirty needles** sparked tragic accidents that slowed the development and use of vaccinations.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> When Jenner sent his paper to London in 1798, the **Royal Society** refused to publish it. Jenner could not explain biologically how **cowpox vaccination** worked to confer immunity because Germ Theory lay sixty-three years away. Meanwhile, variolation inoculators whose lucrative businesses were threatened and religious preachers condemned mixing beast matter with human flesh.</p><p><span class=\"para-ref\">[3.2]</span> Popular satirist James Gillray fuelled public alarm with his famous 1802 anti-vaccine cartoon showing terrified clinic patients sprouting miniature cow heads. Early public trust suffered further when clumsy doctors reused dirty lancets or mixed smallpox matter by mistake. Those botched vaccinations using **dirty needles** sparked tragic accidents that slowed the development and use of vaccinations.</p>",
           "sources": [
             {
               "id": "source_a_gillray_cow_pock",
@@ -21151,7 +21151,7 @@ export default {
               "hinge_question": "Why did the Royal Society initially distrust Jenner’s claim that an animal disease from cows could protect humans from deadly smallpox?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> When Jenner sent his paper to London in 1798, the **Royal Society** refused to publish it. Jenner could not explain biologically how **cowpox vaccination** worked to confer immunity because Germ Theory lay sixty-three years away. Meanwhile, variolation inoculators whose lucrative businesses were threatened and religious preachers condemned mixing beast matter with human flesh.</p><p><span class=\"para-ref\">[3.2]</span> Popular satirist **James Gillray** fuelled public alarm with his famous 1802 anti-vaccine cartoon showing terrified clinic patients sprouting miniature cow heads. Early public trust suffered further when clumsy doctors reused dirty lancets or mixed smallpox matter by mistake. Those botched vaccinations using **dirty needles** sparked tragic accidents that slowed the development and use of vaccinations.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> When Jenner sent his paper to London in 1798, the **Royal Society** refused to publish it. Jenner could not explain biologically how **cowpox vaccination** worked to confer immunity because Germ Theory lay sixty-three years away. Meanwhile, variolation inoculators whose lucrative businesses were threatened and religious preachers condemned mixing beast matter with human flesh.</p><p><span class=\"para-ref\">[3.2]</span> Popular satirist James Gillray fuelled public alarm with his famous 1802 anti-vaccine cartoon showing terrified clinic patients sprouting miniature cow heads. Early public trust suffered further when clumsy doctors reused dirty lancets or mixed smallpox matter by mistake. Those botched vaccinations using **dirty needles** sparked tragic accidents that slowed the development and use of vaccinations.</p>",
           "theme": "Scepticism, Caricatures and Anti-Vaccination Backlash (1798–1810s)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> When Jenner sent his paper to London in 1798, the **Royal Society** refused to publish it. Jenner could not explain biologically how **cowpox vaccination** worked to confer immunity because Germ Theory lay sixty-three years away. Meanwhile, variolation inoculators whose lucrative businesses were threatened and religious preachers condemned mixing beast matter with human flesh.</p>",
@@ -21165,7 +21165,7 @@ export default {
           "act": 4,
           "title": "Government Intervention: Grants and the 1840 Vaccination Act",
           "theme_heading": "Government Intervention: Grants and the 1840 Vaccination Act",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner **£30,000** in grants across 1802 and 1807 to fund free London clinics. Abroad, French Emperor **Napoleon Bonaparte** vaccinated his entire army and praised Jenner as humanity's greatest medical benefactor.</p><p><span class=\"para-ref\">[4.2]</span> State public health advanced decisively with the landmark **1840 Vaccination Act**, which provided free smallpox vaccination funded by local poor rate taxes for every infant across Britain. At the same time, Parliament outlawed smallpox variolation—traditional live **inoculation**—as a criminal offence. Banning live smallpox inoculation finally stopped private practitioners from sparking lethal community epidemics across crowded towns.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner **£30,000** in grants across 1802 and 1807 to fund free London clinics. Abroad, French Emperor Napoleon Bonaparte vaccinated his entire army and praised Jenner as humanity's greatest medical benefactor.</p><p><span class=\"para-ref\">[4.2]</span> State public health advanced decisively with the landmark **1840 Vaccination Act**, which provided free smallpox vaccination funded by local poor rate taxes for every infant across Britain. At the same time, Parliament outlawed smallpox variolation—traditional live **inoculation**—as a criminal offence. Banning live smallpox inoculation finally stopped private practitioners from sparking lethal community epidemics across crowded towns.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -21189,7 +21189,7 @@ export default {
               "hinge_question": "Why was the British government willing to spend thousands of pounds on vaccination while refusing to regulate factory conditions or city sanitation?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner **£30,000** in grants across 1802 and 1807 to fund free London clinics. Abroad, French Emperor **Napoleon Bonaparte** vaccinated his entire army and praised Jenner as humanity's greatest medical benefactor.</p><p><span class=\"para-ref\">[4.2]</span> State public health advanced decisively with the landmark **1840 Vaccination Act**, which provided free smallpox vaccination funded by local poor rate taxes for every infant across Britain. At the same time, Parliament outlawed smallpox variolation—traditional live **inoculation**—as a criminal offence. Banning live smallpox inoculation finally stopped private practitioners from sparking lethal community epidemics across crowded towns.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner **£30,000** in grants across 1802 and 1807 to fund free London clinics. Abroad, French Emperor Napoleon Bonaparte vaccinated his entire army and praised Jenner as humanity's greatest medical benefactor.</p><p><span class=\"para-ref\">[4.2]</span> State public health advanced decisively with the landmark **1840 Vaccination Act**, which provided free smallpox vaccination funded by local poor rate taxes for every infant across Britain. At the same time, Parliament outlawed smallpox variolation—traditional live **inoculation**—as a criminal offence. Banning live smallpox inoculation finally stopped private practitioners from sparking lethal community epidemics across crowded towns.</p>",
           "theme": "Government Intervention: Grants and the 1840 Vaccination Act",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner **£30,000** in grants across 1802 and 1807 to fund free London clinics. Abroad, French Emperor **Napoleon Bonaparte** vaccinated his entire army and praised Jenner as humanity's greatest medical benefactor.</p>",
@@ -21745,7 +21745,7 @@ export default {
           "dates": "1721–1795",
           "question": "Why was inoculation dangerous for poor urban communities?",
           "questionHeading": "Why was inoculation dangerous for poor urban communities?",
-          "prose_hash": "acf631f584"
+          "prose_hash": "70b63da8c2"
         },
         {
           "step": 2,
@@ -21777,7 +21777,7 @@ export default {
           "dates": "1796–1798",
           "question": "How did Jenner use scientific experimentation to test folklore?",
           "questionHeading": "How did Jenner use scientific experimentation to test folklore?",
-          "prose_hash": "2f0ae61ccc"
+          "prose_hash": "57cd60ade3"
         },
         {
           "step": 3,
@@ -21809,7 +21809,7 @@ export default {
           "dates": "1798–1810s",
           "question": "Why did London doctors and church leaders resist vaccination?",
           "questionHeading": "Why did London doctors and church leaders resist vaccination?",
-          "prose_hash": "d9cd6bff40"
+          "prose_hash": "02772b2c00"
         },
         {
           "step": 4,
@@ -21841,7 +21841,7 @@ export default {
           "dates": "1802–1840",
           "question": "Why did the British government abandon laissez-faire for vaccination?",
           "questionHeading": "Why did the British government abandon laissez-faire for vaccination?",
-          "prose_hash": "0580bc2608"
+          "prose_hash": "2ebf7ee3cf"
         },
         {
           "step": 5,
@@ -21891,7 +21891,7 @@ export default {
             "desc": "Smallpox killed thousands of infants and scarred survivors, while variolation (inoculating live smallpox pus into healthy veins) carried a high risk of triggering lethal full-blown epidemics.",
             "connective": "Remained an expensive, hazardous commercial luxury reserved for wealthy elites while offering no safe, universal protection for poor urban populations.",
             "question": "Why was inoculation dangerous for poor urban communities?",
-            "prose_hash": "acf631f584"
+            "prose_hash": "70b63da8c2"
           },
           {
             "step": 2,
@@ -21904,7 +21904,7 @@ export default {
             "desc": "Edward Jenner tested Gloucestershire dairy folklore by scraping cowpox pustule matter from dairymaid Sarah Nelmes and inoculating 8-year-old James Phipps in May 1796.",
             "connective": "Subsequent inoculation with virulent smallpox failed to produce disease, experimentally proving that cowpox conferred safe, lasting immunity against lethal smallpox.",
             "question": "How did Jenner use scientific experimentation to test folklore?",
-            "prose_hash": "2f0ae61ccc"
+            "prose_hash": "57cd60ade3"
           },
           {
             "step": 3,
@@ -21917,7 +21917,7 @@ export default {
             "desc": "When Jenner published his Inquiry in 1798, London physicians contaminated samples with smallpox, while satirists published cartoons showing vaccinated patients sprouting cow heads.",
             "connective": "Religious pulpits condemned injecting animal matter as an affront to God, while commercial inoculators fought to protect their lucrative £20 inoculation fees.",
             "question": "Why did London doctors and church leaders resist vaccination?",
-            "prose_hash": "d9cd6bff40"
+            "prose_hash": "02772b2c00"
           },
           {
             "step": 4,
@@ -21930,7 +21930,7 @@ export default {
             "desc": "Impressed by rapid overseas adoption and falling mortality, the British Parliament voted Jenner £10,000 in 1802 and £20,000 in 1807 to support free national vaccination.",
             "connective": "Led to the 1840 Vaccination Act, which provided free infant vaccination paid by poor-law rates and outlawed dangerous smallpox variolation entirely.",
             "question": "Why did the British government abandon laissez-faire for vaccination?",
-            "prose_hash": "0580bc2608"
+            "prose_hash": "2ebf7ee3cf"
           },
           {
             "step": 5,
@@ -22491,7 +22491,7 @@ export default {
             "img": "/images/gillray_cow_pock_1802.jpg",
             "mode": "contain-light",
             "stat": "Jenner Could Not Explain HOW It Worked",
-            "html": "Because Jenner knew nothing of germs, the <strong>Royal Society</strong> refused his paper, preachers called cow matter ungodly, and <strong>Gillray’s 1802 cartoon</strong> mocked patients sprouting <strong>miniature cows</strong>.",
+            "html": "Because Jenner knew nothing of germs, the <strong>Royal Society</strong> refused his paper, preachers called cow matter ungodly, and Gillray’s <strong>1802</strong> cartoon mocked patients sprouting <strong>miniature cows</strong>.",
             "spoken": "Because Jenner could not explain why it worked, critics pounced. <short pause> Because Jenner knew nothing of germs, the Royal Society refused his paper, preachers called cow matter ungodly, and Gillray’s 1802 cartoon mocked patients sprouting miniature cows .",
             "paired_prose_hash": "44273aff7a",
             "connective": "Because Jenner could not explain why it worked, critics pounced."
@@ -22503,7 +22503,7 @@ export default {
             "img": "/images/edward_jenner.jpg",
             "mode": "caviglioli_svg",
             "stat": "1840 Act: Free Vaccine & Inoculation Banned",
-            "html": "Real results won Parliament over: MPs voted Jenner <strong>£30,000 in grants</strong> (1802–07), and the <strong>1840 Vaccination Act</strong> funded free infant vaccines while <strong>outlawing smallpox inoculation</strong>.",
+            "html": "Real results won Parliament over: MPs voted Jenner <strong>£30,000 in grants</strong> (1802–07), and the <strong>1840 Vaccination Act</strong> funded free infant vaccines while outlawing smallpox <strong>inoculation</strong>.",
             "spoken": "Undeniable survival rates gradually won backing from Parliament. <short pause> Real results won Parliament over: MPs voted Jenner 30,000 pounds in grants (1802, 07), and the 1840 Vaccination Act funded free infant vaccines while outlawing smallpox inoculation .",
             "paired_prose_hash": "961c2ace1d",
             "connective": "Undeniable survival rates gradually won backing from Parliament.",
@@ -22916,7 +22916,7 @@ export default {
           "act": 1,
           "title": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
           "theme_heading": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped voluntary **hospitals** offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen bedding on crowded wooden cots. Busy ward doctors spread cross-infection by moving between autopsies and operations in blood-encrusted coats without washing hands, fuelling deadly **erysipelas and pyaemia**.</p><p><span class=\"para-ref\">[1.2]</span> Pre-modern **nursing** carried a dismal reputation captured in Charles Dickens's drunken fictional nurse **Betsy Prig**. Recruited from poorhouses without medical training, illiterate cleaners neglected ward hygiene, daily feeding, and basic patient comfort. Unsurprisingly, hospital mortality rates were far higher than among patients treated at home by private family doctors in clean bedrooms.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped voluntary **hospitals** offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen bedding on crowded wooden cots. Busy ward doctors spread cross-infection by moving between autopsies and operations in blood-encrusted coats without washing hands, fuelling deadly **erysipelas and pyaemia**.</p><p><span class=\"para-ref\">[1.2]</span> Pre-modern **nursing** carried a dismal reputation captured in Charles Dickens's drunken fictional nurse Betsy Prig. Recruited from poorhouses without medical training, illiterate cleaners neglected ward hygiene, daily feeding, and basic patient comfort. Unsurprisingly, hospital mortality rates were far higher than among patients treated at home by private family doctors in clean bedrooms.</p>",
           "sources": [
             {
               "id": "med_l13_source_pre1850_nursing",
@@ -22942,7 +22942,7 @@ export default {
               "hinge_question": "Why was statistical visual presentation more powerful in reforming public policy than written emotive accounts of dying soldiers?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped voluntary **hospitals** offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen bedding on crowded wooden cots. Busy ward doctors spread cross-infection by moving between autopsies and operations in blood-encrusted coats without washing hands, fuelling deadly **erysipelas and pyaemia**.</p><p><span class=\"para-ref\">[1.2]</span> Pre-modern **nursing** carried a dismal reputation captured in Charles Dickens's drunken fictional nurse **Betsy Prig**. Recruited from poorhouses without medical training, illiterate cleaners neglected ward hygiene, daily feeding, and basic patient comfort. Unsurprisingly, hospital mortality rates were far higher than among patients treated at home by private family doctors in clean bedrooms.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped voluntary **hospitals** offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen bedding on crowded wooden cots. Busy ward doctors spread cross-infection by moving between autopsies and operations in blood-encrusted coats without washing hands, fuelling deadly **erysipelas and pyaemia**.</p><p><span class=\"para-ref\">[1.2]</span> Pre-modern **nursing** carried a dismal reputation captured in Charles Dickens's drunken fictional nurse Betsy Prig. Recruited from poorhouses without medical training, illiterate cleaners neglected ward hygiene, daily feeding, and basic patient comfort. Unsurprisingly, hospital mortality rates were far higher than among patients treated at home by private family doctors in clean bedrooms.</p>",
           "theme": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> In early nineteenth-century Britain, cramped voluntary **hospitals** offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen bedding on crowded wooden cots. Busy ward doctors spread cross-infection by moving between autopsies and operations in blood-encrusted coats without washing hands, fuelling deadly **erysipelas and pyaemia**.</p>",
@@ -23071,7 +23071,7 @@ export default {
           "act": 5,
           "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
           "theme_heading": "Professional Nurse Training and Mary Seacole (1860–1890s)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned nursing into an educated, respectable career at **St Thomas' Hospital** in London, financed by the £44,000 **Nightingale Fund** raised by grateful public donations. Year-long clinical training was overseen by professional disciplined matrons, who enforced strict ward hygiene, temperature charts, and moral conduct before sending trained matrons across British hospitals.</p><p><span class=\"para-ref\">[5.2]</span> Meanwhile in the Crimea, Jamaican healer and doctress **Mary Seacole** funded her own frontline 'British Hotel' near Balaclava after London officials rejected her volunteer offer. Riding onto battlefields under fire, Seacole nursed wounded soldiers and used herbal remedies against **cholera and dysentery**. Together, Scutari's scrubbed wards, Balaclava's brave care, and St Thomas's matrons buried the drunken nurse stereotype.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned nursing into an educated, respectable career at **St Thomas' Hospital** in London, financed by the £44,000 **Nightingale Fund** raised by grateful public donations. Year-long clinical training was overseen by professional disciplined matrons, who enforced strict ward hygiene, temperature charts, and moral conduct before sending trained matrons across British hospitals.</p><p><span class=\"para-ref\">[5.2]</span> Meanwhile in the Crimea, Jamaican healer and doctress Mary Seacole funded her own frontline 'British Hotel' near Balaclava after London officials rejected her volunteer offer. Riding onto battlefields under fire, Seacole nursed wounded soldiers and used herbal remedies against **cholera and dysentery**. Together, Scutari's scrubbed wards, Balaclava's brave care, and St Thomas's matrons buried the drunken nurse stereotype.</p>",
           "sources": [
             {
               "id": "source_d_seacole_autobiography_1857",
@@ -23098,7 +23098,7 @@ export default {
               "hinge_question": "Can a medical theory that is scientifically incorrect (miasma) still produce hygienic practices that save lives?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned nursing into an educated, respectable career at **St Thomas' Hospital** in London, financed by the £44,000 **Nightingale Fund** raised by grateful public donations. Year-long clinical training was overseen by professional disciplined matrons, who enforced strict ward hygiene, temperature charts, and moral conduct before sending trained matrons across British hospitals.</p><p><span class=\"para-ref\">[5.2]</span> Meanwhile in the Crimea, Jamaican healer and doctress **Mary Seacole** funded her own frontline 'British Hotel' near Balaclava after London officials rejected her volunteer offer. Riding onto battlefields under fire, Seacole nursed wounded soldiers and used herbal remedies against **cholera and dysentery**. Together, Scutari's scrubbed wards, Balaclava's brave care, and St Thomas's matrons buried the drunken nurse stereotype.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned nursing into an educated, respectable career at **St Thomas' Hospital** in London, financed by the £44,000 **Nightingale Fund** raised by grateful public donations. Year-long clinical training was overseen by professional disciplined matrons, who enforced strict ward hygiene, temperature charts, and moral conduct before sending trained matrons across British hospitals.</p><p><span class=\"para-ref\">[5.2]</span> Meanwhile in the Crimea, Jamaican healer and doctress Mary Seacole funded her own frontline 'British Hotel' near Balaclava after London officials rejected her volunteer offer. Riding onto battlefields under fire, Seacole nursed wounded soldiers and used herbal remedies against **cholera and dysentery**. Together, Scutari's scrubbed wards, Balaclava's brave care, and St Thomas's matrons buried the drunken nurse stereotype.</p>",
           "theme": "Professional Nurse Training and Mary Seacole (1860–1890s)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned nursing into an educated, respectable career at **St Thomas' Hospital** in London, financed by the £44,000 **Nightingale Fund** raised by grateful public donations. Year-long clinical training was overseen by professional disciplined matrons, who enforced strict ward hygiene, temperature charts, and moral conduct before sending trained matrons across British hospitals.</p>",
@@ -23569,7 +23569,7 @@ export default {
           "dates": "c1700–1850",
           "question": "Why were early Victorian hospital wards notorious death traps?",
           "questionHeading": "Why were early Victorian hospital wards notorious death traps?",
-          "prose_hash": "9d6aa1bb1d"
+          "prose_hash": "e692a9ba1c"
         },
         {
           "step": 2,
@@ -23697,7 +23697,7 @@ export default {
           "dates": "1860–1890s",
           "question": "How did nurse training permanently raise the standard of hospital care?",
           "questionHeading": "How did nurse training permanently raise the standard of hospital care?",
-          "prose_hash": "4bff8fdf19"
+          "prose_hash": "44be2e7260"
         }
       ],
       "causal_domino_spine": {
@@ -23715,7 +23715,7 @@ export default {
             "desc": "Early Victorian voluntary hospitals were unventilated, cramped pesthouses staffed by untrained, illiterate domestic cleaners like Dickens’ caricature Betsy Prig.",
             "connective": "Allowed hospital gangrene and pyaemia to spread rapidly between unwashed beds, giving hospitals a higher mortality rate for amputations than private home surgeries.",
             "question": "Why were early Victorian hospital wards notorious death traps?",
-            "prose_hash": "9d6aa1bb1d"
+            "prose_hash": "e692a9ba1c"
           },
           {
             "step": 2,
@@ -23767,7 +23767,7 @@ export default {
             "desc": "Using the £45,000 public Nightingale Fund, she established the Nightingale School of Nursing at St Thomas’ Hospital in 1860, while Mary Seacole provided heroic frontline battlefield care.",
             "connective": "Displaced the old drunken nurse stereotype with professional, respected medical practitioners, preparing hospital staff to implement aseptic surgical and antiseptic routines effortlessly by the 1890s.",
             "question": "How did nurse training permanently raise the standard of hospital care?",
-            "prose_hash": "4bff8fdf19"
+            "prose_hash": "44be2e7260"
           }
         ]
       },
@@ -24342,7 +24342,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Separate Wings, Tall Windows & Tiled Walls",
-            "html": "Inspired by miasma, <em>Notes on Hospitals</em> (1859) promoted <strong>detached pavilion wards</strong> with facing <strong>cross-ventilation windows</strong> and <strong>washable tiled walls</strong> to isolate infection.",
+            "html": "Inspired by miasma, <em>Notes on Hospitals</em> (1859) promoted <strong>detached pavilion wards</strong> with facing <strong>cross-ventilation windows</strong> and washable tiled <strong>walls</strong> to isolate infection.",
             "spoken": "Her ideas reshaped the physical brickwork of British hospitals. <short pause> Inspired by miasma, Notes on Hospitals (1859) promoted detached pavilion wards with facing cross-ventilation windows and washable tiled walls to isolate infection.",
             "paired_prose_hash": "fe16b2a0e4",
             "connective": "Her ideas reshaped the physical brickwork of British hospitals.",
@@ -24367,7 +24367,7 @@ export default {
             "img": "/images/mary_seacole.jpg",
             "mode": "contain",
             "stat": "£44,000 Nightingale Fund Opened School (1860)",
-            "html": "Using the <strong>£44,000 Nightingale Fund</strong>, she opened <strong>St Thomas’ Training School (1860)</strong> under strict matrons, while <strong>Mary Seacole’s</strong> Crimean care also showed skilled nursing.",
+            "html": "Using the <strong>£44,000 Nightingale Fund</strong>, she opened <strong>St Thomas’ Training School (1860)</strong> under strict matrons, while <strong>Mary</strong> Seacole’s Crimean care also showed skilled nursing.",
             "spoken": "Clean wards also needed disciplined, trained professionals. <short pause> Using the 44,000 pounds Nightingale Fund , she opened St Thomas’ Training School (1860) under strict matrons, while Mary Seacole’s Crimean care also showed skilled nursing.",
             "paired_prose_hash": "f91f40741e",
             "connective": "Clean wards also needed disciplined, trained professionals."
@@ -24380,7 +24380,7 @@ export default {
             "img": "/images/nightingale.jpg",
             "mode": "caviglioli_svg",
             "stat": "Right Sanitary Habits—Even Before Germ Theory",
-            "html": "Even though Nightingale still blamed <strong>miasma</strong>, her <strong>pavilion wards</strong>, spotless linen, and <strong>trained matrons</strong> turned Victorian death traps into clean, respected hospitals.",
+            "html": "Even though Nightingale still blamed <strong>miasma</strong>, her <strong>pavilion wards</strong>, spotless linen, and <strong>trained</strong> matrons turned Victorian death traps into clean, respected hospitals.",
             "spoken": "Even for miasma reasons, spotless hygiene saved thousands of lives. <short pause> Even though Nightingale still blamed miasma , her pavilion wards , spotless linen, and trained matrons turned Victorian death traps into clean, respected hospitals.",
             "connective": "Even for miasma reasons, spotless hygiene saved thousands of lives.",
             "svgConfig": {
@@ -24888,7 +24888,7 @@ export default {
           "act": 4,
           "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
           "theme_heading": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Surgical survival turned a corner in **1865** under Scottish surgeon **Joseph Lister** at **Glasgow Royal Infirmary**, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle safely, Lister realised living airborne microbes rotted open surgical wounds rather than chemical air.</p><p><span class=\"para-ref\">[4.2]</span> In August 1865, Lister wrapped carbolic-soaked lint dressings round an eleven-year-old boy with a fractured leg, **Jamie Greenlees**, healing a compound fracture cleanly without gangrene. Next, he soaked surgical tools in carbolic solution and misted operating rooms with a continuous **carbolic acid spray**. Within three years, Lister's Glasgow surgical mortality fell from forty-six percent down to **fifteen percent**.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Surgical survival turned a corner in **1865** under Scottish surgeon **Joseph Lister** at **Glasgow Royal Infirmary**, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle safely, Lister realised living airborne microbes rotted open surgical wounds rather than chemical air.</p><p><span class=\"para-ref\">[4.2]</span> In August 1865, Lister wrapped carbolic-soaked lint dressings round an eleven-year-old boy with a fractured leg, Jamie Greenlees, healing a compound fracture cleanly without gangrene. Next, he soaked surgical tools in carbolic solution and misted operating rooms with a continuous **carbolic acid spray**. Within three years, Lister's Glasgow surgical mortality fell from forty-six percent down to **fifteen percent**.</p>",
           "image": "/images/lister_carbolic_spray_apparatus.jpg",
           "image_alt": "Original brass and glass Lister steam carbolic acid (\"donkey engine\") spray apparatus, c.1873, Hunterian Museum, Glasgow",
           "caption": "Joseph Lister’s Steam Carbolic Spray (\"The Donkey Engine\", c.1873, Hunterian Museum): Boiling water over a spirit burner forced carbolic acid vapour out of the brass nozzle across the incision site to destroy airborne microbes identified by Pasteur’s Germ Theory.",
@@ -24922,7 +24922,7 @@ export default {
               "hinge_question": "Look closely at the surgeons’ clothing and bare hands in Source D—what tells you this is \"antiseptic\" surgery of the 1870s–1880s rather than \"aseptic\" surgery of the 1890s?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Surgical survival turned a corner in **1865** under Scottish surgeon **Joseph Lister** at **Glasgow Royal Infirmary**, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle safely, Lister realised living airborne microbes rotted open surgical wounds rather than chemical air.</p><p><span class=\"para-ref\">[4.2]</span> In August 1865, Lister wrapped carbolic-soaked lint dressings round an eleven-year-old boy with a fractured leg, **Jamie Greenlees**, healing a compound fracture cleanly without gangrene. Next, he soaked surgical tools in carbolic solution and misted operating rooms with a continuous **carbolic acid spray**. Within three years, Lister's Glasgow surgical mortality fell from forty-six percent down to **fifteen percent**.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Surgical survival turned a corner in **1865** under Scottish surgeon **Joseph Lister** at **Glasgow Royal Infirmary**, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle safely, Lister realised living airborne microbes rotted open surgical wounds rather than chemical air.</p><p><span class=\"para-ref\">[4.2]</span> In August 1865, Lister wrapped carbolic-soaked lint dressings round an eleven-year-old boy with a fractured leg, Jamie Greenlees, healing a compound fracture cleanly without gangrene. Next, he soaked surgical tools in carbolic solution and misted operating rooms with a continuous **carbolic acid spray**. Within three years, Lister's Glasgow surgical mortality fell from forty-six percent down to **fifteen percent**.</p>",
           "theme": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Surgical survival turned a corner in **1865** under Scottish surgeon **Joseph Lister** at **Glasgow Royal Infirmary**, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle safely, Lister realised living airborne microbes rotted open surgical wounds rather than chemical air.</p>",
@@ -25479,7 +25479,7 @@ export default {
           "dates": "1865–1870s",
           "question": "How did Lister apply Germ Theory to solve hospital gangrene?",
           "questionHeading": "How did Lister apply Germ Theory to solve hospital gangrene?",
-          "prose_hash": "7d111b40b5"
+          "prose_hash": "a33533214f"
         },
         {
           "step": 5,
@@ -25568,7 +25568,7 @@ export default {
             "desc": "Applying Pasteur’s Germ Theory, Joseph Lister used carbolic acid (phenol) dressings to heal Jamie Greenlees' compound fractured leg in 1865 and built a steam carbolic spray to sanitise operating theatres.",
             "connective": "Plunged post-operative amputation mortality from 46% to 15% at Glasgow Royal Infirmary, definitively proving that microscopic airborne pathogens caused surgical wound sepsis.",
             "question": "How did Lister apply Germ Theory to solve hospital gangrene?",
-            "prose_hash": "7d111b40b5"
+            "prose_hash": "a33533214f"
           },
           {
             "step": 5,
@@ -26720,7 +26720,7 @@ export default {
           "act": 3,
           "title": "The Water Company Comparison and Statistical Proof (1854)",
           "theme_heading": "The Water Company Comparison and Statistical Proof (1854)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms **Southwark and Vauxhall** versus **Lambeth**. Both companies piped water directly into neighbouring houses along the exact same streets. Residents breathed identical street air yet drank completely different Thames water, ruling out atmospheric miasma.</p><p><span class=\"para-ref\">[3.2]</span> Snow tracked mortality across thousands of homes and found Southwark customers suffered over **eight times more** cholera deaths. Southwark and Vauxhall drew sewage-polluted Thames water from central London, whereas Lambeth pumped clean water upstream at **Thames Ditton**. Even after a leaking cesspit was uncovered beside Broad Street's well, conservative miasma supporters resisted Snow's proof for another thirty years.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms Southwark and Vauxhall versus Lambeth. Both companies piped water directly into neighbouring houses along the exact same streets. Residents breathed identical street air yet drank completely different Thames water, ruling out atmospheric miasma.</p><p><span class=\"para-ref\">[3.2]</span> Snow tracked mortality across thousands of homes and found Southwark customers suffered over **eight times more** cholera deaths. Southwark and Vauxhall drew sewage-polluted Thames water from central London, whereas Lambeth pumped clean water upstream at Thames Ditton. Even after a leaking cesspit was uncovered beside Broad Street's well, conservative miasma supporters resisted Snow's proof for another thirty years.</p>",
           "sources": [
             {
               "id": "med_l15_source_snow_vs_board",
@@ -26761,7 +26761,7 @@ export default {
               "hinge_question": "Why do government institutions often resist revolutionary scientific discoveries even when supported by statistical proof?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms **Southwark and Vauxhall** versus **Lambeth**. Both companies piped water directly into neighbouring houses along the exact same streets. Residents breathed identical street air yet drank completely different Thames water, ruling out atmospheric miasma.</p><p><span class=\"para-ref\">[3.2]</span> Snow tracked mortality across thousands of homes and found Southwark customers suffered over **eight times more** cholera deaths. Southwark and Vauxhall drew sewage-polluted Thames water from central London, whereas Lambeth pumped clean water upstream at **Thames Ditton**. Even after a leaking cesspit was uncovered beside Broad Street's well, conservative miasma supporters resisted Snow's proof for another thirty years.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms Southwark and Vauxhall versus Lambeth. Both companies piped water directly into neighbouring houses along the exact same streets. Residents breathed identical street air yet drank completely different Thames water, ruling out atmospheric miasma.</p><p><span class=\"para-ref\">[3.2]</span> Snow tracked mortality across thousands of homes and found Southwark customers suffered over **eight times more** cholera deaths. Southwark and Vauxhall drew sewage-polluted Thames water from central London, whereas Lambeth pumped clean water upstream at Thames Ditton. Even after a leaking cesspit was uncovered beside Broad Street's well, conservative miasma supporters resisted Snow's proof for another thirty years.</p>",
           "theme": "The Water Company Comparison and Statistical Proof (1854)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms **Southwark and Vauxhall** versus **Lambeth**. Both companies piped water directly into neighbouring houses along the exact same streets. Residents breathed identical street air yet drank completely different Thames water, ruling out atmospheric miasma.</p>",
@@ -26817,7 +26817,7 @@ export default {
           "act": 5,
           "title": "The 1875 Public Health Act: The Death of Laissez-Faire",
           "theme_heading": "The 1875 Public Health Act: The Death of Laissez-Faire",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By the 1870s, two decisive changes forced national reform: the **1867 Reform Act** enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban working-class votes in industrial cities, Conservative Prime Minister **Benjamin Disraeli** passed the landmark compulsory **1875 Public Health Act** across England and Wales.</p><p><span class=\"para-ref\">[5.2]</span> Every local town council was now forced by law to provide town sewers, clean piped water, street lighting, and **medical officers of health** alongside sanitary food and housing inspectors. Marking the definitive end of **laissez-faire** in public sanitary health, working-class votes and germ science had finally made clean water and underground sewers every town council's legal duty.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By the 1870s, two decisive changes forced national reform: the **1867 Reform Act** enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban working-class votes in industrial cities, Conservative Prime Minister Benjamin Disraeli passed the landmark compulsory **1875 Public Health Act** across England and Wales.</p><p><span class=\"para-ref\">[5.2]</span> Every local town council was now forced by law to provide town sewers, clean piped water, street lighting, and **medical officers of health** alongside sanitary food and housing inspectors. Marking the definitive end of **laissez-faire** in public sanitary health, working-class votes and germ science had finally made clean water and underground sewers every town council's legal duty.</p>",
           "sources": [
             {
               "id": "source_e_public_health_act_1875",
@@ -26840,7 +26840,7 @@ export default {
               "hinge_question": "Was the end of laissez-faire driven more by scientific fear of epidemics or by politicians competing for the votes of newly enfranchised working-class men after 1867?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By the 1870s, two decisive changes forced national reform: the **1867 Reform Act** enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban working-class votes in industrial cities, Conservative Prime Minister **Benjamin Disraeli** passed the landmark compulsory **1875 Public Health Act** across England and Wales.</p><p><span class=\"para-ref\">[5.2]</span> Every local town council was now forced by law to provide town sewers, clean piped water, street lighting, and **medical officers of health** alongside sanitary food and housing inspectors. Marking the definitive end of **laissez-faire** in public sanitary health, working-class votes and germ science had finally made clean water and underground sewers every town council's legal duty.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By the 1870s, two decisive changes forced national reform: the **1867 Reform Act** enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban working-class votes in industrial cities, Conservative Prime Minister Benjamin Disraeli passed the landmark compulsory **1875 Public Health Act** across England and Wales.</p><p><span class=\"para-ref\">[5.2]</span> Every local town council was now forced by law to provide town sewers, clean piped water, street lighting, and **medical officers of health** alongside sanitary food and housing inspectors. Marking the definitive end of **laissez-faire** in public sanitary health, working-class votes and germ science had finally made clean water and underground sewers every town council's legal duty.</p>",
           "theme": "The 1875 Public Health Act: The Death of Laissez-Faire",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> By the 1870s, two decisive changes forced national reform: the **1867 Reform Act** enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban working-class votes in industrial cities, Conservative Prime Minister **Benjamin Disraeli** passed the landmark compulsory **1875 Public Health Act** across England and Wales.</p>",
@@ -27424,7 +27424,7 @@ export default {
           "dates": "1854",
           "question": "How did Snow’s Southwark and Lambeth study prove waterborne cholera?",
           "questionHeading": "How did Snow’s Southwark and Lambeth study prove waterborne cholera?",
-          "prose_hash": "fa838f9581"
+          "prose_hash": "212c800e98"
         },
         {
           "step": 4,
@@ -27488,7 +27488,7 @@ export default {
           "dates": "1875",
           "question": "Why was the 1875 Act the definitive death blow to laissez-faire?",
           "questionHeading": "Why was the 1875 Act the definitive death blow to laissez-faire?",
-          "prose_hash": "caaf52bebc"
+          "prose_hash": "a3877cc9c6"
         }
       ],
       "causal_domino_spine": {
@@ -27532,7 +27532,7 @@ export default {
             "desc": "In south London, John Snow compared households supplied by sewage-polluted Southwark and Vauxhall water against clean upstream Lambeth water.",
             "connective": "Proved statistically that Southwark customers suffered eight times more cholera deaths, though miasma supporters resisted for thirty years.",
             "question": "How did Snow’s Southwark and Lambeth study prove waterborne cholera?",
-            "prose_hash": "fa838f9581"
+            "prose_hash": "212c800e98"
           },
           {
             "step": 4,
@@ -27558,7 +27558,7 @@ export default {
             "desc": "Following the 1867 Reform Act granting urban working men the vote, Prime Minister Benjamin Disraeli championed \"Sanitas Sanitatum\", passing the landmark Public Health Act of 1875.",
             "connective": "Replaced optional recommendations with strict compulsory duties, mandating town councils to provide clean water, collect rubbish, inspect food, and hire Medical Officers of Health, permanently ending laissez-faire.",
             "question": "Why was the 1875 Act the definitive death blow to laissez-faire?",
-            "prose_hash": "caaf52bebc"
+            "prose_hash": "a3877cc9c6"
           }
         ]
       },
@@ -28080,7 +28080,7 @@ export default {
             "img": "/images/snow_grand_experiment_table_1854.jpg",
             "mode": "caviglioli_svg",
             "stat": "8x Higher Death Rate From Sewage-Fed Water",
-            "html": "Snow’s south London <strong>water company comparison</strong> proved homes supplied by sewage-polluted <strong>Southwark & Vauxhall</strong> suffered eight times more deaths than <strong>Lambeth</strong> customers—yet officials still clung to miasma.",
+            "html": "Snow’s south London <strong>water company comparison</strong> proved homes supplied by sewage-polluted Southwark & Vauxhall suffered eight times more deaths than Lambeth customers—yet officials still clung to <strong>miasma</strong>.",
             "spoken": "Snow backed up his map with watertight statistical proof in south London. <short pause> Snow’s south London water company comparison proved homes supplied by sewage-polluted Southwark and Vauxhall suffered eight times more deaths than Lambeth customers, yet officials still clung to miasma.",
             "paired_prose_hash": "1e22f527f1",
             "connective": "Snow backed up his map with watertight statistical proof in south London.",
@@ -28106,7 +28106,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "82 Miles of Brick Interceptor Sewers Built",
-            "html": "When the <strong>Great Stink of 1858</strong> choked Parliament, MPs funded engineer <strong>Sir Joseph Bazalgette</strong>. His 82 miles of <strong>underground interceptor sewers</strong> flushed waste downstream, ending London cholera.",
+            "html": "When the <strong>Great Stink of 1858</strong> choked Parliament, MPs funded engineer <strong>Sir Joseph Bazalgette</strong>. His 82 miles of underground interceptor <strong>sewers</strong> flushed waste downstream, ending London cholera.",
             "spoken": "What finally forced Parliament to spend millions was a summer heatwave. <short pause> When the Great Stink of 1858 choked Parliament, MPs funded engineer Sir Joseph Bazalgette . His 82 miles of underground interceptor sewers flushed waste downstream, ending London cholera.",
             "paired_prose_hash": "4790de12d7",
             "connective": "What finally forced Parliament to spend millions was a summer heatwave.",
@@ -28168,7 +28168,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Cholera Eradicated From British Cities",
-            "html": "Snow supplied the <strong>epidemiological proof</strong>, Bazalgette built the engineering, and 1867 voters created political pressure. By 1875, national government accepted a permanent <strong>legal duty</strong> to protect public health.",
+            "html": "Snow supplied the epidemiological <strong>proof</strong>, Bazalgette built the engineering, and 1867 voters created political pressure. By 1875, national government accepted a permanent <strong>legal duty</strong> to protect public health.",
             "spoken": "Evidence, engineering, and democracy together buried laissez-faire forever. <short pause> Snow supplied the epidemiological proof , Bazalgette built the engineering, and 1867 voters created political pressure. By 1875, national government accepted a permanent legal duty to protect public health.",
             "connective": "Evidence, engineering, and democracy together buried laissez-faire forever.",
             "svgConfig": {
@@ -28457,7 +28457,7 @@ export default {
           "act": 2,
           "title": "Rosalind Franklin & Photograph 51 (1951–1952)",
           "theme_heading": "Rosalind Franklin & Photograph 51 (1951–1952)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1951, British physical chemist **Rosalind Franklin** joined King's College London to investigate DNA's molecular structure alongside PhD student **Raymond Gosling**. Using **X-ray crystallography**, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p><p><span class=\"para-ref\">[2.2]</span> In May 1952, Franklin captured **Photograph 51**, whose sharp dark X-shaped cross proved DNA formed a double-stranded helical spiral with outer sugar-phosphate backbones. In January 1953, King's colleague **Maurice Wilkins** showed Photograph 51 to James Watson without Franklin's knowledge or permission. Seeing her sharp image gave Cambridge researchers the exact physical measurements needed to solve DNA.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1951, British physical chemist **Rosalind Franklin** joined King's College London to investigate DNA's molecular structure alongside PhD student Raymond Gosling. Using **X-ray crystallography**, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p><p><span class=\"para-ref\">[2.2]</span> In May 1952, Franklin captured **Photograph 51**, whose sharp dark X-shaped cross proved DNA formed a double-stranded helical spiral with outer sugar-phosphate backbones. In January 1953, King's colleague **Maurice Wilkins** showed Photograph 51 to James Watson without Franklin's knowledge or permission. Seeing her sharp image gave Cambridge researchers the exact physical measurements needed to solve DNA.</p>",
           "image": "/images/photograph_51.jpg",
           "image_alt": "X-ray crystallography diffraction image of hydrated B-form DNA fibre taken by Rosalind Franklin and Raymond Gosling at King’s College London in May 1952 (\"Photograph 51\")",
           "caption": "Rosalind Franklin’s Photograph 51 (May 1952): Captured after 62 hours of X-ray exposure at King’s College London, the sharp X-shaped diffraction cross proved mathematically that DNA formed a double-stranded helix.",
@@ -28487,7 +28487,7 @@ export default {
               "hinge_question": "Was the sharing of Franklin's unpublished data standard scientific collaboration or an ethical breach of scientific integrity?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1951, British physical chemist **Rosalind Franklin** joined King's College London to investigate DNA's molecular structure alongside PhD student **Raymond Gosling**. Using **X-ray crystallography**, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p><p><span class=\"para-ref\">[2.2]</span> In May 1952, Franklin captured **Photograph 51**, whose sharp dark X-shaped cross proved DNA formed a double-stranded helical spiral with outer sugar-phosphate backbones. In January 1953, King's colleague **Maurice Wilkins** showed Photograph 51 to James Watson without Franklin's knowledge or permission. Seeing her sharp image gave Cambridge researchers the exact physical measurements needed to solve DNA.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1951, British physical chemist **Rosalind Franklin** joined King's College London to investigate DNA's molecular structure alongside PhD student Raymond Gosling. Using **X-ray crystallography**, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p><p><span class=\"para-ref\">[2.2]</span> In May 1952, Franklin captured **Photograph 51**, whose sharp dark X-shaped cross proved DNA formed a double-stranded helical spiral with outer sugar-phosphate backbones. In January 1953, King's colleague **Maurice Wilkins** showed Photograph 51 to James Watson without Franklin's knowledge or permission. Seeing her sharp image gave Cambridge researchers the exact physical measurements needed to solve DNA.</p>",
           "theme": "Rosalind Franklin & Photograph 51 (1951–1952)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> In 1951, British physical chemist **Rosalind Franklin** joined King's College London to investigate DNA's molecular structure alongside PhD student **Raymond Gosling**. Using **X-ray crystallography**, they beamed narrow X-rays through delicate hydrated DNA fibres for sixty-two continuous hours in a basement laboratory. Those narrow X-ray beams cast sharp atomic shadow patterns onto photographic glass plates.</p>",
@@ -28498,7 +28498,7 @@ export default {
           "act": 3,
           "title": "Watson & Crick’s Double Helix Model (1953)",
           "theme_heading": "Watson & Crick’s Double Helix Model (1953)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Armed with Franklin's crystallography measurements, researchers **James Watson** and **Francis Crick** built three-dimensional wire-and-metal models at the **Cavendish Laboratory** in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p><p><span class=\"para-ref\">[3.2]</span> Crucially, they solved hereditary replication by discovering exact **base-pairing** rules where adenine paired with thymine, and cytosine paired with guanine along the spiral. Unzipping the two strands during cell division turned each half into an exact copying template for new cells. Publishing their brief landmark paper in **<em>Nature</em>** in April 1953, they revealed the molecular blueprint of life.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Armed with Franklin's crystallography measurements, researchers **James Watson** and **Francis Crick** built three-dimensional wire-and-metal models at the Cavendish Laboratory in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p><p><span class=\"para-ref\">[3.2]</span> Crucially, they solved hereditary replication by discovering exact **base-pairing** rules where adenine paired with thymine, and cytosine paired with guanine along the spiral. Unzipping the two strands during cell division turned each half into an exact copying template for new cells. Publishing their brief landmark paper in **<em>Nature</em>** in April 1953, they revealed the molecular blueprint of life.</p>",
           "sources": [
             {
               "id": "source_a_watson_crick_model",
@@ -28525,7 +28525,7 @@ export default {
               "hinge_question": "Why did unlocking the exact physical geometry of DNA in Source C revolutionise the diagnosis of genetic disorders decades before doctors could cure them?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Armed with Franklin's crystallography measurements, researchers **James Watson** and **Francis Crick** built three-dimensional wire-and-metal models at the **Cavendish Laboratory** in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p><p><span class=\"para-ref\">[3.2]</span> Crucially, they solved hereditary replication by discovering exact **base-pairing** rules where adenine paired with thymine, and cytosine paired with guanine along the spiral. Unzipping the two strands during cell division turned each half into an exact copying template for new cells. Publishing their brief landmark paper in **<em>Nature</em>** in April 1953, they revealed the molecular blueprint of life.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Armed with Franklin's crystallography measurements, researchers **James Watson** and **Francis Crick** built three-dimensional wire-and-metal models at the Cavendish Laboratory in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p><p><span class=\"para-ref\">[3.2]</span> Crucially, they solved hereditary replication by discovering exact **base-pairing** rules where adenine paired with thymine, and cytosine paired with guanine along the spiral. Unzipping the two strands during cell division turned each half into an exact copying template for new cells. Publishing their brief landmark paper in **<em>Nature</em>** in April 1953, they revealed the molecular blueprint of life.</p>",
           "theme": "Watson & Crick’s Double Helix Model (1953)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Armed with Franklin's crystallography measurements, researchers **James Watson** and **Francis Crick** built three-dimensional wire-and-metal models at the **Cavendish Laboratory** in Cambridge. Rather than running wet test-tube trials, they tested how atomic angles fitted physically. In 1953, they proved DNA formed a twisting double helix structure resembling a spiralling ladder held together by paired chemical rungs.</p>",
@@ -29229,7 +29229,7 @@ export default {
           "dates": "1951–1952",
           "question": "How did Photograph 51 prove DNA’s helical structure?",
           "questionHeading": "How did Photograph 51 prove DNA’s helical structure?",
-          "prose_hash": "eae4d56c13"
+          "prose_hash": "6093d95308"
         },
         {
           "step": 3,
@@ -29261,7 +29261,7 @@ export default {
           "dates": "1953",
           "question": "How did base pairing explain hereditary replication?",
           "questionHeading": "How did base pairing explain hereditary replication?",
-          "prose_hash": "a8ab5836c6"
+          "prose_hash": "6fbfdc6342"
         },
         {
           "step": 4,
@@ -29356,7 +29356,7 @@ export default {
             "desc": "Rosalind Franklin at King's College London used X-ray crystallography to capture Photograph 51 in May 1952, exposing delicate DNA fibres to X-rays for 62 continuous hours.",
             "connective": "Revealed a sharp, distinctive X-shaped diffraction pattern that mathematically proved DNA possessed a double-helix helical structure with sugar-phosphate backbones on the outside.",
             "question": "How did Photograph 51 prove DNA’s helical structure?",
-            "prose_hash": "eae4d56c13"
+            "prose_hash": "6093d95308"
           },
           {
             "step": 3,
@@ -29369,7 +29369,7 @@ export default {
             "desc": "Armed with Franklin’s experimental data, Cambridge researchers James Watson and Francis Crick constructed a three-dimensional tin-and-wire physical model of DNA at the Cavendish Laboratory.",
             "connective": "Demonstrated how complementary base pairs (Adenine-Thymine, Cytosine-Guanine) form the rungs of a twisted ladder, instantly explaining how genetic codes copy and replicate during cell division.",
             "question": "How did base pairing explain hereditary replication?",
-            "prose_hash": "a8ab5836c6"
+            "prose_hash": "6fbfdc6342"
           },
           {
             "step": 4,
@@ -29893,7 +29893,7 @@ export default {
             "img": "/images/gregor_mendel_pea_experiments.jpg",
             "mode": "caviglioli_svg",
             "stat": "Germ Theory Could Not Explain Family Illness",
-            "html": "Germ Theory could not explain family illnesses like haemophilia. Rediscovering <strong>Gregor Mendel’s genetics</strong> (1900) and spotting <strong>chromosomes</strong> proved traits passed down—yet the <strong>hereditary code</strong> stayed unknown.",
+            "html": "Germ Theory could not explain family illnesses like haemophilia. Rediscovering <strong>Gregor Mendel’s genetics</strong> (1900) and spotting chromosomes proved traits passed down—yet the <strong>hereditary code</strong> stayed unknown.",
             "spoken": "How did unlocking DNA transform our understanding of disease? <short pause> Germ Theory could not explain family illnesses like haemophilia. Rediscovering Gregor Mendel’s genetics (1900) and spotting chromosomes proved traits passed down, yet the hereditary code stayed unknown.",
             "paired_prose_hash": "2e2619645b",
             "connective": "How did unlocking DNA transform our understanding of disease?",
@@ -29980,7 +29980,7 @@ export default {
             "img": "/images/med_stage_dna_microarray_screening.jpg",
             "mode": "caviglioli_svg",
             "stat": "Gene Tests Spot Inherited Cancer Risk Early",
-            "html": "Today, routine <strong>genetic screening</strong> warns patients carrying faulty <strong>breast-cancer or cystic fibrosis genes</strong> early. Yet <strong>gene therapy</strong> remains difficult, making DNA faults far easier to spot than cure.",
+            "html": "Today, routine <strong>genetic screening</strong> warns patients carrying faulty <strong>breast-cancer or</strong> cystic fibrosis genes early. Yet <strong>gene therapy</strong> remains difficult, making DNA faults far easier to spot than cure.",
             "spoken": "Mapping the genome revolutionised early screening far faster than cures. <short pause> Today, routine genetic screening warns patients carrying faulty breast-cancer or cystic fibrosis genes early. Yet gene therapy remains difficult, making DNA faults far easier to spot than cure.",
             "paired_prose_hash": "a851f9881b",
             "connective": "Mapping the genome revolutionised early screening far faster than cures.",
@@ -30019,7 +30019,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Over 4,000 Hereditary Conditions Identified",
-            "html": "Just as Harvey’s circulation preceded transfusions, <strong>DNA science</strong> solved hereditary causes long before routine cures. Big science and <strong>computing technology</strong> steered medicine toward <strong>personalised prevention</strong>.",
+            "html": "Just as Harvey’s circulation preceded transfusions, <strong>DNA science</strong> solved hereditary causes long before routine cures. Big science and <strong>computing technology</strong> steered medicine toward personalised <strong>prevention</strong>.",
             "spoken": "Understanding genetic causes raced decades ahead of everyday cures. <short pause> Just as Harvey’s circulation preceded transfusions, DNA science solved hereditary causes long before routine cures. Big science and computing technology steered medicine toward personalised prevention .",
             "connective": "Understanding genetic causes raced decades ahead of everyday cures.",
             "svgConfig": {
@@ -30255,7 +30255,7 @@ export default {
           "act": 1,
           "title": "Wilhelm Röntgen & The Discovery of X-Rays (1895–1918)",
           "theme_heading": "Wilhelm Röntgen & The Discovery of X-Rays (1895–1918)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Modern improvements in diagnosis began in November **1895**, when German physicist **Wilhelm Röntgen** discovered electromagnetic **X-rays** while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed straight through soft human flesh while dense bone and metal blocked them. Röntgen captured the first diagnostic radiograph showing the finger bones and wedding ring of his wife's hand.</p><p><span class=\"para-ref\">[1.2]</span> During the First World War, Polish-French scientist **Marie Curie** equipped twenty **mobile X-ray vans** to bring rapid radiography straight to frontline Casualty Clearing Stations. Imaging deep wounds before surgery saved thousands of wounded soldiers by rapidly locating bullets and jagged shrapnel lodged in muscles, ending the agonising need to probe deep wounds blindly.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Modern improvements in diagnosis began in November **1895**, when German physicist Wilhelm Röntgen discovered electromagnetic **X-rays** while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed straight through soft human flesh while dense bone and metal blocked them. Röntgen captured the first diagnostic radiograph showing the finger bones and wedding ring of his wife's hand.</p><p><span class=\"para-ref\">[1.2]</span> During the First World War, Polish-French scientist **Marie Curie** equipped twenty **mobile X-ray vans** to bring rapid radiography straight to frontline Casualty Clearing Stations. Imaging deep wounds before surgery saved thousands of wounded soldiers by rapidly locating bullets and jagged shrapnel lodged in muscles, ending the agonising need to probe deep wounds blindly.</p>",
           "sources": [
             {
               "id": "source_b_rontgen_paper_1895",
@@ -30278,7 +30278,7 @@ export default {
               "hinge_question": "Why did surgeons adopt X-rays almost overnight while resisting Germ Theory and antiseptic surgery for decades?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Modern improvements in diagnosis began in November **1895**, when German physicist **Wilhelm Röntgen** discovered electromagnetic **X-rays** while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed straight through soft human flesh while dense bone and metal blocked them. Röntgen captured the first diagnostic radiograph showing the finger bones and wedding ring of his wife's hand.</p><p><span class=\"para-ref\">[1.2]</span> During the First World War, Polish-French scientist **Marie Curie** equipped twenty **mobile X-ray vans** to bring rapid radiography straight to frontline Casualty Clearing Stations. Imaging deep wounds before surgery saved thousands of wounded soldiers by rapidly locating bullets and jagged shrapnel lodged in muscles, ending the agonising need to probe deep wounds blindly.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Modern improvements in diagnosis began in November **1895**, when German physicist Wilhelm Röntgen discovered electromagnetic **X-rays** while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed straight through soft human flesh while dense bone and metal blocked them. Röntgen captured the first diagnostic radiograph showing the finger bones and wedding ring of his wife's hand.</p><p><span class=\"para-ref\">[1.2]</span> During the First World War, Polish-French scientist **Marie Curie** equipped twenty **mobile X-ray vans** to bring rapid radiography straight to frontline Casualty Clearing Stations. Imaging deep wounds before surgery saved thousands of wounded soldiers by rapidly locating bullets and jagged shrapnel lodged in muscles, ending the agonising need to probe deep wounds blindly.</p>",
           "theme": "Wilhelm Röntgen & The Discovery of X-Rays (1895–1918)",
           "image": "/images/rontgen_first_xray.jpg",
           "image_alt": "First medical radiograph taken by Wilhelm Röntgen on 22 December 1895, showing the bones of his wife Bertha's hand and her wedding ring",
@@ -30293,7 +30293,7 @@ export default {
           "act": 2,
           "title": "Blood Testing & Flexible Endoscopy (1930s–1960s)",
           "theme_heading": "Blood Testing & Flexible Endoscopy (1930s–1960s)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of **blood tests**, scans, and electronic monitors. Routine blood testing and **ABO blood-group typing** let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and **tissue biopsies** spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p><p><span class=\"para-ref\">[2.2]</span> In the 1950s, optical physicists bundled flexible glass threads into **fibre-optic endoscopes** that bent bright light around internal curves to inspect stomachs, bowels, and airways directly. Passing slim endoscopes through natural body openings alongside tiny biopsy clips largely ended open-cavity **exploratory surgery**. Patients left hospital wards faster with far less post-operative pain and infection risk.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of **blood tests**, scans, and electronic monitors. Routine blood testing and ABO blood-group typing let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and **tissue biopsies** spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p><p><span class=\"para-ref\">[2.2]</span> In the 1950s, optical physicists bundled flexible glass threads into **fibre-optic endoscopes** that bent bright light around internal curves to inspect stomachs, bowels, and airways directly. Passing slim endoscopes through natural body openings alongside tiny biopsy clips largely ended open-cavity **exploratory surgery**. Patients left hospital wards faster with far less post-operative pain and infection risk.</p>",
           "sources": [
             {
               "id": "med_l17_source_endoscopy",
@@ -30322,7 +30322,7 @@ export default {
               "hinge_question": "How did fibre-optic endoscopy and automated blood testing eliminate the need for dangerous exploratory surgery?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of **blood tests**, scans, and electronic monitors. Routine blood testing and **ABO blood-group typing** let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and **tissue biopsies** spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p><p><span class=\"para-ref\">[2.2]</span> In the 1950s, optical physicists bundled flexible glass threads into **fibre-optic endoscopes** that bent bright light around internal curves to inspect stomachs, bowels, and airways directly. Passing slim endoscopes through natural body openings alongside tiny biopsy clips largely ended open-cavity **exploratory surgery**. Patients left hospital wards faster with far less post-operative pain and infection risk.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of **blood tests**, scans, and electronic monitors. Routine blood testing and ABO blood-group typing let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and **tissue biopsies** spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p><p><span class=\"para-ref\">[2.2]</span> In the 1950s, optical physicists bundled flexible glass threads into **fibre-optic endoscopes** that bent bright light around internal curves to inspect stomachs, bowels, and airways directly. Passing slim endoscopes through natural body openings alongside tiny biopsy clips largely ended open-cavity **exploratory surgery**. Patients left hospital wards faster with far less post-operative pain and infection risk.</p>",
           "theme": "Blood Testing & Flexible Endoscopy (1930s–1960s)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of **blood tests**, scans, and electronic monitors. Routine blood testing and **ABO blood-group typing** let clinicians check diabetes glucose, detect anaemia, and match safe blood transfusions. Meanwhile, high-speed centrifuges and **tissue biopsies** spotted cancerous cellular changes under laboratory microscopes without major exploratory operations.</p>",
@@ -30335,7 +30335,7 @@ export default {
           "act": 3,
           "title": "Godfrey Hounsfield, CT Scans & MRI (1971–1980s)",
           "theme_heading": "Godfrey Hounsfield, CT Scans & MRI (1971–1980s)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In **1971**, British electrical engineer **Godfrey Hounsfield** solved that barrier at EMI Laboratories by inventing the **CT body scanner**. Spinning narrow beams round the patient, computers assembled thousands of rotating X-ray cross-sections into detailed 3D organ slices.</p><p><span class=\"para-ref\">[3.2]</span> Hospital scans leaped forward again in the 1980s with **Magnetic Resonance Imaging** (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen **monitors**, doctors could track internal organs in real time.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In **1971**, British electrical engineer Godfrey Hounsfield solved that barrier at EMI Laboratories by inventing the **CT body scanner**. Spinning narrow beams round the patient, computers assembled thousands of rotating X-ray cross-sections into detailed 3D organ slices.</p><p><span class=\"para-ref\">[3.2]</span> Hospital scans leaped forward again in the 1980s with Magnetic Resonance Imaging (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen **monitors**, doctors could track internal organs in real time.</p>",
           "sources": [
             {
               "id": "source_a_rontgen_ct_prototype",
@@ -30361,7 +30361,7 @@ export default {
               "hinge_question": "Why did the invention of the digital computer matter as much to twentieth-century hospital diagnosis as discoveries in biological laboratories?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In **1971**, British electrical engineer **Godfrey Hounsfield** solved that barrier at EMI Laboratories by inventing the **CT body scanner**. Spinning narrow beams round the patient, computers assembled thousands of rotating X-ray cross-sections into detailed 3D organ slices.</p><p><span class=\"para-ref\">[3.2]</span> Hospital scans leaped forward again in the 1980s with **Magnetic Resonance Imaging** (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen **monitors**, doctors could track internal organs in real time.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In **1971**, British electrical engineer Godfrey Hounsfield solved that barrier at EMI Laboratories by inventing the **CT body scanner**. Spinning narrow beams round the patient, computers assembled thousands of rotating X-ray cross-sections into detailed 3D organ slices.</p><p><span class=\"para-ref\">[3.2]</span> Hospital scans leaped forward again in the 1980s with Magnetic Resonance Imaging (MRI). MRI scanners mapped soft tissue using strong magnetic fields and radio frequencies without ionising radiation, imaging delicate brain and spinal tissue safely. Paired with continuous electronic bedside heart and oxygen **monitors**, doctors could track internal organs in real time.</p>",
           "theme": "Godfrey Hounsfield, CT Scans & MRI (1971–1980s)",
           "isReversed": true,
           "paragraphs": [
@@ -31025,7 +31025,7 @@ export default {
           "dates": "Early X-Rays",
           "question": "How did X-rays transform surgical trauma diagnosis in WWI?",
           "questionHeading": "How did X-rays transform surgical trauma diagnosis in WWI?",
-          "prose_hash": "1fd493ddfe",
+          "prose_hash": "97e4bb620d",
           "theme": "Early X-Rays"
         },
         {
@@ -31058,7 +31058,7 @@ export default {
           "dates": "Lab Tests & Scopes",
           "question": "Why was fibre-optic endoscopy superior to exploratory surgery?",
           "questionHeading": "Why was fibre-optic endoscopy superior to exploratory surgery?",
-          "prose_hash": "14f8b4a4eb",
+          "prose_hash": "af3866b872",
           "theme": "Lab Tests & Scopes"
         },
         {
@@ -31091,7 +31091,7 @@ export default {
           "dates": "CT & MRI Scans",
           "question": "Why did CT scans transform internal soft-tissue diagnosis?",
           "questionHeading": "Why did CT scans transform internal soft-tissue diagnosis?",
-          "prose_hash": "a4ecb32375",
+          "prose_hash": "4827df2ee9",
           "theme": "CT & MRI Scans"
         },
         {
@@ -31176,7 +31176,7 @@ export default {
             "desc": "German physicist Wilhelm Röntgen discovered electromagnetic X-rays in November 1895, imaging the bones and wedding ring of his wife’s hand on a photographic plate.",
             "connective": "Allowed battlefield doctors in WWI to locate buried bullets, shrapnel fragments, and broken bones non-invasively, eliminating the agonising need for surgeons to probe deep wounds with metal fingers.",
             "question": "How did X-rays transform surgical trauma diagnosis in WWI?",
-            "prose_hash": "1fd493ddfe",
+            "prose_hash": "97e4bb620d",
             "theme": "Early X-Rays",
             "dates": "Early X-Rays"
           },
@@ -31191,7 +31191,7 @@ export default {
             "desc": "Mid-20th-century hospitals developed automated biochemical blood tests and flexible fibre-optic endoscopes using coherent glass fibre bundles.",
             "connective": "Enabled clinicians to examine gastric ulcers and lung tumours directly through natural body orifices and detect hormone imbalances from blood drops, drastically reducing risky exploratory laparotomies.",
             "question": "Why was fibre-optic endoscopy superior to exploratory surgery?",
-            "prose_hash": "14f8b4a4eb",
+            "prose_hash": "af3866b872",
             "theme": "Lab Tests & Scopes",
             "dates": "Lab Tests & Scopes"
           },
@@ -31206,7 +31206,7 @@ export default {
             "desc": "British electrical engineer Godfrey Hounsfield built the first computerised tomography (CT) scanner at EMI Laboratories in 1971, rotating X-ray beams in a circular gantry.",
             "connective": "Used digital computers to assemble cross-sectional 3D slices of soft internal organs, followed by Magnetic Resonance Imaging (MRI) in the 1980s that imaged soft brain and spinal tissue without ionising radiation.",
             "question": "Why did CT scans transform internal soft-tissue diagnosis?",
-            "prose_hash": "a4ecb32375",
+            "prose_hash": "4827df2ee9",
             "theme": "CT & MRI Scans",
             "dates": "CT & MRI Scans"
           },
@@ -31740,7 +31740,7 @@ export default {
             "img": "/images/rontgen_first_xray.jpg",
             "mode": "contain",
             "stat": "1895 Radiograph Revealed Bone Without Cutting",
-            "html": "In 1895, physicist <strong>Wilhelm Röntgen</strong> discovered <strong>X-rays</strong> passed through flesh to shadow dense bone. During WWI, <strong>Marie Curie’s mobile vans</strong> located buried shrapnel before battlefield operations.",
+            "html": "In 1895, physicist <strong>Wilhelm</strong> Röntgen discovered <strong>X-rays</strong> passed through flesh to shadow dense bone. During WWI, <strong>Marie Curie’s mobile vans</strong> located buried shrapnel before battlefield operations.",
             "spoken": "How did high-tech scans and lifestyle shifts reshape medicine? <short pause> In 1895, physicist Wilhelm Röntgen discovered X-rays passed through flesh to shadow dense bone. During World War One, Marie Curie’s mobile vans located buried shrapnel before battlefield operations.",
             "paired_prose_hash": "a2b7c28f97",
             "connective": "How did high-tech scans and lifestyle shifts reshape medicine?"
@@ -31753,7 +31753,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Fibre-Optic Cameras Replaced Exploratory Cuts",
-            "html": "Wider <strong>availability of blood tests</strong>, biopsies, and electronic <strong>monitors</strong> let doctors track blood sugar and cancer cells, while 1950s <strong>fibre-optic endoscopes</strong> inspected organs without open surgery.",
+            "html": "Wider <strong>availability of blood tests</strong>, biopsies, and electronic <strong>monitors</strong> let doctors track blood sugar and cancer cells, while 1950s fibre-optic <strong>endoscopes</strong> inspected organs without open surgery.",
             "spoken": "Mid-century laboratories and miniature cameras then looked beyond bone. <short pause> Wider availability of blood tests , biopsies, and electronic monitors let doctors track blood sugar and cancer cells, while 1950s fibre-optic endoscopes inspected organs without open surgery.",
             "paired_prose_hash": "70071bda67",
             "connective": "Mid-century laboratories and miniature cameras then looked beyond bone.",
@@ -31793,7 +31793,7 @@ export default {
             "mode": "landscape",
             "pos": "center 25%",
             "stat": "1971 EMI CT Combined X-Rays With Computers",
-            "html": "Flat X-rays hid soft organs behind bone until British engineer <strong>Godfrey Hounsfield</strong> invented 3D <strong>EMI CT scanning</strong> in 1971. By the 1980s, radiation-free <strong>MRI magnetic imaging</strong> mapped brain and soft tissue.",
+            "html": "Flat X-rays hid soft organs behind bone until British engineer Godfrey Hounsfield invented 3D <strong>EMI CT scanning</strong> in 1971. By the 1980s, radiation-free <strong>MRI</strong> magnetic imaging mapped brain and soft tissue.",
             "spoken": "Combining rotating scanners with computers finally revealed soft organs in 3D. <short pause> Flat X-rays hid soft organs behind bone until British engineer Godfrey Hounsfield invented 3D EMI CT scanning in 1971. By the 1980s, radiation-free MRI magnetic imaging mapped brain and soft tissue.",
             "paired_prose_hash": "6afa4ee68a",
             "connective": "Combining rotating scanners with computers finally revealed soft organs in 3D."
@@ -31805,7 +31805,7 @@ export default {
             "img": "/images/med_stage_coronary_atherosclerosis.jpg",
             "mode": "caviglioli_svg",
             "stat": "UK Life Expectancy Rose Past 75 Years",
-            "html": "Clean water, vaccines, and <strong>antibiotics curbed fevers</strong>, lifting British life expectancy past 75. Longer lives brought a shift toward <strong>cancer, stroke, and heart disease</strong> driven by smoking, diet, and alcohol.",
+            "html": "Clean water, vaccines, and <strong>antibiotics</strong> curbed fevers, lifting British life expectancy past 75. Longer lives brought a shift toward cancer, stroke, and <strong>heart disease</strong> driven by smoking, diet, and alcohol.",
             "spoken": "Defeating infectious fevers meant Britons lived long enough to face new killers. <short pause> Clean water, vaccines, and antibiotics curbed fevers , lifting British life expectancy past 75. Longer lives brought a shift toward cancer, stroke, and heart disease driven by smoking, diet, and alcohol.",
             "paired_prose_hash": "692b645553",
             "connective": "Defeating infectious fevers meant Britons lived long enough to face new killers.",
@@ -31829,7 +31829,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "2007 Workplace Smoking Ban Cut Heart Attacks",
-            "html": "Because chronic diseases strained NHS budgets, Parliament passed <strong>1983 seatbelt laws</strong>, the <strong>Change4Life</strong> diet drive, the sugar tax, and England’s <strong>2007 smoking ban</strong> inside enclosed workplaces and pubs.",
+            "html": "Because chronic diseases strained NHS budgets, Parliament passed 1983 seatbelt <strong>laws</strong>, the <strong>Change4Life</strong> diet drive, the sugar tax, and England’s <strong>2007 smoking ban</strong> inside enclosed workplaces and pubs.",
             "spoken": "Rising chronic illness pushed government from hospital treatment toward active prevention. <short pause> Because chronic diseases strained NHS budgets, Parliament passed 1983 seatbelt laws , the Change4Life diet drive, the sugar tax, and England’s 2007 smoking ban inside enclosed workplaces and pubs.",
             "paired_prose_hash": "3603fc0535",
             "connective": "Rising chronic illness pushed government from hospital treatment toward active prevention.",
@@ -32111,7 +32111,7 @@ export default {
           "act": 1,
           "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
           "theme_heading": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Once German bacteriologist Robert Koch identified specific disease bacteria, scientist **Paul Ehrlich** pioneered chemical advances in medicines by hunting **magic bullets**. Reasoning from selective bacterial dyes, Ehrlich sought synthetic chemical compounds that would seek out and destroy specific microbes while leaving body tissues unharmed inside living human patients.</p><p><span class=\"para-ref\">[1.2]</span> Testing hundreds of arsenic derivatives systematically alongside Japanese bacteriologist **Sahachiro Hata**, Ehrlich achieved success when Hata re-tested their 606th compound in **1909**. Marketed worldwide, **Salvarsan 606** cured syphilis bacteria safely inside the human bloodstream. Where toxic surface carbolic acid burned living flesh, Salvarsan 606 became the world's first internal chemical cure, launching modern medical chemotherapy.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Once German bacteriologist Robert Koch identified specific disease bacteria, scientist **Paul Ehrlich** pioneered chemical advances in medicines by hunting **magic bullets**. Reasoning from selective bacterial dyes, Ehrlich sought synthetic chemical compounds that would seek out and destroy specific microbes while leaving body tissues unharmed inside living human patients.</p><p><span class=\"para-ref\">[1.2]</span> Testing hundreds of arsenic derivatives systematically alongside Japanese bacteriologist Sahachiro Hata, Ehrlich achieved success when Hata re-tested their 606th compound in **1909**. Marketed worldwide, **Salvarsan 606** cured syphilis bacteria safely inside the human bloodstream. Where toxic surface carbolic acid burned living flesh, Salvarsan 606 became the world's first internal chemical cure, launching modern medical chemotherapy.</p>",
           "sources": [
             {
               "id": "source_b_ehrlich_address_1913",
@@ -32134,7 +32134,7 @@ export default {
               "hinge_question": "Why was Salvarsan 606 called a 'magic bullet' rather than an antibiotic?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Once German bacteriologist Robert Koch identified specific disease bacteria, scientist **Paul Ehrlich** pioneered chemical advances in medicines by hunting **magic bullets**. Reasoning from selective bacterial dyes, Ehrlich sought synthetic chemical compounds that would seek out and destroy specific microbes while leaving body tissues unharmed inside living human patients.</p><p><span class=\"para-ref\">[1.2]</span> Testing hundreds of arsenic derivatives systematically alongside Japanese bacteriologist **Sahachiro Hata**, Ehrlich achieved success when Hata re-tested their 606th compound in **1909**. Marketed worldwide, **Salvarsan 606** cured syphilis bacteria safely inside the human bloodstream. Where toxic surface carbolic acid burned living flesh, Salvarsan 606 became the world's first internal chemical cure, launching modern medical chemotherapy.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Once German bacteriologist Robert Koch identified specific disease bacteria, scientist **Paul Ehrlich** pioneered chemical advances in medicines by hunting **magic bullets**. Reasoning from selective bacterial dyes, Ehrlich sought synthetic chemical compounds that would seek out and destroy specific microbes while leaving body tissues unharmed inside living human patients.</p><p><span class=\"para-ref\">[1.2]</span> Testing hundreds of arsenic derivatives systematically alongside Japanese bacteriologist Sahachiro Hata, Ehrlich achieved success when Hata re-tested their 606th compound in **1909**. Marketed worldwide, **Salvarsan 606** cured syphilis bacteria safely inside the human bloodstream. Where toxic surface carbolic acid burned living flesh, Salvarsan 606 became the world's first internal chemical cure, launching modern medical chemotherapy.</p>",
           "theme": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
           "image_alt": "Double portrait photograph of German Nobel laureate Paul Ehrlich in spectacles and dark suit alongside Japanese bacteriologist Sahachiro Hata in a white laboratory coat examining experimental notes in Frankfurt (c. 1909–1910)",
@@ -32189,7 +32189,7 @@ export default {
           "act": 3,
           "title": "The Beveridge Report & Wartime Reconstruction (1942)",
           "theme_heading": "The Beveridge Report & Wartime Reconstruction (1942)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the **1911 National Insurance Act**. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared **Blitz** bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p><p><span class=\"para-ref\">[3.2]</span> In December **1942**, civil servant and economist **William Beveridge** published his bestselling report urging cradle-to-grave social insurance against the **Five Giant Evils**: Want, Disease, Ignorance, Squalor, and Idleness. Over 600,000 copies sold rapidly to wartime queues across Britain, building unstoppable public momentum for universal tax-funded healthcare.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the **1911 National Insurance Act**. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared Blitz bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p><p><span class=\"para-ref\">[3.2]</span> In December **1942**, civil servant and economist William Beveridge published his bestselling report urging cradle-to-grave social insurance against the Five Giant Evils: Want, Disease, Ignorance, Squalor, and Idleness. Over 600,000 copies sold rapidly to wartime queues across Britain, building unstoppable public momentum for universal tax-funded healthcare.</p>",
           "sources": [
             {
               "id": "source_d_beveridge_report_1942",
@@ -32212,7 +32212,7 @@ export default {
               "hinge_question": "Why did the shared collective sacrifice of total war make British citizens demand free healthcare for all?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the **1911 National Insurance Act**. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared **Blitz** bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p><p><span class=\"para-ref\">[3.2]</span> In December **1942**, civil servant and economist **William Beveridge** published his bestselling report urging cradle-to-grave social insurance against the **Five Giant Evils**: Want, Disease, Ignorance, Squalor, and Idleness. Over 600,000 copies sold rapidly to wartime queues across Britain, building unstoppable public momentum for universal tax-funded healthcare.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the **1911 National Insurance Act**. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared Blitz bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p><p><span class=\"para-ref\">[3.2]</span> In December **1942**, civil servant and economist William Beveridge published his bestselling report urging cradle-to-grave social insurance against the Five Giant Evils: Want, Disease, Ignorance, Squalor, and Idleness. Over 600,000 copies sold rapidly to wartime queues across Britain, building unstoppable public momentum for universal tax-funded healthcare.</p>",
           "theme": "The Beveridge Report & Wartime Reconstruction (1942)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the **1911 National Insurance Act**. Only insured male workers received GP care, excluding wives, children, and the elderly, who relied on charity wards or costly doctors' bills. During the Second World War, shared **Blitz** bombing, mass evacuation, and food rationing exposed urban child squalor and united classes behind fair reform.</p>",
@@ -32226,7 +32226,7 @@ export default {
           "act": 4,
           "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
           "theme_heading": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer **Aneurin Bevan** as Minister of Health to build the **NHS**. Over ninety percent of doctors initially opposed state control through the **British Medical Association** (BMA), fearing lost clinical freedom and private income.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by granting per-patient capitation fees for GPs and private pay beds for consultants inside NHS hospitals. Afterward, he remarked he had \"stuffed their mouths with gold\". Launched on **5 July 1948**, the service was funded through central taxation and completely **free at the point** of delivery. Soon the impact of the NHS brought improved access to care and **mass vaccinations** against diphtheria and polio.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer Aneurin Bevan as Minister of Health to build the **NHS**. Over ninety percent of doctors initially opposed state control through the **British Medical Association** (BMA), fearing lost clinical freedom and private income.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by granting per-patient capitation fees for GPs and private pay beds for consultants inside NHS hospitals. Afterward, he remarked he had \"stuffed their mouths with gold\". Launched on **5 July 1948**, the service was funded through central taxation and completely **free at the point** of delivery. Soon the impact of the NHS brought improved access to care and **mass vaccinations** against diphtheria and polio.</p>",
           "image": "/images/bevan_first_day_nhs_1948.jpg",
           "image_alt": "Minister of Health Aneurin Bevan visiting 13-year-old Sylvia Beckingham, the first NHS patient, at Park Hospital, Manchester, on 5 July 1948",
           "caption": "The Launch of the NHS (5 July 1948): Health Minister Aneurin Bevan visits the first NHS patient at Park Hospital, Davyhulme, Manchester, celebrating the principle that medical care should be free at the point of delivery.",
@@ -32275,7 +32275,7 @@ export default {
               "hinge_question": "Why did the Ministry of Health deliberately print \"It is not a 'charity'. You are all paying for it, mainly as taxpayers\" in bold on Source D?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer **Aneurin Bevan** as Minister of Health to build the **NHS**. Over ninety percent of doctors initially opposed state control through the **British Medical Association** (BMA), fearing lost clinical freedom and private income.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by granting per-patient capitation fees for GPs and private pay beds for consultants inside NHS hospitals. Afterward, he remarked he had \"stuffed their mouths with gold\". Launched on **5 July 1948**, the service was funded through central taxation and completely **free at the point** of delivery. Soon the impact of the NHS brought improved access to care and **mass vaccinations** against diphtheria and polio.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer Aneurin Bevan as Minister of Health to build the **NHS**. Over ninety percent of doctors initially opposed state control through the **British Medical Association** (BMA), fearing lost clinical freedom and private income.</p><p><span class=\"para-ref\">[4.2]</span> Bevan won doctors over by granting per-patient capitation fees for GPs and private pay beds for consultants inside NHS hospitals. Afterward, he remarked he had \"stuffed their mouths with gold\". Launched on **5 July 1948**, the service was funded through central taxation and completely **free at the point** of delivery. Soon the impact of the NHS brought improved access to care and **mass vaccinations** against diphtheria and polio.</p>",
           "theme": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer **Aneurin Bevan** as Minister of Health to build the **NHS**. Over ninety percent of doctors initially opposed state control through the **British Medical Association** (BMA), fearing lost clinical freedom and private income.</p>",
@@ -32286,7 +32286,7 @@ export default {
           "act": 5,
           "title": "High-Tech Care, Surgical Milestones & Escalating Costs (1950s–Present)",
           "theme_heading": "High-Tech Care, Surgical Milestones & Escalating Costs (1950s–Present)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon **Sir John Charnley** perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical **kidney dialysis units** cleansed toxic blood alongside organ transplants, minimally invasive **keyhole operations**, and cutting-edge diagnostic scans.</p><p><span class=\"para-ref\">[5.2]</span> Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an **ageing population** and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon Sir John Charnley perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical **kidney dialysis units** cleansed toxic blood alongside organ transplants, minimally invasive **keyhole operations**, and cutting-edge diagnostic scans.</p><p><span class=\"para-ref\">[5.2]</span> Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an **ageing population** and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>",
           "sources": [
             {
               "id": "med_l18_source_high_tech_nhs",
@@ -32312,7 +32312,7 @@ export default {
               "hinge_question": "Why was hospital nationalisation in 1948 considered the most radical element of the post-war welfare reforms?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon **Sir John Charnley** perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical **kidney dialysis units** cleansed toxic blood alongside organ transplants, minimally invasive **keyhole operations**, and cutting-edge diagnostic scans.</p><p><span class=\"para-ref\">[5.2]</span> Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an **ageing population** and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon Sir John Charnley perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical **kidney dialysis units** cleansed toxic blood alongside organ transplants, minimally invasive **keyhole operations**, and cutting-edge diagnostic scans.</p><p><span class=\"para-ref\">[5.2]</span> Paradoxically, keeping citizens alive into their eighties swelled demand for chronic care, prescriptions, and joint surgery. Rising lifespans created rising cost pressures from an **ageing population** and expensive drugs and technology across every health trust. Bevan's universal service had transformed British lives since 1948, yet its own clinical success stretched finite taxpayer NHS budgets relentlessly.</p>",
           "theme": "High-Tech Care, Surgical Milestones & Escalating Costs (1950s–Present)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon **Sir John Charnley** perfected low-friction hip replacements for arthritic pensioners. Meanwhile, mechanical **kidney dialysis units** cleansed toxic blood alongside organ transplants, minimally invasive **keyhole operations**, and cutting-edge diagnostic scans.</p>",
@@ -32913,7 +32913,7 @@ export default {
           "dates": "1906–1909",
           "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
           "questionHeading": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
-          "prose_hash": "e5eaf0c523"
+          "prose_hash": "feab0ce6e3"
         },
         {
           "step": 2,
@@ -32977,7 +32977,7 @@ export default {
           "dates": "1942",
           "question": "How did WWII unity create momentum for state healthcare?",
           "questionHeading": "How did WWII unity create momentum for state healthcare?",
-          "prose_hash": "c68216f3ae"
+          "prose_hash": "a157a2e3c7"
         },
         {
           "step": 4,
@@ -33009,7 +33009,7 @@ export default {
           "dates": "1945–1948",
           "question": "How did Bevan compromise to persuade resistant doctors?",
           "questionHeading": "How did Bevan compromise to persuade resistant doctors?",
-          "prose_hash": "e74ad1f9c8"
+          "prose_hash": "1d4c3fb2ab"
         },
         {
           "step": 5,
@@ -33041,7 +33041,7 @@ export default {
           "dates": "1950s–Present",
           "question": "Why has modern medical success created financial strain?",
           "questionHeading": "Why has modern medical success created financial strain?",
-          "prose_hash": "cc6b5a0b14"
+          "prose_hash": "4292d66bcc"
         }
       ],
       "causal_domino_spine": {
@@ -33059,7 +33059,7 @@ export default {
             "desc": "German bacteriologist Paul Ehrlich reasoned that if chemical dyes stained specific bacteria selectively, synthetic chemicals could be engineered to destroy microbes without poisoning human host tissue.",
             "connective": "Tested 605 arsenic compounds before Sahachiro Hata re-tested compound 606 (Salvarsan) in 1909, curing deadly human syphilis and establishing the concept of the targeted chemical \"magic bullet\".",
             "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
-            "prose_hash": "e5eaf0c523"
+            "prose_hash": "feab0ce6e3"
           },
           {
             "step": 2,
@@ -33085,7 +33085,7 @@ export default {
             "desc": "Amid the collective sacrifice of the Second World War, Sir William Beveridge published his bestselling 1942 report proposing an all-out assault against the \"Five Giant Evils\": Want, Disease, Ignorance, Squalor, and Idleness.",
             "connective": "Captivated the British public by recommending a comprehensive welfare state and a universal National Health Service providing free medical treatment for every citizen regardless of wealth.",
             "question": "How did WWII unity create momentum for state healthcare?",
-            "prose_hash": "c68216f3ae"
+            "prose_hash": "a157a2e3c7"
           },
           {
             "step": 4,
@@ -33098,7 +33098,7 @@ export default {
             "desc": "Minister of Health Aneurin Bevan overcame fierce resistance from the British Medical Association by famously \"stuffing their mouths with gold\"—allowing senior hospital consultants to maintain private practice beds.",
             "connective": "Launched the National Health Service on 5 July 1948 at Park Hospital Manchester, nationalising 2,688 hospitals and guaranteeing healthcare free at the point of clinical delivery funded by direct taxation.",
             "question": "How did Bevan compromise to persuade resistant doctors?",
-            "prose_hash": "e74ad1f9c8"
+            "prose_hash": "1d4c3fb2ab"
           },
           {
             "step": 5,
@@ -33111,7 +33111,7 @@ export default {
             "desc": "The NHS expanded to deliver expensive high-tech surgical breakthroughs: John Charnley’s pioneering low-friction hip replacements (1962), artificial kidney dialysis, and complex organ transplants.",
             "connective": "Paradoxically, its own clinical success in keeping an ageing population alive longer created escalating budgetary strain, forcing the government to introduce prescription charges in 1952 and rationing committees like NICE.",
             "question": "Why has modern medical success created financial strain?",
-            "prose_hash": "cc6b5a0b14"
+            "prose_hash": "4292d66bcc"
           }
         ]
       },
@@ -33653,7 +33653,7 @@ export default {
             "img": "/images/med_stage_beveridge_ems_1942.jpg",
             "mode": "caviglioli_svg",
             "stat": "600,000+ Copies Sold Fighting “Five Giants”",
-            "html": "Before WWII, 1911 Insurance left women, children, and pensioners paying GP fees. Wartime Blitz solidarity inspired the <strong>1942 Beveridge Report</strong>, urging a <strong>post-war welfare state</strong> to slay <strong>Disease and Want</strong>.",
+            "html": "Before WWII, 1911 Insurance left women, children, and pensioners paying GP fees. Wartime Blitz solidarity inspired the <strong>1942</strong> Beveridge Report, urging a <strong>post-war welfare state</strong> to slay <strong>Disease and Want</strong>.",
             "spoken": "New wonder drugs meant little if working families still could not afford a doctor. <short pause> Before World War Two, 1911 Insurance left women, children, and pensioners paying GP fees. Wartime Blitz solidarity inspired the 1942 Beveridge Report , urging a post-war welfare state to slay Disease and Want .",
             "paired_prose_hash": "e7c5c4b0cd",
             "connective": "New wonder drugs meant little if working families still could not afford a doctor.",
@@ -33677,7 +33677,7 @@ export default {
             "mode": "landscape",
             "pos": "center 25%",
             "stat": "Tax-Funded Care Free at the Point of Delivery",
-            "html": "Health Minister <strong>Aneurin Bevan</strong> won a BMA compromise to launch the tax-funded <strong>NHS (5 July 1948)</strong>, delivering <strong>improved access to care</strong> and nationwide <strong>mass vaccinations</strong>.",
+            "html": "Health Minister Aneurin Bevan won a BMA compromise to launch the tax-funded <strong>NHS (5 July 1948)</strong>, delivering <strong>improved access to care</strong> and nationwide <strong>mass vaccinations</strong>.",
             "spoken": "Labour’s post-war government then turned Beveridge’s vision into law. <short pause> Health Minister Aneurin Bevan won a BMA compromise to launch the tax-funded NHS (the fifth of July 1948) , delivering improved access to care and nationwide mass vaccinations .",
             "paired_prose_hash": "59675ba722",
             "connective": "Labour’s post-war government then turned Beveridge’s vision into law."
@@ -33964,7 +33964,7 @@ export default {
           "act": 1,
           "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
           "theme_heading": "Alexander Fleming’s Accidental Discovery (1928–1929)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded troops during the First World War showed Scottish bacteriologist **Alexander Fleming** how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they damaged white blood cells without reaching deep bacterial infections. Returning from summer holiday to **St Mary's Hospital**, London, in **September 1928**, Fleming sorted discarded culture dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> Drifting **<em>Penicillium notatum</em>** mould spores had landed on one dish and killed nearby staphylococci, leaving a clear halo where bacteria had dissolved completely. Recognising the mould juice's rare non-toxic promise, Fleming named it **penicillin**. Yet crude mould broth stayed unstable, and after 1929 Fleming could not extract or stabilise pure penicillin, leaving it an unused curiosity.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded troops during the First World War showed Scottish bacteriologist **Alexander Fleming** how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they damaged white blood cells without reaching deep bacterial infections. Returning from summer holiday to **St Mary's Hospital**, London, in **September 1928**, Fleming sorted discarded culture dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> Drifting <em>Penicillium notatum</em> mould spores had landed on one dish and killed nearby staphylococci, leaving a clear halo where bacteria had dissolved completely. Recognising the mould juice's rare non-toxic promise, Fleming named it **penicillin**. Yet crude mould broth stayed unstable, and after 1929 Fleming could not extract or stabilise pure penicillin, leaving it an unused curiosity.</p>",
           "sources": [
             {
               "id": "source_a_fleming_1929_combined",
@@ -33993,7 +33993,7 @@ export default {
               "hinge_question": "Why was Fleming unable to turn this dramatic petri dish observation into a usable medicine in the 1930s?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded troops during the First World War showed Scottish bacteriologist **Alexander Fleming** how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they damaged white blood cells without reaching deep bacterial infections. Returning from summer holiday to **St Mary's Hospital**, London, in **September 1928**, Fleming sorted discarded culture dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> Drifting **<em>Penicillium notatum</em>** mould spores had landed on one dish and killed nearby staphylococci, leaving a clear halo where bacteria had dissolved completely. Recognising the mould juice's rare non-toxic promise, Fleming named it **penicillin**. Yet crude mould broth stayed unstable, and after 1929 Fleming could not extract or stabilise pure penicillin, leaving it an unused curiosity.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded troops during the First World War showed Scottish bacteriologist **Alexander Fleming** how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they damaged white blood cells without reaching deep bacterial infections. Returning from summer holiday to **St Mary's Hospital**, London, in **September 1928**, Fleming sorted discarded culture dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> Drifting <em>Penicillium notatum</em> mould spores had landed on one dish and killed nearby staphylococci, leaving a clear halo where bacteria had dissolved completely. Recognising the mould juice's rare non-toxic promise, Fleming named it **penicillin**. Yet crude mould broth stayed unstable, and after 1929 Fleming could not extract or stabilise pure penicillin, leaving it an unused curiosity.</p>",
           "image": "/images/penicillin_mould.jpg",
           "image_alt": "Staged wartime photograph (c.1943) of Sir Alexander Fleming holding an inoculating needle and glass petri dish at his laboratory bench at St Mary’s Hospital, Paddington",
           "caption": "Professor Alexander Fleming in his Laboratory at St Mary’s Hospital, Paddington (Official Ministry of Information photograph, 1943, IWM TR 1468): Fleming examines a glass culture dish at the bench where, in September 1928, a stray Penicillium notatum mould spore lysed surrounding staphylococcal colonies.",
@@ -34008,7 +34008,7 @@ export default {
           "act": 2,
           "title": "Florey, Chain & The Oxford Team (1938–1940)",
           "theme_heading": "Florey, Chain & The Oxford Team (1938–1940)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p><p><span class=\"para-ref\">[2.2]</span> Improvising wartime laboratory apparatus in Oxford basements, biochemist **Norman Heatley** rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley **freeze-dried** the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p><p><span class=\"para-ref\">[2.2]</span> Improvising wartime laboratory apparatus in Oxford basements, biochemist Norman Heatley rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley **freeze-dried** the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>",
           "image": "/images/edexcel_medicine/kt4/med_kt4_4_b1_oxford_fermentation_vessel_wellcome.jpg",
           "image_alt": "Museum photograph of an early wartime British glass surface-fermentation vessel with an angled cotton-wool-plugged spout containing a wrinkled brown Penicillium mould mat floating atop dark liquid nutrient broth",
           "caption": "Improvised Surface-Culture Penicillin Vessel (England, c. 1940–1943): A shallow glass culture vessel plugged with sterile cotton wool holds a wrinkled mat of Penicillium mould growing on nutrient broth—illustrating the labour-intensive Oxford surface-fermentation method pioneered by Howard Florey, Ernst Chain, and Norman Heatley before US deep-tank production (Science Museum / Wellcome Collection L0059171).",
@@ -34038,7 +34038,7 @@ export default {
               "hinge_question": "What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p><p><span class=\"para-ref\">[2.2]</span> Improvising wartime laboratory apparatus in Oxford basements, biochemist **Norman Heatley** rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley **freeze-dried** the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p><p><span class=\"para-ref\">[2.2]</span> Improvising wartime laboratory apparatus in Oxford basements, biochemist Norman Heatley rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley **freeze-dried** the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>",
           "theme": "Florey, Chain & The Oxford Team (1938–1940)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p>",
@@ -34086,7 +34086,7 @@ export default {
           "act": 4,
           "title": "Peoria & US Industrial Mass Production (1941–1944)",
           "theme_heading": "Peoria & US Industrial Mass Production (1941–1944)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July **1941** carrying mould spores in their coat linings. At the government lab in **Peoria, Illinois**, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial **US government funding** financed giant drug factories.</p><p><span class=\"para-ref\">[4.2]</span> Major American pharmaceutical firms built multi-thousand-gallon **deep fermentation tanks** pumped with sterile air to brew pure antibiotic round the clock. By D-Day in **June 1944**, American factories supplied **2.3 million doses** for Allied invasion forces, preventing battlefield gas gangrene and saving thousands of wounded troops from amputation.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July **1941** carrying mould spores in their coat linings. At the government lab in Peoria, Illinois, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial **US government funding** financed giant drug factories.</p><p><span class=\"para-ref\">[4.2]</span> Major American pharmaceutical firms built multi-thousand-gallon **deep fermentation tanks** pumped with sterile air to brew pure antibiotic round the clock. By D-Day in **June 1944**, American factories supplied **2.3 million doses** for Allied invasion forces, preventing battlefield gas gangrene and saving thousands of wounded troops from amputation.</p>",
           "sources": [
             {
               "id": "source_c_penicillin_wartime_poster",
@@ -34111,7 +34111,7 @@ export default {
               "hinge_question": "Why was recycling penicillin out of the patient's urine necessary in the 1941 Oxford trials?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July **1941** carrying mould spores in their coat linings. At the government lab in **Peoria, Illinois**, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial **US government funding** financed giant drug factories.</p><p><span class=\"para-ref\">[4.2]</span> Major American pharmaceutical firms built multi-thousand-gallon **deep fermentation tanks** pumped with sterile air to brew pure antibiotic round the clock. By D-Day in **June 1944**, American factories supplied **2.3 million doses** for Allied invasion forces, preventing battlefield gas gangrene and saving thousands of wounded troops from amputation.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July **1941** carrying mould spores in their coat linings. At the government lab in Peoria, Illinois, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial **US government funding** financed giant drug factories.</p><p><span class=\"para-ref\">[4.2]</span> Major American pharmaceutical firms built multi-thousand-gallon **deep fermentation tanks** pumped with sterile air to brew pure antibiotic round the clock. By D-Day in **June 1944**, American factories supplied **2.3 million doses** for Allied invasion forces, preventing battlefield gas gangrene and saving thousands of wounded troops from amputation.</p>",
           "theme": "Peoria & US Industrial Mass Production (1941–1944)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July **1941** carrying mould spores in their coat linings. At the government lab in **Peoria, Illinois**, corn-steep liquor and a cantaloupe melon mould boosted yields two hundredfold. Once America entered the war in December 1941, substantial **US government funding** financed giant drug factories.</p>",
@@ -34704,7 +34704,7 @@ export default {
           "dates": "1928–1929",
           "question": "Why could Fleming not turn mould into a clinical medicine?",
           "questionHeading": "Why could Fleming not turn mould into a clinical medicine?",
-          "prose_hash": "fa5f29351c"
+          "prose_hash": "885db95473"
         },
         {
           "step": 2,
@@ -34736,7 +34736,7 @@ export default {
           "dates": "1938–1940",
           "question": "How did Norman Heatley solve the purification challenge?",
           "questionHeading": "How did Norman Heatley solve the purification challenge?",
-          "prose_hash": "11bde5df7e"
+          "prose_hash": "edd077b249"
         },
         {
           "step": 3,
@@ -34800,7 +34800,7 @@ export default {
           "dates": "1941–1944",
           "question": "How did US industrial fermentation enable mass production?",
           "questionHeading": "How did US industrial fermentation enable mass production?",
-          "prose_hash": "c80a63d706"
+          "prose_hash": "18b75bd056"
         },
         {
           "step": 5,
@@ -34850,7 +34850,7 @@ export default {
             "desc": "Returning from holiday in September 1928, Scottish bacteriologist Alexander Fleming noticed a contaminated petri dish of staphylococcus bacteria where Penicillium notatum mould spores had grown.",
             "connective": "Observed a clear halo where bacterial colonies had completely dissolved; however, lacking chemical expertise to isolate the unstable active substance, he abandoned clinical trials in 1929.",
             "question": "Why could Fleming not turn mould into a clinical medicine?",
-            "prose_hash": "fa5f29351c"
+            "prose_hash": "885db95473"
           },
           {
             "step": 2,
@@ -34863,7 +34863,7 @@ export default {
             "desc": "At Oxford University, Australian pharmacologist Howard Florey and German-Jewish biochemist Ernst Chain assembled a multidisciplinary research team, reading Fleming’s 1928 paper.",
             "connective": "Biochemist Norman Heatley improvised apparatus using hospital bedpans, milk churns, and freeze-drying ether techniques to purify tiny quantities of stable, concentrated penicillin crystals.",
             "question": "How did Norman Heatley solve the purification challenge?",
-            "prose_hash": "11bde5df7e"
+            "prose_hash": "edd077b249"
           },
           {
             "step": 3,
@@ -34889,7 +34889,7 @@ export default {
             "desc": "With British factories committed to munitions during the Blitz, Florey and Heatley travelled to the USA in July 1941, collaborating with the USDA research laboratory in Peoria, Illinois.",
             "connective": "Cultivated a super-yielding cantaloupe melon mould fed on corn-steep liquor inside 10,000-gallon aerated fermentation tanks, enabling Pfizer and Merck to produce 2.3 million doses by June 1944.",
             "question": "How did US industrial fermentation enable mass production?",
-            "prose_hash": "c80a63d706"
+            "prose_hash": "18b75bd056"
           },
           {
             "step": 5,
@@ -35405,7 +35405,7 @@ export default {
             "img": "/images/fleming_petri_dish.jpg",
             "mode": "contain",
             "stat": "Mould Halo Dissolved Staphylococcus Bacteria",
-            "html": "At St Mary’s Hospital in 1928, <strong>Alexander Fleming</strong> spotted <strong>Penicillium notatum mould</strong> dissolving deadly <strong>staphylococcus bacteria</strong> on an unwashed plate—yet he could not purify unstable penicillin.",
+            "html": "At St Mary’s Hospital in 1928, <strong>Alexander Fleming</strong> spotted <strong>Penicillium</strong> notatum mould dissolving deadly <strong>staphylococcus bacteria</strong> on an unwashed plate—yet he could not purify unstable penicillin.",
             "spoken": "How did an accidental mould become humanity’s first antibiotic? <short pause> At St Mary’s Hospital in 1928, Alexander Fleming spotted Penicillium notatum mould dissolving deadly staphylococcus bacteria on an unwashed plate, yet he could not purify unstable penicillin.",
             "paired_prose_hash": "9b0136a83e",
             "connective": "How did an accidental mould become humanity’s first antibiotic?"
@@ -35418,7 +35418,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Milk Churns & Bedpans Brewed Pure Powder",
-            "html": "Reviving Fleming’s paper in 1938, Oxford scientists <strong>Howard Florey and Ernst Chain</strong> set out on <strong>purifying active penicillin</strong>. Technician <strong>Norman Heatley</strong> brewed mould in ceramic vessels and bedpans.",
+            "html": "Reviving Fleming’s paper in 1938, Oxford scientists <strong>Howard Florey and Ernst Chain</strong> set out on <strong>purifying active penicillin</strong>. Technician <strong>Norman</strong> Heatley brewed mould in ceramic vessels and bedpans.",
             "spoken": "Ten years later, an interdisciplinary Oxford team unlocked its clinical power. <short pause> Reviving Fleming’s paper in 1938, Oxford scientists Howard Florey and Ernst Chain set out on purifying active penicillin . Technician Norman Heatley brewed mould in ceramic vessels and bedpans.",
             "paired_prose_hash": "5ae93e0f03",
             "connective": "Ten years later, an interdisciplinary Oxford team unlocked its clinical power.",
@@ -35457,7 +35457,7 @@ export default {
             "img": "/images/florey_chain_apparatus.jpg",
             "mode": "caviglioli_svg",
             "stat": "4 Treated Mice Lived; Human Stock Ran Dry",
-            "html": "Four treated mice survived fatal bacteria in Oxford’s May 1940 <strong>mouse-protection trial</strong>. In 1941, policeman <strong>Albert Alexander</strong> rallied—until tiny stocks ran out, causing a tragic <strong>supply exhaustion death</strong>.",
+            "html": "Four treated mice survived fatal bacteria in Oxford’s May 1940 mouse-protection <strong>trial</strong>. In 1941, policeman <strong>Albert Alexander</strong> rallied—until tiny stocks ran out, causing a tragic <strong>supply exhaustion death</strong>.",
             "spoken": "Animal trials triumphed, before a tragic human test exposed Britain’s supply crisis. <short pause> Four treated mice survived fatal bacteria in Oxford’s May 1940 mouse-protection trial . In 1941, policeman Albert Alexander rallied, until tiny stocks ran out, causing a tragic supply exhaustion death .",
             "paired_prose_hash": "1746a31707",
             "connective": "Animal trials triumphed, before a tragic human test exposed Britain’s supply crisis.",
@@ -35483,7 +35483,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "2.3 Million Penicillin Doses Ready for D-Day",
-            "html": "With British factories bombed, Florey took the mould to Peoria, USA. Backed by <strong>US government funding</strong>, drug firms built aerated <strong>deep fermentation tanks</strong>, supplying <strong>2.3m D-Day doses</strong> by June 1944.",
+            "html": "With British factories bombed, Florey took the mould to Peoria, USA. Backed by <strong>US government funding</strong>, drug firms built aerated <strong>deep</strong> fermentation tanks, supplying <strong>2.3m D-Day doses</strong> by June 1944.",
             "spoken": "Wartime necessity drove Florey across the Atlantic to American industrial vats. <short pause> With British factories bombed, Florey took the mould to Peoria, USA. Backed by US government funding , drug firms built aerated deep fermentation tanks , supplying 2.3 million D-Day doses by June 1944.",
             "paired_prose_hash": "72fbf12ba7",
             "connective": "Wartime necessity drove Florey across the Atlantic to American industrial vats.",
@@ -35506,7 +35506,7 @@ export default {
             "img": "/images/med_stage_mrsa_superbug_sem.jpg",
             "mode": "caviglioli_svg",
             "stat": "Overuse Bred Antibiotic-Resistant MRSA",
-            "html": "Penicillin slashed <strong>Allied troop deaths</strong>, earning Fleming, Florey, and Chain the <strong>1945 Nobel Prize</strong>. Yet decades of over-prescription bred genetic resistance, creating lethal hospital <strong>MRSA superbugs</strong>.",
+            "html": "Penicillin slashed <strong>Allied troop deaths</strong>, earning Fleming, Florey, and Chain the <strong>1945 Nobel Prize</strong>. Yet decades of over-prescription bred genetic resistance, creating lethal hospital <strong>MRSA</strong> superbugs.",
             "spoken": "Penicillin launched the antibiotic age, yet overuse soon bred resistant superbugs. <short pause> Penicillin slashed Allied troop deaths , earning Fleming, Florey, and Chain the 1945 Nobel Prize . Yet decades of over-prescription bred genetic resistance, creating lethal hospital MRSA superbugs .",
             "paired_prose_hash": "43c33a90eb",
             "connective": "Penicillin launched the antibiotic age, yet overuse soon bred resistant superbugs.",
@@ -35544,7 +35544,7 @@ export default {
             "img": "/images/penicillin_propaganda.jpg",
             "mode": "contain",
             "stat": "Estimated 200+ Million Lives Saved Worldwide",
-            "html": "Chance put mould on Fleming’s dish, but <strong>Oxford biochemistry</strong>, wartime urgency, and <strong>US industrial tanks</strong> turned a fragile curiosity into humanity’s greatest <strong>bacterial wonder drug</strong>.",
+            "html": "Chance put mould on Fleming’s dish, but <strong>Oxford</strong> biochemistry, wartime urgency, and <strong>US industrial tanks</strong> turned a fragile curiosity into humanity’s greatest <strong>bacterial wonder drug</strong>.",
             "spoken": "Chance sparked the discovery, but teamwork and wartime industry saved millions. <short pause> Chance put mould on Fleming’s dish, but Oxford biochemistry , wartime urgency, and US industrial tanks turned a fragile curiosity into humanity’s greatest bacterial wonder drug .",
             "connective": "Chance sparked the discovery, but teamwork and wartime industry saved millions."
           }
@@ -35851,7 +35851,7 @@ export default {
           "act": 3,
           "title": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
           "theme_heading": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted **keyhole surgery**—a **VATS** keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For elderly or frail lung patients unable to withstand general surgery, hospitals deployed robotic **CyberKnife** radiotherapy. Tracking subtle lung movement with every breath, the robotic arm destroyed inoperable tumours cleanly. It worked by firing targeted beams of **high-dose radiation** from hundreds of angles while tracking breathing, sparing healthy surrounding lung tissue.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted **keyhole surgery**—a **VATS** keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For elderly or frail lung patients unable to withstand general surgery, hospitals deployed robotic CyberKnife radiotherapy. Tracking subtle lung movement with every breath, the robotic arm destroyed inoperable tumours cleanly. It worked by firing targeted beams of **high-dose radiation** from hundreds of angles while tracking breathing, sparing healthy surrounding lung tissue.</p>",
           "sources": [
             {
               "id": "med_l20_source_vats_stereotactic",
@@ -35877,7 +35877,7 @@ export default {
               "hinge_question": "Why did it take forty-five years from the 1962 RCP report to the 2007 indoor smoking ban?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted **keyhole surgery**—a **VATS** keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For elderly or frail lung patients unable to withstand general surgery, hospitals deployed robotic **CyberKnife** radiotherapy. Tracking subtle lung movement with every breath, the robotic arm destroyed inoperable tumours cleanly. It worked by firing targeted beams of **high-dose radiation** from hundreds of angles while tracking breathing, sparing healthy surrounding lung tissue.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted **keyhole surgery**—a **VATS** keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For elderly or frail lung patients unable to withstand general surgery, hospitals deployed robotic CyberKnife radiotherapy. Tracking subtle lung movement with every breath, the robotic arm destroyed inoperable tumours cleanly. It worked by firing targeted beams of **high-dose radiation** from hundreds of angles while tracking breathing, sparing healthy surrounding lung tissue.</p>",
           "theme": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted **keyhole surgery**—a **VATS** keyhole lobectomy—using miniature cameras and slim tools through tiny incisions. Avoiding traumatic open-chest rib spreading helped patients heal far faster, cutting hospital stays to just a few days.</p>",
@@ -36600,7 +36600,7 @@ export default {
           "dates": "High-Tech Surgery",
           "question": "How have VATS keyhole surgery and CyberKnife helped frail lung patients?",
           "questionHeading": "How have VATS keyhole surgery and CyberKnife helped frail lung patients?",
-          "prose_hash": "7b29aa4fa5",
+          "prose_hash": "eeadd58d22",
           "theme": "High-Tech Surgery"
         },
         {
@@ -36712,7 +36712,7 @@ export default {
             "question": "How have VATS keyhole surgery and CyberKnife helped frail lung patients?",
             "trigger": "Video-assisted keyhole lobectomy removes cancerous lung lobes through tiny incisions, while robotic CyberKnife beams track breathing to destroy inoperable tumours while sparing healthy lung.",
             "desc": "Video-assisted keyhole lobectomy removes cancerous lung lobes through tiny incisions, while robotic CyberKnife beams track breathing to destroy inoperable tumours while sparing healthy lung.",
-            "prose_hash": "7b29aa4fa5",
+            "prose_hash": "eeadd58d22",
             "theme": "High-Tech Surgery",
             "dates": "High-Tech Surgery"
           },
@@ -37304,7 +37304,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Testing Tumour DNA to Match Targeted Drugs",
-            "html": "Scientists study <strong>cancer cell genetics</strong> to match drugs to each patient’s specific tumour, while <strong>immunotherapy</strong> boosts the body’s own immune system to attack lung cancer.",
+            "html": "Scientists study <strong>cancer cell genetics</strong> to match drugs to each patient’s specific tumour, while immunotherapy boosts the body’s own immune system to attack lung <strong>cancer</strong>.",
             "spoken": "Genomic science now tailors cancer drugs to each patient’s exact tumour mutation. <short pause> Scientists study cancer cell genetics to match drugs to each patient’s specific tumour, while immunotherapy boosts the body’s own immune system to attack lung cancer.",
             "paired_prose_hash": "c3cdc6d513",
             "connective": "Genomic science now tailors cancer drugs to each patient’s exact tumour mutation.",
@@ -37369,7 +37369,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "UK Adult Smoking Fell Below 13% by the 2020s",
-            "html": "Fighting lung cancer in the <strong>twenty-first century</strong> combines <strong>CT scans, keyhole surgery, radiotherapy, and immunotherapy</strong> with tough <strong>anti-smoking laws</strong> that prevent disease first.",
+            "html": "Fighting lung cancer in the <strong>twenty-first century</strong> combines CT scans, keyhole surgery, <strong>radiotherapy</strong>, and immunotherapy with tough <strong>anti-smoking laws</strong> that prevent disease first.",
             "spoken": "Precision hospital oncology and tough anti-smoking laws now work side by side. <short pause> Fighting lung cancer in the twenty-first century combines CT scans, keyhole surgery, radiotherapy, and immunotherapy with tough anti-smoking laws that prevent disease first.",
             "connective": "Precision hospital oncology and tough anti-smoking laws now work side by side.",
             "svgConfig": {
@@ -39236,7 +39236,7 @@ export default {
             "img": "/images/trench_construction_diagram_1914.png",
             "mode": "caviglioli_svg",
             "stat": "Right-Angled Traverses Blocked Blast Waves",
-            "html": "In the <strong>trench system, its organisation</strong> used a <strong>zig-zag layout</strong> of <strong>firebays and traverses</strong> with sandbag parapets and duckboards to block shell blasts.",
+            "html": "In the <strong>trench system, its organisation</strong> used a <strong>zig-zag layout</strong> of firebays <strong>and traverses</strong> with sandbag parapets and duckboards to block shell blasts.",
             "spoken": "Defensive trench geometry protected riflemen, yet made carrying stretchers a nightmare. <short pause> In the trench system, its organisation used a zig-zag layout of firebays and traverses with sandbag parapets and duckboards to block shell blasts.",
             "paired_prose_hash": "317bc6dc02",
             "connective": "Defensive trench geometry protected riflemen, yet made carrying stretchers a nightmare.",
@@ -39276,7 +39276,7 @@ export default {
             "mode": "landscape",
             "pos": "center 35%",
             "stat": "4–6 Hours to Carry One Casualty Hundreds of Yards",
-            "html": "Narrow ditches linking <strong>frontline, support, and reserve trenches</strong> plus shattered <strong>communications infrastructure</strong> created muddy <strong>stretcher bottlenecks</strong> that delayed urgent <strong>medical treatment</strong>.",
+            "html": "Narrow ditches linking <strong>frontline, support, and reserve trenches</strong> plus shattered <strong>communications infrastructure</strong> created muddy <strong>stretcher</strong> bottlenecks that delayed urgent <strong>medical treatment</strong>.",
             "spoken": "Every stretcher team had to squeeze backward against forward-moving rations and shells. <short pause> Narrow ditches linking frontline, support, and reserve trenches plus shattered communications infrastructure created muddy stretcher bottlenecks that delayed urgent medical treatment .",
             "paired_prose_hash": "a91462cd4f",
             "connective": "Every stretcher team had to squeeze backward against forward-moving rations and shells."
@@ -39669,7 +39669,7 @@ export default {
           "act": 3,
           "title": "Trench Fever, Body Lice & Delousing (1914–1918)",
           "theme_heading": "Trench Fever, Body Lice & Delousing (1914–1918)",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed **<em>Bartonella quintana</em>** bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p><p><span class=\"para-ref\">[3.2]</span> Initially labelled Pyrexia of Unknown Origin (PUO), **trench fever** triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile **delousing steam baths** and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed <em>Bartonella quintana</em> bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p><p><span class=\"para-ref\">[3.2]</span> Initially labelled Pyrexia of Unknown Origin (PUO), **trench fever** triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile **delousing steam baths** and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>",
           "image": "/images/divisional_baths_delousing.jpg",
           "sources": [
             {
@@ -39693,7 +39693,7 @@ export default {
               "hinge_question": "Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed **<em>Bartonella quintana</em>** bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p><p><span class=\"para-ref\">[3.2]</span> Initially labelled Pyrexia of Unknown Origin (PUO), **trench fever** triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile **delousing steam baths** and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed <em>Bartonella quintana</em> bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p><p><span class=\"para-ref\">[3.2]</span> Initially labelled Pyrexia of Unknown Origin (PUO), **trench fever** triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile **delousing steam baths** and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>",
           "theme": "Trench Fever, Body Lice & Delousing (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed **<em>Bartonella quintana</em>** bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p>",
@@ -40198,7 +40198,7 @@ export default {
           "questionHeading": "How did body lice cause trench fever, and how did steam baths fight it?",
           "para_ref": "[3.1–3.2]",
           "paraRef": "[3.1–3.2]",
-          "prose_hash": "e5c15d7937",
+          "prose_hash": "ec0a9796a3",
           "theme": "Lice & Trench Fever",
           "dates": "Lice & Trench Fever"
         },
@@ -40316,7 +40316,7 @@ export default {
             "desc": "Over 95% of British soldiers harboured body lice thriving in uniform seams, suffering debilitating bouts of shaking chills, headaches, and acute shin-bone pain (trench fever).",
             "connective": "Incapacitated up to 15% of men at any one time until researchers proved lice excrement transmitted the disease in 1918, prompting the deployment of steam delousing \"Serbian barrels\".",
             "question": "How did body lice cause trench fever, and how did steam baths fight it?",
-            "prose_hash": "e5c15d7937",
+            "prose_hash": "ec0a9796a3",
             "theme": "Lice & Trench Fever",
             "dates": "Lice & Trench Fever"
           },
@@ -40913,7 +40913,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "10 Gallons of Whale Oil Per Battalion Daily",
-            "html": "To protect fighting strength, the army enforced a <strong>daily whale-oil foot rub</strong>, spare dry socks, raised duckboards, and <strong>buddy-system partner checks</strong>—backed by strict officer <strong>court-martial penalties</strong>.",
+            "html": "To protect fighting strength, the army enforced a <strong>daily whale-oil foot rub</strong>, spare dry socks, raised duckboards, and buddy-system <strong>partner checks</strong>—backed by strict officer court-martial penalties.",
             "spoken": "Strict battalion discipline soon turned trench foot into a preventable condition. <short pause> To protect fighting strength, the army enforced a daily whale-oil foot rub , spare dry socks, raised duckboards, and buddy-system partner checks, backed by strict officer court-martial penalties .",
             "paired_prose_hash": "d1e9d41c57",
             "connective": "Strict battalion discipline soon turned trench foot into a preventable condition.",
@@ -40951,7 +40951,7 @@ export default {
             "mode": "landscape",
             "pos": "center 30%",
             "stat": "Disabled Up to 15% of Frontline Troops",
-            "html": "Millions of <strong>body lice in uniform seams</strong> spread bacterial <strong>trench fever (PUO)</strong>, causing 6–8 weeks of relapsing shin pain and high fever. Behind lines, <strong>divisional steam baths</strong> baked lice eggs.",
+            "html": "Millions of body <strong>lice</strong> in uniform seams spread bacterial <strong>trench fever (PUO)</strong>, causing 6–8 weeks of relapsing shin pain and high fever. Behind lines, divisional <strong>steam</strong> baths baked lice eggs.",
             "spoken": "Warm woollen uniforms bred another invisible enemy: millions of parasitic body lice. <short pause> Millions of body lice in uniform seams spread bacterial trench fever (PUO) , causing 6, 8 weeks of relapsing shin pain and high fever. Behind lines, divisional steam baths baked lice eggs.",
             "paired_prose_hash": "4cc7419582",
             "connective": "Warm woollen uniforms bred another invisible enemy: millions of parasitic body lice."
@@ -40964,7 +40964,7 @@ export default {
             "mode": "landscape",
             "pos": "center 35%",
             "stat": "Chloride of Lime Purified Drinking Water Carts",
-            "html": "Flies and overflowing pits caused <strong>latrine pit contamination</strong> and dehydrating <strong>dysentery diarrhoea</strong>. The RAMC limed deep latrines daily and enforced <strong>water chlorination purification</strong> inside mobile tank carts.",
+            "html": "Flies and overflowing pits caused <strong>latrine pit contamination</strong> and dehydrating <strong>dysentery diarrhoea</strong>. The RAMC limed deep latrines daily and enforced <strong>water</strong> chlorination purification inside mobile tank carts.",
             "spoken": "Muddy shell holes and crowded latrines also threatened deadly dysentery outbreaks. <short pause> Flies and overflowing pits caused latrine pit contamination and dehydrating dysentery diarrhoea . The RAMC limed deep latrines daily and enforced water chlorination purification inside mobile tank carts.",
             "paired_prose_hash": "67a3eb7f40",
             "connective": "Muddy shell holes and crowded latrines also threatened deadly dysentery outbreaks."
@@ -40977,7 +40977,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "80,000+ Diagnosed Cases of Shell Shock",
-            "html": "Relentless shell blasts triggered 80,000 cases of <strong>shell shock trauma</strong>, causing <strong>tremors, paralysis, and mutism</strong>. Though early generals suspected cowardice, <strong>Craiglockhart Hospital</strong> pioneered talking rest cures.",
+            "html": "Relentless shell blasts triggered 80,000 cases of <strong>shell shock trauma</strong>, causing tremors, <strong>paralysis</strong>, and mutism. Though early generals suspected cowardice, <strong>Craiglockhart Hospital</strong> pioneered talking rest cures.",
             "spoken": "Relentless high-explosive shelling shattered minds as severely as shrapnel tore bodies. <short pause> Relentless shell blasts triggered 80,000 cases of shell shock trauma , causing tremors, paralysis, and mutism . Though early generals suspected cowardice, Craiglockhart Hospital pioneered talking rest cures.",
             "paired_prose_hash": "805bd378ce",
             "connective": "Relentless high-explosive shelling shattered minds as severely as shrapnel tore bodies.",
@@ -41002,7 +41002,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Preventive Hygiene Slashed Non-Combat Losses",
-            "html": "Cold mud, lice, dirty water, and blast trauma drained whole divisions—until <strong>whale oil, steam delousing, chlorinated water</strong>, and <strong>psychiatric hospitals</strong> kept the British Expeditionary Force fighting.",
+            "html": "Cold mud, lice, dirty water, and blast trauma drained whole divisions—until <strong>whale oil</strong>, steam delousing, chlorinated water, and psychiatric <strong>hospitals</strong> kept the British Expeditionary Force fighting.",
             "spoken": "Preventive hygiene proved just as vital to victory as battlefield surgery. <short pause> Cold mud, lice, dirty water, and blast trauma drained whole divisions, until whale oil, steam delousing, chlorinated water , and psychiatric hospitals kept the British Expeditionary Force fighting.",
             "connective": "Preventive hygiene proved just as vital to victory as battlefield surgery.",
             "svgConfig": {
@@ -41032,8 +41032,8 @@ export default {
             "Flu-like fever with severe shin pain spread by body lice in uniform seams."
           ],
           [
-            "3. Shell Shock (NYDN)",
-            "Psychological trauma from relentless shelling causing tremors and speech loss."
+            "3. Shell Shock",
+            "Psychological breakdown caused by heavy artillery bombardment in the trenches."
           ]
         ]
       },
@@ -42625,7 +42625,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Artillery Shells Caused 58% of All Wounds",
-            "html": "<strong>High-explosive shrapnel shells</strong> caused 58% of Western Front wounds, while bullets caused 39%. Jagged casing and <strong>steel ball fragmentation</strong> shattered femurs and triggered fatal <strong>deadly blood loss</strong>.",
+            "html": "<strong>High-explosive shrapnel shells</strong> caused 58% of Western Front wounds, while bullets caused 39%. Jagged casing and <strong>steel ball</strong> fragmentation shattered femurs and triggered fatal <strong>deadly blood loss</strong>.",
             "spoken": "How did industrial weapons and Flanders soil create new trauma? <short pause> High-explosive shrapnel shells caused 58% of Western Front wounds, while bullets caused 39%. Jagged casing and steel ball fragmentation shattered femurs and triggered fatal deadly blood loss .",
             "paired_prose_hash": "90abc4e538",
             "connective": "How did industrial weapons and Flanders soil create new trauma?",
@@ -42648,7 +42648,7 @@ export default {
             "img": "/images/stretcher_bearers_gilbert_rogers.jpg",
             "mode": "caviglioli_svg",
             "stat": "Gas Gangrene Could Kill Within 24–48 Hours",
-            "html": "Heavily <strong>manured Flanders farmland</strong> teamed with oxygen-hating microbes. Shrapnel drove dirty cloth carrying <strong>tetanus and gas gangrene bacilli</strong> deep into torn muscle, sparking <strong>rapid tissue rotting</strong>.",
+            "html": "Heavily manured Flanders <strong>farmland</strong> teamed with oxygen-hating microbes. Shrapnel drove dirty cloth carrying <strong>tetanus and gas gangrene</strong> bacilli deep into torn muscle, sparking <strong>rapid tissue rotting</strong>.",
             "spoken": "Even survivable wounds turned lethal once fertilised Flanders mud entered deep flesh. <short pause> Heavily manured Flanders farmland teamed with oxygen-hating microbes. Shrapnel drove dirty cloth carrying tetanus and gas gangrene bacilli deep into torn muscle, sparking rapid tissue rotting.",
             "paired_prose_hash": "e92b50c08a",
             "connective": "Even survivable wounds turned lethal once fertilised Flanders mud entered deep flesh.",
@@ -42764,7 +42764,7 @@ export default {
             "img": "/images/sargent_gassed_1919.jpg",
             "mode": "contain",
             "stat": "Anti-Tetanus Serum + Helmets + Respirators",
-            "html": "Shell splinters, <strong>gas gangrene spores</strong>, and poison gases overwhelmed 1914 medicine—driving rapid adoption of <strong>anti-tetanus serum, Brodie helmets</strong>, and <strong>Small Box Respirators</strong>.",
+            "html": "Shell splinters, <strong>gas gangrene spores</strong>, and poison gases overwhelmed 1914 medicine—driving rapid adoption of anti-tetanus serum, <strong>Brodie helmets</strong>, and <strong>Small Box Respirators</strong>.",
             "spoken": "Industrial weapons overwhelmed peacetime medicine and forced rapid battlefield counter-measures. <short pause> Shell splinters, gas gangrene spores , and poison gases overwhelmed 1914 medicine, driving rapid adoption of anti-tetanus serum, Brodie helmets , and Small Box Respirators .",
             "connective": "Industrial weapons overwhelmed peacetime medicine and forced rapid battlefield counter-measures."
           }
@@ -43259,7 +43259,7 @@ export default {
           "act": 5,
           "title": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
           "theme_heading": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal **base hospitals** near French ports at **Boulogne, Le Havre, and Rouen**. Staffed by RAMC specialists, military sisters, and **Volunteer Aid Detachment** (VAD) nurses, each base hospital ran clean specialist wards. Patients were grouped into chest wounds, head trauma, and orthopaedic surgery departments to pioneer new techniques.</p><p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, converted hospital **canal barges** glided smoothly along calm waterways that prevented painful road vibrations for severe head and abdominal wounds. Permanently disabled soldiers sailed home to Britain aboard hospital ships on **'Blighty' evacuations** across the Channel. From muddy craters to coastal ports, survival rested above all on outrunning gas gangrene.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal **base hospitals** near French ports at Boulogne, Le Havre, and Rouen. Staffed by RAMC specialists, military sisters, and **Volunteer Aid Detachment** (VAD) nurses, each base hospital ran clean specialist wards. Patients were grouped into chest wounds, head trauma, and orthopaedic surgery departments to pioneer new techniques.</p><p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, converted hospital **canal barges** glided smoothly along calm waterways that prevented painful road vibrations for severe head and abdominal wounds. Permanently disabled soldiers sailed home to Britain aboard hospital ships on **'Blighty' evacuations** across the Channel. From muddy craters to coastal ports, survival rested above all on outrunning gas gangrene.</p>",
           "image": "/images/edexcel_medicine/maps/med_map_kt5_evacuation_logistics_rail_canal_1914_18.svg",
           "sources": [
             {
@@ -43281,7 +43281,7 @@ export default {
               "hinge_question": "Why was administering hot fluids and treating surgical shock at dressing stations essential before moving casualties by motor ambulance?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal **base hospitals** near French ports at **Boulogne, Le Havre, and Rouen**. Staffed by RAMC specialists, military sisters, and **Volunteer Aid Detachment** (VAD) nurses, each base hospital ran clean specialist wards. Patients were grouped into chest wounds, head trauma, and orthopaedic surgery departments to pioneer new techniques.</p><p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, converted hospital **canal barges** glided smoothly along calm waterways that prevented painful road vibrations for severe head and abdominal wounds. Permanently disabled soldiers sailed home to Britain aboard hospital ships on **'Blighty' evacuations** across the Channel. From muddy craters to coastal ports, survival rested above all on outrunning gas gangrene.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal **base hospitals** near French ports at Boulogne, Le Havre, and Rouen. Staffed by RAMC specialists, military sisters, and **Volunteer Aid Detachment** (VAD) nurses, each base hospital ran clean specialist wards. Patients were grouped into chest wounds, head trauma, and orthopaedic surgery departments to pioneer new techniques.</p><p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, converted hospital **canal barges** glided smoothly along calm waterways that prevented painful road vibrations for severe head and abdominal wounds. Permanently disabled soldiers sailed home to Britain aboard hospital ships on **'Blighty' evacuations** across the Channel. From muddy craters to coastal ports, survival rested above all on outrunning gas gangrene.</p>",
           "theme": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal **base hospitals** near French ports at **Boulogne, Le Havre, and Rouen**. Staffed by RAMC specialists, military sisters, and **Volunteer Aid Detachment** (VAD) nurses, each base hospital ran clean specialist wards. Patients were grouped into chest wounds, head trauma, and orthopaedic surgery departments to pioneer new techniques.</p>",
@@ -43870,7 +43870,7 @@ export default {
           "questionHeading": "How did ambulance trains, canal barges, and port base hospitals aid recovery?",
           "para_ref": "[5.1–5.2]",
           "paraRef": "[5.1–5.2]",
-          "prose_hash": "d93d001285",
+          "prose_hash": "0b1a72060c",
           "theme": "Base Hospitals & Trains",
           "dates": "Base Hospitals & Trains"
         }
@@ -43945,7 +43945,7 @@ export default {
             "question": "How did ambulance trains, canal barges, and port base hospitals aid recovery?",
             "trigger": "Equipped ambulance trains, vibration-free canal barges (vital for head/abdominal wounds), and FANY motor convoys carried stabilised patients to vast 2,500-bed coastal Base Hospitals at Boulogne, Étaples, and Calais—or by hospital ship to Blighty.",
             "desc": "Equipped ambulance trains, vibration-free canal barges (vital for head/abdominal wounds), and FANY motor convoys carried stabilised patients to vast 2,500-bed coastal Base Hospitals at Boulogne, Étaples, and Calais—or by hospital ship to Blighty.",
-            "prose_hash": "d93d001285",
+            "prose_hash": "0b1a72060c",
             "theme": "Base Hospitals & Trains",
             "dates": "Base Hospitals & Trains"
           }
@@ -44501,7 +44501,7 @@ export default {
             "mode": "landscape",
             "pos": "center 25%",
             "stat": "Up to 6–8 Bearers Needed in Passchendaele Mud",
-            "html": "Rescue began with <strong>four-man stretcher squads</strong> (often six or eight in deep Flanders mud) braving shellfire for <strong>frontline retrieval</strong>, giving morphine while <strong>traversing shell-cratered mud</strong>.",
+            "html": "Rescue began with four-man <strong>stretcher</strong> squads (often six or eight in deep Flanders mud) braving shellfire for <strong>frontline</strong> retrieval, giving morphine while <strong>traversing shell-cratered mud</strong>.",
             "spoken": "How did the Chain of Evacuation race against time to save the wounded? <short pause> Rescue began with four-man stretcher squads (often six or eight in deep Flanders mud) braving shellfire for frontline retrieval , giving morphine while traversing shell-cratered mud .",
             "paired_prose_hash": "72d921c589",
             "connective": "How did the Chain of Evacuation race against time to save the wounded?"
@@ -44513,7 +44513,7 @@ export default {
             "img": "/images/stretcher_bearers_gilbert_rogers.jpg",
             "mode": "caviglioli_svg",
             "stat": "1 Battalion Medical Officer + Stretcher Orderlies",
-            "html": "Across the <strong>stages of treatment in the chain of evacuation</strong>, the dugout <strong>Regimental Aid Post (RAP)</strong> applied <strong>tourniquets and dressings</strong> to stop immediate blood loss.",
+            "html": "Across the <strong>stages of treatment in the chain of evacuation</strong>, the dugout <strong>Regimental Aid Post (RAP)</strong> applied tourniquets <strong>and dressings</strong> to stop immediate blood loss.",
             "spoken": "Just two hundred yards behind the firestep waited a dimly lit dugout or cellar. <short pause> Across the stages of treatment in the chain of evacuation , the dugout Regimental Aid Post (RAP) applied tourniquets and dressings to stop immediate blood loss.",
             "paired_prose_hash": "dd8d827877",
             "connective": "Just two hundred yards behind the firestep waited a dimly lit dugout or cellar.",
@@ -44579,7 +44579,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "3-Way Triage Inside the 24-Hour Sepsis Window",
-            "html": "Beside railheads 7–12 miles back, <strong>Casualty Clearing Stations (CCS)</strong> became the vital hub. Three-way triage rushed critical cases into <strong>surgical operating huts</strong> within the <strong>24-hour infection window</strong>.",
+            "html": "Beside railheads 7–12 miles back, <strong>Casualty Clearing Stations (CCS)</strong> became the vital hub. Three-way triage rushed critical cases into surgical <strong>operating</strong> huts within the <strong>24-hour infection window</strong>.",
             "spoken": "Seven to twelve miles behind the guns stood the crucial surgical lifeline of the war. <short pause> Beside railheads 7, 12 miles back, Casualty Clearing Stations (CCS) became the vital hub. Three-way triage rushed critical cases into surgical operating huts within the 24-hour infection window .",
             "paired_prose_hash": "8793641753",
             "connective": "Seven to twelve miles behind the guns stood the crucial surgical lifeline of the war.",
@@ -44617,7 +44617,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Forward CCS Surgery Beat Fatal Wound Sepsis",
-            "html": "Moving major surgery forward to the <strong>CCS</strong>—supported by QAIMNS nurses, VADs, and <strong>FANY ambulance drivers</strong>—turned evacuation into an industrial <strong>lifesaving conveyor belt</strong>.",
+            "html": "Moving major surgery forward to the <strong>CCS</strong>—supported by QAIMNS nurses, VADs, and <strong>FANY ambulance drivers</strong>—turned evacuation into an industrial <strong>lifesaving</strong> conveyor belt.",
             "spoken": "Moving skilled surgeons forward to the Clearing Stations transformed survival rates. <short pause> Moving major surgery forward to the CCS, supported by QAIMNS nurses, VADs, and FANY ambulance drivers, turned evacuation into an industrial lifesaving conveyor belt .",
             "connective": "Moving skilled surgeons forward to the Clearing Stations transformed survival rates.",
             "svgConfig": {
@@ -44922,7 +44922,7 @@ export default {
           "act": 2,
           "title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
           "theme_heading": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In **1915**, French surgeon **Alexis Carrel** and English biochemist **Henry Dakin** solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p><p><span class=\"para-ref\">[2.2]</span> Their **Carrel-Dakin method** flushed deep cavities with sterilised mild **sodium hypochlorite** antiseptic solution—a carefully diluted, neutral bleach calculated not to burn living flesh. Unlike harsh carbolic acid, it killed virulent anaerobic bacteria without destroying healthy white blood cells. Gravity-fed fluid flowed continuously through small perforated rubber tubes stitched into the wound. Flushing toxins away every two hours saved tens of thousands of shattered limbs.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In **1915**, French surgeon Alexis Carrel and English biochemist **Henry Dakin** solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p><p><span class=\"para-ref\">[2.2]</span> Their **Carrel-Dakin method** flushed deep cavities with sterilised mild **sodium hypochlorite** antiseptic solution—a carefully diluted, neutral bleach calculated not to burn living flesh. Unlike harsh carbolic acid, it killed virulent anaerobic bacteria without destroying healthy white blood cells. Gravity-fed fluid flowed continuously through small perforated rubber tubes stitched into the wound. Flushing toxins away every two hours saved tens of thousands of shattered limbs.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -44946,7 +44946,7 @@ export default {
               "hinge_question": "Why did the Carrel-Dakin method require complete surgical debridement before chemical irrigation could be effective?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In **1915**, French surgeon **Alexis Carrel** and English biochemist **Henry Dakin** solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p><p><span class=\"para-ref\">[2.2]</span> Their **Carrel-Dakin method** flushed deep cavities with sterilised mild **sodium hypochlorite** antiseptic solution—a carefully diluted, neutral bleach calculated not to burn living flesh. Unlike harsh carbolic acid, it killed virulent anaerobic bacteria without destroying healthy white blood cells. Gravity-fed fluid flowed continuously through small perforated rubber tubes stitched into the wound. Flushing toxins away every two hours saved tens of thousands of shattered limbs.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In **1915**, French surgeon Alexis Carrel and English biochemist **Henry Dakin** solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p><p><span class=\"para-ref\">[2.2]</span> Their **Carrel-Dakin method** flushed deep cavities with sterilised mild **sodium hypochlorite** antiseptic solution—a carefully diluted, neutral bleach calculated not to burn living flesh. Unlike harsh carbolic acid, it killed virulent anaerobic bacteria without destroying healthy white blood cells. Gravity-fed fluid flowed continuously through small perforated rubber tubes stitched into the wound. Flushing toxins away every two hours saved tens of thousands of shattered limbs.</p>",
           "theme": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In **1915**, French surgeon **Alexis Carrel** and English biochemist **Henry Dakin** solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p>",
@@ -45475,7 +45475,7 @@ export default {
           "questionHeading": "How did continuous chemical irrigation solve the problem of deep wound infection?",
           "para_ref": "[2.1–2.2]",
           "paraRef": "[2.1–2.2]",
-          "prose_hash": "547343ac3b",
+          "prose_hash": "f40e486723",
           "theme": "Carrel-Dakin Tubes",
           "dates": "Carrel-Dakin Tubes"
         },
@@ -45612,7 +45612,7 @@ export default {
             "desc": "French surgeon Alexis Carrel and British chemist Henry Dakin designed a sterilised chemical irrigation system using a dilute, neutral sodium hypochlorite bleach solution.",
             "connective": "Flushed deep wound recesses continuously through perforated rubber tubes, neutralising necrotic microbes within six hours without destroying living human flesh.",
             "question": "How did continuous chemical irrigation solve the problem of deep wound infection?",
-            "prose_hash": "547343ac3b",
+            "prose_hash": "f40e486723",
             "theme": "Carrel-Dakin Tubes",
             "dates": "Carrel-Dakin Tubes"
           },
@@ -46290,7 +46290,7 @@ export default {
             "img": "/images/med_stage_carrel_dakin_tubes.jpg",
             "mode": "caviglioli_svg",
             "stat": "Buffered Bleach Flushed Deep Wounds Every 2 Hrs",
-            "html": "Where cutting deeper risked major arteries, Alexis Carrel and Henry Dakin pioneered <strong>Carrel-Dakin chemical flushing</strong>, dripping mild <strong>sodium hypochlorite solution</strong> through <strong>perforated rubber tubes</strong>.",
+            "html": "Where cutting deeper risked major arteries, Alexis Carrel and Henry Dakin pioneered <strong>Carrel-Dakin chemical</strong> flushing, dripping mild <strong>sodium</strong> hypochlorite solution through perforated <strong>rubber tubes</strong>.",
             "spoken": "Where scalpels dared not cut near major arteries, chemical tube irrigation took over. <short pause> Where cutting deeper risked major arteries, Alexis Carrel and Henry Dakin pioneered Carrel-Dakin chemical flushing , dripping mild sodium hypochlorite solution through perforated rubber tubes .",
             "paired_prose_hash": "85f0e2a814",
             "connective": "Where scalpels dared not cut near major arteries, chemical tube irrigation took over.",
@@ -46365,7 +46365,7 @@ export default {
             "img": "/images/mobile_xray_field_hospital_1917.jpg",
             "mode": "contain",
             "stat": "Glass Tubes Overheated & Missed Cloth Fragments",
-            "html": "Field radiography still hit sharp limits: <strong>overheating glass X-ray tubes</strong> needed cooling breaks, rough roads cracked <strong>fragile radiographic plates</strong>, and X-rays could never spot <strong>muddy uniform cloth</strong>.",
+            "html": "Field radiography still hit sharp limits: <strong>overheating glass X-ray tubes</strong> needed cooling breaks, rough roads cracked fragile radiographic <strong>plates</strong>, and X-rays could never spot <strong>muddy uniform cloth</strong>.",
             "spoken": "Yet early battlefield X-ray sets still suffered frustrating technical limits under fire. <short pause> Field radiography still hit sharp limits: overheating glass X-ray tubes needed cooling breaks, rough roads cracked fragile radiographic plates , and X-rays could never spot muddy uniform cloth .",
             "paired_prose_hash": "c302f20765",
             "connective": "Yet early battlefield X-ray sets still suffered frustrating technical limits under fire."
@@ -46771,7 +46771,7 @@ export default {
           "act": 2,
           "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
           "theme_heading": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers **Peyton Rous** and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers Peyton Rous and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -46801,7 +46801,7 @@ export default {
               "hinge_question": "Why was the addition of glucose crucial for extending the viable storage life of donated blood?"
             }
           ],
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers **Peyton Rous** and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers Peyton Rous and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p><p><span class=\"para-ref\">[2.2]</span> Rous and Turner discovered that adding a **citrate-dextrose** glucose solution nourished red blood cells outside human veins when glass bottles were chilled inside insulated iceboxes. Refrigerated citrated-glucose blood stayed fresh and safe for emergency transfusion **up to four weeks**. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>",
           "theme": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Even with sodium citrate preventing clots, bottled blood still deteriorated **within forty-eight hours** as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling blood ahead of major attacks. In **1916**, American researchers **Peyton Rous** and J. R. Turner solved cellular starvation at the Rockefeller Institute in New York.</p>",
@@ -47344,7 +47344,7 @@ export default {
           "questionHeading": "Why was glucose addition essential to prevent red blood cell breakdown?",
           "para_ref": "[2.1–2.2]",
           "paraRef": "[2.1–2.2]",
-          "prose_hash": "fbf7d3c035"
+          "prose_hash": "7746c06a95"
         },
         {
           "step": 3,
@@ -47471,7 +47471,7 @@ export default {
             "desc": "In 1916, Francis Rous and Joseph Turner discovered that adding a dextrose-glucose sugar solution nourished red blood cells and prevented cellular breakdown during storage.",
             "connective": "Allowed citrated blood bottled in glass medicine containers and packed in insulated iceboxes to remain fresh, viable, and transfusable for up to four weeks.",
             "question": "Why was glucose addition essential to prevent red blood cell breakdown?",
-            "prose_hash": "fbf7d3c035"
+            "prose_hash": "7746c06a95"
           },
           {
             "step": 3,
@@ -48094,7 +48094,7 @@ export default {
             "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "Bottled Blood Stored Safely Up to 4 Weeks",
-            "html": "Citrated blood still spoiled within two days until <strong>Peyton Rous and J. R. Turner</strong> added a <strong>citrate-dextrose glucose solution</strong> in 1916—unlocking <strong>four-week refrigerated storage</strong> before big battles.",
+            "html": "Citrated blood still spoiled within two days until Peyton <strong>Rous and J</strong>. R. Turner added a citrate-dextrose <strong>glucose solution</strong> in 1916—unlocking <strong>four-week refrigerated storage</strong> before big battles.",
             "spoken": "Adding sugar and ice in 1916 solved the problem of red blood cells breaking down. <short pause> Citrated blood still spoiled within two days until Peyton Rous and J. R. Turner added a citrate-dextrose glucose solution in 1916, unlocking four-week refrigerated storage before big battles.",
             "paired_prose_hash": "3bdf228428",
             "connective": "Adding sugar and ice in 1916 solved the problem of red blood cells breaking down.",
@@ -48146,7 +48146,7 @@ export default {
             "mode": "landscape",
             "pos": "center 25%",
             "stat": "Brain Surgery Deaths Cut From 54% Down to 29%",
-            "html": "At Passchendaele in 1917, American neurosurgeon <strong>Harvey Cushing</strong> used <strong>local anaesthetic</strong> to prevent brain swelling and drew splinters out with <strong>surgical electromagnets</strong>, cutting deaths from 54% to 29%.",
+            "html": "At Passchendaele in 1917, American neurosurgeon <strong>Harvey Cushing</strong> used <strong>local anaesthetic</strong> to prevent brain swelling and drew splinters out with <strong>surgical</strong> electromagnets, cutting deaths from 54% to 29%.",
             "spoken": "American neurosurgeon Harvey Cushing brought equal precision to devastating head wounds. <short pause> At Passchendaele in 1917, American neurosurgeon Harvey Cushing used local anaesthetic to prevent brain swelling and drew splinters out with surgical electromagnets , cutting deaths from 54% to 29%.",
             "paired_prose_hash": "1d679f13e0",
             "connective": "American neurosurgeon Harvey Cushing brought equal precision to devastating head wounds."
@@ -48158,7 +48158,7 @@ export default {
             "img": "/images/gillies_tubed_pedicle.jpg",
             "mode": "caviglioli_svg",
             "stat": "11,000+ Operations at Queen’s Hospital, Sidcup",
-            "html": "Sniper and shrapnel wounds shattered jaws and noses. At <strong>Queen’s Hospital Sidcup</strong>, surgeon <strong>Harold Gillies</strong> pioneered live <strong>tubed pedicle skin grafting</strong> across over 11,000 reconstructive operations.",
+            "html": "Sniper and shrapnel wounds shattered jaws and noses. At <strong>Queen’s Hospital Sidcup</strong>, surgeon <strong>Harold Gillies</strong> pioneered live tubed pedicle <strong>skin grafting</strong> across over 11,000 reconstructive operations.",
             "spoken": "Back in Kent, Harold Gillies rebuilt shattered faces for thousands of disfigured servicemen. <short pause> Sniper and shrapnel wounds shattered jaws and noses. At Queen’s Hospital Sidcup , surgeon Harold Gillies pioneered live tubed pedicle skin grafting across over 11,000 reconstructive operations.",
             "paired_prose_hash": "3bcb94956b",
             "connective": "Back in Kent, Harold Gillies rebuilt shattered faces for thousands of disfigured servicemen.",
@@ -48213,8 +48213,8 @@ export default {
             "World’s first iced Type-O blood bank built by Oswald Robertson at Cambrai."
           ],
           [
-            "3. Tubed Pedicle",
-            "Gillies’s living skin-tube graft keeping blood flowing while rebuilding faces."
+            "3. Plastic Surgery",
+            "Reconstructive skin grafts pioneered by Harold Gillies for facial wounds."
           ]
         ]
       },

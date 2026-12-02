@@ -1719,13 +1719,14 @@ window.UNIT_DATA = {
             "def": "Financial compensation paid by a defeated nation to cover wartime damage and losses suffered by the victors."
           },
           {
-            "term": "Mandate",
-            "def": "A former German or Ottoman territory placed under League of Nations supervision and governed temporarily by an Allied power."
+            "term": "Former Colonies",
+            "def": "Former German and Ottoman territories run by Britain and France under League oversight."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_01_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_01_visual_story.html",
+        "num": "01"
       },
       "four_corners": {
         "prompt": "Which leader faced the hardest balancing act at the 1919 Paris Peace Conference?",
@@ -3062,7 +3063,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Diktat in the Hall of Mirrors</strong> through to <strong>The League Covenant & Double Standards</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link The <strong>Diktat</strong> in the Hall of Mirrors through to <strong>The League Covenant & Double Standards</strong> with precise dates and source provenance.",
             "spoken": "Exam Link for KT 1.2. Link The Diktat in the Hall of Mirrors through to The League Covenant & Double Standards with precise dates and source provenance."
           }
         ],
@@ -3086,8 +3087,8 @@ window.UNIT_DATA = {
             "def": "A strip of former German land granted to reborn Poland for Baltic Sea access, separating East Prussia from Germany."
           },
           {
-            "term": "Saar Basin",
-            "def": "A coal-rich industrial border region placed under League of Nations control for fifteen years, with coal output going to France."
+            "term": "Saar Territory",
+            "def": "German industrial coalfield placed under League control for fifteen years."
           },
           {
             "term": "Anschluss",
@@ -3096,7 +3097,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_02_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_02_visual_story.html",
+        "num": "02"
       },
       "four_corners": {
         "prompt": "Which term of the Treaty of Versailles did the most damage to lasting peace in Europe?",
@@ -4414,7 +4416,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>German Outrage & Blow to the Weimar Republic</strong> through to <strong>New European States & Unresolved Minority Flashpoints</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link German Outrage & Blow to the <strong>Weimar Republic</strong> through to New European States & Unresolved <strong>Minority</strong> Flashpoints with precise dates and source provenance.",
             "spoken": "Exam Link for KT 1.3. Link German Outrage & Blow to the Weimar Republic through to New European States & Unresolved Minority Flashpoints with precise dates and source provenance."
           }
         ],
@@ -4426,16 +4428,16 @@ window.UNIT_DATA = {
             "def": "Germany’s post-war parliamentary democracy (1919–1933), unfairly blamed by nationalists for signing the Armistice and Versailles."
           },
           {
-            "term": "Kapp Putsch",
-            "def": "An attempted March 1920 right-wing coup in Berlin led by angry Freikorps veterans furious over Versailles army cuts."
+            "term": "Stab in the Back",
+            "def": "Myth spread by nationalists blaming Weimar politicians for signing the Armistice."
           },
           {
             "term": "Hyperinflation",
             "def": "Extreme runaway price rises in Germany during 1923 caused by printing paper money during the French Ruhr occupation."
           },
           {
-            "term": "Isolationism",
-            "def": "The American policy of avoiding European alliances and wars, leading the US Senate to reject Versailles and the League."
+            "term": "League of Nations",
+            "def": "New international peacekeeping body rejected by the US Senate in 1919."
           },
           {
             "term": "Treaty of Saint-Germain",
@@ -4448,7 +4450,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_03_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_03_visual_story.html",
+        "num": "03"
       },
       "four_corners": {
         "prompt": "Which aftermath of the 1919–1920 treaties posed the greatest danger to peace in Europe?",
@@ -5794,7 +5797,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Case Against Versailles: Keynes & Economic Ruin</strong> through to <strong>The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link The Case Against <strong>Versailles</strong>: Keynes & <strong>Economic</strong> Ruin through to The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain with precise dates and source provenance.",
             "spoken": "Exam Link for KT 1.4. Link The Case Against Versailles: Keynes & Economic Ruin through to The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain with precise dates and source provenance."
           }
         ],
@@ -5802,20 +5805,20 @@ window.UNIT_DATA = {
         "spokenTakeaway": "Across 1919 Context, many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures.",
         "vocab": [
           {
-            "term": "Carthaginian peace",
-            "def": "A term used by John Maynard Keynes to describe a brutal peace intended to crush a defeated enemy permanently."
+            "term": "Diktat",
+            "def": "German term condemning the dictated Versailles settlement without negotiation."
           },
           {
-            "term": "Treaty of Brest-Litovsk",
-            "def": "The harsh March 1918 treaty imposed by Germany on defeated Russia, stripping 34% of its people and 54% of its industry."
+            "term": "German Reaction",
+            "def": "Allied defence that Germany had treated Russia harshly in 1918."
           },
           {
-            "term": "John Maynard Keynes",
-            "def": "Influential British economist who resigned from the Paris Peace Conference and condemned Versailles in 1919."
+            "term": "Economic Recovery",
+            "def": "Critics warning harsh reparations would cripple European trade recovery."
           },
           {
-            "term": "Dawes Plan",
-            "def": "The 1924 American-backed agreement providing US loans and lower yearly reparations that sparked Weimar’s 1924–29 recovery."
+            "term": "Reparations",
+            "def": "1924 US-backed payment schedule helping Germany recover financially."
           },
           {
             "term": "Young Plan",
@@ -5828,7 +5831,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_04_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_04_visual_story.html",
+        "num": "04"
       },
       "four_corners": {
         "prompt": "What is the fairest historical verdict on the 1919 Treaty of Versailles?",
@@ -7144,7 +7148,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Birth of the League & the Covenant Aims</strong> through to <strong>The Unanimity Rule & Paralysing Structural Weaknesses</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link <strong>Birth of the League & the Covenant Aims</strong> through to The Unanimity Rule & Paralysing Structural <strong>Weaknesses</strong> with precise dates and source provenance.",
             "spoken": "Exam Link for KT 2.1. Link Birth of the League & the Covenant Aims through to The Unanimity Rule & Paralysing Structural Weaknesses with precise dates and source provenance."
           }
         ],
@@ -7178,7 +7182,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_05_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_05_visual_story.html",
+        "num": "05"
       },
       "four_corners": {
         "prompt": "Which birth weakness hurt the League of Nations most severely from 1920?",
@@ -8443,7 +8448,7 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Corfu (1923): Mussolini Defies League",
+            "heading": "Corfu 1923: Mussolini Defies League",
             "date": "Aug–Sep 1923",
             "img": "/images/aqa_conflict_interwar/l06_b3_corfu_italian_occupation_1923.jpg",
             "mode": "contain",
@@ -8524,7 +8529,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Border Successes: Aaland Islands & Upper Silesia</strong> through to <strong>Unsung Triumphs: Humanitarian Commissions & the ILO</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link <strong>Border Successes: Aaland Islands & Upper Silesia</strong> through to Unsung Triumphs: <strong>Humanitarian</strong> Commissions & the ILO with precise dates and source provenance.",
             "spoken": "Exam Link for KT 2.2. Link Border Successes: Aaland Islands & Upper Silesia through to Unsung Triumphs: Humanitarian Commissions & the ILO with precise dates and source provenance."
           }
         ],
@@ -8548,17 +8553,18 @@ window.UNIT_DATA = {
             "def": "August 1923 crisis in which Mussolini bombarded Greek Corfu and bypassed Geneva to extract 50 million lire."
           },
           {
-            "term": "Bulgarian Crisis",
-            "def": "October 1925 border conflict swiftly ended when the League ordered invading Greek troops out of Bulgaria."
+            "term": "Border Disputes",
+            "def": "Early 1920s clashes between smaller nations judged by the League."
           },
           {
-            "term": "Nansen Passport",
-            "def": "Internationally recognised travel identity document invented by Fridtjof Nansen for stateless inter-war refugees."
+            "term": "Refugee Work",
+            "def": "League humanitarian agencies aiding prisoners of war and displaced peoples."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_06_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_06_visual_story.html",
+        "num": "06"
       },
       "four_corners": {
         "prompt": "Which event best sums up the League of Nations’ true strength in the early 1920s?",
@@ -9861,7 +9867,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Locarno Treaties & the \"Spirit of Locarno\"</strong> through to <strong>Failure of the World Disarmament Conference</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link The <strong>Locarno Treaties</strong> & the \"Spirit of Locarno\" through to <strong>Failure of the World Disarmament Conference</strong> with precise dates and source provenance.",
             "spoken": "Exam Link for KT 2.3. Link The Locarno Treaties & the \"Spirit of Locarno\" through to Failure of the World Disarmament Conference with precise dates and source provenance."
           }
         ],
@@ -9895,7 +9901,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_07_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_07_visual_story.html",
+        "num": "07"
       },
       "four_corners": {
         "prompt": "What did the most to shatter international optimism between 1925 and 1933?",
@@ -11244,8 +11251,8 @@ window.UNIT_DATA = {
             "def": "September 1931 staged railway explosion used by Japan’s Kwantung Army as a pretext to invade Chinese Manchuria."
           },
           {
-            "term": "Manchukuo",
-            "def": "The Japanese puppet state set up in conquered Chinese Manchuria in February 1932 under deposed emperor Pu Yi."
+            "term": "Manchuria (1931)",
+            "def": "Chinese province invaded by Japan, exposing League weakness."
           },
           {
             "term": "Lytton Report",
@@ -11266,7 +11273,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_08_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_08_visual_story.html",
+        "num": "08"
       },
       "four_corners": {
         "prompt": "What delivered the decisive death-blow to the League of Nations as a peacekeeper?",
@@ -12577,7 +12585,7 @@ window.UNIT_DATA = {
               ]
             },
             "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Hitler’s Foreign Policy Aims in Mein Kampf</strong> through to <strong>Remilitarisation of the Rhineland & Allied Inaction</strong> with precise dates and source provenance.",
+            "html": "For AQA Paper 1B, link <strong>Hitler’s Foreign Policy</strong> Aims in Mein Kampf through to <strong>Remilitarisation of the Rhineland & Allied Inaction</strong> with precise dates and source provenance.",
             "spoken": "Exam Link for KT 3.1. Link Hitler’s Foreign Policy Aims in Mein Kampf through to Remilitarisation of the Rhineland & Allied Inaction with precise dates and source provenance."
           }
         ],
@@ -12601,8 +12609,8 @@ window.UNIT_DATA = {
             "def": "January 1935 League-supervised vote in which 90 per cent of Saarlanders legally voted to rejoin Germany."
           },
           {
-            "term": "Luftwaffe",
-            "def": "Germany’s military air force—strictly banned by Versailles yet openly unveiled by Hitler and Göring in March 1935."
+            "term": "German Rearmament",
+            "def": "Hitler openly rebuilding the German air force and army after 1933."
           },
           {
             "term": "Anglo-German Naval Agreement",
@@ -12611,7 +12619,8 @@ window.UNIT_DATA = {
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_09_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_09_visual_story.html",
+        "num": "09"
       },
       "four_corners": {
         "prompt": "Which moment between 1933 and 1936 gave Hitler his biggest boost toward European war?",
@@ -13955,21 +13964,22 @@ window.UNIT_DATA = {
             "def": "1936–37 anti-Communist alliance uniting Nazi Germany, Imperial Japan, and Fascist Italy into a global Axis bloc."
           },
           {
-            "term": "Kurt Schuschnigg",
-            "def": "Austrian Chancellor bullied by Hitler and forced to resign in March 1938 when he called a free independence vote."
+            "term": "Austrian Crisis",
+            "def": "1938 political pressure forcing Austria into union with Nazi Germany."
           },
           {
             "term": "Plebiscite",
             "def": "A direct public vote on a major national question—rigged by Nazis in April 1938 to deliver a 99.7% Anschluss vote."
           },
           {
-            "term": "Condor Legion",
-            "def": "Elite German Luftwaffe air unit sent secretly by Hitler to test Blitzkrieg dive-bombing in Spain."
+            "term": "Spanish Intervention",
+            "def": "German and Italian military aid backing Franco in Spain’s civil war."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_10_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_10_visual_story.html",
+        "num": "10"
       },
       "four_corners": {
         "prompt": "Which development in 1936–1938 did the most to bring Europe to the edge of World War II?",
@@ -15298,21 +15308,22 @@ window.UNIT_DATA = {
             "def": "September 1938 four-power meeting (Britain, France, Germany, Italy) that ceded Czechoslovakia’s Sudetenland to Hitler."
           },
           {
-            "term": "Winston Churchill",
-            "def": "Outspoken British MP who fiercely opposed Appeasement throughout the 1930s and warned Munich was a total defeat."
+            "term": "Critics of Appeasement",
+            "def": "Politicians warning Britain to rearm instead of trusting Hitler."
           },
           {
-            "term": "Eleanor Rathbone",
-            "def": "British Independent MP who condemned Munich’s betrayal of Czech democracy and rescued refugees fleeing Nazi rule."
+            "term": "British Rearmament",
+            "def": "Parliamentary debates over delaying war while expanding Britain’s defences."
           },
           {
-            "term": "Radar",
-            "def": "New British early-warning air-defence technology rapidly constructed during the twelve months bought after Munich."
+            "term": "Munich Agreement",
+            "def": "September 1938 deal handing the Sudetenland to Germany without Czech consent."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_11_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_11_visual_story.html",
+        "num": "11"
       },
       "four_corners": {
         "prompt": "What is the fairest verdict on Neville Chamberlain’s policy of Appeasement?",
@@ -16658,25 +16669,26 @@ window.UNIT_DATA = {
             "def": "Shock 23 August 1939 non-aggression treaty between Hitler and Stalin containing a secret protocol to partition Poland."
           },
           {
-            "term": "Secret protocol",
-            "def": "Hidden clause inside the August 1939 Nazi-Soviet Pact dividing Poland in half and granting Stalin the Baltic states."
+            "term": "Nazi-Soviet Pact (Key Term)",
+            "def": "August 1939 non-aggression agreement clearing Hitler’s path to invade Poland."
           },
           {
             "term": "Two-front war",
             "def": "Fighting simultaneously in east and west—Imperial Germany’s fatal 1914 trap that Hitler avoided via the Nazi-Soviet Pact."
           },
           {
-            "term": "Blitzkrieg",
-            "def": "German \"lightning war\" combining fast Panzer tanks, Stuka dive-bombers, and infantry to crush Poland rapidly."
+            "term": "Invasion of Poland",
+            "def": "1 September 1939 German attack that triggered Britain’s declaration of war."
           },
           {
-            "term": "Westerplatte",
-            "def": "Polish military garrison in Danzig shelled by the German battleship Schleswig-Holstein at dawn on 1 September 1939."
+            "term": "Declaration of War",
+            "def": "Britain and France declaring war on 3 September 1939 after Poland was invaded."
           }
         ],
         "audioEnabled": false,
         "webSpeechFallback": "en-GB",
-        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_12_visual_story.html"
+        "htmlUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_12_visual_story.html",
+        "num": "12"
       },
       "four_corners": {
         "prompt": "Who or what bears the single greatest responsibility for the outbreak of WWII in September 1939?",

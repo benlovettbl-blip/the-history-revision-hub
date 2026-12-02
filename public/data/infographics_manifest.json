@@ -7112,13 +7112,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_1",
-      "slug": "aqa_germany_l01_visual_story_sheet",
       "title": "Kaiser Wilhelm II, Industrialisation, Socialism & the Navy Laws (1890–1914) (1890–1914)",
       "topic": "Part 1 (KT1): Germany and the Growth of Democracy, 1890–1929",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l01_banner_imperial_reichstag_1900.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (1888–1890): Kaiser Wilhelm & Imperial Rule — 1890 Dismissal of Bismarck • Personal Rule",
@@ -7132,13 +7130,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_2",
-      "slug": "aqa_germany_l02_visual_story_sheet",
       "title": "Impact of the First World War, Abdication & Birth of the Weimar Republic (1914–1919) (1914–1919)",
       "topic": "Part 1 (KT1): Germany and the Growth of Democracy, 1890–1929",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (1914–1918): War Weariness, Blockade & Hunger — 2m Soldiers Dead • 400,000+ Blockade Deaths",
@@ -7152,13 +7148,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_3",
-      "slug": "aqa_germany_l03_visual_story_sheet",
       "title": "Weimar Democracy, Treaty of Versailles, Uprisings & Hyperinflation (1919–1923) (1919–1923)",
       "topic": "Part 1 (KT1): Germany and the Growth of Democracy, 1890–1929",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (August 1919): Weimar Constitution & Article 48 — Age 20+ Vote • 9 Coalitions (1919–1923)",
@@ -7172,13 +7166,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_4",
-      "slug": "aqa_germany_l04_visual_story_sheet",
       "title": "Stresemann’s Recovery, Dawes & Young Plans, Diplomacy & Weimar Culture (1924–1929) (1924–1929)",
       "topic": "Part 1 (KT1): Germany and the Growth of Democracy, 1890–1929",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (Autumn 1923): Gustav Stresemann & the Rentenmark — Nov 1923 Rentenmark • Inflation Halted",
@@ -7192,13 +7184,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_5",
-      "slug": "aqa_germany_l05_visual_story_sheet",
       "title": "Wall Street Crash, Mass Unemployment & Collapse of Weimar Governments (1929–1932) (1929–1932)",
       "topic": "Part 2 (KT2): Germany and the Depression, 1929–1934",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (October 1929): Wall Street Crash & Recalled Loans — Oct 1929 Crash • 90-Day US Loans Recalled",
@@ -7212,13 +7202,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_6",
-      "slug": "aqa_germany_l06_visual_story_sheet",
       "title": "Appeal of Hitler, Nazi Propaganda, SA Violence & Fear of Communism (1929–1932) (1929–1932)",
       "topic": "Part 2 (KT2): Germany and the Depression, 1929–1934",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l06_banner_potsdam_hitler_rally_1932.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1920–1932): Hitler’s Appeal & 25-Point Plan — 25-Point Programme • 1932 \"Hitler Over Germany\"",
@@ -7232,13 +7220,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_7",
-      "slug": "aqa_germany_l07_visual_story_sheet",
       "title": "Backstairs Intrigue: Von Papen, Hindenburg & Hitler’s Appointment as Chancellor (Jan 1933) (1930–Jan 1933)",
       "topic": "Part 2 (KT2): Germany and the Depression, 1929–1934",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l07_banner_brandenburg_gate_30jan1933.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (1930–July 1932): Nazi Breakthroughs (1930 & 1932) — 107 (1930) → 230 (July 1932) → 196 (Nov 1932)",
@@ -7252,13 +7238,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_8",
-      "slug": "aqa_germany_l08_visual_story_sheet",
       "title": "Establishing Dictatorship: Reichstag Fire, Enabling Act, Night of the Long Knives & Führer (1933–1934) (Feb 1933–Aug 1934)",
       "topic": "Part 2 (KT2): Germany and the Depression, 1929–1934",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (27–28 February 1933): Reichstag Fire & Emergency Decree — 27 Feb 1933 Fire • 4,000+ Opponents Jailed",
@@ -7272,13 +7256,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_9",
-      "slug": "aqa_germany_l09_visual_story_sheet",
       "title": "Economic Changes & the Impact of the Second World War (1933–1945) (1933–1945)",
       "topic": "Part 3 (KT3): The Experiences of Germans under the Nazis, 1933–1945",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933–1936): Public Works, RAD & the New Plan — 6m Jobless (1933) → Under 1m (1937)",
@@ -7292,13 +7274,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_10",
-      "slug": "aqa_germany_l10_visual_story_sheet",
       "title": "Social Policy: Women, Youth, Education & Religion (1933–1945) (1933–1945)",
       "topic": "Part 3 (KT3): The Experiences of Germans under the Nazis, 1933–1945",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933–1939): Women: Kinder, Küche, Kirche — 1,000 RM Marriage Loan • Gold Cross = 8+ Children",
@@ -7312,13 +7292,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_11",
-      "slug": "aqa_germany_l11_visual_story_sheet",
       "title": "Racial Policy & Persecution: Eugenics, Nuremberg Laws, Kristallnacht & the Final Solution (1933–1945) (1933–1945)",
       "topic": "Part 3 (KT3): The Experiences of Germans under the Nazis, 1933–1945",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933–1941): Racial Ideology & Minorities — 350,000 Sterilised • 70,000+ Murdered in T4",
@@ -7332,13 +7310,11 @@
     {
       "unit": "aqa_germany",
       "lessonId": "lesson_12",
-      "slug": "aqa_germany_l12_visual_story_sheet",
       "title": "Control, Propaganda, Terror & Opposition (1933–1945) (1933–1945)",
       "topic": "Part 3 (KT3): The Experiences of Germans under the Nazis, 1933–1945",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
       "interactiveUrl": "/units/aqa_germany/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933–1945): Police State: SS, Gestapo & Camps — ~30,000 Gestapo Agents • 225,000 Political Prisoners",
@@ -7354,13 +7330,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_1",
-      "slug": "aqa_conflict_interwar_l01_visual_story_sheet",
       "title": "The Armistice & Aims of the Big Three: Clemenceau, Lloyd George & Wilson (1918–1919) (1918–1919)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (Nov 1918): The Armistice & Devastated Europe — 11 Nov 1918 • 10m+ Soldiers Dead",
@@ -7374,13 +7348,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_2",
-      "slug": "aqa_conflict_interwar_l02_visual_story_sheet",
       "title": "The Treaty of Versailles: Territorial Losses, War Guilt, Reparations & Disarmament (1919) (June 1919)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (28 Jun 1919): The Diktat in the Hall of Mirrors — 28 June 1919 • 440 Dictated Clauses",
@@ -7394,13 +7366,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_3",
-      "slug": "aqa_conflict_interwar_l03_visual_story_sheet",
       "title": "Reactions to Versailles: German Outrage, Allied Disagreements & Wider Treaties (1919–1923) (1919–1923)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (1919–1920): German Outrage & Weimar’s Blow — 1920 Kapp Putsch • \"November Criminals\"",
@@ -7414,13 +7384,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_4",
-      "slug": "aqa_conflict_interwar_l04_visual_story_sheet",
       "title": "Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919) (1919 Context)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (1919): The Case Against Versailles: Keynes — Keynes (1919) • \"Carthaginian Peace\"",
@@ -7434,13 +7402,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_5",
-      "slug": "aqa_conflict_interwar_l05_visual_story_sheet",
       "title": "Formation, Covenant, Structure & Weaknesses of the League of Nations (1920) (1920)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (Jan 1920): Birth of the League & Covenant — Jan 1920 • 42 Founding Members in Geneva",
@@ -7454,18 +7420,16 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_6",
-      "slug": "aqa_conflict_interwar_l06_visual_story_sheet",
       "title": "Early 1920s Successes & Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria & Commissions (1920–1925) (1920–1925)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1921): Successes: Aaland & Upper Silesia — 1921 • Aaland Islands & Upper Silesia Solved",
         "Stage 2 (1920): First Failure: Seizure of Vilna — 1920 Vilna • Strategic Self-Interest Won",
-        "Stage 3 (Aug–Sep 1923): Corfu (1923): Mussolini Defies League — Aug 1923 Corfu • 50m Lire Paid to Italy",
+        "Stage 3 (Aug–Sep 1923): Corfu 1923: Mussolini Defies League — Aug 1923 Corfu • 50m Lire Paid to Italy",
         "Stage 4 (Oct 1925): Bulgaria (1925): Quick Yet Unequal — Oct 1925 Bulgaria • Halted in Days",
         "Stage 5 (1920–1929): Humanitarian Commissions Succeed — 400k Prisoners • 200k Freed • Nansen Passports",
         "Stage 6 (AQA 8145/1B/B • KT 2.2): KT 2.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
@@ -7474,13 +7438,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_7",
-      "slug": "aqa_conflict_interwar_l07_visual_story_sheet",
       "title": "Diplomacy Outside the League: Locarno, Kellogg-Briand & the Great Depression (1925–1933) (1925–1933)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (Oct 1925): The Locarno Treaties & the \"Spirit — Oct 1925 Locarno • 1926 German League Seat",
@@ -7494,13 +7456,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_8",
-      "slug": "aqa_conflict_interwar_l08_visual_story_sheet",
       "title": "Collapse of Collective Security: Manchurian Crisis (1931–33) & Abyssinian Crisis (1935–36) (1931–1936)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (Sep 1931–Feb 1932): Mukden Incident & Manchuria (1931) — Sep 1931 Mukden • Manchukuo Puppet State",
@@ -7514,13 +7474,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_9",
-      "slug": "aqa_conflict_interwar_l09_visual_story_sheet",
       "title": "Hitler’s Foreign Policy Aims, Rearmament, Saar Plebiscite & Rhineland (1933–1936) (1933–1936)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933): Hitler’s Aims in Mein Kampf — 4 Core Aims • Smash Versailles & Expand East",
@@ -7534,13 +7492,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_10",
-      "slug": "aqa_conflict_interwar_l10_visual_story_sheet",
       "title": "Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938) (1936–1938)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1936–1939): The Spanish Civil War & the Bombing — Apr 1937 Guernica • Blitzkrieg Tested",
@@ -7554,13 +7510,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_11",
-      "slug": "aqa_conflict_interwar_l11_visual_story_sheet",
       "title": "Appeasement & the Munich Agreement (1938): Arguments, Critics & Prague (1938–1939) (1938–Mar 1939)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1937–1938): Neville Chamberlain & Arguments — Buy Time • Avoid War • Versailles Guilt",
@@ -7574,13 +7528,11 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_12",
-      "slug": "aqa_conflict_interwar_l12_visual_story_sheet",
       "title": "The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939) (Mar–Sep 1939)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (Mar–Aug 1939): The Polish Guarantee & Breakdown — Mar 1939 Polish Guarantee • Aug 1939 Talks Fail",
@@ -7596,13 +7548,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_1",
-      "slug": "aqa_health_people_l01_visual_story_sheet",
       "title": "Supernatural & Natural Beliefs: Hippocrates, Galen, Four Humours & Medieval Doctors (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l01_banner_galen_illuminated.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1000–1500): Supernatural Beliefs & Astrology — Sin, Prayer & 12 Zodiac Signs",
@@ -7616,13 +7566,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_2",
-      "slug": "aqa_health_people_l02_visual_story_sheet",
       "title": "Medieval Surgery, Barber-Surgeons, John of Arderne & Islamic Medicine (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l02_banner_medieval_surgery.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (c850–1200): Islamic Medicine: Rhazes & Avicenna — 1 Million Words • Canon of Medicine",
@@ -7636,13 +7584,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_3",
-      "slug": "aqa_health_people_l03_visual_story_sheet",
       "title": "Medieval Public Health: Monasteries vs Towns & the Christian Church (c1000–c1500)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l03_banner_monastic_hospital.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1000–1500): Christianity: Help or Hindrance? — 1,100+ Hospitals • Strict Orthodoxy",
@@ -7656,13 +7602,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_4",
-      "slug": "aqa_health_people_l04_visual_story_sheet",
       "title": "The Black Death in Britain (1348–1350): Beliefs, Treatments & Consequences (1348–1350)",
       "topic": "Part 1 (KT1): Medicine Stands Still, c1000–c1500",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l04_banner_black_death_1348.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (Jun 1348–1350): Arrival & Symptoms (1348) — Jun 1348 • Melcombe Regis, Dorset",
@@ -7676,13 +7620,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_5",
-      "slug": "aqa_health_people_l05_visual_story_sheet",
       "title": "Challenging Galen: Vesalius, Ambroise Paré & William Harvey’s Circulation of Blood (c1500–1660)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l05_banner_vesalius_dissection.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1450–1660): Print, Method & Royal Society — 1440s Press • 1660 Royal Society",
@@ -7696,13 +7638,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_6",
-      "slug": "aqa_health_people_l06_visual_story_sheet",
       "title": "Dealing with Disease: Great Plague of 1665, Quackery & Voluntary Hospitals (Thomas Coram) (c1500–1760)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l06_banner_great_plague_1665.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1500–1750): New Remedies & Thomas Sydenham — Cinchona Bark • \"English Hippocrates\"",
@@ -7716,13 +7656,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_7",
-      "slug": "aqa_health_people_l07_visual_story_sheet",
       "title": "Scientific Surgery & Enlightenment Practice: John Hunter & Changing Medical Training (c1745–c1800)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l07_banner_barber_surgeons.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (1745–1800): Rising Status of Surgeons (1745) — 1745 Split • 1800 Royal College",
@@ -7736,13 +7674,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_8",
-      "slug": "aqa_health_people_l08_visual_story_sheet",
       "title": "Prevention of Disease: Edward Jenner, Smallpox Vaccination & Public Opposition (1717–1871)",
       "topic": "Part 2 (KT2): The Beginnings of Change, c1500–c1800",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l08_banner_jenner_vaccination.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (1717–1790): Smallpox & Montagu’s Inoculation — 30% Fatality • 1721 London Trial",
@@ -7756,13 +7692,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_9",
-      "slug": "aqa_health_people_l09_visual_story_sheet",
       "title": "Fighting Pain & Infection: James Simpson (Chloroform), Joseph Lister & Aseptic Surgery (c1800–c1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1800–1846): Pain, Blood & Early Anaesthetics — 1799 Laughing Gas • 1846 Ether",
@@ -7776,13 +7710,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_10",
-      "slug": "aqa_health_people_l10_visual_story_sheet",
       "title": "The Germ Theory Revolution: Louis Pasteur, Robert Koch, Paul Ehrlich & Magic Bullets (1861–1909)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1857–1861): Pasteur’s Germ Theory (1861) — 1861 • Smashed Spontaneous Generation",
@@ -7796,13 +7728,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_11",
-      "slug": "aqa_health_people_l11_visual_story_sheet",
       "title": "Industrial Towns, Cholera & John Snow’s Broad Street Pump (1854) (c1800–1854)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l11_banner_monster_soup_thames.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1800–1850): Overcrowding & Back-to-Back Slums — Manchester Labourer Life Expectancy ~17",
@@ -7816,13 +7746,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_12",
-      "slug": "aqa_health_people_l12_visual_story_sheet",
       "title": "Public Health Reform: The Great Stink, Joseph Bazalgette & the 1875 Public Health Act (1858–1900)",
       "topic": "Part 3 (KT3): A Revolution in Medicine, c1800–c1900",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (Summer 1858): The Great Stink of London (1858) — Summer 1858 • £3m Passed in 18 Days",
@@ -7836,13 +7764,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_13",
-      "slug": "aqa_health_people_l13_visual_story_sheet",
       "title": "Modern Pharmaceutical Breakthroughs: Fleming, Florey, Chain, Penicillin & Antibiotic Resistance (1928–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
         "Stage 1 (Sep 1928): Fleming’s Chance Discovery (1928) — 1928 London • Ignored for 10 Years",
@@ -7856,13 +7782,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_14",
-      "slug": "aqa_health_people_l14_visual_story_sheet",
       "title": "Impact of War & Technology: WWI/WWII Surgery (Gillies, McIndoe), X-Rays, DNA & Keyhole Surgery (1900–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l14_banner_ww1_operating_theatre.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_14_visual_story.html",
       "keyPoints": [
         "Stage 1 (1914–1918): WWI: X-Rays, Blood & Shell Shock — 1917 Cambrai Blood Bank • Mobile X-Rays",
@@ -7876,13 +7800,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_15",
-      "slug": "aqa_health_people_l15_visual_story_sheet",
       "title": "Welfare State Origins: Booth & Rowntree, Liberal Social Reforms (1906–11) & Beveridge Report (1942) (1889–1945)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_15_visual_story.html",
       "keyPoints": [
         "Stage 1 (1889–1902): Booth, Rowntree & Boer War Crisis — 30% London • 28% York • 40% Unfit Recruits",
@@ -7896,13 +7818,11 @@
     {
       "unit": "aqa_health_people",
       "lessonId": "lesson_16",
-      "slug": "aqa_health_people_l16_visual_story_sheet",
       "title": "Creation of the NHS (1948), Modern Public Health Debates & Weighing AQA’s 7 Factors (1948–Present)",
       "topic": "Part 4 (KT4): Modern Medicine, c1900–Present",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_health_people/l16_banner_nhs_hospital_ward.jpg",
       "interactiveUrl": "/units/aqa_health_people/visual_sheets/lesson_16_visual_story.html",
       "keyPoints": [
         "Stage 1 (1945–1948): Bevan, BMA Opposition & NHS (1948) — 5 July 1948 • 2,600+ Hospitals Nationalised",
@@ -7918,13 +7838,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_1",
-      "slug": "aqa_elizabethan_england_l01_visual_story_sheet",
       "title": "Elizabeth I’s Background, Royal Court, Patronage & Key Ministers (c1568–1590s)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (1533–1568): Background & Character — 6 Languages • Tower Survivor (1554)",
@@ -7938,13 +7856,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_2",
-      "slug": "aqa_elizabethan_england_l02_visual_story_sheet",
       "title": "The Privy Council, Parliament & Local Government (c1568–1601)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): The Privy Council’s Role & Daily — 12–19 Councillors • Met Almost Daily",
@@ -7958,13 +7874,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_3",
-      "slug": "aqa_elizabethan_england_l03_visual_story_sheet",
       "title": "Difficulties of a Female Ruler: Marriage, Suitors & Propaganda (c1558–1592)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1566): The Difficulties of a Female Ruler & — 1562 Smallpox Scare • No Named Heir",
@@ -7978,13 +7892,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_4",
-      "slug": "aqa_elizabethan_england_l04_visual_story_sheet",
       "title": "Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule (1590–1603)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (1588–1598): Declining Prestige & Loss of the Old — 1594–97 Famine • War Costs Soar",
@@ -7998,13 +7910,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_5",
-      "slug": "aqa_elizabethan_england_l05_visual_story_sheet",
       "title": "A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding (c1568–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): Great Chain & Living Standards — Top 5% Wealth • Bread & Pottage Diet",
@@ -8018,13 +7928,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_6",
-      "slug": "aqa_elizabethan_england_l06_visual_story_sheet",
       "title": "Culture, Pastimes & the Elizabethan Theatre (1576–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): Pastimes, Music & Blood Sports — Hunting vs Bear-Baiting • Bankside",
@@ -8038,13 +7946,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_7",
-      "slug": "aqa_elizabethan_england_l07_visual_story_sheet",
       "title": "Poverty, Attitudes to the Poor & the 1601 Poor Law (1563–1601)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1597): Population, Inflation & Harvests — 3M → 4.2M People • 4x Failed Harvests",
@@ -8058,13 +7964,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_8",
-      "slug": "aqa_elizabethan_england_l08_visual_story_sheet",
       "title": "English Sailors: Hawkins, Drake, Raleigh & Global Trade (1562–1600)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1580): New Maps & Race-Built Galleons — Astrolabes • Printed Atlases • Galleons",
@@ -8078,13 +7982,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_9",
-      "slug": "aqa_elizabethan_england_l09_visual_story_sheet",
       "title": "Religious Matters: The Middle Way, Jesuits & Catholic Threat (1559–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1559–1568): The 1559 Middle Way — 1559 Acts • Supreme Governor",
@@ -8098,13 +8000,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_10",
-      "slug": "aqa_elizabethan_england_l10_visual_story_sheet",
       "title": "The Puritan Challenge: Grindal, Whitgift & Limits of Dissent (1563–1603)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1559–1568): Geneva Exiles & Puritans — 1559 Exiles • Plain Bible Focus",
@@ -8118,13 +8018,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_11",
-      "slug": "aqa_elizabethan_england_l11_visual_story_sheet",
       "title": "Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution (1568–1587)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1568): 1568 Arrival & Royal Dilemma — 16 May 1568 • 19 Years Captive",
@@ -8138,13 +8036,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_12",
-      "slug": "aqa_elizabethan_england_l12_visual_story_sheet",
       "title": "Conflict with Spain & the Spanish Armada (1585–1588) (1585–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (1568–1585): Road to War & 1585 Nonsuch — 1585 Treaty of Nonsuch • 7,000 Troops",
@@ -8158,13 +8054,11 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_13",
-      "slug": "aqa_elizabethan_england_l13_visual_story_sheet",
       "title": "Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses (2027–2029 Exam Sites)",
       "topic": "Part 4 (KT4): The Historic Environment of Elizabethan England",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
-      "thumbUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
         "Stage 1 (2027–2029 Sites): 5 Historic Environment Lenses — 16 Marks • 10% of Total GCSE",

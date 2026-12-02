@@ -1740,7 +1740,7 @@
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
-            "html": "For AQA Paper 1 Sec A, connect <strong>Kaiser Wilhelm II & the Imperial Constitution</strong> through to <strong>Tirpitz & the Navy Laws</strong> with precise dates and causal links.",
+            "html": "For AQA Paper 1 Sec A, connect <strong>Kaiser Wilhelm II & the Imperial Constitution</strong> through to Tirpitz & the <strong>Navy Laws</strong> with precise dates and causal links.",
             "spoken": "Exam Link for KT 1.1. Connect Kaiser Wilhelm II & the Imperial Constitution through to Tirpitz & the Navy Laws with precise dates and causal links.",
             "svgConfig": {
               "type": "balance",
@@ -6326,7 +6326,7 @@
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q1–Q3 Interps + Q4 (4m) + Q6 (12m)",
-            "html": "For AQA Paper 1 Sec A, connect <strong>Gustav Stresemann & the Rentenmark</strong> through to <strong>Traditionalist Opposition & Hidden Cracks</strong> with precise dates and causal links.",
+            "html": "For AQA Paper 1 Sec A, connect <strong>Gustav Stresemann & the Rentenmark</strong> through to Traditionalist <strong>Opposition</strong> & Hidden Cracks with precise dates and causal links.",
             "spoken": "Exam Link for KT 1.4. Connect Gustav Stresemann & the Rentenmark through to Traditionalist Opposition & Hidden Cracks with precise dates and causal links.",
             "svgConfig": {
               "type": "gauge",
@@ -7761,7 +7761,7 @@
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "stat": "AQA 1A • Q4 (4m) + Q5 (8m) + Q6 (12m)",
-            "html": "For AQA Paper 1 Sec A, connect <strong>The Wall Street Crash & US Loan Recalls</strong> through to <strong>Political Polarisation & Rise of Extremists</strong> with precise dates and causal links.",
+            "html": "For AQA Paper 1 Sec A, connect <strong>The Wall Street Crash & US Loan Recalls</strong> through to Political Polarisation & Rise of <strong>Extremists</strong> with precise dates and causal links.",
             "spoken": "Exam Link for KT 2.1. Connect The Wall Street Crash & US Loan Recalls through to Political Polarisation & Rise of Extremists with precise dates and causal links.",
             "svgConfig": {
               "type": "balance",
