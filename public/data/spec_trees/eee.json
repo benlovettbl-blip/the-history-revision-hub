@@ -645,15 +645,15 @@
               "recallPrompt": "Why did Elizabeth intervene directly in the Netherlands in August 1585, and why did Dudley's campaign struggle?",
               "facts": [
                 "In 1584 a Catholic assassin killed William of Orange (July) and Spain signed the Treaty of Joinville with the French Catholic League (December) as Parma captured Antwerp.",
-                "On 10 August 1585 Elizabeth signed the Treaty of Nonsuch, garrisoning Flushing and Brielle and sending 7,400 English soldiers under Robert Dudley, Earl of Leicester—provoking open war.",
-                "Dudley enraged Elizabeth by accepting the title Governor-General (January 1586), suffered chronic underfunding and the betrayal of Deventer and Zutphen by Stanley and Yorke (1587), yet held deep-water Ostend."
+                "On 10 August 1585 Elizabeth signed the Treaty of Nonsuch, sending 7,400 English soldiers under Robert Dudley, Earl of Leicester—provoking open war.",
+                "Dudley enraged Elizabeth by accepting the title Governor-General (January 1586), suffered chronic underfunding and officer defections that hurt Dutch trust, yet stopped Parma capturing deep-water Ostend."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
                   {
                     "label": "Q1 Two Features (4m)",
-                    "text": "Identify the August 1585 Treaty of Nonsuch committing 7,400 troops and the January 1587 betrayal of Deventer and Zutphen fort by Stanley and Yorke."
+                    "text": "Identify the August 1585 Treaty of Nonsuch committing 7,400 troops and Dudley accepting the unauthorised title of Governor-General while holding Ostend."
                   },
                   {
                     "label": "Q2 Explain Why (12m)",
@@ -675,19 +675,19 @@
               "recallPrompt": "What happened during Drake's April 1587 raid on Cadiz and Cape St Vincent, and how did it weaken Spain's Armada?",
               "facts": [
                 "On 19 April 1587 Francis Drake sailed twenty-four warships straight into Cadiz harbour, burning or sinking thirty Spanish vessels and destroying tonnes of invasion provisions over three days.",
-                "Raiding along Cape St Vincent, Drake burned seasoned oak barrel staves and hoops, forcing Spain to store Armada food and water inside leaky green pine casks that rotted at sea.",
-                "Capturing the rich Portuguese spice carrack San Felipe (£108,000) near the Azores, Drake diverted Spanish warships and delayed the Armada's launch by a vital twelve months until 1588."
+                "Drake then raided Spanish coastal ports and treasure shipping, forcing Philip II to pause building the Armada in order to defend Spain’s coast.",
+                "Rebuilding lost warships and supplies delayed the Armada launch by a full twelve months until 1588, giving England vital preparation time."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
                 "points": [
                   {
                     "label": "Q1 Two Features (4m)",
-                    "text": "Cite the destruction of 30 Spanish ships inside Cadiz harbour and the burning of seasoned oak barrel staves off Cape St Vincent."
+                    "text": "Cite the destruction of 30 Spanish ships inside Cadiz harbour and raiding coastal shipping, delaying the Armada by a year."
                   },
                   {
                     "label": "Q2 Explain Why (12m)",
-                    "text": "Show how Cadiz bought England twelve months to fortify its coast while condemning Spain's 1588 fleet to spoiled water and salted meat."
+                    "text": "Show how Cadiz bought England twelve months to fortify its coast and kept Parma out of Ostend before 1588."
                   },
                   {
                     "label": "Q3/Q4 Verdict (16m)",
@@ -704,22 +704,12 @@
           "code": "2.4",
           "title": "The Armada (1588)",
           "dateFence": "1588",
-          "outsideFenceTrap": "Outside 1588 Armada: 1577–80 Circumnavigation & Post-1588 Naval Expeditions",
-          "linkedLessonIndices": [
-            6,
-            7
-          ],
-          "anchors": [
-            {
-              "id": "kt2_4_a1",
-              "title": "Spanish Invasion Plans, Leadership & Fatal Flaws (1588)",
-              "dateTag": "1588",
-              "lessonIndex": 6,
+          "outsideFenceTrap": "Outside 1588 Armada: 1577–80 Circumnavigation & Post-1588 Naval Expeditions", "linkedLessonIndices": [7], "anchors": [ { "id": "kt2_4_a1", "title": "Spanish Invasion Plans, Leadership & Fatal Flaws (1588)", "dateTag": "1588", "lessonIndex": 7,
               "recallPrompt": "What was Philip II's plan for the 1588 Armada, and what logistical and command weaknesses undermined it before battle?",
               "facts": [
                 "Philip II ordered 130 ships carrying 30,000 men to sail up the Channel to Calais and Flanders, link with the Duke of Parma's 27,000 soldiers, and escort invasion barges to Kent.",
-                "After veteran admiral Santa Cruz died in February 1588, Philip appointed the reluctant, seasick Duke of Medina Sidonia, who lacked naval combat experience and followed rigid royal instructions.",
-                "Crucially, Parma possessed no deep-water port in Flanders; his unarmed flat-bottomed canal barges needed forty-eight calm hours to emerge past Justin of Nassau's blockading Dutch flyboats."
+                "Philip appointed the loyal Duke of Medina Sidonia, who suffered from seasickness and lacked naval combat experience, to command the fleet.",
+                "Crucially, Parma possessed no deep-water port in Flanders; his unarmed flat-bottomed canal barges could not safely meet Medina Sidonia’s heavy galleons."
               ],
               "examLens": {
                 "lensType": "Paper 2 British Depth",
@@ -730,7 +720,7 @@
                   },
                   {
                     "label": "Q2 Explain Why (12m)",
-                    "text": "Explain why poor communications, Dutch flyboat blockades, and no deep-water anchorage made linking Medina Sidonia and Parma nearly impossible."
+                    "text": "Explain why poor communications, and no deep-water anchorage made linking Medina Sidonia and Parma nearly impossible."
                   },
                   {
                     "label": "Q3/Q4 Verdict (16m)",
@@ -1075,7 +1065,7 @@
               "recallPrompt": "Why did both the 1585–86 Ralph Lane settlement and the 1587 John White expedition fail to establish a lasting colony?",
               "facts": [
                 "Sailing in April 1585 too late for spring planting, the flagship Tiger struck an Ocracoke sandbar on 29 June 1585, spoiling most seed corn and gunpowder in seawater.",
-                "Heavy with soldiers and gentlemen rather than farmers, Lane's 107 settlers relied on Secotan fish traps and maize until disease and Grenville's harshness turned Chief Wingina hostile.",
+                "Heavy with soldiers and gentlemen rather than farmers, Lane's 107 settlers relied on local Native Americans for maize until disease and Grenville's harshness turned Chief Wingina hostile.",
                 "After Lane killed Wingina on 1 June 1586 and evacuated with Drake, John White's 1587 family colony of 118 settlers was stranded on Roanoke when the 1588 Armada requisitioned English ships."
               ],
               "examLens": {
@@ -1083,7 +1073,7 @@
                 "points": [
                   {
                     "label": "Q1 Two Features (4m)",
-                    "text": "Describe the wrecking of seed corn aboard the Tiger at Ocracoke Inlet and violent conflict with Secotan leader Chief Wingina (Pemisapan)."
+                    "text": "Describe the wrecking of seed corn aboard the Tiger at Ocracoke Inlet and violent conflict with Native American ruler Chief Wingina."
                   },
                   {
                     "label": "Q2 Explain Why (12m)",

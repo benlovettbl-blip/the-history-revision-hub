@@ -33,6 +33,10 @@ import {
   resolveUnlistedPathname,
   isSchoolsPathname,
   SCHOOLS_SEO_PAGE,
+  ESCAPE_ROOMS_GALLERY_SEO,
+  resolveEscapeRoomPathname,
+  getEscapeRoomById,
+  getEscapeRoomCleanPath,
   SITE_ORIGIN,
 } from './data/seo_routes.js';
 import {
@@ -51,29 +55,46 @@ const DEFAULT_DOCUMENT_TITLE =
 const DEFAULT_META_DESCRIPTION =
   'Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA & OCR)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games.';
 
-function syncDynamicSeoMetadata(viewName, unitId) {
+function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
+  const isEscapeGallery = viewName === 'escape-rooms';
   const isRankings = viewName === 'rankings';
+  const activeEscape =
+    viewName === 'arcade' && options?.game ? getEscapeRoomById(options.game) : null;
   const route =
-    !isSchools && !isRankings && viewName !== 'dashboard' && unitId ? getSeoRouteForUnit(unitId) : null;
+    !isSchools && !isEscapeGallery && !activeEscape && !isRankings && viewName !== 'dashboard' && unitId
+      ? getSeoRouteForUnit(unitId)
+      : null;
   const nextTitle = isSchools
     ? SCHOOLS_SEO_PAGE.seoTitle
-    : isRankings
-      ? 'School Rankings & House Cup | The History Revision Hub'
-      : route
-        ? route.seoTitle
-        : DEFAULT_DOCUMENT_TITLE;
+    : isEscapeGallery
+      ? ESCAPE_ROOMS_GALLERY_SEO.seoTitle
+      : activeEscape
+        ? activeEscape.seoTitle
+        : isRankings
+          ? 'School Rankings & House Cup | The History Revision Hub'
+          : route
+            ? route.seoTitle
+            : DEFAULT_DOCUMENT_TITLE;
   const nextDesc = isSchools
     ? SCHOOLS_SEO_PAGE.metaDescription
-    : route
-      ? route.metaDescription
-      : DEFAULT_META_DESCRIPTION;
+    : isEscapeGallery
+      ? ESCAPE_ROOMS_GALLERY_SEO.metaDescription
+      : activeEscape
+        ? activeEscape.metaDescription
+        : route
+          ? route.metaDescription
+          : DEFAULT_META_DESCRIPTION;
   const nextCanonical = isSchools
     ? `${SITE_ORIGIN}/schools/`
-    : route
-      ? `${SITE_ORIGIN}/${route.slug}/`
-      : `${SITE_ORIGIN}/`;
+    : isEscapeGallery
+      ? `${SITE_ORIGIN}/escape-rooms/`
+      : activeEscape
+        ? `${SITE_ORIGIN}${getEscapeRoomCleanPath(activeEscape)}`
+        : route
+          ? `${SITE_ORIGIN}/${route.slug}/`
+          : `${SITE_ORIGIN}/`;
 
   document.title = nextTitle;
   const descEl = document.querySelector('meta[name="description"]');
@@ -305,6 +326,22 @@ export function saveUnitReturnOrigin(customOrigin = null) {
       scrollY: currentScroll,
     };
     window._unitReturnOriginSavedTs = Date.now();
+  } else if (activeView === 'dashboard') {
+    window._unitReturnOrigin = {
+      view: 'dashboard',
+      unitId: null,
+      shortLabel: 'Dashboard',
+      scrollY: currentScroll,
+    };
+    window._unitReturnOriginSavedTs = Date.now();
+  } else if (activeView === 'escape-rooms') {
+    window._unitReturnOrigin = {
+      view: 'escape-rooms',
+      unitId: null,
+      shortLabel: 'Escape Rooms',
+      scrollY: currentScroll,
+    };
+    window._unitReturnOriginSavedTs = Date.now();
   } else if (activeView === 'lessons' && activeUnit) {
     window._unitReturnOrigin = null;
   }
@@ -318,13 +355,13 @@ export function getReturnOriginLabel(unitId, fallback = 'Unit Overview') {
     unitId ||
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId);
+  const orig = typeof window !== 'undefined' ? window._unitReturnOrigin : null;
   if (
-    typeof window !== 'undefined' &&
-    window._unitReturnOrigin &&
-    window._unitReturnOrigin.unitId === targetUnit &&
-    window._unitReturnOrigin.shortLabel
+    orig &&
+    orig.shortLabel &&
+    (orig.unitId === targetUnit || orig.view === 'dashboard' || orig.view === 'escape-rooms')
   ) {
-    return 'Back to ' + window._unitReturnOrigin.shortLabel;
+    return 'Back to ' + orig.shortLabel;
   }
   return fallback;
 }
@@ -364,14 +401,24 @@ export function returnToSavedOrigin(unitId) {
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId);
 
+  const origRef = typeof window !== 'undefined' ? window._unitReturnOrigin : null;
   if (
-    typeof window !== 'undefined' &&
-    window._unitReturnOrigin &&
-    window._unitReturnOrigin.unitId === targetUnit
+    origRef &&
+    (origRef.unitId === targetUnit || origRef.view === 'dashboard' || origRef.view === 'escape-rooms')
   ) {
-    const orig = { ...window._unitReturnOrigin };
+    const orig = { ...origRef };
     window._unitReturnOrigin = null;
     window._unitReturnOriginCustomTs = 0;
+
+    if (orig.view === 'dashboard') {
+      switchView('dashboard', null, false, { returningToOrigin: true });
+      return true;
+    }
+
+    if (orig.view === 'escape-rooms') {
+      switchView('escape-rooms', null, false, { returningToOrigin: true });
+      return true;
+    }
 
     if (orig.view === 'lessons' && typeof orig.lessonIndex === 'number') {
       window._suppressLessonAutoScrollTop = true;
@@ -719,18 +766,29 @@ export function initNavigationUI() {
       e.stopImmediatePropagation();
 
       const currentUrlParams = new URLSearchParams(window.location.search);
-      const popReading = resolveReadingPathname(window.location.pathname, state.db || null);
-      const popRoute = popReading ? null : resolveRouteFromPathname(window.location.pathname);
-      const pathUnit = popReading
-        ? popReading.unitId
-        : popRoute
-          ? popRoute.unitId
-          : resolveUnitIdFromPathname(window.location.pathname);
+      const popEscape = resolveEscapeRoomPathname(window.location.pathname);
+      const popReading = popEscape ? null : resolveReadingPathname(window.location.pathname, state.db || null);
+      const popRoute = popEscape || popReading ? null : resolveRouteFromPathname(window.location.pathname);
+      const pathUnit = popEscape?.item
+        ? popEscape.item.defaultUnitId
+        : popReading
+          ? popReading.unitId
+          : popRoute
+            ? popRoute.unitId
+            : resolveUnitIdFromPathname(window.location.pathname);
       const pathIsSchools = isSchoolsPathname(window.location.pathname);
       const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
       const urlView =
         currentUrlParams.get('view') ||
-        (popReading ? 'reading' : pathIsSchools ? 'schools' : pathUnlisted || null);
+        (popEscape
+          ? popEscape.isGallery
+            ? 'escape-rooms'
+            : 'arcade'
+          : popReading
+            ? 'reading'
+            : pathIsSchools
+              ? 'schools'
+              : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
       const targetScrollY = typeof poppedState.scrollY === 'number' ? poppedState.scrollY : 0;
@@ -745,9 +803,11 @@ export function initNavigationUI() {
       const targetOpts =
         poppedState.opts && typeof poppedState.opts === 'object'
           ? { ...poppedState.opts }
-          : popReading && typeof popReading.readingIndex === 'number'
-            ? { readingIndex: popReading.readingIndex }
-            : {};
+          : popEscape?.item
+            ? { game: popEscape.item.id, lessonScope: 'all' }
+            : popReading && typeof popReading.readingIndex === 'number'
+              ? { readingIndex: popReading.readingIndex }
+              : {};
 
       // 3. Enforce hierarchical step-back: Lesson -> Unit Overview -> Home Dashboard
       if (
@@ -1024,7 +1084,7 @@ export function updateBreadcrumbs(customTrail = null) {
 
     let currentSectionLabel = '';
     if (viewName === 'interactive') currentSectionLabel = 'Interactive Quizzing';
-    else if (viewName === 'arcade') currentSectionLabel = 'Revision Arcade';
+    else if (viewName === 'arcade') currentSectionLabel = 'Games Hub';
     else if (viewName === 'timeline')
       currentSectionLabel = String(unitId || '').startsWith('ks2_')
         ? 'Story Timeline'
@@ -1036,6 +1096,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
     else if (viewName === 'schools') currentSectionLabel = 'For Schools & Departments';
+    else if (viewName === 'escape-rooms') currentSectionLabel = 'Escape Rooms & Missions';
     else if (viewName === 'department-portal') currentSectionLabel = 'Department Portal';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
@@ -1274,6 +1335,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'for-departments'
   ) {
     viewName = 'schools';
+    param = null;
+  } else if (
+    rawView === 'escape-rooms' ||
+    rawView === 'escape-room' ||
+    rawView === 'escape_rooms' ||
+    rawView === 'missions' ||
+    rawView === 'history-escape-rooms'
+  ) {
+    viewName = 'escape-rooms';
     param = null;
   } else if (rawView === 'usa' || rawView === 'gcse_usa' || rawView === 'gcse_usa_1954_1975') {
     viewName = 'lessons';
@@ -1620,7 +1690,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     document.body.setAttribute('data-active-view', viewName);
   }
   syncKs2PortalState(effectiveTargetUnit || state.selectedUnitId, state.activeUnitData, viewName);
-  syncDynamicSeoMetadata(viewName, effectiveTargetUnit || state.selectedUnitId);
+  syncDynamicSeoMetadata(viewName, effectiveTargetUnit || state.selectedUnitId, options);
   appStore.state.currentView = viewName;
 
   if (!skipHistory) {
@@ -1632,6 +1702,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const cleanUnitPath = getCleanPathForUnit(effectiveTargetUnit);
     const isPureDashboard = viewName === 'dashboard' && !effectiveTargetUnit && !isLockedSession;
     const isPureSchools = viewName === 'schools' && !isLockedSession;
+    const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
+    const activeEscapeRoomMeta =
+      viewName === 'arcade' && options?.game && !isLockedSession
+        ? getEscapeRoomById(options.game)
+        : null;
     const isPureUnitOverview =
       viewName === 'lessons' &&
       Boolean(cleanUnitPath) &&
@@ -1644,6 +1719,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     } else if (isPureSchools) {
       url.pathname = '/schools/';
       url.search = '';
+    } else if (isPureEscapeRooms) {
+      url.pathname = '/escape-rooms/';
+      url.search = '';
+    } else if (activeEscapeRoomMeta) {
+      url.pathname = getEscapeRoomCleanPath(activeEscapeRoomMeta);
+      url.search = '';
+      if (effectiveTargetUnit && effectiveTargetUnit !== activeEscapeRoomMeta.defaultUnitId) {
+        url.searchParams.set('unit', effectiveTargetUnit);
+      }
     } else if (isPureUnitOverview) {
       url.pathname = cleanUnitPath;
       url.search = '';
@@ -1780,6 +1864,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   const isGlobalView =
     viewName === 'dashboard' ||
     viewName === 'schools' ||
+    viewName === 'escape-rooms' ||
     viewName === 'rankings' ||
     viewName === 'profile' ||
     viewName === 'curriculum' ||
@@ -1810,6 +1895,24 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const unitWorkspace = document.getElementById('sidebar-unit-workspace');
     if (globalNav) globalNav.style.display = 'flex';
     if (unitWorkspace) unitWorkspace.style.display = 'none';
+
+    if (globalNav) {
+      globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
+      const activeGlobalId =
+        viewName === 'escape-rooms'
+          ? 'nav-global-escape-rooms'
+          : viewName === 'rankings'
+            ? 'nav-school-rankings'
+            : viewName === 'department-portal' || viewName === 'curriculum'
+              ? 'nav-department-portal'
+              : viewName === 'competitions'
+                ? 'nav-competitions'
+                : viewName === 'chess'
+                  ? 'nav-chess'
+                  : 'nav-dashboard';
+      const activeGlobalEl = document.getElementById(activeGlobalId);
+      if (activeGlobalEl) activeGlobalEl.classList.add('active');
+    }
 
     [
       'nav-lessons',
@@ -1843,12 +1946,41 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'schools') {
     const { renderSchoolsShowcase } = await import('./schools_showcase.js');
     renderSchoolsShowcase();
+  } else if (viewName === 'escape-rooms') {
+    const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
+    renderEscapeRoomsGallery(options || {});
   } else if (viewName === 'arcade') {
     const targetUnit =
       param || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
+    const isGlobalArcade =
+      Boolean(options?.fromGlobal) ||
+      window._unitReturnOrigin?.view === 'dashboard' ||
+      window._unitReturnOrigin?.view === 'escape-rooms' ||
+      Boolean(options?.game && getEscapeRoomById(options.game) && !previousUnit);
     await loadUnit(targetUnit);
+    if (isGlobalArcade) {
+      if (!window._unitReturnOrigin && options?.game && getEscapeRoomById(options.game)) {
+        window._unitReturnOrigin = {
+          view: 'escape-rooms',
+          unitId: null,
+          shortLabel: 'Escape Rooms',
+        };
+      }
+      const globalNav = document.getElementById('sidebar-global-nav');
+      const unitWorkspace = document.getElementById('sidebar-unit-workspace');
+      if (globalNav) {
+        globalNav.style.display = 'flex';
+        globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
+        const activeId =
+          options?.game && getEscapeRoomById(options.game)
+            ? 'nav-global-escape-rooms'
+            : 'nav-global-games-hub';
+        document.getElementById(activeId)?.classList.add('active');
+      }
+      if (unitWorkspace) unitWorkspace.style.display = 'none';
+    }
     const { renderArcadeView } = await import('./arcade_zone.js');
-    renderArcadeView({ ...(options || {}), unitId: targetUnit });
+    renderArcadeView({ ...(options || {}), unitId: targetUnit, fromGlobal: isGlobalArcade });
   } else if (viewName === 'interactive' || viewName === 'quiz') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
     await loadUnit(targetUnit);
@@ -1902,6 +2034,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     await renderMockExamsView(options || {});
   } else if (viewName === 'lessons') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
+    const hasBlockTarget = options && typeof options.blockIndex === 'number' && options.blockIndex >= 0;
+    if (hasBlockTarget) window._suppressLessonAutoScrollTop = true;
     await loadUnit(targetUnit);
     await renderLessonsView();
     if (options && typeof options.lessonIndex === 'number') {
@@ -1914,6 +2048,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         unitId: targetUnit,
         lessonIndex: options.lessonIndex,
       });
+      if (hasBlockTarget) {
+        highlightNarrativeBlockWhenReady(options.blockIndex);
+      }
+    }
+    if (hasBlockTarget) {
+      setTimeout(() => {
+        window._suppressLessonAutoScrollTop = false;
+      }, 950);
     }
   } else if (viewName === 'curriculum' || viewName === 'department-portal') {
     if (!isStaffModeActive()) {
@@ -2015,6 +2157,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = 'The History Revision Hub';
       } else if (viewName === 'schools') {
         document.title = SCHOOLS_SEO_PAGE.seoTitle;
+      } else if (viewName === 'escape-rooms') {
+        document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`
@@ -2044,8 +2188,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
           : 'Quizzing & Flashcards — The History Revision Hub';
       } else if (viewName === 'arcade') {
         document.title = unitTitleClean
-          ? `Revision Arcade — ${unitTitleClean}`
-          : 'Revision Arcade — The History Revision Hub';
+          ? `Games Hub — ${unitTitleClean}`
+          : 'Games Hub — The History Revision Hub';
       } else if (viewName === 'marking') {
         document.title = unitTitleClean
           ? `Marking Bank & Answers — ${unitTitleClean}`
@@ -2516,14 +2660,14 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navMindmap.style.display = 'none';
   }
 
-  // Universal 7-Game Revision Arcade (visible across all curriculum units)
+  // Universal Games Hub (visible across all curriculum units)
   if (navArcade) {
     navArcade.style.display = 'flex';
     delete navArcade.dataset.action;
     navArcade.dataset.view = 'arcade';
     navArcade.dataset.unit = unitId;
     navArcade.innerHTML =
-      '<i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i><span>Revision Arcade</span>';
+      '<i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i><span>Games Hub</span>';
     navArcade.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();
@@ -2704,8 +2848,125 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   }
 }
 
+function ensureRelearnHighlightStyles() {
+  if (typeof document === 'undefined' || document.getElementById('hh-relearn-highlight-styles')) return;
+  const style = document.createElement('style');
+  style.id = 'hh-relearn-highlight-styles';
+  style.textContent = `
+    .hh-relearn-highlight {
+      outline: 2.5px solid #f59e0b !important;
+      outline-offset: 6px;
+      border-radius: 12px;
+      box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.16), 0 10px 28px rgba(245, 158, 11, 0.18) !important;
+      transition: outline-color 0.4s ease, box-shadow 0.4s ease;
+    }
+    .hh-relearn-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #1c1917;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      box-shadow: 0 3px 10px rgba(245, 158, 11, 0.35);
+    }
+  `;
+  document.head.appendChild(style);
+}
+
+function highlightNarrativeBlockWhenReady(blockIndex) {
+  if (typeof document === 'undefined' || typeof blockIndex !== 'number' || blockIndex < 0) return;
+  ensureRelearnHighlightStyles();
+  let attempts = 0;
+  const maxAttempts = 12;
+
+  const tryFindAndHighlight = () => {
+    attempts += 1;
+    let target =
+      document.querySelector(`.standard-narrative-container[data-narrative-block-idx="${blockIndex}"]`) ||
+      document.querySelector(`#para-${blockIndex + 1}`);
+    if (!target) {
+      const all = document.querySelectorAll('.standard-narrative-container');
+      if (all && all[blockIndex]) target = all[blockIndex];
+    }
+
+    if (target) {
+      document.querySelectorAll('.hh-relearn-highlight').forEach((el) => el.classList.remove('hh-relearn-highlight'));
+      document.querySelectorAll('.hh-relearn-badge').forEach((el) => el.remove());
+
+      target.classList.add('hh-relearn-highlight');
+      const badge = document.createElement('div');
+      badge.className = 'hh-relearn-badge';
+      badge.innerHTML = '📌 Review Focus — Jump from Games Hub';
+      target.prepend(badge);
+
+      try {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (_) {
+        target.scrollIntoView(true);
+      }
+
+      setTimeout(() => {
+        target.classList.remove('hh-relearn-highlight');
+        badge.remove();
+      }, 7000);
+      return;
+    }
+
+    if (attempts < maxAttempts) {
+      setTimeout(tryFindAndHighlight, 75);
+    }
+  };
+
+  requestAnimationFrame(() => setTimeout(tryFindAndHighlight, 60));
+}
+
 if (typeof window !== 'undefined') {
   window.jumpToKeyIndividual = jumpToKeyIndividual;
+  window.jumpToLessonNarrativeBlock = async function (unitId, lessonIndex, blockIndex = 0) {
+    if (typeof window.cleanupArcadeZone === 'function') {
+      window.cleanupArcadeZone();
+    }
+    const targetUnit =
+      unitId || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
+    await switchView('lessons', targetUnit, false, {
+      lessonIndex: typeof lessonIndex === 'number' ? lessonIndex : 0,
+      blockIndex: typeof blockIndex === 'number' ? blockIndex : 0,
+    });
+  };
+  window.openGlobalGamesHub = function () {
+    const curView = window.currentView || appStore?.state?.currentView || state.currentView || 'dashboard';
+    saveUnitReturnOrigin(
+      curView === 'escape-rooms'
+        ? { view: 'escape-rooms', unitId: null, shortLabel: 'Escape Rooms' }
+        : { view: 'dashboard', unitId: null, shortLabel: 'Dashboard' },
+    );
+    let pinned = [];
+    try {
+      const parsed = JSON.parse(localStorage.getItem('hh_pinned_units') || '[]');
+      if (Array.isArray(parsed)) pinned = parsed.filter((id) => typeof id === 'string' && id);
+    } catch (_) {}
+    const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const isKs2Portal = params?.get('portal') === 'ks2' || document.body?.classList.contains('ks2-mode');
+    const ks2Pinned = pinned.find((id) => id.toLowerCase().startsWith('ks2_'));
+    const curUnit = state.selectedUnitId || window.currentUnitId || '';
+    const targetUnit = isKs2Portal
+      ? (curUnit.toLowerCase().startsWith('ks2_') ? curUnit : ks2Pinned || 'ks2_romans')
+      : curUnit || pinned[0] || 'edexcel_medicine';
+
+    const sidebar = document.getElementById('app-sidebar');
+    if (sidebar) sidebar.classList.remove('open');
+    switchView('arcade', targetUnit, false, {
+      lessonScope: 'all',
+      game: 'lobby',
+      fromGlobal: true,
+    });
+  };
   window.launchUnitArcade = function (unitId, lessonIndex = 'all', gameId = 'lobby') {
     saveUnitReturnOrigin();
     const targetUnit =

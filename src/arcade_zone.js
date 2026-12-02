@@ -25,67 +25,19 @@ import { mountFactOrFallacy } from './arcade/games/fact_or_fallacy.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
-import { getBoardQualifiedUnitTitle } from './data/unit_titles.js';
-
-const ARCADE_COURSE_DIRECTORY = [
-  { id: 'crime_punishment', title: 'Crime & Punishment in Britain (c1000–Present)', group: 'GCSE' },
-  { id: 'edexcel_medicine', title: 'Medicine Through Time (c.1250–Present)', group: 'GCSE' },
-  { id: 'migrants_britain', title: 'Migrants in Britain (c800–Present & Notting Hill)', group: 'GCSE' },
-  { id: 'anglo_saxon_norman', title: 'Anglo-Saxon & Norman England (c1060–88)', group: 'GCSE' },
-  { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'GCSE' },
-  { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'GCSE' },
-  { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'GCSE' },
-  { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE' },
-  { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'GCSE' },
-  { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'GCSE' },
-  { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'GCSE' },
-  { id: 'ocr_persian_empire', title: 'OCR Paper 1: The Persian Empire (559–465 BC)', group: 'GCSE' },
-  { id: 'ocr_alexander', title: 'OCR Paper 1: Alexander the Great (356–323 BC)', group: 'GCSE' },
-  { id: 'ocr_foundations_of_rome', title: 'OCR Paper 2: Foundations of Rome (753–440 BC)', group: 'GCSE' },
-  { id: 'ocr_cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt (69–30 BC)', group: 'GCSE' },
-  { id: 'aqa_germany', title: 'AQA Paper 1A: Germany (1890–1945)', group: 'GCSE' },
-  { id: 'aqa_conflict_interwar', title: 'AQA Paper 1B: Conflict & Tension (1918–1939)', group: 'GCSE' },
-  { id: 'aqa_health_people', title: 'AQA Paper 2A: Britain: Health & the People (c1000–Present)', group: 'GCSE' },
-  { id: 'aqa_elizabethan_england', title: 'AQA Paper 2B: Elizabethan England (c1568–1603)', group: 'GCSE' },
-  { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3' },
-  { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3' },
-  { id: 'monarchy_religion_power', title: 'Crown, Church & Parliament (1517–1689)', group: 'KS3' },
-  { id: 'first_british_empire', title: 'The First British Empire (1600–1838)', group: 'KS3' },
-  { id: 'industrialisation_and_empire', title: 'The Industrial Revolution (1750–1900)', group: 'KS3' },
-  { id: 'second_british_empire', title: 'The Second British Empire (1783–1914)', group: 'KS3' },
-  { id: 'australia', title: 'Invasion & Survival in Australia', group: 'KS3' },
-  { id: 'great_war', title: 'Causes of the Great War (1890–1914)', group: 'KS3' },
-  { id: 'great_war_part2', title: 'The Great War (1914–1919)', group: 'KS3' },
-  { id: 'the_shoah', title: 'The Shoah (1933–1948)', group: 'KS3' },
-  { id: 'cold_war', title: 'The Cold War (1945–1991)', group: 'KS3' },
-  { id: 'post_war_britain', title: 'Rights, Protest & Post-War Britain', group: 'KS3' },
-  { id: 'ks2_stone_to_iron_age', title: 'Stone Age to Iron Age', group: 'KS2' },
-  { id: 'ks2_romans', title: 'The Romans in Britain', group: 'KS2' },
-  { id: 'ks2_anglo_saxons_vikings', title: 'Anglo-Saxons & Vikings', group: 'KS2' },
-  { id: 'ks2_ww2', title: 'World War II & The Home Front', group: 'KS2' },
-  { id: 'ks2_ancient_egypt', title: 'Ancient Egypt', group: 'KS2' },
-  { id: 'ks2_ancient_greece', title: 'Ancient Greece', group: 'KS2' },
-  { id: 'ks2_early_islamic_baghdad', title: 'Early Islamic Baghdad', group: 'KS2' },
-  { id: 'ks2_maya_civilisation', title: 'The Ancient Maya', group: 'KS2' },
-  { id: 'ks2_kingdom_of_benin', title: 'The Kingdom of Benin', group: 'KS2' },
-  { id: 'ks2_victorian_britain', title: 'Victorian Britain (1837–1901)', group: 'KS2' },
-  { id: 'ks2_crime_and_punishment', title: 'Crime & Punishment Through Time', group: 'KS2' },
-  { id: 'ks2_local_history_detective', title: 'History on Our Doorstep (Local Study)', group: 'KS2' },
-].map((c) => ({ ...c, title: getBoardQualifiedUnitTitle(c.id, c.title) }));
-
-const COURSE_LOOKUP = new Map(ARCADE_COURSE_DIRECTORY.map((c) => [c.id, c]));
-
-function readPinnedCourseIds() {
-  try {
-    const raw = localStorage.getItem('hh_pinned_units');
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter((id, idx, arr) => typeof id === 'string' && id && arr.indexOf(id) === idx);
-  } catch (e) {
-    return [];
-  }
-}
+import {
+  ARCADE_COURSE_DIRECTORY,
+  COURSE_LOOKUP,
+  readPinnedCourseIds,
+  getUnitHubTelemetry,
+} from './arcade/arcade_learning_hub.js';
+import {
+  ESCAPE_ROOMS_CATALOG,
+  getEscapeRoomById,
+  getEscapeRoomCleanPath,
+} from './data/escape_rooms_catalog.js';
+import { copyEscapeRoomShareLink } from './escape_rooms_gallery.js';
+import { getAssetUrl } from './engine/assets.js';
 
 function getCourseDisplayTitle(id) {
   const fromCatalog = COURSE_LOOKUP.get(id);
@@ -198,147 +150,53 @@ function lazyShowcaseMount(loader) {
   };
 }
 
-const VISUAL_SHOWCASES = [
-  {
-    id: 'cme_courtyard',
-    emoji: '🗝️',
-    title: 'Courtyard of Two Keys: Two Families, One Land (1914–1995)',
-    subtitle: '12-Chapter Voiced Dual-Perspective Archival Atlas',
-    accent: '#d9a05b',
-    featuredUnits: ['cme_new'],
-    badge: '12-CHAPTER ARCHIVAL ATLAS',
-    desc: 'Explore 22 authentic archival plates across Palestinian and Israeli perspectives (1914–1995): inspect primary documents, compare perspectives across shifting borders, tune three-capital shortwave broadcasts, and hear full character testimonies.',
-    mount: lazyShowcaseMount(() =>
-      import('./arcade/games/cme_courtyard/index.js').then((m) => m.mountCmeCourtyard),
-    ),
-  },
-  {
-    id: 'quacks',
-    emoji: '🩺',
-    title: 'Quacks & Cures: 800 Years on Call',
-    subtitle: '5-Era Archival Clinical & 1917 RAMC Triage Simulation',
-    accent: '#10b981',
-    featuredUnits: ['edexcel_medicine', 'water_and_sanitation', 'great_war_part2'],
-    badge: '5-ERA ARCHIVAL SIMULATION',
-    desc: 'Consult inside a 1348 apothecary, investigate 1665 plague broadsides and Victorian carbolic surgery, route casualties along the 1917 RAMC Chain of Evacuation, and tackle antibiotic resistance in the NHS.',
-    mount: lazyShowcaseMount(() =>
-      import('./arcade/games/quacks_and_cures.js').then((m) => m.mountQuacksAndCures),
-    ),
-  },
-  {
-    id: 'weimar_desk',
-    emoji: '💼',
-    title: 'Chancellor on the Brink (1919–33)',
-    subtitle: 'Weimar Chancellery Archival Crisis Simulation',
-    accent: '#ef4444',
-    featuredUnits: ['weimar_nazi_germany'],
-    badge: 'MINISTERIAL CRISIS SIMULATION',
-    desc: 'Track the 1923 hyperinflation bread crisis to 200 billion Marks, navigate the Kapp and Munich Putsches, and weigh constitutional coalitions against Article 48 emergency decrees.',
-    mount: lazyShowcaseMount(() =>
-      import('./arcade/games/weimar_crisis_desk.js').then((m) => m.mountWeimarCrisisDesk),
-    ),
-  },
-  {
-    id: 'domesday_stubitone',
-    emoji: '🔐',
-    title: 'Escape the 1086 Domesday Audit (Hampshire Folio 46v)',
-    subtitle: 'Official History Escape Room • Peasant Guide Bennet Luvet, Charter Puzzle & Tax Vault',
-    accent: '#f59e0b',
-    featuredUnits: ['medieval_england'],
-    badge: 'OFFICIAL HISTORY ESCAPE ROOM',
-    desc: 'Travel back 940 years into Norman Hampshire! Reassemble a torn 3×3 Bayeux charter, crack Reeve Odo’s 3-dial tax vault, solve the 1066 land-wipeout map, and decode Stubbington’s Folio 46v Latin to escape.',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/domesday_stubitone.js').then((m) => m.mountDomesdayStubitone),
-    ),
-  },
-  {
-    id: 'ww2_homefront',
-    emoji: '🔐',
-    title: 'The Home Front Escape (1939–1945)',
-    subtitle: 'Official History Escape Room • 4 Wartime Locks From Platform Four to Bletchley Park',
-    accent: '#d97706',
-    featuredUnits: ['ks2_ww2'],
-    badge: 'OFFICIAL HISTORY ESCAPE ROOM',
-    desc: 'Crack 4 genuine wartime locks using authentic Imperial War Museums archives: pack an official 1939 suitcase, pass the Blitz shelter inspection, dial the 1941 Ration Vault (1–2–4–8), and crack Bletchley Park Enigma Rotors (B–R–K).',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/ww2_homefront.js').then((m) => m.mountWw2HomeFront),
-    ),
-  },
-  {
-    id: 'elizabeth_mary_escape',
-    emoji: '👑',
-    title: 'The Cipher of Fotheringhay: Escape of Mary, Queen of Scots (1568–1587)',
-    subtitle: 'Official Cinematic History Escape Room • Elizabeth I, Walsingham & The Babington Cipher',
-    accent: '#dc2626',
-    featuredUnits: ['monarchy_religion_power', 'eee'],
-    badge: 'CINEMATIC HISTORY ESCAPE ROOM',
-    desc: 'Play as Mary, Queen of Scots through a Tudor cinematic opening and 5 chambers—Lochleven Castle, Northern Earls, Ridolfi, Throckmorton, and the real 1586 Babington beer-barrel cipher—before Walsingham springs the final trap at Fotheringhay.',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
-    ),
-  },
-  {
-    id: 'american_west_gold_rush',
-    emoji: '⛏️',
-    title: 'The Frontier Chronicle (1849–1890): Gold, Sod & the Plains',
-    subtitle: 'Official History Escape Room • 6-Scene Period Soundtrack & American West Cast',
-    accent: '#d97706',
-    featuredUnits: ['american_west'],
-    badge: 'CINEMATIC HISTORY ESCAPE ROOM',
-    desc: 'Travel across the American West as a newspaper reporter: guide a covered wagon across three trail legs, build a 160-acre Plains homestead, tip the Black Hills (Pahá Sápa) dominoes, and stamp the 1890 front page as the frontier closes.',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/american_west_gold_rush.js').then((m) => m.mountAmericanWestGoldRush),
-    ),
-  },
-  {
-    id: 'ks2_must_farm_lab',
-    emoji: '🔥',
-    title: 'Embers Over the Fen: The Must Farm Bronze Age Detective Lab (c. 850 BC)',
-    subtitle: 'KS2 Archaeology Storybook Lab Across Stilted Roundhouses, River Silt & Trade Clues',
-    accent: '#b45309',
-    featuredUnits: ['ks2_stone_to_iron_age'],
-    badge: 'KS2 60 FPS ARCHAEOLOGY LAB',
-    desc: 'Step inside a Bronze Age roundhouse on oak stilts, test why waterlogged river mud froze wooden bowls and porridge in time, excavate six real trench finds including Britain’s oldest complete wheel, and sort overseas trade clues!',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/ks2_must_farm_lab.js').then((m) => m.mountKs2MustFarmLab),
-    ),
-  },
-  {
-    id: 'ks2_vindolanda_lab',
-    emoji: '🪶',
-    title: 'Ink on the Frontier: The Vindolanda Roman Postbag Lab (c. AD 100)',
-    subtitle: 'KS2 Frontier Storybook Lab Decoding Claudia Severa’s Tablet & Hadrian’s Wall Lives',
-    accent: '#b91c1c',
-    featuredUnits: ['ks2_romans'],
-    badge: 'KS2 60 FPS FRONTIER LAB',
-    desc: 'Inspect a northern Roman frontier fort, decode Claudia Severa’s real birch-wood birthday invitation, pack a chilly soldier’s parcel of woollen socks and sandals, and meet families from Syria, North Africa, and Europe!',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/ks2_vindolanda_lab.js').then((m) => m.mountKs2VindolandaLab),
-    ),
-  },
-  {
-    id: 'ks2_tutankhamun_lab',
-    emoji: '🕯️',
-    title: 'Candlelight in the Valley: Opening Tomb KV62 (November 1922)',
-    subtitle: 'KS2 Egyptology Storybook Lab With 60 FPS Candle Peephole & Ten-Year Conservation',
-    accent: '#ca8a04',
-    featuredUnits: ['ks2_ancient_egypt'],
-    badge: 'KS2 60 FPS EGYPTOLOGY LAB',
-    desc: 'Uncover sixteen buried limestone steps with Hussein Abdel Rassoul and Howard Carter, pan a flickering candle across the dark Antechamber, conserve fragile 3,300-year-old treasures, and peel back four golden shrines!',
-    mount: lazyShowcaseMount(() =>
-      import('./interactive_labs/ks2_tutankhamun_lab.js').then((m) => m.mountKs2TutankhamunLab),
-    ),
-  },
-];
+const SHOWCASE_MOUNTS = {
+  cme_courtyard: lazyShowcaseMount(() =>
+    import('./arcade/games/cme_courtyard/index.js').then((m) => m.mountCmeCourtyard),
+  ),
+  quacks: lazyShowcaseMount(() =>
+    import('./arcade/games/quacks_and_cures.js').then((m) => m.mountQuacksAndCures),
+  ),
+  weimar_desk: lazyShowcaseMount(() =>
+    import('./arcade/games/weimar_crisis_desk.js').then((m) => m.mountWeimarCrisisDesk),
+  ),
+  domesday_stubitone: lazyShowcaseMount(() =>
+    import('./interactive_labs/domesday_stubitone.js').then((m) => m.mountDomesdayStubitone),
+  ),
+  ww2_homefront: lazyShowcaseMount(() =>
+    import('./interactive_labs/ww2_homefront.js').then((m) => m.mountWw2HomeFront),
+  ),
+  elizabeth_mary_escape: lazyShowcaseMount(() =>
+    import('./interactive_labs/elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
+  ),
+  american_west_gold_rush: lazyShowcaseMount(() =>
+    import('./interactive_labs/american_west_gold_rush.js').then((m) => m.mountAmericanWestGoldRush),
+  ),
+  ks2_must_farm_lab: lazyShowcaseMount(() =>
+    import('./interactive_labs/ks2_must_farm_lab.js').then((m) => m.mountKs2MustFarmLab),
+  ),
+  ks2_vindolanda_lab: lazyShowcaseMount(() =>
+    import('./interactive_labs/ks2_vindolanda_lab.js').then((m) => m.mountKs2VindolandaLab),
+  ),
+  ks2_tutankhamun_lab: lazyShowcaseMount(() =>
+    import('./interactive_labs/ks2_tutankhamun_lab.js').then((m) => m.mountKs2TutankhamunLab),
+  ),
+};
+
+const VISUAL_SHOWCASES = ESCAPE_ROOMS_CATALOG.map((item) => ({
+  ...item,
+  mount: SHOWCASE_MOUNTS[item.id],
+})).filter((item) => typeof item.mount === 'function');
 
 const ARCADE_GAMES_CATALOG = [
   {
     id: 'siege',
     emoji: '🏰',
     title: 'Siege Defense',
-    subtitle: 'Tower Defense • 10 Waves + Bosses',
+    subtitle: 'Endless Tower Defense • Campaign Draft & House Cup',
+    skillTag: '⚔️ Endless Strategy & Recall',
     accent: '#22c55e',
-    desc: 'Build Archers, Frost Spires, Cannons & Tesla Coils to stop 10 enemy waves. Answer rapid history questions to trigger Gold Rush drops!',
+    desc: 'Build Ballistas, Frost Spires, Bombards & Tesla Coils against endless, ever-harder waves. Draft new units mid-run and review your Top 5 missed facts at the end.',
     countFn: (p) => `${p.sprintPool.length} Questions`,
     mount: lazyShowcaseMount(() =>
       import('./arcade/games/siege_defense.js').then((m) => m.mountSiegeDefense),
@@ -348,7 +206,8 @@ const ARCADE_GAMES_CATALOG = [
     id: 'tetris',
     emoji: '🧱',
     title: 'Keyword Stack',
-    subtitle: 'History Tetris',
+    subtitle: 'Vocabulary Lock & Drop',
+    skillTag: '🧱 Key Vocabulary',
     accent: '#10b981',
     desc: 'Steer falling keywords into the glowing Lock Zone, shred distractors, and detonate Gold Bombs to clear rubble.',
     countFn: (p) => `${p.tetrisPool.length} Blocks`,
@@ -359,6 +218,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '⏳',
     title: 'Timeline Blitz',
     subtitle: 'Before / Between / After',
+    skillTag: '⏳ Chronology',
     accent: '#38bdf8',
     desc: 'Slot undated historical turning points into your growing chronological chain before the fuse runs out.',
     countFn: (p) => `${p.timelinePool.length} Years`,
@@ -369,6 +229,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🧩',
     title: 'Connections Wall',
     subtitle: '4×4 Historical Grid',
+    skillTag: '🧩 Thematic Links',
     accent: '#a855f7',
     desc: 'Spot the 4 hidden groups of 4 connected specification concepts across spaced unit enquiries.',
     countFn: (p) => `${p.connectionsBoards.length} Walls`,
@@ -379,6 +240,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🕵️',
     title: 'Redacted!',
     subtitle: 'Classified SPaG Cracker',
+    skillTag: '✍️ Key Term Spelling',
     accent: '#f59e0b',
     desc: 'Declassify censored specification terms letter-by-letter to lock in razor-sharp exam spelling.',
     countFn: (p) => `${p.redactedPool.length} Dossiers`,
@@ -389,8 +251,9 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '⚡',
     title: '60s Boss Sprint',
     subtitle: 'Beat the Examiner',
+    skillTag: '⚡ Rapid Recall',
     accent: '#3b82f6',
-    desc: '60-second rapid retrieval race. Every 3-streak adds +4s bonus time; mistakes trigger a buzzer freeze!',
+    desc: '60-second rapid retrieval race. Every 3-streak adds +4s bonus time; review your Top 5 missed stems afterwards.',
     countFn: (p) => `${p.sprintPool.length} Stems`,
     mount: mountBossSprint,
   },
@@ -399,6 +262,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🔍',
     title: 'Archive Detective',
     subtitle: 'Zoom & Identify',
+    skillTag: '🔍 Visual Sources',
     accent: '#eab308',
     desc: 'Starts zoomed 4× into an authentic archival plate or cartoon. Identify it before zooming out for max points!',
     countFn: (p) => `${p.detectivePool.length} Plates`,
@@ -409,6 +273,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '⚖️',
     title: 'Fact or Fallacy',
     subtitle: 'Historical Mythbuster',
+    skillTag: '⚖️ Fact vs. Myth',
     accent: '#ef4444',
     desc: 'Rapid ← FALLACY or → FACT judgement cards that splice real quiz distractors into sneaky specification traps.',
     countFn: (p) => `${p.mythPool.length} Claims`,
@@ -622,7 +487,7 @@ export async function renderArcadeView(options = {}) {
     currentGameId = 'lobby';
   }
 
-  function buildMobileCourseSwitcherHtml() {
+  function buildCourseSwitcherHtml() {
     const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
     const rawPinnedIds = readPinnedCourseIds();
     const pinnedIds = enforceKs2Fence
@@ -662,11 +527,11 @@ export async function renderArcadeView(options = {}) {
     }
 
     return `
-      <div class="arcade-mobile-course-row">
-        <label for="arcade-course-select" class="arcade-mobile-course-lbl">
-          <i class="fa-solid fa-thumbtack"></i> Course:
+      <div class="arcade-course-row">
+        <label for="arcade-course-select" class="arcade-course-lbl">
+          <i class="fa-solid fa-layer-group"></i> Unit:
         </label>
-        <select id="arcade-course-select" class="arcade-course-select" aria-label="Switch Arcade Course">
+        <select id="arcade-course-select" class="arcade-course-select" aria-label="Switch Games Hub Unit">
           ${optionsMarkup}
         </select>
       </div>
@@ -730,8 +595,9 @@ export async function renderArcadeView(options = {}) {
     ].join('');
 
     const isGraphicNovelMode = currentGameId === 'cme_courtyard';
+    const activeEscapeMeta = getEscapeRoomById(currentGameId);
     const activeDisplayMeta = activeGameDef ? getArcadeGameMeta(activeGameDef, isKs2Context) : null;
-    const shortGameTitle = activeDisplayMeta ? activeDisplayMeta.title.split(':')[0] : 'Arcade';
+    const shortGameTitle = activeDisplayMeta ? activeDisplayMeta.title.split(':')[0] : 'Games Hub';
 
     container.innerHTML = `
       <div class="arcade-shell ${isPlayingGame ? 'is-game-active' : 'is-lobby-active'}">
@@ -740,17 +606,21 @@ export async function renderArcadeView(options = {}) {
             ? `
           <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop keeps full Topbar + Switcher) -->
           <div class="arcade-mobile-gamebar" role="toolbar" aria-label="Active Game Controls">
-            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="Back to Games Lobby">
+            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
               <i class="fa-solid fa-arrow-left"></i>
-              <span>Games</span>
+              <span>${activeEscapeMeta ? 'Missions' : 'Games'}</span>
             </button>
             <div class="arcade-mgb-title" title="${activeGameDef.title}">
               <span>${activeGameDef.emoji}</span>
               <span class="arcade-mgb-title-text">${shortGameTitle}</span>
             </div>
             ${
-              isGraphicNovelMode || currentGameId === 'domesday_stubitone' || currentGameId === 'ww2_homefront'
-                ? ''
+              activeEscapeMeta
+                ? `
+              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-share-btn" aria-label="Copy Share Link" title="Copy Share Link" style="width:auto;padding:0 9px;gap:5px;color:#fde047;border-color:rgba(250,204,21,0.45);">
+                <i class="fa-solid fa-share-nodes"></i><span style="font-size:0.74rem;font-weight:800;">Share</span>
+              </button>
+            `
                 : `
               <select id="arcade-mobile-scope-select" class="arcade-mgb-scope" aria-label="Select Lesson Scope">
                 ${compactScopeOptionsHtml}
@@ -765,26 +635,35 @@ export async function renderArcadeView(options = {}) {
             : ''
         }
 
-        <!-- Top Control Masthead (Preserved 100% on Desktop >= 933px; shown in Lobby on Mobile) -->
+        <!-- Top Control Masthead -->
         <div class="arcade-topbar" style="${isGraphicNovelMode ? 'padding:8px 14px;margin-bottom:8px;' : ''}">
           <div class="arcade-brand">
-            <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}"><i class="fa-solid ${isGraphicNovelMode ? 'fa-book-open' : 'fa-gamepad'}"></i></div>
+            <div class="arcade-brand-icon" style="${isGraphicNovelMode ? 'width:34px;height:34px;font-size:1rem;' : ''}"><i class="fa-solid ${activeEscapeMeta ? 'fa-key' : 'fa-gamepad'}"></i></div>
             <div>
-              <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${isGraphicNovelMode ? 'Dual-Perspective Archival Atlas' : isKs2Context ? 'History Games Arcade' : 'Revision Arcade'}</h1>
+              <h1 style="${isGraphicNovelMode ? 'font-size:1.05rem;' : ''}">${activeEscapeMeta ? activeEscapeMeta.shortTitle : isKs2Context ? 'History Games Hub' : 'Revision Games Hub'}</h1>
               ${
-                isGraphicNovelMode
-                  ? `<p style="font-size:0.74rem;">${pools.unitTitle} &bull; Pearson Edexcel GCSE Option P5 (1914–1995)</p>`
-                  : `<p>${pools.unitTitle} &bull; Total ${isKs2Context ? 'Topic' : 'Unit'} Points: <strong style="color:#fde047;">${totalUnitPts.toLocaleString()}</strong></p>`
+                activeEscapeMeta
+                  ? `<p style="font-size:0.74rem;">The History Revision Hub &bull; ${activeEscapeMeta.boardTags.join(' • ')}</p>`
+                  : `<p>${pools.unitTitle} &bull; ${isKs2Context ? 'Topic' : 'Unit'} Points: <strong style="color:#fde047;">${totalUnitPts.toLocaleString()}</strong></p>`
               }
             </div>
           </div>
 
-          ${!isPlayingGame ? buildMobileCourseSwitcherHtml() : ''}
+          ${!isPlayingGame ? buildCourseSwitcherHtml() : ''}
 
           <div class="arcade-controls-cluster">
             ${
-              isGraphicNovelMode || currentGameId === 'domesday_stubitone' || currentGameId === 'ww2_homefront'
-                ? ''
+              activeEscapeMeta
+                ? `
+              <button type="button" class="arcade-pill-btn" id="arcade-share-mission-btn" style="border-color:rgba(250,204,21,0.5);color:#fde047;" title="Copy direct link to share this mission with pupils or colleagues">
+                <i class="fa-solid fa-share-nodes"></i>
+                <span>Share Link</span>
+              </button>
+              <button type="button" class="arcade-pill-btn" id="arcade-all-missions-btn">
+                <i class="fa-solid fa-key" style="color:#fbbf24;"></i>
+                <span>All Escape Rooms</span>
+              </button>
+            `
                 : `
               <select id="arcade-scope-select" class="arcade-scope-select" aria-label="Select Lesson Scope">
                 ${scopeOptionsHtml}
@@ -804,10 +683,13 @@ export async function renderArcadeView(options = {}) {
           </div>
         </div>
 
+        ${
+          !(isPlayingGame && activeEscapeMeta)
+            ? `
         <!-- Wrapped 1-Click Game Switcher Strip (Zero Horizontal Scrollbar) -->
         <div class="arcade-switcher-strip" role="tablist" aria-label="Arcade Games">
           <button type="button" class="arcade-tab-chip ${currentGameId === 'lobby' ? 'active' : ''}" data-game="lobby">
-            <i class="fa-solid fa-grip"></i> Arcade Lobby
+            <i class="fa-solid fa-grip"></i> Games Hub
           </button>
           ${
             featuredShowcase
@@ -827,6 +709,9 @@ export async function renderArcadeView(options = {}) {
             `;
           }).join('')}
         </div>
+        `
+            : ''
+        }
 
         <!-- Dynamic Viewport -->
         <div id="arcade-main-viewport"></div>
@@ -854,14 +739,31 @@ export async function renderArcadeView(options = {}) {
         unitId: nextUnitId,
         lessonScope: 'all',
         game: 'lobby',
+        fromGlobal: Boolean(options?.fromGlobal),
       });
     });
 
     container.querySelector('#arcade-mobile-lobby-btn')?.addEventListener('click', () => {
+      if (activeEscapeMeta && typeof window.switchView === 'function') {
+        cleanupArcadeZone();
+        window.switchView('escape-rooms');
+        return;
+      }
       currentGameId = 'lobby';
       arcadeAudio.move();
       syncArcadeUrl();
       renderShell();
+    });
+
+    container.querySelector('#arcade-share-mission-btn')?.addEventListener('click', (e) => {
+      if (activeEscapeMeta) copyEscapeRoomShareLink(activeEscapeMeta, unitId, e.currentTarget);
+    });
+    container.querySelector('#arcade-mobile-share-btn')?.addEventListener('click', (e) => {
+      if (activeEscapeMeta) copyEscapeRoomShareLink(activeEscapeMeta, unitId, e.currentTarget);
+    });
+    container.querySelector('#arcade-all-missions-btn')?.addEventListener('click', () => {
+      cleanupArcadeZone();
+      window.switchView?.('escape-rooms');
     });
 
     const syncSoundButtons = (enabled) => {
@@ -916,6 +818,7 @@ export async function renderArcadeView(options = {}) {
         mountedStageEl = stageEl;
         const rawCleanup = gameDef.mount(stageEl, pools, {
           unitId,
+          unitData,
           scope: currentScope,
           onRoundComplete: () => {
             awardArcadeRoundXp(unitId);
@@ -930,13 +833,99 @@ export async function renderArcadeView(options = {}) {
     bindArcadeDisconnectGuards(container, shellEl, mountedStageEl);
   }
 
-  let currentLobbyTab = 'action'; // 'action' | 'classic'
-
   function renderLobbyGrid(viewport, pools, featuredShowcase) {
     if (!viewport) return;
 
-    const actionGames = ARCADE_GAMES_CATALOG.filter((g) => g.id === 'siege');
-    const classicGames = ARCADE_GAMES_CATALOG.filter((g) => g.id !== 'siege');
+    const siegeGame = getArcadeGameMeta(
+      ARCADE_GAMES_CATALOG.find((g) => g.id === 'siege'),
+      isKs2Context,
+    );
+    const coreGames = ARCADE_GAMES_CATALOG.filter((g) => g.id !== 'siege');
+    const telemetry = getUnitHubTelemetry(unitId, pools);
+    const siegeBest = getArcadePersonalBest(unitId, 'siege', currentScope);
+
+    const telemetryBarHtml = `
+      <div class="arcade-telemetry-strip">
+        <div class="arcade-telemetry-pill">
+          <span class="lbl">Question Bank</span>
+          <strong>${telemetry.totalQuestions} Stems</strong>
+        </div>
+        <div class="arcade-telemetry-pill">
+          <span class="lbl">Mastered</span>
+          <strong style="color:#34d399;">${telemetry.masteredCount} / ${telemetry.totalQuestions}</strong>
+        </div>
+        <div class="arcade-telemetry-pill">
+          <span class="lbl">Active Weak Spots</span>
+          <strong style="color:${telemetry.weakSpots.length > 0 ? '#fbbf24' : '#34d399'};">${telemetry.weakSpots.length}</strong>
+        </div>
+        ${
+          telemetry.weakestLesson
+            ? `
+          <button type="button" class="arcade-telemetry-pill is-focus-action" id="arcade-focus-lesson-btn" data-lesson-idx="${telemetry.weakestLesson.lessonIdx}" title="Jump to this lesson to review weak spots">
+            <span class="lbl">⚡ Focus Lesson</span>
+            <strong>L${telemetry.weakestLesson.lessonIdx + 1}: ${telemetry.weakestLesson.title} →</strong>
+          </button>
+        `
+            : `
+          <div class="arcade-telemetry-pill">
+            <span class="lbl">Recall Status</span>
+            <strong style="color:#38bdf8;">All Lessons Clear</strong>
+          </div>
+        `
+        }
+      </div>
+    `;
+
+    const siegeFlagshipHtml = siegeGame
+      ? `
+        <div class="arcade-game-card arcade-flagship-card is-siege" data-launch="${siegeGame.id}" style="--card-accent:${siegeGame.accent};">
+          <div class="arcade-flagship-top">
+            <div class="arcade-flagship-identity">
+              <div class="arcade-card-emoji is-lg">${siegeGame.emoji}</div>
+              <div>
+                <span class="arcade-flagship-badge">∞ ENDLESS CAMPAIGN • HOUSE CUP</span>
+                <h3>${siegeGame.title}</h3>
+              </div>
+            </div>
+            <span class="arcade-card-pb ${siegeBest > 0 ? 'has-score' : ''}">
+              ${siegeBest > 0 ? `🏆 Best: ${siegeBest.toLocaleString()}` : 'Unplayed'}
+            </span>
+          </div>
+          <p>${siegeGame.desc}</p>
+          <div class="arcade-card-foot">
+            <span><i class="fa-solid fa-database"></i> ${siegeGame.countFn(pools)} &bull; Auto-Drafts Round 2+</span>
+            <span class="arcade-play-cta">Deploy Defences <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      `
+      : '';
+
+    const featuredShowcaseHtml = featuredShowcase
+      ? `
+        <div class="arcade-game-card arcade-flagship-card is-showcase-cover" data-launch="${featuredShowcase.id}" style="--card-accent:${featuredShowcase.accent};padding:0;overflow:hidden;">
+          <div class="arcade-showcase-cover-frame">
+            <img src="${getAssetUrl(featuredShowcase.coverImage)}" alt="${featuredShowcase.coverAlt}" style="object-position:${featuredShowcase.coverPosition || 'center center'};" loading="lazy" />
+            <div class="arcade-showcase-cover-grad"></div>
+            <div class="arcade-showcase-cover-top">
+              <span class="arcade-flagship-badge is-gold"><i class="fa-solid fa-graduation-cap"></i> History Revision Hub</span>
+              <span class="arcade-flagship-badge">${featuredShowcase.categoryLabel} • ${featuredShowcase.era}</span>
+            </div>
+            <div class="arcade-showcase-cover-title">
+              <h3>${featuredShowcase.title}</h3>
+            </div>
+          </div>
+          <div style="padding:14px 18px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1;">
+            <p>${featuredShowcase.desc}</p>
+            <div class="arcade-card-foot" style="padding-top:10px;">
+              <button type="button" class="arcade-pill-btn arcade-unit-share-btn" data-share-featured="${featuredShowcase.id}" style="padding:5px 11px;font-size:0.75rem;color:#fde047;border-color:rgba(250,204,21,0.45);">
+                <i class="fa-solid fa-share-nodes"></i> <span>Share Link</span>
+              </button>
+              <span class="arcade-play-cta">Play Mission <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+      `
+      : '';
 
     const renderCatalogCards = (list) =>
       list
@@ -948,9 +937,12 @@ export async function renderArcadeView(options = {}) {
               <div>
                 <div class="arcade-card-head">
                   <div class="arcade-card-emoji">${g.emoji}</div>
-                  <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">
-                    ${best > 0 ? `🏆 Best: ${best}` : 'Unplayed'}
-                  </span>
+                  <div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px;">
+                    <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">
+                      ${best > 0 ? `🏆 Best: ${best}` : 'Unplayed'}
+                    </span>
+                    ${g.skillTag ? `<span class="arcade-skill-pill" style="border-color:${g.accent}55;color:${g.accent};">${g.skillTag}</span>` : ''}
+                  </div>
                 </div>
                 <h3>${g.title}</h3>
                 <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; color:${g.accent}; letter-spacing:0.04em; margin-bottom:6px;">
@@ -967,125 +959,59 @@ export async function renderArcadeView(options = {}) {
         })
         .join('');
 
-    const featuredHeroHtml = featuredShowcase
-      ? `
-        <div class="arcade-game-card" data-launch="${featuredShowcase.id}" style="--card-accent:${featuredShowcase.accent};border-color:${featuredShowcase.accent};background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 100%);margin-bottom:18px;padding:22px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
-            <div style="display:flex;align-items:center;gap:16px;flex:1;min-width:min(260px,100%);">
-              <div class="arcade-card-emoji" style="width:58px;height:58px;font-size:2rem;border-color:${featuredShowcase.accent};flex-shrink:0;">
-                ${featuredShowcase.emoji}
-              </div>
-              <div style="min-width:0;">
-                <span style="display:inline-block;background:rgba(250,204,21,0.18);border:1px solid #facc15;color:#fde047;font-size:0.7rem;font-weight:900;padding:2px 9px;border-radius:999px;letter-spacing:0.06em;">
-                  ⭐ FEATURED ARCHIVAL FIELDWORK • ${featuredShowcase.badge}
-                </span>
-                <h3 style="margin:6px 0 4px 0;font-size:1.35rem;">${featuredShowcase.title}</h3>
-                <p style="max-width:740px;">${featuredShowcase.desc}</p>
-              </div>
-            </div>
-            <button type="button" class="arcade-btn-primary" style="flex-shrink:0;">
-              <i class="fa-solid fa-play"></i> Open Fieldwork Lab
-            </button>
-          </div>
+    const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
+    const missionCount = enforceKs2Fence
+      ? ESCAPE_ROOMS_CATALOG.filter((s) => s.isKs2Safe).length
+      : ESCAPE_ROOMS_CATALOG.length;
+
+    const escapeGalleryBridgeHtml = `
+      <div class="arcade-escape-bridge">
+        <div class="arcade-escape-bridge-copy">
+          <span class="arcade-flagship-badge is-gold"><i class="fa-solid fa-key"></i> Dedicated Front-Cover Gallery</span>
+          <h3>Explore All ${missionCount} Escape Rooms &amp; Archival Missions</h3>
+          <p>Browse poster-cover escape rooms &amp; archival documentary missions by topic or exam board — each with a 1-click Share Link for class or homework.</p>
         </div>
-      `
-      : '';
-
-    const otherShowcases = isKs2Context
-      ? VISUAL_SHOWCASES.filter((s) => s.id === 'blitz_warden' && s.id !== featuredShowcase?.id)
-      : VISUAL_SHOWCASES.filter((s) => s.id !== featuredShowcase?.id);
-
-    const bonusShowcasesShelf =
-      otherShowcases.length > 0
-        ? `
-        <div style="margin-top:24px;">
-          <div style="font-size:0.78rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;color:#fde047;margin-bottom:10px;">
-            🏛️ Escape Rooms &amp; Interactive Simulations
-          </div>
-          <div class="arcade-lobby-grid">
-            ${otherShowcases
-              .map((s) => {
-                const best = getArcadePersonalBest(unitId, s.id, 'all');
-                return `
-                  <div class="arcade-game-card" data-launch="${s.id}" style="--card-accent:${s.accent};">
-                    <div>
-                      <div class="arcade-card-head">
-                        <div class="arcade-card-emoji">${s.emoji}</div>
-                        <span class="arcade-card-pb ${best > 0 ? 'has-score' : ''}">${best > 0 ? `🏆 Best: ${best}` : s.badge}</span>
-                      </div>
-                      <h3>${s.title}</h3>
-                      <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;color:${s.accent};margin-bottom:6px;">${s.subtitle}</div>
-                      <p>${s.desc}</p>
-                    </div>
-                    <div class="arcade-card-foot">
-                      <span><i class="fa-solid fa-landmark"></i> Authentic Primary-Source Plates</span>
-                      <span class="arcade-play-cta">Open Lab <i class="fa-solid fa-arrow-right"></i></span>
-                    </div>
-                  </div>
-                `;
-              })
-              .join('')}
-          </div>
-        </div>
-      `
-        : '';
-
-    const classicTabLabel = isKs2Context
-      ? `🧩 Classic Puzzles (${classicGames.length})`
-      : `👴 "Old Man Games" — Classic Puzzles (${classicGames.length})`;
-
-    const lobbyTabsHtml = `
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid rgba(148,163,184,0.18);">
-        <button type="button" class="arcade-lobby-tab-btn" data-lobby-tab="action" style="appearance:none;cursor:pointer;padding:8px 16px;border-radius:10px;font-size:0.84rem;font-weight:800;transition:all 0.15s ease;${
-          currentLobbyTab === 'action'
-            ? 'background:linear-gradient(135deg,#10b981 0%,#059669 100%);color:#022c22;border:1.5px solid #34d399;box-shadow:0 4px 14px rgba(16,185,129,0.3);'
-            : 'background:#131f38;color:#cbd5e1;border:1.5px solid rgba(148,163,184,0.28);'
-        }">
-          ⚔️ Action Arcade &amp; Escape Rooms
-        </button>
-        <button type="button" class="arcade-lobby-tab-btn" data-lobby-tab="classic" style="appearance:none;cursor:pointer;padding:8px 16px;border-radius:10px;font-size:0.84rem;font-weight:800;transition:all 0.15s ease;${
-          currentLobbyTab === 'classic'
-            ? 'background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%);color:#1c1917;border:1.5px solid #fde047;box-shadow:0 4px 14px rgba(245,158,11,0.3);'
-            : 'background:#131f38;color:#cbd5e1;border:1.5px solid rgba(148,163,184,0.28);'
-        }">
-          ${classicTabLabel}
+        <button type="button" class="arcade-btn-primary" id="arcade-open-escape-gallery-btn" style="flex-shrink:0;">
+          <i class="fa-solid fa-key"></i> Browse Escape Rooms <i class="fa-solid fa-arrow-right"></i>
         </button>
       </div>
     `;
 
-    const tabContentHtml =
-      currentLobbyTab === 'action'
-        ? `
-          ${featuredHeroHtml}
-          <div class="arcade-lobby-grid">
-            ${renderCatalogCards(actionGames)}
-          </div>
-          ${bonusShowcasesShelf}
-        `
-        : `
-          ${
-            !isKs2Context
-              ? `<p style="margin:0 0 14px 0;font-size:0.82rem;color:#94a3b8;font-style:italic;">☕ Sunday-newspaper puzzles, word-crackers &amp; rapid-fire revision drills — officially renamed by pupil feedback (still undefeated for exam recall!).</p>`
-              : ''
-          }
-          <div class="arcade-lobby-grid">
-            ${renderCatalogCards(classicGames)}
-          </div>
-        `;
-
     viewport.innerHTML = `
-      ${lobbyTabsHtml}
-      ${tabContentHtml}
+      ${telemetryBarHtml}
+      <div class="arcade-spotlight-row ${featuredShowcase ? 'has-two' : 'has-one'}">
+        ${siegeFlagshipHtml}
+        ${featuredShowcaseHtml}
+      </div>
+      <div class="arcade-section-head" style="margin-top:22px;">
+        <div>
+          <h2>🎯 ${isKs2Context ? 'History Revision Games' : 'Core Retrieval &amp; Revision Games'}</h2>
+          <p>Every game draws directly from your chosen unit and seeds weak spots automatically.</p>
+        </div>
+      </div>
+      <div class="arcade-lobby-grid">
+        ${renderCatalogCards(coreGames)}
+      </div>
+      ${escapeGalleryBridgeHtml}
     `;
 
-    viewport.querySelectorAll('.arcade-lobby-tab-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const nextTab = btn.dataset.lobbyTab;
-        if (nextTab && nextTab !== currentLobbyTab) {
-          currentLobbyTab = nextTab;
-          arcadeAudio.move();
-          renderLobbyGrid(viewport, pools, featuredShowcase);
-        }
+    viewport.querySelector('#arcade-focus-lesson-btn')?.addEventListener('click', (e) => {
+      const idx = parseInt(e.currentTarget.dataset.lessonIdx || '0', 10);
+      if (typeof window.jumpToLessonNarrativeBlock === 'function') {
+        window.jumpToLessonNarrativeBlock(unitId, isNaN(idx) ? 0 : idx, 0);
+      }
+    });
+
+    viewport.querySelector('#arcade-open-escape-gallery-btn')?.addEventListener('click', () => {
+      cleanupArcadeZone();
+      window.switchView?.('escape-rooms');
+    });
+
+    viewport.querySelectorAll('[data-share-featured]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const meta = getEscapeRoomById(btn.dataset.shareFeatured);
+        if (meta) copyEscapeRoomShareLink(meta, unitId, btn);
       });
     });
 
@@ -1103,6 +1029,23 @@ export async function renderArcadeView(options = {}) {
     if (typeof window === 'undefined' || !window.history?.replaceState) return;
     try {
       const url = new URL(window.location.href);
+      const isLockedSession =
+        url.searchParams.get('locked') === 'true' ||
+        url.searchParams.get('mode') === 'pupil' ||
+        url.searchParams.get('safeguard') === 'true';
+      const activeEscape = getEscapeRoomById(currentGameId);
+
+      if (activeEscape && !isLockedSession) {
+        url.pathname = getEscapeRoomCleanPath(activeEscape);
+        url.search = '';
+        if (unitId && unitId !== activeEscape.defaultUnitId) {
+          url.searchParams.set('unit', unitId);
+        }
+        window.history.replaceState(window.history.state || {}, '', url);
+        return;
+      }
+
+      url.pathname = '/';
       url.searchParams.set('view', 'arcade');
       url.searchParams.set('unit', unitId);
       if (currentGameId && currentGameId !== 'lobby') {

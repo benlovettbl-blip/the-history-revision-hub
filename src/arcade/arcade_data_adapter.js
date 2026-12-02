@@ -6,6 +6,7 @@
 
 import { generateQuestionId } from '../storage.js';
 import { getAssetUrl } from '../engine/assets.js';
+import { matchQuestionToNarrativeBlock } from './arcade_learning_hub.js';
 
 const MONTH_OFFSETS = {
   jan: 0.01,
@@ -334,8 +335,14 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     });
 
     const rawQuizzes = [
-      ...(lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || []),
-      ...(lesson.exam_clinic || []),
+      ...(Array.isArray(lesson.quiz)
+        ? lesson.quiz
+        : Array.isArray(lesson.quick_quiz)
+          ? lesson.quick_quiz
+          : Array.isArray(lesson.quiz_questions)
+            ? lesson.quiz_questions
+            : []),
+      ...(Array.isArray(lesson.exam_clinic) ? lesson.exam_clinic : []),
     ];
     rawQuizzes.forEach((rq) => {
       const norm = normalizeLessonQuizItem(rq, unitId, lTitle);
@@ -653,14 +660,37 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
   // =========================================================
   const detectivePool = buildArchiveDetectivePool(allLessons, selectedLessons, unitId);
 
+  const resolvedUnitTitle = stripCleanText(unitData?.title || 'History Revision');
+  const lessonByIdx = new Map(allLessons.map((l, idx) => [idx, l]));
+  const enrichItemWithBlockAnchor = (item) => {
+    const out = {
+      ...item,
+      unitId,
+      unitTitle: resolvedUnitTitle,
+    };
+    if (typeof item.lessonIdx === 'number' && lessonByIdx.has(item.lessonIdx)) {
+      const matched = matchQuestionToNarrativeBlock(lessonByIdx.get(item.lessonIdx), item);
+      out.blockIdx = matched.blockIdx;
+      out.blockTitle = matched.blockTitle;
+      if (!out.explanation) {
+        out.explanation = matched.fallbackExplanation;
+      }
+    }
+    return out;
+  };
+
+  for (let i = 0; i < sprintPool.length; i++) {
+    sprintPool[i] = enrichItemWithBlockAnchor(sprintPool[i]);
+  }
+
   // =========================================================
   // GAME 7 POOL: FACT OR FALLACY (ZERO [████] MASKS, CRISP STRUCTURE)
   // =========================================================
-  const mythPool = buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId);
+  const mythPool = buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId, resolvedUnitTitle, lessonByIdx);
 
   return {
     unitId,
-    unitTitle: stripCleanText(unitData?.title || 'History Revision'),
+    unitTitle: resolvedUnitTitle,
     scopeLesson,
     isSingleLesson,
     lessonsList: allLessons.map((l, idx) => ({
@@ -919,26 +949,42 @@ function buildArchiveDetectivePool(allLessons, selectedLessons, unitId) {
     .filter(Boolean);
 }
 
-function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId) {
+function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId, unitTitle = '', lessonByIdx = null) {
   const cards = [];
   const vocabSource = uniqueVocab.length >= 4 ? uniqueVocab : unitWideVocab;
 
+  const withAnchor = (card, lessonIdx, qForMatch) => {
+    const out = { ...card, unitId, unitTitle, lessonIdx };
+    if (lessonByIdx && typeof lessonIdx === 'number' && lessonByIdx.has(lessonIdx)) {
+      const matched = matchQuestionToNarrativeBlock(lessonByIdx.get(lessonIdx), qForMatch || card);
+      out.blockIdx = matched.blockIdx;
+      out.blockTitle = matched.blockTitle;
+    }
+    return out;
+  };
+
   // 1. Vocab Definition Check Cards (Zero [████] redaction artifacts!)
   vocabSource.forEach((v, idx) => {
-    cards.push({
-      id: generateQuestionId(unitId, v.lessonTitle, `myth_true_${v.term}`),
-      kind: 'vocab',
-      topic: v.lessonTitle,
-      promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
-      headline: v.term,
-      claimText: v.definition,
-      isFact: true,
-      q: `True or False — "${v.term}": ${v.definition}`,
-      a: 'FACT (True)',
-      options: ['FACT (True)', 'FALLACY (Myth)'],
-      explanation: `Verified Specification Fact — ${v.term}: ${v.definition}`,
-      source: v.lessonTitle,
-    });
+    cards.push(
+      withAnchor(
+        {
+          id: generateQuestionId(unitId, v.lessonTitle, `myth_true_${v.term}`),
+          kind: 'vocab',
+          topic: v.lessonTitle,
+          promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
+          headline: v.term,
+          claimText: v.definition,
+          isFact: true,
+          q: `True or False — "${v.term}": ${v.definition}`,
+          a: 'FACT (True)',
+          options: ['FACT (True)', 'FALLACY (Myth)'],
+          explanation: `Verified Specification Fact — ${v.term}: ${v.definition}`,
+          source: v.lessonTitle,
+        },
+        v.lessonIdx,
+        { q: v.term, a: v.coreTerm, explanation: v.definition },
+      ),
+    );
 
     // Pick a foil whose definition does NOT mention its own term name (so it doesn't give itself away!)
     const others = unitWideVocab.filter(
@@ -948,20 +994,26 @@ function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId) {
     );
     if (others.length > 0) {
       const foil = others[(idx * 3 + 1) % others.length];
-      cards.push({
-        id: generateQuestionId(unitId, v.lessonTitle, `myth_false_${v.term}_${foil.term}`),
-        kind: 'vocab',
-        topic: v.lessonTitle,
-        promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
-        headline: v.term,
-        claimText: foil.definition,
-        isFact: false,
-        q: `True or False — "${v.term}": ${foil.definition}`,
-        a: 'FALLACY (Myth)',
-        options: ['FACT (True)', 'FALLACY (Myth)'],
-        explanation: `Myth Busted! That definition actually describes "${foil.term}". "${v.term}" means: ${v.definition}`,
-        source: v.lessonTitle,
-      });
+      cards.push(
+        withAnchor(
+          {
+            id: generateQuestionId(unitId, v.lessonTitle, `myth_false_${v.term}_${foil.term}`),
+            kind: 'vocab',
+            topic: v.lessonTitle,
+            promptLabel: 'DOES THIS DEFINITION MATCH THE TERM?',
+            headline: v.term,
+            claimText: foil.definition,
+            isFact: false,
+            q: `True or False — "${v.term}": ${foil.definition}`,
+            a: 'FALLACY (Myth)',
+            options: ['FACT (True)', 'FALLACY (Myth)'],
+            explanation: `Myth Busted! That definition actually describes "${foil.term}". "${v.term}" means: ${v.definition}`,
+            source: v.lessonTitle,
+          },
+          v.lessonIdx,
+          { q: v.term, a: v.coreTerm, explanation: v.definition },
+        ),
+      );
     }
   });
 
@@ -988,6 +1040,11 @@ function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId) {
           ? q.explanation || `Confirmed: "${q.a}" is historically accurate.`
           : `Myth Busted! "${proposed}" is incorrect. The true answer is "${q.a}". ${q.explanation || ''}`.trim(),
         source: q.source,
+        unitId: q.unitId || unitId,
+        unitTitle: q.unitTitle || unitTitle,
+        lessonIdx: q.lessonIdx,
+        blockIdx: q.blockIdx,
+        blockTitle: q.blockTitle,
       });
     });
 

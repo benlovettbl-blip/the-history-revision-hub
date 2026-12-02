@@ -965,57 +965,85 @@ export const WORKBOOK_PAGE_MAP = {
   "first_british_empire": {
     "lesson_1": {
       "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Pupil Workbook",
+      "endPage": 5,
+      "spread": "pp. 2–5",
+      "notesPages": "pp. 2–3",
+      "taskPage": 4,
+      "writingPage": 5,
+      "taskSpread": "pp. 4–5",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Pupil Workbook",
+      "page": 6,
+      "endPage": 9,
+      "spread": "pp. 6–9",
+      "notesPages": "pp. 6–7",
+      "taskPage": 8,
+      "writingPage": 9,
+      "taskSpread": "pp. 8–9",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Pupil Workbook",
+      "page": 10,
+      "endPage": 13,
+      "spread": "pp. 10–13",
+      "notesPages": "pp. 10–11",
+      "taskPage": 12,
+      "writingPage": 13,
+      "taskSpread": "pp. 12–13",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 8,
-      "endPage": 9,
-      "spread": "pp. 8–9",
-      "booklet": "Pupil Workbook",
+      "page": 14,
+      "endPage": 17,
+      "spread": "pp. 14–17",
+      "notesPages": "pp. 14–15",
+      "taskPage": 16,
+      "writingPage": 17,
+      "taskSpread": "pp. 16–17",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 12,
-      "endPage": 13,
-      "spread": "pp. 12–13",
-      "booklet": "Pupil Workbook",
+      "page": 18,
+      "endPage": 21,
+      "spread": "pp. 18–21",
+      "notesPages": "pp. 18–19",
+      "taskPage": 20,
+      "writingPage": 21,
+      "taskSpread": "pp. 20–21",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 14,
-      "endPage": 15,
-      "spread": "pp. 14–15",
-      "booklet": "Pupil Workbook",
+      "page": 22,
+      "endPage": 25,
+      "spread": "pp. 22–25",
+      "notesPages": "pp. 22–23",
+      "taskPage": 24,
+      "writingPage": 25,
+      "taskSpread": "pp. 24–25",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 5
     },
     "lesson_7": {
-      "page": 16,
-      "endPage": 17,
-      "spread": "pp. 16–17",
-      "booklet": "Pupil Workbook",
+      "page": 26,
+      "endPage": 29,
+      "spread": "pp. 26–29",
+      "notesPages": "pp. 26–27",
+      "taskPage": 28,
+      "writingPage": 29,
+      "taskSpread": "pp. 28–29",
+      "booklet": "Pupil Workbook (32p)",
       "unitId": "first_british_empire",
       "lessonIndex": 6
     }
@@ -2744,5 +2772,61 @@ export function getWorkbookPageAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     booklet: 'Workbook',
     label: spreadLabel,
     shortLabel: spreadLabel,
+  };
+}
+
+export function getWorkbookTaskAnchor(unitId, lessonOrId, fallbackIdx = 0) {
+  if (!unitId) return null;
+  const unitMap = WORKBOOK_PAGE_MAP[unitId];
+  let entry = null;
+
+  if (unitMap) {
+    let lessonKey = '';
+    if (typeof lessonOrId === 'string') {
+      lessonKey = lessonOrId;
+    } else if (lessonOrId && lessonOrId.id) {
+      lessonKey = lessonOrId.id;
+    } else {
+      lessonKey = 'lesson_' + (fallbackIdx + 1);
+    }
+    entry = unitMap[lessonKey];
+    if (!entry) {
+      entry = Object.values(unitMap).find((e) => e.lessonIndex === fallbackIdx);
+    }
+  }
+
+  if (!entry) return null;
+
+  const page = Number(entry.page);
+  const endPage = Number(entry.endPage || page);
+  const spread =
+    entry.spread || (endPage && endPage !== page ? `pp. ${page}–${endPage}` : `p. ${page}`);
+
+  let notesPages = entry.notesPages;
+  let taskPage = entry.taskPage;
+  let writingPage = entry.writingPage;
+  let taskSpread = entry.taskSpread;
+
+  if (endPage - page === 3) {
+    if (!notesPages) notesPages = `pp. ${page}–${page + 1}`;
+    if (!taskPage) taskPage = page + 2;
+    if (!writingPage) writingPage = endPage;
+    if (!taskSpread) taskSpread = `pp. ${taskPage}–${writingPage}`;
+  } else {
+    if (!notesPages) notesPages = `p. ${page}`;
+    if (!taskPage) taskPage = endPage || page + 1;
+    if (!writingPage) writingPage = taskPage;
+    if (!taskSpread) taskSpread = `p. ${taskPage}`;
+  }
+
+  return {
+    page,
+    endPage,
+    spread,
+    notesPages,
+    taskPage,
+    writingPage,
+    taskSpread,
+    booklet: entry.booklet || 'Workbook',
   };
 }

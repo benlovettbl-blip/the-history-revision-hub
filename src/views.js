@@ -1470,18 +1470,18 @@ export function renderInteractiveQuiz() {
         </button>
       </div>
 
-      <!-- Universal 7-Game Revision Arcade Banner -->
+      <!-- Universal Games Hub Banner -->
       <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1.5px solid #334155; border-radius: 12px; padding: 14px 18px; margin-top: 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
         <div style="display: flex; align-items: center; gap: 12px;">
           <i class="fa-solid fa-gamepad" style="color: #38bdf8; font-size: 1.3rem;"></i>
           <div>
-            <strong style="color: #ffffff; font-size: 0.92rem; display: block;">7-Game Revision Arcade</strong>
-            <span style="color: #cbd5e1; font-size: 0.8rem;">Play Keyword Stack (History Tetris), Timeline Blitz, Connections Wall, Redacted!, 60s Boss Sprint, Archive Detective &amp; Mythbuster.</span>
+            <strong style="color: #ffffff; font-size: 0.92rem; display: block;">Revision Games Hub</strong>
+            <span style="color: #cbd5e1; font-size: 0.8rem;">Play Siege Defense, 60s Boss Sprint, Fact or Fallacy, Timeline Blitz, Keyword Stack, Connections Wall, Redacted! &amp; Archive Detective.</span>
           </div>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}" style="background: #2563eb; color: #ffffff; font-weight: 800; border-radius: 7px; padding: 8px 15px; font-size: 0.82rem; border: 1px solid #60a5fa; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-gamepad"></i> Launch Revision Arcade
+            <i class="fa-solid fa-gamepad"></i> Open Games Hub
           </button>
         </div>
       </div>

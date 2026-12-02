@@ -953,3 +953,12 @@ export function resolveReadingPathname(pathname, dbMap = null) {
   }
   return null;
 }
+
+export {
+  ESCAPE_ROOMS_GALLERY_SEO,
+  ESCAPE_ROOMS_CATALOG,
+  getEscapeRoomById,
+  getEscapeRoomForUnit,
+  getEscapeRoomCleanPath,
+  resolveEscapeRoomPathname,
+} from './escape_rooms_catalog.js';

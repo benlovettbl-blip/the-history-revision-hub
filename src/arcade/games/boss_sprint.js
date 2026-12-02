@@ -7,6 +7,12 @@
 import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
 import { shuffleList } from '../arcade_data_adapter.js';
 import { recordQuestionResult } from '../../storage.js';
+import {
+  prioritizeDeckWithWeakSpots,
+  normalizeMissedFact,
+  renderTopMissedDebriefHTML,
+  wireTopMissedDebriefHandlers,
+} from '../arcade_learning_hub.js';
 
 export function mountBossSprint(stageEl, pools, ctx) {
   const pool = pools.sprintPool || [];
@@ -29,6 +35,7 @@ export function mountBossSprint(stageEl, pools, ctx) {
   let correctCount = 0;
   let cooldownLocked = false;
   let deck = [];
+  let missedLog = [];
   let currentQ = null;
   let shuffledOpts = [];
   let feedbackBanner = '';
@@ -53,7 +60,8 @@ export function mountBossSprint(stageEl, pools, ctx) {
     correctCount = 0;
     cooldownLocked = false;
     feedbackBanner = '';
-    deck = shuffleList(pool);
+    missedLog = [];
+    deck = prioritizeDeckWithWeakSpots(pool, ctx.unitId);
     loadNextQ();
 
     stopClock();
@@ -111,6 +119,14 @@ export function mountBossSprint(stageEl, pools, ctx) {
       cooldownLocked = true;
       arcadeAudio.wrong();
       recordQuestionResult(currentQ.id, false, currentQ, ctx.unitId);
+      const existingMiss = missedLog.find((m) => m.id === currentQ.id);
+      if (existingMiss) {
+        existingMiss.missCount = (existingMiss.missCount || 1) + 1;
+      } else {
+        missedLog.push(
+          normalizeMissedFact(currentQ, currentQ.unitId || ctx.unitId, ctx.unitData, pools.unitTitle),
+        );
+      }
       feedbackBanner = `<div class="tlb-banner err">${isKs2 ? '💡 Answer:' : '❌ Freeze! Answer:'} <strong>${currentQ.a}</strong>${currentQ.explanation ? ` — ${currentQ.explanation}` : ''}</div>`;
       renderLive(idx);
       setTimeout(() => {
@@ -203,11 +219,13 @@ export function mountBossSprint(stageEl, pools, ctx) {
           <div><span>Best Streak</span><strong>${bestStreak}🔥</strong></div>
           <div><span>Personal Best</span><strong>${best}</strong></div>
         </div>
+        ${renderTopMissedDebriefHTML(missedLog, { showZeroState: answeredCount > 0 })}
         <button type="button" class="arcade-btn-primary" id="bsp-replay-btn">
           <i class="fa-solid fa-rotate-right"></i> Play Another ${SPRINT_DURATION}s Round
         </button>
       </div>
     `;
+    wireTopMissedDebriefHandlers(stageEl, missedLog);
     stageEl.querySelector('#bsp-replay-btn')?.addEventListener('click', startSprint);
   }
 

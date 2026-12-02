@@ -1,4 +1,4 @@
-export default {
+const unitData = {
   "specification_file": "/data/weimar_nazi_germany_spec.json",
   "title": "Paper 3: Weimar and Nazi Germany, 1918-39",
   "enquiry_question": "From Democracy to Dictatorship: How did Hitler destroy the Weimar Republic?",
@@ -797,7 +797,8 @@ export default {
                     "glyph": "law",
                     "value": "18 States in Reichsrat"
                   }
-                ]
+                ],
+                "takeaway": "Even at birth, Weimar gave Germans genuine social rights and universal suffrage unmatched in imperial Europe."
               },
               {
                 "short_label": "2. PR Coalitions",
@@ -826,7 +827,8 @@ export default {
                     "glyph": "language",
                     "value": "Frequent Cabinet Collapses"
                   }
-                ]
+                ],
+                "takeaway": "Proportional representation fractured the Reichstag across tiny parties, leaving 20 short-lived coalitions between 1919 and 1933."
               },
               {
                 "short_label": "3. Article 48 Power",
@@ -855,7 +857,8 @@ export default {
                     "glyph": "language",
                     "value": "Legal Route to Dictatorship"
                   }
-                ]
+                ],
+                "takeaway": "Article 48 normalised rule-by-decree after 1930 and gave Hindenburg and Hitler a constitutional weapon to destroy democracy in 1933."
               }
             ]
           }
@@ -1035,10 +1038,10 @@ export default {
           "question": "Why did Germany's newly elected National Assembly convene in Weimar rather than Berlin in February 1919?",
           "q": "Why did Germany's newly elected National Assembly convene in Weimar rather than Berlin in February 1919?",
           "options": [
-            "Allied armies had occupied central Berlin",
+            "British and French occupation armies had seized central Berlin buildings",
             "Continuing street warfare and communist strikes made Berlin too dangerous",
-            "Weimar was the largest industrial port in Germany",
-            "Kaiser Wilhelm II still controlled Berlin's palaces"
+            "Weimar held Germany's largest naval port and industrial railway hub",
+            "Monarchist Freikorps commanders still barred elected politicians from Berlin"
           ],
           "answer": "Continuing street warfare and communist strikes made Berlin too dangerous",
           "a": "Continuing street warfare and communist strikes made Berlin too dangerous",
@@ -1119,9 +1122,9 @@ export default {
           "question": "What was Article 48?",
           "q": "What was Article 48?",
           "options": [
-            "A clause forcing Germany to pay reparations",
-            "A law banning extremist political parties",
-            "A clause giving all men and women the right to vote",
+            "A clause obliging the German government to pay full war reparations to France and Belgium",
+            "A statute permanently banning all communist and nationalist extremist parties from politics",
+            "A constitutional rule allowing the Chancellor to dissolve the army and appoint royal state governors",
             "A constitutional clause allowing the President to bypass the Reichstag and rule by emergency decree"
           ],
           "answer": "A constitutional clause allowing the President to bypass the Reichstag and rule by emergency decree",
@@ -1133,10 +1136,10 @@ export default {
           "question": "How did proportional representation weaken the political stability of the Weimar Republic?",
           "q": "How did proportional representation weaken the political stability of the Weimar Republic?",
           "options": [
-            "It prevented women and working-class citizens from voting",
-            "It gave the Kaiser a permanent veto over all Reichstag laws",
+            "It prevented women and working-class industrial labourers from casting legal votes",
+            "It granted the exiled Kaiser a permanent veto over all Reichstag legislative bills",
             "It allowed small fringe parties to multiply, causing unstable coalition governments",
-            "It banned moderate parties like the SPD from entering parliament"
+            "It allowed small extremist parties to pass constitutional decrees without coalition allies"
           ],
           "answer": "It allowed small fringe parties to multiply, causing unstable coalition governments",
           "a": "It allowed small fringe parties to multiply, causing unstable coalition governments",
@@ -2723,7 +2726,8 @@ export default {
                     "glyph": "language",
                     "value": "22 Murders (10 Executed)"
                   }
-                ]
+                ],
+                "takeaway": "Left-wing Spartacist and Ruhr revolts were crushed decisively with machine guns, leaving the KPD and SPD permanently divided."
               },
               {
                 "short_label": "2. Right-Wing Threat",
@@ -2752,7 +2756,8 @@ export default {
                     "glyph": "law",
                     "value": "354 Murders (0 Executed)"
                   }
-                ]
+                ],
+                "takeaway": "By sparing Freikorps leaders and Organisation Consul gunmen, nationalist judges left Weimar vulnerable to a deadlier right-wing backlash."
               }
             ]
           }
@@ -2897,9 +2902,9 @@ export default {
           "question": "What was Article 231 of the Treaty of Versailles?",
           "q": "What was Article 231 of the Treaty of Versailles?",
           "options": [
-            "The clause limiting the German army to 100,000 men",
-            "The clause removing all of Germany's overseas colonies",
-            "The clause forcing Germany to pay reparations",
+            "The disarmament clause limiting Germany's army to one hundred thousand men",
+            "The territorial clause stripping Germany of all overseas African colonies",
+            "The economic clause setting reparations at 6.6 billion pounds sterling",
             "The War Guilt Clause, forcing Germany to accept total blame for the war"
           ],
           "answer": "The War Guilt Clause, forcing Germany to accept total blame for the war",
@@ -3093,10 +3098,10 @@ export default {
           "question": "Which specific social class was hit the hardest by hyperinflation, and why?",
           "q": "Which specific social class was hit the hardest by hyperinflation, and why?",
           "options": [
-            "The upper classes, because their land was confiscated",
+            "The aristocratic landowners, because the Weimar government confiscated all noble country estates",
             "The middle classes, because their life savings and fixed pensions became completely worthless",
-            "The working classes, because they lost their jobs",
-            "Farmers, because nobody could afford to buy their food"
+            "Industrial factory workers, because daily wages remained frozen at pre-1914 gold mark rates",
+            "Rural Bavarian farmers, because city populations boycotted buying essential food supplies"
           ],
           "answer": "The middle classes, because their life savings and fixed pensions became completely worthless",
           "a": "The middle classes, because their life savings and fixed pensions became completely worthless",
@@ -3243,7 +3248,8 @@ export default {
                 "image": "/images/kapp_putsch_freikorps.jpg",
                 "image_alt": "Armed Freikorps soldiers in steel helmets and mounted troopers parading the Imperial German war ensign before dense crowds in Berlin during the Kapp Putsch, March 1920.",
                 "caption": "Armed Freikorps soldiers in steel helmets and mounted troopers parade the old Imperial German war ensign (Reichskriegsflagge) before dense crowds in the Berlin government quarter, March 1920. When President Friedrich Ebert ordered the regular army to crush the uprising, General Hans von Seeckt refused (\"Reichswehr does not fire on Reichswehr\"), forcing the elected cabinet to flee Berlin.",
-                "content": ""
+                "content": "",
+                "id": "wng_l1_2_wb_source_b"
               },
               {
                 "letter": "C",
@@ -3252,7 +3258,8 @@ export default {
                 "image": "/images/weimar_hyperinflation_children_cash_1923.jpg",
                 "image_alt": "Three young German children building a tall pyramid on a paved courtyard out of tightly bound bundles of worthless Reichsbank paper banknotes in Berlin, autumn 1923.",
                 "caption": "Three German children build a toy pyramid out of tightly bundled Reichsbank paper banknotes on a Berlin courtyard in autumn 1923. Following the Franco-Belgian occupation of the Ruhr and passive resistance, the German currency collapsed completely: by November 1923 one US dollar equalled 4.2 trillion marks and a loaf of bread cost 200 billion marks, wiping out middle-class savings and pensions.",
-                "content": ""
+                "content": "",
+                "id": "wng_l1_2_wb_source_c"
               }
             ],
             "supporting_sources": [
@@ -3327,7 +3334,8 @@ export default {
                 "text": "<p>Source B is highly useful for investigating the political and military threats confronting the early Weimar Republic because it provides direct visual proof of armed right-wing rebellion in the capital. The March 1920 Berlin press photograph shows steel-helmeted <em>Freikorps</em> troops of <em>Marinebrigade Ehrhardt</em> and mounted soldiers openly flying the old Imperial <em>Reichskriegsflagge</em> war ensign before dense crowds in the government district. Historically, when Ebert's government moved to disband <em>Freikorps</em> units under Versailles's 100,000-man army cap, Wolfgang Kapp's 5,000 putschists seized Berlin unopposed because General von Seeckt refused regular army intervention (\"<em>Reichswehr</em> does not fire on <em>Reichswehr</em>\"). Taken on the streets of Berlin by a contemporary press photographer, its candid origin documents both monarchist defiance and the republic's military vulnerability, though a single street scene cannot show the Berlin workers' general strike that defeated Kapp after four days.</p><p>Source C is equally useful because it illuminates the devastating economic crisis that destabilised Weimar society in 1923. The autumn 1923 Berlin photograph depicts three young children stacking dozens of tightly bound bundles of Reichsbank banknotes into a courtyard pyramid because paper money was worth less than wooden blocks. Contextual knowledge confirms that after Germany missed reparations deliveries under the £6.6 billion settlement and Franco-Belgian troops occupied the Ruhr in January 1923, the government printed money to fund \"passive resistance\", driving a loaf of bread to 200 billion marks by November 1923 and wiping out <em>Mittelstand</em> savings and pensions. Although posed for dramatic effect to shock newspaper readers with the absurdity of currency collapse, that visual immediacy makes Source C invaluable evidence of how hyperinflation eroded middle-class faith in Weimar democracy.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Balanced evaluation of visual content, precise contextual knowledge, and contemporary photographic purpose across both Sources B and C."
               }
-            }
+            },
+            "provenance_clue": "Compare a March 1920 Berlin press photograph of armed Freikorps rebels during the Kapp Putsch (Source B) with an autumn 1923 photograph of Berlin children stacking worthless Reichsbank notes (Source C): weigh immediate visual evidence of army disloyalty vs middle-class currency ruin."
           },
           {
             "qCode": "3(b)",
@@ -5158,10 +5166,10 @@ export default {
           "question": "What was the Rentenmark tied to in order to restore public confidence in its value?",
           "q": "What was the Rentenmark tied to in order to restore public confidence in its value?",
           "options": [
-            "American gold reserves",
+            "Wall Street gold bullion reserves loaned by New York banks",
             "German property / agricultural and industrial land values",
-            "The French Franc",
-            "The value of German coal in the Ruhr"
+            "The exchange value of the British pound and French franc",
+            "State-owned coal production from the occupied Ruhr valley"
           ],
           "answer": "German property / agricultural and industrial land values",
           "a": "German property / agricultural and industrial land values",
@@ -5214,10 +5222,10 @@ export default {
           "question": "What pragmatic diplomatic policy did Gustav Stresemann pursue to restore Germany's standing through peaceful diplomacy?",
           "q": "What pragmatic diplomatic policy did Gustav Stresemann pursue to restore Germany's standing through peaceful diplomacy?",
           "options": [
-            "Gleichschaltung",
+            "Gleichschaltung (coordination)",
             "Erfüllungspolitik (fulfilment)",
-            "Kulturkampf",
-            "Dolchstoßlegende"
+            "Kulturkampf (cultural struggle)",
+            "Dolchstoßlegende (betrayal)"
           ],
           "answer": "Erfüllungspolitik (fulfilment)",
           "a": "Erfüllungspolitik (fulfilment)",
@@ -6932,7 +6940,8 @@ export default {
                     "glyph": "clothes",
                     "value": "Cabaret & Urban \"New Woman\""
                   }
-                ]
+                ],
+                "takeaway": "Berlin cabaret, Bauhaus architecture, and Otto Dix paintings turned Weimar into a global beacon of cultural experiment."
               },
               {
                 "short_label": "2. Conservative Backlash",
@@ -6961,7 +6970,8 @@ export default {
                     "glyph": "clothes",
                     "value": "Traditional Mother & Family"
                   }
-                ]
+                ],
+                "takeaway": "Conservative outrage over \"Cultural Bolshevism\" handed Nazi and DNVP propagandists an easy moral weapon against the Republic."
               }
             ]
           }
@@ -7141,10 +7151,10 @@ export default {
           "question": "What was the name of the new movement in art that painted the gritty reality of everyday German life?",
           "q": "What was the name of the new movement in art that painted the gritty reality of everyday German life?",
           "options": [
-            "Cubism",
-            "Expressionism",
+            "Classical Realism (Klassizismus)",
+            "Weimar Expressionism (Sturm und Drang)",
             "New Objectivity (Neue Sachlichkeit)",
-            "Romanticism"
+            "Imperial Romanticism (Romantik)"
           ],
           "answer": "New Objectivity (Neue Sachlichkeit)",
           "a": "New Objectivity (Neue Sachlichkeit)",
@@ -7239,9 +7249,9 @@ export default {
           "question": "How did right-wing nationalists and traditional rural conservatives react to Berlin's modernist Weimar cabaret and artistic culture?",
           "q": "How did right-wing nationalists and traditional rural conservatives react to Berlin's modernist Weimar cabaret and artistic culture?",
           "options": [
-            "Celebrated cabaret culture as a proud Prussian tradition",
-            "Subsidised modernist Bauhaus galleries in rural villages",
-            "Petitioned the Reichstag to abolish censorship of jazz",
+            "Celebrated Berlin cabaret culture as a proud continuation of Prussian art",
+            "Funded modernist Bauhaus art exhibitions across rural Bavarian towns",
+            "Campaigned inside the Reichstag to end all film and theatre censorship",
             "Denounced Weimar culture as un-German, decadent, and morally degenerate"
           ],
           "answer": "Denounced Weimar culture as un-German, decadent, and morally degenerate",
@@ -8934,7 +8944,8 @@ export default {
                     "glyph": "clothes",
                     "value": "National Conscript Army"
                   }
-                ]
+                ],
+                "takeaway": "Demanding the scrap of Versailles united angry veterans, conservatives, and middle-class nationalists behind Nazi meetings."
               },
               {
                 "short_label": "2. \"Socialist\" Planks",
@@ -8963,7 +8974,8 @@ export default {
                     "glyph": "language",
                     "value": "Expanded Old-Age Pensions"
                   }
-                ]
+                ],
+                "takeaway": "Blending anti-capitalist shopkeeper slogans with nationalist pride widened Hitler’s audience across Bavaria’s lower-middle class."
               },
               {
                 "short_label": "3. Racial Exclusion",
@@ -8992,7 +9004,8 @@ export default {
                     "glyph": "leader",
                     "value": "Censored Press & Strong Reich"
                   }
-                ]
+                ],
+                "takeaway": "Point 4 baked racial antisemitism into NSDAP membership rules from February 1920, long before Hitler seized national power."
               }
             ]
           }
@@ -9419,10 +9432,10 @@ export default {
           "question": "What new name was adopted by the German Workers' Party in 1920 to broaden its mass appeal?",
           "q": "What new name was adopted by the German Workers' Party in 1920 to broaden its mass appeal?",
           "options": [
-            "The German Democratic Coalition",
+            "The German Democratic Nationalist Coalition (DDVP)",
             "The National Socialist German Workers' Party (NSDAP)",
-            "The Imperial Patriot League",
-            "The Bavarian Monarchist Party"
+            "The Imperial German Patriotic People's League (DVLP)",
+            "The Bavarian Conservative Monarchist Workers' Party"
           ],
           "answer": "The National Socialist German Workers' Party (NSDAP)",
           "a": "The National Socialist German Workers' Party (NSDAP)",
@@ -10774,9 +10787,9 @@ export default {
           "question": "Why did Hitler receive such a lenient sentence (5 years) at his trial?",
           "q": "Why did Hitler receive such a lenient sentence (5 years) at his trial?",
           "options": [
-            "He successfully convinced the jury he wasn't there",
-            "He bribed the judges with money stolen from the beer hall",
-            "The judges were terrified of the SA storming the courtroom",
+            "He convinced the Munich jury that Erich Ludendorff had forced him into the beer hall",
+            "Nazi sympathisers bribed senior Bavarian magistrates using funds seized during the putsch",
+            "The judges feared armed SA stormtroopers would storm the Munich courtroom during sentencing",
             "The Weimar judges were right-wing and sympathised with his nationalist, anti-Weimar views"
           ],
           "answer": "The Weimar judges were right-wing and sympathised with his nationalist, anti-Weimar views",
@@ -10858,10 +10871,10 @@ export default {
           "question": "What fundamental strategic lesson did Hitler adopt after the armed failure of the November 1923 Munich Putsch?",
           "q": "What fundamental strategic lesson did Hitler adopt after the armed failure of the November 1923 Munich Putsch?",
           "options": [
-            "Relying exclusively on trade union general strikes",
+            "Relying on coordinated trade union general strikes across German industrial cities",
             "Pursuing power through legal constitutional elections rather than armed rebellion",
-            "Forming an electoral coalition with the Social Democrats",
-            "Abandoning nationwide politics to focus only on Munich"
+            "Forming a permanent electoral alliance with the Social Democratic Party leadership",
+            "Abandoning national Reichstag campaigns to focus exclusively on Bavarian politics"
           ],
           "answer": "Pursuing power through legal constitutional elections rather than armed rebellion",
           "a": "Pursuing power through legal constitutional elections rather than armed rebellion",
@@ -11610,7 +11623,8 @@ export default {
                     "glyph": "language",
                     "value": "Fell to 14 Seats (3.0%)"
                   }
-                ]
+                ],
+                "takeaway": "Rebuilding from a crushed Bavarian splinter group proved the Nazi Party needed nationwide leadership before any Depression struck."
               },
               {
                 "short_label": "2. Rebuilt Machine",
@@ -11639,7 +11653,8 @@ export default {
                     "glyph": "people",
                     "value": "100,000+ Card Members"
                   }
-                ]
+                ],
+                "takeaway": "Hitler’s Gauleiter network, SS bodyguard, and Bamberg leadership principle created a disciplined shadow state by 1926."
               },
               {
                 "short_label": "3. May 1928 Slump",
@@ -11668,7 +11683,8 @@ export default {
                     "glyph": "language",
                     "value": "Pivoted to Rural Farmers"
                   }
-                ]
+                ],
+                "takeaway": "Economic recovery under Stresemann kept extremism marginal at 2.6%, proving the NSDAP needed crisis to break through."
               }
             ]
           }
@@ -13791,7 +13807,8 @@ export default {
                     "glyph": "language",
                     "value": "SPD-Led Grand Coalition"
                   }
-                ]
+                ],
+                "takeaway": "The 12-seat May 1928 result shows prosperous Weimar voters largely ignored Hitler before the Wall Street Crash."
               },
               {
                 "short_label": "2. Sept 1930 (18.3%)",
@@ -13820,7 +13837,8 @@ export default {
                     "glyph": "language",
                     "value": "Brüning Rules via Art. 48"
                   }
-                ]
+                ],
+                "takeaway": "Austerity cuts and rising joblessness turned the Nazis into a protest magnet, jumping from 12 to 107 seats in September 1930."
               },
               {
                 "short_label": "3. July 1932 (37.3%)",
@@ -13849,7 +13867,8 @@ export default {
                     "glyph": "language",
                     "value": "Refuses \"Vulgar Corporal\""
                   }
-                ]
+                ],
+                "takeaway": "Controlling 230 seats gave Hitler parliamentary blocking power, forcing Hindenburg’s conservative circle into backstairs talks."
               }
             ]
           }
@@ -13993,7 +14012,8 @@ export default {
                 "provenance": "From the Fourth Presidential Emergency Decree to Safeguard the Economy and Finances, signed by President Paul von Hindenburg and Chancellor Heinrich Brüning under Article 48 and published in the Reichsgesetzblatt, Berlin, 8 December 1931.",
                 "content": "On the basis of Article 48 of the Reich Constitution, the following is decreed for the protection of the economic and financial life of the nation:\nArticle 1: All statutory civil service salaries, retirement pensions, and war disability allowances are hereby reduced by a further nine percent across all Reich, state, and municipal administrations.\nArticle 2: Standard weekly unemployment insurance payments and crisis relief allowances shall be reduced by twelve percent. The eligibility criteria for receiving benefits are restricted with immediate effect to individuals who can prove complete personal indigence.\nArticle 3: Official price controls shall be established to enforce a reduction in consumer prices, freight rates, and contractual house rents.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_2_3_sB.mp3",
-                "studio_voice_label": "Chancellor Heinrich Brüning's Em…"
+                "studio_voice_label": "Chancellor Heinrich Brüning's Em…",
+                "id": "wng_l2_3_wb_source_b"
               },
               {
                 "letter": "C",
@@ -14002,7 +14022,8 @@ export default {
                 "image": "/images/weimar_sa_parade_berlin_1932.jpg",
                 "image_alt": "Long column of uniformed SA stormtroopers carrying a party flag marching in formation down a cobbled Berlin-Spandau street past trams, Schutzpolizei officers, and watching civilians in 1932.",
                 "caption": "Uniformed SA stormtroopers march in disciplined military ranks behind a party banner along a cobbled street in Berlin-Spandau past trams, uniformed Schutzpolizei officers, and watching families during the 1932 election campaign. By July 1932 Ernst Röhm’s SA numbered 400,000 men—four times the size of the regular German Army—projecting anti-communist strength and order.",
-                "content": ""
+                "content": "",
+                "id": "wng_l2_3_wb_source_c"
               }
             ],
             "supporting_sources": [
@@ -14074,7 +14095,8 @@ export default {
                 "text": "<p>Source B is highly useful for explaining why millions of voters abandoned moderate Weimar parties during the Great Depression. Enacted on 8 December 1931 \"On the basis of Article 48 of the Reich Constitution\", Chancellor Heinrich Brüning's Fourth Emergency Decree slashes \"civil service salaries, retirement pensions, and war disability allowances\" by \"nine percent\" and cuts \"unemployment insurance payments and crisis relief allowances\" by \"twelve percent\", restricting aid to \"complete personal indigence\". Following the October 1929 Wall Street Crash and recall of US Dawes/Young loans, unemployment reached six million by early 1932; governing by presidential decree (66 decrees in 1932 alone) earned Brüning the nickname \"Hunger Chancellor\" and alienated salaried <em>Mittelstand</em> families, war veterans, and workers alike. As an official statute in the <em>Reichsgesetzblatt</em>, its legal origin provides unimpeachable proof of both parliamentary paralysis and punitive deflation, though a statutory text cannot directly record voters' emotional reaction at the ballot box.</p><p>Source C is equally useful because it illustrates how the NSDAP projected discipline, strength, and national renewal amid that socio-economic crisis. The 1932 Berlin-Spandau press photograph shows a long, tightly ordered column of uniformed SA stormtroopers carrying a party banner down a cobbled street past trams, <em>Schutzpolizei</em> officers, and watching families. By 1932 Ernst Röhm's SA numbered 400,000 men; paired with Joseph Goebbels' modern electioneering (\"Hitler over Germany\" flights and \"Work and Bread\" posters), disciplined marches in working-class Berlin districts reassured anxious middle-class and rural voters that the Nazis could crush the rising KPD (which reached 89 seats in July 1932), propelling the NSDAP from 12 seats (1928) to 230 seats (37.3%) in July 1932. While a daytime campaign photograph omits the SA's brutal street violence and soup kitchens, its contemporary press origin captures the visual spectacle of order that drew voters to Hitler.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Sustains dual-anchor evaluation of content, precise own knowledge, and provenance across both Sources B and C."
               }
-            }
+            },
+            "provenance_clue": "Compare Brüning’s official December 1931 Article 48 Emergency Decree cutting salaries and unemployment relief (Source B) with a 1932 Berlin-Spandau press photograph of marching SA stormtroopers (Source C): distinguish push-factor austerity misery from pull-factor Nazi paramilitary spectacle."
           },
           {
             "qCode": "3(b)",
@@ -15095,7 +15117,7 @@ export default {
             "svgConfig": {
               "type": "pact",
               "leftIcon": "gov",
-              "leftTitle": "Rich Industrialists",
+              "leftTitle": "Big Business",
               "leftRole": "Thyssen & Krupp",
               "leftNeed": "Fear Communist KPD",
               "leftGive": "Fund Nazi campaigns",
@@ -15680,10 +15702,10 @@ export default {
           "question": "How did Franz von Papen persuade a reluctant President Hindenburg that conservatives could control Hitler as Chancellor?",
           "q": "How did Franz von Papen persuade a reluctant President Hindenburg that conservatives could control Hitler as Chancellor?",
           "options": [
-            "By promising that the Reichstag would vote to ban the SA",
+            "By promising that a new Reichstag coalition would vote immediately to disband the SA",
             "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
-            "By guaranteeing that General von Schleicher would command the Nazi Party",
-            "By pledging to abolish Article 48 as soon as Hitler took office"
+            "By guaranteeing that General von Schleicher would supervise Nazi Party street rallies",
+            "By claiming senior conservative army commanders would veto any radical Nazi cabinet legislation"
           ],
           "answer": "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
           "a": "By arguing that eight conservative cabinet ministers would outnumber and box in three Nazis",
@@ -15736,10 +15758,10 @@ export default {
           "question": "How did General Erich Ludendorff react to Hindenburg's appointment of Adolf Hitler as Chancellor in January 1933?",
           "q": "How did General Erich Ludendorff react to Hindenburg's appointment of Adolf Hitler as Chancellor in January 1933?",
           "options": [
-            "He led 25,000 stormtroopers through the Brandenburg Gate in celebration",
-            "He accepted the post of Vice-Chancellor alongside Franz von Papen",
+            "He led twenty-five thousand SA stormtroopers in a torchlit parade past the Chancellery",
+            "He accepted appointment as Vice-Chancellor alongside Franz von Papen in the new cabinet",
             "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
-            "He ordered the German army to arrest Hitler at the Berlin Chancellery"
+            "He urged senior Reichswehr commanders in Berlin to stage a military coup against the new cabinet"
           ],
           "answer": "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
           "a": "He sent Hindenburg a grim telegram warning that Hitler would cast Germany into national ruin",
@@ -17944,9 +17966,9 @@ export default {
           "question": "In July 1933, what did the 'Law Against the Formation of Parties' achieve?",
           "q": "In July 1933, what did the 'Law Against the Formation of Parties' achieve?",
           "options": [
-            "It banned the Communist Party only",
-            "It forced all parties to swear an oath to Hitler",
-            "It banned Jewish people from voting",
+            "It outlawed the Communist Party while sparing conservative parties",
+            "It required every Reichstag deputy to swear personal loyalty to Hitler",
+            "It required all rival democratic parties to merge into a coalition with Hitler",
             "It banned all other political parties, making Germany a one-party state"
           ],
           "answer": "It banned all other political parties, making Germany a one-party state",
@@ -18126,10 +18148,10 @@ export default {
           "question": "How was the German military oath altered on the afternoon of President Hindenburg's death in August 1934?",
           "q": "How was the German military oath altered on the afternoon of President Hindenburg's death in August 1934?",
           "options": [
-            "Officers swore allegiance to the League of Nations",
-            "Conscripts pledged obedience to the Reichstag cabinet",
+            "Army officers swore collective allegiance to the League of Nations disarmament treaty",
+            "Military conscripts pledged constitutional obedience solely to the Reichstag cabinet",
             "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
-            "Generals swore loyalty to the Hohenzollern monarchy"
+            "Senior Reichswehr generals swore formal obedience to the conservative cabinet and Reichstag"
           ],
           "answer": "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
           "a": "Soldiers swore unconditional personal loyalty to Adolf Hitler rather than the constitution",
@@ -20638,9 +20660,9 @@ export default {
           "question": "What was the name of the compulsory organisation that all German judges were forced to join?",
           "q": "What was the name of the compulsory organisation that all German judges were forced to join?",
           "options": [
-            "The Gestapo Legal Department",
-            "The Reich Judicial Chamber",
-            "The People's Court",
+            "The Gestapo Special Judicial Prosecution Department",
+            "The Reich Constitutional Chamber of Legal Advocates",
+            "The National Socialist Chamber for Constitutional Appeals and Law",
             "The National Socialist League for the Maintenance of the Law"
           ],
           "answer": "The National Socialist League for the Maintenance of the Law",
@@ -20666,10 +20688,10 @@ export default {
           "question": "Why did political trials inside the Nazi People's Court abolish any chance of an impartial verdict?",
           "q": "Why did political trials inside the Nazi People's Court abolish any chance of an impartial verdict?",
           "options": [
-            "Cases were decided by public telephone votes",
+            "Verdicts were decided through public radio polls organised by Goebbels",
             "Trials were held in secret without juries or independent defence counsel",
-            "Foreign ambassadors sat as prosecution judges",
-            "Defendants were tried by local trade union committees"
+            "SS officers served simultaneously as both witnesses and defence lawyers",
+            "Defendants were judged by hand-picked Nazi judges rather than ordinary juries"
           ],
           "answer": "Trials were held in secret without juries or independent defence counsel",
           "a": "Trials were held in secret without juries or independent defence counsel",
@@ -20722,10 +20744,10 @@ export default {
           "question": "How did Hitler almost immediately break the guarantees promised to the Vatican in the July 1933 Concordat?",
           "q": "How did Hitler almost immediately break the guarantees promised to the Vatican in the July 1933 Concordat?",
           "options": [
-            "Appointing Pope Pius XI as Reich Bishop of Berlin",
+            "Appointing the Protestant Reich Bishop Ludwig Müller to oversee Catholic parishes",
             "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
-            "Forcing Catholic priests to join the Confessional Church",
-            "Restoring the Catholic Centre Party to the Reichstag"
+            "Forcing Catholic priests across Bavaria to join the rebel Confessional Church",
+            "Forcing all Catholic priests across Bavaria to swear allegiance to the German Faith"
           ],
           "answer": "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
           "a": "Forcibly disbanding Catholic youth leagues and removing crucifixes from classrooms",
@@ -22367,7 +22389,8 @@ export default {
                     "glyph": "law",
                     "value": "American Jazz & Mendelssohn Banned"
                   }
-                ]
+                ],
+                "takeaway": "Public book burnings and banned \"Degenerate Art\" shows warned writers and artists that independent criticism meant career ruin."
               },
               {
                 "short_label": "2. Reich Chamber Approved Culture",
@@ -22396,7 +22419,8 @@ export default {
                     "glyph": "leader",
                     "value": "Wagner, Marches & Riefenstahl"
                   }
-                ]
+                ],
+                "takeaway": "Forced Reich Chamber membership meant radio, cinema, painting, and press all amplified the same state-approved heroic myths."
               }
             ]
           }
@@ -22823,7 +22847,8 @@ export default {
                 "image": "/images/volksempfaenger_radio_1933.jpg",
                 "image_alt": "Brown Bakelite Volksempfänger VE301 radio receiver with circular woven speaker grille, arched tuning dial, Reich eagle emblem, and three control knobs, 1933.",
                 "caption": "The brown Bakelite Volksempfänger VE301 (\"30/1\", marking 30 January 1933), mass-produced at Goebbels’ direction for 76 Reichsmarks—roughly one week’s industrial wage. By 1939 over 70% of German households owned a radio—the highest proportion in the world—carrying light entertainment, national festivals, and Hitler’s speeches directly into family living rooms while lacking shortwave bands to block foreign broadcasts.",
-                "content": ""
+                "content": "",
+                "id": "wng_l3_3_wb_source_b"
               },
               {
                 "letter": "C",
@@ -22831,7 +22856,8 @@ export default {
                 "provenance": "From an official investigation report of the Secret State Police (Gestapo), Station Düsseldorf-South, 14 May 1936 (Main State Archives of North Rhine-Westphalia, Landesarchiv NRW, Gestapo Dossier RW 58/1104).",
                 "content": "Report of the Secret State Police (Gestapo), Station Düsseldorf-South, 14 May 1936:\nSubject: Citizen Friedrich K., grocer, resident at Kölner Straße 42.\nComplaint: An anonymous report was lodged by Frau B., neighbour of the accused. The informant states that during the celebration of the Führer’s birthday on 20 April, the suspect failed to display the national swastika banner. Furthermore, in his shop he reportedly uttered to customers: \"The brown bigwigs live off butter and meat while we must make sacrifices for the Four-Year Plan.\"\nAction Taken: The accused was brought in for interrogation. He admitted making careless remarks regarding food rationing. In view of subversive defeatism, he has been taken into protective custody (Schutzhaft) and transferred to Esterwegen concentration camp for ideological re-education.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_3_3_ep3_sC.mp3",
-                "studio_voice_label": "Gestapo Investigation Dossier on…"
+                "studio_voice_label": "Gestapo Investigation Dossier on…",
+                "id": "wng_l3_3_wb_source_c"
               }
             ],
             "supporting_sources": [
@@ -22903,7 +22929,8 @@ export default {
                 "text": "<p>Source B is highly useful for investigating how the Nazi regime used modern consumer technology to carry state persuasion into private homes. The 1933 artefact—a brown Bakelite <em>Volksempfänger</em> VE301 bearing an eagle emblem, circular speaker grille, and restricted tuning dial—was subsidised by Joseph Goebbels' Propaganda Ministry at 76 Reichsmarks (followed by the 35-RM <em>Deutscher Kleinempfänger</em>). Contextual knowledge confirms that household radio ownership surged from 25% to 70% by 1939, supplemented by 6,000 public loudspeaker pillars, blending popular music with Nuremberg Rally relays to cultivate the \"Hitler Myth\" while technically blocking foreign broadcasts like the BBC. As an authentic state-engineered consumer product, its physical design proves Goebbels combined mass entertainment with built-in censorship, though an object alone cannot reveal whether listeners genuinely believed every broadcast.</p><p>Source C is equally useful because it exposes the coercive surveillance and terror that enforced outward conformity whenever propaganda failed to convince. In the May 1936 Düsseldorf Gestapo dossier, grocer Friedrich K. is denounced anonymously by his neighbour Frau B. for failing to fly a swastika banner on Hitler's birthday and complaining that \"brown bigwigs live off butter and meat\", leading directly to \"protective custody (<em>Schutzhaft</em>)\" in Esterwegen concentration camp. Historically, although the Gestapo employed fewer than 30,000 officers nationwide, the 1934 Malicious Gossip Act, Nazi <em>Blockwarte</em> (block wardens), and voluntary civilian denunciations created an atmosphere of pervasive fear backed by SS camps like Dachau. Preserved as a confidential internal police record never meant for public propaganda, its bureaucratic candour provides unimpeachable evidence that fear of arrest silenced everyday grumbling.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Balances artefact design, archival police provenance, and precise contextual knowledge across both Sources B and C."
               }
-            }
+            },
+            "provenance_clue": "Compare a physical 1933 Volksempfänger VE301 radio built with restricted shortwave reception (Source B) against a secret May 1936 Düsseldorf Gestapo denunciation dossier ending in concentration-camp Schutzhaft (Source C): weigh state broadcasting reach vs everyday neighbour terror."
           },
           {
             "qCode": "3(b)",
@@ -24371,7 +24398,8 @@ export default {
                     "glyph": "law",
                     "value": "Gestapo Informers & Camps"
                   }
-                ]
+                ],
+                "takeaway": "High-risk SPD and KPD leaflets proved total totalitarian control failed, even though Gestapo informants shattered cells quickly."
               },
               {
                 "short_label": "2. Open Pulpit Dissent",
@@ -24400,7 +24428,8 @@ export default {
                     "glyph": "law",
                     "value": "800+ Pastors Arrested"
                   }
-                ]
+                ],
+                "takeaway": "Clerical protest saved church independence in places, yet rarely challenged Nazi foreign policy or early anti-Jewish decrees directly."
               },
               {
                 "short_label": "3. Youth & Private Grumbling",
@@ -24429,7 +24458,8 @@ export default {
                     "glyph": "law",
                     "value": "Local Block Wardens Watching"
                   }
-                ]
+                ],
+                "takeaway": "Edelweiss Pirates and Swing Youth demonstrated that thousands of young Germans quietly rejected Nazi regimentation."
               }
             ]
           }
@@ -24739,9 +24769,9 @@ export default {
           "question": "Alongside fear of police terror, what positive economic factor led millions of working-class Germans to conform with the Nazi regime?",
           "q": "Alongside fear of police terror, what positive economic factor led millions of working-class Germans to conform with the Nazi regime?",
           "options": [
-            "Abolition of all income taxes and worker deductions",
-            "Restoration of independent socialist trade unions",
-            "Guaranteed forty-percent annual wage rises",
+            "The complete abolition of all income taxes and worker deductions",
+            "The restoration of independent socialist trade union committees",
+            "Guaranteed forty-percent annual pay rises for factory workers",
             "Economic recovery approval as unemployment fell dramatically"
           ],
           "answer": "Economic recovery approval as unemployment fell dramatically",
@@ -24795,9 +24825,9 @@ export default {
           "question": "Why was organised left-wing underground resistance inside Germany largely shattered by 1938?",
           "q": "Why was organised left-wing underground resistance inside Germany largely shattered by 1938?",
           "options": [
-            "Complete economic collapse of German armaments factories",
-            "Full amnesty granted to all KPD and SPD leaders",
-            "Voluntary merger of the KPD into the German Labour Front",
+            "Complete economic collapse across Germany's major industrial armaments towns",
+            "A full political amnesty offered to imprisoned socialist and communist leaders",
+            "The voluntary merger of communist factory cells into the German Labour Front",
             "Persistent socialist-communist divisions and systematic Gestapo infiltration"
           ],
           "answer": "Persistent socialist-communist divisions and systematic Gestapo infiltration",
@@ -24851,9 +24881,9 @@ export default {
           "question": "What flower badge did working-class youth rebels pin beneath their collars as a clandestine symbol?",
           "q": "What flower badge did working-class youth rebels pin beneath their collars as a clandestine symbol?",
           "options": [
-            "The red rose",
-            "The yellow daffodil",
-            "The blue cornflower",
+            "The scarlet Bavarian rose",
+            "The yellow spring daffodil",
+            "The blue Prussian cornflower",
             "The white edelweiss flower"
           ],
           "answer": "The white edelweiss flower",
@@ -24894,9 +24924,9 @@ export default {
           "q": "How did the social class of the Swing Youth differ from the Edelweiss Pirates?",
           "options": [
             "The Swing Youth were middle/upper class; the Pirates were working class",
-            "The Swing Youth were working class; the Pirates were middle class",
-            "The Swing Youth were farmers; the Pirates were city workers",
-            "Both groups were entirely made up of wealthy university students"
+            "The Swing Youth were working class; the Pirates were wealthy middle class",
+            "The Swing Youth were rural farmers; the Pirates were Munich factory clerks",
+            "Both groups drew exclusively from wealthy Prussian university graduates"
           ],
           "answer": "The Swing Youth were middle/upper class; the Pirates were working class",
           "a": "The Swing Youth were middle/upper class; the Pirates were working class",
@@ -26967,7 +26997,8 @@ export default {
                     "glyph": "flag",
                     "value": "Condemned as 'Decadent'"
                   }
-                ]
+                ],
+                "takeaway": "Weimar’s constitutional freedoms transformed urban women’s public lives, fueling traditional conservative anxiety across rural Germany."
               },
               {
                 "short_label": "2. Early Nazi (1933–36)",
@@ -26996,7 +27027,8 @@ export default {
                     "glyph": "shield",
                     "value": "1933 Sterilisation & 1935 Health Law"
                   }
-                ]
+                ],
+                "takeaway": "Marriage loans and the \"Kinder, Küche, Kirche\" ideal pushed middle-class women from professions back toward home and motherhood."
               },
               {
                 "short_label": "3. Rearmament (1937–39)",
@@ -27025,7 +27057,8 @@ export default {
                     "glyph": "scale",
                     "value": "Ideology Bowed to War Economy"
                   }
-                ]
+                ],
+                "takeaway": "World War Two preparations reversed early Nazi ideology as munitions factories desperately recalled millions of women to work."
               }
             ]
           }
@@ -27177,9 +27210,9 @@ export default {
           "question": "What medal was instituted in 1938 to reward German mothers who gave birth to large Aryan families?",
           "q": "What medal was instituted in 1938 to reward German mothers who gave birth to large Aryan families?",
           "options": [
-            "The Iron Cross First Class",
-            "The Order of the Red Eagle",
-            "The Blue Max",
+            "The Iron Cross First Class for Civilian Service (Eisernes)",
+            "The Order of the Prussian Red Eagle (Roter Adlerorden)",
+            "The National Honour Badge of the Reich Women's League",
             "The Cross of Honour of the German Mother (Mutterkreuz)"
           ],
           "answer": "The Cross of Honour of the German Mother (Mutterkreuz)",
@@ -27220,9 +27253,9 @@ export default {
           "q": "What did the July 1933 Law for the Prevention of Hereditarily Diseased Offspring mandate?",
           "options": [
             "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
-            "Free university scholarships for disabled children",
-            "Mandatory military service for all married mothers",
-            "The immediate closure of all maternity hospitals"
+            "State-funded university scholarships exclusively for physically disabled German youths",
+            "Mandatory military reserve training for all married German mothers aged under thirty",
+            "Mandatory medical registration and hospital segregation for all married mothers under forty"
           ],
           "answer": "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
           "a": "Compulsory sterilisation of individuals diagnosed with hereditary illnesses or disabilities",
@@ -27276,9 +27309,9 @@ export default {
           "q": "Why did Nazi policy reverse in the late 1930s to encourage women back into the industrial workforce?",
           "options": [
             "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
-            "Because Hitler embraced modern feminist equality",
-            "Because the League of Nations demanded female employment",
-            "Because men refused to work in weapons factories"
+            "Because Nazi women's leaders campaigned successfully for equal pay and workplace rights",
+            "Because the League of Nations threatened trade sanctions unless female employment rose",
+            "Because male industrial workers staged nationwide strikes against compulsory factory overtime"
           ],
           "answer": "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
           "a": "Because rapid military rearmament under the Four-Year Plan created acute labour shortages",
@@ -28917,10 +28950,10 @@ export default {
           "question": "What youth organisation was established for German girls aged fourteen to eighteen?",
           "q": "What youth organisation was established for German girls aged fourteen to eighteen?",
           "options": [
-            "The Jungmädel",
-            "The Faith and Beauty Society",
+            "The Jungmädelbund (JM or Young Girls' League for ages ten)",
+            "The Glaube und Schönheit (Faith and Beauty Society for women)",
             "The Bund Deutscher Mädel (BDM or League of German Maidens)",
-            "The NSF"
+            "The National Socialist Women's League (NS-Frauenschaft)"
           ],
           "answer": "The Bund Deutscher Mädel (BDM or League of German Maidens)",
           "a": "The Bund Deutscher Mädel (BDM or League of German Maidens)",
@@ -29002,9 +29035,9 @@ export default {
           "q": "What was the name of the compulsory union that 97% of teachers had joined by 1939?",
           "options": [
             "The National Socialist Teachers' League / NSLB",
-            "The Gestapo Education Wing",
-            "The German Labour Front / DAF",
-            "The Reich Teachers' Chamber"
+            "The Gestapo Reich Education Supervision Bureau",
+            "The German Labour Front Education Wing / DAF",
+            "The Reich Chamber of University Professors / RKP"
           ],
           "answer": "The National Socialist Teachers' League / NSLB",
           "a": "The National Socialist Teachers' League / NSLB",
@@ -29071,9 +29104,9 @@ export default {
           "question": "What elite residential boarding academies overseen by the SS trained ruthless future military and political commanders?",
           "q": "What elite residential boarding academies overseen by the SS trained ruthless future military and political commanders?",
           "options": [
-            "Bauhaus Design Academies",
-            "Confessional Seminaries",
-            "Weimar Gymnasiums",
+            "Bauhaus (Modernist Architectural Design Academies)",
+            "Confessional Seminaries (Underground Clergy Schools)",
+            "Weimar Gymnasiums (Traditional Classical High Schools)",
             "Napolas (National Political Educational Institutes)"
           ],
           "answer": "Napolas (National Political Educational Institutes)",
@@ -29085,10 +29118,10 @@ export default {
           "question": "How were school mathematics textbooks rewritten to embed Nazi military and eugenic ideology into everyday lessons?",
           "q": "How were school mathematics textbooks rewritten to embed Nazi military and eugenic ideology into everyday lessons?",
           "options": [
-            "Eliminating geometry and algebra from secondary schools",
-            "Teaching Wall Street stock-market speculation",
+            "Removing all geometry and algebra lessons from German secondary school timetables",
+            "Teaching students how to profit from Wall Street stock-market share speculation",
             "Calculating bombing trajectories and the financial cost of caring for the disabled",
-            "Calculating League of Nations disarmament budgets"
+            "Calculating annual League of Nations disarmament budgets and Versailles reparations bills"
           ],
           "answer": "Calculating bombing trajectories and the financial cost of caring for the disabled",
           "a": "Calculating bombing trajectories and the financial cost of caring for the disabled",
@@ -30830,9 +30863,9 @@ export default {
           "question": "How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?",
           "q": "How many registered unemployed workers were there in Germany when Hitler became Chancellor in January 1933?",
           "options": [
-            "Under 500,000 workers",
-            "Exactly 1 million workers",
-            "Over 15 million workers",
+            "Under five hundred thousand unemployed workers",
+            "Approximately one million unemployed workers",
+            "Over fifteen million registered unemployed adults",
             "Over six million registered unemployed workers"
           ],
           "answer": "Over six million registered unemployed workers",
@@ -30858,10 +30891,10 @@ export default {
           "question": "What compulsory six-month labour service was mandated for unmarried young men aged 18 to 25?",
           "q": "What compulsory six-month labour service was mandated for unmarried young men aged 18 to 25?",
           "options": [
-            "The German Labour Front",
+            "The German Labour Front (Deutsche Arbeitsfront or DAF)",
             "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
-            "The Organisation Todt",
-            "The Hitler Youth"
+            "The Organisation Todt (Reich Autobahn Construction Corps)",
+            "The Strength Through Joy Programme (Kraft durch Freude)"
           ],
           "answer": "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
           "a": "The Reich Labour Service (Reichsarbeitsdienst or RAD)",
@@ -31191,7 +31224,8 @@ export default {
                 "caption": "Official emblem of Strength Through Joy (Kraft durch Freude, KdF), symbolising German industrial labour (the cogwheel) energised by National Socialism (the swastika and radiating sunbeams).",
                 "content": "Under the Führer’s leadership, the curse of six million unemployed has been conquered, restoring regular bread and pride to every German household! Through Strength Through Joy (KdF), cultural privileges once reserved for wealthy elites now belong to the German worker: over nine million comrades have taken subsidised holiday excursions and ocean cruises to Madeira and the Norwegian fjords, while twenty-two million attended theatre, concert, and sports events. Simultaneously, our Beauty of Labour campaign has installed bright canteens, hot showers, and sports grounds across more than 25,000 factories.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_ep3_sB.mp3",
-                "studio_voice_label": "Official German Labour Front (DA…"
+                "studio_voice_label": "Official German Labour Front (DA…",
+                "id": "wng_l4_3_wb_source_b"
               },
               {
                 "letter": "C",
@@ -31199,7 +31233,8 @@ export default {
                 "provenance": "From a confidential report smuggled out of industrial central Germany and published in Prague by the exiled Social Democratic Party (Deutschland-Berichte der Sopade), July 1937 (Friedrich Ebert Foundation Archive, Bonn).",
                 "content": "Among industrial workers there is deep bitterness over the relentless speedup of production and the hollowness of pay packets. Since independent trade unions and the right to strike were crushed, workers stand defenceless before management. Hourly wage rates remain frozen while compulsory deductions—German Labour Front dues, Winter Relief, air-raid league fees, and insurance—swallow between twenty and thirty percent of gross earnings. Working hours in metal and armaments plants now reach forty-eight to fifty-four hours a week, and under the compulsory Work Book (Arbeitsbuch) no skilled man may leave his post for better pay.",
                 "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_3_ep3_sC.mp3",
-                "studio_voice_label": "Underground Sopade Report on Ger…"
+                "studio_voice_label": "Underground Sopade Report on Ger…",
+                "id": "wng_l4_3_wb_source_c"
               }
             ],
             "supporting_sources": [
@@ -31271,7 +31306,8 @@ export default {
                 "text": "<p>Source B is useful for investigating how the Nazi regime improved perceived living standards through job security and subsidised mass leisure. Published in November 1937 alongside the KdF cogwheel-and-swastika emblem, the DAF report celebrates conquering \"six million unemployed\", enabling \"nine million comrades\" to take subsidised holidays and cruises while <em>Beauty of Labour</em> installed \"bright canteens, hot showers, and sports grounds across more than 25,000 factories.\" Contextual knowledge confirms registered unemployment fell to 302,000 by 1939 and KdF became the world's largest tourism operator, boosting regime popularity after Depression misery. However, as celebratory state propaganda in the <em>Völkischer Beobachter</em>, it conceals that expensive cruises went mainly to Party officials, workers often renovated factories unpaid in their own spare time, and none of the 336,000 workers paying 5 RM weekly into the <em>KdF-Wagen</em> scheme ever received a civilian Volkswagen.</p><p>Source C is equally useful because it exposes the severe loss of workplace rights, deductions, and intensification of labour omitted from official publicity. The July 1937 <em>Sopade</em> report notes that with trade unions and strikes crushed, workers suffer \"frozen\" wage rates while compulsory deductions for \"Labour Front dues, Winter Relief... swallow between twenty and thirty percent of gross earnings\", working weeks reach \"forty-eight to fifty-four hours\", and the 1935 <em>Arbeitsbuch</em> blocks job mobility. Historically, Robert Ley dissolved unions on 2 May 1933, Göring's 1936 Four-Year Plan prioritised \"guns before butter\" (causing butter and meat shortages while food prices rose), and compulsory Reich Labour Service (RAD) paid 18–25-year-olds mere pocket money. Although compiled by exiled SPD opponents inclined to highlight worker discontent, its clandestine shop-floor testimony provides indispensable evidence of declining worker autonomy.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Sustains incisive evaluation of content, precise economic context, and contrasting provenance motives across both Sources B and C."
               }
-            }
+            },
+            "provenance_clue": "Compare Dr Robert Ley’s official November 1937 Strength Through Joy report and KdF emblem boasting of holidays and factory canteens (Source B) against a smuggled July 1937 SPD Sopade report on frozen wages, 30% deductions, and 54-hour weeks (Source C): test regime propaganda against exiled worker testimony."
           },
           {
             "qCode": "3(b)",
@@ -32752,7 +32788,8 @@ export default {
                     "glyph": "people",
                     "value": "Local Council Park & Pool Bans"
                   }
-                ]
+                ],
+                "takeaway": "1933 street boycotts and civil-service purges signalled that antisemitic hatred was now official government policy."
               },
               {
                 "short_label": "2. Nuremberg Laws (1935)",
@@ -32781,7 +32818,8 @@ export default {
                     "glyph": "flag",
                     "value": "Signs Temporarily Hidden for Berlin Olympics"
                   }
-                ]
+                ],
+                "takeaway": "The 1935 Nuremberg Laws stripped Jewish citizens of legal protection, turning racism into systematic constitutional bureaucracy."
               },
               {
                 "short_label": "3. Terror & Flight (1938–39)",
@@ -32810,7 +32848,8 @@ export default {
                     "glyph": "people",
                     "value": "Heydrich Emigration Office; >250,000 Flee by Sept 1939"
                   }
-                ]
+                ],
+                "takeaway": "By 1938 Kristallnacht crossed from economic exclusion into coordinated SS arson, mass camp arrests, and state-extorted fines."
               }
             ]
           }
@@ -33159,9 +33198,9 @@ export default {
           "q": "What did the 'Reich Citizenship Law' do?",
           "options": [
             "Stripped Jewish people of their German citizenship and the right to vote",
-            "Banned marriage between Jews and Aryans",
-            "Banned Jewish people from leaving Germany",
-            "Forced all Jewish people to wear the Star of David"
+            "Banned all marriages and personal relationships between Jews and Aryans",
+            "Prohibited Jewish citizens from emigrating to Britain or North America",
+            "Ordered all Jewish doctors and lawyers to retire from public work by 1934"
           ],
           "answer": "Stripped Jewish people of their German citizenship and the right to vote",
           "a": "Stripped Jewish people of their German citizenship and the right to vote",
@@ -33228,9 +33267,9 @@ export default {
           "question": "Under which July 1933 law did Nazi Hereditary Health Courts order the forced sterilisation of around 400,000 people with disabilities?",
           "q": "Under which July 1933 law did Nazi Hereditary Health Courts order the forced sterilisation of around 400,000 people with disabilities?",
           "options": [
-            "The Lebensborn Maternity Programme",
-            "The Strength Through Joy Scheme",
-            "The Law for the Encouragement of Marriage",
+            "The Lebensborn Aryan Maternity and Family Welfare Programme",
+            "The Law for the Protection of German Blood and Racial Honour",
+            "The Law for the Restoration of the Professional Civil Service",
             "The Law for the Prevention of Hereditarily Diseased Offspring"
           ],
           "answer": "The Law for the Prevention of Hereditarily Diseased Offspring",
@@ -33340,9 +33379,9 @@ export default {
           "question": "In January 1939, what organisation did Reinhard Heydrich set up?",
           "q": "In January 1939, what organisation did Reinhard Heydrich set up?",
           "options": [
-            "The Gestapo",
-            "The SD",
-            "The Einsatzgruppen",
+            "The Secret State Police (The Gestapo)",
+            "The SS Intelligence Security Service (SD)",
+            "The Reich Ministry of Public Propaganda",
             "The Reich Office for Jewish Emigration"
           ],
           "answer": "The Reich Office for Jewish Emigration",
@@ -35017,6 +35056,64 @@ export default {
       "achievements": "Focus: 'Alltagsgeschichte' (Everyday History) & Complicity",
       "group": "Historians",
       "image": "/images/mary_fulbrook.jpg"
+    },
+    {
+      "id": "org_ss_gestapo_police_state",
+      "name": "SS, SD & Gestapo Police State Apparatus",
+      "role": "Nazi Surveillance, Secret Police & Concentration Camp System (1933–1939)",
+      "lifespan": "1933–1939 Police State Enforcement Pipeline",
+      "entity_type": "organisation",
+      "monogram": "SS",
+      "lesson": "lesson_3_2",
+      "pipeline_steps": [
+        {
+          "stage": "1. Block Wardens & Denunciations",
+          "detail": "Local Nazi Blockleiters monitored apartment blocks while ordinary citizens reported suspicious neighbours, turning everyday gossip into Gestapo intelligence."
+        },
+        {
+          "stage": "2. Gestapo Arrests & Schutzhaft",
+          "detail": "Operating above ordinary courts, Gestapo officers issued protective custody (Schutzhaft) warrants without trial or appeal, holding suspects in indefinite interrogation."
+        },
+        {
+          "stage": "3. Nazified Courts & People’s Court",
+          "detail": "Judges joined the National Socialist League for the Maintenance of Law; the 1934 People’s Court (Volksgerichtshof) tried treason cases with hand-picked Nazi judges."
+        },
+        {
+          "stage": "4. SS Concentration Camps (Dachau)",
+          "detail": "Founded in March 1933 and run by Himmler’s SS Death’s-Head units, Dachau isolated political opponents, trade unionists, and clergy through forced labour and terror."
+        }
+      ],
+      "significance": "Explains how a relatively small Gestapo force (roughly 20,000 officers nationwide) policed over 60 million Germans through voluntary denunciations, legal terror, and camp fear.",
+      "exam_distinction": "Use this 4-stage pipeline in Key Topic 3 Q2 Explain Why answers to link neighbour denunciations, Schutzhaft, Nazified judges, and SS camps into one reinforcing mechanism."
+    },
+    {
+      "id": "org_propaganda_youth_pipeline",
+      "name": "Goebbels’ Propaganda & Hitler Youth / BDM Pipeline",
+      "role": "Totalitarian Censorship, Mass Media & Youth Indoctrination (1933–1939)",
+      "lifespan": "1933–1939 Consent & Indoctrination Pipeline",
+      "entity_type": "organisation",
+      "monogram": "RM",
+      "lesson": "lesson_3_3",
+      "pipeline_steps": [
+        {
+          "stage": "1. Propaganda Ministry & Reich Chambers",
+          "detail": "Created in March 1933, Goebbels’ Ministry forced every journalist, filmmaker, musician, and artist into seven Reich Chambers of Culture, silencing \"degenerate\" critics."
+        },
+        {
+          "stage": "2. Volksempfänger Radios & Mass Rallies",
+          "detail": "Subsidised 76-mark People’s Radios carried Hitler’s voice into over 70% of homes by 1939 alongside Nuremberg rally spectacles choreographed by Leni Riefenstahl."
+        },
+        {
+          "stage": "3. Nazified Classrooms & Textbooks",
+          "detail": "Teachers joined the Nazi Teachers’ League; revised textbooks taught Racial Studies (Rassenkunde), German superiority, and military arithmetic calculations."
+        },
+        {
+          "stage": "4. Hitler Youth & BDM Ranks",
+          "detail": "Mandatory by 1936–39, Hitler Youth trained boys in marching, camping, and marksmanship while the BDM prepared girls physically and ideologically for Aryan motherhood."
+        }
+      ],
+      "significance": "Demonstrates how the Nazi regime paired censorship and cultural spectacles for adults with cradle-to-adulthood indoctrination inside classrooms and compulsory youth movements.",
+      "exam_distinction": "Contrast adult persuasion (Welch) with peer pressure and adolescent rebellion (Edelweiss Pirates & Swing Youth) in Paper 3 Interpretation essays."
     }
   ],
   "mock_exams": [
@@ -35531,3 +35628,8 @@ export default {
     "non_specialist_summary": "This Modern Depth study traces four tightly connected phases: Weimar's fragile birth, crises, and Stresemann recovery (1918–29, KT1), Hitler's rise from Munich fringe agitator to legal Chancellor amid the Great Depression and conservative elite intrigue (1919–33, KT2), the construction of the Nazi police-and-propaganda dictatorship (1933–39, KT3), and everyday social, economic, youth, gender, and racial policy inside pre-war Nazi Germany (1933–39, KT4). Non-specialists must enforce Edexcel's strict chronological cut-off of August 1939—pupils gain zero credit for drifting into Second World War battles, wartime rationing, 1940s resistance plots, or Holocaust death camps—and train classes to separate Section B primary Source Utility (8m) from historians' Interpretations (4m + 4m + 16m + 4 SPaG)."
   }
 };
+export default unitData;
+export { unitData };
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = unitData;
+}

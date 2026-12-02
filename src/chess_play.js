@@ -289,6 +289,8 @@ export function createDefaultVirtualChessState() {
     flipped: false,
     autoFlipPass: false,
     boardTheme: 'wood', // 'wood' | 'slate'
+    setupExpanded: false,
+    showThemePicker: false,
     timeControlMins: 0, // 0 = untimed, 3, 5, 10
     whiteTimeSecs: 0,
     blackTimeSecs: 0,
@@ -2060,6 +2062,8 @@ function renderVirtualChessInner(chessState) {
     const isWhite = side === 'w';
     const name = isWhite ? whiteLabel : blackLabel;
     const isActiveTurn = vc.status === 'playing' && vc.turn === side;
+    const isBotStrip = vc.mode === 'ai' && side !== vc.humanSide;
+    const botSubline = isBotStrip ? (vc.botQuip || botProfile.summary || '') : '';
     const captured = isWhite
       ? displaySnap
         ? displaySnap.capturedByWhite
@@ -2072,15 +2076,16 @@ function renderVirtualChessInner(chessState) {
     const lowTime = vc.timeControlMins > 0 && secs <= 30;
 
     return `
-      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 52px; box-sizing: border-box; background: ${isActiveTurn ? '#ffffff' : '#f8fafc'}; border: 1.5px solid ${isActiveTurn ? '#0284c7' : '#e2e8f0'}; border-radius: 9px; padding: 6px 10px; box-shadow: ${isActiveTurn ? '0 2px 8px rgba(2,132,199,0.12)' : 'none'};">
-        <div style="display: flex; align-items: center; gap: 9px; min-width: 0; flex: 1;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; box-sizing: border-box; background: ${isActiveTurn ? '#ffffff' : '#f8fafc'}; border: 1.5px solid ${isActiveTurn ? '#0284c7' : '#e2e8f0'}; border-radius: 9px; padding: 5px 10px; box-shadow: ${isActiveTurn ? '0 2px 8px rgba(2,132,199,0.12)' : 'none'};">
+        <div style="display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1;">
           <span style="width: 26px; height: 26px; border-radius: 6px; background: ${isWhite ? '#f8fafc' : '#1e293b'}; color: ${isWhite ? '#0f172a' : '#ffffff'}; border: 1.5px solid #cbd5e1; display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 900; flex-shrink: 0;">
             ${isWhite ? '♔\uFE0E' : '♚\uFE0E'}
           </span>
           <div style="min-width: 0; flex: 1;">
-            <div style="font-size: 0.86rem; line-height: 1.24; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
+            <div style="font-size: 0.85rem; line-height: 1.2; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
               ${name}${isActiveTurn ? `<span style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-left: 5px; vertical-align: middle;"></span>` : ''}
             </div>
+            ${botSubline ? `<div style="font-size: 0.69rem; color: #475569; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px;" title="${botSubline.replace(/"/g, '&quot;')}">${vc.botQuip ? `<em>${botSubline}</em>` : botSubline}</div>` : ''}
             ${renderCapturedRow(captured, adv, isWhite)}
           </div>
         </div>
@@ -2088,7 +2093,7 @@ function renderVirtualChessInner(chessState) {
         ${
           vc.timeControlMins > 0 && vc.mode !== 'daily'
             ? `
-          <div id="vc-clock-${side}" style="font-family: 'JetBrains Mono', monospace; font-size: 1.15rem; font-weight: 900; padding: 4px 10px; border-radius: 7px; background: ${isActiveTurn ? (lowTime ? '#fef2f2' : '#0f172a') : '#e2e8f0'}; color: ${isActiveTurn ? (lowTime ? '#dc2626' : '#4ade80') : '#475569'}; border: 1px solid ${lowTime && isActiveTurn ? '#fca5a5' : 'transparent'}; flex-shrink: 0;">
+          <div id="vc-clock-${side}" style="font-family: 'JetBrains Mono', monospace; font-size: 1.1rem; font-weight: 900; padding: 4px 10px; border-radius: 7px; background: ${isActiveTurn ? (lowTime ? '#fef2f2' : '#0f172a') : '#e2e8f0'}; color: ${isActiveTurn ? (lowTime ? '#dc2626' : '#4ade80') : '#475569'}; border: 1px solid ${lowTime && isActiveTurn ? '#fca5a5' : 'transparent'}; flex-shrink: 0;">
             ${formatClockSecs(secs)}
           </div>
         `
@@ -2352,6 +2357,16 @@ function renderVirtualChessInner(chessState) {
     vc.board[vc.premove.fromR]?.[vc.premove.fromC]?.toLowerCase() === 'p' &&
     (vc.premove.toR === 0 || vc.premove.toR === 7);
 
+  const isGameInProgress = vc.moveLog.length > 0;
+  const showSetupControls =
+    !isGameInProgress || Boolean(vc.setupExpanded) || Boolean(vc.pendingSwitchBotId);
+  const clockLabel = vc.timeControlMins > 0 ? `⏱ ${vc.timeControlMins}m` : '∞ Untimed';
+  const showClockSelector =
+    vc.mode !== 'daily' &&
+    vc.mode !== 'spectate' &&
+    !(vc.mode === 'online' && vc.onlineRoomCode) &&
+    (vc.mode === 'online' || showSetupControls);
+
   const innerHtml = `
     <style>
       @keyframes vcPieceSlide {
@@ -2378,15 +2393,15 @@ function renderVirtualChessInner(chessState) {
       }
       .vc-layout-grid {
         display: grid;
-        grid-template-columns: ${isClubFs ? 'clamp(320px, calc(100vh - 225px), 640px) minmax(295px, 395px)' : 'clamp(300px, calc(100vh - 450px), 440px) minmax(285px, 385px)'};
-        gap: 18px;
+        grid-template-columns: ${isClubFs ? 'clamp(340px, calc(100dvh - 155px), 780px) minmax(280px, 355px)' : 'clamp(310px, calc(100vh - 330px), 520px) minmax(275px, 355px)'};
+        gap: ${isClubFs ? '18px' : '16px'};
         justify-content: center;
         align-items: start;
       }
       @media (max-width: 820px) {
         .vc-layout-grid {
           grid-template-columns: 1fr;
-          max-width: ${isClubFs ? '540px' : '460px'};
+          max-width: ${isClubFs ? '560px' : '480px'};
           margin: 0 auto;
         }
         .vc-select-input {
@@ -2397,14 +2412,17 @@ function renderVirtualChessInner(chessState) {
       }
     </style>
 
-    <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+    <div style="background: #ffffff; border: ${isClubFs ? 'none' : '1.5px solid #e2e8f0'}; border-radius: ${isClubFs ? '12px' : '14px'}; padding: ${isClubFs ? '10px 14px' : '10px 14px'}; box-shadow: ${isClubFs ? '0 8px 30px rgba(15, 23, 42, 0.1)' : '0 4px 16px rgba(15, 23, 42, 0.04)'};">
       
-      <!-- Club Member Nickname Tap-In & Practice XP Bar -->
-      <div style="background: ${tappedPupil ? 'linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%)' : '#f8fafc'}; border: 1.5px solid ${tappedHouse ? tappedHouse.borderColor : '#e2e8f0'}; border-radius: 10px; padding: 7px 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%;">
-          <span style="font-size: 0.76rem; font-weight: 800; color: #334155;">👤 Club Member Tap-In:</span>
-          <select class="vc-select-input" onchange="window.setTappedInPupil(this.value)" style="padding: 5px 10px; border-radius: 8px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.82rem; font-weight: 800; color: #0f172a; cursor: pointer; max-width: 100%; min-width: 0; text-overflow: ellipsis;">
-            <option value="">-- Play as Guest (Tap In to Earn XP!) --</option>
+      ${
+        !isClubFs
+          ? `
+      <!-- Compact Club Member Tap-In & Practice XP Bar -->
+      <div style="background: ${tappedPupil ? 'linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%)' : '#f8fafc'}; border: 1px solid ${tappedHouse ? tappedHouse.borderColor : '#e2e8f0'}; border-radius: 9px; padding: 5px 10px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;">
+        <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; max-width: 100%;">
+          <span style="font-size: 0.74rem; font-weight: 800; color: #334155;">👤</span>
+          <select class="vc-select-input" aria-label="Club Member Tap-In" onchange="window.setTappedInPupil(this.value)" style="padding: 4px 8px; border-radius: 7px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.79rem; font-weight: 800; color: #0f172a; cursor: pointer; max-width: 100%; min-width: 0; text-overflow: ellipsis;">
+            <option value="">Guest (Tap In for XP)</option>
             ${players
               .map((p) => {
                 const ph = HOUSES[p.house];
@@ -2414,78 +2432,115 @@ function renderVirtualChessInner(chessState) {
           </select>
           ${
             tappedPupil
-              ? `<button type="button" onclick="window.openChessPlayerProfile && window.openChessPlayerProfile('${tappedPupil.id}')" style="background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 7px; padding: 4px 9px; font-size: 0.73rem; font-weight: 800; cursor: pointer;">📊 My Card</button>`
-              : `
-            <button type="button" onclick="window.openPupilJoinRequestModal && window.openPupilJoinRequestModal()" style="background: #ffffff; color: #0284c7; border: 1.5px solid #7dd3fc; border-radius: 8px; padding: 5px 10px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
-              + New Member? Get a Callsign
-            </button>
-          `
+              ? `<button type="button" onclick="window.openChessPlayerProfile && window.openChessPlayerProfile('${tappedPupil.id}')" style="background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 6px; padding: 3px 8px; font-size: 0.71rem; font-weight: 800; cursor: pointer;">📊 Card</button>`
+              : `<button type="button" onclick="window.openPupilJoinRequestModal && window.openPupilJoinRequestModal()" style="background: #ffffff; color: #0284c7; border: 1px solid #7dd3fc; border-radius: 6px; padding: 3px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;">+ Get Callsign</button>`
           }
         </div>
 
         ${
           tappedPupil
             ? `
-          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: 1; justify-content: flex-end; min-width: 240px;">
-            ${dailyProg.streak > 0 ? `<span style="background: #fff7ed; border: 1px solid #fdba74; color: #c2410c; padding: 3px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;">🔥 ${dailyProg.streak}d Streak</span>` : ''}
-            <span style="background: #ffffff; border: 1px solid #cbd5e1; color: ${xpInfo.badge.color}; padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 800;">
-              ${xpInfo.badge.icon} ${xpInfo.badge.title} · ${xpInfo.totalXp} XP
+          <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end;">
+            ${dailyProg.streak > 0 ? `<span style="background: #fff7ed; border: 1px solid #fdba74; color: #c2410c; padding: 2px 7px; border-radius: 999px; font-size: 0.69rem; font-weight: 800;">🔥 ${dailyProg.streak}d</span>` : ''}
+            <span style="background: #ffffff; border: 1px solid #cbd5e1; color: ${xpInfo.badge.color}; padding: 2px 8px; border-radius: 999px; font-size: 0.71rem; font-weight: 800;">
+              ${xpInfo.badge.icon} ${xpInfo.totalXp} XP
             </span>
-            <div style="display: flex; flex-direction: column; gap: 3px; min-width: 175px;">
-              <div style="display: flex; justify-content: space-between; font-size: 0.68rem; font-weight: 800; color: #475569;">
-                <span>⚡ ${xpInfo.towardHousePt}/100 XP → +1 ${tappedHouse ? tappedHouse.name : 'House'} Pt</span>
-                <span style="color: #64748b;">Today: ${xpInfo.usedToday}/${DAILY_XP_CAP}</span>
-              </div>
-              <div style="width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden;">
+            <div style="display: flex; align-items: center; gap: 6px;" title="${xpInfo.towardHousePt}/100 XP toward +1 ${tappedHouse ? tappedHouse.name : 'House'} Pt (Today: ${xpInfo.usedToday}/${DAILY_XP_CAP})">
+              <div style="width: 78px; height: 6px; background: #e2e8f0; border-radius: 999px; overflow: hidden;">
                 <div style="width: ${xpInfo.towardHousePt}%; height: 100%; background: ${tappedHouse ? tappedHouse.color : '#0284c7'}; border-radius: 999px;"></div>
               </div>
+              <span style="font-size: 0.67rem; font-weight: 800; color: #475569; font-family: monospace;">${xpInfo.towardHousePt}/100</span>
             </div>
           </div>
         `
             : pendingJoin && pendingJoin.callsign
               ? `
-          <div style="background: #fffbeb; border: 1px solid #fde68a; color: #92400e; padding: 4px 10px; border-radius: 8px; font-size: 0.74rem; font-weight: 800;">
-            ⏳ Pending Callsign: <strong>${pendingJoin.callsign}</strong> — Tell your teacher in person to get approved!
+          <div style="background: #fffbeb; border: 1px solid #fde68a; color: #92400e; padding: 3px 8px; border-radius: 7px; font-size: 0.71rem; font-weight: 800;">
+            ⏳ Pending: <strong>${pendingJoin.callsign}</strong>
           </div>
         `
               : `
-          <div style="font-size: 0.75rem; color: #64748b; font-weight: 600;">
-            ⚡ Beat History Bots, solve Daily Puzzles, or play Live Laptop Duels (<strong style="color: #0f172a;">100 XP = +1 House Pt</strong>)
+          <div style="font-size: 0.71rem; color: #64748b; font-weight: 700;">
+            ⚡ Tap in to earn XP (<strong style="color: #0f172a;">100 XP = +1 House Pt</strong>)
           </div>
         `
         }
       </div>
+      `
+          : ''
+      }
 
       <div class="vc-layout-grid">
         
-        <!-- LEFT COLUMN: Playable Staunton Chessboard + Top/Bottom Player Bars -->
-        <div style="display: flex; flex-direction: column; gap: 6px; width: 100%;">
+        <!-- LEFT COLUMN: Board Toolbar + Playable Staunton Chessboard + Top/Bottom Player Bars -->
+        <div style="display: flex; flex-direction: column; gap: 5px; width: 100%;">
           
-          <!-- Fixed-Height Status Banner (Strict 0px Vertical Shift, Zero Truncation) -->
-          <div style="background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 4px 10px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.76rem; line-height: 1.24; font-weight: 800; text-align: center;">
-            <span style="white-space: normal; overflow-wrap: break-word; flex: 1;">${banner.text}</span>
-            ${
-              banner.showCancelPremove
-                ? `
-              <span style="display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0;">
-                ${
-                  premoveIsPawnPromo
-                    ? ['q', 'n', 'r', 'b']
-                        .map(
-                          (pc) =>
-                            `<button type="button" onclick="window.setPremovePromotion('${pc}')" title="Pre-move promote to ${pc.toUpperCase()}" style="background: ${(vc.premove?.promotion || 'q') === pc ? '#be123c' : '#ffffff'}; color: ${(vc.premove?.promotion || 'q') === pc ? '#ffffff' : '#9f1239'}; border: 1px solid #fb7185; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; font-weight: 900; cursor: pointer;">${pc.toUpperCase()}</button>`,
-                        )
-                        .join('')
+          <!-- Compact Status Banner + Board-Adjacent Utility Icons (Flip, Theme, Full Screen) -->
+          <div style="display: flex; align-items: stretch; gap: 5px;">
+            <div style="flex: 1; min-width: 0; background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 4px 9px; min-height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.74rem; line-height: 1.2; font-weight: 800;">
+              <span style="white-space: normal; overflow-wrap: break-word; flex: 1;">${banner.text}</span>
+              ${
+                banner.showCancelPremove
+                  ? `
+                <span style="display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0;">
+                  ${
+                    premoveIsPawnPromo
+                      ? ['q', 'n', 'r', 'b']
+                          .map(
+                            (pc) =>
+                              `<button type="button" onclick="window.setPremovePromotion('${pc}')" title="Pre-move promote to ${pc.toUpperCase()}" style="background: ${(vc.premove?.promotion || 'q') === pc ? '#be123c' : '#ffffff'}; color: ${(vc.premove?.promotion || 'q') === pc ? '#ffffff' : '#9f1239'}; border: 1px solid #fb7185; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; font-weight: 900; cursor: pointer;">${pc.toUpperCase()}</button>`,
+                          )
+                          .join('')
+                      : ''
+                  }
+                  <button type="button" onclick="window.cancelVirtualPremove()" style="background: #be123c; color: #ffffff; border: none; border-radius: 5px; padding: 3px 7px; font-size: 0.67rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">✕ Cancel</button>
+                </span>
+              `
+                  : banner.showReopenResult
+                    ? `<button type="button" onclick="window.toggleVirtualEndOverlay(false)" style="background: rgba(255,255,255,0.2); color: inherit; border: 1px solid currentColor; border-radius: 5px; padding: 2px 7px; font-size: 0.68rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">🏆 Result</button>`
                     : ''
-                }
-                <button type="button" onclick="window.cancelVirtualPremove()" style="background: #be123c; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.68rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">✕ Cancel</button>
-              </span>
-            `
-                : banner.showReopenResult
-                  ? `<button type="button" onclick="window.toggleVirtualEndOverlay(false)" style="background: rgba(255,255,255,0.2); color: inherit; border: 1px solid currentColor; border-radius: 5px; padding: 2px 7px; font-size: 0.68rem; font-weight: 900; cursor: pointer; flex-shrink: 0;">🏆 Result</button>`
-                  : ''
-            }
+              }
+            </div>
+
+            <!-- Board-Adjacent Quick Icons: Flip, Board Theme, and Prominent Full Screen -->
+            <div style="display: inline-flex; align-items: stretch; gap: 4px; flex-shrink: 0;">
+              <button type="button" onclick="window.flipVirtualBoard()" title="Flip Board" aria-label="Flip Board" style="background: #ffffff; color: #334155; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 0 9px; font-size: 0.85rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
+                🔃
+              </button>
+              <button type="button" onclick="window.toggleVirtualThemePicker()" title="Board Colour" aria-label="Board Colour" style="background: ${vc.showThemePicker ? '#0f172a' : '#ffffff'}; color: ${vc.showThemePicker ? '#ffffff' : '#334155'}; border: 1.5px solid ${vc.showThemePicker ? '#0f172a' : '#cbd5e1'}; border-radius: 8px; padding: 0 9px; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
+                🎨
+              </button>
+              <button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" title="${isClubFs ? 'Exit Full Screen (F or Esc)' : 'Full Screen Board (F)'}" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1.5px solid ${isClubFs ? '#ef4444' : '#0f172a'}; border-radius: 8px; padding: 0 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; box-shadow: 0 1px 4px rgba(15,23,42,0.16);">
+                <i class="fa-solid ${isClubFs ? 'fa-compress' : 'fa-expand'}"></i>
+                <span>${isClubFs ? 'Exit' : 'Full Screen'}</span>
+              </button>
+            </div>
           </div>
+
+          ${
+            vc.showThemePicker
+              ? `
+            <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 4px 9px;">
+              <span style="font-size: 0.68rem; font-weight: 800; color: #64748b;">Board Theme:</span>
+              ${[
+                { id: 'green', color: '#739552', title: 'Green' },
+                { id: 'wood', color: '#b58863', title: 'Wood' },
+                { id: 'slate', color: '#64748b', title: 'Slate' },
+                { id: 'walnut', color: '#7f5539', title: 'Walnut' },
+              ]
+                .map(
+                  (sw) => `
+                <button type="button" onclick="window.setVirtualBoardTheme('${sw.id}')" title="${sw.title}" style="display: inline-flex; align-items: center; gap: 4px; background: ${vc.boardTheme === sw.id ? '#0f172a' : '#ffffff'}; color: ${vc.boardTheme === sw.id ? '#ffffff' : '#334155'}; border: 1px solid ${vc.boardTheme === sw.id ? '#0f172a' : '#cbd5e1'}; border-radius: 999px; padding: 2px 8px 2px 4px; font-size: 0.68rem; font-weight: 800; cursor: pointer;">
+                  <span style="width: 12px; height: 12px; border-radius: 50%; background: ${sw.color}; border: 1px solid rgba(0,0,0,0.2); display: inline-block;"></span>
+                  ${sw.title}
+                </button>
+              `,
+                )
+                .join('')}
+            </div>
+          `
+              : ''
+          }
 
           ${renderPlayerStrip(topSide)}
 
@@ -2569,48 +2624,62 @@ function renderVirtualChessInner(chessState) {
           }
         </div>
 
-        <!-- RIGHT COLUMN: 4-Mode Selector, Bot / Online / Puzzle Controls & Move Sheet -->
-        <div style="display: flex; flex-direction: column; gap: 11px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 13px;">
+        <!-- RIGHT COLUMN: 4-Mode Selector, Smart Setup / In-Game Controls & Move Sheet -->
+        <div style="display: flex; flex-direction: column; gap: 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px;">
           
-          <!-- 1. 4-Way Play Mode Selector -->
-          <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
-              <span style="font-size: 0.69rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em;">Play Mode</span>
-              <span style="font-size: 0.66rem; color: #64748b;">🖱️ Right-drag board for arrows</span>
-            </div>
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: #e2e8f0; padding: 3px; border-radius: 9px;">
-              <button type="button" onclick="window.setVirtualChessMode('ai')" style="background: ${vc.mode === 'ai' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'ai' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'ai' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
-                🤖 Bots (6)
-              </button>
-              <button type="button" onclick="window.setVirtualChessMode('online')" style="background: ${vc.mode === 'online' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'online' ? '#0284c7' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'online' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
-                🌐 Live
-              </button>
-              <button type="button" onclick="window.setVirtualChessMode('daily')" style="background: ${vc.mode === 'daily' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'daily' ? '#b45309' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'daily' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
-                🧩 Daily${!dailyProg.solvedToday ? ' •' : ' ✓'}
-              </button>
-              <button type="button" onclick="window.setVirtualChessMode('pass')" style="background: ${vc.mode === 'pass' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'pass' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'pass' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
-                👥 2P Desk
-              </button>
-            </div>
+          <!-- 1. Clean 4-Way Play Mode Selector -->
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: #e2e8f0; padding: 3px; border-radius: 9px;">
+            <button type="button" onclick="window.setVirtualChessMode('ai')" style="background: ${vc.mode === 'ai' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'ai' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'ai' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              🤖 Bots
+            </button>
+            <button type="button" onclick="window.setVirtualChessMode('online')" style="background: ${vc.mode === 'online' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'online' ? '#0284c7' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'online' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              🌐 Live
+            </button>
+            <button type="button" onclick="window.setVirtualChessMode('daily')" style="background: ${vc.mode === 'daily' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'daily' ? '#b45309' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'daily' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              🧩 Daily${!dailyProg.solvedToday ? ' •' : ' ✓'}
+            </button>
+            <button type="button" onclick="window.setVirtualChessMode('pass')" style="background: ${vc.mode === 'pass' ? '#ffffff' : 'transparent'}; color: ${vc.mode === 'pass' ? '#0f172a' : '#475569'}; border: none; border-radius: 7px; padding: 7px 3px; font-size: 0.72rem; font-weight: 800; white-space: nowrap; cursor: pointer; box-shadow: ${vc.mode === 'pass' ? '0 1px 3px rgba(0,0,0,0.1)' : 'none'};">
+              👥 2P Desk
+            </button>
           </div>
 
-          <!-- 2. Mode-Specific Panel -->
+          <!-- 2. Mode-Specific Panel (Auto-Compacts Mid-Game in Bots & 2P Modes) -->
           ${
             vc.mode === 'ai'
-              ? `
-            <div style="display: flex; flex-direction: column; gap: 9px;">
+              ? !showSetupControls
+                ? `
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 7px 10px;">
+              <div style="min-width: 0;">
+                <div style="font-size: 0.77rem; font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                  ${botProfile.icon} ${botProfile.shortName} (${botProfile.elo}) · ${clockLabel}
+                </div>
+                <div style="font-size: 0.67rem; font-weight: 700; color: #64748b;">
+                  Playing as ${vc.humanSide === 'w' ? '♔ White' : '♚ Black'}
+                </div>
+              </div>
+              <button type="button" onclick="window.toggleVirtualSetupDrawer()" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px; font-size: 0.7rem; font-weight: 800; cursor: pointer; flex-shrink: 0;">
+                Change ▾
+              </button>
+            </div>
+          `
+                : `
+            <div style="display: flex; flex-direction: column; gap: 8px;">
               <div>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
-                  <span style="font-size: 0.69rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em;">6 Historical Opponents (450–1700 ELO)</span>
-                  <button type="button" onclick="window.switchChessTab && window.switchChessTab('bots')" style="background: none; border: none; color: #0284c7; font-size: 0.7rem; font-weight: 800; cursor: pointer; padding: 0;">Bot Rankings →</button>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+                  <span style="font-size: 0.67rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em;">Opponent (450–1700 ELO)</span>
+                  ${
+                    isGameInProgress
+                      ? `<button type="button" onclick="window.toggleVirtualSetupDrawer()" style="background: none; border: none; color: #0284c7; font-size: 0.7rem; font-weight: 800; cursor: pointer; padding: 0;">Done ▴</button>`
+                      : ''
+                  }
                 </div>
                 <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
                   ${HISTORICAL_BOTS.map((b) => {
                     const active = botProfile.id === b.id;
                     return `
-                      <button type="button" onclick="window.setVirtualAiLevel('${b.id}')" style="background: ${active ? b.accent : '#ffffff'}; color: ${active ? '#ffffff' : '#0f172a'}; border: 1.5px solid ${active ? b.accent : '#cbd5e1'}; border-radius: 8px; padding: 6px 4px; cursor: pointer; text-align: center; transition: transform 0.1s;">
-                        <div style="font-size: 0.74rem; line-height: 1.18; font-weight: 800; white-space: normal; overflow-wrap: break-word;">${b.icon} ${b.shortName}</div>
-                        <div style="font-size: 0.64rem; opacity: ${active ? '0.92' : '0.72'}; font-weight: 700; font-family: monospace;">${b.elo} ELO · +${b.winXp}XP</div>
+                      <button type="button" onclick="window.setVirtualAiLevel('${b.id}')" style="background: ${active ? b.accent : '#ffffff'}; color: ${active ? '#ffffff' : '#0f172a'}; border: 1.5px solid ${active ? b.accent : '#cbd5e1'}; border-radius: 8px; padding: 5px 4px; cursor: pointer; text-align: center; transition: transform 0.1s;">
+                        <div style="font-size: 0.73rem; line-height: 1.18; font-weight: 800; white-space: normal; overflow-wrap: break-word;">${b.icon} ${b.shortName}</div>
+                        <div style="font-size: 0.62rem; opacity: ${active ? '0.92' : '0.72'}; font-weight: 700; font-family: monospace;">${b.elo} · +${b.winXp}XP</div>
                       </button>
                     `;
                   }).join('')}
@@ -2622,7 +2691,7 @@ function renderVirtualChessInner(chessState) {
                         return `
                           <div style="margin-top: 6px; background: #fffbeb; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 7px 9px; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
                             <span style="font-size: 0.72rem; font-weight: 800; color: #92400e; line-height: 1.25;">
-                              Start a new game vs <strong>${targetBot.icon} ${targetBot.shortName}</strong>? (Resets current board)
+                              Start a new game vs <strong>${targetBot.icon} ${targetBot.shortName}</strong>?
                             </span>
                             <div style="display: inline-flex; gap: 4px;">
                               <button type="button" onclick="window.confirmSwitchVirtualBot('${targetBot.id}')" style="background: #d97706; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.7rem; font-weight: 900; cursor: pointer;">New Game</button>
@@ -2635,67 +2704,47 @@ function renderVirtualChessInner(chessState) {
                 }
               </div>
 
-              <!-- Selected Historical Bot Persona Card & Live Quip -->
-              <div style="background: ${botProfile.bgLight}; border: 1px solid ${botProfile.border}; border-radius: 9px; padding: 8px 10px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 3px;">
-                  <span style="font-size: 0.8rem; font-weight: 900; color: #0f172a;">${botProfile.icon} ${botProfile.name}</span>
-                  <span style="font-size: 0.66rem; font-weight: 800; color: ${botProfile.accent}; font-family: monospace;">${botProfile.era}</span>
-                </div>
-                <div style="font-size: 0.73rem; color: #334155; line-height: 1.35;">
-                  ${vc.botQuip ? `<em>${vc.botQuip}</em>` : botProfile.summary}
-                </div>
-              </div>
-
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
-                <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Play as:</span>
+                <span style="font-size: 0.73rem; font-weight: 700; color: #475569;">Play as:</span>
                 <div style="display: inline-flex; gap: 5px;">
-                  <button type="button" onclick="window.setVirtualHumanSide('w')" style="background: ${vc.humanSide === 'w' ? '#0f172a' : '#ffffff'}; color: ${vc.humanSide === 'w' ? '#ffffff' : '#334155'}; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 10px; font-size: 0.75rem; font-weight: 800; cursor: pointer;">♔ White</button>
-                  <button type="button" onclick="window.setVirtualHumanSide('b')" style="background: ${vc.humanSide === 'b' ? '#0f172a' : '#ffffff'}; color: ${vc.humanSide === 'b' ? '#ffffff' : '#334155'}; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 10px; font-size: 0.75rem; font-weight: 800; cursor: pointer;">♚ Black</button>
+                  <button type="button" onclick="window.setVirtualHumanSide('w')" style="background: ${vc.humanSide === 'w' ? '#0f172a' : '#ffffff'}; color: ${vc.humanSide === 'w' ? '#ffffff' : '#334155'}; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer;">♔ White</button>
+                  <button type="button" onclick="window.setVirtualHumanSide('b')" style="background: ${vc.humanSide === 'b' ? '#0f172a' : '#ffffff'}; color: ${vc.humanSide === 'b' ? '#ffffff' : '#334155'}; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer;">♚ Black</button>
                 </div>
               </div>
             </div>
           `
               : vc.mode === 'online'
                 ? `
-            <div style="display: flex; flex-direction: column; gap: 9px;">
-              <div style="background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%); border: 1.5px solid #7dd3fc; border-radius: 10px; padding: 9px 11px;">
-                <div style="font-size: 0.76rem; font-weight: 900; color: #0369a1; margin-bottom: 3px;">
-                  🌐 Live 2-Laptop School Duel · 🏆 +1 Extra House Point!
-                </div>
-                <div style="font-size: 0.72rem; color: #334155; line-height: 1.38;">
-                  Play a classmate live across two Windows school laptops! Callsigns only, zero chat box, and completing a duel awards <strong>Boosted XP + 1 Extra Bonus House Point</strong>.
-                </div>
-              </div>
-
+            <div style="display: flex; flex-direction: column; gap: 8px;">
               ${
                 !vc.onlineRoomCode
                   ? `
                 <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 10px; display: flex; flex-direction: column; gap: 8px;">
                   <div style="display: flex; justify-content: space-between; align-items: center;">
-                    <span style="font-size: 0.74rem; font-weight: 800; color: #0f172a;">1. Host a Duel Room:</span>
+                    <span style="font-size: 0.74rem; font-weight: 800; color: #0f172a;">1. Host a Live Duel:</span>
                     <div style="display: inline-flex; gap: 4px;">
                       <button type="button" onclick="window.setOnlineHostPrefSide('w')" style="background: ${vc.onlineHostPrefSide !== 'b' ? '#0f172a' : '#f8fafc'}; color: ${vc.onlineHostPrefSide !== 'b' ? '#ffffff' : '#475569'}; border: 1px solid #cbd5e1; border-radius: 5px; padding: 2px 7px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">♔ White</button>
                       <button type="button" onclick="window.setOnlineHostPrefSide('b')" style="background: ${vc.onlineHostPrefSide === 'b' ? '#0f172a' : '#f8fafc'}; color: ${vc.onlineHostPrefSide === 'b' ? '#ffffff' : '#475569'}; border: 1px solid #cbd5e1; border-radius: 5px; padding: 2px 7px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">♚ Black</button>
                     </div>
                   </div>
-                  <button id="btn-create-online-duel" type="button" onclick="window.createLiveOnlineDuel()" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 12px; font-size: 0.82rem; font-weight: 800; cursor: pointer;">
-                    ⚡ Create Room Code
+                  <button id="btn-create-online-duel" type="button" onclick="window.createLiveOnlineDuel()" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 12px; font-size: 0.8rem; font-weight: 800; cursor: pointer;">
+                    ⚡ Create Room Code (+1 Bonus House Pt)
                   </button>
 
                   <div style="border-top: 1px dashed #cbd5e1; padding-top: 8px;">
                     ${
                       readSavedOnlineDuelCode()
                         ? `
-                      <button id="btn-rejoin-saved-duel" type="button" onclick="window.joinLiveOnlineDuel('${readSavedOnlineDuelCode()}')" style="width: 100%; margin-bottom: 8px; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; font-weight: 900; cursor: pointer;">
+                      <button id="btn-rejoin-saved-duel" type="button" onclick="window.joinLiveOnlineDuel('${readSavedOnlineDuelCode()}')" style="width: 100%; margin-bottom: 8px; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 7px 10px; font-size: 0.76rem; font-weight: 900; cursor: pointer;">
                         ⚡ Rejoin Unfinished Duel (${readSavedOnlineDuelCode()}) →
                       </button>
                     `
                         : ''
                     }
-                    <label style="display: block; font-size: 0.74rem; font-weight: 800; color: #0f172a; margin-bottom: 4px;">2. Or Join a Classmate's Code:</label>
+                    <label style="display: block; font-size: 0.73rem; font-weight: 800; color: #0f172a; margin-bottom: 4px;">2. Join a Classmate's Code:</label>
                     <div style="display: flex; gap: 6px;">
-                      <input id="vc-join-code-input" type="text" placeholder="e.g. CASTLE-48" maxlength="12" style="flex: 1; padding: 7px 10px; border-radius: 7px; border: 1.5px solid #94a3b8; font-family: monospace; font-size: 16px; font-weight: 900; text-transform: uppercase; color: #0f172a;" />
-                      <button id="btn-join-online-duel" type="button" onclick="window.joinLiveOnlineDuel()" style="background: #059669; color: #ffffff; border: none; border-radius: 7px; padding: 7px 13px; font-size: 0.8rem; font-weight: 800; cursor: pointer;">
+                      <input id="vc-join-code-input" type="text" placeholder="e.g. CASTLE-48" maxlength="12" style="flex: 1; padding: 6px 9px; border-radius: 7px; border: 1.5px solid #94a3b8; font-family: monospace; font-size: 16px; font-weight: 900; text-transform: uppercase; color: #0f172a;" />
+                      <button id="btn-join-online-duel" type="button" onclick="window.joinLiveOnlineDuel()" style="background: #059669; color: #ffffff; border: none; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
                         Join
                       </button>
                     </div>
@@ -2705,15 +2754,15 @@ function renderVirtualChessInner(chessState) {
                     liveActiveDuels.length > 0
                       ? `
                     <div style="border-top: 1px solid #e2e8f0; padding-top: 7px; margin-top: 2px;">
-                      <div style="font-size: 0.68rem; font-weight: 900; color: #dc2626; text-transform: uppercase; margin-bottom: 5px;">
-                        🔴 ${liveActiveDuels.length} Live Game${liveActiveDuels.length === 1 ? '' : 's'} in Progress — Watch Live:
+                      <div style="font-size: 0.67rem; font-weight: 900; color: #dc2626; text-transform: uppercase; margin-bottom: 4px;">
+                        🔴 ${liveActiveDuels.length} Live Game${liveActiveDuels.length === 1 ? '' : 's'} — Watch:
                       </div>
                       <div style="display: flex; flex-direction: column; gap: 4px;">
                         ${liveActiveDuels
                           .slice(0, 3)
                           .map(
                             (d) => `
-                          <button type="button" onclick="window.spectateLiveOnlineDuel('${d.roomCode}')" style="display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 7px; padding: 5px 8px; font-size: 0.73rem; font-weight: 800; color: #0f172a; cursor: pointer; text-align: left;">
+                          <button type="button" onclick="window.spectateLiveOnlineDuel('${d.roomCode}')" style="display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 7px; padding: 5px 8px; font-size: 0.72rem; font-weight: 800; color: #0f172a; cursor: pointer; text-align: left;">
                             <span style="white-space: normal; overflow-wrap: break-word; line-height: 1.24;">♔ ${d.white?.callsign || 'Waiting'} vs ♚ ${d.black?.callsign || 'Waiting'}</span>
                             <span style="color: #0284c7; flex-shrink: 0;">👁️ Watch</span>
                           </button>
@@ -2728,19 +2777,19 @@ function renderVirtualChessInner(chessState) {
                 </div>
               `
                   : `
-                <div style="background: #ffffff; border: 2px solid #0284c7; border-radius: 10px; padding: 10px;">
-                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                <div style="background: #ffffff; border: 2px solid #0284c7; border-radius: 10px; padding: 9px 10px;">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
                     <div>
-                      <div style="font-size: 0.65rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Live Duel Room Code</div>
-                      <div id="vc-active-room-code" style="font-size: 1.2rem; font-weight: 900; font-family: monospace; color: #0f172a; letter-spacing: 0.04em;">${vc.onlineRoomCode}</div>
+                      <div style="font-size: 0.63rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Live Room Code</div>
+                      <div id="vc-active-room-code" style="font-size: 1.15rem; font-weight: 900; font-family: monospace; color: #0f172a; letter-spacing: 0.04em;">${vc.onlineRoomCode}</div>
                     </div>
-                    <button type="button" onclick="window.leaveLiveOnlineDuel()" style="background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; border-radius: 6px; padding: 4px 9px; font-size: 0.72rem; font-weight: 800; cursor: pointer;">Leave Room</button>
+                    <button type="button" onclick="window.leaveLiveOnlineDuel()" style="background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; border-radius: 6px; padding: 4px 9px; font-size: 0.71rem; font-weight: 800; cursor: pointer;">Leave</button>
                   </div>
-                  <div style="font-size: 0.73rem; color: #334155; margin-bottom: 7px;">
+                  <div style="font-size: 0.72rem; color: #334155; margin-bottom: 6px;">
                     ${
                       vc.onlineRoomData?.status === 'waiting'
-                        ? '📡 Tell your opponent to open <strong>Live Duel</strong> on their laptop and type this code!'
-                        : `⚔️ Connected! You are playing <strong>${vc.onlineSide === 'w' ? '♔ White' : '♚ Black'}</strong>.`
+                        ? '📡 Share this code with your opponent to start!'
+                        : `⚔️ Connected as <strong>${vc.onlineSide === 'w' ? '♔ White' : '♚ Black'}</strong> · 🔒 Fair-Play`
                     }
                   </div>
                   ${
@@ -2750,18 +2799,18 @@ function renderVirtualChessInner(chessState) {
                           const qOffer = vc.onlineRoomData?.quickEndOfferBy || null;
                           if (qOffer && qOffer !== vc.onlineSide) {
                             return `
-                              <div style="background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%); border: 2px solid #10b981; border-radius: 8px; padding: 8px 10px; margin-bottom: 7px;">
-                                <div style="font-size: 0.76rem; font-weight: 900; color: #065f46; margin-bottom: 3px;">
+                              <div style="background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%); border: 2px solid #10b981; border-radius: 8px; padding: 7px 9px; margin-bottom: 6px;">
+                                <div style="font-size: 0.75rem; font-weight: 900; color: #065f46; margin-bottom: 3px;">
                                   ⚖️ Opponent pressed Quick End!
                                 </div>
-                                <div style="font-size: 0.71rem; color: #334155; line-height: 1.35; margin-bottom: 6px;">
-                                  Press below to tally piece points now (<strong>♔ ${liveTally.whitePts} pts</strong> vs <strong>♚ ${liveTally.blackPts} pts</strong>) &amp; decide the winner:
+                                <div style="font-size: 0.7rem; color: #334155; line-height: 1.3; margin-bottom: 6px;">
+                                  Tally piece points now (<strong>♔ ${liveTally.whitePts}</strong> vs <strong>♚ ${liveTally.blackPts}</strong>):
                                 </div>
                                 <div style="display: flex; gap: 5px;">
-                                  <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="flex: 1; background: linear-gradient(135deg, #059669 0%, #047857 100%); color: #ffffff; border: none; border-radius: 6px; padding: 6px 9px; font-size: 0.73rem; font-weight: 900; cursor: pointer;">
-                                    ⚖️ Press Quick End (Calculate Winner)
+                                  <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="flex: 1; background: linear-gradient(135deg, #059669 0%, #047857 100%); color: #ffffff; border: none; border-radius: 6px; padding: 5px 8px; font-size: 0.72rem; font-weight: 900; cursor: pointer;">
+                                    ⚖️ Count Points
                                   </button>
-                                  <button type="button" onclick="window.declineOnlineQuickEnd()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 6px; padding: 6px 9px; font-size: 0.71rem; font-weight: 700; cursor: pointer;">
+                                  <button type="button" onclick="window.declineOnlineQuickEnd()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 6px; padding: 5px 8px; font-size: 0.7rem; font-weight: 700; cursor: pointer;">
                                     Keep Playing
                                   </button>
                                 </div>
@@ -2770,11 +2819,11 @@ function renderVirtualChessInner(chessState) {
                           }
                           if (qOffer === vc.onlineSide) {
                             return `
-                              <div style="background: #eff6ff; border: 1.5px solid #38bdf8; border-radius: 8px; padding: 7px 9px; margin-bottom: 7px; display: flex; justify-content: space-between; align-items: center; gap: 6px;">
-                                <span style="font-size: 0.72rem; font-weight: 800; color: #0369a1; line-height: 1.3;">
-                                  ⏳ Waiting for opponent to press <strong>Quick End</strong>… (♔ ${liveTally.whitePts} · ♚ ${liveTally.blackPts} pts)
+                              <div style="background: #eff6ff; border: 1.5px solid #38bdf8; border-radius: 8px; padding: 6px 8px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 6px;">
+                                <span style="font-size: 0.71rem; font-weight: 800; color: #0369a1;">
+                                  ⏳ Waiting on Quick End… (♔${liveTally.whitePts}·♚${liveTally.blackPts})
                                 </span>
-                                <button type="button" onclick="window.pressOnlineQuickEnd(true)" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 5px; padding: 3px 8px; font-size: 0.69rem; font-weight: 800; cursor: pointer; flex-shrink: 0;">
+                                <button type="button" onclick="window.pressOnlineQuickEnd(true)" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 5px; padding: 3px 7px; font-size: 0.68rem; font-weight: 800; cursor: pointer; flex-shrink: 0;">
                                   Cancel
                                 </button>
                               </div>
@@ -2782,9 +2831,9 @@ function renderVirtualChessInner(chessState) {
                           }
                           if (vc.moveLog.length >= 2) {
                             return `
-                              <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="width: 100%; margin-bottom: 7px; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); color: #92400e; border: 1.5px solid #f59e0b; border-radius: 8px; padding: 7px 10px; font-size: 0.75rem; font-weight: 900; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px;" title="Short on lesson time? When BOTH players press Quick End, surviving piece points (♙1 ♘3 ♗3 ♖5 ♕9) are calculated automatically and a winner is crowned!">
-                                <span>⚖️ Quick End &amp; Count Points (Both Press)</span>
-                                <span style="font-family: monospace; font-size: 0.7rem; background: rgba(255,255,255,0.75); padding: 1px 6px; border-radius: 999px; color: #78350f;">♔${liveTally.whitePts}·♚${liveTally.blackPts}</span>
+                              <button type="button" onclick="window.pressOnlineQuickEnd(false)" style="width: 100%; margin-bottom: 6px; background: #fffbeb; color: #92400e; border: 1.5px solid #f59e0b; border-radius: 7px; padding: 6px 9px; font-size: 0.73rem; font-weight: 900; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px;" title="Short on lesson time? When BOTH players press Quick End, surviving piece points are calculated automatically.">
+                                <span>⚖️ Quick End (Both Press)</span>
+                                <span style="font-family: monospace; font-size: 0.69rem; background: rgba(255,255,255,0.8); padding: 1px 6px; border-radius: 999px; color: #78350f;">♔${liveTally.whitePts}·♚${liveTally.blackPts}</span>
                               </button>
                             `;
                           }
@@ -2795,8 +2844,8 @@ function renderVirtualChessInner(chessState) {
                   ${
                     vc.onlineRoomData?.drawOfferBy && vc.onlineRoomData.drawOfferBy !== vc.onlineSide && vc.status === 'playing'
                       ? `
-                    <div style="background: #fefce8; border: 1.5px solid #facc15; border-radius: 7px; padding: 6px 9px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 6px;">
-                      <span style="font-size: 0.74rem; font-weight: 800; color: #854d0e;">🤝 Opponent offered a Draw!</span>
+                    <div style="background: #fefce8; border: 1.5px solid #facc15; border-radius: 7px; padding: 6px 8px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 6px;">
+                      <span style="font-size: 0.73rem; font-weight: 800; color: #854d0e;">🤝 Draw offered!</span>
                       <div style="display: flex; gap: 4px;">
                         <button type="button" onclick="window.respondOnlineDrawOffer(true)" style="background: #059669; color: #fff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">Accept</button>
                         <button type="button" onclick="window.respondOnlineDrawOffer(false)" style="background: #e2e8f0; color: #334155; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.7rem; font-weight: 700; cursor: pointer;">Decline</button>
@@ -2808,7 +2857,7 @@ function renderVirtualChessInner(chessState) {
                   <div style="display: flex; gap: 4px; flex-wrap: wrap;">
                     ${DUEL_QUICK_REACTIONS.map(
                       (rx) =>
-                        `<button type="button" onclick="window.sendVirtualDuelReaction('${rx}')" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 999px; padding: 3px 8px; font-size: 0.69rem; font-weight: 700; color: #334155; cursor: pointer;">${rx}</button>`,
+                        `<button type="button" onclick="window.sendVirtualDuelReaction('${rx}')" style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 999px; padding: 2px 7px; font-size: 0.68rem; font-weight: 700; color: #334155; cursor: pointer;">${rx}</button>`,
                     ).join('')}
                   </div>
                 </div>
@@ -2818,47 +2867,64 @@ function renderVirtualChessInner(chessState) {
           `
                 : vc.mode === 'spectate'
                   ? `
-            <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #f8fafc; border: 1.5px solid #38bdf8; border-radius: 10px; padding: 11px 12px; display: flex; flex-direction: column; gap: 8px;">
+            <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #f8fafc; border: 1.5px solid #38bdf8; border-radius: 10px; padding: 10px 11px; display: flex; flex-direction: column; gap: 7px;">
               <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span style="background: rgba(239,68,68,0.22); color: #fca5a5; border: 1px solid rgba(239,68,68,0.45); border-radius: 999px; padding: 2px 8px; font-size: 0.67rem; font-weight: 900;">
-                  🔴 LIVE SPECTATOR TV · ${vc.onlineRoomCode}
+                <span style="background: rgba(239,68,68,0.22); color: #fca5a5; border: 1px solid rgba(239,68,68,0.45); border-radius: 999px; padding: 2px 8px; font-size: 0.66rem; font-weight: 900;">
+                  🔴 LIVE TV · ${vc.onlineRoomCode}
                 </span>
-                <button type="button" onclick="window.switchChessTab && window.switchChessTab('feed')" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); border-radius: 6px; padding: 3px 8px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">
-                  ← All Live Games
+                <button type="button" onclick="window.switchChessTab && window.switchChessTab('feed')" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); border-radius: 6px; padding: 3px 8px; font-size: 0.69rem; font-weight: 800; cursor: pointer;">
+                  ← Live Games
                 </button>
               </div>
-              <div style="font-size: 0.8rem; font-weight: 800; color: #ffffff;">
+              <div style="font-size: 0.79rem; font-weight: 800; color: #ffffff;">
                 ♔ ${vc.onlineRoomData?.white?.callsign || 'White'} vs ♚ ${vc.onlineRoomData?.black?.callsign || 'Black'}
               </div>
-              <div style="background: rgba(16,185,129,0.16); border: 1px solid rgba(110,231,183,0.4); border-radius: 7px; padding: 6px 9px; font-size: 0.72rem; color: #a7f3d0; font-weight: 700; line-height: 1.35;">
-                🔒 <strong>Fair-Play Spectator Mode:</strong> Coach Hints &amp; Evaluation Bar are strictly disabled until the match finishes so nobody can call out moves!
-              </div>
             </div>
           `
-                : vc.mode === 'daily'
-                  ? `
-            <div style="background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 7px;">
+                  : vc.mode === 'daily'
+                    ? `
+            <div style="background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 10px; padding: 9px 11px; display: flex; flex-direction: column; gap: 7px;">
               <div style="display: flex; justify-content: space-between; align-items: center;">
-                <span style="font-size: 0.78rem; font-weight: 900; color: #92400e;">🧩 ${vc.dailyPuzzleIdx === todayDailyObj.index ? `Puzzle of the Day (${todayDailyObj.todayKey})` : `Bonus Tactical Drill #${(vc.dailyPuzzleIdx % DAILY_TACTICAL_PUZZLES.length) + 1}`}</span>
-                <span style="background: #fef3c7; color: #b45309; border: 1px solid #fde68a; padding: 1px 7px; border-radius: 999px; font-size: 0.68rem; font-weight: 800;">+15 XP</span>
+                <span style="font-size: 0.77rem; font-weight: 900; color: #92400e;">🧩 ${vc.dailyPuzzleIdx === todayDailyObj.index ? `Puzzle of the Day` : `Bonus Drill #${(vc.dailyPuzzleIdx % DAILY_TACTICAL_PUZZLES.length) + 1}`}</span>
+                <span style="background: #fef3c7; color: #b45309; border: 1px solid #fde68a; padding: 1px 7px; border-radius: 999px; font-size: 0.67rem; font-weight: 800;">+15 XP</span>
               </div>
-              <div style="font-size: 0.76rem; color: #78350f; line-height: 1.4;">
-                <strong>Mission:</strong> White to move and deliver <strong>Checkmate in 1 move</strong> (${activePuzzle.theme}).
+              <div style="font-size: 0.75rem; color: #78350f; line-height: 1.35;">
+                White to move: <strong>Checkmate in 1</strong> (${activePuzzle.theme}).
               </div>
-              ${vc.dailyWrongToast ? `<div style="font-size: 0.74rem; font-weight: 800; color: #dc2626;">❌ ${vc.dailyWrongToast}</div>` : ''}
-              ${vc.dailySolvedBanner ? `<div style="font-size: 0.76rem; font-weight: 800; color: #15803d;">🎉 ${vc.dailySolvedBanner}</div>` : ''}
-              <div style="display: flex; gap: 6px; margin-top: 2px;">
-                <button type="button" onclick="window.showDailyPuzzleHint()" style="flex: 1; background: #ffffff; color: #b45309; border: 1px solid #fcd34d; border-radius: 7px; padding: 6px 8px; font-size: 0.75rem; font-weight: 800; cursor: pointer;">💡 Puzzle Hint</button>
-                <button type="button" onclick="window.nextDailyPracticePuzzle()" style="flex: 1; background: #0f172a; color: #ffffff; border: none; border-radius: 7px; padding: 6px 8px; font-size: 0.75rem; font-weight: 800; cursor: pointer;">⏭ Next Puzzle</button>
+              ${vc.dailyWrongToast ? `<div style="font-size: 0.73rem; font-weight: 800; color: #dc2626;">❌ ${vc.dailyWrongToast}</div>` : ''}
+              ${vc.dailySolvedBanner ? `<div style="font-size: 0.74rem; font-weight: 800; color: #15803d;">🎉 ${vc.dailySolvedBanner}</div>` : ''}
+              <div style="display: flex; gap: 5px;">
+                <button type="button" onclick="window.showDailyPuzzleHint()" style="flex: 1; background: #ffffff; color: #b45309; border: 1px solid #fcd34d; border-radius: 7px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">💡 Hint</button>
+                <button type="button" onclick="window.startNewVirtualGame()" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; border-radius: 7px; padding: 6px 9px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">🔄 Reset</button>
+                <button type="button" onclick="window.nextDailyPracticePuzzle()" style="flex: 1; background: #0f172a; color: #ffffff; border: none; border-radius: 7px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">⏭ Next</button>
               </div>
             </div>
           `
-                  : `
-            <div style="display: flex; flex-direction: column; gap: 8px;">
+                    : !showSetupControls
+                      ? `
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 7px 10px;">
+              <div style="font-size: 0.76rem; font-weight: 800; color: #0f172a;">
+                👥 2P Desk · ${clockLabel}
+              </div>
+              <button type="button" onclick="window.toggleVirtualSetupDrawer()" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px; font-size: 0.7rem; font-weight: 800; cursor: pointer;">
+                Setup ▾
+              </button>
+            </div>
+          `
+                      : `
+            <div style="display: flex; flex-direction: column; gap: 7px;">
+              ${
+                isGameInProgress
+                  ? `<div style="display: flex; justify-content: space-between; align-items: center;">
+                      <span style="font-size: 0.67rem; font-weight: 800; color: #64748b; text-transform: uppercase;">2-Player Setup</span>
+                      <button type="button" onclick="window.toggleVirtualSetupDrawer()" style="background: none; border: none; color: #0284c7; font-size: 0.7rem; font-weight: 800; cursor: pointer; padding: 0;">Done ▴</button>
+                    </div>`
+                  : ''
+              }
               <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
                 <div>
-                  <label style="display: block; font-size: 0.68rem; font-weight: 800; color: #64748b; margin-bottom: 2px;">♔ White (Optional)</label>
-                  <select class="vc-select-input" onchange="window.setVirtualRosterPlayer('w', this.value)" style="width: 100%; padding: 5px 7px; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; font-size: 0.78rem; font-weight: 700; color: #0f172a;">
+                  <label style="display: block; font-size: 0.67rem; font-weight: 800; color: #64748b; margin-bottom: 2px;">♔ White</label>
+                  <select class="vc-select-input" onchange="window.setVirtualRosterPlayer('w', this.value)" style="width: 100%; padding: 5px 6px; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; font-size: 0.76rem; font-weight: 700; color: #0f172a;">
                     <option value="">Guest (White)</option>
                     ${players
                       .map(
@@ -2869,8 +2935,8 @@ function renderVirtualChessInner(chessState) {
                   </select>
                 </div>
                 <div>
-                  <label style="display: block; font-size: 0.68rem; font-weight: 800; color: #64748b; margin-bottom: 2px;">♚ Black (Optional)</label>
-                  <select class="vc-select-input" onchange="window.setVirtualRosterPlayer('b', this.value)" style="width: 100%; padding: 5px 7px; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; font-size: 0.78rem; font-weight: 700; color: #0f172a;">
+                  <label style="display: block; font-size: 0.67rem; font-weight: 800; color: #64748b; margin-bottom: 2px;">♚ Black</label>
+                  <select class="vc-select-input" onchange="window.setVirtualRosterPlayer('b', this.value)" style="width: 100%; padding: 5px 6px; border-radius: 6px; border: 1px solid #cbd5e1; background: #ffffff; font-size: 0.76rem; font-weight: 700; color: #0f172a;">
                     <option value="">Guest (Black)</option>
                     ${players
                       .map(
@@ -2881,21 +2947,21 @@ function renderVirtualChessInner(chessState) {
                   </select>
                 </div>
               </div>
-              <label style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.76rem; font-weight: 700; color: #475569; cursor: pointer;">
+              <label style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 700; color: #475569; cursor: pointer;">
                 <input type="checkbox" ${vc.autoFlipPass ? 'checked' : ''} onchange="window.toggleVirtualAutoFlip(this.checked)" />
-                Auto-flip board after each move (shared laptop)
+                Auto-flip board after each move
               </label>
             </div>
           `
           }
 
-          <!-- 3. Clock Pills (Hidden in Daily Puzzle & Spectator modes) -->
+          <!-- 3. Clock Pills (Only visible during Pre-Game Setup) -->
           ${
-            vc.mode !== 'daily' && vc.mode !== 'spectate'
+            showClockSelector
               ? `
             <div>
-              <div style="font-size: 0.69rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">
-                Chess Clock
+              <div style="font-size: 0.67rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px;">
+                Clock
               </div>
               <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px;">
                 ${[
@@ -2906,7 +2972,7 @@ function renderVirtualChessInner(chessState) {
                 ]
                   .map(
                     (tc) => `
-                  <button type="button" onclick="window.setVirtualTimeControl(${tc.mins})" ${vc.mode === 'online' && vc.onlineRoomCode ? 'disabled' : ''} style="background: ${vc.timeControlMins === tc.mins ? '#0f172a' : '#ffffff'}; color: ${vc.timeControlMins === tc.mins ? '#ffffff' : '#334155'}; border: 1px solid ${vc.timeControlMins === tc.mins ? '#0f172a' : '#cbd5e1'}; border-radius: 6px; padding: 5px 4px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
+                  <button type="button" onclick="window.setVirtualTimeControl(${tc.mins})" style="background: ${vc.timeControlMins === tc.mins ? '#0f172a' : '#ffffff'}; color: ${vc.timeControlMins === tc.mins ? '#ffffff' : '#334155'}; border: 1px solid ${vc.timeControlMins === tc.mins ? '#0f172a' : '#cbd5e1'}; border-radius: 6px; padding: 5px 4px; font-size: 0.73rem; font-weight: 800; cursor: pointer;">
                     ${tc.label}
                   </button>
                 `,
@@ -2918,135 +2984,103 @@ function renderVirtualChessInner(chessState) {
               : ''
           }
 
-          <!-- 4. Primary Action Controls (Fair-Play Locked in Live Duels & Spectator Mode!) -->
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-            ${
-              vc.mode === 'spectate'
-                ? `
-              <button type="button" onclick="window.setVirtualChessMode('ai')" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
-                ♟️ Play My Own Game
-              </button>
-              <button type="button" onclick="window.flipVirtualBoard()" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
-                🔃 Flip Camera
-              </button>
-            `
+          <!-- 4. Crisp Single-Row Action Bar (No Duplicate Flip/FS/Hint Buttons) -->
+          ${
+            vc.mode === 'spectate'
+              ? `
+            <button type="button" onclick="window.setVirtualChessMode('ai')" style="width: 100%; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
+              ♟️ Play My Own Game
+            </button>
+          `
+              : vc.mode === 'daily' || vc.mode === 'online'
+                ? ''
                 : `
-              <button type="button" onclick="window.startNewVirtualGame()" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; font-weight: 800; cursor: pointer; box-shadow: 0 2px 6px rgba(2,132,199,0.22);">
-                🔄 ${vc.mode === 'daily' ? 'Reset Puzzle' : 'New Game'}
+            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px;">
+              <button type="button" onclick="window.startNewVirtualGame()" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 7px 6px; font-size: 0.75rem; font-weight: 800; cursor: pointer; box-shadow: 0 2px 5px rgba(2,132,199,0.2);">
+                🔄 New
               </button>
-              ${
-                vc.mode === 'online'
-                  ? `<div style="background: #f1f5f9; color: #64748b; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; font-size: 0.74rem; font-weight: 800; display: flex; align-items: center; justify-content: center;">🔒 Fair-Play (No Hints)</div>`
-                  : `<button type="button" onclick="window.undoVirtualMove()" ${isFinished || vc.gameEndedOnce || vc.history.length === 0 || vc.aiThinking ? 'disabled' : ''} style="background: #ffffff; color: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? '#94a3b8' : '#0f172a'}; border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; font-weight: 800; cursor: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? 'not-allowed' : 'pointer'};">
-                      ↩️ Undo
-                    </button>`
-              }
-              ${
-                vc.mode !== 'online'
-                  ? `<button type="button" onclick="window.requestVirtualHint()" ${isFinished || vc.aiThinking ? 'disabled' : ''} style="background: #fffbeb; color: ${isFinished ? '#94a3b8' : '#b45309'}; border: 1px solid #fde68a; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: ${isFinished ? 'not-allowed' : 'pointer'};">
-                      💡 Coach Hint
-                    </button>`
-                  : `<button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1px solid ${isClubFs ? '#ef4444' : '#0f172a'}; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
-                      ${isClubFs ? '✕ Exit Full Screen' : '⛶ Full Screen'}
-                    </button>`
-              }
-              <button type="button" onclick="window.flipVirtualBoard()" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer;">
-                🔃 Flip Board
+              <button type="button" onclick="window.undoVirtualMove()" ${isFinished || vc.gameEndedOnce || vc.history.length === 0 || vc.aiThinking ? 'disabled' : ''} style="background: #ffffff; color: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? '#94a3b8' : '#0f172a'}; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 6px; font-size: 0.75rem; font-weight: 800; cursor: ${isFinished || vc.gameEndedOnce || vc.history.length === 0 ? 'not-allowed' : 'pointer'};">
+                ↩️ Undo
               </button>
-            `
-            }
-          </div>
-
-          <!-- Resign / Draw / Full Screen / 4 Tactile Board Theme Swatches Row -->
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap;">
-            <div style="display: inline-flex; align-items: center; gap: 5px;">
-              <span style="font-size: 0.68rem; font-weight: 800; color: #64748b;">Board:</span>
-              ${[
-                { id: 'green', color: '#739552', title: 'Tournament Green' },
-                { id: 'wood', color: '#b58863', title: 'Classic Maple' },
-                { id: 'slate', color: '#64748b', title: 'Arctic Slate' },
-                { id: 'walnut', color: '#7f5539', title: 'Royal Walnut' },
-              ]
-                .map(
-                  (sw) => `
-                <button type="button" onclick="window.setVirtualBoardTheme('${sw.id}')" title="${sw.title}" style="width: 20px; height: 20px; border-radius: 50%; background: ${sw.color}; border: ${vc.boardTheme === sw.id ? '2.5px solid #0f172a' : '1.5px solid #cbd5e1'}; cursor: pointer; padding: 0; box-shadow: ${vc.boardTheme === sw.id ? '0 0 0 2px #ffffff inset' : 'none'};"></button>
-              `,
-                )
-                .join('')}
-              ${
-                vc.mode !== 'online'
-                  ? `<button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" title="Toggle Full Screen (F)" style="margin-left: 3px; background: ${isClubFs ? '#fef2f2' : '#f1f5f9'}; color: ${isClubFs ? '#dc2626' : '#334155'}; border: 1px solid ${isClubFs ? '#fecaca' : '#cbd5e1'}; border-radius: 6px; padding: 2px 7px; font-size: 0.69rem; font-weight: 800; cursor: pointer;">
-                      ${isClubFs ? '✕ Exit FS' : '⛶ Full Screen'}
-                    </button>`
-                  : ''
-              }
+              <button type="button" onclick="window.requestVirtualHint()" ${isFinished || vc.aiThinking ? 'disabled' : ''} style="background: #fffbeb; color: ${isFinished ? '#94a3b8' : '#b45309'}; border: 1px solid #fde68a; border-radius: 8px; padding: 7px 6px; font-size: 0.75rem; font-weight: 800; cursor: ${isFinished ? 'not-allowed' : 'pointer'};">
+                💡 Hint
+              </button>
             </div>
+          `
+          }
 
-            ${
-              !isFinished && vc.moveLog.length > 0 && vc.mode !== 'daily' && vc.mode !== 'spectate'
-                ? vc.confirmAction
-                  ? `
-                  <div style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap;">
-                    <span style="font-size: 0.72rem; font-weight: 800; color: ${vc.confirmAction === 'quick_end_pass' ? '#065f46' : '#b91c1c'};">${
-                      vc.confirmAction === 'quick_end_pass'
-                        ? '♔ Player 1 Ready — ♚ Player 2 Confirm Quick End?'
-                        : vc.confirmAction === 'resign'
-                          ? 'Resign?'
-                          : vc.mode === 'online'
-                            ? 'Send Draw Offer?'
-                            : 'Agree Draw?'
-                    }</span>
-                    <button type="button" onclick="window.confirmVirtualEndAction()" style="background: ${vc.confirmAction === 'quick_end_pass' ? '#059669' : '#dc2626'}; color: #ffffff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;">${vc.confirmAction === 'quick_end_pass' ? '⚖️ Count Points' : 'Yes'}</button>
-                    <button type="button" onclick="window.cancelVirtualEndAction()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;">No</button>
+          <!-- In-Game End Controls (Only appear once moves have been played) -->
+          ${
+            !isFinished && isGameInProgress && vc.mode !== 'daily' && vc.mode !== 'spectate'
+              ? vc.confirmAction
+                ? `
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 6px 9px;">
+                  <span style="font-size: 0.72rem; font-weight: 800; color: ${vc.confirmAction === 'quick_end_pass' ? '#065f46' : '#b91c1c'};">${
+                    vc.confirmAction === 'quick_end_pass'
+                      ? 'Confirm Quick End?'
+                      : vc.confirmAction === 'resign'
+                        ? 'Resign this game?'
+                        : vc.mode === 'online'
+                          ? 'Send Draw Offer?'
+                          : 'Agree Draw?'
+                  }</span>
+                  <div style="display: inline-flex; gap: 4px;">
+                    <button type="button" onclick="window.confirmVirtualEndAction()" style="background: ${vc.confirmAction === 'quick_end_pass' ? '#059669' : '#dc2626'}; color: #ffffff; border: none; border-radius: 5px; padding: 3px 9px; font-size: 0.71rem; font-weight: 800; cursor: pointer;">${vc.confirmAction === 'quick_end_pass' ? '⚖️ Count' : 'Yes'}</button>
+                    <button type="button" onclick="window.cancelVirtualEndAction()" style="background: #e2e8f0; color: #334155; border: none; border-radius: 5px; padding: 3px 8px; font-size: 0.71rem; font-weight: 700; cursor: pointer;">No</button>
                   </div>
-                `
-                  : `
-                  <div style="display: inline-flex; gap: 5px; flex-wrap: wrap;">
-                    ${
-                      vc.mode === 'pass' && vc.moveLog.length >= 2
-                        ? `<button type="button" onclick="window.promptVirtualEndAction('quick_end_pass')" style="background: #fffbeb; border: 1px solid #f59e0b; color: #92400e; border-radius: 6px; padding: 4px 8px; font-size: 0.72rem; font-weight: 800; cursor: pointer;" title="Both players agree to end now and decide winner by Piece Points">⚖️ Quick End</button>`
-                        : ''
-                    }
-                    ${
-                      vc.mode === 'pass' || vc.mode === 'online'
-                        ? `<button type="button" onclick="window.promptVirtualEndAction('draw')" style="background: transparent; border: 1px solid #cbd5e1; color: #475569; border-radius: 6px; padding: 4px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;">🤝 ${vc.mode === 'online' ? 'Offer Draw' : 'Draw'}</button>`
-                        : ''
-                    }
-                    <button type="button" onclick="window.promptVirtualEndAction('resign')" style="background: transparent; border: 1px solid #fecaca; color: #dc2626; border-radius: 6px; padding: 4px 8px; font-size: 0.72rem; font-weight: 700; cursor: pointer;">🏳️ Resign</button>
-                  </div>
-                `
-                : ''
-            }
-          </div>
+                </div>
+              `
+                : `
+                <div style="display: flex; gap: 5px; justify-content: flex-end; flex-wrap: wrap;">
+                  ${
+                    vc.mode === 'pass' && vc.moveLog.length >= 2
+                      ? `<button type="button" onclick="window.promptVirtualEndAction('quick_end_pass')" style="background: #fffbeb; border: 1px solid #f59e0b; color: #92400e; border-radius: 6px; padding: 4px 8px; font-size: 0.71rem; font-weight: 800; cursor: pointer;" title="End now and decide winner by Piece Points">⚖️ Quick End</button>`
+                      : ''
+                  }
+                  ${
+                    vc.mode === 'pass' || vc.mode === 'online'
+                      ? `<button type="button" onclick="window.promptVirtualEndAction('draw')" style="background: #ffffff; border: 1px solid #cbd5e1; color: #475569; border-radius: 6px; padding: 4px 8px; font-size: 0.71rem; font-weight: 700; cursor: pointer;">🤝 ${vc.mode === 'online' ? 'Offer Draw' : 'Draw'}</button>`
+                      : ''
+                  }
+                  <button type="button" onclick="window.promptVirtualEndAction('resign')" style="background: #ffffff; border: 1px solid #fecaca; color: #dc2626; border-radius: 6px; padding: 4px 8px; font-size: 0.71rem; font-weight: 700; cursor: pointer;">🏳️ Resign</button>
+                </div>
+              `
+              : ''
+          }
 
           ${
             canTeacherLog
               ? `
-            <button type="button" onclick="window.logVirtualMatchToLadder()" ${vc.loggedToLadder ? 'disabled' : ''} style="background: ${vc.loggedToLadder ? '#dcfce7' : 'linear-gradient(135deg, #10b981 0%, #059669 100%)'}; color: ${vc.loggedToLadder ? '#166534' : '#ffffff'}; border: 1px solid ${vc.loggedToLadder ? '#86efac' : '#059669'}; border-radius: 8px; padding: 9px 12px; font-size: 0.82rem; font-weight: 800; cursor: ${vc.loggedToLadder ? 'default' : 'pointer'};">
-              ${vc.loggedToLadder ? '✓ Match Logged to Club Ladder' : '🏆 Log Match Result to Club Ladder'}
+            <button type="button" onclick="window.logVirtualMatchToLadder()" ${vc.loggedToLadder ? 'disabled' : ''} style="background: ${vc.loggedToLadder ? '#dcfce7' : 'linear-gradient(135deg, #10b981 0%, #059669 100%)'}; color: ${vc.loggedToLadder ? '#166534' : '#ffffff'}; border: 1px solid ${vc.loggedToLadder ? '#86efac' : '#059669'}; border-radius: 8px; padding: 8px 11px; font-size: 0.8rem; font-weight: 800; cursor: ${vc.loggedToLadder ? 'default' : 'pointer'};">
+              ${vc.loggedToLadder ? '✓ Logged to Club Ladder' : '🏆 Log Match to Club Ladder'}
             </button>
           `
               : ''
           }
 
-          <!-- 5. Opening Explorer + Interactive Algebraic Move Sheet -->
+          <!-- 5. Opening Explorer + Interactive Move Sheet (Scrubbers appear once Move 1 is played) -->
           <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px; flex: 1;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; padding: 0 2px; gap: 4px; flex-wrap: wrap;">
-              <span style="font-size: 0.68rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em;">
-                ${openingName ? `📖 ${openingName}` : 'Move History'}
+              <span style="font-size: 0.67rem; font-weight: 800; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em;">
+                ${openingName ? `📖 ${openingName}` : 'Moves'}
               </span>
-              <div style="display: inline-flex; align-items: center; gap: 3px;">
-                <button type="button" onclick="window.scrubVirtualMove(0)" ${vc.history.length === 0 ? 'disabled' : ''} style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.66rem; cursor: pointer;" title="Start">⏮</button>
-                <button type="button" onclick="window.scrubVirtualMoveStep(-1)" ${vc.history.length === 0 ? 'disabled' : ''} style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.66rem; cursor: pointer;" title="Back">◀</button>
-                <button type="button" onclick="window.scrubVirtualMoveStep(1)" ${vc.history.length === 0 ? 'disabled' : ''} style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.66rem; cursor: pointer;" title="Forward">▶</button>
-                <button type="button" onclick="window.scrubVirtualMove(null)" ${vc.replayPlyIndex === null ? 'disabled' : ''} style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.66rem; cursor: pointer;" title="Live">⏭</button>
-                <span style="font-size: 0.66rem; font-family: monospace; color: #94a3b8; margin-left: 3px;">${vc.moveLog.length}p</span>
-              </div>
+              ${
+                isGameInProgress
+                  ? `
+                <div style="display: inline-flex; align-items: center; gap: 3px;">
+                  <button type="button" onclick="window.scrubVirtualMove(0)" style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; cursor: pointer;" title="Start">⏮</button>
+                  <button type="button" onclick="window.scrubVirtualMoveStep(-1)" style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; cursor: pointer;" title="Back">◀</button>
+                  <button type="button" onclick="window.scrubVirtualMoveStep(1)" style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; cursor: pointer;" title="Forward">▶</button>
+                  <button type="button" onclick="window.scrubVirtualMove(null)" ${vc.replayPlyIndex === null ? 'disabled' : ''} style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 1px 5px; font-size: 0.65rem; cursor: pointer;" title="Live">⏭</button>
+                </div>
+              `
+                  : ''
+              }
             </div>
-            <div id="vc-move-sheet" style="max-height: 145px; overflow-y: auto; display: flex; flex-direction: column; gap: 1px;">
+            <div id="vc-move-sheet" style="max-height: ${isClubFs ? '340px' : '215px'}; overflow-y: auto; display: flex; flex-direction: column; gap: 1px;">
               ${
                 moveRowsHtml ||
-                `<div style="font-size: 0.75rem; color: #94a3b8; text-align: center; padding: 12px 6px;">Moves appear here — click any move to replay!</div>`
+                `<div style="font-size: 0.74rem; color: #94a3b8; text-align: center; padding: 14px 6px;">Make a move to begin</div>`
               }
             </div>
           </div>
@@ -4630,8 +4664,21 @@ export function registerVirtualChessHandlers(ctx) {
     const vc = getVc();
     if (['green', 'wood', 'slate', 'walnut'].includes(theme)) {
       vc.boardTheme = theme;
+      vc.showThemePicker = false;
       rerenderBoardOnly();
     }
+  };
+
+  window.toggleVirtualThemePicker = function () {
+    const vc = getVc();
+    vc.showThemePicker = !vc.showThemePicker;
+    rerenderBoardOnly();
+  };
+
+  window.toggleVirtualSetupDrawer = function () {
+    const vc = getVc();
+    vc.setupExpanded = !vc.setupExpanded;
+    rerenderBoardOnly();
   };
 
   window.toggleVirtualBoardTheme = function () {

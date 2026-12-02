@@ -30,20 +30,22 @@ const WEIMAR_SECTION_B = {
 
     // Page 16: Sources B & C and Question 3(a)
     sourceB: {
+      id: 'wng_l1_2_wb_source_b',
       tag: 'SOURCE B',
-      heading: 'Contemporary photograph of Freikorps paramilitaries, Berlin, March 1920',
+      heading: 'Photograph of Freikorps Paramilitaries in Berlin during the Kapp Putsch (March 1920)',
       image: '/images/kapp_putsch_freikorps.jpg',
       provenance:
-        'From a photograph published in a German newspaper, March 1920. It shows soldiers of the rebel Marinebrigade Ehrhardt occupying the government quarter in Berlin during the Kapp Putsch, with swastikas painted on their helmets.',
-      text: 'Armed Freikorps soldiers sit in transport lorries outside the Reichstag building in Berlin. When President Friedrich Ebert ordered the regular German Army to suppress the nationalist uprising, General Hans von Seeckt refused, declaring: "Reichswehr does not fire on Reichswehr." The elected republican government was forced to flee the capital to Dresden and Stuttgart.',
+        'From a German press photograph published in Berlin in March 1920, showing armed soldiers of the rebel Marinebrigade Ehrhardt occupying the government quarter during the Kapp Putsch.',
+      text: 'Armed Freikorps soldiers in steel helmets and mounted troopers parade the old Imperial German war ensign (Reichskriegsflagge) before dense crowds in the Berlin government quarter, March 1920. When President Friedrich Ebert ordered the regular army to crush the uprising, General Hans von Seeckt refused (“Reichswehr does not fire on Reichswehr”), forcing the elected cabinet to flee Berlin.',
     },
     sourceC: {
+      id: 'wng_l1_2_wb_source_c',
       tag: 'SOURCE C',
-      heading: 'Contemporary photograph of children playing with bundled cash, Berlin, autumn 1923',
+      heading: 'Photograph of German Children Stacking Worthless Banknotes in Berlin (Autumn 1923)',
       image: '/images/weimar_hyperinflation_children_cash_1923.jpg',
       provenance:
-        'From a photograph taken in Berlin, autumn 1923. It shows German children building toy pyramids with tightly bound stacks of banknotes that had become virtually worthless during the hyperinflation crisis.',
-      text: 'By November 1923, hyperinflation had completely shattered the German currency: a single US dollar was valued at 4.2 trillion paper marks, and a basic loaf of bread cost 201 billion marks. Millions of ordinary middle-class Germans saw their life savings, pensions, and insurance policies wiped out overnight, forcing families to barter possessions for food.',
+        'From a contemporary photograph taken in Berlin, autumn 1923, showing young German children building a pyramid with tightly bound stacks of depreciated Reichsbank banknotes during the hyperinflation crisis.',
+      text: 'By November 1923, hyperinflation had completely shattered the German currency: a single US dollar was valued at 4.2 trillion paper marks, and a loaf of bread cost 200 billion marks. Millions of ordinary middle-class Germans saw their life savings, pensions, and insurance policies wiped out overnight, forcing families to barter possessions for food.',
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
@@ -118,19 +120,21 @@ const WEIMAR_SECTION_B = {
 
     // Page 16: Sources B & C and Question 3(a)
     sourceB: {
+      id: 'wng_l2_3_wb_source_b',
       tag: 'SOURCE B',
-      heading: 'Presidential Emergency Decree under Article 48, Berlin, December 1931',
+      heading: 'Chancellor Heinrich Brüning’s Emergency Decree on Budget Deficits (December 1931)',
       provenance:
-        'From an official emergency decree signed by President Paul von Hindenburg and Chancellor Heinrich Brüning, published in the German legal gazette, December 1931.',
-      text: '“On the basis of Article 48 of the Reich Constitution, the following is decreed to secure the economy and finances: All public sector wages and salaries are reduced by ten percent. Unemployment relief payments are strictly curtailed. Prices of essential goods are reduced by decree.” By ruling through presidential decree rather than parliament, Chancellor Brüning became known as the ‘Hunger Chancellor’, driving millions of desperate Germans towards radical political parties.',
+        'From the Fourth Presidential Emergency Decree to Safeguard the Economy and Finances, signed by President Paul von Hindenburg and Chancellor Heinrich Brüning under Article 48 and published in the Reichsgesetzblatt, Berlin, 8 December 1931.',
+      text: '“On the basis of Article 48 of the Reich Constitution, the following is decreed: All statutory civil service salaries, retirement pensions, and war disability allowances are reduced by nine percent. Standard weekly unemployment insurance and crisis relief allowances shall be reduced by twelve percent, restricted to individuals proving complete personal indigence.” Ruling by emergency decree earned Brüning the nickname ‘The Hunger Chancellor’.',
     },
     sourceC: {
+      id: 'wng_l2_3_wb_source_c',
       tag: 'SOURCE C',
-      heading: 'Contemporary photograph of Nazi SA Stormtroopers, Berlin, July 1932',
+      heading: 'Photograph of a Nazi SA Paramilitary Parade Through Berlin-Spandau (1932)',
       image: '/images/weimar_sa_parade_berlin_1932.jpg',
       provenance:
-        'From a press photograph taken during the July 1932 Reichstag election campaign in Berlin. It shows uniformed SA stormtroopers parading in formation with swastika flags.',
-      text: 'By July 1932, the SA numbered over 400,000 men—four times the size of the regular German Army. Their disciplined parades, martial brass bands, and street brawls with the Communist Rotfrontkämpferbund presented an image of dynamic youth, strength, and order to middle-class voters terrified of Bolshevik revolution during the Great Depression.',
+        'From a German press photograph taken during the 1932 Reichstag election campaign in Berlin-Spandau, showing uniformed SA stormtroopers marching in formation.',
+      text: 'Uniformed SA stormtroopers march in disciplined military ranks behind a party banner along a cobbled Berlin-Spandau street past trams, Schutzpolizei officers, and watching families in 1932. By July 1932 Ernst Röhm’s SA numbered 400,000 men—four times the size of the regular German Army—projecting anti-communist strength and order during the Great Depression.',
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
@@ -205,29 +209,31 @@ const WEIMAR_SECTION_B = {
 
     // Page 16: Sources B & C and Question 3(a)
     sourceB: {
+      id: 'wng_l3_3_wb_source_b',
       tag: 'SOURCE B',
-      heading: 'Speech by Propaganda Minister Joseph Goebbels to Radio Directors, Berlin, March 1933',
-      provenance:
-        'From an official address given by Dr. Joseph Goebbels to regional broadcasting directors in Berlin, March 1933, shortly after his appointment as Minister of Public Enlightenment and Propaganda.',
-      text: '“We make no bones about it: the radio belongs to us and to no one else! We will place radio in the service of our National Socialist idea, and no other idea shall be expressed here. Radio must be purged of all un-German elements. We intend to mobilize the minds of the entire nation so thoroughly that no foreign or hostile thought can find an audience.”',
-    },
-    sourceC: {
-      tag: 'SOURCE C',
-      heading: 'Contemporary photograph of the People’s Radio (Volksempfänger VE301), Berlin, 1933',
+      heading: 'Photograph of the Volksempfänger VE301 “People’s Receiver” Radio (1933)',
       image: '/images/volksempfaenger_radio_1933.jpg',
       provenance:
-        'From an official photograph published in Germany, 1933. It shows the newly introduced Volksempfänger (People’s Radio), commissioned by Joseph Goebbels.',
-      text: 'The Volksempfänger was mass-produced to sell for only 76 Reichsmarks, roughly one week’s wage for an average industrial worker. By 1939, over seventy percent of German households owned a radio set—the highest proportion in Europe. The sets were engineered with a limited shortwave receiver so that ordinary citizens could not easily listen to foreign broadcasts, ensuring that families heard only Nazi propaganda and Hitler’s speeches.',
+        'From an archival photograph of the state-commissioned Volksempfänger VE301 radio set launched by Propaganda Minister Dr Joseph Goebbels at the Berlin Radio Exhibition in August 1933 (Deutsches Historisches Museum, Berlin).',
+      text: 'The brown Bakelite Volksempfänger VE301 (“30/1”, marking 30 January 1933) sold for 76 Reichsmarks—roughly one week’s industrial wage. By 1939 over 70% of German households owned a radio, carrying music and Hitler’s speeches directly into family living rooms while its limited tuning dial blocked foreign shortwave broadcasts.',
+    },
+    sourceC: {
+      id: 'wng_l3_3_wb_source_c',
+      tag: 'SOURCE C',
+      heading: 'Gestapo Investigation Dossier on a Neighbour’s Denunciation in Düsseldorf (14 May 1936)',
+      provenance:
+        'From an official investigation report of the Secret State Police (Gestapo), Station Düsseldorf-South, 14 May 1936 (Landesarchiv North Rhine-Westphalia).',
+      text: '“Subject: Citizen Friedrich K., grocer, Kölner Straße 42. Complaint lodged by neighbour Frau B.: during the Führer’s birthday on 20 April the suspect failed to display the swastika banner and remarked in his shop: ‘The brown bigwigs live off butter and meat while we must make sacrifices for the Four-Year Plan.’ Action Taken: Suspect admitted careless remarks and was placed in protective custody (Schutzhaft) at Esterwegen concentration camp.”',
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
       stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into Nazi methods of controlling and influencing attitudes in the years 1933–1939? [8 marks]',
       target:
-        'AO3 [8 marks]: Evaluate Content, Context (Goebbels, Volksempfänger, censorship), and Provenance.',
+        'AO3 [8 marks]: Evaluate Content, Context (Volksempfänger radio monopoly, Goebbels propaganda vs Gestapo denunciations and Schutzhaft terror), and Provenance.',
       promptB:
-        'Evaluate Source B (Content & Provenance on state monopoly of broadcasting and totalitarian propaganda goals):',
+        'Evaluate Source B (Content & Provenance on cheap People’s Radios, 70% household ownership, and blocking foreign broadcasts):',
       promptC:
-        'Evaluate Source C (Content & Provenance on cheap radio sets, mass domestic listening, and foreign censorship):',
+        'Evaluate Source C (Content & Provenance on voluntary neighbour denunciations, Gestapo interrogation, and protective custody):',
     },
 
     // Page 17: Interpretations 1 & 2 and Question 3(b)
@@ -255,9 +261,9 @@ const WEIMAR_SECTION_B = {
       tariff: 'Question 3(c): Why Views Differ [4 marks &bull; 5 mins]',
       stem: 'Suggest one reason why Interpretations 1 and 2 give different views about Nazi methods of controlling and influencing attitudes in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]',
       target:
-        'AO4 [4 marks]: Explain differing emphasis on media reach and popular culture (Sources B & C) vs police archives and judicial repression.',
+        'AO4 [4 marks]: Explain differing emphasis on persuasive radio/media reach (Source B) vs police surveillance and denunciation dossiers (Source C).',
       stems:
-        'One reason the interpretations differ is that the historians investigated different mechanisms of totalitarian control. Interpretation 1 gave weight to the cultural reach of mass media, official rhetoric, and radio ownership (as shown in Sources B and C), whereas Interpretation 2 drew upon police records, Gestapo case files, and evidence of surveillance to emphasize the role of terror.',
+        'One reason the interpretations differ is that the historians investigated different mechanisms of totalitarian control. Interpretation 1 gave weight to cultural persuasion, radio ownership, and mass rallies (as shown in Source B’s Volksempfänger), whereas Interpretation 2 drew upon Gestapo case files and surveillance archives to emphasize the fear of denunciation and camps (as shown in Source C).',
     },
     planning3d: {
       title: 'Question 3(d) Evaluative Essay Framework [16 Marks + 4 SPaG &bull; 25 Mins]',
@@ -292,29 +298,31 @@ const WEIMAR_SECTION_B = {
 
     // Page 16: Sources B & C and Question 3(a)
     sourceB: {
+      id: 'wng_l4_3_wb_source_b',
       tag: 'SOURCE B',
-      heading: 'Front-page article in the Nazi newspaper Völkischer Beobachter, 3 May 1933',
+      heading: 'Official German Labour Front (DAF) & Strength Through Joy Report & Emblem (November 1937)',
+      image: '/images/kdf_emblem_symbol_1938.png',
       provenance:
-        'From the official Nazi Party newspaper, published the day after SA stormtroopers raided and dissolved all independent German trade unions, May 1933.',
-      text: '“German workers! Your trade unions were corrupted by Marxist class hatred. Today, the National Socialist state has liberated you! By order of the Führer, the German Labour Front (DAF) under Dr. Robert Ley has assumed leadership of all working Germans. Henceforth, employers and workers are united as comrades in the service of the nation. Strike and lockout are abolished forever!”',
+        'From an official fourth-anniversary report of Dr Robert Ley’s German Labour Front (DAF) and Strength Through Joy (KdF) published in the Völkischer Beobachter, November 1937, alongside the official KdF emblem.',
+      text: '“Through Strength Through Joy (KdF), over nine million comrades have enjoyed subsidised excursions and cruises to Madeira and Norway, while twenty-two million attended theatre, concerts, and sports. Our Beauty of Labour campaign has installed bright canteens, hot showers, and sports grounds across 25,000 factories.”',
     },
     sourceC: {
+      id: 'wng_l4_3_wb_source_c',
       tag: 'SOURCE C',
-      heading: 'Contemporary photograph of Reich Labour Service (RAD) workers building an Autobahn, 1936',
-      image: '/images/autobahn_construction.jpg',
+      heading: 'Underground Sopade Report on German Factory Conditions and Wages (July 1937)',
       provenance:
-        'From a photograph published in a German magazine, 1936. It shows young men of the Reich Labour Service (RAD) clearing ground for the construction of a new autobahn.',
-      text: 'Under the Reich Labour Service Law of June 1935, all young men aged 18 to 25 were compelled to serve six months in the RAD before entering the military. They lived in military-style barracks, wore uniforms, and performed hard manual labour—draining wetlands, planting forests, and building motorways—for pocket money rather than a regular wage.',
+        'From a confidential report smuggled out of central Germany and published in Prague by the exiled Social Democratic Party (Sopade), July 1937 (Friedrich Ebert Foundation Archive, Bonn).',
+      text: '“Since independent trade unions and the right to strike were crushed, workers stand defenceless. Hourly wage rates remain frozen while compulsory deductions—Labour Front dues, Winter Relief, and insurance—swallow twenty to thirty percent of pay packets. Metal plants run 48–54 hour weeks, and under the compulsory Work Book (Arbeitsbuch) no skilled man may change jobs for better pay.”',
     },
     q3a: {
       tariff: 'Question 3(a): Source Utility [8 marks &bull; 12 mins]',
       stem: 'Study Sources B and C. How useful are Sources B and C for an enquiry into the standard of living of German workers in the years 1933–1939? [8 marks]',
       target:
-        "AO3 [8 marks]: Evaluate Content, Context (DAF, RAD, invisible unemployment, KdF), and Provenance.",
+        'AO3 [8 marks]: Evaluate Content, Context (KdF, Beauty of Labour vs DAF wage freezes, 30% deductions, Work Book, 48–54h week), and Provenance.',
       promptB:
-        'Evaluate Source B (Content & Provenance on the German Labour Front, abolition of unions, and promises to workers):',
+        'Evaluate Source B (Content & Provenance on official KdF holidays, Beauty of Labour canteens, and Nazi propaganda claims):',
       promptC:
-        'Evaluate Source C (Content & Provenance on compulsory manual labour, the RAD, and working conditions):',
+        'Evaluate Source C (Content & Provenance on frozen wages, compulsory deductions, longer hours, and exiled SPD worker intelligence):',
     },
 
     // Page 17: Interpretations 1 & 2 and Question 3(b)
@@ -342,9 +350,9 @@ const WEIMAR_SECTION_B = {
       tariff: 'Question 3(c): Why Views Differ [4 marks &bull; 5 mins]',
       stem: 'Suggest one reason why Interpretations 1 and 2 give different views about the standard of living of German workers in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]',
       target:
-        'AO4 [4 marks]: Explain differing focus on official leisure initiatives (KdF/DAF promises in Source B) vs regimented manual labour and loss of rights (Source C).',
+        'AO4 [4 marks]: Explain differing focus on official leisure programmes (KdF/Beauty of Labour in Source B) vs shop-floor wage freezes, deductions, and lost freedoms (Sopade Source C).',
       stems:
-        'One reason the interpretations differ is that the historians placed weight on different aspects of working-class life. Interpretation 1 gave weight to official social programmes, employment figures, and leisure rewards like Strength Through Joy (supported by Source B’s rhetoric of worker unity), whereas Interpretation 2 focused on compulsory regimentation, low pay, and state control (supported by Source C’s evidence of forced manual labour in the RAD).',
+        'One reason the interpretations differ is that the historians placed weight on different evidence about working-class life. Interpretation 1 gave weight to official KdF holiday figures and Beauty of Labour schemes (as boasted in Source B), whereas Interpretation 2 drew upon shop-floor wage records and smuggled worker reports exposing deductions, long hours, and lost rights (as shown in Source C).',
     },
     planning3d: {
       title: 'Question 3(d) Evaluative Essay Framework [16 Marks + 4 SPaG &bull; 25 Mins]',

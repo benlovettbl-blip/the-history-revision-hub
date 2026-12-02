@@ -480,11 +480,11 @@ function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '') {
 
         ${widgetTitle ? `<div style="font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:800;color:#0f172a;margin-bottom:10px;line-height:1.3;">${esc(widgetTitle)}</div>` : ''}
 
-        <div class="ocr-stepper-cards-stack" style="display:flex;flex-direction:column;gap:10px;">
+        <div class="ocr-stepper-cards-stack" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;">
           ${stepperSteps
             .map(
               (st, idx) => `
-            <div class="ocr-stepper-card" data-step-idx="${idx}" onclick="window.ocrAdvanceStepperCard('${stepDomId}', event)" style="display:${idx === 0 ? 'block' : 'none'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease;">
+            <div class="ocr-stepper-card" data-step-idx="${idx}" aria-hidden="${idx === 0 ? 'false' : 'true'}"${idx === 0 ? '' : ' inert'} onclick="window.ocrAdvanceStepperCard('${stepDomId}', event)" style="display:flex;flex-direction:column;grid-area:1/1;visibility:${idx === 0 ? 'visible' : 'hidden'};opacity:${idx === 0 ? '1' : '0'};pointer-events:${idx === 0 ? 'auto' : 'none'};z-index:${idx === 0 ? '1' : '0'};background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);border:1.5px solid #fed7aa;border-left:5px solid #ea580c;border-radius:11px;padding:15px 17px;cursor:pointer;transition:border-color 0.15s ease,opacity 0.15s ease;">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
                 <span style="background:#ffedd5;color:#9a3412;font-size:0.72rem;font-weight:800;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">
                   Step ${idx + 1} of ${total}${st.kicker ? ` • ${esc(st.kicker)}` : ''}
@@ -1776,8 +1776,23 @@ if (typeof window !== 'undefined') {
       ? (cur + Number(targetOrDelta) + cards.length) % cards.length
       : Math.max(0, Math.min(cards.length - 1, Number(targetOrDelta)));
     wrap.setAttribute('data-active-step', String(next));
+    const stack = wrap.querySelector('.ocr-stepper-cards-stack');
+    if (stack) {
+      stack.style.display = 'grid';
+      stack.style.gridTemplateColumns = 'minmax(0, 1fr)';
+      stack.style.flexDirection = '';
+    }
     cards.forEach((c, idx) => {
-      c.style.display = idx === next ? 'block' : 'none';
+      const visible = idx === next;
+      c.style.display = 'flex';
+      c.style.flexDirection = 'column';
+      c.style.gridArea = '1 / 1';
+      c.style.visibility = visible ? 'visible' : 'hidden';
+      c.style.opacity = visible ? '1' : '0';
+      c.style.pointerEvents = visible ? 'auto' : 'none';
+      c.style.zIndex = visible ? '1' : '0';
+      c.setAttribute('aria-hidden', visible ? 'false' : 'true');
+      c.inert = !visible;
     });
     wrap.querySelectorAll('.ocr-stepper-pill').forEach((p, idx) => {
       const active = idx === next;
@@ -1804,8 +1819,32 @@ if (typeof window !== 'undefined') {
       typeof forceState === 'boolean' ? forceState : wrap.getAttribute('data-show-all') !== '1';
     wrap.setAttribute('data-show-all', showAll ? '1' : '0');
     const cur = Number(wrap.getAttribute('data-active-step') || 0);
+    const stack = wrap.querySelector('.ocr-stepper-cards-stack');
+    if (stack) {
+      if (showAll) {
+        stack.style.display = 'flex';
+        stack.style.flexDirection = 'column';
+      } else {
+        stack.style.display = 'grid';
+        stack.style.gridTemplateColumns = 'minmax(0, 1fr)';
+        stack.style.flexDirection = '';
+      }
+    }
     cards.forEach((c, idx) => {
-      c.style.display = showAll || idx === cur ? 'block' : 'none';
+      const visible = showAll || idx === cur;
+      c.style.display = 'flex';
+      c.style.flexDirection = 'column';
+      c.style.gridArea = showAll ? 'auto' : '1 / 1';
+      c.style.visibility = visible ? 'visible' : 'hidden';
+      c.style.opacity = visible ? '1' : '0';
+      c.style.pointerEvents = visible ? 'auto' : 'none';
+      c.style.zIndex = showAll ? 'auto' : visible ? '1' : '0';
+      if (showAll) {
+        c.removeAttribute('aria-hidden');
+      } else {
+        c.setAttribute('aria-hidden', visible ? 'false' : 'true');
+      }
+      c.inert = !visible;
       c.style.cursor = showAll ? 'default' : 'pointer';
       const hint = c.querySelector('.ocr-stepper-tap-hint');
       if (hint) hint.style.display = showAll ? 'none' : 'inline';

@@ -8,7 +8,7 @@ import {
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
 } from './source_tour_engine.js';
-import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
+import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
 import {
   renderClassroomDeskLocatorHTML,
   renderStageSpotlightBtnHTML,
@@ -29,6 +29,7 @@ import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import { renderMedievalWarRoomLessonCardHTML } from '../live_war_room.js';
 import { renderWorkbookThinkingLabBannerHTML } from '../live_thinking_lab.js';
+import { renderKs3ThinkingLabWorkspaceHTML, hasLiveThinkingLab } from './ks3_thinking_lab_preview.js';
 import {
   renderLessonExamPracticeHTML,
   initLessonExamPractice,
@@ -860,10 +861,12 @@ export function renderLesson(lesson) {
             ? `<button type="button" class="btn btn-cp-atlas-launcher no-print" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: ${currentIndex} })" style="padding: 6px 12px; font-size: 0.86rem; background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; font-weight: 800; border-radius: 6px; box-shadow: 0 1px 3px rgba(49, 46, 129, 0.12); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (Shortcut: M)"><i class="fa-solid fa-map-location-dot" style="color: #4338ca;"></i> <span>Whitechapel Street Map</span></button>`
             : ''
       }
-              ${lesson.workbook_recto
-        ? `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, ${currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2})` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Launch or Join Live Collaborative Workbook Thinking Lab"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${isStaffModeActive() ? 'Live Thinking Lab' : 'Join Thinking Lab'}</span></button>`
-        : ''
-      }
+              ${(() => {
+        if (!hasLiveThinkingLab(lesson)) return '';
+        const topTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
+        const topSpreadArg = topTaskAnchor?.taskSpread || `pp. ${4 + currentIndex * 4}–${5 + currentIndex * 4}`;
+        return `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Launch or Join Live Collaborative Workbook Thinking Lab"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${isStaffModeActive() ? 'Live Thinking Lab' : 'Join Thinking Lab'}</span></button>`;
+      })()}
               <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch the 7-Game Revision Arcade for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Arcade</span></button>
               ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
         ? `<button type="button" class="btn btn-warroom-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch or Join 1066 Live War Room across Classroom Laptops"><i class="fa-solid fa-shield-halved" style="color: #d97706;"></i> <span>${isStaffModeActive() ? '1066 War Room' : 'Join War Room'}</span></button>`
@@ -5883,7 +5886,7 @@ export function renderLesson(lesson) {
           : '';
 
       htmlNarrative += `
-            <div class="standard-narrative-container"${studioAudioAttr} style="margin-bottom: 20px;">
+            <div class="standard-narrative-container" data-narrative-block-idx="${index}"${studioAudioAttr} style="margin-bottom: 20px;">
               ${topNarrativeHtml}
               ${bottomStageCheckHtml}
               ${blockSourceHtml}
@@ -6940,16 +6943,23 @@ export function renderLesson(lesson) {
             ? 'Pupil Workbook Activities &bull; Key Stage 3'
             : 'Pupil Workbook Activities';
 
-        const wbMapEntry =
-          WORKBOOK_PAGE_MAP?.[unitId]?.[lesson.id] ||
-          WORKBOOK_PAGE_MAP?.[unitId]?.[`lesson_${currentIndex + 1}`];
-        const wbPageNum = wbMapEntry?.page
-          ? wbMapEntry.page + 1
+        const taskAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
+        const wbPageNum = taskAnchor
+          ? taskAnchor.writingPage
           : isKs2
             ? 3 + currentIndex * 2
             : isKs3
               ? (currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2)
               : null;
+        const stationSpreadBadge = taskAnchor
+          ? taskAnchor.endPage - taskAnchor.page === 3
+            ? `Workbook ${taskAnchor.taskSpread}`
+            : `Workbook ${taskAnchor.taskSpread}`
+          : '';
+        const stationNotesHint =
+          taskAnchor && taskAnchor.endPage - taskAnchor.page === 3
+            ? ` &bull; Cornell Notes: ${taskAnchor.notesPages}`
+            : '';
 
         htmlTasks += `
           ${emitWbStylesOnce()}
@@ -6960,13 +6970,13 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-book-open"></i>
                 </div>
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${stationTitle}</div>
-                  <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
+                  <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${lesson.workbook_recto ? 'Pupil Workbook &bull; Deep Thinking &amp; Extended Judgement' : stationTitle}</div>
+                  <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : lesson.workbook_recto ? `Part 1 Thinking Lab &amp; Part 2 Extended Judgement${stationNotesHint}` : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
                 </div>
               </div>
               <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 0;">
                 <span class="wb-origin-pill wb-origin-green">
-                  <i class="fa-solid fa-book-open"></i> ${isKs2 ? `${lesson.tasks.length} Writing Challenges` : `${lesson.tasks.length} in Workbook`}
+                  <i class="fa-solid fa-book-open"></i> ${isKs2 ? `${lesson.tasks.length} Writing Challenges` : stationSpreadBadge ? stationSpreadBadge : `${lesson.tasks.length} in Workbook`}
                 </span>
                 ${revealBtn}
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
@@ -6975,7 +6985,7 @@ export function renderLesson(lesson) {
               </div>
             </div>
             <div class="wb-strips-stack">
-              ${lesson.workbook_recto ? renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, wbPageNum) : ''}
+              ${lesson.workbook_recto ? renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, currentIndex, taskAnchor, isStaffModeActive()) : ''}
         `;
 
         const renderSingleKs3TaskBody = (task, tIdx) => {
@@ -6990,8 +7000,9 @@ export function renderLesson(lesson) {
             return;
           }
           if (
-            task.type === 'historical_interpretations' ||
-            task.taskType === 'historical_interpretations'
+            !lesson.workbook_recto &&
+            (task.type === 'historical_interpretations' ||
+              task.taskType === 'historical_interpretations')
           ) {
             htmlTasks += renderHistoricalInterpretationsTaskHTML(
               task,
@@ -7461,7 +7472,7 @@ export function renderLesson(lesson) {
                 : extractEmbeddedStimulusBullets(questionPrompt) || [];
 
             let stimulusHtml = '';
-            if (stimulusList.length > 0) {
+            if (stimulusList.length > 0 && !lesson.workbook_recto) {
               const isInterpStimulus = stimulusList.some((st) => /^Interpretation\s*[12]\b/i.test(String(st).trim()));
               const isSourceStimulus = !isInterpStimulus && stimulusList.some((st) => /^Source\s*[A-E]\b/i.test(String(st).trim()));
               const isPureInterpDiff =
@@ -7748,15 +7759,27 @@ export function renderLesson(lesson) {
             const ks3TaskUid = `ks3_ext_${String(lesson.id || currentIndex).replace(/[^a-zA-Z0-9_-]/g, '_')}_${tIdx}`;
             const rawTaskHdr = String(task.tariff || task.title || task.topic || '');
             const parsedTaskMinsMatch = rawTaskHdr.match(/(\d+)\s*mins?/i);
-            const ks3TaskTargetMins = parsedTaskMinsMatch
-              ? Math.max(1, parseInt(parsedTaskMinsMatch[1], 10))
-              : isKs2
-                ? 6
-                : task.type === 'narrative_account' || task.type === 'narrative_account_8m'
-                  ? 12
-                  : /consequence|short|1\s*paragraph/i.test(rawTaskHdr)
-                    ? 5
-                    : 12;
+            const ks3TaskTargetMins = Number(task.mins) > 0
+              ? Number(task.mins)
+              : parsedTaskMinsMatch
+                ? Math.max(1, parseInt(parsedTaskMinsMatch[1], 10))
+                : isKs2
+                  ? 6
+                  : task.type === 'narrative_account' || task.type === 'narrative_account_8m'
+                    ? 12
+                    : /consequence|short|1\s*paragraph/i.test(rawTaskHdr)
+                      ? 5
+                      : 12;
+
+            let rectoProjectorExtract = '';
+            if (lesson.workbook_recto) {
+              const wr = lesson.workbook_recto;
+              if (wr.sourceTask?.extract) {
+                rectoProjectorExtract = `<div class="proj-pane proj-pane-source"><div class="proj-pane-header"><span class="proj-badge proj-badge-source">${wr.sourceTask.badge || 'Primary Record'}</span><span class="proj-prov">${wr.sourceTask.attribution || ''}</span></div><div class="proj-pane-body">${wr.sourceTask.extract}</div></div>`;
+              } else if (wr.interp1 && wr.interp2) {
+                rectoProjectorExtract = `<div class="proj-pair-grid"><div class="proj-pane proj-pane-interp"><div class="proj-pane-header"><span class="proj-badge proj-badge-interp">${wr.interp1.label || 'Interpretation 1'}</span><span class="proj-prov">${wr.interp1.author || ''}</span></div><div class="proj-pane-body">${wr.interp1.extract || ''}</div></div><div class="proj-pane proj-pane-interp"><div class="proj-pane-header"><span class="proj-badge proj-badge-interp">${wr.interp2.label || 'Interpretation 2'}</span><span class="proj-prov">${wr.interp2.author || ''}</span></div><div class="proj-pane-body">${wr.interp2.extract || ''}</div></div></div>`;
+              }
+            }
 
             registerUnifiedExamQuestion(ks3TaskUid, {
               id: ks3TaskUid,
@@ -7769,7 +7792,7 @@ export function renderLesson(lesson) {
               mockTitle: isKs2 ? 'In Pupil Workbook' : 'In Printed Workbook',
               questionText: questionPrompt || taskTitle,
               stimulus: stimulusList || [],
-              sourceExtract: '',
+              sourceExtract: rectoProjectorExtract,
               projectorFooter: isKs2
                 ? 'Key Stage 2 History &bull; Historian Writing Challenge &bull; The History Revision Hub'
                 : 'Key Stage 3 History &bull; Enquiry Writing &bull; The History Revision Hub',
@@ -7929,13 +7952,14 @@ export function renderLesson(lesson) {
             rawHeader.match(/(\d+)\s*marks?/i) ||
             String(task.question || task.text || '').match(/\[\s*(\d+)\s*marks?\s*\]/i);
           const minsMatch = rawHeader.match(/(\d+)\s*mins?/i);
+          const resolvedMins = Number(task.mins) > 0 ? Number(task.mins) : minsMatch ? minsMatch[1] : null;
           const rawQLower = `${rawHeader} ${task.type || ''} ${task.question || task.text || ''}`.toLowerCase();
           const ks3SkillLabel =
             /describe\s+one\s+(?:key\s+)?feature/.test(rawQLower)
               ? 'Key Feature'
               : task.type === 'two_features' || /describe\s+two\s+(?:key\s+)?features?/.test(rawQLower)
                 ? 'Two Key Features'
-                : /interpretations?\s*1\s*and\s*2|historiograph/.test(rawQLower)
+                : task.type === 'historical_interpretations' || /interpretations?\s*1\s*and\s*2|historiograph|clash\s+of\s+historians/.test(rawQLower)
                   ? 'Interpretations'
                   : /explain\s+one\s+way\s+in\s+which|different\s+from|similar\s+to/.test(rawQLower)
                     ? 'Historical Comparison'
@@ -7943,13 +7967,13 @@ export function renderLesson(lesson) {
                         task.type === 'narrative_account_8m' ||
                         /narrative\s+account/.test(rawQLower)
                       ? 'Narrative Account'
-                : /how\s+far\s+do\s+you\s+agree|evaluative/.test(rawQLower)
+                : /how\s+far\s+do\s+you\s+agree|evaluative|capstone\s+verdict/.test(rawQLower)
                   ? 'Evaluative Judgement'
                   : /explain\s+the\s+importance|significance/.test(rawQLower)
                     ? 'Historical Importance'
                     : /explain\s+(?:one|two)\s+consequences?|consequence/.test(rawQLower)
                       ? 'Consequence'
-                      : /useful|source\s+[a-z]|inference/.test(rawQLower)
+                      : /useful|source\s+[a-z]|inference|forensic\s+source/.test(rawQLower)
                         ? 'Source Enquiry'
                         : task.type === 'two_sided_argument'
                           ? 'Evidence Balance'
@@ -7958,13 +7982,15 @@ export function renderLesson(lesson) {
                             : 'Enquiry Writing';
           const tariffTag = isKs2
             ? `Task ${tIdx + 1}`
-            : isKs3 || !isGCSE
-              ? `Task ${tIdx + 1} • ${ks3SkillLabel}`
-              : marksMatch
-                ? `Task ${tIdx + 1} • ${marksMatch[1]}m`
-                : `Task ${tIdx + 1}`;
-          const minsPillHtml = minsMatch
-            ? `<span class="wb-mins-pill"><i class="fa-regular fa-clock"></i> ${minsMatch[1]}m</span>`
+            : lesson.workbook_recto
+              ? `Part 2 • Extended Judgement`
+              : isKs3 || !isGCSE
+                ? `Task ${tIdx + 1} • ${ks3SkillLabel}`
+                : marksMatch
+                  ? `Task ${tIdx + 1} • ${marksMatch[1]}m`
+                  : `Task ${tIdx + 1}`;
+          const minsPillHtml = resolvedMins
+            ? `<span class="wb-mins-pill"><i class="fa-regular fa-clock"></i> ${resolvedMins}m</span>`
             : '';
           const originShort = isKs2
             ? `Mission ${String(currentIndex + 1).padStart(2, '0')}${wbPageNum ? ` • p. ${wbPageNum}` : ''}`
@@ -7981,9 +8007,10 @@ export function renderLesson(lesson) {
               task.topic ||
               `Workbook Activity ${tIdx + 1}`,
           );
+          const openAttr = lesson.workbook_recto && lesson.tasks.length === 1 ? ' open' : '';
 
           htmlTasks += `
-            <details class="wb-question-strip wb-thin-strip wb-strip-green">
+            <details class="wb-question-strip wb-thin-strip wb-strip-green"${openAttr}>
               <summary>
                 <div class="wb-strip-left">
                   <span class="wb-origin-pill wb-origin-green" title="${isWorkbookTask ? 'Printed in Pupil Workbook' : 'Workbook Activity'}">
@@ -8013,6 +8040,13 @@ export function renderLesson(lesson) {
 
     if (lesson.essay_planning) {
       const ep = lesson.essay_planning;
+      const epTaskAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
+      const epSubtitle = isKs3
+        ? ep.subtitle ||
+          (epTaskAnchor
+            ? `Key Stage 3 History &bull; Workbook ${epTaskAnchor.taskSpread} &bull; Balanced Historical Judgement`
+            : 'Key Stage 3 History &bull; Balanced Evaluative Essay Scaffold')
+        : `Edexcel Paper 1 &bull; Section B (Q5/Q6) &bull; ${ep.marks || '16 Marks + 4 SPaG'}`;
       htmlHistorian += `
         <div class="phase-card essay-planning-card" style="margin-top: 30px; border: 2px solid #2563eb; border-radius: 10px; background: #ffffff; overflow: hidden; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);">
           <div style="background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center;">
@@ -8020,7 +8054,7 @@ export function renderLesson(lesson) {
               <span style="font-size: 1.25rem;">⚖️</span>
               <div>
                 <h3 style="margin: 0; font-size: 1.15rem; font-family: 'Playfair Display', serif; color: #ffffff;">${isKs3 ? (ep.heading || 'Milestone Essay Planning Matrix (Agree vs Counter-Arguments)') : '16-Mark Essay Planning Matrix (2&times;2)'}</h3>
-                <span style="font-size: 0.75rem; color: #bfdbfe; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">${isKs3 ? (ep.subtitle || 'Key Stage 3 History &bull; Balanced Evaluative Essay Scaffold') : `Edexcel Paper 1 &bull; Section B (Q5/Q6) &bull; ${ep.marks || '16 Marks + 4 SPaG'}`}</span>
+                <span style="font-size: 0.75rem; color: #bfdbfe; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">${epSubtitle}</span>
               </div>
             </div>
             <span style="background: rgba(255, 255, 255, 0.2); color: #ffffff; font-size: 0.78rem; font-weight: 800; padding: 4px 10px; border-radius: 20px;">${isKs3 ? (ep.target_badge || 'Target: Greater Depth Judgement') : 'Target: Level 4 (13–16 Marks)'}</span>
@@ -8060,7 +8094,7 @@ export function renderLesson(lesson) {
             <div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px;">
               <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
                 <span style="color: #b45309; font-weight: bold;">⚖️</span>
-                <strong style="color: #92400e; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.5px;">Level 4 Evaluative Judgment Criteria:</strong>
+                <strong style="color: #92400e; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.5px;">${isKs3 ? 'Greater Depth Judgement Criteria:' : 'Level 4 Evaluative Judgment Criteria:'}</strong>
               </div>
               <p style="margin: 0; font-size: 0.9rem; color: #78350f; line-height: 1.5; font-style: italic;">
                 ${formatBold(ep.criteria_prompt)}
@@ -8240,7 +8274,7 @@ export function renderLesson(lesson) {
               </div>
             </div>
             <div class="wb-strips-stack">
-              ${lesson.workbook_recto ? renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2) : ''}
+              ${lesson.workbook_recto ? renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, currentIndex, getWorkbookTaskAnchor(unitId, lesson, currentIndex), isStaffModeActive()) : ''}
         `;
       const isPaper3Weimar =
         (typeof unitId !== 'undefined' &&
@@ -11468,12 +11502,6 @@ export function renderLesson(lesson) {
     (currentIndex === 0 || currentIndex === 1)
   ) {
     html += renderMedievalWarRoomLessonCardHTML(currentIndex);
-  }
-
-  // --- LIVE COLLABORATIVE WORKBOOK THINKING LAB (1-to-1 with Next-Gen Workbook Recto) ---
-  if (lesson.workbook_recto) {
-    const tlabPageNum = currentIndex < 4 ? 3 + currentIndex * 2 : 5 + currentIndex * 2;
-    html += `<div style="margin: 18px 0;">${renderWorkbookThinkingLabBannerHTML(unitId, currentIndex, lesson, tlabPageNum, 'hh-tlab-stage-card')}</div>`;
   }
 
   // --- EMBEDDED CHECK & CONSOLIDATE STATION (Quick Check 5 Qs / Deep Challenge 20 Qs / Vocab Flip Cards) ---

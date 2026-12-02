@@ -76,6 +76,18 @@ function esc(str) {
     .replace(/"/g, '&quot;');
 }
 
+function formatWbPageLabel(ref) {
+  const s = String(ref || '').trim();
+  if (!s) return 'p. 4';
+  if (/^p{1,2}\.?\s+/i.test(s)) return s;
+  if (/^\d+\s*[–-]\s*\d+$/.test(s)) return `pp. ${s}`;
+  return `p. ${s}`;
+}
+
+function formatWbPageUpper(ref) {
+  return formatWbPageLabel(ref).toUpperCase();
+}
+
 function getOrCreateDeviceId() {
   try {
     let id = localStorage.getItem('hh_tlab_pupil_id');
@@ -521,6 +533,9 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
       return lockedPupils.length > 0 ? Math.round((right / lockedPupils.length) * 100) : 0;
     });
 
+    const cargoOptions = Array.isArray(r.mapTask?.cargoOptions) && r.mapTask.cargoOptions.length > 0
+      ? r.mapTask.cargoOptions
+      : MAP_CARGO_OPTIONS;
     return `
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
@@ -529,7 +544,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               (lbl, idx) => `
             <div style="background: rgba(16,185,129,0.14); border: 1.5px solid #34d399; border-radius: 12px; padding: 10px 14px;">
               <div style="font-size: 0.72rem; font-weight: 900; color: #6ee7b7;">🗺️ ${lbl} (${legAcc[idx]}% Matched)</div>
-              <div style="font-size: 0.84rem; font-weight: 700; color: #ffffff; margin-top: 3px;">${esc(MAP_CARGO_OPTIONS[idx])}</div>
+              <div style="font-size: 0.84rem; font-weight: 700; color: #ffffff; margin-top: 3px;">${esc(cargoOptions[idx] || '')}</div>
             </div>
           `,
             )
@@ -618,7 +633,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
                    (m, idx) => `
                  <div style="background: rgba(255,255,255,0.05); border: 1px solid #475569; border-radius: 10px; padding: 10px;">
                    <div style="font-size: 0.74rem; font-weight: 900; color: #fca5a5; margin-bottom: 4px;">${esc(m.myth)}</div>
-                   <div style="font-size: 0.78rem; color: #6ee7b7; font-weight: 700;">✓ Proof: ${esc(MYTH_KILLER_PROOFS[idx]?.[0] || '')}</div>
+                   <div style="font-size: 0.78rem; color: #6ee7b7; font-weight: 700;">✓ Proof: ${esc((Array.isArray(m.killerProofs) ? m.killerProofs[0] : null) || MYTH_KILLER_PROOFS[idx]?.[0] || '')}</div>
                  </div>
                `,
                  )
@@ -640,11 +655,14 @@ function renderHostLabHtml() {
   const phase = ctrl.phase || 'think';
   const joinUrl = `${window.location.origin}/?tlab=${ctrl.roomCode}`;
 
+  const wbLabel = formatWbPageLabel(ctrl.wbPageNum);
+  const wbUpper = formatWbPageUpper(ctrl.wbPageNum);
+
   const steps = [
     { id: 'think', label: '1. 💻 Solo / Pair Think' },
     { id: 'overlay', label: '2. 📊 Live Class Overlay' },
     { id: 'revote', label: '3. 🔄 Debate & Revise' },
-    { id: 'bridge', label: `4. ✍️ Write in Workbook (p.${ctrl.wbPageNum})` },
+    { id: 'bridge', label: `4. ✍️ Write in Workbook (${wbLabel})` },
   ];
 
   let mainStageHtml = '';
@@ -664,7 +682,7 @@ function renderHostLabHtml() {
             </button>
 
             <div style="background: rgba(255,255,255,0.05); border-left: 4px solid #fbbf24; border-radius: 8px; padding: 12px 14px;">
-              <div style="font-size: 0.72rem; font-weight: 900; color: #fde047; text-transform: uppercase;">Workbook Page ${ctrl.wbPageNum} Thinking Prompt</div>
+              <div style="font-size: 0.72rem; font-weight: 900; color: #fde047; text-transform: uppercase;">Workbook (${wbLabel}) Thinking Prompt</div>
               <div style="font-size: 1rem; font-weight: 700; color: #ffffff; line-height: 1.4; margin-top: 4px;">
                 ${esc(r.question || r.spectrumPrompt || r.title || '')}
               </div>
@@ -712,7 +730,7 @@ function renderHostLabHtml() {
         <div style="background: linear-gradient(135deg, #065f46 0%, #0f172a 100%); border: 2px solid #34d399; border-radius: 16px; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;">
           <div style="flex: 1; min-width: 280px;">
             <div style="font-size: 0.75rem; font-weight: 900; color: #6ee7b7; text-transform: uppercase; letter-spacing: 0.08em;">
-              ✍️ NOW PICK UP YOUR PEN · PUPIL WORKBOOK PAGE ${ctrl.wbPageNum}
+              ✍️ NOW PICK UP YOUR PEN · PUPIL WORKBOOK ${wbUpper}
             </div>
             <h2 style="margin: 4px 0 6px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.5rem; color: #ffffff;">
               ${esc(r.verdictPrompt || r.question || '')}
@@ -746,7 +764,7 @@ function renderHostLabHtml() {
                 : ''
             }
             <button id="btn-tlab-bridge-workbook" type="button" onclick="window.hostSetTlabPhase('bridge')" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #0f172a; border: none; border-radius: 9px; padding: 10px 18px; font-size: 0.88rem; font-weight: 900; cursor: pointer;">
-              ✍️ Bridge to Workbook Page ${ctrl.wbPageNum} →
+              ✍️ Bridge to Workbook (${wbLabel}) →
             </button>
           </div>
         </div>
@@ -759,7 +777,7 @@ function renderHostLabHtml() {
       <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">
         <div style="display: flex; align-items: center; gap: 12px;">
           <span style="background: rgba(251,191,36,0.18); color: #fbbf24; border: 1.5px solid #fbbf24; padding: 4px 10px; border-radius: 8px; font-size: 0.74rem; font-weight: 900;">
-            ${meta.icon} ${esc(meta.name.toUpperCase())} · WORKBOOK P.${ctrl.wbPageNum}
+            ${meta.icon} ${esc(meta.name.toUpperCase())} · WORKBOOK ${wbUpper}
           </span>
           <div>
             <h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; color: #ffffff;">
@@ -912,6 +930,9 @@ function renderPupilInteractiveBody(ctrl, draft, isBridge, isRevote) {
   if (arch === 'map_and_source') {
     const clauses = splitIntoClauses(r.sourceTask?.extract || '');
     const selected = draft.clauseIndices || [];
+    const cargoOptions = Array.isArray(r.mapTask?.cargoOptions) && r.mapTask.cargoOptions.length > 0
+      ? r.mapTask.cargoOptions
+      : MAP_CARGO_OPTIONS;
     return `
       <div style="display: flex; flex-direction: column; gap: 10px;">
         <div style="font-size: 0.82rem; font-weight: 800; color: #0f172a;">1. Tap up to 2 dehumanising sentences in the 1783 <em>Zong</em> speech:</div>
@@ -930,7 +951,7 @@ function renderPupilInteractiveBody(ctrl, draft, isBridge, isRevote) {
           <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 9px;">
             <div style="font-size: 0.76rem; font-weight: 900; color: #0f172a; margin-bottom: 3px;">${esc(bx.leg)}</div>
             <select onchange="window.tlabSetLegCargo(${lIdx}, this.value)" ${isBridge ? 'disabled' : ''} style="width:100%;padding:5px;border-radius:6px;border:1px solid #94a3b8;font-size:0.78rem;font-weight:700;">
-              ${MAP_CARGO_OPTIONS.map(
+              ${cargoOptions.map(
                 (opt, oIdx) =>
                   `<option value="${oIdx}" ${draft.legMatches?.[lIdx] === oIdx ? 'selected' : ''}>${esc(opt)}</option>`,
               ).join('')}
@@ -1032,12 +1053,15 @@ function renderPupilLabHtml() {
   const isRevote = ctrl.phase === 'revote';
   const locked = Boolean(me.resp?.locked);
 
+  const wbLabel = formatWbPageLabel(ctrl.wbPageNum);
+  const wbUpper = formatWbPageUpper(ctrl.wbPageNum);
+
   return `
     <div style="position: fixed; inset: 0; z-index: 99996; background: rgba(9,13,22,0.82); backdrop-filter: blur(5px); display: flex; align-items: center; justify-content: center; padding: 12px; font-family: 'Outfit', system-ui, sans-serif;">
       <div style="background: #ffffff; border-radius: 18px; max-width: 580px; width: 100%; max-height: 93vh; overflow-y: auto; padding: 18px 20px; border: 2.5px solid ${isBridge ? '#10b981' : '#0284c7'}; box-shadow: 0 24px 60px rgba(0,0,0,0.45);">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 12px;">
           <div>
-            <div style="font-size: 0.68rem; font-weight: 900; color: #64748b; font-family: monospace;">LAB ${esc(ctrl.roomCode)} · WORKBOOK P.${ctrl.wbPageNum}</div>
+            <div style="font-size: 0.68rem; font-weight: 900; color: #64748b; font-family: monospace;">LAB ${esc(ctrl.roomCode)} · WORKBOOK ${wbUpper}</div>
             <div style="font-size: 0.9rem; font-weight: 900; color: #0f172a;">${esc(me.callsign)}</div>
           </div>
           <button type="button" onclick="window.closeLiveThinkingLab()" style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:7px;padding:4px 10px;font-size:0.74rem;font-weight:800;cursor:pointer;">Close</button>
@@ -1046,7 +1070,7 @@ function renderPupilLabHtml() {
         ${
           isBridge
             ? `<div style="background: #ecfdf5; border: 1.5px solid #34d399; border-radius: 11px; padding: 11px 13px; margin-bottom: 12px;">
-                 <div style="font-size: 0.74rem; font-weight: 900; color: #065f46; text-transform: uppercase;">✍️ Copy &amp; Write in Workbook Page ${ctrl.wbPageNum}</div>
+                 <div style="font-size: 0.74rem; font-weight: 900; color: #065f46; text-transform: uppercase;">✍️ Copy &amp; Write in Workbook (${wbLabel})</div>
                  <div style="font-size: 0.84rem; font-weight: 800; color: #0f172a; margin-top: 3px;">${esc(r.verdictPrompt || r.question || '')}</div>
                  <div style="font-size: 0.76rem; color: #047857; margin-top: 4px;"><strong>Connectives:</strong> ${esc(r.stems || r.sourceTask?.stems || '')}</div>
                </div>`
@@ -1100,24 +1124,27 @@ export function renderWorkbookThinkingLabBannerHTML(unitId, lessonIndex, lesson,
   if (!lesson?.workbook_recto) return '';
   const meta = ARCHETYPE_BADGES[lesson.workbook_recto.archetype] || ARCHETYPE_BADGES.causal_pie;
   const staff = isStaffModeActive();
+  const wbLabel = formatWbPageLabel(wbPageNum);
+  const wbUpper = formatWbPageUpper(wbPageNum);
+  const wbArg = JSON.stringify(wbPageNum || 4).replace(/"/g, '&quot;');
 
   return `
     <div class="hh-tlab-banner ${extraClass} no-print" style="margin: 0 0 12px 0; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1.5px solid #fbbf24; border-radius: 11px; padding: 12px 16px; color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;">
       <div style="flex: 1; min-width: 230px;">
         <div style="font-size: 0.68rem; font-weight: 900; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.07em;">
-          ${meta.icon} LIVE CLASSROOM THINKING LAB · 1-TO-1 WITH WORKBOOK PAGE ${wbPageNum || 3}
+          ${meta.icon} LIVE CLASSROOM THINKING LAB · 1-TO-1 WITH WORKBOOK ${wbUpper}
         </div>
         <div style="font-size: 0.95rem; font-weight: 800; color: #ffffff; margin-top: 2px;">
           ${esc(lesson.workbook_recto.title)}
         </div>
         <div style="font-size: 0.76rem; color: #cbd5e1;">
-          Think on laptops → Overlay all 28 judgements on the whiteboard → Debate &amp; write in your Pupil Workbook.
+          Think on laptops → Overlay all 28 judgements on the whiteboard → Debate &amp; write in your Pupil Workbook (${esc(wbLabel)}).
         </div>
       </div>
       <div style="display: flex; gap: 8px; flex-wrap: wrap;">
         ${
           staff
-            ? `<button type="button" class="btn-launch-tlab-host" onclick="window.openLiveThinkingLabHost('${esc(unitId)}', ${lessonIndex}, ${wbPageNum || 3})" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #0f172a; border: none; border-radius: 8px; padding: 9px 14px; font-size: 0.82rem; font-weight: 900; cursor: pointer;">
+            ? `<button type="button" class="btn-launch-tlab-host" onclick="window.openLiveThinkingLabHost('${esc(unitId)}', ${lessonIndex}, ${wbArg})" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #0f172a; border: none; border-radius: 8px; padding: 9px 14px; font-size: 0.82rem; font-weight: 900; cursor: pointer;">
                  📡 Launch Class Lab
                </button>`
             : ''
@@ -1134,7 +1161,7 @@ export function registerLiveThinkingLabGlobals() {
   if (typeof window === 'undefined' || window.__liveThinkingLabRegistered) return;
   window.__liveThinkingLabRegistered = true;
 
-  window.openLiveThinkingLabHost = async function (unitId, lessonIndex = 0, wbPageNum = 3) {
+  window.openLiveThinkingLabHost = async function (unitId, lessonIndex = 0, wbPageRef = 4) {
     const unitData =
       window.currentUnitData ||
       window.appStore?.state?.activeUnitData ||
@@ -1151,7 +1178,7 @@ export function registerLiveThinkingLabGlobals() {
       unitId: unitId || 'first_british_empire',
       unitTitle: unitData?.title || 'History Thinking Lab',
       lessonIndex,
-      wbPageNum,
+      wbPageNum: wbPageRef,
       archetype: recto.archetype,
       recto,
     });

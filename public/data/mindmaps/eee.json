@@ -865,17 +865,17 @@
                 "dateChip": "1559–66",
                 "lessonIndex": 2,
                 "stageIndex": 1,
-                "searchTerm": "Book of Advertisements",
+                "searchTerm": "Puritans",
                 "gloss": "The scope and impact of the Puritan challenge centred on crucifixes and vestments until Parker sacked 37 London ministers in 1566.",
                 "children": [
                   {
                     "id": "kt1_3_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Surplice & Parker Advertisements",
+                    "label": "Surplice & Parker Discipline",
                     "lessonIndex": 2,
                     "stageIndex": 1,
-                    "searchTerm": "Book of Advertisements",
+                    "searchTerm": "Matthew Parker",
                     "gloss": "Rejected white surplices as popish; Parker enforced dress rules in 1566.",
                     "children": [
                       {
@@ -884,7 +884,7 @@
                         "label": "Rejected white surplices as popish",
                         "lessonIndex": 2,
                         "stageIndex": 1,
-                        "searchTerm": "Book of Advertisements",
+                        "searchTerm": "Matthew Parker",
                         "gloss": "Rejected white surplices as popish"
                       },
                       {
@@ -893,7 +893,7 @@
                         "label": "Parker enforced dress rules in 1566",
                         "lessonIndex": 2,
                         "stageIndex": 1,
-                        "searchTerm": "Book of Advertisements",
+                        "searchTerm": "Matthew Parker",
                         "gloss": "Parker enforced dress rules in 1566"
                       }
                     ]
@@ -935,8 +935,8 @@
                     "label": "Forced Royal Crucifix Concession",
                     "lessonIndex": 2,
                     "stageIndex": 0,
-                    "searchTerm": "1563 Convocation",
-                    "gloss": "Bishops threatened quitting over crucifix; 1563 Convocation missed reform by one.",
+                    "searchTerm": "crucifix",
+                    "gloss": "Bishops threatened quitting over crucifix; Elizabeth backed down on chapel cross.",
                     "children": [
                       {
                         "id": "kt1_3_s1_a1_t1",
@@ -944,17 +944,17 @@
                         "label": "Bishops threatened quitting over crucifix",
                         "lessonIndex": 2,
                         "stageIndex": 0,
-                        "searchTerm": "1563 Convocation",
+                        "searchTerm": "crucifix",
                         "gloss": "Bishops threatened quitting over crucifix"
                       },
                       {
                         "id": "kt1_3_s1_a1_t2",
                         "tier": 5,
-                        "label": "1563 Convocation missed reform by one",
+                        "label": "Blocked further Puritan church reform",
                         "lessonIndex": 2,
                         "stageIndex": 0,
-                        "searchTerm": "1563 Convocation",
-                        "gloss": "1563 Convocation missed reform by one"
+                        "searchTerm": "Puritan challenge",
+                        "gloss": "Blocked further Puritan church reform"
                       }
                     ]
                   },
@@ -1140,7 +1140,7 @@
                     "lessonIndex": 2,
                     "stageIndex": 3,
                     "searchTerm": "Duke of Alba",
-                    "gloss": "10,000 Spanish veterans entered Flanders; Council of Troubles crushed Dutch rebels.",
+                    "gloss": "10,000 Spanish veterans entered Flanders to crush Dutch Protestant rebels.",
                     "children": [
                       {
                         "id": "kt1_3_s3_f1_t1",
@@ -1154,11 +1154,11 @@
                       {
                         "id": "kt1_3_s3_f1_t2",
                         "tier": 5,
-                        "label": "Council of Troubles crushed Dutch rebels",
+                        "label": "10,000 troops stationed opposite Kent",
                         "lessonIndex": 2,
                         "stageIndex": 3,
                         "searchTerm": "Duke of Alba",
-                        "gloss": "Council of Troubles crushed Dutch rebels"
+                        "gloss": "10,000 troops stationed opposite Kent"
                       }
                     ]
                   },
@@ -1199,7 +1199,7 @@
                     "label": "→ 1568 Seizure Sparked Antwerp Embargo",
                     "lessonIndex": 2,
                     "stageIndex": 3,
-                    "searchTerm": "Council of Troubles",
+                    "searchTerm": "Genoese loan",
                     "gloss": "Veteran Catholic army hours from Kent; Halted Antwerp cloth trade with Spain.",
                     "children": [
                       {
@@ -1208,7 +1208,7 @@
                         "label": "Veteran Catholic army hours from Kent",
                         "lessonIndex": 2,
                         "stageIndex": 3,
-                        "searchTerm": "Council of Troubles",
+                        "searchTerm": "Genoese loan",
                         "gloss": "Veteran Catholic army hours from Kent"
                       },
                       {
@@ -1217,7 +1217,7 @@
                         "label": "Halted Antwerp cloth trade with Spain",
                         "lessonIndex": 2,
                         "stageIndex": 3,
-                        "searchTerm": "Council of Troubles",
+                        "searchTerm": "Genoese loan",
                         "gloss": "Halted Antwerp cloth trade with Spain"
                       }
                     ]
@@ -1311,11 +1311,11 @@
                     "id": "kt1_4_s1_w1",
                     "tier": 4,
                     "tag": "Why",
-                    "label": "Kirk o’ Field & Bothwell Scandal",
+                    "label": "Darnley Murder & Bothwell Scandal",
                     "lessonIndex": 3,
                     "stageIndex": 1,
                     "searchTerm": "Darnley",
-                    "gloss": "Husband Darnley murdered Feb 1567; Wed suspect Bothwell; Scots lords rose.",
+                    "gloss": "Husband Darnley murdered 1567; Wed suspect Bothwell; Scots lords rose.",
                     "children": [
                       {
                         "id": "kt1_4_s1_w1_t1",
@@ -1341,20 +1341,20 @@
                     "id": "kt1_4_s1_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ Arrival Forced York Inquiry & Arrest",
+                    "label": "→ Arrival Forced Inquiry & House Arrest",
                     "lessonIndex": 3,
                     "stageIndex": 2,
-                    "searchTerm": "Lochleven",
-                    "gloss": "Fled Lochleven into Cumbria May 1568; Placed Catholic rival inside England.",
+                    "searchTerm": "Langside",
+                    "gloss": "Defeated at Langside May 1568; Fled into England seeking help.",
                     "children": [
                       {
                         "id": "kt1_4_s1_a1_t1",
                         "tier": 5,
-                        "label": "Fled Lochleven into Cumbria May 1568",
+                        "label": "Defeated at Langside May 1568",
                         "lessonIndex": 3,
                         "stageIndex": 2,
-                        "searchTerm": "Lochleven",
-                        "gloss": "Fled Lochleven into Cumbria May 1568"
+                        "searchTerm": "Langside",
+                        "gloss": "Defeated at Langside May 1568"
                       },
                       {
                         "id": "kt1_4_s1_a1_t2",
@@ -1362,7 +1362,7 @@
                         "label": "Placed Catholic rival inside England",
                         "lessonIndex": 3,
                         "stageIndex": 2,
-                        "searchTerm": "Lochleven",
+                        "searchTerm": "Langside",
                         "gloss": "Placed Catholic rival inside England"
                       }
                     ]
@@ -1506,7 +1506,7 @@
                     "label": "Dudley Confessed & Norfolk Jailed",
                     "lessonIndex": 3,
                     "stageIndex": 4,
-                    "searchTerm": "Earl of Shrewsbury",
+                    "searchTerm": "Duke of Norfolk",
                     "gloss": "Robert Dudley revealed wedding intrigue; Norfolk locked in Tower Sept 1569.",
                     "children": [
                       {
@@ -1515,7 +1515,7 @@
                         "label": "Robert Dudley revealed wedding intrigue",
                         "lessonIndex": 3,
                         "stageIndex": 4,
-                        "searchTerm": "Earl of Shrewsbury",
+                        "searchTerm": "Duke of Norfolk",
                         "gloss": "Robert Dudley revealed wedding intrigue"
                       },
                       {
@@ -1524,7 +1524,7 @@
                         "label": "Norfolk locked in Tower Sept 1569",
                         "lessonIndex": 3,
                         "stageIndex": 4,
-                        "searchTerm": "Earl of Shrewsbury",
+                        "searchTerm": "Duke of Norfolk",
                         "gloss": "Norfolk locked in Tower Sept 1569"
                       }
                     ]
@@ -2118,16 +2118,16 @@
                     "lessonIndex": 5,
                     "stageIndex": 0,
                     "searchTerm": "Sea Beggars",
-                    "gloss": "Expelled Sea Beggars took Brielle 1572; Lent £100,000 after 1576 Spanish Fury.",
+                    "gloss": "Supported Dutch rebels quietly; Lent £100,000 after 1576 Spanish Fury.",
                     "children": [
                       {
                         "id": "kt2_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "Expelled Sea Beggars took Brielle 1572",
+                        "label": "Expelled Sea Beggars ignited revolt",
                         "lessonIndex": 5,
                         "stageIndex": 0,
                         "searchTerm": "Sea Beggars",
-                        "gloss": "Expelled Sea Beggars took Brielle 1572"
+                        "gloss": "Expelled Sea Beggars ignited revolt"
                       },
                       {
                         "id": "kt2_2_s1_f1_t2",
@@ -2239,36 +2239,36 @@
                 "dateChip": "1572–80",
                 "lessonIndex": 5,
                 "stageIndex": 2,
-                "searchTerm": "Cacafuego",
+                "searchTerm": "privateering",
                 "gloss": "Commercial rivalry heightened the significance of privateering and the activities of Francis Drake across Spain’s New World empire.",
                 "children": [
                   {
                     "id": "kt2_2_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Panama Silver & Cacafuego Plunder",
+                    "label": "Spanish Silver & Pacific Plunder",
                     "lessonIndex": 5,
                     "stageIndex": 2,
-                    "searchTerm": "Cacafuego",
-                    "gloss": "Raided Nombre de Dios in 1572; Captured £140,000 off Cacafuego 1579.",
+                    "searchTerm": "Golden Hind",
+                    "gloss": "Raided Spanish New World ports; Captured Pacific silver 1577–80.",
                     "children": [
                       {
                         "id": "kt2_2_s2_f1_t1",
                         "tier": 5,
-                        "label": "Raided Nombre de Dios in 1572",
+                        "label": "Raided Spanish silver ports 1572–80",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Cacafuego",
-                        "gloss": "Raided Nombre de Dios in 1572"
+                        "searchTerm": "Golden Hind",
+                        "gloss": "Raided Spanish silver ports 1572–80"
                       },
                       {
                         "id": "kt2_2_s2_f1_t2",
                         "tier": 5,
-                        "label": "Captured £140,000 off Cacafuego 1579",
+                        "label": "Returned £400,000 plunder in 1580",
                         "lessonIndex": 5,
                         "stageIndex": 2,
-                        "searchTerm": "Cacafuego",
-                        "gloss": "Captured £140,000 off Cacafuego 1579"
+                        "searchTerm": "Golden Hind",
+                        "gloss": "Returned £400,000 plunder in 1580"
                       }
                     ]
                   },
@@ -2306,7 +2306,7 @@
                     "id": "kt2_2_s2_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ £400k Plunder & 1581 Deptford Insult",
+                    "label": "→ £400k Plunder & 1581 Royal Defiance",
                     "lessonIndex": 5,
                     "stageIndex": 2,
                     "searchTerm": "400,000",
@@ -2339,7 +2339,7 @@
                     "label": "Did Not Trigger Open War in 1580",
                     "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "Deptford",
+                    "searchTerm": "Portugal",
                     "gloss": "Philip annexed Portugal during 1580; War waited until 1585 Dutch troops.",
                     "children": [
                       {
@@ -2348,7 +2348,7 @@
                         "label": "Philip annexed Portugal during 1580",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Deptford",
+                        "searchTerm": "Portugal",
                         "gloss": "Philip annexed Portugal during 1580"
                       },
                       {
@@ -2357,7 +2357,7 @@
                         "label": "War waited until 1585 Dutch troops",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Deptford",
+                        "searchTerm": "Portugal",
                         "gloss": "War waited until 1585 Dutch troops"
                       }
                     ]
@@ -2367,7 +2367,7 @@
               {
                 "id": "kt2_2_s3",
                 "tier": 3,
-                "label": "Deptford Knighthood & Joinville",
+                "label": "1581 Knighthood & Joinville",
                 "dateChip": "1581–85",
                 "lessonIndex": 5,
                 "stageIndex": 4,
@@ -2378,11 +2378,11 @@
                     "id": "kt2_2_s3_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "1581 Deptford Sword & Alençon Aid",
+                    "label": "1581 Golden Hind Sword & Aid",
                     "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "Deptford",
-                    "gloss": "Knighted Drake aboard Golden Hind 1581; Funded French Duke of Alençon.",
+                    "searchTerm": "Golden Hind",
+                    "gloss": "Knighted Drake aboard Golden Hind 1581; Backed Dutch Protestant rebels.",
                     "children": [
                       {
                         "id": "kt2_2_s3_f1_t1",
@@ -2390,17 +2390,17 @@
                         "label": "Knighted Drake aboard Golden Hind 1581",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Deptford",
+                        "searchTerm": "Golden Hind",
                         "gloss": "Knighted Drake aboard Golden Hind 1581"
                       },
                       {
                         "id": "kt2_2_s3_f1_t2",
                         "tier": 5,
-                        "label": "Funded French Duke of Alençon",
+                        "label": "Funded Dutch rebels & anti-Spanish allies",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Deptford",
-                        "gloss": "Funded French Duke of Alençon"
+                        "searchTerm": "Golden Hind",
+                        "gloss": "Funded Dutch rebels & anti-Spanish allies"
                       }
                     ]
                   },
@@ -2468,20 +2468,20 @@
                     "id": "kt2_2_s3_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Alençon Strategy Failed First",
+                    "label": "Indirect Diplomacy Collapsed 1584",
                     "lessonIndex": 5,
                     "stageIndex": 3,
-                    "searchTerm": "Duke of Alençon",
-                    "gloss": "Alençon died in June 1584; Left military troops as last resort.",
+                    "searchTerm": "William of Orange",
+                    "gloss": "William of Orange killed 1584; Left military troops as last resort.",
                     "children": [
                       {
                         "id": "kt2_2_s3_c1_t1",
                         "tier": 5,
-                        "label": "Alençon died in June 1584",
+                        "label": "William of Orange killed July 1584",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Duke of Alençon",
-                        "gloss": "Alençon died in June 1584"
+                        "searchTerm": "William of Orange",
+                        "gloss": "William of Orange killed July 1584"
                       },
                       {
                         "id": "kt2_2_s3_c1_t2",
@@ -2489,7 +2489,7 @@
                         "label": "Left military troops as last resort",
                         "lessonIndex": 5,
                         "stageIndex": 3,
-                        "searchTerm": "Duke of Alençon",
+                        "searchTerm": "William of Orange",
                         "gloss": "Left military troops as last resort"
                       }
                     ]
@@ -2523,11 +2523,11 @@
                     "id": "kt2_3_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "7,400 Soldiers & Cautionary Ports",
+                    "label": "7,400 Soldiers Under Robert Dudley",
                     "lessonIndex": 5,
                     "stageIndex": 4,
                     "searchTerm": "Treaty of Nonsuch",
-                    "gloss": "Promised 7,400 soldiers Aug 1585; Garrisoned Flushing & Brielle ports.",
+                    "gloss": "Promised 7,400 soldiers Aug 1585; Philip seized English merchant ships.",
                     "children": [
                       {
                         "id": "kt2_3_s1_f1_t1",
@@ -2541,11 +2541,11 @@
                       {
                         "id": "kt2_3_s1_f1_t2",
                         "tier": 5,
-                        "label": "Garrisoned Flushing & Brielle ports",
+                        "label": "Philip seized English merchant ships",
                         "lessonIndex": 5,
                         "stageIndex": 4,
                         "searchTerm": "Treaty of Nonsuch",
-                        "gloss": "Garrisoned Flushing & Brielle ports"
+                        "gloss": "Philip seized English merchant ships"
                       }
                     ]
                   },
@@ -2556,7 +2556,7 @@
                     "label": "Prevent Total Dutch Defeat by Parma",
                     "lessonIndex": 6,
                     "stageIndex": 0,
-                    "searchTerm": "Flushing",
+                    "searchTerm": "Treaty of Nonsuch",
                     "gloss": "Antwerp fell to Parma Aug 1585; Joinville left Protestant England isolated.",
                     "children": [
                       {
@@ -2565,7 +2565,7 @@
                         "label": "Antwerp fell to Parma Aug 1585",
                         "lessonIndex": 6,
                         "stageIndex": 0,
-                        "searchTerm": "Flushing",
+                        "searchTerm": "Treaty of Nonsuch",
                         "gloss": "Antwerp fell to Parma Aug 1585"
                       },
                       {
@@ -2574,7 +2574,7 @@
                         "label": "Joinville left Protestant England isolated",
                         "lessonIndex": 6,
                         "stageIndex": 0,
-                        "searchTerm": "Flushing",
+                        "searchTerm": "Treaty of Nonsuch",
                         "gloss": "Joinville left Protestant England isolated"
                       }
                     ]
@@ -2655,11 +2655,11 @@
                     "id": "kt2_3_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Governor-General & Deventer Loss",
+                    "label": "Governor-General & Clashing Aims",
                     "lessonIndex": 6,
                     "stageIndex": 1,
-                    "searchTerm": "Deventer",
-                    "gloss": "Dudley took Governor-General Jan 1586; Stanley & Yorke betrayed Deventer.",
+                    "searchTerm": "Governor-General",
+                    "gloss": "Dudley took Governor-General 1586; Elizabeth starved troops of funds.",
                     "children": [
                       {
                         "id": "kt2_3_s2_f1_t1",
@@ -2667,17 +2667,17 @@
                         "label": "Dudley took Governor-General Jan 1586",
                         "lessonIndex": 6,
                         "stageIndex": 1,
-                        "searchTerm": "Deventer",
+                        "searchTerm": "Governor-General",
                         "gloss": "Dudley took Governor-General Jan 1586"
                       },
                       {
                         "id": "kt2_3_s2_f1_t2",
                         "tier": 5,
-                        "label": "Stanley & Yorke betrayed Deventer",
+                        "label": "Clashing aims starved troops of pay",
                         "lessonIndex": 6,
                         "stageIndex": 1,
-                        "searchTerm": "Deventer",
-                        "gloss": "Stanley & Yorke betrayed Deventer"
+                        "searchTerm": "Governor-General",
+                        "gloss": "Clashing aims starved troops of pay"
                       }
                     ]
                   },
@@ -2745,29 +2745,29 @@
                     "id": "kt2_3_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Defections Wrecked Dutch Confidence",
+                    "label": "Defections Hurt Trust, Ostend Held",
                     "lessonIndex": 6,
                     "stageIndex": 1,
-                    "searchTerm": "Rowland Yorke",
-                    "gloss": "Officer betrayals shocked Dutch Estates; Trade bans strained alliance before recall.",
+                    "searchTerm": "Ostend",
+                    "gloss": "Officer defections shocked Dutch; Yet Dudley denied Parma deep-water Ostend.",
                     "children": [
                       {
                         "id": "kt2_3_s2_c1_t1",
                         "tier": 5,
-                        "label": "Officer betrayals shocked Dutch Estates",
+                        "label": "Officer defections shocked Dutch allies",
                         "lessonIndex": 6,
                         "stageIndex": 1,
-                        "searchTerm": "Rowland Yorke",
-                        "gloss": "Officer betrayals shocked Dutch Estates"
+                        "searchTerm": "Ostend",
+                        "gloss": "Officer defections shocked Dutch allies"
                       },
                       {
                         "id": "kt2_3_s2_c1_t2",
                         "tier": 5,
-                        "label": "Trade bans strained alliance before recall",
+                        "label": "Garrisons held deep-water Ostend",
                         "lessonIndex": 6,
                         "stageIndex": 1,
-                        "searchTerm": "Rowland Yorke",
-                        "gloss": "Trade bans strained alliance before recall"
+                        "searchTerm": "Ostend",
+                        "gloss": "Garrisons held deep-water Ostend"
                       }
                     ]
                   }
@@ -2781,17 +2781,17 @@
                 "lessonIndex": 6,
                 "stageIndex": 2,
                 "searchTerm": "Cadiz",
-                "gloss": "Francis Drake led the raid on Cadiz — 'Singeing the King of Spain's beard' — burning ships and seasoned barrel staves.",
+                "gloss": "Francis Drake led the raid on Cadiz — 'Singeing the King of Spain's beard' — destroying 30 ships and naval stores.",
                 "children": [
                   {
                     "id": "kt2_3_s3_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "30 Ships Burned & Barrel Staves",
+                    "label": "30 Ships & Naval Stores Destroyed",
                     "lessonIndex": 6,
                     "stageIndex": 2,
                     "searchTerm": "Cadiz",
-                    "gloss": "Burned 30 vessels inside Cadiz; Destroyed seasoned staves at Sagres.",
+                    "gloss": "Destroyed 30 vessels inside Cadiz; Raided Spanish coastal shipping.",
                     "children": [
                       {
                         "id": "kt2_3_s3_f1_t1",
@@ -2847,11 +2847,11 @@
                     "id": "kt2_3_s3_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ Delayed Armada to 1588 & Rotted Casks",
+                    "label": "→ Delayed Armada to 1588",
                     "lessonIndex": 6,
                     "stageIndex": 3,
-                    "searchTerm": "barrel staves",
-                    "gloss": "Bought England twelve months defence; Green pine barrels spoiled Armada water.",
+                    "searchTerm": "Cadiz",
+                    "gloss": "Bought England twelve months preparation; Forced Spain to defend its coast.",
                     "children": [
                       {
                         "id": "kt2_3_s3_a1_t1",
@@ -2859,17 +2859,17 @@
                         "label": "Bought England twelve months defence",
                         "lessonIndex": 6,
                         "stageIndex": 3,
-                        "searchTerm": "barrel staves",
+                        "searchTerm": "Cadiz",
                         "gloss": "Bought England twelve months defence"
                       },
                       {
                         "id": "kt2_3_s3_a1_t2",
                         "tier": 5,
-                        "label": "Green pine barrels spoiled Armada water",
+                        "label": "Spain paused fleet to defend coast",
                         "lessonIndex": 6,
                         "stageIndex": 3,
-                        "searchTerm": "barrel staves",
-                        "gloss": "Green pine barrels spoiled Armada water"
+                        "searchTerm": "Cadiz",
+                        "gloss": "Spain paused fleet to defend coast"
                       }
                     ]
                   },
@@ -2996,7 +2996,7 @@
                     "lessonIndex": 6,
                     "stageIndex": 4,
                     "searchTerm": "no deep-water port",
-                    "gloss": "Parma barges needed 48-hour loading; Justin of Nassau flyboats blocked canals.",
+                    "gloss": "Parma had no deep-water port; Barges could not safely join heavy galleons.",
                     "children": [
                       {
                         "id": "kt2_4_s1_a1_t1",
@@ -3010,11 +3010,11 @@
                       {
                         "id": "kt2_4_s1_a1_t2",
                         "tier": 5,
-                        "label": "Justin of Nassau flyboats blocked canals",
+                        "label": "Barges unable to reach heavy galleons",
                         "lessonIndex": 6,
                         "stageIndex": 4,
                         "searchTerm": "no deep-water port",
-                        "gloss": "Justin of Nassau flyboats blocked canals"
+                        "gloss": "Barges unable to reach heavy galleons"
                       }
                     ]
                   },
@@ -3196,11 +3196,11 @@
                     "id": "kt2_4_s3_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Race-Built Galleons & Culverins",
+                    "label": "Race-Built Galleons & Rapid Broadsides",
                     "lessonIndex": 7,
                     "stageIndex": 2,
                     "searchTerm": "race-built galleons",
-                    "gloss": "Hawkins built fast, low-castled hulls; Four-wheeled culverins reloaded 3x faster.",
+                    "gloss": "Hawkins built fast, low-castled hulls; Rapid broadsides out-shot Spain.",
                     "children": [
                       {
                         "id": "kt2_4_s3_f1_t1",
@@ -3214,11 +3214,11 @@
                       {
                         "id": "kt2_4_s3_f1_t2",
                         "tier": 5,
-                        "label": "Four-wheeled culverins reloaded 3x faster",
+                        "label": "Rapid broadsides out-shot Spanish ships",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "race-built galleons",
-                        "gloss": "Four-wheeled culverins reloaded 3x faster"
+                        "gloss": "Rapid broadsides out-shot Spanish ships"
                       }
                     ]
                   },
@@ -3613,36 +3613,36 @@
                 "dateChip": "1572–88",
                 "lessonIndex": 8,
                 "stageIndex": 4,
-                "searchTerm": "James Burbage",
+                "searchTerm": "theatre",
                 "gloss": "Licensed acting companies and purpose-built London playhouses made the theatre thrive across social ranks despite Puritan opposition.",
                 "children": [
                   {
                     "id": "kt3_1_s3_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Burbage’s 1576 Theatre & 1d Yard",
+                    "label": "1576 Playhouses & 1d Yard",
                     "lessonIndex": 8,
                     "stageIndex": 4,
-                    "searchTerm": "James Burbage",
-                    "gloss": "Burbage opened Shoreditch Theatre 1576; 1d groundlings stood below galleries.",
+                    "searchTerm": "The Theatre",
+                    "gloss": "The Theatre opened in 1576; Penny yard stood below gentry galleries.",
                     "children": [
                       {
                         "id": "kt3_1_s3_f1_t1",
                         "tier": 5,
-                        "label": "Burbage opened Shoreditch Theatre 1576",
+                        "label": "First playhouse The Theatre opened 1576",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "James Burbage",
-                        "gloss": "Burbage opened Shoreditch Theatre 1576"
+                        "searchTerm": "The Theatre",
+                        "gloss": "First playhouse The Theatre opened 1576"
                       },
                       {
                         "id": "kt3_1_s3_f1_t2",
                         "tier": 5,
-                        "label": "1d groundlings stood below galleries",
+                        "label": "Penny yard stood below gentry galleries",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "James Burbage",
-                        "gloss": "1d groundlings stood below galleries"
+                        "searchTerm": "The Theatre",
+                        "gloss": "Penny yard stood below gentry galleries"
                       }
                     ]
                   },
@@ -3683,7 +3683,7 @@
                     "label": "2,000-Strong Crowds & Royal Favour",
                     "lessonIndex": 8,
                     "stageIndex": 4,
-                    "searchTerm": "groundlings",
+                    "searchTerm": "theatre",
                     "gloss": "Curtain & Rose (1587) packed 2,000; Secular histories & comedies thrived.",
                     "children": [
                       {
@@ -3692,7 +3692,7 @@
                         "label": "Curtain & Rose (1587) packed 2,000",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "groundlings",
+                        "searchTerm": "theatre",
                         "gloss": "Curtain & Rose (1587) packed 2,000"
                       },
                       {
@@ -3701,7 +3701,7 @@
                         "label": "Secular histories & comedies thrived",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "groundlings",
+                        "searchTerm": "theatre",
                         "gloss": "Secular histories & comedies thrived"
                       }
                     ]
@@ -3897,11 +3897,11 @@
                     "id": "kt3_2_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Deserving Poor vs Harman’s Conmen",
+                    "label": "Deserving Poor vs Idle Vagabonds",
                     "lessonIndex": 9,
                     "stageIndex": 2,
-                    "searchTerm": "Thomas Harman",
-                    "gloss": "Parishes helped sick impotent poor; Harman’s 1567 book attacked conmen.",
+                    "searchTerm": "impotent",
+                    "gloss": "Parishes helped impotent poor; Pamphlets stoked fears of idle beggars.",
                     "children": [
                       {
                         "id": "kt3_2_s2_f1_t1",
@@ -3909,17 +3909,17 @@
                         "label": "Parishes helped sick impotent poor",
                         "lessonIndex": 9,
                         "stageIndex": 2,
-                        "searchTerm": "Thomas Harman",
+                        "searchTerm": "impotent",
                         "gloss": "Parishes helped sick impotent poor"
                       },
                       {
                         "id": "kt3_2_s2_f1_t2",
                         "tier": 5,
-                        "label": "Harman’s 1567 book attacked conmen",
+                        "label": "Pamphlets stoked fears of crime & disorder",
                         "lessonIndex": 9,
                         "stageIndex": 2,
-                        "searchTerm": "Thomas Harman",
-                        "gloss": "Harman’s 1567 book attacked conmen"
+                        "searchTerm": "vagabondage",
+                        "gloss": "Pamphlets stoked fears of crime & disorder"
                       }
                     ]
                   },
@@ -4306,11 +4306,11 @@
                     "id": "kt3_3_s2_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Muscovy, Levant & Arctic Quests",
+                    "label": "Joint-Stock Companies & Atlantic Trade",
                     "lessonIndex": 10,
                     "stageIndex": 2,
-                    "searchTerm": "Levant Company",
-                    "gloss": "Traded Russian furs & Ottoman spices; Frobisher & Davis sought Asian route.",
+                    "searchTerm": "joint-stock",
+                    "gloss": "Pooled risks in joint-stock ventures; Hawkins began transatlantic slave trade.",
                     "children": [
                       {
                         "id": "kt3_3_s2_f1_t1",
@@ -4339,7 +4339,7 @@
                     "label": "Antwerp Collapse & Spanish Bans",
                     "lessonIndex": 10,
                     "stageIndex": 2,
-                    "searchTerm": "Muscovy Company",
+                    "searchTerm": "drive to expand trade",
                     "gloss": "Embargoes choked Antwerp cloth market; Spain barred direct New World trade.",
                     "children": [
                       {
@@ -4348,7 +4348,7 @@
                         "label": "Embargoes choked Antwerp cloth market",
                         "lessonIndex": 10,
                         "stageIndex": 2,
-                        "searchTerm": "Muscovy Company",
+                        "searchTerm": "drive to expand trade",
                         "gloss": "Embargoes choked Antwerp cloth market"
                       },
                       {
@@ -4357,7 +4357,7 @@
                         "label": "Spain barred direct New World trade",
                         "lessonIndex": 10,
                         "stageIndex": 2,
-                        "searchTerm": "Muscovy Company",
+                        "searchTerm": "drive to expand trade",
                         "gloss": "Spain barred direct New World trade"
                       }
                     ]
@@ -4531,7 +4531,7 @@
                     "label": "Four Ships Lost & War Hastened",
                     "lessonIndex": 10,
                     "stageIndex": 4,
-                    "searchTerm": "Deptford knighting",
+                    "searchTerm": "circumnavigation",
                     "gloss": "Four of five vessels perished; 1581 knighting pushed Spain toward war.",
                     "children": [
                       {
@@ -4540,7 +4540,7 @@
                         "label": "Four of five vessels perished",
                         "lessonIndex": 10,
                         "stageIndex": 4,
-                        "searchTerm": "Deptford knighting",
+                        "searchTerm": "circumnavigation",
                         "gloss": "Four of five vessels perished"
                       },
                       {
@@ -4549,7 +4549,7 @@
                         "label": "1581 knighting pushed Spain toward war",
                         "lessonIndex": 10,
                         "stageIndex": 4,
-                        "searchTerm": "Deptford knighting",
+                        "searchTerm": "circumnavigation",
                         "gloss": "1581 knighting pushed Spain toward war"
                       }
                     ]
@@ -4567,7 +4567,7 @@
             "lessonIndex": 11,
             "stageIndex": 0,
             "searchTerm": "Roanoke",
-            "gloss": "16m Essay Lens: Late sailing, Tiger supply wreck & poor colonist skills vs Chief Wingina’s Secotan resistance & 1588 Armada delays.",
+            "gloss": "16m Essay Lens: Late sailing, Tiger supply wreck & poor colonist skills vs Chief Wingina’s resistance & 1588 Armada delays.",
             "children": [
               {
                 "id": "kt3_4_s1",
@@ -4583,29 +4583,29 @@
                     "id": "kt3_4_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "1584 Patent, Recon & Hakluyt Book",
+                    "label": "1584 Patent & Scouting Voyage",
                     "lessonIndex": 11,
                     "stageIndex": 0,
-                    "searchTerm": "Richard Hakluyt",
-                    "gloss": "Raised £40,000 & Hakluyt’s 1584 tract; Amadas & Barlowe brought Manteo back.",
+                    "searchTerm": "Walter Raleigh",
+                    "gloss": "Granted 1584 patent; Scouts brought Manteo & Wanchese to London.",
                     "children": [
                       {
                         "id": "kt3_4_s1_f1_t1",
                         "tier": 5,
-                        "label": "Raised £40,000 & Hakluyt’s 1584 tract",
+                        "label": "Granted 1584 patent for Virginia",
                         "lessonIndex": 11,
                         "stageIndex": 0,
-                        "searchTerm": "Richard Hakluyt",
-                        "gloss": "Raised £40,000 & Hakluyt’s 1584 tract"
+                        "searchTerm": "Walter Raleigh",
+                        "gloss": "Granted 1584 patent for Virginia"
                       },
                       {
                         "id": "kt3_4_s1_f1_t2",
                         "tier": 5,
-                        "label": "Amadas & Barlowe brought Manteo back",
+                        "label": "Scouts brought Manteo & Wanchese home",
                         "lessonIndex": 11,
                         "stageIndex": 0,
-                        "searchTerm": "Richard Hakluyt",
-                        "gloss": "Amadas & Barlowe brought Manteo back"
+                        "searchTerm": "Walter Raleigh",
+                        "gloss": "Scouts brought Manteo & Wanchese home"
                       }
                     ]
                   },
@@ -4775,11 +4775,11 @@
                     "id": "kt3_4_s2_a1",
                     "tier": 4,
                     "tag": "Agree",
-                    "label": "→ Ruined Supplies Sparked Secotan Clash",
+                    "label": "→ Ruined Supplies Sparked Clash",
                     "lessonIndex": 11,
                     "stageIndex": 2,
                     "searchTerm": "seed corn",
-                    "gloss": "Missed spring planting & lost powder; Winter hunger strained Algonquian ties.",
+                    "gloss": "Missed spring planting & lost seed corn; Hunger strained Native ties.",
                     "children": [
                       {
                         "id": "kt3_4_s2_a1_t1",
@@ -4805,20 +4805,20 @@
                     "id": "kt3_4_s2_c1",
                     "tier": 4,
                     "tag": "Counter",
-                    "label": "Secotan Traps Initially Fed Colony",
+                    "label": "Native Maize Initially Fed Colony",
                     "lessonIndex": 11,
                     "stageIndex": 2,
-                    "searchTerm": "Secotan fish traps",
-                    "gloss": "Algonquians shared maize & fish traps; Failed only when violence destroyed trust.",
+                    "searchTerm": "Native Americans",
+                    "gloss": "Local Native Americans traded maize; Failed once English violence broke trust.",
                     "children": [
                       {
                         "id": "kt3_4_s2_c1_t1",
                         "tier": 5,
-                        "label": "Algonquians shared maize & fish traps",
+                        "label": "Native Americans traded vital maize",
                         "lessonIndex": 11,
                         "stageIndex": 2,
-                        "searchTerm": "Secotan fish traps",
-                        "gloss": "Algonquians shared maize & fish traps"
+                        "searchTerm": "Native Americans",
+                        "gloss": "Native Americans traded vital maize"
                       },
                       {
                         "id": "kt3_4_s2_c1_t2",
@@ -4826,7 +4826,7 @@
                         "label": "Failed only when violence destroyed trust",
                         "lessonIndex": 11,
                         "stageIndex": 2,
-                        "searchTerm": "Secotan fish traps",
+                        "searchTerm": "Native Americans",
                         "gloss": "Failed only when violence destroyed trust"
                       }
                     ]
@@ -4836,7 +4836,7 @@
               {
                 "id": "kt3_4_s3",
                 "tier": 3,
-                "label": "Secotan Conflict & 1587 Colony",
+                "label": "Native Conflict & 1587 Colony",
                 "dateChip": "1585–88",
                 "lessonIndex": 11,
                 "stageIndex": 3,

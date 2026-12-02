@@ -5,8 +5,13 @@
  */
 
 import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
-import { shuffleList } from '../arcade_data_adapter.js';
 import { recordQuestionResult } from '../../storage.js';
+import {
+  prioritizeDeckWithWeakSpots,
+  normalizeMissedFact,
+  renderTopMissedDebriefHTML,
+  wireTopMissedDebriefHandlers,
+} from '../arcade_learning_hub.js';
 
 export function mountFactOrFallacy(stageEl, pools, ctx) {
   const isKs2 = String(ctx.unitId || '').toLowerCase().startsWith('ks2_');
@@ -17,6 +22,7 @@ export function mountFactOrFallacy(stageEl, pools, ctx) {
   }
 
   let deck = [];
+  let missedLog = [];
   let currentCard = null;
   let score = 0;
   let streak = 0;
@@ -29,7 +35,8 @@ export function mountFactOrFallacy(stageEl, pools, ctx) {
   function startRun() {
     arcadeAudio.ensureContext();
     arcadeAudio.levelUp();
-    deck = shuffleList(pool);
+    missedLog = [];
+    deck = prioritizeDeckWithWeakSpots(pool, ctx.unitId);
     score = 0;
     streak = 0;
     lives = 3;
@@ -79,6 +86,14 @@ export function mountFactOrFallacy(stageEl, pools, ctx) {
       lives--;
       arcadeAudio.wrong();
       recordQuestionResult(currentCard.id, false, currentCard, ctx.unitId);
+      const existingMiss = missedLog.find((m) => m.id === currentCard.id);
+      if (existingMiss) {
+        existingMiss.missCount = (existingMiss.missCount || 1) + 1;
+      } else {
+        missedLog.push(
+          normalizeMissedFact(currentCard, currentCard.unitId || ctx.unitId, ctx.unitData, pools.unitTitle),
+        );
+      }
       lastOutcome = {
         correct: false,
         title: isKs2
@@ -282,11 +297,13 @@ export function mountFactOrFallacy(stageEl, pools, ctx) {
           <div><span>${isKs2 ? 'Cards Solved' : 'Claims Cracked'}</span><strong>${bustedCount}</strong></div>
           <div><span>Personal Best</span><strong>${best}</strong></div>
         </div>
+        ${renderTopMissedDebriefHTML(missedLog, { showZeroState: bustedCount > 0 })}
         <button type="button" class="arcade-btn-primary" id="fof-replay-btn">
           <i class="fa-solid fa-rotate-right"></i> Play ${isKs2 ? 'True or Trick?' : 'Mythbuster'} Again
         </button>
       </div>
     `;
+    wireTopMissedDebriefHandlers(stageEl, missedLog);
     stageEl.querySelector('#fof-replay-btn')?.addEventListener('click', startRun);
   }
 

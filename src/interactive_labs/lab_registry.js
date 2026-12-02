@@ -64,6 +64,7 @@ const LAB_CATALOG = {
     loadMount: () => import('./elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
   },
   'ks2_stone_to_iron_age:lesson_5:2': {
+    published: false,
     labId: 'ks2_must_farm_lab',
     unitId: 'ks2_stone_to_iron_age',
     lessonIndex: 4,
@@ -78,6 +79,7 @@ const LAB_CATALOG = {
     loadMount: () => import('./ks2_must_farm_lab.js').then((m) => m.mountKs2MustFarmLab),
   },
   'ks2_romans:lesson_4:2': {
+    published: false,
     labId: 'ks2_vindolanda_lab',
     unitId: 'ks2_romans',
     lessonIndex: 3,
@@ -92,6 +94,7 @@ const LAB_CATALOG = {
     loadMount: () => import('./ks2_vindolanda_lab.js').then((m) => m.mountKs2VindolandaLab),
   },
   'ks2_ancient_egypt:lesson_6:1': {
+    published: false,
     labId: 'ks2_tutankhamun_lab',
     unitId: 'ks2_ancient_egypt',
     lessonIndex: 5,
@@ -116,7 +119,7 @@ let activeLabCleanup = null;
 
 export async function openInteractiveClassroomLab(labId, preferFullscreen = true) {
   const entry = Object.values(LAB_CATALOG).find((x) => x.labId === labId);
-  if (!entry || typeof document === 'undefined') return;
+  if (!entry || entry.published === false || typeof document === 'undefined') return;
 
   if (activeLabCleanup) {
     try {
@@ -207,7 +210,7 @@ export function renderTopBarLabLauncherHTML() {
 
 export function renderConsolidateLabPillHTML(unitId, lessonId) {
   const match = Object.entries(LAB_CATALOG).find(([k]) => k.startsWith(`${unitId}:${lessonId}:`));
-  if (!match) return '';
+  if (!match || match[1].published === false) return '';
   const spec = match[1];
   const iconCls = spec.launcherIcon || 'fa-scroll';
   const btnLabel = spec.launcherLabel || 'Fieldwork Lab';

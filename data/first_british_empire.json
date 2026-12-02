@@ -1336,7 +1336,7 @@
       "tasks": [
         {
           "type": "historical_explanation",
-          "title": "Workbook p. 3 • Causal Pie Chart & Multi-Causal Verdict (10 mins)",
+          "title": "Causal Pie Chart & Multi-Causal Verdict (10 mins)",
           "badge": "KS3 THINKING LAB • CAUSAL WEIGHING",
           "question": "Justify your largest slice: Explain why your chosen factor was the most decisive reason the East India Company seized Bengal between 1600 and 1765, and link it to at least one other slice.",
           "scaffolding": {
@@ -1383,7 +1383,8 @@
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ]
+          ],
+          "mins": 10
         }
       ],
       "quiz": [
@@ -2360,7 +2361,8 @@
         "verdictPrompt": "Justify your largest slice: Explain why your chosen factor was the most decisive reason the East India Company seized Bengal between 1600 and 1765, and link it to at least one other slice.",
         "stems": "The largest slice belongs to... because... • Without this factor... • Furthermore, this directly enabled... • Overall, corporate control of Bengal depended most on...",
         "wordBank": "Royal Charter • firman • factories • sepoys • Siraj ud-Daulah • Plassey (1757) • Mir Jafar • Treaty of Allahabad • Diwani (1765)",
-        "lines": 9
+        "lines": 9,
+        "live_lab": true
       },
       "cornell_cue_prompt": "1600 Royal Charter • Mughal Firman & Factories • Plassey Bribe (Mir Jafar, 1757) • 1765 Bengal Diwani"
     },
@@ -3439,7 +3441,7 @@
       "tasks": [
         {
           "type": "source_clues",
-          "title": "Workbook p. 5 • Atlantic Map & 1783 Zong Courtroom Detective (10 mins)",
+          "title": "Atlantic Map & 1783 Zong Courtroom Detective (10 mins)",
           "badge": "KS3 THINKING LAB • FORENSIC SOURCE ENQUIRY",
           "question": "Part B — Forensic Source Detective: Underline two phrases in John Lee’s speech that dehumanise captive Africans, then explain what the 1783 Zong case reveals about how eighteenth-century English law protected slave-trading profits.",
           "stimulus": [
@@ -3483,7 +3485,8 @@
               "Taken together..."
             ]
           },
-          "model_answer": "In his May 1783 courtroom speech, Solicitor General John Lee systematically dehumanises captive Africans by declaring they *\"are goods and property\"* and claiming their drowning *\"is the same as if wood or horses had been thrown overboard.\"* This language stripped living men, women, and children of personhood under **chattel slavery**.\n\nHistorically, Captain Luke Collingwood had ordered **133 sick captives** thrown into the Caribbean Sea in 1781 because Liverpool insurers paid £30 per head for \"jettisoned cargo\" but nothing for natural deaths on the **Middle Passage**. Despite **Olaudah Equiano** and **Granville Sharp** exposing the transcript, not one sailor faced murder charges—proving eighteenth-century English law protected slave-trading profits over Black human life."
+          "model_answer": "In his May 1783 courtroom speech, Solicitor General John Lee systematically dehumanises captive Africans by declaring they *\"are goods and property\"* and claiming their drowning *\"is the same as if wood or horses had been thrown overboard.\"* This language stripped living men, women, and children of personhood under **chattel slavery**.\n\nHistorically, Captain Luke Collingwood had ordered **133 sick captives** thrown into the Caribbean Sea in 1781 because Liverpool insurers paid £30 per head for \"jettisoned cargo\" but nothing for natural deaths on the **Middle Passage**. Despite **Olaudah Equiano** and **Granville Sharp** exposing the transcript, not one sailor faced murder charges—proving eighteenth-century English law protected slave-trading profits over Black human life.",
+          "mins": 10
         }
       ],
       "quiz": [
@@ -4414,6 +4417,12 @@
               "leg": "Leg 3 (Americas → British Ports)",
               "placeholder": "Plantation goods shipped home:"
             }
+          ],
+          "map_svg_url": "/images/first_british_empire/maps/atlantic_triangular_workbook_map.svg",
+          "cargoOptions": [
+            "Guns, textiles, iron bars & copper (shipped south from Britain)",
+            "Captive Africans forced across the Atlantic Middle Passage",
+            "Enslaved-grown sugar, rum, tobacco & cotton shipped to Britain"
           ]
         },
         "sourceTask": {
@@ -4423,7 +4432,8 @@
           "question": "Part B — Forensic Source Detective: Underline two phrases in John Lee’s speech that dehumanise captive Africans, then explain what the 1783 Zong case reveals about how eighteenth-century English law protected slave-trading profits.",
           "stems": "In the 1783 speech, the phrase “...” shows that... • Historically, this occurred after... • This reveals that English law...",
           "lines": 6
-        }
+        },
+        "live_lab": false
       },
       "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)"
     },
@@ -5228,7 +5238,7 @@
       "tasks": [
         {
           "type": "historical_interpretations",
-          "title": "Workbook p. 7 • Clash of Historians (Ragatz vs Beckles) & 1739 Bar (10 mins)",
+          "title": "Clash of Historians (Ragatz vs Beckles) & 1739 Bar (10 mins)",
           "badge": "KS3 THINKING LAB • HISTORICAL INTERPRETATIONS",
           "question": "Underline one key phrase in each historian’s extract. Explain how Ragatz and Beckles differ about enslaved resistance in Jamaica, and justify where you placed your [X] on the 1739 Treaty bar.",
           "stimulus": [
@@ -5273,7 +5283,8 @@
               "Therefore..."
             ]
           },
-          "model_answer": "Ragatz and Beckles offer sharply opposing views of agency in Jamaica. Ragatz claims colonial militias kept enslaved labourers *\"tightly subordinated\"* and turned Maroons into *\"rural auxiliaries\"*, whereas Beckles argues Africans waged *\"an unrelenting war of resistance\"* in which **Queen Nanny** *\"forced an empire to sign sovereign land treaties on African terms.\"*\n\nI placed my **[X] at 7/10** toward a Maroon victory. Although Ragatz rightly notes the painful 1739 compromise requiring Maroons to return future plantation runaways, British regiments had failed to conquer the Blue Mountains after a decade of **guerrilla warfare**, forcing Governor Trelawny to recognise Maroon legal freedom and **1,500 acres** of autonomous land."
+          "model_answer": "Ragatz and Beckles offer sharply opposing views of agency in Jamaica. Ragatz claims colonial militias kept enslaved labourers *\"tightly subordinated\"* and turned Maroons into *\"rural auxiliaries\"*, whereas Beckles argues Africans waged *\"an unrelenting war of resistance\"* in which **Queen Nanny** *\"forced an empire to sign sovereign land treaties on African terms.\"*\n\nI placed my **[X] at 7/10** toward a Maroon victory. Although Ragatz rightly notes the painful 1739 compromise requiring Maroons to return future plantation runaways, British regiments had failed to conquer the Blue Mountains after a decade of **guerrilla warfare**, forcing Governor Trelawny to recognise Maroon legal freedom and **1,500 acres** of autonomous land.",
+          "mins": 10
         }
       ],
       "teacher_notes": {
@@ -6387,7 +6398,8 @@
         "rightPole": "Decisive Sovereign Maroon Victory",
         "question": "Underline one key phrase in each historian’s extract. Explain how Ragatz and Beckles differ about enslaved resistance in Jamaica, and justify where you placed your [X] on the 1739 Treaty bar.",
         "stems": "Ragatz argues that “...”, whereas Beckles contends that “...” • They differ because... • I placed my [X] toward... because the 1739 Treaty...",
-        "lines": 8
+        "lines": 8,
+        "live_lab": false
       },
       "cornell_cue_prompt": "1655 Jamaica Seizure • Sugar Gang System • Everyday Sabotage • Queen Nanny & 1739 Maroon Treaty"
     },
@@ -7381,7 +7393,7 @@
       "tasks": [
         {
           "type": "historical_explanation",
-          "title": "Workbook p. 9 • Landscape Living Graph: Point of No Return (1763–1773) (10 mins)",
+          "title": "Panoramic Living Graph: Point of No Return (1763–1773) (10 mins)",
           "badge": "KS3 THINKING LAB • LIVING GRAPH & TURNING POINTS",
           "question": "Circle ONE point on your graph as the \"Point of No Return\". Explain why that specific event—more than the earlier stages—shattered trust between Britain and the Thirteen Colonies.",
           "scaffolding": {
@@ -7428,7 +7440,8 @@
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ]
+          ],
+          "mins": 10
         }
       ],
       "quiz": [
@@ -8404,7 +8417,8 @@
         "question": "Circle ONE point on your graph as the \"Point of No Return\". Explain why that specific event—more than the earlier stages—shattered trust between Britain and the Thirteen Colonies.",
         "stems": "Tension first rose in 1763–1765 when... • However, the true Point of No Return occurred at... because... • Unlike earlier protests, this forced...",
         "wordBank": "£133m war debt • Proclamation Line • Stamp Act • No taxation without representation • Paul Revere • Tea Act monopoly • 342 chests • Coercive Acts",
-        "lines": 8
+        "lines": 8,
+        "live_lab": true
       },
       "cornell_cue_prompt": "£133m War Debt & 1763 Line • 1765 Stamp Act Boycott • 1770 Boston Massacre • 342 Tea Chests (Dec 1773)"
     },
@@ -9168,7 +9182,7 @@
                 "significance": "The Book of Negroes exists because Patriot leaders demanded human beings back as property—inadvertently creating the richest named archive of self-emancipation in the war."
               }
             ],
-            "caption": "Explore all five 1783 embarkation records—ideal firsthand evidence for your Page 13 Milestone Essay on the 1776 paradox."
+            "caption": "Explore all five 1783 embarkation records—ideal firsthand evidence for your pp. 20–21 Milestone Essay on the 1776 paradox."
           }
         }
       ],
@@ -9423,7 +9437,7 @@
       "tasks": [
         {
           "type": "evaluative_essay",
-          "title": "Workbook p. 13 • Milestone Essay: Why Did Britain Lose America? (15 mins)",
+          "title": "Milestone Essay: Why Did Britain Lose America? (15 mins)",
           "badge": "KS3 MILESTONE ESSAY • BALANCED EVALUATIVE JUDGEMENT",
           "question": "Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
           "scaffolding": {
@@ -9476,7 +9490,8 @@
             "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",
             "PEEL Paragraph 2 (Disagree): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
-          ]
+          ],
+          "mins": 15
         }
       ],
       "quiz": [
@@ -10438,12 +10453,19 @@
         "question": "Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
         "stems": "On one hand, French intervention after 1777 was decisive because... • For example, at Yorktown in 1781... • On the other hand, Patriot resistance from 1775–1777 laid the foundation by... • Overall, I agree/disagree to a large extent because...",
         "wordBank": "Lexington • Paine’s Common Sense • Declaration (1776) • Saratoga (1777) • French Navy • Yorktown (1781) • Cornwallis • Treaty of Paris (1783) • Book of Negroes",
-        "lines": 14
+        "lines": 14,
+        "live_lab": false,
+        "evidenceCards": [
+          "⛵ French fleet & Rochambeau’s troops trapped Cornwallis at Yorktown (1781)",
+          "⚔️ Patriot victory at Saratoga (1777) proved Britain could be beaten & brought France in",
+          "📜 3,000 Black Loyalists joined Britain because Patriots kept 500,000 Africans enslaved",
+          "🌊 3,000-mile Atlantic supply line made permanent British military occupation impossible"
+        ]
       },
       "cornell_cue_prompt": "1775 Dunmore Proclamation • 1776 Jefferson Paradox • 1777 Saratoga & France • 1781 Yorktown & 3,000 Black Loyalists",
       "essay_planning": {
         "heading": "Milestone Essay Planning Matrix (Agree vs Counter-Arguments)",
-        "subtitle": "Year 8 Enquiry 5 • Workbook Page 13 • Balanced Historical Judgement",
+        "subtitle": "Year 8 Enquiry 5 • Workbook pp. 20–21 • Balanced Historical Judgement",
         "target_badge": "Target: Greater Depth Judgement",
         "statement": "“Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
         "stimulus": [
@@ -11660,13 +11682,14 @@
         "question": "Explain why you placed your #1 card at the peak of the pyramid, and explain how Caribbean resistance and British campaigning worked together to secure the 1807 Act.",
         "stems": "At the peak of my pyramid stands... because... • Without events in Saint-Domingue... • At the same time, pressure inside Britain from... • Together, these forces compelled MPs in 1807 to...",
         "wordBank": "Clarkson • Brookes diagram • Sons of Africa • Equiano • 300,000 sugar boycott • Saint-Domingue • Louverture • Haiti (1804) • Wilberforce • 700,000 still enslaved",
-        "lines": 8
+        "lines": 8,
+        "live_lab": true
       },
       "cornell_cue_prompt": "Clarkson’s Chest (1787) • Equiano & 300k Sugar Boycott (1791) • Toussaint Louverture & Haiti (1804) • 1807 Trade Ban",
       "tasks": [
         {
           "type": "historical_explanation",
-          "title": "Workbook p. 15 • 6-Card Priority Pyramid: What Forced the 1807 Ban? (10 mins)",
+          "title": "6-Card Priority Pyramid: What Forced the 1807 Ban? (10 mins)",
           "badge": "KS3 THINKING LAB • MULTI-CAUSAL RANKING",
           "question": "Explain why you placed your #1 card at the peak of the pyramid, and explain how Caribbean resistance and British campaigning worked together to secure the 1807 Act.",
           "scaffolding": {
@@ -11715,7 +11738,8 @@
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
-          ]
+          ],
+          "mins": 10
         }
       ],
       "visual_story_sheet": {
@@ -12466,7 +12490,7 @@
                 "significance": "Enslavers were compensated twice—with £20 million in cash and four years of forced unpaid labour—until James Williams’s 1837 testimony helped bring down Apprenticeship."
               }
             ],
-            "caption": "Compare elite MPs, everyday British claimants, and the £0 paid to freed people—key evidence for Stage 4 and your Page 17 Myth vs Reality Grid."
+            "caption": "Compare elite MPs, everyday British claimants, and the £0 paid to freed people—key evidence for Stage 4 and your pp. 28–29 Myth vs Reality Grid."
           },
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> To win votes from pro-slavery MPs, Parliament struck a shocking financial deal in 1833. Britain borrowed £20 million — 40% of its yearly budget — to compensate 46,000 slaveholders for losing their \"property\". Between 1835 and 1837, claims enriched MP John Gladstone, paid £106,769, plus British widows and vicars, while enslaved people received not a penny.</p>\n<p class=\"prose-p\">Worse still, on 1 August 1834 only children under six became free straight away. Everyone else entered unpaid Apprenticeship, working over forty hours a week for former masters. Protesters faced shin-breaking prison treadmills until teenage Jamaican apprentice James Williams exposed the scandal across Britain in 1837.</p>",
           "source": {
@@ -13262,27 +13286,43 @@
         "myths": [
           {
             "myth": "Myth 1: “Britain freed all enslaved people in 1807 out of pure moral generosity.”",
-            "cue": "Refute using 1807’s legal limit + Sam Sharpe’s 1831 Baptist War:"
+            "cue": "Refute using 1807’s legal limit + Sam Sharpe’s 1831 Baptist War:",
+            "killerProofs": [
+              "1807 only banned slave ships — 700,000 remained enslaved until Sam Sharpe’s 60,000-strong 1831 Baptist War forced Westminster’s hand",
+              "King George III personally signed a binding royal proclamation abolishing every British Caribbean sugar plantation back in July 1776",
+              "Rising wholesale sugar prices in London coffee houses convinced West Indian planters to free all enslaved people voluntarily in 1808"
+            ]
           },
           {
             "myth": "Myth 2: “Everyone on British plantations became free and paid on 1 August 1834.”",
-            "cue": "Refute using Apprenticeship (40+ hrs), treadmills & James Williams:"
+            "cue": "Refute using Apprenticeship (40+ hrs), treadmills & James Williams:",
+            "killerProofs": [
+              "1834 forced formerly enslaved people into unpaid 40+ hour \"Apprenticeship\" & brutal treadmills exposed by James Williams until 1838",
+              "Every Caribbean sugar plantation immediately closed its gates and began paying full equal daily wages to freed families on 2 August 1834",
+              "The British Apprenticeship system only lasted for two brief weeks in Jamaica before ending peacefully across every West Indian colony"
+            ]
           },
           {
             "myth": "Myth 3: “Britain compensated formerly enslaved families for their stolen labour.”",
-            "cue": "Refute using the £20m payout to 46,000 slaveholders (paid off in 2015):"
+            "cue": "Refute using the £20m payout to 46,000 slaveholders (paid off in 2015):",
+            "killerProofs": [
+              "Zero £ went to enslaved families — Britain borrowed £20 million to compensate 46,000 slaveholders instead (paid off by taxpayers in 2015)",
+              "Every emancipated family across the British Empire received forty acres of fertile crown farmland plus a £500 cash grant in August 1834",
+              "Parliament refused to pay a single pound of taxpayer compensation to anyone involved in Caribbean slavery under the 1833 Abolition Act"
+            ]
           }
         ],
         "question": "Capstone Verdict (1600–1838): Was emancipation in 1833–1838 mainly granted from above by Parliament, or forced from below by enslaved people and ordinary campaigners?",
         "stems": "While Parliament passed the legal Acts of 1833 and 1838 under Buxton and the 1832 Reform Act... • Crucially, action from below forced Westminster’s hand through... • Even then, the £20 million payout and Apprenticeship show... • Overall, freedom by 1838 was...",
         "wordBank": "Demerara (1823) • Sam Sharpe • Baptist War (60,000) • 1832 Reform Act • 1.3m signatures • £20m compensation • Apprenticeship • James Williams • 1 August 1838",
-        "lines": 8
+        "lines": 8,
+        "live_lab": false
       },
       "cornell_cue_prompt": "1823 Demerara Strike • Sam Sharpe’s Baptist War (1831) • £20m to Slaveholders / £0 to Freed • Apprenticeship & 1 Aug 1838",
       "tasks": [
         {
           "type": "big_question",
-          "title": "Workbook p. 17 • Myth-Busting Grid & Capstone Verdict (1807–1838) (12 mins)",
+          "title": "Myth-Busting Grid & Capstone Verdict (1807–1838) (12 mins)",
           "badge": "KS3 CAPSTONE LAB • MYTH REFUTATION & FINAL JUDGEMENT",
           "question": "Capstone Verdict (1600–1838): Was emancipation in 1833–1838 mainly granted from above by Parliament, or forced from below by enslaved people and ordinary campaigners?",
           "scaffolding": {
@@ -13325,7 +13365,8 @@
               "Overall, I mostly..."
             ]
           },
-          "model_answer": "Although Parliament passed the legal statutes of 1833 and 1838 after the **1832 Great Reform Act** weakened the West India Lobby, emancipation was overwhelmingly **forced from below** by enslaved rebels and grassroots campaigners. In December 1831, **Deacon Samuel Sharpe** led **60,000 enslaved Jamaicans** in the **Baptist War**; the brutal hanging of 344 prisoners convinced missionary William Knibb and Cabinet ministers that plantation slavery could no longer be maintained by bayonets, while women-led anti-slavery societies delivered **1.3 million signatures** demanding immediate freedom.\n\nEven in 1833, Westminster protected slaveholders from above—borrowing **£20 million** to compensate 46,000 owners while giving enslaved people **not a penny** and binding them to unpaid **Apprenticeship** and prison treadmills. Only fresh Caribbean strikes and eighteen-year-old **James Williams’s** 1837 testimony forced colonial assemblies to grant full freedom two years early on **1 August 1838**."
+          "model_answer": "Although Parliament passed the legal statutes of 1833 and 1838 after the **1832 Great Reform Act** weakened the West India Lobby, emancipation was overwhelmingly **forced from below** by enslaved rebels and grassroots campaigners. In December 1831, **Deacon Samuel Sharpe** led **60,000 enslaved Jamaicans** in the **Baptist War**; the brutal hanging of 344 prisoners convinced missionary William Knibb and Cabinet ministers that plantation slavery could no longer be maintained by bayonets, while women-led anti-slavery societies delivered **1.3 million signatures** demanding immediate freedom.\n\nEven in 1833, Westminster protected slaveholders from above—borrowing **£20 million** to compensate 46,000 owners while giving enslaved people **not a penny** and binding them to unpaid **Apprenticeship** and prison treadmills. Only fresh Caribbean strikes and eighteen-year-old **James Williams’s** 1837 testimony forced colonial assemblies to grant full freedom two years early on **1 August 1838**.",
+          "mins": 12
         }
       ],
       "visual_story_sheet": {

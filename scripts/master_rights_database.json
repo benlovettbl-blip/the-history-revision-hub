@@ -28730,7 +28730,7 @@
       "unit_id": "first_british_empire",
       "unit_title": "The First British Empire (1600–1838)",
       "key_stage": "Key Stage 3",
-      "total_sources": 98,
+      "total_sources": 99,
       "sources": [
         {
           "lesson_num": 1,
@@ -30014,6 +30014,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:1947N40_Commemorative_Medal_Abolition_of_Slavery_back.jpg",
           "asset_path": "/images/ks3_fbe/fbe_l7_s4_abolition_medal_reverse_1834.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "The Transatlantic Slave Trade, Middle Passage & The Zong Trial (1619–1783)",
+          "source_id": "Workbook Map p. 8",
+          "asset_path": "/images/first_british_empire/maps/atlantic_triangular_workbook_map.svg",
+          "artifact_title": "Workbook Cartographic Plate: Atlantic Triangular Trade & Middle Passage Routes (50m Natural Earth GIS)",
+          "date": "1619–1807 (2026 Workbook Cartographic Edition)",
+          "creator": "The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 50m Historical GIS Vectors)",
+          "repository": "The History Revision Hub Original Cartographic Archive",
+          "accession_id": "HRH-GIS-KS3FBE-WB-L2-1783",
+          "source_url": "https://www.naturalearthdata.com/",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth 50m GIS Vectors)",
+          "commercial_use_permitted": true
         }
       ]
     },
@@ -63723,9 +63737,9 @@
     }
   },
   "total_units": 44,
-  "total_sources": 4601,
+  "total_sources": 4580,
   "total_lessons": 361,
-  "total_registered_sources": 4601,
+  "total_registered_sources": 4580,
   "last_audit": "2026-12-02",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

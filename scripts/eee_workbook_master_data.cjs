@@ -186,15 +186,15 @@ const EEE_BOOKLETS = {
           'Why did opposition from Puritan zealots and Catholic traditionalists test Elizabeth’s middle way during the 1560s?',
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt1.3-puritan-catholic-challenges',
         vocabBank: [
-          'Church Papists',
-          'Book of Advertisements',
+          'Vestments Controversy',
+          'foreign powers',
           'Genoese Loan',
           'Puritans',
           'Duke of Alba',
           'surplice',
           'Matthew Parker',
           'crucifix',
-          'Council of Troubles',
+          'Pope Pius V',
           'Counter-Reformation',
         ],
         stages: [
@@ -234,7 +234,7 @@ const EEE_BOOKLETS = {
           stem: '‘The Catholic challenge was a greater threat to Elizabeth’s religious settlement than the Puritan challenge in the years 1559–69.’ How far do you agree? Explain your answer.',
           stimulus: ['The role of the Catholic nobility', 'The Puritan challenge'],
           wagoll:
-            'Between 1559 and 1569, the Catholic challenge posed a substantially greater threat to Elizabeth’s religious settlement than the Puritan challenge because Catholic opposition combined powerful northern aristocratic armies, a rival claimant to the throne, and dangerous foreign powers, whereas Puritans lacked foreign backing or any desire to depose the Queen.\n\nOn the one hand, the Catholic challenge carried mortal political and military danger, particularly in the late 1560s. Roughly one-third of the English nobility and gentry—concentrated in the north under ancient magnates like the Earls of Northumberland and Westmorland—remained loyal to Catholicism, sheltering Marian priests while lax local JPs ignored recusancy. Although Pope Pius IV issued no immediate excommunication in 1559–66 and many Catholics acted as outward ‘Church Papists’, international Catholic pressure escalated sharply after 1567 when Philip II sent the Duke of Alba with 10,000 veteran Spanish troops to crush Protestants in the nearby Netherlands and Elizabeth seized the £85,000 Genoese Loan in 1568. Once Catholic Mary, Queen of Scots fled to England in May 1568, northern Catholic earls gained a legitimate figurehead, culminating in armed insurrection in November 1569 where rebels tore up English Bibles and celebrated Latin Mass in Durham Cathedral.\n\nOn the other hand, Puritans mounted vocal clerical opposition inside the Church of England during the early 1560s. Returning Marian exiles influenced by John Calvin demanded the removal of ‘popish’ ornaments: Puritan bishops threatened to resign until Elizabeth removed the silver crucifix from her Royal Chapel, and reformist clergy came within a single vote of abolishing saint days and organs at the 1563 Convocation. Friction peaked in the 1566 Vestments Controversy when clergy refused to wear the white surplice; however, when Archbishop Matthew Parker issued the Book of Advertisements and sacked 37 non-conforming London preachers, most Puritans reluctantly conformed.\n\nOverall, I strongly agree with the statement. While Puritans noisily challenged church ceremony, they remained fiercely loyal to a Protestant Queen because replacing Elizabeth meant Catholic rule. Conversely, the Catholic challenge possessed noble militias, papal sympathy, Alba’s nearby Spanish army, and Mary Stuart’s rival claim—making it a far graver threat to both the settlement and Elizabeth’s crown by 1569.',
+            'Between 1559 and 1569, the Catholic challenge posed a substantially greater threat to Elizabeth’s religious settlement than the Puritan challenge because Catholic opposition combined powerful northern aristocratic armies, a rival claimant to the throne, and dangerous foreign powers, whereas Puritans lacked foreign backing or any desire to depose the Queen.\n\nOn the one hand, the Catholic challenge carried mortal political and military danger, particularly in the late 1560s. Roughly one-third of the English nobility and gentry—concentrated in the north under ancient magnates like the Earls of Northumberland and Westmorland—remained loyal to Catholicism, sheltering Catholic priests while lax local JPs ignored recusancy. Although the Papacy issued no immediate excommunication in 1559–65, international Catholic pressure escalated sharply after 1567 when Philip II sent the Duke of Alba with 10,000 veteran Spanish troops to crush Protestants in the nearby Netherlands and Elizabeth seized the £85,000 Genoese Loan in 1568. Once Catholic Mary, Queen of Scots fled to England in May 1568, northern Catholic earls gained a legitimate figurehead, culminating in armed insurrection in November 1569 where rebels tore up English Bibles and celebrated Latin Mass in Durham Cathedral.\n\nOn the other hand, Puritans mounted vocal clerical opposition inside the Church of England during the early 1560s. Returning Protestant exiles influenced by John Calvin demanded the removal of ‘popish’ ornaments: Puritan bishops threatened to resign until Elizabeth removed the silver crucifix from her Royal Chapel. Friction peaked in the 1566 Vestments Controversy when clergy refused to wear the white surplice; however, when Archbishop Matthew Parker dismissed 37 non-conforming London preachers, most Puritans reluctantly conformed.\n\nOverall, I strongly agree with the statement. While Puritans noisily challenged church ceremony, they remained fiercely loyal to a Protestant Queen because replacing Elizabeth meant Catholic rule. Conversely, the Catholic challenge possessed noble militias, papal sympathy, Alba’s nearby Spanish army, and Mary Stuart’s rival claim—making it a far graver threat to both the settlement and Elizabeth’s crown by 1569.',
         },
       },
       {
@@ -253,10 +253,10 @@ const EEE_BOOKLETS = {
           'Casket Letters',
           'Lord Darnley',
           'Margaret Tudor',
-          'Earl of Shrewsbury',
-          'Lochleven',
+          'Langside',
+          'abdicate',
           'Duke of Norfolk',
-          'Kirk o’ Field',
+          'house arrest',
           'James VI',
           'Earl of Bothwell',
           'York',
@@ -268,15 +268,15 @@ const EEE_BOOKLETS = {
           },
           {
             date: 'FEB 1567',
-            questionHeading: 'How did Darnley’s murder at Kirk o’ Field destroy Mary’s rule?',
+            questionHeading: 'How did Lord Darnley’s murder and Bothwell’s marriage destroy Mary’s rule?',
           },
           {
             date: '1567–1568',
-            questionHeading: 'Why did Mary’s escape from Lochleven into England trap Elizabeth?',
+            questionHeading: 'Why did Mary’s defeat at Langside and flight to England trap Elizabeth?',
           },
           {
             date: 'OCT 1568–JAN 1569',
-            questionHeading: 'Why did the York Inquiry over the Casket Letters end without a verdict?',
+            questionHeading: 'Why did the 1568–69 inquiry over the Casket Letters reach no verdict?',
           },
           {
             date: '1569',
@@ -287,7 +287,7 @@ const EEE_BOOKLETS = {
           stem: 'Describe one feature of relations between Elizabeth and Mary, Queen of Scots, in the years 1568–69.',
           clue: 'Feature (1m) + specific factual detail such as house arrest, the York Inquiry, or the Casket Letters (1m).',
           wagoll:
-            'One feature of relations between Elizabeth and Mary in 1568–69 was Elizabeth’s decision to detain Mary under guarded house arrest while convening the York and Westminster Inquiry (October 1568–January 1569). By examining the disputed Casket Letters without passing a formal guilty or innocent verdict, Elizabeth avoided restoring Mary to Scotland while keeping her neutralized in English custody.',
+            'One feature of relations between Elizabeth and Mary in 1568–69 was Elizabeth’s decision to detain Mary under guarded house arrest while convening the York and Westminster Inquiry (October 1568–January 1569). By examining the disputed Casket Letters without passing a formal guilty or innocent verdict, Elizabeth avoided restoring Mary to Scotland while keeping her neutralised in English custody.',
         },
         extended: {
           type: 'essay_16',
@@ -298,7 +298,7 @@ const EEE_BOOKLETS = {
           stem: '‘Mary, Queen of Scots’ claim to the English throne was the main problem in relations between Elizabeth and Mary in the years 1568–69.’ How far do you agree? Explain your answer.',
           stimulus: ['Mary’s arrival in England (1568)', 'The Catholic nobility'],
           wagoll:
-            'Mary, Queen of Scots’ legitimate Catholic claim to the English throne was indeed the underlying root problem in relations between the two queens in 1568–69, because without that hereditary claim neither her arrival in England nor English noble conspiracies would have endangered Elizabeth’s crown.\n\nFirst, Mary’s dynastic bloodline made her uniquely dangerous. As the granddaughter of Henry VIII’s elder sister Margaret Tudor, Mary possessed an unimpeachable legitimate Tudor pedigree, whereas Roman Catholics regarded Elizabeth as the illegitimate daughter of Anne Boleyn. Unlike Elizabeth, Mary had also given birth to an heir (James VI) in 1566. Consequently, from the moment she quartered the English royal arms, Catholic Europe and English traditionalists viewed Mary not merely as a neighbouring monarch, but as the rightful Catholic alternative waiting to replace Elizabeth.\n\nSecond, however, Mary’s sudden arrival in England in May 1568 turned a distant dynastic claim into an immediate constitutional and diplomatic crisis. Having fled Lochleven Castle after the murder of her husband Lord Darnley at Kirk o’ Field and her scandalous marriage to the Earl of Bothwell, Mary crossed the Solway Firth demanding English troops to crush Scotland’s Protestant regency under the Earl of Moray. Every option damaged Elizabeth: helping Mary risked deposing a friendly Protestant Scottish government; handing her back risked executing an anointed sovereign; freeing her risked her seeking French military aid. Even the 1568–69 York Inquiry over the eight Casket Letters could only manage—not solve—the crisis by issuing an inconclusive verdict to justify indefinite detention under the Earl of Shrewsbury.\n\nThird, the ambition of England’s nobility and court factions turned Mary’s captivity into active conspiracy in 1569. Protestant courtiers including Robert Dudley secretly proposed marrying Mary to England’s premier nobleman, the Duke of Norfolk, to settle the succession, while Catholic Earls of Northumberland and Westmorland went further—planning to wed Mary to Norfolk, overthrow Cecil, and restore Catholicism by force.\n\nIn conclusion, I largely agree with the statement. While Mary’s flight to England in May 1568 and the scheming of English nobles triggered the immediate crisis of 1568–69, both only mattered because Mary possessed a powerful, legitimate Catholic claim to Elizabeth’s throne; without that bloodline claim, she would have been a powerless exile rather than a mortal magnet for rebellion.',
+            'Mary, Queen of Scots’ legitimate Catholic claim to the English throne was indeed the underlying root problem in relations between the two queens in 1568–69, because without that hereditary claim neither her arrival in England nor English noble conspiracies would have endangered Elizabeth’s crown.\n\nFirst, Mary’s dynastic bloodline made her uniquely dangerous. As the granddaughter of Henry VIII’s elder sister Margaret Tudor, Mary possessed an unimpeachable legitimate Tudor pedigree, whereas Roman Catholics regarded Elizabeth as the illegitimate daughter of Anne Boleyn. Unlike Elizabeth, Mary had also given birth to an heir (James VI) in 1566. Consequently, Catholic Europe and English traditionalists viewed Mary not merely as a neighbouring monarch, but as the rightful Catholic alternative waiting to replace Elizabeth.\n\nSecond, however, Mary’s sudden arrival in England in May 1568 turned a distant dynastic claim into an immediate constitutional and diplomatic crisis. Having fled Scottish imprisonment after the murder of her husband Lord Darnley and her scandalous marriage to the Earl of Bothwell, Mary was defeated at Langside and crossed into England demanding English troops to crush Scotland’s Protestant regency under the Earl of Moray. Every option damaged Elizabeth: helping Mary risked deposing a friendly Protestant Scottish government; handing her back risked executing an anointed sovereign; freeing her risked her seeking French military aid. Even the 1568–69 York and Westminster Inquiry over the Casket Letters could only manage—not solve—the crisis by reaching no formal verdict to justify indefinite house arrest.\n\nThird, the ambition of England’s nobility and court factions turned Mary’s captivity into active conspiracy in 1569. Protestant courtiers including Robert Dudley secretly proposed marrying Mary to England’s premier nobleman, the Duke of Norfolk, to settle the succession, while Catholic Earls of Northumberland and Westmorland went further—planning to wed Mary to Norfolk, overthrow Cecil, and restore Catholicism by force.\n\nIn conclusion, I largely agree with the statement. While Mary’s flight to England in May 1568 and the scheming of English nobles triggered the immediate crisis of 1568–69, both only mattered because Mary possessed a powerful, legitimate Catholic claim to Elizabeth’s throne; without that bloodline claim, she would have been a powerless exile rather than a mortal magnet for rebellion.',
         },
       },
     ],
@@ -311,9 +311,9 @@ const EEE_BOOKLETS = {
           date: '17 Nov 1558',
           title: 'Accession & £300k Debt',
           teacherKey: [
-            'Elizabeth ascends aged 25 inheriting £300,000 Crown debt and Antwerp loans at 14%.',
+            'Elizabeth ascends aged 25 inheriting £300,000 Crown debt and high interest loans.',
             'Appoints William Cecil Principal Secretary and trims the Privy Council to 19 loyal advisers.',
-            'Faces legitimacy doubts (1536 Act / papal view) and French troops in Scotland.',
+            'Faces legitimacy doubts (Catholic view of Anne Boleyn) and French troops in Scotland.',
           ],
         },
         {
@@ -321,9 +321,9 @@ const EEE_BOOKLETS = {
           date: 'May 1559',
           title: 'Acts of Supremacy & Uniformity',
           teacherKey: [
-            'Act of Supremacy names Elizabeth ‘Supreme Governor’; clergy swear Oath (all but 1 Marian bishop deprived).',
+            'Act of Supremacy names Elizabeth ‘Supreme Governor’; clergy swear Oath (all Catholic bishops except one deprived).',
             'Act of Uniformity enforces 1559 Book of Common Prayer with fused 1549/1552 communion wording.',
-            'Recusants fined 1 shilling (12d) per missed Sunday service; clerical ornaments retained.',
+            'Recusants fined 1 shilling (12d) per missed Sunday service; traditional vestments retained.',
           ],
         },
         {
@@ -332,7 +332,7 @@ const EEE_BOOKLETS = {
           title: '57 Injunctions & Visitations',
           teacherKey: [
             '57 Royal Injunctions ban fake miracles/pilgrimages and place an English Bible in every parish.',
-            '125 Visitation Commissioners tour England; ~400 clergy resign out of ~8,000.',
+            'Royal Visitations tour England; ~400 clergy resign out of ~8,000.',
             'Treaty of Cateau-Cambrésis (Apr 1559) ends French war; Calais remains French.',
           ],
         },
@@ -341,19 +341,19 @@ const EEE_BOOKLETS = {
           date: '1562–1566',
           title: 'Crucifix & Vestments Crises',
           teacherKey: [
-            'Puritan bishops force removal of the Royal Chapel crucifix; 1563 Convocation narrowly fails (by 1 vote).',
-            '1566: Archbishop Parker’s Book of Advertisements enforces the white linen surplice.',
+            'Puritan bishops threaten to resign over Royal Chapel crucifix; Elizabeth quietly backs down.',
+            '1566: Archbishop Parker enforces the white linen surplice in the Vestments Controversy.',
             '37 London Puritan ministers are dismissed at Lambeth Palace for refusing to conform.',
           ],
         },
         {
           num: 5,
           date: 'Feb–Jul 1567',
-          title: 'Darnley Murder & Lochleven',
+          title: 'Darnley Murder & Abdication',
           teacherKey: [
-            'Feb 1567: Lord Darnley murdered after gunpowder explosion at Kirk o’ Field; Mary marries Bothwell.',
-            'Outraged Scottish Protestant lords rebel and imprison Mary at Lochleven Castle.',
-            'Jul 1567: Mary forced to abdicate in favour of her 1-year-old Protestant son, James VI.',
+            '1567: Lord Darnley is murdered in suspicious circumstances; Mary marries chief suspect Bothwell.',
+            'Outraged Scottish Protestant lords rebel and imprison Mary.',
+            'Jul 1567: Mary forced to abdicate in favour of her infant Protestant son, James VI.',
           ],
         },
         {
@@ -361,9 +361,9 @@ const EEE_BOOKLETS = {
           date: '1567–May 1568',
           title: 'Alba’s Army & Mary’s Flight',
           teacherKey: [
-            '1567: Philip II sends Duke of Alba with 10,000 Spanish troops and Council of Troubles to Netherlands.',
-            '16 May 1568: After escaping Lochleven and losing at Langside, Mary flees across Solway Firth to Workington.',
-            '1568: William Allen founds English Catholic seminary at Douai in the Spanish Netherlands.',
+            '1567: Philip II sends Duke of Alba with 10,000 Spanish troops to crush Dutch Protestants.',
+            'May 1568: After escaping captivity and losing at Langside, Mary flees south into England.',
+            'Catholic powers across Europe step up pressure on England’s Protestant settlement.',
           ],
         },
         {
@@ -371,7 +371,7 @@ const EEE_BOOKLETS = {
           date: 'Nov–Dec 1568',
           title: 'Genoese Loan & York Inquiry',
           teacherKey: [
-            'Oct 1568–Jan 1569: York/Westminster Inquiry examines 8 Casket Letters; ‘not proven’ keeps Mary detained.',
+            'Oct 1568–Jan 1569: York/Westminster Inquiry examines Casket Letters; no formal verdict keeps Mary detained.',
             'Nov 1568: Spanish ships carrying £85,000 Genoese gold for Alba’s troops shelter in English ports.',
             'Elizabeth seizes the Genoese bullion loan; Alba retaliates with a trade embargo at Antwerp.',
           ],
@@ -382,7 +382,7 @@ const EEE_BOOKLETS = {
           title: 'Norfolk Marriage Plot Fails',
           teacherKey: [
             'Court plot hatches to marry Catholic captive Mary Stuart to Protestant Duke of Norfolk.',
-            'Leicester confesses the secret scheme to Elizabeth, who furiously forbids the marriage.',
+            'Robert Dudley confesses the secret scheme to Elizabeth, who furiously forbids the marriage.',
             'Norfolk is sent to the Tower (Oct 1569), pushing northern Catholic Earls toward open revolt.',
           ],
         },
@@ -399,13 +399,13 @@ const EEE_BOOKLETS = {
         rows: [
           {
             label: 'Reason 1 (Stimulus 1)',
-            evidenceModel: 'May 1568 flight to Cumbria after Lochleven/Langside; granddaughter of Margaret Tudor with infant son James VI.',
+            evidenceModel: 'May 1568 flight into England after Langside; granddaughter of Margaret Tudor with infant son James VI.',
             linkModel: 'Trapped Elizabeth: helping Mary alienated Protestant Scotland, while detaining her inspired English Catholic plots.',
           },
           {
             label: 'Reason 2 (Stimulus 2)',
-            evidenceModel: 'Oct 1568–Jan 1569 York/Westminster Inquiry; Regent Moray produced 8 French Casket Letters implicating Mary in Darnley’s murder.',
-            linkModel: '‘Not proven’ verdict avoided executing an anointed queen yet forced Elizabeth into costly, tense indefinite captivity.',
+            evidenceModel: 'Oct 1568–Jan 1569 York/Westminster Inquiry; Regent Moray produced Casket Letters implicating Mary in Darnley’s murder.',
+            linkModel: 'Reaching no formal verdict avoided executing an anointed queen yet forced Elizabeth into tense indefinite captivity.',
           },
           {
             label: 'Reason 3 (Own Knowledge)',
@@ -487,7 +487,7 @@ const EEE_BOOKLETS = {
         stem: 'Explain why Elizabeth faced challenges to the religious settlement in the years 1559–69.',
         stimulus: ['The Puritan challenge', 'Foreign powers'],
         wagoll:
-          'First, radical domestic Puritans challenged the 1559 settlement as a ‘half-reformed’ compromise retaining popish superstitions. Shaped by Calvinist Geneva during Mary I’s reign, returning Marian exiles opposed crucifixes, organs, saint days, and clerical vestments, condemning the white linen surplice as ‘rags of Rome’. This sparked the 1562 Crucifix Controversy in the Royal Chapel, a narrow one-vote clash in the 1563 Convocation, and open defiance in 1566 when 37 London ministers refused Archbishop Parker’s Book of Advertisements and were dismissed.\n\nSecond, entrenched Catholic loyalty among northern nobles and rural gentry obstructed Protestant uniformity. Roughly one-third of peers and most northern JPs sympathised with Catholicism; thousands of ‘Church Papists’ conformed outwardly on Sundays while sheltering Marian priests to celebrate Latin Mass in manor houses. After Pope Pius V urged Catholics in 1566 to boycott Anglican worship and Catholic claimant Mary, Queen of Scots entered England in May 1568, Earls Northumberland and Westmorland launched the 1569 Revolt of the Northern Earls.\n\nFinally, shifting actions by Catholic foreign powers heightened pressure on the settlement by the late 1560s. Although civil Wars of Religion (1562) distracted France and Philip II initially stayed friendly, Counter-Reformation hostility grew: William Allen founded the Douai seminary in 1568, while Philip sent the Duke of Alba with 10,000 Spanish troops to the Netherlands in 1567. Alongside the 1568 Genoese Loan crisis, Alba’s nearby army encouraged English Catholic rebels to expect foreign military backing.',
+          'First, radical domestic Puritans challenged the 1559 settlement as a ‘half-reformed’ compromise retaining popish superstitions. Returning Protestant exiles shaped by Geneva opposed crucifixes, organs, and clerical vestments, condemning the white linen surplice as ‘rags of Rome’. This sparked the 1562 Crucifix Controversy in the Royal Chapel and open defiance in 1566 when 37 London ministers refused to wear the surplice under Archbishop Matthew Parker and were dismissed.\n\nSecond, entrenched Catholic loyalty among northern nobles and rural gentry obstructed Protestant uniformity. Roughly one-third of peers and most northern JPs sympathised with Catholicism; many conformed outwardly on Sundays while remaining loyal to Rome in private. After Pope Pius V urged Catholics in 1566 to boycott Anglican worship and Catholic claimant Mary, Queen of Scots entered England in May 1568, the Earls of Northumberland and Westmorland launched the 1569 Revolt of the Northern Earls.\n\nFinally, shifting actions by Catholic foreign powers heightened pressure on the settlement by the late 1560s. Although civil war in France distracted French intervention, Counter-Reformation hostility grew and Philip II sent the Duke of Alba with 10,000 Spanish troops to the Netherlands in 1567. Alongside the 1568 Genoese Loan crisis, Alba’s nearby army alarmed England and encouraged Catholic resistance.',
       },
     },
   },
@@ -597,15 +597,15 @@ const EEE_BOOKLETS = {
           'Why did rivalry with Spain slide toward open war between 1569 and 1585?',
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt2.2-relations-with-spain',
         vocabBank: [
-          'Cacafuego',
+          'knighthood',
           'Treaty of Nonsuch',
           'Sea Beggars',
           'Golden Hind',
           'Philip II',
-          'Nombre de Dios',
+          'Spanish Fury',
           'Treaty of Joinville',
           'William of Orange',
-          'Deptford',
+          '£400,000',
           'privateering',
         ],
         stages: [
@@ -623,7 +623,7 @@ const EEE_BOOKLETS = {
           },
           {
             date: 'APRIL 1581',
-            questionHeading: 'Why did knighting Drake at Deptford infuriate King Philip II?',
+            questionHeading: 'Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?',
           },
           {
             date: '1584–AUG 1585',
@@ -632,9 +632,9 @@ const EEE_BOOKLETS = {
         ],
         q1: {
           stem: 'Describe one feature of privateering and the activities of Drake.',
-          clue: 'Feature (1m) + specific factual detail such as royal backing, Nombre de Dios, or the Cacafuego £140,000 haul (1m).',
+          clue: 'Feature (1m) + specific factual detail such as royal backing, San Juan de Ulúa, or the £400,000 haul in 1580 (1m).',
           wagoll:
-            'One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake captured the Spanish treasure galleon Cacafuego off Peru with £140,000 of silver and jewels, before Elizabeth knighted him at Deptford in 1581.',
+            'One feature of Drake’s privateering was Crown-backed raiding against Spanish treasure ships and ports in the Americas. During his 1577–80 circumnavigation aboard the Golden Hind, Drake raided Spanish Pacific shipping and returned with £400,000 of silver and gold, before Elizabeth publicly knighted him in 1581.',
         },
         extended: {
           type: 'essay_16',
@@ -645,7 +645,7 @@ const EEE_BOOKLETS = {
           stem: '‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? Explain your answer.',
           stimulus: ['Privateering and the activities of Drake', 'Political and religious rivalry'],
           wagoll:
-            'While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed into war by 1585.\n\nCommercial rivalry certainly poisoned relations between 1569 and 1581. Following Alba’s trade embargo on Antwerp after the 1568 Genoese Loan seizure, English merchants led by John Hawkins and Francis Drake sought to break Philip II’s strict imperial trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake ambushed Spanish silver mule trains at Nombre de Dios in 1572 and raided the Pacific coast during his 1577–80 circumnavigation, seizing £140,000 from the Cacafuego alone and returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish ambassador Mendoza by boarding the Golden Hind at Deptford to knight Drake in April 1581, Philip II viewed Elizabeth as a state sponsor of piracy.\n\nHowever, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising 10,000 troops in the 1571 Ridolfi Plot and 200,000 ducats in the 1583 Throckmorton Plot—while Elizabeth executed Jesuit missionaries and sheltered Protestant Dutch ‘Sea Beggars’.\n\nAbove all, geopolitical security in the Netherlands proved the decisive trigger that turned cold war into open conflict. England could never tolerate a hostile Spanish army controlling deep-water Channel ports just miles from London. While Elizabeth preferred covert subsidies to Dutch Protestant leader William of Orange during the 1570s, two events in 1584 shattered the balance of power: William of Orange was assassinated in July 1584, and Philip II signed the Catholic Treaty of Joinville with the French Guise family in December 1584. Faced with total Dutch collapse and Catholic encirclement, Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 English soldiers to fight Spain directly.\n\nOverall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands in 1584–85 that compelled England and Spain to go to war.',
+            'While commercial rivalry and Francis Drake’s audacious privateering provoked bitter Spanish anger throughout the 1570s, political and strategic rivalry over the Spanish Netherlands—intensified by religious hostility—was ultimately the decisive reason Anglo-Spanish relations collapsed into war by 1585.\n\nCommercial rivalry certainly poisoned relations between 1569 and 1581. Following Alba’s trade embargo on Antwerp after the 1568 Genoese Loan seizure, English merchants led by John Hawkins and Francis Drake sought to break Philip II’s strict trade monopoly over the New World. Backed secretly by Elizabeth and court investors, Drake raided Spanish silver shipments and sailed into the Pacific during his 1577–80 circumnavigation, returning roughly £400,000 in bullion to Plymouth. When Elizabeth publicly defied Spanish protests by boarding the Golden Hind to knight Drake in April 1581, Philip II viewed Elizabeth as a state sponsor of piracy.\n\nHowever, religious rivalry steadily transformed commercial friction into an ideological conflict. Devoutly Catholic Philip II saw himself as the champion of the Counter-Reformation, especially after Pope Pius V excommunicated Elizabeth in 1570. Spain backed Catholic conspiracies to put Mary, Queen of Scots on the English throne—promising troops in the 1571 Ridolfi Plot and money in the 1583 Throckmorton Plot—while Elizabeth sheltered Protestant Dutch ‘Sea Beggars’.\n\nAbove all, geopolitical security in the Netherlands proved the decisive trigger that turned cold war into open conflict. England could never tolerate a hostile Spanish army controlling deep-water Channel ports just miles from London. While Elizabeth preferred covert subsidies to Dutch Protestant leader William of Orange during the 1570s, two events in 1584 shattered the balance of power: William of Orange was assassinated in July 1584, and Philip II signed the Catholic Treaty of Joinville with France’s Catholic League in December 1584. Faced with total Dutch collapse, Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 English soldiers to fight Spain directly.\n\nOverall, I disagree that commercial rivalry was the main reason. Privateering for silver inflamed pride on both sides, yet Philip II tolerated Drake’s raids for over a decade without invading; it was the strategic and religious crisis in the Netherlands in 1584–85 that compelled England and Spain to go to war.',
         },
       },
       {
@@ -661,44 +661,44 @@ const EEE_BOOKLETS = {
           'How did war in the Netherlands and Drake’s raid on Cadiz trigger the Armada?',
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt2.3-outbreak-of-war',
         vocabBank: [
-          'Cadiz',
+          'Treaty of Nonsuch',
+          'Robert Dudley',
           'Governor-General',
-          'Medina Sidonia',
-          'Flushing',
-          'barrel staves',
-          'Deventer',
+          'different aims',
+          'Ostend',
           'Duke of Parma',
-          'Santa Cruz',
-          'Zutphen',
-          'Rowland Yorke',
+          'Cadiz',
+          '30 ships',
+          'Singeing the beard',
+          '1-year delay',
         ],
         stages: [
           {
-            date: 'DEC 1585–1586',
-            questionHeading: 'Why did Dudley’s title of Governor-General anger both Queen and Dutch?',
+            date: 'AUG–DEC 1585',
+            questionHeading: 'Why did Elizabeth send Robert Dudley to the Netherlands in 1585?',
           },
           {
-            date: '1586–JAN 1587',
-            questionHeading: 'How did betrayals at Deventer and Zutphen undermine Dudley’s campaign?',
+            date: '1586',
+            questionHeading: 'Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?',
+          },
+          {
+            date: '1586–1587',
+            questionHeading: 'Why was holding the port of Ostend Dudley’s key success despite setbacks?',
           },
           {
             date: 'APRIL 1587',
-            questionHeading: 'How did Drake’s raid on Cadiz disrupt Spain’s invasion preparations?',
+            questionHeading: 'How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?',
           },
           {
-            date: '1587–EARLY 1588',
-            questionHeading: 'Why did burned barrel staves and Santa Cruz’s death weaken the fleet?',
-          },
-          {
-            date: 'MAY–JULY 1588',
-            questionHeading: 'What fatal flaw undermined Philip II’s plan to link Sidonia and Parma?',
+            date: '1587–1588',
+            questionHeading: 'Why was delaying the Armada by a year so important for England?',
           },
         ],
         q1: {
           stem: 'Describe one feature of Drake and the raid on Cadiz (1587).',
-          clue: 'Feature (1m) + specific factual detail such as 30 warships destroyed, barrel staves burned, or 12-month delay (1m).',
+          clue: 'Feature (1m) + specific factual detail such as 30 ships destroyed, naval stores burned, or delaying the Armada by 1 year (1m).',
           wagoll:
-            'One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the preemptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 warships and burned thousands of seasoned oak barrel staves, delaying the Armada’s launch by a crucial year.',
+            'One feature of Drake’s raid on Cadiz in April 1587—nicknamed ‘singeing the King of Spain’s beard’—was the pre-emptive destruction of Spanish shipping and supplies. Sailing straight into Cadiz harbour, Drake destroyed around 30 ships and vital naval stores, delaying the Armada’s launch by a crucial year.',
         },
         extended: {
           type: 'essay_16',
@@ -709,7 +709,7 @@ const EEE_BOOKLETS = {
           stem: '‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? Explain your answer.',
           stimulus: ['English direct involvement in the Netherlands', 'Drake and the raid on Cadiz'],
           wagoll:
-            'Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.\n\nOn the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In January 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General of the Netherlands’, implying England intended to depose Philip II permanently as ruler of the Dutch provinces rather than broker a compromise peace. Although Dudley’s campaign suffered from chronic underfunding and English defections by Sir William Stanley at Deventer and Rowland Yorke at Zutphen in 1587, his garrison successfully defended deep-water Channel ports such as Ostend and Flushing—convincing Philip II that he could never reconquer the Dutch rebels until England itself was neutralized.\n\nOn the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return before Dudley even set foot in Flushing. Financing 7,400 English troops to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the ‘Enterprise of England’ in late 1585.\n\nFurthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting Pope Sixtus V to promise Philip II one million gold ducats once Spanish troops landed on English soil. Two months later, in April 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 vessels and burning seasoned oak barrel staves along the Algarve coast—infuriating Philip and locking Spain onto its 1588 Armada launch.\n\nIn conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship insulted Spanish sovereignty and blocked Parma from deep-water ports, but it was a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s devastating raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.',
+            'Robert Dudley’s provocative actions in the Netherlands certainly deepened Philip II’s determination to defeat England, yet they were part of a wider strategic escalation in which Elizabeth’s Treaty of Nonsuch (1585), Mary Stuart’s execution (1587), and Francis Drake’s raid on Cadiz (1587) played equally decisive roles in turning tension into full-scale invasion by 1588.\n\nOn the one hand, Dudley’s actions in 1585–87 directly challenged Philip II’s sovereignty over the Spanish Netherlands. In January 1586, without Elizabeth’s permission, Dudley accepted the supreme title of ‘Governor-General’, implying England intended to replace Spanish rule permanently rather than broker a compromise peace. Although Dudley’s campaign suffered from underfunding, clashing aims with Elizabeth, and officer defections that damaged Dutch trust, his garrisons stopped the Duke of Parma from capturing deep-water Ostend—convincing Philip II that he could never crush the Dutch rebels until England itself was neutralised.\n\nOn the other hand, Elizabeth’s foundational decision to sign the Treaty of Nonsuch in August 1585 had already crossed the diplomatic point of no return. Financing 7,400 English soldiers to fight Philip’s commander, the Duke of Parma, amounted to an open act of war, prompting Philip II immediately to seize English shipping in Spanish ports and begin planning the Armada in late 1585.\n\nFurthermore, events in 1587 escalated hostilities to irreversible naval warfare. In February 1587, Elizabeth executed Catholic Mary, Queen of Scots, prompting papal backing for a crusade against England. Two months later, in April 1587, Elizabeth sent Francis Drake to raid Cadiz harbour, where he humiliated Spain by destroying 30 ships and vital naval supplies—nicknamed ‘singeing the King of Spain’s beard’—delaying the Armada to 1588 while locking Spain onto invasion.\n\nIn conclusion, I only partly agree. Dudley’s acceptance of the Governor-Generalship and his defence of Ostend angered Spain, but they were a consequence of Elizabeth’s Treaty of Nonsuch—and it was Mary’s execution alongside Drake’s raid on Cadiz in 1587 that drove Anglo-Spanish relations to all-out invasion in 1588.',
         },
       },
       {
@@ -738,8 +738,8 @@ const EEE_BOOKLETS = {
         ],
         stages: [
           {
-            date: '29 JUL–4 AUG 1588',
-            questionHeading: 'Why did the Spanish crescent hold firm during Channel skirmishes?',
+            date: 'MAY–6 AUG 1588',
+            questionHeading: 'What were Philip II’s Spanish invasion plans and why were they flawed?',
           },
           {
             date: '7–8 AUG 1588',
@@ -760,7 +760,7 @@ const EEE_BOOKLETS = {
         ],
         q1: {
           stem: 'Describe one feature of Spanish invasion plans in 1588.',
-          clue: 'Feature (1m) + specific factual detail such as 130 ships, Medina Sidonia meeting Parma’s 27,000 troops at Dunkirk, or landing in Kent (1m).',
+          clue: 'Feature (1m) + specific factual detail such as 130 ships, Medina Sidonia meeting Parma’s 27,000 troops, or landing in Kent (1m).',
           wagoll:
             'One feature of Spanish invasion plans in 1588 was the combined naval-and-land rendezvous in the English Channel. Philip II ordered the Duke of Medina Sidonia to sail 130 ships up the Channel to link up with the Duke of Parma’s 27,000 veteran soldiers in the Netherlands and escort their invasion barges across to Kent.',
         },
@@ -773,7 +773,7 @@ const EEE_BOOKLETS = {
           stem: 'Explain why the English achieved victory over the Spanish Armada in 1588.',
           stimulus: ['Spanish invasion plans', 'English ship design and tactics'],
           wagoll:
-            'First, fatal flaws in Philip II’s Spanish invasion plans undermined the Armada before battle even began. Philip ordered the Duke of Medina Sidonia’s 130-ship fleet to rendezvous off Dunkirk with the Duke of Parma’s 27,000 soldiers, yet Spain held no deep-water harbour in the Netherlands: Justin of Nassau’s Dutch ‘Sea Beggars’ blockaded Parma’s flat-bottomed barges inside shallow canals while week-long message delays prevented coordination. Furthermore, inexperienced Medina Sidonia had replaced veteran Admiral Santa Cruz, and Drake’s 1587 Cadiz raid had burned seasoned barrel staves, leaving Spanish food rotting in leaky green-wood casks alongside mismatched iron cannon shot.\n\nSecond, superior English ship design and naval tactics shattered the fleet off Calais. John Hawkins’ fast, low-castled ‘race-built’ galleons outsailed high-sided Spanish warships built for grappling and boarding, while long-range culverins on compact four-wheel carriages fired rapid broadsides. On the night of 7 August 1588, Lord Howard and Francis Drake sent eight burning, pitch-soaked fireships into Calais Roads, panicking Spanish captains into cutting their anchors and breaking their defensive crescent formation before close-range English broadsides battered them at the Battle of Gravelines on 8 August.\n\nFinally, fierce weather—celebrated in England as the ‘Protestant Wind’—turned defeat at Gravelines into total catastrophe. Strong south-westerly winds blocked retreat to Parma, driving crippled, anchorless Spanish galleons north around uncharted Scotland and western Ireland into violent Atlantic gales that wrecked dozens on rocky reefs, leaving only 67 shattered ships to reach Spain.',
+            'First, fatal flaws in Philip II’s Spanish invasion plans undermined the Armada before battle even began. Philip ordered the Duke of Medina Sidonia’s 130-ship fleet to rendezvous off Flanders with the Duke of Parma’s 27,000 soldiers, yet Parma controlled no deep-water port in the Netherlands for heavy galleons to dock, while week-long message delays prevented coordination. Furthermore, inexperienced Medina Sidonia suffered severe seasickness and lacked naval combat experience, while Drake’s 1587 Cadiz raid had delayed the fleet and crippled Spanish supplies.\n\nSecond, superior English ship design and naval tactics shattered the fleet off Calais. John Hawkins’ fast, low-castled ‘race-built’ galleons outsailed high-sided Spanish warships built for grappling and boarding, while English gunners fired rapid broadsides. On the night of 7 August 1588, Lord Howard and Francis Drake sent eight burning fireships toward Calais, panicking Spanish captains into cutting their anchors and breaking their defensive crescent formation before close-range English broadsides battered them at the Battle of Gravelines on 8 August.\n\nFinally, fierce weather—celebrated in England as the ‘Protestant Wind’—turned defeat at Gravelines into total catastrophe. Strong south-westerly winds blocked retreat to Parma, driving crippled, anchorless Spanish galleons north around Scotland and western Ireland into violent Atlantic gales that wrecked dozens on rocky reefs, leaving only 67 shattered ships to reach Spain.',
         },
       },
     ],
@@ -796,7 +796,7 @@ const EEE_BOOKLETS = {
           date: '1570–1572',
           title: 'Papal Bull & Ridolfi Plot',
           teacherKey: [
-            'Feb 1570: Pope Pius V issues Regnans in Excelsis excommunicating Elizabeth as a heretic.',
+            'Feb 1570: Pope Pius V issues papal bull excommunicating Elizabeth as a heretic.',
             '1571: Italian banker Roberto Ridolfi plots 10,000-man Spanish landing and Mary-Norfolk marriage.',
             'Cecil uncovers ciphers; Duke of Norfolk is executed on Tower Hill in June 1572.',
           ],
@@ -804,11 +804,11 @@ const EEE_BOOKLETS = {
         {
           num: 3,
           date: '1577–Apr 1581',
-          title: 'Circumnavigation & Deptford',
+          title: 'Circumnavigation & Knighthood',
           teacherKey: [
-            '1577–80: Francis Drake sails Golden Hind round the globe, looting £140,000 from the Cacafuego.',
+            '1577–80: Francis Drake sails Golden Hind round the globe, raiding Spanish Pacific treasure.',
             'Returns ~£400,000 in Spanish bullion to Plymouth (4,700% return for Elizabeth and investors).',
-            'Apr 1581: Elizabeth defies Philip II by boarding Golden Hind at Deptford to knight Drake.',
+            'Apr 1581: Elizabeth defies Philip II by boarding Golden Hind to publicly knight Drake.',
           ],
         },
         {
@@ -823,12 +823,12 @@ const EEE_BOOKLETS = {
         },
         {
           num: 5,
-          date: 'Aug 1585–1586',
+          date: 'Aug 1585–1587',
           title: 'Treaty of Nonsuch & Dudley',
           teacherKey: [
             'Aug 1585: Elizabeth signs Treaty of Nonsuch, sending 7,400 English troops under Robert Dudley to Netherlands.',
-            'Jan 1586: Dudley accepts title ‘Governor-General’, infuriating Elizabeth and Philip II alike.',
-            '1586–87: Underfunded campaign suffers Stanley/Yorke betrayals at Deventer and Zutphen, yet holds Ostend.',
+            'Jan 1586: Dudley accepts title ‘Governor-General’, infuriating Elizabeth; clashing aims starve his campaign.',
+            '1586–87: Officer defections hurt Dutch trust, yet Dudley’s garrisons deny Parma deep-water Ostend.',
           ],
         },
         {
@@ -843,12 +843,12 @@ const EEE_BOOKLETS = {
         },
         {
           num: 7,
-          date: '19 Apr 1587',
+          date: '19–22 Apr 1587',
           title: 'Drake’s Raid on Cadiz',
           teacherKey: [
-            'Drake sails 24 ships into Cadiz harbour (‘singeing the King of Spain’s beard’), destroying ~30 ships.',
-            'Raids Algarve coast, burning thousands of seasoned oak barrel staves needed for Armada water casks.',
-            'Delays Spanish Armada launch by 12 vital months while English defences and galleons prepare.',
+            'Drake sails boldly into Cadiz harbour (‘singeing the King of Spain’s beard’), destroying ~30 ships.',
+            'Raids Spanish coastal ports and treasure shipping, forcing Philip II to defend his own coastline.',
+            'Delays Spanish Armada launch by one crucial year while English ships and defences prepare.',
           ],
         },
         {
@@ -896,9 +896,9 @@ const EEE_BOOKLETS = {
         stem: '‘Drake’s raid on Cadiz (1587) was the main reason for the English victory over the Spanish Armada.’ How far do you agree? Explain your answer.',
         stimulus: ['Cadiz harbour (1587)', 'English ship design and tactics'],
         forModel:
-          'April 1587 ‘Singeing the King of Spain’s Beard’ destroyed 30 ships, delayed invasion 12 vital months so England fortified coasts, and burned seasoned barrel staves—forcing green-wood casks that rotted Armada food and water in 1588.',
+          'April 1587 ‘Singeing the King of Spain’s Beard’ destroyed 30 ships and naval supplies, delaying invasion 12 vital months so England built warships, trained sailors, and prepared coastal defences.',
         againstModel:
-          'In 1588 battle, Hawkins’s agile race-built galleons, fast-reloading long-range culverins, Howard/Drake’s 7 August Calais fireships, Philip II’s flawed Parma rendezvous (no deep-water port, Dutch flyboats), and Atlantic gales actually defeated the fleet.',
+          'In 1588 battle, Hawkins’s agile race-built galleons, rapid broadside gunnery, Howard/Drake’s 7 August Calais fireships, Philip II’s flawed Parma rendezvous (no deep-water port), and Atlantic gales actually defeated the fleet.',
         verdictModel:
           'Disagree overall: Cadiz weakened Spanish logistics and bought preparation time, but superior English race-built gunnery, Calais fireships, and Philip II’s unworkable Flanders plan won the 1588 campaign.',
       },
@@ -926,7 +926,7 @@ const EEE_BOOKLETS = {
           num: '1(d)',
           stem: 'Describe one feature of the key events of the Spanish Armada.',
           wagoll:
-            'One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais Roads on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.',
+            'One feature of the key events of the Spanish Armada was the midnight fireship attack at Calais on 7 August 1588. English commanders sent eight burning ships toward the anchored Spanish fleet, panicking Spanish captains into cutting their anchors and scattering into English broadsides at Gravelines.',
         },
         {
           num: '1(e)',
@@ -962,7 +962,7 @@ const EEE_BOOKLETS = {
         stem: 'Explain why relations with Spain deteriorated in the years 1585–88.',
         stimulus: ['English direct involvement in the Netherlands', 'Drake and the raid on Cadiz'],
         wagoll:
-          'First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General of the Netherlands’ in January 1586, Philip saw an intolerable usurpation of Habsburg sovereignty, seizing English ships and preparing invasion.\n\nSecond, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After sacking Santo Domingo and Cartagena in the Caribbean in 1585–86, Drake sailed 24 ships into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish vessels, burning seasoned barrel staves along the Algarve, and capturing the treasure carrack San Felipe. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush English piracy.\n\nFinally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary bequeathed her English claim directly to Philip II; backed by Pope Sixtus V’s promise of one million gold ducats once Spanish troops landed, Philip launched the 130-ship Spanish Armada in May 1588.',
+          'First, English direct military involvement in the Netherlands from August 1585 turned covert rivalry into open war with Spain. Alarmed by William of Orange’s assassination and the Franco-Spanish Catholic Treaty of Joinville (1584), Elizabeth signed the Treaty of Nonsuch in August 1585, sending 7,400 soldiers under Robert Dudley, Earl of Leicester, against Philip II’s commander, the Duke of Parma. When Dudley accepted the title ‘Governor-General’ in January 1586, Philip saw an intolerable challenge to Spanish rule, seizing English ships and preparing invasion.\n\nSecond, Francis Drake’s aggressive naval raids between 1585 and 1587 repeatedly humiliated Spain and provoked retaliation. After attacking Spanish ports in the Caribbean, Drake sailed into Cadiz harbour in April 1587 (‘singeing the King of Spain’s beard’), destroying around 30 Spanish ships and vital naval stores before raiding coastal shipping. Though delaying invasion twelve months, the public humiliation hardened Philip’s determination to crush England.\n\nFinally, executing Catholic Mary, Queen of Scots at Fotheringhay Castle in February 1587 ended hopes of peaceful Catholic succession and sparked a religious crusade. Bypassing her Protestant son James VI, Mary left her English claim to Philip II, locking Spain onto launching the 130-ship Spanish Armada in May 1588.',
       },
     },
   },
@@ -1073,13 +1073,13 @@ const EEE_BOOKLETS = {
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt3.2-poverty-and-vagabondage',
         vocabBank: [
           'enclosure',
-          'sturdy beggars',
+          'idle poor',
           '1572 Vagabonds Act',
           'impotent poor',
           'bad harvests',
-          'Bridewell',
+          'House of Correction',
           'sheep farming',
-          'Thomas Harman',
+          'vagabondage',
           'poor rate',
           'inflation',
         ],
@@ -1094,7 +1094,7 @@ const EEE_BOOKLETS = {
           },
           {
             date: 'Deserving vs Idle Poor',
-            questionHeading: 'Why did authorities distinguish ‘impotent poor’ from ‘sturdy beggars’?',
+            questionHeading: 'Why did Tudor authorities divide the impotent poor from the idle poor?',
           },
           {
             date: '1572 Vagabonds Act',
@@ -1102,14 +1102,14 @@ const EEE_BOOKLETS = {
           },
           {
             date: '1576 Poor Relief Act',
-            questionHeading: 'How did the 1576 Poor Relief Act pioneer raw wool work and Bridewells?',
+            questionHeading: 'How did the 1576 Poor Relief Act help the able-bodied poor find work?',
           },
         ],
         q1: {
           stem: 'Describe one feature of policies towards the poor in early Elizabethan England.',
           clue: 'Feature (1m) + specific factual detail from the 1563 Statute of Artificers, 1572 Vagabonds Act, or 1576 Poor Relief Act (1m).',
           wagoll:
-            'One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed sturdy beggars to be whipped and bored through the ear with a hot iron.',
+            'One feature of Elizabethan policies towards the poor was combining harsh physical punishment for idle vagrants with compulsory local taxation for genuine relief. Under the 1572 Vagabonds Act, JPs levied a compulsory parish poor rate to support the impotent poor while ordering unlicensed able-bodied vagrants to be whipped and burned with a hot iron.',
         },
         extended: {
           type: 'essay_16',
@@ -1137,14 +1137,14 @@ const EEE_BOOKLETS = {
         qrUrl: 'https://historyrevisionhub.co.uk/?view=lessons&unit=eee&lesson=kt3.3-exploration-and-drake',
         vocabBank: [
           'Mercator',
-          'culverins',
+          'race-built galleons',
           'astrolabe',
           'Nova Albion',
-          'Muscovy Company',
+          'joint-stock companies',
           'lateen sails',
-          'Strait of Magellan',
+          'Golden Hind',
           'quadrant',
-          'Northwest Passage',
+          'John Hawkins',
           'Antwerp',
         ],
         stages: [
@@ -1154,19 +1154,19 @@ const EEE_BOOKLETS = {
           },
           {
             date: '1558–1577',
-            questionHeading: 'How did race-built galleons, lateen sails, and culverins improve ships?',
+            questionHeading: 'How did race-built galleons and lateen sails improve ocean ships?',
           },
           {
             date: '1560s–1570s',
-            questionHeading: 'Why did Antwerp’s collapse spur new trade companies and Arctic voyages?',
+            questionHeading: 'Why did Antwerp’s collapse drive English trade and Atlantic voyages?',
           },
           {
             date: '1577–1580',
-            questionHeading: 'How did Drake navigate the Strait of Magellan and claim Nova Albion?',
+            questionHeading: 'How did Francis Drake complete his 1577–80 circumnavigation?',
           },
           {
             date: '1580–1588',
-            questionHeading: 'Why was Drake’s £400,000 return so significant for English sea power?',
+            questionHeading: 'Why was Drake’s circumnavigation so significant for England?',
           },
         ],
         q1: {
@@ -1184,7 +1184,7 @@ const EEE_BOOKLETS = {
           stem: 'Explain why Drake’s circumnavigation of the globe (1577–80) was significant.',
           stimulus: ['Spanish treasure', 'England’s reputation as a sea power'],
           wagoll:
-            'First, Drake’s circumnavigation (1577–80) was financially and commercially transformative because of the vast haul of captured Spanish treasure brought back to Plymouth in September 1580. Having raided Spanish Pacific ports like Valparaiso and captured the treasure galleon Cacafuego carrying £140,000 of silver and jewels alone, the Golden Hind returned roughly £400,000 in bullion—delivering a staggering 4,700% profit to court syndicate investors. Elizabeth’s personal royal share exceeded her entire annual Crown income, enabling her to pay off England’s foreign debt while encouraging wealthy London merchants to fund joint-stock companies such as the Levant Company (1581).\n\nSecond, the voyage dramatically elevated England’s reputation as a global sea power and inspired early colonial ambition. Despite losing four of his five ships, surviving violent gales in the Strait of Magellan, and crossing the uncharted Pacific and Indian Oceans, Drake returned as only the second captain in history—and the first Englishman—to sail around the world. Furthermore, in June 1579 Drake landed on the Californian coast and claimed ‘Nova Albion’ (New England) for Queen Elizabeth, demonstrating that Philip II’s Pacific monopoly could be breached and inspiring Sir Walter Raleigh’s subsequent Virginia expeditions.\n\nFinally, the circumnavigation had major diplomatic significance by sharply escalating Anglo-Spanish hostility toward war. Furious at English plunder in waters claimed exclusively by Spain, ambassador Mendoza demanded Drake’s execution as a pirate; instead, Elizabeth publicly boarded the Golden Hind at Deptford in April 1581 and knighted Drake on deck. This calculated royal defiance humiliated Philip II, proved Elizabeth backed maritime aggression against Spain’s empire, and deepened the strategic rivalry that culminated in war in 1585.',
+            'First, Drake’s circumnavigation (1577–80) was financially and commercially transformative because of the vast haul of captured Spanish treasure brought back to Plymouth in September 1580. Having raided Spanish Pacific ports and captured Spanish treasure ships, the Golden Hind returned roughly £400,000 in bullion—delivering a staggering 4,700% profit to royal and noble investors. Elizabeth’s personal Crown share exceeded her entire annual income, enabling her to pay off England’s foreign debt while encouraging wealthy London merchants to fund joint-stock companies.\n\nSecond, the voyage dramatically elevated England’s reputation as a global sea power and inspired early colonial ambition. Despite losing four of his five ships and crossing the uncharted Pacific and Indian Oceans, Drake returned as the first Englishman to sail around the world. Furthermore, in June 1579 Drake landed on North America’s Pacific coast and claimed ‘Nova Albion’ for Queen Elizabeth, demonstrating that Philip II’s Pacific monopoly could be breached and inspiring Sir Walter Raleigh’s subsequent Virginia expeditions.\n\nFinally, the circumnavigation had major diplomatic significance by sharply escalating Anglo-Spanish hostility toward war. Furious at English plunder in waters claimed exclusively by Spain, Philip II demanded Drake’s execution as a pirate; instead, Elizabeth publicly boarded the Golden Hind in April 1581 and knighted Drake on deck. This calculated royal defiance humiliated Philip II, proved Elizabeth backed maritime aggression against Spain’s empire, and deepened the strategic rivalry that culminated in war in 1585.',
         },
       },
       {
@@ -1204,7 +1204,7 @@ const EEE_BOOKLETS = {
           'Walter Raleigh',
           'Wingina',
           'CROATOAN',
-          'Richard Hakluyt',
+          'Native Americans',
           'Ralph Lane',
           'Manteo',
           'John White',
@@ -1214,7 +1214,7 @@ const EEE_BOOKLETS = {
         stages: [
           {
             date: '1584',
-            questionHeading: 'How did Raleigh’s royal patent and Hakluyt justify colonising Virginia?',
+            questionHeading: 'Why did Sir Walter Raleigh plan to colonise Virginia in 1584?',
           },
           {
             date: 'APRIL 1585',
@@ -1237,7 +1237,7 @@ const EEE_BOOKLETS = {
           stem: 'Describe one feature of the significance of Raleigh in the attempted colonisation of Virginia.',
           clue: 'Feature (1m) + specific factual detail such as securing the 1584 royal charter, fundraising, naming Virginia, or bringing Manteo and Wanchese to London (1m).',
           wagoll:
-            'One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent Barlowe’s reconnaissance voyage, named ‘Virginia’ to honour the Queen, commissioned Richard Hakluyt’s propaganda, and recruited court investors and colonists.',
+            'One feature of Raleigh’s significance was masterminding, funding, and promoting the entire Virginia venture despite Elizabeth forbidding him to sail in person. Armed with his 1584 royal patent, Raleigh sent an initial scouting voyage, named ‘Virginia’ to honour the Queen, and recruited court investors and colonists.',
         },
         extended: {
           type: 'essay_16',
@@ -1248,7 +1248,7 @@ const EEE_BOOKLETS = {
           stem: '‘The drive to expand trade was the main reason for the attempted colonisation of Virginia.’ How far do you agree? Explain your answer.',
           stimulus: ['The significance of Raleigh', 'Rivalry with Spain'],
           wagoll:
-            'The drive to expand trade and acquire raw materials untied to European rivals was a powerful economic motive behind the attempted colonisation of Virginia in the 1580s, yet strategic rivalry with Catholic Spain—championed by Sir Walter Raleigh and Richard Hakluyt—was equally crucial in winning royal backing from Queen Elizabeth.\n\nOn the one hand, commercial pressures strongly encouraged English merchants and courtiers to establish an American colony. Since the collapse of the Antwerp cloth market and Spanish trade embargoes had exposed England’s dangerous over-reliance on European wool exports, geographer Richard Hakluyt’s 1584 Discourse on Western Planting argued that North America offered both a captive market for English woollens and a direct source of exotic commodities—sugar, wine, naval timber, pitch, hemp, and hoped-for gold or copper—without paying high duties to Spanish, Mediterranean, or Baltic middlemen. Colonisation also promised employment for England’s growing population of landless poor while friendly Algonquian trade scouted in 1584 suggested rich commercial rewards.\n\nOn the other hand, geopolitical and religious rivalry with Philip II’s Spain gave Virginia urgent strategic purpose by 1584–85. As Anglo-Spanish tension slid toward open war under the Treaty of Nonsuch (1585), Elizabeth and Walsingham backed Virginia primarily because Roanoke offered a permanent North American naval base from which English privateers could ambush Spanish treasure fleets sailing up the Florida Channel from the Caribbean—draining Philip II’s war chest while challenging Catholic domination of the New World.\n\nFinally, neither commercial nor anti-Spanish motives would have produced an expedition in 1584–87 without the personal ambition and organisation of Sir Walter Raleigh. Granted a six-year royal patent by Elizabeth in March 1584 after his half-brother Humphrey Gilbert drowned, Raleigh invested £40,000 of his own and court backers’ wealth, flattered Elizabeth by naming the territory ‘Virginia’, brought Manteo and Wanchese to London so Thomas Harriot could learn Algonquian, and organised both the 1585 Grenville/Lane military venture and John White’s 1587 family colony.\n\nIn conclusion, I agree to a substantial extent, because long-term trade independence from Europe underpinned merchant investment and Hakluyt’s blueprint. However, trade cannot be separated from anti-Spanish strategy: in the crisis years of 1584–88, Elizabeth approved Raleigh’s venture above all because Virginia promised to enrich English commerce while simultaneously striking at Spain’s Atlantic treasure lifeline.',
+            'The drive to expand trade and acquire raw materials untied to European rivals was a powerful economic motive behind the attempted colonisation of Virginia in the 1580s, yet strategic rivalry with Catholic Spain—championed by Sir Walter Raleigh—was equally crucial in winning royal backing from Queen Elizabeth.\n\nOn the one hand, commercial pressures strongly encouraged English merchants and courtiers to establish an American colony. Since the disruption of the Antwerp cloth market and Spanish trade embargoes had exposed England’s dangerous over-reliance on European wool exports, North America offered both a new market for English woollens and a direct source of raw materials—such as timber, wine, and hoped-for gold—without paying duties to Spanish middlemen. Friendly Native American trade scouted in 1584 also suggested rich commercial rewards.\n\nOn the other hand, geopolitical and religious rivalry with Philip II’s Spain gave Virginia urgent strategic purpose by 1584–85. As Anglo-Spanish tension slid toward open war under the Treaty of Nonsuch (1585), Elizabeth and her advisers backed Virginia primarily because Roanoke offered a permanent North American base from which English privateers could ambush Spanish treasure fleets sailing from the Caribbean—draining Philip II’s war chest while challenging Catholic domination of the New World.\n\nFinally, neither commercial nor anti-Spanish motives would have produced an expedition in 1584–87 without the personal ambition and organisation of Sir Walter Raleigh. Granted a royal patent by Elizabeth in 1584, Raleigh raised private wealth, flattered Elizabeth by naming the territory ‘Virginia’, brought Manteo and Wanchese to London so English scholars could learn their language, and organised both the 1585 Grenville/Lane venture and John White’s 1587 family colony.\n\nIn conclusion, I agree to a substantial extent, because long-term trade independence from Europe underpinned merchant investment. However, trade cannot be separated from anti-Spanish strategy: in the crisis years of 1584–88, Elizabeth approved Raleigh’s venture above all because Virginia promised to enrich English commerce while striking at Spain’s Atlantic treasure lifeline.',
         },
       },
     ],
@@ -1258,12 +1258,12 @@ const EEE_BOOKLETS = {
       nodes: [
         {
           num: 1,
-          date: '1563 & 1567',
-          title: 'Statute of Artificers & Harman',
+          date: '1563 & 1560s',
+          title: 'Population Rise & Artificers',
           teacherKey: [
             'Population rises from ~3m to ~4m alongside enclosure for sheep farming and price inflation.',
-            '1563 Statute of Artificers caps wages and requires JPs to collect poor relief.',
-            '1567: Thomas Harman’s Caveat for Common Cursitors fuels fear of ‘counterfeit’ sturdy beggars.',
+            '1563 Statute of Artificers caps wages and sets rules on local poor relief.',
+            'Pamphlets stoke fears of wandering able-bodied beggars spreading crime and disorder.',
           ],
         },
         {
@@ -1273,7 +1273,7 @@ const EEE_BOOKLETS = {
           teacherKey: [
             'Gerardus Mercator publishes his cylindrical map projection with parallel latitude/longitude grid.',
             'Combined with brass astrolabes and quadrants, sailors plot accurate open-ocean compass bearings.',
-            'John Hawkins pioneers fast, low-forecastle ‘race-built’ galleons armed with long-range culverins.',
+            'John Hawkins pioneers fast, low-forecastle ‘race-built’ galleons with triangular lateen sails.',
           ],
         },
         {
@@ -1281,19 +1281,19 @@ const EEE_BOOKLETS = {
           date: '1572 & 1576',
           title: 'Vagabonds & Poor Relief Acts',
           teacherKey: [
-            '1572 Vagabonds Act introduces compulsory parish poor rate alongside whipping and ear-boring.',
+            '1572 Vagabonds Act introduces compulsory parish poor rate alongside whipping and ear-burning.',
             '1576 Poor Relief Act recognises unemployment is economic as well as moral.',
-            'Parishes supply raw wool/hemp for able-bodied work; stubborn vagrants sent to Bridewells.',
+            'Parishes supply raw wool/hemp for able-bodied work; stubborn vagrants sent to a House of Correction.',
           ],
         },
         {
           num: 4,
           date: '1576',
-          title: 'Burbage Builds ‘The Theatre’',
+          title: 'Rise of London Playhouses',
           teacherKey: [
-            'James Burbage opens England’s first permanent purpose-built playhouse in Shoreditch outside City walls.',
+            'First permanent purpose-built playhouse (‘The Theatre’) opens in Shoreditch outside City walls.',
             'Followed by The Curtain (1577) and The Rose (1587); Queen’s Men formed in 1583.',
-            '1d groundlings stand in the pit beneath gallery gentry; Puritans condemn plague and sin.',
+            'Penny pit spectators stand beneath covered gentry galleries; Puritans condemn plague and sin.',
           ],
         },
         {
@@ -1301,8 +1301,8 @@ const EEE_BOOKLETS = {
           date: 'Dec 1577–Sep 1580',
           title: 'Drake’s Circumnavigation',
           teacherKey: [
-            'Drake sails Pelican (renamed Golden Hind) through Strait of Magellan into the Pacific.',
-            'Captures Cacafuego (£140k) and claims Nova Albion (June 1579) before crossing Indian Ocean.',
+            'Drake sails Golden Hind through southern seas into the Pacific to raid Spanish silver.',
+            'Claims Nova Albion (June 1579) on the Pacific coast before crossing the Indian Ocean home.',
             'Returns ~£400,000 treasure to Plymouth (4,700% investor profit) and boosts English sea prestige.',
           ],
         },
@@ -1311,9 +1311,9 @@ const EEE_BOOKLETS = {
           date: '1584',
           title: 'Raleigh’s Virginia Charter',
           teacherKey: [
-            'Mar 1584: Elizabeth grants Walter Raleigh a 6-year patent to colonise unclaimed North America.',
-            'Amadas and Barlowe scout Roanoke Island and bring Algonquians Manteo and Wanchese to London.',
-            'Richard Hakluyt writes Discourse on Western Planting promoting trade and anti-Spanish bases.',
+            'Mar 1584: Elizabeth grants Walter Raleigh a royal patent to colonise unclaimed North America.',
+            'Initial scouts visit Roanoke Island and bring Native Americans Manteo and Wanchese to London.',
+            'Raleigh plans trade expansion and a base for raiding Spanish Atlantic treasure fleets.',
           ],
         },
         {
@@ -1321,8 +1321,8 @@ const EEE_BOOKLETS = {
           date: '1585–Jun 1586',
           title: 'First Roanoke Colony Fails',
           teacherKey: [
-            'Apr–Jun 1585: 107 male colonists (mostly soldiers, zero farmers) sail under Grenville and Ralph Lane.',
-            'Flagship Tiger hits Ocracoke sandbar, seawater ruining seed corn and forcing reliance on Secotan food.',
+            'Apr–Jun 1585: 107 male colonists (mostly soldiers, few farmers) sail under Grenville and Ralph Lane.',
+            'Flagship Tiger hits a sandbar, seawater ruining seed corn and forcing reliance on Native Americans.',
             'Jun 1586: After Lane’s men ambush and kill Chief Wingina, starving settlers evacuate with Drake.',
           ],
         },
@@ -1349,7 +1349,7 @@ const EEE_BOOKLETS = {
         rows: [
           {
             label: 'Reason 1 (Stimulus 1)',
-            evidenceModel: 'Antwerp cloth market collapse & Spanish embargoes hit woollen exports; joint-stock Muscovy (1555), Eastland (1579), Levant (1581) companies.',
+            evidenceModel: 'Antwerp cloth market disruption & Spanish embargoes hit woollen exports; merchants formed joint-stock companies for global trade.',
             linkModel: 'Forced London merchants and investors to fund oceanic expeditions hunting direct spice, silk, and New World markets.',
           },
           {

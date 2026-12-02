@@ -27,6 +27,7 @@ import {
   resolveUnitIdFromPathname,
   resolveRouteFromPathname,
   resolveReadingPathname,
+  resolveEscapeRoomPathname,
   resolveUnlistedPathname,
   isSchoolsPathname,
   getLessonSeoSlugList,
@@ -687,12 +688,16 @@ const bootHistoryHubApp = async () => {
   if (pathReadingRoute && pathReadingRoute.unitId && pathReadingRoute.unitId !== bootTargetUnit) {
     await ensureUnitLoaded(pathReadingRoute.unitId);
   }
-  const pathRoute = pathReadingRoute ? null : resolveRouteFromPathname(window.location.pathname);
-  const pathUnit = pathReadingRoute
-    ? pathReadingRoute.unitId
-    : pathRoute
-      ? pathRoute.unitId
-      : resolveUnitIdFromPathname(window.location.pathname);
+  const pathEscapeRoute = resolveEscapeRoomPathname(window.location.pathname);
+  const pathRoute =
+    pathEscapeRoute || pathReadingRoute ? null : resolveRouteFromPathname(window.location.pathname);
+  const pathUnit = pathEscapeRoute?.item
+    ? pathEscapeRoute.item.defaultUnitId
+    : pathReadingRoute
+      ? pathReadingRoute.unitId
+      : pathRoute
+        ? pathRoute.unitId
+        : resolveUnitIdFromPathname(window.location.pathname);
   const pathLessonSlug = pathReadingRoute
     ? String((pathReadingRoute.readingIndex || 0) + 1)
     : pathRoute
@@ -702,8 +707,17 @@ const bootHistoryHubApp = async () => {
   const pathUnlistedView = resolveUnlistedPathname(window.location.pathname);
   let view =
     urlParams.get('view') ||
-    (pathReadingRoute ? 'reading' : pathIsSchools ? 'schools' : pathUnlistedView || null);
+    (pathEscapeRoute
+      ? pathEscapeRoute.isGallery
+        ? 'escape-rooms'
+        : 'arcade'
+      : pathReadingRoute
+        ? 'reading'
+        : pathIsSchools
+          ? 'schools'
+          : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
+  const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
 
   // Comprehensive view alias normalization for QR codes, links, and direct URLs
@@ -719,6 +733,15 @@ const bootHistoryHubApp = async () => {
       normView === 'for-departments'
     ) {
       normView = 'schools';
+      normUnit = null;
+    } else if (
+      normView === 'escape-rooms' ||
+      normView === 'escape-room' ||
+      normView === 'escape_rooms' ||
+      normView === 'missions' ||
+      normView === 'history-escape-rooms'
+    ) {
+      normView = 'escape-rooms';
       normUnit = null;
     } else if (normView === 'usa' || normView === 'gcse_usa' || normView === 'gcse_usa_1954_1975') {
       normView = 'lessons';
@@ -976,6 +999,11 @@ const bootHistoryHubApp = async () => {
       rawLesson: initialLesson,
       lessonIndex: !isNaN(parsedReadingNum) && parsedReadingNum >= 1 ? parsedReadingNum - 1 : undefined,
     });
+  } else if (view === 'arcade') {
+    await switchView('arcade', unit, true, {
+      ...(initialArcadeGame ? { game: initialArcadeGame } : {}),
+      lessonScope: urlParams.get('arcadeLesson') || 'all',
+    });
   } else {
     await switchView(view, unit, true);
   }
@@ -1129,11 +1157,24 @@ const bootHistoryHubApp = async () => {
     }
 
     const currentUrlParams = new URLSearchParams(window.location.search);
-    const popRoute = resolveRouteFromPathname(window.location.pathname);
-    const pathUnit = popRoute ? popRoute.unitId : resolveUnitIdFromPathname(window.location.pathname);
+    const popEscape = resolveEscapeRoomPathname(window.location.pathname);
+    const popRoute = popEscape ? null : resolveRouteFromPathname(window.location.pathname);
+    const pathUnit = popEscape?.item
+      ? popEscape.item.defaultUnitId
+      : popRoute
+        ? popRoute.unitId
+        : resolveUnitIdFromPathname(window.location.pathname);
     const pathIsSchools = isSchoolsPathname(window.location.pathname);
     const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
-    const urlView = currentUrlParams.get('view') || (pathIsSchools ? 'schools' : pathUnlisted || null);
+    const urlView =
+      currentUrlParams.get('view') ||
+      (popEscape
+        ? popEscape.isGallery
+          ? 'escape-rooms'
+          : 'arcade'
+        : pathIsSchools
+          ? 'schools'
+          : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;
@@ -1157,7 +1198,11 @@ const bootHistoryHubApp = async () => {
       window._suppressLessonAutoScrollTop = true;
     }
 
-    switchView(targetView, targetUnit, true, { skipScrollToTop: true }).then(async () => {
+    const popSwitchOpts = {
+      skipScrollToTop: true,
+      ...(popEscape?.item ? { game: popEscape.item.id, lessonScope: 'all' } : {}),
+    };
+    switchView(targetView, targetUnit, true, popSwitchOpts).then(async () => {
       const unitDataObj =
         window.currentUnitData ||
         (window.appStore && window.appStore.state && window.appStore.state.activeUnitData) ||

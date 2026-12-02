@@ -990,6 +990,7 @@ if (typeof window !== 'undefined' && !window.__historyKeydownBound) {
       if (chessState.chessFullscreen && chessState.__nativeClubFsRequested) {
         chessState.__nativeClubFsRequested = false;
         chessState.chessFullscreen = false;
+        document.body.classList.remove('chess-club-fullscreen-active');
         changed = true;
       }
       if (changed && isChessViewActive()) renderChessHubView();
@@ -1574,13 +1575,55 @@ export function renderChessHubView() {
 
   const isFirstChessMount = !document.getElementById('chess-hub-root');
   const isClubFs = Boolean(chessState.chessFullscreen);
+  const isPlayFsFocus = isClubFs && isPlayGroup;
+  if (typeof document !== 'undefined' && document.body) {
+    document.body.classList.toggle('chess-club-fullscreen-active', isClubFs);
+  }
 
   let html = `
-    ${isClubFs ? `<div id="chess-club-fullscreen-shell" style="position: fixed; inset: 0; z-index: 99992; background: #f1f5f9; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 8px 14px 24px 14px; box-sizing: border-box;">` : ''}
-    <div id="chess-hub-root" style="max-width: ${isClubFs ? '1340px' : '1140px'}; width: 100%; box-sizing: border-box; margin: 0 auto; padding: ${isClubFs ? '0' : '0 12px 24px 12px'}; ${isFirstChessMount && !isClubFs ? 'animation: fadeInUp 0.2s ease-out;' : ''} font-family: 'Outfit', sans-serif;">
+    ${
+      isClubFs
+        ? `
+      <style>
+        body.chess-club-fullscreen-active {
+          overflow: hidden !important;
+        }
+        body.chess-club-fullscreen-active #app,
+        body.chess-club-fullscreen-active .app-container,
+        body.chess-club-fullscreen-active .app-layout,
+        body.chess-club-fullscreen-active .app-body,
+        body.chess-club-fullscreen-active .main-content,
+        body.chess-club-fullscreen-active #main-content,
+        body.chess-club-fullscreen-active .content-container {
+          transform: none !important;
+          filter: none !important;
+          perspective: none !important;
+          backdrop-filter: none !important;
+          -webkit-backdrop-filter: none !important;
+          contain: none !important;
+          animation: none !important;
+        }
+        body.chess-club-fullscreen-active .app-header,
+        body.chess-club-fullscreen-active #sidebar,
+        body.chess-club-fullscreen-active .sidebar,
+        body.chess-club-fullscreen-active #app-global-footer,
+        body.chess-club-fullscreen-active .app-global-footer,
+        body.chess-club-fullscreen-active .speech-floating-player,
+        body.chess-club-fullscreen-active .floating-stop-jump-btn,
+        body.chess-club-fullscreen-active .hh-mobile-bottom-nav,
+        body.chess-club-fullscreen-active #mobile-bottom-nav,
+        body.chess-club-fullscreen-active .mobile-bottom-nav {
+          display: none !important;
+        }
+      </style>
+      <div id="chess-club-fullscreen-shell" style="position: fixed; inset: 0; width: 100vw; height: 100dvh; z-index: 99992; background: #f1f5f9; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: ${isPlayFsFocus ? '10px 16px' : '8px 14px 24px 14px'}; box-sizing: border-box; ${isPlayFsFocus ? 'display: flex; align-items: center; justify-content: center;' : ''}">
+    `
+        : ''
+    }
+    <div id="chess-hub-root" style="max-width: ${isPlayFsFocus ? '1240px' : isClubFs ? '1340px' : '1140px'}; width: 100%; box-sizing: border-box; margin: 0 auto; padding: ${isClubFs ? '0' : '0 12px 24px 12px'}; ${isFirstChessMount && !isClubFs ? 'animation: fadeInUp 0.2s ease-out;' : ''} font-family: 'Outfit', sans-serif;">
       
       ${
-        chessState.isPupilPreview
+        chessState.isPupilPreview && !isPlayFsFocus
           ? `
         <!-- Pupil Preview Top Banner -->
         <div style="background: #1e3a8a; color: #bfdbfe; border: 1.5px solid #3b82f6; padding: 6px 12px; font-size: 0.75rem; display: flex; justify-content: space-between; align-items: center; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); flex-wrap: wrap; gap: 6px;">
@@ -1596,6 +1639,9 @@ export function renderChessHubView() {
           : ''
       }
 
+      ${
+        !isPlayFsFocus
+          ? `
       <!-- Calm Single-Row Header: Title + House Standings + Discrete Staff Drawer Toggle -->
       <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
         
@@ -1629,12 +1675,18 @@ export function renderChessHubView() {
             .join('')}
         </div>
 
-        <!-- Full-Screen Toggle + Discrete Teacher Controls -->
+        <!-- Full-Screen Toggle (non-Play tabs) + Discrete Teacher Controls -->
         <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+          ${
+            !isPlayGroup
+              ? `
           <button id="btn-chess-club-fullscreen" type="button" onclick="window.toggleChessClubFullscreen()" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1px solid ${isClubFs ? '#ef4444' : '#0f172a'}; font-weight: 800; font-size: 0.75rem; padding: 5px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 4px rgba(15,23,42,0.14);" title="${isClubFs ? 'Exit Full Screen (F or Esc)' : 'Toggle Full Screen Mode (Shortcut: F)'}">
             <i class="fa-solid ${isClubFs ? 'fa-compress' : 'fa-expand'}"></i>
             <span>${isClubFs ? 'Exit Full Screen' : 'Full Screen'}</span>
           </button>
+          `
+              : ''
+          }
           ${
             chessState.userRole === 'teacher'
               ? `
@@ -1726,6 +1778,9 @@ export function renderChessHubView() {
 
       <!-- Teacher Quick Desk Drawer (Tucked away until toggled) -->
       ${chessState.userRole === 'teacher' && chessState.showQuickDesk ? renderTeacherQuickDeskSection(filteredPlayers) : ''}
+      `
+          : ''
+      }
 
       <!-- Dynamic Tab Content Routing -->
       <div id="chess-tab-content">
@@ -4636,6 +4691,9 @@ if (typeof window !== 'undefined') {
     const next =
       typeof forceState === 'boolean' ? forceState : !Boolean(chessState.chessFullscreen);
     chessState.chessFullscreen = next;
+    if (typeof document !== 'undefined' && document.body) {
+      document.body.classList.toggle('chess-club-fullscreen-active', next);
+    }
 
     if (next) {
       if (

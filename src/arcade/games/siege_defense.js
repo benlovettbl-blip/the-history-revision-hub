@@ -5,8 +5,16 @@
 
 import './siege_defense.css';
 import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
-import { shuffleList } from '../arcade_data_adapter.js';
-import { recordQuestionResult } from '../../storage.js';
+import { shuffleList, buildArcadePools } from '../arcade_data_adapter.js';
+import { recordQuestionResult, ensureUnitLoaded } from '../../storage.js';
+import {
+  COURSE_LOOKUP,
+  getUnitTrackSuggestions,
+  prioritizeDeckWithWeakSpots,
+  normalizeMissedFact,
+  renderTopMissedDebriefHTML,
+  wireTopMissedDebriefHandlers,
+} from '../arcade_learning_hub.js';
 import {
   SIEGE_HOUSES,
   checkSafeThreeInitials,
@@ -206,11 +214,22 @@ const ENEMY_TYPES = {
   boss: { name: 'Dread Juggernaut', hp: 850, speed: 32, reward: 125, dmg: 6, radius: 24, color: '#f43f5e', stroke: '#fde047', isBoss: true },
 };
 
+function getWaveThreatMeta(waveNum, isKs2) {
+  const ks2Scale = isKs2 ? 0.85 : 1.0;
+  const linearBase = 1 + (Math.min(waveNum, 10) - 1) * 0.22;
+  const endlessHpScale = waveNum > 10 ? Math.pow(1.2, waveNum - 10) : 1;
+  const hpMult = ks2Scale * linearBase * endlessHpScale;
+  const speedMult = waveNum > 10 ? Math.min(1.65, 1 + (waveNum - 10) * 0.035) : 1.0;
+  return { hpMult, speedMult };
+}
+
 function buildWaveQueue(waveNum, isKs2) {
-  const hpMult = (isKs2 ? 0.85 : 1.0) * (1 + (waveNum - 1) * 0.22);
+  const { hpMult, speedMult } = getWaveThreatMeta(waveNum, isKs2);
   const queue = [];
-  const pushMany = (type, count, gap) => {
-    for (let i = 0; i < count; i++) queue.push({ type, gap, hpMult });
+  const pushMany = (type, count, gap, extraHpMult = 1) => {
+    for (let i = 0; i < count; i++) {
+      queue.push({ type, gap, hpMult: hpMult * extraHpMult, speedMult });
+    }
   };
   if (waveNum === 1) {
     pushMany('footman', 6, 1.05);
@@ -245,11 +264,42 @@ function buildWaveQueue(waveNum, isKs2) {
     pushMany('knight', 9, 0.75);
     pushMany('scout', 10, 0.4);
   } else {
-    const bossCount = waveNum === 10 ? 1 : Math.min(3, 1 + Math.floor((waveNum - 10) / 2));
-    pushMany('knight', 6 + (waveNum - 10) * 2, 0.7);
-    pushMany('ram', 4 + (waveNum - 10), 1.05);
-    pushMany('boss', bossCount, 2.2);
-    pushMany('scout', 10, 0.4);
+    // Wave 10+ Infinite Escalating Siege: tighter spawns, rising speed, compounding HP & rotating siege formations
+    const tier = waveNum - 10;
+    const gapScale = Math.max(0.45, Math.pow(0.95, tier));
+    const cycle = waveNum % 5;
+
+    if (cycle === 0) {
+      // Milestone Boss Siege (W10, W15, W20, W25...)
+      const bossCount = 1 + Math.floor(tier / 2);
+      pushMany('knight', 6 + tier, Math.max(0.38, 0.68 * gapScale));
+      pushMany('ram', 4 + Math.floor(tier * 0.8), Math.max(0.55, 0.98 * gapScale));
+      pushMany('boss', bossCount, Math.max(1.15, 2.0 * gapScale), 1.15);
+      pushMany('scout', 10 + tier * 2, Math.max(0.22, 0.36 * gapScale));
+    } else if (cycle === 1) {
+      // High-Speed Raider Blitz (W11, W16, W21...)
+      pushMany('scout', 16 + tier * 2, Math.max(0.2, 0.34 * gapScale));
+      pushMany('knight', 6 + Math.floor(tier * 1.2), Math.max(0.38, 0.65 * gapScale));
+      if (waveNum >= 16) pushMany('boss', Math.floor(tier / 4), Math.max(1.2, 1.8 * gapScale));
+      pushMany('scout', 10 + tier, Math.max(0.2, 0.32 * gapScale));
+    } else if (cycle === 2) {
+      // Armoured Phalanx (W12, W17, W22...)
+      pushMany('knight', 10 + Math.floor(tier * 1.5), Math.max(0.36, 0.62 * gapScale));
+      pushMany('ram', 5 + Math.floor(tier * 0.9), Math.max(0.52, 0.92 * gapScale));
+      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.2, 1.9 * gapScale));
+    } else if (cycle === 3) {
+      // Battering Siege Train (W13, W18, W23...)
+      pushMany('ram', 7 + tier, Math.max(0.5, 0.88 * gapScale));
+      pushMany('footman', 10 + tier * 2, Math.max(0.25, 0.45 * gapScale));
+      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.15, 1.85 * gapScale));
+      pushMany('knight', 6 + tier, Math.max(0.36, 0.6 * gapScale));
+    } else {
+      // Combined-Arms Overdrive (W14, W19, W24...)
+      pushMany('scout', 12 + tier * 2, Math.max(0.22, 0.35 * gapScale));
+      pushMany('ram', 6 + Math.floor(tier * 0.9), Math.max(0.5, 0.9 * gapScale));
+      pushMany('knight', 8 + Math.floor(tier * 1.3), Math.max(0.35, 0.62 * gapScale));
+      pushMany('boss', 1 + Math.floor(tier / 3), Math.max(1.15, 1.8 * gapScale));
+    }
   }
   return queue;
 }
@@ -478,7 +528,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   }
 
   const isKs2 = String(ctx.unitId || '').toLowerCase().startsWith('ks2_');
-  const MAX_WAVES = 10;
   const VOLLEY_COOLDOWN = 22;
   const biome = resolveUnitBiome(ctx.unitId);
   const terrainCanvas = createBiomeTerrainCanvas(biome);
@@ -489,12 +538,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let animClock = 0;
 
   // Game State
-  let phase = 'TITLE'; // TITLE | BUILD | WAVE | QUIZ | LEADERBOARD | VICTORY | GAMEOVER
+  let phase = 'TITLE'; // TITLE | BUILD | WAVE | QUIZ | LEADERBOARD | GAMEOVER
   let gold = 115;
   let keepHp = 20;
   const maxKeepHp = 20;
   let wave = 0;
-  let endlessMode = false;
   let score = 0;
   let kills = 0;
   let questionsCorrect = 0;
@@ -529,13 +577,25 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let spawnTimer = 0;
   let nextEnemyId = 1;
 
-  // Finite Supply Crates (capped at 100 unique questions/run; zero repeats + 3-tier ramp + Mistake Boomerang!)
-  const MAX_CRATES_PER_RUN = 100;
+  // Endless Supply Crates + Mid-Run Round 2+ Campaign Draft + Weak-Spot Seeding
+  const ROUND_DRAFT_THRESHOLD = 24;
+  let roundNumber = 1;
+  let questionsInRound = 0;
+  let draftedUnitIds = new Set([ctx.unitId]);
+  let activeDeckUnitId = ctx.unitId;
+  let activeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
+  let activeRawPool = rawPool;
+  let activeGoldMult = 1.0;
+  let activeOverdriveMode = false;
+  const unitDataCache = new Map(ctx.unitData ? [[ctx.unitId, ctx.unitData]] : []);
+
+  let deckCycle = 1;
+  let deckReshuffledBanner = false;
   let tier1Deck = [];
   let tier2Deck = [];
   let tier3Deck = [];
   let rematchQueue = []; // { qObj, returnAtWave }
-  let missedFactsLog = []; // unique missed questions for End-of-Run "Facts to Lock In" debrief
+  let missedFactsLog = []; // unique missed questions for End-of-Run Top-5 Debrief
   let quizMode = 'GOLD_RUSH'; // WAR_CHEST | GOLD_RUSH | SUPPLY_DROP
   let quizRemaining = 0;
   let quizStreak = 0;
@@ -548,11 +608,29 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let quizTimerId = null;
   let readLockTimeoutId = null;
 
+  function populateTierDecks(sourcePool = activeRawPool, targetUnitId = activeDeckUnitId, overdriveOnly = activeOverdriveMode) {
+    let working = Array.isArray(sourcePool) ? sourcePool : [];
+    if (overdriveOnly) {
+      const hardOnly = working.filter((q) => (q.tier || 2) >= 2);
+      if (hardOnly.length >= 8) working = hardOnly;
+    }
+    tier1Deck = prioritizeDeckWithWeakSpots(working.filter((q) => (q.tier || 2) === 1), targetUnitId);
+    tier2Deck = prioritizeDeckWithWeakSpots(working.filter((q) => (q.tier || 2) === 2), targetUnitId);
+    tier3Deck = prioritizeDeckWithWeakSpots(working.filter((q) => (q.tier || 2) === 3), targetUnitId);
+  }
+
   function initRunDecks() {
-    const capped = shuffleList(rawPool).slice(0, MAX_CRATES_PER_RUN);
-    tier1Deck = shuffleList(capped.filter((q) => (q.tier || 2) === 1));
-    tier2Deck = shuffleList(capped.filter((q) => (q.tier || 2) === 2));
-    tier3Deck = shuffleList(capped.filter((q) => (q.tier || 2) === 3));
+    roundNumber = 1;
+    questionsInRound = 0;
+    draftedUnitIds = new Set([ctx.unitId]);
+    activeDeckUnitId = ctx.unitId;
+    activeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
+    activeRawPool = rawPool;
+    activeGoldMult = 1.0;
+    activeOverdriveMode = false;
+    deckCycle = 1;
+    deckReshuffledBanner = false;
+    populateTierDecks(activeRawPool, activeDeckUnitId, false);
     rematchQueue = [];
     missedFactsLog = [];
   }
@@ -579,9 +657,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       const [item] = rematchQueue.splice(rematchIdx, 1);
       return { qObj: item.qObj, isRematch: true };
     }
-    // 2. Otherwise pull from the target tier for current wave, gracefully falling back to adjacent tiers
-    const order =
-      curWave <= 3
+    // 2. If all decks are empty during a deep endless run, reshuffle the active pool for the next cycle
+    if (getRemainingCratesCount() === 0 && activeRawPool.length > 0) {
+      deckCycle += 1;
+      deckReshuffledBanner = true;
+      populateTierDecks(activeRawPool, activeDeckUnitId, activeOverdriveMode);
+    }
+    // 3. Pull from target tier (Overdrive locks to Tier 2 & 3 first), gracefully falling back
+    const order = activeOverdriveMode
+      ? [tier3Deck, tier2Deck, tier1Deck]
+      : curWave <= 3
         ? [tier1Deck, tier2Deck, tier3Deck]
         : curWave <= 7
           ? [tier2Deck, tier1Deck, tier3Deck]
@@ -613,8 +698,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         <div class="sd-hud-stats">
           <span class="sd-pill gold" id="sd-gold">🪙 40g</span>
           <span class="sd-pill hp" id="sd-hp">❤️ 20/20</span>
-          <span class="sd-pill wave" id="sd-wave">⚔️ Wave 0 / ${MAX_WAVES}</span>
-          <span class="sd-pill crates" id="sd-crates" title="Remaining unique Supply Crates (questions) in this run">📦 ${getRemainingCratesCount()} Crates</span>
+          <span class="sd-pill wave" id="sd-wave">⚔️ Wave 0</span>
+          <span class="sd-pill crates" id="sd-crates" title="Remaining Supply Crates before deck reshuffles">📦 ${getRemainingCratesCount()} Crates</span>
           <span class="sd-pill score" id="sd-score">⭐ 0</span>
         </div>
         <div class="sd-hud-actions">
@@ -726,11 +811,13 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     if (goldEl) goldEl.textContent = `🪙 ${gold}g`;
     if (hpEl) hpEl.textContent = `❤️ ${Math.max(0, keepHp)}/${maxKeepHp}`;
     if (waveEl) {
-      waveEl.textContent = endlessMode ? `🔥 Endless W${wave}` : `⚔️ Wave ${wave} / ${MAX_WAVES}`;
+      const waveIcon = wave >= 20 ? '💀' : wave >= 10 ? '🔥' : '⚔️';
+      waveEl.textContent = `${waveIcon} Wave ${wave}`;
     }
     const cratesLeft = getRemainingCratesCount();
     if (cratesEl) {
-      cratesEl.textContent = `📦 ${cratesLeft} ${cratesLeft === 1 ? 'Crate' : 'Crates'}`;
+      const cycleTag = deckCycle > 1 ? ` (C${deckCycle})` : '';
+      cratesEl.textContent = `📦 ${cratesLeft} ${cratesLeft === 1 ? 'Crate' : 'Crates'}${cycleTag}`;
     }
     if (scoreEl) scoreEl.textContent = `⭐ ${score.toLocaleString()}`;
 
@@ -739,12 +826,12 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       waveBtn.textContent = phase === 'WAVE' ? `⚔️ Wave ${wave} Live` : `▶ Start Wave ${wave + 1}`;
     }
     if (quizBtn) {
-      const hasAnyQ = cratesLeft > 0 || rematchQueue.some((r) => wave >= r.returnAtWave);
+      const hasAnyQ = activeRawPool.length > 0;
       quizBtn.disabled = (phase !== 'BUILD' && phase !== 'WAVE') || !hasAnyQ;
       quizBtn.textContent = !hasAnyQ
         ? '📦 0 Crates Left'
         : phase === 'WAVE'
-          ? '⚡ +35g Drop'
+          ? `⚡ +${Math.round(35 * activeGoldMult)}g Drop`
           : '⚡ Gold Rush';
     }
     if (speedBtn) {
@@ -860,7 +947,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       <span class="sd-modal-kicker">🏰 ${biome.label} • ${rawPool.length} Unit Questions</span>
       <h3>Siege Defense</h3>
       <p>
-        Command <strong>Ballistas, Frost Spires, Bombards &amp; Tesla Coils</strong> + call down <strong>🔥 Fire Volleys</strong> to hold back <strong>${MAX_WAVES} waves</strong>. Earn House Points for <strong>Victory, Invincible, Warrior &amp; Dreadnought</strong>!
+        Command <strong>Ballistas, Frost Spires, Bombards &amp; Tesla Coils</strong> + call down <strong>🔥 Fire Volleys</strong> against <strong>endless, ever-harder waves</strong> until your Keep falls. Earn House Points for <strong>Victory, Invincible, Warrior &amp; Dreadnought</strong>!
       </p>
       <div class="sd-prize-banner">
         <span class="sd-prize-choc">🍫</span>
@@ -869,9 +956,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         </div>
       </div>
       <div class="sd-stat-grid">
+        <div class="sd-stat-box"><strong>∞</strong><span>Endless Waves</span></div>
         <div class="sd-stat-box"><strong>4</strong><span>Towers</span></div>
         <div class="sd-stat-box"><strong>🔥</strong><span>Volley Power</span></div>
-        <div class="sd-stat-box"><strong>4</strong><span>Houses</span></div>
         <div class="sd-stat-box"><strong>${pb ? pb.toLocaleString() : '—'}</strong><span>Your Best</span></div>
       </div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
@@ -922,7 +1009,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     gold = 40; // Safety floor so pupil can always place 1 Ballista; Opening War Chest earns up to +130g more!
     keepHp = maxKeepHp;
     wave = 0;
-    endlessMode = false;
     score = 0;
     kills = 0;
     questionsCorrect = 0;
@@ -956,16 +1042,31 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     spawnQueue = buildWaveQueue(wave, isKs2);
     spawnTimer = 0.35;
 
-    const leadType = spawnQueue.some((s) => s.type === 'boss')
+    const { hpMult, speedMult: enemySpeedMult } = getWaveThreatMeta(wave, isKs2);
+    const hasBoss = spawnQueue.some((s) => s.type === 'boss');
+    const isMilestoneBoss = wave % 5 === 0;
+    const leadType = hasBoss
       ? ENEMY_TYPES.boss.name
       : ENEMY_TYPES[spawnQueue[0]?.type || 'footman'].name;
+    const bannerTitle = isMilestoneBoss
+      ? `⚠️ BOSS WAVE ${wave}`
+      : wave >= 20
+        ? `💀 OVERDRIVE WAVE ${wave}`
+        : wave >= 10
+          ? `🔥 SIEGE WAVE ${wave}`
+          : `⚔️ WAVE ${wave}`;
+    const threatInfo =
+      wave >= 10
+        ? `${spawnQueue.length} Enemies • ${hpMult.toFixed(1)}× HP${enemySpeedMult > 1 ? ` • ${enemySpeedMult.toFixed(2)}× Spd` : ''}`
+        : `${spawnQueue.length} ${leadType} Approaching!`;
+
     waveBanner = {
-      text: wave === 5 || wave >= 10 ? `⚠️ BOSS WAVE ${wave}` : `⚔️ WAVE ${wave}`,
-      sub: `${spawnQueue.length} ${leadType} Approaching!`,
-      timer: 2.1,
-      maxTimer: 2.1,
+      text: bannerTitle,
+      sub: threatInfo,
+      timer: 2.3,
+      maxTimer: 2.3,
     };
-    if (wave === 5 || wave >= 10) arcadeAudio.levelUp();
+    if (isMilestoneBoss || hasBoss) arcadeAudio.levelUp();
     updateHud();
   }
 
@@ -1021,11 +1122,19 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     const isWarChest = quizMode === 'WAR_CHEST';
     const isMidWave = quizReturnPhase === 'WAVE';
-    const baseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const rawBaseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const baseReward = Math.round(rawBaseReward * activeGoldMult);
     const rewardPerQ = currentIsRematch ? baseReward * 2 : baseReward;
-    const tierLabel = wave <= 3 ? '▸ Core Recall' : wave <= 7 ? '▸▸ Veteran' : '▸▸▸ Boss Mastery';
-    const hasBossTimer = wave >= 8 && !isWarChest;
-    const timerSecs = wave >= 8 ? 12 : 0;
+    const tierLabel = activeOverdriveMode
+      ? '🔥 Overdrive T2–3'
+      : wave <= 3
+        ? '▸ Core Recall'
+        : wave <= 7
+          ? '▸▸ Veteran'
+          : '▸▸▸ Boss Mastery';
+    const hasBossTimer = (wave >= 8 || activeOverdriveMode) && !isWarChest;
+    const timerSecs = activeOverdriveMode ? 8 : wave >= 16 ? 8 : wave >= 12 ? 10 : wave >= 8 ? 12 : 0;
+    const qUnitLabel = currentQ.unitTitle || activeDeckTitle;
 
     modalEl.innerHTML = `
       <div class="sd-quiz-header">
@@ -1036,6 +1145,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         <span class="sd-tier-badge">${tierLabel}</span>
         <span style="color:#fde047;">🪙 +${rewardPerQ}g</span>
       </div>
+      ${
+        roundNumber > 1 || (currentQ.unitId && currentQ.unitId !== ctx.unitId)
+          ? `<div style="text-align:left;margin-bottom:6px;"><span class="sd-unit-badge">🌐 Round ${roundNumber} • ${qUnitLabel}</span></div>`
+          : ''
+      }
       ${
         currentIsRematch
           ? `<div style="text-align:left;"><span class="sd-rematch-badge">🎯 REMATCH • 2× GOLD! Lock in a question you missed earlier</span></div>`
@@ -1090,11 +1204,13 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     clearQuizTimers();
     quizLocked = true;
     questionsTotal += 1;
+    questionsInRound += 1;
     const chosen = idx >= 0 ? currentOpts[idx] : '';
     const isCorrect = Boolean(chosen) && chosen.toLowerCase() === String(currentQ.a || '').toLowerCase();
     const isWarChest = quizMode === 'WAR_CHEST';
     const isMidWave = quizReturnPhase === 'WAVE';
-    const baseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const rawBaseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const baseReward = Math.round(rawBaseReward * activeGoldMult);
     const reward = currentIsRematch ? baseReward * 2 : baseReward;
     const fb = modalEl.querySelector('#sd-q-fb');
     const btns = modalEl.querySelectorAll('.sd-quiz-opt');
@@ -1108,7 +1224,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       }
     });
 
-    recordQuestionResult(currentQ.id, isCorrect, currentQ, ctx.unitId);
+    const qUnitId = currentQ.unitId || activeDeckUnitId || ctx.unitId;
+    recordQuestionResult(currentQ.id, isCorrect, currentQ, qUnitId);
 
     if (isCorrect) {
       questionsCorrect += 1;
@@ -1137,12 +1254,18 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     } else {
       quizStreak = 0;
       arcadeAudio.wrong();
-      // Queue for Mistake Boomerang 2 waves later + log for End-of-Run "Facts to Lock In"
+      // Queue for Mistake Boomerang 2 waves later + log for End-of-Run Top-5 Debrief
       if (!rematchQueue.some((r) => r.qObj.id === currentQ.id)) {
         rematchQueue.push({ qObj: currentQ, returnAtWave: Math.max(1, wave) + 2 });
       }
-      if (!missedFactsLog.some((m) => m.id === currentQ.id)) {
-        missedFactsLog.push({ id: currentQ.id, q: currentQ.q, a: currentQ.a });
+      const existingMiss = missedFactsLog.find((m) => m.id === currentQ.id);
+      if (existingMiss) {
+        existingMiss.missCount = (existingMiss.missCount || 1) + 1;
+      } else {
+        const uData = unitDataCache.get(qUnitId) || (qUnitId === ctx.unitId ? ctx.unitData : null);
+        missedFactsLog.push(
+          normalizeMissedFact(currentQ, qUnitId, uData, currentQ.unitTitle || activeDeckTitle),
+        );
       }
       updateHud();
       quizRemaining -= 1;
@@ -1161,16 +1284,159 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     }
   }
 
+  function shouldTriggerCampaignDraft() {
+    return wave >= 1 && (questionsInRound >= ROUND_DRAFT_THRESHOLD || getRemainingCratesCount() === 0);
+  }
+
+  function showCampaignDraftOverlay() {
+    clearQuizTimers();
+    aimingVolley = false;
+    phase = 'DRAFT';
+    overlayEl.classList.remove('hidden');
+    arcadeAudio.levelUp();
+
+    const { cards, dropdownUnits } = getUnitTrackSuggestions(activeDeckUnitId, draftedUnitIds, isKs2);
+
+    modalEl.innerHTML = `
+      <span class="sd-modal-kicker">⚔️ ROUND ${roundNumber} COMPLETE • CAMPAIGN DRAFT</span>
+      <h3>Pick Your Round ${roundNumber + 1} Challenge</h3>
+      <p>
+        You've conquered <strong>${activeDeckTitle}</strong>'s Round ${roundNumber} crates! Draft your next question deck to boost Gold rewards while keeping your missed questions in play.
+      </p>
+      <div class="sd-draft-grid">
+        ${cards
+          .map(
+            (c) => `
+          <button type="button" class="sd-draft-card" data-draft-unit="${c.id}" data-draft-mult="${c.goldMult}" style="--draft-accent:${c.accent};">
+            <div class="sd-draft-card-top">
+              <span class="sd-draft-tag" style="color:${c.accent};">${c.tag}</span>
+              <span class="sd-draft-boost">${c.badge}</span>
+            </div>
+            <strong>${c.title}</strong>
+          </button>
+        `,
+          )
+          .join('')}
+        <button type="button" class="sd-draft-card is-overdrive" id="sd-draft-overdrive" style="--draft-accent:#f97316;">
+          <div class="sd-draft-card-top">
+            <span class="sd-draft-tag" style="color:#fb923c;">🔥 Same Unit • Mastery Overdrive</span>
+            <span class="sd-draft-boost">+40% Gold</span>
+          </div>
+          <strong>${activeDeckTitle} (Tier 2 &amp; 3 Only • 8s Timer)</strong>
+        </button>
+      </div>
+      ${
+        dropdownUnits.length > 0
+          ? `
+        <div class="sd-draft-other-row">
+          <label for="sd-draft-other-sel" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;">Or pick another unit:</label>
+          <select id="sd-draft-other-sel" class="sd-draft-select">
+            ${dropdownUnits.map((u) => `<option value="${u.id}">${u.title}</option>`).join('')}
+          </select>
+          <button type="button" class="sd-btn gold-btn" id="sd-draft-other-btn">Draft (+30% Gold)</button>
+        </div>
+      `
+          : ''
+      }
+      <div class="sd-submit-err" id="sd-draft-err" style="margin-top:8px;"></div>
+    `;
+
+    const setDraftBusy = (busy) => {
+      modalEl.querySelectorAll('.sd-draft-card, #sd-draft-other-btn, #sd-draft-other-sel').forEach((el) => {
+        el.disabled = busy;
+      });
+    };
+
+    const draftExternalUnit = async (targetId, mult) => {
+      if (!targetId) return;
+      const errEl = modalEl.querySelector('#sd-draft-err');
+      if (errEl) errEl.textContent = 'Loading question bank...';
+      setDraftBusy(true);
+      try {
+        const rawLoaded = await ensureUnitLoaded(targetId);
+        if (destroyed || phase !== 'DRAFT') return;
+        const uData = rawLoaded?.lessons ? rawLoaded : rawLoaded?.data || rawLoaded;
+        if (!uData || !Array.isArray(uData.lessons)) {
+          throw new Error('Could not load unit data.');
+        }
+        const nextPools = buildArcadePools(uData, targetId, 'all');
+        if (!nextPools.sprintPool || nextPools.sprintPool.length === 0) {
+          throw new Error('No questions available in this unit yet.');
+        }
+        unitDataCache.set(targetId, uData);
+        draftedUnitIds.add(targetId);
+        activeDeckUnitId = targetId;
+        activeDeckTitle = nextPools.unitTitle || COURSE_LOOKUP.get(targetId)?.title || targetId;
+        activeRawPool = nextPools.sprintPool;
+        activeGoldMult = Math.max(activeGoldMult, mult || 1.25);
+        activeOverdriveMode = false;
+        roundNumber += 1;
+        questionsInRound = 0;
+        deckCycle = 1;
+        deckReshuffledBanner = false;
+        populateTierDecks(activeRawPool, activeDeckUnitId, false);
+        phase = 'BUILD';
+        overlayEl.classList.add('hidden');
+        addFloater(
+          WORLD_W / 2,
+          105,
+          `⚔️ ROUND ${roundNumber}: ${activeDeckTitle} (+${Math.round((activeGoldMult - 1) * 100)}% GOLD)!`,
+          '#fde047',
+          14,
+        );
+        updateHud();
+      } catch (err) {
+        if (destroyed) return;
+        setDraftBusy(false);
+        if (errEl) errEl.textContent = err?.message || 'Failed to load unit — try another challenge.';
+      }
+    };
+
+    modalEl.querySelectorAll('.sd-draft-card[data-draft-unit]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        draftExternalUnit(btn.dataset.draftUnit, Number(btn.dataset.draftMult || 1.25));
+      });
+    });
+
+    modalEl.querySelector('#sd-draft-overdrive')?.addEventListener('click', () => {
+      activeOverdriveMode = true;
+      activeGoldMult = Math.max(activeGoldMult, 1.4);
+      roundNumber += 1;
+      questionsInRound = 0;
+      deckCycle += 1;
+      deckReshuffledBanner = false;
+      populateTierDecks(activeRawPool, activeDeckUnitId, true);
+      phase = 'BUILD';
+      overlayEl.classList.add('hidden');
+      addFloater(WORLD_W / 2, 105, `🔥 ROUND ${roundNumber}: MASTERY OVERDRIVE (+40% GOLD)!`, '#fb923c', 15);
+      updateHud();
+    });
+
+    modalEl.querySelector('#sd-draft-other-btn')?.addEventListener('click', () => {
+      const sel = modalEl.querySelector('#sd-draft-other-sel');
+      if (sel && sel.value) {
+        draftExternalUnit(sel.value, 1.3);
+      }
+    });
+  }
+
   function finishQuizOverlay() {
     clearQuizTimers();
     phase = quizReturnPhase;
     overlayEl.classList.add('hidden');
+    if (deckReshuffledBanner) {
+      deckReshuffledBanner = false;
+      addFloater(WORLD_W / 2, 140, `📦 SUPPLY DECK RESHUFFLED (CYCLE ${deckCycle})`, '#7dd3fc', 14);
+    }
     if (quizMode === 'WAR_CHEST') {
       addFloater(WORLD_W / 2, 110, `WAR CHEST: ${gold}g READY!`, '#fde047', 16);
     } else if (quizEarnedGold > 0) {
       addFloater(WORLD_W / 2, 110, `+${quizEarnedGold}g GOLD!`, '#fde047', 16);
     }
     updateHud();
+    if (phase === 'BUILD' && shouldTriggerCampaignDraft()) {
+      showCampaignDraftOverlay();
+    }
   }
 
   async function showEndOverlay(won) {
@@ -1197,20 +1463,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     cachedBoard = await fetchSiegeLeaderboard();
     if (destroyed) return;
 
-    const mistakesCardHtml =
-      missedFactsLog.length > 0
-        ? `
-      <div class="sd-mistakes-card">
-        <strong style="color:#fca5a5;">🧠 Facts to Lock In (${Math.min(3, missedFactsLog.length)}):</strong>
-        <ul>
-          ${missedFactsLog
-            .slice(0, 3)
-            .map((m) => `<li>${m.q} → <strong style="color:#ffffff;">${m.a}</strong></li>`)
-            .join('')}
-        </ul>
-      </div>
-    `
-        : '';
+    const mistakesCardHtml = renderTopMissedDebriefHTML(missedFactsLog, {
+      showUnitBadge: draftedUnitIds.size > 1,
+      showZeroState: true,
+    });
 
     const renderEndModal = (highlightKey = '', postBanner = '') => {
       const submitSection = !hasSubmittedThisRun
@@ -1271,9 +1527,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       `
         : `<div style="margin-bottom:10px;padding:7px 12px;border-radius:8px;background:rgba(16,185,129,0.18);border:1px solid #34d399;color:#a7f3d0;font-size:0.78rem;font-weight:800;">${postBanner || '✅ Points Banked onto Season Ladder!'}</div>`;
 
+      const standTitle =
+        wave >= 20
+          ? `💀 Legendary Stand — Wave ${wave}!`
+          : wave >= 12
+            ? `🔥 Heroic Stand — Wave ${wave}!`
+            : `Held Until Wave ${wave}`;
+
       modalEl.innerHTML = `
-        <span class="sd-modal-kicker">${won ? '🏆 KEEP DEFENDED!' : '💥 THE KEEP FELL'}</span>
-        <h3>${won ? `All ${MAX_WAVES} Waves Crushed!` : `Held Until Wave ${wave}`}</h3>
+        <span class="sd-modal-kicker">💥 THE KEEP FELL</span>
+        <h3>${standTitle}</h3>
         <div class="sd-stat-grid">
           <div class="sd-stat-box"><strong>${score.toLocaleString()}</strong><span>Run Score</span></div>
           <div class="sd-stat-box"><strong>W${wave}</strong><span>Wave</span></div>
@@ -1284,11 +1547,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         ${submitSection}
         ${renderLeaderboardHTML(cachedBoard, highlightKey)}
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-          ${
-            won
-              ? `<button type="button" class="sd-btn gold-btn" id="sd-endless-btn" style="padding:9px 18px;">🔥 Endless Mode (+120g)</button>`
-              : ''
-          }
           <button type="button" class="sd-btn primary" id="sd-replay-btn" style="padding:9px 22px;">
             ↺ Play Again
           </button>
@@ -1385,16 +1643,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
       const replayBtn = modalEl.querySelector('#sd-replay-btn');
       if (replayBtn) replayBtn.onclick = () => resetGame();
-      const endlessBtn = modalEl.querySelector('#sd-endless-btn');
-      if (endlessBtn) {
-        endlessBtn.onclick = () => {
-          endlessMode = true;
-          gold += 120;
-          phase = 'BUILD';
-          overlayEl.classList.add('hidden');
-          updateHud();
-        };
-      }
+
+      wireTopMissedDebriefHandlers(modalEl, missedFactsLog);
     };
 
     renderEndModal();
@@ -1627,9 +1877,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         spawnParticles(m.tx, m.ty, '#fb923c', 14, 155);
         triggerShake(4.5, 0.14);
         playTowerSfx('cannon');
+        const volleyDmg = Math.round(55 * (1 + Math.max(0, wave - 1) * 0.14));
         for (const e of enemies) {
           if (!e.dead && Math.hypot(e.x - m.tx, e.y - m.ty) <= 68) {
-            damageEnemy(e, 55, 0);
+            damageEnemy(e, volleyDmg, 0);
           }
         }
         return false;
@@ -1669,7 +1920,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           angle: 0,
           hp: maxHp,
           maxHp,
-          speed: spec.speed,
+          speed: Math.round(spec.speed * (next.speedMult || 1)),
           slowTimer: 0,
           hitFlash: 0,
           reward: spec.reward,
@@ -1860,25 +2111,31 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     enemies = enemies.filter((e) => !e.dead);
 
-    // 5. Wave Clear
+    // 5. Wave Clear (Infinite play — escalates until the Keep falls!)
     if (spawnQueue.length === 0 && enemies.length === 0) {
-      const waveBonus = 25 + wave * 8;
+      const isMilestone = wave % 5 === 0;
+      const waveBonus = 25 + wave * 8 + (isMilestone ? 60 : 0);
       gold += waveBonus;
-      score += wave * 150;
+      score += wave * 150 + (isMilestone ? wave * 25 : 0);
       arcadeAudio.levelUp();
 
-      if (!endlessMode && wave >= MAX_WAVES) {
-        showEndOverlay(true);
-        return;
-      }
-
       phase = 'BUILD';
-      addFloater(WORLD_W / 2, 95, `WAVE ${wave} CLEAR! +${waveBonus}g`, '#4ade80', 16);
+      addFloater(
+        WORLD_W / 2,
+        95,
+        isMilestone ? `🏆 BOSS WAVE ${wave} CLEARED! +${waveBonus}g` : `WAVE ${wave} CLEAR! +${waveBonus}g`,
+        isMilestone ? '#fde047' : '#4ade80',
+        16,
+      );
       updateHud();
 
       setTimeout(() => {
         if (!destroyed && phase === 'BUILD') {
-          openGoldRushQuiz(3, 'BUILD');
+          if (shouldTriggerCampaignDraft()) {
+            showCampaignDraftOverlay();
+          } else {
+            openGoldRushQuiz(3, 'BUILD');
+          }
         }
       }, 650);
     }

@@ -101,7 +101,7 @@ function preloadUpcomingStageAssets(stepId) {
 const STEPS = [
   { id: 'cover', short: '🏰 Cover', mob: '🏰 Cover' },
   { id: 'prologue', short: '🎬 Opening', mob: '🎬 Opening' },
-  { id: 'beat0', short: '1. My Town', mob: '1/7 My Town' },
+  { id: 'beat0', short: '1. Solent 1086', mob: '1/7 Solent 1086' },
   { id: 'beat1', short: '2. Fareham', mob: '2/7 Fareham' },
   { id: 'beat2', short: '3. Wipeout', mob: '3/7 Wipeout' },
   { id: 'beat3', short: '4. Trial', mob: '4/7 Trial' },
@@ -936,7 +936,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       setSpeech(
         'salty',
         'Salty the Solent Seagull • Stage 1 of 7',
-        'Stage One! Tap any two coastal places on the map to rewind nine hundred and forty years—let’s see whose town survives and whose house lands in freezing mud!',
+        'Stage One! Tap any two Hampshire coastal settlements on the Solent map to rewind 940 years—let’s see which towns survived in 1086 and which sites were still freezing marsh mud!',
         'beat0_salty_guide',
       );
     } else if (nextStep === 'beat1') {
@@ -1319,7 +1319,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
           </span>
         </div>
         <p class="dst-speech-text">&ldquo;${state.speechText}&rdquo;</p>
-        <div class="dst-objective-strip" style="margin-top:6px;padding:5px 10px;border-radius:7px;background:rgba(251,191,36,0.14);border:1px solid rgba(251,191,36,0.42);color:#fef3c7;font-size:0.78rem;font-weight:800;line-height:1.35;">
+        <div class="dst-objective-strip" style="margin-top:6px;padding:5px 10px;border-radius:7px;background:rgba(120,53,15,0.13);border:1px solid rgba(120,53,15,0.38);color:#78350f;font-size:0.78rem;font-weight:800;line-height:1.35;">
           ${objectiveLine}
         </div>
       </div>
@@ -1394,7 +1394,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
               <div class="dst-lucas-kicker">⏳ 1086 TIME-TRAVEL ESCAPE ROOM • HAMPSHIRE FOLIO 46v</div>
               <h2 class="dst-lucas-title">ESCAPE THE 1086 DOMESDAY AUDIT</h2>
               <p class="dst-lucas-sub">
-                Pulled back 940 years into Norman Hampshire! Follow peasant guide <strong>Bennet Luvet</strong> through Fareham, Winchester, and Stubbington—reassembling a torn medieval charter, cracking Reeve Odo’s 3-dial tax vault, mapping the 1066 land wipeout, and decoding genuine Folio 46v Latin to jump back to the present.
+                Pulled back 940 years into Norman Hampshire! Explore a real 1086 Solent case study with peasant guide <strong>Bennet Luvet</strong> across Fareham, Winchester, and Stubbington—reassembling a torn medieval charter, cracking Reeve Odo’s 3-dial tax vault, mapping the 1066 land wipeout, and decoding genuine Folio 46v Latin to jump back to the present.
               </p>
 
               <div class="dst-cover-pills-row">
@@ -1527,7 +1527,7 @@ export function mountDomesdayStubitone(stageEl, _pools = {}, ctx = {}) {
       `
           : `
         <div style="margin-top:8px;padding:8px 11px;border-radius:10px;background:#1c1917;border:1px dashed #f59e0b;font-size:0.79rem;color:#fde68a;">
-          🗺️ <strong>Part 2 — Coastal Rewind (${Math.min(2, state.testedPinIds.size)}/2 tested):</strong> Tap any <strong>2 coastal places</strong> above (try <strong>Gosport</strong> vs <strong>Stubbington</strong> or <strong>Fareham</strong>) to see which towns existed in 1086!
+          🗺️ <strong>Part 2 — Hampshire Solent Rewind (${Math.min(2, state.testedPinIds.size)}/2 tested):</strong> Tap any <strong>2 coastal places</strong> above (try <strong>Gosport</strong> vs <strong>Stubbington</strong> or <strong>Fareham</strong>) to see which towns existed in 1086!
         </div>
       `
       }

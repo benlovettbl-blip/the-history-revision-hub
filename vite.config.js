@@ -4,6 +4,8 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  ESCAPE_ROOMS_GALLERY_SEO,
+  ESCAPE_ROOMS_CATALOG,
   SITE_ORIGIN,
   getLessonSeoSlugList,
   getReadingSeoSlugList,
@@ -729,11 +731,183 @@ function seoCoursePagesPlugin() {
       fs.mkdirSync(schoolsOutDir, { recursive: true });
       fs.writeFileSync(path.join(schoolsOutDir, 'index.html'), schoolsHtml, 'utf8');
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ (Zero Drift)
+      // 3b. Generate dedicated static SEO gallery page for /escape-rooms/ + 10 individual topic-searchable mission pages
+      const escapeGalleryCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/`;
+      const escapeGalleryOgImg = `${SITE_ORIGIN}${ESCAPE_ROOMS_GALLERY_SEO.ogImage}`;
+      const escapeGallerySchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+              { '@type': 'ListItem', position: 2, name: ESCAPE_ROOMS_GALLERY_SEO.heading, item: escapeGalleryCanonical },
+            ],
+          },
+          {
+            '@type': 'CollectionPage',
+            name: ESCAPE_ROOMS_GALLERY_SEO.seoTitle,
+            description: ESCAPE_ROOMS_GALLERY_SEO.metaDescription,
+            url: escapeGalleryCanonical,
+            inLanguage: 'en-GB',
+            mainEntity: {
+              '@type': 'ItemList',
+              itemListElement: ESCAPE_ROOMS_CATALOG.map((item, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: item.title,
+                url: `${SITE_ORIGIN}/escape-rooms/${item.slug}/`,
+              })),
+            },
+          },
+        ],
+      };
+      const escapeGalleryBodyHtml = `
+          <article class="seo-escape-rooms-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 18px;">${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.metaDescription)}</p>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 20px;">
+              ${ESCAPE_ROOMS_CATALOG.map(
+                (item) =>
+                  `<li><a href="/escape-rooms/${escapeHtml(item.slug)}/"><strong>${escapeHtml(item.title)}</strong> (${escapeHtml(item.era)})</a> — ${escapeHtml(item.boardTags.join(', '))}. ${escapeHtml(item.curriculumFocus)}.</li>`,
+              ).join('\n              ')}
+            </ul>
+            <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+            </nav>
+          </article>`;
+      const escapeGalleryHtml = baseHtml
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.seoTitle)}</title>`)
+        .replace(
+          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+          `<meta name="description" content="${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+          `<link rel="canonical" href="${escapeHtml(escapeGalleryCanonical)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:title" content="${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.seoTitle)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:description" content="${escapeHtml(ESCAPE_ROOMS_GALLERY_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:url" content="${escapeHtml(escapeGalleryCanonical)}" />`,
+        )
+        .replace(
+          '</head>',
+          `    <meta property="og:image" content="${escapeHtml(escapeGalleryOgImg)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <script type="application/ld+json">${JSON.stringify(escapeGallerySchema)}</script>\n  </head>`,
+        )
+        .replace(
+          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content">${escapeGalleryBodyHtml}\n        </div>`,
+        );
+      const escapeRoomsBaseDir = path.join(distDir, ESCAPE_ROOMS_GALLERY_SEO.slug);
+      fs.mkdirSync(escapeRoomsBaseDir, { recursive: true });
+      fs.writeFileSync(path.join(escapeRoomsBaseDir, 'index.html'), escapeGalleryHtml, 'utf8');
+
+      const escapeSitemapUrls = [escapeGalleryCanonical];
+      const unitRouteMap = new Map(SEO_UNIT_ROUTES.map((r) => [r.unitId, r]));
+
+      for (const item of ESCAPE_ROOMS_CATALOG) {
+        const itemCanonical = `${SITE_ORIGIN}/escape-rooms/${item.slug}/`;
+        const itemOgImg = `${SITE_ORIGIN}${item.coverImage}`;
+        const relatedRoutes = (item.featuredUnits || [])
+          .map((uid) => unitRouteMap.get(uid))
+          .filter(Boolean);
+        const itemSchema = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                { '@type': 'ListItem', position: 2, name: 'Escape Rooms & Missions', item: escapeGalleryCanonical },
+                { '@type': 'ListItem', position: 3, name: item.title, item: itemCanonical },
+              ],
+            },
+            {
+              '@type': 'LearningResource',
+              name: item.title,
+              headline: item.seoTitle,
+              description: item.metaDescription,
+              url: itemCanonical,
+              image: itemOgImg,
+              inLanguage: 'en-GB',
+              isAccessibleForFree: true,
+              learningResourceType: item.categoryLabel,
+              educationalLevel: item.keyStages.join(', '),
+              keywords: [...item.boardTags, ...(item.keywords || [])].join(', '),
+              provider: {
+                '@type': 'EducationalOrganization',
+                name: 'The History Revision Hub',
+                url: `${SITE_ORIGIN}/`,
+              },
+            },
+          ],
+        };
+        const itemBodyHtml = `
+          <article class="seo-escape-room-detail" style="max-width: 920px; margin: 24px auto; padding: 20px;">
+            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">The History Revision Hub &bull; ${escapeHtml(item.categoryLabel)} &bull; ${escapeHtml(item.era)}</p>
+            <h1 style="font-size: 1.8rem; margin-bottom: 10px;">${escapeHtml(item.title)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 14px;">${escapeHtml(item.metaDescription)}</p>
+            <p style="line-height: 1.6; margin-bottom: 14px;"><strong>Curriculum &amp; Exam Boards:</strong> ${escapeHtml(item.boardTags.join(' • '))}</p>
+            <p style="line-height: 1.6; margin-bottom: 18px;"><strong>Topics Covered:</strong> ${escapeHtml(item.curriculumFocus)}</p>
+            <nav aria-label="Related History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">&larr; All Escape Rooms &amp; Missions</a>
+              ${relatedRoutes.map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`).join('\n              ')}
+            </nav>
+          </article>`;
+        const itemHtml = baseHtml
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(item.seoTitle)}</title>`)
+          .replace(
+            /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+            `<meta name="description" content="${escapeHtml(item.metaDescription)}" />`,
+          )
+          .replace(
+            /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+            `<link rel="canonical" href="${escapeHtml(itemCanonical)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:title" content="${escapeHtml(item.seoTitle)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:description" content="${escapeHtml(item.metaDescription)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:url" content="${escapeHtml(itemCanonical)}" />`,
+          )
+          .replace(
+            '</head>',
+            `    <meta name="keywords" content="${escapeHtml([...item.boardTags, ...(item.keywords || [])].join(', '))}" />\n    <meta property="og:image" content="${escapeHtml(itemOgImg)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <script type="application/ld+json">${JSON.stringify(itemSchema)}</script>\n  </head>`,
+          )
+          .replace(
+            /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
+            `<div class="content-container" id="main-content">${itemBodyHtml}\n        </div>`,
+          );
+        const itemOutDir = path.join(escapeRoomsBaseDir, item.slug);
+        fs.mkdirSync(itemOutDir, { recursive: true });
+        fs.writeFileSync(path.join(itemOutDir, 'index.html'), itemHtml, 'utf8');
+        escapeSitemapUrls.push(itemCanonical);
+      }
+
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${SCHOOLS_SEO_PAGE.priority}</priority>\n  </url>`,
+        ...escapeSitemapUrls.map(
+          (u, idx) =>
+            `  <url>\n    <loc>${escapeHtml(u)}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${idx === 0 ? ESCAPE_ROOMS_GALLERY_SEO.priority : '0.88'}</priority>\n  </url>`,
+        ),
         ...SEO_UNIT_ROUTES.map(
           (r) =>
             `  <url>\n    <loc>${SITE_ORIGIN}/${escapeHtml(r.slug)}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(r.priority || '0.85')}</priority>\n  </url>`,
@@ -752,7 +926,7 @@ function seoCoursePagesPlugin() {
       fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf8');
 
       console.log(
-        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As) + /schools/ + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + 2} URLs) in dist/.`,
+        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As) + /schools/ + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + escapeSitemapUrls.length + 2} URLs) in dist/.`,
       );
     },
   };

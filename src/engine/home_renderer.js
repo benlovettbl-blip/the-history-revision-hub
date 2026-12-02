@@ -474,7 +474,7 @@ export function renderSidebar() {
     const arcadeLink = document.createElement('a');
     arcadeLink.className = 'lesson-link';
     arcadeLink.innerHTML =
-      '<i class="fa-solid fa-gamepad" style="color: #38bdf8; margin-right: 8px;"></i> Revision Arcade (7 Games)';
+      '<i class="fa-solid fa-gamepad" style="color: #38bdf8; margin-right: 8px;"></i> Games Hub';
     arcadeLink.href = '#';
     arcadeLink.style.marginTop = '12px';
     arcadeLink.onclick = (e) => {
