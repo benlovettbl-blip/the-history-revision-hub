@@ -697,10 +697,10 @@
           "question": "Which two main purposes did the rocky Acropolis serve inside a Greek polis?",
           "q": "Which two main purposes did the rocky Acropolis serve inside a Greek polis?",
           "options": [
-            "Growing wheat and grazing cattle",
-            "Racing chariots and building ships",
+            "Growing tall wheat crops and herding cattle for cheese",
+            "Racing four-horse chariots and building oak warships",
             "Sheltering families in war and housing marble temples",
-            "Digging silver mines and baking clay bricks"
+            "Digging deep silver mines and baking rough clay bricks"
           ],
           "correct": 2,
           "answer": "Sheltering families in war and housing marble temples",
@@ -742,10 +742,10 @@
           "question": "Look at Source C from Athens. Which bird was stamped onto Athenian silver coins?",
           "q": "Look at Source C from Athens. Which bird was stamped onto Athenian silver coins?",
           "options": [
-            "A golden eagle",
+            "Zeus’s fierce golden eagle",
             "Athena’s wise little owl",
-            "A white sea gull",
-            "A proud peacock"
+            "Poseidon’s white seagull",
+            "Hera’s proud royal peacock"
           ],
           "correct": 1,
           "answer": "Athena’s wise little owl",
@@ -788,9 +788,9 @@
           "q": "Why did Greek farmers grow hardy olives and grapes instead of wide fields of wheat?",
           "options": [
             "Rocky hillsides had thin soil unsuitable for wide wheatfields",
-            "Greek laws banned anyone from eating bread",
-            "Snow covered Greek valleys for ten months every year",
-            "Olives grew underwater in salt-water lagoons"
+            "Strict city laws banned anyone in Greece from baking bread",
+            "Deep snowstorms covered Greek valleys for ten months each year",
+            "Hardy olive trees grew underwater along salty coastal lagoons"
           ],
           "correct": 0,
           "answer": "Rocky hillsides had thin soil unsuitable for wide wheatfields",
@@ -802,10 +802,10 @@
           "question": "What goods did Greek merchant ships export across the Mediterranean Sea to swap for grain?",
           "q": "What goods did Greek merchant ships export across the Mediterranean Sea to swap for grain?",
           "options": [
-            "Coal and heavy iron cannons",
+            "Sacks of black coal and heavy cast-iron cannons",
             "Jars of golden olive oil and fine painted pottery",
-            "Cotton rags and printed paper books",
-            "Polar furs and walrus ivory"
+            "Bales of cotton cloth and printed paper storybooks",
+            "Bundles of thick polar furs and carved walrus ivory"
           ],
           "correct": 1,
           "answer": "Jars of golden olive oil and fine painted pottery",
@@ -1690,9 +1690,9 @@
           "q": "Why did Athenians use a slotted marble kleroterion machine with falling balls to choose 500 court jurors?",
           "options": [
             "To pick jurors randomly on the morning of a trial so nobody could bribe them",
-            "To count silver coins collected at the harbour gate",
-            "To measure olive oil poured into clay storage jars",
-            "To time footraces during religious festivals"
+            "To weigh silver owl coins paid by merchant ships at Athens’s busy harbour",
+            "To sort olive oil and wine jars brought by hill farmers into the Agora market",
+            "To decide which warships sailed first from Athens to fight Persian triremes"
           ],
           "correct": 0,
           "answer": "To pick jurors randomly on the morning of a trial so nobody could bribe them",
@@ -1734,9 +1734,9 @@
           "question": "Who were the \"helots\" in Ancient Sparta?",
           "q": "Who were the \"helots\" in Ancient Sparta?",
           "options": [
-            "Elected courtroom judges",
-            "Wealthy sea captains",
-            "Travelling storytellers",
+            "Athenian citizens chosen by lottery to serve as courtroom judges",
+            "Wealthy merchant sea captains who traded olive oil across Crete",
+            "Travelling poets who chanted stories about heroes in the Agora",
             "Conquered local farmworkers forced to grow food for Sparta"
           ],
           "correct": 3,
@@ -1764,10 +1764,10 @@
           "question": "What tough conditions did Spartan boys endure inside the agoge barracks?",
           "q": "What tough conditions did Spartan boys endure inside the agoge barracks?",
           "options": [
-            "Sleeping on feather beds and eating sweet honey cakes",
+            "Sleeping on soft feather beds, wearing silk cloaks, and eating sweet honey cakes",
             "Going barefoot in winter, sleeping on river reeds, and eating plain dark broth",
-            "Sailing wooden merchant ships to Egypt every summer",
-            "Carving marble statues on the Acropolis"
+            "Sailing fast wooden merchant ships across the Aegean Sea to Egypt every summer",
+            "Studying poetry and carving shining marble temple statues on the Acropolis"
           ],
           "correct": 1,
           "answer": "Going barefoot in winter, sleeping on river reeds, and eating plain dark broth",
@@ -1794,9 +1794,9 @@
           "question": "What subjects did wealthy Athenian boys study with private tutors?",
           "q": "What subjects did wealthy Athenian boys study with private tutors?",
           "options": [
-            "Only shield-wall spear combat",
-            "Hieroglyphs and pyramid building",
-            "Ship stitching and camel riding",
+            "Only heavy bronze-shield and spear combat",
+            "Egyptian hieroglyphs and pyramid building",
+            "Ship-building and steering wooden triremes",
             "Reading, geometry, poetry, music, and athletics"
           ],
           "correct": 3,
@@ -1810,9 +1810,9 @@
           "q": "How were most girls raised in classical Athens compared with boys?",
           "options": [
             "They stayed mostly indoors learning spinning, weaving, and household skills",
-            "They entered army barracks at age seven",
-            "They voted on laws every week on the Pnyx hill",
-            "They captained wooden warships at sea"
+            "They left home at age seven to sleep on reeds inside strict army barracks",
+            "They climbed the rocky Pnyx hill every few days to debate and vote on city laws",
+            "They trained in shipyards to captain fast bronze-rammed wooden warships"
           ],
           "correct": 0,
           "answer": "They stayed mostly indoors learning spinning, weaving, and household skills",
@@ -1824,10 +1824,10 @@
           "question": "Which outdoor sports did Spartan girls practise to grow strong and athletic?",
           "q": "Which outdoor sports did Spartan girls practise to grow strong and athletic?",
           "options": [
-            "Ice skating and skiing",
+            "Spinning sheep wool, weaving, and indoor sewing",
             "Running, wrestling, and throwing the javelin",
-            "Archery from camel saddles",
-            "Deep-sea sponge diving"
+            "Rowing three-tiered wooden trireme ships at sea",
+            "Carving stone temple pillars and painting pottery"
           ],
           "correct": 1,
           "answer": "Running, wrestling, and throwing the javelin",
@@ -1839,10 +1839,10 @@
           "question": "Why did Spartan women enjoy far greater freedom to run farms and own land than Athenian women?",
           "q": "Why did Spartan women enjoy far greater freedom to run farms and own land than Athenian women?",
           "options": [
-            "Athens had no farms or countryside at all",
-            "Spartan women were allowed to vote on the Pnyx hill",
+            "Athens had no surrounding countryside or farmland outside its rocky Acropolis",
+            "Spartan women climbed the Pnyx hill in Athens every week to vote on new laws",
             "Spartan husbands spent years away in army barracks, so women managed estates",
-            "Greek gods forbade men in Sparta from speaking"
+            "Spartan laws forbade any grown man from speaking aloud inside a family home"
           ],
           "correct": 2,
           "answer": "Spartan husbands spent years away in army barracks, so women managed estates",
@@ -1854,9 +1854,9 @@
           "question": "Inspect Source C. What drawback came with wearing a heavy one-piece bronze Corinthian helmet in battle?",
           "q": "Inspect Source C. What drawback came with wearing a heavy one-piece bronze Corinthian helmet in battle?",
           "options": [
-            "It melted in warm sunshine",
-            "It floated off in strong winds",
-            "It shattered if dropped on grass",
+            "Thin bronze sheets melted easily whenever soldiers marched in summer sunshine",
+            "Light wooden nose-guards floated right off soldiers’ heads in strong sea winds",
+            "Brittle clay cheek-plates shattered into pieces if dropped onto soft grass",
             "Narrow eye slits and covered ears made it hot, dark, and hard to hear inside"
           ],
           "correct": 3,
@@ -2776,9 +2776,9 @@
           "question": "What did the Olympic Sacred Truce (Ekecheiria) do before every Olympic festival?",
           "q": "What did the Olympic Sacred Truce (Ekecheiria) do before every Olympic festival?",
           "options": [
-            "Doubled taxes across every city-state",
-            "Banned spectators from cheering aloud",
-            "Awarded silver coins to every runner",
+            "Doubled harbour taxes across every city-state",
+            "Banned spectators from cheering inside Olympia",
+            "Awarded Athenian silver coins to every sprinter",
             "Paused wars so athletes and visitors could travel safely"
           ],
           "correct": 3,
@@ -2806,10 +2806,10 @@
           "question": "What prize was placed on an Olympic champion’s head instead of a gold medal?",
           "q": "What prize was placed on an Olympic champion’s head instead of a gold medal?",
           "options": [
-            "A solid silver helmet",
+            "A heavy bronze Spartan helmet engraved with two owls",
             "A woven crown of wild olive leaves called a kotinos",
-            "A necklace of Egyptian emeralds",
-            "A purple silk cloak"
+            "A golden necklace set with sparkling Egyptian emeralds",
+            "A bright purple silk headband spun by Athenian weavers"
           ],
           "correct": 1,
           "answer": "A woven crown of wild olive leaves called a kotinos",
@@ -3603,10 +3603,10 @@
           "question": "How did Greek hoplites fight together inside a tight \"phalanx\" formation?",
           "q": "How did Greek hoplites fight together inside a tight \"phalanx\" formation?",
           "options": [
-            "By riding camels in wide circles",
+            "By riding fast warhorses in wide circles while throwing bronze javelins",
             "By locking round shields edge-to-edge with rows of spears pointing forward",
-            "By hiding individually behind olive trees",
-            "By firing iron cannons from stone castles"
+            "By hiding separately behind rocky olive trees and shooting from afar",
+            "By spreading soldiers widely across rocky fields to duel one-to-one in pairs"
           ],
           "correct": 1,
           "answer": "By locking round shields edge-to-edge with rows of spears pointing forward",
@@ -3663,14 +3663,14 @@
           "question": "Why were Persia’s 10,000 elite royal guards in Source B nicknamed the \"Immortals\"?",
           "q": "Why were Persia’s 10,000 elite royal guards in Source B nicknamed the \"Immortals\"?",
           "options": [
-            "They wore solid diamond helmets",
-            "Whenever one soldier fell, another stepped forward immediately to keep their number at 10,000",
-            "They never slept or ate food on campaign",
-            "They rode winged horses into battle"
+            "Their armourers forged thick bronze helmets that no Greek spear could dent",
+            "Every fallen guard was replaced straight away to keep them at 10,000",
+            "Persian priests blessed them at temples so they never tired on long marches",
+            "They charged down rocky hillsides on swift horses wearing gleaming gold masks"
           ],
           "correct": 1,
-          "answer": "Whenever one soldier fell, another stepped forward immediately to keep their number at 10,000",
-          "a": "Whenever one soldier fell, another stepped forward immediately to keep their number at 10,000",
+          "answer": "Every fallen guard was replaced straight away to keep them at 10,000",
+          "a": "Every fallen guard was replaced straight away to keep them at 10,000",
           "explanation": "Replacing every fallen guard straight away made Persia’s elite 10,000-strong force seem never-ending."
         },
         {
@@ -3693,14 +3693,14 @@
           "question": "Why was the narrow pass of Thermopylae such a clever place for a small Greek force to block a huge army?",
           "q": "Why was the narrow pass of Thermopylae such a clever place for a small Greek force to block a huge army?",
           "options": [
-            "Thick snowstorms hid the entire Persian camp",
-            "A wide desert stretched for miles on every side",
-            "Wooden drawbridges lifted across a deep moat",
-            "Steep cliffs on one side and deep sea waves below stopped Persia using its huge numbers at once"
+            "Thick winter snowstorms buried the Persian supply wagons deep inside the valley",
+            "Wide open plains stretched out for miles so Greek cavalry could charge freely",
+            "Heavy wooden drawbridges could be lifted high over a deep stone moat each night",
+            "Steep cliffs and deep sea waves stopped Persia using its huge numbers at once"
           ],
           "correct": 3,
-          "answer": "Steep cliffs on one side and deep sea waves below stopped Persia using its huge numbers at once",
-          "a": "Steep cliffs on one side and deep sea waves below stopped Persia using its huge numbers at once",
+          "answer": "Steep cliffs and deep sea waves stopped Persia using its huge numbers at once",
+          "a": "Steep cliffs and deep sea waves stopped Persia using its huge numbers at once",
           "explanation": "Squeezed between sheer mountain cliffs and the sea, only a narrow front of Persian troops could fight the Greek shield wall at one time."
         },
         {
@@ -3709,9 +3709,9 @@
           "q": "How did King Xerxes’s soldiers finally get behind Leonidas’s defenders after three days at Thermopylae?",
           "options": [
             "A traitor showed the Persians a hidden mountain path around the pass",
-            "Persian ships tunnelled right underneath the cliffs",
-            "The Spartans ran out of drinking water on the first hour",
-            "Giant wooden trebuchets knocked the mountain flat"
+            "Persian miners dug a hidden tunnel straight underneath the limestone cliffs",
+            "Spartan defenders ran out of drinking water and abandoned their stone wall",
+            "Persian warships landed elephants on the sandy beach behind the Spartan camp"
           ],
           "correct": 0,
           "answer": "A traitor showed the Persians a hidden mountain path around the pass",
@@ -3768,14 +3768,14 @@
           "question": "Why did Persia’s much larger fleet lose inside the narrow Strait of Salamis in 480 BC?",
           "q": "Why did Persia’s much larger fleet lose inside the narrow Strait of Salamis in 480 BC?",
           "options": [
-            "Crowded Persian ships jammed together in the tight water while nimble Greek triremes rammed them",
-            "A sudden volcano sank only the Persian ships",
-            "Persian sailors forgot to bring wooden oars",
-            "Icebergs blocked the Aegean Sea in summer"
+            "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
+            "An undersea volcano erupted suddenly and sank only the tall Persian warships",
+            "Persian rowers dropped their wooden oars and surrendered before any ship moved",
+            "Thick summer icebergs blocked the narrow Aegean strait and trapped Persia’s fleet"
           ],
           "correct": 0,
-          "answer": "Crowded Persian ships jammed together in the tight water while nimble Greek triremes rammed them",
-          "a": "Crowded Persian ships jammed together in the tight water while nimble Greek triremes rammed them",
+          "answer": "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
+          "a": "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
           "explanation": "Lured into the narrow Strait of Salamis by Themistocles’s trick message, Persia’s huge ships collided and could not manoeuvre."
         },
         {
@@ -4646,14 +4646,14 @@
           "question": "What was the difference between a Greek \"tragedy\" and a Greek \"comedy\" on stage?",
           "q": "What was the difference between a Greek \"tragedy\" and a Greek \"comedy\" on stage?",
           "options": [
-            "Tragedies were serious plays about pride and fate, while comedies were funny plays teasing leaders",
-            "Tragedies used puppets, while comedies used chariots",
-            "Tragedies lasted ten seconds, while comedies lasted three weeks",
-            "Tragedies were silent dances, while comedies were flute solos"
+            "Tragedies were serious plays about pride, while comedies were funny plays",
+            "Tragedies used painted wooden puppets, while comedies used live chariot races",
+            "Tragedies lasted only ten seconds, while comedies continued for three whole weeks",
+            "Tragedies were silent masked dances, while comedies were quiet solo flute songs"
           ],
           "correct": 0,
-          "answer": "Tragedies were serious plays about pride and fate, while comedies were funny plays teasing leaders",
-          "a": "Tragedies were serious plays about pride and fate, while comedies were funny plays teasing leaders",
+          "answer": "Tragedies were serious plays about pride, while comedies were funny plays",
+          "a": "Tragedies were serious plays about pride, while comedies were funny plays",
           "explanation": "Greek tragedies explored serious moral choices and pride, whereas comedies made audiences laugh by poking fun at powerful politicians."
         },
         {
@@ -4661,10 +4661,10 @@
           "question": "Why did Greek actors wear bold painted masks like Source A during outdoor performances?",
           "q": "Why did Greek actors wear bold painted masks like Source A during outdoor performances?",
           "options": [
-            "To shield their faces from winter blizzards",
+            "To shield performers’ faces from freezing winter blizzards blowing across the hills",
             "So back-row crowds saw clear expressions and three male actors could swap many roles",
-            "Because speaking aloud on stage was forbidden",
-            "To hide secret scrolls inside their helmets"
+            "Because Athenian festival laws strictly forbade any performer from speaking on stage",
+            "To hide secret bronze jury tickets and rolled papyrus scrolls inside their helmets"
           ],
           "correct": 1,
           "answer": "So back-row crowds saw clear expressions and three male actors could swap many roles",
@@ -4676,10 +4676,10 @@
           "question": "How did Athens make sure poorer citizens could afford to attend theatre festivals?",
           "q": "How did Athens make sure poorer citizens could afford to attend theatre festivals?",
           "options": [
-            "Actors visited every farm kitchen individually",
-            "Plays were staged only after midnight",
+            "Travelling actors visited every farm kitchen across Attica",
+            "Plays were staged only after midnight by bright torchlight",
             "Poor citizens received state coin tokens so everyone could attend",
-            "Only Spartan kings paid for everyone’s seats"
+            "Spartan kings paid silver coins for every Athenian seat"
           ],
           "correct": 2,
           "answer": "Poor citizens received state coin tokens so everyone could attend",
@@ -4707,9 +4707,9 @@
           "q": "How did barefoot Socrates teach and challenge citizens in Athens’s Agora before 399 BC?",
           "options": [
             "By asking sharp questions that made people test their own beliefs",
-            "By charging bags of gold for printed textbooks",
-            "By commanding a wooden trireme at Salamis",
-            "By painting black-figure vases in a workshop"
+            "By charging bags of silver coins for printed school textbooks",
+            "By commanding a fast wooden trireme warship at Salamis",
+            "By painting black-figure hero vases in a pottery workshop"
           ],
           "correct": 0,
           "answer": "By asking sharp questions that made people test their own beliefs",
@@ -4736,14 +4736,14 @@
           "question": "How did Plato’s student Aristotle lay vital foundations for modern science at his Lyceum school?",
           "q": "How did Plato’s student Aristotle lay vital foundations for modern science at his Lyceum school?",
           "options": [
-            "By blaming every storm on Poseidon’s trident",
-            "By banning students from looking at animals",
-            "By observing, measuring, and sorting hundreds of real plants and sea creatures into groups",
-            "By inventing gunpowder rockets"
+            "By blaming every sea storm and fever on Poseidon’s golden trident",
+            "By banning his students from touching plants or studying wild animals",
+            "By observing, measuring, and sorting hundreds of plants and animals",
+            "By building gunpowder rockets and steam-powered engines in his garden"
           ],
           "correct": 2,
-          "answer": "By observing, measuring, and sorting hundreds of real plants and sea creatures into groups",
-          "a": "By observing, measuring, and sorting hundreds of real plants and sea creatures into groups",
+          "answer": "By observing, measuring, and sorting hundreds of plants and animals",
+          "a": "By observing, measuring, and sorting hundreds of plants and animals",
           "explanation": "Aristotle studied real nature first-hand — even wading beside lagoons with fishermen — to classify over 500 living species."
         },
         {
@@ -4751,9 +4751,9 @@
           "question": "Look at Source B. Why did Greek sculptors carve Socrates with a snub nose and tangled beard rather than like a handsome athlete?",
           "q": "Look at Source B. Why did Greek sculptors carve Socrates with a snub nose and tangled beard rather than like a handsome athlete?",
           "options": [
-            "The sculptor dropped his chisel in the dark",
-            "It was actually a statue of a Persian king",
-            "Marble could not be carved smoothly in Athens",
+            "The Athenian sculptor accidentally ruined the nose when his heavy iron chisel slipped",
+            "The marble bust was actually carved as a portrait of Persian King Darius I",
+            "Athenian marble was far too rough and crumbly to carve smooth handsome faces",
             "It matched a humble thinker who cared about truth rather than wealth or appearances"
           ],
           "correct": 3,
@@ -4781,10 +4781,10 @@
           "question": "What natural treatments and promise are linked to Hippocrates even in modern medicine?",
           "q": "What natural treatments and promise are linked to Hippocrates even in modern medicine?",
           "options": [
-            "Magic spells and the Olympic Truce",
+            "Casting temple magic spells, burning incense, and keeping the Olympic Truce",
             "Checking symptoms, clean food, fresh air, rest, and the ethical Hippocratic Oath",
-            "Leeches and astrological star charts",
-            "Dissolving catgut stitches and pinhole cameras"
+            "Applying pond leeches, bleeding veins, and reading Babylonian star charts",
+            "Stitching wounds with catgut thread and snapping pinhole camera portraits"
           ],
           "correct": 1,
           "answer": "Checking symptoms, clean food, fresh air, rest, and the ethical Hippocratic Oath",
@@ -4796,10 +4796,10 @@
           "question": "Which Greek mathematician studied right-angled triangles, and who wrote a famous guide to geometry?",
           "q": "Which Greek mathematician studied right-angled triangles, and who wrote a famous guide to geometry?",
           "options": [
-            "Socrates and Pericles",
-            "Homer and Phidias",
+            "Socrates studied triangles, and Pericles wrote a geometry guide",
+            "Homer studied triangles, and Phidias wrote a geometry textbook",
             "Pythagoras studied triangles, and Euclid wrote a clear geometry guide",
-            "Xerxes and Themistocles"
+            "Xerxes studied triangles, and Themistocles wrote a geometry guide"
           ],
           "correct": 2,
           "answer": "Pythagoras studied triangles, and Euclid wrote a clear geometry guide",
@@ -5637,10 +5637,10 @@
           "question": "Look at Source A. Whose fierce lion-skin hood did Alexander wear on his silver coins?",
           "q": "Look at Source A. Whose fierce lion-skin hood did Alexander wear on his silver coins?",
           "options": [
-            "Zeus’s cloud cloak",
+            "Sky-king Zeus’s stormy thundercloud cloak",
             "Legendary Greek hero Heracles’s lion skin",
-            "Medusa’s snake crown",
-            "Apollo’s olive wreath"
+            "Snake-haired Medusa’s coiled serpent crown",
+            "Messenger god Hermes’s winged golden helmet"
           ],
           "correct": 1,
           "answer": "Legendary Greek hero Heracles’s lion skin",
@@ -5667,9 +5667,9 @@
           "question": "What made the Great Library of Alexandria famous across the Mediterranean world?",
           "q": "What made the Great Library of Alexandria famous across the Mediterranean world?",
           "options": [
-            "It banned anyone from reading mathematics",
-            "It stored only Spartan bronze shields",
-            "It printed daily newspapers on steam presses",
+            "Egyptian pharaohs banned any Greek scholar from reading mathematics or star maps inside",
+            "Soldiers stored only captured bronze Spartan shields and spears inside its ancient halls",
+            "Workers printed thousands of daily newspapers there using noisy steam-powered iron presses",
             "Scholars gathered hundreds of thousands of papyrus scrolls on stars, maps, and geometry"
           ],
           "correct": 3,
@@ -5697,14 +5697,14 @@
           "question": "How did wealthy Romans treat Greek culture after conquering Greece in 146 BC?",
           "q": "How did wealthy Romans treat Greek culture after conquering Greece in 146 BC?",
           "options": [
-            "They burned every Greek poem and forbade Greek speech",
-            "They admired Greece deeply, copying marble statues, hiring Greek teachers, and reading Homer",
-            "They turned every Greek amphitheatre into a wheat farm",
-            "They forced Greeks to forget the 24-letter alphabet"
+            "They burned every Greek scroll and forbade anyone from speaking Greek again",
+            "They admired Greece deeply, copying marble statues and hiring Greek teachers",
+            "They tore down every Greek stone amphitheatre to plant fields of Italian wheat",
+            "They forced all conquered Greeks to give up their 24-letter Greek alphabet"
           ],
           "correct": 1,
-          "answer": "They admired Greece deeply, copying marble statues, hiring Greek teachers, and reading Homer",
-          "a": "They admired Greece deeply, copying marble statues, hiring Greek teachers, and reading Homer",
+          "answer": "They admired Greece deeply, copying marble statues and hiring Greek teachers",
+          "a": "They admired Greece deeply, copying marble statues and hiring Greek teachers",
           "explanation": "Conquering Romans loved Greek art and wisdom — shipping statues like Source C towards Italy, hiring Greek tutors, and matching Roman gods to Olympians."
         },
         {
@@ -5712,10 +5712,10 @@
           "question": "On what writing material were scrolls stored inside Alexandria’s Great Library?",
           "q": "On what writing material were scrolls stored inside Alexandria’s Great Library?",
           "options": [
-            "Baked clay bricks",
-            "Scraped cowhide",
+            "Heavy baked clay tablets",
+            "Scraped animal-skin rolls",
             "Egyptian papyrus scrolls",
-            "Pressed rag paper"
+            "Thin sheets of wood paper"
           ],
           "correct": 2,
           "answer": "Egyptian papyrus scrolls",
@@ -5727,9 +5727,9 @@
           "question": "Which two parts of modern government and law echo Ancient Athens’s democratic legacy?",
           "q": "Which two parts of modern government and law echo Ancient Athens’s democratic legacy?",
           "options": [
-            "Royal coronations and knighthoods",
-            "Castle moats and drawbridges",
-            "Chariot races and olive-oil jars",
+            "Hereditary royal coronations and medieval knighthood vows",
+            "Building tall stone castles with water moats and drawbridges",
+            "Racing four-horse chariots and sealing painted olive-oil jars",
             "Citizens voting in elections and serving on courtroom juries"
           ],
           "correct": 3,
@@ -5743,9 +5743,9 @@
           "q": "Which set of everyday English words all come from Ancient Greek roots?",
           "options": [
             "School, dinosaur, planet, music, theatre, and history",
-            "Window, husband, sky, egg, and knife",
-            "Zero, algebra, lemon, sugar, and sofa",
-            "Igloo, kayak, parka, and husky"
+            "Window, husband, anger, sister, knife, and Thursday",
+            "Zero, algebra, apricot, sherbet, giraffe, and mattress",
+            "Igloo, kayak, parka, husky, anorak, and caribou"
           ],
           "correct": 0,
           "answer": "School, dinosaur, planet, music, theatre, and history",
@@ -5757,29 +5757,29 @@
           "question": "Look at Source B. How can you spot Doric, Ionic, and Corinthian stone columns on grand buildings today?",
           "q": "Look at Source B. How can you spot Doric, Ionic, and Corinthian stone columns on grand buildings today?",
           "options": [
-            "By counting whether the building has one, two, or three doors",
-            "Doric tops are plain, Ionic tops have two spiral scrolls, and Corinthian tops have carved leaves",
-            "Doric columns are wooden, Ionic are brick, and Corinthian are glass",
-            "Only Corinthian columns stand upright"
+            "By counting whether each museum entrance has one, two, or three wooden doors",
+            "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
+            "Doric columns are timber, Ionic are baked brick, and Corinthian are dark slate",
+            "Only leafy Corinthian columns are tall enough to hold up heavy stone roofs"
           ],
           "correct": 1,
-          "answer": "Doric tops are plain, Ionic tops have two spiral scrolls, and Corinthian tops have carved leaves",
-          "a": "Doric tops are plain, Ionic tops have two spiral scrolls, and Corinthian tops have carved leaves",
+          "answer": "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
+          "a": "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
           "explanation": "Sturdy plain Doric, twin-scrolled Ionic, and leafy Corinthian column capitals still decorate museums and town halls worldwide."
         },
         {
           "stage": 3,
-          "question": "In which year and stadium were the first Modern Olympic Games revived?",
-          "q": "In which year and stadium were the first Modern Olympic Games revived?",
+          "question": "In 1896, inside which stadium did athletes from fourteen nations launch the first Modern Olympic Games?",
+          "q": "In 1896, inside which stadium did athletes from fourteen nations launch the first Modern Olympic Games?",
           "options": [
-            "776 BC at Delphi",
-            "146 BC in Rome’s Colosseum",
-            "1896 inside Athens’s white marble Panathenaic Stadium",
-            "1948 at Wembley Stadium"
+            "Olympia’s ancient sandy stadion sprint track",
+            "Rome’s giant stone Colosseum fighting arena",
+            "Athens’s white marble Panathenaic Stadium",
+            "London’s red-brick Wembley football stadium"
           ],
           "correct": 2,
-          "answer": "1896 inside Athens’s white marble Panathenaic Stadium",
-          "a": "1896 inside Athens’s white marble Panathenaic Stadium",
+          "answer": "Athens’s white marble Panathenaic Stadium",
+          "a": "Athens’s white marble Panathenaic Stadium",
           "explanation": "In April 1896, athletes from fourteen nations marched into Athens’s marble Panathenaic Stadium to launch the first Modern Olympic Games."
         },
         {
@@ -5787,9 +5787,9 @@
           "question": "What do historians mean by the \"legacy\" of Ancient Greece?",
           "q": "What do historians mean by the \"legacy\" of Ancient Greece?",
           "options": [
-            "A pile of silver coins buried under Sparta",
-            "A secret mountain path behind Thermopylae",
-            "A wooden warship rowed by 170 oarsmen",
+            "A wooden chest of silver owl coins buried beneath ancient Spartan army barracks",
+            "A hidden mountain goat path found by scouts behind the narrow pass of Thermopylae",
+            "A sleek wooden warship rowed by 170 Athenian oarsmen with a bronze ram on its prow",
             "Lasting Greek ideas, words, buildings, and sports that still shape our lives today"
           ],
           "correct": 3,

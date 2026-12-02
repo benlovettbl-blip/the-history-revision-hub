@@ -668,9 +668,9 @@ window.UNIT_DATA = {
           "q": "What tool in Source B helped Roman market officials check if merchants were cheating with light weights?",
           "options": [
             "A bronze steelyard balance scale",
-            "A magnifying glass",
-            "A wooden rattle",
-            "A DNA pipette"
+            "A pair of iron magistrate handcuffs",
+            "A folded lead Roman curse tablet",
+            "A brass legionary signal trumpet"
           ],
           "correct": 0,
           "answer": "A bronze steelyard balance scale",
@@ -682,10 +682,10 @@ window.UNIT_DATA = {
           "question": "Did Roman Britain have a modern 999 detective police force to investigate burglaries?",
           "q": "Did Roman Britain have a modern 999 detective police force to investigate burglaries?",
           "options": [
-            "Yes, in every village",
+            "Yes—paid Roman constables patrolled every town",
             "No—victims had to catch suspects themselves",
-            "Yes, riding stagecoaches",
-            "Only at weekends"
+            "Yes—legionary soldiers solved household thefts",
+            "Only in walled towns like Londinium on market days"
           ],
           "correct": 1,
           "answer": "No—victims had to catch suspects themselves",
@@ -697,10 +697,10 @@ window.UNIT_DATA = {
           "question": "What was the main job of Roman town \"vigiles\" patrolling streets after dark?",
           "q": "What was the main job of Roman town \"vigiles\" patrolling streets after dark?",
           "options": [
-            "Testing DNA samples",
+            "Collecting market taxes from dishonest grain sellers",
             "Spotting dangerous fires and stopping street brawls",
-            "Collecting tea taxes on beaches",
-            "Guarding royal deer"
+            "Guarding silver mines and chaining enslaved workers",
+            "Reading Latin curse tablets at the Aquae Sulis spring"
           ],
           "correct": 1,
           "answer": "Spotting dangerous fires and stopping street brawls",
@@ -727,10 +727,10 @@ window.UNIT_DATA = {
           "question": "Which group in Roman Britain faced the harshest punishments, such as whipping or labour in mines?",
           "q": "Which group in Roman Britain faced the harshest punishments, such as whipping or labour in mines?",
           "options": [
-            "Senators",
-            "Magistrates",
+            "Wealthy senators",
+            "Town magistrates",
             "Enslaved people",
-            "Town governors"
+            "Fort commanders"
           ],
           "correct": 2,
           "answer": "Enslaved people",
@@ -742,10 +742,10 @@ window.UNIT_DATA = {
           "question": "Why were some harsh Roman executions staged publicly inside amphitheatres like Caerleon?",
           "q": "Why were some harsh Roman executions staged publicly inside amphitheatres like Caerleon?",
           "options": [
-            "To entertain babies",
+            "To entertain passing traders with cheerful music and acrobatic displays",
             "As terrifying deterrence so crowds feared rebelling or copying crimes",
-            "To choose new magistrates",
-            "To weigh wool sacks"
+            "To elect new town magistrates by letting cheering citizens vote aloud",
+            "To celebrate autumn harvest markets and check bronze weights in public"
           ],
           "correct": 1,
           "answer": "As terrifying deterrence so crowds feared rebelling or copying crimes",
@@ -773,9 +773,9 @@ window.UNIT_DATA = {
           "q": "Which everyday items were most often named on Bath’s stolen-property curse tablets?",
           "options": [
             "Cloaks, gloves, tunics, and small coins",
-            "Steam locomotives",
-            "Flintlock pistols",
-            "Printed newspapers"
+            "Iron legionary helmets, shields, and spears",
+            "Heavy bronze market scales and stone weights",
+            "Silver wergild pennies and parchment law books"
           ],
           "correct": 0,
           "answer": "Cloaks, gloves, tunics, and small coins",
@@ -788,9 +788,9 @@ window.UNIT_DATA = {
           "q": "What soft grey metal did Roman bathers scratch their secret curse messages onto?",
           "options": [
             "Thin sheets of lead or pewter",
-            "Solid diamond",
-            "Cast steel",
-            "Pure titanium"
+            "Heavy bars of hammered iron ore",
+            "Thick plates of shiny yellow gold",
+            "Thin sheets of hammered Roman silver"
           ],
           "correct": 0,
           "answer": "Thin sheets of lead or pewter",
@@ -817,10 +817,10 @@ window.UNIT_DATA = {
           "question": "Why did writers fold their lead curse tablets tightly before dropping them into the spring?",
           "q": "Why did writers fold their lead curse tablets tightly before dropping them into the spring?",
           "options": [
-            "To make paper aeroplanes",
+            "To make the thin grey metal sheet heavier so it sank straight to the bottom",
             "So mortal human eyes could not read the secret plea meant for the goddess",
-            "To weigh flour in market stalls",
-            "To pay their bathhouse ticket"
+            "To wrap stolen coins inside the folded lead before tossing it in the spring",
+            "To fit the curse sheet neatly inside a narrow brass temple donation box"
           ],
           "correct": 1,
           "answer": "So mortal human eyes could not read the secret plea meant for the goddess",
@@ -1695,10 +1695,10 @@ window.UNIT_DATA = {
           "question": "What had to happen immediately when someone blew a horn and shouted the \"Hue and Cry\"?",
           "q": "What had to happen immediately when someone blew a horn and shouted the \"Hue and Cry\"?",
           "options": [
-            "Everyone hid indoors",
+            "Every family locked their timber doors and hid quietly indoors until dawn",
             "Every villager within earshot had to stop work and chase the suspect",
-            "Only soldiers marched out",
-            "Everyone waited until Sunday"
+            "Only armed Roman legionaries marched out from the nearest stone fort",
+            "Witnesses waited politely until the next monthly Hundred Court meeting"
           ],
           "correct": 1,
           "answer": "Every villager within earshot had to stop work and chase the suspect",
@@ -1711,9 +1711,9 @@ window.UNIT_DATA = {
           "q": "Did Anglo-Saxon villages build large prisons to lock criminals up for years?",
           "options": [
             "No—they used fines, compensation, or physical penalties instead of long prison sentences",
-            "Yes, in every village",
-            "Yes, floating prison hulks",
-            "Yes, Pentonville cells"
+            "Yes—every Anglo-Saxon village built a big, guarded stone prison beside the wooden church hall",
+            "Yes—convicted thieves were locked in guarded stone dungeons for ten or twenty long years",
+            "Yes—the village tithing paid armed gaolers to watch locked prisoners every single night"
           ],
           "correct": 0,
           "answer": "No—they used fines, compensation, or physical penalties instead of long prison sentences",
@@ -1770,10 +1770,10 @@ window.UNIT_DATA = {
           "question": "How did a noble thane’s wergild (1,200 shillings) compare with a free ceorl farmer’s (200 shillings)?",
           "q": "How did a noble thane’s wergild (1,200 shillings) compare with a free ceorl farmer’s (200 shillings)?",
           "options": [
-            "They were identical",
+            "Both thanes and ceorl farmers were worth the exact same silver sum",
             "A thane’s wergild was six times higher than a ceorl farmer’s",
-            "A ceorl farmer’s was higher",
-            "Neither had any wergild"
+            "A free ceorl farmer’s wergild was twice as high as a noble thane’s",
+            "Only kings received silver wergild, while villagers paid nothing"
           ],
           "correct": 1,
           "answer": "A thane’s wergild was six times higher than a ceorl farmer’s",
@@ -1816,9 +1816,9 @@ window.UNIT_DATA = {
           "q": "Who were \"oath-helpers\" at an Anglo-Saxon Hundred Court?",
           "options": [
             "Neighbours who swore before God that the accused person was trustworthy",
-            "Uniformed Victorian detectives",
-            "Roman gladiators",
-            "Australian ship captains"
+            "Travelling royal judges who rode between counties hearing major treason cases",
+            "Paid armed watchmen who patrolled timber halls with torches after dark",
+            "Parish priests who carried glowing iron bars across the church floor"
           ],
           "correct": 0,
           "answer": "Neighbours who swore before God that the accused person was trustworthy",
@@ -1830,10 +1830,10 @@ window.UNIT_DATA = {
           "question": "When did an Anglo-Saxon court turn to \"Trial by Ordeal\" inside a church?",
           "q": "When did an Anglo-Saxon court turn to \"Trial by Ordeal\" inside a church?",
           "options": [
-            "For every tiny parking fine",
+            "Every single month before the outdoor Hundred Court opened its business",
             "Only as a last resort when human witnesses could not agree on the truth",
-            "Before every market day",
-            "To choose the village baker"
+            "Whenever a traveller arrived in a village without a horse or silver coin",
+            "Straight away whenever a villager blew a horn to raise the Hue and Cry"
           ],
           "correct": 1,
           "answer": "Only as a last resort when human witnesses could not agree on the truth",
@@ -1846,9 +1846,9 @@ window.UNIT_DATA = {
           "q": "In Trial by Hot Iron, how did priests decide after three days whether God judged the suspect innocent?",
           "options": [
             "If the bandaged burn was healing cleanly without infection",
-            "If the iron bar turned into gold",
-            "If it rained outside",
-            "If the suspect ran faster than a horse"
+            "If the glowing iron bar cooled down inside the church",
+            "If heavy rain washed every ash mark off the church roof",
+            "If the suspect could sprint cleanly across the courtyard"
           ],
           "correct": 0,
           "answer": "If the bandaged burn was healing cleanly without infection",
@@ -1861,9 +1861,9 @@ window.UNIT_DATA = {
           "q": "In the early medieval Cold-Water Ordeal, what did priests believe pure blessed water would do to an innocent person?",
           "options": [
             "Accept them so they sank (before being pulled up on a rope!)",
-            "Turn warm like Bath’s spring",
-            "Freeze solid",
-            "Float them high like cork"
+            "Reject them immediately so they floated high upon the cold water",
+            "Turn warm and clear like the steaming sacred spring at Bath",
+            "Wash away any burnt scars left over from Trial by Hot Iron"
           ],
           "correct": 0,
           "answer": "Accept them so they sank (before being pulled up on a rope!)",
@@ -2608,10 +2608,10 @@ window.UNIT_DATA = {
           "question": "After 1066, where did Norman court fines go instead of being paid as wergild to victims’ families?",
           "q": "After 1066, where did Norman court fines go instead of being paid as wergild to victims’ families?",
           "options": [
-            "Into the river",
+            "To priests running local church courts",
             "Directly into the King’s royal treasury",
-            "To Roman emperors",
-            "To local bakers"
+            "To the village tithing’s shared chest",
+            "To honest market bakers and brewers"
           ],
           "correct": 1,
           "answer": "Directly into the King’s royal treasury",
@@ -2639,9 +2639,9 @@ window.UNIT_DATA = {
           "q": "What did William the Conqueror’s \"Forest Laws\" forbid ordinary villagers from doing in royal forests?",
           "options": [
             "Hunting wild deer or cutting wood without royal permission",
-            "Walking to church on Sundays",
-            "Growing cabbages in gardens",
-            "Speaking Old English"
+            "Walking along muddy village tracks on Sundays",
+            "Growing wheat, oats, or cabbages in cottage plots",
+            "Speaking Old English inside local parish churches"
           ],
           "correct": 0,
           "answer": "Hunting wild deer or cutting wood without royal permission",
@@ -2654,9 +2654,9 @@ window.UNIT_DATA = {
           "q": "Why do historians call peasant deer \"poaching\" under Forest Laws a \"social crime\"?",
           "options": [
             "Because neighbours felt the law was unfair and rarely reported hungry hunters",
-            "Because it happened at parties",
-            "Because sheriffs encouraged it",
-            "Because deer were extinct"
+            "Because royal sheriffs invited whole villages to hunt deer together",
+            "Because Forest Laws only punished rich barons riding in royal hunts",
+            "Because poachers always shared stolen venison with travelling judges"
           ],
           "correct": 0,
           "answer": "Because neighbours felt the law was unfair and rarely reported hungry hunters",
@@ -2713,10 +2713,10 @@ window.UNIT_DATA = {
           "question": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "q": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "options": [
-            "Free deer every winter",
+            "Free permission for every villager to hunt royal deer inside the New Forest",
             "No imprisonment or punishment without lawful judgment by peers or the law of the land",
-            "Zero taxes forever",
-            "Free horses for stagecoaches"
+            "Total freedom from all royal taxes, market tolls, and sheriff fines forever",
+            "The right for every accused suspect to demand Trial by Hot Iron instead of a twelve-person jury"
           ],
           "correct": 1,
           "answer": "No imprisonment or punishment without lawful judgment by peers or the law of the land",
@@ -2729,9 +2729,9 @@ window.UNIT_DATA = {
           "q": "What second major legal change happened in 1215 when Pope Innocent III issued a Church decree?",
           "options": [
             "Priests were banned from leading Trial by Ordeal, making juries the main trial method",
-            "Cathedrals were closed",
-            "Roman basilicas reopened",
-            "Fingerprinting began"
+            "Cathedral sanctuary knockers were melted down to pay for royal hunting lodges",
+            "Travelling royal judges were replaced by ten-person village tithing meetings",
+            "Norman Trial by Combat became the only legal trial allowed inside royal King’s Bench courts"
           ],
           "correct": 0,
           "answer": "Priests were banned from leading Trial by Ordeal, making juries the main trial method",
@@ -2773,10 +2773,10 @@ window.UNIT_DATA = {
           "question": "What choice faced a medieval sanctuary seeker if they refused royal trial when their forty days ended?",
           "q": "What choice faced a medieval sanctuary seeker if they refused royal trial when their forty days ended?",
           "options": [
-            "They became Sheriff",
+            "Serving forty days as an unpaid parish watchman guarding the cathedral gate",
             "Abjuring the realm—walking barefoot with a wooden cross to a port for lifelong exile",
-            "Paying five shillings",
-            "Joining a Roman legion"
+            "Paying sixty silver shillings in wergild directly to the injured victim’s family",
+            "Staying locked inside Durham Cathedral’s stone tower forever as an unpaid church servant"
           ],
           "correct": 1,
           "answer": "Abjuring the realm—walking barefoot with a wooden cross to a port for lifelong exile",
@@ -2789,9 +2789,9 @@ window.UNIT_DATA = {
           "q": "How did wooden village \"stocks\" differ physically from an upright \"pillory\"?",
           "options": [
             "Stocks locked a sitting person’s ankles low down; a pillory locked a standing person’s head and wrists",
-            "Stocks were made of glass",
-            "Pillories floated on rivers",
-            "Stocks were only for horses"
+            "Stocks locked a standing person’s head and wrists in public; a pillory locked a sitting person’s ankles",
+            "Stocks locked a suspect inside a stone cathedral cell; a pillory chained them onto a river barge",
+            "Stocks held heavy market weights for checking bread; a pillory held village horns for the Hue and Cry"
           ],
           "correct": 0,
           "answer": "Stocks locked a sitting person’s ankles low down; a pillory locked a standing person’s head and wrists",
@@ -2804,9 +2804,9 @@ window.UNIT_DATA = {
           "q": "Which everyday medieval cheat might be locked in the market-square pillory in front of customers?",
           "options": [
             "A dishonest baker selling underweight bread or bad ale",
-            "A royal assize judge",
-            "A cathedral bishop",
-            "An archer at Agincourt"
+            "A royal judge travelling on the King’s Bench",
+            "A cathedral monk ringing the evening curfew bell",
+            "A noble baron fighting in a Trial by Combat"
           ],
           "correct": 0,
           "answer": "A dishonest baker selling underweight bread or bad ale",
@@ -3562,9 +3562,9 @@ window.UNIT_DATA = {
           "q": "Why did thousands of Tudor farmworkers lose their jobs and walk the roads as \"vagrants\"?",
           "options": [
             "Bad harvests, rising prices, and landowners fencing fields for sheep",
-            "Robots replaced farmers",
-            "Viking raids burned London",
-            "Australian gold rushes"
+            "Henry VIII closed every village market and banned farming across England",
+            "Constant coastal raids drove inland villagers away from their thatched homes",
+            "New royal Forest Laws turned every English town into a deer park"
           ],
           "correct": 0,
           "answer": "Bad harvests, rising prices, and landowners fencing fields for sheep",
@@ -3577,9 +3577,9 @@ window.UNIT_DATA = {
           "q": "Who patrolled Tudor streets before Britain had a paid uniformed police force?",
           "options": [
             "Unpaid local parish constables and night watchmen",
-            "1829 Bobbies",
-            "Roman legionaries",
-            "Forensic scientists"
+            "Salaried dark-blue London Metropolitan Police officers",
+            "Armed Roman centurions sent from stone fortresses",
+            "Mounted Royal Mail guards armed with flintlocks"
           ],
           "correct": 0,
           "answer": "Unpaid local parish constables and night watchmen",
@@ -3592,9 +3592,9 @@ window.UNIT_DATA = {
           "q": "How did Queen Elizabeth I’s 1601 Poor Law divide poor people into two groups?",
           "options": [
             "\"Deserving poor\" (elderly/sick locals helped) vs \"sturdy beggars\" (whipped or sent to workhouses)",
-            "Citizens vs gladiators",
-            "Thanes vs ceorls",
-            "Smugglers vs highwaymen"
+            "Noble thanes (paid silver wergild) vs free ceorl farmers (judged by Hundred Courts)",
+            "Wealthy London merchants (fined in gold) vs medieval poachers (sent to forest gaols)",
+            "Healthy able-bodied beggars (given free parish relief) vs elderly sick locals (whipped out of town)"
           ],
           "correct": 0,
           "answer": "\"Deserving poor\" (elderly/sick locals helped) vs \"sturdy beggars\" (whipped or sent to workhouses)",
@@ -3607,9 +3607,9 @@ window.UNIT_DATA = {
           "q": "What harsh public punishment is shown in Thomas Harman’s 1567 woodcut (Source A)?",
           "options": [
             "Vagabonds tied and whipped behind a horse-drawn cart",
-            "Sitting in Pentonville Prison",
-            "Dropping lead into Bath’s spring",
-            "Paying wergild coins"
+            "Healthy beggars locked silently inside Pentonville cells",
+            "Vagrants forced to drop folded lead tablets into rivers",
+            "Dishonest bakers standing inside a market-square pillory"
           ],
           "correct": 0,
           "answer": "Vagabonds tied and whipped behind a horse-drawn cart",
@@ -3622,9 +3622,9 @@ window.UNIT_DATA = {
           "q": "What was London’s \"Bridewell\", opened in a former Tudor palace?",
           "options": [
             "A \"house of correction\" forcing poor vagrants to do hard work",
-            "A Roman bathhouse",
-            "A cathedral sanctuary",
-            "A stagecoach inn"
+            "A stone cathedral doorway offering forty days of sanctuary",
+            "A grand royal court chamber where judges heard High Treason cases",
+            "A grand stone basilica where town magistrates weighed grain"
           ],
           "correct": 0,
           "answer": "A \"house of correction\" forcing poor vagrants to do hard work",
@@ -3652,9 +3652,9 @@ window.UNIT_DATA = {
           "q": "Who led the 1605 Gunpowder Plot, and who was caught guarding the cellar barrels?",
           "options": [
             "Robert Catesby led the plot; Guy Fawkes guarded the barrels",
-            "Robin Hood and Little John",
-            "Sir Robert Peel and Alec Jeffreys",
-            "Matthew Hopkins and Thomas Harman"
+            "Lord Monteagle led the plot; King James I guarded the barrels",
+            "Thomas Harman led the plot; Matthew Hopkins guarded the cellar",
+            "William the Conqueror led the plot; Henry II guarded Parliament"
           ],
           "correct": 0,
           "answer": "Robert Catesby led the plot; Guy Fawkes guarded the barrels",
@@ -3697,9 +3697,9 @@ window.UNIT_DATA = {
           "q": "Where is Guy Fawkes’s real 1605 sheet-iron \"dark lantern\" preserved today?",
           "options": [
             "The Ashmolean Museum in Oxford",
-            "Newgate Prison",
-            "Durham Cathedral",
-            "Caerleon Amphitheatre"
+            "The Tower of London Crown armouries",
+            "Durham Cathedral’s north stone porch",
+            "The Roman Baths stone museum"
           ],
           "correct": 0,
           "answer": "The Ashmolean Museum in Oxford",
@@ -3757,9 +3757,9 @@ window.UNIT_DATA = {
           "q": "In England (unlike Scotland and parts of Europe), how were people convicted under royal Witchcraft Acts executed?",
           "options": [
             "By hanging rather than burning",
-            "By Roman amphitheatre lions",
-            "By Australian transportation",
-            "By wergild fines"
+            "By burning at the stake in market squares",
+            "By lifelong cathedral exile across the sea",
+            "By heavy silver wergild paid to neighbours"
           ],
           "correct": 0,
           "answer": "By hanging rather than burning",
@@ -3771,14 +3771,14 @@ window.UNIT_DATA = {
           "question": "Why did English witchcraft trials fade away after 1660 and end officially with the 1736 Witchcraft Act?",
           "q": "Why did English witchcraft trials fade away after 1660 and end officially with the 1736 Witchcraft Act?",
           "options": [
-            "Peace returned, the 1660 Royal Society spread science, and calm judges demanded real proof",
-            "Matthew Hopkins became King",
-            "Everyone moved to Bath",
-            "Curse tablets replaced courts"
+            "Peace returned, the Royal Society spread science, and calm judges demanded real proof",
+            "Matthew Hopkins banned local trials after Parliament appointed him Chief Justice of England",
+            "Parish constables closed every village court and stopped arresting suspects after the Civil War",
+            "Priests brought back Trial by Hot Iron and Cathedral Sanctuary across all English counties"
           ],
           "correct": 0,
-          "answer": "Peace returned, the 1660 Royal Society spread science, and calm judges demanded real proof",
-          "a": "Peace returned, the 1660 Royal Society spread science, and calm judges demanded real proof",
+          "answer": "Peace returned, the Royal Society spread science, and calm judges demanded real proof",
+          "a": "Peace returned, the Royal Society spread science, and calm judges demanded real proof",
           "explanation": "Scientific reasoning and stricter courtroom evidence exposed witch-trial superstitions as false."
         }
       ],
@@ -4533,9 +4533,9 @@ window.UNIT_DATA = {
           "q": "Why did 18th-century smuggling gangs land tea, silk, and brandy onto dark Cornish and Sussex beaches?",
           "options": [
             "To dodge heavy government import taxes (customs duties)",
-            "Because shops were illegal",
-            "To feed royal deer",
-            "To test DNA"
+            "Because inland town shops banned selling tea",
+            "To hide stolen goods from village tithings",
+            "Because royal foresters guarded every harbour"
           ],
           "correct": 0,
           "answer": "To dodge heavy government import taxes (customs duties)",
@@ -4548,9 +4548,9 @@ window.UNIT_DATA = {
           "q": "Why did coastal villagers often hide smugglers from customs officers (\"excisemen\")?",
           "options": [
             "Because villagers enjoyed buying affordable untaxed tea and saw smuggling as a \"social crime\"",
-            "Because smugglers wore police uniforms",
-            "Because King George ordered them to",
-            "Because tea was poisonous"
+            "Because armed smuggling gangs threatened to burn down every single coastal parish church in Cornwall",
+            "Because King George III ordered coastal villagers to hide cheap tea barrels from tax officers",
+            "Because customs officers arrested any coastal villager caught drinking tea from legal village shops"
           ],
           "correct": 0,
           "answer": "Because villagers enjoyed buying affordable untaxed tea and saw smuggling as a \"social crime\"",
@@ -4593,9 +4593,9 @@ window.UNIT_DATA = {
           "q": "Which three practical changes ended the era of English highwaymen by the early 1800s?",
           "options": [
             "Paper banknotes, fast armed Royal Mail coaches, and mounted horse patrols",
-            "Lead curse tablets, stocks, and ordeals",
-            "Castles, moats, and knights",
-            "CCTV, drones, and DNA"
+            "Wooden village ankle stocks, cathedral sanctuary, and Trial by Combat in courts",
+            "Lead curse tablets, glowing hot iron bars, and Saxon silver wergild fines",
+            "Unpaid parish night watchmen, ducking stools, and Bridewell workhouses"
           ],
           "correct": 0,
           "answer": "Paper banknotes, fast armed Royal Mail coaches, and mounted horse patrols",
@@ -4623,9 +4623,9 @@ window.UNIT_DATA = {
           "q": "Why did wealthy 18th-century MPs pass the Bloody Code instead of setting up a police force?",
           "options": [
             "They disliked paying taxes for police and feared a government police force might limit their freedom",
-            "They had never heard of laws",
-            "Crime did not exist in London",
-            "Elizabeth Fry asked for hangings"
+            "They genuinely believed village tithings and horn alarms worked well enough inside busy Georgian London",
+            "They thought London had almost no street crime and needed no watchmen, magistrates, or prison hulks",
+            "They wanted Elizabeth Fry to command a private army of prison matrons across every English parish"
           ],
           "correct": 0,
           "answer": "They disliked paying taxes for police and feared a government police force might limit their freedom",
@@ -4653,9 +4653,9 @@ window.UNIT_DATA = {
           "q": "How did sympathetic twelve-person juries avoid sending petty thieves to the gallows?",
           "options": [
             "They deliberately priced stolen goods under five shillings or acquitted suspects",
-            "They burned down the court",
-            "They brought back Trial by Hot Iron",
-            "They called 999"
+            "They walked out of the courthouse and refused to listen to any royal judge’s rules",
+            "They replaced normal courtroom trials with Trial by Cold Water inside local ponds",
+            "They ordered highwaymen to pay silver wergild straight to London’s shopkeepers"
           ],
           "correct": 0,
           "answer": "They deliberately priced stolen goods under five shillings or acquitted suspects",
@@ -4668,9 +4668,9 @@ window.UNIT_DATA = {
           "q": "Why did public hangings at Tyburn in London eventually fail even as deterrence?",
           "options": [
             "Huge crowds treated hangings like noisy carnivals while pickpockets worked the crowd!",
-            "Nobody ever attended",
-            "Rain stopped every hanging",
-            "Magistrates banned ropes"
+            "Nobody ever came to watch public executions, so Londoners forgot all about the gallows",
+            "Sympathetic parish constables freed every prisoner before the wooden cart reached Tyburn",
+            "Judges stopped using Tyburn because horse patrols caught every thief before nightfall"
           ],
           "correct": 0,
           "answer": "Huge crowds treated hangings like noisy carnivals while pickpockets worked the crowd!",
@@ -4683,9 +4683,9 @@ window.UNIT_DATA = {
           "q": "What were \"prison hulks\" moored along the River Thames?",
           "options": [
             "Old dismasted wooden warships used as damp, overcrowded floating prisons",
-            "Luxury passenger liners",
-            "Roman rowing galleys",
-            "Iron submarines"
+            "Fast armed Royal Mail ships carrying silver coins between Cornwall and London",
+            "Shallow smuggling rowboats hidden inside rocky Sussex coves on dark nights",
+            "Stone model prisons built along London streets with five hundred single cells"
           ],
           "correct": 0,
           "answer": "Old dismasted wooden warships used as damp, overcrowded floating prisons",
@@ -4698,9 +4698,9 @@ window.UNIT_DATA = {
           "q": "Between 1787 and 1868, where did Britain transport over 160,000 convicted prisoners?",
           "options": [
             "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
-            "Ancient Egypt",
-            "Iceland",
-            "Mexico"
+            "Isolated stone fortresses along Hadrian’s Wall",
+            "Distant coastal islands off northern Scotland",
+            "New walled prison colonies in southern Spain"
           ],
           "correct": 0,
           "answer": "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
@@ -4728,9 +4728,9 @@ window.UNIT_DATA = {
           "q": "What did Elizabeth Fry set up inside Newgate Prison in 1817 to prove \"rehabilitation\" worked?",
           "options": [
             "A school for children, Bible reading, female matrons, and paid patchwork sewing",
-            "A wooden treadwheel",
-            "A ducking stool pond",
-            "A highwayman stable"
+            "A wooden prison treadwheel, silent single cells, and harsh bread-and-water rations",
+            "An iron ducking stool beside the River Thames for punishing noisy female prisoners",
+            "A fleet of wooden prison hulks moored outside Newgate to hold petty pickpockets"
           ],
           "correct": 0,
           "answer": "A school for children, Bible reading, female matrons, and paid patchwork sewing",
@@ -4743,9 +4743,9 @@ window.UNIT_DATA = {
           "q": "Which 1823 law—inspired by Elizabeth Fry’s campaign—ordered paid gaolers, female warders for women, and prison inspections?",
           "options": [
             "The 1823 Gaols Act (promoted by Home Secretary Robert Peel)",
-            "Norman Forest Law",
-            "The 1601 Poor Law",
-            "The 1736 Witchcraft Act"
+            "The 1601 Elizabethan Poor Law punishing beggars",
+            "The 1736 Witchcraft Act ending witch trials",
+            "The 1810 Bloody Code listing capital crimes"
           ],
           "correct": 0,
           "answer": "The 1823 Gaols Act (promoted by Home Secretary Robert Peel)",
@@ -5585,9 +5585,9 @@ window.UNIT_DATA = {
           "q": "Why did Sir Robert Peel choose dark blue tailcoats and top hats instead of red uniforms?",
           "options": [
             "So citizens saw peaceful civilian officers rather than red-coated British Army soldiers",
-            "Because red dye had run out",
-            "To hide in Cornish caves",
-            "To copy Roman centurions"
+            "Because London factories had run out of bright red dye after the Napoleonic Wars",
+            "So constables could blend into dark Cornish smugglers’ caves along the south coast",
+            "Because dark blue wool tailcoats copied the classic night-watch uniforms of Roman vigiles"
           ],
           "correct": 0,
           "answer": "So citizens saw peaceful civilian officers rather than red-coated British Army soldiers",
@@ -5600,9 +5600,9 @@ window.UNIT_DATA = {
           "q": "What equipment did an 1829 Peeler carry on his beat instead of a firearm?",
           "options": [
             "A wooden truncheon and a loud wooden alarm rattle",
-            "A flintlock pistol and sword",
-            "A red-hot iron bar",
-            "A DNA pipette"
+            "A tall wooden constable staff and brass town lantern",
+            "A heavy iron leg chain and a glowing branding rod",
+            "A glass magnifying lens and fingerprint ink pad"
           ],
           "correct": 0,
           "answer": "A wooden truncheon and a loud wooden alarm rattle",
@@ -5645,9 +5645,9 @@ window.UNIT_DATA = {
           "q": "What exhausting hard-labour machine is shown in Source B at Brixton Prison (1822)?",
           "options": [
             "The wooden prison treadwheel (\"tread-mill\")",
-            "A Tudor ducking stool",
-            "A Roman catapult",
-            "A printing press"
+            "A Tudor wooden river ducking stool",
+            "A medieval market-square pillory",
+            "A weighted bronze market balance scale"
           ],
           "correct": 0,
           "answer": "The wooden prison treadwheel (\"tread-mill\")",
@@ -5690,9 +5690,9 @@ window.UNIT_DATA = {
           "q": "Which non-prison sentences do modern British courts often use to help rehabilitate minor or young offenders?",
           "options": [
             "Youth courts, probation supervision, education, and unpaid community payback",
-            "Village ankle stocks and pillories",
-            "Whipping behind carts",
-            "Forty days in cathedral sanctuary"
+            "Public village ankle stocks, market pillories, and river ducking stools",
+            "Forty days of church sanctuary followed by lifelong exile abroad by ship",
+            "Silent solitary reflection inside Pentonville cells and hard daily treadwheel work"
           ],
           "correct": 0,
           "answer": "Youth courts, probation supervision, education, and unpaid community payback",
@@ -5750,9 +5750,9 @@ window.UNIT_DATA = {
           "q": "In its very first criminal murder investigation (1986–1987), what amazing thing did DNA profiling do FIRST?",
           "options": [
             "It proved an arrested teenager was completely INNOCENT before catching the real culprit",
-            "It convicted Guy Fawkes",
-            "It found stolen Roman cloaks",
-            "It replaced twelve-person juries"
+            "It matched muddy boot prints in Leicester without needing any laboratory samples",
+            "It replaced twelve-person Crown Court juries with computerised laboratory verdicts",
+            "It matched suspects’ voices from 999 phone recordings without needing any blood samples"
           ],
           "correct": 0,
           "answer": "It proved an arrested teenager was completely INNOCENT before catching the real culprit",

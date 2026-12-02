@@ -736,10 +736,10 @@ window.UNIT_DATA = {
           "question": "How could wooden boats travel BOTH north and south easily along the River Nile?",
           "q": "How could wooden boats travel BOTH north and south easily along the River Nile?",
           "options": [
-            "Horses galloped underwater pulling every boat",
+            "Teams of oxen walked along muddy towpaths pulling wooden grain barges in both directions",
             "Boats drifted north on the river current and raised sails to blow south with the wind",
-            "The River Nile reversed direction every Tuesday afternoon",
-            "Steam engines pushed barges past Luxor"
+            "The River Nile changed direction between winter floods and dry summer months",
+            "Strong Mediterranean sea tides pushed wooden barges upstream past Luxor"
           ],
           "correct": 1,
           "answer": "Boats drifted north on the river current and raised sails to blow south with the wind",
@@ -751,10 +751,10 @@ window.UNIT_DATA = {
           "question": "Why was \"Upper Egypt\" in the south and \"Lower Egypt\" in the north near the sea?",
           "q": "Why was \"Upper Egypt\" in the south and \"Lower Egypt\" in the north near the sea?",
           "options": [
-            "Ancient Egyptians held their maps upside down by mistake",
-            "Northern Egypt had icy mountains taller than the south",
+            "Ancient Egyptian scribes always drew south at the top of their papyrus maps",
+            "Northern Egypt had taller rocky mountains than the flat southern river hills",
             "The River Nile flows downhill northwards from high southern hills to the low marshy delta",
-            "King Narmer swapped the names to confuse enemies"
+            "King Narmer swapped the northern and southern names after his great victory"
           ],
           "correct": 2,
           "answer": "The River Nile flows downhill northwards from high southern hills to the low marshy delta",
@@ -796,10 +796,10 @@ window.UNIT_DATA = {
           "question": "What two colours combined to make the Egyptian Double Crown after unification?",
           "q": "What two colours combined to make the Egyptian Double Crown after unification?",
           "options": [
-            "Purple and orange",
+            "The northern Blue and southern Gold Crowns",
             "The southern White Crown and northern Red Crown",
-            "Green and silver stripes",
-            "Solid black and yellow spots"
+            "The eastern Green and western Silver Crowns",
+            "The desert Yellow and river Bronze Crowns"
           ],
           "correct": 1,
           "answer": "The southern White Crown and northern Red Crown",
@@ -1520,9 +1520,9 @@ window.UNIT_DATA = {
           "q": "During Egypt’s Old Kingdom, how did ordinary people view their Pharaoh?",
           "options": [
             "As a living god on Earth who kept order and good Nile floods",
-            "As an elected mayor chosen every four years",
-            "As an ordinary market trader",
-            "As a visiting Greek schoolteacher"
+            "As a temporary war general elected by temple scribes each year",
+            "As an ordinary market trader selling wheat and barley",
+            "As a visiting Greek teacher from the island of Crete"
           ],
           "correct": 0,
           "answer": "As a living god on Earth who kept order and good Nile floods",
@@ -1639,14 +1639,14 @@ window.UNIT_DATA = {
           "question": "What clever trick halved friction in front of wooden sledges on Giza’s desert sand?",
           "q": "What clever trick halved friction in front of wooden sledges on Giza’s desert sand?",
           "options": [
-            "Workers poured jars of water onto the desert sand right ahead of the runners",
-            "Waiting for winter blizzards to freeze the sand",
-            "Spreading dry straw three metres deep",
-            "Lighting bonfires underneath the ropes"
+            "Pouring jars of water onto desert sand ahead of the runners",
+            "Waiting for rare winter frost to freeze the desert sand solid",
+            "Spreading dry Nile straw and reeds ahead of the runners",
+            "Rubbing slippery olive oil onto flat limestone flagstones"
           ],
           "correct": 0,
-          "answer": "Workers poured jars of water onto the desert sand right ahead of the runners",
-          "a": "Workers poured jars of water onto the desert sand right ahead of the runners",
+          "answer": "Pouring jars of water onto desert sand ahead of the runners",
+          "a": "Pouring jars of water onto desert sand ahead of the runners",
           "explanation": "Wet sand packed firm and halved sliding friction, stopping dry sand heaps piling up in front of the sledge."
         },
         {
@@ -1654,10 +1654,10 @@ window.UNIT_DATA = {
           "question": "How did rope teams raise heavy limestone blocks higher and higher up the growing pyramid?",
           "q": "How did rope teams raise heavy limestone blocks higher and higher up the growing pyramid?",
           "options": [
-            "Using electric tall cranes",
+            "Lifting blocks with tall wooden pulley cranes from boats",
             "Crews hauled wooden sledges smoothly up sloping ramps",
-            "Throwing blocks upwards by hand",
-            "Floating stones up chimneys"
+            "Teams of twenty masons threw stones up steps by hand",
+            "Floating blocks upwards inside flooded stone shafts"
           ],
           "correct": 1,
           "answer": "Crews hauled wooden sledges smoothly up sloping ramps",
@@ -1669,14 +1669,14 @@ window.UNIT_DATA = {
           "question": "What did modern archaeology beside Giza prove about the old story that slaves built the pyramids?",
           "q": "What did modern archaeology beside Giza prove about the old story that slaves built the pyramids?",
           "options": [
-            "It proved slaves came from Rome",
-            "It proved nobody lived near Giza at all",
-            "It proved the slave myth wrong — paid skilled workers and farmers built them",
-            "It proved aliens stacked the stones overnight"
+            "It proved foreign war captives from Rome built the pyramids",
+            "It proved nobody lived near Giza because builders walked from Memphis",
+            "It proved paid skilled workers and farmers built the tombs",
+            "It proved giant wooden cranes stacked the two-tonne blocks overnight"
           ],
           "correct": 2,
-          "answer": "It proved the slave myth wrong — paid skilled workers and farmers built them",
-          "a": "It proved the slave myth wrong — paid skilled workers and farmers built them",
+          "answer": "It proved paid skilled workers and farmers built the tombs",
+          "a": "It proved paid skilled workers and farmers built the tombs",
           "explanation": "Excavated workers’ towns, bakeries, meat and fish rations, and medical care proved paid crews — not slaves — built Giza."
         },
         {
@@ -1684,9 +1684,9 @@ window.UNIT_DATA = {
           "question": "What food clues did archaeologists dig up inside Giza’s walled builders’ villages?",
           "q": "What food clues did archaeologists dig up inside Giza’s walled builders’ villages?",
           "options": [
-            "Tinned baked beans and chocolate bars",
-            "Potatoes and tomatoes from America",
-            "Only dry grass and rainwater",
+            "Empty clay bowls showing workers received only dry bread crusts",
+            "Imported olive oil jars and sweet cakes baked only for priests",
+            "Bundles of dried desert grass and rainwater jars only",
             "Giant bread bakeries, cattle bones, and daily fish rations"
           ],
           "correct": 3,
@@ -1700,9 +1700,9 @@ window.UNIT_DATA = {
           "q": "What clue on builders’ skeletons proved that royal doctors cared for injured pyramid workers?",
           "options": [
             "Broken bones that had been carefully set straight and healed",
-            "Plastic wristwatches on their arms",
-            "Gold fillings inside every tooth",
-            "X-ray cards tucked in their pockets"
+            "Tiny bronze surgical knives buried inside every worker’s sandals",
+            "Golden tooth fillings and painted papyrus hospital badges",
+            "Neatly bandaged mummies resting inside royal stone coffins"
           ],
           "correct": 0,
           "answer": "Broken bones that had been carefully set straight and healed",
@@ -1729,10 +1729,10 @@ window.UNIT_DATA = {
           "question": "Which two creatures are combined in the Great Sphinx, and which falcon god protects Khafre in Source C?",
           "q": "Which two creatures are combined in the Great Sphinx, and which falcon god protects Khafre in Source C?",
           "options": [
-            "A crocodile body and dog head; Anubis",
-            "A horse body and eagle head; Thoth",
+            "A Nile crocodile body and jackal head; tomb guardian Anubis",
+            "A desert ram body and ibis head; wisdom god Thoth",
             "A lion’s body and a royal human head; the falcon god Horus",
-            "A hippo body and cat head; Ammit"
+            "A hippopotamus body and cat head; monster Ammit"
           ],
           "correct": 2,
           "answer": "A lion’s body and a royal human head; the falcon god Horus",
@@ -2535,14 +2535,14 @@ window.UNIT_DATA = {
           "question": "Why were Egyptian scribes so highly respected in palaces and temples?",
           "q": "Why were Egyptian scribes so highly respected in palaces and temples?",
           "options": [
-            "They drove the fastest war chariots",
-            "They were the rare officials trained to read, write, count taxes, and measure grain",
-            "They hunted wild crocodiles bare-handed",
-            "They owned every boat on the Mediterranean Sea"
+            "They led the Pharaoh’s fastest two-wheeled war chariots in battle",
+            "They were rare officials who read, wrote, and counted taxes",
+            "They guarded the river against fierce Nile crocodiles and hippos",
+            "They owned every wooden grain barge sailing to the Mediterranean"
           ],
           "correct": 1,
-          "answer": "They were the rare officials trained to read, write, count taxes, and measure grain",
-          "a": "They were the rare officials trained to read, write, count taxes, and measure grain",
+          "answer": "They were rare officials who read, wrote, and counted taxes",
+          "a": "They were rare officials who read, wrote, and counted taxes",
           "explanation": "Because reading over 700 hieroglyphs took years of training, literate scribes kept all of Egypt’s records running."
         },
         {
@@ -2581,9 +2581,9 @@ window.UNIT_DATA = {
           "q": "Which skilled workers sat just above peasant farmers on the Egyptian social pyramid?",
           "options": [
             "Craftworkers such as potters, weavers, and glaze makers",
-            "Roman emperors",
-            "Norman knights",
-            "Factory train drivers"
+            "High temple priests who guarded golden statues of Ra",
+            "Royal viziers who judged court cases and ran grain stores",
+            "Trained palace scribes who wrote papyrus tax scrolls"
           ],
           "correct": 0,
           "answer": "Craftworkers such as potters, weavers, and glaze makers",
@@ -2595,10 +2595,10 @@ window.UNIT_DATA = {
           "question": "Why did Egyptian villagers paint their mud-brick houses white and build small high windows?",
           "q": "Why did Egyptian villagers paint their mud-brick houses white and build small high windows?",
           "options": [
-            "To trap winter snowdrifts indoors",
+            "To catch faint morning light during stormy winter weeks",
             "To bounce back desert sun and keep rooms cool and shady",
-            "Because Pharaoh Khufu banned doors",
-            "To hide their houses from river fish"
+            "Because Old Kingdom pharaohs banned wooden doors and roofs",
+            "To blend mud-brick villages into white limestone cliffs"
           ],
           "correct": 1,
           "answer": "To bounce back desert sun and keep rooms cool and shady",
@@ -2610,10 +2610,10 @@ window.UNIT_DATA = {
           "question": "Where did many Egyptian families climb stairs to sleep on hot summer nights?",
           "q": "Where did many Egyptian families climb stairs to sleep on hot summer nights?",
           "options": [
-            "Inside underground coal mines",
-            "Inside stone pyramids",
+            "Inside deep underground cellars dug beneath stone temples",
+            "Inside cool limestone chambers beneath Giza’s pyramids",
             "Up onto cool flat roofs to catch evening river breezes",
-            "Aboard ocean warships"
+            "Aboard moored wooden papyrus boats anchored in the reeds"
           ],
           "correct": 2,
           "answer": "Up onto cool flat roofs to catch evening river breezes",
@@ -2655,10 +2655,10 @@ window.UNIT_DATA = {
           "question": "How did Egyptians play the popular board game \"Senet\"?",
           "q": "How did Egyptians play the popular board game \"Senet\"?",
           "options": [
-            "Kicking a leather ball between stone goalposts",
+            "Teams kicked a stitched leather ball between tall limestone pillars",
             "Players tossed flat sticks to race counters across thirty squares",
-            "Sliding carved stones across frozen lakes",
-            "Guessing riddles written in Latin"
+            "Players rolled painted pebbles to build miniature mud-brick walls",
+            "Two players raced wooden model boats down narrow garden canals"
           ],
           "correct": 1,
           "answer": "Players tossed flat sticks to race counters across thirty squares",
@@ -2715,10 +2715,10 @@ window.UNIT_DATA = {
           "question": "Which French scholar cracked Egyptian hieroglyphs in 1822?",
           "q": "Which French scholar cracked Egyptian hieroglyphs in 1822?",
           "options": [
-            "Howard Carter",
+            "Archaeologist Howard Carter",
             "Jean-François Champollion",
-            "Basil Brown",
-            "David Roberts"
+            "Greek historian Herodotus",
+            "Roman writer Pliny the Elder"
           ],
           "correct": 1,
           "answer": "Jean-François Champollion",
@@ -3529,10 +3529,10 @@ window.UNIT_DATA = {
           "question": "Which green-skinned god ruled the underworld beside magic goddess Isis, and who was their falcon-headed son?",
           "q": "Which green-skinned god ruled the underworld beside magic goddess Isis, and who was their falcon-headed son?",
           "options": [
-            "Thoth and Ammit",
+            "Thoth the scribe god and fierce Ammit",
             "Osiris and their falcon-headed son Horus",
-            "Anubis and Khufu",
-            "Imhotep and Narmer"
+            "Anubis the tomb god and Pharaoh Khufu",
+            "Architect Imhotep and warrior King Narmer"
           ],
           "correct": 1,
           "answer": "Osiris and their falcon-headed son Horus",
@@ -3544,10 +3544,10 @@ window.UNIT_DATA = {
           "question": "Which jackal-headed god watched over tombs and mummification, and which ibis-headed god wrote sacred wisdom?",
           "q": "Which jackal-headed god watched over tombs and mummification, and which ibis-headed god wrote sacred wisdom?",
           "options": [
-            "Ra and Ma’at",
-            "Horus and Sobek",
+            "Ra (sun god of the sky) and Ma’at (truth goddess)",
+            "Horus (falcon god) and Ammit (devourer monster)",
             "Anubis (jackal-headed) and Thoth (ibis-headed)",
-            "Osiris and Khafre"
+            "Osiris (underworld ruler) and Khafre (great pharaoh)"
           ],
           "correct": 2,
           "answer": "Anubis (jackal-headed) and Thoth (ibis-headed)",
@@ -3559,14 +3559,14 @@ window.UNIT_DATA = {
           "question": "Why did Ancient Egyptians believe a dead body had to be saved from rotting away?",
           "q": "Why did Ancient Egyptians believe a dead body had to be saved from rotting away?",
           "options": [
-            "So museum visitors could photograph it",
-            "Because stone coffins were too heavy to move empty",
-            "So doctors could practise setting broken bones",
-            "So the person’s twin spirits — the ka and winged ba — had a lasting body to live forever"
+            "So future archaeologists could study their painted coffins",
+            "Because heavy limestone sarcophagi cracked apart if buried empty",
+            "So royal doctors could examine healed bones inside tombs",
+            "So the ka and ba spirits had a lasting body to live forever"
           ],
           "correct": 3,
-          "answer": "So the person’s twin spirits — the ka and winged ba — had a lasting body to live forever",
-          "a": "So the person’s twin spirits — the ka and winged ba — had a lasting body to live forever",
+          "answer": "So the ka and ba spirits had a lasting body to live forever",
+          "a": "So the ka and ba spirits had a lasting body to live forever",
           "explanation": "Egyptians believed the ka and ba spirits needed to recognise their preserved body inside the tomb."
         },
         {
@@ -3619,9 +3619,9 @@ window.UNIT_DATA = {
           "question": "Why did Egyptian priests carefully leave the HEART inside the mummy’s chest?",
           "q": "Why did Egyptian priests carefully leave the HEART inside the mummy’s chest?",
           "options": [
-            "It was too small for them to find",
-            "Canopic jars only came in sets of four by mistake",
-            "Salt turned the heart bright blue",
+            "It lay too deep beneath the ribs for priests to reach safely",
+            "Temple potters only ever carved sets of four Canopic jars for the other organs",
+            "Natron salt would crumble the heart into dust outside the chest",
             "They believed the heart held memories and had to be weighed in the afterlife"
           ],
           "correct": 3,
@@ -3724,10 +3724,10 @@ window.UNIT_DATA = {
           "question": "In Source C, what tiny tools are painted in the hands of blue shabti figures?",
           "q": "In Source C, what tiny tools are painted in the hands of blue shabti figures?",
           "options": [
-            "Copper swords and shields",
-            "Quill pens and inkpots",
+            "Heavy bronze swords and shields to fight tomb robbers",
+            "Reed brushes and ink palettes for writing papyrus scrolls",
             "Tiny farming hoes ready to plough afterlife fields",
-            "Oars for rowing warships"
+            "Long wooden oars for rowing Ra’s boat across the sky"
           ],
           "correct": 2,
           "answer": "Tiny farming hoes ready to plough afterlife fields",
@@ -4448,10 +4448,10 @@ window.UNIT_DATA = {
           "question": "Why did female Pharaoh Hatshepsut appear on statues wearing a striped headcloth and royal false beard?",
           "q": "Why did female Pharaoh Hatshepsut appear on statues wearing a striped headcloth and royal false beard?",
           "options": [
-            "To keep her chin warm during snowstorms",
+            "To hide her face during dusty desert sandstorms at Thebes",
             "To show she held full traditional kingly power as pharaoh",
-            "To disguise herself while shopping in markets",
-            "Because stone carvers forgot she was a woman"
+            "Because temple sculptors copied old statues of Khafre by mistake",
+            "To look like the jackal god Anubis during Nile festivals"
           ],
           "correct": 1,
           "answer": "To show she held full traditional kingly power as pharaoh",
@@ -4478,9 +4478,9 @@ window.UNIT_DATA = {
           "question": "What precious living cargo did Hatshepsut’s sailors bring back in baskets from Punt alongside gold and ebony?",
           "q": "What precious living cargo did Hatshepsut’s sailors bring back in baskets from Punt alongside gold and ebony?",
           "options": [
-            "Apple trees",
-            "Oak saplings",
-            "Potato plants",
+            "Young date palm saplings",
+            "Bundles of sweet cedar logs",
+            "Baskets of ripe Nile dates",
             "Living frankincense trees"
           ],
           "correct": 3,
@@ -4508,10 +4508,10 @@ window.UNIT_DATA = {
           "question": "How did Pharaoh Akhenaten and Queen Nefertiti shock Egypt’s traditional temple priests?",
           "q": "How did Pharaoh Akhenaten and Queen Nefertiti shock Egypt’s traditional temple priests?",
           "options": [
-            "They banned all boats from sailing on the Nile",
+            "They banned wooden grain barges from sailing north past Memphis",
             "They turned away from old gods to worship one golden sun-disc called Aten",
-            "They knocked down Khufu’s Great Pyramid",
-            "They moved Egypt’s capital to Greece"
+            "They pulled down the Great Sphinx and moved every obelisk to Giza",
+            "They ordered every priest in Egypt to stop speaking Egyptian and learn Greek"
           ],
           "correct": 1,
           "answer": "They turned away from old gods to worship one golden sun-disc called Aten",
@@ -4554,9 +4554,9 @@ window.UNIT_DATA = {
           "q": "What happened to Egyptian religion soon after Pharaoh Akhenaten died?",
           "options": [
             "Priests quickly returned Egypt to worshipping traditional gods at Karnak",
-            "Everyone kept living at Amarna for a thousand years",
-            "Egyptians stopped building temples completely",
-            "Roman emperors took over Thebes straight away"
+            "Citizens kept worshipping Aten at Amarna for the next five hundred years",
+            "Royal builders knocked down Karnak and closed every Nile temple forever",
+            "Greek rulers from Alexandria marched south to take over Thebes straight away"
           ],
           "correct": 0,
           "answer": "Priests quickly returned Egypt to worshipping traditional gods at Karnak",
@@ -4568,14 +4568,14 @@ window.UNIT_DATA = {
           "question": "What do Amarna carvings and Source B show about Queen Nefertiti’s power beside Akhenaten?",
           "q": "What do Amarna carvings and Source B show about Queen Nefertiti’s power beside Akhenaten?",
           "options": [
-            "She was banned from entering temples",
-            "She rode fast chariots, led offerings beneath sunbeams, and wore a tall royal blue crown",
-            "She lived in Greece all her life",
-            "She worked as an ordinary village potter"
+            "She was forbidden from entering temples or driving royal chariots",
+            "She rode fast chariots, led offerings, and wore a tall blue crown",
+            "She stayed hidden in palace gardens while priests led offerings",
+            "She dressed like an ordinary village potter without any royal crown"
           ],
           "correct": 1,
-          "answer": "She rode fast chariots, led offerings beneath sunbeams, and wore a tall royal blue crown",
-          "a": "She rode fast chariots, led offerings beneath sunbeams, and wore a tall royal blue crown",
+          "answer": "She rode fast chariots, led offerings, and wore a tall blue crown",
+          "a": "She rode fast chariots, led offerings, and wore a tall blue crown",
           "explanation": "Carvings and Thutmose’s famous bust in her tall blue crown show Queen Nefertiti ruling with huge royal authority."
         },
         {
@@ -4643,10 +4643,10 @@ window.UNIT_DATA = {
           "question": "What clever sunlight trick did Egyptian temple builders design inside Abu Simbel?",
           "q": "What clever sunlight trick did Egyptian temple builders design inside Abu Simbel?",
           "options": [
-            "Mirrors flashed Morse code across the Mediterranean",
-            "Torches burned underwater beside the Nile",
+            "Polished bronze mirrors flashed bright signals all the way down to Thebes",
+            "Hidden priests lit giant oil lamps behind the statues every summer dusk",
             "Twice each year, sunbeams shone deep inside onto the king’s stone face",
-            "Moonlight turned the sandstone bright purple every night"
+            "Floodwaters from the Nile flowed straight inside to cool the stone hall"
           ],
           "correct": 2,
           "answer": "Twice each year, sunbeams shone deep inside onto the king’s stone face",
@@ -5361,9 +5361,9 @@ window.UNIT_DATA = {
           "q": "Why did New Kingdom pharaohs hide rock tombs in the Valley of the Kings instead of building giant pyramids?",
           "options": [
             "Giant pyramids stood out across the desert and tempted greedy tomb robbers",
-            "Egypt ran out of desert sand",
-            "Workers forgot how to use copper chisels",
-            "The River Nile froze solid every winter"
+            "Giza had run out of flat limestone cliffs suitable for giant tombs",
+            "New Kingdom masons had forgotten how to quarry limestone with chisels",
+            "Valley cliffs lay closer to the sea so heavy limestone barges could reach them"
           ],
           "correct": 0,
           "answer": "Giant pyramids stood out across the desert and tempted greedy tomb robbers",
@@ -5405,9 +5405,9 @@ window.UNIT_DATA = {
           "question": "Why did ancient tomb robbers miss Tutankhamun’s tomb KV62 for over 3,000 years?",
           "q": "Why did ancient tomb robbers miss Tutankhamun’s tomb KV62 for over 3,000 years?",
           "options": [
-            "Live crocodiles guarded the stairs",
-            "It was hidden underwater in the Red Sea",
-            "Iron padlocks sealed a glass door",
+            "Temple priests painted the rock door to look like solid desert cliff",
+            "Summer Nile floods covered the whole valley floor beneath deep black mud",
+            "A sudden desert landslide buried the whole Valley of the Kings for centuries",
             "Later builders dumped heavy limestone rubble right over its entrance steps"
           ],
           "correct": 3,
@@ -5466,9 +5466,9 @@ window.UNIT_DATA = {
           "q": "How did Queen Cleopatra VII stand out from earlier Ptolemaic rulers in Alexandria?",
           "options": [
             "She learned to speak Egyptian alongside eight other languages",
-            "She refused to ever look at the River Nile",
-            "She built the Great Sphinx at Giza",
-            "She banned silver coins across Egypt"
+            "She refused to learn Greek and spoke only Latin",
+            "She ordered builders to carve a new sphinx at Giza",
+            "She banned silver coins and taxed grain in gold"
           ],
           "correct": 0,
           "answer": "She learned to speak Egyptian alongside eight other languages",
@@ -5495,10 +5495,10 @@ window.UNIT_DATA = {
           "question": "Why do historians study Cleopatra VII’s own stamped silver coin (Source C) alongside Roman accounts?",
           "q": "Why do historians study Cleopatra VII’s own stamped silver coin (Source C) alongside Roman accounts?",
           "options": [
-            "Because Roman writers never heard of Egypt",
-            "Because coins were made of soft papyrus",
+            "Because Roman writers never visited Egypt or wrote about Alexandria",
+            "Because coins stamped in Alexandria give exact dates unlike Roman stories",
             "Because her own coin shows how she ruled fairly without enemy Roman bias",
-            "Because the coin is carved in English"
+            "Because her coins list all nine languages carved in neat Greek letters"
           ],
           "correct": 2,
           "answer": "Because her own coin shows how she ruled fairly without enemy Roman bias",
@@ -5510,10 +5510,10 @@ window.UNIT_DATA = {
           "question": "In what month and year did Howard Carter and Egyptian excavators uncover KV62, and who spotted the first step?",
           "q": "In what month and year did Howard Carter and Egyptian excavators uncover KV62, and who spotted the first step?",
           "options": [
-            "June 1799 by Champollion",
+            "June 1799 by French scholar Jean-François Champollion",
             "November 1922 by water-boy Hussein Abdel Rassoul",
-            "October 1066 by Basil Brown",
-            "May 1939 by David Roberts"
+            "October 1939 by British excavator Basil Brown",
+            "May 1838 by Scottish artist David Roberts"
           ],
           "correct": 1,
           "answer": "November 1922 by water-boy Hussein Abdel Rassoul",
@@ -5540,9 +5540,9 @@ window.UNIT_DATA = {
           "question": "Roughly how many treasures were recorded inside KV62, and how heavy is Tutankhamun’s solid gold death mask?",
           "q": "Roughly how many treasures were recorded inside KV62, and how heavy is Tutankhamun’s solid gold death mask?",
           "options": [
-            "About 50 items and a 1kg bronze mask",
-            "About 200 items and a clay mask",
-            "Exactly 12 items and a silver helmet",
+            "About 50 pottery jars and a 1-kilogram painted bronze death mask",
+            "About 200 papyrus scrolls and a carved limestone coffin lid",
+            "Exactly 12 gilded chariots and a silver crown from Alexandria",
             "Over 5,000 treasures and an 11-kilogram solid gold death mask"
           ],
           "correct": 3,

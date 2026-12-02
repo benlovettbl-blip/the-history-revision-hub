@@ -1097,9 +1097,9 @@ const unitData = {
           "q": "What did the medieval Christian Church teach was a major supernatural cause of sickness?",
           "options": [
             "God punishing sin or testing faith",
-            "Invisible bacteria in water",
-            "Poor factory ventilation",
-            "Inherited genetic mutations"
+            "Invisible bacteria spreading in water",
+            "Poor ventilation in cotton factories",
+            "Inherited genetic faults passed down"
           ],
           "answer": "God punishing sin or testing faith",
           "a": "God punishing sin or testing faith",
@@ -1172,9 +1172,9 @@ const unitData = {
           "q": "What were the Four Humours in Hippocratic medicine?",
           "options": [
             "Blood, phlegm, yellow bile, and black bile",
-            "Air, water, salt, and iron",
-            "Bacteria, viruses, fungi, and mould",
-            "Heart, liver, lungs, and brain"
+            "Fresh air, clean water, salt, and iron ore",
+            "Harmful bacteria, viruses, fungi, and mould",
+            "The heart, liver, lungs, and human brain"
           ],
           "answer": "Blood, phlegm, yellow bile, and black bile",
           "a": "Blood, phlegm, yellow bile, and black bile",
@@ -1187,9 +1187,9 @@ const unitData = {
           "q": "According to the Four Humours, what caused a patient to fall ill?",
           "options": [
             "Too much of one of the four liquids",
-            "Drinking unboiled milk",
-            "Broken veins in the arms",
-            "Lack of exercise alone"
+            "Drinking unboiled river or well water",
+            "Broken veins inside the arms and legs",
+            "Lack of regular daily outdoor exercise"
           ],
           "answer": "Too much of one of the four liquids",
           "a": "Too much of one of the four liquids",
@@ -1202,9 +1202,9 @@ const unitData = {
           "q": "What practical habit did Hippocrates teach doctors at the bedside?",
           "options": [
             "Observe patients carefully and record symptoms",
-            "Dissect human corpses daily",
-            "Spray carbolic acid over beds",
-            "Prescribe antibiotics immediately"
+            "Dissect executed criminals inside abbey libraries",
+            "Burn sweet herbal posies to scatter foul miasma",
+            "Bleed every sick patient using heated glass cups"
           ],
           "answer": "Observe patients carefully and record symptoms",
           "a": "Observe patients carefully and record symptoms",
@@ -1232,9 +1232,9 @@ const unitData = {
           "q": "Why did the medieval Christian Church approve and promote Galen’s textbooks?",
           "options": [
             "Galen believed one Creator designed the body",
-            "Galen was an English bishop",
-            "Galen rejected the Four Humours",
-            "Galen banned all bloodletting"
+            "Galen served as a Christian bishop in Rome",
+            "Galen rejected Greek ideas of the Four Humours",
+            "Galen dissected only human bodies in monasteries"
           ],
           "answer": "Galen believed one Creator designed the body",
           "a": "Galen believed one Creator designed the body",
@@ -1262,9 +1262,9 @@ const unitData = {
           "q": "What was miasma in medieval medical belief?",
           "options": [
             "Poisonous foul-smelling air carrying disease",
-            "A sweet herbal ointment for burns",
-            "A Latin textbook on bone fractures",
-            "A clean monastic drinking pipe"
+            "A sweet herbal ointment rubbed onto skin burns",
+            "A Latin medical textbook covering bone fractures",
+            "A clean monastic settling tank for spring water"
           ],
           "answer": "Poisonous foul-smelling air carrying disease",
           "a": "Poisonous foul-smelling air carrying disease",
@@ -1292,9 +1292,9 @@ const unitData = {
           "q": "What happened during a rare medieval university dissection?",
           "options": [
             "A barber cut while the professor read Galen",
-            "Students proved Galen wrong freely",
-            "Surgeons tested new anaesthetics",
-            "Microscopes were used to inspect cells"
+            "Students challenged and disproved Galen freely",
+            "Surgeons tested early chemical anaesthetics",
+            "Microscopes were used to inspect tissue cells"
           ],
           "answer": "A barber cut while the professor read Galen",
           "a": "A barber cut while the professor read Galen",
@@ -1307,9 +1307,9 @@ const unitData = {
           "q": "Why could most ordinary medieval Britons never consult a university physician?",
           "options": [
             "Fewer than a hundred practised and fees were high",
-            "Universities banned treating English people",
-            "Physicians only lived inside monasteries",
-            "The king outlawed private doctors"
+            "English universities banned doctors treating locals",
+            "Licensed physicians refused to leave abbey walls",
+            "Royal statutes forbade doctors charging any fees"
           ],
           "answer": "Fewer than a hundred practised and fees were high",
           "a": "Fewer than a hundred practised and fees were high",
@@ -1367,9 +1367,9 @@ const unitData = {
           "q": "How did medieval doctors carry out purging to clear the stomach and bowels?",
           "options": [
             "Emetics, laxatives, and clyster enemas",
-            "Fasting for forty days alone",
-            "Cold baths and fresh milk",
-            "Bandaging wounds with wine"
+            "Strict fasting for forty consecutive days",
+            "Cold river baths and warm goats’ milk",
+            "Bandaging open wounds with soaked linen"
           ],
           "answer": "Emetics, laxatives, and clyster enemas",
           "a": "Emetics, laxatives, and clyster enemas",
@@ -1382,9 +1382,9 @@ const unitData = {
           "q": "What was theriac, bought by wealthy medieval patients?",
           "options": [
             "A spice-and-herb mixture with up to seventy ingredients",
-            "A monastic freshwater settling tank",
-            "A steel surgical saw for amputations",
-            "A royal law banning street rubbish"
+            "A monastic lead settling tank built to filter spring water",
+            "A metal clyster syringe used for purging stomach humours",
+            "A folding almanac linking star signs to body organs"
           ],
           "answer": "A spice-and-herb mixture with up to seventy ingredients",
           "a": "A spice-and-herb mixture with up to seventy ingredients",
@@ -2513,9 +2513,9 @@ const unitData = {
           "q": "How many surgical instruments did Abulcasis illustrate in his encyclopaedia Al-Tasrif?",
           "options": [
             "Over two hundred surgical instruments",
-            "Twelve basic knives",
-            "Twenty wooden splints",
-            "Fifty brass sprays"
+            "Twelve basic iron amputation knives",
+            "Twenty wooden splints for broken legs",
+            "Fifty brass carbolic antiseptic sprays"
           ],
           "answer": "Over two hundred surgical instruments",
           "a": "Over two hundred surgical instruments",
@@ -3830,9 +3830,9 @@ const unitData = {
           "q": "Why did the medieval Christian Church restrict routine human dissection?",
           "options": [
             "It taught bodies must stay intact for Judgement Day",
-            "It feared spreading cholera germs",
-            "It wanted only barbers to dissect",
-            "It had already mapped the entire body"
+            "It feared dissection spread invisible cholera germs",
+            "It allowed only royal barbers to perform dissections",
+            "It claimed Galen had already mapped every human organ"
           ],
           "answer": "It taught bodies must stay intact for Judgement Day",
           "a": "It taught bodies must stay intact for Judgement Day",
@@ -3920,9 +3920,9 @@ const unitData = {
           "q": "Where were medieval sufferers of leprosy sent to live apart from healthy citizens?",
           "options": [
             "Isolated leper houses outside town walls",
-            "University lecture halls",
-            "Royal palaces",
-            "Town council guildhalls"
+            "University medical lecture halls in Oxford",
+            "Royal palace infirmaries guarded by knights",
+            "Market square guildhalls inside town walls"
           ],
           "answer": "Isolated leper houses outside town walls",
           "a": "Isolated leper houses outside town walls",
@@ -3965,9 +3965,9 @@ const unitData = {
           "q": "What was the purpose of a monastery’s lavatorium?",
           "options": [
             "Wash-basins supplied with piped fresh spring water",
-            "A surgical operating theatre",
-            "A burial pit for plague victims",
-            "A market stall for town butchers"
+            "A secluded surgical room for treating wounded monks",
+            "A stone burial vault built for victims of urban plague",
+            "A covered market stall reserved for town butchers"
           ],
           "answer": "Wash-basins supplied with piped fresh spring water",
           "a": "Wash-basins supplied with piped fresh spring water",
@@ -3980,9 +3980,9 @@ const unitData = {
           "q": "What three advantages helped monasteries stay far cleaner than medieval towns?",
           "options": [
             "Wealthy abbeys, fast-flowing rivers, and monastic rules",
-            "Microscopes, soap factories, and Parliament",
-            "Chlorine treatment, cars, and sewers",
-            "Free doctors, antibiotics, and X-rays"
+            "Powerful microscopes, soap works, and regular local taxes",
+            "Chlorine filtration, paved roads, and iron steam pumps",
+            "Salaried physicians, antibiotics, and X-ray machines"
           ],
           "answer": "Wealthy abbeys, fast-flowing rivers, and monastic rules",
           "a": "Wealthy abbeys, fast-flowing rivers, and monastic rules",
@@ -4010,9 +4010,9 @@ const unitData = {
           "q": "Why did medieval town cesspits pose a hidden health danger?",
           "options": [
             "Sewage seeped underground into nearby drinking wells",
-            "They exploded from coal gas",
-            "They attracted locust swarms",
-            "They blocked monastery conduits"
+            "Unlined pits regularly collapsed beneath timber houses",
+            "Rotting waste blocked clean monastic lead water pipes",
+            "Standing filth bred poisonous miasma beside churches"
           ],
           "answer": "Sewage seeped underground into nearby drinking wells",
           "a": "Sewage seeped underground into nearby drinking wells",
@@ -4100,9 +4100,9 @@ const unitData = {
           "q": "Why did medieval public health laws fail to stop waterborne diseases?",
           "options": [
             "Officials blamed bad smells instead of invisible germs",
-            "Councils never passed any clean-up laws",
-            "Rivers never ran through English towns",
-            "Monasteries stole all town water"
+            "Town councils refused to pass any street-cleaning laws",
+            "No fast-flowing rivers ran near major English boroughs",
+            "Wealthy abbeys diverted all clean spring water inland"
           ],
           "answer": "Officials blamed bad smells instead of invisible germs",
           "a": "Officials blamed bad smells instead of invisible germs",
@@ -5251,9 +5251,9 @@ const unitData = {
           "q": "What astrological event of March 1345 did Paris University professors blame?",
           "options": [
             "An alignment of Saturn, Jupiter, and Mars",
-            "A total solar eclipse over London",
-            "A bright falling comet",
-            "A full moon in December"
+            "A total solar eclipse darkening London skies",
+            "A bright fiery comet crossing eastern skies",
+            "An unusually cold full moon in mid-December"
           ],
           "answer": "An alignment of Saturn, Jupiter, and Mars",
           "a": "An alignment of Saturn, Jupiter, and Mars",
@@ -5266,9 +5266,9 @@ const unitData = {
           "q": "How did medieval doctors link miasma to the Four Humours during the plague?",
           "options": [
             "Bad air supposedly poisoned a victim’s humours",
-            "Miasma froze phlegm into ice",
-            "Miasma dried out yellow bile completely",
-            "Miasma cured unbalanced blood"
+            "Foul miasma froze cold phlegm inside the lungs",
+            "Miasma dried out yellow bile inside the stomach",
+            "Stagnant air balanced excessive blood in arteries"
           ],
           "answer": "Bad air supposedly poisoned a victim’s humours",
           "a": "Bad air supposedly poisoned a victim’s humours",
@@ -5281,9 +5281,9 @@ const unitData = {
           "q": "Why did England not witness anti-Jewish massacres in 1348–1349 unlike continental Europe?",
           "options": [
             "England had already expelled its Jews in 1290",
-            "English kings protected Jewish quarters",
-            "No towns existed in England",
-            "English priests banned scapegoating"
+            "English bishops forbade scapegoating during the 1348–1349 plague",
+            "Most English towns escaped the panic seen abroad in 1348",
+            "Royal courts strictly protected Jewish quarters in 1348"
           ],
           "answer": "England had already expelled its Jews in 1290",
           "a": "England had already expelled its Jews in 1290",
@@ -5311,9 +5311,9 @@ const unitData = {
           "q": "What religious measures did archbishops order across English parishes in 1348–1349?",
           "options": [
             "Fasting, special Masses, and barefoot processions",
-            "Closing every parish church",
-            "Burning all medical books",
-            "Mandatory quarantines for monks"
+            "Closing every parish church across affected counties",
+            "Burning all Latin medical texts in cathedral yards",
+            "Mandatory forty-day quarantines for every monastery"
           ],
           "answer": "Fasting, special Masses, and barefoot processions",
           "a": "Fasting, special Masses, and barefoot processions",
@@ -5326,9 +5326,9 @@ const unitData = {
           "q": "Why did huge crowds watching flagellants accidentally make the plague worse?",
           "options": [
             "Crowds helped airborne pneumonic plague spread faster",
-            "Flagellants poisoned village wells",
-            "Whipping attracted swarms of rats",
-            "Processions blocked town sewers"
+            "Travelling flagellants contaminated village drinking wells",
+            "Public whipping attracted huge swarms of black rats",
+            "Solemn processions blocked vital town drainage ditches"
           ],
           "answer": "Crowds helped airborne pneumonic plague spread faster",
           "a": "Crowds helped airborne pneumonic plague spread faster",
@@ -5356,9 +5356,9 @@ const unitData = {
           "q": "What ineffective Galenic treatments did doctors try on plague victims?",
           "options": [
             "Bloodletting and lancing swollen buboes",
-            "Carbolic acid sprays and ether",
-            "Penicillin and clean bandages",
-            "Vaccination with cowpox pus"
+            "Carbolic acid sprays and ether inhalers",
+            "Penicillin injections and clean dressings",
+            "Vaccination using mild cowpox blisters"
           ],
           "answer": "Bloodletting and lancing swollen buboes",
           "a": "Bloodletting and lancing swollen buboes",
@@ -5416,9 +5416,9 @@ const unitData = {
           "q": "What proportion of Britain’s population was killed by the Black Death by 1350?",
           "options": [
             "Between thirty and forty per cent",
-            "Roughly five per cent",
-            "Over ninety per cent",
-            "Around ten per cent"
+            "Roughly five per cent of villagers",
+            "Over ninety per cent across towns",
+            "Around ten per cent in port cities"
           ],
           "answer": "Between thirty and forty per cent",
           "a": "Between thirty and forty per cent",
@@ -5431,9 +5431,9 @@ const unitData = {
           "q": "How did massive population loss immediately affect surviving English farmworkers?",
           "options": [
             "Peasants demanded double wages and better food",
-            "Wages collapsed to almost nothing",
-            "All peasants moved into monasteries",
-            "Serfdom grew twice as strict everywhere"
+            "Farm wages collapsed to almost nothing nationwide",
+            "Surviving peasants retreated into local abbeys",
+            "Strict serfdom grew twice as harsh everywhere"
           ],
           "answer": "Peasants demanded double wages and better food",
           "a": "Peasants demanded double wages and better food",
@@ -6522,9 +6522,9 @@ const unitData = {
           "q": "How did Johannes Gutenberg’s printing press transform medical communication?",
           "options": [
             "It reproduced cheap, identical books with accurate diagrams",
-            "It gave monasteries total control over books",
-            "It translated every book into Latin only",
-            "It banned anatomical woodcuts completely"
+            "It gave monasteries permanent control over medical libraries",
+            "It translated every vernacular book back into Church Latin",
+            "It banned illustrated anatomical woodcuts across Europe"
           ],
           "answer": "It reproduced cheap, identical books with accurate diagrams",
           "a": "It reproduced cheap, identical books with accurate diagrams",
@@ -6567,9 +6567,9 @@ const unitData = {
           "q": "What was the name of the Royal Society’s journal that shared new scientific experiments?",
           "options": [
             "Philosophical Transactions",
-            "The Lancet",
-            "Canon of Medicine",
-            "Practica"
+            "The British Medical Journal",
+            "The Canon of Medicine",
+            "Anatomical Practica"
           ],
           "answer": "Philosophical Transactions",
           "a": "Philosophical Transactions",
@@ -6612,9 +6612,9 @@ const unitData = {
           "q": "Roughly how many mistakes in Galen’s animal-based anatomy did Vesalius expose?",
           "options": [
             "Over three hundred mistakes",
-            "Only two minor errors",
-            "Exactly twelve errors",
-            "Zero errors at all"
+            "Around two minor errors only",
+            "Exactly twelve small mistakes",
+            "Zero anatomical errors at all"
           ],
           "answer": "Over three hundred mistakes",
           "a": "Over three hundred mistakes",
@@ -6657,9 +6657,9 @@ const unitData = {
           "q": "What ingredients did Ambroise Paré mix into his soothing battlefield ointment?",
           "options": [
             "Egg yolks, oil of roses, and turpentine",
-            "Carbolic acid and boiled water",
-            "Honey, garlic, and willow bark",
-            "Opium, hemlock, and vinegar"
+            "Diluted carbolic acid and boiled water",
+            "Wild honey, crushed garlic, and willow bark",
+            "Strong opium, hemlock juice, and vinegar"
           ],
           "answer": "Egg yolks, oil of roses, and turpentine",
           "a": "Egg yolks, oil of roses, and turpentine",
@@ -6687,9 +6687,9 @@ const unitData = {
           "q": "What was one major danger with Ambroise Paré’s silk ligatures in the 1500s?",
           "options": [
             "Unwashed silk threads could carry deadly germs into wounds",
-            "Silk melted instantly in cold air",
-            "Silk stopped the heart pumping",
-            "Soldiers refused all pain relief"
+            "Fine silk ligatures snapped whenever soldiers shivered",
+            "Silk threads prevented blood circulating back to the heart",
+            "Field commanders forbade all pain relief during operations"
           ],
           "answer": "Unwashed silk threads could carry deadly germs into wounds",
           "a": "Unwashed silk threads could carry deadly germs into wounds",
@@ -6702,9 +6702,9 @@ const unitData = {
           "q": "What had ancient Roman physician Galen wrongly claimed about how blood worked?",
           "options": [
             "The liver constantly made new blood that was burned up",
-            "The lungs pumped blood in a circle",
-            "White blood cells killed germs",
-            "Blood stayed frozen inside bones"
+            "The lungs pumped one fixed supply of blood in a circle",
+            "Tiny capillaries carried blood silently through muscle",
+            "Blood stayed motionless inside major arteries and veins"
           ],
           "answer": "The liver constantly made new blood that was burned up",
           "a": "The liver constantly made new blood that was burned up",
@@ -6762,9 +6762,9 @@ const unitData = {
           "q": "How did many conservative doctors initially react to William Harvey’s 1628 discovery?",
           "options": [
             "They attacked him as crack-brained and patients stopped hiring him",
-            "They banned bloodletting overnight",
-            "They immediately built aseptic wards",
-            "They made him Prime Minister"
+            "They immediately banned bloodletting across all London hospitals",
+            "They burned De Motu Cordis outside the Royal College of Physicians",
+            "They elected him President of the Royal Society within six months"
           ],
           "answer": "They attacked him as crack-brained and patients stopped hiring him",
           "a": "They attacked him as crack-brained and patients stopped hiring him",
@@ -6792,9 +6792,9 @@ const unitData = {
           "q": "Why did everyday treatments like bloodletting continue even after Harvey proved circulation?",
           "options": [
             "Doctors still did not know what caused infectious diseases",
-            "Harvey secretly promoted bloodletting",
-            "Printing presses broke down in 1650",
-            "Parliament banned new medicines"
+            "Harvey himself continued promoting heavy daily bloodletting",
+            "Civil war closed every printing press in London after 1649",
+            "Parliament passed laws banning experimental new medicines"
           ],
           "answer": "Doctors still did not know what caused infectious diseases",
           "a": "Doctors still did not know what caused infectious diseases",
@@ -6807,9 +6807,9 @@ const unitData = {
           "q": "Why were Vesalius, Paré, and Harvey still a vital turning point in the long term?",
           "options": [
             "They shattered blind obedience to Galen through experiment",
-            "They wiped out the Great Plague",
-            "They discovered antibiotics in 1660",
-            "They created the National Health Service"
+            "They wiped out the Great Plague of London within a decade",
+            "They discovered chemical antibiotics in London laboratories",
+            "They persuaded Parliament to establish a national service"
           ],
           "answer": "They shattered blind obedience to Galen through experiment",
           "a": "They shattered blind obedience to Galen through experiment",
@@ -7888,9 +7888,9 @@ const unitData = {
           "q": "Which 1653 English herbal book helped ordinary families use traditional plant remedies at home?",
           "options": [
             "Nicholas Culpeper’s Complete Herbal",
-            "Avicenna’s Canon of Medicine",
-            "Darwin’s Origin of Species",
-            "Beveridge’s Social Insurance"
+            "Avicenna’s Canon of Medieval Medicine",
+            "Charles Darwin’s Origin of Species",
+            "William Beveridge’s Social Insurance"
           ],
           "answer": "Nicholas Culpeper’s Complete Herbal",
           "a": "Nicholas Culpeper’s Complete Herbal",
@@ -7903,9 +7903,9 @@ const unitData = {
           "q": "Who were \"quacks\" in seventeenth- and eighteenth-century Britain?",
           "options": [
             "Untrained salesmen hawking fake miracle cures",
-            "University professors at Oxford",
-            "Licensed monastic herbalists",
-            "Government sanitary inspectors"
+            "University medical professors teaching at Oxford",
+            "Licensed monastic herbalists serving rural towns",
+            "Paid sanitary inspectors employed by city mayors"
           ],
           "answer": "Untrained salesmen hawking fake miracle cures",
           "a": "Untrained salesmen hawking fake miracle cures",
@@ -7933,9 +7933,9 @@ const unitData = {
           "q": "Why did many buyers mistakenly believe patent medicines actually worked?",
           "options": [
             "Alcohol or opium numbed their pain temporarily",
-            "They contained real antibiotics",
-            "Doctors tested them with microscopes",
-            "Parliament checked every ingredient"
+            "The bottles contained effective natural antibiotics",
+            "Royal physicians tested every batch under lenses",
+            "Parliament checked ingredients for safety first"
           ],
           "answer": "Alcohol or opium numbed their pain temporarily",
           "a": "Alcohol or opium numbed their pain temporarily",
@@ -7948,9 +7948,9 @@ const unitData = {
           "q": "What new communication medium helped patent medicines reach thousands of buyers across Britain?",
           "options": [
             "Rapidly growing newspapers",
-            "Radio broadcasts",
-            "NHS leaflets",
-            "Telegrams"
+            "Early wireless radio shows",
+            "National NHS clinic leaflets",
+            "Electric telegraph networks"
           ],
           "answer": "Rapidly growing newspapers",
           "a": "Rapidly growing newspapers",
@@ -7963,9 +7963,9 @@ const unitData = {
           "q": "Roughly how many Londoners died during the Great Plague of 1665?",
           "options": [
             "Between 70,000 and 100,000 people",
-            "Around 5,000 people",
-            "Over 500,000 people",
-            "Fewer than 1,000 people"
+            "Around 5,000 impoverished Londoners",
+            "Over 500,000 citizens nationwide",
+            "Fewer than 1,000 elderly victims"
           ],
           "answer": "Between 70,000 and 100,000 people",
           "a": "Between 70,000 and 100,000 people",
@@ -8008,9 +8008,9 @@ const unitData = {
           "q": "What did the Great Plague of 1665 prove about beliefs on causes since the 1348 Black Death?",
           "options": [
             "Strong continuity—people still blamed God, planets, and miasma",
-            "Doctors now understood bacteria and fleas",
-            "Religion had disappeared from medicine",
-            "Everyone blamed polluted drinking pumps"
+            "Rapid scientific shift—physicians blamed rat fleas and microbes",
+            "Complete secular change—civic leaders rejected religious blame",
+            "Waterborne consensus—doctors traced outbreaks to street pumps"
           ],
           "answer": "Strong continuity—people still blamed God, planets, and miasma",
           "a": "Strong continuity—people still blamed God, planets, and miasma",
@@ -8038,9 +8038,9 @@ const unitData = {
           "q": "What job did elderly women called \"searchers\" perform under London’s 1665 orders?",
           "options": [
             "Inspecting corpses to report plague deaths",
-            "Performing amputations in hospitals",
-            "Emptying cesspits at night",
-            "Vaccinating infants with cowpox"
+            "Performing amputations in voluntary wards",
+            "Emptying overflowing cesspits after dark",
+            "Vaccinating poor infants using cowpox pus"
           ],
           "answer": "Inspecting corpses to report plague deaths",
           "a": "Inspecting corpses to report plague deaths",
@@ -8053,9 +8053,9 @@ const unitData = {
           "q": "Why did the Lord Mayor’s order to kill 40,000 dogs and 200,000 cats backfire tragically?",
           "options": [
             "It wiped out predators that hunted plague-carrying rats",
-            "It stopped horses pulling water carts",
-            "It angered the Royal Society",
-            "It caused a famine in London"
+            "It left city rubbish carts unpulled across London streets",
+            "It stopped armed watchmen guarding shut-up plague houses",
+            "It forced parish apothecaries to close herbal shops early"
           ],
           "answer": "It wiped out predators that hunted plague-carrying rats",
           "a": "It wiped out predators that hunted plague-carrying rats",
@@ -8068,9 +8068,9 @@ const unitData = {
           "q": "What public gatherings did London’s 1665 Lord Mayor’s orders ban to limit contagion?",
           "options": [
             "Theatres, fairs, and large daytime funerals",
-            "Only parish church services",
-            "All food markets permanently",
-            "Parliamentary elections"
+            "All Sunday prayers inside parish churches",
+            "Every weekly food market in London permanently",
+            "Royal court ceremonies and county elections"
           ],
           "answer": "Theatres, fairs, and large daytime funerals",
           "a": "Theatres, fairs, and large daytime funerals",
@@ -8098,9 +8098,9 @@ const unitData = {
           "q": "How were eighteenth-century voluntary hospitals such as Guy’s (1724) funded?",
           "options": [
             "By wealthy private philanthropists and subscribers",
-            "By National Insurance taxes",
-            "By the medieval Christian Church",
-            "By the NHS central budget"
+            "By compulsory local rates collected by city councils",
+            "By monastic rents controlled by Catholic abbeys",
+            "By weekly National Insurance deductions from workers"
           ],
           "answer": "By wealthy private philanthropists and subscribers",
           "a": "By wealthy private philanthropists and subscribers",
@@ -8128,9 +8128,9 @@ const unitData = {
           "q": "How did the purpose of eighteenth-century voluntary hospitals differ from medieval infirmaries?",
           "options": [
             "They employed doctors to cure patients and train students",
-            "They offered only daily prayer without doctors",
-            "They treated only wealthy royalty",
-            "They banned all surgery on wards"
+            "They offered daily prayers alone without hiring any doctors",
+            "They admitted wealthy merchants and royal courtiers alone",
+            "They strictly banned all surgical operations on wards"
           ],
           "answer": "They employed doctors to cure patients and train students",
           "a": "They employed doctors to cure patients and train students",
@@ -9226,8 +9226,8 @@ const unitData = {
           "q": "Where did eighteenth-century medical students gain vital practical clinical experience?",
           "options": [
             "Walking the wards of new voluntary hospitals",
-            "Inside medieval monasteries",
-            "Only by reading Galen in Latin",
+            "Inside medieval abbey infirmaries",
+            "By reading Galen’s Latin books alone",
             "Working as apothecary apprentices alone"
           ],
           "answer": "Walking the wards of new voluntary hospitals",
@@ -9361,9 +9361,9 @@ const unitData = {
           "q": "Which institution bought John Hunter’s 14,000-specimen museum after his death in 1793?",
           "options": [
             "Parliament, for the Royal College of Surgeons",
-            "The Christian Church",
-            "The East India Company",
-            "Oxford University alone"
+            "The Christian Church, for Westminster Abbey",
+            "The East India Company, for colonial surgeons",
+            "Oxford University, for classical medical lectures"
           ],
           "answer": "Parliament, for the Royal College of Surgeons",
           "a": "Parliament, for the Royal College of Surgeons",
@@ -9391,9 +9391,9 @@ const unitData = {
           "q": "What famous advice did John Hunter write to his former pupil Edward Jenner?",
           "options": [
             "Why think? Why not try the experiment?",
-            "Never doubt Galen’s books",
-            "Speed is everything in surgery",
-            "Clean air cures all fevers"
+            "Never doubt Galen’s ancient Latin texts",
+            "Speed matters far more than safety here",
+            "Clean country air cures every bad fever"
           ],
           "answer": "Why think? Why not try the experiment?",
           "a": "Why think? Why not try the experiment?",
@@ -9421,9 +9421,9 @@ const unitData = {
           "q": "Which topics did John Hunter publish influential English medical books on?",
           "options": [
             "Teeth, inflammation, blood, and gunshot wounds",
-            "Cholera pumps and sewers",
-            "Penicillin and X-rays",
-            "Astrology and urine wheels"
+            "Urban cholera pumps, cesspits, and brick sewers",
+            "Mould penicillin, X-ray tubes, and CT scanners",
+            "Planetary astrology, urine wheels, and humours"
           ],
           "answer": "Teeth, inflammation, blood, and gunshot wounds",
           "a": "Teeth, inflammation, blood, and gunshot wounds",
@@ -9436,9 +9436,9 @@ const unitData = {
           "q": "Why did eighteenth-century surgeons still have to amputate limbs in under two minutes?",
           "options": [
             "They had no safe anaesthetics to stop pain and shock",
-            "Hospitals ran out of candles quickly",
-            "Royal rules timed every cut",
-            "Patients refused to lie still on purpose"
+            "Hospital theatres lacked bright lamps after sunset",
+            "Strict royal regulations timed every limb amputation",
+            "Frightened patients refused to cooperate with surgeons"
           ],
           "answer": "They had no safe anaesthetics to stop pain and shock",
           "a": "They had no safe anaesthetics to stop pain and shock",
@@ -9451,9 +9451,9 @@ const unitData = {
           "q": "Why did up to half of hospital surgery patients still die after operations in the 1700s?",
           "options": [
             "Dirty coats and unwashed knives caused deadly infection",
-            "Surgeons forgot human anatomy",
-            "Hospitals lacked beds",
-            "Patients refused herbal food"
+            "Eighteenth-century surgeons forgot human bone anatomy",
+            "Voluntary hospitals had far too few wooden ward beds",
+            "Surgical patients refused nourishing herbal hospital food"
           ],
           "answer": "Dirty coats and unwashed knives caused deadly infection",
           "a": "Dirty coats and unwashed knives caused deadly infection",
@@ -9466,9 +9466,9 @@ const unitData = {
           "q": "How did professionalisation in the 1700s affect female healers and midwives?",
           "options": [
             "Women were barred from medical colleges and squeezed out",
-            "Women became half of all Royal College surgeons",
-            "Parliament paid female midwives salaries",
-            "Women opened Oxford medical schools"
+            "Women comprised half of all Royal College fellows by 1790",
+            "Parliament paid qualified female midwives state salaries",
+            "Women founded separate surgical colleges at Oxford"
           ],
           "answer": "Women were barred from medical colleges and squeezed out",
           "a": "Women were barred from medical colleges and squeezed out",
@@ -10525,7 +10525,7 @@ const unitData = {
           "q": "Roughly what percentage of eighteenth-century victims did smallpox kill?",
           "options": [
             "Roughly thirty per cent",
-            "Only two per cent",
+            "Just two per cent",
             "Ninety-five per cent",
             "Under five per cent"
           ],
@@ -10555,9 +10555,9 @@ const unitData = {
           "q": "Why was eighteenth-century smallpox inoculation still dangerous?",
           "options": [
             "It used live smallpox, killing about 1 in 50 patients",
-            "It used cowpox that never worked",
-            "It required major leg surgery",
-            "It contained toxic mercury"
+            "It used weak cowpox pus that gave no lasting immunity",
+            "It required deep surgical cuts with unwashed scalpels",
+            "It mixed toxic mercury ointment into open arm wounds"
           ],
           "answer": "It used live smallpox, killing about 1 in 50 patients",
           "a": "It used live smallpox, killing about 1 in 50 patients",
@@ -10630,7 +10630,7 @@ const unitData = {
           "q": "How many additional test cases did Edward Jenner check before publishing his 1798 Inquiry?",
           "options": [
             "Twenty-three more cases",
-            "Only James Phipps alone",
+            "Just James Phipps alone",
             "Two hundred soldiers",
             "Five hundred mice"
           ],
@@ -10675,9 +10675,9 @@ const unitData = {
           "q": "Why did the Royal Society initially refuse to publish Edward Jenner’s findings?",
           "options": [
             "Jenner could not scientifically explain why cowpox worked",
-            "Jenner refused to write in English",
-            "Smallpox had already vanished",
-            "The king banned cowpox experiments"
+            "Jenner refused to translate his Latin notes into English",
+            "Smallpox had already died out across southern counties",
+            "King George III forbade further cowpox trials in England"
           ],
           "answer": "Jenner could not scientifically explain why cowpox worked",
           "a": "Jenner could not scientifically explain why cowpox worked",
@@ -10690,9 +10690,9 @@ const unitData = {
           "q": "What practical mistake by early vaccinators caused accidental deaths and public distrust?",
           "options": [
             "Mixing cowpox with live smallpox or using dirty lancets",
-            "Using boiling oil on infants",
-            "Testing vaccines on frogs",
-            "Refusing to charge rich fees"
+            "Pouring boiling elderberry oil onto vaccinated arms",
+            "Injecting patients with untested herbal throat remedies",
+            "Refusing to vaccinate poorer villagers without high fees"
           ],
           "answer": "Mixing cowpox with live smallpox or using dirty lancets",
           "a": "Mixing cowpox with live smallpox or using dirty lancets",
@@ -10750,9 +10750,9 @@ const unitData = {
           "q": "What two major steps did Britain’s 1840 Vaccination Act take?",
           "options": [
             "Banned smallpox inoculation and funded free infant vaccination",
-            "Fined all parents immediately",
-            "Closed voluntary hospitals",
-            "Made doctors join the NHS"
+            "Ordered local magistrates to fine unvaccinated parents weekly",
+            "Closed down voluntary hospitals across London parishes",
+            "Forced every parish doctor to join a national state service"
           ],
           "answer": "Banned smallpox inoculation and funded free infant vaccination",
           "a": "Banned smallpox inoculation and funded free infant vaccination",
@@ -10765,9 +10765,9 @@ const unitData = {
           "q": "What did Britain’s 1853 compulsory Vaccination Act legally require for the first time?",
           "options": [
             "Every British infant had to be vaccinated against smallpox",
-            "Only soldiers had to be vaccinated",
-            "Only rich families could buy vaccines",
-            "Doctors had to use carbolic acid"
+            "Serving soldiers and sailors had to be inoculated yearly",
+            "Wealthy families could purchase private vaccine exemptions",
+            "Hospital surgeons had to spray open wounds with carbolic acid"
           ],
           "answer": "Every British infant had to be vaccinated against smallpox",
           "a": "Every British infant had to be vaccinated against smallpox",
@@ -10795,9 +10795,9 @@ const unitData = {
           "q": "Which 1871 law made compulsory vaccination genuinely effective across Britain?",
           "options": [
             "The 1871 Vaccination Act appointing Vaccination Officers",
-            "The 1875 Public Health Act",
-            "The 1832 Anatomy Act",
-            "The 1911 National Insurance Act"
+            "The 1875 Public Health Act building compulsory town sewers",
+            "The 1832 Anatomy Act supplying corpses to medical schools",
+            "The 1911 National Insurance Act funding panel GP visits"
           ],
           "answer": "The 1871 Vaccination Act appointing Vaccination Officers",
           "a": "The 1871 Vaccination Act appointing Vaccination Officers",
@@ -11894,9 +11894,9 @@ const unitData = {
           "q": "What two major flaws limited ether as a Victorian anaesthetic?",
           "options": [
             "It irritated lungs and was dangerously flammable",
-            "It cost too much and froze skin",
-            "It caused smallpox blisters",
-            "It only lasted ten seconds"
+            "It cost far too much and froze surrounding tissue",
+            "It caused itchy smallpox blisters across faces",
+            "It numbed skin for less than ten seconds of surgery"
           ],
           "answer": "It irritated lungs and was dangerously flammable",
           "a": "It irritated lungs and was dangerously flammable",
@@ -11954,9 +11954,9 @@ const unitData = {
           "q": "Why did surgical death rates ironically rise during the \"Black Period of Surgery\" (1850s–1860s)?",
           "options": [
             "Surgeons attempted deeper operations with dirty hands, increasing infection",
-            "Chloroform poisoned every single patient",
-            "Hospitals ran out of bandages",
-            "Doctors abandoned anatomy textbooks"
+            "Chloroform poisoned nearly every patient regardless of carefully measured dose",
+            "Victorian hospitals abandoned linen dressings during peacetime operations",
+            "Senior surgeons abandoned printed anatomical textbooks inside theatres"
           ],
           "answer": "Surgeons attempted deeper operations with dirty hands, increasing infection",
           "a": "Surgeons attempted deeper operations with dirty hands, increasing infection",
@@ -12074,9 +12074,9 @@ const unitData = {
           "q": "Why did Lister’s own personality and habits briefly slow acceptance of his methods?",
           "options": [
             "He kept tweaking his equipment and seemed inconsistent",
-            "He refused to treat poor patients",
-            "He hid his spray from students",
-            "He banned printed articles"
+            "He refused to treat working-class patients in Glasgow",
+            "He hid his brass carbolic spray from student observers",
+            "He forbade medical journals from printing his statistics"
           ],
           "answer": "He kept tweaking his equipment and seemed inconsistent",
           "a": "He kept tweaking his equipment and seemed inconsistent",
@@ -12089,9 +12089,9 @@ const unitData = {
           "q": "How did aseptic surgery differ from Joseph Lister’s earlier antiseptic surgery?",
           "options": [
             "It kept all germs out beforehand rather than spraying chemicals during surgery",
-            "It stopped using anaesthetics completely",
-            "It returned to boiling oil and cautery",
-            "It relied solely on herbal posies"
+            "It abandoned chemical anaesthetics completely to shorten hospital operating times",
+            "It returned to pouring boiling elderberry oil over freshly amputated stumps",
+            "It relied entirely on sweet herbal posies to filter operating theatre smells"
           ],
           "answer": "It kept all germs out beforehand rather than spraying chemicals during surgery",
           "a": "It kept all germs out beforehand rather than spraying chemicals during surgery",
@@ -13267,9 +13267,9 @@ const unitData = {
           "q": "Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?",
           "options": [
             "The Franco-Prussian War (1870–71)",
-            "The Boer War",
-            "The Seven Years’ War",
-            "The Hundred Years’ War"
+            "The Boer War (1899–1902)",
+            "The Seven Years’ War (1756–63)",
+            "The Hundred Years’ War (1337–1453)"
           ],
           "answer": "The Franco-Prussian War (1870–71)",
           "a": "The Franco-Prussian War (1870–71)",
@@ -13297,9 +13297,9 @@ const unitData = {
           "q": "How did Robert Koch make tiny transparent bacteria visible under microscopes?",
           "options": [
             "He stained them with industrial chemical dyes",
-            "He froze them in ice",
-            "He boiled them in wine",
-            "He coated them in lead"
+            "He froze water samples inside crystal-clear ice",
+            "He boiled glass slides in dark fermented wine",
+            "He coated metal blades with powdered lead ore"
           ],
           "answer": "He stained them with industrial chemical dyes",
           "a": "He stained them with industrial chemical dyes",
@@ -13327,9 +13327,9 @@ const unitData = {
           "q": "How did chance help Louis Pasteur discover how to make weakened germ vaccines in 1879?",
           "options": [
             "His assistant left chicken cholera germs out over a holiday",
-            "Mould drifted onto a glass dish",
-            "Boiling oil ran out in battle",
-            "A pump handle broke in Soho"
+            "Blue-green Penicillium mould landed on an unwashed glass dish",
+            "His French army camp ran out of boiling elderberry oil",
+            "Parish officials unbolted a contaminated Soho pump handle"
           ],
           "answer": "His assistant left chicken cholera germs out over a holiday",
           "a": "His assistant left chicken cholera germs out over a holiday",
@@ -13341,13 +13341,13 @@ const unitData = {
           "question": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
           "q": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
           "options": [
-            "Anthrax (1881) and human rabies (1885)",
-            "Smallpox and polio",
-            "Penicillin and insulin",
-            "Measles and cholera"
+            "Anthrax and human rabies",
+            "Smallpox and childhood polio",
+            "Diphtheria and scarlet fever",
+            "Tuberculosis and cholera"
           ],
-          "answer": "Anthrax (1881) and human rabies (1885)",
-          "a": "Anthrax (1881) and human rabies (1885)",
+          "answer": "Anthrax and human rabies",
+          "a": "Anthrax and human rabies",
           "explanation": "Pasteur created vaccines for sheep anthrax (1881) and saved Joseph Meister with his rabies vaccine (1885)."
         },
         {
@@ -13387,9 +13387,9 @@ const unitData = {
           "q": "What laboratory observation gave Paul Ehrlich the idea for chemical \"magic bullets\"?",
           "options": [
             "Chemical dyes attached to specific germs without staining healthy cells",
-            "Carbolic acid cured smallpox",
-            "Mould killed bacteria in broth",
-            "X-rays revealed broken bones"
+            "Carbolic acid sprays eliminated every airborne germ in hospital wards",
+            "Weakened chicken cholera microbes protected hens against lethal germs",
+            "Boiled broth inside curved swan-neck flasks remained crystal-clear forever"
           ],
           "answer": "Chemical dyes attached to specific germs without staining healthy cells",
           "a": "Chemical dyes attached to specific germs without staining healthy cells",
@@ -13432,9 +13432,9 @@ const unitData = {
           "q": "Why did doctors have to administer Salvarsan 606 with great caution?",
           "options": [
             "Arsenic side-effects meant doctors had to dose it carefully",
-            "It exploded near theatre lamps",
-            "It turned patients’ skin permanently blue",
-            "It stopped blood circulating"
+            "Its vapours caught fire easily near bright gas lamps",
+            "Its heavy chemical dye permanently stained patients’ skin blue",
+            "High doses immediately halted blood circulating to limbs"
           ],
           "answer": "Arsenic side-effects meant doctors had to dose it carefully",
           "a": "Arsenic side-effects meant doctors had to dose it carefully",
@@ -13462,9 +13462,9 @@ const unitData = {
           "q": "Why could nineteenth-century scientists still not see viruses after 1883?",
           "options": [
             "Viruses were too small for optical microscopes",
-            "Viruses did not exist before 1950",
-            "Governments banned virus research",
-            "Agar killed all viruses instantly"
+            "Viral diseases had not yet appeared before 1950",
+            "National governments banned all viral lab studies",
+            "Solid agar jelly dissolved every viral particle"
           ],
           "answer": "Viruses were too small for optical microscopes",
           "a": "Viruses were too small for optical microscopes",
@@ -13477,9 +13477,9 @@ const unitData = {
           "q": "What major limitation remained for ordinary patients even in 1910 after Salvarsan 606?",
           "options": [
             "Identifying a germ did not automatically provide a safe cure",
-            "No vaccines existed for any illness",
-            "Surgeons had not heard of chloroform",
-            "London still had no sewers"
+            "No effective vaccines existed for any animal or human illness",
+            "British operating theatres had not yet adopted chloroform",
+            "Industrial towns still lacked any underground brick sewers"
           ],
           "answer": "Identifying a germ did not automatically provide a safe cure",
           "a": "Identifying a germ did not automatically provide a safe cure",
@@ -13492,9 +13492,9 @@ const unitData = {
           "q": "How did Germ Theory help British public health reformers after 1861?",
           "options": [
             "It gave Parliament undeniable proof to pass compulsory clean-water laws",
-            "It proved miasma caused cholera",
-            "It lowered the cost of building houses",
-            "It ended the need for clean sewers"
+            "It convinced MPs that foul miasma carried cholera through London slums",
+            "It persuaded ratepayers to cancel compulsory smallpox vaccination fines",
+            "It removed the engineering need for deep brick sewers in northern towns"
           ],
           "answer": "It gave Parliament undeniable proof to pass compulsory clean-water laws",
           "a": "It gave Parliament undeniable proof to pass compulsory clean-water laws",
@@ -14504,7 +14504,7 @@ const unitData = {
           {
             "stage": 3,
             "question": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
-            "answer": "Anthrax (1881) and human rabies (1885)",
+            "answer": "Anthrax and human rabies",
             "explanation": "Pasteur created vaccines for sheep anthrax (1881) and saved Joseph Meister with his rabies vaccine (1885)."
           },
           {
@@ -14545,7 +14545,7 @@ const unitData = {
           "options": [
             "Twenty or thirty houses",
             "Every house had two bathrooms",
-            "Only two houses",
+            "Just two houses",
             "One per entire city"
           ],
           "answer": "Twenty or thirty houses",
@@ -14576,7 +14576,7 @@ const unitData = {
             "Half of all children",
             "Less than two per cent",
             "Almost none",
-            "Only five per cent"
+            "About five per cent"
           ],
           "answer": "Half of all children",
           "a": "Half of all children",
@@ -14604,9 +14604,9 @@ const unitData = {
           "q": "Why did Victorian cholera terrify middle-class citizens even more than slum typhus?",
           "options": [
             "It killed rich and poor alike within twenty-four hours",
-            "It only attacked politicians",
-            "It lasted for ten years per victim",
-            "It came from rural farms"
+            "It spread exclusively among Members of Parliament in London",
+            "It lingered quietly for up to ten years per infected case",
+            "It struck rural farm cottages while sparing busy seaports"
           ],
           "answer": "It killed rich and poor alike within twenty-four hours",
           "a": "It killed rich and poor alike within twenty-four hours",
@@ -14664,9 +14664,9 @@ const unitData = {
           "q": "What clever economic argument did Edwin Chadwick use to persuade wealthy taxpayers?",
           "options": [
             "Clean water and drainage would cut disease and lower poor rates",
-            "Sewers would turn sewage into gold",
-            "Germs could be sold abroad",
-            "Clean towns would win wars"
+            "Higher local sanitary taxes would bankrupt private water firms fast",
+            "Larger workhouse infirmaries could treat sick workers profitably",
+            "Exporting filtered town waste would pay for new railway tunnels"
           ],
           "answer": "Clean water and drainage would cut disease and lower poor rates",
           "a": "Clean water and drainage would cut disease and lower poor rates",
@@ -14679,9 +14679,9 @@ const unitData = {
           "q": "What practical improvements did Edwin Chadwick recommend to clean British towns?",
           "options": [
             "Glazed sewer pipes, piped clean water, and rubbish collection",
-            "Free antibiotics and NHS hospitals",
-            "Closing every cotton factory",
-            "Flagellants and herbal posies"
+            "Free antibiotic injections and universal NHS cottage hospitals",
+            "Shutting down steam cotton factories across northern boroughs",
+            "Public fasting days and street-corner coal fires to clear air"
           ],
           "answer": "Glazed sewer pipes, piped clean water, and rubbish collection",
           "a": "Glazed sewer pipes, piped clean water, and rubbish collection",
@@ -14694,9 +14694,9 @@ const unitData = {
           "q": "What scientific mistake did Edwin Chadwick still make in 1842 despite his right solutions?",
           "options": [
             "He still blamed miasma rather than invisible germs",
-            "He blamed planets and astrology",
-            "He denied cholera existed",
-            "He supported the Dirty Party"
+            "He blamed winter astrology and unlucky star alignments",
+            "He insisted cholera outbreaks never reached England",
+            "He joined the Dirty Party to oppose local spending"
           ],
           "answer": "He still blamed miasma rather than invisible germs",
           "a": "He still blamed miasma rather than invisible germs",
@@ -14709,9 +14709,9 @@ const unitData = {
           "q": "What immediate crisis panicked Parliament into passing the 1848 Public Health Act?",
           "options": [
             "A second cholera epidemic killing 53,000 people",
-            "The Great Stink of the Thames",
-            "The Boer War fitness crisis",
-            "The 1867 Reform Act"
+            "The scorching 1858 Great Stink outside Parliament",
+            "Military rejection rates during the Boer War crisis",
+            "The passage of Disraeli’s 1867 Reform Act"
           ],
           "answer": "A second cholera epidemic killing 53,000 people",
           "a": "A second cholera epidemic killing 53,000 people",
@@ -14724,9 +14724,9 @@ const unitData = {
           "q": "What was the fatal flaw of the 1848 Public Health Act?",
           "options": [
             "Taking action was voluntary for most local towns",
-            "It banned sewers in London",
-            "It taxed only poor factory workers",
-            "It had no Central Board of Health"
+            "It forbade London parishes from digging brick sewers",
+            "It taxed poor factory hands while sparing landlords",
+            "It failed to create any national Board of Health"
           ],
           "answer": "Taking action was voluntary for most local towns",
           "a": "Taking action was voluntary for most local towns",
@@ -14784,9 +14784,9 @@ const unitData = {
           "q": "Why did workers at the Lion Brewery near Broad Street escape cholera in 1854?",
           "options": [
             "They drank free brewed beer instead of pump water",
-            "They wore plague beak masks",
-            "They received smallpox vaccines",
-            "They lived outside London"
+            "They wore waxed leather coats and herbal beak masks",
+            "They received compulsory cowpox jabs from parish clerks",
+            "They commuted daily from clean rural villages outside Soho"
           ],
           "answer": "They drank free brewed beer instead of pump water",
           "a": "They drank free brewed beer instead of pump water",
@@ -14799,9 +14799,9 @@ const unitData = {
           "q": "What physical discovery was made when officials dug beneath the Broad Street pump?",
           "options": [
             "A cracked cesspit leaking sewage one metre from the well",
-            "A broken medieval lead pipe",
-            "Rotting fish from the Thames",
-            "Buried plague coffins from 1665"
+            "A corroded medieval lead conduit feeding the parish tank",
+            "Decomposing river fish washed upstream from the Thames",
+            "Unmarked plague coffins buried near Soho since 1665"
           ],
           "answer": "A cracked cesspit leaking sewage one metre from the well",
           "a": "A cracked cesspit leaking sewage one metre from the well",
@@ -15893,9 +15893,9 @@ const unitData = {
           "q": "Why did the River Thames smell unbearably foul during the scorching summer of 1858?",
           "options": [
             "Raw sewage from toilets baked in low river mud",
-            "Coal barges sank near Westminster",
-            "Factories dumped carbolic acid",
-            "Fishermen burned rotting nets"
+            "Loaded coal barges sank beside Westminster Bridge",
+            "Chemical works poured carbolic acid down drains",
+            "Thames fishermen burned heaps of rotting hemp"
           ],
           "answer": "Raw sewage from toilets baked in low river mud",
           "a": "Raw sewage from toilets baked in low river mud",
@@ -15968,9 +15968,9 @@ const unitData = {
           "q": "How many miles of giant brick interceptor sewers and street drains did Bazalgette build?",
           "options": [
             "83 miles of interceptor sewers and 1,100 miles of street drains",
-            "Only five miles near Parliament",
-            "Ten miles of wooden pipes",
-            "Five hundred miles of open ditches"
+            "15 miles of main tunnels and 200 miles of stone street drains",
+            "120 miles of wooden conduits and 450 miles of open river channels",
+            "50 miles of cast-iron water pipes and 300 miles of town cesspits"
           ],
           "answer": "83 miles of interceptor sewers and 1,100 miles of street drains",
           "a": "83 miles of interceptor sewers and 1,100 miles of street drains",
@@ -15998,9 +15998,9 @@ const unitData = {
           "q": "Why do Joseph Bazalgette’s Victorian tunnels still serve London in the twenty-first century?",
           "options": [
             "He had the foresight to build them twice as wide as demanded",
-            "London’s population shrank after 1870",
-            "They were lined with solid gold",
-            "They were rebuilt in 1948"
+            "Engineers later rebuilt every brick tunnel in cast iron in 1948",
+            "Greater London’s population declined sharply after the 1870s",
+            "Parliament banned any new houses near the River Thames"
           ],
           "answer": "He had the foresight to build them twice as wide as demanded",
           "a": "He had the foresight to build them twice as wide as demanded",
@@ -16028,9 +16028,9 @@ const unitData = {
           "q": "Who gained the right to vote under the 1867 Reform Act?",
           "options": [
             "Over one million skilled urban working-class men",
-            "All British women over twenty-one",
-            "Only wealthy landowners",
-            "Rural farm labourers only"
+            "Every British woman aged over twenty-one years old",
+            "Wealthy country landowners with large rural estates",
+            "Agricultural labourers living in rural farm cottages"
           ],
           "answer": "Over one million skilled urban working-class men",
           "a": "Over one million skilled urban working-class men",
@@ -16043,9 +16043,9 @@ const unitData = {
           "q": "How did the 1867 Reform Act immediately change how MPs treated public health?",
           "options": [
             "Parties had to promise clean cities to win working-class votes",
-            "MPs lowered local sanitary taxes",
-            "Councils closed all town boards",
-            "Workers voted to keep laissez-faire"
+            "Newly enfranchised voters campaigned to keep strict laissez-faire",
+            "Conservative MPs immediately abolished local sanitary rates",
+            "Municipal councils shut down their local Boards of Health"
           ],
           "answer": "Parties had to promise clean cities to win working-class votes",
           "a": "Parties had to promise clean cities to win working-class votes",
@@ -16058,9 +16058,9 @@ const unitData = {
           "q": "Why did provincial northern cities still need national legislation even after Bazalgette finished London?",
           "options": [
             "Most industrial northern towns still lacked compulsory sanitary rules",
-            "Northern cities had no cholera",
-            "Scotland rejected clean water",
-            "London refused to share bricks"
+            "Northern factory towns had already wiped out cholera epidemics by 1860",
+            "Lancashire mill owners refused to buy waterproof Portland cement bricks",
+            "Town councils across Yorkshire had already built glazed sewers in 1848"
           ],
           "answer": "Most industrial northern towns still lacked compulsory sanitary rules",
           "a": "Most industrial northern towns still lacked compulsory sanitary rules",
@@ -16088,9 +16088,9 @@ const unitData = {
           "q": "What key difference made the 1875 Public Health Act far more effective than the 1848 Act?",
           "options": [
             "It was legally compulsory on every local council",
-            "It was completely voluntary for towns",
-            "It applied only to London",
-            "It abolished local councils"
+            "It stayed strictly voluntary for reluctant boroughs",
+            "It applied solely within London’s metropolitan area",
+            "It abolished elected town and parish councils outright"
           ],
           "answer": "It was legally compulsory on every local council",
           "a": "It was legally compulsory on every local council",
@@ -16103,9 +16103,9 @@ const unitData = {
           "q": "What qualified official did every council have to appoint under the 1875 Public Health Act?",
           "options": [
             "A Medical Officer of Health",
-            "A Royal Surgeon",
-            "A Parish Searcher",
-            "A Plague Doctor"
+            "A Parliamentary Health Clerk",
+            "A Royal College Physician",
+            "An Army Barber-Surgeon"
           ],
           "answer": "A Medical Officer of Health",
           "a": "A Medical Officer of Health",
@@ -16178,9 +16178,9 @@ const unitData = {
           "q": "What major health challenges remained unsolved in 1900 despite cleaner streets and sewers?",
           "options": [
             "Poverty, poor nutrition, and unaffordable doctors’ bills",
-            "Lack of anaesthetics in surgery",
-            "Open cesspits in every palace",
-            "Absence of any medical schools"
+            "Absence of effective anaesthetics during hospital surgery",
+            "Open medieval cesspits dug beside royal palace gardens",
+            "Lack of university medical schools across Victorian Britain"
           ],
           "answer": "Poverty, poor nutrition, and unaffordable doctors’ bills",
           "a": "Poverty, poor nutrition, and unaffordable doctors’ bills",
@@ -17241,9 +17241,9 @@ const unitData = {
           "q": "Why did Fleming’s 1929 penicillin paper sit ignored for ten years?",
           "options": [
             "He could not extract stable pure penicillin and lacked funding",
-            "Penicillin killed every test mouse",
-            "The government banned mould research",
-            "Antibiotics were already sold everywhere"
+            "Early penicillin broth killed every laboratory animal in trials",
+            "The British government banned mould experiments across London",
+            "Chemical antibiotics were already widely sold by pharmacists"
           ],
           "answer": "He could not extract stable pure penicillin and lacked funding",
           "a": "He could not extract stable pure penicillin and lacked funding",
@@ -17286,9 +17286,9 @@ const unitData = {
           "q": "What happened in the Oxford team’s landmark May 1940 test on eight infected mice?",
           "options": [
             "All four treated mice lived while four untreated mice died",
-            "All eight mice recovered naturally",
-            "Only one treated mouse survived",
-            "Penicillin failed completely"
+            "All eight infected mice recovered naturally without treatment",
+            "A single treated mouse survived while seven mice succumbed",
+            "Unrefined penicillin failed completely against mouse sepsis"
           ],
           "answer": "All four treated mice lived while four untreated mice died",
           "a": "All four treated mice lived while four untreated mice died",
@@ -17316,9 +17316,9 @@ const unitData = {
           "q": "What makeshift containers did Norman Heatley’s Oxford team use to grow mould?",
           "options": [
             "Milk churns, bath tubs, and ceramic bedpans",
-            "Steel brewery vats",
-            "Swan-neck glass flasks",
-            "Steam autoclaves"
+            "Deep stainless-steel brewery fermentation vats",
+            "Curved glass swan-neck laboratory flasks",
+            "Pressurised hospital steam sterilisers"
           ],
           "answer": "Milk churns, bath tubs, and ceramic bedpans",
           "a": "Milk churns, bath tubs, and ceramic bedpans",
@@ -17331,9 +17331,9 @@ const unitData = {
           "q": "Why did Howard Florey fly to the United States in July 1941?",
           "options": [
             "Bombed British factories could not mass-produce penicillin",
-            "British doctors refused antibiotics",
-            "Fleming lived in New York",
-            "Only America grew mould"
+            "Conservative British doctors refused to prescribe antibiotics",
+            "Alexander Fleming had already moved his lab to New York",
+            "Peoria mould strains refused to grow in British rainwater"
           ],
           "answer": "Bombed British factories could not mass-produce penicillin",
           "a": "Bombed British factories could not mass-produce penicillin",
@@ -17346,9 +17346,9 @@ const unitData = {
           "q": "How much in interest-free loans did the US government offer firms like Pfizer and Merck?",
           "options": [
             "$80 million in US government loans",
-            "$50,000 total",
-            "Nothing at all",
-            "$1 billion"
+            "$500,000 in private university grants",
+            "Zero federal wartime funding at all",
+            "$1 billion in post-war British aid"
           ],
           "answer": "$80 million in US government loans",
           "a": "$80 million in US government loans",
@@ -17451,9 +17451,9 @@ const unitData = {
           "q": "What causes dangerous antibiotic resistance to evolve in bacteria?",
           "options": [
             "Over-prescribing antibiotics and patients stopping courses early",
-            "Washing hands too frequently",
-            "Using X-ray scanners",
-            "Receiving childhood vaccines"
+            "Sterilising operating rooms daily with powerful antiseptic sprays",
+            "Using digital CT and X-ray scanners repeatedly on fractures",
+            "Administering routine childhood vaccines against viral measles"
           ],
           "answer": "Over-prescribing antibiotics and patients stopping courses early",
           "a": "Over-prescribing antibiotics and patients stopping courses early",
@@ -18543,9 +18543,9 @@ const unitData = {
           "q": "Which 1901 discovery made safe blood transfusions possible by matching donor and patient blood?",
           "options": [
             "Karl Landsteiner’s ABO blood groups",
-            "Louis Pasteur’s Germ Theory",
-            "James Simpson’s chloroform",
-            "Wilhelm Röntgen’s X-rays"
+            "Louis Pasteur’s Germ Theory trials",
+            "James Simpson’s chloroform inhaler",
+            "Wilhelm Röntgen’s mobile X-ray tube"
           ],
           "answer": "Karl Landsteiner’s ABO blood groups",
           "a": "Karl Landsteiner’s ABO blood groups",
@@ -18633,9 +18633,9 @@ const unitData = {
           "q": "What gentle treatment did Archibald McIndoe adopt after noticing pilots rescued from seawater healed better?",
           "options": [
             "Saline (salt-water) baths instead of painful tannic acid",
-            "Carbolic acid steam sprays",
-            "Boiling elderberry oil",
-            "Cold mud poultices"
+            "Carbolic acid steam sprays over freshly grafted skin",
+            "Warm elderberry oil and soft turpentine dressings",
+            "Tightly wrapped plaster casts soaked in cold spring water"
           ],
           "answer": "Saline (salt-water) baths instead of painful tannic acid",
           "a": "Saline (salt-water) baths instead of painful tannic acid",
@@ -18708,9 +18708,9 @@ const unitData = {
           "q": "How does modern genetic screening help patients with high-risk BRCA genes?",
           "options": [
             "It identifies inherited breast-cancer risk early for preventative care",
-            "It cures bacterial cholera instantly",
-            "It sterilises operating rooms",
-            "It replaces broken bones"
+            "It cures severe bacterial chest infections rapidly without antibiotics",
+            "It sterilises stainless-steel surgical tools before keyhole procedures",
+            "It replaces shattered thigh bones using titanium plates and screws"
           ],
           "answer": "It identifies inherited breast-cancer risk early for preventative care",
           "a": "It identifies inherited breast-cancer risk early for preventative care",
@@ -18738,9 +18738,9 @@ const unitData = {
           "q": "How do MRI scanners create detailed 3D images of soft brain and spinal tissue safely?",
           "options": [
             "Using powerful magnets and radio waves without radiation",
-            "Using high-dose radium needles",
-            "Using open exploratory incisions",
-            "Using chemical dyes alone"
+            "Using open exploratory chest surgery without anaesthetic",
+            "Using high-dose radioactive radium needles near bone",
+            "Using chemical barium dyes swallowed before filming"
           ],
           "answer": "Using powerful magnets and radio waves without radiation",
           "a": "Using powerful magnets and radio waves without radiation",
@@ -18753,9 +18753,9 @@ const unitData = {
           "q": "What modern cancer treatment fires tightly focused energy beams at tumours from linear accelerators?",
           "options": [
             "Radiation therapy (radiotherapy)",
-            "Homeopathy",
-            "Inoculation",
-            "Cauterisation"
+            "Traditional humoral bloodletting",
+            "Smallpox variolation by lancet",
+            "Red-hot iron cauterisation"
           ],
           "answer": "Radiation therapy (radiotherapy)",
           "a": "Radiation therapy (radiotherapy)",
@@ -18813,9 +18813,9 @@ const unitData = {
           "q": "How is modern keyhole (laparoscopic) surgery carried out?",
           "options": [
             "Through tiny centimetre-wide cuts using fibre-optic cameras and slender tools",
-            "By opening the entire chest wall",
-            "Without any anaesthetic at all",
-            "Only using leeches and ligatures"
+            "By slicing open the entire abdominal cavity without using fibre-optic cameras",
+            "By operating without any general anaesthetic to shorten hospital recovery",
+            "By sealing torn blood vessels cleanly with leeches and silk ligatures"
           ],
           "answer": "Through tiny centimetre-wide cuts using fibre-optic cameras and slender tools",
           "a": "Through tiny centimetre-wide cuts using fibre-optic cameras and slender tools",
@@ -18828,9 +18828,9 @@ const unitData = {
           "q": "What additional precision benefit do modern surgical robotic arms give keyhole surgeons?",
           "options": [
             "Tremor-free robotic arms slashing blood loss and scarring",
-            "They replace human doctors completely",
-            "They eliminate the need for electricity",
-            "They manufacture antibiotics during surgery"
+            "Automated machines completely replacing human surgical teams",
+            "Battery-powered tools removing any need for hospital power",
+            "Miniature pumps injecting antibiotics directly into marrow"
           ],
           "answer": "Tremor-free robotic arms slashing blood loss and scarring",
           "a": "Tremor-free robotic arms slashing blood loss and scarring",
@@ -19915,9 +19915,9 @@ const unitData = {
           "q": "What Victorian myth did Booth and Rowntree’s surveys destroy?",
           "options": [
             "That poverty was caused mainly by laziness or drunkenness",
-            "That cholera came from bad water",
-            "That vaccines prevented smallpox",
-            "That London had brick sewers"
+            "That Victorian cholera spread solely through bad sewer air",
+            "That Edward Jenner’s cowpox vaccine protected against plague",
+            "That London lacked any underground brick interceptor sewers"
           ],
           "answer": "That poverty was caused mainly by laziness or drunkenness",
           "a": "That poverty was caused mainly by laziness or drunkenness",
@@ -20005,9 +20005,9 @@ const unitData = {
           "q": "What two main health benefits did the 1911 National Insurance Act give insured workers?",
           "options": [
             "10s weekly sick pay and free visits to a panel doctor",
-            "Free hospital operations and spectacles",
-            "Free council houses and pensions",
-            "Free antibiotics and CT scans"
+            "Free hospital surgery, dental fillings, and spectacles",
+            "Universal council housing and weekly state pensions",
+            "Free modern antibiotics and hospital CT scan checks"
           ],
           "answer": "10s weekly sick pay and free visits to a panel doctor",
           "a": "10s weekly sick pay and free visits to a panel doctor",
@@ -20020,9 +20020,9 @@ const unitData = {
           "q": "Who was notably excluded from free doctor visits under the 1911 National Insurance Act?",
           "options": [
             "Insured workers’ wives, children, and elderly relatives",
-            "All male factory workers",
-            "All skilled shipbuilders",
-            "Doctors and nurses"
+            "Full-time male factory workers earning under £160 yearly",
+            "Skilled shipyard tradesmen employed in northern ports",
+            "Hospital consultants and university-trained surgeons"
           ],
           "answer": "Insured workers’ wives, children, and elderly relatives",
           "a": "Insured workers’ wives, children, and elderly relatives",
@@ -20035,9 +20035,9 @@ const unitData = {
           "q": "What major medical cost did the 1911 National Insurance Act still fail to cover?",
           "options": [
             "Hospital treatment, dental care, and spectacles",
-            "Basic panel GP consultations",
-            "A 30-shilling maternity grant",
-            "Short-term 26-week sick pay"
+            "Routine consultations with a local panel GP doctor",
+            "A 30-shilling maternity grant for mothers",
+            "Ten shillings a week of short-term sick pay"
           ],
           "answer": "Hospital treatment, dental care, and spectacles",
           "a": "Hospital treatment, dental care, and spectacles",
@@ -20050,9 +20050,9 @@ const unitData = {
           "q": "How did September 1939 wartime evacuation shock middle-class rural families?",
           "options": [
             "City children arrived barefoot, undernourished, and with lice or rickets",
-            "City children refused free school meals",
-            "Rural villages had no schools at all",
-            "Evacuees brought cholera epidemics"
+            "Evacuated city children brought deadly cholera outbreaks into rural farms",
+            "Evacuated city children flatly refused to eat free school dinners",
+            "Rural English villages lacked any primary schools or parish churches"
           ],
           "answer": "City children arrived barefoot, undernourished, and with lice or rickets",
           "a": "City children arrived barefoot, undernourished, and with lice or rickets",
@@ -20065,9 +20065,9 @@ const unitData = {
           "q": "How did Second World War food rationing unexpectedly affect working-class children’s health?",
           "options": [
             "Fair shares, cod-liver oil, and orange juice improved nutrition",
-            "It caused widespread famine in cities",
-            "It ended all school meals",
-            "It increased childhood rickets"
+            "Strict rationing triggered widespread famine in industrial cities",
+            "Wartime food shortages ended all free school milk and meals",
+            "Reduced meat allowances sharply increased childhood rickets rates"
           ],
           "answer": "Fair shares, cod-liver oil, and orange juice improved nutrition",
           "a": "Fair shares, cod-liver oil, and orange juice improved nutrition",
@@ -20095,9 +20095,9 @@ const unitData = {
           "q": "Why did shared wartime sacrifice transform post-war British voter expectations?",
           "options": [
             "All classes demanded a fairer Britain free from 1930s poverty",
-            "Voters demanded a return to laissez-faire",
-            "Voters rejected all national taxes",
-            "Soldiers opposed state pensions"
+            "Voters demanded an immediate return to strict laissez-faire",
+            "British taxpayers rejected all national social insurance schemes",
+            "Demobilised troops opposed state pensions and council housing"
           ],
           "answer": "All classes demanded a fairer Britain free from 1930s poverty",
           "a": "All classes demanded a fairer Britain free from 1930s poverty",
@@ -21265,9 +21265,9 @@ const unitData = {
           "q": "How did Aneurin Bevan win over hospital consultants (\"stuffing their mouths with gold\")?",
           "options": [
             "He allowed private pay-beds in NHS hospitals and merit awards",
-            "He banned all private medicine completely",
-            "He let consultants avoid taxes",
-            "He gave them seats in Parliament"
+            "He outlawed all private medical practice across Britain outright",
+            "He exempted senior hospital consultants from income taxation",
+            "He promised every medical consultant a seat in Parliament"
           ],
           "answer": "He allowed private pay-beds in NHS hospitals and merit awards",
           "a": "He allowed private pay-beds in NHS hospitals and merit awards",
@@ -21295,9 +21295,9 @@ const unitData = {
           "q": "Which groups saw the biggest immediate health boost when the NHS opened in 1948?",
           "options": [
             "Working-class women and children excluded from 1911 insurance",
-            "Only wealthy hospital consultants",
-            "Only retired soldiers",
-            "Only London university students"
+            "Insured male factory workers already covered by 1911 panel doctors",
+            "Wealthy hospital consultants treating private fee-paying patients",
+            "Retired elderly citizens already receiving 1908 state pensions"
           ],
           "answer": "Working-class women and children excluded from 1911 insurance",
           "a": "Working-class women and children excluded from 1911 insurance",
@@ -21325,9 +21325,9 @@ const unitData = {
           "q": "Why did the Labour government introduce modest charges for dentures and spectacles in 1951?",
           "options": [
             "Soaring demand smashed government budgets instantly",
-            "Spectacles were no longer needed",
-            "The BMA demanded free glasses",
-            "The NHS had too much spare cash"
+            "Spectacles and dentures were no longer medically needed",
+            "The British Medical Association demanded free glasses",
+            "The newly created NHS held too much unspent money"
           ],
           "answer": "Soaring demand smashed government budgets instantly",
           "a": "Soaring demand smashed government budgets instantly",
@@ -21340,9 +21340,9 @@ const unitData = {
           "q": "Which Commonwealth generation helped staff and sustain expanding NHS hospitals after 1948?",
           "options": [
             "Caribbean Windrush nurses and Commonwealth medics",
-            "Medieval monastic sisters",
-            "Eighteenth-century apothecaries",
-            "Prussian army surgeons"
+            "Medieval monastic nuns trained in abbey wards",
+            "Eighteenth-century apothecaries from London guilds",
+            "Prussian military surgeons trained under Koch"
           ],
           "answer": "Caribbean Windrush nurses and Commonwealth medics",
           "a": "Caribbean Windrush nurses and Commonwealth medics",
@@ -21355,9 +21355,9 @@ const unitData = {
           "q": "Why does Britain’s ageing population increase financial pressure on the modern NHS?",
           "options": [
             "Millions living into their eighties and nineties need years of costly care",
-            "Older citizens refuse all vaccinations",
-            "Life expectancy fell below 50",
-            "Hospitals closed all maternity wards"
+            "Average British life expectancy plunged sharply below fifty after the 1990s",
+            "Elderly British citizens widely refused all modern hospital vaccinations",
+            "Modern NHS trusts closed down all maternity and children’s wards early"
           ],
           "answer": "Millions living into their eighties and nineties need years of costly care",
           "a": "Millions living into their eighties and nineties need years of costly care",
@@ -21400,9 +21400,9 @@ const unitData = {
           "q": "Why is the NHS’s modern funding challenge described as a paradox of success?",
           "options": [
             "Longer lives and modern science drive steeply rising healthcare costs",
-            "Modern drugs are worse than medieval herbs",
-            "People no longer visit doctors",
-            "British lifespans have dropped sharply"
+            "Modern pharmaceutical drugs are less effective than medieval herbs",
+            "Most British citizens stopped visiting family GPs after the 1980s",
+            "Average British lifespans have fallen sharply since the Second World War"
           ],
           "answer": "Longer lives and modern science drive steeply rising healthcare costs",
           "a": "Longer lives and modern science drive steeply rising healthcare costs",
@@ -21460,9 +21460,9 @@ const unitData = {
           "q": "How did Britain respond to modern epidemics like HIV/AIDS (1987) and COVID-19 (2020)?",
           "options": [
             "Mass public information campaigns, lockdowns, and rapid vaccines",
-            "Ignoring epidemics under laissez-faire",
-            "Relying solely on herbal posies",
-            "Closing all hospitals permanently"
+            "Ignoring contagious outbreaks completely under strict laissez-faire",
+            "Relying solely on traditional herbal posies and public bonfires",
+            "Closing all acute NHS hospitals permanently during winter waves"
           ],
           "answer": "Mass public information campaigns, lockdowns, and rapid vaccines",
           "a": "Mass public information campaigns, lockdowns, and rapid vaccines",
@@ -21490,9 +21490,9 @@ const unitData = {
           "q": "Which three breakthroughs best illustrate the AQA factor of Chance working alongside skill?",
           "options": [
             "Paré’s oil (1536), Pasteur’s weak germs (1879), and Fleming’s mould (1928)",
-            "Bazalgette’s sewers, 1875 Act, and NHS",
-            "Beveridge Report, 1908 Pensions, and 1867 Act",
-            "Galen, Vesalius, and Harvey"
+            "Jenner’s cowpox (1796), Snow’s Soho spot map (1854), and Bevan’s Act (1946)",
+            "Bazalgette’s sewers (1858), Public Health Act (1875), and NHS (1948)",
+            "Galen’s humours (c160), Vesalius’s Fabrica (1543), and Harvey (1628)"
           ],
           "answer": "Paré’s oil (1536), Pasteur’s weak germs (1879), and Fleming’s mould (1928)",
           "a": "Paré’s oil (1536), Pasteur’s weak germs (1879), and Fleming’s mould (1928)",

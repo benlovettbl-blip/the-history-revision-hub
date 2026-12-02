@@ -724,10 +724,10 @@
           "question": "What did the Anglo-Saxon ending \"-ford\" mean in town names like Oxford and Stafford?",
           "q": "What did the Anglo-Saxon ending \"-ford\" mean in town names like Oxford and Stafford?",
           "options": [
-            "A tall mountain",
+            "A high mountain pass",
             "A shallow river crossing",
-            "A railway bridge",
-            "A brick factory"
+            "A Victorian railway bridge",
+            "A red-brick mill chimney"
           ],
           "correct": 1,
           "answer": "A shallow river crossing",
@@ -769,10 +769,10 @@
           "question": "Why do local history detectives compare an 1880s Ordnance Survey map side by side with a modern street map?",
           "q": "Why do local history detectives compare an 1880s Ordnance Survey map side by side with a modern street map?",
           "options": [
-            "To check tomorrow’s weather",
+            "To check how much rain fell across every British town last year",
             "To spot what stayed the same and what vanished or got built over",
-            "To count modern cars",
-            "To translate Roman curses"
+            "To count the exact number of modern cars parked in town today",
+            "To trace medieval Domesday spellings across every single English shire"
           ],
           "correct": 1,
           "answer": "To spot what stayed the same and what vanished or got built over",
@@ -784,10 +784,10 @@
           "question": "On Source A (the 1880s Gloucester OS plan), what do the words \"(Site of)\" beside a dotted cross tell a historian?",
           "q": "On Source A (the 1880s Gloucester OS plan), what do the words \"(Site of)\" beside a dotted cross tell a historian?",
           "options": [
-            "A brand-new supermarket is opening",
+            "A brand-new Victorian railway station is being built on open town fields",
             "An older church or landmark once stood on that exact spot before vanishing",
-            "Nobody ever lived there",
-            "A hilltop trig pillar stands there"
+            "No family or tradesperson ever lived inside that street before the 1880s",
+            "A hilltop white concrete trig pillar marks the very highest hill in the county"
           ],
           "correct": 1,
           "answer": "An older church or landmark once stood on that exact spot before vanishing",
@@ -799,10 +799,10 @@
           "question": "What does \"B.M. 68.6\" printed beside a tiny arrow on an old Ordnance Survey street map stand for?",
           "q": "What does \"B.M. 68.6\" printed beside a tiny arrow on an old Ordnance Survey street map stand for?",
           "options": [
-            "Bus Stop 68",
+            "Bus Route Marker 68 in central Gloucester",
             "Bench Mark 68.6 feet above sea level",
-            "Baker’s Mill",
-            "Bridge Mile"
+            "Baker’s Mill boundary stone number 68",
+            "Bridge Milepost 68.6 yards from town"
           ],
           "correct": 1,
           "answer": "Bench Mark 68.6 feet above sea level",
@@ -844,10 +844,10 @@
           "question": "Where on a street is the best place to hunt for a surviving 19th-century carved benchmark?",
           "q": "Where on a street is the best place to hunt for a surviving 19th-century carved benchmark?",
           "options": [
-            "Painted on tarmac roads",
+            "Painted in bright yellow lines down the middle of busy tarmac roads",
             "Low down on old stone churches, bridges, and sturdy brick corner walls",
-            "On plastic wheelie bins",
-            "At the top of wooden telegraph poles"
+            "Carved into wooden garden fences and gates along country footpaths",
+            "Bolted onto tall iron weathervanes atop busy Victorian factory chimneys"
           ],
           "correct": 1,
           "answer": "Low down on old stone churches, bridges, and sturdy brick corner walls",
@@ -859,10 +859,10 @@
           "question": "What are the four-foot white concrete columns built on British hilltops by the Ordnance Survey from 1936 called?",
           "q": "What are the four-foot white concrete columns built on British hilltops by the Ordnance Survey from 1936 called?",
           "options": [
-            "Milestones",
+            "Roadside turnpike milestones",
             "Trig pillars (triangulation pillars)",
-            "Pillar postboxes",
-            "Market crosses"
+            "Cast-iron Victorian postboxes",
+            "Timber-framed town market crosses"
           ],
           "correct": 1,
           "answer": "Trig pillars (triangulation pillars)",
@@ -875,9 +875,9 @@
           "q": "What scientific instrument did surveyors bolt onto the brass spider plate atop a trig pillar?",
           "options": [
             "A telescope-like theodolite to measure exact angles between distant hills",
-            "A steam whistle",
-            "A sundial",
-            "A tape recorder"
+            "A heavy cast-iron pressure gauge to measure rainfall in mountain valleys",
+            "A Victorian brass sundial to tell exact noon across nearby market towns",
+            "A surveyor’s brass magnetic compass pointing toward the 1086 Domesday shires"
           ],
           "correct": 0,
           "answer": "A telescope-like theodolite to measure exact angles between distant hills",
@@ -1712,14 +1712,14 @@
           "question": "Why do local history detectives always look UP above modern ground-floor shopfronts on a British High Street?",
           "q": "Why do local history detectives always look UP above modern ground-floor shopfronts on a British High Street?",
           "options": [
-            "To spot aeroplanes",
-            "Because older Tudor, Georgian, and Victorian upper floors often survive untouched above modern shop signs",
-            "Because street names are painted on clouds",
-            "To avoid reading maps"
+            "To spot carved wooden weathervanes and factory chimneys along the street",
+            "Because older upper floors often survive untouched above modern shop signs",
+            "Because street nameplates and building datestones sit upon chimney pots",
+            "Because local councils banned ground-floor stonework in every British city"
           ],
           "correct": 1,
-          "answer": "Because older Tudor, Georgian, and Victorian upper floors often survive untouched above modern shop signs",
-          "a": "Because older Tudor, Georgian, and Victorian upper floors often survive untouched above modern shop signs",
+          "answer": "Because older upper floors often survive untouched above modern shop signs",
+          "a": "Because older upper floors often survive untouched above modern shop signs",
           "explanation": "Ground-floor shopfronts get refitted every few years, whereas upper storeys often keep their original beams, bricks, and windows!"
         },
         {
@@ -1743,13 +1743,13 @@
           "q": "What mixture filled the panels between dark oak beams in many Tudor houses?",
           "options": [
             "Reinforced concrete",
-            "Wattle and daub (woven sticks plastered with mud, straw, and lime)",
+            "Wattle and daub",
             "Sheet aluminium",
             "Plastic panels"
           ],
           "correct": 1,
-          "answer": "Wattle and daub (woven sticks plastered with mud, straw, and lime)",
-          "a": "Wattle and daub (woven sticks plastered with mud, straw, and lime)",
+          "answer": "Wattle and daub",
+          "a": "Wattle and daub",
           "explanation": "Woven hazel wattles smeared with daub and limewash made warm, weatherproof walls between oak timbers."
         },
         {
@@ -1758,9 +1758,9 @@
           "q": "Why did Tudor windows use lots of tiny diamond-shaped glass panes held in lead strips?",
           "options": [
             "Large flat sheets of glass could not yet be made cheaply",
-            "Tudors disliked sunlight",
-            "Vikings broke big windows",
-            "Queen Victoria ordered diamond shapes"
+            "Tudor carpenters wanted rooms kept dark against summer heat",
+            "Georgian tax collectors charged extra for square window panes",
+            "Queen Elizabeth ordered every cottage to copy church arches"
           ],
           "correct": 0,
           "answer": "Large flat sheets of glass could not yet be made cheaply",
@@ -1802,14 +1802,14 @@
           "question": "How did the spread of Victorian railways after the 1830s transform how British towns looked?",
           "q": "How did the spread of Victorian railways after the 1830s transform how British towns looked?",
           "options": [
-            "Trains carried millions of cheap machine-made red bricks and Welsh roof slates across Britain",
-            "Everyone moved back into thatched huts",
-            "Windows were bricked up completely",
-            "Brickmaking was banned"
+            "Trains carried cheap machine-made red bricks and Welsh slates nationwide",
+            "Builders stopped using stone and rebuilt every town in Tudor oak timber",
+            "Councils ordered all Georgian sliding sash windows to be bricked up",
+            "Every Victorian town banned brickmaking and imported all stone from France"
           ],
           "correct": 0,
-          "answer": "Trains carried millions of cheap machine-made red bricks and Welsh roof slates across Britain",
-          "a": "Trains carried millions of cheap machine-made red bricks and Welsh roof slates across Britain",
+          "answer": "Trains carried cheap machine-made red bricks and Welsh slates nationwide",
+          "a": "Trains carried cheap machine-made red bricks and Welsh slates nationwide",
           "explanation": "Before railways, builders used local stone or timber; trains brought fiery red brick and terracotta everywhere!"
         },
         {
@@ -1848,9 +1848,9 @@
           "q": "Why did late-Victorian sash windows often have just two huge panes of glass instead of twelve small Georgian panes?",
           "options": [
             "Factory plate-glass making grew much cheaper and stronger",
-            "Victorians ran out of wood",
-            "Small panes were illegal",
-            "Glass came from Mars"
+            "Georgian carpenters ran out of oak timber for glazing bars",
+            "Parliament banned twelve-pane sash windows across Britain",
+            "Victorian builders used thick stone mullions to hold panes"
           ],
           "correct": 0,
           "answer": "Factory plate-glass making grew much cheaper and stronger",
@@ -1863,9 +1863,9 @@
           "q": "What do the cast-iron letters \"V.R.\" on a British pillar postbox stand for?",
           "options": [
             "Victoria Regina (Queen Victoria)",
-            "Very Reliable",
-            "Village Route",
-            "Victorian Railway"
+            "Victorian Royal Mail Service Box",
+            "Village Road Pillar Collection",
+            "Victoria Railway Station Postbox"
           ],
           "correct": 0,
           "answer": "Victoria Regina (Queen Victoria)",
@@ -1877,14 +1877,14 @@
           "question": "In 1874, why did the Post Office repaint dark bronze-green Victorian pillar boxes bright red?",
           "q": "In 1874, why did the Post Office repaint dark bronze-green Victorian pillar boxes bright red?",
           "options": [
-            "So people could spot them easily in thick smoky town fogs instead of bumping into them",
-            "Because green paint melted in rain",
-            "To match fire engines",
-            "Because King Henry VIII asked them to"
+            "So walkers could spot them easily in thick smoky town fogs",
+            "Because green cast-iron paint washed off in heavy winter rain",
+            "To match the bright red brick walls of Victorian train stations",
+            "Because Queen Victoria disliked green iron boxes in London parks"
           ],
           "correct": 0,
-          "answer": "So people could spot them easily in thick smoky town fogs instead of bumping into them",
-          "a": "So people could spot them easily in thick smoky town fogs instead of bumping into them",
+          "answer": "So walkers could spot them easily in thick smoky town fogs",
+          "a": "So walkers could spot them easily in thick smoky town fogs",
           "explanation": "Londoners complained they could not find—or walked straight into—gloomy green postboxes in winter fog!"
         },
         {
@@ -1922,14 +1922,14 @@
           "question": "What is a \"ghost sign\" on an old British High Street?",
           "q": "What is a \"ghost sign\" on an old British High Street?",
           "options": [
-            "A spooky Halloween poster",
-            "A faded hand-painted Victorian or Edwardian shop advert surviving high on a brick wall",
-            "A white road line",
-            "A railway signal"
+            "A modern plastic illuminated sign hanging above a new chain store",
+            "A faded hand-painted Victorian shop advert high on a brick wall",
+            "A carved white stone benchmark showing exact height above sea level",
+            "A cast-iron street nameplate warning wide coaches off narrow lanes"
           ],
           "correct": 1,
-          "answer": "A faded hand-painted Victorian or Edwardian shop advert surviving high on a brick wall",
-          "a": "A faded hand-painted Victorian or Edwardian shop advert surviving high on a brick wall",
+          "answer": "A faded hand-painted Victorian shop advert high on a brick wall",
+          "a": "A faded hand-painted Victorian shop advert high on a brick wall",
           "explanation": "Before neon and billboards, signwriters painted tea, bread, and soap adverts directly onto high brick gable walls!"
         }
       ],
@@ -2748,9 +2748,9 @@
           "q": "If your Victorian ancestor’s job on the 1881 Census says \"Ostler\", what work did they do?",
           "options": [
             "Looked after horses at a coaching inn or stable",
-            "Built nuclear submarines",
-            "Flew passenger jets",
-            "Repaired televisions"
+            "Lit gas street lamps along town pavements at dusk",
+            "Copied household Census forms door to door in 1881",
+            "Washed and ironed linen for wealthy town families"
           ],
           "correct": 0,
           "answer": "Looked after horses at a coaching inn or stable",
@@ -2793,9 +2793,9 @@
           "q": "On Source C (Robert May’s 1728 gravestone), how did the Georgian stonemason spell the month of \"January\"?",
           "options": [
             "IANUARY (using an I instead of a J)",
-            "JANVARY-99",
-            "JUNUARY",
-            "WINTER"
+            "JANUARIUS (using a Latin Roman ending)",
+            "JANYWARE (using a Saxon letter W)",
+            "GENUARY (using a soft G instead of J)"
           ],
           "correct": 0,
           "answer": "IANUARY (using an I instead of a J)",
@@ -2808,9 +2808,9 @@
           "q": "Why do indoor parchment Parish Registers often survive more clearly than outdoor churchyard gravestones?",
           "options": [
             "Because rain, frost, and moss slowly wear away outdoor stone carvings",
-            "Because sheep eat granite",
-            "Because church roofs are open to snow",
-            "Because gravestones were made of paper"
+            "Because outdoor gravestones never recorded family names or ages at all",
+            "Because churchyards were cleared every ten years before each UK Census",
+            "Because vicars painted over older stone letters with limewash in 1801"
           ],
           "correct": 0,
           "answer": "Because rain, frost, and moss slowly wear away outdoor stone carvings",
@@ -2853,9 +2853,9 @@
           "q": "Why did Victorian country School Logbooks often report half-empty classrooms every September?",
           "options": [
             "Older children were working in local fields harvesting corn, hops, or potatoes",
-            "Everyone flew to Spain on holiday",
-            "Schools closed for six months of skiing",
-            "Inspectors banned September lessons"
+            "School inspectors always closed country classrooms for six weeks of autumn tests",
+            "Headteachers locked classrooms every September to copy out Parish Registers",
+            "Heavy autumn snowstorms always blocked every village lane before October came"
           ],
           "correct": 0,
           "answer": "Older children were working in local fields harvesting corn, hops, or potatoes",
@@ -2868,9 +2868,9 @@
           "q": "What reusable classroom item did Victorian pupils write sums on before paper notebooks grew cheap?",
           "options": [
             "Smooth grey slate boards and slate pencils",
-            "Wax Roman curse tablets",
-            "Plastic whiteboards",
-            "Birch bark"
+            "Wooden wax tablets scraped with metal",
+            "Plastic wipe-clean classroom whiteboards",
+            "Bound sheets of parchment and quill pens"
           ],
           "correct": 0,
           "answer": "Smooth grey slate boards and slate pencils",
@@ -2883,9 +2883,9 @@
           "q": "Where can any class or family go for free to read their town’s real Victorian School Logbooks and Parish Registers?",
           "options": [
             "Their local County Record Office or town archive",
-            "A motorway service station",
-            "Only Buckingham Palace",
-            "A postbox"
+            "A roadside Ordnance Survey stone milestone",
+            "The post office sorting room in London",
+            "The village green beside the War Memorial"
           ],
           "correct": 0,
           "answer": "Their local County Record Office or town archive",
@@ -3628,14 +3628,14 @@
           "question": "Why did historic market towns like Wymondham build roofed \"market crosses\" on open wooden or stone pillars?",
           "q": "Why did historic market towns like Wymondham build roofed \"market crosses\" on open wooden or stone pillars?",
           "options": [
-            "To keep butter, cheese, and market traders sheltered from rain at the town crossroads",
-            "To park modern buses",
-            "To hide from Vikings",
-            "To launch hot-air balloons"
+            "To keep butter, cheese, and market traders dry from rain at the crossroads",
+            "To shelter horse-drawn fire engines and Victorian postboxes from winter fog",
+            "To provide covered stables where ostlers watered turnpike stagecoach horses",
+            "To mount brass theodolites high above narrow medieval timber roof tiles"
           ],
           "correct": 0,
-          "answer": "To keep butter, cheese, and market traders sheltered from rain at the town crossroads",
-          "a": "To keep butter, cheese, and market traders sheltered from rain at the town crossroads",
+          "answer": "To keep butter, cheese, and market traders dry from rain at the crossroads",
+          "a": "To keep butter, cheese, and market traders dry from rain at the crossroads",
           "explanation": "Open ground-floor arches sheltered weekly market stalls right at the heart of town!"
         },
         {
@@ -3643,14 +3643,14 @@
           "question": "What were \"turnpike roads\" in eighteenth-century Britain?",
           "q": "What were \"turnpike roads\" in eighteenth-century Britain?",
           "options": [
-            "Main toll roads where travellers paid at a gate so trusts maintained the road surface and milestones",
-            "Underground railway tunnels",
-            "Roman aqueducts",
-            "Viking sea routes"
+            "Main toll roads where gate fees paid for smooth lanes and milestones",
+            "Deep Victorian brick tunnels built for fast steam passenger trains",
+            "Narrow stone canal chambers that lifted narrowboats up steep hills",
+            "Straight cobbled Roman highways leading directly to walled military forts"
           ],
           "correct": 0,
-          "answer": "Main toll roads where travellers paid at a gate so trusts maintained the road surface and milestones",
-          "a": "Main toll roads where travellers paid at a gate so trusts maintained the road surface and milestones",
+          "answer": "Main toll roads where gate fees paid for smooth lanes and milestones",
+          "a": "Main toll roads where gate fees paid for smooth lanes and milestones",
           "explanation": "Turnpike trusts used toll money to mend deep ruts and put up clear roadside milestones."
         },
         {
@@ -3659,9 +3659,9 @@
           "q": "Why does the stone milestone in Source A have a stone basin and tap built into its base?",
           "options": [
             "So thirsty coach and cart horses could drink on long journeys",
-            "For washing motorbikes",
-            "To catch Roman curse tablets",
-            "To grow water lilies"
+            "To measure daily rainfall for Victorian Parish Register diaries",
+            "To collect copper gate tolls from passing turnpike stagecoaches",
+            "To hold hot coals warming winter mailbags at the roadside post"
           ],
           "correct": 0,
           "answer": "So thirsty coach and cart horses could drink on long journeys",
@@ -3673,14 +3673,14 @@
           "question": "Which Act or rule in the 1700s made milestones a familiar sight every single mile along main British roads?",
           "q": "Which Act or rule in the 1700s made milestones a familiar sight every single mile along main British roads?",
           "options": [
-            "Turnpike road laws requiring clear distance markers for travellers and mail coaches",
-            "The 1086 Domesday Survey",
-            "Decimal Day 1971",
-            "The 1862 School Code"
+            "Turnpike road laws ordering trusts to set clear milestones every mile",
+            "The 1086 Domesday Book ordering surveyors to measure every village lane",
+            "The 1862 School Code requiring headteachers to log local travel times",
+            "The 1791 Ordnance Survey rule carving broad arrows into garden fences"
           ],
           "correct": 0,
-          "answer": "Turnpike road laws requiring clear distance markers for travellers and mail coaches",
-          "a": "Turnpike road laws requiring clear distance markers for travellers and mail coaches",
+          "answer": "Turnpike road laws ordering trusts to set clear milestones every mile",
+          "a": "Turnpike road laws ordering trusts to set clear milestones every mile",
           "explanation": "Standard mileposts stopped coachmen getting lost and helped calculate fair postage and coach fares!"
         },
         {
@@ -3688,14 +3688,14 @@
           "question": "What does the old cast-iron warning sign \"NARROW LANE — NO COACHES\" in Source C prove?",
           "q": "What does the old cast-iron warning sign \"NARROW LANE — NO COACHES\" in Source C prove?",
           "options": [
-            "Narrow medieval streets struggled to fit wide vehicles long before modern lorries existed!",
-            "Horses could read English",
-            "Bicycles were banned in 1066",
-            "No one lived on Broad Street"
+            "Narrow medieval lanes could not fit wide horse-drawn coaches",
+            "Turnpike trusts banned all horses from entering market squares",
+            "Nineteenth-century towns had no paved streets for cart wheels",
+            "Victorian stagecoaches only travelled down canal towpath tracks"
           ],
           "correct": 0,
-          "answer": "Narrow medieval streets struggled to fit wide vehicles long before modern lorries existed!",
-          "a": "Narrow medieval streets struggled to fit wide vehicles long before modern lorries existed!",
+          "answer": "Narrow medieval lanes could not fit wide horse-drawn coaches",
+          "a": "Narrow medieval lanes could not fit wide horse-drawn coaches",
           "explanation": "Older street layouts often predated wide stagecoaches and early motor charabancs by centuries."
         },
         {
@@ -3704,9 +3704,9 @@
           "q": "Before steam engines, what natural power source turned giant wheels at riverside corn and cotton mills?",
           "options": [
             "Fast-flowing river and millpond water",
-            "Solar panels",
-            "Petrol engines",
-            "Electricity pylons"
+            "Teams of pit ponies on treadmills",
+            "Oil-fired Victorian steam engines",
+            "High-voltage overhead power pylons"
           ],
           "correct": 0,
           "answer": "Fast-flowing river and millpond water",
@@ -3718,14 +3718,14 @@
           "question": "Why did pottery makers and coal-mine owners build smooth canals across Britain from the 1760s?",
           "q": "Why did pottery makers and coal-mine owners build smooth canals across Britain from the 1760s?",
           "options": [
-            "One towpath horse could pull a 30-tonne narrowboat smoothly without breaking china or sinking in mud",
-            "Horses loved swimming underwater",
-            "Railways had already closed",
-            "Canals were free to dig"
+            "One towpath horse pulled a 30-tonne narrowboat without breaking china",
+            "Fast steam locomotives could not haul heavy coal trucks along iron rails",
+            "Turnpike trusts banned every wooden farm wagon from carrying pottery",
+            "Narrowboats sailed under tall square sails across dry muddy meadows"
           ],
           "correct": 0,
-          "answer": "One towpath horse could pull a 30-tonne narrowboat smoothly without breaking china or sinking in mud",
-          "a": "One towpath horse could pull a 30-tonne narrowboat smoothly without breaking china or sinking in mud",
+          "answer": "One towpath horse pulled a 30-tonne narrowboat without breaking china",
+          "a": "One towpath horse pulled a 30-tonne narrowboat without breaking china",
           "explanation": "Water transport slashed coal prices in half and protected delicate Staffordshire pottery from road jolts!"
         },
         {
@@ -3733,14 +3733,14 @@
           "question": "How does a \"canal lock\" lift or lower a narrowboat on a hillside?",
           "q": "How does a \"canal lock\" lift or lower a narrowboat on a hillside?",
           "options": [
-            "By filling or emptying a gated stone chamber with water like a step on a staircase",
-            "With a giant electric crane",
-            "Twenty men carry the boat on their shoulders",
-            "With rockets"
+            "By filling or emptying a gated stone water chamber like steps",
+            "By lifting the whole wooden boat with a giant steam crane",
+            "By harnessing forty extra horses along steep paved ramps",
+            "By rolling the empty narrowboat across greased oak logs overland"
           ],
           "correct": 0,
-          "answer": "By filling or emptying a gated stone chamber with water like a step on a staircase",
-          "a": "By filling or emptying a gated stone chamber with water like a step on a staircase",
+          "answer": "By filling or emptying a gated stone water chamber like steps",
+          "a": "By filling or emptying a gated stone water chamber like steps",
           "explanation": "Opening sluice paddles lets gravity fill or empty the lock chamber until water levels match!"
         },
         {
@@ -3778,14 +3778,14 @@
           "question": "How did Victorian steam railways change fresh food in British city shops after the 1840s?",
           "q": "How did Victorian steam railways change fresh food in British city shops after the 1840s?",
           "options": [
-            "Fast trains delivered fresh country milk, vegetables, and coastal fish to cities the very same day",
-            "Food took three weeks longer to arrive",
-            "People stopped drinking milk",
-            "Farms all closed down"
+            "Fast trains delivered fresh milk, vegetables, and coastal fish the same day",
+            "Slow narrowboats took three extra weeks to carry milk from country farms",
+            "City shops stopped selling fresh coastal fish because steam smoke spoiled food",
+            "Rural farms closed down because towns imported all butter from overseas"
           ],
           "correct": 0,
-          "answer": "Fast trains delivered fresh country milk, vegetables, and coastal fish to cities the very same day",
-          "a": "Fast trains delivered fresh country milk, vegetables, and coastal fish to cities the very same day",
+          "answer": "Fast trains delivered fresh milk, vegetables, and coastal fish the same day",
+          "a": "Fast trains delivered fresh milk, vegetables, and coastal fish the same day",
           "explanation": "Railways connected coastal fishing harbours and dairy farms directly to growing industrial towns!"
         },
         {
@@ -3809,9 +3809,9 @@
           "q": "If your walk passes a street named \"Tannery Row\", what smelly historic trade once worked there?",
           "options": [
             "Soaking and curing animal hides to make leather boots, saddles, and belts",
-            "Baking wedding cakes",
-            "Printing newspapers",
-            "Building telescopes"
+            "Grinding corn and oats between heavy millstones turned by waterwheels",
+            "Weaving sheep’s wool on noisy wooden handlooms inside Tudor cottages",
+            "Smelting iron ore in brick furnaces to cast Victorian pillar postboxes"
           ],
           "correct": 0,
           "answer": "Soaking and curing animal hides to make leather boots, saddles, and belts",
@@ -3824,9 +3824,9 @@
           "q": "What local landmark does a street named \"Wharf Road\" or \"Quay Street\" point to?",
           "options": [
             "A waterside landing place where river barges, ships, or canal boats loaded cargo",
-            "A hilltop castle",
-            "A Victorian classroom",
-            "A windmill"
+            "A hilltop stone castle gatehouse guarding an ancient medieval market square",
+            "A Victorian elementary schoolhouse with slate boards and a coal stove",
+            "A tall roadside turnpike milestone showing exact coach miles to London"
           ],
           "correct": 0,
           "answer": "A waterside landing place where river barges, ships, or canal boats loaded cargo",
@@ -3838,14 +3838,14 @@
           "question": "What gentle landscape clue often marks the route of a dismantled Victorian railway line across fields or towns today?",
           "q": "What gentle landscape clue often marks the route of a dismantled Victorian railway line across fields or towns today?",
           "options": [
-            "A long, dead-straight, flat tree-lined walking/cycling path with brick bridges or embankments",
-            "Zigzagging steep steps",
-            "A Roman mosaic floor",
-            "A moat around a Tudor hall"
+            "A dead-straight, flat walking path with old brick railway bridges",
+            "A steep zigzagging mountain lane lined with carved Roman stones",
+            "A deep stone canal lock staircase filled with narrowboat gates",
+            "A wide water-filled moat wrapping around a Tudor timber manor hall"
           ],
           "correct": 0,
-          "answer": "A long, dead-straight, flat tree-lined walking/cycling path with brick bridges or embankments",
-          "a": "A long, dead-straight, flat tree-lined walking/cycling path with brick bridges or embankments",
+          "answer": "A dead-straight, flat walking path with old brick railway bridges",
+          "a": "A dead-straight, flat walking path with old brick railway bridges",
           "explanation": "Because steam locomotives needed gentle gradients, old trackbeds make level, straight greenways today!"
         }
       ],
@@ -4618,14 +4618,14 @@
           "question": "Why did almost every British town, village, and parish build a local War Memorial in the 1920s?",
           "q": "Why did almost every British town, village, and parish build a local War Memorial in the 1920s?",
           "options": [
-            "Because fallen service personnel were buried overseas near battlefields, so families needed a local place to remember",
-            "Because King Henry VIII ordered them",
-            "To mark turnpike miles to London",
-            "To measure sea level"
+            "Service personnel lay buried overseas, so families needed a local memorial",
+            "Parliament ordered every medieval town cross to double as a road milepost",
+            "Communities replaced old parish church bells with stone memorial clock towers",
+            "Town councils wanted stone landmarks showing where local railway lines ended"
           ],
           "correct": 0,
-          "answer": "Because fallen service personnel were buried overseas near battlefields, so families needed a local place to remember",
-          "a": "Because fallen service personnel were buried overseas near battlefields, so families needed a local place to remember",
+          "answer": "Service personnel lay buried overseas, so families needed a local memorial",
+          "a": "Service personnel lay buried overseas, so families needed a local memorial",
           "explanation": "With overseas travel costly and graves far away, local memorials gave every community a focal point for grief and pride."
         },
         {
@@ -4648,14 +4648,14 @@
           "question": "On Source A (the Henham church memorial), what does seeing two men named Camp, two named Bentley, and two named Hammond tell us?",
           "q": "On Source A (the Henham church memorial), what does seeing two men named Camp, two named Bentley, and two named Hammond tell us?",
           "options": [
-            "Several families in one small village lost two brothers or close relatives in the same war",
-            "Everyone in Essex had the same surname",
-            "The stonemason copied names twice by mistake",
-            "Only three houses existed"
+            "Single village families lost two brothers or relatives in the war",
+            "Every family in that Essex parish happened to share three surnames",
+            "The local stonemason carved those three family names twice by mistake",
+            "Only three families had lived in the village since the 1086 Domesday"
           ],
           "correct": 0,
-          "answer": "Several families in one small village lost two brothers or close relatives in the same war",
-          "a": "Several families in one small village lost two brothers or close relatives in the same war",
+          "answer": "Single village families lost two brothers or relatives in the war",
+          "a": "Single village families lost two brothers or relatives in the war",
           "explanation": "Repeated surnames on village memorials vividly show how deeply wartime loss struck close-knit streets."
         },
         {
@@ -4693,14 +4693,14 @@
           "question": "What landmark rule of fairness did the 1917 War Graves Commission enforce for every headstone?",
           "q": "What landmark rule of fairness did the 1917 War Graves Commission enforce for every headstone?",
           "options": [
-            "Generals and private soldiers received identical headstones regardless of rank, wealth, or background",
-            "Rich families could build giant private statues",
-            "Only officers had their names carved",
-            "Headstones were painted bright red"
+            "Generals and private soldiers received identical white headstones",
+            "Wealthy families could still pay to erect tall private marble statues",
+            "Only senior officers had their full names and regiments carved in stone",
+            "Cemeteries used different coloured stone to separate army ranks clearly"
           ],
           "correct": 0,
-          "answer": "Generals and private soldiers received identical headstones regardless of rank, wealth, or background",
-          "a": "Generals and private soldiers received identical headstones regardless of rank, wealth, or background",
+          "answer": "Generals and private soldiers received identical white headstones",
+          "a": "Generals and private soldiers received identical white headstones",
           "explanation": "Uniform white headstones ensured rich and poor stood as equals in sacrifice."
         },
         {
@@ -4739,9 +4739,9 @@
           "q": "What is carved on a CWGC white Portland stone headstone when an unidentified soldier’s name could not be found?",
           "options": [
             "\"A Soldier of the Great War — Known Unto God\"",
-            "\"Name Forgotten\"",
-            "\"Blank\"",
-            "\"No Record\""
+            "\"An Unknown Hero — Name Lost Overseas\"",
+            "\"Unidentified Grave — No Parish Record\"",
+            "\"1914–1918 — Remembered Without Name\""
           ],
           "correct": 0,
           "answer": "\"A Soldier of the Great War — Known Unto God\"",
@@ -4754,9 +4754,9 @@
           "q": "What popular nickname was given to the round bronze WWI Memorial Plaque sent to bereaved families?",
           "options": [
             "The Dead Man’s Penny (or Widow’s Penny)",
-            "The Silver Shilling",
-            "The Blue Plaque",
-            "The Benchmark"
+            "The Silver King’s Shilling Medal",
+            "The Ceramic Blue Street Plaque",
+            "The Stone Ordnance Benchmark"
           ],
           "correct": 0,
           "answer": "The Dead Man’s Penny (or Widow’s Penny)",
@@ -4769,9 +4769,9 @@
           "q": "Why did the bronze Memorial Plaque in Source B leave out military ranks before Lemuel John Bagnall’s name?",
           "options": [
             "To honour every fallen man and woman equally with zero distinction of rank",
-            "Because ranks had not been invented",
-            "To save bronze metal",
-            "Because nobody knew his rank"
+            "Because British army regiments did not use military ranks during 1914–1918",
+            "To save heavy bronze metal when casting plaques at the London factory",
+            "Because the War Graves Commission did not record soldiers’ ranks on paper"
           ],
           "correct": 0,
           "answer": "To honour every fallen man and woman equally with zero distinction of rank",
@@ -4798,14 +4798,14 @@
           "question": "Alongside CWGC records and the Census, where can detectives often find a photograph or letter of a local WWI soldier?",
           "q": "Alongside CWGC records and the Census, where can detectives often find a photograph or letter of a local WWI soldier?",
           "options": [
-            "In microfilmed or scanned local wartime newspapers at the town library or archive",
-            "Carved on a milestone",
-            "On a 1791 map",
-            "Inside a canal lock"
+            "Inside wartime local newspapers kept at the town library or archive",
+            "Carved along the base of eighteenth-century stone turnpike milestones",
+            "Stamped onto the front face of Victorian cast-iron pillar postboxes",
+            "Written inside 1086 Domesday Book rolls at The National Archives"
           ],
           "correct": 0,
-          "answer": "In microfilmed or scanned local wartime newspapers at the town library or archive",
-          "a": "In microfilmed or scanned local wartime newspapers at the town library or archive",
+          "answer": "Inside wartime local newspapers kept at the town library or archive",
+          "a": "Inside wartime local newspapers kept at the town library or archive",
           "explanation": "Local weekly newspapers regularly printed portraits, letters from the front, and tributes to local service personnel."
         },
         {
@@ -4814,9 +4814,9 @@
           "q": "Why were second panels or plaques reading \"1939–1945\" added to thousands of British memorials after 1945?",
           "options": [
             "To honour local service personnel and civilians killed during the Second World War",
-            "To celebrate railway openings",
-            "To list mayors",
-            "To mark Decimal Day"
+            "To celebrate the opening of new Victorian steam railway lines across counties",
+            "To list the names of local town mayors, councillors, and civic trail guides",
+            "To mark Britain’s Decimal Day coin changes in shops during February 1971"
           ],
           "correct": 0,
           "answer": "To honour local service personnel and civilians killed during the Second World War",
@@ -5566,29 +5566,29 @@
           "question": "Why is oral history especially important when investigating local street life in the 1950s, 1960s, and 1970s?",
           "q": "Why is oral history especially important when investigating local street life in the 1950s, 1960s, and 1970s?",
           "options": [
-            "Because personal UK Census sheets stay locked for 100 years, whereas older neighbours remember those decades firsthand!",
-            "Because cameras were not invented until 2010",
-            "Because newspapers were banned after 1945",
-            "Because maps stopped being drawn"
+            "Census sheets stay locked for 100 years, while older neighbours remember",
+            "No street photographs or town newspapers existed in Britain before 1990",
+            "Local libraries threw away every twentieth-century map after Decimal Day",
+            "Parliament banned County Record Offices from keeping post-1945 diaries"
           ],
           "correct": 0,
-          "answer": "Because personal UK Census sheets stay locked for 100 years, whereas older neighbours remember those decades firsthand!",
-          "a": "Because personal UK Census sheets stay locked for 100 years, whereas older neighbours remember those decades firsthand!",
+          "answer": "Census sheets stay locked for 100 years, while older neighbours remember",
+          "a": "Census sheets stay locked for 100 years, while older neighbours remember",
           "explanation": "Living witnesses bridge the 100-year Census gap with vivid personal memories!"
         },
         {
           "stage": 1,
-          "question": "When Happened on \"Decimal Day\" (15 February 1971) in shops across Britain?",
-          "q": "When Happened on \"Decimal Day\" (15 February 1971) in shops across Britain?",
+          "question": "What happened on \"Decimal Day\" (15 February 1971) in shops across Britain?",
+          "q": "What happened on \"Decimal Day\" (15 February 1971) in shops across Britain?",
           "options": [
-            "Britain switched from old pounds, shillings, and twelve-penny coins to decimal pounds of 100 new pence",
-            "Red postboxes were painted green",
-            "The first Census was held",
-            "Steam trains were invented"
+            "Britain replaced twelve-penny shillings with Decimal coins of 100 new pence",
+            "Post Office workers repainted every red cast-iron pillar box dark green",
+            "Parliament ordered the very first national UK Census to count households",
+            "Listed Building laws forced every British town to build heritage trail boards"
           ],
           "correct": 0,
-          "answer": "Britain switched from old pounds, shillings, and twelve-penny coins to decimal pounds of 100 new pence",
-          "a": "Britain switched from old pounds, shillings, and twelve-penny coins to decimal pounds of 100 new pence",
+          "answer": "Britain replaced twelve-penny shillings with Decimal coins of 100 new pence",
+          "a": "Britain replaced twelve-penny shillings with Decimal coins of 100 new pence",
           "explanation": "Before 15 February 1971, twelve pennies made one shilling and twenty shillings made one pound (£sd)!"
         },
         {
@@ -5596,14 +5596,14 @@
           "question": "Which interview question will spark the richest oral history memory from an older local resident?",
           "q": "Which interview question will spark the richest oral history memory from an older local resident?",
           "options": [
-            "\"What was Saturday shopping like on our High Street when you were ten?\" (open question)",
-            "\"Did shops exist?\" (closed yes/no)",
-            "\"Is grass green?\"",
-            "\"Were you born before 2020?\""
+            "\"What was Saturday shopping like when you were ten?\" (open question)",
+            "\"Did the local High Street have a grocer and baker in 1965?\" (yes/no)",
+            "\"Was Decimal Day in 1971 or 1972?\" (single-word fact check)",
+            "\"Were you living in this village during the year 2020?\" (yes/no)"
           ],
           "correct": 0,
-          "answer": "\"What was Saturday shopping like on our High Street when you were ten?\" (open question)",
-          "a": "\"What was Saturday shopping like on our High Street when you were ten?\" (open question)",
+          "answer": "\"What was Saturday shopping like when you were ten?\" (open question)",
+          "a": "\"What was Saturday shopping like when you were ten?\" (open question)",
           "explanation": "Open-ended \"What was it like / Tell me about...\" questions invite detailed storytelling rather than one-word answers!"
         },
         {
@@ -5611,14 +5611,14 @@
           "question": "Why should a careful historian cross-check an oral history interview against dated archive photos or local newspapers?",
           "q": "Why should a careful historian cross-check an oral history interview against dated archive photos or local newspapers?",
           "options": [
-            "Human memory is wonderful for feelings and daily life, yet people can easily muddle exact years decades later",
-            "Because older people never remember anything true",
-            "Because photographs talk aloud",
-            "To delete the recording"
+            "Because spoken memories can muddle exact years decades later",
+            "Because older residents never remember real shop names or streets",
+            "Because photographs show spoken voices better than tape recorders",
+            "Because historians are not allowed to keep oral history recordings"
           ],
           "correct": 0,
-          "answer": "Human memory is wonderful for feelings and daily life, yet people can easily muddle exact years decades later",
-          "a": "Human memory is wonderful for feelings and daily life, yet people can easily muddle exact years decades later",
+          "answer": "Because spoken memories can muddle exact years decades later",
+          "a": "Because spoken memories can muddle exact years decades later",
           "explanation": "Combining spoken memories with dated photos and newspapers gives both human warmth and exact dates!"
         },
         {
@@ -5627,9 +5627,9 @@
           "q": "Who co-founded the National Trust in January 1895 to save historic buildings and green \"open-air sitting rooms\" forever?",
           "options": [
             "Octavia Hill (with Sir Robert Hunter and Canon Hardwicke Rawnsley)",
-            "Matthew Hopkins",
-            "Emperor Claudius",
-            "Dick Turpin"
+            "Dr William Farr (statistician at the General Register Office)",
+            "General William Roy (founder of Britain’s Ordnance Survey maps)",
+            "Sir Fabian Ware (founder of the War Graves Commission)"
           ],
           "correct": 0,
           "answer": "Octavia Hill (with Sir Robert Hunter and Canon Hardwicke Rawnsley)",
@@ -5641,14 +5641,14 @@
           "question": "What is an English Heritage or civic society \"Blue Plaque\" fixed onto a brick wall?",
           "q": "What is an English Heritage or civic society \"Blue Plaque\" fixed onto a brick wall?",
           "options": [
-            "A permanent ceramic marker celebrating a notable person or historic event linked to that building",
-            "A parking fine notice",
-            "A canal depth gauge",
-            "A benchmark arrow"
+            "A ceramic wall marker honouring a notable person linked to that place",
+            "A Victorian stone benchmark showing exact height above sea level",
+            "A roadside stone milepost counting coaching distances back to London",
+            "A cast-iron street warning banning wide coaches from narrow town lanes"
           ],
           "correct": 0,
-          "answer": "A permanent ceramic marker celebrating a notable person or historic event linked to that building",
-          "a": "A permanent ceramic marker celebrating a notable person or historic event linked to that building",
+          "answer": "A ceramic wall marker honouring a notable person linked to that place",
+          "a": "A ceramic wall marker honouring a notable person linked to that place",
           "explanation": "Started in London in 1866, Blue Plaques are the oldest historical street-marker scheme in the world!"
         },
         {
@@ -5656,14 +5656,14 @@
           "question": "Since the Town and Country Planning Act 1947, what does making a structure a \"Listed Building\" do?",
           "q": "Since the Town and Country Planning Act 1947, what does making a structure a \"Listed Building\" do?",
           "options": [
-            "Legally protects its historic character so it cannot be demolished or altered without special permission",
-            "Puts the house up for auction tomorrow",
-            "Forces the owner to paint it bright blue",
-            "Turns every house into a train station"
+            "Protects historic buildings so they cannot be demolished without permission",
+            "Forces the building’s owner to put the property up for auction straight away",
+            "Requires every room inside to be painted bright blue like a wall plaque",
+            "Turns old Tudor cottages into railway ticket offices for local villages"
           ],
           "correct": 0,
-          "answer": "Legally protects its historic character so it cannot be demolished or altered without special permission",
-          "a": "Legally protects its historic character so it cannot be demolished or altered without special permission",
+          "answer": "Protects historic buildings so they cannot be demolished without permission",
+          "a": "Protects historic buildings so they cannot be demolished without permission",
           "explanation": "Over 400,000 Grade I, Grade II*, and Grade II Listed Buildings—including churches, cottages, mills, and V.R. postboxes—are protected by law!"
         },
         {
@@ -5687,9 +5687,9 @@
           "q": "In Source B (Curzon Street, Calne around 1900), how are the two shoppers travelling along the High Street?",
           "options": [
             "In a two-wheeled horse-drawn pony trap",
-            "In an electric tramcar",
-            "In a modern family SUV",
-            "On a canal narrowboat"
+            "In an electric street tramcar",
+            "Inside a modern petrol saloon car",
+            "Along a canal boat towpath"
           ],
           "correct": 0,
           "answer": "In a two-wheeled horse-drawn pony trap",
@@ -5701,14 +5701,14 @@
           "question": "What is a \"Heritage Trail\" like the Bedale board shown on Plate 6.3?",
           "q": "What is a \"Heritage Trail\" like the Bedale board shown on Plate 6.3?",
           "options": [
-            "A mapped local walking route linking historic buildings, plaques, and stories across a town or village",
-            "A Roman military march",
-            "A 1700s smuggling path",
-            "A motorway"
+            "A mapped walking route linking local buildings, plaques, and stories",
+            "A straight Roman marching road connecting walled castra fortresses",
+            "A muddy eighteenth-century turnpike path for wool and cheese wagons",
+            "A closed 1960s railway line rebuilt into a busy four-lane motorway bypass"
           ],
           "correct": 0,
-          "answer": "A mapped local walking route linking historic buildings, plaques, and stories across a town or village",
-          "a": "A mapped local walking route linking historic buildings, plaques, and stories across a town or village",
+          "answer": "A mapped walking route linking local buildings, plaques, and stories",
+          "a": "A mapped walking route linking local buildings, plaques, and stories",
           "explanation": "Heritage Trails share local detective discoveries with neighbours and visitors outdoors."
         },
         {
@@ -5717,9 +5717,9 @@
           "q": "If your Heritage Trail starts by splitting your town’s name into \"-chester\", \"-ton\", or \"-by\", which Enquiry skill are you using?",
           "options": [
             "Enquiry 1: Place-Name Etymology and Settler Clues",
-            "Enquiry 5: War Medals",
-            "Decimal Day Maths",
-            "Audio Recording"
+            "Enquiry 5: First World War Medals and Graves",
+            "Enquiry 6: 1971 Decimal Day Coin Interviews",
+            "Enquiry 3: Weekly School Logbook Attendance"
           ],
           "correct": 0,
           "answer": "Enquiry 1: Place-Name Etymology and Settler Clues",
@@ -5732,9 +5732,9 @@
           "q": "Before recording an oral history interview with a community guest, what respectful step MUST interviewers always take first?",
           "options": [
             "Explain how the recording will be used and gain clear permission (consent)",
-            "Hide the microphone secretly under a cushion",
-            "Interrupt every ten seconds",
-            "Make up their answers in advance"
+            "Hide the portable tape recorder secretly underneath a living-room sofa cushion",
+            "Interrupt the community guest every ten seconds to correct dates aloud",
+            "Write out all the guest’s childhood memories before the interview starts"
           ],
           "correct": 0,
           "answer": "Explain how the recording will be used and gain clear permission (consent)",
@@ -5747,9 +5747,9 @@
           "q": "Where is the best local place to deposit copies of your class’s Heritage Trail or oral history recordings so children in 50 years can find them?",
           "options": [
             "Your local library, town museum, or County Record Office archive",
-            "Under a playground bench in the rain",
-            "Inside a postbox without an envelope",
-            "Nowhere"
+            "Pinned onto a wooden playground bench outdoors in the rain",
+            "Posted loose inside a red pillar box without any envelope",
+            "Locked inside a private drawer where nobody else can read"
           ],
           "correct": 0,
           "answer": "Your local library, town museum, or County Record Office archive",
@@ -5761,14 +5761,14 @@
           "question": "Synoptic Check: Why can local history detective work happen in ANY town, suburb, or village in the UK—not just famous castle cities?",
           "q": "Synoptic Check: Why can local history detective work happen in ANY town, suburb, or village in the UK—not just famous castle cities?",
           "options": [
-            "Because every single street has a place-name, an 1880s OS map, dated buildings, Census families, a War Memorial, and living memories!",
-            "Only London has real history",
-            "Only Roman forts count as history",
-            "History stopped in 1066"
+            "Every street has place-names, old maps, dated buildings, and memories",
+            "Only capital cities like London keep old Ordnance Survey street maps",
+            "Only towns built atop walled Roman castra forts have real local history",
+            "Britain’s village history officially ended after the 1086 Domesday Book"
           ],
           "correct": 0,
-          "answer": "Because every single street has a place-name, an 1880s OS map, dated buildings, Census families, a War Memorial, and living memories!",
-          "a": "Because every single street has a place-name, an 1880s OS map, dated buildings, Census families, a War Memorial, and living memories!",
+          "answer": "Every street has place-names, old maps, dated buildings, and memories",
+          "a": "Every street has place-names, old maps, dated buildings, and memories",
           "explanation": "Every doorstep in Britain sits atop centuries of fascinating human stories waiting to be read!"
         }
       ],

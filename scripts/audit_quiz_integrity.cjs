@@ -32,17 +32,541 @@ function stripText(val) {
     .trim();
 }
 
+const REGEX_PRECEDING_KEYWORDS = new Set([
+  'return',
+  'throw',
+  'case',
+  'delete',
+  'void',
+  'typeof',
+  'in',
+  'instanceof',
+  'new',
+  'else',
+  'do',
+  'yield',
+  'await',
+  'of',
+  'export',
+  'default',
+]);
+
+function isIdentStart(ch) {
+  return (
+    (ch >= 'a' && ch <= 'z') ||
+    (ch >= 'A' && ch <= 'Z') ||
+    ch === '_' ||
+    ch === '$'
+  );
+}
+
+function isIdentPart(ch) {
+  return isIdentStart(ch) || (ch >= '0' && ch <= '9');
+}
+
+function skipWsAndComments(str, pos) {
+  const len = str.length;
+  while (pos < len) {
+    const ch = str[pos];
+    if (ch === ' ' || ch === '\t' || ch === '\r' || ch === '\n' || ch === '\f' || ch === '\v') {
+      pos++;
+      continue;
+    }
+    if (ch === '/' && str[pos + 1] === '/') {
+      pos += 2;
+      while (pos < len && str[pos] !== '\n') pos++;
+      continue;
+    }
+    if (ch === '/' && str[pos + 1] === '*') {
+      pos += 2;
+      while (pos < len && !(str[pos] === '*' && str[pos + 1] === '/')) pos++;
+      pos = pos < len ? pos + 2 : len;
+      continue;
+    }
+    break;
+  }
+  return pos;
+}
+
+function stripCommentsFromExportClause(clause) {
+  let out = '';
+  let i = 0;
+  const len = clause.length;
+  while (i < len) {
+    const ch = clause[i];
+    if (ch === "'" || ch === '"') {
+      const quote = ch;
+      out += ch;
+      i++;
+      while (i < len) {
+        const c = clause[i];
+        out += c;
+        i++;
+        if (c === '\\' && i < len) {
+          out += clause[i];
+          i++;
+        } else if (c === quote) {
+          break;
+        }
+      }
+      continue;
+    }
+    if (ch === '/' && clause[i + 1] === '/') {
+      i += 2;
+      while (i < len && clause[i] !== '\n') i++;
+      continue;
+    }
+    if (ch === '/' && clause[i + 1] === '*') {
+      i += 2;
+      while (i < len && !(clause[i] === '*' && clause[i + 1] === '/')) i++;
+      i = i < len ? i + 2 : len;
+      out += ' ';
+      continue;
+    }
+    out += ch;
+    i++;
+  }
+  return out;
+}
+
+function splitExportSpecifiers(clause) {
+  const clean = stripCommentsFromExportClause(clause);
+  const parts = [];
+  let start = 0;
+  let quote = null;
+  for (let i = 0; i < clean.length; i++) {
+    const ch = clean[i];
+    if (quote) {
+      if (ch === '\\') {
+        i++;
+      } else if (ch === quote) {
+        quote = null;
+      }
+    } else if (ch === "'" || ch === '"') {
+      quote = ch;
+    } else if (ch === ',') {
+      parts.push(clean.slice(start, i).trim());
+      start = i + 1;
+    }
+  }
+  parts.push(clean.slice(start).trim());
+  return parts.filter(Boolean);
+}
+
+function unquoteExportName(name) {
+  if (
+    (name.startsWith('"') && name.endsWith('"')) ||
+    (name.startsWith("'") && name.endsWith("'"))
+  ) {
+    try {
+      if (name.startsWith('"')) return JSON.parse(name);
+      return name.slice(1, -1).replace(/\\(['"\\])/g, '$1');
+    } catch {
+      return name.slice(1, -1);
+    }
+  }
+  return name;
+}
+
+function transformModuleToVmScript(rawInput) {
+  const raw = rawInput.charCodeAt(0) === 0xfeff ? rawInput.slice(1) : rawInput;
+  const len = raw.length;
+  const chunks = [];
+  const namedBindings = [];
+  const templateStack = [];
+  let lastIdx = 0;
+  let braceDepth = 0;
+  let parenDepth = 0;
+  let bracketDepth = 0;
+  let regexAllowed = true;
+  let afterDot = false;
+  let i = 0;
+
+  function scanTemplateBody() {
+    while (i < len) {
+      const c = raw[i];
+      if (c === '\\') {
+        i += 2;
+        continue;
+      }
+      if (c === '`') {
+        i++;
+        regexAllowed = false;
+        afterDot = false;
+        return;
+      }
+      if (c === '$' && raw[i + 1] === '{') {
+        i += 2;
+        templateStack.push({ braceDepth, parenDepth, bracketDepth });
+        braceDepth++;
+        regexAllowed = true;
+        afterDot = false;
+        return;
+      }
+      i++;
+    }
+  }
+
+  while (i < len) {
+    const ch = raw[i];
+
+    // Whitespace
+    if (ch === ' ' || ch === '\t' || ch === '\r' || ch === '\n' || ch === '\f' || ch === '\v') {
+      i++;
+      continue;
+    }
+
+    // Comments
+    if (ch === '/' && raw[i + 1] === '/') {
+      i += 2;
+      while (i < len && raw[i] !== '\n') i++;
+      continue;
+    }
+    if (ch === '/' && raw[i + 1] === '*') {
+      i += 2;
+      while (i < len && !(raw[i] === '*' && raw[i + 1] === '/')) i++;
+      i = i < len ? i + 2 : len;
+      continue;
+    }
+
+    // Regex literal vs division
+    if (ch === '/') {
+      if (regexAllowed) {
+        i++;
+        let inClass = false;
+        while (i < len) {
+          const rc = raw[i];
+          if (rc === '\\') {
+            i += 2;
+            continue;
+          }
+          if (rc === '[' && !inClass) {
+            inClass = true;
+            i++;
+            continue;
+          }
+          if (rc === ']' && inClass) {
+            inClass = false;
+            i++;
+            continue;
+          }
+          if (rc === '/' && !inClass) {
+            i++;
+            break;
+          }
+          if (rc === '\n' || rc === '\r') {
+            break;
+          }
+          i++;
+        }
+        while (i < len && isIdentPart(raw[i])) i++;
+        regexAllowed = false;
+        afterDot = false;
+        continue;
+      }
+      i++;
+      regexAllowed = true;
+      afterDot = false;
+      continue;
+    }
+
+    // Single or double-quoted string
+    if (ch === "'" || ch === '"') {
+      const quote = ch;
+      i++;
+      while (i < len) {
+        const sc = raw[i];
+        if (sc === '\\') {
+          i += 2;
+          continue;
+        }
+        i++;
+        if (sc === quote) break;
+      }
+      regexAllowed = false;
+      afterDot = false;
+      continue;
+    }
+
+    // Template literal
+    if (ch === '`') {
+      i++;
+      scanTemplateBody();
+      continue;
+    }
+
+    // Delimiters
+    if (ch === '{') {
+      braceDepth++;
+      i++;
+      regexAllowed = true;
+      afterDot = false;
+      continue;
+    }
+    if (ch === '}') {
+      braceDepth--;
+      i++;
+      if (templateStack.length > 0) {
+        const top = templateStack[templateStack.length - 1];
+        if (
+          braceDepth === top.braceDepth &&
+          parenDepth === top.parenDepth &&
+          bracketDepth === top.bracketDepth
+        ) {
+          templateStack.pop();
+          scanTemplateBody();
+          continue;
+        }
+      }
+      regexAllowed = true;
+      afterDot = false;
+      continue;
+    }
+    if (ch === '(') {
+      parenDepth++;
+      i++;
+      regexAllowed = true;
+      afterDot = false;
+      continue;
+    }
+    if (ch === ')') {
+      parenDepth--;
+      i++;
+      regexAllowed = false;
+      afterDot = false;
+      continue;
+    }
+    if (ch === '[') {
+      bracketDepth++;
+      i++;
+      regexAllowed = true;
+      afterDot = false;
+      continue;
+    }
+    if (ch === ']') {
+      bracketDepth--;
+      i++;
+      regexAllowed = false;
+      afterDot = false;
+      continue;
+    }
+
+    // Identifiers & keywords
+    if (isIdentStart(ch)) {
+      const start = i;
+      i++;
+      while (i < len && isIdentPart(raw[i])) i++;
+      const word = raw.slice(start, i);
+
+      if (
+        word === 'export' &&
+        !afterDot &&
+        braceDepth === 0 &&
+        parenDepth === 0 &&
+        bracketDepth === 0 &&
+        templateStack.length === 0
+      ) {
+        const nextPos = skipWsAndComments(raw, i);
+        if (nextPos < len) {
+          if (raw[nextPos] === '{') {
+            let j = nextPos + 1;
+            while (j < len) {
+              const ec = raw[j];
+              if (ec === "'" || ec === '"') {
+                const q = ec;
+                j++;
+                while (j < len) {
+                  if (raw[j] === '\\') {
+                    j += 2;
+                    continue;
+                  }
+                  const cur = raw[j];
+                  j++;
+                  if (cur === q) break;
+                }
+                continue;
+              }
+              if (ec === '/' && raw[j + 1] === '/') {
+                j += 2;
+                while (j < len && raw[j] !== '\n') j++;
+                continue;
+              }
+              if (ec === '/' && raw[j + 1] === '*') {
+                j += 2;
+                while (j < len && !(raw[j] === '*' && raw[j + 1] === '/')) j++;
+                j = j < len ? j + 2 : len;
+                continue;
+              }
+              if (ec === '}') {
+                break;
+              }
+              j++;
+            }
+            const closeBracePos = j < len ? j : len - 1;
+            const clause = raw.slice(nextPos + 1, closeBracePos);
+            let afterPos = closeBracePos + 1;
+            const semiCheck = skipWsAndComments(raw, afterPos);
+            if (semiCheck < len && raw[semiCheck] === ';') {
+              afterPos = semiCheck + 1;
+            }
+            const specs = splitExportSpecifiers(clause);
+            const entries = [];
+            for (const spec of specs) {
+              const m = spec.match(
+                /^([A-Za-z_$][\w$]*)(?:\s+as\s+([A-Za-z_$][\w$]*|"(?:\\.|[^"])*"|'(?:\\.|[^'])*'))?$/,
+              );
+              if (m) {
+                const localName = m[1];
+                const exportedName = m[2] ? unquoteExportName(m[2]) : localName;
+                entries.push(`${JSON.stringify(exportedName)}: ${localName}`);
+              }
+            }
+            chunks.push(raw.slice(lastIdx, start));
+            if (entries.length > 0) {
+              chunks.push(
+                `globalThis.__UNIT_NAMED__ = Object.assign(globalThis.__UNIT_NAMED__ || {}, { ${entries.join(', ')} });`,
+              );
+            }
+            lastIdx = afterPos;
+            i = afterPos;
+            regexAllowed = true;
+            afterDot = false;
+            continue;
+          }
+
+          if (isIdentStart(raw[nextPos])) {
+            let kwEnd = nextPos + 1;
+            while (kwEnd < len && isIdentPart(raw[kwEnd])) kwEnd++;
+            const kw = raw.slice(nextPos, kwEnd);
+
+            if (kw === 'default') {
+              chunks.push(raw.slice(lastIdx, start));
+              chunks.push('globalThis.__UNIT_DATA__ = ');
+              const exprPos = skipWsAndComments(raw, kwEnd);
+              lastIdx = exprPos;
+              i = exprPos;
+              regexAllowed = true;
+              afterDot = false;
+              continue;
+            }
+
+            if (
+              kw === 'const' ||
+              kw === 'let' ||
+              kw === 'var' ||
+              kw === 'function' ||
+              kw === 'class' ||
+              kw === 'async'
+            ) {
+              let declKw = kw;
+              let declKwEnd = kwEnd;
+              if (kw === 'async') {
+                const fnPos = skipWsAndComments(raw, kwEnd);
+                if (isIdentStart(raw[fnPos])) {
+                  let fnEnd = fnPos + 1;
+                  while (fnEnd < len && isIdentPart(raw[fnEnd])) fnEnd++;
+                  if (raw.slice(fnPos, fnEnd) === 'function') {
+                    declKw = 'function';
+                    declKwEnd = fnEnd;
+                  }
+                }
+              }
+
+              if (declKw !== 'async') {
+                let idPos = skipWsAndComments(raw, declKwEnd);
+                if (declKw === 'function' && raw[idPos] === '*') {
+                  idPos = skipWsAndComments(raw, idPos + 1);
+                }
+                if (idPos < len && isIdentStart(raw[idPos])) {
+                  let idEnd = idPos + 1;
+                  while (idEnd < len && isIdentPart(raw[idEnd])) idEnd++;
+                  namedBindings.push(raw.slice(idPos, idEnd));
+                }
+                chunks.push(raw.slice(lastIdx, start));
+                lastIdx = nextPos;
+                i = nextPos;
+                regexAllowed = false;
+                afterDot = false;
+                continue;
+              }
+            }
+          }
+        }
+      }
+
+      regexAllowed = !afterDot && REGEX_PRECEDING_KEYWORDS.has(word);
+      afterDot = false;
+      continue;
+    }
+
+    // Number literals
+    if (ch >= '0' && ch <= '9') {
+      i++;
+      while (i < len && (isIdentPart(raw[i]) || raw[i] === '.')) i++;
+      regexAllowed = false;
+      afterDot = false;
+      continue;
+    }
+
+    // Punctuation / operators
+    if (ch === '.') {
+      if (raw[i + 1] >= '0' && raw[i + 1] <= '9') {
+        i++;
+        while (i < len && (isIdentPart(raw[i]) || raw[i] === '.')) i++;
+        regexAllowed = false;
+        afterDot = false;
+      } else {
+        i++;
+        regexAllowed = false;
+        afterDot = true;
+      }
+      continue;
+    }
+
+    if ((ch === '+' && raw[i + 1] === '+') || (ch === '-' && raw[i + 1] === '-')) {
+      i += 2;
+      regexAllowed = false;
+      afterDot = false;
+      continue;
+    }
+
+    i++;
+    regexAllowed = true;
+    afterDot = false;
+  }
+
+  chunks.push(raw.slice(lastIdx));
+  if (namedBindings.length > 0) {
+    chunks.push('\n;globalThis.__UNIT_NAMED__ = globalThis.__UNIT_NAMED__ || {};\n');
+    for (const id of namedBindings) {
+      chunks.push(`if (typeof ${id} !== 'undefined') globalThis.__UNIT_NAMED__[${JSON.stringify(id)}] = ${id};\n`);
+    }
+  }
+  return chunks.join('');
+}
+
+function pickUnitObj(obj) {
+  if (!obj || typeof obj !== 'object') return null;
+  if (Array.isArray(obj.lessons)) return obj;
+  if (obj.default && Array.isArray(obj.default.lessons)) return obj.default;
+  if (obj.UNIT_DATA && Array.isArray(obj.UNIT_DATA.lessons)) return obj.UNIT_DATA;
+  return Object.values(obj).find((v) => v && typeof v === 'object' && Array.isArray(v.lessons)) || null;
+}
+
 function loadUnitDataJs(filePath) {
   const raw = fs.readFileSync(filePath, 'utf8');
-  const code = raw
-    .replace(/^export\s+default\s+/m, 'globalThis.__UNIT_DATA__ = ')
-    .replace(/export\s+const\s+\w+\s*=\s*/g, 'globalThis.__UNIT_DATA__ = ');
-  const ctx = { window: {}, globalThis: {} };
+  const code = transformModuleToVmScript(raw);
+  const mod = { exports: {} };
+  const ctx = { window: {}, globalThis: {}, module: mod, exports: mod.exports };
   vm.runInNewContext(code, ctx, { filename: filePath });
   return (
     ctx.globalThis.__UNIT_DATA__ ||
+    (ctx.globalThis.__UNIT_NAMED__ && ctx.globalThis.__UNIT_NAMED__.default) ||
     ctx.window.UNIT_DATA ||
+    pickUnitObj(mod.exports) ||
+    pickUnitObj(ctx.globalThis.__UNIT_NAMED__) ||
     Object.values(ctx.window).find((v) => v && Array.isArray(v.lessons)) ||
+    Object.values(ctx.globalThis).find((v) => v && Array.isArray(v.lessons)) ||
     null
   );
 }

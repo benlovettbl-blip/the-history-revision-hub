@@ -804,10 +804,10 @@
           "question": "Why did Baghdad’s builders make millions of baked river-clay bricks instead of cutting stone blocks?",
           "q": "Why did Baghdad’s builders make millions of baked river-clay bricks instead of cutting stone blocks?",
           "options": [
-            "Bricks floated on water",
+            "Baked clay bricks were light enough to float smoothly down the Tigris on reed rafts",
             "Little stone lay near the River Tigris, whereas rich river clay was plentiful",
-            "Caliph al-Mansur banned hammers and chisels",
-            "Mud bricks turned into pure gold in the sun"
+            "Caliph al-Mansur banned stone chisels so builders had to bake soft river mud instead",
+            "Baghdad's masons believed sun-baked river clay turned as hard as iron after rainfall"
           ],
           "correct": 1,
           "answer": "Little stone lay near the River Tigris, whereas rich river clay was plentiful",
@@ -850,9 +850,9 @@
           "q": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
           "options": [
             "Most British families lived in smoky thatched timber huts along muddy lanes rather than paved brick streets",
-            "Anglo-Saxon towns had tall glass skyscrapers and underground trains",
-            "Baghdad had only wooden tents while London had marble palaces",
-            "Both places looked completely identical in size and materials"
+            "Anglo-Saxon towns boasted wide paved avenues, domed brick bathhouses, and busy libraries for half a million people",
+            "Families in Baghdad sheltered inside smoky thatched wooden huts while Anglo-Saxon towns built grand brick canals",
+            "Both Baghdad and Anglo-Saxon towns looked much the same, with quiet muddy lanes and small clusters of timber cottages"
           ],
           "correct": 0,
           "answer": "Most British families lived in smoky thatched timber huts along muddy lanes rather than paved brick streets",
@@ -864,10 +864,10 @@
           "question": "Inspect Source A. In which city and year was the gilded Dome of the Rock completed?",
           "q": "Inspect Source A. In which city and year was the gilded Dome of the Rock completed?",
           "options": [
-            "In London in AD 900",
+            "In Winchester in AD 900",
             "In Jerusalem in AD 691",
             "In Fez in AD 859",
-            "In Toledo in AD 1258"
+            "In Samarkand in AD 1258"
           ],
           "correct": 1,
           "answer": "In Jerusalem in AD 691",
@@ -879,10 +879,10 @@
           "question": "Look at Source C. Why did Abbasid gold dinar coins carry neat Arabic writing instead of a king’s portrait?",
           "q": "Look at Source C. Why did Abbasid gold dinar coins carry neat Arabic writing instead of a king’s portrait?",
           "options": [
-            "No artist in Baghdad owned small chisels",
-            "Gold was too soft to stamp faces onto",
+            "Metalworkers in Baghdad lacked fine engraving chisels small enough to carve a ruler's face",
+            "Pure yellow gold was too soft to hold the stamped outline of a Caliph's crown or beard",
             "Islamic coins honoured God with sacred Arabic inscriptions rather than ruler portraits",
-            "Only Viking coins were round"
+            "Only Anglo-Saxon and Viking kings stamped round metal coins, while Baghdad used square seals"
           ],
           "correct": 2,
           "answer": "Islamic coins honoured God with sacred Arabic inscriptions rather than ruler portraits",
@@ -1724,9 +1724,9 @@
           "question": "Scholars of which faiths worked side by side inside Baghdad’s House of Wisdom?",
           "q": "Scholars of which faiths worked side by side inside Baghdad’s House of Wisdom?",
           "options": [
-            "Only royal soldiers",
-            "Only visitors from Rome",
-            "Only desert camel drivers",
+            "Only Abbasid cavalry officers and palace guards",
+            "Only Christian scholars invited from Anglo-Saxon Kent",
+            "Only Persian camel merchants and caravan guides",
             "Muslim, Christian, and Jewish scholars together"
           ],
           "correct": 3,
@@ -1754,10 +1754,10 @@
           "question": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "q": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "options": [
-            "They burned every old scroll unread",
+            "They burned every damaged Greek scroll as soon as a copy was finished",
             "They tested every claim, fixed mistakes, and added new discoveries",
-            "They locked books underground so nobody could read them",
-            "They translated books only into Norse runes"
+            "They locked the ancient books in stone vaults so ordinary citizens stayed away",
+            "They translated old medical scrolls straight into Norse runes for Viking traders"
           ],
           "correct": 1,
           "answer": "They tested every claim, fixed mistakes, and added new discoveries",
@@ -1769,10 +1769,10 @@
           "question": "Inspect Source C from AD 964. How did astronomer Abd al-Rahman al-Sufi improve ancient Greek star maps?",
           "q": "Inspect Source C from AD 964. How did astronomer Abd al-Rahman al-Sufi improve ancient Greek star maps?",
           "options": [
-            "By inventing electric telescopes",
-            "By guessing star positions indoors at noon",
+            "By copying ancient Greek star tables word for word without checking",
+            "By measuring shadows indoors at midday instead of watching the night sky",
             "By observing the night sky himself and recording the Andromeda Galaxy",
-            "By erasing every constellation"
+            "By erasing old constellation lines and inventing brand-new animal shapes"
           ],
           "correct": 2,
           "answer": "By observing the night sky himself and recording the Andromeda Galaxy",
@@ -1800,9 +1800,9 @@
           "q": "What famous centre of learning did Fatima al-Fihri found in Fez, Morocco, in AD 859?",
           "options": [
             "Al-Qarawiyyin mosque and teaching college",
-            "The Green Dome Palace",
-            "The Great Library of Alexandria",
-            "The Tower of London"
+            "The Green Dome Palace beside the Tigris",
+            "The Great Royal Library of ancient Alexandria",
+            "The fortified stone keep of the Tower of London"
           ],
           "correct": 0,
           "answer": "Al-Qarawiyyin mosque and teaching college",
@@ -1814,10 +1814,10 @@
           "question": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "q": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "options": [
-            "By building wooden warships at Basra",
+            "By paying shipwrights at Basra to build faster stitched wooden ocean dhows",
             "By funding stone wells and water pools along the hot desert Hajj road to Mecca",
-            "By inventing brass astrolabes in Aleppo",
-            "By carving marble columns in Spain"
+            "By hiring Aleppo craftsmen to engrave brass astrolabes for camel caravans",
+            "By paying Baghdad carpenters to haul oak water barrels along every desert trail"
           ],
           "correct": 1,
           "answer": "By funding stone wells and water pools along the hot desert Hajj road to Mecca",
@@ -1829,10 +1829,10 @@
           "question": "While Baghdad made rag paper, what expensive writing material did scribes in medieval Europe still use?",
           "q": "While Baghdad made rag paper, what expensive writing material did scribes in medieval Europe still use?",
           "options": [
-            "Baked clay tablets",
-            "Smooth silk ribbons",
+            "Kiln-baked clay writing tablets",
+            "Woven Chinese silk cloth scrolls",
             "Scraped calfskin parchment",
-            "Pressed banana leaves"
+            "Pressed palm and banana leaves"
           ],
           "correct": 2,
           "answer": "Scraped calfskin parchment",
@@ -2706,10 +2706,10 @@
           "question": "Who was Mariam al-Asturlabi, and what precision brass instrument did she craft?",
           "q": "Who was Mariam al-Asturlabi, and what precision brass instrument did she craft?",
           "options": [
-            "A weaver who made silk carpets",
-            "A potter who glazed blue bowls",
+            "A royal silk weaver in Baghdad who stitched bright tiraz robes",
+            "A master potter in Basra who painted snowy cobalt-blue bowls",
             "A skilled woman astronomer-maker who crafted brass astrolabes",
-            "A captain who sailed Viking longships"
+            "A brave Viking sea captain who steered wooden longships by oars"
           ],
           "correct": 2,
           "answer": "A skilled woman astronomer-maker who crafted brass astrolabes",
@@ -2766,10 +2766,10 @@
           "question": "What did Ibn al-Haytham prove inside his dark-room pinhole \"camera obscura\"?",
           "q": "What did Ibn al-Haytham prove inside his dark-room pinhole \"camera obscura\"?",
           "options": [
-            "That candles burn underwater",
-            "That sound travels faster than lightning",
+            "That oil lamps burn just as brightly inside airless glass jars",
+            "That thunder always travels faster than flashes of lightning",
             "That light travels in straight lines directly into our eyes",
-            "That glass mirrors block every shadow"
+            "That polished bronze mirrors reflect heat but block daylight"
           ],
           "correct": 2,
           "answer": "That light travels in straight lines directly into our eyes",
@@ -2781,9 +2781,9 @@
           "question": "What was a \"bimaristan\" in Baghdad and other Golden Age Islamic cities?",
           "q": "What was a \"bimaristan\" in Baghdad and other Golden Age Islamic cities?",
           "options": [
-            "A fortified roadside camel inn",
-            "A covered spice market",
-            "A royal silk workshop",
+            "A walled desert inn where Silk Road camel trains rested overnight",
+            "A shaded covered bazaar selling Indian spices and white porcelain",
+            "A royal paper mill beating cotton rags beside the River Tigris",
             "A free teaching hospital welcoming both rich and poor patients"
           ],
           "correct": 3,
@@ -2797,9 +2797,9 @@
           "q": "How did a bimaristan care for recovering patients even as they left to go home?",
           "options": [
             "Patients received clean clothes and pocket money to rest at home while recovering",
-            "Patients had to build a brick wall to pay their bill",
-            "Only royal princes were allowed inside the wards",
-            "Patients were told to sleep outdoors on river reeds"
+            "Recovering patients had to bake mud bricks for a week to pay off their medical bill",
+            "Only wealthy nobles were treated inside while poor townspeople waited by the gates",
+            "Doctors sent recovering patients straight back to work on canal boats the same day"
           ],
           "correct": 0,
           "answer": "Patients received clean clothes and pocket money to rest at home while recovering",
@@ -2826,10 +2826,10 @@
           "question": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "q": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "options": [
-            "To feed hungry market falcons",
-            "To dry spiced meat for Silk Road caravans",
+            "To feed hunting falcons kept on the flat mud-brick roofs around the Green Dome Palace",
+            "To dry spiced camel and lamb strips for Silk Road caravans heading towards Samarkand",
             "To find where meat rotted slowest so he could build the hospital in the cleanest air",
-            "To test which district had the hottest ovens"
+            "To measure which market street had the hottest bakeries and brick kilns in Baghdad"
           ],
           "correct": 2,
           "answer": "To find where meat rotted slowest so he could build the hospital in the cleanest air",
@@ -2857,9 +2857,9 @@
           "q": "Around AD 1000 in Spain, how many surgical tools did royal surgeon al-Zahrawi draw in his medical guide?",
           "options": [
             "Over 200 surgical tools, including forceps, scalpels, and bone saws",
-            "Only three wooden spoons",
-            "Exactly twelve bronze shields",
-            "Fifty glass mosque lamps"
+            "Just three simple wooden spoons for stirring herbal syrup mixtures",
+            "Exactly twelve bronze hammers for setting broken legs and shoulders",
+            "Fifty gilded mosque glass lamps for lighting operating rooms at night"
           ],
           "correct": 0,
           "answer": "Over 200 surgical tools, including forceps, scalpels, and bone saws",
@@ -2871,10 +2871,10 @@
           "question": "What clever discovery did surgeon al-Zahrawi make using natural catgut thread?",
           "q": "What clever discovery did surgeon al-Zahrawi make using natural catgut thread?",
           "options": [
-            "Strings for brass astrolabes",
+            "Strong woven strings for tying brass star plates onto sea astrolabes",
             "Internal stitches that dissolved safely inside the body as wounds healed",
-            "Ropes for stitching wooden dhow hulls",
-            "Wicks for enamelled glass lamps"
+            "Tough waterproof cord for stitching wooden dhow ship planks at Basra",
+            "Fine braided wicks for burning scented olive oil inside mosque glass lamps"
           ],
           "correct": 1,
           "answer": "Internal stitches that dissolved safely inside the body as wounds healed",
@@ -2886,10 +2886,10 @@
           "question": "Inspect Source C from AD 1224. Who worked inside a bimaristan’s pharmacy?",
           "q": "Inspect Source C from AD 1224. Who worked inside a bimaristan’s pharmacy?",
           "options": [
-            "Untrained street jugglers",
-            "Armoured cavalry guards",
+            "Travelling market storytellers reciting poems for recovering patients",
+            "Armoured cavalry guards protecting royal gold coins in iron chests",
             "Trained pharmacists measuring herbal syrups and remedies in clean jars",
-            "Stonecutters carving marble pillars"
+            "Master stonemasons carving fresh marble water fountains for the courtyard"
           ],
           "correct": 2,
           "answer": "Trained pharmacists measuring herbal syrups and remedies in clean jars",
@@ -3655,10 +3655,10 @@
           "question": "Which luxury goods arrived in Baghdad’s bazaars along overland Silk Road trails?",
           "q": "Which luxury goods arrived in Baghdad’s bazaars along overland Silk Road trails?",
           "options": [
-            "Potatoes, sweetcorn, and rubber",
-            "Coal, steam engines, and iron rails",
+            "Potatoes, yellow sweetcorn, red tomatoes, and dried blocks of tree rubber",
+            "British mined coal, iron railway tracks, and steam-powered weaving looms",
             "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
-            "Kangaroo skins and boomerangs"
+            "Norwegian whale bone, Scottish woollen tartans, and thick oak barrels"
           ],
           "correct": 2,
           "answer": "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
@@ -3670,9 +3670,9 @@
           "question": "Roughly how far apart were walled roadside caravanserai inns built along the Silk Road?",
           "q": "Roughly how far apart were walled roadside caravanserai inns built along the Silk Road?",
           "options": [
-            "Every five hundred kilometres",
-            "Every two metres",
-            "Only inside port cities",
+            "Every five hundred kilometres across wide deserts",
+            "Every two kilometres just outside Baghdad's gates",
+            "Only inside major coastal sea ports such as Basra",
             "Every thirty kilometres (about one day’s camel march)"
           ],
           "correct": 3,
@@ -3686,9 +3686,9 @@
           "q": "How did a roadside caravanserai protect merchants and their camels overnight?",
           "options": [
             "Thick brick walls and locked gates kept desert bandits out while camels drank well water",
-            "Armed wooden triremes sailed around the desert",
-            "Underground ice tunnels froze bandits solid",
-            "Merchants hid their camels high up in date palms"
+            "Armed wooden war galleys patrolled deep stone moats built around every desert stopping post",
+            "Underground ice cellars hid merchants and pack camels safely out of sight until sunrise",
+            "Guards hoisted merchants and heavy silk bales high into tall date-palm treetops overnight"
           ],
           "correct": 0,
           "answer": "Thick brick walls and locked gates kept desert bandits out while camels drank well water",
@@ -3700,10 +3700,10 @@
           "question": "Why could Silk Road camel drivers and sailors earn big profits carrying spices like pepper and cinnamon?",
           "q": "Why could Silk Road camel drivers and sailors earn big profits carrying spices like pepper and cinnamon?",
           "options": [
-            "Spices weighed ten tonnes per seed",
+            "Spice sacks weighed ten tonnes each so only the strongest royal camels could haul them",
             "Spices were light to carry yet grew only in distant tropical lands like India",
-            "Spices grew wild in every English garden",
-            "Spices were used to bake mud city bricks"
+            "Peppercorns and cinnamon bark grew wild in every rainy English garden and woodland",
+            "Baghdad's builders mixed crushed pepper and cloves into kiln-baked river-clay bricks"
           ],
           "correct": 1,
           "answer": "Spices were light to carry yet grew only in distant tropical lands like India",
@@ -3730,9 +3730,9 @@
           "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held tightly together?",
           "q": "How were the wooden hull planks of an Arab \"dhow\" trading ship held tightly together?",
           "options": [
-            "With heavy steel bolts",
-            "With melted plastic glue",
-            "With concrete mortar",
+            "Bolted firmly together with heavy forged steel plates",
+            "Welded together using glowing molten brass and iron bars",
+            "Cemented tightly together with crushed marble and lime mortar",
             "Stitched tightly together with strong coconut-husk rope"
           ],
           "correct": 3,
@@ -3760,10 +3760,10 @@
           "question": "What was an Abbasid paper \"sakk\", and which modern English banking word comes from it?",
           "q": "What was an Abbasid paper \"sakk\", and which modern English banking word comes from it?",
           "options": [
-            "A silk saddlebag; gave us \"sack\"",
+            "A heavy leather silk-merchant saddlebag; gave English the word \"sack\"",
             "A signed paper payment slip cashed in another city; gave us \"cheque\"",
-            "A silver coin; gave us \"shilling\"",
-            "A spice jar; gave us \"sugar\""
+            "A stamped pure silver trade coin used in markets; gave us \"shilling\"",
+            "A sealed leather pouch for carrying nutmeg; gave us the word \"satchel\""
           ],
           "correct": 1,
           "answer": "A signed paper payment slip cashed in another city; gave us \"cheque\"",
@@ -3775,10 +3775,10 @@
           "question": "Look at Source C. What does this 9th-century carved glass flask prove about workshops in Iraq and Persia?",
           "q": "Look at Source C. What does this 9th-century carved glass flask prove about workshops in Iraq and Persia?",
           "options": [
-            "They only bought goods and never made anything",
-            "Glass had not been invented yet",
+            "Baghdad merchants only bought foreign goods and never made crafts themselves",
+            "Glassblowing had not yet been invented anywhere in the Islamic world",
             "Skilled local glassmakers crafted luxury flasks and bowls exported abroad",
-            "Flasks were carved out of solid ice"
+            "Scent bottles were carved from clear rock salt brought from desert caves"
           ],
           "correct": 2,
           "answer": "Skilled local glassmakers crafted luxury flasks and bowls exported abroad",
@@ -3806,9 +3806,9 @@
           "q": "How did thousands of Baghdad’s silver dirhams reach Viking Scandinavia and Jorvik (modern York)?",
           "options": [
             "Traded north along Russian rivers by fur and amber merchants",
-            "Dropped from hot-air balloons",
-            "Carried west by Roman legions in 146 BC",
-            "Minted inside Anglo-Saxon timber huts"
+            "Carried west across the Alps by silk camel caravans to York",
+            "Brought home by Roman legionaries marching north in 146 BC",
+            "Minted secretly inside Anglo-Saxon timber halls in Kent"
           ],
           "correct": 0,
           "answer": "Traded north along Russian rivers by fur and amber merchants",
@@ -4653,9 +4653,9 @@
           "question": "What did bathers in Baghdad use to wash and scent themselves at the hammam?",
           "q": "What did bathers in Baghdad use to wash and scent themselves at the hammam?",
           "options": [
-            "Cold river mud and ash",
-            "Rough sand and vinegar",
-            "Whale blubber and pine tar",
+            "Cool river silt mixed with wood hearth ash",
+            "Coarse desert sand rubbed with sour vinegar",
+            "Warm whale blubber rubbed with sticky dark pine tar",
             "Scented olive-oil soap bars and sweet rosewater"
           ],
           "correct": 3,
@@ -4669,9 +4669,9 @@
           "q": "Why was fresh, clean water so important in daily life across Baghdad’s neighbourhoods?",
           "options": [
             "For washing before daily prayers, bathhouses, fountains, and family meals",
-            "Only for floating giant warships inside narrow streets",
-            "To freeze outdoor ice-skating rinks in July",
-            "Because rain fell nonstop every afternoon in Iraq"
+            "Only for floating royal warships down Baghdad's narrow side alleys",
+            "For flooding frozen outdoor skating rinks during cool winter evenings",
+            "Because heavy monsoon rainstorms fell across Baghdad every single afternoon"
           ],
           "correct": 0,
           "answer": "For washing before daily prayers, bathhouses, fountains, and family meals",
@@ -4683,10 +4683,10 @@
           "question": "Which delicious crops watered by canal wheels flourished in orchards around Baghdad?",
           "q": "Which delicious crops watered by canal wheels flourished in orchards around Baghdad?",
           "options": [
-            "Potatoes, tomatoes, and maize",
+            "Potatoes, bright red tomatoes, sweetcorn, and pumpkins",
             "Lemons, oranges, aubergines, spinach, and pomegranates",
-            "Turnips, cabbages, and oats only",
-            "Coconuts, bananas, and cocoa beans"
+            "Hard winter turnips, pale cabbages, and coarse oats only",
+            "Tropical coconuts, ripe bananas, and bitter cocoa beans"
           ],
           "correct": 1,
           "answer": "Lemons, oranges, aubergines, spinach, and pomegranates",
@@ -4698,10 +4698,10 @@
           "question": "What shimmering glazed pottery did Iraqi potters invent to gleam like precious metal on dinner tables?",
           "q": "What shimmering glazed pottery did Iraqi potters invent to gleam like precious metal on dinner tables?",
           "options": [
-            "Black-figure amphorae",
-            "Rough unbaked mud trays",
+            "Black-figure terracotta amphorae from ancient Greece",
+            "Plain unbaked river-mud trays dried on rooftops",
             "Metallic lustreware and cobalt-blue-on-white bowls",
-            "Carved wooden trenchers"
+            "Thick carved oak trenchers bound with iron bands"
           ],
           "correct": 2,
           "answer": "Metallic lustreware and cobalt-blue-on-white bowls",
@@ -4729,9 +4729,9 @@
           "q": "Which three non-figurative art styles decorated mosques, bowls, and books across the Islamic world?",
           "options": [
             "Geometric star patterns, flowing leafy arabesque vines, and Arabic calligraphy",
-            "Oil portraits, bronze warhorses, and comic theatre masks",
-            "Cave handprints, mammoth carvings, and chalk horses",
-            "Stained-glass saints, gargoyles, and coats of arms"
+            "Framed oil portraits, bronze warhorses, and painted wooden theatre masks",
+            "Charcoal cave handprints, carved mammoth tusks, and white chalk hill horses",
+            "Stained-glass cathedral saints, carved stone gargoyles, and knights' battle shields"
           ],
           "correct": 0,
           "answer": "Geometric star patterns, flowing leafy arabesque vines, and Arabic calligraphy",
@@ -4758,10 +4758,10 @@
           "question": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "q": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "options": [
-            "Heavy bronze armour plates",
-            "Leather camel bridles",
+            "Heavy overlapping bronze armour plates protecting soldiers in battle",
+            "Tooled leather camel bridles fitted for long Silk Road desert marches",
             "Embroidered bands of Arabic calligraphy gifted as marks of honour",
-            "Woollen winter boots"
+            "Thick felted woollen winter boots worn by mountain caravan guides"
           ],
           "correct": 2,
           "answer": "Embroidered bands of Arabic calligraphy gifted as marks of honour",
@@ -4773,9 +4773,9 @@
           "question": "How were mosques and grand rooms lit softly in the evening?",
           "q": "How were mosques and grand rooms lit softly in the evening?",
           "options": [
-            "By electric neon tubes",
-            "By coal gas streetlamps",
-            "By burning bundles of wet reeds",
+            "By bright glowing gas pipes connected beneath Baghdad's main market streets",
+            "By tall iron braziers burning smoky Welsh coal chunks beside courtyard doors",
+            "By bundles of damp river reeds dipped in mud and dried in courtyard ovens",
             "By gilded and enamelled glass lamps lit with oil and inscribed with verses"
           ],
           "correct": 3,
@@ -4803,10 +4803,10 @@
           "question": "Where does our English chess word \"checkmate\" come from?",
           "q": "Where does our English chess word \"checkmate\" come from?",
           "options": [
-            "From the Greek word for shield wall",
+            "From the ancient Greek battle cry for a bronze shield wall",
             "From the phrase \"Shah mat\", meaning \"the King is helpless\"",
-            "From the Viking word for silver hoard",
-            "From the Latin word for lighthouse"
+            "From the Old Norse Viking word for a buried silver coin hoard",
+            "From the Latin sailors' word for a harbour stone lighthouse"
           ],
           "correct": 1,
           "answer": "From the phrase \"Shah mat\", meaning \"the King is helpless\"",
@@ -4818,10 +4818,10 @@
           "question": "Inspect the turquoise ceramic shatranj chess set in Source C. Why are the pieces smooth geometric shapes?",
           "q": "Inspect the turquoise ceramic shatranj chess set in Source C. Why are the pieces smooth geometric shapes?",
           "options": [
-            "The potter forgot to finish carving them",
-            "Waves wore them smooth on a beach",
+            "The workshop potter ran out of time and left all thirty-two clay chess pieces unfinished",
+            "Rough river waves tumbled and wore the clay chess pieces smooth on a sandy Tigris bank",
             "Islamic craftworkers favoured neat abstract geometric forms rather than tiny human statues",
-            "Round pieces rolled across the board by themselves"
+            "Smooth rounded pieces could glide and roll faster across wooden boards during speed matches"
           ],
           "correct": 2,
           "answer": "Islamic craftworkers favoured neat abstract geometric forms rather than tiny human statues",
@@ -5603,10 +5603,10 @@
           "question": "What giant wooden siege machines in Source A did Mongol engineers build to smash Baghdad’s brick walls?",
           "q": "What giant wooden siege machines in Source A did Mongol engineers build to smash Baghdad’s brick walls?",
           "options": [
-            "Bronze battering rams on triremes",
-            "Iron steam cannons",
+            "Heavy bronze battering rams mounted on wooden triremes",
+            "Mobile iron cannons fired using gunpowder and steam",
             "Counterweight trebuchets hurling heavy stone boulders",
-            "Tall windcatcher towers"
+            "Tall brick windcatcher towers dropping flaming oil jars"
           ],
           "correct": 2,
           "answer": "Counterweight trebuchets hurling heavy stone boulders",
@@ -5648,10 +5648,10 @@
           "question": "Why did Golden Age knowledge NOT vanish when Baghdad’s House of Wisdom burned in 1258?",
           "q": "Why did Golden Age knowledge NOT vanish when Baghdad’s House of Wisdom burned in 1258?",
           "options": [
-            "Mongol horses carried every scroll back to China",
+            "Mongol horsemen carefully packed every Arabic scroll onto fast camels and carried them safely back to China",
             "Paper copies of thousands of Arabic books already sat safely in cities like Cairo, Damascus, Samarkand, and Córdoba",
-            "Every book had been carved onto solid bronze shields",
-            "Anglo-Saxon London held copies of every Arabic book in AD 900"
+            "Baghdad's scribes had carved every science book onto thick bronze shields that survived the city fires",
+            "Scholar-monks in tiny Anglo-Saxon timber villages had already translated and locked away every Baghdad book in AD 900"
           ],
           "correct": 1,
           "answer": "Paper copies of thousands of Arabic books already sat safely in cities like Cairo, Damascus, Samarkand, and Córdoba",
@@ -5678,9 +5678,9 @@
           "question": "Why did the Spanish city of Toledo (Source B) become famous across medieval Europe?",
           "q": "Why did the Spanish city of Toledo (Source B) become famous across medieval Europe?",
           "options": [
-            "It built the Pharos Lighthouse",
-            "It hosted the first Olympic Games",
-            "It minted King Offa’s coins",
+            "Its harbour engineers raised a towering marble lighthouse guiding ships across the Spanish sea",
+            "Its rulers hosted international chariot races and athletic games every four summers",
+            "Its royal mint struck pure gold dinars copied by Anglo-Saxon kings across Britain",
             "Muslim, Jewish, and Christian translators turned Arabic science books into Latin there"
           ],
           "correct": 3,
@@ -5723,10 +5723,10 @@
           "question": "What do fine brass spherical astrolabes crafted around AD 1480 prove about science in the Islamic world?",
           "q": "What do fine brass spherical astrolabes crafted around AD 1480 prove about science in the Islamic world?",
           "options": [
-            "No astrolabes were ever made before AD 1480",
-            "It was made by Roman legionaries",
+            "No brass astrolabes had ever been invented anywhere in the world before AD 1480",
+            "Roman legionaries carried brass sky globes back to Britain after AD 1480",
             "Islamic astronomy and instrument-making kept thriving for centuries after 1258",
-            "Brass melted during the 1258 siege"
+            "All brass star tools melted during the 1258 siege and were forgotten for good"
           ],
           "correct": 2,
           "answer": "Islamic astronomy and instrument-making kept thriving for centuries after 1258",
@@ -5738,9 +5738,9 @@
           "question": "Which everyday English food and home words travelled into our language through Arabic trade and scholarship?",
           "q": "Which everyday English food and home words travelled into our language through Arabic trade and scholarship?",
           "options": [
-            "School, dinosaur, planet, and theatre",
-            "Window, sky, egg, and husband",
-            "Gladiator, villa, mosaic, and forum",
+            "School, dinosaur, planet, theatre, library, and old museum",
+            "Window, sky, egg, husband, knife, and wooden longship",
+            "Gladiator, marble villa, floor mosaic, and stone forum hall",
             "Zero, chemistry, sugar, lemon, orange, sofa, and cotton"
           ],
           "correct": 3,
@@ -5754,9 +5754,9 @@
           "q": "Inspect Source C. How did Arabic diagrams of the eye’s lens and optic nerves shape modern technology?",
           "options": [
             "They laid vital foundations for reading glasses, microscopes, telescopes, and smartphone cameras",
-            "They proved invisible fire shoots out of human eyes",
-            "They showed doctors how to mix cobalt-blue pottery glaze",
-            "They taught sailors how to stitch coconut-rope hulls"
+            "They proved ancient Greek claims that invisible rays shoot straight out of human eyes to touch objects",
+            "They taught Baghdad potters how to fire snowy-white tin glazes and cobalt-blue patterns onto bowls",
+            "They showed Arab shipbuilders at Basra how to stitch wooden dhow planks with coconut-husk cord"
           ],
           "correct": 0,
           "answer": "They laid vital foundations for reading glasses, microscopes, telescopes, and smartphone cameras",
@@ -5768,10 +5768,10 @@
           "question": "Whenever a computer or phone follows step-by-step code instructions today, which Baghdad thinker’s name is echoed?",
           "q": "Whenever a computer or phone follows step-by-step code instructions today, which Baghdad thinker’s name is echoed?",
           "options": [
-            "Caliph al-Mansur",
+            "Caliph Harun al-Rashid (\"calculator\")",
             "Muhammad al-Khwarizmi (\"algorithm\")",
-            "Yahya al-Wasiti",
-            "Hunayn ibn Ishaq"
+            "Yahya al-Wasiti (\"keyboard\")",
+            "Hunayn ibn Ishaq (\"computer\")"
           ],
           "correct": 1,
           "answer": "Muhammad al-Khwarizmi (\"algorithm\")",

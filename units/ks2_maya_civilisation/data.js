@@ -680,9 +680,9 @@ window.UNIT_DATA = {
           "q": "Which five modern countries make up the ancient Maya homeland in Mesoamerica?",
           "options": [
             "Southern Mexico, Guatemala, Belize, Honduras, and El Salvador",
-            "Spain, Portugal, France, Italy, and Greece",
-            "Egypt, Sudan, Ethiopia, Kenya, and Libya",
-            "China, India, Nepal, Thailand, and Vietnam"
+            "Northern Spain, Portugal, France, Italy, and the Greek islands",
+            "Ancient Egypt, Sudan, Ethiopia, Kenya, and northern Libya",
+            "Northern China, India, Nepal, Thailand, and coastal Vietnam"
           ],
           "correct": 0,
           "answer": "Southern Mexico, Guatemala, Belize, Honduras, and El Salvador",
@@ -741,8 +741,8 @@ window.UNIT_DATA = {
           "options": [
             "Granite",
             "Limestone",
-            "Coal",
-            "Marble"
+            "Chalk rock",
+            "Sandstone"
           ],
           "correct": 1,
           "answer": "Limestone",
@@ -784,10 +784,10 @@ window.UNIT_DATA = {
           "question": "How did Maya farmers grow crops on steep hillsides and swampy ground?",
           "q": "How did Maya farmers grow crops on steep hillsides and swampy ground?",
           "options": [
-            "Using iron tractors and steel pipes",
+            "By driving iron ploughs pulled by heavy farm horses across swamps",
             "By building raised wetland fields and stepped hillside terraces",
-            "By importing wheat from Europe",
-            "By draining salty ocean water onto fields"
+            "By importing sacks of wheat and barley across the Atlantic Ocean",
+            "By pumping salty ocean water through bronze pipes onto dry hills"
           ],
           "correct": 1,
           "answer": "By building raised wetland fields and stepped hillside terraces",
@@ -801,7 +801,7 @@ window.UNIT_DATA = {
           "options": [
             "Wheat, barley, and oats",
             "Rice, tea, and bamboo",
-            "Potatoes, turnips, and cabbages",
+            "Barley, turnips, and green cabbages",
             "Maize, climbing beans, and squash"
           ],
           "correct": 3,
@@ -829,10 +829,10 @@ window.UNIT_DATA = {
           "question": "How did ordinary Maya families build cool homes suited to hot tropical weather?",
           "q": "How did ordinary Maya families build cool homes suited to hot tropical weather?",
           "options": [
-            "Brick skyscrapers with glass roofs",
-            "Underground ice caves",
+            "Tall fired-brick houses with thick slate roofs and glass",
+            "Underground stone cellars carved beneath snowy mountain tops",
             "Palm-thatched houses with whitewashed limestone walls",
-            "Floating wooden houseboats out at sea"
+            "Floating reed and timber houseboats anchored out at sea"
           ],
           "correct": 2,
           "answer": "Palm-thatched houses with whitewashed limestone walls",
@@ -859,9 +859,9 @@ window.UNIT_DATA = {
           "question": "Which goods could shoppers trade in a busy Maya city plaza market?",
           "q": "Which goods could shoppers trade in a busy Maya city plaza market?",
           "options": [
-            "Woollen coats, iron swords, and oats",
-            "Silk robes, gunpowder, and tea",
-            "Glass bottles, coal, and steel nails",
+            "Heavy woollen cloaks, iron swords, horseshoes, and sacks of oats",
+            "Chinese silk robes, gunpowder barrels, and dried green tea leaves",
+            "Clear glass bottles, coal sacks, steel nails, and bronze coins",
             "Cacao beans, woven cotton, salt, flint blades, and wild honey"
           ],
           "correct": 3,
@@ -875,9 +875,9 @@ window.UNIT_DATA = {
           "q": "How did Maya cities around AD 900 contrast with settlements in Anglo-Saxon Britain?",
           "options": [
             "Maya cities raised stone step-pyramids without metal tools, while Anglo-Saxon Britain had small timber villages",
-            "Maya cities had iron railways while Britain had stone pyramids",
-            "Both societies lived inside snowy caves",
-            "Anglo-Saxon kings drank cacao and wore quetzal feathers"
+            "Maya cities used iron ploughs and wheeled carts on flat plains, while Anglo-Saxon Britain built tall stone step-pyramids",
+            "Both Maya cities and Anglo-Saxon settlements were tiny camps of animal-skin tents with zero stone or timber halls",
+            "Anglo-Saxon kings drank frothy spiced cacao in limestone plazas while Maya rulers lived in small wooden halls"
           ],
           "correct": 0,
           "answer": "Maya cities raised stone step-pyramids without metal tools, while Anglo-Saxon Britain had small timber villages",
@@ -1660,9 +1660,9 @@ window.UNIT_DATA = {
           "q": "How was the Classic Maya world organised politically between AD 250 and 900?",
           "options": [
             "Over forty independent city-states like Tikal, Calakmul, and Palenque",
-            "One single empire ruled by one king",
-            "Tiny wandering camps with no stone buildings",
-            "A modern country where everyone voted by post"
+            "One single united Maya empire ruled by a single emperor from one capital",
+            "Tiny wandering family camps with zero permanent stone pyramids or plazas",
+            "One single modern-style nation where every farmer voted for leaders"
           ],
           "correct": 0,
           "answer": "Over forty independent city-states like Tikal, Calakmul, and Palenque",
@@ -1704,9 +1704,9 @@ window.UNIT_DATA = {
           "question": "Why did Maya citizens believe they needed their Ajaw's prayers on festival days?",
           "q": "Why did Maya citizens believe they needed their Ajaw's prayers on festival days?",
           "options": [
-            "To build iron ships for ocean voyages",
-            "To freeze rivers for winter skating",
-            "To invent paper banknotes",
+            "To guide iron sailing ships safely across the Atlantic Ocean",
+            "To freeze shallow jungle rivers solid for winter frost fairs",
+            "To print shiny gold coins and paper banknotes for markets",
             "To speak with the gods and bring rain and rich harvests"
           ],
           "correct": 3,
@@ -1734,10 +1734,10 @@ window.UNIT_DATA = {
           "question": "How old was K'inich Janaab' Pakal when he took the throne of Palenque in AD 615, and how long did he rule?",
           "q": "How old was K'inich Janaab' Pakal when he took the throne of Palenque in AD 615, and how long did he rule?",
           "options": [
-            "Fifty years old, ruling for five years",
-            "Thirty years old, ruling for ten years",
+            "Fifty years old when crowned, ruling briefly for five years",
+            "Thirty-five years old when crowned, ruling for ten short years",
             "Twelve years old, ruling peacefully for sixty-eight years",
-            "Five years old, ruling for two years"
+            "Only five years old when crowned, ruling for just two seasons"
           ],
           "correct": 2,
           "answer": "Twelve years old, ruling peacefully for sixty-eight years",
@@ -1764,9 +1764,9 @@ window.UNIT_DATA = {
           "question": "Beneath which stepped pyramid at Palenque did workers seal King Pakal's royal tomb in AD 683?",
           "q": "Beneath which stepped pyramid at Palenque did workers seal King Pakal's royal tomb in AD 683?",
           "options": [
-            "The Pyramid of Khufu",
-            "The Parthenon",
-            "The Great Ziggurat",
+            "The Great Pyramid at Giza",
+            "The Greek Parthenon",
+            "The Great Ziggurat of Ur",
             "The Temple of the Inscriptions"
           ],
           "correct": 3,
@@ -1779,10 +1779,10 @@ window.UNIT_DATA = {
           "question": "What dazzling treasure covered King Pakal's face inside his stone coffin?",
           "q": "What dazzling treasure covered King Pakal's face inside his stone coffin?",
           "options": [
-            "A bronze Viking helmet",
+            "A heavy bronze and iron Viking battle helmet",
             "A life-sized green jade mosaic funerary mask",
-            "A solid silver crown from Spain",
-            "A painted wooden shield"
+            "A hammered solid silver crown brought from Spain",
+            "A carved cedarwood shield painted with red ochre"
           ],
           "correct": 1,
           "answer": "A life-sized green jade mosaic funerary mask",
@@ -1795,9 +1795,9 @@ window.UNIT_DATA = {
           "q": "Which precious materials did Maya kings wear in necklaces, earflares, and sweeping headdresses?",
           "options": [
             "Green jade and emerald quetzal feathers",
-            "Diamonds and sheep wool",
-            "Iron chains and eagle claws",
-            "Glass beads and silk ribbons"
+            "Sparkling diamonds and spun English sheep wool",
+            "Heavy hammered iron chains and golden eagle claws",
+            "Clear glass beads and Chinese woven silk ribbons"
           ],
           "correct": 0,
           "answer": "Green jade and emerald quetzal feathers",
@@ -1839,9 +1839,9 @@ window.UNIT_DATA = {
           "question": "What were \"stelae\" in Classic Maya city plazas?",
           "q": "What were \"stelae\" in Classic Maya city plazas?",
           "options": [
-            "Underground rainwater tanks",
-            "Dugout river canoes",
-            "Volcanic grinding stones",
+            "Deep underground limestone tanks plastered smooth to catch monsoon rainwater",
+            "Long hollow dugout river canoes carved from tall cedar rainforest trunks",
+            "Flat dark volcanic stones used to grind soaked maize kernels into tortilla dough",
             "Tall upright carved limestone monuments showing rulers and victory dates"
           ],
           "correct": 3,
@@ -1869,10 +1869,10 @@ window.UNIT_DATA = {
           "question": "Which musical instruments appear in the colourful royal feast murals at Bonampak?",
           "q": "Which musical instruments appear in the colourful royal feast murals at Bonampak?",
           "options": [
-            "Iron pianos and brass violins",
-            "Bagpipes and steel gongs",
+            "Heavy iron upright pianos and shining brass-stringed violins",
+            "Highland woollen bagpipes and loud hammered steel orchestra gongs",
             "Long wooden horns and turtle shells beaten with deer antlers",
-            "Glass flutes and bronze bells"
+            "Delicate blown-glass flutes and cast bronze cathedral bells"
           ],
           "correct": 2,
           "answer": "Long wooden horns and turtle shells beaten with deer antlers",
@@ -2641,10 +2641,10 @@ window.UNIT_DATA = {
           "question": "What name do historians give Maya accordion-folded books, and what were their pages made from?",
           "q": "What name do historians give Maya accordion-folded books, and what were their pages made from?",
           "options": [
-            "Scrolls made from sheep wool",
-            "Tablets baked from river clay",
+            "Rolled parchment scrolls woven from spun sheep wool and goat hair",
+            "Heavy wet river-clay tablets stamped with wedges and baked in kilns",
             "Codices made from inner fig-tree bark coated with white lime paste",
-            "Notebooks printed on wood-pulp paper"
+            "Stitched modern notebooks printed on machine-rolled wood-pulp paper"
           ],
           "correct": 2,
           "answer": "Codices made from inner fig-tree bark coated with white lime paste",
@@ -2658,7 +2658,7 @@ window.UNIT_DATA = {
           "options": [
             "Iron nib pens",
             "Plastic markers",
-            "Horsehair brooms",
+            "Stiff horsehair brooms",
             "Fine turkey-quill brushes"
           ],
           "correct": 3,
@@ -2731,10 +2731,10 @@ window.UNIT_DATA = {
           "question": "How would a Maya scribe write the number 6 using pebble dots and wooden bars?",
           "q": "How would a Maya scribe write the number 6 using pebble dots and wooden bars?",
           "options": [
-            "Six wooden bars",
+            "Six horizontal wooden bars stacked upwards",
             "One wooden bar (5) and one pebble dot (1)",
-            "Two shells and a bar",
-            "Three wooden bars"
+            "Two carved shells placed above a wooden bar",
+            "Three wooden bars beside six carved shells"
           ],
           "correct": 1,
           "answer": "One wooden bar (5) and one pebble dot (1)",
@@ -2747,9 +2747,9 @@ window.UNIT_DATA = {
           "q": "How did base-20 maths help practical workers in Maya cities every day?",
           "options": [
             "Traders tallied cacao beans swiftly and architects measured giant pyramids accurately",
-            "Sailors steered iron submarines across the Atlantic",
-            "Blacksmiths weighed steel horseshoes",
-            "Millers timed wind-powered flour mills"
+            "Sailors steered steam-powered iron submarines safely across the stormy Atlantic Ocean",
+            "Village blacksmiths weighed heavy steel horseshoes and iron ploughshares on metal scales",
+            "Country millers timed spinning wind-powered flour mills across windy highland valleys"
           ],
           "correct": 0,
           "answer": "Traders tallied cacao beans swiftly and architects measured giant pyramids accurately",
@@ -2761,9 +2761,9 @@ window.UNIT_DATA = {
           "question": "What was \"El Caracol\" at the Maya city of Chichén Itzá?",
           "q": "What was \"El Caracol\" at the Maya city of Chichén Itzá?",
           "options": [
-            "An underground salt mine",
-            "A harbour for sailing ships",
-            "A royal kitchen for roasting maize",
+            "A deep underground limestone mine dug to extract sea salt",
+            "A sheltered stone sea harbour built for tall wooden ships",
+            "A royal stepped-stone kitchen built for roasting sacred maize",
             "A round stone astronomical observatory aligned with Venus"
           ],
           "correct": 3,
@@ -2776,10 +2776,10 @@ window.UNIT_DATA = {
           "question": "Did Maya astronomers use glass telescopes to track stars, eclipses, and Venus?",
           "q": "Did Maya astronomers use glass telescopes to track stars, eclipses, and Venus?",
           "options": [
-            "Yes, giant brass telescopes from Europe",
+            "Yes — Maya astronomers imported giant brass-and-glass telescopes across the Atlantic Ocean",
             "No — astronomers tracked stars and Venus through narrow windows without glass telescopes",
-            "Yes, crystal lenses dug from cenotes",
-            "No — they never looked at the night sky"
+            "Yes — stonecutters polished glowing crystal lenses found deep inside Yucatán cenotes",
+            "No — Maya priests ignored the stars and only tracked noon shadows on wooden sundials"
           ],
           "correct": 1,
           "answer": "No — astronomers tracked stars and Venus through narrow windows without glass telescopes",
@@ -3575,10 +3575,10 @@ window.UNIT_DATA = {
           "question": "Why did Maya cooks soak dried maize kernels overnight in warm limewater (nixtamal)?",
           "q": "Why did Maya cooks soak dried maize kernels overnight in warm limewater (nixtamal)?",
           "options": [
-            "To turn the kernels into hard stone beads",
-            "To freeze the corn for winter travel",
+            "To harden the dried maize kernels into shiny yellow beads for jewellery",
+            "To freeze the fresh corn cobs solid before long highland journeys",
             "To soften tough skins and unlock vital nutrients for dough",
-            "To dye woven cotton robes bright blue"
+            "To brew bright turquoise dye for colouring woven cotton robes"
           ],
           "correct": 2,
           "answer": "To soften tough skins and unlock vital nutrients for dough",
@@ -3605,10 +3605,10 @@ window.UNIT_DATA = {
           "question": "Which everyday foods did Maya families make from fresh maize dough?",
           "q": "Which everyday foods did Maya families make from fresh maize dough?",
           "options": [
-            "Wheat loaves and oat biscuits",
+            "Crusty wheat loaves baked in brick ovens and sweet oat biscuits",
             "Flat tortillas baked on clay griddles and steamed tamales in husks",
-            "Boiled rice noodles and barley cakes",
-            "Fried potato crisps and cheese pies"
+            "Boiled white rice noodles and thick barley cakes cooked in iron pans",
+            "Salty fried potato crisps and baked cow-cheese pies for markets"
           ],
           "correct": 1,
           "answer": "Flat tortillas baked on clay griddles and steamed tamales in husks",
@@ -3620,9 +3620,9 @@ window.UNIT_DATA = {
           "question": "How did royal Maya servers prepare and flavour frothy cacao drinks?",
           "q": "How did royal Maya servers prepare and flavour frothy cacao drinks?",
           "options": [
-            "Boiled with cow's milk and white cane sugar",
-            "Mixed with ice cubes and lemon juice",
-            "Frozen into sweet chocolate bars",
+            "Boiled gently with creamy cow's milk and sweet white cane sugar",
+            "Shaken with crushed glacier ice cubes and sour yellow lemon juice",
+            "Pressed into solid sweet chocolate bars wrapped in silver foil",
             "Poured from tall vases for foam and spiced with chilli and honey"
           ],
           "correct": 3,
@@ -3636,9 +3636,9 @@ window.UNIT_DATA = {
           "q": "How did scientists prove tall painted Maya cylinder vases once held cacao drinks?",
           "options": [
             "They tested dried chemical traces of cacao and chilli trapped inside the clay walls",
-            "They found printed paper labels glued to the base",
-            "Modern kings still drank from the exact same cups",
-            "They guessed from the size of the handles"
+            "They found neatly printed paper price labels glued beneath the painted clay bases",
+            "Modern city rulers still poured frothy chocolate from the exact same clay cylinder cups",
+            "They simply guessed from the wide shape and tall height of the clay vase handles"
           ],
           "correct": 0,
           "answer": "They tested dried chemical traces of cacao and chilli trapped inside the clay walls",
@@ -3665,9 +3665,9 @@ window.UNIT_DATA = {
           "question": "In a Maya market, how many dried cacao beans bought a rabbit, and how many bought a turkey?",
           "q": "In a Maya market, how many dried cacao beans bought a rabbit, and how many bought a turkey?",
           "options": [
-            "One bean for a rabbit and two for a turkey",
+            "One single cacao bean bought a plump rabbit, while two bought a turkey",
             "Ten cacao beans bought a rabbit, while one hundred bought a turkey",
-            "Five hundred beans for a rabbit and five for a turkey",
+            "Five hundred cacao beans bought a small rabbit, while five bought a turkey",
             "Fifty beans for both"
           ],
           "correct": 1,
@@ -3681,8 +3681,8 @@ window.UNIT_DATA = {
           "q": "Why did sharp-eyed Maya market judges sometimes squeeze cacao beans during trades?",
           "options": [
             "To check cheats had not filled empty bean shells with clay",
-            "To make hot chocolate right on the floor",
-            "To plant trees in the middle of the plaza",
+            "To crush fresh hot chocolate foam directly onto the plaza stones",
+            "To sprout brand-new cacao trees right beside the market stalls",
             "To polish green jade necklaces"
           ],
           "correct": 0,
@@ -3695,9 +3695,9 @@ window.UNIT_DATA = {
           "question": "How did Maya merchants move heavy goods across Mesoamerica without horses, oxen, or wheeled carts?",
           "q": "How did Maya merchants move heavy goods across Mesoamerica without horses, oxen, or wheeled carts?",
           "options": [
-            "On camel caravans across sand dunes",
-            "On steam trains through mountain tunnels",
-            "Pulled by giant elephants",
+            "Loaded onto tall camel caravans marching across dry highland deserts",
+            "Hauled on noisy iron steam trains chugging through stone mountain tunnels",
+            "Pulled in heavy four-wheeled wooden wagons by teams of highland elephants",
             "Carried by human porters with forehead straps and paddled in dugout canoes"
           ],
           "correct": 3,
@@ -3713,7 +3713,7 @@ window.UNIT_DATA = {
             "Sea salt and whalebone",
             "Iron ploughs and sheep wool",
             "Black volcanic obsidian blades and green jade",
-            "Glass windows and silk carpets"
+            "Clear glass window panes and silk rugs"
           ],
           "correct": 2,
           "answer": "Black volcanic obsidian blades and green jade",
@@ -3755,9 +3755,9 @@ window.UNIT_DATA = {
           "question": "Why did Pok-ta-Pok athletes strap thick leather-and-wood hip yokes around their waists?",
           "q": "Why did Pok-ta-Pok athletes strap thick leather-and-wood hip yokes around their waists?",
           "options": [
-            "To carry snacks during long matches",
-            "To float across deep cenotes",
-            "To hold iron swords and shields",
+            "To carry emergency dried maize snacks and gourds of fresh water during long matches",
+            "To help players float upright whenever courts flooded from deep cenotes",
+            "To hold heavy iron broadswords and wooden shields ready for royal battles",
             "To protect their ribs and bounce the heavy rubber ball without hands or feet"
           ],
           "correct": 3,
@@ -3786,7 +3786,7 @@ window.UNIT_DATA = {
           "q": "What deeper meaning did fierce Pok-ta-Pok matches hold for Maya watchers?",
           "options": [
             "Every match was a sacred ceremony honouring the gods of sun and rain",
-            "Winners were chosen to sail across the Atlantic Ocean",
+            "Match winners were always sent sailing across the Atlantic Ocean",
             "It was only a playground game for five-year-olds",
             "It decided how many coins to mint in iron furnaces"
           ],
@@ -4561,8 +4561,8 @@ window.UNIT_DATA = {
           "q": "In the Popol Vuh, what happened when the gods first tried making humans out of mud and wood?",
           "options": [
             "Mud people crumbled in rain, and wooden people forgot to thank their makers",
-            "Mud people flew to the moon, and wooden people built iron ships",
-            "Both turned into golden statues",
+            "Mud people grew wings and flew away, while wooden people sailed off in iron ships",
+            "Both groups melted into solid gold statues and sank into cenote pools",
             "They swam across the ocean to Britain"
           ],
           "correct": 0,
@@ -4605,10 +4605,10 @@ window.UNIT_DATA = {
           "question": "Why did Maya priests enter deep limestone caves and cenotes burning sweet copal resin?",
           "q": "Why did Maya priests enter deep limestone caves and cenotes burning sweet copal resin?",
           "options": [
-            "To mine coal for factory engines",
+            "Miners dug deep underground tunnels to haul black coal up to steam factory engines",
             "Caves and cenotes were seen as doorways to Xibalba where priests prayed to rain god Chaac",
-            "To hide wheeled carts from rival kings",
-            "To store winter snow for royal kitchens"
+            "Soldiers hid their wooden wheeled carts and iron ploughs away from rival city-state kings",
+            "Priests packed winter snow from nearby plains to chill sweet royal drinks all summer"
           ],
           "correct": 1,
           "answer": "Caves and cenotes were seen as doorways to Xibalba where priests prayed to rain god Chaac",
@@ -4636,7 +4636,7 @@ window.UNIT_DATA = {
           "q": "How many steps sit on each of El Castillo's four staircases, and what do they total with the top platform?",
           "options": [
             "Four staircases of ninety-one stone steps plus one top platform equal 365",
-            "Four staircases of fifty steps plus one top platform equal 201",
+            "Four wide staircases of fifty stone steps plus one platform equal 201",
             "Four staircases of ten steps plus one top platform equal 41",
             "Four staircases of twenty steps plus one top platform equal 81"
           ],
@@ -4650,9 +4650,9 @@ window.UNIT_DATA = {
           "question": "Why did Maya builders design El Castillo's steps to add up to 365?",
           "q": "Why did Maya builders design El Castillo's steps to add up to 365?",
           "options": [
-            "Because 365 kings lived inside the pyramid",
-            "To measure 365 miles to the sea",
-            "Because Maya numbers stopped at 365",
+            "Because exactly 365 past rulers lived inside hidden limestone rooms below",
+            "To measure the 365 miles of forest trails leading north to the Caribbean Sea",
+            "Because the Maya base-20 number system could never count past 365",
             "To turn the pyramid into a giant stone calendar matching the solar year"
           ],
           "correct": 3,
@@ -4680,10 +4680,10 @@ window.UNIT_DATA = {
           "question": "Why did Maya priests climb steep temple pyramids like El Castillo throughout the year?",
           "q": "Why did Maya priests climb steep temple pyramids like El Castillo throughout the year?",
           "options": [
-            "To launch hot-air balloons",
+            "To launch painted woven-cotton hot-air balloons across the morning sky",
             "To watch the stars, lead offerings, and announce maize planting dates",
-            "To dry fishing nets in the wind",
-            "To ring giant iron church bells"
+            "To spread damp cotton fishing nets out across high sunny limestone roofs",
+            "To ring giant cast-iron church bells echoing out across surrounding valleys"
           ],
           "correct": 1,
           "answer": "To watch the stars, lead offerings, and announce maize planting dates",
@@ -4710,10 +4710,10 @@ window.UNIT_DATA = {
           "question": "What dramatic sight ripples down El Castillo's northern staircase every spring and autumn equinox?",
           "q": "What dramatic sight ripples down El Castillo's northern staircase every spring and autumn equinox?",
           "options": [
-            "A waterfall pumped from a cenote",
-            "A giant shadow shaped like a canoe",
+            "A foaming white waterfall pumped from a deep cenote rushing down the northern stone stairway",
+            "A huge dark shadow shaped like an ocean dugout canoe gliding down the stone terraces",
             "Seven sunlit triangles forming a serpent shadow that meets Kukulkan's carved stone head",
-            "Red fireworks launched from the roof"
+            "Bright red gunpowder fireworks launched high above the top temple roof at sunset"
           ],
           "correct": 2,
           "answer": "Seven sunlit triangles forming a serpent shadow that meets Kukulkan's carved stone head",
@@ -4725,9 +4725,9 @@ window.UNIT_DATA = {
           "question": "How did spring and autumn equinox shadows help Maya maize farmers?",
           "q": "How did spring and autumn equinox shadows help Maya maize farmers?",
           "options": [
-            "They melted iron ore into ploughs",
-            "They frightened birds away from cobs",
-            "They cooled down hot summer plazas",
+            "Bright afternoon sunbeams melted highland iron ore directly into metal farm ploughs",
+            "Moving shadow triangles frightened hungry rainforest birds away from ripe maize cobs",
+            "Long shadows cooled down burning limestone plazas so crowds could sleep comfortably",
             "Spring promised Chaac's rains for planting maize, while autumn marked harvest time"
           ],
           "correct": 3,
@@ -4740,10 +4740,10 @@ window.UNIT_DATA = {
           "question": "How did Maya craftworkers make their famous unfading turquoise \"Maya Blue\" pigment?",
           "q": "How did Maya craftworkers make their famous unfading turquoise \"Maya Blue\" pigment?",
           "options": [
-            "By crushing Mediterranean sea snails",
+            "By crushing rare purple Mediterranean sea snails in bowls",
             "By heating indigo plant leaves with special white clay",
-            "By mixing copper rust with milk",
-            "By grinding sapphires from Europe"
+            "By mixing green copper rust powder with warm cow's milk",
+            "By grinding blue sapphires imported from European mines"
           ],
           "correct": 1,
           "answer": "By heating indigo plant leaves with special white clay",
@@ -4756,9 +4756,9 @@ window.UNIT_DATA = {
           "q": "Why has turquoise Maya Blue paint survived on clay figures for more than a thousand years?",
           "options": [
             "Heating blue indigo leaves with white clay kept the turquoise pigment bright in damp tropical air",
-            "Archaeologists repainted every statue last week",
-            "The figures were sealed inside glass jars",
-            "It was made from modern plastic paint"
+            "Modern museum archaeologists carefully repainted every clay statue with bright acrylic colours",
+            "The painted clay figures were sealed tightly inside thick clear glass jars shipped over from Spain",
+            "Royal craftworkers coated every clay figure in waterproof modern plastic paint mixed in stone vats"
           ],
           "correct": 0,
           "answer": "Heating blue indigo leaves with white clay kept the turquoise pigment bright in damp tropical air",
@@ -5588,7 +5588,7 @@ window.UNIT_DATA = {
             "Around 2000 BC",
             "Between AD 800 and 950",
             "In AD 1950",
-            "Between AD 100 and 200"
+            "Around AD 100 to 150"
           ],
           "correct": 1,
           "answer": "Between AD 800 and 950",
@@ -5600,10 +5600,10 @@ window.UNIT_DATA = {
           "question": "What scientific clue inside ancient lake-bed snail shells helped explain the AD 900 southern mystery?",
           "q": "What scientific clue inside ancient lake-bed snail shells helped explain the AD 900 southern mystery?",
           "options": [
-            "A sudden Ice Age blizzard",
-            "A giant Pacific tidal wave",
+            "A sudden freezing Ice Age blizzard sweeping across the tropics",
+            "A giant Pacific tidal wave flooding highland volcanic cities",
             "Severe multi-year droughts that dried up stone reservoirs",
-            "Volcanic lava covering every city"
+            "Rivers of red-hot volcanic lava burying every lowland plaza"
           ],
           "correct": 2,
           "answer": "Severe multi-year droughts that dried up stone reservoirs",
@@ -5616,9 +5616,9 @@ window.UNIT_DATA = {
           "q": "How did burning huge amounts of white lime plaster for giant pyramids accidentally harm Maya farmland?",
           "options": [
             "Heavy deforestation to burn pyramid lime plaster let fertile hillside soil wash away",
-            "It froze nearby rivers solid",
-            "It turned maize stalks into stone",
-            "It attracted wild elephants to farms"
+            "Smoke from plaster kilns blocked the sun and froze every lowland rainforest river",
+            "White lime dust settled on fields and turned growing green maize stalks into hard rock",
+            "Bright kiln fires attracted herds of hungry wild elephants straight into maize mounds"
           ],
           "correct": 0,
           "answer": "Heavy deforestation to burn pyramid lime plaster let fertile hillside soil wash away",
@@ -5630,9 +5630,9 @@ window.UNIT_DATA = {
           "question": "What archaeological clues show that fierce royal warfare worsened life in southern cities around AD 800?",
           "q": "What archaeological clues show that fierce royal warfare worsened life in southern cities around AD 800?",
           "options": [
-            "Iron cannons and steel tanks",
-            "Roman forts and catapult bolts",
-            "Sunken wooden battleships",
+            "Rusted cast-iron naval cannons and heavy steel-plated battle tanks",
+            "Square Roman stone forts and iron-tipped wooden catapult bolts in plazas",
+            "Rows of sunken European wooden battleships found in cenote pools",
             "Piles of chipped obsidian spear points and hastily built stone walls"
           ],
           "correct": 3,
@@ -5645,10 +5645,10 @@ window.UNIT_DATA = {
           "question": "What do historians call an explanation where drought, deforestation, and warfare link together?",
           "q": "What do historians call an explanation where drought, deforestation, and warfare link together?",
           "options": [
-            "A fairy-tale myth",
+            "A single fictional fairy-tale jungle myth",
             "A multi-causal answer of three linked causes",
-            "A single-accident guess",
-            "A calendar round"
+            "A single-accident guess with only one cause",
+            "A sacred 52-year interlocking calendar round"
           ],
           "correct": 1,
           "answer": "A multi-causal answer of three linked causes",
@@ -5661,9 +5661,9 @@ window.UNIT_DATA = {
           "q": "Did all Maya people vanish when southern rainforest plazas fell quiet around AD 900?",
           "options": [
             "No — thousands moved north to Yucatán cities near cenotes and Caribbean trading ports",
-            "Yes — every single person disappeared overnight",
-            "Yes — they all sailed across the Atlantic to Britain",
-            "No — they moved underground into chultuns forever"
+            "Yes — every single Maya person across Central America disappeared completely overnight",
+            "Yes — every family boarded giant canoes and sailed across the Atlantic Ocean to Britain",
+            "No — every family hid underground inside plastered chultuns and never farmed again"
           ],
           "correct": 0,
           "answer": "No — thousands moved north to Yucatán cities near cenotes and Caribbean trading ports",
@@ -5720,7 +5720,7 @@ window.UNIT_DATA = {
           "question": "Which goods did Postclassic sea canoes trade along the Caribbean coast at ports like Tulum?",
           "q": "Which goods did Postclassic sea canoes trade along the Caribbean coast at ports like Tulum?",
           "options": [
-            "Coal, iron ploughs, and glass",
+            "Black coal, iron ploughs, and glass bottles",
             "Salt, honey, woven cotton, and bright feathers",
             "Woollen kilts, oats, and tin",
             "Silk scrolls, tea, and porcelain"
@@ -5736,9 +5736,9 @@ window.UNIT_DATA = {
           "q": "What happened in the 1500s when Spanish invaders arrived in Maya lands, and how long did island Maya towns resist?",
           "options": [
             "Spanish friars burned most codices, yet independent Maya island towns resisted conquest until 1697",
-            "Every Maya town surrendered on the very first day",
-            "Spanish sailors helped scribes paint thousands of new bark books",
-            "The Spanish left straight away in 1501"
+            "Every single Maya town across Yucatán surrendered peacefully to Spanish soldiers on the very first day",
+            "Spanish sailors helped Maya scribes paint thousands of brand-new fig-bark books for libraries",
+            "Spanish soldiers turned their ships around and sailed home permanently in 1501 without landing"
           ],
           "correct": 0,
           "answer": "Spanish friars burned most codices, yet independent Maya island towns resisted conquest until 1697",
@@ -5796,9 +5796,9 @@ window.UNIT_DATA = {
           "q": "Why do historians call the \"vanished Maya\" story a myth?",
           "options": [
             "Only southern cities emptied around AD 900, while northern ports boomed and over seven million Maya thrive today",
-            "Tikal's stone pyramids are still ruled by King Pakal today",
-            "Nobody ever left Tikal or Palenque",
-            "Archaeologists never found any jungle ruins"
+            "Tikal's towering stone pyramids are still ruled today by King Pakal's royal descendants using only obsidian tools",
+            "Every ancient southern Maya city kept carving royal stelae daily, and nobody ever left Tikal or Palenque",
+            "Archaeologists have never discovered any stone ruins in Central America, and zero Maya descendants survive today"
           ],
           "correct": 0,
           "answer": "Only southern cities emptied around AD 900, while northern ports boomed and over seven million Maya thrive today",

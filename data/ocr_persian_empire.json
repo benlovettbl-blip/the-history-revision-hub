@@ -2095,10 +2095,10 @@
           "question": "Which governor of Gutium led Cyrus’ vanguard troops into Babylon without a street battle in October 539 BC?",
           "q": "Which governor of Gutium led Cyrus’ vanguard troops into Babylon without a street battle in October 539 BC?",
           "options": [
-            "Harpagus",
+            "Harpagus of Media",
             "Ugbaru (Gobryas)",
-            "Pactyes",
-            "Mardonius"
+            "Treasurer Pactyes",
+            "Prince Belshazzar"
           ],
           "correct": 1,
           "answer": "Ugbaru (Gobryas)",
@@ -2216,9 +2216,9 @@
           "q": "Which Neo-Babylonian king had earlier destroyed Jerusalem’s Temple and deported the Jews to Babylonia?",
           "options": [
             "Nebuchadnezzar II",
-            "Hammurabi",
-            "Astyages",
-            "Cambyses I"
+            "King Hammurabi of Babylon",
+            "King Astyages of Media",
+            "Pharaoh Amasis II of Egypt"
           ],
           "correct": 0,
           "answer": "Nebuchadnezzar II",
@@ -3038,10 +3038,10 @@
           "question": "Which three cultural traditions are combined on the Four-Winged Guardian relief at Gate R in Pasargadae?",
           "q": "Which three cultural traditions are combined on the Four-Winged Guardian relief at Gate R in Pasargadae?",
           "options": [
-            "A Median riding tunic, Lydian helmet, and Babylonian battle standard",
+            "A belted Median riding tunic, Lydian crested helmet, and Babylonian royal battle standard",
             "Elamite royal robe, four Assyrian-Babylonian wings, and an Egyptian-Syrian hemhem crown",
-            "A Greek bronze cuirass, Ionian plumed crest, and a Phoenician cedar sceptre",
-            "An Egyptian linen kilt, Phrygian royal cap, and a Persian two-wheeled chariot"
+            "An Ionian Greek bronze cuirass, Lydian gold torque, and a Phoenician carved cedar sceptre",
+            "An Egyptian pleated linen kilt, Phrygian royal cap, and a Persian two-wheeled war chariot"
           ],
           "correct": 1,
           "answer": "Elamite royal robe, four Assyrian-Babylonian wings, and an Egyptian-Syrian hemhem crown",
@@ -3218,10 +3218,10 @@
           "question": "How did the Greek court doctor Ctesias claim Cyrus died?",
           "q": "How did the Greek court doctor Ctesias claim Cyrus died?",
           "options": [
-            "Peacefully in Athens",
+            "A peaceful deathbed back at Pasargadae",
             "A javelin wound fighting the Derbices",
-            "Drowning in the Hellespont",
-            "Poisoned by King Croesus"
+            "Drowning while crossing the Araxes River",
+            "Poisoned at a banquet in Sardis by Croesus"
           ],
           "correct": 1,
           "answer": "A javelin wound fighting the Derbices",
@@ -4073,10 +4073,10 @@
           "question": "How did Egypt’s Greek and Carian mercenaries take revenge on Phanes right before the Battle of Pelusium?",
           "q": "How did Egypt’s Greek and Carian mercenaries take revenge on Phanes right before the Battle of Pelusium?",
           "options": [
-            "Executed his brothers in Memphis and sent their heads back to his camp",
+            "Executed his brothers inside Memphis’ citadel and sent their heads back to Persia’s camp",
             "Dragged Phanes’ young sons between the lines and slit their throats over a wine-bowl",
-            "Stoned the Persian herald outside Pelusium before charging the Persian line",
-            "Refused to fight for Psammetichus unless paid double silver wages in advance"
+            "Stoned the Mytilenean herald outside Pelusium’s walls before charging the Persian line",
+            "Refused to fight for Pharaoh Psammetichus III unless paid double silver wages in advance"
           ],
           "correct": 1,
           "answer": "Dragged Phanes’ young sons between the lines and slit their throats over a wine-bowl",
@@ -4164,9 +4164,9 @@
           "q": "Why was conquering Egypt economically and politically monumental for the Achaemenid Empire?",
           "options": [
             "Grain-rich Saite Egypt was the last rival superpower standing",
-            "It gave Persia silver mines in Spain",
-            "It ended all wars with Greece forever",
-            "It moved the Persian capital permanently to Cyrene"
+            "It handed Persia direct control of rich silver mines in southern Spain",
+            "It forced Sparta and Athens to abandon all coastal cities in Ionia",
+            "It allowed Cambyses to move Persia’s royal capital west to Cyrene"
           ],
           "correct": 0,
           "answer": "Grain-rich Saite Egypt was the last rival superpower standing",
@@ -5009,10 +5009,10 @@
           "question": "What does Louvre Apis Epitaph Stele IM 4133 (dated Year 6 of Cambyses, 524 BC) show at its top?",
           "q": "What does Louvre Apis Epitaph Stele IM 4133 (dated Year 6 of Cambyses, 524 BC) show at its top?",
           "options": [
-            "Pharaoh Cambyses sacrificing Greek prisoners to avenge his soldiers’ deaths",
+            "Pharaoh Cambyses sacrificing captured Greek prisoners to avenge his soldiers’ desert losses",
             "Pharaoh Cambyses kneeling in native Egyptian royal dress honouring the sacred Apis bull",
-            "Cambyses’ Persian judges condemning rebellious priests of Memphis to exile",
-            "Pharaoh Amasis II kneeling before the Apis bull prior to the Persian invasion"
+            "Cambyses’ Persian royal judges condemning rebellious priests of Memphis to distant exile",
+            "Pharaoh Amasis II kneeling before the Apis bull just prior to the 525 BC Persian invasion"
           ],
           "correct": 1,
           "answer": "Pharaoh Cambyses kneeling in native Egyptian royal dress honouring the sacred Apis bull",
@@ -5040,9 +5040,9 @@
           "q": "Who was Udjahorresnet before entering the service of Cambyses II in 525 BC?",
           "options": [
             "Former admiral of Egypt’s royal fleet",
-            "High Priest of Marduk in Babylon",
-            "Median general at Ecbatana",
-            "Spartan king"
+            "Former High Priest of Marduk in Babylon",
+            "Former Median cavalry general at Ecbatana",
+            "Former Spartan co-king exiled from Greece"
           ],
           "correct": 0,
           "answer": "Former admiral of Egypt’s royal fleet",
@@ -5115,9 +5115,9 @@
           "q": "What royal Egyptian post did Cambyses give former fleet admiral Udjahorresnet?",
           "options": [
             "Chief Physician and palace adviser",
-            "Satrap of Lydia",
-            "Commander of the Immortals",
-            "Governor of Babylon"
+            "Persian satrap of Memphis and Upper Egypt",
+            "Commander of the Egyptian royal chariotry",
+            "High Priest of the Temple of Amun at Thebes"
           ],
           "correct": 0,
           "answer": "Chief Physician and palace adviser",
@@ -5130,9 +5130,9 @@
           "q": "What honest admission on Udjahorresnet’s statue makes his praise of Cambyses even more believable?",
           "options": [
             "Admitting foreign troops camped inside the Temple of Neith during the 525 BC invasion",
-            "Claiming Cambyses landed unopposed in 526 BC with zero wartime disruption at Sais",
-            "Boasting that Egyptian fleets crushed Cambyses’ Phoenician ships in 525 BC",
-            "Insisting Psammetichus III ruled peacefully alongside Persians until 522 BC"
+            "Claiming Cambyses landed unopposed in 526 BC with zero wartime disruption around Sais",
+            "Boasting that Egyptian fleets crushed Cambyses’ Phoenician warships off Pelusium in 525 BC",
+            "Insisting Psammetichus III ruled peacefully alongside Persian governors until 522 BC"
           ],
           "correct": 0,
           "answer": "Admitting foreign troops camped inside the Temple of Neith during the 525 BC invasion",
@@ -5145,9 +5145,9 @@
           "q": "According to an Egyptian Demotic papyrus, what unpopular economic policy did Cambyses enforce across Egypt?",
           "options": [
             "He sharply reduced royal subsidies of grain, cattle, silver, and firewood to most Egyptian temples",
-            "He doubled royal grain and cattle handouts to every small shrine along the Nile Delta",
-            "He abolished all land taxes on Egyptian farmers while forcing priests to pay silver",
-            "He seized every golden statue from Memphis and Heliopolis to pay his Arab allies"
+            "He doubled annual royal grain, cattle, and silver handouts to every small shrine along the Nile Delta",
+            "He abolished all land taxes on Egyptian peasant farmers while forcing Memphite priests to pay silver",
+            "He seized every golden statue from Memphis and Heliopolis to pay his Arabian desert camel allies"
           ],
           "correct": 0,
           "answer": "He sharply reduced royal subsidies of grain, cattle, silver, and firewood to most Egyptian temples",
@@ -5160,9 +5160,9 @@
           "q": "How does that Demotic tax-cutting decree help explain Herodotus’ hostile portrait of Cambyses seventy-five years later?",
           "options": [
             "Angry priests took revenge for slashed handouts by feeding monster stories to Greek visitors",
-            "Greek merchants in Naucratis translated the Demotic decree word-for-word for Herodotus",
-            "Temple priests praised Cambyses’ tax reforms while blaming Darius I for temple poverty",
-            "Cambyses outlawed Egyptian hieroglyphs, forcing oral stories to survive underground"
+            "Greek merchants trading at Naucratis translated the Demotic tax decree word-for-word for Herodotus",
+            "Temple priests praised Cambyses’ grain reforms while blaming Darius I for Egypt’s temple poverty",
+            "Cambyses outlawed Egyptian hieroglyphic carving, forcing priestly oral stories to survive underground"
           ],
           "correct": 0,
           "answer": "Angry priests took revenge for slashed handouts by feeding monster stories to Greek visitors",
@@ -5975,9 +5975,9 @@
           "q": "Why did Cambyses’ death create an immediate dynastic crisis even apart from the 522 BC rebellion?",
           "options": [
             "Gangrene killed the childless king",
-            "He left twelve rival sons",
-            "He willed the empire to Croesus",
-            "He abolished the monarchy"
+            "Twelve rival sons fought over his throne",
+            "He willed the empire to defeated Croesus",
+            "He abolished Persian kingship in Memphis"
           ],
           "correct": 0,
           "answer": "Gangrene killed the childless king",
@@ -6065,9 +6065,9 @@
           "q": "Where did Darius carve his monumental trilingual relief and inscription justifying the 522 BC coup?",
           "options": [
             "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
-            "On the main limestone gateway of the Royal Palace at Susa in Elam",
-            "Inside the subterranean granite vaults of the Serapeum near Memphis",
-            "Beside the stepped stone tomb of Cyrus on the plain of Pasargadae"
+            "Above the main limestone gateway of the Royal Palace overlooking the river at Susa in Elam",
+            "Inside the subterranean granite burial vaults of the Apis Serapeum near Memphis in Egypt",
+            "Beside the six-stepped white limestone tomb of Cyrus the Great on the plain of Pasargadae"
           ],
           "correct": 0,
           "answer": "Three hundred feet up Mount Bisitun (Behistun) beside the Babylon–Ecbatana Royal Road",
@@ -6110,9 +6110,9 @@
           "q": "Which supreme god hovers in a winged disc above Darius at Bisitun and is credited 60+ times for his victory?",
           "options": [
             "Ahuramazda",
-            "Marduk",
-            "Apollo",
-            "Ptah"
+            "Sin of Harran",
+            "Delphic Apollo",
+            "Ptah-Osiris"
           ],
           "correct": 0,
           "answer": "Ahuramazda",
@@ -6170,9 +6170,9 @@
           "q": "Which major event immediately after September 522 BC makes many historians suspect Darius actually killed the real Bardiya?",
           "options": [
             "Nine provinces—including Cyrus’ own homeland of Persis—exploded into fierce rebellion against Darius",
-            "Every Persian province celebrated Darius’ accession smoothly without a single uprising",
-            "Darius shared power equally with Otanes and Gobryas as joint kings of Persis",
-            "Egypt and Babylonia immediately sent extra gold tribute to congratulate Darius"
+            "Every Persian and Babylonian province celebrated Darius’ September accession smoothly without a single uprising",
+            "Darius immediately shared royal power equally with Otanes and Gobryas as joint rulers of highland Persis",
+            "Egypt and Babylonia sent extra gold tribute and soldiers to Pasargadae to congratulate Darius on his coup"
           ],
           "correct": 0,
           "answer": "Nine provinces—including Cyrus’ own homeland of Persis—exploded into fierce rebellion against Darius",
@@ -7005,9 +7005,9 @@
           "q": "According to Darius’ Susa Foundation Charter (DSf), from where was the prized cedar timber brought for Susa’s roof beams?",
           "options": [
             "Mount Lebanon",
-            "Scythia",
-            "Sparta",
-            "Siwa Oasis"
+            "Northern Scythia",
+            "Spartan Laconia",
+            "Egypt’s Siwa Oasis"
           ],
           "correct": 0,
           "answer": "Mount Lebanon",
@@ -7050,9 +7050,9 @@
           "q": "What do the clay Persepolis Fortification Tablets prove about the thousands of people who built Persepolis?",
           "options": [
             "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
-            "Unpaid Greek prisoners of war laboured in iron chains under Persian whips",
-            "Only elite Median stonemasons were permitted to touch the sacred terrace",
-            "Royal treasurers burned the building accounts once the palaces were finished"
+            "Unpaid Greek and Babylonian prisoners of war laboured in heavy iron chains under Persian whips",
+            "Only elite Median stonemasons from Ecbatana were permitted to carve the sacred stone terrace",
+            "Royal Persian treasurers burned the clay building accounts once the Apadana palace was finished"
           ],
           "correct": 0,
           "answer": "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
@@ -7095,9 +7095,9 @@
           "q": "Where did Darius carve his cross-shaped cliff tomb showing thirty nations supporting his royal platform before a fire altar?",
           "options": [
             "Naqsh-e Rustam",
-            "Pasargadae",
-            "Saqqara",
-            "Bisitun"
+            "Pasargadae plain",
+            "Saqqara Serapeum",
+            "Mount Bisitun cliff"
           ],
           "correct": 0,
           "answer": "Naqsh-e Rustam",
@@ -7110,9 +7110,9 @@
           "q": "In Darius’ inscriptions, what cosmic evil force stood opposed to Ahuramazda and royal Truth (arta)?",
           "options": [
             "\"The Lie\" (drauga)",
-            "Median magic",
-            "Imperial pride",
-            "Greek hubris"
+            "Median priestly magic",
+            "Unchecked imperial pride",
+            "Foreign Athenian hubris"
           ],
           "correct": 0,
           "answer": "\"The Lie\" (drauga)",
@@ -7155,9 +7155,9 @@
           "q": "Why did Persians call Darius a \"shopkeeper\" (merchant) compared with Cyrus as a \"father\" in Herodotus 3.89?",
           "options": [
             "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
-            "He minted pure gold Darics stamped with his own portrait to pay Greek mercenaries",
-            "He forced Persian nobles in Persis to pay the same silver tribute as subject peoples",
-            "He spent more silver on royal banquets in Susa than on campaigns in Thrace"
+            "He minted pure gold Darics stamped with his own royal portrait to hire Greek island mercenaries",
+            "He forced Persian nobles in Persis to pay the exact same annual silver tribute as subject peoples",
+            "He spent more Persian silver on royal banquets in Susa than on military campaigns in Thrace"
           ],
           "correct": 0,
           "answer": "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
@@ -7166,13 +7166,13 @@
         },
         {
           "stage": 5,
-          "question": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, whilePersia (Persis) itself stayed exempt?",
-          "q": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, whilePersia (Persis) itself stayed exempt?",
+          "question": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, while Persia (Persis) itself stayed exempt?",
+          "q": "Which province paid the single richest gold-dust tribute (360 talents) in Darius’ tax list, while Persia (Persis) itself stayed exempt?",
           "options": [
             "India (Hindush)",
-            "Thrace",
-            "Ionia",
-            "Libya"
+            "Thrace and Macedon",
+            "Ionian Greek ports",
+            "Libya and Cyrene"
           ],
           "correct": 0,
           "answer": "India (Hindush)",
@@ -7934,9 +7934,9 @@
           "q": "Which Samian engineer built the famous boat-bridge across the Bosporus for Darius’ c. 513 BC European march?",
           "options": [
             "Mandrokles of Samos",
-            "Udjahorresnet",
-            "Harpagus",
-            "Zopyrus"
+            "Udjahorresnet of Sais",
+            "Median general Harpagus",
+            "Persian noble Zopyrus"
           ],
           "correct": 0,
           "answer": "Mandrokles of Samos",
@@ -8129,9 +8129,9 @@
           "q": "What words did Darius order a servant to repeat three times at every royal dinner after Sardis burned?",
           "options": [
             "\"Master, remember the Athenians!\"",
-            "\"Remember the Scythians!\"",
-            "\"Rebuild Pasargadae!\"",
-            "\"Trust Histiaeus!\""
+            "\"Master, never forget the Scythians!\"",
+            "\"Master, rebuild Sardis at once!\"",
+            "\"Master, punish Histiaeus today!\""
           ],
           "correct": 0,
           "answer": "\"Master, remember the Athenians!\"",
@@ -8882,9 +8882,9 @@
           "q": "How was Mardonius related to King Darius I when he led the 492 BC expedition?",
           "options": [
             "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
-            "He was Darius’ younger brother and veteran commander of the 522 BC coup at Sikayauvati",
-            "He was a son of Cyrus the Great and brother-in-law to King Cambyses II in Egypt",
-            "He was a former Ionian tyrant rewarded by Darius for guarding the Danube bridge"
+            "He was Darius’ younger brother and senior cavalry commander during the 522 BC coup at Sikayauvati",
+            "He was a surviving son of Cyrus the Great and brother-in-law to King Cambyses II during the Egyptian war",
+            "He was a former Ionian Greek tyrant rewarded by Darius for guarding the Danube boat-bridge in 513 BC"
           ],
           "correct": 0,
           "answer": "He was Darius’ son-in-law (married to Darius’ daughter Artozostre) and son of conspirator Gobryas",
@@ -8912,9 +8912,9 @@
           "q": "Which northern regions did Mardonius bring firmly under Persian control in 492 BC?",
           "options": [
             "Thasos, Thrace, and Macedonia",
-            "Sicily and Carthage",
-            "Egypt and Kush",
-            "India and Bactria"
+            "Sicily, Sardinia, and Carthage",
+            "Egypt, Nubia, and coastal Cyrene",
+            "India, Bactria, and northern Media"
           ],
           "correct": 0,
           "answer": "Thasos, Thrace, and Macedonia",
@@ -9017,9 +9017,9 @@
           "q": "Which professional Athenian long-distance runner covered ~140 miles to Sparta in two days seeking urgent reinforcements?",
           "options": [
             "Pheidippides (Philippides)",
-            "Miltiades",
-            "Callimachus",
-            "Themistocles"
+            "Athenian general Miltiades",
+            "Athenian War Archon Callimachus",
+            "Naval statesman Themistocles"
           ],
           "correct": 0,
           "answer": "Pheidippides (Philippides)",
@@ -9077,9 +9077,9 @@
           "q": "How did Miltiades arrange the Greek hoplite phalanx at Marathon to match the wider Persian frontage?",
           "options": [
             "Left his Greek centre thin while packing both wings deep and strong",
-            "He stacked all 11,000 men in a single narrow column",
-            "He placed cavalry in front of archers",
-            "He hid behind wooden walls"
+            "He stacked all 11,000 hoplites into one narrow wedge aiming to pierce the centre",
+            "He placed Athenian horsemen in front of the archers to screen the coastal plain",
+            "He fortified the hillside behind wooden palisades and waited for Spartan aid"
           ],
           "correct": 0,
           "answer": "Left his Greek centre thin while packing both wings deep and strong",
@@ -10042,9 +10042,9 @@
           "q": "What distinctive ornament decorated the butt-ends of the spears carried by the Immortals?",
           "options": [
             "Golden pomegranates for the select 1,000 and silver pomegranates for the other 9,000",
-            "Bronze owl emblems for the front 2,000 and iron heads for the other 8,000",
-            "Carved ivory lotus buds for the 500 captains and wooden butts for 9,500",
-            "Solid silver crescents for the royal 3,000 and painted leather for 7,000"
+            "Bronze owl emblems for the front 2,000 spear-bearers and iron heads for the other 8,000",
+            "Carved ivory lotus buds for the 500 captains and plain wooden butts for the other 9,500",
+            "Solid silver crescents for the royal 3,000 guards and brass ferrules for the other 7,000"
           ],
           "correct": 0,
           "answer": "Golden pomegranates for the select 1,000 and silver pomegranates for the other 9,000",
@@ -10057,9 +10057,9 @@
           "q": "What was a Persian spara?",
           "options": [
             "Tall woven wicker shields planted edge-to-edge as a light wall for archers",
-            "A heavy three-banked Persian warship armed with a bronze ram",
-            "A curved Median cavalry sword forged for close combat on horseback",
-            "A royal gold coin stamped with the running figure of the Great King"
+            "A heavy three-banked Persian warship armed with a sharpened bronze prow ram",
+            "A curved Median cavalry sword forged for close hand-to-hand combat on horseback",
+            "A pure gold royal coin stamped with the running figure of the Persian archer-king"
           ],
           "correct": 0,
           "answer": "Tall woven wicker shields planted edge-to-edge as a light wall for archers",
@@ -10850,9 +10850,9 @@
           "q": "How wide was the Mount Athos canal dug by Xerxes’ engineers according to Herodotus 7.24?",
           "options": [
             "Wide enough for two triremes to row abreast",
-            "Only wide enough for one canoe",
-            "Ten miles wide",
-            "Dry land only"
+            "Wide enough for only one small supply barge",
+            "Over half a mile wide for ten fleets abreast",
+            "Merely a dry ditch filled only by winter rain"
           ],
           "correct": 0,
           "answer": "Wide enough for two triremes to row abreast",
@@ -10985,9 +10985,9 @@
           "q": "Why did Xerxes’ Medes and Hydarnes’ 10,000 Immortals fail to break the Greeks on Days 1 and 2 at Thermopylae?",
           "options": [
             "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
-            "Persian troops lacked bows and refused to charge until Xerxes threatened execution",
-            "Early autumn snowstorms froze the mountain track and blinded the attacking archers",
-            "Athenian triremes sailed up the narrow gulf and bombarded the Persian camp from sea"
+            "Persian infantry carried no bows at Thermopylae and refused to charge until Xerxes threatened execution",
+            "Early autumn snowstorms froze the narrow mountain track and blinded the attacking Median and Cissian archers",
+            "Allied Athenian triremes sailed right up the narrow Malian Gulf and bombarded the Persian camp from the sea"
           ],
           "correct": 0,
           "answer": "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
@@ -11105,9 +11105,9 @@
           "q": "How did Persian soldiers finally storm the barricaded Athenian Acropolis in September 480 BC (Herodotus 8.53)?",
           "options": [
             "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
-            "They battered down the wooden barricades using iron rams hauled up from Phalerum",
-            "They starved the small garrison inside the citadel until it surrendered in November",
-            "They bribed exiled Athenian aristocrats to open the western gate before dawn"
+            "They battered down the wooden palisades using heavy iron battering rams hauled uphill from Phalerum",
+            "They starved out the poor treasurers and priests inside the Acropolis until they surrendered in November",
+            "They bribed exiled Athenian aristocrats to unbar the main western Acropolis gateway before daybreak"
           ],
           "correct": 0,
           "answer": "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
@@ -11903,9 +11903,9 @@
           "q": "Which squadron did Xerxes send to block the western (Megarian) channel of Salamis during the night?",
           "options": [
             "The 200-ship Egyptian squadron",
-            "Scythian horsemen",
-            "The 10,000 Immortals",
-            "Spartan exiles"
+            "The 300-ship Phoenician squadron",
+            "The Ionian Greek coastal squadron",
+            "The allied Cypriot royal squadron"
           ],
           "correct": 0,
           "answer": "The 200-ship Egyptian squadron",
@@ -12038,9 +12038,9 @@
           "q": "Which monumental portal guarded by colossal winged human-headed bulls did Xerxes build at Persepolis?",
           "options": [
             "The Gate of All Nations (\"Gate of All Lands\")",
-            "The Hall of Columns at Pasargadae",
-            "The Apadana Palace at lowland Susa",
-            "The fortified citadel wall at Sardis"
+            "The Pillared Audience Hall at ancient Pasargadae",
+            "The Glazed-Brick Apadana Palace at lowland Susa",
+            "The Fortified Rock Citadel Gateway at Sardis"
           ],
           "correct": 0,
           "answer": "The Gate of All Nations (\"Gate of All Lands\")",
@@ -12053,9 +12053,9 @@
           "q": "Which two giant halls at Persepolis did Xerxes complete (for Darius) and begin (completed by Artaxerxes I)?",
           "options": [
             "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
-            "Completed Cyrus’ Palace P at Pasargadae and began the royal tombs at Naqsh-e Rustam",
-            "Restored the Temple of Marduk in Babylon and rebuilt the cedar palace at Susa",
-            "Finished the Egyptian Nile-to-Red Sea canal and dedicated the Hibis Temple"
+            "Completed Cyrus’ Palace P at Pasargadae and began the royal cliff tombs at nearby Naqsh-e Rustam",
+            "Restored the looted Temple of Marduk in Babylon and rebuilt the cedarwood palace at lowland Susa",
+            "Finished the Egyptian Nile-to-Red Sea shipping canal and dedicated the stone Temple of Amun at Hibis"
           ],
           "correct": 0,
           "answer": "Completed Darius’ Apadana and began the Hall of a Hundred Columns (plus his own Palace/Hadish)",
@@ -12068,9 +12068,9 @@
           "q": "What do Xerxes’ extensive building projects at Persepolis after 479 BC prove to historians?",
           "options": [
             "Ruling nineteen of twenty provinces in peace, Persia remained the richest empire on earth",
-            "Persia went bankrupt after Salamis and could no longer pay its satrapal garrisons",
-            "Athenian armies raided the Persian heartland in 478 BC and burned Susa’s treasury",
-            "Xerxes abandoned traditional tribute systems and relied solely on Greek architects"
+            "Persia went bankrupt after 479 BC and could no longer pay its western satrapal garrisons",
+            "Athenian Delian League armies raided the Persian heartland in 478 BC and burned Susa’s treasury",
+            "Xerxes abandoned traditional satrapal tribute systems and relied solely on paid Greek architects"
           ],
           "correct": 0,
           "answer": "Ruling nineteen of twenty provinces in peace, Persia remained the richest empire on earth",

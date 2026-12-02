@@ -1203,9 +1203,9 @@
           "q": "In what year and city was Cleopatra VII born?",
           "options": [
             "69 BC in Alexandria",
-            "48 BC in Rome",
-            "31 BC in Actium",
-            "55 BC in Tarsus"
+            "48 BC in Roman Italy",
+            "51 BC in Syrian Antioch",
+            "55 BC in Cilician Tarsus"
           ],
           "correct": 0,
           "answer": "69 BC in Alexandria",
@@ -1308,9 +1308,9 @@
           "q": "Why did Cleopatra likely receive stronger political training than most Roman aristocratic girls?",
           "options": [
             "Ptolemaic women regularly became co-rulers",
-            "Egypt had banned all male kings",
-            "Roman tutors ran Alexandria",
-            "Sparta ruled Egypt"
+            "Egyptian law barred male pharaohs from ruling",
+            "Roman Republican senators trained royal women",
+            "Greek cities required queens to command armies"
           ],
           "correct": 0,
           "answer": "Ptolemaic women regularly became co-rulers",
@@ -2273,9 +2273,9 @@
           "q": "How old were Cleopatra VII and Ptolemy XIII upon their accession in 51 BC?",
           "options": [
             "Eighteen and ten years old",
-            "Thirty and twenty-five",
-            "Twelve and five",
-            "Forty and thirty"
+            "Thirty and twenty-five years old",
+            "Twelve and five years old",
+            "Forty and thirty years old"
           ],
           "correct": 0,
           "answer": "Eighteen and ten years old",
@@ -2348,9 +2348,9 @@
           "q": "What natural crisis struck Egypt’s farms in 50 BC and worsened tension in Alexandria?",
           "options": [
             "A disastrously low Nile flood",
-            "A volcanic eruption",
-            "An Alpine blizzard",
-            "A tidal wave at Thebes"
+            "A severe earthquake across Lower Egypt",
+            "Prolonged winter frosts across the Delta",
+            "A devastating tidal surge along the Nile"
           ],
           "correct": 0,
           "answer": "A disastrously low Nile flood",
@@ -3349,9 +3349,9 @@
           "q": "Who rowed Cleopatra to Alexandria’s palace at dusk and carried her inside in 48 BC?",
           "options": [
             "Apollodorus of Sicily",
-            "Pothinus",
-            "Gaius Oppius",
-            "Marcus Agrippa"
+            "Pothinus the court eunuch",
+            "Gaius Oppius of Rome",
+            "Admiral Marcus Agrippa"
           ],
           "correct": 0,
           "answer": "Apollodorus of Sicily",
@@ -4498,9 +4498,9 @@
           "q": "What Greek symbol of agricultural abundance was blended onto Cleopatra’s hybrid statues and coins?",
           "options": [
             "The cornucopia (horn of plenty)",
-            "A Roman eagle standard",
-            "A Trojan horse",
-            "An iron anvil"
+            "A Roman legionary eagle standard",
+            "A bronze Spartan hoplite shield",
+            "An iron Parthian battle standard"
           ],
           "correct": 0,
           "answer": "The cornucopia (horn of plenty)",
@@ -4573,9 +4573,9 @@
           "q": "How is Cleopatra’s hair styled on the prescribed Ascalon silver coin?",
           "options": [
             "Ribbed melon waves pinned in a braided nape bun",
-            "Cropped short like a Roman soldier",
-            "Shaved completely bare",
-            "Loose unbraided curls to the waist"
+            "Cropped short in the austere style of a Roman general",
+            "Shaved completely bare beneath a priestly linen cap",
+            "Hanging in loose unbraided curls past her shoulders"
           ],
           "correct": 0,
           "answer": "Ribbed melon waves pinned in a braided nape bun",
@@ -4633,9 +4633,9 @@
           "q": "Why did promoting Isis grow even more politically useful for Cleopatra after March 44 BC?",
           "options": [
             "It cast her and Caesarion as Isis guarding Horus after Caesar’s murder",
-            "She hoped to persuade the Roman Senate to crown her queen",
-            "Native Egyptian priests had threatened rebellion at Memphis",
-            "Antony had ordered Egyptian cities to adopt Roman cults"
+            "She hoped the cult would persuade the Roman Senate to crown her in Rome",
+            "Native Egyptian priests at Memphis had threatened rebellion against Greek rule",
+            "Mark Antony had ordered every Egyptian city to adopt Roman state temples"
           ],
           "correct": 0,
           "answer": "It cast her and Caesarion as Isis guarding Horus after Caesar’s murder",
@@ -5648,9 +5648,9 @@
           "q": "What severe natural crisis struck Egypt for two straight years between 43 and 41 BC?",
           "options": [
             "Consecutive failed summer Nile floods",
-            "An earthquake flattening Rome",
-            "A ten-year snowstorm",
-            "Volcanic ash from Sicily"
+            "A severe earthquake across Upper Egypt",
+            "Unseasonal winter blizzards across Egypt",
+            "Devastating locust swarms across the Delta"
           ],
           "correct": 0,
           "answer": "Consecutive failed summer Nile floods",
@@ -5693,9 +5693,9 @@
           "q": "Whom did Cleopatra immediately proclaim male co-pharaoh after Ptolemy XIV’s death in 44 BC?",
           "options": [
             "Three-year-old Ptolemy XV Caesarion",
-            "Triumvir Mark Antony",
-            "Gaius Octavius",
-            "King Herod of Judaea"
+            "Roman consul and general Mark Antony",
+            "Julius Caesar’s adopted heir Octavian",
+            "Client monarch King Herod of Judaea"
           ],
           "correct": 0,
           "answer": "Three-year-old Ptolemy XV Caesarion",
@@ -5783,9 +5783,9 @@
           "q": "Which prized Judaean plantations near Jericho did Mark Antony grant Cleopatra in 37 BC?",
           "options": [
             "Balsam and date-palm groves",
-            "Olive groves of Attica",
-            "Saffron fields of Gaul",
-            "Vineyards of Campania"
+            "Ancient olive groves of Attica",
+            "Fertile wheat estates of Sicily",
+            "Volcanic vineyards of Campania"
           ],
           "correct": 0,
           "answer": "Balsam and date-palm groves",
@@ -5813,9 +5813,9 @@
           "q": "Why did the later 34 BC Donations of Alexandria have less practical economic value than the 37 BC grants?",
           "options": [
             "Part of the 34 BC lands like Parthia had not even been conquered",
-            "Alexandrian merchants boycotted the 34 BC gifts as illegal",
-            "Cyprus rebelled in 35 BC and cut Egypt’s sea trade",
-            "Herod seized the 34 BC Phoenician ports for himself"
+            "Alexandrian merchants boycotted all the 34 BC gifts as unconstitutional",
+            "Cyprus rebelled against Cleopatra in 35 BC and severed Egyptian trade",
+            "King Herod seized the 34 BC Phoenician harbours for Judaea by force"
           ],
           "correct": 0,
           "answer": "Part of the 34 BC lands like Parthia had not even been conquered",
@@ -6664,9 +6664,9 @@
           "q": "Inside which temple in his new Forum did Caesar dedicate a gilded statue of Cleopatra?",
           "options": [
             "The Temple of Venus Genetrix",
-            "The Temple of Mars",
-            "The Temple of Vesta",
-            "The Temple of Apollo"
+            "The Temple of Mars the Avenger",
+            "The Temple of Vesta in the Forum",
+            "The Temple of Capitoline Jupiter"
           ],
           "correct": 0,
           "answer": "The Temple of Venus Genetrix",
@@ -6724,9 +6724,9 @@
           "q": "What specific personal quality of Cleopatra in the trans-Tiber gardens angered Cicero most?",
           "options": [
             "What he called her royal arrogance",
-            "Her inability to speak Greek",
-            "Her poverty and plain clothes",
-            "Her fear of books"
+            "Her open refusal to learn Roman customs",
+            "Her modest clothing and plain silver plates",
+            "Her reluctance to discuss Alexandrian books"
           ],
           "correct": 0,
           "answer": "What he called her royal arrogance",
@@ -6754,9 +6754,9 @@
           "q": "What unprecedented office did Julius Caesar accept in early 44 BC shortly before his murder?",
           "options": [
             "Dictator Perpetuo (Dictator for Life)",
-            "High Priest of Alexandria",
-            "Triumvir of the Roman East",
-            "King of Italy and Gaul"
+            "High Priest and King of Upper Alexandria",
+            "Life Governor of the Eastern Provinces",
+            "Absolute Monarch of Rome, Italy, and Gaul"
           ],
           "correct": 0,
           "answer": "Dictator Perpetuo (Dictator for Life)",
@@ -6784,9 +6784,9 @@
           "q": "Which two leading senators spearheaded the conspiracy that assassinated Julius Caesar?",
           "options": [
             "Marcus Brutus and Gaius Cassius",
-            "Mark Antony and Lepidus",
-            "Cicero and Atticus",
-            "Octavian and Agrippa"
+            "Marcus Antonius and Marcus Lepidus",
+            "Marcus Cicero and Titus Pomponius",
+            "Gaius Octavian and Marcus Agrippa"
           ],
           "correct": 0,
           "answer": "Marcus Brutus and Gaius Cassius",
@@ -8886,9 +8886,9 @@
           "q": "Approximately how many soldiers did Antony lose during his disastrous 36 BC Parthian campaign and snow retreat?",
           "options": [
             "Over 20,000 to 30,000 men (at least a quarter of his army)",
-            "Fewer than 200 soldiers from his vanguard",
-            "Roughly 1,500 allied horsemen from Syria",
-            "Almost 90,000 legionaries lost in one day"
+            "Fewer than 200 light infantrymen from his forward vanguard",
+            "Roughly 1,500 allied cavalrymen supplied from Syrian cities",
+            "Almost 90,000 Roman legionaries lost in one pitched battle"
           ],
           "correct": 0,
           "answer": "Over 20,000 to 30,000 men (at least a quarter of his army)",
@@ -9006,9 +9006,9 @@
           "q": "As which Roman-Greek god of wine does Velleius 2.82 say Antony rode in a chariot in Alexandria?",
           "options": [
             "New Father Liber (Dionysus)",
-            "Mars the Avenger",
-            "Capitoline Jupiter",
-            "Vulcan"
+            "Capitoline Jupiter (King of Gods)",
+            "Mars the Avenger (God of War)",
+            "Phoebus Apollo (God of Light)"
           ],
           "correct": 0,
           "answer": "New Father Liber (Dionysus)",
@@ -9877,9 +9877,9 @@
           "q": "Before whom did Antony present captive King Artavasdes on a golden throne in Alexandria?",
           "options": [
             "Queen Cleopatra VII",
-            "Octavia Minor",
-            "Calpurnia",
-            "Cicero"
+            "Roman matron Octavia Minor",
+            "Caesar’s widow Calpurnia",
+            "Senator Marcus Cicero"
           ],
           "correct": 0,
           "answer": "Queen Cleopatra VII",
@@ -9907,9 +9907,9 @@
           "q": "In which public building did Mark Antony stage the Donations of Alexandria in autumn 34 BC?",
           "options": [
             "The gymnasium of Alexandria",
-            "The Roman Senate House",
-            "The Temple of Dendera",
-            "The Theatre of Aegae"
+            "The Roman Senate Curia building",
+            "The Temple of Hathor at Dendera",
+            "The Great Theatre at Ephesus"
           ],
           "correct": 0,
           "answer": "The gymnasium of Alexandria",
@@ -9937,9 +9937,9 @@
           "q": "Why was Antony’s 34 BC proclamation about thirteen-year-old Caesarion politically explosive for Octavian?",
           "options": [
             "Declaring Caesarion Julius Caesar’s true son undercut Octavian’s adoptive claim",
-            "Caesarion was immediately elected Roman consul for 33 BC",
-            "Caesarion marched twenty Italian legions toward Brundisium",
-            "Octavian offered to adopt Caesarion as his joint heir in Rome"
+            "Caesarion was immediately elected senior Roman consul alongside Antony for 33 BC",
+            "Caesarion marched twenty Italian legions toward Brundisium to challenge Octavian",
+            "Octavian had already offered to adopt Caesarion as his joint Roman heir in Italy"
           ],
           "correct": 0,
           "answer": "Declaring Caesarion Julius Caesar’s true son undercut Octavian’s adoptive claim",
@@ -9982,9 +9982,9 @@
           "q": "What Latin title for Cleopatra was stamped onto Antony’s prescribed 32 BC silver denarius?",
           "options": [
             "CLEOPATRAE REGINAE REGUM ('Of Cleopatra, Queen of Kings')",
-            "DIVA AUGUSTA MATER PATRIAE ('Divine Augusta')",
-            "AMICUS POPULI ROMANI ('Friend of Rome')",
-            "AEGYPTO CAPTA ('Egypt Captured')"
+            "DIVA AUGUSTA MATER PATRIAE ('Divine Mother of the Country')",
+            "AMICUS POPULI ROMANI ('Loyal Friend of the Roman People')",
+            "REGINA AEGYPTI ET ORIENTIS ('Queen of Egypt and the East')"
           ],
           "correct": 0,
           "answer": "CLEOPATRAE REGINAE REGUM ('Of Cleopatra, Queen of Kings')",
@@ -10950,9 +10950,9 @@
           "q": "How many warships and silver talents did Cleopatra supply to Antony’s force at Ephesus?",
           "options": [
             "200 warships and 20,000 talents",
-            "60 ships and 500 talents",
-            "1,000 ships and 100 talents",
-            "12 ships and 6,000 talents"
+            "60 Egyptian ships and 500 talents",
+            "1,000 galleys and 100 silver talents",
+            "12 bronze triremes and 6,000 talents"
           ],
           "correct": 0,
           "answer": "200 warships and 20,000 talents",
@@ -10965,9 +10965,9 @@
           "q": "How many total fighting ships and infantrymen does Plutarch Antony 61 credit to Mark Antony?",
           "options": [
             "500 fighting ships and 100,000 infantry",
-            "250 ships and 80,000 infantry",
-            "60 ships and 4,000 infantry",
-            "1,200 ships and 10,000 infantry"
+            "250 nimble Liburnians and 80,000 infantry",
+            "60 Egyptian warships and 4,000 legionaries",
+            "1,200 eastern vessels and 10,000 infantry"
           ],
           "correct": 0,
           "answer": "500 fighting ships and 100,000 infantry",
@@ -11025,9 +11025,9 @@
           "q": "Why did Cleopatra insist so fiercely on remaining inside Antony’s war headquarters?",
           "options": [
             "She feared Roman generals might make peace with Octavian at Egypt’s expense",
-            "She had nowhere safe to stay in Egypt after the 34 BC Donations",
-            "Octavian had promised her immunity if she remained at Actium",
-            "Domitius Ahenobarbus begged her to command the Roman cavalry"
+            "She had nowhere safe left to govern inside Egypt after the 34 BC Donations",
+            "Octavian had privately promised her full royal immunity if she stayed at Actium",
+            "Domitius Ahenobarbus begged her to take personal command of Antony’s cavalry"
           ],
           "correct": 0,
           "answer": "She feared Roman generals might make peace with Octavian at Egypt’s expense",
@@ -11040,9 +11040,9 @@
           "q": "How many veteran Roman legions stood ready on land for Antony at Actium?",
           "options": [
             "Nineteen legions",
-            "Three legions",
-            "Two legions",
-            "Fifty legions"
+            "Three Roman legions",
+            "Two veteran legions",
+            "Fifty eastern legions"
           ],
           "correct": 0,
           "answer": "Nineteen legions",
@@ -11130,9 +11130,9 @@
           "q": "What deadly camp illnesses ravaged Antony’s trapped rowers and soldiers across summer 31 BC?",
           "options": [
             "Malaria and dysentery alongside starvation",
-            "Severe frostbite along mountain passes",
-            "Sudden scurvy on Atlantic voyages",
-            "Outbreaks of smallpox inside Rome"
+            "Severe winter frostbite along mountain passes",
+            "Outbreaks of scurvy during winter sea blockades",
+            "Outbreaks of smallpox spreading from Rome"
           ],
           "correct": 0,
           "answer": "Malaria and dysentery alongside starvation",
@@ -11175,9 +11175,9 @@
           "q": "What new advice did general Canidius give Antony inside Actium camp by late August 31 BC?",
           "options": [
             "Send Cleopatra away and march overland to fight in Thrace or Macedonia",
-            "Keep every warship anchored permanently inside the gulf",
-            "Surrender the nineteen legions immediately to Agrippa",
-            "Sail west around Sicily to invade southern Spain"
+            "Keep every heavy warship anchored permanently inside the Ambracian Gulf",
+            "Surrender all nineteen veteran Roman legions immediately to Marcus Agrippa",
+            "Sail west around Sicily with the entire fleet to invade southern Spain"
           ],
           "correct": 0,
           "answer": "Send Cleopatra away and march overland to fight in Thrace or Macedonia",
@@ -11965,9 +11965,9 @@
           "q": "Why did Mark Antony burn many of his Egyptian and allied hulls right before Actium?",
           "options": [
             "Malaria and desertions left him too few healthy rowers to crew them",
-            "Octavian bribed his Syrian captains to burn half the fleet",
-            "Cleopatra insisted on replacing wooden hulls with stone towers",
-            "Corinth’s surrender forced Antony to abandon his spare ships"
+            "Octavian bribed Antony’s Syrian captains to burn half the moored fleet",
+            "Antony feared Agrippa would capture empty transport hulls for an assault",
+            "Corinth’s fall forced Antony to destroy his spare transports before dawn"
           ],
           "correct": 0,
           "answer": "Malaria and desertions left him too few healthy rowers to crew them",
@@ -12010,9 +12010,9 @@
           "q": "Who begged Mark Antony before battle not to trust 'wretched planks of wood' instead of dry land?",
           "options": [
             "A battle-scarred Roman infantry centurion",
-            "His defecting envoy Quintus Dellius",
-            "Octavian’s admiral Marcus Agrippa",
-            "The Augustan epic poet Virgil"
+            "His defecting cavalry envoy Quintus Dellius",
+            "Octavian’s victorious admiral Marcus Agrippa",
+            "The loyal Augustan court epic poet Virgil"
           ],
           "correct": 0,
           "answer": "A battle-scarred Roman infantry centurion",
@@ -12055,9 +12055,9 @@
           "q": "How did Octavian draw Antony’s impatient left wing out of the protective gulf narrows at midday?",
           "options": [
             "He ordered his right wing to row backwards into open sea",
-            "He landed infantry inside Alexandria before dawn",
-            "He burned half his own fleet to block the narrows",
-            "He hoisted purple Egyptian sails on his flagship"
+            "He landed fresh Roman infantry inside Alexandria at dawn",
+            "He burned half his own fleet to block the Actium narrows",
+            "He hoisted purple royal Egyptian sails on his main flagship"
           ],
           "correct": 0,
           "answer": "He ordered his right wing to row backwards into open sea",
@@ -12070,9 +12070,9 @@
           "q": "How many nimble Liburnian warships typically swarmed around each giant Antonian galley in Plutarch 66?",
           "options": [
             "Three or four nimble ships at once",
-            "Fifty ships at once",
-            "One tiny rowing skiff",
-            "Zero ships"
+            "Ten or twelve fast galleys at a time",
+            "Twenty heavy quinqueremes at one time",
+            "Only a single Liburnian ship in duel"
           ],
           "correct": 0,
           "answer": "Three or four nimble ships at once",
@@ -12130,9 +12130,9 @@
           "q": "How did Mark Antony behave for three days after boarding Cleopatra’s flagship Antonias?",
           "options": [
             "He sat alone in silence on the prow holding his head in his hands",
-            "He celebrated a naval triumph with his captains on deck",
-            "He rowed back alone to lead his nineteen waiting legions",
-            "He dictated urgent peace letters to Cicero in Rome"
+            "He celebrated an improvised naval triumph with his captains on deck",
+            "He rowed back immediately to rejoin his nineteen waiting land legions",
+            "He dictated urgent peace letters to senior Republican senators in Rome"
           ],
           "correct": 0,
           "answer": "He sat alone in silence on the prow holding his head in his hands",
@@ -12145,9 +12145,9 @@
           "q": "How many battle deaths and captured ships does Plutarch Antony 68 record at Actium?",
           "options": [
             "No more than 5,000 dead and 300 ships captured",
-            "100,000 dead and 1,000 ships sunk",
-            "Zero dead and ten ships taken",
-            "50,000 dead and two ships taken"
+            "Approximately 100,000 dead and 1,000 ships sunk",
+            "Around 15,000 dead and just forty ships captured",
+            "Around 50,000 dead and just two ships captured"
           ],
           "correct": 0,
           "answer": "No more than 5,000 dead and 300 ships captured",
@@ -12160,9 +12160,9 @@
           "q": "Whose eyewitness forced-labour grain story from Chaeronea does Plutarch cite in Chapter 68?",
           "options": [
             "His own great-grandfather Nicarchus",
-            "Physician Philotas",
-            "Court doctor Olympus",
-            "Orator Marcus Cicero"
+            "Alexandrian medical student Philotas",
+            "Cleopatra’s court physician Olympus",
+            "Famous Roman orator Marcus Tullius Cicero"
           ],
           "correct": 0,
           "answer": "His own great-grandfather Nicarchus",
@@ -12205,9 +12205,9 @@
           "q": "Onto which mythical object in Aeneid Book 8 did the Augustan poet Virgil place the Battle of Actium?",
           "options": [
             "The centre of the divine Shield of Aeneas",
-            "The prow of Cleopatra’s state barge",
-            "The stone walls of Dendera’s temple",
-            "Julius Caesar’s triumphal war chariot"
+            "The gilded prow of Cleopatra’s state barge",
+            "The carved stone walls of Dendera’s temple",
+            "Julius Caesar’s four-horse triumphal chariot"
           ],
           "correct": 0,
           "answer": "The centre of the divine Shield of Aeneas",
@@ -12220,9 +12220,9 @@
           "q": "How does Virgil refer to Cleopatra in Aeneid 8.688 instead of writing her royal name?",
           "options": [
             "'(Shameful outrage!) his Egyptian wife'",
-            "'Glorious Queen of Kings'",
-            "'Daughter of Ptolemy'",
-            "'Friend of the Senate'"
+            "'Glorious Ptolemaic Queen of the East'",
+            "'Rightful Daughter of King Ptolemy XII'",
+            "'Loyal Friend of the Roman Senate and People'"
           ],
           "correct": 0,
           "answer": "'(Shameful outrage!) his Egyptian wife'",
@@ -13093,9 +13093,9 @@
           "q": "Where did Cleopatra stockpile Egypt’s gold, emeralds, pearls, and dry torchwood in 30 BC?",
           "options": [
             "Inside her two-storey stone mausoleum beside Isis’ temple",
-            "Aboard merchant transport ships anchored off Cyprus",
-            "Inside the vaulted treasury of the Roman Forum",
-            "Hidden beneath the desert sands at Siwa Oasis"
+            "Aboard heavy royal merchant ships anchored safely off Cyprus",
+            "Inside the vaulted state treasury beneath the Roman Forum",
+            "Buried secretly beneath the desert sands near Siwa Oasis"
           ],
           "correct": 0,
           "answer": "Inside her two-storey stone mausoleum beside Isis’ temple",
@@ -13123,9 +13123,9 @@
           "q": "What happened on 1 August 30 BC when Mark Antony watched his remaining fleet row toward Octavian?",
           "options": [
             "His warships saluted with raised oars and defected alongside his cavalry",
-            "His galleys rammed and sank Agrippa’s forward squadron",
-            "A sudden Mediterranean storm wrecked both rival fleets",
-            "Cleopatra escaped aboard sixty ships toward Spain"
+            "His heavy Egyptian galleys rammed and sank Agrippa’s forward squadron at dawn",
+            "A sudden Mediterranean storm wrecked both rival fleets outside the Great Harbour",
+            "Cleopatra sailed clear of the harbour aboard sixty warships bound for Spain"
           ],
           "correct": 0,
           "answer": "His warships saluted with raised oars and defected alongside his cavalry",
@@ -13138,9 +13138,9 @@
           "q": "What did Antony’s loyal freedman Eros do when Antony ordered him to strike him dead?",
           "options": [
             "Eros drew his sword and killed himself instead of striking Antony",
-            "Eros ran forward and stabbed Octavian’s envoy",
-            "Eros unbolted the bronze doors of the mausoleum",
-            "Eros escaped the palace and sailed to Italy"
+            "Eros ran outside the palace gate and attacked Octavian’s Roman envoy",
+            "Eros immediately unbolted the heavy bronze doors of the royal mausoleum",
+            "Eros fled Alexandria by night and sailed straight to Octavian in Italy"
           ],
           "correct": 0,
           "answer": "Eros drew his sword and killed himself instead of striking Antony",
@@ -13153,9 +13153,9 @@
           "q": "How did bleeding Mark Antony reach Cleopatra inside her bolted mausoleum in Plutarch 77?",
           "options": [
             "Cleopatra, Iras, and Charmion hoisted him up on ropes through an upper window",
-            "Proculeius escorted him politely through the front ground gate",
-            "He climbed an exterior marble staircase to the upper floor",
-            "Octavian ordered his own guards to carry him inside safely"
+            "Gaius Proculeius escorted him politely through the unbolted ground-floor gate",
+            "Antony climbed an exterior marble staircase leading directly to the upper terrace",
+            "Octavian ordered his own Roman bodyguards to carry dying Antony inside safely"
           ],
           "correct": 0,
           "answer": "Cleopatra, Iras, and Charmion hoisted him up on ropes through an upper window",
@@ -13168,9 +13168,9 @@
           "q": "How did Octavian’s envoy Gaius Proculeius capture Cleopatra alive inside the mausoleum?",
           "options": [
             "He climbed a ladder through the high window while Gallus talked at the ground grille",
-            "He tunnelled beneath the Isis temple floor using Roman legionary engineers",
-            "He bribed Cleopatra’s maid Charmion with gold to unbar the iron doors",
-            "He threatened to burn the mausoleum roof unless Cleopatra surrendered"
+            "He tunnelled silently beneath the Isis temple courtyard using skilled Roman engineers",
+            "He bribed Cleopatra’s loyal maid Charmion with Egyptian gold to unbar the iron doors",
+            "He threatened to set fire to the mausoleum roof unless Cleopatra surrendered at once"
           ],
           "correct": 0,
           "answer": "He climbed a ladder through the high window while Gallus talked at the ground grille",
@@ -13228,9 +13228,9 @@
           "q": "Who spoke the dying words 'Extremely well, and fitting for the descendant of so many kings!' while fixing Cleopatra’s diadem?",
           "options": [
             "Her loyal attendant Charmion",
-            "Octavia Minor",
-            "Cornelius Dolabella",
-            "Velleius Paterculus"
+            "Antony’s Roman widow Octavia",
+            "Roman officer Cornelius Dolabella",
+            "Historian Velleius Paterculus"
           ],
           "correct": 0,
           "answer": "Her loyal attendant Charmion",
@@ -13258,9 +13258,9 @@
           "q": "Who nobly raised Antony and Cleopatra’s three surviving younger children in Rome after 30 BC?",
           "options": [
             "Octavian’s sister Octavia Minor",
-            "Caesar’s widow Calpurnia",
-            "Antony’s first wife Fulvia",
-            "Cleopatra’s sister Berenice"
+            "Julius Caesar’s loyal widow Calpurnia",
+            "Mark Antony’s first Roman wife Fulvia",
+            "Cleopatra’s sister Berenice IV"
           ],
           "correct": 0,
           "answer": "Octavian’s sister Octavia Minor",

@@ -638,9 +638,9 @@ window.UNIT_DATA = {
           "q": "Which nutritious crops did early Edo families farm in sunlit rainforest clearings?",
           "options": [
             "White yams, plantains, and spicy pepper",
-            "Frozen oats and reindeer moss",
-            "Wheat in snowy fields",
-            "Potatoes from Antarctica"
+            "Barley, oats, and northern winter turnips",
+            "Rye bread, apples, and salted sea fish",
+            "Rice paddies, olives, and desert dates"
           ],
           "correct": 0,
           "answer": "White yams, plantains, and spicy pepper",
@@ -655,7 +655,7 @@ window.UNIT_DATA = {
             "Palm oil",
             "Olive oil",
             "Whale oil",
-            "Crude petrol"
+            "Linseed oil"
           ],
           "correct": 0,
           "answer": "Palm oil",
@@ -698,9 +698,9 @@ window.UNIT_DATA = {
           "q": "Which hand tools did Edo builders use to dig trenches and lift soil onto high banks?",
           "options": [
             "Iron hoes and woven reed baskets",
-            "Steam bulldozers",
-            "Steel wheelbarrows",
-            "Dynamite sticks"
+            "Wooden spades and horse-drawn carts",
+            "Bronze pickaxes and heavy iron chains",
+            "Carved stone chisels and leather sacks"
           ],
           "correct": 0,
           "answer": "Iron hoes and woven reed baskets",
@@ -713,9 +713,9 @@ window.UNIT_DATA = {
           "q": "What happened to Benin’s iron-rich red laterite clay when baked by the hot dry-season sun?",
           "options": [
             "It hardened as firm as stone walls",
-            "It melted into water",
-            "It blew away like dust",
-            "It turned bright blue"
+            "It washed away in heavy rain",
+            "It crumbled into loose grey sand",
+            "It stayed soft like wet river mud"
           ],
           "correct": 0,
           "answer": "It hardened as firm as stone walls",
@@ -728,9 +728,9 @@ window.UNIT_DATA = {
           "q": "Roughly how far did the full network of linked Benin Iya earthworks stretch across the forest?",
           "options": [
             "Sixteen thousand kilometres",
-            "Twenty metres",
-            "Three kilometres",
-            "One hundred metres"
+            "Around twelve kilometres",
+            "About two hundred metres",
+            "Nearly sixty kilometres"
           ],
           "correct": 0,
           "answer": "Sixteen thousand kilometres",
@@ -743,9 +743,9 @@ window.UNIT_DATA = {
           "q": "Roughly how many rainforest settlements were enclosed and linked by Benin’s Iya earthworks?",
           "options": [
             "Over five hundred settlements",
-            "Only one tiny hut",
-            "Two stone castles",
-            "Zero villages"
+            "Just two hilltop stone forts",
+            "Only one small forest camp",
+            "Around twelve coastal ports"
           ],
           "correct": 0,
           "answer": "Over five hundred settlements",
@@ -788,9 +788,9 @@ window.UNIT_DATA = {
           "q": "How did Anglo-Saxon monks in AD 900 Britain record laws and chronicles?",
           "options": [
             "By writing Latin and Old English on sheepskin",
-            "By printing daily newspapers",
-            "By typing on computers",
-            "By carving elephant tusks"
+            "By printing cheap paper books on wooden presses",
+            "By carving runes onto tall marble columns",
+            "By stamping symbols onto wet clay bricks"
           ],
           "correct": 0,
           "answer": "By writing Latin and Old English on sheepskin",
@@ -803,9 +803,9 @@ window.UNIT_DATA = {
           "q": "How did early Edo communities pass down history and laws without paper books?",
           "options": [
             "Through royal storytellers, sacred carvings, and earthwork landmarks",
-            "Through printed Latin scrolls",
-            "Through Roman lead curse tablets",
-            "Through television"
+            "Through printed paper law books stored inside stone village libraries",
+            "Through Latin and Greek stone tablets buried under village halls",
+            "Through weekly town newsletters nailed onto wooden market gates"
           ],
           "correct": 0,
           "answer": "Through royal storytellers, sacred carvings, and earthwork landmarks",
@@ -818,9 +818,9 @@ window.UNIT_DATA = {
           "q": "What important skill did AD 900 Edo villages and AD 900 Anglo-Saxon towns BOTH share?",
           "options": [
             "Skilled ironworking and strong community defence",
-            "Growing tropical oil palms",
-            "Fighting Viking longships in Nigeria",
-            "Using electricity"
+            "Writing Latin chronicles inside stone abbey libraries",
+            "Growing tropical oil palms and spicy rainforest yams",
+            "Sailing wooden longships across the Atlantic Ocean"
           ],
           "correct": 0,
           "answer": "Skilled ironworking and strong community defence",
@@ -1561,9 +1561,9 @@ window.UNIT_DATA = {
           "q": "Around AD 1180, why did Benin’s senior Uzama elders end the rule of the last Ogiso king?",
           "options": [
             "Because of cruel misrule, leading them to seek a wise new royal line",
-            "Because snow buried the rainforest",
-            "Because Romans invaded Nigeria",
-            "Because oil palms stopped growing"
+            "Because fierce forest floods washed away every wooden village in Benin",
+            "Because severe droughts dried up Benin’s rivers and palm-oil groves",
+            "Because rival village chiefs refused to farm yams or dig Iya ditches"
           ],
           "correct": 0,
           "answer": "Because of cruel misrule, leading them to seek a wise new royal line",
@@ -1606,9 +1606,9 @@ window.UNIT_DATA = {
           "q": "What does the royal title \"Oba\" mean in the Kingdom of Benin?",
           "options": [
             "The sacred King of Benin",
-            "A market scale",
-            "A river boat",
-            "A clay pot"
+            "A travelling river trader",
+            "The chief village farmer",
+            "An army foot soldier"
           ],
           "correct": 0,
           "answer": "The sacred King of Benin",
@@ -1621,9 +1621,9 @@ window.UNIT_DATA = {
           "q": "For roughly how long has the royal Oba dynasty founded by Oba Eweka I lasted?",
           "options": [
             "More than eight hundred years right up to today",
-            "Only ten days",
-            "Fifty years",
-            "Until AD 1200"
+            "Around two hundred years until a great rebellion",
+            "Only about fifteen years before fading away",
+            "Around fifty years until the thirteenth century"
           ],
           "correct": 0,
           "answer": "More than eight hundred years right up to today",
@@ -1637,8 +1637,8 @@ window.UNIT_DATA = {
           "options": [
             "Oba Ewuare the Great",
             "King John",
-            "Sir Robert Peel",
-            "Olfert Dapper"
+            "Prince Oranmiyan",
+            "Oba Ovonramwen"
           ],
           "correct": 0,
           "answer": "Oba Ewuare the Great",
@@ -1666,9 +1666,9 @@ window.UNIT_DATA = {
           "q": "How did Oba Ewuare’s engineers stop heavy tropical rainstorms flooding Benin City’s wide streets?",
           "options": [
             "With underground channels that carried storm rain away cleanly",
-            "With giant umbrellas over the city",
-            "By banning rain",
-            "With electric pumps"
+            "By building raised wooden bridges over deep permanent muddy swamps",
+            "By digging shallow puddles beside the royal market stalls",
+            "By stacking dry palm leaves across every flat rooftop"
           ],
           "correct": 0,
           "answer": "With underground channels that carried storm rain away cleanly",
@@ -1681,9 +1681,9 @@ window.UNIT_DATA = {
           "q": "What lit Benin City’s broad straight streets at night centuries before London had street lights?",
           "options": [
             "Tall iron palm-oil lamps",
-            "Neon lightbulbs",
-            "Coal gas pipes",
-            "Solar panels"
+            "Small clay tallow candles",
+            "Hanging beeswax lanterns",
+            "Smoky pine-wood torches"
           ],
           "correct": 0,
           "answer": "Tall iron palm-oil lamps",
@@ -1696,7 +1696,7 @@ window.UNIT_DATA = {
           "q": "What short name did Oba Ewuare give to the rebuilt royal capital of Benin City?",
           "options": [
             "Edo",
-            " Bath",
+            "Bath",
             "York",
             "Thebes"
           ],
@@ -1711,9 +1711,9 @@ window.UNIT_DATA = {
           "q": "What giant metal sculptures perched high atop the pointed wooden roof turrets of the Oba’s palace?",
           "options": [
             "Cast brass palace birds with outstretched wings",
-            "Lead curse tablets",
-            "Marble horses",
-            "Iron anchors"
+            "Carved stone lions guarding high marble chimney tops",
+            "Painted wooden dragon heads facing the forest",
+            "Brightly woven cotton banners on tall poles"
           ],
           "correct": 0,
           "answer": "Cast brass palace birds with outstretched wings",
@@ -1756,9 +1756,9 @@ window.UNIT_DATA = {
           "q": "Roughly how many specialist royal craft guilds were organised around the Oba’s palace?",
           "options": [
             "Forty craft guilds",
-            "Only one guild",
-            "Two guilds",
-            "Zero guilds"
+            "Around five small workshops",
+            "Nearly five hundred guilds",
+            "Only two market stalls"
           ],
           "correct": 0,
           "answer": "Forty craft guilds",
@@ -1771,9 +1771,9 @@ window.UNIT_DATA = {
           "q": "Why did grouping weavers, carvers, and brass-casters into dedicated guild streets raise artistic skill?",
           "options": [
             "Families passed secret skills down to children and worked together for the Oba",
-            "Nobody was allowed to talk to neighbours",
-            "They used robots",
-            "They worked only one day a year"
+            "Foreign merchants ran every workshop and banned Edo children from apprenticeship",
+            "Workers kept shifting trades every month so nobody learned one craft deeply",
+            "Royal guards forced strangers from distant towns to work alone in silence"
           ],
           "correct": 0,
           "answer": "Families passed secret skills down to children and worked together for the Oba",
@@ -2601,9 +2601,9 @@ window.UNIT_DATA = {
           "q": "Although museums call them \"Benin Bronzes\", what golden metal are most Benin plaques actually made from?",
           "options": [
             "Brass (a mix of copper and zinc)",
-            "Grey lead",
-            "Cast iron",
-            "Pure silver"
+            "Pure white silver mined from riverbeds",
+            "Pewter (a mix of tin and grey lead)",
+            "Wrought iron mixed with forest clay"
           ],
           "correct": 0,
           "answer": "Brass (a mix of copper and zinc)",
@@ -2618,7 +2618,7 @@ window.UNIT_DATA = {
             "Copper and zinc",
             "Lead and chalk",
             "Iron and wood",
-            "Gold and plastic"
+            "Tin and river clay"
           ],
           "correct": 0,
           "answer": "Copper and zinc",
@@ -2661,9 +2661,9 @@ window.UNIT_DATA = {
           "q": "Did West African metalworkers master lost-wax casting BEFORE or AFTER European ships arrived in 1485?",
           "options": [
             "Centuries BEFORE European ships arrived",
-            "Only after 1900",
-            "Never",
-            "In 1897"
+            "Only after Portuguese sailors arrived in 1485",
+            "Only during the seventeenth century under Dutch trade",
+            "Only after British troops entered Benin in 1897"
           ],
           "correct": 0,
           "answer": "Centuries BEFORE European ships arrived",
@@ -2676,9 +2676,9 @@ window.UNIT_DATA = {
           "q": "In Step 1 of lost-wax casting, what soft natural material did sculptors carve over a dry clay core?",
           "options": [
             "Warm yellow beeswax",
-            "Hard marble",
-            "Frozen ice",
-            "Dry straw"
+            "Soft river gravel",
+            "Woven reed thatch",
+            "Smooth oak timber"
           ],
           "correct": 0,
           "answer": "Warm yellow beeswax",
@@ -2691,9 +2691,9 @@ window.UNIT_DATA = {
           "q": "Why is this metalworking method called \"lost-wax\" casting?",
           "options": [
             "Because heating the dried clay mould melts the beeswax so it drains out",
-            "Because sculptors forgot where they left their tools",
-            "Because bees flew away",
-            "Because no wax was used"
+            "Because sculptors forgot where they hid the wax models inside the workshop",
+            "Because molten brass stayed soft like beeswax for several weeks afterwards",
+            "Because beeswax was painted onto the finished brass plaque as shiny polish"
           ],
           "correct": 0,
           "answer": "Because heating the dried clay mould melts the beeswax so it drains out",
@@ -2706,9 +2706,9 @@ window.UNIT_DATA = {
           "q": "What was a heat-proof clay \"crucible\" used for on Igun Street?",
           "options": [
             "Melting solid brass inside a roaring charcoal furnace",
-            "Carrying river fish",
-            "Storing yams",
-            "Washing cotton cloth"
+            "Mixing red laterite clay with cold rainwater for bricks",
+            "Storing spicy Benin pepper and palm oil for the market",
+            "Carving smooth ivory tusks and coral beads for crowns"
           ],
           "correct": 0,
           "answer": "Melting solid brass inside a roaring charcoal furnace",
@@ -2721,9 +2721,9 @@ window.UNIT_DATA = {
           "q": "How did furnace workers pump extra oxygen into charcoal fires to reach brass-melting heat?",
           "options": [
             "With hand-pumped goat-skin bellows",
-            "With electric fans",
-            "With steam engines",
-            "With bicycle pumps"
+            "With stone chimneys facing the sea wind",
+            "With long hollow bamboo blowpipes",
+            "With large woven palm-leaf fans"
           ],
           "correct": 0,
           "answer": "With hand-pumped goat-skin bellows",
@@ -2736,9 +2736,9 @@ window.UNIT_DATA = {
           "q": "Why could no two lost-wax Benin sculptures ever be exact factory-style copies?",
           "options": [
             "Because casters had to crack open and destroy the outer clay mould each time",
-            "Because brass melted in the rain",
-            "Because moulds were made of paper",
-            "Because kings banned measuring"
+            "Because the Oba passed a strict law forbidding any artist from copying patterns",
+            "Because hot brass warped wooden moulds into different shapes after cooling",
+            "Because apprentices threw away the bone carving tools after every project"
           ],
           "correct": 0,
           "answer": "Because casters had to crack open and destroy the outer clay mould each time",
@@ -2751,9 +2751,9 @@ window.UNIT_DATA = {
           "q": "What do the small round holes near the corners of Benin brass plaques prove?",
           "options": [
             "They were nailed onto tall wooden palace pillars",
-            "They were worn as earrings",
-            "They were floated on rivers",
-            "They were coins"
+            "They were hung around chiefs’ necks on coral cords",
+            "They were tied onto canoes with thick forest rope",
+            "They were bolted onto iron city gates as shields"
           ],
           "correct": 0,
           "answer": "They were nailed onto tall wooden palace pillars",
@@ -2781,9 +2781,9 @@ window.UNIT_DATA = {
           "q": "Which royal guild carved whole two-metre elephant tusks to stand atop brass Oba heads?",
           "options": [
             "The Igbesanmwan royal ivory-carvers’ guild",
-            "Roman legionaries",
-            "Cornish fishermen",
-            "Athenian potters"
+            "The Igun Street guild of Edo iron blacksmiths",
+            "The Uzama council of senior palace chiefs",
+            "The Portuguese Gwato merchant captains"
           ],
           "correct": 0,
           "answer": "The Igbesanmwan royal ivory-carvers’ guild",
@@ -2796,9 +2796,9 @@ window.UNIT_DATA = {
           "q": "What background plant pattern was punched onto many Benin plaques as a symbol of water-god Olokun?",
           "options": [
             "Four-petalled river leaves",
-            "Pine cones",
-            "Snowflakes",
-            "Oak acorns"
+            "Smooth river pebbles",
+            "Curved palm branches",
+            "Tall savanna grass"
           ],
           "correct": 0,
           "answer": "Four-petalled river leaves",
@@ -2811,9 +2811,9 @@ window.UNIT_DATA = {
           "q": "How did brass plaques, carved tusks, and court singers work together inside Benin City?",
           "options": [
             "They preserved centuries of royal history, battles, and ceremonies without paper books",
-            "They replaced farming",
-            "They taught Latin grammar",
-            "They predicted eclipses"
+            "They recorded daily market taxes in Latin script on sheepskin scrolls for Benin’s treasury",
+            "They taught foreign ship captains how to speak Edo and carve red coral beads for trade",
+            "They replaced all yam farming and palm-oil pressing inside Benin City’s outer villages"
           ],
           "correct": 0,
           "answer": "They preserved centuries of royal history, battles, and ceremonies without paper books",
@@ -3565,9 +3565,9 @@ window.UNIT_DATA = {
           "q": "In Edo religion, who was Olokun?",
           "options": [
             "The revered god of rivers, oceans, and wealth",
-            "A Roman magistrate",
-            "A Portuguese ship captain",
-            "An Anglo-Saxon king"
+            "The supreme chief of Benin’s royal blacksmiths",
+            "A famous Portuguese sea captain from Lisbon",
+            "A legendary warrior king who built the Iya"
           ],
           "correct": 0,
           "answer": "The revered god of rivers, oceans, and wealth",
@@ -3580,7 +3580,7 @@ window.UNIT_DATA = {
           "q": "What famous praise-title compared the sacred Oba inside his palace to the king of the forest?",
           "options": [
             "Leopard of the House",
-            "Lion of the Snow",
+            "Lion of the Forest",
             "Eagle of the Alps",
             "Bear of the North"
           ],
@@ -3595,9 +3595,9 @@ window.UNIT_DATA = {
           "q": "Why was the West African mudfish chosen as a sacred royal symbol on Benin plaques?",
           "options": [
             "It can swim in water AND breathe while wriggling across damp land",
-            "It flies higher than eagles",
-            "It lives in snowy mountains",
-            "It glows in the dark"
+            "It builds towering mud castles higher than the palace roof turrets",
+            "It guards the rainforest paths against fierce spotted forest cats",
+            "It sings loudly at dusk to warn villagers of approaching storms"
           ],
           "correct": 0,
           "answer": "It can swim in water AND breathe while wriggling across damp land",
@@ -3625,9 +3625,9 @@ window.UNIT_DATA = {
           "q": "Which wild animals were sometimes kept tamed at the royal court to show the Oba’s power?",
           "options": [
             "Spotted leopards",
-            "Polar bears",
-            "Kangaroos",
-            "Penguins"
+            "Red river crabs",
+            "Grey crocodiles",
+            "Green pythons"
           ],
           "correct": 0,
           "answer": "Spotted leopards",
@@ -3670,9 +3670,9 @@ window.UNIT_DATA = {
           "q": "How had Idia helped her son Oba Esigie secure the Kingdom of Benin?",
           "options": [
             "She rallied troops and gave wise political advice to defeat rivals from Idah",
-            "She sailed to Australia",
-            "She built Pentonville Prison",
-            "She invented gunpowder"
+            "She sailed across the Atlantic Ocean to buy wooden ships and cannons from Portugal",
+            "She signed a secret peace treaty giving half of Benin City away to rivals",
+            "She built a giant brick fortress in Calabar to guard the eastern sea coast"
           ],
           "correct": 0,
           "answer": "She rallied troops and gave wise political advice to defeat rivals from Idah",
@@ -3685,9 +3685,9 @@ window.UNIT_DATA = {
           "q": "Where did Oba Esigie build a grand royal palace of her own for Queen Mother Idia?",
           "options": [
             "At Uselu just outside Benin City",
-            "In Lisbon",
-            "In Bath",
-            "In London"
+            "Beside Gwato harbour docks",
+            "Inside sacred Ife’s walled town",
+            "On an island in Lagos Lagoon"
           ],
           "correct": 0,
           "answer": "At Uselu just outside Benin City",
@@ -3700,9 +3700,9 @@ window.UNIT_DATA = {
           "q": "Where did Oba Esigie wear the famous carved white ivory mask of Queen Mother Idia during ceremonies?",
           "options": [
             "As a sacred pendant on his hip",
-            "On top of a horse’s head",
-            "Underneath his shoes",
-            "Nailed to a ship mast"
+            "Hung above the palace gateway",
+            "Pinned onto his woven cloak",
+            "Strapped across a war drum"
           ],
           "correct": 0,
           "answer": "As a sacred pendant on his hip",
@@ -3715,7 +3715,7 @@ window.UNIT_DATA = {
           "q": "What staple crops did everyday Edo farming families grow in sunlit rainforest clearings?",
           "options": [
             "White yams and plantains",
-            "Snow peas and cranberries",
+            "Barley and winter turnips",
             "Tulips and daffodils",
             "Seaweed"
           ],
@@ -3730,9 +3730,9 @@ window.UNIT_DATA = {
           "q": "What prized textile craft did Edo women spin and weave inside village compounds?",
           "options": [
             "Fine cotton cloth",
-            "Nylon parachutes",
-            "Polar bear fur coats",
-            "Polyester shirts"
+            "Silk velvet cloaks",
+            "Heavy sheep-wool coats",
+            "Linen ship sails"
           ],
           "correct": 0,
           "answer": "Fine cotton cloth",
@@ -3745,9 +3745,9 @@ window.UNIT_DATA = {
           "q": "What material were neat Edo village courtyard houses built from?",
           "options": [
             "Smooth sun-baked red clay around open courtyards",
-            "Blocks of white marble",
-            "Corrugated plastic",
-            "Igloo snow blocks"
+            "Imported grey granite blocks mortared with white lime",
+            "Baked yellow sand bricks stacked in narrow lanes",
+            "Rough wooden logs thatched with northern reeds"
           ],
           "correct": 0,
           "answer": "Smooth sun-baked red clay around open courtyards",
@@ -3775,9 +3775,9 @@ window.UNIT_DATA = {
           "q": "What stood on a sacred Benin ancestral altar to honour previous Obas?",
           "options": [
             "Cast brass heads supporting carved ivory tusks beside square brass bells",
-            "Printed Latin encyclopaedias",
-            "Roman bronze steelyard scales",
-            "Wooden village stocks"
+            "Silver candlesticks and painted glass lanterns gifted by European captains",
+            "Printed Latin scripture scrolls stored inside locked oak wooden chests",
+            "Carved marble statues of Roman emperors and stone olive-oil jars"
           ],
           "correct": 0,
           "answer": "Cast brass heads supporting carved ivory tusks beside square brass bells",
@@ -4634,9 +4634,9 @@ window.UNIT_DATA = {
           "q": "Which Europeans were the VERY FIRST ocean sailors to reach the Kingdom of Benin in 1485?",
           "options": [
             "The Portuguese",
-            "The Vikings",
-            "The Romans",
-            "The Russians"
+            "The Spanish",
+            "The French",
+            "The Dutch"
           ],
           "correct": 0,
           "answer": "The Portuguese",
@@ -4649,9 +4649,9 @@ window.UNIT_DATA = {
           "q": "At which busy Benin River port did foreign ships have to anchor and ask the Oba’s permission to trade?",
           "options": [
             "Gwato port (Ughoton)",
-            "Portsmouth",
-            "Dover",
-            "Piraeus"
+            "Lagos island anchorage",
+            "Calabar harbour docks",
+            "Lisbon royal shipyard"
           ],
           "correct": 0,
           "answer": "Gwato port (Ughoton)",
@@ -4664,9 +4664,9 @@ window.UNIT_DATA = {
           "q": "To which European capital city did the Oba send royal Benin ambassadors around 1514?",
           "options": [
             "Lisbon in Portugal",
-            "Moscow",
-            "Stockholm",
-            "Dublin"
+            "Amsterdam in Holland",
+            "London in England",
+            "Madrid in Spain"
           ],
           "correct": 0,
           "answer": "Lisbon in Portugal",
@@ -4679,9 +4679,9 @@ window.UNIT_DATA = {
           "q": "When English sailors visited Benin in 1553, which European language did the Oba speak fluently?",
           "options": [
             "Portuguese",
-            "German",
-            "Welsh",
-            "Greek"
+            "Spanish",
+            "French",
+            "Dutch"
           ],
           "correct": 0,
           "answer": "Portuguese",
@@ -4709,9 +4709,9 @@ window.UNIT_DATA = {
           "q": "What were \"manillas\" brought on European trade ships to Gwato port?",
           "options": [
             "Heavy horseshoe-shaped bracelets made of brass and copper",
-            "Paper banknotes",
-            "Silk umbrellas",
-            "Glass windows"
+            "Large woven linen sacks stuffed with dry Mediterranean grain",
+            "Tall stoneware jugs filled with sweet red wine and oil",
+            "Large wooden barrels packed with salted dried herring"
           ],
           "correct": 0,
           "answer": "Heavy horseshoe-shaped bracelets made of brass and copper",
@@ -4724,9 +4724,9 @@ window.UNIT_DATA = {
           "q": "What did Benin’s royal guild on Igun Street do with thousands of imported brass manillas?",
           "options": [
             "Melted them down inside clay crucibles to cast royal brass plaques and heads",
-            "Threw them into rivers",
-            "Built railway tracks",
-            "Tiled village roofs"
+            "Stacked them along Benin’s nine city gates to reinforce the heavy timber doors",
+            "Piled them around the wooden roof turrets to strengthen the palace timbers",
+            "Packed them onto camel caravans heading north across the Sahara Desert"
           ],
           "correct": 0,
           "answer": "Melted them down inside clay crucibles to cast royal brass plaques and heads",
@@ -4754,9 +4754,9 @@ window.UNIT_DATA = {
           "q": "Early in the 1500s, what protective trade rule did the Oba pass regarding male Edo citizens?",
           "options": [
             "He banned selling male Edo citizens to foreign slave ships",
-            "He closed all yam farms",
-            "He banned weaving cotton",
-            "He banned red coral"
+            "He forbade local Edo families from pressing red oil-palm fruit",
+            "He ordered craftsmen to stop weaving striped cotton cloth",
+            "He closed Gwato port to every Portuguese and Dutch ship"
           ],
           "correct": 0,
           "answer": "He banned selling male Edo citizens to foreign slave ships",
@@ -4786,7 +4786,7 @@ window.UNIT_DATA = {
             "Thirty straight streets",
             "Only one narrow alley",
             "Two winding tracks",
-            "Five hundred motorways"
+            "Five hundred alleyways"
           ],
           "correct": 0,
           "answer": "Thirty straight streets",
@@ -4799,9 +4799,9 @@ window.UNIT_DATA = {
           "q": "Which wealthy Dutch town did Olfert Dapper say was the same size as the Oba’s walled palace alone?",
           "options": [
             "The town of Haarlem",
-            "Bath",
-            "Winchester",
-            "York"
+            "The port of Delft",
+            "Leiden",
+            "Rotterdam"
           ],
           "correct": 0,
           "answer": "The town of Haarlem",
@@ -4814,9 +4814,9 @@ window.UNIT_DATA = {
           "q": "How did Dapper describe the smooth red-clay walls of Benin City’s houses?",
           "options": [
             "Washed and rubbed until they shone like mirrors",
-            "Covered in coal soot",
-            "Built of grey slate",
-            "Unpainted rough bark"
+            "Covered in thick wooden planks nailed over grey slate",
+            "Left rough and cracked by heavy tropical rain",
+            "Painted bright blue with imported ocean dye"
           ],
           "correct": 0,
           "answer": "Washed and rubbed until they shone like mirrors",
@@ -4829,9 +4829,9 @@ window.UNIT_DATA = {
           "q": "Did Olfert Dapper sail to Benin himself, or how did he gather his 1668 facts?",
           "options": [
             "He stayed in Holland and compiled real eyewitness diaries from Dutch merchants",
-            "He lived in Benin City for fifty years",
-            "He flew over in a balloon",
-            "He guessed everything without sources"
+            "He sailed up the Benin River in 1668 and stayed at Gwato port for twelve full years",
+            "He interviewed English schoolboys who had only looked at Benin ivory carvings",
+            "He copied ancient Roman geography scrolls stored in Amsterdam’s town library"
           ],
           "correct": 0,
           "answer": "He stayed in Holland and compiled real eyewitness diaries from Dutch merchants",
@@ -5560,8 +5560,8 @@ window.UNIT_DATA = {
           "q": "Which two valuable rainforest resources did late-Victorian British factories want to control around Benin in the 1890s?",
           "options": [
             "Palm oil and rubber",
+            "Timber and fur",
             "Coal and wool",
-            "Snow and ice",
             "Tea and silk"
           ],
           "correct": 0,
@@ -5590,9 +5590,9 @@ window.UNIT_DATA = {
           "q": "Why was it disrespectful for a British column to march toward Benin City uninvited in January 1897?",
           "options": [
             "Oba Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden",
-            "It was snowing heavily",
-            "Benin City was empty",
-            "Portuguese sailors blocked the port"
+            "The royal brass-casters had invited European soldiers to inspect secret Igun clay moulds",
+            "Benin City’s nine fortified gates were closed because of a severe summer flood",
+            "Portuguese trading ships had already blocked Gwato port with heavy iron chains"
           ],
           "correct": 0,
           "answer": "Oba Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden",
@@ -5635,9 +5635,9 @@ window.UNIT_DATA = {
           "q": "Roughly how many royal brass plaques, heads, and carved ivory tusks were looted from Benin’s palace in 1897?",
           "options": [
             "More than four thousand artworks",
-            "Twelve coins",
-            "Three wooden shields",
-            "Zero artworks"
+            "Fewer than thirty ivory tusks",
+            "Around four hundred artworks",
+            "Only twelve bronze coins"
           ],
           "correct": 0,
           "answer": "More than four thousand artworks",
@@ -5649,14 +5649,14 @@ window.UNIT_DATA = {
           "question": "Why did the British government auction off hundreds of seized Benin Bronzes upon reaching London?",
           "q": "Why did the British government auction off hundreds of seized Benin Bronzes upon reaching London?",
           "options": [
-            "To pay the military costs of the February 1897 expedition",
-            "To buy Roman curse tablets",
-            "To build Anglo-Saxon burhs",
-            "To fund space rockets"
+            "To pay the military costs of the British expedition",
+            "To decorate new town halls across Victorian London",
+            "To pay for rebuilding cottages in Calabar",
+            "To trade them back for Benin pepper chests"
           ],
           "correct": 0,
-          "answer": "To pay the military costs of the February 1897 expedition",
-          "a": "To pay the military costs of the February 1897 expedition",
+          "answer": "To pay the military costs of the British expedition",
+          "a": "To pay the military costs of the British expedition",
           "explanation": "Official auctions scattered Benin’s royal archive across more than 160 museums and collections worldwide."
         },
         {
@@ -5665,9 +5665,9 @@ window.UNIT_DATA = {
           "q": "Across roughly how many museums around the world were the 1897 Benin Bronzes eventually scattered?",
           "options": [
             "Over one hundred and sixty museums",
-            "Only one museum",
-            "Two village halls",
-            "Zero museums"
+            "Roughly four English town halls",
+            "Exactly twelve royal galleries",
+            "Only the British Museum alone"
           ],
           "correct": 0,
           "answer": "Over one hundred and sixty museums",
@@ -5679,14 +5679,14 @@ window.UNIT_DATA = {
           "question": "How did European art experts react when they first inspected Benin’s lost-wax brass plaques in 1897?",
           "q": "How did European art experts react when they first inspected Benin’s lost-wax brass plaques in 1897?",
           "options": [
-            "They were stunned that West African guilds rivalled the finest European Renaissance metalworking",
-            "They ignored them completely",
-            "They thought Romans made them",
-            "They melted them into coins"
+            "They were stunned by Benin’s lost-wax skill after doubting African history",
+            "They ignored every brass plaque because they thought the metal was soft clay",
+            "They melted every plaque straight down into Victorian railway track metal",
+            "They believed Portuguese sailors had cast all the plaques inside Lisbon"
           ],
           "correct": 0,
-          "answer": "They were stunned that West African guilds rivalled the finest European Renaissance metalworking",
-          "a": "They were stunned that West African guilds rivalled the finest European Renaissance metalworking",
+          "answer": "They were stunned by Benin’s lost-wax skill after doubting African history",
+          "a": "They were stunned by Benin’s lost-wax skill after doubting African history",
           "explanation": "Benin’s centuries-old lost-wax mastery shattered racist Victorian myths that Africa lacked advanced history!"
         },
         {
@@ -5695,9 +5695,9 @@ window.UNIT_DATA = {
           "q": "What tragic disaster struck the Oba’s wooden palace courtyards three days after British troops entered?",
           "options": [
             "A fierce fire swept across the palace roofs and scorched courtyard galleries",
-            "A blizzard froze the river",
-            "A volcano erupted",
-            "A tidal wave hit Edo"
+            "A violent river flood washed away the nine inner city gates and stone bridges",
+            "A swarm of rainforest locusts stripped every farm around Uselu in one night",
+            "A sudden summer earthquake cracked the brass roof birds and red clay walls"
           ],
           "correct": 0,
           "answer": "A fierce fire swept across the palace roofs and scorched courtyard galleries",
@@ -5725,9 +5725,9 @@ window.UNIT_DATA = {
           "q": "Which institutions have begun returning ownership or physical Benin Bronzes to Nigeria since 2021?",
           "options": [
             "Cambridge University, London’s Horniman Museum, American, and German museums",
-            "Roman basilicas",
-            "Pentonville Prison",
-            "None anywhere"
+            "Only private royal palaces in Portugal, Spain, and nineteenth-century Vienna today",
+            "No foreign museums have agreed to return any Benin Bronzes to Nigeria yet",
+            "Just two local town libraries in northern England and coastal West Africa"
           ],
           "correct": 0,
           "answer": "Cambridge University, London’s Horniman Museum, American, and German museums",
@@ -5756,7 +5756,7 @@ window.UNIT_DATA = {
           "options": [
             "Oba Ewuare II",
             "Ogiso Igodo",
-            "Sir Robert Peel",
+            "Prince Oranmiyan",
             "Olfert Dapper"
           ],
           "correct": 0,
@@ -5770,9 +5770,9 @@ window.UNIT_DATA = {
           "q": "What can visitors walking down Igun Street in Benin City, Nigeria, STILL see happening today?",
           "options": [
             "Hereditary brass-casting families pouring molten brass using the ancient lost-wax method",
-            "Viking shipbuilders",
-            "Roman gladiators",
-            "Norman deer foresters"
+            "Portuguese sailmakers repairing tall wooden caravels inside dry docks along the Benin River",
+            "British colonial soldiers guarding the nine fortified city gates and market toll houses",
+            "Stone masons carving tall grey marble columns for European-style royal town halls"
           ],
           "correct": 0,
           "answer": "Hereditary brass-casting families pouring molten brass using the ancient lost-wax method",
