@@ -979,9 +979,38 @@ function cloudflarePagesAssetGuardPlugin() {
   };
 }
 
+function syncPublicStylePlugin() {
+  const syncIfChanged = () => {
+    const srcCss = path.resolve(process.cwd(), 'style.css');
+    const dstCss = path.resolve(process.cwd(), 'public', 'style.css');
+    if (!fs.existsSync(srcCss)) return;
+    const srcBuf = fs.readFileSync(srcCss);
+    const dstBuf = fs.existsSync(dstCss) ? fs.readFileSync(dstCss) : null;
+    if (!dstBuf || !srcBuf.equals(dstBuf)) {
+      fs.mkdirSync(path.dirname(dstCss), { recursive: true });
+      fs.writeFileSync(dstCss, srcBuf);
+      console.log('[sync-public-style] Synced style.css -> public/style.css');
+    }
+  };
+  return {
+    name: 'sync-public-style',
+    buildStart() {
+      syncIfChanged();
+    },
+    configureServer(server) {
+      syncIfChanged();
+      const rootCss = path.resolve(process.cwd(), 'style.css');
+      server.watcher.on('change', (file) => {
+        if (path.resolve(file) === rootCss) syncIfChanged();
+      });
+    },
+  };
+}
+
 export default defineConfig({
   root: '.',
   plugins: [
+    syncPublicStylePlugin(),
     serviceWorkerVersionPlugin(),
     seoCoursePagesPlugin(),
     cloudflarePagesAssetGuardPlugin(),
