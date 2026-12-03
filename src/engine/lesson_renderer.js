@@ -1,4 +1,5 @@
 import { cleanQuestionText } from '../data_parser.js';
+import { getMasterpieceForLesson } from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
 import { getAssetUrl } from './assets.js';
@@ -1011,6 +1012,7 @@ export function renderLesson(lesson) {
 
   const bannerTour = getSourceTourForAsset(resolvedHeroImage, `${unitId}_${lesson.id}_banner`);
   const cameoTour = hasHeroCameo ? getSourceTourForAsset(cameoImageUrl, `${unitId}_${lesson.id}_cameo`) : null;
+  const lessonMasterpiece = getMasterpieceForLesson(unitId, lesson.id);
 
   const heroZoomAttrs = bannerTour
     ? ` data-action="open-source-tour" data-tour-id="${bannerTour.id}" data-src="${resolvedHeroImage}" data-caption="${safeBannerCap}" data-banner-clue="${safeBannerCap}"`
@@ -1064,7 +1066,7 @@ export function renderLesson(lesson) {
   const bannerDefaultCta = bannerTourSolemn ? 'Archival Context' : 'Enter the Scene';
 
   const bannerTourPillHtml =
-    bannerTour || cameoTour
+    bannerTour || cameoTour || lessonMasterpiece
       ? `
       <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
         ${
@@ -1080,6 +1082,14 @@ export function renderLesson(lesson) {
             ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.88); color: ${cameoTourSolemn ? '#f1f5f9' : '#fef3c7'}; border: 1.5px solid ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'}; border-radius: 999px; padding: 6px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
                 <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
                 <span>Portrait Clue</span>
+              </button>`
+            : ''
+        }
+        ${
+          lessonMasterpiece
+            ? `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.92); color: #fef3c7; border: 1.5px solid #f59e0b; border-radius: 999px; padding: 6px 14px; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
+                <i class="fas fa-palette" style="color: #fbbf24;"></i>
+                <span>Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})</span>
               </button>`
             : ''
         }

@@ -1,0 +1,920 @@
+{
+  "unitId": "masterpiece_gallery",
+  "version": 4,
+  "tours": {
+    "masterpiece_holbein_ambassadors": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (2:02)",
+      "matchSourceIds": [
+        "masterpiece_holbein_ambassadors"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Ambassadors",
+      "eyebrow": "Hans Holbein the Younger · 1533",
+      "image": "/images/masterpieces/holbein_ambassadors.jpg",
+      "audio": "/audio/source_tours/masterpiece_holbein_ambassadors_v4.mp3",
+      "credit": "Hans Holbein the Younger, The Ambassadors (1533), oil on oak panel. National Gallery, London (Public Domain).",
+      "durationSec": 122.1,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the broken detail that ruins their million-pound boast — or press Listen.",
+        "targetX": 60,
+        "targetY": 62,
+        "radius": 16,
+        "hitText": "Sharp eyes — right on the snapped lute string! Listen to why Holbein hid it there.",
+        "missText": "Close! Watch the lower shelf — and that strange grey slash across the floor..."
+      },
+      "painterTrack": {
+        "id": "painter_holbein",
+        "buttonLabel": "Meet Holbein (0:48)",
+        "name": "Hans Holbein the Younger",
+        "dates": "1497–1543",
+        "image": "/images/masterpieces/holbein_portrait.jpg",
+        "caption": "Self-Portrait in coloured chalks (c. 1542–43), inscribed aged 45.",
+        "matPrompt": "Who else did Holbein paint at Henry VIII’s court — and how did he survive?",
+        "audio": "/audio/source_tours/painter_holbein_v1.mp3",
+        "durationSec": 47.8,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Ice-Cold Calm",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 12.71,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Look at the man behind the brush: Hans Holbein the Younger, drawn in chalk at forty-five, wearing zero jewellery and staring out with ice-cold calm."
+          },
+          {
+            "id": "p2",
+            "label": "2. Tudor Survivor",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 12.71,
+            "durSec": 22.32,
+            "isPullBack": false,
+            "scale": 2,
+            "originX": 44,
+            "originY": 35,
+            "subtitle": "A German immigrant who arrived in London with a letter from Erasmus, Holbein survived the deadliest court in Europe. He painted Thomas More — who lost his head. He painted Thomas Cromwell — who lost his head. He even travelled abroad painting Henry’s prospective wives so the king could choose one."
+          },
+          {
+            "id": "p3",
+            "label": "3. Unflinching Eye",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 35.03,
+            "durSec": 12.77,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Yet Holbein kept his own neck intact by never flinching and never flattering too much — until London’s plague finally caught him in 1543."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Look at the whole canvas again. Is Holbein celebrating human ambition and science — or quietly mocking two rich men who cannot stop Europe from breaking apart?",
+          "tip": "Partner A argues 'Celebration' using 2 visual details; Partner B argues 'Warning' using 2 visual details."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1533, Henry VIII secretly married Anne Boleyn and broke with the Catholic Pope in Rome, triggering the English Reformation.",
+            "Jean de Dinteville (left) was King Francis I’s French ambassador in London, desperately trying to stop an alliance between England and Catholic rivals.",
+            "Georges de Selve (right) was a 25-year-old Catholic bishop sent in secret to try to heal the split between Catholics and Protestants."
+          ],
+          "task": "Write a punchy 3-sentence museum wall plaque for teenagers. You MUST weave in at least TWO historical facts above AND TWO hidden visual clues from Holbein’s canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Invite one pupil to direct the board and drop 2 Spotter Pins: Pin 1 on the strongest proof of Renaissance pride, and Pin 2 on Holbein’s sharpest quiet warning."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 24,
+          "y": 36,
+          "cue": "Left figure",
+          "prompt": "What is he wearing/holding, and what boast does it make?"
+        },
+        {
+          "num": 2,
+          "x": 54,
+          "y": 27,
+          "cue": "Upper shelf",
+          "prompt": "What objects are piled here, and what do they claim?"
+        },
+        {
+          "num": 3,
+          "x": 60,
+          "y": 62,
+          "cue": "Lower shelf",
+          "prompt": "What single broken detail cracks the mood — and why?"
+        },
+        {
+          "num": 4,
+          "x": 3,
+          "y": 7,
+          "cue": "Top-left edge",
+          "prompt": "What is half-hidden behind the curtain, and why push it to the margin?"
+        },
+        {
+          "num": 5,
+          "x": 48,
+          "y": 87,
+          "cue": "Across the floor",
+          "prompt": "What is this strange smear, and what warning does it send?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Glitch",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 13.7,
+          "isPullBack": false,
+          "scale": 2.55,
+          "originX": 48,
+          "originY": 88,
+          "subtitle": "Hold on — start right here on the floor. Why on earth did Europe’s sharpest portrait painter slash a bizarre grey smear straight across the middle of a royal commission?"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Flex",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 13.7,
+          "durSec": 17.11,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Because Hans Holbein is quietly trolling the two men who paid him. Pull back and look at them: London, 1533, and two rich twenty-something French diplomats are staging the ultimate Tudor status flex."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silk & Swagger",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 30.81,
+          "durSec": 12.19,
+          "isPullBack": false,
+          "scale": 2.15,
+          "originX": 25,
+          "originY": 32,
+          "subtitle": "Look at Dinteville on the left in slashed pink silk and lynx fur, casually resting his fingers on a gold dagger. Even that Turkish rug on the table was far too pricey to put on a floor."
+        },
+        {
+          "id": "b4",
+          "label": "4. Owning the Sky",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 43,
+          "durSec": 13.46,
+          "isPullBack": false,
+          "scale": 2.55,
+          "originX": 54,
+          "originY": 26,
+          "subtitle": "And they have piled it with globes and sundials like they own the universe. Except — drop your eyes down to the lower shelf. Their whole boast starts falling apart."
+        },
+        {
+          "id": "b5",
+          "label": "5. Snapped String",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 56.46,
+          "durSec": 14.88,
+          "isPullBack": false,
+          "scale": 2.75,
+          "originX": 60,
+          "originY": 62,
+          "subtitle": "Look closely at the lute strings. One is clean snapped — sitting right beside a Protestant hymnbook, in the exact year Henry the Eighth blew Europe apart by breaking with Rome."
+        },
+        {
+          "id": "b6",
+          "label": "6. Hidden in the Curtain",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 71.34,
+          "durSec": 16.38,
+          "isPullBack": false,
+          "scale": 3.25,
+          "originX": 2,
+          "originY": 5,
+          "subtitle": "Wait, it gets bolder — pan right up into the top-left corner. Half-smothered behind the green velvet curtain is a tiny silver crucifix, shoved out of sight like nobody invited faith to the party."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Skull",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 87.72,
+          "durSec": 14.59,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 88,
+          "subtitle": "Which brings us right back to that weird smear on the floor. Stand at the far right edge of the canvas, look sideways, and optical perspective snaps it into a grinning human skull."
+        },
+        {
+          "id": "b8",
+          "label": "8. Second Look",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 102.31,
+          "durSec": 19.8,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step right back and take in the whole room one last time. Now that you know the snapped string, the hidden crucifix, and that skull are all sitting right there... do these two men still look powerful to you, or completely trapped?"
+        }
+      ]
+    },
+    "masterpiece_sargent_gassed": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "tone": "solemn",
+      "ctaLabel": "Listen (1:51)",
+      "matchSourceIds": [
+        "masterpiece_sargent_gassed"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Gassed",
+      "eyebrow": "John Singer Sargent · 1919",
+      "image": "/images/masterpieces/sargent_gassed.jpg",
+      "audio": "/audio/source_tours/masterpiece_sargent_gassed_v4.mp3",
+      "credit": "John Singer Sargent, Gassed (1919), oil on canvas. Imperial War Museum, London (Public Domain).",
+      "durationSec": 110.7,
+      "visualDare": {
+        "prompt": "Close Look: Tap the one awkward movement that reveals none of these men can see — or press Listen.",
+        "targetX": 56,
+        "targetY": 52,
+        "radius": 16,
+        "hitText": "You spotted it — that raised right boot stepping over nothing. Listen to how Sargent built this moment.",
+        "missText": "Look right near the middle of the standing line — watch their boots..."
+      },
+      "painterTrack": {
+        "id": "painter_sargent",
+        "buttonLabel": "Meet Sargent (0:49)",
+        "name": "John Singer Sargent",
+        "dates": "1856–1925",
+        "image": "/images/masterpieces/sargent_portrait.jpg",
+        "caption": "Portrait photograph of John Singer Sargent by James E. Purdy (1903).",
+        "matPrompt": "What kind of people did Sargent paint BEFORE 1918 — and what changed him in France?",
+        "audio": "/audio/source_tours/painter_sargent_v1.mp3",
+        "durationSec": 49.5,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Society Painter",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 14.17,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Before 1918, John Singer Sargent was the last person you’d expect near a muddy trench. Born in Florence to American parents, he was the ultimate high-society portrait painter of Edwardian London."
+          },
+          {
+            "id": "p2",
+            "label": "2. Call to France",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 14.17,
+            "durSec": 16.69,
+            "isPullBack": false,
+            "scale": 1.95,
+            "originX": 50,
+            "originY": 34,
+            "subtitle": "Dukes, millionaires, and society hostesses queued for his glittering brushwork. By sixty-two he had sworn off portraits forever — until the British government asked him to travel to France as an official war artist."
+          },
+          {
+            "id": "p3",
+            "label": "3. August 1918",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 30.86,
+            "durSec": 18.6,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Standing near Arras in August 1918, watching blinded soldiers stumble out of a mustard-gas attack, the society painter vanished — and left behind the defining anti-heroic canvas of the war."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Sargent paint this tragedy in warm, peaceful golden sunset light — with men casually playing football behind them — instead of dark mud and explosions?",
+          "tip": "Push pairs to explain how contrast makes suffering feel louder than gore."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Mustard gas (introduced in 1917) caused agonising blisters and temporary or permanent blindness, overwhelming casualty clearing stations in 1918.",
+            "Sargent was commissioned by the British War Memorials Committee to paint a monumental 6-metre centrepiece celebrating Anglo-American cooperation.",
+            "Sargent witnessed this exact scene at Le Bac-du-Sud dressing station near Arras in August 1918, just three months before the Armistice."
+          ],
+          "task": "Write a 3-sentence museum label explaining how Sargent turned a government commission into a quiet protest. Include TWO facts above AND TWO visual clues from the canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Ask a pupil to direct the board and place 2 Spotter Pins: Pin 1 on the most heartbreaking physical gesture, and Pin 2 on the starkest background contrast."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 56,
+          "y": 52,
+          "cue": "Central soldier’s boot",
+          "prompt": "Why is his foot lifted so high — what does it reveal?"
+        },
+        {
+          "num": 2,
+          "x": 69,
+          "y": 42,
+          "cue": "Figure in white sleeves",
+          "prompt": "How is this man different from everyone else in the line?"
+        },
+        {
+          "num": 3,
+          "x": 38,
+          "y": 84,
+          "cue": "Foreground grass",
+          "prompt": "What are the men on the ground doing?"
+        },
+        {
+          "num": 4,
+          "x": 29,
+          "y": 58,
+          "cue": "Far-left background",
+          "prompt": "What unexpected scene is happening behind them?"
+        },
+        {
+          "num": 5,
+          "x": 88,
+          "y": 32,
+          "cue": "Upper-right sky",
+          "prompt": "What are those tiny dark flecks in the dusk — and why do they matter?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Floating Boot",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 10.08,
+          "isPullBack": false,
+          "scale": 2.65,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "Look at this man’s right boot, frozen six inches up in thin air. There is nothing underneath it — just flat grass."
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Metres Wide",
+          "speaker": "Historian",
+          "voiceKey": "female_historian",
+          "startSec": 10.08,
+          "durSec": 17.97,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Someone has called out that there is a wooden boardwalk ahead, and he cannot judge where it starts. Pull back across all six metres of Sargent’s canvas: eleven men blinded by mustard gas, clinging to the stranger in front."
+        },
+        {
+          "id": "b3",
+          "label": "3. One Pair of Eyes",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 28.05,
+          "durSec": 15.81,
+          "isPullBack": false,
+          "scale": 2.55,
+          "originX": 69,
+          "originY": 42,
+          "subtitle": "The British government paid Sargent expecting a glorious victory painting. Instead he gives us one exhausted orderly in rolled-up sleeves — the only pair of working eyes in the entire chain."
+        },
+        {
+          "id": "b4",
+          "label": "4. Beneath Their Boots",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 43.86,
+          "durSec": 13.95,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 38,
+          "originY": 84,
+          "subtitle": "And look down beneath their boots. The whole foreground is a solid carpet of blinded soldiers lying shoulder to shoulder — one man groping in the dark just to find his water bottle."
+        },
+        {
+          "id": "b5a",
+          "label": "5. Evening Football",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 57.81,
+          "durSec": 12.59,
+          "isPullBack": false,
+          "scale": 2.95,
+          "originX": 29,
+          "originY": 58,
+          "subtitle": "Now peer right between their legs into the far left background. Uninjured men in tiny red and blue shirts are casually playing an evening game of football in the sun."
+        },
+        {
+          "id": "b5b",
+          "label": "6. Sky Dogfight",
+          "speaker": "Historian",
+          "voiceKey": "female_historian",
+          "startSec": 70.4,
+          "durSec": 19.2,
+          "isPullBack": false,
+          "scale": 3.05,
+          "originX": 88,
+          "originY": 32,
+          "subtitle": "And lift your eyes right across to the upper-right sky above the second column of wounded men. Those tiny dark flecks in the dusk aren’t birds — they are biplanes still locked in a distant dogfight."
+        },
+        {
+          "id": "b6",
+          "label": "7. Second Look",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 89.6,
+          "durSec": 21.13,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Step right back and take in all six metres one last time. Bathed in that warm, peaceful sunset gold... does Sargent make the horror softer, or ten times harder to forgive?"
+        }
+      ]
+    },
+    "masterpiece_wright_air_pump": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:35)",
+      "matchSourceIds": [
+        "masterpiece_wright_air_pump"
+      ],
+      "matchImageSubstrings": [],
+      "title": "An Experiment on a Bird in the Air Pump",
+      "eyebrow": "Joseph Wright of Derby · 1768",
+      "image": "/images/masterpieces/wright_air_pump.jpg",
+      "audio": "/audio/source_tours/masterpiece_wright_air_pump_v4.mp3",
+      "credit": "Joseph Wright of Derby, An Experiment on a Bird in the Air Pump (1768), oil on canvas. National Gallery, London (Public Domain).",
+      "durationSec": 95.3,
+      "visualDare": {
+        "prompt": "Follow the Gaze: Tap the one person staring straight back out of the canvas at YOU — or press Listen.",
+        "targetX": 39,
+        "targetY": 28,
+        "radius": 15,
+        "hitText": "Straight into the showman’s eyes — he’s daring you to watch. Listen to the debate.",
+        "missText": "Look just left of the glowing glass globe — someone is staring right at us..."
+      },
+      "painterTrack": {
+        "id": "painter_wright",
+        "buttonLabel": "Meet Wright (0:43)",
+        "name": "Joseph Wright of Derby",
+        "dates": "1734–1797",
+        "image": "/images/masterpieces/wright_portrait.jpg",
+        "caption": "Self-Portrait in a black hat by Joseph Wright of Derby (c. 1770s).",
+        "matPrompt": "Why did Wright paint glowing candlelight and iron forges instead of pretty country estates?",
+        "audio": "/audio/source_tours/painter_wright_v1.mp3",
+        "durationSec": 43.4,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. The Derby Outsider",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 12.97,
+            "isPullBack": false,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Forget London’s snobby royal portraitists — Joseph Wright stayed home in Derby, threw on this wide black hat, and painted the Industrial Revolution from the inside out."
+          },
+          {
+            "id": "p2",
+            "label": "2. Candlelight & Furnaces",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 12.97,
+            "durSec": 16.07,
+            "isPullBack": false,
+            "scale": 2,
+            "originX": 50,
+            "originY": 36,
+            "subtitle": "While fashionable artists painted dukes in sunny gardens, Wright hung out with Lunar Society inventors like Josiah Wedgwood and Richard Arkwright. He became obsessed with candlelight, moonlight, and red-hot iron forges."
+          },
+          {
+            "id": "p3",
+            "label": "3. High Drama",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 29.04,
+            "durSec": 14.39,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Wright turned middle-class science experiments into dark, cinematic thrillers — proving factories and laboratories had just as much human drama as kings and battles."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Who wins the argument — is this painting celebrating fearless scientific progress, or exposing how cruel human curiosity can be?",
+          "tip": "Back your view using two different faces around the table."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In the 1760s Enlightenment, travelling lecturers staged live air-pump experiments in wealthy Georgian homes to prove air had weight and sustained life.",
+            "Joseph Wright belonged to Midlands industrial circles linked to the Lunar Society — inventors and factory pioneers reshaping Britain.",
+            "A white cockatoo was an expensive imported exotic bird, making the risk of suffocating it deliberately shocking."
+          ],
+          "task": "Write a 3-sentence museum label explaining why Wright shows so many conflicting emotions around one table. Include TWO facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins on the canvas: Pin 1 on the figure most thrilled by science, and Pin 2 on the figure most horrified or indifferent."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 24,
+          "cue": "Top-centre glass globe",
+          "prompt": "What is trapped inside — and what is happening to it?"
+        },
+        {
+          "num": 2,
+          "x": 39,
+          "y": 28,
+          "cue": "Standing man in red robe",
+          "prompt": "Where is he looking, and what power does his hand hold?"
+        },
+        {
+          "num": 3,
+          "x": 64,
+          "y": 56,
+          "cue": "Two girls on the right",
+          "prompt": "How do they react — and what is the man behind them doing?"
+        },
+        {
+          "num": 4,
+          "x": 19,
+          "y": 36,
+          "cue": "Couple on the far left",
+          "prompt": "Are they paying attention to the experiment at all?"
+        },
+        {
+          "num": 5,
+          "x": 80,
+          "y": 28,
+          "cue": "Boy near the window",
+          "prompt": "What is he holding on a rope — and why is it ambiguous?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wide Shock",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 17.64,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stop everything and just let that hidden candle hit you. Joseph Wright paints a Georgian science demo like a Renaissance miracle — golden light exploding outward from one glowing bowl."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wait — Look Up",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 17.64,
+          "durSec": 9.39,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Miracle? Hold on — zoom straight up to the glass globe. There is a live white cockatoo gasping for air inside it."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Showman",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 27.03,
+          "durSec": 13.46,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 39,
+          "originY": 28,
+          "subtitle": "Look at the wild-eyed lecturer staring straight out of the canvas at us, fingers hovering over the air valve. He knows he holds life and death in one twist of his wrist."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Clash",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 40.49,
+          "durSec": 16.31,
+          "isPullBack": false,
+          "scale": 2.45,
+          "originX": 64,
+          "originY": 56,
+          "subtitle": "And that’s why I don’t buy this as some joyful tribute to progress. Look beside him: a little girl buries her face in her hands while her father gently points upward, trying to convince her it’s educational."
+        },
+        {
+          "id": "b5",
+          "label": "5. Zero Interest",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 56.8,
+          "durSec": 9.89,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 19,
+          "originY": 36,
+          "subtitle": "Meanwhile pan left — those two young lovers couldn’t care less about science or the bird. They’re only staring at each other."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Ambiguous Rope",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 66.69,
+          "durSec": 15,
+          "isPullBack": false,
+          "scale": 2.45,
+          "originX": 80,
+          "originY": 28,
+          "subtitle": "And up in the shadows on the right, a boy grips the rope to an empty birdcage — and Wright leaves it completely unclear whether he’s lowering it to save the bird, or hauling it away for good."
+        },
+        {
+          "id": "b7",
+          "label": "7. Unresolved",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 81.69,
+          "durSec": 13.63,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "So who wins the argument here — the thrill of modern discovery, or the terrified child? Wright refuses to tell us whether the man lets the air back in."
+        }
+      ]
+    },
+    "masterpiece_armada_portrait": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:28)",
+      "matchSourceIds": [
+        "masterpiece_armada_portrait"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Armada Portrait of Queen Elizabeth I",
+      "eyebrow": "Attributed to George Gower · c. 1588",
+      "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+      "audio": "/audio/source_tours/masterpiece_armada_portrait_v4.mp3",
+      "credit": "Attributed to George Gower, The Armada Portrait of Queen Elizabeth I (c. 1588), oil on oak panel. Woburn Abbey Collection (Public Domain).",
+      "durationSec": 88,
+      "visualDare": {
+        "prompt": "Power Grab: Tap the exact spot where Elizabeth claims a whole new continent — or press Listen.",
+        "targetX": 16,
+        "targetY": 84,
+        "radius": 16,
+        "hitText": "Dead on — her fingertips press straight onto the Americas! Now watch the spin unravel.",
+        "missText": "Look down at the bottom-left table — follow her right hand..."
+      },
+      "painterTrack": {
+        "id": "painter_gower",
+        "buttonLabel": "Meet Gower (0:45)",
+        "name": "George Gower (Royal Image Police)",
+        "dates": "c. 1540–1596",
+        "image": "/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg",
+        "caption": "Detail of Elizabeth’s ‘Mask of Youth’, workshop of Serjeant Painter George Gower (c. 1588).",
+        "matPrompt": "What was the ‘Mask of Youth’ — and why did Elizabeth’s court control every portrait of her?",
+        "audio": "/audio/source_tours/painter_gower_v1.mp3",
+        "durationSec": 44.5,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Image Police",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 15.23,
+            "isPullBack": false,
+            "scale": 2.3,
+            "originX": 53,
+            "originY": 23,
+            "subtitle": "We don’t even have a portrait of George Gower — because his entire job wasn’t painting himself, it was policing the face of the Queen. From 1581, Gower served as Elizabeth’s official Serjeant Painter."
+          },
+          {
+            "id": "p2",
+            "label": "2. The Monopoly",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 15.23,
+            "durSec": 17.59,
+            "isPullBack": false,
+            "scale": 2.1,
+            "originX": 53,
+            "originY": 38,
+            "subtitle": "Gower literally petitioned the government for a legal monopoly banning rogue artists from painting Elizabeth badly. Workshops had to trace approved face patterns — the famous Mask of Youth — so no subject ever saw an ageing, mortal queen."
+          },
+          {
+            "id": "p3",
+            "label": "3. National Security",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 32.82,
+            "durSec": 11.71,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "In Tudor England, an unflattering portrait wasn’t bad art — it looked like treason. Controlling this canvas was a matter of national security."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "If England actually relied heavily on storms and Spanish mistakes in 1588, why did Elizabeth’s court spend a fortune painting this cool, calm myth of effortless mastery?",
+          "tip": "Compare the two windows behind her shoulders."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In July–August 1588, English fireships scattered King Philip II’s Spanish Armada at Calais before fierce Atlantic gales wrecked dozens of Spanish ships off Scotland and Ireland.",
+            "In 1588 Elizabeth I was 55 years old, unmarried, and had survived smallpox in 1562 — yet royal policy demanded portraits show her eternally youthful.",
+            "Sir Walter Raleigh had recently attempted England’s first North American settlement, named Virginia in honour of the Virgin Queen."
+          ],
+          "task": "Write a 3-sentence museum label exposing how this portrait turns a narrow escape into imperial propaganda. Include TWO facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the cleverest piece of visual spin/airbrushing, and Pin 2 on Elizabeth’s boldest threat to Catholic Spain."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 20,
+          "y": 20,
+          "cue": "Top-left window",
+          "prompt": "What weather and naval moment are framed over her right shoulder?"
+        },
+        {
+          "num": 2,
+          "x": 84,
+          "y": 21,
+          "cue": "Top-right window",
+          "prompt": "How does this sky and sea contrast sharply with the left window?"
+        },
+        {
+          "num": 3,
+          "x": 53,
+          "y": 23,
+          "cue": "Elizabeth’s face",
+          "prompt": "How old does she look here — and why is that suspicious in 1588?"
+        },
+        {
+          "num": 4,
+          "x": 16,
+          "y": 84,
+          "cue": "Bottom-left table",
+          "prompt": "Where are her fingertips resting — and what claim is she making?"
+        },
+        {
+          "num": 5,
+          "x": 94,
+          "y": 80,
+          "cue": "Chair arm (bottom-right)",
+          "prompt": "What mythical creature is carved in gold here, and what does it symbolise?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sunlit Opening",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 9.47,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 20,
+          "originY": 20,
+          "subtitle": "Look through the top-left window: calm golden skies, English fireships driving the mighty Spanish Armada straight out of Calais."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hard Cut to Wreckage",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 9.47,
+          "durSec": 12.7,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 84,
+          "originY": 21,
+          "subtitle": "Now snap hard across to the right-hand window — pitch-black waves smashing Spanish galleons onto jagged rocks. Two different weeks, two different oceans, stitched into one room like a blockbuster trailer."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wait — Check Her Age",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 22.17,
+          "durSec": 7.86,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 53,
+          "originY": 23,
+          "subtitle": "Hold on — before you swallow the hype, zoom straight into her face. How old do you think she looks here?"
+        },
+        {
+          "id": "b4",
+          "label": "4. Tudor Photoshop",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 30.03,
+          "durSec": 18.92,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 53,
+          "originY": 23,
+          "subtitle": "Twenty-five? Porcelain skin, fiery curls, zero wrinkles. In 1588 Elizabeth was fifty-five, scarred by smallpox, with blackened teeth from Tudor sugar. This is sixteenth-century airbrushing — the official Mask of Youth."
+        },
+        {
+          "id": "b5",
+          "label": "5. Claiming a Continent",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 48.95,
+          "durSec": 13.72,
+          "isPullBack": false,
+          "scale": 2.65,
+          "originX": 16,
+          "originY": 84,
+          "subtitle": "Now drop down to her right hand. She isn’t touching England — her fingers press straight over the Americas, challenging Spain’s grip on the New World while that closed imperial crown gleams right above it."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Golden Mermaid",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 62.67,
+          "durSec": 8.67,
+          "isPullBack": false,
+          "scale": 2.9,
+          "originX": 94,
+          "originY": 80,
+          "subtitle": "Even her chair arm is a carved golden mermaid — quietly warning Europe’s kings that Elizabeth commands the seas themselves."
+        },
+        {
+          "id": "b7",
+          "label": "7. The 1588 Playbook",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 71.34,
+          "durSec": 16.64,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "England had barely scraped past an invasion thanks to Atlantic gales, yet this canvas sold the myth of an unstoppable empire. Every filtered power-post on your phone today is still running Elizabeth’s 1588 playbook."
+        }
+      ]
+    }
+  }
+}

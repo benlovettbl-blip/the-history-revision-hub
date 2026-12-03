@@ -56,6 +56,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'ks2_ww2',
   'edexcel_medicine',
   'aqa_conflict_interwar',
+  'masterpiece_gallery',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
@@ -511,6 +512,9 @@ export function openSourceTour(tourId) {
           <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay title="Restart from beginning">
             <i class="fas fa-redo"></i>
           </button>
+          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-pause-predict aria-pressed="false" title="Auto-pause between beats for class questioning (Pause & Predict)">
+            <i class="fas fa-chalkboard-user"></i><span>Pause &amp; Predict</span>
+          </button>
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
         </div>
@@ -527,6 +531,7 @@ export function openSourceTour(tourId) {
   const subtitleEl = backdrop.querySelector('.hrh-tour-subtitle-bar');
   const playBtn = backdrop.querySelector('[data-tour-play]');
   const replayBtn = backdrop.querySelector('[data-tour-replay]');
+  const pausePredictBtn = backdrop.querySelector('[data-tour-pause-predict]');
   const progressEl = backdrop.querySelector('.hrh-tour-progress');
   const timeEl = backdrop.querySelector('.hrh-tour-time');
   const closeBtn = backdrop.querySelector('.hrh-tour-close');
@@ -539,6 +544,19 @@ export function openSourceTour(tourId) {
 
   let currentBeatIdx = -1;
   let hasStartedPlayback = false;
+  let pauseBetweenBeats = false;
+  let pausedAtBeatIdx = -1;
+
+  if (pausePredictBtn) {
+    pausePredictBtn.addEventListener('click', () => {
+      pauseBetweenBeats = !pauseBetweenBeats;
+      pausedAtBeatIdx = -1;
+      pausePredictBtn.setAttribute('aria-pressed', String(pauseBetweenBeats));
+      pausePredictBtn.style.background = pauseBetweenBeats ? '#d97706' : '';
+      pausePredictBtn.style.color = pauseBetweenBeats ? '#0f172a' : '';
+      pausePredictBtn.style.borderColor = pauseBetweenBeats ? '#f59e0b' : '';
+    });
+  }
 
   const revealTourNarration = () => {
     if (!hasStartedPlayback) {
@@ -632,7 +650,19 @@ export function openSourceTour(tourId) {
       }
     }
     if (targetIdx !== currentBeatIdx) {
+      const advancingNaturally =
+        pauseBetweenBeats &&
+        !audio.paused &&
+        currentBeatIdx >= 0 &&
+        targetIdx > currentBeatIdx &&
+        pausedAtBeatIdx !== targetIdx;
       applyBeat(targetIdx);
+      if (advancingNaturally) {
+        pausedAtBeatIdx = targetIdx;
+        audio.pause();
+        audio.currentTime = tour.beats[targetIdx].startSec;
+        subtitleEl.textContent = `⏸ Pause & Predict (${tour.beats[targetIdx].label}) — Ask the class what they notice, then press Space to continue.`;
+      }
     }
   };
 

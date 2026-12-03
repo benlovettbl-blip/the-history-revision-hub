@@ -48,3 +48,4 @@ scripts/audit_usa_unit_comprehensive.cjs
 scripts/qa_screenshots/
 exports/
 .youtube_oauth/
+data/source_tours_hashes/gallery_beat_wavs/

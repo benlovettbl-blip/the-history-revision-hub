@@ -1,16 +1,147 @@
 /**
- * Masterpiece of the Week: Classroom Starter Studio
- * Interactive 3-Minute Whiteboard Timer, Multi-Tone Audio Soundscape Chimes,
- * Visual Primary Source Canvas with 2.5x Loupe Magnifier & Smartboard Spotter Pen,
- * 3-Stage Observation Prompts, Detective Riddles, Masterpiece Archive Tray,
- * and Fullscreen Classroom Projector Mode.
+ * The Gallery — Minimalist Dark-Room Art History & Two-Voice Cinema Stage
+ *
+ * "Less is More" Edition:
+ *  - View 1: Pure dark-room gallery wall (#070a11) — frameless luminous canvases + 2 lines only
+ *            (Title · Year + a single 7-word hook). Zero white cards, zero dashboard clutter.
+ *  - View 2: Full-bleed <dialog> Cinema Stage (90% artwork, 10% floating frosted-glass pill bar):
+ *            • 1-Tap "Visual Dare" before listening (VTS agency)
+ *            • Two-Voice ("Glitch-First") synchronized GPU pan-and-zoom story
+ *            • 2.8x optical Free Zoom Loupe
+ *            • Discreet "••• Teacher" popover housing Pause & Predict, Spotter Pen,
+ *              and 3-Minute Turn & Talk Westminster Chime Timer (hidden by default).
  */
 
 import { MASTERPIECES_DATA } from './data/masterpieces_data.js';
+import { getAssetUrl } from './engine/assets.js';
+import {
+  preloadUnitSourceTours,
+  SOURCE_TOUR_REGISTRY,
+  stopActiveSourceTourAudio,
+} from './engine/source_tour_engine.js';
 
-// Internal Studio State
+const MASTERPIECE_TOUR_IDS = {
+  holbein_ambassadors: 'masterpiece_holbein_ambassadors',
+  sargent_gassed: 'masterpiece_sargent_gassed',
+  wright_air_pump: 'masterpiece_wright_air_pump',
+  gower_armada_portrait_1588: 'masterpiece_armada_portrait',
+};
+
+// Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
+const GALLERY_CURATION_META = {
+  holbein_ambassadors: {
+    stage: 'GCSE',
+    hook: 'Two rich spies, one snapped string, and a hidden skull.',
+  },
+  sargent_gassed: {
+    stage: 'KS3',
+    hook: 'One soldier steps over thin air in a golden sunset.',
+  },
+  brueghel_village_lawyer: {
+    stage: 'KS3',
+    hook: 'Desperate villagers bribe a crooked lawyer with dead chickens.',
+  },
+  david_death_of_marat: {
+    stage: 'KS3',
+    hook: 'A murdered revolutionary painted like a saint in his bath.',
+  },
+  delacroix_liberty_leading_people: {
+    stage: 'KS3',
+    hook: 'Barricades, smoke, and a fearless rebel charging over bodies.',
+  },
+  van_eyck_arnolfini: {
+    stage: 'KS3',
+    hook: 'Zoom into the mirror on the back wall to spot the witness.',
+  },
+  wright_air_pump: {
+    stage: 'GCSE',
+    hook: 'A white bird gasps for air while a family watches by candlelight.',
+  },
+  goya_third_of_may: {
+    stage: 'KS3',
+    hook: 'Faceless rifles aimed at one man blazing in a white shirt.',
+  },
+  hogarth_gin_lane: {
+    stage: 'GCSE',
+    hook: 'London melts into chaos while only the pawnbroker gets rich.',
+  },
+  velazquez_meninas: {
+    stage: 'KS3',
+    hook: 'Who is the painter actually looking at — the princess, or you?',
+  },
+  family_of_henry_viii_c1545: {
+    stage: 'GCSE',
+    hook: 'Henry paints his dead third wife back into the room.',
+  },
+  cranach_martin_luther_1529: {
+    stage: 'GCSE',
+    hook: 'The monk whose printed words split Europe in two.',
+  },
+  peake_elizabeth_procession_1601: {
+    stage: 'GCSE',
+    hook: 'An ageing queen airbrushed back to eternal youth.',
+  },
+  gower_armada_portrait_1588: {
+    stage: 'GCSE',
+    hook: 'Her hand rests casually on the globe while Spain’s fleet sinks.',
+  },
+  loutherbourg_gravelines_1588: {
+    stage: 'GCSE',
+    hook: 'Burning fireships scatter the largest fleet in Europe.',
+  },
+  execution_charles_i_1649: {
+    stage: 'KS3',
+    hook: 'Spectators faint in the snow as England executes its own king.',
+  },
+  ward_declaration_of_rights_1689: {
+    stage: 'KS3',
+    hook: 'A crown offered with strings attached for the very first time.',
+  },
+  west_grant_of_diwani: {
+    stage: 'KS3',
+    hook: 'How a London trading company staged a Mughal tax takeover.',
+  },
+  brookes_slave_ship_broadside: {
+    stage: 'KS3',
+    hook: 'The cold geometric diagram that shocked Parliament’s conscience.',
+  },
+  revere_boston_massacre: {
+    stage: 'KS3',
+    hook: 'Spot the clever lies hidden inside America’s most famous print.',
+  },
+  trumbull_declaration_independence: {
+    stage: 'KS3',
+    hook: 'Forty-two men signing their own death warrants if they lose.',
+  },
+  bayeux_tapestry_1066: {
+    stage: 'KS2',
+    hook: 'Seventy metres of stitched propaganda telling the winners’ story.',
+  },
+  magna_carta_1215: {
+    stage: 'KS2',
+    hook: 'Tiny cramped Latin ink proving even a king must obey the law.',
+  },
+  werner_proclamation_german_empire_1871: {
+    stage: 'GCSE',
+    hook: 'Bismarck wears white so every eye in Versailles lands on him.',
+  },
+  orpen_signing_treaty_versailles_1919: {
+    stage: 'GCSE',
+    hook: 'Tiny politicians dwarfed by giant mirrors in a hall of ghosts.',
+  },
+  leete_kitchener_wants_you_1914: {
+    stage: 'KS2',
+    hook: 'The pointing finger engineered to follow you across the street.',
+  },
+  kealey_women_say_go_1915: {
+    stage: 'KS3',
+    hook: 'Quiet domestic guilt weaponised into wartime recruitment.',
+  },
+};
+
 export const studioState = {
-  currentId: 'brueghel_village_lawyer',
+  currentId: 'holbein_ambassadors',
+  activeFilter: 'all',
   timerSeconds: 180,
   timerDuration: 180,
   isRunning: false,
@@ -22,461 +153,212 @@ export const studioState = {
   theaterFocus: false,
   magnifierActive: false,
   spotterActive: false,
-  spotterPins: [], // Array of { id, x, y } in percentages (0-100)
+  spotterPins: [],
   activeCustomItem: null,
+  pauseBetweenBeats: false,
+  subtitlesEnabled: true,
 };
 
-// Initialize from localStorage if present
 try {
-  const savedId = localStorage.getItem('masterpiece_studio_active_id');
-  if (savedId && MASTERPIECES_DATA.some((m) => m.id === savedId)) {
-    studioState.currentId = savedId;
-  }
   const savedMuted = localStorage.getItem('masterpiece_timer_muted');
-  if (savedMuted !== null) {
-    studioState.isMuted = savedMuted === 'true';
-  }
-} catch (e) {}
+  if (savedMuted !== null) studioState.isMuted = savedMuted === 'true';
+  const savedCc = localStorage.getItem('hrh_gallery_cc');
+  if (savedCc !== null) studioState.subtitlesEnabled = savedCc !== 'false';
+} catch (_) {}
 
-/**
- * Retrieve the currently active artwork or dynamic primary source
- */
+function splitBeatIntoRollingLines(text = '') {
+  const raw = String(text || '').trim();
+  if (!raw) return [''];
+  // Split cleanly on sentence boundaries (. ! ?) or em-dash clauses if long
+  const sentences = raw
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const chunks = [];
+  for (const s of sentences) {
+    if (s.length > 98 && s.includes(' — ')) {
+      const parts = s.split(/\s+—\s+/);
+      parts.forEach((p, idx) => chunks.push(idx < parts.length - 1 ? `${p.trim()} —` : p.trim()));
+    } else {
+      chunks.push(s);
+    }
+  }
+  return chunks.length ? chunks : [raw];
+}
+
+function pickRollingChunkForTime(beat, nextBeatStartSec, currentTime, totalDurSec) {
+  const chunks = beat._chunks || (beat._chunks = splitBeatIntoRollingLines(beat.subtitle));
+  if (chunks.length === 1) return chunks[0];
+  const start = Number(beat.startSec) || 0;
+  const rawSpan = (Number.isFinite(nextBeatStartSec) ? nextBeatStartSec : totalDurSec) - start;
+  // Exclude the trailing silent linger on the final pull-back beat so text rolls with speech
+  const speechSpan = Math.max(1.5, beat.isPullBack ? rawSpan - 1.6 : rawSpan - 0.2);
+  const elapsed = Math.max(0, currentTime - start);
+  const totalChars = chunks.reduce((acc, c) => acc + c.length, 0) || 1;
+  let accTime = 0;
+  for (let i = 0; i < chunks.length; i++) {
+    accTime += (chunks[i].length / totalChars) * speechSpan;
+    if (elapsed <= accTime || i === chunks.length - 1) return chunks[i];
+  }
+  return chunks[chunks.length - 1];
+}
+
+function getMasterpieceTourId(item) {
+  return item && item.id ? MASTERPIECE_TOUR_IDS[item.id] || null : null;
+}
+
+function getGalleryMeta(item) {
+  const m = (item && GALLERY_CURATION_META[item.id]) || null;
+  if (m) return m;
+  return {
+    stage: 'GCSE',
+    hook: (item?.curatorHook || 'Look closer — every brushstroke hides a choice.').split('.')[0] + '.',
+  };
+}
+
+function cleanShortTitle(raw = '') {
+  return String(raw).split('(')[0].split(':')[0].trim();
+}
+
+function fmtMmSs(sec) {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${m}:${r < 10 ? '0' : ''}${r}`;
+}
+
+export function formatTime(seconds) {
+  const m = Math.floor(Math.max(0, seconds) / 60);
+  const s = Math.max(0, seconds) % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+export function getActivePhase(seconds, totalDuration = 180) {
+  const ratio = totalDuration > 0 ? seconds / totalDuration : 0;
+  if (ratio > 0.66) return 1;
+  if (ratio > 0.17) return 2;
+  return 3;
+}
+
 export function getActiveMasterpiece() {
   if (studioState.activeCustomItem) return studioState.activeCustomItem;
   return MASTERPIECES_DATA.find((m) => m.id === studioState.currentId) || MASTERPIECES_DATA[0];
 }
 
-/**
- * Universal dynamic studio item builder:
- * Synthesizes a museum-grade primary source enquiry entry from ANY lesson source or banner
- */
 export function buildDynamicStudioItem(payload) {
   if (!payload) return MASTERPIECES_DATA[0];
-
-  const source = payload.source || (payload.type === 'source' ? payload.source : null);
-  const lesson =
-    payload.lesson || (typeof window !== 'undefined' ? window.currentActiveLesson : null);
-  const isBanner = payload.isBanner || payload.type === 'banner';
-
-  const rawTitle =
-    (source && source.title) ||
-    (isBanner && lesson && `${lesson.title} · Banner Artwork`) ||
-    payload.title ||
-    'Historical Primary Source';
+  const source = payload.source || null;
+  const lesson = payload.lesson || (typeof window !== 'undefined' ? window.currentActiveLesson : null);
+  const rawTitle = (source && source.title) || payload.title || 'Historical Artwork';
   const cleanTitle = rawTitle.replace(/^Source\s+[A-Z]:\s*/i, '').trim();
-
-  const image =
-    (source && (source.image || source.url || source.src)) ||
-    (isBanner &&
-      lesson &&
-      lesson.banner &&
-      (typeof lesson.banner === 'string'
-        ? lesson.banner
-        : lesson.banner.image || lesson.banner.url)) ||
-    payload.image ||
-    '';
-
-  // Check if this source already has a curated, handcrafted masterpiece entry
-  const targetImgBase = image
-    ? image
-        .split('/')
-        .pop()
-        .toLowerCase()
-        .replace(/\.[a-z0-9]+$/, '')
-    : '';
-  const existingMasterpiece = MASTERPIECES_DATA.find((m) => {
+  const image = (source && (source.image || source.url || source.src)) || payload.image || '';
+  const targetBase = image.split('/').pop().toLowerCase().replace(/\.[a-z0-9]+$/, '');
+  const existing = MASTERPIECES_DATA.find((m) => {
     if (payload.id && m.id === payload.id) return true;
-    if (targetImgBase && m.image) {
-      const mImgBase = m.image
-        .split('/')
-        .pop()
-        .toLowerCase()
-        .replace(/\.[a-z0-9]+$/, '');
-      if (mImgBase === targetImgBase) return true;
-      if (targetImgBase.length > 5 && mImgBase.includes(targetImgBase)) return true;
-    }
-    if (cleanTitle && m.title && m.title.toLowerCase().includes(cleanTitle.toLowerCase()))
-      return true;
-    return false;
+    const mb = (m.image || '').split('/').pop().toLowerCase().replace(/\.[a-z0-9]+$/, '');
+    return targetBase && mb && (mb === targetBase || (targetBase.length > 5 && mb.includes(targetBase)));
   });
-  if (existingMasterpiece) {
-    return existingMasterpiece;
-  }
+  if (existing) return existing;
 
-  const caption =
-    (source && source.caption) ||
-    (isBanner && lesson && typeof lesson.banner === 'object' && lesson.banner.caption) ||
-    payload.caption ||
-    '';
-  const lessonEnquiry =
-    lesson && (lesson.enquiry || lesson.enquiry_question || lesson.enquiryQuestion || lesson.inquiry_question);
-  const rawContext = (source && source.source_context) || lessonEnquiry || '';
-  const hingeSplitMatch = String(rawContext).match(
-    /\*{0,2}(?:Hinge Question|Discussion Prompt|Discussion Question|Question):\*{0,2}\s*([\s\S]*)$/i,
-  );
-  const context = String(rawContext)
-    .replace(/\s*\*{0,2}(?:Hinge Question|Discussion Prompt|Discussion Question|Question):\*{0,2}[\s\S]*$/i, '')
-    .replace(/\*\*([^*]+)\*\*/g, '$1')
-    .replace(/\*([^*]+)\*/g, '$1')
-    .trim();
-  const hinge =
-    (source && source.hinge_question) ||
-    (hingeSplitMatch && hingeSplitMatch[1] ? hingeSplitMatch[1].replace(/\*/g, '').trim() : '') ||
-    lessonEnquiry ||
-    'What does this primary source reveal about historical power, motive, and intent?';
-  const citation =
-    (source && source.citation) || payload.citation || 'Archival & Museum Heritage Collection';
-
-  const isArtwork =
-    payload.isArtwork !== undefined
-      ? payload.isArtwork
-      : !/(map|chart|document|newspaper|photograph|diagram|statute|census|record|treaty)/i.test(
-          cleanTitle + ' ' + caption,
-        );
-
-  let artist = 'Contemporary Artist / Chronicler';
-  let date = 'Contemporary Primary Record';
-  const dateMatch = (rawTitle + ' ' + caption).match(/\((c\.\s*)?(\d{4}[–-]?\d{0,4})\)/);
-  if (dateMatch) {
-    date = dateMatch[0].replace(/[()]/g, '');
-  }
-  const byMatch = rawTitle.match(/([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+)(?:,\s*|\s+by\s+)/);
-  if (byMatch) {
-    artist = byMatch[1];
-  }
-
-  const id =
-    'dynamic_' +
-    (image
-      ? image
-          .split('/')
-          .pop()
-          .replace(/[^a-zA-Z0-9]/g, '_')
-      : Date.now());
-
-  // Pedagogically tailored prompt synthesis
-  const lowerText = (cleanTitle + ' ' + caption + ' ' + context).toLowerCase();
-
-  // Phase 1: Forensic Look (Visual anchors)
-  let forensicQuestion = '';
-  let forensicHint = '';
-  if (source && source.tasks && source.tasks.length && source.tasks[0].text) {
-    const taskText = source.tasks[0].text.replace(/^Task\s*\d*:\s*/i, '');
-    forensicQuestion = `Forensic Observation: Examine the composition carefully. ${taskText} What details of posture, expression, or placement stand out?`;
-    forensicHint =
-      'Direct students to observe silently and note the specific visual focal point indicated.';
-  } else if (
-    /portrait|monarch|king|queen|emperor|chancellor|general|officer|sepoy|figure/i.test(lowerText)
-  ) {
-    forensicQuestion = `Scan the subject from posture to attire: Notice the clothing, regalia or uniform, physical posture, and objects held in hand. How does the artist use lighting and framing to signal status and authority? ${caption ? 'Detail: ' + caption : ''}`;
-    forensicHint =
-      'Direct pupils to observe in complete silence, focusing on posture, gaze, hands, and symbols of rank.';
-  } else if (/poster|propaganda|recruiting|enlistment|cartoon|satire|caricature/i.test(lowerText)) {
-    forensicQuestion = `Scan every visual element methodically: Observe the central focal figure, the accompanying slogans, and the deliberate contrast between foreground and background. What immediate emotional reaction was this image engineered to provoke?`;
-    forensicHint =
-      'Encourage pupils to look for deliberate exaggeration, emotional triggers, and moral guilt.';
-  } else if (
-    /trench|battle|war|soldier|ship|dreadnought|artillery|bombardment|mud/i.test(lowerText)
-  ) {
-    forensicQuestion = `Trace the scene from immediate foreground to distant horizon: Observe the machinery, terrain, physical conditions, and human figures. What specific details provide evidence of the reality of warfare versus heroic myth?`;
-    forensicHint =
-      'Instruct students to look for authentic physical details: weather, mud, equipment, and facial expressions.';
-  } else if (/treaty|charter|document|act|proclamation|map|scroll/i.test(lowerText)) {
-    forensicQuestion = `Inspect the formal presentation: Look at the seals, script, signatures, headings, and margins. What visual features prove official legal legitimacy, and whose interests are recorded versus omitted?`;
-    forensicHint =
-      'Guide students to notice how official documents project royal or state power through formal parchment and seals.';
-  } else {
-    forensicQuestion = `Scan the entire source methodically: Observe the central figures, spatial arrangement, background details, and symbolic objects. What key visual choices indicate the purpose and viewpoint of the creator? ${caption ? 'Note: ' + caption : ''}`;
-    forensicHint =
-      'Instruct pupils to observe in complete silence, noting physical details, lighting, clothing, and expressions.';
-  }
-
-  // Phase 2: Turn & Talk (Provenance & Historical Dilemma)
-  let turnAndTalkQuestion = '';
-  let turnAndTalkHint = '';
-  if (context) {
-    const cleanCtx = context.replace(/\s*(?:Hinge Question|Discussion Prompt|Discussion Question|Question):.*$/i, '').trim();
-    turnAndTalkQuestion = `Turn to your partner: Context: ${cleanCtx}. Why did the creator choose to depict this specific event or individual in this way, and how would contemporary viewers have reacted?`;
-    turnAndTalkHint =
-      'Encourage students to connect the historical context directly to the intended audience’s beliefs.';
-  } else {
-    turnAndTalkQuestion = `Turn to your partner: Every primary source reflects a deliberate historical viewpoint. Who was the intended audience for this record, and what specific action, belief, or loyalty did the creator seek to inspire?`;
-    turnAndTalkHint =
-      'Encourage students to evaluate the historical context and purpose behind the primary record.';
-  }
-
-  // Phase 3: Hinge Verdict (Evaluative historical conclusion)
-  let cleanHinge = hinge.replace(/^(?:Hinge Question|Discussion Prompt|Discussion Question|Question):\s*/i, '').trim();
-  if (!cleanHinge.endsWith('?')) cleanHinge += '?';
-  const hingeQuestion = `Discussion Prompt: ${cleanHinge}`;
-
-  // Detective Riddle Synthesis
-  let riddlePrompt = '';
-  let riddleReveal = '';
-  if (source && source.tasks && source.tasks.length > 1 && source.tasks[1].text) {
-    riddlePrompt = source.tasks[1].text.replace(/^Task\s*\d*:\s*/i, '');
-    riddleReveal = (source.tasks[1].model_answer || source.tasks[1].starter || caption || context)
-      .replace(/^\(/, '')
-      .replace(/\)$/, '');
-  } else {
-    riddlePrompt = `Spot the Decisive Detail: What specific visual feature, symbol, or inscription in this record provides the most powerful clue to understanding its historical significance?`;
-    riddleReveal =
-      caption ||
-      context ||
-      'Careful examination reveals that primary sources reflect the political and cultural priorities of the era in which they were created.';
-  }
-
+  const caption = (source && source.caption) || payload.caption || '';
   return {
-    id,
-    weekTitle: isArtwork
-      ? 'Masterpiece Studio · Visual Culture'
-      : 'Art Spotlight · Historical Artwork',
+    id: 'dynamic_' + (targetBase || Date.now()),
+    weekTitle: 'Gallery Piece',
     title: cleanTitle,
-    artist: artist,
-    artistDates: date,
-    date: date,
-    medium: isArtwork ? 'Oil on panel / canvas' : 'Contemporary historical artwork',
-    location: citation,
-    dimensions: 'Primary Source Archive',
-    image: image,
-    isArtwork: isArtwork,
-    curatorBadge: isArtwork
-      ? 'Masterpiece Studio · Primary Visual Art'
-      : 'Art Spotlight · Historical Artwork',
-    curatorHook:
-      caption ||
-      context ||
-      'High-resolution primary source record calibrated for classroom enquiry and evidence analysis.',
-    thematicLinks: lesson
-      ? [lesson.title, lesson.subtitle || 'Primary Source Evidence']
-      : ['GCSE Primary Source Analysis'],
+    artist: 'Contemporary Artist',
+    artistDates: '',
+    date: 'Primary Visual Record',
+    medium: 'Visual Source',
+    location: (source && source.citation) || payload.citation || 'Archival Collection',
+    image,
+    curatorBadge: 'Visual Culture',
+    curatorHook: caption || 'Examine every detail carefully before forming your judgement.',
     starterQuestions: [
-      {
-        step: 1,
-        timeRange: '03:00 – 02:00',
-        phaseName: 'Forensic Look',
-        badge: 'Silent Observation',
-        color: '#f59e0b',
-        icon: 'fa-magnifying-glass',
-        question: forensicQuestion,
-        teacherHint: forensicHint,
-      },
-      {
-        step: 2,
-        timeRange: '02:00 – 00:30',
-        phaseName: 'Turn & Talk',
-        badge: 'Paired Discussion',
-        color: '#8b5cf6',
-        icon: 'fa-comments',
-        question: turnAndTalkQuestion,
-        teacherHint: turnAndTalkHint,
-      },
-      {
-        step: 3,
-        timeRange: '00:30 – 00:00',
-        phaseName: 'Final Verdict',
-        badge: 'Classroom Consensus',
-        color: '#ef4444',
-        icon: 'fa-gavel',
-        question: hingeQuestion,
-        teacherHint:
-          'Take a fast show of hands or mini-whiteboard response before leading whole-class debrief.',
-      },
+      { step: 1, phaseName: 'What’s Going On?', question: 'Look silently for 30 seconds. Where do your eyes go first?' },
+      { step: 2, phaseName: 'Evidence', question: 'Turn to your partner: What specific visual detail makes you say that?' },
+      { step: 3, phaseName: 'Deeper Layer', question: 'What is the creator hiding, exaggerating, or leaving out?' },
     ],
     detectiveRiddle: {
-      title: isArtwork ? 'The Curator’s Detective Challenge' : 'The Archival Detective Challenge',
-      riddle: riddlePrompt,
-      reveal: riddleReveal,
+      title: 'Curator’s Secret',
+      riddle: 'Spot the single detail that unlocks the motive behind this image.',
+      reveal: caption || 'Every framing choice directs what the viewer feels first.',
     },
   };
 }
 
-/**
- * Play authentic synthesized transition soundscapes using Web Audio API
- * - Stage 2 (02:00, Turn & Talk): Warm two-tone ascending Westminster chime harmonic (F#4 -> A4)
- * - Stage 3 (00:30, Final Verdict): Resonant grandfather clock bell chime (D5 -> F#5)
- * - Completion (00:00): Full celebratory acoustic triad (D5 -> F#5 -> A5)
- */
 export function playTransitionChime(stage) {
   if (studioState.isMuted) return;
   try {
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     if (!AudioCtx) return;
     const ctx = new AudioCtx();
-    if (ctx.state === 'suspended') {
-      ctx.resume();
-    }
+    if (ctx.state === 'suspended') ctx.resume();
     const now = ctx.currentTime;
-
-    if (stage === 2) {
-      // Stage 2: Turn & Talk Transition (02:00) -> Warm two-tone ascending harmonic
-      const osc1 = ctx.createOscillator();
-      const gain1 = ctx.createGain();
-      osc1.type = 'sine';
-      osc1.frequency.setValueAtTime(369.99, now); // F#4
-      gain1.gain.setValueAtTime(0.28, now);
-      gain1.gain.exponentialRampToValueAtTime(0.0001, now + 0.95);
-      osc1.connect(gain1);
-      gain1.connect(ctx.destination);
-      osc1.start(now);
-      osc1.stop(now + 0.95);
-
-      const osc2 = ctx.createOscillator();
-      const gain2 = ctx.createGain();
-      osc2.type = 'sine';
-      osc2.frequency.setValueAtTime(440.0, now + 0.28); // A4
-      gain2.gain.setValueAtTime(0.35, now + 0.28);
-      gain2.gain.exponentialRampToValueAtTime(0.0001, now + 1.4);
-      osc2.connect(gain2);
-      gain2.connect(ctx.destination);
-      osc2.start(now + 0.28);
-      osc2.stop(now + 1.4);
-    } else if (stage === 3) {
-      // Stage 3: Final Verdict Transition (00:30) -> Resonant grandfather clock bell strike
-      const osc1 = ctx.createOscillator();
-      const gain1 = ctx.createGain();
-      osc1.type = 'triangle';
-      osc1.frequency.setValueAtTime(587.33, now); // D5
-      gain1.gain.setValueAtTime(0.32, now);
-      gain1.gain.exponentialRampToValueAtTime(0.0001, now + 0.85);
-      osc1.connect(gain1);
-      gain1.connect(ctx.destination);
-      osc1.start(now);
-      osc1.stop(now + 0.85);
-
-      const osc2 = ctx.createOscillator();
-      const gain2 = ctx.createGain();
-      osc2.type = 'sine';
-      osc2.frequency.setValueAtTime(739.99, now + 0.24); // F#5
-      gain2.gain.setValueAtTime(0.38, now + 0.24);
-      gain2.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
-      osc2.connect(gain2);
-      gain2.connect(ctx.destination);
-      osc2.start(now + 0.24);
-      osc2.stop(now + 1.5);
-    } else {
-      // Stage 0: Timer Completion (00:00) -> Celebratory full triad
-      [587.33, 739.99, 880.0].forEach((freq, idx) => {
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, now + idx * 0.22);
-        gain.gain.setValueAtTime(0.3, now + idx * 0.22);
-        gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.22 + 1.35);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now + idx * 0.22);
-        osc.stop(now + idx * 0.22 + 1.35);
-      });
-    }
-  } catch (err) {
-    console.warn('[Masterpiece Studio] Soundscape chime error:', err);
-  }
+    const notes = stage === 2 ? [369.99, 440.0] : stage === 3 ? [587.33, 739.99] : [587.33, 739.99, 880.0];
+    notes.forEach((freq, idx) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now + idx * 0.24);
+      gain.gain.setValueAtTime(0.26, now + idx * 0.24);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.24 + 1.2);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + idx * 0.24);
+      osc.stop(now + idx * 0.24 + 1.2);
+    });
+  } catch (_) {}
 }
 
-/**
- * Play standard classroom double chime (backwards compatible)
- */
 export function playClassroomChime() {
   playTransitionChime(0);
 }
 
-/**
- * Flash stage card with gold/violet pulse when transitions occur
- */
-export function flashStageTransitionPulse(stepNumber) {
-  document
-    .querySelectorAll(`.masterpiece-starter-step[data-step="${stepNumber}"]`)
-    .forEach((el) => {
-      el.classList.add('stage-transition-pulse');
-      setTimeout(() => el.classList.remove('stage-transition-pulse'), 2500);
-    });
+export function flashStageTransitionPulse() {}
+
+export function updateTimerDOM() {
+  const txt = formatTime(studioState.timerSeconds);
+  document.querySelectorAll('.hrh-gal-timer-digits, .masterpiece-timer-digits').forEach((el) => {
+    el.textContent = txt;
+  });
+  document.querySelectorAll('.hrh-gal-timer-toggle, .masterpiece-timer-toggle-btn').forEach((btn) => {
+    btn.innerHTML = studioState.isRunning
+      ? '<i class="fa-solid fa-pause"></i> Pause'
+      : '<i class="fa-solid fa-play"></i> Start 3m';
+  });
 }
 
-/**
- * Format seconds into MM:SS display
- */
-export function formatTime(seconds) {
-  const m = Math.floor(seconds / 60);
-  const s = seconds % 60;
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-
-/**
- * Determine which starter phase is active based on remaining seconds
- */
-export function getActivePhase(seconds, totalDuration = 180) {
-  if (seconds <= 0) return 0; // Completed
-  const ratio = seconds / totalDuration;
-  if (ratio > 0.66) return 1; // Step 1: Forensic Look
-  if (ratio > 0.17) return 2; // Step 2: Turn & Talk
-  return 3; // Step 3: Final Verdict
-}
-
-/**
- * Timer tick handler with acoustic transition chimes
- */
-function tickTimer() {
-  if (studioState.timerSeconds > 0) {
-    studioState.timerSeconds--;
-    updateTimerDOM();
-
-    // Stage transition cues at 02:00 (120s) and 00:30 (30s)
-    if (studioState.timerSeconds === 120) {
-      playTransitionChime(2);
-      flashStageTransitionPulse(2);
-    } else if (studioState.timerSeconds === 30) {
-      playTransitionChime(3);
-      flashStageTransitionPulse(3);
-    } else if (studioState.timerSeconds === 0) {
-      pauseTimer();
-      playTransitionChime(0);
-      triggerTimerCompletionPulse();
-    }
-  } else {
-    pauseTimer();
-  }
-}
-
-/**
- * Start the 3-minute starter timer
- */
 export function startTimer() {
   if (studioState.isRunning) return;
-  if (studioState.timerSeconds <= 0) {
-    studioState.timerSeconds = studioState.timerDuration;
-  }
   studioState.isRunning = true;
-  studioState.timerInterval = setInterval(tickTimer, 1000);
+  if (studioState.timerSeconds <= 0) studioState.timerSeconds = studioState.timerDuration;
   updateTimerDOM();
+  studioState.timerInterval = setInterval(() => {
+    studioState.timerSeconds = Math.max(0, studioState.timerSeconds - 1);
+    if (studioState.timerSeconds === 120) playTransitionChime(2);
+    else if (studioState.timerSeconds === 30) playTransitionChime(3);
+    else if (studioState.timerSeconds === 0) {
+      pauseTimer();
+      playTransitionChime(0);
+    }
+    updateTimerDOM();
+  }, 1000);
 }
 
-/**
- * Pause the timer
- */
 export function pauseTimer() {
+  studioState.isRunning = false;
   if (studioState.timerInterval) {
     clearInterval(studioState.timerInterval);
     studioState.timerInterval = null;
   }
-  studioState.isRunning = false;
   updateTimerDOM();
 }
 
-/**
- * Toggle timer run state
- */
 export function toggleTimer() {
-  if (studioState.isRunning) {
-    pauseTimer();
-  } else {
-    startTimer();
-  }
+  if (studioState.isRunning) pauseTimer();
+  else startTimer();
 }
 
-/**
- * Reset timer to target seconds (default 180 = 3m)
- */
 export function resetTimer(seconds = 180) {
   pauseTimer();
   studioState.timerDuration = seconds;
@@ -484,1358 +366,1994 @@ export function resetTimer(seconds = 180) {
   updateTimerDOM();
 }
 
-/**
- * Adjust timer by delta (e.g. +30s, -30s)
- */
 export function adjustTimer(delta) {
-  const newSeconds = Math.max(10, Math.min(600, studioState.timerSeconds + delta));
-  studioState.timerSeconds = newSeconds;
-  if (newSeconds > studioState.timerDuration) {
-    studioState.timerDuration = newSeconds;
-  }
+  studioState.timerSeconds = Math.max(0, studioState.timerSeconds + delta);
   updateTimerDOM();
 }
 
-/**
- * Toggle chime mute
- */
 export function toggleMute() {
   studioState.isMuted = !studioState.isMuted;
   try {
     localStorage.setItem('masterpiece_timer_muted', String(studioState.isMuted));
-  } catch (e) {}
-  if (!studioState.isMuted) {
-    playTransitionChime(2); // Play brief preview tone so teacher confirms volume
-  }
-  updateTimerDOM();
+  } catch (_) {}
 }
 
-/**
- * Select a different masterpiece
- */
-export function selectMasterpiece(id) {
-  const item = MASTERPIECES_DATA.find((m) => m.id === id);
-  if (!item) return;
-  studioState.currentId = id;
-  studioState.activeCustomItem = null;
-  studioState.riddleRevealed = false;
-  studioState.atelierOpen = false;
-  studioState.spotterPins = []; // Reset markers for new artwork
-  studioState.magnifierActive = false;
-  studioState.spotterActive = false;
-
-  try {
-    localStorage.setItem('masterpiece_studio_active_id', id);
-  } catch (e) {}
-
-  // Update homepage strip if present
-  const stripRoot = document.getElementById('masterpiece-starter-strip-root');
-  if (stripRoot) {
-    stripRoot.innerHTML = getMasterpieceStarterStripHtml();
-    attachStarterStripEvents(stripRoot);
+function pauseOtherPageAudio(exceptEl = null) {
+  stopActiveSourceTourAudio();
+  if (window.speechSynthesis && window.speechSynthesis.speaking) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
   }
-
-  // Re-render studio container if present
-  const container = document.getElementById('masterpiece-studio-root');
-  if (container) {
-    container.innerHTML = getMasterpieceStudioHtml();
-    attachStudioEvents(container);
-  }
-
-  // Re-render projector modal if active
-  const modal = document.getElementById('masterpiece-projector-content');
-  if (modal && studioState.projectorMode) {
-    modal.innerHTML = getProjectorModalInnerHtml();
-    attachProjectorEvents();
-  }
-}
-
-/**
- * Toggle 2.5x Optical Magnifier Loupe
- */
-export function toggleMagnifier(isProjector = true) {
-  studioState.magnifierActive = !studioState.magnifierActive;
-  if (studioState.magnifierActive) {
-    studioState.spotterActive = false; // Mutually exclusive with spotter pen
-  }
-  refreshToolButtonsDOM();
-}
-
-/**
- * Toggle Smartboard Spotter Marker Pen
- */
-export function toggleSpotter(isProjector = true) {
-  studioState.spotterActive = !studioState.spotterActive;
-  if (studioState.spotterActive) {
-    studioState.magnifierActive = false; // Mutually exclusive with magnifier
-  }
-  refreshToolButtonsDOM();
-}
-
-/**
- * Clear all spotter pins
- */
-export function clearSpotterPins() {
-  studioState.spotterPins = [];
-  refreshPinsDOM();
-  refreshToolButtonsDOM();
-}
-
-/**
- * Add a spotter pin at (xPercent, yPercent)
- */
-export function addSpotterPin(xPercent, yPercent) {
-  if (studioState.spotterPins.length >= 6) {
-    studioState.spotterPins.shift(); // Max 6 active pins
-  }
-  const nextId =
-    studioState.spotterPins.length > 0
-      ? Math.max(...studioState.spotterPins.map((p) => p.id)) + 1
-      : 1;
-
-  studioState.spotterPins.push({
-    id: nextId,
-    x: Math.round(xPercent * 10) / 10,
-    y: Math.round(yPercent * 10) / 10,
-  });
-
-  refreshPinsDOM();
-  refreshToolButtonsDOM();
-}
-
-/**
- * Refresh tool buttons and canvas state across DOM
- */
-function refreshToolButtonsDOM() {
-  // Update Projector Mode Tool Buttons
-  const projLoupeBtn = document.getElementById('projector-loupe-btn');
-  if (projLoupeBtn) {
-    projLoupeBtn.style.background = studioState.magnifierActive
-      ? '#f59e0b'
-      : 'rgba(255,255,255,0.08)';
-    projLoupeBtn.style.color = studioState.magnifierActive ? '#000000' : '#f8fafc';
-    projLoupeBtn.style.borderColor = studioState.magnifierActive
-      ? '#f59e0b'
-      : 'rgba(255,255,255,0.2)';
-    projLoupeBtn.innerHTML = `<i class="fa-solid fa-magnifying-glass"></i> <span>${studioState.magnifierActive ? 'Loupe: Active (2.5x)' : '2.5x Loupe'}</span>`;
-  }
-
-  const projSpotterBtn = document.getElementById('projector-spotter-btn');
-  if (projSpotterBtn) {
-    projSpotterBtn.style.background = studioState.spotterActive
-      ? '#f59e0b'
-      : 'rgba(255,255,255,0.08)';
-    projSpotterBtn.style.color = studioState.spotterActive ? '#000000' : '#f8fafc';
-    projSpotterBtn.style.borderColor = studioState.spotterActive
-      ? '#f59e0b'
-      : 'rgba(255,255,255,0.2)';
-    projSpotterBtn.innerHTML = `<i class="fa-solid fa-location-dot"></i> <span>${studioState.spotterActive ? 'Spotter: Tap to Pin' : 'Spotter Pen'}</span>`;
-  }
-
-  const projCanvas = document.getElementById('projector-canvas-container');
-  if (projCanvas) {
-    projCanvas.style.cursor = studioState.spotterActive
-      ? 'crosshair'
-      : studioState.magnifierActive
-        ? 'none'
-        : 'zoom-in';
-  }
-
-  const projClearBtn = document.getElementById('projector-clear-pins-btn');
-  if (projClearBtn) {
-    projClearBtn.style.display = studioState.spotterPins.length > 0 ? 'flex' : 'none';
-    const span = projClearBtn.querySelector('span');
-    if (span) span.textContent = `Clear Pins (${studioState.spotterPins.length})`;
-  }
-
-  // Hide loupe element if magnifier is inactive
-  const loupe = document.getElementById('projector-loupe');
-  if (loupe && !studioState.magnifierActive) {
-    loupe.style.display = 'none';
-  }
-}
-
-/**
- * Refresh spotter pins DOM overlay
- */
-function refreshPinsDOM() {
-  const layer = document.getElementById('projector-spotter-pins-layer');
-  if (!layer) return;
-
-  layer.innerHTML = studioState.spotterPins
-    .map(
-      (p) => `
-    <div class="spotter-pin" style="left: ${p.x}%; top: ${p.y}%; pointer-events: auto;" data-pin-id="${p.id}" title="Focus Pin ${p.id} (click to remove)">
-      ${p.id}
-    </div>
-  `,
-    )
-    .join('');
-
-  // Wire click to remove individual pin
-  layer.querySelectorAll('.spotter-pin').forEach((pinEl) => {
-    pinEl.onclick = (e) => {
-      e.stopPropagation();
-      const pid = parseInt(pinEl.dataset.pinId, 10);
-      studioState.spotterPins = studioState.spotterPins.filter((p) => p.id !== pid);
-      refreshPinsDOM();
-      refreshToolButtonsDOM();
-    };
-  });
-}
-
-/**
- * Pulse indicator when timer expires
- */
-function triggerTimerCompletionPulse() {
-  document.querySelectorAll('.masterpiece-timer-display').forEach((el) => {
-    el.classList.add('timer-finished-pulse');
-    setTimeout(() => el.classList.remove('timer-finished-pulse'), 3000);
-  });
-}
-
-/**
- * Synchronize DOM displays for both regular view and projector modal
- */
-export function updateTimerDOM() {
-  const timeFormatted = formatTime(studioState.timerSeconds);
-  const activePhase = getActivePhase(studioState.timerSeconds, studioState.timerDuration);
-  const percent = Math.max(
-    0,
-    Math.min(100, (studioState.timerSeconds / studioState.timerDuration) * 100),
-  );
-
-  // Digital displays
-  document.querySelectorAll('.masterpiece-timer-digits').forEach((el) => {
-    el.textContent = timeFormatted;
-  });
-
-  // Start / Pause buttons
-  document.querySelectorAll('.masterpiece-timer-toggle-btn').forEach((btn) => {
-    if (studioState.isRunning) {
-      btn.innerHTML = `<i class="fa-solid fa-pause"></i> <span>Pause</span>`;
-      btn.classList.add('is-running');
-      btn.style.background = '#d97706';
-      btn.style.borderColor = '#b45309';
-    } else {
-      btn.innerHTML = `<i class="fa-solid fa-play"></i> <span>${studioState.timerSeconds <= 0 ? 'Restart' : 'Start 3m'}</span>`;
-      btn.classList.remove('is-running');
-      btn.style.background = '#2563eb';
-      btn.style.borderColor = '#1d4ed8';
-    }
-  });
-
-  // Progress bars
-  document.querySelectorAll('.masterpiece-timer-bar-fill').forEach((el) => {
-    el.style.width = `${percent}%`;
-    if (studioState.timerSeconds <= 30) {
-      el.style.background = '#ef4444';
-    } else if (studioState.timerSeconds <= 120) {
-      el.style.background = '#8b5cf6';
-    } else {
-      el.style.background = '#f59e0b';
-    }
-  });
-
-  // Mute buttons
-  document.querySelectorAll('.masterpiece-mute-btn').forEach((btn) => {
-    btn.innerHTML = studioState.isMuted
-      ? `<i class="fa-solid fa-volume-xmark"></i>`
-      : `<i class="fa-solid fa-volume-high"></i>`;
-    btn.title = studioState.isMuted ? 'Chime muted (click to unmute)' : 'Chime enabled';
-  });
-
-  // Phase highlighting on step cards
-  document.querySelectorAll('.masterpiece-starter-step').forEach((card) => {
-    const step = parseInt(card.dataset.step, 10);
-    if (step === activePhase && studioState.timerSeconds > 0) {
-      card.classList.add('active-step-glow');
-    } else {
-      card.classList.remove('active-step-glow');
+  document.querySelectorAll('audio').forEach((el) => {
+    if (el !== exceptEl && !el.paused) {
+      try {
+        el.pause();
+      } catch (_) {}
     }
   });
 }
 
-/**
- * Toggle native browser fullscreen (F11 style)
- */
-export function toggleBrowserFullscreen() {
-  try {
-    if (!document.fullscreenElement) {
-      const elem = document.documentElement;
-      if (elem.requestFullscreen) {
-        elem.requestFullscreen().catch((err) => console.log('Fullscreen rejected:', err));
-      } else if (elem.webkitRequestFullscreen) {
-        elem.webkitRequestFullscreen();
-      } else if (elem.msRequestFullscreen) {
-        elem.msRequestFullscreen();
+function ensureGalleryStyles() {
+  if (typeof document === 'undefined' || document.getElementById('hrh-minimal-gallery-styles')) return;
+  const style = document.createElement('style');
+  style.id = 'hrh-minimal-gallery-styles';
+  style.textContent = `
+    .hrh-gal-shell {
+      background: #070a11;
+      color: #f8fafc;
+      min-height: calc(100vh - 64px);
+      padding: 28px clamp(18px, 4vw, 48px) 80px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .hrh-gal-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .hrh-gal-topbar {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hrh-gal-wordmark {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #f8fafc;
+      margin: 0;
+    }
+    .hrh-gal-sub {
+      font-size: 0.84rem;
+      color: #94a3b8;
+      margin-left: 12px;
+      font-weight: 400;
+    }
+    .hrh-gal-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .hrh-gal-pill {
+      background: transparent;
+      color: #94a3b8;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .hrh-gal-pill:hover {
+      color: #f8fafc;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+    .hrh-gal-pill.is-active {
+      background: #f8fafc;
+      color: #070a11;
+      border-color: #f8fafc;
+    }
+    .hrh-gal-featured {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      margin-bottom: 52px;
+    }
+    .hrh-gal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 36px 28px;
+    }
+    .hrh-gal-piece {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      group: true;
+    }
+    .hrh-gal-frame {
+      position: relative;
+      background: #0d121d;
+      border-radius: 6px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .hrh-gal-featured .hrh-gal-frame {
+      aspect-ratio: 16 / 10;
+      background: radial-gradient(circle at 50% 40%, #172033 0%, #090d16 100%);
+    }
+    .hrh-gal-piece:hover .hrh-gal-frame {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(251, 191, 36, 0.25);
+    }
+    .hrh-gal-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hrh-gal-featured .hrh-gal-frame img {
+      object-fit: contain;
+      padding: 12px;
+    }
+    .hrh-gal-piece:hover .hrh-gal-frame img {
+      transform: scale(1.03);
+    }
+    .hrh-gal-story-badge {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: rgba(9, 13, 22, 0.84);
+      backdrop-filter: blur(10px);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hrh-gal-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: #f8fafc;
+      line-height: 1.25;
+      margin: 0;
+    }
+    .hrh-gal-year {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #64748b;
+      margin-left: 6px;
+    }
+    .hrh-gal-hook {
+      font-size: 0.83rem;
+      color: #94a3b8;
+      line-height: 1.42;
+      margin: 3px 0 0 0;
+    }
+
+    /* Full-Bleed Cinema Stage (<dialog>) — Strict 4-Row Zero-Overlap Grid */
+    dialog.hrh-cinema-dialog {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      max-width: 100vw;
+      height: 100dvh;
+      max-height: 100dvh;
+      margin: 0;
+      padding: 0;
+      border: none;
+      background: #04060b;
+      color: #f8fafc;
+      overflow: hidden;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    dialog.hrh-cinema-dialog[open] {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto auto;
+    }
+    dialog.hrh-cinema-dialog::backdrop {
+      background: #04060b;
+    }
+    .hrh-cinema-top {
+      padding: 14px 24px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 10;
+      transition: opacity 0.4s ease;
+    }
+    .hrh-cinema-dialog.is-playing .hrh-cinema-top {
+      opacity: 0.3;
+    }
+    .hrh-cinema-dialog.is-playing .hrh-cinema-top:hover {
+      opacity: 1;
+    }
+    .hrh-cinema-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(15, 23, 42, 0.65);
+      color: #f8fafc;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hrh-cinema-workspace {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .hrh-cinema-stage {
+      position: relative;
+      flex: 1 1 auto;
+      min-width: 0;
+      height: 100%;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      user-select: none;
+      padding: 4px 20px;
+      box-sizing: border-box;
+    }
+    .hrh-cinema-img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      will-change: transform;
+      transform-origin: 50% 50%;
+      transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 20px 64px rgba(0, 0, 0, 0.85);
+    }
+    .hrh-cinema-img.is-pullback {
+      transition: transform 2.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Dedicated Letterbox Matte BELOW the Painting (0% Overlap on Artwork) */
+    .hrh-cinema-matte {
+      min-height: 52px;
+      padding: 10px 24px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: #04060b;
+      z-index: 12;
+    }
+    .hrh-cinema-dare {
+      max-width: min(740px, 92vw);
+      color: #fde68a;
+      font-size: 0.86rem;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .hrh-cinema-caption {
+      max-width: min(820px, 92vw);
+      display: none;
+      font-size: clamp(0.9rem, 1.3vw, 1.02rem);
+      line-height: 1.45;
+      color: #f1f5f9;
+      letter-spacing: -0.005em;
+    }
+    .hrh-cinema-dialog.has-started .hrh-cinema-caption {
+      display: block;
+    }
+    .hrh-cinema-dialog.has-started .hrh-cinema-dare {
+      display: none;
+    }
+    .hrh-cinema-dialog.cc-off.has-started .hrh-cinema-caption {
+      visibility: hidden;
+    }
+    .hrh-speaker-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 9px;
+      vertical-align: middle;
+    }
+    .hrh-speaker-a { color: #fbbf24; }
+    .hrh-speaker-b { color: #38bdf8; }
+
+    /* Compact Bottom Pill Row */
+    .hrh-cinema-bar-wrap {
+      padding: 4px 16px 18px;
+      display: flex;
+      justify-content: center;
+      background: #04060b;
+      z-index: 20;
+    }
+    .hrh-cinema-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 7px 11px;
+      border-radius: 999px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+      max-width: 96vw;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .hrh-cbtn {
+      background: transparent;
+      color: #e2e8f0;
+      border: 1px solid transparent;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .hrh-cbtn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+    .hrh-cbtn-primary {
+      background: #f8fafc;
+      color: #070a11;
+      font-weight: 700;
+    }
+    .hrh-cbtn-primary:hover {
+      background: #fde68a;
+      color: #070a11;
+    }
+    .hrh-cbtn.is-on {
+      background: rgba(251, 191, 36, 0.2);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .hrh-beat-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 0 6px;
+    }
+    .hrh-beat-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      border: none;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.25);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .hrh-beat-dot.is-active {
+      width: 20px;
+      background: #fbbf24;
+    }
+
+    /* Optical Loupe */
+    .hrh-cinema-loupe {
+      position: fixed;
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      border: 2px solid rgba(251, 191, 36, 0.85);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), inset 0 0 18px rgba(0, 0, 0, 0.4);
+      pointer-events: none;
+      background-repeat: no-repeat;
+      z-index: 25;
+      display: none;
+    }
+
+    /* Discreet Teacher Tools Popover */
+    .hrh-teacher-drawer {
+      position: absolute;
+      bottom: 76px;
+      right: max(16px, calc(50vw - 240px));
+      width: min(340px, 92vw);
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 16px;
+      z-index: 30;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+      display: none;
+      color: #e2e8f0;
+      font-size: 0.82rem;
+    }
+    .hrh-teacher-drawer.is-open {
+      display: block;
+    }
+    .hrh-dare-ripple {
+      position: fixed;
+      width: 44px;
+      height: 44px;
+      margin-left: -22px;
+      margin-top: -22px;
+      border-radius: 50%;
+      border: 2.5px solid #fbbf24;
+      pointer-events: none;
+      z-index: 26;
+      animation: hrhDarePulse 0.85s ease-out forwards;
+    }
+    @keyframes hrhDarePulse {
+      0% { transform: scale(0.4); opacity: 1; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+    .hrh-spotter-pin {
+      position: fixed;
+      width: 26px;
+      height: 26px;
+      margin-left: -13px;
+      margin-top: -13px;
+      border-radius: 50%;
+      background: #ef4444;
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 24;
+      pointer-events: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Painter Pill & Post-Story Class Challenge Pill */
+    .hrh-painter-pill {
+      margin-left: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      padding: 5px 12px;
+      font-size: 0.76rem;
+    }
+    .hrh-painter-pill.is-on {
+      background: rgba(251, 191, 36, 0.2);
+      border-color: rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+    }
+    .hrh-cbtn-challenge {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #070a11;
+      font-weight: 800;
+      border-color: rgba(253, 230, 138, 0.6);
+      display: none;
+    }
+    .hrh-cbtn-challenge.is-visible {
+      display: inline-flex;
+      animation: hrhChallengePop 0.35s ease-out;
+    }
+    .hrh-cbtn-challenge:hover {
+      background: #fde68a;
+      color: #070a11;
+    }
+    @keyframes hrhChallengePop {
+      0% { opacity: 0; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* 3-Choice Post-Story Class Challenge Split-Stage Right Pane */
+    .hrh-challenge-pane {
+      width: 0;
+      opacity: 0;
+      overflow: hidden;
+      pointer-events: none;
+      flex-shrink: 0;
+      border-left: 0 solid rgba(255, 255, 255, 0.12);
+      background: rgba(11, 16, 28, 0.96);
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .hrh-challenge-pane.is-open {
+      width: min(410px, 36vw);
+      opacity: 1;
+      pointer-events: auto;
+      padding: 20px 22px;
+      overflow-y: auto;
+      border-left: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    @media (max-width: 820px) {
+      .hrh-cinema-workspace {
+        flex-direction: column;
       }
-    } else {
-      if (document.exitFullscreen) {
-        document.exitFullscreen().catch(() => {});
-      } else if (document.webkitExitFullscreen) {
-        document.webkitExitFullscreen();
-      } else if (document.msExitFullscreen) {
-        document.msExitFullscreen();
+      .hrh-challenge-pane.is-open {
+        width: 100%;
+        max-height: 44dvh;
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 14px 16px;
       }
     }
-  } catch (err) {
-    console.warn('[Masterpiece Studio] Fullscreen toggle error:', err);
-  }
+    .hrh-challenge-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 16px;
+    }
+    .hrh-challenge-tab {
+      background: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .hrh-challenge-tab.is-active {
+      background: #fbbf24;
+      color: #070a11;
+      border-color: #fbbf24;
+    }
+    .hrh-challenge-panel {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 16px 18px;
+      line-height: 1.55;
+    }
+  `;
+  document.head.appendChild(style);
 }
 
-/**
- * Toggle Theater Focus mode inside Projector overlay (expands painting to 100% full screen)
- */
-export function toggleTheaterFocus() {
-  studioState.theaterFocus = !studioState.theaterFocus;
-  const grid = document.getElementById('projector-workspace-grid');
-  const rightCol = document.getElementById('projector-right-column');
-  const focusBadge = document.getElementById('projector-focus-badge');
-  const theaterBtn = document.getElementById('projector-theater-toggle-btn');
-  const img = document.getElementById('projector-canvas-img');
-
-  if (grid && rightCol) {
-    if (studioState.theaterFocus) {
-      grid.style.gridTemplateColumns = '1fr';
-      rightCol.style.display = 'none';
-      if (focusBadge) {
-        focusBadge.innerHTML = `<i class="fa-solid fa-compress"></i> Click painting to show starter prompts & timer`;
-        focusBadge.style.background = 'rgba(245, 158, 11, 0.95)';
-        focusBadge.style.color = '#000000';
-      }
-      if (theaterBtn) {
-        theaterBtn.innerHTML = `<i class="fa-solid fa-table-columns"></i> <span>Show Prompts</span>`;
-      }
-      if (img) {
-        img.style.maxHeight = '92vh';
-      }
-    } else {
-      grid.style.gridTemplateColumns = '1.25fr 1fr';
-      rightCol.style.display = 'flex';
-      if (focusBadge) {
-        focusBadge.innerHTML = `<i class="fa-solid fa-magnifying-glass-plus"></i> Click painting to expand full screen`;
-        focusBadge.style.background = 'rgba(15, 23, 42, 0.85)';
-        focusBadge.style.color = '#93c5fd';
-      }
-      if (theaterBtn) {
-        theaterBtn.innerHTML = `<i class="fa-solid fa-arrows-left-right-to-line"></i> <span>Focus Painting</span>`;
-      }
-      if (img) {
-        img.style.maxHeight = '100%';
-      }
-    }
-  }
+function escapeHtml(str = '') {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
 }
 
-/**
- * Open Fullscreen Whiteboard Projector Mode
- */
-export function openProjectorMode(targetItemOrId) {
-  if (targetItemOrId) {
-    if (typeof targetItemOrId === 'string') {
-      const match = MASTERPIECES_DATA.find(
-        (m) => m.id === targetItemOrId || m.image === targetItemOrId,
-      );
-      if (match) {
-        studioState.currentId = match.id;
-        studioState.activeCustomItem = null;
-      }
-    } else if (typeof targetItemOrId === 'object') {
-      const img =
-        targetItemOrId.image ||
-        (targetItemOrId.source &&
-          (targetItemOrId.source.image ||
-            targetItemOrId.source.url ||
-            targetItemOrId.source.src)) ||
-        (targetItemOrId.lesson &&
-          targetItemOrId.lesson.banner &&
-          (typeof targetItemOrId.lesson.banner === 'string'
-            ? targetItemOrId.lesson.banner
-            : targetItemOrId.lesson.banner.image));
-      const match = MASTERPIECES_DATA.find(
-        (m) => (targetItemOrId.id && m.id === targetItemOrId.id) || (img && m.image === img),
-      );
-      if (match) {
-        studioState.currentId = match.id;
-        studioState.activeCustomItem = null;
-      } else {
-        const dynamicItem = buildDynamicStudioItem(targetItemOrId);
-        studioState.currentId = dynamicItem.id;
-        studioState.activeCustomItem = dynamicItem;
-        if (!MASTERPIECES_DATA.some((m) => m.id === dynamicItem.id)) {
-          MASTERPIECES_DATA.push(dynamicItem);
-        }
-      }
-    }
-  }
+export function openPrintableAnnotationMat(item, tour) {
+  if (!item || !tour) return;
+  const hotspots = Array.isArray(tour.annotationHotspots) ? tour.annotationHotspots : [];
+  const leftSpots = hotspots.slice(0, 3);
+  const rightSpots = hotspots.slice(3, 5);
+  const facts = Array.isArray(tour.classChallenge?.written?.contextFacts)
+    ? tour.classChallenge.written.contextFacts
+    : [];
+  const plaqueTask =
+    tour.classChallenge?.written?.task ||
+    'Write a 3-sentence museum label explaining what this painting reveals about the era.';
+  const imgUrl = getAssetUrl(tour.image || item.image);
+  const painter = tour.painterTrack || null;
+  const painterImgUrl = painter?.image ? getAssetUrl(painter.image) : '';
+  const painterName = painter?.name || item.artist || 'The Artist';
+  const painterDates = painter?.dates || item.artistDates || '';
+  const painterPrompt =
+    painter?.matPrompt ||
+    'From “Meet the Painter”: What world did they come from, and what risk or shock shaped this canvas?';
+  const title = cleanShortTitle(item.title);
+  const artistLine = `${item.artist || ''}${item.date ? ` (${item.date})` : ''}`;
 
-  studioState.projectorMode = true;
-  studioState.theaterFocus = false;
-  studioState.magnifierActive = false;
-  studioState.spotterActive = false;
-
-  let modal = document.getElementById('masterpiece-projector-modal');
-  if (!modal) {
-    modal = document.createElement('div');
-    modal.id = 'masterpiece-projector-modal';
-    modal.className = 'masterpiece-projector-overlay';
-    document.body.appendChild(modal);
-  }
-  modal.innerHTML = `
-    <div class="masterpiece-projector-shell" id="masterpiece-projector-content">
-      ${getProjectorModalInnerHtml()}
+  const renderCalloutBox = (spot) => {
+    const cue = spot.cue || spot.label || `Detail ${spot.num}`;
+    const prompt = spot.prompt || '';
+    return `
+    <div class="callout-box">
+      <div class="callout-head">
+        <span class="callout-num">${spot.num}</span>
+        <div>
+          <div class="callout-lbl">${escapeHtml(cue)}</div>
+          ${prompt ? `<div class="callout-prompt">${escapeHtml(prompt)}</div>` : ''}
+        </div>
+      </div>
+      <div class="lines-stack">
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+        <div class="ruled-line"></div>
+      </div>
     </div>
   `;
-  modal.style.display = 'flex';
-  document.body.style.overflow = 'hidden';
-  attachProjectorEvents();
-  updateTimerDOM();
+  };
 
-  // Try to trigger native browser fullscreen upon user click
-  try {
-    if (!document.fullscreenElement) {
-      const elem = document.documentElement;
-      if (elem.requestFullscreen) {
-        elem.requestFullscreen().catch(() => {});
-      } else if (elem.webkitRequestFullscreen) {
-        elem.webkitRequestFullscreen();
-      }
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>${escapeHtml(title)} — Gallery Study Mat | The History Revision Hub</title>
+<style>
+  @page {
+    size: A4 landscape;
+    margin: 9mm;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #f1f5f9;
+    color: #000000;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+  }
+  .toolbar-actions { display: flex; gap: 8px; }
+  .tbtn {
+    border: 1px solid rgba(255,255,255,0.22);
+    background: rgba(255,255,255,0.08);
+    color: #f8fafc;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12.5px;
+    cursor: pointer;
+  }
+  .tbtn-primary {
+    background: #fbbf24;
+    color: #070a11;
+    border-color: #fbbf24;
+  }
+  .sheet {
+    width: 279mm;
+    height: 190mm;
+    max-height: 190mm;
+    margin: 12px auto;
+    background: #ffffff;
+    padding: 3.5mm 4.5mm;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    gap: 2.2mm;
+    overflow: hidden;
+  }
+  .mat-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1.5pt solid #000000;
+    padding-bottom: 1.4mm;
+  }
+  .step1-strip {
+    border: 0.9pt solid #000000;
+    background: #f8fafc;
+    padding: 1.2mm 2.5mm;
+    font-size: 7.5pt;
+    line-height: 1.28;
+    border-radius: 3px;
+  }
+  .mat-brand {
+    font-size: 8pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .mat-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 13.5pt;
+    font-weight: 700;
+    margin: 0;
+  }
+  .mat-sub {
+    font-size: 8.8pt;
+    font-weight: 600;
+  }
+  .mat-body {
+    display: grid;
+    grid-template-columns: 76mm minmax(0, 1fr) 76mm;
+    gap: 3.5mm;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .col-stack {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.2mm;
+    min-height: 0;
+  }
+  .callout-box {
+    border: 0.9pt solid #000000;
+    border-radius: 3px;
+    padding: 1.6mm 2.4mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .painter-box {
+    border: 1.2pt solid #000000;
+    border-radius: 3px;
+    padding: 1.8mm 2.4mm;
+    flex: 1.15;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fafafa;
+  }
+  .painter-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.2mm;
+  }
+  .painter-thumb {
+    width: 15mm;
+    height: 18mm;
+    object-fit: cover;
+    border: 0.9pt solid #000000;
+    flex-shrink: 0;
+    filter: grayscale(100%) contrast(1.1);
+  }
+  body.is-colour .painter-thumb {
+    filter: none;
+  }
+  .painter-kicker {
+    font-size: 6.6pt;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .painter-name {
+    font-size: 8pt;
+    font-weight: 800;
+    line-height: 1.18;
+    margin-top: 0.3mm;
+  }
+  .callout-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    margin-bottom: 0.6mm;
+  }
+  .callout-num {
+    flex-shrink: 0;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1.2pt solid #000000;
+    font-size: 8pt;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .callout-lbl {
+    font-size: 7.9pt;
+    font-weight: 800;
+    line-height: 1.18;
+  }
+  .callout-prompt {
+    font-size: 7.1pt;
+    font-style: italic;
+    line-height: 1.2;
+    margin-top: 0.4mm;
+  }
+  .lines-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: auto;
+    padding-bottom: 0.8mm;
+  }
+  .ruled-line {
+    border-bottom: 0.7pt solid #475569;
+    height: 6.4mm;
+    width: 100%;
+  }
+  .center-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.8mm;
+    min-height: 0;
+  }
+  .center-art-holder {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .img-wrap {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    max-height: 82mm;
+    border: 1pt solid #000000;
+  }
+  .img-wrap img {
+    display: block;
+    max-width: 100%;
+    max-height: 80mm;
+    width: auto;
+    height: auto;
+    filter: grayscale(100%) brightness(1.14) contrast(1.08);
+    transition: filter 0.2s ease;
+  }
+  body.is-colour .img-wrap img {
+    filter: none;
+  }
+  .pin-marker {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #000000;
+    border: 1.5pt solid #000000;
+    box-shadow: 0 0 0 2px #ffffff;
+    font-size: 8pt;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .credit-line {
+    font-size: 6.5pt;
+    margin-top: 1mm;
+    text-align: center;
+  }
+  .facts-box {
+    width: 100%;
+    border: 0.9pt solid #000000;
+    border-radius: 3px;
+    padding: 1.6mm 2.4mm;
+  }
+  .facts-title {
+    font-size: 7.4pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 0.7pt solid #000000;
+    padding-bottom: 0.6mm;
+    margin-bottom: 1mm;
+  }
+  .facts-list {
+    margin: 0;
+    padding-left: 3.6mm;
+    font-size: 7pt;
+    line-height: 1.26;
+  }
+  .facts-list li { margin-bottom: 0.6mm; }
+  .plaque-footer {
+    border-top: 1.3pt solid #000000;
+    padding-top: 1.5mm;
+  }
+  .plaque-prompt {
+    font-size: 7.9pt;
+    margin-bottom: 0.6mm;
+  }
+  .plaque-line {
+    border-bottom: 0.7pt solid #000000;
+    height: 7.8mm;
+    width: 100%;
+  }
+  @media print {
+    html, body { background: #ffffff; }
+    .no-print { display: none !important; }
+    .sheet {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 190mm;
+      max-height: 190mm;
+      box-shadow: none;
+      page-break-after: avoid !important;
+      break-after: avoid !important;
     }
-  } catch (err) {}
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <span><strong>The History Revision Hub</strong> · Landscape A4 Gallery Annotation Mat (Calibrated for B&amp;W Photocopiers)</span>
+    <div class="toolbar-actions">
+      <button type="button" class="tbtn" onclick="document.body.classList.toggle('is-colour'); this.textContent = document.body.classList.contains('is-colour') ? 'Switch to Photocopier B&W' : 'Toggle Photocopier B&W / Colour';">Toggle Photocopier B&amp;W / Colour</button>
+      <button type="button" class="tbtn tbtn-primary" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+  <main class="sheet">
+    <header class="mat-header">
+      <div>
+        <span class="mat-brand">The History Revision Hub · Gallery Study Mat</span>
+        <h1 class="mat-title">${escapeHtml(title)} — ${escapeHtml(artistLine)}</h1>
+      </div>
+      <div class="mat-sub">Name: ___________________________ &nbsp; Date: _____________</div>
+    </header>
+    <div class="step1-strip">
+      <strong>STEP 1 — CANVAS CLUES (1–5):</strong> Follow pins <strong>1–5</strong> during the main story and note <em>what you spot + what it means</em>. &nbsp;|&nbsp; <strong>STEP 2 — BEHIND THE BRUSH:</strong> Listen to <em>Meet the Painter</em> and complete the Artist box.
+    </div>
+    <section class="mat-body">
+      <div class="col-stack">
+        ${leftSpots.map(renderCalloutBox).join('')}
+      </div>
+      <div class="center-stage">
+        <div class="center-art-holder">
+          <div class="img-wrap">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" />
+            ${hotspots
+              .map(
+                (s) =>
+                  `<span class="pin-marker" style="left:${Number(s.x)}%;top:${Number(s.y)}%;">${s.num}</span>`
+              )
+              .join('')}
+          </div>
+          <div class="credit-line">${escapeHtml(tour.credit || '')}</div>
+        </div>
+        ${
+          facts.length
+            ? `
+          <div class="facts-box">
+            <div class="facts-title">Historical Context</div>
+            <ul class="facts-list">
+              ${facts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+            </ul>
+          </div>
+        `
+            : ''
+        }
+      </div>
+      <div class="col-stack">
+        ${rightSpots.map(renderCalloutBox).join('')}
+        <div class="painter-box">
+          <div class="painter-top">
+            ${painterImgUrl ? `<img class="painter-thumb" src="${escapeHtml(painterImgUrl)}" alt="${escapeHtml(painterName)}" />` : ''}
+            <div>
+              <div class="painter-kicker">Step 2 · Behind the Brush</div>
+              <div class="painter-name">${escapeHtml(painterName)}${painterDates ? ` (${escapeHtml(painterDates)})` : ''}</div>
+              <div class="callout-prompt">${escapeHtml(painterPrompt)}</div>
+            </div>
+          </div>
+          <div class="lines-stack">
+            <div class="ruled-line"></div>
+            <div class="ruled-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="plaque-footer">
+      <div class="plaque-prompt"><strong>STEP 3 — 3-SENTENCE CURATOR PLAQUE:</strong> ${escapeHtml(plaqueTask)}</div>
+      <div class="plaque-line"></div>
+      <div class="plaque-line"></div>
+      <div class="plaque-line"></div>
+    </footer>
+  </main>
+</body>
+</html>`;
 
-  window.addEventListener('keydown', handleProjectorKeydown);
-}
-
-/**
- * Keyboard shortcuts for Projector Mode
- */
-function handleProjectorKeydown(e) {
-  if (!studioState.projectorMode) return;
-  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
-
-  if (e.key === 'Escape') {
-    closeProjectorMode();
-  } else if (e.key === 'm' || e.key === 'M') {
-    e.preventDefault();
-    toggleMagnifier(true);
-  } else if (e.key === 's' || e.key === 'S') {
-    e.preventDefault();
-    toggleSpotter(true);
-  } else if (e.key === 'c' || e.key === 'C') {
-    e.preventDefault();
-    clearSpotterPins();
-  } else if (e.code === 'Space') {
-    e.preventDefault();
-    toggleTimer();
+  const w = window.open('', '_blank');
+  if (w) {
+    w.document.open();
+    w.document.write(html);
+    w.document.close();
   }
 }
 
-/**
- * Close Fullscreen Projector Mode
- */
-export function closeProjectorMode() {
-  studioState.projectorMode = false;
-  studioState.theaterFocus = false;
-  studioState.magnifierActive = false;
-  studioState.spotterActive = false;
+let activeCinemaCleanup = null;
 
-  const modal = document.getElementById('masterpiece-projector-modal');
-  if (modal) {
-    modal.style.display = 'none';
-  }
-  document.body.style.overflow = '';
-  window.removeEventListener('keydown', handleProjectorKeydown);
+export async function openProjectorMode(targetItemOrId) {
+  ensureGalleryStyles();
+  await preloadUnitSourceTours('masterpiece_gallery');
 
-  // If in browser fullscreen, exit gracefully
-  try {
-    if (document.fullscreenElement) {
-      if (document.exitFullscreen) {
-        document.exitFullscreen().catch(() => {});
-      } else if (document.webkitExitFullscreen) {
-        document.webkitExitFullscreen();
-      }
+  let item = getActiveMasterpiece();
+  if (typeof targetItemOrId === 'string') {
+    const found = MASTERPIECES_DATA.find((m) => m.id === targetItemOrId);
+    if (found) {
+      studioState.currentId = found.id;
+      studioState.activeCustomItem = null;
+      item = found;
     }
-  } catch (err) {}
-
-  updateTimerDOM();
-}
-
-/**
- * Generate Artist Spotlight / Biographical Blurb Card HTML
- * Positioned on the top right, directly above the countdown timer
- */
-export function getArtistSpotlightCardHtml(item, isProjector = false) {
-  if (!item) return '';
-
-  const isArtwork = item.isArtwork !== false;
-  const headerIcon = 'fa-palette';
-  const headerTitle = isArtwork ? 'Artist Spotlight' : 'Artwork Context & Provenance';
-  const datesBadge = item.artistDates || item.date || 'Historical Primary Record';
-
-  let factsHtml = '';
-  if (item.artistBio && Array.isArray(item.artistBio.fastFacts)) {
-    factsHtml = item.artistBio.fastFacts
-      .map(
-        (fact) => `
-        <div style="display: flex; align-items: flex-start; gap: 7px; font-size: 0.77rem; color: #cbd5e1; line-height: 1.35;">
-          <span style="color: #f59e0b; margin-top: 2px; font-size: 0.65rem; flex-shrink: 0;"><i class="fa-solid fa-chevron-right"></i></span>
-          <span>${fact.replace(/\*(.*?)\*/g, '<strong style="color: #fde68a;">$1</strong>')}</span>
-        </div>
-      `,
-      )
-      .join('');
-  } else if (item.thematicLinks && Array.isArray(item.thematicLinks)) {
-    factsHtml = item.thematicLinks
-      .map(
-        (theme) => `
-        <div style="display: flex; align-items: flex-start; gap: 7px; font-size: 0.77rem; color: #cbd5e1; line-height: 1.35;">
-          <span style="color: #60a5fa; margin-top: 2px; font-size: 0.65rem; flex-shrink: 0;"><i class="fa-solid fa-tag"></i></span>
-          <span>${theme}</span>
-        </div>
-      `,
-      )
-      .join('');
+  } else if (targetItemOrId && typeof targetItemOrId === 'object') {
+    item = buildDynamicStudioItem(targetItemOrId);
+    studioState.activeCustomItem = item;
   }
 
-  const portraitHtml = item.artistPortrait
-    ? `<img src="${item.artistPortrait}" alt="${item.artist || 'Artist'}" style="width: 52px; height: 62px; object-fit: cover; border-radius: 8px; border: 1.5px solid rgba(245, 158, 11, 0.5); box-shadow: 0 4px 10px rgba(0,0,0,0.4); display: block;" />`
-    : `<div style="width: 52px; height: 62px; border-radius: 8px; border: 1.5px solid rgba(245, 158, 11, 0.5); background: rgba(245, 158, 11, 0.15); color: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 1.3rem;"><i class="fa-solid ${headerIcon}"></i></div>`;
+  closeProjectorMode();
+  pauseOtherPageAudio();
 
-  const headline =
-    (item.artistBio && item.artistBio.headline) ||
-    item.curatorBadge ||
-    'Primary Visual Source Evidence';
-  const summary =
-    (item.artistBio && item.artistBio.summary) ||
-    item.curatorHook ||
-    (item.location
-      ? `Preserved in the collections of: ${item.location}`
-      : 'Historical primary source record.');
+  const tourId = getMasterpieceTourId(item);
+  const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const imgUrl = getAssetUrl(tour?.image || item.image);
+  const dare = tour?.visualDare || null;
 
-  return `
-    <!-- Artist Spotlight / Archival Provenance Card (Above Timer) -->
-    <div class="masterpiece-artist-spotlight" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 1.5px solid rgba(245, 158, 11, 0.4); border-radius: 14px; padding: 14px 16px; color: #f8fafc; box-shadow: 0 4px 18px rgba(15, 23, 42, 0.35); position: relative; overflow: hidden; flex-shrink: 0;">
-      
-      <!-- Subtle Ambient Glow -->
-      <div style="position: absolute; top: -20px; right: -20px; width: 80px; height: 80px; background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, transparent 70%); border-radius: 50%; pointer-events: none;"></div>
+  const dialog = document.createElement('dialog');
+  dialog.className = `hrh-cinema-dialog ${studioState.subtitlesEnabled ? '' : 'cc-off'}`.trim();
+  dialog.setAttribute('aria-label', item.title);
 
-      <!-- Header: Category & Dates Badge -->
-      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 8px; flex-wrap: wrap;">
-        <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: ${isArtwork ? '#f59e0b' : '#60a5fa'}; display: flex; align-items: center; gap: 6px;">
-          <i class="fa-solid ${headerIcon}"></i> ${headerTitle}
-        </span>
-        <span style="background: rgba(245, 158, 11, 0.15); color: #fde68a; border: 1px solid rgba(245, 158, 11, 0.4); padding: 2px 8px; border-radius: 9999px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em;">
-          ${datesBadge}
-        </span>
+  dialog.innerHTML = `
+    <div class="hrh-cinema-top">
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
+        <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
+        <span data-cinema-subhead style="font-size:0.8rem;color:#94a3b8;margin-left:6px;">${item.artist} · ${item.date}</span>
+        ${
+          tour?.painterTrack
+            ? `<button type="button" class="hrh-cbtn hrh-painter-pill" data-toggle-painter title="45-second audio portrait of the artist">🎨 ${tour.painterTrack.buttonLabel}</button>`
+            : ''
+        }
+      </div>
+      <button type="button" class="hrh-cinema-close" data-cinema-close aria-label="Close" title="Close (Esc)">&times;</button>
+    </div>
+
+    <div class="hrh-cinema-workspace" data-cinema-workspace>
+      <div class="hrh-cinema-stage" data-cinema-stage style="cursor:${dare ? 'crosshair' : 'default'};">
+        <img class="hrh-cinema-img" src="${imgUrl}" alt="${item.title}" draggable="false" />
       </div>
 
-      <!-- Main Profile: Portrait + Identity + Summary Blurb -->
-      <div style="display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px;">
-        <div style="position: relative; flex-shrink: 0;">
-          ${portraitHtml}
-          <span style="position: absolute; bottom: -3px; right: -3px; background: #0f172a; color: ${isArtwork ? '#f59e0b' : '#60a5fa'}; border: 1px solid rgba(245, 158, 11, 0.6); font-size: 0.58rem; padding: 1px 4px; border-radius: 3px;" title="Historical Visual">
-            <i class="fa-solid ${headerIcon}"></i>
-          </span>
-        </div>
-        <div style="flex: 1; min-width: 0;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.02rem; font-weight: 700; color: #ffffff; line-height: 1.25; margin-bottom: 2px;">
-            ${item.artist || item.title}
+      <aside class="hrh-challenge-pane" data-challenge-overlay aria-label="Class Challenge">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+          <div>
+            <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;">Follow-Up Challenge</div>
+            <h3 style="margin:2px 0 0;font-family:'Playfair Display',Georgia,serif;font-size:1.18rem;color:#f8fafc;">${cleanShortTitle(item.title)}</h3>
           </div>
-          <div style="font-size: 0.75rem; font-weight: 700; color: #fcd34d; margin-bottom: 5px; line-height: 1.3;">
-            ${headline}
-          </div>
-          <p style="font-size: 0.8rem; color: #cbd5e1; line-height: 1.42; margin: 0;">
-            ${summary}
-          </p>
+          <button type="button" data-challenge-close aria-label="Close Class Challenge" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#f8fafc;width:30px;height:30px;border-radius:999px;cursor:pointer;font-size:1.05rem;">&times;</button>
         </div>
+
+        <div class="hrh-challenge-tabs" role="tablist">
+          <button type="button" class="hrh-challenge-tab is-active" data-ch-tab="verbal">💬 60s Turn &amp; Talk</button>
+          <button type="button" class="hrh-challenge-tab" data-ch-tab="written">✍️ 3-Sentence Plaque</button>
+          <button type="button" class="hrh-challenge-tab" data-ch-tab="spotter">📌 Cold-Call Prove It</button>
+        </div>
+
+        <div class="hrh-challenge-panel" data-ch-panel></div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px;">
+          ${
+            tour?.annotationHotspots
+              ? `<button type="button" class="hrh-cbtn" data-print-mat style="border-color:rgba(255,255,255,0.2);background:rgba(255,255,255,0.06);"><i class="fa-solid fa-print"></i> Print A4 Mat</button>`
+              : '<span></span>'
+          }
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-challenge-close>Close Panel</button>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hrh-cinema-matte">
+      ${
+        dare
+          ? `<div class="hrh-cinema-dare" data-cinema-dare>✨ ${dare.prompt}</div>`
+          : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
+      }
+      <div class="hrh-cinema-caption" aria-live="polite" data-cinema-subtitle></div>
+    </div>
+
+    <div class="hrh-cinema-loupe" data-cinema-loupe></div>
+
+    <div class="hrh-teacher-drawer" data-teacher-drawer>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+        <span style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#94a3b8;">Classroom Controls</span>
+        <button type="button" data-teacher-close style="background:none;border:none;color:#94a3b8;cursor:pointer;font-size:1rem;">&times;</button>
       </div>
 
       ${
-        factsHtml
+        tour
           ? `
-      <!-- Fascinating Fast Facts / Thematic Strip -->
-      <div style="background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; gap: 5px;">
-        <div style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; display: flex; align-items: center; gap: 5px;">
-          <i class="fa-solid fa-lightbulb" style="color: #f59e0b;"></i> ${isArtwork ? 'Fascinating Artist Facts' : 'Curatorial Context'}
-        </div>
-        ${factsHtml}
+      <button type="button" data-toggle-pause-predict style="width:100%;text-align:left;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);color:#f8fafc;font-size:0.8rem;font-weight:600;cursor:pointer;margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;">
+        <span><i class="fa-solid fa-chalkboard-user" style="color:#fbbf24;margin-right:6px;"></i> Pause Between Beats</span>
+        <span data-pp-state style="font-size:0.72rem;color:#94a3b8;">Off</span>
+      </button>
+      `
+          : ''
+      }
+
+      <div style="display:flex;gap:6px;margin-bottom:8px;">
+        <button type="button" data-toggle-spotter style="flex:1;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);color:#f8fafc;font-size:0.78rem;font-weight:600;cursor:pointer;">
+          <i class="fa-solid fa-thumbtack" style="color:#ef4444;margin-right:5px;"></i> Spotter Pins
+        </button>
+        <button type="button" data-clear-pins style="padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:#94a3b8;font-size:0.76rem;cursor:pointer;">Clear</button>
+      </div>
+
+      ${
+        tour?.classChallenge
+          ? `
+      <div style="display:flex;gap:6px;margin-bottom:10px;">
+        <button type="button" data-open-challenge-drawer style="flex:1;padding:8px 10px;border-radius:8px;border:1px solid rgba(251,191,36,0.35);background:rgba(251,191,36,0.1);color:#fde68a;font-size:0.78rem;font-weight:700;cursor:pointer;">
+          <i class="fa-solid fa-bolt" style="margin-right:5px;"></i> Class Challenge
+        </button>
+        ${
+          tour.annotationHotspots
+            ? `<button type="button" data-print-mat-drawer style="padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.05);color:#f8fafc;font-size:0.78rem;font-weight:600;cursor:pointer;" title="Print A4 Annotation Mat"><i class="fa-solid fa-print"></i> Mat</button>`
+            : ''
+        }
       </div>
       `
           : ''
       }
 
-    </div>
-  `;
-}
-
-/**
- * Generate Inner HTML for Projector Mode
- */
-function getProjectorModalInnerHtml() {
-  const item = getActiveMasterpiece();
-  const timeFormatted = formatTime(studioState.timerSeconds);
-  const activePhase = getActivePhase(studioState.timerSeconds, studioState.timerDuration);
-  const isFs = typeof document !== 'undefined' && !!document.fullscreenElement;
-  const isCurated = MASTERPIECES_DATA.some((m) => m.id === item.id);
-  const headerIcon = 'fa-palette';
-  const headerBadge = isCurated ? 'Masterpiece Studio' : 'Art Spotlight';
-
-  return `
-    <div style="display: flex; flex-direction: column; width: 100%; height: 100%; max-width: 1600px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box; color: #f8fafc; font-family: 'Outfit', sans-serif;">
-      
-      <!-- Projector Top Header Bar -->
-      <div style="display: flex; align-items: center; justify-content: space-between; border-bottom: 1.5px solid rgba(255,255,255,0.12); padding-bottom: 14px; margin-bottom: 18px; flex-shrink: 0; flex-wrap: wrap; gap: 12px;">
-        <div style="display: flex; align-items: center; gap: 14px;">
-          <div style="background: rgba(245, 158, 11, 0.2); border: 1.5px solid #f59e0b; color: #fbbf24; padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 7px;">
-            <i class="fa-solid ${headerIcon}"></i> ${headerBadge}
-          </div>
-          <div>
-            <h1 style="margin: 0; font-size: 1.35rem; font-weight: 800; color: #ffffff; letter-spacing: -0.01em;">${item.title}</h1>
-            <div style="font-size: 0.84rem; color: #94a3b8; font-weight: 500;">
-              ${item.artist ? `${item.artist} · ` : ''}${item.date || ''} · ${item.location || ''}
-            </div>
-          </div>
-        </div>
-
-        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-          <select id="projector-artwork-select" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; padding: 7px 12px; border-radius: 8px; font-weight: 600; font-size: 0.84rem; cursor: pointer;">
-            ${MASTERPIECES_DATA.map((m) => `<option value="${m.id}" ${m.id === item.id ? 'selected' : ''}>${m.artist ? m.artist + ': ' : ''}${m.title.split('(')[0]}</option>`).join('')}
-          </select>
-          
-          <button id="projector-fullscreen-btn" style="background: rgba(59, 130, 246, 0.2); border: 1.5px solid #3b82f6; color: #93c5fd; padding: 7px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 0.84rem;" title="Toggle Fullscreen (F11)">
-            <i class="${isFs ? 'fa-solid fa-compress' : 'fa-solid fa-expand'}" id="projector-fullscreen-icon"></i>
-            <span id="projector-fullscreen-text">${isFs ? 'Exit Fullscreen' : 'Fullscreen'}</span>
+      <div style="padding:10px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;">
+        <span class="hrh-gal-timer-digits" style="font-family:monospace;font-size:1.35rem;font-weight:800;color:#f8fafc;">${formatTime(studioState.timerSeconds)}</span>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="hrh-gal-timer-toggle" style="padding:5px 10px;border-radius:6px;border:none;background:#2563eb;color:#fff;font-size:0.75rem;font-weight:700;cursor:pointer;">
+            <i class="fa-solid fa-play"></i> Start 3m
           </button>
-
-          <button id="projector-close-btn" style="background: rgba(239, 68, 68, 0.15); border: 1.5px solid #ef4444; color: #fca5a5; padding: 7px 14px; border-radius: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 0.84rem;">
-            <i class="fa-solid fa-xmark"></i> <span>Exit (Esc)</span>
-          </button>
+          <button type="button" data-timer-reset style="padding:5px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.15);background:transparent;color:#cbd5e1;font-size:0.75rem;cursor:pointer;">Reset</button>
         </div>
       </div>
 
-      <!-- Main Projector Workspace (2 Columns or 1 Column in Theater Focus) -->
-      <div id="projector-workspace-grid" style="display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; flex: 1; min-height: 0; overflow: hidden; transition: grid-template-columns 0.3s ease;">
-        
-        <!-- Left: High-Res Painting Frame & Smartboard Tools -->
-        <div id="projector-painting-frame" style="display: flex; flex-direction: column; height: 100%; min-height: 0; background: #0b0f19; border-radius: 16px; border: 1.5px solid rgba(255,255,255,0.1); padding: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.6); position: relative; overflow: hidden;">
-          
-          <!-- Interactive Whiteboard Tools Toolbar -->
-          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; flex-shrink: 0; z-index: 20; gap: 8px; flex-wrap: wrap;">
-            <div style="display: flex; align-items: center; gap: 8px;">
-              <button id="projector-loupe-btn" class="btn-projector-tool" style="background: ${studioState.magnifierActive ? '#f59e0b' : 'rgba(255,255,255,0.08)'}; color: ${studioState.magnifierActive ? '#000000' : '#f8fafc'}; border: 1.5px solid ${studioState.magnifierActive ? '#f59e0b' : 'rgba(255,255,255,0.2)'}; padding: 5px 12px; border-radius: 8px; font-weight: 800; font-size: 0.78rem; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: all 0.2s ease;" title="Activate 2.5x Optical Magnifier Loupe (Key: M)">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <span>${studioState.magnifierActive ? 'Loupe: Active (2.5x)' : '2.5x Loupe'}</span>
-              </button>
-
-              <button id="projector-spotter-btn" class="btn-projector-tool" style="background: ${studioState.spotterActive ? '#f59e0b' : 'rgba(255,255,255,0.08)'}; color: ${studioState.spotterActive ? '#000000' : '#f8fafc'}; border: 1.5px solid ${studioState.spotterActive ? '#f59e0b' : 'rgba(255,255,255,0.2)'}; padding: 5px 12px; border-radius: 8px; font-weight: 800; font-size: 0.78rem; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: all 0.2s ease;" title="Activate Smartboard Spotter Marker Pen (Key: S)">
-                <i class="fa-solid fa-location-dot"></i>
-                <span>${studioState.spotterActive ? 'Spotter: Tap to Pin' : 'Spotter Pen'}</span>
-              </button>
-
-              <button id="projector-clear-pins-btn" style="display: ${studioState.spotterPins.length > 0 ? 'flex' : 'none'}; background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid #ef4444; padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 0.76rem; cursor: pointer; align-items: center; gap: 5px;" title="Clear all placed spotter pins (Key: C)">
-                <i class="fa-solid fa-trash-can"></i>
-                <span>Clear Pins (${studioState.spotterPins.length})</span>
-              </button>
-            </div>
-
-            <button id="projector-theater-toggle-btn" style="background: rgba(59, 130, 246, 0.15); color: #93c5fd; border: 1.5px solid #3b82f6; padding: 5px 12px; border-radius: 8px; font-weight: 700; font-size: 0.78rem; cursor: pointer; display: flex; align-items: center; gap: 6px;" title="Toggle between split-view and painting focus">
-              <i class="fa-solid ${studioState.theaterFocus ? 'fa-table-columns' : 'fa-arrows-left-right-to-line'}"></i>
-              <span>${studioState.theaterFocus ? 'Show Prompts' : 'Focus Painting'}</span>
-            </button>
-          </div>
-
-          <!-- Canvas Container -->
-          <div id="projector-canvas-container" style="flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 10px; background: #000000; position: relative; cursor: ${studioState.spotterActive ? 'crosshair' : studioState.magnifierActive ? 'none' : 'zoom-in'}; touch-action: none;" title="${studioState.spotterActive ? 'Tap painting to drop numbered focus pin' : studioState.magnifierActive ? 'Move cursor or finger over artwork to magnify' : 'Click painting to toggle full-screen theater focus'}">
-            <img src="${item.image}" alt="${item.title}" id="projector-canvas-img" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.8); transition: all 0.3s ease; pointer-events: none;" />
-            <div class="masterpiece-loupe" id="projector-loupe"></div>
-            <div id="projector-spotter-pins-layer" style="position: absolute; inset: 0; pointer-events: none;">
-              ${studioState.spotterPins
-                .map(
-                  (p) => `
-                <div class="spotter-pin" style="left: ${p.x}%; top: ${p.y}%; pointer-events: auto;" data-pin-id="${p.id}" title="Focus Pin ${p.id} (click to remove)">
-                  ${p.id}
-                </div>
-              `,
-                )
-                .join('')}
-            </div>
-            ${
-              !studioState.magnifierActive && !studioState.spotterActive
-                ? `
-              <div id="projector-focus-badge" style="position: absolute; bottom: 12px; right: 12px; background: rgba(15, 23, 42, 0.85); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.5); padding: 4px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; display: flex; align-items: center; gap: 6px; pointer-events: none; backdrop-filter: blur(4px);">
-                <i class="fa-solid fa-magnifying-glass-plus"></i> Click painting to expand
-              </div>
-            `
-                : ''
-            }
-          </div>
-          <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 6px 2px; font-size: 0.78rem; color: #94a3b8; flex-shrink: 0;">
-            <span><i class="fa-solid fa-landmark"></i> ${item.curatorBadge}</span>
-            <span>${item.medium}</span>
-          </div>
+      <details style="border-top:1px solid rgba(255,255,255,0.08);padding-top:8px;">
+        <summary style="cursor:pointer;font-size:0.76rem;font-weight:700;color:#fde68a;">Discussion Prompts &amp; Secret</summary>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;font-size:0.76rem;color:#cbd5e1;line-height:1.4;">
+          ${(item.starterQuestions || []).map((q, idx) => `<div><strong>${idx + 1}.</strong> ${q.question}</div>`).join('')}
+          ${
+            item.detectiveRiddle?.reveal
+              ? `<div style="margin-top:4px;padding-top:6px;border-top:1px dashed rgba(255,255,255,0.12);color:#fde68a;"><strong>Secret:</strong> ${item.detectiveRiddle.reveal}</div>`
+              : ''
+          }
         </div>
+      </details>
+    </div>
 
-        <!-- Right: Whiteboard Starter Prompts & Huge Timer -->
-        <div id="projector-right-column" style="display: flex; flex-direction: column; gap: 14px; height: 100%; overflow-y: auto; padding-right: 4px;">
-          
-          <!-- Artist Spotlight & Biographical Blurb -->
-          ${getArtistSpotlightCardHtml(item, true)}
-
-          <!-- Giant Whiteboard Tap Timer -->
-          <div style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #3b82f6; border-radius: 16px; padding: 18px 22px; box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-              <span style="font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; display: flex; align-items: center; gap: 8px;">
-                <i class="fa-solid fa-stopwatch-20"></i> Classroom Discussion Timer
-              </span>
-              <button class="masterpiece-mute-btn" style="background: transparent; border: none; color: #94a3b8; font-size: 1.1rem; cursor: pointer; padding: 4px;" title="${studioState.isMuted ? 'Chime muted' : 'Chime enabled'}">
-                ${studioState.isMuted ? '<i class="fa-solid fa-volume-xmark"></i>' : '<i class="fa-solid fa-volume-high"></i>'}
-              </button>
-            </div>
-
-            <!-- Big Digits Display -->
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
-              <div class="masterpiece-timer-display" style="font-family: 'Outfit', monospace; font-size: 3.2rem; font-weight: 900; letter-spacing: -0.02em; color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.5); line-height: 1;">
-                <span class="masterpiece-timer-digits">${timeFormatted}</span>
-              </div>
-
-              <!-- Big Tap Action Buttons for Whiteboard -->
-              <div style="display: flex; align-items: center; gap: 10px;">
-                <button class="masterpiece-timer-toggle-btn" style="background: #2563eb; border: 1.5px solid #1d4ed8; color: #ffffff; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 1.05rem; cursor: pointer; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4); touch-action: manipulation;">
-                  <i class="fa-solid fa-play"></i> <span>Start 3m</span>
-                </button>
-                <button id="projector-timer-reset-btn" style="background: #334155; border: 1.5px solid #475569; color: #f8fafc; padding: 12px 16px; border-radius: 10px; font-weight: 700; font-size: 1.05rem; cursor: pointer; touch-action: manipulation;" title="Reset to 3 minutes">
-                  <i class="fa-solid fa-rotate-left"></i>
-                </button>
-                <button id="projector-timer-add-btn" style="background: #334155; border: 1.5px solid #475569; color: #f8fafc; padding: 12px 14px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer; touch-action: manipulation;" title="Add 30 seconds">
-                  +30s
-                </button>
-              </div>
-            </div>
-
-            <!-- Progress Bar -->
-            <div style="background: rgba(255,255,255,0.1); border-radius: 6px; height: 8px; margin-top: 14px; overflow: hidden;">
-              <div class="masterpiece-timer-bar-fill" style="height: 100%; width: ${(studioState.timerSeconds / studioState.timerDuration) * 100}%; background: #f59e0b; transition: width 0.3s ease, background 0.3s ease;"></div>
-            </div>
-          </div>
-
-          <!-- 3 Starter Discussion Steps -->
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            ${item.starterQuestions
+    <div class="hrh-cinema-bar-wrap">
+      <div class="hrh-cinema-bar">
+        ${
+          tour
+            ? `
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-cinema-play title="Play / Pause (Space)">
+            <i class="fa-solid fa-play"></i>
+            <span>${tour.ctaLabel || `Listen (${fmtMmSs(tour.durationSec)})`}</span>
+          </button>
+          <div class="hrh-beat-dots" role="tablist" aria-label="Story moments">
+            ${tour.beats
               .map(
-                (q) => `
-              <div class="masterpiece-starter-step ${q.step === activePhase && studioState.timerSeconds > 0 ? 'active-step-glow' : ''}" data-step="${q.step}" style="background: #1e293b; border: 1.5px solid rgba(255,255,255,0.09); border-radius: 12px; padding: 12px 16px; transition: all 0.3s ease;">
-                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-                  <div style="display: flex; align-items: center; gap: 8px;">
-                    <span style="background: ${q.color}22; color: ${q.color}; border: 1px solid ${q.color}55; padding: 2px 7px; border-radius: 6px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase;">
-                      <i class="fa-solid ${q.icon}"></i> ${q.phaseName}
-                    </span>
-                    <span style="font-size: 0.78rem; font-weight: 700; color: #cbd5e1;">${q.badge}</span>
-                  </div>
-                  <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 600; font-family: monospace;">${q.timeRange}</span>
-                </div>
-                <div style="font-size: 0.92rem; font-weight: 600; color: #f1f5f9; line-height: 1.42;">
-                  ${q.question}
-                </div>
-              </div>
-            `,
+                (b, i) =>
+                  `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" data-beat-idx="${i}" title="${b.label}"></button>`
               )
               .join('')}
           </div>
-
-          <!-- Detective Riddle Bar -->
-          <div style="background: linear-gradient(135deg, rgba(217, 119, 6, 0.15) 0%, rgba(180, 83, 9, 0.1) 100%); border: 1.5px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 12px 16px;">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px;">
-              <span style="font-size: 0.8rem; font-weight: 800; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-magnifying-glass-arrow-right"></i> ${item.detectiveRiddle.title}
-              </span>
-              <button id="projector-riddle-toggle-btn" style="background: #f59e0b; border: none; color: #000000; font-size: 0.76rem; font-weight: 800; padding: 3px 9px; border-radius: 6px; cursor: pointer;">
-                ${studioState.riddleRevealed ? 'Hide Clue' : 'Reveal Clue'}
-              </button>
-            </div>
-            <div style="font-size: 0.86rem; color: #e2e8f0; line-height: 1.4; margin-bottom: 5px;">
-              ${item.detectiveRiddle.riddle}
-            </div>
-            <div id="projector-riddle-answer" style="display: ${studioState.riddleRevealed ? 'block' : 'none'}; background: rgba(0,0,0,0.3); border-left: 3px solid #f59e0b; padding: 8px 12px; border-radius: 4px; font-size: 0.82rem; color: #fde68a; line-height: 1.45; margin-top: 6px;">
-              <strong>Historical Revelation:</strong> ${item.detectiveRiddle.reveal}
-            </div>
-          </div>
-
-        </div>
+          <button type="button" class="hrh-cbtn ${studioState.subtitlesEnabled ? 'is-on' : ''}" data-cinema-cc title="Toggle Subtitles (C)" aria-pressed="${studioState.subtitlesEnabled}">
+            <i class="fa-regular fa-closed-captioning"></i>
+            <span>CC</span>
+          </button>
+        `
+            : `
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-reveal-secret>
+            <i class="fa-solid fa-sparkles"></i>
+            <span>Reveal Curator’s Secret</span>
+          </button>
+        `
+        }
+        <button type="button" class="hrh-cbtn" data-cinema-loupe-btn title="2.8x Brushstroke Loupe">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <span>Free Zoom</span>
+        </button>
+        ${
+          tour?.classChallenge
+            ? `<button type="button" class="hrh-cbtn hrh-cbtn-challenge" data-open-challenge>Next: Class Challenge ▸</button>`
+            : ''
+        }
+        <button type="button" class="hrh-cbtn" data-cinema-teacher-btn title="Classroom & Whiteboard Tools" aria-label="Teacher tools">
+          <i class="fa-solid fa-ellipsis"></i>
+        </button>
       </div>
     </div>
   `;
+
+  document.body.appendChild(dialog);
+  if (typeof dialog.showModal === 'function') dialog.showModal();
+  else dialog.setAttribute('open', '');
+
+  const stageEl = dialog.querySelector('[data-cinema-stage]');
+  const imgEl = dialog.querySelector('.hrh-cinema-img');
+  const dareEl = dialog.querySelector('[data-cinema-dare]');
+  const subEl = dialog.querySelector('[data-cinema-subtitle]');
+  const loupeEl = dialog.querySelector('[data-cinema-loupe]');
+  const loupeBtn = dialog.querySelector('[data-cinema-loupe-btn]');
+  const teacherBtn = dialog.querySelector('[data-cinema-teacher-btn]');
+  const teacherDrawer = dialog.querySelector('[data-teacher-drawer]');
+  const playBtn = dialog.querySelector('[data-cinema-play]');
+  const ccBtn = dialog.querySelector('[data-cinema-cc]');
+  const secretBtn = dialog.querySelector('[data-reveal-secret]');
+  const painterBtn = dialog.querySelector('[data-toggle-painter]');
+  const headingEl = dialog.querySelector('[data-cinema-heading]');
+  const subheadEl = dialog.querySelector('[data-cinema-subhead]');
+  const dotsWrap = dialog.querySelector('.hrh-beat-dots');
+  const challengeBtn = dialog.querySelector('[data-open-challenge]');
+  const challengeOverlay = dialog.querySelector('[data-challenge-overlay]');
+  const challengePanel = dialog.querySelector('[data-ch-panel]');
+  let beatDots = Array.from(dialog.querySelectorAll('.hrh-beat-dot'));
+
+  const toggleSubtitles = () => {
+    studioState.subtitlesEnabled = !studioState.subtitlesEnabled;
+    dialog.classList.toggle('cc-off', !studioState.subtitlesEnabled);
+    if (ccBtn) {
+      ccBtn.classList.toggle('is-on', studioState.subtitlesEnabled);
+      ccBtn.setAttribute('aria-pressed', String(studioState.subtitlesEnabled));
+    }
+    try {
+      localStorage.setItem('hrh_gallery_cc', String(studioState.subtitlesEnabled));
+    } catch (_) {}
+  };
+  if (ccBtn) ccBtn.onclick = toggleSubtitles;
+
+  let audio = null;
+  let activeTrackMode = 'main'; // 'main' | 'painter'
+  let currentImgUrl = imgUrl;
+  let currentBeatIdx = -1;
+  let lastRenderedChunk = '';
+  let pausedAtBeat = -1;
+  let loupeOn = false;
+  let spotterOn = false;
+  const pinEls = [];
+
+  const getActiveTrack = () =>
+    activeTrackMode === 'painter' && tour?.painterTrack ? tour.painterTrack : tour;
+
+  const computeTransform = (beat) => {
+    const scale = Math.max(1, Number(beat.scale) || 1);
+    if (scale <= 1.04) return 'translate3d(0px, 0px, 0) scale(1)';
+    const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
+    const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
+    const baseW = imgEl.offsetWidth || 800;
+    const baseH = imgEl.offsetHeight || 600;
+    const stageW = stageEl.clientWidth || window.innerWidth;
+    const stageH = stageEl.clientHeight || window.innerHeight;
+    const idealDx = (0.5 - ox) * baseW * scale;
+    const idealDy = (0.5 - oy) * baseH * scale;
+    const maxDx = Math.max(0, (baseW * scale - stageW * 0.9) / 2);
+    const maxDy = Math.max(0, (baseH * scale - stageH * 0.9) / 2);
+    const dx = Math.max(-maxDx, Math.min(maxDx, idealDx));
+    const dy = Math.max(-maxDy, Math.min(maxDy, idealDy));
+    return `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${scale})`;
+  };
+
+  const renderRollingCaption = (beatIdx, currentTime = 0) => {
+    const track = getActiveTrack();
+    if (!subEl || !track) return;
+    const beat = track.beats[beatIdx];
+    if (!beat) return;
+    const nextBeat = track.beats[beatIdx + 1];
+    const nextStart = nextBeat ? nextBeat.startSec : audio?.duration || track.durationSec;
+    const chunkText = pickRollingChunkForTime(beat, nextStart, currentTime, audio?.duration || track.durationSec);
+    const sig = `${activeTrackMode}|${beatIdx}|${chunkText}`;
+    if (sig === lastRenderedChunk) return;
+    lastRenderedChunk = sig;
+    const isB = beat.voiceKey === 'male_historian';
+    subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker || (isB ? 'Historian' : 'Painter’s Eye')}</span>${chunkText}`;
+  };
+
+  const applyBeat = (idx, currentTime = 0) => {
+    const track = getActiveTrack();
+    if (!track) return;
+    const beat = track.beats[idx] || track.beats[0];
+    if (!beat) return;
+    const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
+    imgEl.classList.toggle('is-pullback', pullingBack);
+    currentBeatIdx = idx;
+    imgEl.style.transform = computeTransform(beat);
+    renderRollingCaption(idx, currentTime || beat.startSec);
+    beatDots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+  };
+
+  if (tour) {
+    audio = new Audio(getAssetUrl(tour.audio));
+    audio.preload = 'auto';
+
+    const syncPlayUi = () => {
+      const track = getActiveTrack();
+      const playing = !audio.paused && !audio.ended;
+      dialog.classList.toggle('is-playing', playing);
+      if (playBtn && track) {
+        const defaultLbl =
+          activeTrackMode === 'painter'
+            ? `Listen (${fmtMmSs(track.durationSec)})`
+            : tour.ctaLabel || `Listen (${fmtMmSs(tour.durationSec)})`;
+        playBtn.innerHTML = playing
+          ? `<i class="fa-solid fa-pause"></i><span>${fmtMmSs(audio.currentTime)} / ${fmtMmSs(audio.duration || track.durationSec)}</span>`
+          : `<i class="fa-solid fa-play"></i><span>${audio.ended ? 'Replay' : audio.currentTime > 0 ? 'Resume' : defaultLbl}</span>`;
+      }
+    };
+
+    const startOrToggle = () => {
+      if (audio.paused) {
+        pauseOtherPageAudio(audio);
+        if (audio.ended) {
+          audio.currentTime = 0;
+          currentBeatIdx = -1;
+          lastRenderedChunk = '';
+        }
+        dialog.classList.add('has-started');
+        if (currentBeatIdx < 0 || audio.currentTime === 0) {
+          applyBeat(0, 0);
+        }
+        audio.play().catch(() => {});
+      } else {
+        audio.pause();
+      }
+    };
+
+    const bindBeatDots = () => {
+      beatDots.forEach((dot) => {
+        dot.onclick = () => {
+          const track = getActiveTrack();
+          const idx = Number(dot.dataset.beatIdx);
+          const b = track?.beats?.[idx];
+          if (!b) return;
+          dialog.classList.add('has-started');
+          audio.currentTime = b.startSec;
+          applyBeat(idx, b.startSec);
+          if (audio.paused) {
+            pauseOtherPageAudio(audio);
+            audio.play().catch(() => {});
+          }
+        };
+      });
+    };
+    bindBeatDots();
+
+    const switchTrackMode = (mode) => {
+      if (!tour.painterTrack || activeTrackMode === mode) return;
+      audio.pause();
+      activeTrackMode = mode;
+      currentBeatIdx = -1;
+      lastRenderedChunk = '';
+      pausedAtBeat = -1;
+
+      const track = getActiveTrack();
+      currentImgUrl = getAssetUrl(track.image);
+      imgEl.classList.remove('is-pullback');
+      imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+      imgEl.src = currentImgUrl;
+      audio.src = getAssetUrl(track.audio);
+
+      if (dotsWrap) {
+        dotsWrap.innerHTML = track.beats
+          .map(
+            (b, i) =>
+              `<button type="button" class="hrh-beat-dot ${i === 0 ? 'is-active' : ''}" data-beat-idx="${i}" title="${b.label}"></button>`
+          )
+          .join('');
+        beatDots = Array.from(dotsWrap.querySelectorAll('.hrh-beat-dot'));
+        bindBeatDots();
+      }
+
+      if (mode === 'painter') {
+        if (painterBtn) {
+          painterBtn.classList.add('is-on');
+          painterBtn.textContent = '← Back to Painting';
+        }
+        if (headingEl) headingEl.textContent = tour.painterTrack.name;
+        if (subheadEl) subheadEl.textContent = tour.painterTrack.caption || tour.painterTrack.dates || '';
+        dialog.classList.add('has-started');
+        const goPainter = () => {
+          if (activeTrackMode !== 'painter') return;
+          applyBeat(0, 0);
+          pauseOtherPageAudio(audio);
+          audio.play().catch(() => {});
+        };
+        if (imgEl.complete) goPainter();
+        else imgEl.addEventListener('load', goPainter, { once: true });
+      } else {
+        if (painterBtn) {
+          painterBtn.classList.remove('is-on');
+          painterBtn.textContent = `🎨 ${tour.painterTrack.buttonLabel}`;
+        }
+        if (headingEl) headingEl.textContent = cleanShortTitle(item.title);
+        if (subheadEl) subheadEl.textContent = `${item.artist} · ${item.date}`;
+        dialog.classList.remove('has-started', 'is-playing');
+        if (subEl) subEl.innerHTML = '';
+        syncPlayUi();
+      }
+    };
+
+    if (painterBtn) {
+      painterBtn.onclick = () => {
+        switchTrackMode(activeTrackMode === 'painter' ? 'main' : 'painter');
+      };
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      const track = getActiveTrack();
+      if (!track) return;
+      let target = 0;
+      for (let i = track.beats.length - 1; i >= 0; i--) {
+        if (audio.currentTime >= track.beats[i].startSec) {
+          target = i;
+          break;
+        }
+      }
+      if (target !== currentBeatIdx) {
+        const shouldPause =
+          studioState.pauseBetweenBeats &&
+          !audio.paused &&
+          currentBeatIdx >= 0 &&
+          target > currentBeatIdx &&
+          pausedAtBeat !== target;
+        applyBeat(target, audio.currentTime);
+        if (shouldPause) {
+          pausedAtBeat = target;
+          audio.pause();
+          audio.currentTime = track.beats[target].startSec;
+          lastRenderedChunk = '';
+          subEl.innerHTML = `<span class="hrh-speaker-tag hrh-speaker-a">⏸ Pause &amp; Predict</span>What do you notice here? Press Space to hear the next turn.`;
+        }
+      } else if (!audio.paused) {
+        renderRollingCaption(currentBeatIdx, audio.currentTime);
+      }
+      syncPlayUi();
+    });
+
+    audio.addEventListener('play', syncPlayUi);
+    audio.addEventListener('pause', syncPlayUi);
+    audio.addEventListener('ended', () => {
+      syncPlayUi();
+      imgEl.classList.add('is-pullback');
+      imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+      if (activeTrackMode === 'main' && challengeBtn) {
+        challengeBtn.classList.add('is-visible');
+      }
+    });
+
+    if (playBtn) playBtn.onclick = startOrToggle;
+
+    // Step 0: 1-Tap Visual Dare on the painting canvas before playback starts
+    if (dare) {
+      stageEl.addEventListener('click', (e) => {
+        if (activeTrackMode !== 'main' || spotterOn || loupeOn || dialog.classList.contains('has-started')) return;
+        const rect = imgEl.getBoundingClientRect();
+        if (
+          e.clientX < rect.left ||
+          e.clientX > rect.right ||
+          e.clientY < rect.top ||
+          e.clientY > rect.bottom
+        ) {
+          return;
+        }
+        const pctX = ((e.clientX - rect.left) / rect.width) * 100;
+        const pctY = ((e.clientY - rect.top) / rect.height) * 100;
+        const dist = Math.hypot(pctX - dare.targetX, pctY - dare.targetY);
+
+        const ripple = document.createElement('div');
+        ripple.className = 'hrh-dare-ripple';
+        ripple.style.left = `${e.clientX}px`;
+        ripple.style.top = `${e.clientY}px`;
+        dialog.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 900);
+
+        if (dareEl) {
+          dareEl.textContent = dist <= (dare.radius || 16) ? `🎯 ${dare.hitText}` : `👀 ${dare.missText}`;
+        }
+        setTimeout(() => {
+          if (audio && audio.paused && activeTrackMode === 'main') startOrToggle();
+        }, 1250);
+      });
+    }
+  } else if (secretBtn) {
+    let shown = false;
+    secretBtn.onclick = () => {
+      shown = !shown;
+      dialog.classList.toggle('has-started', shown);
+      if (shown && subEl) {
+        subEl.innerHTML = `<span class="hrh-speaker-tag hrh-speaker-a">● Curator’s Secret</span>${item.detectiveRiddle?.reveal || item.curatorHook}`;
+      }
+      secretBtn.innerHTML = shown
+        ? `<i class="fa-solid fa-eye-slash"></i><span>Hide Secret</span>`
+        : `<i class="fa-solid fa-sparkles"></i><span>Reveal Curator’s Secret</span>`;
+    };
+  }
+
+  // 2.8x Optical Free-Zoom Loupe
+  const updateLoupe = (clientX, clientY) => {
+    if (!loupeOn || !loupeEl) return;
+    const rect = imgEl.getBoundingClientRect();
+    if (clientX < rect.left || clientX > rect.right || clientY < rect.top || clientY > rect.bottom) {
+      loupeEl.style.display = 'none';
+      return;
+    }
+    const zoom = 2.8;
+    loupeEl.style.display = 'block';
+    loupeEl.style.left = `${clientX - 95}px`;
+    loupeEl.style.top = `${clientY - 95}px`;
+    loupeEl.style.backgroundImage = `url("${currentImgUrl}")`;
+    loupeEl.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
+    const relX = clientX - rect.left;
+    const relY = clientY - rect.top;
+    loupeEl.style.backgroundPosition = `${-(relX * zoom - 95)}px ${-(relY * zoom - 95)}px`;
+  };
+
+  if (loupeBtn) {
+    loupeBtn.onclick = () => {
+      loupeOn = !loupeOn;
+      loupeBtn.classList.toggle('is-on', loupeOn);
+      if (!loupeOn && loupeEl) loupeEl.style.display = 'none';
+    };
+  }
+
+  stageEl.addEventListener('pointermove', (e) => updateLoupe(e.clientX, e.clientY));
+
+  // Discreet Teacher Popover
+  if (teacherBtn && teacherDrawer) {
+    teacherBtn.onclick = (e) => {
+      e.stopPropagation();
+      teacherDrawer.classList.toggle('is-open');
+      teacherBtn.classList.toggle('is-on', teacherDrawer.classList.contains('is-open'));
+    };
+    const tClose = teacherDrawer.querySelector('[data-teacher-close]');
+    if (tClose) {
+      tClose.onclick = () => {
+        teacherDrawer.classList.remove('is-open');
+        teacherBtn.classList.remove('is-on');
+      };
+    }
+  }
+
+  const ppBtn = dialog.querySelector('[data-toggle-pause-predict]');
+  if (ppBtn) {
+    ppBtn.onclick = () => {
+      studioState.pauseBetweenBeats = !studioState.pauseBetweenBeats;
+      pausedAtBeat = -1;
+      const lbl = ppBtn.querySelector('[data-pp-state]');
+      if (lbl) {
+        lbl.textContent = studioState.pauseBetweenBeats ? 'On' : 'Off';
+        lbl.style.color = studioState.pauseBetweenBeats ? '#fbbf24' : '#94a3b8';
+      }
+    };
+  }
+
+  const spotBtn = dialog.querySelector('[data-toggle-spotter]');
+  const setSpotterActive = (nextState) => {
+    spotterOn = Boolean(nextState);
+    if (spotBtn) spotBtn.style.borderColor = spotterOn ? '#ef4444' : 'rgba(255,255,255,0.12)';
+    stageEl.style.cursor = spotterOn ? 'crosshair' : dare ? 'crosshair' : 'default';
+  };
+  if (spotBtn) {
+    spotBtn.onclick = () => setSpotterActive(!spotterOn);
+  }
+
+  // 3-Choice Post-Story Class Challenge Overlay & Printable A4 Mat
+  const chTabs = Array.from(dialog.querySelectorAll('[data-ch-tab]'));
+  const renderChallengeTab = (key = 'verbal') => {
+    if (!challengePanel || !tour?.classChallenge) return;
+    chTabs.forEach((t) => t.classList.toggle('is-active', t.dataset.chTab === key));
+    const ch = tour.classChallenge;
+    if (key === 'verbal' && ch.verbal) {
+      challengePanel.innerHTML = `
+        <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#fbbf24;margin-bottom:6px;">${escapeHtml(ch.verbal.title)}</div>
+        <div style="font-size:1.06rem;font-weight:600;color:#ffffff;margin-bottom:10px;">${escapeHtml(ch.verbal.prompt)}</div>
+        ${ch.verbal.tip ? `<div style="font-size:0.84rem;color:#94a3b8;"><strong style="color:#cbd5e1;">Pair Move:</strong> ${escapeHtml(ch.verbal.tip)}</div>` : ''}
+      `;
+    } else if (key === 'written' && ch.written) {
+      challengePanel.innerHTML = `
+        <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#38bdf8;margin-bottom:8px;">${escapeHtml(ch.written.title)}</div>
+        <div style="font-size:0.76rem;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;">Historical Context to Weave In:</div>
+        <ul style="margin:0 0 12px;padding-left:18px;font-size:0.88rem;color:#e2e8f0;display:flex;flex-direction:column;gap:5px;">
+          ${(ch.written.contextFacts || []).map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+        </ul>
+        <div style="background:rgba(56,189,248,0.1);border-left:3px solid #38bdf8;padding:10px 12px;border-radius:6px;font-size:0.9rem;color:#f8fafc;">
+          <strong>Task:</strong> ${escapeHtml(ch.written.task)}
+        </div>
+      `;
+    } else if (key === 'spotter' && ch.spotter) {
+      challengePanel.innerHTML = `
+        <div style="font-size:0.74rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#f87171;margin-bottom:6px;">${escapeHtml(ch.spotter.title)}</div>
+        <div style="font-size:0.98rem;font-weight:600;color:#ffffff;margin-bottom:14px;">${escapeHtml(ch.spotter.prompt)}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <button type="button" class="hrh-cbtn hrh-cbtn-primary" data-activate-spotter-challenge>
+            <i class="fa-solid fa-thumbtack" style="color:#dc2626;"></i> ${spotterOn ? 'Spotter Active — Tap canvas on the left' : 'Drop 2 Spotter Pins on Canvas'}
+          </button>
+          <button type="button" class="hrh-cbtn" data-clear-pins-challenge style="border-color:rgba(255,255,255,0.2);background:rgba(255,255,255,0.06);">Clear Pins</button>
+        </div>
+      `;
+      const actBtn = challengePanel.querySelector('[data-activate-spotter-challenge]');
+      if (actBtn) {
+        actBtn.onclick = () => {
+          if (activeTrackMode === 'painter' && painterBtn) painterBtn.click();
+          imgEl.classList.add('is-pullback');
+          imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+          setSpotterActive(true);
+          actBtn.innerHTML = '<i class="fa-solid fa-thumbtack" style="color:#dc2626;"></i> Spotter Active — Tap canvas on the left';
+        };
+      }
+      const clrBtn = challengePanel.querySelector('[data-clear-pins-challenge]');
+      if (clrBtn) {
+        clrBtn.onclick = () => {
+          while (pinEls.length) pinEls.pop().remove();
+        };
+      }
+    }
+  };
+
+  const setChallengeOpen = (openState) => {
+    if (!challengeOverlay || !tour?.classChallenge) return;
+    const isOpen = Boolean(openState);
+    if (isOpen) {
+      if (teacherDrawer) {
+        teacherDrawer.classList.remove('is-open');
+        if (teacherBtn) teacherBtn.classList.remove('is-on');
+      }
+      renderChallengeTab('verbal');
+    }
+    challengeOverlay.classList.toggle('is-open', isOpen);
+    dialog.classList.toggle('is-challenge-open', isOpen);
+  };
+
+  if (challengeBtn) {
+    challengeBtn.onclick = () => setChallengeOpen(!challengeOverlay?.classList.contains('is-open'));
+  }
+  const drawerChBtn = dialog.querySelector('[data-open-challenge-drawer]');
+  if (drawerChBtn) drawerChBtn.onclick = () => setChallengeOpen(true);
+
+  chTabs.forEach((t) => {
+    t.onclick = () => renderChallengeTab(t.dataset.chTab || 'verbal');
+  });
+
+  dialog.querySelectorAll('[data-challenge-close]').forEach((b) => {
+    b.onclick = () => setChallengeOpen(false);
+  });
+
+  dialog.querySelectorAll('[data-print-mat], [data-print-mat-drawer]').forEach((b) => {
+    b.onclick = () => openPrintableAnnotationMat(item, tour);
+  });
+
+  const clearBtn = dialog.querySelector('[data-clear-pins]');
+  if (clearBtn) {
+    clearBtn.onclick = () => {
+      while (pinEls.length) pinEls.pop().remove();
+    };
+  }
+
+  stageEl.addEventListener('click', (e) => {
+    if (!spotterOn) return;
+    const pin = document.createElement('div');
+    pin.className = 'hrh-spotter-pin';
+    pin.textContent = String(pinEls.length + 1);
+    pin.style.left = `${e.clientX}px`;
+    pin.style.top = `${e.clientY}px`;
+    dialog.appendChild(pin);
+    pinEls.push(pin);
+  });
+
+  const tToggle = dialog.querySelector('.hrh-gal-timer-toggle');
+  if (tToggle) tToggle.onclick = toggleTimer;
+  const tReset = dialog.querySelector('[data-timer-reset]');
+  if (tReset) tReset.onclick = () => resetTimer(180);
+
+  const onKeyDown = (e) => {
+    if (e.key === ' ' || e.code === 'Space') {
+      if (playBtn && document.activeElement?.tagName !== 'BUTTON') {
+        e.preventDefault();
+        playBtn.click();
+      }
+    } else if ((e.key === 'c' || e.key === 'C') && ccBtn) {
+      e.preventDefault();
+      ccBtn.click();
+    } else if (e.key === 'ArrowRight' && tour && beatDots[currentBeatIdx + 1]) {
+      e.preventDefault();
+      beatDots[currentBeatIdx + 1].click();
+    } else if (e.key === 'ArrowLeft' && tour && beatDots[currentBeatIdx - 1]) {
+      e.preventDefault();
+      beatDots[currentBeatIdx - 1].click();
+    }
+  };
+  document.addEventListener('keydown', onKeyDown);
+
+  const closeEl = dialog.querySelector('[data-cinema-close]');
+  if (closeEl) closeEl.onclick = closeProjectorMode;
+  dialog.addEventListener('cancel', () => closeProjectorMode());
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) closeProjectorMode();
+  });
+
+  activeCinemaCleanup = () => {
+    document.removeEventListener('keydown', onKeyDown);
+    pauseTimer();
+    if (audio) {
+      try {
+        audio.pause();
+        audio.src = '';
+      } catch (_) {}
+    }
+    if (dialog.open) {
+      try {
+        dialog.close();
+      } catch (_) {}
+    }
+    dialog.remove();
+  };
 }
 
-/**
- * Attach Event Listeners to Projector Mode
- */
-function attachProjectorEvents() {
-  const item = getActiveMasterpiece();
-
-  const closeBtn = document.getElementById('projector-close-btn');
-  if (closeBtn) closeBtn.onclick = closeProjectorMode;
-
-  const fullscreenBtn = document.getElementById('projector-fullscreen-btn');
-  if (fullscreenBtn) fullscreenBtn.onclick = toggleBrowserFullscreen;
-
-  const loupeBtn = document.getElementById('projector-loupe-btn');
-  if (loupeBtn) loupeBtn.onclick = () => toggleMagnifier(true);
-
-  const spotterBtn = document.getElementById('projector-spotter-btn');
-  if (spotterBtn) spotterBtn.onclick = () => toggleSpotter(true);
-
-  const clearPinsBtn = document.getElementById('projector-clear-pins-btn');
-  if (clearPinsBtn) clearPinsBtn.onclick = clearSpotterPins;
-
-  const theaterToggleBtn = document.getElementById('projector-theater-toggle-btn');
-  if (theaterToggleBtn) theaterToggleBtn.onclick = toggleTheaterFocus;
-
-  // Interactive Canvas Handling (Loupe + Spotter Pins + Theater Zoom)
-  const canvasContainer = document.getElementById('projector-canvas-container');
-  const loupeEl = document.getElementById('projector-loupe');
-
-  if (canvasContainer) {
-    // Pointer Move for Loupe
-    canvasContainer.onpointermove = (e) => {
-      if (!studioState.magnifierActive || !loupeEl) {
-        if (loupeEl) loupeEl.style.display = 'none';
-        return;
-      }
-      const rect = canvasContainer.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-
-      if (x < 0 || y < 0 || x > rect.width || y > rect.height) {
-        loupeEl.style.display = 'none';
-        return;
-      }
-
-      loupeEl.style.display = 'block';
-      loupeEl.style.left = `${x}px`;
-      loupeEl.style.top = `${y}px`;
-
-      // Optical 2.5x Zoom Calculation
-      const zoom = 2.5;
-      const bgW = rect.width * zoom;
-      const bgH = rect.height * zoom;
-      const bgX = -(x * zoom - 95);
-      const bgY = -(y * zoom - 95);
-
-      loupeEl.style.backgroundImage = `url('${item.image}')`;
-      loupeEl.style.backgroundSize = `${bgW}px ${bgH}px`;
-      loupeEl.style.backgroundPosition = `${bgX}px ${bgY}px`;
-    };
-
-    canvasContainer.onpointerleave = () => {
-      if (loupeEl) loupeEl.style.display = 'none';
-    };
-
-    // Canvas Click: Handle Spotter Pin Drop vs Theater Focus
-    canvasContainer.onclick = (e) => {
-      if (studioState.spotterActive) {
-        const rect = canvasContainer.getBoundingClientRect();
-        const xPercent = ((e.clientX - rect.left) / rect.width) * 100;
-        const yPercent = ((e.clientY - rect.top) / rect.height) * 100;
-        addSpotterPin(xPercent, yPercent);
-        return;
-      }
-
-      if (studioState.magnifierActive) {
-        // In magnifier mode, clicking does not trigger theater focus
-        return;
-      }
-
-      toggleTheaterFocus();
-    };
+export function closeProjectorMode() {
+  if (activeCinemaCleanup) {
+    activeCinemaCleanup();
+    activeCinemaCleanup = null;
   }
-
-  // Timer Buttons
-  const toggleBtn = document.querySelector(
-    '#masterpiece-projector-modal .masterpiece-timer-toggle-btn',
-  );
-  if (toggleBtn) toggleBtn.onclick = toggleTimer;
-
-  const resetBtn = document.getElementById('projector-timer-reset-btn');
-  if (resetBtn) resetBtn.onclick = () => resetTimer(180);
-
-  const addBtn = document.getElementById('projector-timer-add-btn');
-  if (addBtn) addBtn.onclick = () => adjustTimer(30);
-
-  const muteBtn = document.querySelector('#masterpiece-projector-modal .masterpiece-mute-btn');
-  if (muteBtn) muteBtn.onclick = toggleMute;
-
-  // Detective Riddle Toggle
-  const riddleBtn = document.getElementById('projector-riddle-toggle-btn');
-  if (riddleBtn) {
-    riddleBtn.onclick = () => {
-      studioState.riddleRevealed = !studioState.riddleRevealed;
-      const ans = document.getElementById('projector-riddle-answer');
-      if (ans) ans.style.display = studioState.riddleRevealed ? 'block' : 'none';
-      riddleBtn.textContent = studioState.riddleRevealed ? 'Hide Clue' : 'Reveal Clue';
-    };
-  }
-
-  // Artwork Switcher
-  const selectEl = document.getElementById('projector-artwork-select');
-  if (selectEl) {
-    selectEl.onchange = (e) => {
-      selectMasterpiece(e.target.value);
-    };
-  }
-
-  refreshPinsDOM();
 }
 
-/**
- * Generate Compact 72px Historical Art of the Week Strip HTML for the Homepage Dashboard
- */
+export async function launchMasterpieceAudioTour(masterpieceId) {
+  await openProjectorMode(masterpieceId);
+  const playBtn = document.querySelector('.hrh-cinema-dialog [data-cinema-play]');
+  if (playBtn) playBtn.click();
+}
+
+export function selectMasterpiece(id) {
+  openProjectorMode(id);
+}
+
+export function toggleMagnifier() {}
+export function toggleSpotter() {}
+export function clearSpotterPins() {}
+export function addSpotterPin() {}
+export function toggleBrowserFullscreen() {}
+export function toggleTheaterFocus() {}
+export function getArtistSpotlightCardHtml() {
+  return '';
+}
 export function getMasterpieceStarterStripHtml() {
-  const item = getActiveMasterpiece();
-
-  const cleanTitle = item.title.split('(')[0].trim();
-  const hookText = item.curatorHook
-    ? item.curatorHook.length > 130
-      ? item.curatorHook.slice(0, 127) + '...'
-      : item.curatorHook
-    : 'Primary visual source analysis: historical iconography, political patronage & symbolism.';
-
-  return `
-    <div class="masterpiece-starter-strip" style="background: linear-gradient(135deg, #ffffff 0%, #fbfcfe 100%); border: 1.5px solid var(--border-glass, #e2e8f0); border-left: 4.5px solid #d97706; border-radius: 14px; padding: 10px 18px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; box-sizing: border-box; flex-wrap: wrap;">
-      
-      <!-- Left Thumbnail & Centre Info -->
-      <div class="masterpiece-strip-info" style="display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1;">
-        <!-- Left: Small thumbnail preview of the artwork -->
-        <div class="masterpiece-strip-thumb-wrap" data-action="open-masterpiece-studio" style="position: relative; flex-shrink: 0; cursor: pointer;" title="Explore artwork in the Historical Gallery">
-          <img src="${item.image}" alt="${item.title}" class="masterpiece-strip-thumb" style="width: 62px; height: 52px; object-fit: cover; border-radius: 8px; border: 1.5px solid #cbd5e1; box-shadow: 0 2px 6px rgba(0,0,0,0.1); display: block; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease;" />
-          <span style="position: absolute; bottom: 2px; right: 2px; background: rgba(15, 23, 42, 0.85); color: #38bdf8; font-size: 0.6rem; padding: 1px 4px; border-radius: 3px; pointer-events: none; border: 1px solid rgba(255,255,255,0.2);">
-            <i class="fa-solid fa-magnifying-glass"></i>
-          </span>
-        </div>
-
-        <!-- Centre: Historical Art of the Week: Title (Artist) with badge -->
-        <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1;">
-          <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-            <span style="font-size: 0.67rem; font-weight: 800; background: #fffbeb; color: #b45309; border: 1px solid #fde68a; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 5px;">
-              <i class="fa-solid fa-palette"></i> Historical Art of the Week
-            </span>
-            <span style="font-size: 0.7rem; font-weight: 700; color: var(--text-muted, #64748b); text-transform: uppercase; letter-spacing: 0.05em;">
-              Visual Culture &amp; Primary Record
-            </span>
-          </div>
-          <div style="font-size: 1rem; font-weight: 700; color: var(--text-main, #0f172a); line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
-            <span style="font-family: 'Playfair Display', serif;">${cleanTitle}</span>
-            <span style="font-family: 'Outfit', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--text-muted, #64748b); margin-left: 6px;">(${item.artist}${item.date ? ', ' + item.date : ''})</span>
-          </div>
-          <div style="font-size: 0.77rem; color: #475569; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 650px; line-height: 1.3;">
-            <span style="font-weight: 700; color: #0f172a;">Iconography Clue:</span> ${hookText}
-          </div>
-        </div>
-      </div>
-
-      <!-- Right: Two quick tap buttons -->
-      <div class="masterpiece-strip-btn-group" style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap;">
-        <button class="btn-pedagogy-secondary masterpiece-strip-open-btn" data-action="open-masterpiece-studio" style="background: var(--bg-card, #ffffff); border: 1.5px solid #cbd5e1; color: var(--text-main, #1e293b); padding: 8px 13px; border-radius: 8px; font-weight: 700; font-size: 0.8rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); transition: all 0.2s ease;">
-          <i class="fa-solid fa-magnifying-glass" style="color: #2563eb; font-size: 0.75rem;"></i>
-          <span>Explore Artwork &amp; Analysis</span>
-        </button>
-        <button class="btn-pedagogy-primary masterpiece-strip-projector-btn" data-action="launch-masterpiece-projector" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border: 1.5px solid #334155; color: #ffffff; padding: 8px 14px; border-radius: 8px; font-weight: 700; font-size: 0.8rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(15, 23, 42, 0.25); transition: all 0.2s ease;">
-          <i class="fa-solid fa-chalkboard-user" style="color: #38bdf8;"></i>
-          <span>Whiteboard Projector</span>
-        </button>
-      </div>
-
-    </div>
-  `;
+  return '';
 }
-
-/**
- * Attach Event Listeners to the Historical Art of the Week Strip
- */
-export function attachStarterStripEvents(container) {
-  if (!container) return;
-
-  const thumbWrap = container.querySelector('.masterpiece-strip-thumb-wrap');
-  if (thumbWrap) {
-    thumbWrap.onclick = (e) => {
-      e.stopPropagation();
-      openProjectorMode();
-    };
-  }
-
-  const openBtn = container.querySelector('.masterpiece-strip-open-btn');
-  if (openBtn) {
-    openBtn.onclick = (e) => {
-      e.stopPropagation();
-      if (typeof window.switchView === 'function') {
-        window.switchView('masterpiece');
-      }
-    };
-  }
-
-  const projBtn = container.querySelector('.masterpiece-strip-projector-btn');
-  if (projBtn) {
-    projBtn.onclick = (e) => {
-      e.stopPropagation();
-      openProjectorMode();
-    };
-  }
-}
-
-/**
- * Generate Masterpiece Archive Tray HTML
- */
+export function attachStarterStripEvents() {}
 export function getMasterpieceArchiveTrayHtml() {
-  const currentItem = getActiveMasterpiece();
+  return '';
+}
+
+function renderGalleryPieceCard(m) {
+  const tourId = getMasterpieceTourId(m);
+  const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const meta = getGalleryMeta(m);
+  const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:30';
 
   return `
-    <div style="margin-top: 32px; background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 22px 24px; box-shadow: 0 4px 16px rgba(0,0,0,0.04);">
-      <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 10px;">
-        <div style="display: flex; align-items: center; gap: 10px;">
-          <span style="background: #fef3c7; color: #b45309; border: 1px solid #fde68a; padding: 4px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">
-            <i class="fa-solid fa-layer-group"></i> Masterpiece Archive Gallery
-          </span>
-          <span style="font-size: 0.88rem; font-weight: 700; color: #1e293b;">
-            Weekly Whiteboard Starters (KS3 & GCSE History)
-          </span>
-        </div>
-        <span style="font-size: 0.8rem; color: #64748b; font-weight: 600;">
-          5 Curated Masterpieces · One-Tap Instant Cue
-        </span>
+    <article class="hrh-gal-piece" data-open-piece="${m.id}">
+      <div class="hrh-gal-frame">
+        <img src="${getAssetUrl(m.image)}" alt="${m.title}" loading="lazy" />
+        ${
+          tourId
+            ? `<span class="hrh-gal-story-badge"><i class="fa-solid fa-headphones"></i> Two-Voice Story · ${durLabel}</span>`
+            : ''
+        }
       </div>
-
-      <div class="masterpiece-archive-tray">
-        ${MASTERPIECES_DATA.map((m) => {
-          const isActive = m.id === currentItem.id;
-          return `
-            <div class="masterpiece-archive-card ${isActive ? 'active-archive-card' : ''}" data-action="select-masterpiece" data-masterpiece-id="${m.id}">
-              <div style="position: relative; height: 124px; border-radius: 8px; overflow: hidden; background: #0b0f19; margin-bottom: 10px;">
-                <img src="${m.image}" alt="${m.title}" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;" class="archive-card-thumb" />
-                ${
-                  isActive
-                    ? `
-                  <div style="position: absolute; top: 8px; right: 8px; background: #f59e0b; color: #000000; font-size: 0.68rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4);">
-                    <i class="fa-solid fa-check"></i> ACTIVE
-                  </div>
-                `
-                    : ''
-                }
-                <div style="position: absolute; bottom: 6px; left: 6px; background: rgba(15, 23, 42, 0.85); color: #e2e8f0; font-size: 0.68rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; backdrop-filter: blur(4px);">
-                  ${m.date}
-                </div>
-              </div>
-
-              <div style="margin-bottom: 10px;">
-                <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #b45309; letter-spacing: 0.05em; margin-bottom: 3px;">
-                  ${m.artist}
-                </div>
-                <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.95rem; font-weight: 700; color: #0f172a; line-height: 1.25; margin-bottom: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
-                  ${m.title.split('(')[0].trim()}
-                </div>
-                <div style="font-size: 0.74rem; color: #64748b; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
-                  ${m.curatorBadge}
-                </div>
-              </div>
-
-              <button class="btn-cue-masterpiece" style="width: 100%; padding: 7px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; border: 1.5px solid ${isActive ? '#f59e0b' : '#cbd5e1'}; background: ${isActive ? '#f59e0b' : '#f8fafc'}; color: ${isActive ? '#000000' : '#334155'}; transition: all 0.2s ease; margin-top: auto;">
-                ${isActive ? '<i class="fa-solid fa-sparkles"></i> Currently Cued' : '<i class="fa-solid fa-play"></i> Cue Up Starter'}
-              </button>
-            </div>
-          `;
-        }).join('')}
+      <div>
+        <h3 class="hrh-gal-title">
+          ${cleanShortTitle(m.title)}<span class="hrh-gal-year">${m.date}</span>
+        </h3>
+        <p class="hrh-gal-hook">${meta.hook}</p>
       </div>
-    </div>
+    </article>
   `;
 }
 
-/**
- * Generate Main Studio HTML for Embedding in Dashboard / Dedicated View
- */
 export function getMasterpieceStudioHtml() {
-  const item = getActiveMasterpiece();
-  const timeFormatted = formatTime(studioState.timerSeconds);
-  const activePhase = getActivePhase(studioState.timerSeconds, studioState.timerDuration);
+  ensureGalleryStyles();
+  const filters = [
+    { key: 'all', label: 'All' },
+    { key: 'stories', label: '🎧 Stories' },
+    { key: 'KS2', label: 'KS2' },
+    { key: 'KS3', label: 'KS3' },
+    { key: 'GCSE', label: 'GCSE' },
+  ];
+
+  const filtered = MASTERPIECES_DATA.filter((m) => {
+    if (studioState.activeFilter === 'all') return true;
+    if (studioState.activeFilter === 'stories') return !!getMasterpieceTourId(m);
+    return getGalleryMeta(m).stage === studioState.activeFilter;
+  });
+
+  const featured = filtered.filter((m) => !!getMasterpieceTourId(m));
+  const rest = studioState.activeFilter === 'stories' ? [] : filtered.filter((m) => !getMasterpieceTourId(m));
 
   return `
-    <div class="masterpiece-studio-card" style="background: var(--bg-card, #ffffff); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 16px; padding: 22px 24px; margin-bottom: 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); position: relative;">
-      
-      <!-- Studio Header Bar -->
-      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 18px; border-bottom: 1px solid var(--border-glass, #e2e8f0); padding-bottom: 14px;">
-        <div style="display: flex; align-items: center; gap: 12px;">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);">
-            <i class="fa-solid fa-palette"></i>
-          </div>
+    <section class="hrh-gal-shell">
+      <div class="hrh-gal-inner">
+        <header class="hrh-gal-topbar">
           <div>
-            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              <span style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; background: #fef3c7; color: #b45309; border: 1px solid #fde68a; padding: 2px 8px; border-radius: 6px;">
-                ${item.weekTitle}
-              </span>
-              <span style="font-size: 0.74rem; font-weight: 700; color: var(--text-muted, #64748b);">
-                Interactive Classroom Starter Studio
-              </span>
-            </div>
-            <h2 style="margin: 2px 0 0 0; font-size: 1.18rem; font-weight: 800; color: var(--text-main, #0f172a); letter-spacing: -0.01em;">
-              ${item.title}
-            </h2>
+            <h1 class="hrh-gal-wordmark">The Gallery<span class="hrh-gal-sub">Look closer. Every canvas hides an argument.</span></h1>
           </div>
-        </div>
-
-        <!-- Studio Control Actions -->
-        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-          <!-- Masterpiece Selector Dropdown -->
-          <div style="position: relative;">
-            <select id="masterpiece-switcher-select" style="background: var(--bg-main, #f8fafc); border: 1.5px solid var(--border-glass, #cbd5e1); color: var(--text-main, #1e293b); padding: 7px 12px; border-radius: 8px; font-weight: 600; font-size: 0.82rem; cursor: pointer;">
-              ${MASTERPIECES_DATA.map((m) => `<option value="${m.id}" ${m.id === item.id ? 'selected' : ''}>${m.artist}: ${m.title.split('(')[0]}</option>`).join('')}
-            </select>
-          </div>
-
-          <!-- Whiteboard Projector Button -->
-          <button id="masterpiece-launch-projector-btn" data-action="launch-masterpiece-projector" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; border: 1.5px solid #334155; padding: 7px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);">
-            <i class="fa-solid fa-expand" style="color: #38bdf8;"></i>
-            <span>Classroom Projector</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Main Studio Layout: 2 Columns (Canvas & Timer/Starter) -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; align-items: start;">
-        
-        <!-- Left Column: Masterpiece Visual Canvas & Detective Riddle -->
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          
-          <!-- Masterpiece Painting Display Frame -->
-          <div style="position: relative; border-radius: 12px; overflow: hidden; border: 2px solid #334155; background: #0b0f19; box-shadow: 0 6px 18px rgba(0,0,0,0.15);">
-            <div style="max-height: 380px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #000000; cursor: zoom-in; position: relative;" id="masterpiece-canvas-preview" data-action="launch-masterpiece-projector" title="Click to launch fullscreen Whiteboard Projector">
-              <img src="${item.image}" alt="${item.title}" data-action="launch-masterpiece-projector" style="width: 100%; height: auto; max-height: 380px; object-fit: contain; transition: transform 0.3s ease; cursor: zoom-in;" class="masterpiece-img-hover" />
-              <div style="position: absolute; bottom: 10px; right: 10px; background: rgba(15, 23, 42, 0.85); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); padding: 4px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; display: flex; align-items: center; gap: 6px; pointer-events: none; backdrop-filter: blur(4px);">
-                <i class="fa-solid fa-expand" style="color: #38bdf8;"></i> Whiteboard Projector
-              </div>
-            </div>
-
-            <!-- Archival Museum Label Strip -->
-            <div style="background: rgba(15, 23, 42, 0.95); color: #f8fafc; padding: 10px 14px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-              <div>
-                <div style="font-weight: 700; font-size: 0.88rem; color: #ffffff;">${item.artist} (${item.artistDates})</div>
-                <div style="font-size: 0.74rem; color: #94a3b8;">${item.date} · ${item.medium} · ${item.location}</div>
-              </div>
-              <span style="background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.4); color: #fde68a; padding: 4px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-landmark"></i> ${item.curatorBadge}
-              </span>
-            </div>
-          </div>
-
-          <!-- Curator Hook Commentary -->
-          <div style="font-size: 0.85rem; color: var(--text-muted, #475569); line-height: 1.5; background: var(--bg-main, #f8fafc); border-radius: 10px; padding: 10px 14px; border-left: 3.5px solid #f59e0b;">
-            <strong style="color: var(--text-main, #0f172a);"><i class="fa-solid fa-quote-left" style="color: #f59e0b; margin-right: 4px;"></i> Historical Context:</strong> ${item.curatorHook}
-          </div>
-
-          <!-- Detective Riddle Card -->
-          <div style="background: linear-gradient(135deg, rgba(217, 119, 6, 0.08) 0%, rgba(180, 83, 9, 0.04) 100%); border: 1.5px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 14px 16px;">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
-              <span style="font-size: 0.78rem; font-weight: 800; color: #b45309; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-magnifying-glass-arrow-right"></i> ${item.detectiveRiddle.title}
-              </span>
-              <button id="masterpiece-riddle-btn" style="background: #f59e0b; border: none; color: #000000; font-size: 0.75rem; font-weight: 800; padding: 4px 10px; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
-                ${studioState.riddleRevealed ? '<i class="fa-solid fa-eye-slash"></i> <span>Hide Riddle Clue</span>' : '<i class="fa-solid fa-eye"></i> <span>Reveal Secret Allegory</span>'}
-              </button>
-            </div>
-            <div style="font-size: 0.88rem; color: var(--text-main, #1e293b); line-height: 1.45;">
-              ${item.detectiveRiddle.riddle}
-            </div>
-            <div id="masterpiece-riddle-answer" style="display: ${studioState.riddleRevealed ? 'block' : 'none'}; margin-top: 10px; background: #ffffff; border-left: 3.5px solid #f59e0b; border-radius: 6px; padding: 10px 12px; font-size: 0.84rem; color: #92400e; line-height: 1.45; box-shadow: 0 2px 6px rgba(0,0,0,0.03);">
-              <strong>Historical Revelation:</strong> ${item.detectiveRiddle.reveal}
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Right Column: Interactive Starter Timer & 3 Discussion Phases -->
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          
-          <!-- Artist Spotlight & Biographical Blurb -->
-          ${getArtistSpotlightCardHtml(item, false)}
-
-          <!-- Timer Display Card -->
-          <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-radius: 14px; padding: 16px 20px; color: #ffffff; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.2);">
-            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
-              <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #93c5fd; display: flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-stopwatch-20"></i> Classroom Starter Timer
-              </span>
-              <button class="masterpiece-mute-btn" style="background: transparent; border: none; color: #94a3b8; font-size: 1rem; cursor: pointer;" title="${studioState.isMuted ? 'Chime muted' : 'Chime enabled'}">
-                ${studioState.isMuted ? '<i class="fa-solid fa-volume-xmark"></i>' : '<i class="fa-solid fa-volume-high"></i>'}
-              </button>
-            </div>
-
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-              <!-- Large Digits -->
-              <div class="masterpiece-timer-display" style="font-family: 'Outfit', monospace; font-size: 2.8rem; font-weight: 900; letter-spacing: -0.02em; color: #ffffff; line-height: 1;">
-                <span class="masterpiece-timer-digits">${timeFormatted}</span>
-              </div>
-
-              <!-- Timer Controls -->
-              <div style="display: flex; align-items: center; gap: 8px;">
-                <button class="masterpiece-timer-toggle-btn" style="background: #2563eb; border: 1.5px solid #1d4ed8; color: #ffffff; padding: 9px 18px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);">
-                  <i class="fa-solid fa-play"></i> <span>Start 3m</span>
-                </button>
-                <button id="masterpiece-timer-reset-btn" style="background: #334155; border: 1.5px solid #475569; color: #f8fafc; padding: 9px 12px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; cursor: pointer;" title="Reset Timer">
-                  <i class="fa-solid fa-rotate-left"></i>
-                </button>
-                <button id="masterpiece-timer-add-btn" style="background: #334155; border: 1.5px solid #475569; color: #f8fafc; padding: 9px 10px; border-radius: 8px; font-weight: 700; font-size: 0.85rem; cursor: pointer;" title="Add 30 seconds">
-                  +30s
-                </button>
-              </div>
-            </div>
-
-            <!-- Progress Bar -->
-            <div style="background: rgba(255,255,255,0.1); border-radius: 5px; height: 6px; margin-top: 12px; overflow: hidden;">
-              <div class="masterpiece-timer-bar-fill" style="height: 100%; width: ${(studioState.timerSeconds / studioState.timerDuration) * 100}%; background: #f59e0b; transition: width 0.3s ease, background 0.3s ease;"></div>
-            </div>
-          </div>
-
-          <!-- 3 Starter Discussion Steps -->
-          <div style="display: flex; flex-direction: column; gap: 10px;">
-            ${item.starterQuestions
+          <nav class="hrh-gal-pills" aria-label="Gallery filters">
+            ${filters
               .map(
-                (q) => `
-              <div class="masterpiece-starter-step ${q.step === activePhase && studioState.timerSeconds > 0 ? 'active-step-glow' : ''}" data-step="${q.step}" style="background: var(--bg-main, #f8fafc); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 12px; padding: 12px 14px; transition: all 0.3s ease; position: relative;">
-                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-                  <div style="display: flex; align-items: center; gap: 6px;">
-                    <span style="background: ${q.color}22; color: ${q.color}; border: 1px solid ${q.color}55; padding: 2px 7px; border-radius: 5px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase;">
-                      <i class="fa-solid ${q.icon}"></i> ${q.phaseName}
-                    </span>
-                    <span style="font-size: 0.75rem; font-weight: 700; color: var(--text-main, #1e293b);">${q.badge}</span>
-                  </div>
-                  <span style="font-size: 0.72rem; color: var(--text-muted, #64748b); font-weight: 600; font-family: monospace;">${q.timeRange}</span>
-                </div>
-                <div style="font-size: 0.88rem; font-weight: 600; color: var(--text-main, #1e293b); line-height: 1.45;">
-                  ${q.question}
-                </div>
-              </div>
-            `,
+                (f) =>
+                  `<button type="button" class="hrh-gal-pill ${studioState.activeFilter === f.key ? 'is-active' : ''}" data-gal-filter="${f.key}">${f.label}</button>`
               )
               .join('')}
-          </div>
+          </nav>
+        </header>
 
-        </div>
+        ${
+          featured.length > 0
+            ? `<div class="hrh-gal-featured">${featured.map(renderGalleryPieceCard).join('')}</div>`
+            : ''
+        }
 
+        ${rest.length > 0 ? `<div class="hrh-gal-grid">${rest.map(renderGalleryPieceCard).join('')}</div>` : ''}
       </div>
-
-      <!-- Masterpiece Archive Gallery Tray -->
-      ${getMasterpieceArchiveTrayHtml()}
-
-    </div>
+    </section>
   `;
 }
 
-/**
- * Attach Event Listeners to the Embedded Studio Component
- */
 export function attachStudioEvents(container) {
   if (!container) return;
+  ensureGalleryStyles();
 
-  // Toggle button (Start / Pause)
-  const toggleBtn = container.querySelector('.masterpiece-timer-toggle-btn');
-  if (toggleBtn) toggleBtn.onclick = toggleTimer;
+  // Preload tour durations once so badges show exact MM:SS
+  preloadUnitSourceTours('masterpiece_gallery').then((loadedNew) => {
+    if (loadedNew && document.body.contains(container)) {
+      container.innerHTML = getMasterpieceStudioHtml();
+      attachStudioEvents(container);
+    }
+  });
 
-  // Reset button
-  const resetBtn = container.querySelector('#masterpiece-timer-reset-btn');
-  if (resetBtn) resetBtn.onclick = () => resetTimer(180);
-
-  // Add 30s
-  const addBtn = container.querySelector('#masterpiece-timer-add-btn');
-  if (addBtn) addBtn.onclick = () => adjustTimer(30);
-
-  // Mute button
-  const muteBtn = container.querySelector('.masterpiece-mute-btn');
-  if (muteBtn) muteBtn.onclick = toggleMute;
-
-  // Riddle Reveal button
-  const riddleBtn = container.querySelector('#masterpiece-riddle-btn');
-  if (riddleBtn) {
-    riddleBtn.onclick = () => {
-      studioState.riddleRevealed = !studioState.riddleRevealed;
-      const ans = container.querySelector('#masterpiece-riddle-answer');
-      if (ans) ans.style.display = studioState.riddleRevealed ? 'block' : 'none';
-      riddleBtn.innerHTML = studioState.riddleRevealed
-        ? `<i class="fa-solid fa-eye-slash"></i> <span>Hide Riddle Clue</span>`
-        : `<i class="fa-solid fa-eye"></i> <span>Reveal Secret Allegory</span>`;
-    };
-  }
-
-  // Artist Atelier Drawer button
-  const atelierBtn = container.querySelector('#masterpiece-atelier-btn');
-  if (atelierBtn) {
-    atelierBtn.onclick = () => {
-      studioState.atelierOpen = !studioState.atelierOpen;
-      const drawer = container.querySelector('#masterpiece-atelier-drawer');
-      if (drawer) drawer.style.display = studioState.atelierOpen ? 'block' : 'none';
-    };
-  }
-
-  // Projector launch buttons
-  const projBtn = container.querySelector('#masterpiece-launch-projector-btn');
-  if (projBtn) projBtn.onclick = openProjectorMode;
-
-  const canvasPreview = container.querySelector('#masterpiece-canvas-preview');
-  if (canvasPreview) canvasPreview.onclick = openProjectorMode;
-
-  // Artwork Switcher Dropdown
-  const selectEl = container.querySelector('#masterpiece-switcher-select');
-  if (selectEl) {
-    selectEl.onchange = (e) => {
-      selectMasterpiece(e.target.value);
-    };
-  }
-
-  // Archive Gallery Tray Card Clicks
-  container.querySelectorAll('[data-action="select-masterpiece"]').forEach((card) => {
-    card.onclick = (e) => {
-      e.stopPropagation();
-      const mid = card.dataset.masterpieceId;
-      if (mid) {
-        selectMasterpiece(mid);
-      }
+  container.querySelectorAll('[data-gal-filter]').forEach((btn) => {
+    btn.onclick = () => {
+      studioState.activeFilter = btn.dataset.galFilter || 'all';
+      container.innerHTML = getMasterpieceStudioHtml();
+      attachStudioEvents(container);
     };
   });
 
-  updateTimerDOM();
+  container.querySelectorAll('[data-open-piece]').forEach((card) => {
+    card.onclick = () => {
+      const id = card.dataset.openPiece;
+      if (id) openProjectorMode(id);
+    };
+  });
 }
 
-/**
- * Initialize / Render Studio inside any target container element
- */
 export function mountMasterpieceStudio(container) {
   if (!container) return;
   container.innerHTML = getMasterpieceStudioHtml();
   attachStudioEvents(container);
 }
 
-// Global window assignments for seamless cross-component triggering
+const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
+  'holbein_ambassadors',
+  'wright_air_pump',
+  'gower_armada_portrait_1588',
+  'sargent_gassed',
+];
+const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
+  'holbein_ambassadors',
+  'wright_air_pump',
+  'gower_armada_portrait_1588',
+];
+
+function getSpotlightPool(ks2Only = false) {
+  const ids = ks2Only ? HOMEPAGE_SPOTLIGHT_POOL_KS2 : HOMEPAGE_SPOTLIGHT_POOL_ALL;
+  return ids.map((id) => MASTERPIECES_DATA.find((m) => m.id === id)).filter(Boolean);
+}
+
+let homepageSpotlightIdx = null;
+
+export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
+  const pool = getSpotlightPool(ks2Only);
+  if (!pool.length) return '';
+  if (homepageSpotlightIdx === null) {
+    homepageSpotlightIdx = Math.floor(Date.now() / 86400000) % pool.length;
+  }
+  const safeIdx = ((homepageSpotlightIdx % pool.length) + pool.length) % pool.length;
+  const item = pool[safeIdx];
+  const meta = getGalleryMeta(item);
+  const tourId = getMasterpieceTourId(item);
+  const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '';
+
+  return `
+    <div class="hrh-home-gallery-strip no-print" data-ks2-only="${ks2Only ? '1' : '0'}" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;background:linear-gradient(135deg,#090d16 0%,#111827 100%);border:1px solid rgba(251,191,36,0.28);border-radius:14px;padding:12px 16px;margin-bottom:18px;box-shadow:0 8px 24px rgba(2,6,23,0.14);color:#f8fafc;">
+      <div style="display:flex;align-items:center;gap:14px;flex:1 1 360px;min-width:0;">
+        <button type="button" data-spot-open="${item.id}" title="Open in The Gallery Cinema Stage" style="width:112px;height:72px;flex-shrink:0;padding:0;border:1px solid rgba(255,255,255,0.16);border-radius:8px;overflow:hidden;background:#04060b;cursor:pointer;position:relative;">
+          <img src="${getAssetUrl(item.image)}" alt="${cleanShortTitle(item.title)}" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </button>
+        <div style="min-width:0;flex:1;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px;">
+            <span style="font-size:0.65rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;">TODAY’S PAINTING &bull; TWO-VOICE STORY</span>
+            <span style="font-size:0.66rem;font-weight:700;color:#cbd5e1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:1px 7px;border-radius:999px;">${safeIdx + 1} / ${pool.length}</span>
+          </div>
+          <div style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+            ${cleanShortTitle(item.title)} <span style="font-family:'Inter',sans-serif;font-size:0.78rem;font-weight:500;color:#94a3b8;margin-left:4px;">${item.date}</span>
+          </div>
+          <div style="font-size:0.79rem;color:#cbd5e1;line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+            ${meta.hook}
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex-shrink:0;">
+        <div style="display:inline-flex;align-items:center;gap:4px;margin-right:2px;">
+          <button type="button" data-spot-nav="-1" aria-label="Previous painting" title="Previous painting" style="width:28px;height:28px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.9rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&lsaquo;</button>
+          <button type="button" data-spot-nav="1" aria-label="Next painting" title="Next painting" style="width:28px;height:28px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.9rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
+        </div>
+        <button type="button" data-spot-listen="${item.id}" style="background:#f8fafc;color:#070a11;border:none;border-radius:999px;padding:7px 14px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;">
+          <i class="fa-solid fa-play"></i>
+          <span>Listen${durLabel ? ` (${durLabel})` : ''}</span>
+        </button>
+        <button type="button" data-spot-gallery style="background:rgba(251,191,36,0.14);color:#fde68a;border:1px solid rgba(251,191,36,0.35);border-radius:999px;padding:7px 13px;font-size:0.77rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;">
+          <span>The Gallery</span>
+          <i class="fa-solid fa-arrow-right" style="font-size:0.68rem;"></i>
+        </button>
+      </div>
+    </div>
+  `;
+}
+
+export function attachHomepageGallerySpotlightEvents(container) {
+  if (!container) return;
+  const strip = container.querySelector('.hrh-home-gallery-strip');
+  const ks2Only = strip?.dataset?.ks2Only === '1';
+
+  const rerender = () => {
+    container.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only });
+    attachHomepageGallerySpotlightEvents(container);
+  };
+
+  preloadUnitSourceTours('masterpiece_gallery').then((loadedNew) => {
+    if (loadedNew && document.body.contains(container)) rerender();
+  });
+
+  container.querySelectorAll('[data-spot-nav]').forEach((btn) => {
+    btn.onclick = () => {
+      const pool = getSpotlightPool(ks2Only);
+      if (!pool.length) return;
+      const delta = Number(btn.dataset.spotNav) || 1;
+      const cur = homepageSpotlightIdx ?? 0;
+      homepageSpotlightIdx = (((cur + delta) % pool.length) + pool.length) % pool.length;
+      rerender();
+    };
+  });
+
+  const openBtn = container.querySelector('[data-spot-open]');
+  if (openBtn) {
+    openBtn.onclick = () => openProjectorMode(openBtn.dataset.spotOpen);
+  }
+
+  const listenBtn = container.querySelector('[data-spot-listen]');
+  if (listenBtn) {
+    listenBtn.onclick = () => launchMasterpieceAudioTour(listenBtn.dataset.spotListen);
+  }
+
+  const galleryBtn = container.querySelector('[data-spot-gallery]');
+  if (galleryBtn) {
+    galleryBtn.onclick = () => {
+      if (typeof window !== 'undefined' && window.switchView) {
+        window.switchView('masterpiece');
+      }
+    };
+  }
+}
+
 if (typeof window !== 'undefined') {
   window.openMasterpieceProjector = openProjectorMode;
   window.closeMasterpieceProjector = closeProjectorMode;
+  window.launchMasterpieceAudioTour = launchMasterpieceAudioTour;
   window.toggleMasterpieceTimer = toggleTimer;
   window.selectMasterpiece = selectMasterpiece;
-  window.toggleBrowserFullscreen = toggleBrowserFullscreen;
-  window.toggleTheaterFocus = toggleTheaterFocus;
-  window.toggleMagnifier = toggleMagnifier;
-  window.toggleSpotter = toggleSpotter;
-  window.clearSpotterPins = clearSpotterPins;
-  window.playTransitionChime = playTransitionChime;
   window.studioState = studioState;
   window.updateTimerDOM = updateTimerDOM;
-}
-
-if (typeof document !== 'undefined') {
-  document.addEventListener('fullscreenchange', () => {
-    const isFs = !!document.fullscreenElement;
-    const icon = document.getElementById('projector-fullscreen-icon');
-    const text = document.getElementById('projector-fullscreen-text');
-    if (icon) {
-      icon.className = isFs ? 'fa-solid fa-compress' : 'fa-solid fa-expand';
-    }
-    if (text) {
-      text.textContent = isFs ? 'Exit Fullscreen' : 'Fullscreen';
-    }
-  });
 }

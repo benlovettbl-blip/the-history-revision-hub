@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-02T17:47:36.392Z",
+  "updatedAt": "2026-12-03T00:05:57.447Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -55806,6 +55806,104 @@
       "bytes": 70796,
       "mtimeMs": 1796174286483,
       "uploadedAt": "2026-12-02T01:18:24.218Z"
+    },
+    "audio/source_tours/masterpiece_sargent_gassed.mp3": {
+      "sha256": "e15ab9608c5241d2e318b5e67c941cf1605bfab210ce2abe80234698c44fc226",
+      "md5": "84d58203b39fef8aaabdeab88f7bb217",
+      "bytes": 640556,
+      "mtimeMs": 1796249813774,
+      "uploadedAt": "2026-12-02T22:22:11.953Z"
+    },
+    "audio/source_tours/masterpiece_holbein_ambassadors.mp3": {
+      "sha256": "9ba028d9b419b5288c0c86dd85e5e3ce3a293175d0b871e50d7eb949c01e689d",
+      "md5": "e121cf260d302add247e11f69bbcaa7e",
+      "bytes": 837356,
+      "mtimeMs": 1796249806650,
+      "uploadedAt": "2026-12-02T22:22:11.925Z"
+    },
+    "audio/source_tours/masterpiece_sargent_gassed_v2.mp3": {
+      "sha256": "e15ab9608c5241d2e318b5e67c941cf1605bfab210ce2abe80234698c44fc226",
+      "md5": "84d58203b39fef8aaabdeab88f7bb217",
+      "bytes": 640556,
+      "mtimeMs": 1796249813774,
+      "uploadedAt": "2026-12-02T22:22:11.893Z"
+    },
+    "audio/source_tours/masterpiece_holbein_ambassadors_v2.mp3": {
+      "sha256": "9ba028d9b419b5288c0c86dd85e5e3ce3a293175d0b871e50d7eb949c01e689d",
+      "md5": "e121cf260d302add247e11f69bbcaa7e",
+      "bytes": 837356,
+      "mtimeMs": 1796249806650,
+      "uploadedAt": "2026-12-02T22:22:11.960Z"
+    },
+    "audio/source_tours/masterpiece_holbein_ambassadors_v3.mp3": {
+      "sha256": "c46be2fa1af2b7d5493d6427b77a176b60c259d5ca208d5b5c477ddca09f2400",
+      "md5": "998238866bac865c48caa45d240daa9b",
+      "bytes": 977516,
+      "mtimeMs": 1796253324865,
+      "uploadedAt": "2026-12-02T22:48:50.204Z"
+    },
+    "audio/source_tours/masterpiece_sargent_gassed_v3.mp3": {
+      "sha256": "ab08f9727058a051fa9199e5445009ba8dd2baff8b7b0eb2d6fd804c6ddf7d14",
+      "md5": "8023a88770300fd11973e599086bbf91",
+      "bytes": 765740,
+      "mtimeMs": 1796253326760,
+      "uploadedAt": "2026-12-02T22:48:50.231Z"
+    },
+    "audio/source_tours/masterpiece_sargent_gassed_v4.mp3": {
+      "sha256": "a65c7d516b4dc55d82151daef0213aa9d71ccdd4fe663d846085367373fd2428",
+      "md5": "6a56f0fed5aec337d3de4189f69d7ad1",
+      "bytes": 886508,
+      "mtimeMs": 1796255805053,
+      "uploadedAt": "2026-12-02T23:18:24.770Z"
+    },
+    "audio/source_tours/painter_holbein_v1.mp3": {
+      "sha256": "3d9fde9f3fcacf89f744953dd8999802dbea2283e58bb7530b09c550ea50fb06",
+      "md5": "98fc9e87ab4915d58a8aca04599e0914",
+      "bytes": 383084,
+      "mtimeMs": 1796255799239,
+      "uploadedAt": "2026-12-02T23:18:24.775Z"
+    },
+    "audio/source_tours/painter_sargent_v1.mp3": {
+      "sha256": "5a4e73463305ed74674010f1cde903ad473bed4fee4cefac50926f54f6c02721",
+      "md5": "23f219a794561c8deac807ddadaaf6a3",
+      "bytes": 396332,
+      "mtimeMs": 1796255806710,
+      "uploadedAt": "2026-12-02T23:18:24.785Z"
+    },
+    "audio/source_tours/masterpiece_holbein_ambassadors_v4.mp3": {
+      "sha256": "c46be2fa1af2b7d5493d6427b77a176b60c259d5ca208d5b5c477ddca09f2400",
+      "md5": "998238866bac865c48caa45d240daa9b",
+      "bytes": 977516,
+      "mtimeMs": 1796255797300,
+      "uploadedAt": "2026-12-02T23:18:24.840Z"
+    },
+    "audio/source_tours/masterpiece_wright_air_pump_v4.mp3": {
+      "sha256": "a94ba4304b989143b7b151f3eb01e197e9cd3127fa3f4646b5c58af07901c3a0",
+      "md5": "17524c712115121f077a4ca5e3fc13e7",
+      "bytes": 763244,
+      "mtimeMs": 1796255966584,
+      "uploadedAt": "2026-12-03T00:05:57.371Z"
+    },
+    "audio/source_tours/masterpiece_armada_portrait_v4.mp3": {
+      "sha256": "1ff6e4d27bf25d98bc978158a3180ae5625baecbbe582b89d95e0c553691678a",
+      "md5": "7ac953942dbe5b5f5439446a47c82489",
+      "bytes": 704492,
+      "mtimeMs": 1796256264261,
+      "uploadedAt": "2026-12-03T00:05:57.373Z"
+    },
+    "audio/source_tours/painter_wright_v1.mp3": {
+      "sha256": "170e01ca21fb51ed7c6f1389c16805ef2caf87bb6da6805619c703c843a4aa5f",
+      "md5": "18d57feb7a42f71457f02ee06e50a824",
+      "bytes": 348140,
+      "mtimeMs": 1796256118593,
+      "uploadedAt": "2026-12-03T00:05:57.395Z"
+    },
+    "audio/source_tours/painter_gower_v1.mp3": {
+      "sha256": "ca8770981f668081a01f3723a457a1a6ad81764905772ec9e6978bd3d7c8d577",
+      "md5": "9dea2cdcf1f7996bab2748080ff98888",
+      "bytes": 356972,
+      "mtimeMs": 1796256345844,
+      "uploadedAt": "2026-12-03T00:05:57.446Z"
     }
   }
 }

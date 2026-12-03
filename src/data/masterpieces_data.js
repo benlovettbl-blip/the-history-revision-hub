@@ -1016,7 +1016,7 @@ export const MASTERPIECES_DATA = [
     medium: 'Oil on oak panel',
     location: 'National Maritime Museum, Greenwich / Woburn Abbey Collection',
     dimensions: '112.5 cm × 127 cm',
-    image: '/images/armada_portrait.jpg',
+    image: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
     curatorBadge: 'Masterpiece Studio · Imperial Propaganda',
     curatorHook:
       'The supreme icon of English Renaissance statecraft. Painted following the 1588 defeat of the Spanish Armada, Elizabeth rests her fingers upon the Americas on a terrestrial globe, flanked by windows showing the burning Spanish fleet and the Protestant Wind.',

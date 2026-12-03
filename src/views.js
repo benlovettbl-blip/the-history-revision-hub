@@ -129,6 +129,7 @@ export function renderDashboard() {
           </button>
         </div>
       </div>
+      <div id="homepage-gallery-spotlight-root"></div>
   `;
 
   // Key Stage 2 Grouping (7 British Chronological/Thematic/Local Units + 5 World/Ancient Civilisation Units = 12-Unit Symmetrical Grid)
@@ -554,6 +555,28 @@ export function renderDashboard() {
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px;">
         
+        <!-- Masterpiece Gallery Spotlight -->
+        <div style="background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%); border: 1.5px solid #fdba74; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(234, 88, 12, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
+          <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
+            <div style="width: 44px; height: 44px; border-radius: 10px; background: #ea580c; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; box-shadow: 0 4px 10px rgba(234, 88, 12, 0.25);">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <div>
+              <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
+                <span style="font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: #c2410c; color: #ffffff; padding: 2px 7px; border-radius: 10px;">Art History</span>
+                <span style="font-size: 0.72rem; font-weight: 700; color: #9a3412;">Audio-Guided Visual Culture</span>
+              </div>
+              <div style="font-size: 0.92rem; font-weight: 700; color: #7c2d12;">
+                The Masterpiece Gallery
+              </div>
+            </div>
+          </div>
+          <button class="btn-pedagogy-primary" onclick="window.switchView('masterpiece')" style="background: #c2410c; border-color: #9a3412; padding: 8px 14px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; cursor: pointer; color: #ffffff; flex-shrink: 0;">
+            <span>Enter Gallery</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
         <!-- Competition Spotlight -->
         <div style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #fde68a; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
           <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
@@ -611,6 +634,17 @@ export function renderDashboard() {
     import('./masterpiece_studio.js').then(({ attachStarterStripEvents }) => {
       attachStarterStripEvents(stripRoot);
     });
+  }
+
+  const gallerySpotRoot = document.getElementById('homepage-gallery-spotlight-root');
+  if (gallerySpotRoot) {
+    import('./masterpiece_studio.js').then(
+      ({ getHomepageGallerySpotlightHtml, attachHomepageGallerySpotlightEvents }) => {
+        if (!document.body.contains(gallerySpotRoot)) return;
+        gallerySpotRoot.innerHTML = getHomepageGallerySpotlightHtml({ ks2Only: isLockedKs2Dash });
+        attachHomepageGallerySpotlightEvents(gallerySpotRoot);
+      }
+    );
   }
 
   // Attach Stage Filter interactivity
@@ -786,12 +820,12 @@ function attachDashboardStageFilter(container) {
 export async function renderMasterpieceView() {
   const container = document.getElementById('main-content');
   const contentArea = document.getElementById('content-area');
-  if (contentArea) contentArea.style.paddingTop = '1.5rem';
+  if (contentArea) contentArea.style.paddingTop = '0';
 
   const { getMasterpieceStudioHtml, attachStudioEvents } = await import('./masterpiece_studio.js');
 
   container.innerHTML = `
-    <div style="max-width: 1180px; margin: 0 auto; padding: 0 24px 60px 24px;">
+    <div style="margin: 0; padding: 0; background: #070a11;">
       <button id="masterpiece-back-to-dashboard-btn" style="display:none;" onclick="window.switchView('dashboard')"></button>
       <div id="masterpiece-studio-root">
         ${getMasterpieceStudioHtml()}
