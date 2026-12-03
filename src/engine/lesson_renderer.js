@@ -1110,10 +1110,15 @@ export function renderLesson(lesson) {
     }
   }
   if (useSplitHero && lessonMasterpiece) {
+    const isParallel = lessonMasterpiece.kind === 'parallel_witness';
+    const mpLabel = isParallel
+      ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
+      : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
+    const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
     heroSubStripItems.push(`
-      <button type="button" class="lesson-hero-subchip lesson-hero-subchip-art" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open Masterpiece Story: ${lessonMasterpiece.shortTitle}">
-        <i class="fas fa-palette" aria-hidden="true"></i>
-        <span>Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})</span>
+      <button type="button" class="lesson-hero-subchip lesson-hero-subchip-art${isParallel ? ' is-parallel-witness' : ''}" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open ${mpLabel}">
+        <i class="${mpIcon}" aria-hidden="true"></i>
+        <span>${mpLabel}</span>
       </button>
     `);
   }
@@ -1136,10 +1141,17 @@ export function renderLesson(lesson) {
         }
         ${
           lessonMasterpiece
-            ? `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.55); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
-                <i class="fas fa-palette" style="color: #fbbf24;"></i>
-                <span>Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})</span>
-              </button>`
+            ? (() => {
+                const isParallel = lessonMasterpiece.kind === 'parallel_witness';
+                const mpLabel = isParallel
+                  ? `Parallel Witness: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`
+                  : `Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})`;
+                const mpIcon = isParallel ? 'fas fa-scale-balanced' : 'fas fa-palette';
+                return `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.9); color: ${isParallel ? '#e2e8f0' : '#fef3c7'}; border: 1px solid ${isParallel ? 'rgba(148,163,184,0.55)' : 'rgba(251,191,36,0.55)'}; border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+                <i class="${mpIcon}" style="color: ${isParallel ? '#cbd5e1' : '#fbbf24'};"></i>
+                <span>${mpLabel}</span>
+              </button>`;
+              })()
             : ''
         }
       </div>

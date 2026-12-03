@@ -1529,7 +1529,7 @@
       "key_stage": "GCSE (Key Stage 4)",
       "unit_title": "Paper 2: Conflict in the Middle East, 1945-1995",
       "total_lessons": 13,
-      "total_sources": 246,
+      "total_sources": 249,
       "sources": [
         {
           "lesson_num": 1,
@@ -5271,10 +5271,55 @@
           "source_url": "https://commons.wikimedia.org/wiki/Category:Oslo_City_Hall",
           "asset_path": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
           "caption": "Oslo City Hall in Norway, where secret back-channel diplomacy laid the foundation for the 1993 Oslo I Accord."
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "KT 2.2: The Six-Day War, May–June 1967",
+          "source_id": "Parallel Witness Station 3 (Lens 2)",
+          "artifact_title": "Palestinian Refugees Crossing the Destroyed Allenby Bridge Over the Jordan River (June 1967)",
+          "date": "June 1967",
+          "creator": "Archival Press Photographer (Unknown Author — Public Domain)",
+          "repository": "Wikimedia Commons / UNRWA Archival Collection",
+          "accession_id": "Commons: File:Palestinian refugees crossing the destroyed Allenby Bridge in 1967.jpg",
+          "rights_status": "Public Domain (Wikimedia Commons Verified Archival Media — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Palestinian_refugees_crossing_the_destroyed_Allenby_Bridge_in_1967.jpg",
+          "asset_path": "/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg",
+          "caption": "Displaced Palestinian families crossing wooden planks laid across the bombed steel girders of the Allenby Bridge over the Jordan River during the June 1967 war."
+        },
+        {
+          "lesson_num": 11,
+          "lesson_title": "KT 3.2: The PLO in Lebanon & The 1982 Invasion, 1974–1985",
+          "source_id": "Parallel Witness Station 4 (Lens 2)",
+          "artifact_title": "Young Israeli Child Inside a Kiryat Shmona Underground Bomb Shelter During the Lebanese Border Ceasefire (23 July 1981)",
+          "date": "23 July 1981",
+          "creator": "IPPA Photographer / Dan Hadani Collection",
+          "repository": "National Library of Israel — Dan Hadani Archive (FL45837348)",
+          "accession_id": "NLI-DanHadani-FL45837348",
+          "rights_status": "Creative Commons Attribution 4.0 International (CC BY 4.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Following_the_cease_fire_on_the_Lebanese_border,_the_citizens_of_Kiryat_Shmona_are_able_to_relax_(FL45837348).jpg",
+          "asset_path": "/images/cme_new/kt3/cme_parallel_kiryat_shmona_shelter_1981.jpg",
+          "caption": "A young Israeli toddler in pyjamas playing on the concrete floor of an underground bomb shelter in Kiryat Shmona lined with metal bunk beds after Katyusha rocket attacks on northern Galilee (23 July 1981)."
+        },
+        {
+          "lesson_num": 13,
+          "lesson_title": "KT 3.4: Superpower Shifts, the Oslo Accords & Oslo II, 1989–1995",
+          "source_id": "Parallel Witness Station 5 (Lens 1)",
+          "artifact_title": "Palestinian Worshippers Gathering in Prayer at Haram al-Sharif Following the Hebron Ibrahimi Mosque Massacre (25 February 1994)",
+          "date": "25 February 1994",
+          "creator": "Gideon Markowiz / Dan Hadani Collection",
+          "repository": "National Library of Israel — Dan Hadani Archive",
+          "accession_id": "NLI-DanHadani-1994-V",
+          "rights_status": "Creative Commons Attribution 4.0 International (CC BY 4.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Clashes_following_the_Cave_of_the_Patriarchs_massacre,_1994_Dan_Hadani_Archive_V.jpg",
+          "asset_path": "/images/cme_new/kt3/cme_parallel_jerusalem_prayer_feb1994.jpg",
+          "caption": "Ordinary Palestinian worshippers gathered in solemn Friday prayer across the courtyard of Haram al-Sharif beneath the scaffolding-wrapped Dome of the Rock on 25 February 1994, hours after the Ibrahimi Mosque massacre in Hebron."
         }
       ],
       "exam_board": "Edexcel GCSE (9-1) History Paper 2 (Option P4)",
-      "last_synchronized": "2026-11-14"
+      "last_synchronized": "2026-12-03"
     },
     "weimar_nazi_germany": {
       "unit_id": "weimar_nazi_germany",
@@ -63737,9 +63782,9 @@
     }
   },
   "total_units": 44,
-  "total_sources": 4580,
+  "total_sources": 4583,
   "total_lessons": 361,
-  "total_registered_sources": 4580,
+  "total_registered_sources": 4583,
   "last_audit": "2026-12-02",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

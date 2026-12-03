@@ -19,6 +19,7 @@ import {
   SOURCE_TOUR_REGISTRY,
   stopActiveSourceTourAudio,
 } from './engine/source_tour_engine.js';
+import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
 
 const MASTERPIECE_TOUR_IDS = {
   holbein_ambassadors: 'masterpiece_holbein_ambassadors',
@@ -47,6 +48,11 @@ const MASTERPIECE_TOUR_IDS = {
   brueghel_village_lawyer: 'masterpiece_brueghel_village_lawyer',
   peake_elizabeth_procession_1601: 'masterpiece_peake_elizabeth_procession',
   loutherbourg_gravelines_1588: 'masterpiece_loutherbourg_gravelines_1588',
+  parallel_cme_1948_haifa_galilee: 'parallel_cme_1948_haifa_galilee',
+  parallel_cme_1950_two_tent_cities: 'parallel_cme_1950_two_tent_cities',
+  parallel_cme_1967_wall_and_bridge: 'parallel_cme_1967_wall_and_bridge',
+  parallel_cme_1982_border_children: 'parallel_cme_1982_border_children',
+  parallel_cme_1994_oslo_prayer_candles: 'parallel_cme_1994_oslo_prayer_candles',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -159,7 +165,41 @@ const GALLERY_CURATION_META = {
     stage: 'KS3',
     hook: 'Quiet domestic guilt weaponised into wartime recruitment.',
   },
+  parallel_cme_1948_haifa_galilee: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'One war, two opposite journeys: arrival at Haifa and exile in Galilee.',
+  },
+  parallel_cme_1950_two_tent_cities: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Nearly identical canvas tents on the same coast — separated by citizenship and law.',
+  },
+  parallel_cme_1967_wall_and_bridge: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Six days in June: stunned awe at the Western Wall and families crossing a broken bridge.',
+  },
+  parallel_cme_1982_border_children: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Children caught on either side of the northern border: rubble in Sidon and a shelter in Galilee.',
+  },
+  parallel_cme_1994_oslo_prayer_candles: {
+    stage: 'GCSE',
+    kind: 'parallel_witness',
+    hook: 'Prayer in Jerusalem and candlelight in Tel Aviv as extremists struck at the Oslo peace process.',
+  },
 };
+
+function isKs2GallerySafeguardActive() {
+  if (typeof window === 'undefined') return false;
+  try {
+    if (isKs2PortalSession() || isKs2ActiveContext()) return true;
+    if (document.body?.classList.contains('ks2-portal-active')) return true;
+  } catch (_) {}
+  return false;
+}
 
 export const studioState = {
   currentId: 'holbein_ambassadors',
@@ -239,7 +279,9 @@ function getGalleryMeta(item) {
 }
 
 function cleanShortTitle(raw = '') {
-  return String(raw).split('(')[0].split(':')[0].trim();
+  const noParen = String(raw).split('(')[0].trim();
+  if (/^\d{4}/.test(noParen)) return noParen;
+  return noParen.split(':')[0].trim();
 }
 
 function cleanArtistName(raw = '') {
@@ -950,6 +992,143 @@ function ensureGalleryStyles() {
     .hrh-cinema-dialog.is-playing .hrh-cinema-top:hover {
       opacity: 1;
     }
+    .hrh-cinema-dialog.is-diptych .hrh-cinema-top,
+    .hrh-cinema-dialog.is-diptych.is-playing .hrh-cinema-top {
+      opacity: 1 !important;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(4, 6, 11, 0.92) 100%);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+      padding: 10px 20px;
+    }
+    .hrh-diptych-banner {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .hrh-diptych-kicker {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+    }
+    .hrh-diptych-lens-pill {
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .hrh-diptych-lens-pill.is-a {
+      background: rgba(251, 191, 36, 0.16);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.4);
+    }
+    .hrh-diptych-lens-pill.is-b {
+      background: rgba(56, 189, 248, 0.16);
+      color: #bae6fd;
+      border-color: rgba(56, 189, 248, 0.4);
+    }
+    .hrh-diptych-stage {
+      flex: 1 1 0%;
+      min-width: 0;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 14px;
+      width: 100%;
+      height: 100%;
+      padding: 8px 14px;
+      box-sizing: border-box;
+    }
+    .hrh-diptych-pane {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 0;
+      height: 100%;
+      background: #080d17;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 10px;
+      overflow: hidden;
+      will-change: opacity;
+      transition: opacity 0.65s ease, border-color 0.65s ease, box-shadow 0.65s ease;
+    }
+    .hrh-diptych-stage[data-active-frame="A"] .hrh-diptych-pane[data-frame="A"] {
+      border-color: rgba(251, 191, 36, 0.58);
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.25), 0 18px 44px rgba(0, 0, 0, 0.7);
+    }
+    .hrh-diptych-stage[data-active-frame="B"] .hrh-diptych-pane[data-frame="B"] {
+      border-color: rgba(56, 189, 248, 0.58);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.25), 0 18px 44px rgba(0, 0, 0, 0.7);
+    }
+    .hrh-diptych-stage[data-active-frame="A"] .hrh-diptych-pane[data-frame="B"],
+    .hrh-diptych-stage[data-active-frame="B"] .hrh-diptych-pane[data-frame="A"] {
+      opacity: 0.56;
+    }
+    .hrh-diptych-viewport {
+      position: relative;
+      flex: 1 1 auto;
+      min-width: 0;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #03050a;
+      padding: 6px;
+      box-sizing: border-box;
+    }
+    .hrh-diptych-label {
+      flex-shrink: 0;
+      padding: 7px 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.92);
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .hrh-gal-diptych-thumb {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-items: center;
+    }
+    .hrh-gal-diptych-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    @media (max-width: 768px) {
+      .hrh-cinema-dialog.is-diptych .hrh-cinema-top {
+        padding: 8px 12px;
+      }
+      .hrh-diptych-stage {
+        flex: 1 1 0%;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 8px;
+        padding: 6px 8px;
+      }
+      .hrh-diptych-label {
+        font-size: 0.69rem;
+        padding: 5px 8px;
+      }
+    }
     .hrh-cinema-close {
       width: 36px;
       height: 36px;
@@ -1253,8 +1432,23 @@ function ensureGalleryStyles() {
       .hrh-cinema-workspace {
         flex-direction: column;
       }
+      .hrh-cinema-stage,
+      .hrh-diptych-stage {
+        height: auto;
+        flex: 1 1 0%;
+        min-height: 0;
+      }
+      .hrh-challenge-pane {
+        width: 100%;
+        height: 0;
+        max-height: 0;
+        padding: 0;
+        border-left: none;
+        transition: max-height 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      }
       .hrh-challenge-pane.is-open {
         width: 100%;
+        height: auto;
         max-height: 44dvh;
         border-left: none;
         border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -1304,16 +1498,25 @@ function escapeHtml(str = '') {
 
 export function openPrintableAnnotationMat(item, tour) {
   if (!item || !tour) return;
+  const isDiptych = tour.layout === 'diptych';
   const hotspots = Array.isArray(tour.annotationHotspots) ? tour.annotationHotspots : [];
-  const leftSpots = hotspots.slice(0, 3);
-  const rightSpots = hotspots.slice(3, 5);
+  const leftSpots = isDiptych
+    ? hotspots.filter((s) => !s.frame || s.frame === 'A').slice(0, 2)
+    : hotspots.slice(0, 3);
+  const rightSpots = isDiptych
+    ? hotspots.filter((s) => s.frame === 'B').slice(0, 2)
+    : hotspots.slice(3, 5);
   const facts = Array.isArray(tour.classChallenge?.written?.contextFacts)
     ? tour.classChallenge.written.contextFacts
     : [];
   const plaqueTask =
     tour.classChallenge?.written?.task ||
-    'Write a 3-sentence museum label explaining what this painting reveals about the era.';
+    (isDiptych
+      ? 'Write a focused Paper 2 paragraph explaining two lasting consequences of this turning point using both photographs.'
+      : 'Write a 3-sentence museum label explaining what this painting reveals about the era.');
   const imgUrl = getAssetUrl(tour.image || item.image);
+  const imgAUrl = getAssetUrl(tour.imageA || tour.image || item.image);
+  const imgBUrl = getAssetUrl(tour.imageB || item.imageB || tour.image || item.image);
   const painter = tour.painterTrack || null;
   const painterImgUrl = painter?.image ? getAssetUrl(painter.image) : '';
   const painterName = painter?.name || item.artist || 'The Artist';
@@ -1327,6 +1530,7 @@ export function openPrintableAnnotationMat(item, tour) {
   const renderCalloutBox = (spot) => {
     const cue = spot.cue || spot.label || `Detail ${spot.num}`;
     const prompt = spot.prompt || '';
+    const lineCount = isDiptych ? 4 : 3;
     return `
     <div class="callout-box">
       <div class="callout-head">
@@ -1337,13 +1541,88 @@ export function openPrintableAnnotationMat(item, tour) {
         </div>
       </div>
       <div class="lines-stack">
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
-        <div class="ruled-line"></div>
+        ${Array.from({ length: lineCount }, () => '<div class="ruled-line"></div>').join('')}
       </div>
     </div>
   `;
   };
+
+  const centerStageHtml = isDiptych
+    ? `
+      <div class="center-stage">
+        <div class="center-art-holder">
+          <div class="diptych-mat-pair">
+            <div class="diptych-mat-card">
+              <div class="diptych-mat-cap">${escapeHtml(tour.labelA || 'Lens 1')}</div>
+              <div class="img-wrap diptych-img-wrap">
+                <img src="${escapeHtml(imgAUrl)}" alt="${escapeHtml(tour.labelA || title)}" />
+                ${hotspots
+                  .filter((s) => !s.frame || s.frame === 'A')
+                  .map(
+                    (s) =>
+                      `<span class="pin-marker" style="left:${Number(s.x)}%;top:${Number(s.y)}%;">${s.num}</span>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+            <div class="diptych-mat-card">
+              <div class="diptych-mat-cap">${escapeHtml(tour.labelB || 'Lens 2')}</div>
+              <div class="img-wrap diptych-img-wrap">
+                <img src="${escapeHtml(imgBUrl)}" alt="${escapeHtml(tour.labelB || title)}" />
+                ${hotspots
+                  .filter((s) => s.frame === 'B')
+                  .map(
+                    (s) =>
+                      `<span class="pin-marker" style="left:${Number(s.x)}%;top:${Number(s.y)}%;">${s.num}</span>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+          </div>
+          <div class="credit-line">${escapeHtml(tour.credit || '')}</div>
+        </div>
+        ${
+          facts.length
+            ? `
+          <div class="facts-box">
+            <div class="facts-title">Historical Context</div>
+            <ul class="facts-list">
+              ${facts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+            </ul>
+          </div>
+        `
+            : ''
+        }
+      </div>
+    `
+    : `
+      <div class="center-stage">
+        <div class="center-art-holder">
+          <div class="img-wrap">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" />
+            ${hotspots
+              .map(
+                (s) =>
+                  `<span class="pin-marker" style="left:${Number(s.x)}%;top:${Number(s.y)}%;">${s.num}</span>`
+              )
+              .join('')}
+          </div>
+          <div class="credit-line">${escapeHtml(tour.credit || '')}</div>
+        </div>
+        ${
+          facts.length
+            ? `
+          <div class="facts-box">
+            <div class="facts-title">Historical Context</div>
+            <ul class="facts-list">
+              ${facts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+            </ul>
+          </div>
+        `
+            : ''
+        }
+      </div>
+    `;
 
   const html = `<!doctype html>
 <html lang="en">
@@ -1571,6 +1850,32 @@ export function openPrintableAnnotationMat(item, tour) {
     filter: grayscale(100%) brightness(1.14) contrast(1.08);
     transition: filter 0.2s ease;
   }
+  .diptych-mat-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm;
+    width: 100%;
+    align-items: start;
+  }
+  .diptych-mat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+  }
+  .diptych-mat-cap {
+    font-size: 6.8pt;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 1mm;
+    line-height: 1.15;
+  }
+  .diptych-img-wrap {
+    max-height: 58mm;
+  }
+  .diptych-img-wrap img {
+    max-height: 56mm;
+  }
   body.is-colour .img-wrap img {
     filter: none;
   }
@@ -1657,47 +1962,28 @@ export function openPrintableAnnotationMat(item, tour) {
   <main class="sheet">
     <header class="mat-header">
       <div>
-        <span class="mat-brand">The History Revision Hub · Gallery Study Mat</span>
-        <h1 class="mat-title">${escapeHtml(title)} — ${escapeHtml(artistLine)}</h1>
+        <span class="mat-brand">The History Revision Hub · ${isDiptych ? 'Parallel Witness Study Mat' : 'Gallery Study Mat'}</span>
+        <h1 class="mat-title">${escapeHtml(title)}${isDiptych ? '' : ` — ${escapeHtml(artistLine)}`}</h1>
       </div>
       <div class="mat-sub">Name: ___________________________ &nbsp; Date: _____________</div>
     </header>
     <div class="step1-strip">
-      <strong>STEP 1 — CANVAS CLUES (1–5):</strong> Follow pins <strong>1–5</strong> during the main story and note <em>what you spot + what it means</em>. &nbsp;|&nbsp; <strong>STEP 2 — BEHIND THE BRUSH:</strong> Listen to <em>Meet the Painter</em> and complete the Artist box.
+      ${
+        isDiptych
+          ? '<strong>STEP 1 — PAIRED PHOTOGRAPH CLUES (1–4):</strong> Examine Pins <strong>1–2</strong> on Lens 1 (left) and Pins <strong>3–4</strong> on Lens 2 (right). &nbsp;|&nbsp; <strong>STEP 2 — HISTORICAL CONTEXT:</strong> Weave at least two facts below into your Paper 2 bridge.'
+          : '<strong>STEP 1 — CANVAS CLUES (1–5):</strong> Follow pins <strong>1–5</strong> during the main story and note <em>what you spot + what it means</em>. &nbsp;|&nbsp; <strong>STEP 2 — BEHIND THE BRUSH:</strong> Listen to <em>Meet the Painter</em> and complete the Artist box.'
+      }
     </div>
-    <section class="mat-body">
+    <section class="mat-body" style="${isDiptych ? 'grid-template-columns: 64mm minmax(0, 1fr) 64mm;' : ''}">
       <div class="col-stack">
         ${leftSpots.map(renderCalloutBox).join('')}
       </div>
-      <div class="center-stage">
-        <div class="center-art-holder">
-          <div class="img-wrap">
-            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" />
-            ${hotspots
-              .map(
-                (s) =>
-                  `<span class="pin-marker" style="left:${Number(s.x)}%;top:${Number(s.y)}%;">${s.num}</span>`
-              )
-              .join('')}
-          </div>
-          <div class="credit-line">${escapeHtml(tour.credit || '')}</div>
-        </div>
-        ${
-          facts.length
-            ? `
-          <div class="facts-box">
-            <div class="facts-title">Historical Context</div>
-            <ul class="facts-list">
-              ${facts.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
-            </ul>
-          </div>
-        `
-            : ''
-        }
-      </div>
+      ${centerStageHtml}
       <div class="col-stack">
         ${rightSpots.map(renderCalloutBox).join('')}
-        <div class="painter-box">
+        ${
+          !isDiptych
+            ? `<div class="painter-box">
           <div class="painter-top">
             ${painterImgUrl ? `<img class="painter-thumb" src="${escapeHtml(painterImgUrl)}" alt="${escapeHtml(painterName)}" />` : ''}
             <div>
@@ -1710,11 +1996,13 @@ export function openPrintableAnnotationMat(item, tour) {
             <div class="ruled-line"></div>
             <div class="ruled-line"></div>
           </div>
-        </div>
+        </div>`
+            : ''
+        }
       </div>
     </section>
     <footer class="plaque-footer">
-      <div class="plaque-prompt"><strong>STEP 3 — 3-SENTENCE CURATOR PLAQUE:</strong> ${escapeHtml(plaqueTask)}</div>
+      <div class="plaque-prompt"><strong>${isDiptych ? 'STEP 3 — PAPER 2 CONSEQUENCES BRIDGE:' : 'STEP 3 — 3-SENTENCE CURATOR PLAQUE:'}</strong> ${escapeHtml(plaqueTask)}</div>
       <div class="plaque-line"></div>
       <div class="plaque-line"></div>
       <div class="plaque-line"></div>
@@ -1755,19 +2043,57 @@ export async function openProjectorMode(targetItemOrId) {
 
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
+  const isDiptych = tour?.layout === 'diptych' && Boolean(tour?.imageA && tour?.imageB);
   const imgUrl = getAssetUrl(tour?.image || item.image);
+  const imgAUrl = getAssetUrl(tour?.imageA || tour?.image || item.image);
+  const imgBUrl = getAssetUrl(tour?.imageB || item.imageB || tour?.image || item.image);
   const isSolemn = tour?.tone === 'solemn';
-  const dare = !isSolemn ? tour?.visualDare || null : null;
+  const dare = !isSolemn && !isDiptych ? tour?.visualDare || null : null;
   const solemnPrompt = isSolemn
     ? tour?.archivalPrompt || 'Take a quiet moment with the full canvas before pressing Listen.'
     : null;
 
   const dialog = document.createElement('dialog');
-  dialog.className = `hrh-cinema-dialog ${studioState.subtitlesEnabled ? '' : 'cc-off'}`.trim();
+  dialog.className = `hrh-cinema-dialog ${isDiptych ? 'is-diptych' : ''} ${studioState.subtitlesEnabled ? '' : 'cc-off'}`.trim();
   dialog.setAttribute('aria-label', item.title);
 
-  dialog.innerHTML = `
-    <div class="hrh-cinema-top">
+  const stageHtml = isDiptych
+    ? `
+      <div class="hrh-diptych-stage" data-cinema-stage data-active-frame="both">
+        <div class="hrh-diptych-pane" data-frame="A">
+          <div class="hrh-diptych-viewport" data-diptych-viewport="A">
+            <img class="hrh-cinema-img hrh-diptych-img" data-diptych-img="A" src="${imgAUrl}" alt="${escapeHtml(tour.labelA || item.title)}" draggable="false" />
+          </div>
+          <div class="hrh-diptych-label">${escapeHtml(tour.labelA || 'Lens 1')}</div>
+        </div>
+        <div class="hrh-diptych-pane" data-frame="B">
+          <div class="hrh-diptych-viewport" data-diptych-viewport="B">
+            <img class="hrh-cinema-img hrh-diptych-img" data-diptych-img="B" src="${imgBUrl}" alt="${escapeHtml(tour.labelB || item.title)}" draggable="false" />
+          </div>
+          <div class="hrh-diptych-label">${escapeHtml(tour.labelB || 'Lens 2')}</div>
+        </div>
+      </div>
+    `
+    : `
+      <div class="hrh-cinema-stage" data-cinema-stage style="cursor:${dare ? 'crosshair' : 'default'};">
+        <img class="hrh-cinema-img" src="${imgUrl}" alt="${item.title}" draggable="false" />
+      </div>
+    `;
+
+  const topHeaderHtml = isDiptych
+    ? `
+      <div style="min-width:0;">
+        <div class="hrh-diptych-banner">
+          <span class="hrh-diptych-kicker">${escapeHtml(tour.stageBanner || 'DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)')}</span>
+          <span class="hrh-diptych-lens-pill" data-diptych-lens-pill>Both Lenses</span>
+        </div>
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
+          <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
+          <span data-cinema-subhead style="font-size:0.78rem;color:#94a3b8;margin-left:4px;">${escapeHtml(tour.eyebrow || `${item.artist} · ${item.date}`)}</span>
+        </div>
+      </div>
+    `
+    : `
       <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
         <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
         <span data-cinema-subhead style="font-size:0.8rem;color:#94a3b8;margin-left:6px;">${item.artist} · ${item.date}</span>
@@ -1777,13 +2103,16 @@ export async function openProjectorMode(targetItemOrId) {
             : ''
         }
       </div>
+    `;
+
+  dialog.innerHTML = `
+    <div class="hrh-cinema-top">
+      ${topHeaderHtml}
       <button type="button" class="hrh-cinema-close" data-cinema-close aria-label="Close" title="Close (Esc)">&times;</button>
     </div>
 
     <div class="hrh-cinema-workspace" data-cinema-workspace>
-      <div class="hrh-cinema-stage" data-cinema-stage style="cursor:${dare ? 'crosshair' : 'default'};">
-        <img class="hrh-cinema-img" src="${imgUrl}" alt="${item.title}" draggable="false" />
-      </div>
+      ${stageHtml}
 
       <aside class="hrh-challenge-pane" data-challenge-overlay aria-label="Class Challenge">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
@@ -1795,9 +2124,9 @@ export async function openProjectorMode(targetItemOrId) {
         </div>
 
         <div class="hrh-challenge-tabs" role="tablist">
-          <button type="button" class="hrh-challenge-tab is-active" data-ch-tab="verbal">💬 60s Turn &amp; Talk</button>
-          <button type="button" class="hrh-challenge-tab" data-ch-tab="written">✍️ 3-Sentence Plaque</button>
-          <button type="button" class="hrh-challenge-tab" data-ch-tab="spotter">📌 Cold-Call Prove It</button>
+          <button type="button" class="hrh-challenge-tab is-active" data-ch-tab="verbal">${isDiptych ? '💬 60s Joint Analysis' : '💬 60s Turn &amp; Talk'}</button>
+          <button type="button" class="hrh-challenge-tab" data-ch-tab="written">${isDiptych ? '✍️ Paper 2 Bridge' : '✍️ 3-Sentence Plaque'}</button>
+          <button type="button" class="hrh-challenge-tab" data-ch-tab="spotter">${isDiptych ? '📌 Evidence Spotter' : '📌 Cold-Call Prove It'}</button>
         </div>
 
         <div class="hrh-challenge-panel" data-ch-panel></div>
@@ -1941,6 +2270,11 @@ export async function openProjectorMode(targetItemOrId) {
 
   const stageEl = dialog.querySelector('[data-cinema-stage]');
   const imgEl = dialog.querySelector('.hrh-cinema-img');
+  const viewportAEl = isDiptych ? dialog.querySelector('[data-diptych-viewport="A"]') : null;
+  const viewportBEl = isDiptych ? dialog.querySelector('[data-diptych-viewport="B"]') : null;
+  const imgAEl = isDiptych ? dialog.querySelector('[data-diptych-img="A"]') : null;
+  const imgBEl = isDiptych ? dialog.querySelector('[data-diptych-img="B"]') : null;
+  const lensPillEl = isDiptych ? dialog.querySelector('[data-diptych-lens-pill]') : null;
   const dareEl = dialog.querySelector('[data-cinema-dare]');
   const subEl = dialog.querySelector('[data-cinema-subtitle]');
   const loupeEl = dialog.querySelector('[data-cinema-loupe]');
@@ -1985,106 +2319,160 @@ export async function openProjectorMode(targetItemOrId) {
   const getActiveTrack = () =>
     activeTrackMode === 'painter' && tour?.painterTrack ? tour.painterTrack : tour;
 
-  let currentCam = { dx: 0, dy: 0, scale: 1 };
-  let activeCamAnim = null;
-
   const fmtCamTransform = (cam) =>
     `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
 
-  const readLiveCam = () => {
-    try {
-      const raw = window.getComputedStyle(imgEl).transform;
-      if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
-        const m = new DOMMatrix(raw);
-        if (Number.isFinite(m.a) && m.a > 0) {
-          return { dx: m.e, dy: m.f, scale: m.a };
-        }
+  function createPaneCamera(targetViewport, targetImg) {
+    let currentCam = { dx: 0, dy: 0, scale: 1 };
+    let activeCamAnim = null;
+    if (targetImg) {
+      targetImg.style.transform = 'translate3d(0.0px, 0.0px, 0) scale(1.0000)';
+      if (typeof targetImg.decode === 'function') {
+        targetImg.decode().catch(() => {});
       }
-    } catch (_) {}
-    return { ...currentCam };
-  };
-
-  const clampCamForScale = (dx, dy, scale) => {
-    const baseW = imgEl.offsetWidth || 800;
-    const baseH = imgEl.offsetHeight || 600;
-    const stageW = stageEl.clientWidth || window.innerWidth;
-    const stageH = stageEl.clientHeight || window.innerHeight;
-    const maxDx = Math.max(0, (baseW * scale - stageW * 0.9) / 2);
-    const maxDy = Math.max(0, (baseH * scale - stageH * 0.9) / 2);
-    return {
-      dx: Math.max(-maxDx, Math.min(maxDx, dx)),
-      dy: Math.max(-maxDy, Math.min(maxDy, dy)),
-      scale,
-    };
-  };
-
-  const computeCameraState = (beat) => {
-    const scale = Math.max(1, Number(beat?.scale) || 1);
-    if (scale <= 1.04) return { dx: 0, dy: 0, scale: 1 };
-    const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
-    const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
-    const baseW = imgEl.offsetWidth || 800;
-    const baseH = imgEl.offsetHeight || 600;
-    const idealDx = (0.5 - ox) * baseW * scale;
-    const idealDy = (0.5 - oy) * baseH * scale;
-    return clampCamForScale(idealDx, idealDy, scale);
-  };
-
-  const glideCameraTo = (target, { instant = false, pullingBack = false } = {}) => {
-    const prefersReduced =
-      typeof window.matchMedia === 'function' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const from = activeCamAnim ? readLiveCam() : { ...currentCam };
-
-    if (activeCamAnim) {
-      try {
-        activeCamAnim.cancel();
-      } catch (_) {}
-      activeCamAnim = null;
     }
 
-    const samePos =
-      Math.abs(target.dx - from.dx) < 0.8 &&
-      Math.abs(target.dy - from.dy) < 0.8 &&
-      Math.abs(target.scale - from.scale) < 0.008;
+    const readLiveCam = () => {
+      try {
+        const raw = window.getComputedStyle(targetImg).transform;
+        if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
+          const m = new DOMMatrix(raw);
+          if (Number.isFinite(m.a) && m.a > 0) {
+            return { dx: m.e, dy: m.f, scale: m.a };
+          }
+        }
+      } catch (_) {}
+      return { ...currentCam };
+    };
 
-    if (instant || prefersReduced || samePos || typeof imgEl.animate !== 'function') {
+    const clampCamForScale = (dx, dy, scale) => {
+      const baseW = targetImg.offsetWidth || 800;
+      const baseH = targetImg.offsetHeight || 600;
+      const vpW = targetViewport.clientWidth || window.innerWidth;
+      const vpH = targetViewport.clientHeight || window.innerHeight;
+      const maxDx = Math.max(0, (baseW * scale - vpW * 0.9) / 2);
+      const maxDy = Math.max(0, (baseH * scale - vpH * 0.9) / 2);
+      return {
+        dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+        dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+        scale,
+      };
+    };
+
+    const computeState = (beat) => {
+      const scale = Math.max(1, Number(beat?.scale) || 1);
+      if (scale <= 1.04) return { dx: 0, dy: 0, scale: 1 };
+      const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
+      const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
+      const baseW = targetImg.offsetWidth || 800;
+      const baseH = targetImg.offsetHeight || 600;
+      const idealDx = (0.5 - ox) * baseW * scale;
+      const idealDy = (0.5 - oy) * baseH * scale;
+      return clampCamForScale(idealDx, idealDy, scale);
+    };
+
+    const glideTo = (target, { instant = false, pullingBack = false, durationOverride = null } = {}) => {
+      const prefersReduced =
+        typeof window.matchMedia === 'function' &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const from = activeCamAnim ? readLiveCam() : { ...currentCam };
+
+      if (activeCamAnim) {
+        try {
+          activeCamAnim.cancel();
+        } catch (_) {}
+        activeCamAnim = null;
+      }
+
+      const samePos =
+        Math.abs(target.dx - from.dx) < 0.8 &&
+        Math.abs(target.dy - from.dy) < 0.8 &&
+        Math.abs(target.scale - from.scale) < 0.008;
+
+      if (instant || prefersReduced || samePos || typeof targetImg.animate !== 'function') {
+        currentCam = { ...target };
+        targetImg.style.transform = fmtCamTransform(target);
+        return;
+      }
+
+      const span = Math.max(targetViewport.clientWidth || 1000, targetViewport.clientHeight || 600, 500);
+      const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / span;
+      const scaleDelta = Math.abs(target.scale - from.scale);
+
+      const duration =
+        durationOverride ||
+        (pullingBack
+          ? Math.round(Math.min(3600, Math.max(2600, 2400 + scaleDelta * 480 + panFrac * 520)))
+          : Math.round(Math.min(3600, Math.max(2400, 2250 + panFrac * 1100 + scaleDelta * 580))));
+
+      const keyframes = [{ transform: fmtCamTransform(from) }];
+      if (!pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+        const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
+        const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+        keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
+      }
+      keyframes.push({ transform: fmtCamTransform(target) });
+
       currentCam = { ...target };
-      imgEl.style.transform = fmtCamTransform(target);
-      return;
-    }
-
-    const stageSpan = Math.max(stageEl.clientWidth || 1000, stageEl.clientHeight || 600, 600);
-    const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / stageSpan;
-    const scaleDelta = Math.abs(target.scale - from.scale);
-
-    const duration = pullingBack
-      ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
-      : Math.round(Math.min(3200, Math.max(1750, 1650 + panFrac * 1100 + scaleDelta * 550)));
-
-    const keyframes = [{ transform: fmtCamTransform(from) }];
-    if (!pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
-      const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
-      const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
-      keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
-    }
-    keyframes.push({ transform: fmtCamTransform(target) });
-
-    currentCam = { ...target };
-    const anim = imgEl.animate(keyframes, {
-      duration,
-      easing: 'cubic-bezier(0.45, 0.05, 0.25, 1)',
-      fill: 'forwards',
-    });
-    activeCamAnim = anim;
-    anim.onfinish = () => {
-      if (activeCamAnim !== anim) return;
-      imgEl.style.transform = fmtCamTransform(target);
-      try {
-        anim.cancel();
-      } catch (_) {}
-      activeCamAnim = null;
+      const anim = targetImg.animate(keyframes, {
+        duration,
+        easing: 'cubic-bezier(0.33, 0.0, 0.2, 1)',
+        fill: 'forwards',
+      });
+      activeCamAnim = anim;
+      anim.onfinish = () => {
+        if (activeCamAnim !== anim) return;
+        targetImg.style.transform = fmtCamTransform(target);
+        try {
+          anim.cancel();
+        } catch (_) {}
+        activeCamAnim = null;
+      };
     };
+
+    const cancel = () => {
+      if (activeCamAnim) {
+        try {
+          activeCamAnim.cancel();
+        } catch (_) {}
+        activeCamAnim = null;
+      }
+    };
+
+    const isAnimating = () => Boolean(activeCamAnim);
+
+    return { computeState, glideTo, cancel, isAnimating };
+  }
+
+  const camSingle = !isDiptych ? createPaneCamera(stageEl, imgEl) : null;
+  const camA = isDiptych ? createPaneCamera(viewportAEl, imgAEl) : null;
+  const camB = isDiptych ? createPaneCamera(viewportBEl, imgBEl) : null;
+
+  const setDiptychFrame = (frame = 'both') => {
+    if (!isDiptych || !stageEl) return;
+    stageEl.dataset.activeFrame = frame;
+    if (lensPillEl) {
+      lensPillEl.classList.remove('is-a', 'is-b');
+      if (frame === 'A') {
+        lensPillEl.textContent = 'Lens 1 of 2';
+        lensPillEl.classList.add('is-a');
+      } else if (frame === 'B') {
+        lensPillEl.textContent = 'Lens 2 of 2';
+        lensPillEl.classList.add('is-b');
+      } else {
+        lensPillEl.textContent = 'Both Lenses';
+      }
+    }
+  };
+
+  const glideCameraTo = (target, opts = {}) => {
+    if (isDiptych) {
+      camA.glideTo(target, opts);
+      camB.glideTo(target, opts);
+      if (target.scale <= 1.04) setDiptychFrame('both');
+    } else if (camSingle) {
+      camSingle.glideTo(target, opts);
+    }
   };
 
   const renderRollingCaption = (beatIdx, currentTime = 0) => {
@@ -2109,7 +2497,22 @@ export async function openProjectorMode(targetItemOrId) {
     if (!beat) return;
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
     currentBeatIdx = idx;
-    glideCameraTo(computeCameraState(beat), { instant, pullingBack });
+    if (isDiptych) {
+      const frame = beat.targetFrame || 'both';
+      setDiptychFrame(frame);
+      if (frame === 'A') {
+        camA.glideTo(camA.computeState(beat), { instant, pullingBack });
+        camB.glideTo({ dx: 0, dy: 0, scale: 1 }, { instant, pullingBack: true });
+      } else if (frame === 'B') {
+        camB.glideTo(camB.computeState(beat), { instant, pullingBack });
+        camA.glideTo({ dx: 0, dy: 0, scale: 1 }, { instant, pullingBack: true });
+      } else {
+        camA.glideTo({ dx: 0, dy: 0, scale: 1 }, { instant, pullingBack: true });
+        camB.glideTo({ dx: 0, dy: 0, scale: 1 }, { instant, pullingBack: true });
+      }
+    } else if (camSingle) {
+      camSingle.glideTo(camSingle.computeState(beat), { instant, pullingBack });
+    }
     renderRollingCaption(idx, currentTime || beat.startSec);
     beatDots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
   };
@@ -2125,8 +2528,14 @@ export async function openProjectorMode(targetItemOrId) {
       lastStageW = nextW;
       lastStageH = nextH;
       const track = getActiveTrack();
-      if (track && currentBeatIdx >= 0 && track.beats[currentBeatIdx] && !activeCamAnim) {
-        glideCameraTo(computeCameraState(track.beats[currentBeatIdx]), { instant: true });
+      if (!track || currentBeatIdx < 0 || !track.beats[currentBeatIdx]) return;
+      const beat = track.beats[currentBeatIdx];
+      if (isDiptych) {
+        if (!camA.isAnimating() && !camB.isAnimating()) {
+          applyBeat(currentBeatIdx, audio?.currentTime || beat.startSec, { instant: true });
+        }
+      } else if (camSingle && !camSingle.isAnimating()) {
+        camSingle.glideTo(camSingle.computeState(beat), { instant: true });
       }
     });
     stageResizeObserver.observe(stageEl);
@@ -2371,8 +2780,32 @@ export async function openProjectorMode(targetItemOrId) {
   // 2.8x Optical Free-Zoom Loupe
   const updateLoupe = (clientX, clientY) => {
     if (!loupeOn || !loupeEl) return;
-    const rect = imgEl.getBoundingClientRect();
-    if (clientX < rect.left || clientX > rect.right || clientY < rect.top || clientY > rect.bottom) {
+    let hitImg = null;
+    let hitRect = null;
+    let hitUrl = currentImgUrl;
+    if (isDiptych) {
+      const candidates = [
+        [imgAEl, imgAUrl],
+        [imgBEl, imgBUrl],
+      ];
+      for (const [candEl, candUrl] of candidates) {
+        if (!candEl) continue;
+        const r = candEl.getBoundingClientRect();
+        if (clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom) {
+          hitImg = candEl;
+          hitRect = r;
+          hitUrl = candUrl;
+          break;
+        }
+      }
+    } else if (imgEl) {
+      const r = imgEl.getBoundingClientRect();
+      if (clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom) {
+        hitImg = imgEl;
+        hitRect = r;
+      }
+    }
+    if (!hitImg || !hitRect) {
       loupeEl.style.display = 'none';
       return;
     }
@@ -2380,10 +2813,10 @@ export async function openProjectorMode(targetItemOrId) {
     loupeEl.style.display = 'block';
     loupeEl.style.left = `${clientX - 95}px`;
     loupeEl.style.top = `${clientY - 95}px`;
-    loupeEl.style.backgroundImage = `url("${currentImgUrl}")`;
-    loupeEl.style.backgroundSize = `${rect.width * zoom}px ${rect.height * zoom}px`;
-    const relX = clientX - rect.left;
-    const relY = clientY - rect.top;
+    loupeEl.style.backgroundImage = `url("${hitUrl}")`;
+    loupeEl.style.backgroundSize = `${hitRect.width * zoom}px ${hitRect.height * zoom}px`;
+    const relX = clientX - hitRect.left;
+    const relY = clientY - hitRect.top;
     loupeEl.style.backgroundPosition = `${-(relX * zoom - 95)}px ${-(relY * zoom - 95)}px`;
   };
 
@@ -2577,12 +3010,9 @@ export async function openProjectorMode(targetItemOrId) {
       } catch (_) {}
       stageResizeObserver = null;
     }
-    if (activeCamAnim) {
-      try {
-        activeCamAnim.cancel();
-      } catch (_) {}
-      activeCamAnim = null;
-    }
+    camSingle?.cancel();
+    camA?.cancel();
+    camB?.cancel();
     pauseTimer();
     if (audio) {
       try {
@@ -2640,21 +3070,31 @@ function renderGalleryPieceCard(m) {
   const durLabel = tour?.durationSec ? fmtMmSs(tour.durationSec) : '1:45';
   const artistName = cleanArtistName(m.artist);
   const shortTitle = cleanShortTitle(m.title);
+  const isParallel = m.kind === 'parallel_witness' || meta.kind === 'parallel_witness';
+
+  const frameInnerHtml = m.imageB
+    ? `<div class="hrh-gal-diptych-thumb">
+        <img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)} (Lens 1)" loading="lazy" decoding="async" />
+        <img src="${getAssetUrl(m.imageB)}" alt="${escapeHtml(shortTitle)} (Lens 2)" loading="lazy" decoding="async" />
+      </div>`
+    : `<img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)}" loading="lazy" decoding="async" />`;
+
+  const badgeHtml = isParallel
+    ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-scale-balanced"></i> Parallel Witness · ${durLabel}</span>`
+    : tourId
+      ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
+      : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`;
 
   return `
     <article class="hrh-gal-piece" data-open-piece="${m.id}" tabindex="0" role="button" aria-label="Open ${escapeHtml(shortTitle)} in Cinema Stage">
       <div class="hrh-gal-frame">
-        <img src="${getAssetUrl(m.image)}" alt="${escapeHtml(shortTitle)}" loading="lazy" decoding="async" />
+        ${frameInnerHtml}
         <span class="hrh-gal-hover-cue" aria-hidden="true"><i class="fa-solid ${tourId ? 'fa-play' : 'fa-magnifying-glass-plus'}"></i></span>
       </div>
       <div class="hrh-gal-plaque">
         <div class="hrh-gal-meta-row">
           <span class="hrh-gal-stage-pill">${escapeHtml(meta.stage)}</span>
-          ${
-            tourId
-              ? `<span class="hrh-gal-story-pill"><i class="fa-solid fa-headphones"></i> Two-Voice · ${durLabel}</span>`
-              : `<span class="hrh-gal-story-pill is-archive"><i class="fa-solid fa-magnifying-glass"></i> Canvas Study</span>`
-          }
+          ${badgeHtml}
         </div>
         <h3 class="hrh-gal-title">${escapeHtml(shortTitle)}</h3>
         <p class="hrh-gal-byline">${escapeHtml(artistName)}${m.date ? ` &middot; ${escapeHtml(m.date)}` : ''}</p>
@@ -2722,19 +3162,38 @@ function renderGalleryHeroHtml() {
 
 export function getMasterpieceStudioHtml() {
   ensureGalleryStyles();
-  const totalCount = MASTERPIECES_DATA.length;
-  const storiesCount = MASTERPIECES_DATA.filter((m) => !!getMasterpieceTourId(m)).length;
+  const ks2Safeguard = isKs2GallerySafeguardActive();
+  const visiblePool = MASTERPIECES_DATA.filter((m) => {
+    if (ks2Safeguard && (m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness')) {
+      return false;
+    }
+    return true;
+  });
+  if (ks2Safeguard && studioState.activeFilter === 'parallel_witness') {
+    studioState.activeFilter = 'all';
+  }
+  const totalCount = visiblePool.length;
+  const storiesCount = visiblePool.filter((m) => !!getMasterpieceTourId(m)).length;
+  const parallelCount = visiblePool.filter(
+    (m) => m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness'
+  ).length;
   const filters = [
     { key: 'all', label: `All (${totalCount})` },
     { key: 'stories', label: `🎧 Audio Stories (${storiesCount})` },
+    ...(!ks2Safeguard && parallelCount > 0
+      ? [{ key: 'parallel_witness', label: `⚖️ Parallel Witness (${parallelCount})` }]
+      : []),
     { key: 'KS2', label: 'KS2' },
     { key: 'KS3', label: 'KS3' },
     { key: 'GCSE', label: 'GCSE' },
   ];
 
-  const filtered = MASTERPIECES_DATA.filter((m) => {
+  const filtered = visiblePool.filter((m) => {
     if (studioState.activeFilter === 'all') return true;
     if (studioState.activeFilter === 'stories') return !!getMasterpieceTourId(m);
+    if (studioState.activeFilter === 'parallel_witness') {
+      return m.kind === 'parallel_witness' || getGalleryMeta(m).kind === 'parallel_witness';
+    }
     return getGalleryMeta(m).stage === studioState.activeFilter;
   });
 

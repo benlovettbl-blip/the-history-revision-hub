@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-03T19:21:02.923Z",
+  "updatedAt": "2026-12-03T21:39:59.367Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -56396,11 +56396,11 @@
       "uploadedAt": "2026-12-03T01:41:16.782Z"
     },
     "audio/visual_sheets/edexcel_medicine/l21_cinema.mp3": {
-      "sha256": "a69016263d5d5777db075f486731aec8c6aebc39e37eabc86d29278034dd1d4d",
-      "md5": "5bf5a7cfc31453e368929daf764725e5",
-      "bytes": 1623980,
-      "mtimeMs": 1796262036600,
-      "uploadedAt": "2026-12-03T01:41:16.804Z"
+      "sha256": "22ab114280b5ed0e146ce2a326ac8f8b20ba3f519d728585305e4d29856b2d23",
+      "md5": "cd1b86457b5609f392f6a255eebbd415",
+      "bytes": 1512044,
+      "mtimeMs": 1796332116438,
+      "uploadedAt": "2026-12-03T21:08:55.865Z"
     },
     "audio/visual_sheets/edexcel_medicine/l19_cinema.mp3": {
       "sha256": "61b9f872c20169af77af026692f3690cb14db9f190021e0ca16a0e6590261aeb",
@@ -57437,6 +57437,55 @@
       "bytes": 396716,
       "mtimeMs": 1796325145859,
       "uploadedAt": "2026-12-03T19:21:02.923Z"
+    },
+    "audio/source_tours/parallel_cme_1948_haifa_galilee_v7.mp3": {
+      "sha256": "cfd6cb36471bd1fa51c52fa57fd2ca98368c5592359f0d35e6ef83762c46b4d4",
+      "md5": "15d61a9f9dfbbc4e2e84f95dfbeba95d",
+      "bytes": 1365164,
+      "mtimeMs": 1796329683731,
+      "uploadedAt": "2026-12-03T20:28:43.690Z"
+    },
+    "audio/source_tours/parallel_cme_1948_haifa_galilee_v8.mp3": {
+      "sha256": "02b3968bf08c24df3a4e9f7f5470d29c63b191156425e9b3f688fa1649e15523",
+      "md5": "dc11294cfe86312722c92c18516590b1",
+      "bytes": 1171052,
+      "mtimeMs": 1796332449725,
+      "uploadedAt": "2026-12-03T21:14:34.064Z"
+    },
+    "audio/source_tours/parallel_cme_1948_haifa_galilee_v9.mp3": {
+      "sha256": "573fff1bcff81f895fc8d3b9d15b352de004cb76ef2d38b37c9a9b3b064ab0e8",
+      "md5": "0c97eea2ba527af7981e910ca1e96176",
+      "bytes": 1105964,
+      "mtimeMs": 1796332701871,
+      "uploadedAt": "2026-12-03T21:18:44.736Z"
+    },
+    "audio/source_tours/parallel_cme_1994_oslo_prayer_candles_v9.mp3": {
+      "sha256": "bc434cba430f6a9f43b4991b818b47a46e73871ec3cc148d4c507c30a0fd2f4c",
+      "md5": "eae25a149dc9c06bbaf8ba3c1f19e2a1",
+      "bytes": 1162796,
+      "mtimeMs": 1796333968158,
+      "uploadedAt": "2026-12-03T21:39:59.299Z"
+    },
+    "audio/source_tours/parallel_cme_1982_border_children_v9.mp3": {
+      "sha256": "8d4b955c248b675fb88ebf4b51073ea0c5a15ad2cfbcf31fc6e239abbf0baab4",
+      "md5": "3fcce20a589a5f4c37d2d5f6ab458180",
+      "bytes": 1078508,
+      "mtimeMs": 1796333963704,
+      "uploadedAt": "2026-12-03T21:39:59.317Z"
+    },
+    "audio/source_tours/parallel_cme_1967_wall_and_bridge_v9.mp3": {
+      "sha256": "730ac77a0e60128ab46aa8c6a59b9a0b42672b161b42e041e92879e4eebc01a0",
+      "md5": "964a41070616340150429c54de37bbbb",
+      "bytes": 1076012,
+      "mtimeMs": 1796333959428,
+      "uploadedAt": "2026-12-03T21:39:59.337Z"
+    },
+    "audio/source_tours/parallel_cme_1950_two_tent_cities_v9.mp3": {
+      "sha256": "e386fb17b05923e55d129a1e54e710c2ffdb0887d8ddc739fb6cc950a5e874c1",
+      "md5": "987c92e69f5c0fcefd9532c7b86e8b57",
+      "bytes": 1028204,
+      "mtimeMs": 1796333954828,
+      "uploadedAt": "2026-12-03T21:39:59.367Z"
     }
   }
 }

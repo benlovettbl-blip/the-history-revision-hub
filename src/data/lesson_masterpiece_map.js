@@ -216,6 +216,38 @@ export const LESSON_MASTERPIECE_MAP = {
       duration: '1:56',
     },
   },
+  cme_new: {
+    lesson_2: {
+      id: 'parallel_cme_1948_haifa_galilee',
+      kind: 'parallel_witness',
+      shortTitle: '1948: Haifa & Galilee',
+      duration: '2:18',
+    },
+    lesson_3: {
+      id: 'parallel_cme_1950_two_tent_cities',
+      kind: 'parallel_witness',
+      shortTitle: '1948–50: Two Tent Cities',
+      duration: '2:08',
+    },
+    lesson_5: {
+      id: 'parallel_cme_1967_wall_and_bridge',
+      kind: 'parallel_witness',
+      shortTitle: '1967: Wall & Broken Bridge',
+      duration: '2:14',
+    },
+    lesson_10: {
+      id: 'parallel_cme_1982_border_children',
+      kind: 'parallel_witness',
+      shortTitle: '1981–82: Rubble & Shelter',
+      duration: '2:15',
+    },
+    lesson_12: {
+      id: 'parallel_cme_1994_oslo_prayer_candles',
+      kind: 'parallel_witness',
+      shortTitle: '1994–95: Prayer & Candles',
+      duration: '2:25',
+    },
+  },
 };
 
 export function getMasterpieceForLesson(unitId, lessonId) {

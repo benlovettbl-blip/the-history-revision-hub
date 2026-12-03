@@ -2024,4 +2024,344 @@ export const MASTERPIECES_DATA = [
         'The figures represent the respectable, working-class and lower-middle-class British household. By mid-1915, upper-class university men had already enlisted as officers in huge numbers; the British government urgently needed working-class factory workers, shop assistants, and clerks to fill the ranks of Kitchener’s New Armies before compulsory conscription became inevitable in 1916!',
     },
   },
+  {
+    id: 'parallel_cme_1948_haifa_galilee',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Conflict in the Middle East',
+    title: '1948–1949: Arrival at Haifa & Flight in Galilee',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '1948–1949',
+    medium: 'Paired Archival Photographs',
+    location: 'Israel GPO & US Federal Archives (Public Domain)',
+    dimensions: 'Archival Diptych',
+    image: '/units/cme_new/assets/jewish_immigrants_haifa_1949.jpg',
+    imageB: '/images/cme_palestinian_refugees_1948.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
+    curatorHook:
+      'One war, two opposite journeys: arrival into citizenship at Haifa alongside displacement in Galilee.',
+    thematicLinks: [
+      'The 1948–49 Arab-Israeli War & Statehood',
+      'Palestinian Displacement (Al-Nakba) & UNRWA',
+      'Law of Return (1950) & Absentee Property Law (1950)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both photographs side by side: notice what ordinary families are stepping toward on the left, and what they are carrying away on the right.',
+        teacherHint:
+          'Direct pupils to notice the Hebrew Welcome banner at Haifa and the abandoned lorry and rope-tied bundles in Galilee.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, identify one existential hope or fear visible in Haifa (Lens 1) and one in Galilee (Lens 2). Why did those two realities make postwar compromise over land and return so difficult?',
+        teacherHint:
+          'Keep pupils in third-person causal analysis rather than debating sides.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain two lasting consequences of the 1948–49 war using both photographs alongside the 1950 Law of Return and the 1950 Absentee Property Law.',
+        teacherHint:
+          'Connect Haifa absorption of European and Mizrahi refugees with Palestinian statelessness in UNRWA camps.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look closely at the building behind the Haifa crowds and the ditch beside the Galilee road: how do those two details explain 1948?',
+      reveal:
+        'At Haifa, the Hebrew banner ‘Bruchim HaBaim’ (Welcome) marks open sovereign refuge after the Shoah and British blockades; in Galilee, the abandoned lorry and rope-tied bundles show families fleeing sudden wartime upheaval and later barred from return under the 1950 Absentee Property Law.',
+    },
+  },
+  {
+    id: 'parallel_cme_1950_two_tent_cities',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Conflict in the Middle East',
+    title: '1948–1950: Two Tent Cities on the Sand',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '1948–1950',
+    medium: 'Paired Archival Photographs',
+    location: 'UNRWA Archives & Israel GPO (Public Domain)',
+    dimensions: 'Archival Diptych',
+    image: '/images/nakba_unrwa_khan_younis_1948.jpg',
+    imageB: '/images/cme_plate_beit_lid_maabara_1950.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
+    curatorHook:
+      'Nearly identical canvas tents on the same coast — one hardened into statelessness, the other absorbed into citizenship.',
+    thematicLinks: [
+      'UNRWA Refugee Camps & Palestinian Statelessness',
+      'Israeli Ma’abarot Transit Camps & The 1950 Law of Return',
+      'Mizrahi & Sephardi Jewish Exodus from Arab States',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both tent cities side by side: notice the canvas tents behind the children, and look for what is being built on the horizon.',
+        teacherHint:
+          'Direct pupils to spot the faded UN stencil on the Khan Yunis tent (left) and the permanent corrugated huts rising behind Beit Lid (right).',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, explain why families living under almost identical canvas tents faced completely different legal futures after 1950.',
+        teacherHint:
+          'Guide pupils to contrast the 1950 Absentee Property Law and Arab states withholding citizenship against the 1950 Law of Return.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain why permanent refugee camps in Gaza and rapid immigrant absorption in Israel reshaped border security before the 1956 Suez Crisis.',
+        teacherHint:
+          'Link stateless camps in Gaza to fedayeen raids and Israeli reprisals such as the 1955 Gaza Raid.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look closely at the sloped tent fabric on the left and the far-right horizon of the right photograph: what quiet clue separates these two camps?',
+      reveal:
+        'On the left, the UN-stencilled tent marks international relief for stateless Palestinian refugees barred from return; on the right, corrugated huts behind Beit Lid show temporary transit camps emptying into permanent citizenship.',
+    },
+  },
+  {
+    id: 'parallel_cme_1967_wall_and_bridge',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Conflict in the Middle East',
+    title: '1967: The Wall & The Broken Bridge',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: 'June 1967',
+    medium: 'Paired Archival Photographs',
+    location: 'Israel GPO & Wikimedia Commons / UNRWA (Public Domain)',
+    dimensions: 'Archival Diptych',
+    image: '/units/cme_new/assets/western_wall_1967.jpg',
+    imageB: '/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
+    curatorHook:
+      'Six days in June 1967: stunned awe at the Western Wall alongside a second wave of Palestinian flight across the bombed Allenby Bridge.',
+    thematicLinks: [
+      'The Six-Day War (5–10 June 1967) & East Jerusalem',
+      'Al-Naksa (The Setback) & 300,000+ Displaced Palestinians',
+      'Occupied Territories & UN Security Council Resolution 242',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both June 1967 photographs: notice where people are looking on the left, and what they are carrying across the river on the right.',
+        teacherHint:
+          'Point out the bareheaded paratrooper clutching his netted helmet at the Western Wall and the man carrying an elderly woman across planks over the bombed Allenby Bridge.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, why did June 1967 make ‘Land for Peace’ under UN Resolution 242 far harder to achieve than diplomats hoped?',
+        teacherHint:
+          'Connect Israeli existential relief and sacred attachment to Jerusalem with Palestinian shock over occupation and second displacement.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain the importance of the Six-Day War for both Israeli territorial security and the rise of independent Palestinian nationalism under the PLO.',
+        teacherHint:
+          'Link Israeli control of East Jerusalem, the West Bank, Gaza, Sinai, and the Golan to the Khartoum Three No’s and the growth of Fatah/PLO.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look at the centre paratrooper’s hands on the left and the narrow wooden planks on the right: what emotion binds both frames to the same week?',
+      reveal:
+        'At the Western Wall, clutching a removed helmet captures stunned relief after weeks of dread; on the Allenby Bridge, wooden planks over bombed steel girders capture families forced into a second exile across the Jordan River.',
+    },
+  },
+  {
+    id: 'parallel_cme_1982_border_children',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Conflict in the Middle East',
+    title: '1981–1982: Rubble & Shelter on the Northern Border',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '1981–1982',
+    medium: 'Paired Archival Photographs',
+    location: 'UNRWA Archives (CC BY-SA 3.0 IGO) & Dan Hadani Archive, NLI (CC BY 4.0)',
+    dimensions: 'Archival Diptych',
+    image: '/images/cme_new/kt3/cme_l10_banner_ein_el_hilweh_children_1982.jpg',
+    imageB: '/images/cme_new/kt3/cme_parallel_kiryat_shmona_shelter_1981.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
+    curatorHook:
+      'Children caught on either side of the Lebanese-Israeli border war: flattened homes in Sidon and underground bunks in Kiryat Shmona.',
+    thematicLinks: [
+      'PLO Cross-Border Attacks & Northern Galilee Shelters',
+      'Operation Peace for Galilee (June 1982) & Siege of Beirut',
+      'Civilian Toll in Lebanon & The Sabra and Shatila Massacres',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both photographs of children side by side: notice what surrounds them in Sidon on the left, and in Kiryat Shmona on the right.',
+        teacherHint:
+          'Highlight the silhouetted children framed by a shattered wall watching a bulldozer (left) and the barefoot toddler playing beneath concrete shelter bunk beds (right).',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, explain how cross-border violence escalated from Katyusha raids on Galilee into Israel’s full 1982 invasion of Lebanon.',
+        teacherHint:
+          'Ensure pupils recognise both real northern Israeli civilian fear and the far larger scale of devastation and loss of life across Lebanon.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain two major consequences of the 1982 Israeli invasion of Lebanon for the PLO, Lebanese civilians, and Israel itself.',
+        teacherHint:
+          'Connect PLO evacuation to Tunis, the Sabra and Shatila massacres and Kahan Commission, and the emergence of Hezbollah in southern Lebanon.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Why do the framing walls in both photographs tell the story of ordinary childhood along the Lebanese border?',
+      reveal:
+        'In Sidon, shattered concrete and a bulldozer show refugee homes flattened during the 1982 invasion; in Kiryat Shmona, underground concrete walls and metal bunk beds show families living below ground under rocket threat.',
+    },
+  },
+  {
+    id: 'parallel_cme_1994_oslo_prayer_candles',
+    kind: 'parallel_witness',
+    weekTitle: 'Parallel Witness · Conflict in the Middle East',
+    title: '1994–1995: Prayer & Candlelight — Extremists Against Oslo',
+    artist: 'Parallel Witness · Archival Diptych',
+    artistDates: '',
+    date: '1994–1995',
+    medium: 'Paired Archival Photographs',
+    location: 'Dan Hadani Archive, NLI (CC BY 4.0) & Israel GPO (CC BY-SA 3.0)',
+    dimensions: 'Archival Diptych',
+    image: '/images/cme_new/kt3/cme_parallel_jerusalem_prayer_feb1994.jpg',
+    imageB: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
+    isArtwork: false,
+    curatorBadge: 'GCSE Conflict in the Middle East · Dual Perspectives',
+    curatorHook:
+      'Solemn prayer in Jerusalem after Hebron and candlelight in Tel Aviv after Rabin’s murder as extremists on both sides attacked Oslo.',
+    thematicLinks: [
+      'Oslo I (1993) & Oslo II Areas A, B, and C (1995)',
+      '1994 Hebron Ibrahimi Mosque Massacre & Settlement Expansion',
+      'Hamas Suicide Bombings & Assassination of Yitzhak Rabin (1995)',
+    ],
+    starterQuestions: [
+      {
+        step: 1,
+        timeRange: '03:00 – 02:00',
+        phaseName: 'Silent Close Look',
+        badge: 'Solemn Observation',
+        color: '#94a3b8',
+        icon: 'fa-magnifying-glass',
+        question:
+          'Look silently at both colour photographs of ordinary civilians gathered in mourning: notice the courtyard in Jerusalem on the left and the square in Tel Aviv on the right.',
+        teacherHint:
+          'Draw attention to the scaffolding around the Dome of the Rock on 25 February 1994 and the Hebrew ‘Yes to Peace, No to Violence’ banner above the Tel Aviv candles.',
+      },
+      {
+        step: 2,
+        timeRange: '02:00 – 00:30',
+        phaseName: 'Joint Analysis',
+        badge: 'Paired Historical Thinking',
+        color: '#38bdf8',
+        icon: 'fa-comments',
+        question:
+          'Working together as historians, explain how extremist violence on both sides—alongside unresolved issues like settlements and borders—undermined Oslo between 1993 and 1995.',
+        teacherHint:
+          'Balance Baruch Goldstein’s 1994 Hebron massacre and Oslo II fragmentation with Hamas bus bombings and Yigal Amir’s 1995 murder of Rabin.',
+      },
+      {
+        step: 3,
+        timeRange: '00:30 – 00:00',
+        phaseName: 'Paper 2 Bridge',
+        badge: 'Consequences & Significance',
+        color: '#fbbf24',
+        icon: 'fa-pen-nib',
+        question:
+          'Explain the importance of the assassination of Yitzhak Rabin and extremist violence in 1994–1995 for the collapse of trust in the Oslo peace process.',
+        teacherHint:
+          'Link deferred final-status issues (Jerusalem, refugees, borders, settlements) with the shock of both Hebron 1994 and Tel Aviv 1995.',
+      },
+    ],
+    detectiveRiddle: {
+      title: 'Paired Archival Focus',
+      riddle:
+        'Look at the scaffolding on the left and the white banner above the crowd on the right: what tragic irony do they share?',
+      reveal:
+        'Both images capture fragile rebuilding struck by extremists: Palestinians praying beneath a dome under restoration hours after Baruch Goldstein’s Hebron massacre, and Israelis mourning Rabin beneath the peace-rally banner ‘Yes to Peace, No to Violence’.',
+    },
+  },
 ];

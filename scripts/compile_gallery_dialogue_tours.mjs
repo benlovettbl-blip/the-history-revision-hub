@@ -307,6 +307,7 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
         label: b.label,
         speaker: b.speaker || (vKey === 'male_historian' ? 'Historian' : 'Painter’s Eye'),
         voiceKey: vKey,
+        ...(b.targetFrame ? { targetFrame: b.targetFrame } : {}),
         startSec,
         durSec,
         isPullBack: Boolean(b.isPullBack),
@@ -336,7 +337,14 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
 
 const FORCE_BATCH = process.argv.includes('--batch');
 const ONLY_ARG = process.argv.find((a) => a.startsWith('--only='));
-const ONLY_TOUR_ID = ONLY_ARG ? ONLY_ARG.slice('--only='.length).trim() : null;
+const ONLY_TOUR_IDS = ONLY_ARG
+  ? new Set(
+      ONLY_ARG.slice('--only='.length)
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean)
+    )
+  : null;
 const VERSION_ARG = process.argv.find((a) => a.startsWith('--ver='));
 const MAIN_VER = VERSION_ARG ? VERSION_ARG.slice('--ver='.length).trim() : 'v7';
 
@@ -396,11 +404,11 @@ async function main() {
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(BEAT_CACHE_DIR, { recursive: true });
 
-  const targetTours = ONLY_TOUR_ID
-    ? (spec.tours || []).filter((t) => t.id === ONLY_TOUR_ID)
+  const targetTours = ONLY_TOUR_IDS
+    ? (spec.tours || []).filter((t) => ONLY_TOUR_IDS.has(t.id))
     : spec.tours || [];
-  if (ONLY_TOUR_ID && targetTours.length === 0) {
-    throw new Error(`Tour not found in spec: ${ONLY_TOUR_ID}`);
+  if (ONLY_TOUR_IDS && targetTours.length === 0) {
+    throw new Error(`Tour(s) not found in spec: ${[...ONLY_TOUR_IDS].join(', ')}`);
   }
 
   if (FORCE_BATCH) {
@@ -408,7 +416,7 @@ async function main() {
   }
 
   const existingOut =
-    ONLY_TOUR_ID && fs.existsSync(OUT_JSON_PATH)
+    ONLY_TOUR_IDS && fs.existsSync(OUT_JSON_PATH)
       ? JSON.parse(fs.readFileSync(OUT_JSON_PATH, 'utf8'))
       : null;
   const outTours = existingOut?.tours ? { ...existingOut.tours } : {};
@@ -459,6 +467,9 @@ async function main() {
 
     outTours[tour.id] = {
       mode: 'source_tour',
+      ...(tour.layout ? { layout: tour.layout } : {}),
+      ...(tour.kind ? { kind: tour.kind } : {}),
+      ...(tour.stageBanner ? { stageBanner: tour.stageBanner } : {}),
       voice: 'Two-Voice Studio Dialogue',
       ...(tour.tone ? { tone: tour.tone } : {}),
       ctaLabel: `Listen (${mainRes.durFmt})`,
@@ -467,6 +478,13 @@ async function main() {
       title: tour.title,
       eyebrow: tour.eyebrow,
       image: tour.image,
+      ...(tour.imageA ? { imageA: tour.imageA } : {}),
+      ...(tour.imageB ? { imageB: tour.imageB } : {}),
+      ...(tour.labelA ? { labelA: tour.labelA } : {}),
+      ...(tour.labelB ? { labelB: tour.labelB } : {}),
+      ...(tour.creditA ? { creditA: tour.creditA } : {}),
+      ...(tour.creditB ? { creditB: tour.creditB } : {}),
+      ...(tour.matBridge ? { matBridge: tour.matBridge } : {}),
       audio: mainRes.audioPath,
       credit: tour.credit,
       durationSec: mainRes.totalDur,

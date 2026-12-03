@@ -5845,6 +5845,951 @@
           "pauseAfterSec": 2
         }
       ]
+    },
+    {
+      "id": "parallel_cme_1948_haifa_galilee",
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "tone": "solemn",
+      "title": "1948–1949: Arrival at Haifa & Flight in Galilee",
+      "eyebrow": "Parallel Witness · Conflict in the Middle East (1948–1949)",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
+      "image": "/units/cme_new/assets/jewish_immigrants_haifa_1949.jpg",
+      "imageA": "/units/cme_new/assets/jewish_immigrants_haifa_1949.jpg",
+      "labelA": "Lens 1 · Haifa Harbour, 1949 — Arrival & Sovereignty",
+      "creditA": "Jewish immigrants arriving at Haifa Port beneath Hebrew ‘Welcome’ banner (1949) · Israel Government Press Office (Public Domain)",
+      "imageB": "/images/cme_palestinian_refugees_1948.jpg",
+      "labelB": "Lens 2 · Galilee Road, October 1948 — Flight & Al-Nakba",
+      "creditB": "Fred Csasznik, Palestinian refugees leaving Galilee on foot (October 1948) · US Federal Government / Public Domain",
+      "credit": "Left: Haifa Port, 1949 (GPO, Public Domain) · Right: Galilee Road, October 1948 (Fred Csasznik, Public Domain)",
+      "archivalPrompt": "1948–1949. Look silently at both photographs side by side before pressing Listen — notice what ordinary families are stepping toward, and what they are carrying away.",
+      "visualDare": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Working together as historians, identify one existential hope or fear visible in Haifa (Lens 1) and one in Galilee (Lens 2). Why did those two realities make postwar compromise over land and return so difficult?",
+          "tip": "Use third-person evidence from both photographs rather than debating who was right."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "Following the 14 May 1948 Declaration of Independence, five Arab armies invaded; roughly 6,000 Israelis (1% of the Jewish population) died in the war, after which the 1950 Law of Return opened citizenship to Holocaust survivors and ~850,000 Jews uprooted from Arab states.",
+            "Over 700,000 Palestinians fled or were expelled during fighting, atrocities such as Deir Yassin, and Haganah/IDF operations; postwar armistice lines and Israel’s 1950 Absentee Property Law barred return, creating permanent UNRWA refugee camps.",
+            "Under the 1949 Armistice Agreements (Green Line), Israel held ~78% of Mandatory Palestine, Jordan annexed the West Bank and East Jerusalem, Egypt controlled Gaza, and no Palestinian Arab state existed."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO lasting consequences of the 1948–49 war using at least TWO historical facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest visual detail showing sovereign welcome at Haifa (left), and Pin 2 on the clearest detail showing sudden uprooting in Galilee (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 57,
+          "y": 54,
+          "cue": "Haifa terminal banner",
+          "prompt": "What do the dark Hebrew letters ‘ברוכים הבאים’ say, and why did open gates matter so urgently after 1945?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 50,
+          "y": 74,
+          "cue": "Packed harbour quay",
+          "prompt": "Who made up the crowds arriving by sea and air into Israel between 1948 and 1951?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 25,
+          "y": 55,
+          "cue": "Wrecked truck & road",
+          "prompt": "What does the abandoned lorry beside the hillside column tell us about how suddenly families left?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 73,
+          "y": 56,
+          "cue": "Rope-tied household bundles",
+          "prompt": "What have these families carried on foot, and why could they not return after the 1949 armistice?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. 1948–1949",
+          "targetFrame": "both",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Palestine and the newly declared State of Israel, 1948 to 1949 — <short pause> one war, lived in two opposite directions."
+        },
+        {
+          "id": "b1",
+          "label": "1. Haifa Quay",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Haifa",
+          "style": "clear, engaging British BBC Radio 4 historian speaking at a brisk, natural broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 74,
+          "text": "Start on the left at Haifa harbour in 1949. Hundreds of ordinary Jewish families crowd every metre of the concrete pier, stepping off immigrant ships into a state barely a year old."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hebrew Welcome Banner",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Haifa",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 3,
+          "originX": 57,
+          "originY": 54,
+          "text": "Look above the ground-floor windows at the bold Hebrew letters painted across the terminal: ‘Bruchim HaBaim’ — Welcome. Just four years after Bergen-Belsen and British naval blockades, open gates meant survival itself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sovereignty & Citizenship",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Haifa",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 36,
+          "text": "Across the rooftops, crowds wave Israeli flags after a war against five invading Arab armies that killed six thousand Israelis. <short pause> Next year, the 1950 Law of Return gave automatic citizenship to European survivors and hundreds of thousands of Jews uprooted across the Arab world."
+        },
+        {
+          "id": "b4",
+          "label": "4. Galilee Road",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Galilee",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 25,
+          "originY": 55,
+          "text": "Now cross to the right-hand photograph, taken on a stony Galilee road months earlier in October 1948. <short pause> An abandoned lorry sits wrecked with its cab door flung open while Palestinian villagers file down from the hills."
+        },
+        {
+          "id": "b5",
+          "label": "5. Carried on Foot",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Galilee",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.35,
+          "originX": 73,
+          "originY": 56,
+          "text": "Look closely at what is carried on foot: <short pause> a man bends beneath a rope-tied sack of bedding. Beside him, a woman balances a bundled basket on her head."
+        },
+        {
+          "id": "b6",
+          "label": "6. Exile & Absentee Law",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Galilee",
+          "style": "clear, incisive British BBC Radio 4 historian speaking at a brisk, driving broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.5,
+          "originX": 45,
+          "originY": 72,
+          "text": "Ahead walks a barefoot boy, leaving terraced olive groves behind. Over seven hundred thousand Palestinians fled or were expelled amid fighting, atrocities like Deir Yassin, and Haganah and Israeli army expulsions. Israel’s 1950 Absentee Property Law then barred their return, turning UNRWA camps into lasting exile."
+        },
+        {
+          "id": "b7",
+          "label": "7. Both Roads Together",
+          "targetFrame": "both",
+          "voiceKey": "female_historian",
+          "speaker": "Both Lenses",
+          "isPullBack": true,
+          "style": "composed, dignified British BBC Radio 4 historian speaking at a measured, deliberate pace at normal broadcast volume, landing a clear closing question",
+          "pauseBeforeSec": 0.5,
+          "pauseAfterSec": 1.8,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and hold both roads in view together: ordinary families stepping ashore into citizenship at Haifa, and ordinary families walking away into statelessness in Galilee. <short pause> How did these two opposite journeys of 1948 lock in the core clash of the next fifty years?"
+        }
+      ]
+    },
+    {
+      "id": "parallel_cme_1950_two_tent_cities",
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "tone": "solemn",
+      "title": "1948–1950: Two Tent Cities on the Sand",
+      "eyebrow": "Parallel Witness · Conflict in the Middle East (1948–1950)",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
+      "image": "/images/nakba_unrwa_khan_younis_1948.jpg",
+      "imageA": "/images/nakba_unrwa_khan_younis_1948.jpg",
+      "labelA": "Lens 1 · Khan Yunis UNRWA Camp, Gaza, 1948–49 — Statelessness",
+      "creditA": "Displaced Palestinian mother and child at Khan Yunis camp, Gaza (1948–49) · UNRWA Photo Archive (Public Domain)",
+      "imageB": "/images/cme_plate_beit_lid_maabara_1950.jpg",
+      "labelB": "Lens 2 · Beit Lid Ma’abara, Israel, 1950 — Transit & Citizenship",
+      "creditB": "Seymour Katcoff, Jewish immigrant children at Beit Lid ma’abara transit camp (1950) · Israel GPO (Public Domain)",
+      "credit": "Left: Khan Yunis, Gaza, 1948–49 (UNRWA, Public Domain) · Right: Beit Lid Ma’abara, 1950 (Seymour Katcoff / GPO, Public Domain)",
+      "archivalPrompt": "1948–1950. Look silently at both tent cities side by side before pressing Listen — notice the canvas behind the children, and look for what is rising on the horizon.",
+      "visualDare": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Working together as historians, why did families living under almost identical canvas tents along the same coast face completely opposite futures after 1950?",
+          "tip": "Compare the 1950 Absentee Property Law and Arab host-state restrictions with Israel’s 1950 Law of Return."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "Over 700,000 Palestinians lived in UNRWA camps across Gaza, the West Bank, Jordan, Lebanon, and Syria; Israel’s 1950 Absentee Property Law seized refugee land and barred return, while most Arab states withheld citizenship to uphold the right of return.",
+            "Between 1948 and 1951, Israel’s 1950 Law of Return absorbed over 680,000 Jewish immigrants—Holocaust survivors from Europe alongside part of the 850,000 Jews uprooted from Iraq, Yemen, and across the Arab world—initially housed in harsh ma’abarot transit camps.",
+            "Cross-border fedayeen raids from Gaza refugee camps and Israeli military reprisals such as the 1955 Gaza Raid pushed Nasser toward the Czech Arms Deal and the 1956 Suez Crisis."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO reasons why the refugee crisis hardened border tensions before 1956, using at least TWO facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual clue showing international refugee relief in Gaza (left), and Pin 2 on the visual clue showing permanent resettlement rising in Israel (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 50,
+          "y": 46,
+          "cue": "Mother & barefoot toddler",
+          "prompt": "What does the mother’s gesture and empty surrounding sand show about daily life in early Gaza camps?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 82,
+          "y": 36,
+          "cue": "Stencilled UN canvas tent",
+          "prompt": "Why did UNRWA pitch emergency canvas tents in 1948–49, and why did they become permanent?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 56,
+          "y": 60,
+          "cue": "Barefoot girls carrying reeds",
+          "prompt": "Who lived in Israel’s ma’abarot transit camps between 1949 and 1951?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 85,
+          "y": 34,
+          "cue": "Permanent corrugated huts",
+          "prompt": "What do the solid huts rising behind the Beit Lid tents reveal about the legal status of these newcomers?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. 1948–1950",
+          "targetFrame": "both",
+          "voiceKey": "female_historian",
+          "speaker": "Historian",
+          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "The Mediterranean coast, 1948 to 1950 — <short pause> two tent cities on the sand, sixty miles apart."
+        },
+        {
+          "id": "b1",
+          "label": "1. Khan Yunis Sand",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Khan Yunis",
+          "style": "clear, engaging British BBC Radio 4 historian speaking at a brisk, natural broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 54,
+          "text": "Start on the left at Khan Yunis in southern Gaza in 1948. A displaced Palestinian mother presses her hand to her forehead while her barefoot toddler stands on open sand."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stencilled UN Canvas",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Khan Yunis",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.45,
+          "originX": 81,
+          "originY": 36,
+          "text": "Look closely at the sloped canvas beside her shoulder. Faint stencilled letters mark an emergency United Nations relief tent, pitched for families who expected to walk home within weeks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Statelessness & Borders",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Khan Yunis",
+          "style": "clear, incisive British BBC Radio 4 historian speaking at a brisk, driving broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.1,
+          "originX": 24,
+          "originY": 42,
+          "text": "Across Gaza’s dunes, tents stretched to the horizon. Israel’s 1950 Absentee Property Law seized refugee land and barred return, while Egypt and most Arab states withheld citizenship to insist on return. Temporary canvas hardened into permanent UNRWA camps and border raids."
+        },
+        {
+          "id": "b4",
+          "label": "4. Beit Lid Tents",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Beit Lid",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.7,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 28,
+          "text": "Now cross sixty miles north to Beit Lid transit camp inside Israel in 1950. Caught in rare early colour, rows of brown conical tents line another dusty plain."
+        },
+        {
+          "id": "b5",
+          "label": "5. Children of the Ma’abara",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Beit Lid",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.35,
+          "originX": 56,
+          "originY": 62,
+          "text": "Two barefoot Jewish immigrant girls walk across the sand clutching freshly cut reeds. Around them lived European Holocaust survivors alongside Mizrahi families uprooted from Iraq, Yemen, and North Africa."
+        },
+        {
+          "id": "b6",
+          "label": "6. Huts & Law of Return",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Beit Lid",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.5,
+          "originX": 85,
+          "originY": 34,
+          "text": "Life in Israel’s ma’abarot was muddy, cramped, and rationed under strict austerity. Yet spot those white corrugated huts rising on the far right: under the 1950 Law of Return, every newcomer held immediate citizenship and moved into permanent towns."
+        },
+        {
+          "id": "b7",
+          "label": "7. Same Canvas, Different Law",
+          "targetFrame": "both",
+          "voiceKey": "male_historian",
+          "speaker": "Both Lenses",
+          "isPullBack": true,
+          "style": "composed, dignified British BBC Radio 4 historian speaking at a measured, deliberate pace at normal broadcast volume, landing a clear closing question",
+          "pauseBeforeSec": 0.5,
+          "pauseAfterSec": 1.8,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and hold both tent cities in view together: almost identical canvas pitched on the same Mediterranean sand. <short pause> How did citizenship on one side and statelessness on the other reshape the border conflict before 1956?"
+        }
+      ]
+    },
+    {
+      "id": "parallel_cme_1967_wall_and_bridge",
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "tone": "solemn",
+      "title": "1967: The Wall & The Broken Bridge",
+      "eyebrow": "Parallel Witness · Conflict in the Middle East (June 1967)",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
+      "image": "/units/cme_new/assets/western_wall_1967.jpg",
+      "imageA": "/units/cme_new/assets/western_wall_1967.jpg",
+      "labelA": "Lens 1 · Western Wall, East Jerusalem, 7 June 1967 — Relief & Awe",
+      "creditA": "David Rubinger, Israeli paratroopers at the Western Wall (7 June 1967) · Israel GPO (Public Domain)",
+      "imageB": "/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg",
+      "labelB": "Lens 2 · Allenby Bridge, June 1967 — Flight & Al-Naksa",
+      "creditB": "Palestinian refugees crossing the destroyed Allenby Bridge over the Jordan River (June 1967) · Wikimedia Commons / UNRWA (Public Domain)",
+      "credit": "Left: Western Wall, 7 June 1967 (David Rubinger / GPO, Public Domain) · Right: Allenby Bridge, June 1967 (Public Domain)",
+      "archivalPrompt": "June 1967. Look silently at both photographs taken in the same six-day war before pressing Listen — notice where the faces look on the left, and what families carry across the river on the right.",
+      "visualDare": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Working together as historians, why did these two experiences in the same week of June 1967 make ‘Land for Peace’ under UN Resolution 242 so difficult to negotiate?",
+          "tip": "Link Israeli relief and historic attachment to Jerusalem with Palestinian trauma over occupation and second exile."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "After Nasser expelled UNEF peacekeepers and closed the Straits of Tiran in May 1967, Israel’s pre-emptive Six-Day War captured Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights—tripling territory under Israeli control.",
+            "Over 300,000 Palestinians fled or were displaced across the Jordan River into Jordan (many for a second time since 1948), an upheaval Palestinians remember as al-Naksa (‘the Setback’).",
+            "In November 1967, UN Security Council Resolution 242 proposed ‘Land for Peace’, while the Arab League’s Khartoum Summit issued the ‘Three No’s’ and Israel began early settlements in the Occupied Territories."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO major consequences of the June 1967 war using at least TWO historical facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the quiet physical gesture of relief at the Western Wall (left), and Pin 2 on the clearest detail showing perilous second displacement across the Allenby Bridge (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 47,
+          "y": 50,
+          "cue": "Paratrooper Yitzhak Yifat",
+          "prompt": "Why does the bareheaded young soldier look stunned rather than triumphant on 7 June 1967?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 61,
+          "y": 84,
+          "cue": "Netted helmet held tight",
+          "prompt": "What had Israeli civilians and soldiers feared during the three-week crisis before 5 June 1967?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 58,
+          "y": 63,
+          "cue": "Carrying an elder across planks",
+          "prompt": "Why did over 300,000 West Bank Palestinians cross the Jordan River in June 1967?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 24,
+          "y": 46,
+          "cue": "Bombed steel bridge deck",
+          "prompt": "How did Israeli capture of the West Bank and Gaza change the geography of the conflict after June 1967?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. June 1967",
+          "targetFrame": "both",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Jerusalem and the Jordan Valley, June 1967 — <short pause> six days that redrew the map and reshaped both peoples."
+        },
+        {
+          "id": "b1",
+          "label": "1. Three Paratroopers",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Western Wall",
+          "style": "clear, engaging British BBC Radio 4 historian speaking at a brisk, natural broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 52,
+          "text": "Begin on the left on 7 June 1967. Photographer David Rubinger crouched in the narrow alley of Jerusalem’s Old City to capture three exhausted Israeli paratroopers gazing upward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Helmet Against Chest",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Western Wall",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.4,
+          "originX": 60,
+          "originY": 85,
+          "text": "Look at the bareheaded soldier in the centre, Yitzhak Yifat, clutching his netted steel helmet tightly to his chest. After three weeks of dread as Arab armies mobilised and closed the Straits of Tiran, there is shock rather than boasting."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ancient Stone & Euphoria",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Western Wall",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 24,
+          "text": "Above them rise the weathered stones of the Western Wall, Judaism’s holiest prayer site, inaccessible to Israelis under Jordanian rule since 1948. Overnight, existential fear turned into euphoria, strategic confidence, and a new movement demanding Jewish settlements across the captured land."
+        },
+        {
+          "id": "b4",
+          "label": "4. Bombed Allenby Bridge",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Allenby Bridge",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 50,
+          "text": "Now cross twenty-five miles east to the Jordan River in that very same month. The steel Allenby Bridge lies snapped in half, plunging straight into the brown water."
+        },
+        {
+          "id": "b5",
+          "label": "5. Carried Across Planks",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Allenby Bridge",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.45,
+          "originX": 58,
+          "originY": 63,
+          "text": "Look right at the centre of the makeshift wooden walkway. A Palestinian man in a checked keffiyeh bends low, carrying an elderly woman on his back step by careful step above the river."
+        },
+        {
+          "id": "b6",
+          "label": "6. Al-Naksa & Occupation",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Allenby Bridge",
+          "style": "clear, incisive British BBC Radio 4 historian speaking at a brisk, driving broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.3,
+          "originX": 38,
+          "originY": 30,
+          "text": "Behind him, families shoulder bundled sacks and shining tin basins along the rusted girders. Over three hundred thousand Palestinians fled the West Bank in al-Naksa, the Setback. More than a million others came under Israeli military occupation, fuelling independent Palestinian nationalism under the PLO."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Wall & The River",
+          "targetFrame": "both",
+          "voiceKey": "female_historian",
+          "speaker": "Both Lenses",
+          "isPullBack": true,
+          "style": "composed, dignified British BBC Radio 4 historian speaking at a measured, deliberate pace at normal broadcast volume, landing a clear closing question",
+          "pauseBeforeSec": 0.5,
+          "pauseAfterSec": 1.8,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and hold both scenes from June 1967 together: stunned relief beneath the ancient Wall, and families edging across a shattered bridge into exile. <short pause> Why did those six days make UN Resolution 242’s promise of land for peace so hard to realise?"
+        }
+      ]
+    },
+    {
+      "id": "parallel_cme_1982_border_children",
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "tone": "solemn",
+      "title": "1981–1982: Rubble & Shelter on the Northern Border",
+      "eyebrow": "Parallel Witness · Conflict in the Middle East (1981–1982)",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
+      "image": "/images/cme_new/kt3/cme_l10_banner_ein_el_hilweh_children_1982.jpg",
+      "imageA": "/images/cme_new/kt3/cme_l10_banner_ein_el_hilweh_children_1982.jpg",
+      "labelA": "Lens 1 · Ein el-Hilweh Camp, Sidon, Summer 1982 — Rubble & Invasion",
+      "creditA": "Palestinian refugee children watching a bulldozer clear ruined shelters in Ein el-Hilweh camp, Sidon (1982) · UNRWA Archive (CC BY-SA 3.0 IGO)",
+      "imageB": "/images/cme_new/kt3/cme_parallel_kiryat_shmona_shelter_1981.jpg",
+      "labelB": "Lens 2 · Kiryat Shmona Shelter, Galilee, July 1981 — Life Underground",
+      "creditB": "IPPA / Dan Hadani Collection, Young child inside a Kiryat Shmona underground bomb shelter (23 July 1981) · National Library of Israel (CC BY 4.0)",
+      "credit": "Left: Ein el-Hilweh, Sidon, 1982 (UNRWA, CC BY-SA 3.0 IGO) · Right: Kiryat Shmona, 23 July 1981 (Dan Hadani / NLI, CC BY 4.0)",
+      "archivalPrompt": "1981–1982. Look silently at both photographs of ordinary children caught along the Lebanese-Israeli border before pressing Listen — notice the walls surrounding them on each side.",
+      "visualDare": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Working together as historians, explain how cross-border attacks from southern Lebanon and Israel’s massive 1982 invasion trapped ordinary children on both sides—while recognizing the vast difference in civilian casualties.",
+          "tip": "Honour human fear on both sides while stating historical scale accurately (~17,000–19,000 killed in Lebanon in 1982)."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "After Black September (1970), the PLO rebuilt bases in southern Lebanon; cross-border attacks including Ma’alot (1974), the Coastal Road massacre (1978), and Katyusha rocket fire drove northern Israeli families in Kiryat Shmona and Nahariya into underground shelters.",
+            "Despite a year-long July 1981 border ceasefire, Israel launched Operation Peace for Galilee in June 1982 to destroy the PLO in Lebanon, advancing to besiege West Beirut; roughly 17,000–19,000 Lebanese and Palestinians were killed, and Ein el-Hilweh camp was devastated.",
+            "In September 1982, Lebanese Phalangist militias entered the Sabra and Shatila refugee camps under Israeli encirclement and massacred hundreds of Palestinian civilians, sparking huge Israeli protests, the Kahan Commission, PLO exile to Tunis, and the rise of Hezbollah."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO major consequences of the 1982 Lebanon invasion using at least TWO historical facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest sign of camp destruction in Sidon (left), and Pin 2 on the clearest sign of families sleeping underground in Kiryat Shmona (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 50,
+          "y": 74,
+          "cue": "Silhouetted children in ruins",
+          "prompt": "What does framing the children inside a shattered room reveal about the civilian toll of June 1982?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 58,
+          "y": 46,
+          "cue": "Bulldozer in rising dust",
+          "prompt": "Why did Israel’s 1982 invasion advance far beyond the 40-kilometre buffer zone to Beirut?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 24,
+          "y": 62,
+          "cue": "Toddler in pyjamas on concrete",
+          "prompt": "Why were children in northern Israeli towns like Kiryat Shmona sleeping underground in 1981?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 56,
+          "y": 28,
+          "cue": "Metal shelter bunk beds",
+          "prompt": "How did PLO cross-border raids and rocket fire shape Israeli public attitudes toward Lebanon?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. 1981–1982",
+          "targetFrame": "both",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Southern Lebanon and northern Galilee, 1981 to 1982 — <short pause> ordinary children caught on opposite sides of a widening war."
+        },
+        {
+          "id": "b1",
+          "label": "1. Silhouettes in Sidon",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Ein el-Hilweh",
+          "style": "clear, engaging British BBC Radio 4 historian speaking at a brisk, natural broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 74,
+          "text": "Start on the left inside Ein el-Hilweh refugee camp near Sidon in summer 1982. Four Palestinian children sit in dark silhouette along the jagged concrete sill of a shattered home."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bulldozer & Rising Dust",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Ein el-Hilweh",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.45,
+          "originX": 58,
+          "originY": 46,
+          "text": "Look straight through the broken wall into the blinding noon glare. An armoured bulldozer churns through mounds of crushed masonry, knocking down the last standing walls of destroyed refugee shelters."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scale of the 1982 War",
+          "targetFrame": "A",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 1 · Ein el-Hilweh",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.25,
+          "originX": 78,
+          "originY": 44,
+          "text": "Operation Peace for Galilee pushed far past its stated border zone to besiege West Beirut. Roughly seventeen to nineteen thousand Lebanese and Palestinians died, culminating in the Sabra and Shatila massacres by Phalangist militias under Israeli watch."
+        },
+        {
+          "id": "b4",
+          "label": "4. Underground in Galilee",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Kiryat Shmona",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 25,
+          "originY": 64,
+          "text": "Now cross south across the border to Kiryat Shmona in northern Galilee in July 1981. A barefoot Israeli toddler in printed pyjamas sits on bare concrete, clutching a plastic doll."
+        },
+        {
+          "id": "b5",
+          "label": "5. Shelter Bunk Beds",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Kiryat Shmona",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 30,
+          "text": "Look behind the child at the iron double-decker bunks lined with floral pillows and packed overnight bags. Whole northern towns repeatedly slept below ground when sirens warned of incoming rockets."
+        },
+        {
+          "id": "b6",
+          "label": "6. Raids, Ceasefire & Escalation",
+          "targetFrame": "B",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 2 · Kiryat Shmona",
+          "style": "clear, incisive British BBC Radio 4 historian speaking at a brisk, driving broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.35,
+          "originX": 60,
+          "originY": 76,
+          "text": "Throughout the 1970s, PLO raids from Lebanon—including massacres at Ma’alot and the Coastal Road—alongside Katyusha rocket fire terrified Galilee families. Even though a July 1981 ceasefire held the border mostly quiet for eleven months, Israel’s cabinet launched full-scale invasion in June 1982."
+        },
+        {
+          "id": "b7",
+          "label": "7. Children & Escalation",
+          "targetFrame": "both",
+          "voiceKey": "female_historian",
+          "speaker": "Both Lenses",
+          "isPullBack": true,
+          "style": "composed, dignified British BBC Radio 4 historian speaking at a measured, deliberate pace at normal broadcast volume, landing a clear closing question",
+          "pauseBeforeSec": 0.5,
+          "pauseAfterSec": 1.8,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and hold both childhoods together, recognising the far greater destruction in Lebanon alongside genuine fear in Galilee. <short pause> Why did military escalation in 1982 fail to bring lasting security to either side of the border?"
+        }
+      ]
+    },
+    {
+      "id": "parallel_cme_1994_oslo_prayer_candles",
+      "mode": "source_tour",
+      "layout": "diptych",
+      "kind": "parallel_witness",
+      "tone": "solemn",
+      "title": "1994–1995: Prayer & Candlelight — Extremists Against Oslo",
+      "eyebrow": "Parallel Witness · Conflict in the Middle East (1994–1995)",
+      "stageBanner": "DUAL HISTORICAL PERSPECTIVES · CONFLICT IN THE MIDDLE EAST (1945–1995)",
+      "image": "/images/cme_new/kt3/cme_parallel_jerusalem_prayer_feb1994.jpg",
+      "imageA": "/images/cme_new/kt3/cme_parallel_jerusalem_prayer_feb1994.jpg",
+      "labelA": "Lens 1 · Haram al-Sharif, Jerusalem, 25 Feb 1994 — After Hebron",
+      "creditA": "Gideon Markowiz / Dan Hadani Collection, Palestinian worshippers at Haram al-Sharif on 25 Feb 1994 after the Hebron massacre · National Library of Israel (CC BY 4.0)",
+      "imageB": "/images/cme_plate_rabin_memorial_candles_1995.jpg",
+      "labelB": "Lens 2 · Tel Aviv, November 1995 — After Rabin’s Assassination",
+      "creditB": "Tsvika Israeli, Israeli youth lighting memorial candles in Tel Aviv after Prime Minister Yitzhak Rabin’s murder (Nov 1995) · Israel GPO (CC BY-SA 3.0)",
+      "credit": "Left: Haram al-Sharif, 25 Feb 1994 (Dan Hadani / NLI, CC BY 4.0) · Right: Tel Aviv, Nov 1995 (Tsvika Israeli / GPO, CC BY-SA 3.0)",
+      "archivalPrompt": "1994–1995. Look silently at both colour photographs of ordinary civilians gathered in prayer and mourning before pressing Listen — notice the scaffolding on the left, and the banner above the candles on the right.",
+      "visualDare": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Joint Analysis",
+          "prompt": "Working together as historians, how did extremist attacks on both sides in 1994–1995 combine with unresolved issues like settlements and borders to fracture public faith in Oslo?",
+          "tip": "Keep focus on how violent spoilers and deferred final-status issues undermined both societies’ trust."
+        },
+        "written": {
+          "title": "Paper 2 Consequences Bridge (Q1 / Q3)",
+          "contextFacts": [
+            "The September 1993 Oslo I Accord brought mutual PLO–Israel recognition and created the Palestinian Authority in Gaza and Jericho, but left Jerusalem, borders, refugees, and Israeli settlements for later ‘final status’ talks.",
+            "On 25 February 1994, right-wing Israeli settler Baruch Goldstein murdered 29 Palestinian worshippers in Hebron’s Ibrahimi Mosque; Hamas retaliated with devastating suicide bombings inside Israeli cities, while Oslo II (1995) divided the West Bank into fragmented Areas A, B, and C.",
+            "On 4 November 1995, right-wing Israeli extremist Yigal Amir assassinated Prime Minister Yitzhak Rabin at a Tel Aviv peace rally, dealing a shattering blow to Israeli–Palestinian peace momentum."
+          ],
+          "task": "Write a focused 4-sentence Paper 2 consequences paragraph explaining TWO reasons why trust in the Oslo Accords broke down by late 1995, using at least TWO facts above AND ONE visual detail from each photograph."
+        },
+        "spotter": {
+          "title": "Paired Evidence Spotter",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the scaffolding around the Dome of the Rock in Jerusalem (left), and Pin 2 on the Hebrew ‘Yes to Peace, No to Violence’ banner above the Tel Aviv vigil (right)."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "frame": "A",
+          "x": 42,
+          "y": 78,
+          "cue": "Worshippers bowing on plaza",
+          "prompt": "What shocking attack had occurred in Hebron earlier that same morning on 25 February 1994?"
+        },
+        {
+          "num": 2,
+          "frame": "A",
+          "x": 56,
+          "y": 22,
+          "cue": "Scaffolding on Dome of the Rock",
+          "prompt": "Why did leaving Jerusalem and settlements out of Oslo I fuel Palestinian distrust?"
+        },
+        {
+          "num": 3,
+          "frame": "B",
+          "x": 72,
+          "y": 58,
+          "cue": "Youth wrapped in Israeli flag",
+          "prompt": "Why did Yitzhak Rabin’s assassination by a fellow Israeli shock the nation so deeply?"
+        },
+        {
+          "num": 4,
+          "frame": "B",
+          "x": 56,
+          "y": 27,
+          "cue": "‘Yes to Peace, No to Violence’ banner",
+          "prompt": "What bitter irony sits behind this banner hanging above the Tel Aviv memorial candles?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. 1994–1995",
+          "targetFrame": "both",
+          "voiceKey": "female_historian",
+          "speaker": "Historian",
+          "style": "composed, dignified British BBC Radio 4 historian speaking clearly at a natural broadcast pace and normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.35,
+          "pauseAfterSec": 0.75,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Jerusalem and Tel Aviv, 1994 to 1995 — <short pause> two ordinary crowds in mourning as extremists struck at the Oslo peace process."
+        },
+        {
+          "id": "b1",
+          "label": "1. Friday Prayer in Shock",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Jerusalem, Feb 1994",
+          "style": "clear, engaging British BBC Radio 4 historian speaking at a brisk, natural broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.7,
+          "scale": 2.25,
+          "originX": 42,
+          "originY": 76,
+          "text": "Start on the left at Haram al-Sharif in East Jerusalem on 25 February 1994. Hundreds of Palestinian worshippers bow shoulder to shoulder across the pale stone courtyard in tense Friday prayer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dome Under Scaffolding",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Jerusalem, Feb 1994",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.35,
+          "originX": 56,
+          "originY": 22,
+          "text": "Lift your eyes to the golden Dome of the Rock wrapped in metal scaffolding beneath a green crane. Hours earlier in nearby Hebron, Israeli extremist settler Baruch Goldstein had murdered twenty-nine Palestinians at dawn prayer inside the Ibrahimi Mosque."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Oslo Promises",
+          "targetFrame": "A",
+          "voiceKey": "male_historian",
+          "speaker": "Lens 1 · Jerusalem, Feb 1994",
+          "style": "clear, incisive British BBC Radio 4 historian speaking at a brisk, driving broadcast pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.2,
+          "originX": 20,
+          "originY": 56,
+          "text": "Just five months after the hopeful White House handshake, Palestinian faith in Oslo cracked. Settlements kept growing, security closures tightened, and Oslo II in 1995 sliced the West Bank into fragmented Areas A, B, and C while Jerusalem and refugees stayed unresolved."
+        },
+        {
+          "id": "b4",
+          "label": "4. Shock in Tel Aviv",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Tel Aviv, Nov 1995",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.7,
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 56,
+          "text": "Now cross twenty months forward to Kings of Israel Square in Tel Aviv in November 1995. Stunned Israeli teenagers huddle on the littered pavement, one young man pulling an Israeli flag across his knees."
+        },
+        {
+          "id": "b5",
+          "label": "5. Memorial Candles",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Tel Aviv, Nov 1995",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.75,
+          "scale": 2.3,
+          "originX": 42,
+          "originY": 78,
+          "text": "Drop down to the dozens of tiny tin memorial candles glowing across the concrete. After Hamas suicide bombings shattered Israeli buses in 1994 and 1995, right-wing Israeli extremist Yigal Amir shot Prime Minister Yitzhak Rabin dead right here on 4 November."
+        },
+        {
+          "id": "b6",
+          "label": "6. ‘Yes to Peace’ Banner",
+          "targetFrame": "B",
+          "voiceKey": "female_historian",
+          "speaker": "Lens 2 · Tel Aviv, Nov 1995",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.95,
+          "scale": 2.6,
+          "originX": 56,
+          "originY": 27,
+          "text": "Now look up past their heads at the white Hebrew banner still hanging from City Hall: ‘Ken LaShalom, Lo LaAlimut’ — Yes to Peace, No to Violence. It was the slogan of the very rally Rabin had just finished addressing minutes before he was murdered."
+        },
+        {
+          "id": "b7",
+          "label": "7. Extremists Against Peace",
+          "targetFrame": "both",
+          "voiceKey": "male_historian",
+          "speaker": "Both Lenses",
+          "isPullBack": true,
+          "style": "composed, dignified British BBC Radio 4 historian speaking at a measured, deliberate pace at normal broadcast volume, landing a clear closing question",
+          "pauseBeforeSec": 0.5,
+          "pauseAfterSec": 1.8,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and hold both gatherings together: prayer beneath a dome under repair in Jerusalem, and candlelight beneath a peace banner in Tel Aviv. <short pause> Why were extremists on both sides able to derail Oslo so quickly after 1993?"
+        }
+      ]
     }
   ]
 }
