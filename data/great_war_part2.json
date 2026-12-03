@@ -1371,7 +1371,22 @@
       "banner_position": "center 56%",
       "card_image": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
       "enquiryQuestion": "Why were young British men so desperate to volunteer for the slaughter of 1914?",
-      "banner_caption": "Newly enlisted volunteers of the Lincolnshire Regiment parading in civilian flat caps and kitbags beside the grandstand at Lincoln Racecourse in September 1914."
+      "banner_caption": "Newly enlisted volunteers of the Lincolnshire Regiment parading in civilian flat caps and kitbags beside the grandstand at Lincoln Racecourse in September 1914.",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_kitchener_wants_you",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=lQS1iesluhE",
+          "title": "The Gallery: The Secret Hidden at the Bottom of “Lord Kitchener Wants You” (1914)",
+          "duration": "2:08",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Alfred Leete’s September 1914 London Opinion cover, unpacking its direct-gaze optical illusion and how a commercial magazine cover became Britain’s most iconic wartime recruitment image.",
+          "viewing_task": "How did Alfred Leete’s design make viewers feel personally targeted, and why is the tiny \"London Opinion\" credit at the bottom significant?",
+          "model_answer": "Kitchener’s foreshortened pointing finger and direct eye contact created an inescapable sense of personal duty, while the London Opinion credit reveals it began as a commercial magazine cover rather than an official government poster.",
+          "publish_at": "2027-01-10T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_2_trenches_haig",
@@ -2933,7 +2948,22 @@
       "banner_position": "center 42%",
       "card_image": "/images/great_war_part2/gw2_l2_cameo_douglas_haig_portrait.jpg",
       "enquiryQuestion": "Why was the Somme so costly—and does General Haig deserve the blame?",
-      "banner_caption": "Ernest Brooks’s photograph of British soldiers advancing across shell-torn ground under bursting artillery fire during the Battle of Ginchy on the Somme (9 September 1916)."
+      "banner_caption": "Ernest Brooks’s photograph of British soldiers advancing across shell-torn ground under bursting artillery fire during the Battle of Ginchy on the Somme (9 September 1916).",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_sargent_gassed",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=YU0vKyZ0wz4",
+          "title": "The Gallery: Look Past the Blindfolded Soldiers — What Sargent Hid in Gassed (1919)",
+          "duration": "1:53",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of John Singer Sargent’s Gassed (1919, IWM ART 1460), exploring mustard gas casualties on the Western Front and the unsettling background details.",
+          "viewing_task": "What does Sargent’s contrast between the line of blindfolded casualties and the tiny background football match suggest about the Western Front?",
+          "model_answer": "Placing an ordinary football game behind a line of mustard-gas casualties highlights how mass suffering had become a routine, almost unnoticed part of daily life behind the front lines.",
+          "publish_at": "2026-12-13T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_3_empire_troops",
@@ -7358,7 +7388,22 @@
       "banner_position": "center 55%",
       "card_image": "/images/great_war_part2/gw2_l5_b0_compiegne_armistice_carriage_1918.jpg",
       "enquiryQuestion": "Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?",
-      "banner_caption": "Delegations Witnessing the Signing of the Treaty of Versailles in the Hall of Mirrors (28 June 1919)"
+      "banner_caption": "Delegations Witnessing the Signing of the Treaty of Versailles in the Hall of Mirrors (28 June 1919)",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_versailles_1919",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=lydSbBicV1s",
+          "title": "The Gallery: Why Are the Politicians So Tiny? The Brutal Insult Hidden in Versailles (1919)",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Sir William Orpen’s The Signing of Peace in the Hall of Mirrors (1919, IWM ART 2856), analysing why Orpen dwarfed the Big Three beneath Louis XIV’s gilded motto.",
+          "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
+          "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
+          "publish_at": "2026-12-27T18:00:00Z"
+        }
+      ]
     }
   ],
   "guided_reading": [

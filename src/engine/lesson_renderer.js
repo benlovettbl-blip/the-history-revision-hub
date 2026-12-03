@@ -341,7 +341,14 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
     }
 
     const urlParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-    const hasStageJump = (urlParams && urlParams.get('stage')) || (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_pending_narrative_jump'));
+    const hasStageJump =
+      (urlParams && (urlParams.get('stage') || urlParams.get('q'))) ||
+      (typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_pending_narrative_jump')) ||
+      Boolean(window._hhPendingLaptopDeepLink);
+
+    if (window._hhPendingLaptopDeepLink) {
+      window._hhPendingLaptopDeepLink = false;
+    }
 
     if (!hasStageJump && !window._suppressLessonAutoScrollTop) {
       if (window.scrollToTop) window.scrollToTop(true);

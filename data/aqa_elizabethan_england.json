@@ -15016,7 +15016,22 @@
             "summary": "Atlantic gales smashed leaking anchorless galleons onto Scottish & Irish rocks."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_armada_portrait",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=LzewxBAI4ek",
+          "title": "The Gallery: How Elizabeth I Turned a Storm Into Royal Propaganda — The Armada Portrait (1588)",
+          "duration": "1:52",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of the Armada Portrait (c. 1588), contrasting the twin background seascapes and Elizabeth’s hand resting over the Americas.",
+          "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
+          "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
+          "publish_at": "2026-12-06T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_13",

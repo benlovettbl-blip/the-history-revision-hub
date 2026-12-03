@@ -2182,7 +2182,21 @@ export default {
       "enquiryQuestion": "Why did Henry VIII break with Rome and destroy the monasteries?",
       "banner_caption": "The Embarkation of Henry VIII at Dover (c. 1540), showing the Tudor warship Henry Grace à Dieu and royal fleet sailing from Dover harbour beneath St George banners.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_holbein_ambassadors",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=3Sz4zlHomJQ",
+          "title": "The Gallery: Why Did Holbein Hide a Giant Skull in The Ambassadors (1533)?",
+          "duration": "2:12",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of Hans Holbein the Younger’s The Ambassadors (1533), unpacking the snapped lute string, half-hidden crucifix, and anamorphic skull during Henry VIII’s Break with Rome.",
+          "viewing_task": "Identify two hidden objects in Holbein’s portrait and explain how each reflects the religious tension of 1533 Tudor England.",
+          "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome."
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -5928,7 +5942,22 @@ export default {
       "enquiryQuestion": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
       "banner_caption": "Cornelis Claesz van Wieringen’s The Spanish Armada off the English Coast (c. 1620–1625), showing English race-built galleons engaging Philip II’s towering warships in the Channel in 1588.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_armada_portrait",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=LzewxBAI4ek",
+          "title": "The Gallery: How Elizabeth I Turned a Storm Into Royal Propaganda — The Armada Portrait (1588)",
+          "duration": "1:52",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of the Armada Portrait (c. 1588), contrasting the twin background seascapes and Elizabeth’s hand resting over the Americas.",
+          "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
+          "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
+          "publish_at": "2026-12-06T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_4",
@@ -7640,7 +7669,22 @@ export default {
       "enquiryQuestion": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
       "banner_caption": "William Miller after J. M. W. Turner, The Prince of Orange Landing at Torbay, November 1688 (published 1852 after 1832 Tate painting): William of Orange's Protestant fleet arriving off Devon during the Glorious Revolution.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_charles_i_execution",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=XDFrjKbGLsU",
+          "title": "The Gallery: The Impossible Time-Glitch Hidden in King Charles I’s Execution Print (1649)",
+          "duration": "2:09",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of the 1649 German broadside engraving of Charles I’s execution outside Whitehall, unpacking its dual-moment visual storytelling and royalist shock.",
+          "viewing_task": "Why did the 1649 engraver depict two separate moments of Charles I’s execution in a single scene?",
+          "model_answer": "Packing both the strike at the block and the raising of the severed head into one image dramatised the shock of regicide for European readers who struggled to believe a reigning monarch had been put on trial and executed.",
+          "publish_at": "2026-12-20T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_5",

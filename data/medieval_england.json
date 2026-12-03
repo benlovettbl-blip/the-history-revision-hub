@@ -2451,7 +2451,22 @@
       "enquiryQuestion": "Why did William of Normandy win the Battle of Hastings in 1066?",
       "banner_caption": "Bayeux Tapestry Scene 50: Messenger Reporting Duke William’s Army to King Harold before Hastings",
       "prologue_audio": "/audio/lessons/medieval_england/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_bayeux_tapestry",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=Lk0I7kr23to",
+          "title": "The Gallery: Why Did William Rip Off His Helmet Mid-Battle? — The Bayeux Tapestry (1066)",
+          "duration": "1:44",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original visual tour of Bayeux Tapestry Scene 55 (HIC EST WILLELM), showing how William halted a Norman rout at Hastings and why Bishop Odo commissioned the scene.",
+          "viewing_task": "Why was lifting his helmet a turning point at the Battle of Hastings, and why did Bishop Odo ensure this moment was stitched into the tapestry?",
+          "model_answer": "Lifting his helmet proved to panicking Norman troops that William was still alive and rallied their counter-attack; Odo included it to glorify William’s leadership and his own role beside the Duke.",
+          "publish_at": "2026-12-17T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_2",

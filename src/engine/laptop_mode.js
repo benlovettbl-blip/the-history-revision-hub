@@ -204,7 +204,9 @@ function writeLaptopWorkStore(store) {
 
 function getPupilMeta() {
   try {
-    const raw = localStorage.getItem(META_STORAGE_KEY);
+    // GDPR belt-and-braces: keep pupil name/class in sessionStorage only so it auto-wipes
+    // when the browser closes (safe even on shared school trolley laptops).
+    const raw = sessionStorage.getItem(META_STORAGE_KEY);
     const parsed = raw ? JSON.parse(raw) : {};
     return {
       name: String(parsed?.name || ''),
@@ -217,13 +219,20 @@ function getPupilMeta() {
 
 function savePupilMeta(meta) {
   try {
-    localStorage.setItem(
-      META_STORAGE_KEY,
-      JSON.stringify({
-        name: String(meta?.name || '').trim(),
-        className: String(meta?.className || '').trim(),
-      }),
-    );
+    const cleanName = String(meta?.name || '').trim();
+    const cleanClass = String(meta?.className || '').trim();
+    if (!cleanName && !cleanClass) {
+      sessionStorage.removeItem(META_STORAGE_KEY);
+    } else {
+      sessionStorage.setItem(
+        META_STORAGE_KEY,
+        JSON.stringify({ name: cleanName, className: cleanClass }),
+      );
+    }
+    // Scrub any legacy persistent localStorage copy from earlier versions
+    try {
+      localStorage.removeItem(META_STORAGE_KEY);
+    } catch (_) {}
   } catch (_) {}
 }
 
@@ -529,7 +538,19 @@ function getScopeTitle(scope) {
   return `${ctx.lessonTitle || `Lesson ${ctx.lessonNum || 1}`}`;
 }
 
-function buildPlainTextExport(scope, records) {
+function getIncludeGapsOption() {
+  const cb = typeof document !== 'undefined' ? document.getElementById('hh-laptop-include-gaps') : null;
+  return Boolean(cb && cb.checked);
+}
+
+function getShortJumpLabel(item, fallbackIdx = 0) {
+  const raw = String(item.questionLabel || '').trim();
+  if (!raw) return item.questionType === 'exam' ? `Task ${fallbackIdx + 1}` : `Stage ${fallbackIdx + 1}`;
+  // Strip verbose parenthetical tariffs like "(Task 1 • Historical Comparison)" for compact jump links
+  return raw.replace(/\s*\([^)]*\)\s*/g, '').replace(/^Workbook\s+/i, '').trim() || raw;
+}
+
+function buildPlainTextExport(scope, records, { includeGaps = false } = {}) {
   const meta = getPupilMeta();
   const title = getScopeTitle(scope);
   const dateStr = new Date().toLocaleDateString('en-GB', {
@@ -539,6 +560,7 @@ function buildPlainTextExport(scope, records) {
   });
   const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
   const gapCount = records.length - answeredCount;
+  const showFullGaps = includeGaps || answeredCount === 0;
   const lines = [];
   lines.push(title.toUpperCase());
   lines.push(
@@ -556,26 +578,41 @@ function buildPlainTextExport(scope, records) {
       lines.push(`${g.lessonTitle}`);
       lines.push('----------------------------------------------------------------');
     }
+    const omittedGaps = [];
     g.items.forEach((item, idx) => {
       const tag =
         item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : `Question ${idx + 1}`);
       const trimmed = String(item.answerText || '').trim();
-      lines.push(`${tag}: ${item.questionText}`);
+      if (!trimmed && !showFullGaps) {
+        omittedGaps.push({ item, idx });
+        return;
+      }
+      const wc = countWords(trimmed);
+      lines.push(`${tag}${trimmed ? ` (${wc} word${wc === 1 ? '' : 's'})` : ''}: ${item.questionText}`);
       if (trimmed) {
         lines.push(trimmed);
       } else {
         lines.push('[NOT ANSWERED YET — GAP TO COMPLETE]');
-        lines.push(`Jump to question: ${buildQuestionDeepLink(item)}`);
+        lines.push(`Jump to ${getShortJumpLabel(item, idx)}: ${buildQuestionDeepLink(item)}`);
       }
       lines.push('');
     });
+    if (omittedGaps.length > 0) {
+      lines.push(
+        `Unanswered (${omittedGaps.length}): ${omittedGaps.map(({ item, idx }) => getShortJumpLabel(item, idx)).join(', ')}`,
+      );
+      omittedGaps.forEach(({ item, idx }) => {
+        lines.push(`  - ${getShortJumpLabel(item, idx)}: ${buildQuestionDeepLink(item)}`);
+      });
+      lines.push('');
+    }
   });
 
   lines.push('Exported from The History Revision Hub (Laptop Mode)');
   return lines.join('\n');
 }
 
-function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
+function buildPrintableOrWordHtml(scope, records, { forWord = false, includeGaps = false } = {}) {
   const meta = getPupilMeta();
   const title = getScopeTitle(scope);
   const dateStr = new Date().toLocaleDateString('en-GB', {
@@ -586,57 +623,77 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
   const groups = groupRecordsByLesson(records);
   const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
   const gapCount = records.length - answeredCount;
+  const showFullGaps = includeGaps || answeredCount === 0;
 
   const sectionsHtml = groups
     .map((g) => {
+      const compactGaps = [];
       const itemsHtml = g.items
-        .map((item) => {
+        .map((item, idx) => {
           const trimmed = String(item.answerText || '').trim();
           const isBlank = !trimmed;
           const label = escHtml(
             item.questionLabel || (item.questionType === 'exam' ? 'Exam Task' : 'Check Question'),
           );
+          const shortJump = escHtml(getShortJumpLabel(item, idx));
           const deepLink = buildQuestionDeepLink(item);
           const qTextEsc = escHtml(item.questionText);
-          const qHeadingHtml = forWord
-            ? `<a href="${escHtml(deepLink)}" style="color:#000000;text-decoration:none;">${qTextEsc}</a>`
-            : qTextEsc;
 
           if (isBlank) {
+            if (!showFullGaps) {
+              compactGaps.push({ shortJump, deepLink });
+              return '';
+            }
             const boxMinH = item.questionType === 'exam' ? '105px' : '56px';
             const innerBlankHtml = forWord
-              ? `<p style="margin:0;color:#b45309;font-size:9.5pt;font-weight:700;">Not answered yet (Gap)</p>
-                 <p style="margin:4px 0 0 0;font-size:9.5pt;"><a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;">Ctrl+Click here to jump straight to this question in The History Revision Hub &#8599;</a></p>`
+              ? `<p style="margin:0;color:#92400e;font-size:9.5pt;font-weight:700;">Not answered yet (Gap) &mdash; <a href="${escHtml(deepLink)}" style="color:#1d4ed8;text-decoration:underline;font-weight:700;">Jump to ${shortJump} in Hub &#8599;</a></p>`
               : `<span class="qa-blank-hint">Not answered yet — complete in space below or on laptop</span>`;
             return `
               <div class="qa-item qa-item-blank">
                 <div class="qa-q">
                   <span class="qa-tag">${label}</span>
                   <span class="qa-gap-badge">GAP</span>
-                  ${qHeadingHtml}
+                  ${qTextEsc}
                 </div>
                 <div class="qa-a-blank" style="min-height:${boxMinH};">${innerBlankHtml}</div>
               </div>
             `;
           }
 
+          const wc = countWords(trimmed);
+          const wcHtml = `<span class="qa-wc">(${wc} word${wc === 1 ? '' : 's'})</span>`;
           const paras = escHtml(trimmed).replace(/\n+/g, '<br>');
           const editLinkHtml = forWord
-            ? ` <a href="${escHtml(deepLink)}" style="font-size:8.5pt;color:#4338ca;text-decoration:underline;font-weight:400;margin-left:6px;">Open in Hub &#8599;</a>`
+            ? ` <a href="${escHtml(deepLink)}" style="font-size:8.5pt;color:#4338ca;text-decoration:underline;font-weight:400;margin-left:6px;">Jump to ${shortJump} &#8599;</a>`
             : '';
           return `
             <div class="qa-item">
-              <div class="qa-q"><span class="qa-tag">${label}</span> ${qHeadingHtml}${editLinkHtml}</div>
+              <div class="qa-q"><span class="qa-tag">${label}</span> ${qTextEsc} ${wcHtml}${editLinkHtml}</div>
               <div class="qa-a">${paras}</div>
             </div>
           `;
         })
         .join('');
 
+      const compactGapBarHtml =
+        compactGaps.length > 0
+          ? `<div class="gap-summary-bar">
+              <strong>Unanswered (${compactGaps.length}):</strong>
+              ${compactGaps
+                .map((cg) =>
+                  forWord
+                    ? `<a href="${escHtml(cg.deepLink)}" style="color:#1d4ed8;text-decoration:underline;margin-left:8px;font-weight:700;">${cg.shortJump} &#8599;</a>`
+                    : `<span style="margin-left:8px;">${cg.shortJump}</span>`,
+                )
+                .join(' &middot; ')}
+            </div>`
+          : '';
+
       return `
         <section class="lesson-section">
           ${scope !== 'lesson' ? `<h2 class="lesson-heading">${escHtml(g.lessonTitle)}</h2>` : ''}
           ${itemsHtml}
+          ${compactGapBarHtml}
         </section>
       `;
     })
@@ -757,8 +814,44 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
       color: #64748b;
       font-style: italic;
     }
-    .footer-note {
+    .qa-wc {
+      font-weight: 400;
+      font-size: 8.8pt;
+      color: #475569;
+      margin-left: 4px;
+    }
+    .gap-summary-bar {
+      margin-top: 12px;
+      padding: 7px 10px;
+      border: 1px dashed #94a3b8;
+      background: #f8fafc;
+      font-size: 9.2pt;
+      color: #334155;
+      page-break-inside: avoid;
+    }
+    .teacher-feedback-box {
       margin-top: 16px;
+      border: 1.5px solid #000000;
+      padding: 8px 11px;
+      page-break-inside: avoid;
+    }
+    .teacher-feedback-title {
+      font-size: 9pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+      color: #000000;
+    }
+    .teacher-feedback-row {
+      font-size: 9.5pt;
+      margin: 6px 0;
+      color: #111827;
+    }
+    .footer-note {
+      margin-top: 14px;
       padding-top: 6px;
       border-top: 1px solid #cbd5e1;
       font-size: 8.5pt;
@@ -783,6 +876,12 @@ function buildPrintableOrWordHtml(scope, records, { forWord = false } = {}) {
       </div>
     </div>
     ${sectionsHtml}
+    <div class="teacher-feedback-box">
+      <div class="teacher-feedback-title">Teacher Feedback &amp; Marking</div>
+      <div class="teacher-feedback-row"><strong>WWW (What Went Well):</strong> ____________________________________________________________</div>
+      <div class="teacher-feedback-row"><strong>EBI (Even Better If):</strong> ______________________________________________________________</div>
+      <div class="teacher-feedback-row"><strong>Mark / Effort:</strong> ________________________ &nbsp;&nbsp;&nbsp; <strong>Checked by:</strong> ________________________</div>
+    </div>
     <div class="footer-note">
       Completed: ${answeredCount} of ${records.length} question${records.length === 1 ? '' : 's'}${gapCount > 0 ? ` &bull; ${gapCount} gap${gapCount === 1 ? '' : 's'} remaining` : ' &bull; All complete'} &bull; Total words: ${records.reduce((s, r) => s + countWords(r.answerText), 0)}
     </div>
@@ -800,7 +899,12 @@ function showDrawerStatus(msg, tone = 'success') {
   clearTimeout(el._hideTimer);
   el._hideTimer = setTimeout(() => {
     el.style.display = 'none';
-  }, 4200);
+  }, 5200);
+}
+
+function getMissingNameTip() {
+  const meta = getPupilMeta();
+  return !meta.name ? ' Tip: Add your first name or initials above before handing in.' : '';
 }
 
 function handlePrintExport(scope) {
@@ -809,9 +913,10 @@ function handlePrintExport(scope) {
     showDrawerStatus('No lesson questions found to print for this scope yet.', 'warn');
     return;
   }
+  const includeGaps = getIncludeGapsOption();
   const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
   const gapCount = records.length - answeredCount;
-  const html = buildPrintableOrWordHtml(scope, records, { forWord: false });
+  const html = buildPrintableOrWordHtml(scope, records, { forWord: false, includeGaps });
   const win = window.open('', '_blank', 'width=860,height=900');
   if (!win) {
     showDrawerStatus('Please allow pop-ups briefly so the print sheet can open.', 'warn');
@@ -827,7 +932,7 @@ function handlePrintExport(scope) {
     } catch (_) {}
   }, 260);
   showDrawerStatus(
-    `Opened ink-light print sheet (${answeredCount}/${records.length} answered${gapCount > 0 ? `, ${gapCount} gap${gapCount === 1 ? '' : 's'} shown` : ''}).`,
+    `Opened ink-light print sheet (${answeredCount}/${records.length} answered${gapCount > 0 ? (includeGaps ? `, ${gapCount} blank box${gapCount === 1 ? '' : 'es'} included` : `, ${gapCount} gap${gapCount === 1 ? '' : 's'} summarised`) : ''}).${getMissingNameTip()}`,
     'success',
   );
 }
@@ -838,9 +943,10 @@ async function handleCopyExport(scope) {
     showDrawerStatus('No lesson questions found to copy for this scope yet.', 'warn');
     return;
   }
+  const includeGaps = getIncludeGapsOption();
   const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
   const gapCount = records.length - answeredCount;
-  const plain = buildPlainTextExport(scope, records);
+  const plain = buildPlainTextExport(scope, records, { includeGaps });
   try {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       await navigator.clipboard.writeText(plain);
@@ -855,7 +961,7 @@ async function handleCopyExport(scope) {
       ta.remove();
     }
     showDrawerStatus(
-      `Copied ${answeredCount}/${records.length} answers${gapCount > 0 ? ` (+ ${gapCount} gap${gapCount === 1 ? '' : 's'} with links)` : ''} — ready to paste into Teams, Google Classroom, or OneNote.`,
+      `Copied ${answeredCount}/${records.length} answers${gapCount > 0 ? ` (+ ${gapCount} gap link${gapCount === 1 ? '' : 's'})` : ''} — ready to paste into Teams, Google Classroom, or OneNote.${getMissingNameTip()}`,
       'success',
     );
   } catch (_) {
@@ -869,9 +975,10 @@ function handleWordExport(scope) {
     showDrawerStatus('No lesson questions found to export for this scope yet.', 'warn');
     return;
   }
+  const includeGaps = getIncludeGapsOption();
   const answeredCount = records.filter((r) => r.answerText && r.answerText.trim()).length;
   const gapCount = records.length - answeredCount;
-  const docHtml = buildPrintableOrWordHtml(scope, records, { forWord: true });
+  const docHtml = buildPrintableOrWordHtml(scope, records, { forWord: true, includeGaps });
   const blob = new Blob(['\ufeff', docHtml], { type: 'application/msword;charset=utf-8' });
   const ctx = activeContext || {};
   const fileBase =
@@ -889,7 +996,7 @@ function handleWordExport(scope) {
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1500);
   showDrawerStatus(
-    `Downloaded ${fileBase}.doc (${answeredCount}/${records.length} answered${gapCount > 0 ? `, ${gapCount} gap${gapCount === 1 ? '' : 's'} with clickable Hub links` : ''}).`,
+    `Downloaded ${fileBase}.doc (${answeredCount}/${records.length} answered${gapCount > 0 ? (includeGaps ? `, ${gapCount} blank box${gapCount === 1 ? '' : 'es'} included` : `, ${gapCount} gap${gapCount === 1 ? '' : 's'} summarised with jump links`) : ''}).${getMissingNameTip()}`,
     'success',
   );
 }
@@ -1245,8 +1352,28 @@ function ensureLaptopModeStyles() {
       70% { box-shadow: 0 0 0 12px rgba(79, 70, 229, 0); }
       100% { box-shadow: 0 8px 24px rgba(49, 46, 129, 0.1); }
     }
-    .hh-laptop-export-drawer.hh-laptop-pulse {
-      animation: hhLaptopPulse 0.9s ease-out;
+    .hh-laptop-export-drawer.hh-laptop-pulse,
+    .hh-laptop-pulse {
+      animation: hhLaptopPulse 1.1s ease-out;
+    }
+    .hh-laptop-deep-target {
+      scroll-margin-top: 84px;
+    }
+    .hh-laptop-gap-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin: 0 0 12px 0;
+      font-size: 0.82rem;
+      color: #334155;
+      cursor: pointer;
+      user-select: none;
+    }
+    .hh-laptop-gap-toggle input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: #4f46e5;
+      cursor: pointer;
     }
     .hh-laptop-export-header {
       background: linear-gradient(135deg, #1e1b4b 0%, #312e81 60%, #4338ca 100%);
@@ -1766,10 +1893,15 @@ function injectExportDrawer(container) {
         </button>
       </div>
 
-      <div id="hh-laptop-scope-summary" style="font-size:0.86rem;margin-bottom:12px;padding:8px 12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;"></div>
+      <div id="hh-laptop-scope-summary" style="font-size:0.86rem;margin-bottom:10px;padding:8px 12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;"></div>
+
+      <label class="hh-laptop-gap-toggle">
+        <input type="checkbox" id="hh-laptop-include-gaps" />
+        <span>Include full blank boxes for unanswered questions <span style="color:#64748b;">(unticked = clean assessment sheet with compact gap links)</span></span>
+      </label>
 
       <div class="hh-laptop-meta-inputs">
-        <input type="text" id="hh-laptop-pupil-name" value="${escHtml(meta.name)}" placeholder="Your Name (optional — printed on sheet)" aria-label="Pupil Name" />
+        <input type="text" id="hh-laptop-pupil-name" value="${escHtml(meta.name)}" placeholder="First Name or Initials (wipes when browser closes)" aria-label="Pupil Name" />
         <input type="text" id="hh-laptop-pupil-class" value="${escHtml(meta.className)}" placeholder="Class / Group (optional)" aria-label="Class or Group" />
       </div>
 
@@ -1874,11 +2006,17 @@ function handleDeepLinkFromUrl(container) {
     const targetQ = params.get('q');
     if (!wantsLaptop && !targetQ) return;
 
-    if (wantsLaptop && !isLaptopModeEnabled()) {
+    if ((wantsLaptop || targetQ) && !isLaptopModeEnabled()) {
       setLaptopModeEnabled(true);
     }
 
     if (targetQ) {
+      // Prevent renderLessonByIndex's post-render scrollToTop(true) from cancelling our jump
+      window._hhPendingLaptopDeepLink = true;
+      setTimeout(() => {
+        window._hhPendingLaptopDeepLink = false;
+      }, 1200);
+
       const safeQ = targetQ.replace(/[^a-zA-Z0-9_-]/g, '');
       const ta = container.querySelector(`[data-hh-question-id="${safeQ}"]`);
       if (ta) {
@@ -1887,21 +2025,35 @@ function handleDeepLinkFromUrl(container) {
           if (cur.tagName === 'DETAILS') cur.open = true;
           cur = cur.parentElement;
         }
-        requestAnimationFrame(() => {
-          const highlightHost = ta.closest('.hh-laptop-box, .wb-question-strip, .extended-writing-box') || ta;
-          highlightHost.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          highlightHost.classList.remove('hh-laptop-pulse');
-          void highlightHost.offsetWidth;
-          highlightHost.classList.add('hh-laptop-pulse');
-          if (ta.classList.contains('hh-laptop-textarea')) autoResizeTextarea(ta);
-          setTimeout(() => {
-            try {
-              ta.focus({ preventScroll: true });
-            } catch (_) {
-              ta.focus();
-            }
-          }, 320);
-        });
+
+        // Scroll to the full narrative block (for Stage check questions) or the Workbook Task card
+        const isCheckQ = safeQ.startsWith('check_');
+        const narrativeAnchor = isCheckQ
+          ? ta.closest('.narrative-block-card, .narrative-block, article.ocr-beat-station') ||
+            ta.closest('.hh-laptop-box')?.previousElementSibling
+          : null;
+        const highlightHost =
+          ta.closest('.hh-laptop-box, details.wb-question-strip, .extended-writing-box, .extended-writing-task-card') ||
+          ta;
+        const scrollTarget = narrativeAnchor || highlightHost;
+
+        scrollTarget.classList.add('hh-laptop-deep-target');
+        setTimeout(() => {
+          requestAnimationFrame(() => {
+            scrollTarget.scrollIntoView({ behavior: 'smooth', block: isCheckQ ? 'start' : 'center' });
+            highlightHost.classList.remove('hh-laptop-pulse');
+            void highlightHost.offsetWidth;
+            highlightHost.classList.add('hh-laptop-pulse');
+            if (ta.classList.contains('hh-laptop-textarea')) autoResizeTextarea(ta);
+            setTimeout(() => {
+              try {
+                ta.focus({ preventScroll: true });
+              } catch (_) {
+                ta.focus();
+              }
+            }, 380);
+          });
+        }, 180);
       }
     }
 

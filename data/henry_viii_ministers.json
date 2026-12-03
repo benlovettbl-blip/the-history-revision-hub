@@ -12131,7 +12131,21 @@
             "def": "1530 historical dossier compiled by Cranmer and Foxe arguing English kings had anciently."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_holbein_ambassadors",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=3Sz4zlHomJQ",
+          "title": "The Gallery: Why Did Holbein Hide a Giant Skull in The Ambassadors (1533)?",
+          "duration": "2:12",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of Hans Holbein the Younger’s The Ambassadors (1533), unpacking the snapped lute string, half-hidden crucifix, and anamorphic skull during Henry VIII’s Break with Rome.",
+          "viewing_task": "Identify two hidden objects in Holbein’s portrait and explain how each reflects the religious tension of 1533 Tudor England.",
+          "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome."
+        }
+      ]
     },
     {
       "id": "lesson_10",

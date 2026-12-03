@@ -1812,7 +1812,22 @@ window.UNIT_DATA = {
             "summary": "Clashing interests of Krupp bosses, Junkers, and urban workers."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_werner_versailles_1871",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=bvvp2VSmkPg",
+          "title": "The Gallery: Why Did Bismarck Wear White? The 1871 Hall of Mirrors Power Move",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Anton von Werner’s 1885 Friedrichsruh painting of the Proclamation of the German Empire (1871), revealing why Werner painted Bismarck in gleaming white inside Louis XIV’s French palace.",
+          "viewing_task": "Why did Anton von Werner repaint Bismarck in a white uniform in 1885, and what does the Versailles setting reveal about Franco-German rivalry?",
+          "model_answer": "Dressing Bismarck in white made him the visual architect of German unification rather than the Kaiser, while staging the proclamation inside Versailles deliberately humiliated France and fuelled revanchist tension before 1914.",
+          "publish_at": "2026-12-31T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -4784,7 +4799,22 @@ window.UNIT_DATA = {
             "summary": "Army and judges protected Kapp rebels and gave Hitler a trial stage."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_versailles_1919",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=lydSbBicV1s",
+          "title": "The Gallery: Why Are the Politicians So Tiny? The Brutal Insult Hidden in Versailles (1919)",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Sir William Orpen’s The Signing of Peace in the Hall of Mirrors (1919, IWM ART 2856), analysing why Orpen dwarfed the Big Three beneath Louis XIV’s gilded motto.",
+          "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
+          "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
+          "publish_at": "2026-12-27T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_4",

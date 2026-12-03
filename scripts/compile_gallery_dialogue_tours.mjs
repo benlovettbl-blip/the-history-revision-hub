@@ -197,18 +197,27 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
 
     if (missingJobs.length) {
       const batchFallback = [];
-      for (const job of missingJobs) {
-        try {
-          await synthesizeBeatWav(apiKey, job.vId, job.style, job.text, job.cachedRawWav);
-        } catch (err) {
-          if (String(err.message).includes('REALTIME_QUOTA_EXHAUSTED')) {
-            realtimeExhausted = true;
+      let cursor = 0;
+      const runWorker = async () => {
+        while (cursor < missingJobs.length) {
+          const job = missingJobs[cursor++];
+          if (realtimeExhausted) {
             batchFallback.push(job);
-          } else {
-            throw err;
+            continue;
+          }
+          try {
+            await synthesizeBeatWav(apiKey, job.vId, job.style, job.text, job.cachedRawWav);
+          } catch (err) {
+            if (String(err.message).includes('REALTIME_QUOTA_EXHAUSTED')) {
+              realtimeExhausted = true;
+              batchFallback.push(job);
+            } else {
+              throw err;
+            }
           }
         }
-      }
+      };
+      await Promise.all(Array.from({ length: Math.min(3, missingJobs.length) }, () => runWorker()));
       if (batchFallback.length) {
         const maleJobs = batchFallback.filter((j) => j.vKey === 'male_historian');
         const femaleJobs = batchFallback.filter((j) => j.vKey !== 'male_historian');
@@ -220,8 +229,23 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
     }
 
     for (const { idx, cachedRawWav } of beatMeta) {
+      const beat = beats[idx] || {};
       const normWav = path.join(tmpDir, `norm_${idx}.wav`);
-      const padDur = idx === beats.length - 1 ? finalPad : BREATH_PAUSE_SEC;
+      const leadSec = Number(beat.pauseBeforeSec) > 0 ? Number(beat.pauseBeforeSec) : 0;
+      const trailSec =
+        idx === beats.length - 1
+          ? Number(beat.pauseAfterSec) > 0
+            ? Number(beat.pauseAfterSec)
+            : finalPad
+          : Number(beat.pauseAfterSec) > 0
+            ? Number(beat.pauseAfterSec)
+            : BREATH_PAUSE_SEC;
+      const filters = ['silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB'];
+      if (leadSec > 0) {
+        const leadMs = Math.round(leadSec * 1000);
+        filters.push(`adelay=${leadMs}:all=1`);
+      }
+      filters.push(`apad=pad_dur=${trailSec}`);
       execFileSync(
         'ffmpeg',
         [
@@ -229,7 +253,7 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
           '-i',
           cachedRawWav,
           '-af',
-          `silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB,apad=pad_dur=${padDur}`,
+          filters.join(','),
           '-ar',
           '24000',
           '-ac',
@@ -289,7 +313,10 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
         scale: Number(b.scale) || 1.0,
         originX: Number(b.originX ?? 50),
         originY: Number(b.originY ?? 50),
-        subtitle: b.text.trim(),
+        subtitle: b.text
+          .replace(/<(?:short|medium|long)\s+pause>/gi, '')
+          .replace(/\s{2,}/g, ' ')
+          .trim(),
       };
     });
 
@@ -307,6 +334,58 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
   }
 }
 
+const FORCE_BATCH = process.argv.includes('--batch');
+const ONLY_ARG = process.argv.find((a) => a.startsWith('--only='));
+const ONLY_TOUR_ID = ONLY_ARG ? ONLY_ARG.slice('--only='.length).trim() : null;
+const VERSION_ARG = process.argv.find((a) => a.startsWith('--ver='));
+const MAIN_VER = VERSION_ARG ? VERSION_ARG.slice('--ver='.length).trim() : 'v7';
+
+function collectBeatJob(beat, defaultVoice, defaultStyle, maleId, femaleId) {
+  const vKey = beat.voiceKey || defaultVoice || 'female_historian';
+  const vId = vKey === 'male_historian' ? maleId : femaleId;
+  const style = beat.style || defaultStyle || 'engaging British art critic';
+  const beatHash = crypto
+    .createHash('sha256')
+    .update(`${vKey}|${style}|${beat.text}`)
+    .digest('hex')
+    .slice(0, 20);
+  const cachedRawWav = path.join(BEAT_CACHE_DIR, `${beatHash}.wav`);
+  return { vKey, vId, style, text: beat.text, cachedRawWav };
+}
+
+async function prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, spec) {
+  const seen = new Set();
+  const maleJobs = [];
+  const femaleJobs = [];
+  const enqueue = (beat, defaultVoice, defaultStyle) => {
+    const job = collectBeatJob(beat, defaultVoice, defaultStyle, maleId, femaleId);
+    if (seen.has(job.cachedRawWav)) return;
+    if (fs.existsSync(job.cachedRawWav) && fs.statSync(job.cachedRawWav).size >= 4000) return;
+    seen.add(job.cachedRawWav);
+    if (job.vKey === 'male_historian') maleJobs.push(job);
+    else femaleJobs.push(job);
+  };
+  for (const tour of spec.tours || []) {
+    for (const b of tour.beats || []) enqueue(b, tour.voiceKey, tour.styleSuffix);
+    if (tour.painterTrack && Array.isArray(tour.painterTrack.beats)) {
+      for (const pb of tour.painterTrack.beats) {
+        enqueue(pb, tour.painterTrack.voiceKey, tour.painterTrack.styleSuffix);
+      }
+    }
+  }
+  const totalMissing = maleJobs.length + femaleJobs.length;
+  if (!totalMissing) {
+    console.log('✅ All gallery beat WAVs are already cached ($0.00).');
+    return;
+  }
+  console.log(`🚀 Global Batch Pre-warm: ${totalMissing} beats (${maleJobs.length} male, ${femaleJobs.length} female) in 2 parallel batches...`);
+  await Promise.all([
+    runBatchForBeats(apiKey, maleId, maleJobs),
+    runBatchForBeats(apiKey, femaleId, femaleJobs),
+  ]);
+  console.log('✅ Global Batch Pre-warm complete!');
+}
+
 async function main() {
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
@@ -317,16 +396,31 @@ async function main() {
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(BEAT_CACHE_DIR, { recursive: true });
 
-  const outTours = {};
+  const targetTours = ONLY_TOUR_ID
+    ? (spec.tours || []).filter((t) => t.id === ONLY_TOUR_ID)
+    : spec.tours || [];
+  if (ONLY_TOUR_ID && targetTours.length === 0) {
+    throw new Error(`Tour not found in spec: ${ONLY_TOUR_ID}`);
+  }
 
-  for (const tour of spec.tours) {
+  if (FORCE_BATCH) {
+    await prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, { tours: targetTours });
+  }
+
+  const existingOut =
+    ONLY_TOUR_ID && fs.existsSync(OUT_JSON_PATH)
+      ? JSON.parse(fs.readFileSync(OUT_JSON_PATH, 'utf8'))
+      : null;
+  const outTours = existingOut?.tours ? { ...existingOut.tours } : {};
+
+  for (const tour of targetTours) {
     console.log(`🎙️  Compiling Main Story: ${tour.id} (${tour.beats.length} beats)...`);
     const mainRes = await compileBeatsToMp3({
       apiKey,
       maleId,
       femaleId,
       id: tour.id,
-      outMp3Name: `${tour.id}_v4.mp3`,
+      outMp3Name: `${tour.id}_${MAIN_VER}.mp3`,
       beats: tour.beats,
       defaultVoice: tour.voiceKey,
       defaultStyle: tour.styleSuffix,
@@ -342,7 +436,7 @@ async function main() {
         maleId,
         femaleId,
         id: tour.painterTrack.id,
-        outMp3Name: `${tour.painterTrack.id}_v1.mp3`,
+        outMp3Name: `${tour.painterTrack.id}_v2.mp3`,
         beats: tour.painterTrack.beats,
         defaultVoice: tour.painterTrack.voiceKey,
         defaultStyle: tour.painterTrack.styleSuffix,
@@ -376,6 +470,7 @@ async function main() {
       audio: mainRes.audioPath,
       credit: tour.credit,
       durationSec: mainRes.totalDur,
+      archivalPrompt: tour.archivalPrompt || null,
       visualDare: tour.visualDare || null,
       painterTrack: compiledPainter,
       classChallenge: tour.classChallenge || null,
@@ -386,7 +481,7 @@ async function main() {
 
   fs.writeFileSync(
     OUT_JSON_PATH,
-    JSON.stringify({ unitId: 'masterpiece_gallery', version: 4, tours: outTours }, null, 2) + '\n',
+    JSON.stringify({ unitId: 'masterpiece_gallery', version: 7, tours: outTours }, null, 2) + '\n',
     'utf8'
   );
   console.log(`✅ Wrote ${OUT_JSON_PATH}`);

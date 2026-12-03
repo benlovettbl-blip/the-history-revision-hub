@@ -566,16 +566,46 @@ async function uploadVideoResumable(accessToken, release, mp4Path) {
   return videoData;
 }
 
+async function deleteVideo(accessToken, videoId) {
+  if (!videoId) return false;
+  try {
+    const res = await fetch(
+      `https://www.googleapis.com/youtube/v3/videos?id=${encodeURIComponent(videoId)}`,
+      {
+        method: 'DELETE',
+        headers: { Authorization: `Bearer ${accessToken}` },
+      }
+    );
+    if (res.status === 204 || res.ok) {
+      console.log(`   🗑️  Deleted old v4 video: https://youtu.be/${videoId}`);
+      return true;
+    }
+    const txt = await res.text().catch(() => '');
+    console.warn(`   ⚠️ Could not delete old video ${videoId} (HTTP ${res.status}): ${txt.slice(0, 180)}`);
+    return false;
+  } catch (err) {
+    console.warn(`   ⚠️ Delete warning for ${videoId}: ${err.message}`);
+    return false;
+  }
+}
+
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const replaceV7 = process.argv.includes('--replace-v7');
   const existingReceipt = fs.existsSync(RECEIPT_PATH)
     ? JSON.parse(fs.readFileSync(RECEIPT_PATH, 'utf8'))
     : [];
-  const uploadedIds = new Set(existingReceipt.map((r) => r.tourId));
-  const pendingReleases = GALLERY_RELEASES.filter((r) => !uploadedIds.has(r.tourId));
+  const receiptByTour = new Map(existingReceipt.map((r) => [r.tourId, r]));
+  const pendingReleases = replaceV7
+    ? GALLERY_RELEASES.filter((r) => receiptByTour.get(r.tourId)?.audioVersion !== 'v7')
+    : GALLERY_RELEASES.filter((r) => !receiptByTour.has(r.tourId));
 
   if (!pendingReleases.length) {
-    console.log('✅ All configured Gallery releases are already recorded in GALLERY_UPLOAD_RECEIPT.json.');
+    console.log(
+      replaceV7
+        ? '✅ All 20 Gallery YouTube videos are already upgraded to v7 in GALLERY_UPLOAD_RECEIPT.json.'
+        : '✅ All configured Gallery releases are already recorded in GALLERY_UPLOAD_RECEIPT.json.'
+    );
     return;
   }
 
@@ -589,9 +619,14 @@ async function main() {
   }
 
   if (dryRun) {
-    console.log(`🧪 DRY RUN — Skipping ${uploadedIds.size} already-uploaded, ${pendingReleases.length} pending release(s) verified:`);
+    console.log(
+      `🧪 DRY RUN (${replaceV7 ? 'REPLACE-V7' : 'UPLOAD'}) — ${pendingReleases.length} pending release(s) verified:`
+    );
     for (const rel of pendingReleases) {
-      console.log(`  - ${rel.tourId} | ${rel.publishAt ? `SCHEDULED ${rel.publishAt}` : 'PUBLIC NOW'} | ${rel.title}`);
+      const prev = receiptByTour.get(rel.tourId);
+      console.log(
+        `  - ${rel.tourId} | ${rel.publishAt ? `SCHEDULED ${rel.publishAt}` : 'PUBLIC NOW'}${prev ? ` | replaces ${prev.videoId}` : ''}`
+      );
     }
     return;
   }
@@ -602,15 +637,33 @@ async function main() {
   const playlistId = await ensurePlaylist(accessToken, GALLERY_PLAYLIST_TITLE, playlistCache);
 
   const receipt = [...existingReceipt];
+  let uploadedThisRun = 0;
+  let hitQuotaLimit = false;
+
   for (const rel of pendingReleases) {
     const mp4 = path.join(EXPORT_DIR, `${rel.tourId}_1080p.mp4`);
     const thumb = path.join(EXPORT_DIR, `${rel.tourId}_thumb.jpg`);
     const srt = path.join(EXPORT_DIR, `${rel.tourId}.srt`);
+    const prevEntry = receiptByTour.get(rel.tourId);
 
-    console.log(`\n🚀 Uploading ${rel.tourId} (${rel.publishAt ? `Scheduled ${rel.publishAt}` : 'PUBLIC NOW'})...`);
-    const uploaded = await uploadVideoResumable(accessToken, rel, mp4);
-    console.log(`   ✅ https://youtu.be/${uploaded.id}`);
+    console.log(
+      `\n🚀 ${replaceV7 && prevEntry ? 'Replacing with v7' : 'Uploading'}: ${rel.tourId} (${rel.publishAt ? `Scheduled ${rel.publishAt}` : 'PUBLIC NOW'})...`
+    );
 
+    let uploaded;
+    try {
+      uploaded = await uploadVideoResumable(accessToken, rel, mp4);
+    } catch (err) {
+      const msg = String(err.message || err);
+      if (/quotaExceeded|uploadLimitExceeded|403|429/i.test(msg)) {
+        console.warn(`\n⏸️  YouTube API daily quota/upload limit reached after ${uploadedThisRun} swap(s). Stopping safely (old videos untouched).`);
+        hitQuotaLimit = true;
+        break;
+      }
+      throw err;
+    }
+
+    console.log(`   ✅ New v7 video: https://youtu.be/${uploaded.id}`);
     await setThumbnail(accessToken, uploaded.id, thumb);
     if (playlistId) {
       await addVideoToPlaylist(accessToken, playlistId, uploaded.id);
@@ -618,7 +671,12 @@ async function main() {
     }
     await tryUploadCaptions(accessToken, uploaded.id, srt);
 
-    receipt.push({
+    // Only delete the old v4 video AFTER the new v7 upload succeeded!
+    if (replaceV7 && prevEntry?.videoId && prevEntry.videoId !== uploaded.id) {
+      await deleteVideo(accessToken, prevEntry.videoId);
+    }
+
+    const nextEntry = {
       tourId: rel.tourId,
       videoId: uploaded.id,
       url: `https://youtu.be/${uploaded.id}`,
@@ -628,13 +686,31 @@ async function main() {
       privacy: rel.privacy,
       publishAt: rel.publishAt || 'LIVE NOW',
       title: rel.title,
-    });
+      audioVersion: 'v7',
+      ...(prevEntry?.videoId ? { replacedOldVideoId: prevEntry.videoId } : {}),
+    };
+
+    const existingIdx = receipt.findIndex((r) => r.tourId === rel.tourId);
+    if (existingIdx >= 0) receipt[existingIdx] = nextEntry;
+    else receipt.push(nextEntry);
+    receiptByTour.set(rel.tourId, nextEntry);
     fs.writeFileSync(RECEIPT_PATH, JSON.stringify(receipt, null, 2), 'utf8');
+    uploadedThisRun += 1;
   }
 
-  console.log(`\n🎉 Gallery YouTube launch complete! Receipt saved to ${RECEIPT_PATH}`);
-  console.log('\n🔄 Auto-syncing uploaded Gallery videos into matching app lessons...');
-  execSync('node scripts/sync_gallery_videos_to_lessons.cjs', { stdio: 'inherit', cwd: ROOT });
+  const v7Done = receipt.filter((r) => r.audioVersion === 'v7').length;
+  console.log(`\n📊 YouTube v7 status: ${v7Done}/${GALLERY_RELEASES.length} complete (${uploadedThisRun} swapped this run).`);
+
+  if (uploadedThisRun > 0) {
+    console.log('\n🔄 Auto-syncing updated Gallery videos into matching app lessons...');
+    execSync('node scripts/sync_gallery_videos_to_lessons.cjs', { stdio: 'inherit', cwd: ROOT });
+  }
+
+  if (hitQuotaLimit) {
+    console.log(`⏭️  ${GALLERY_RELEASES.length - v7Done} video(s) remain — re-run --replace-v7 after YouTube daily quota reset (08:00 UK).`);
+  } else {
+    console.log(`\n🎉 All Gallery YouTube videos are now live on v7! Receipt saved to ${RECEIPT_PATH}`);
+  }
 }
 
 main().catch((err) => {

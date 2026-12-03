@@ -2364,7 +2364,22 @@ export default {
         "lines": 9,
         "live_lab": true
       },
-      "cornell_cue_prompt": "1600 Royal Charter • Mughal Firman & Factories • Plassey Bribe (Mir Jafar, 1757) • 1765 Bengal Diwani"
+      "cornell_cue_prompt": "1600 Royal Charter • Mughal Firman & Factories • Plassey Bribe (Mir Jafar, 1757) • 1765 Bengal Diwani",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_grant_of_diwani",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=Mva9RY07Lno",
+          "title": "The Gallery: The Painting That Hid a Corporate Takeover — Clive & Mughal Bengal (1765)",
+          "duration": "2:15",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Benjamin West’s Shah Alam II Conveying the Grant of the Diwani to Lord Clive (1795), contrasting West’s imagined palace theatre with the real 1765 military tent handover.",
+          "viewing_task": "How does Benjamin West’s 1795 painting disguise the true power balance behind the 1765 Grant of the Diwani in Bengal?",
+          "model_answer": "By staging the handover inside an imaginary grand Mughal palace rather than Clive’s military tent, West made the East India Company’s forced tax takeover look like a peaceful, voluntary gift.",
+          "publish_at": "2027-01-07T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_2",
@@ -8420,7 +8435,22 @@ export default {
         "lines": 8,
         "live_lab": true
       },
-      "cornell_cue_prompt": "£133m War Debt & 1763 Line • 1765 Stamp Act Boycott • 1770 Boston Massacre • 342 Tea Chests (Dec 1773)"
+      "cornell_cue_prompt": "£133m War Debt & 1763 Line • 1765 Stamp Act Boycott • 1770 Boston Massacre • 342 Tea Chests (Dec 1773)",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_boston_massacre",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=eiZOE3Jhghk",
+          "title": "The Gallery: 5 Deliberate Lies Hidden in Paul Revere’s Boston Massacre Print (1770)",
+          "duration": "2:11",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Paul Revere’s 1770 engraving of the Boston Massacre, exposing five deliberate propaganda distortions including \"Butcher’s Hall\" and the erasure of Crispus Attucks.",
+          "viewing_task": "Identify two deliberate inaccuracies in Paul Revere’s 1770 print and explain how each served Patriot propaganda against British rule.",
+          "model_answer": "Revere turned a chaotic snowball-and-club riot into an orderly British firing squad under a fake \"Butcher’s Hall\" sign to inflame colonial outrage and unite the Thirteen Colonies against Westminster.",
+          "publish_at": "2027-01-03T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_5",

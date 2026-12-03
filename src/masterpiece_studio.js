@@ -1752,7 +1752,11 @@ export async function openProjectorMode(targetItemOrId) {
   const tourId = getMasterpieceTourId(item);
   const tour = tourId ? SOURCE_TOUR_REGISTRY[tourId] : null;
   const imgUrl = getAssetUrl(tour?.image || item.image);
-  const dare = tour?.visualDare || null;
+  const isSolemn = tour?.tone === 'solemn';
+  const dare = !isSolemn ? tour?.visualDare || null : null;
+  const solemnPrompt = isSolemn
+    ? tour?.archivalPrompt || 'Take a quiet moment with the full canvas before pressing Listen.'
+    : null;
 
   const dialog = document.createElement('dialog');
   dialog.className = `hrh-cinema-dialog ${studioState.subtitlesEnabled ? '' : 'cc-off'}`.trim();
@@ -1807,9 +1811,11 @@ export async function openProjectorMode(targetItemOrId) {
 
     <div class="hrh-cinema-matte">
       ${
-        dare
-          ? `<div class="hrh-cinema-dare" data-cinema-dare>✨ ${dare.prompt}</div>`
-          : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
+        solemnPrompt
+          ? `<div class="hrh-cinema-dare" data-cinema-dare style="color:#cbd5e1;font-style:italic;">${solemnPrompt}</div>`
+          : dare
+            ? `<div class="hrh-cinema-dare" data-cinema-dare>✨ ${dare.prompt}</div>`
+            : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
       }
       <div class="hrh-cinema-caption" aria-live="polite" data-cinema-subtitle></div>
     </div>

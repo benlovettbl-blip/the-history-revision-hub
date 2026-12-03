@@ -1557,19 +1557,19 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
             "mode": "contain",
             "stat": "11 Nov 1918 • 10m+ Soldiers Dead",
-            "html": "The <strong>November 1918 Armistice</strong> revealed the <strong>devastated state of Europe</strong>, with millions dead, ruined farmland, and four fallen empires.",
-            "spoken": "The Armistice & Devastated Europe. The November 1918 Armistice revealed the devastated state of Europe, with millions dead, ruined farmland, and four fallen empires.",
+            "html": "The <strong>November 1918 Armistice</strong> ended the fighting, leaving <strong>ten million soldiers dead</strong>, ruined towns, and four collapsed empires.",
+            "spoken": "The Armistice and Devastated Europe. The November 1918 Armistice ended the fighting, leaving ten million soldiers dead, ruined towns, and four collapsed empires.",
             "question": "Why did Europe’s condition in November 1918 make peacemaking so urgent?"
           },
           {
             "badge": "Stage 2",
             "heading": "Woodrow Wilson & the Fourteen Points",
             "date": "Jan 1919",
-            "img": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
+            "img": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
             "mode": "caviglioli_svg",
             "stat": "14 Points • Self-Determination & League",
-            "html": "<strong>Woodrow Wilson</strong> used his <strong>Fourteen Points</strong> at <strong>Paris</strong> to push self-determination, disarmament, and a new League of Nations.",
-            "spoken": "Woodrow Wilson & the Fourteen Points. Woodrow Wilson used his Fourteen Points at Paris to push self-determination, disarmament, and a new League of Nations.",
+            "html": "<strong>Woodrow Wilson</strong> arrived from an untouched USA pushing his <strong>Fourteen Points</strong>, <strong>self-determination</strong>, and a <strong>League of Nations</strong>.",
+            "spoken": "Woodrow Wilson and the Fourteen Points. Woodrow Wilson arrived from an untouched USA pushing his Fourteen Points, self-determination, and a League of Nations.",
             "question": "What did Woodrow Wilson hope to achieve through his Fourteen Points?",
             "svgConfig": {
               "type": "flow",
@@ -1600,8 +1600,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/ki_georges_clemenceau.jpg",
             "mode": "caviglioli_svg",
             "stat": "1.4m French Dead • Invaded Twice",
-            "html": "<strong>Georges Clemenceau</strong> demanded harsh reparations and military weakness to protect France after two devastating German invasions.",
-            "spoken": "Georges Clemenceau & French Security. Georges Clemenceau demanded harsh reparations and military weakness to protect France after two devastating German invasions.",
+            "html": "<strong>Georges Clemenceau</strong> demanded crushing <strong>reparations</strong> and a weak Germany after <strong>two German invasions</strong> devastated northern France.",
+            "spoken": "Georges Clemenceau and French Security. Georges Clemenceau demanded crushing reparations and a weak Germany after two German invasions devastated northern France.",
             "question": "Why did Georges Clemenceau demand a harsh peace against Germany?",
             "svgConfig": {
               "type": "gauge",
@@ -1619,11 +1619,11 @@ window.UNIT_DATA = {
             "badge": "Stage 4",
             "heading": "David Lloyd George & British Realism",
             "date": "Jan–Mar 1919",
-            "img": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/ki_david_lloyd_george.jpg",
             "mode": "caviglioli_svg",
             "stat": "Middle Ground • Trade & Royal Navy",
-            "html": "<strong>David Lloyd George</strong> sought a middle ground, defending Britain’s navy and empire while keeping Germany strong enough for trade.",
-            "spoken": "David Lloyd George & British Realism. David Lloyd George sought a middle ground, defending Britain’s navy and empire while keeping Germany strong enough for trade.",
+            "html": "<strong>David Lloyd George</strong> sought a middle path, protecting Britain’s navy and empire while keeping <strong>Germany strong enough for trade</strong>.",
+            "spoken": "David Lloyd George and British Realism. David Lloyd George sought a middle path, protecting Britain’s navy and empire while keeping Germany strong enough for trade.",
             "question": "Why did David Lloyd George seek a middle ground between Wilson and Clemenceau?",
             "svgConfig": {
               "type": "balance",
@@ -1655,18 +1655,18 @@ window.UNIT_DATA = {
             "badge": "Stage 5",
             "heading": "Clashes & Compromises in Paris",
             "date": "Mar–Jun 1919",
-            "img": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
             "mode": "contain",
-            "stat": "5 Months of Clashes • Fragile Compromises",
+            "stat": "5 Months of Talks • Hard Compromises",
             "html": "Fierce <strong>clashes</strong> between the <strong>Big Three</strong> forced uneasy <strong>compromises</strong> over the Rhineland, colonies, and the League Covenant.",
-            "spoken": "Clashes & Compromises in Paris. Fierce clashes between the Big Three forced uneasy compromises over the Rhineland, colonies, and the League Covenant.",
+            "spoken": "Clashes and Compromises in Paris. Fierce clashes between the Big Three forced uneasy compromises over the Rhineland, colonies, and the League Covenant.",
             "question": "How did clashes between the Big Three force painful compromises at Paris?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 1.1 Exam Link",
-            "date": "AQA 8145/1B/B • KT 1.1",
-            "img": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+            "heading": "Fragile Compromises, Germany Excluded",
+            "date": "By Jun 1919",
+            "img": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -1690,13 +1690,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Armistice & Devastated Europe</strong> through to <strong>Clashes & Compromises in Paris</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 1.1. Link The Armistice & Devastated Europe through to Clashes & Compromises in Paris with precise dates and source provenance."
+            "stat": "Rhineland Demilitarised • Mandates Created",
+            "html": "Clemenceau settled for a <strong>demilitarised Rhineland</strong>, Wilson traded colonies as <strong>mandates</strong> for his League, and <strong>Germany stayed shut out</strong>.",
+            "spoken": "Fragile Compromises, Germany Excluded. Clemenceau settled for a demilitarised Rhineland, Wilson traded colonies as mandates for his League, and Germany stayed shut out."
           }
         ],
-        "takeaway": "Across 1918–1919, because Wilson, Clemenceau, and Lloyd George held incompatible goals, fierce clashes forced compromises: Clemenceau dropped an independent Rhineland for demilitarisation, while Wilson accepted harsher German penalties to save his League.",
-        "spokenTakeaway": "Across 1918–1919, because Wilson, Clemenceau, and Lloyd George held incompatible goals, fierce clashes forced compromises: Clemenceau dropped an independent Rhineland for demilitarisation, while Wilson accepted harsher German penalties to save his League.",
+        "takeaway": "Because Wilson, Clemenceau, and Lloyd George wanted conflicting goals in 1919, fierce clashes forced compromises: France accepted a demilitarised Rhineland while Wilson softened penalties to save his League.",
+        "spokenTakeaway": "Because Wilson, Clemenceau, and Lloyd George wanted conflicting goals in 1919, fierce clashes forced compromises: France accepted a demilitarised Rhineland while Wilson softened penalties to save his League.",
         "vocab": [
           {
             "term": "Armistice",
@@ -2929,8 +2929,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l02_b1_versailles_treaty_cover_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "28 June 1919 • 440 Dictated Clauses",
-            "html": "Barred from talks and threatened with invasion, Germans branded the 440-clause Treaty of Versailles a humiliating <strong>Diktat</strong>.",
-            "spoken": "The Diktat in the Hall of Mirrors. Barred from talks and threatened with invasion, Germans branded the 440-clause Treaty of Versailles a humiliating Diktat .",
+            "html": "Shut out of negotiations and threatened with invasion, Germans branded the 440-clause treaty a humiliating <strong>Diktat</strong>.",
+            "spoken": "The Diktat in the Hall of Mirrors. Shut out of negotiations and threatened with invasion, Germans branded the 440-clause treaty a humiliating Diktat.",
             "question": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
             "svgConfig": {
               "type": "flow",
@@ -2958,22 +2958,22 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "War Guilt & £6.6bn Reparations",
             "date": "1919–1921",
-            "img": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/q09_brockdorff_rantzau_1919.jpg",
             "mode": "contain",
             "stat": "Article 231 • £6.6 Billion (Set 1921)",
-            "html": "<strong>Article 231</strong> imposed <strong>War Guilt</strong> on Germany, legally justifying the huge <strong>£6.6 billion reparations</strong> bill fixed in 1921.",
-            "spoken": "Article 231 War Guilt & £6.6bn Reparations. Article 231 imposed War Guilt on Germany, legally justifying the huge £6.6 billion reparations bill fixed in 1921.",
+            "html": "<strong>Article 231</strong> forced <strong>War Guilt</strong> onto Germany, creating the legal basis for the huge <strong>£6.6 billion reparations</strong> bill fixed in 1921.",
+            "spoken": "War Guilt and six point six billion pounds reparations. Article 231 forced War Guilt onto Germany, creating the legal basis for the huge six point six billion pound reparations bill fixed in 1921.",
             "question": "How did Article 231 War Guilt link directly to £6.6 billion in reparations?"
           },
           {
             "badge": "Stage 3",
             "heading": "European Territorial Losses & Ban",
             "date": "1919–1920",
-            "img": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
             "mode": "caviglioli_svg",
             "stat": "13% Land • 48% Iron • Ban on Anschluss",
             "html": "<strong>Territorial losses</strong> stripped <strong>Alsace-Lorraine</strong>, the <strong>Polish Corridor</strong>, the <strong>Saar</strong>, overseas <strong>colonies</strong>, and imposed a <strong>ban on Anschluss</strong>.",
-            "spoken": "European Territorial Losses & Ban on Anschluss. Territorial losses stripped Alsace-Lorraine, the Polish Corridor, the Saar, overseas colonies, and imposed a ban on Anschluss .",
+            "spoken": "European Territorial Losses and Ban. Territorial losses stripped Alsace-Lorraine, the Polish Corridor, the Saar, overseas colonies, and imposed a ban on Anschluss.",
             "question": "Which key European territories and union rights did Germany lose at Versailles?",
             "svgConfig": {
               "type": "gauge",
@@ -2994,19 +2994,19 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
             "mode": "contain",
             "stat": "100,000 Army • 0 Planes/Subs • Rhineland",
-            "html": "Strict <strong>military restrictions</strong> imposed a <strong>100,000 army</strong>, banned an <strong>air force</strong> and <strong>submarines</strong>, and left the <strong>Rhineland demilitarised</strong>.",
-            "spoken": "Severe Military Restrictions & Demilitarisation. Strict military restrictions imposed a 100,000 army, banned an air force and submarines, and left the Rhineland demilitarised .",
+            "html": "Strict <strong>military limits</strong> cut the army to <strong>100,000 men</strong>, banned an <strong>air force</strong> and <strong>submarines</strong>, and left the <strong>Rhineland demilitarised</strong>.",
+            "spoken": "Severe Military Restrictions. Strict military limits cut the army to 100,000 men, banned an air force and submarines, and left the Rhineland demilitarised.",
             "question": "How did Versailles’s military restrictions leave Germany feeling defenceless?"
           },
           {
             "badge": "Stage 5",
             "heading": "League Covenant & Double Standards",
             "date": "Jun 1919",
-            "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_1_versailles_1919.svg",
+            "img": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "League Tied to Versailles • Germany Barred",
-            "html": "Placing the League inside Versailles while barring Germany fuelled anger over double standards and fragile peace.",
-            "spoken": "The League Covenant & Double Standards. Placing the League inside Versailles while barring Germany fuelled anger over double standards and fragile peace.",
+            "html": "Putting the <strong>League Covenant</strong> inside Versailles while barring <strong>Germany</strong> fuelled anger over double standards and victors’ justice.",
+            "spoken": "League Covenant and Double Standards. Putting the League Covenant inside Versailles while barring Germany fuelled anger over double standards and victors justice.",
             "question": "Why did Germans see the League clause inside Versailles as hypocritical?",
             "svgConfig": {
               "type": "balance",
@@ -3036,9 +3036,9 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 1.2 Exam Link",
-            "date": "AQA 8145/1B/B • KT 1.2",
-            "img": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+            "heading": "A Harsh Peace Built on Resentment",
+            "date": "By Jun 1919",
+            "img": "/images/aqa_conflict_interwar/l04_b2_danzig_free_city_1920.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -3062,13 +3062,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link The <strong>Diktat</strong> in the Hall of Mirrors through to <strong>The League Covenant & Double Standards</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 1.2. Link The Diktat in the Hall of Mirrors through to The League Covenant & Double Standards with precise dates and source provenance."
+            "stat": "LAMB Clauses • Fuelled Bitter Grievances",
+            "html": "Together, <strong>land</strong>, <strong>army</strong>, <strong>money</strong>, and <strong>blame</strong> clauses humiliated Germany while leaving it united enough to seek revenge.",
+            "spoken": "A Harsh Peace Built on Resentment. Together, land, army, money, and blame clauses humiliated Germany while leaving it united enough to seek revenge."
           }
         ],
-        "takeaway": "Across June 1919, although the League Covenant formed the opening articles of Versailles to uphold peace, Germany was barred from joining until it proved peaceful, reinforcing German anger that Versailles enforced victors’ justice.",
-        "spokenTakeaway": "Across June 1919, although the League Covenant formed the opening articles of Versailles to uphold peace, Germany was barred from joining until it proved peaceful, reinforcing German anger that Versailles enforced victors’ justice.",
+        "takeaway": "By forcing Germany to accept sole War Guilt, £6.6 billion reparations, 13% land losses, and a tiny 100,000-man army while barring it from the League, Versailles bred deep outrage over a dictated peace.",
+        "spokenTakeaway": "By forcing Germany to accept sole War Guilt, six point six billion pounds in reparations, thirteen per cent land losses, and a tiny army while barring it from the League, Versailles bred deep outrage over a dictated peace.",
         "vocab": [
           {
             "term": "Diktat",
@@ -3120,7 +3120,22 @@ window.UNIT_DATA = {
             "summary": "Excluding Germany made every clause seem illegitimate."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_versailles_1919",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=lydSbBicV1s",
+          "title": "The Gallery: Why Are the Politicians So Tiny? The Brutal Insult Hidden in Versailles (1919)",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Sir William Orpen’s The Signing of Peace in the Hall of Mirrors (1919, IWM ART 2856), analysing why Orpen dwarfed the Big Three beneath Louis XIV’s gilded motto.",
+          "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
+          "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
+          "publish_at": "2026-12-27T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_3",
@@ -4269,22 +4284,22 @@ window.UNIT_DATA = {
             "badge": "Stage 1",
             "heading": "German Outrage & Weimar’s Blow",
             "date": "1919–1920",
-            "img": "/images/aqa_conflict_interwar/l03_b1_german_protest_versailles_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/q09_philipp_scheidemann_1919.jpg",
             "mode": "contain",
             "stat": "1920 Kapp Putsch • \"November Criminals\"",
-            "html": "Fierce <strong>German outrage</strong> destabilised the young <strong>Weimar Republic</strong>, fuelling the 1920 Kapp Putsch and nationalist violence.",
-            "spoken": "German Outrage & Blow to the Weimar Republic. Fierce German outrage destabilised the young Weimar Republic, fuelling the 1920 Kapp Putsch and nationalist violence.",
+            "html": "Fierce <strong>German outrage</strong> branded Weimar leaders \"<strong>November Criminals</strong>\" and sparked the <strong>1920 Kapp Putsch</strong> and political murders.",
+            "spoken": "German Outrage and Weimar’s Blow. Fierce German outrage branded Weimar leaders November Criminals and sparked the 1920 Kapp Putsch and political murders.",
             "question": "How did German outrage over Versailles damage the young Weimar Republic?"
           },
           {
             "badge": "Stage 2",
-            "heading": "Reparations Default, Ruhr Crisis",
+            "heading": "Reparations Default & Ruhr Crisis",
             "date": "1923",
             "img": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
             "mode": "caviglioli_svg",
             "stat": "Jan 1923 Ruhr • 200bn-Mark Bread",
-            "html": "Unpaid reparations triggered the 1923 French Ruhr occupation, strikes, and <strong>hyperinflation</strong> that deepened hatred of Versailles.",
-            "spoken": "Reparations Default, Ruhr Crisis & Hyperinflation. Unpaid reparations triggered the 1923 French Ruhr occupation, strikes, and hyperinflation that deepened hatred of Versailles.",
+            "html": "Missed coal deliveries triggered the <strong>1923 Ruhr occupation</strong>, worker strikes, and ruinous <strong>hyperinflation</strong> across Germany.",
+            "spoken": "Reparations Default and Ruhr Crisis. Missed coal deliveries triggered the 1923 Ruhr occupation, worker strikes, and ruinous hyperinflation across Germany.",
             "question": "How did unpaid reparations trigger Germany’s 1923 Ruhr and hyperinflation crisis?",
             "svgConfig": {
               "type": "flow",
@@ -4312,11 +4327,11 @@ window.UNIT_DATA = {
             "badge": "Stage 3",
             "heading": "Mixed Allied Reactions",
             "date": "1919–1920",
-            "img": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/q09_ferdinand_foch_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "Clemenceau Voted Out • US Senate Rejects",
-            "html": "<strong>Mixed Allied reactions</strong> meant Clemenceau, Lloyd George, and Wilson were each <strong>partly satisfied</strong> and <strong>partly dissatisfied</strong>.",
-            "spoken": "Mixed Allied Reactions Among the Big Three. Mixed Allied reactions meant Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied .",
+            "html": "<strong>Allied reactions</strong> split sharply: French voters ousted <strong>Clemenceau</strong> as too soft, while the <strong>US Senate</strong> rejected the treaty.",
+            "spoken": "Mixed Allied Reactions. Allied reactions split sharply: French voters ousted Clemenceau as too soft, while the US Senate rejected the treaty.",
             "question": "Why were Clemenceau, Lloyd George, and Wilson each only partly satisfied?",
             "svgConfig": {
               "type": "balance",
@@ -4348,11 +4363,11 @@ window.UNIT_DATA = {
             "badge": "Stage 4",
             "heading": "Wider Peace Treaties (1919–20)",
             "date": "1919–1920",
-            "img": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
+            "img": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
             "mode": "caviglioli_svg",
-            "stat": "4 Sister Treaties • Empires Dismantled",
-            "html": "The <strong>other peace treaties</strong>—<strong>Saint-Germain</strong>, <strong>Trianon</strong>, <strong>Neuilly</strong>, and <strong>Sèvres</strong>—dismantled Germany’s defeated wartime allies.",
-            "spoken": "The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres. The other peace treaties — Saint-Germain, Trianon, Neuilly, and Sèvres —dismantled Germany’s defeated wartime allies.",
+            "stat": "Saint-Germain • Trianon • Neuilly • Sèvres",
+            "html": "Four sister treaties—<strong>Saint-Germain</strong>, <strong>Trianon</strong>, <strong>Neuilly</strong>, and <strong>Sèvres</strong>—dismantled Austria-Hungary, Bulgaria, and Ottoman lands.",
+            "spoken": "Wider Peace Treaties, 1919 to 1920. Four sister treaties—Saint-Germain, Trianon, Neuilly, and Sèvres—dismantled Austria-Hungary, Bulgaria, and Ottoman lands.",
             "question": "How did the other peace treaties punish Germany’s defeated wartime allies?",
             "svgConfig": {
               "type": "flow",
@@ -4380,18 +4395,18 @@ window.UNIT_DATA = {
             "badge": "Stage 5",
             "heading": "New States & Minority Tensions",
             "date": "1919–1923",
-            "img": "/images/aqa_conflict_interwar/l04_b2_danzig_free_city_1920.jpg",
+            "img": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
             "mode": "contain",
-            "stat": "9 New States • 3m Sudeten Germans",
-            "html": "Creating <strong>new European states</strong> like Poland and Czechoslovakia freed millions, yet left bitter ethnic minorities across fragile borders.",
-            "spoken": "New European States & Unresolved Minority Flashpoints. Creating new European states like Poland and Czechoslovakia freed millions, yet left bitter ethnic minorities across fragile borders.",
+            "stat": "Poland & Czechoslovakia • 3m Sudeten Germans",
+            "html": "New states like <strong>Poland</strong> and <strong>Czechoslovakia</strong> freed millions, yet left three million <strong>Sudeten Germans</strong> and Hungarians abroad.",
+            "spoken": "New States and Minority Tensions. New states like Poland and Czechoslovakia freed millions, yet left three million Sudeten Germans and Hungarians abroad.",
             "question": "Why did the creation of new European states still leave dangerous tensions?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 1.3 Exam Link",
-            "date": "AQA 8145/1B/B • KT 1.3",
-            "img": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
+            "heading": "Fragile Borders Across Europe",
+            "date": "By 1923",
+            "img": "/images/aqa_conflict_interwar/l04_b2_danzig_free_city_1920.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -4415,13 +4430,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link German Outrage & Blow to the <strong>Weimar Republic</strong> through to New European States & Unresolved <strong>Minority</strong> Flashpoints with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 1.3. Link German Outrage & Blow to the Weimar Republic through to New European States & Unresolved Minority Flashpoints with precise dates and source provenance."
+            "stat": "Danzig, Sudetenland & Hungary Simmer",
+            "html": "By 1923, bitter disputes over <strong>reparations</strong>, <strong>Danzig</strong>, and displaced <strong>minorities</strong> left central Europe unstable and divided.",
+            "spoken": "Fragile Borders Across Europe. By 1923, bitter disputes over reparations, Danzig, and displaced minorities left central Europe unstable and divided."
           }
         ],
-        "takeaway": "Across 1919–1923, although new European states like Poland, Czechoslovakia, and Yugoslavia fulfilled self-determination for millions, mixed populations left over three million Germans in Czechoslovakia’s Sudetenland and Hungarians abroad, breeding border disputes.",
-        "spokenTakeaway": "Across 1919–1923, although new European states like Poland, Czechoslovakia, and Yugoslavia fulfilled self-determination for millions, mixed populations left over three million Germans in Czechoslovakia’s Sudetenland and Hungarians abroad, breeding border disputes.",
+        "takeaway": "While Versailles sparked Weimar violence, the 1923 Ruhr crisis, and Allied disappointment, the sister treaties broke up Austria-Hungary and Ottoman lands—leaving millions of minorities trapped across fragile new borders.",
+        "spokenTakeaway": "While Versailles sparked Weimar violence, the 1923 Ruhr crisis, and Allied disappointment, the sister treaties broke up Austria-Hungary and Ottoman lands, leaving millions of minorities trapped across fragile new borders.",
         "vocab": [
           {
             "term": "Weimar Republic",
@@ -5648,13 +5663,13 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Case Against Versailles: Keynes",
+            "heading": "Case Against Versailles: Keynes",
             "date": "1919",
             "img": "/images/aqa_conflict_interwar/ki_john_maynard_keynes.jpg",
             "mode": "contain",
             "stat": "Keynes (1919) • \"Carthaginian Peace\"",
-            "html": "<strong>Debating</strong> Versailles began in 1919 when John Maynard Keynes warned that crushing reparations made the treaty neither <strong>fair</strong> nor <strong>workable</strong>.",
-            "spoken": "The Case Against Versailles: Keynes & Economic Ruin. Debating Versailles began in 1919 when John Maynard Keynes warned that crushing reparations made the treaty neither fair nor workable .",
+            "html": "Economist <strong>John Maynard Keynes</strong> resigned in 1919, warning harsh reparations made Versailles neither <strong>fair</strong> nor <strong>workable</strong>.",
+            "spoken": "Case Against Versailles: Keynes. Economist John Maynard Keynes resigned in 1919, warning harsh reparations made Versailles neither fair nor workable.",
             "question": "Why did economist John Maynard Keynes argue Versailles was unfair and unworkable?"
           },
           {
@@ -5664,8 +5679,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
             "mode": "caviglioli_svg",
             "stat": "Brest-Litovsk: 54% Industry vs Versailles 13% Land",
-            "html": "Compared with Germany’s brutal 1918 Treaty of Brest-Litovsk against Russia, defenders argued the <strong>Treaty of Versailles</strong> was far more restrained.",
-            "spoken": "The Brest-Litovsk Comparison (1918). Compared with Germany’s brutal 1918 Treaty of Brest-Litovsk against Russia, defenders argued the Treaty of Versailles was far more restrained.",
+            "html": "Compared with Germany’s brutal 1918 <strong>Treaty of Brest-Litovsk</strong> on Russia, defenders argued <strong>Versailles</strong> was far more restrained.",
+            "spoken": "The Brest-Litovsk Comparison, 1918. Compared with Germany’s brutal 1918 Treaty of Brest-Litovsk on Russia, defenders argued Versailles was far more restrained.",
             "question": "How does Brest-Litovsk challenge claims that Versailles was uniquely harsh?",
             "svgConfig": {
               "type": "balance",
@@ -5697,11 +5712,11 @@ window.UNIT_DATA = {
             "badge": "Stage 3",
             "heading": "1919 Context: Impossible Pressures",
             "date": "Jan–Jun 1919",
-            "img": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+            "img": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "Context of 1919 • Famine, Voters & Speed",
-            "html": "In the <strong>context of 1919</strong>, famine, grieving voters, and collapsed empires left the Big Three with almost no easy choices.",
-            "spoken": "The Context of 1919: Impossible Pressures on the Peacemakers. In the context of 1919, famine, grieving voters, and collapsed empires left the Big Three with almost no easy choices.",
+            "html": "In the <strong>context of 1919</strong>, famine, grieving voters, and revolutions left the Big Three five frantic months to settle five treaties.",
+            "spoken": "1919 Context: Impossible Pressures. In the context of 1919, famine, grieving voters, and revolutions left the Big Three five frantic months to settle five treaties.",
             "question": "Why does the context of 1919 make the peacemakers’ choices easier to understand?",
             "svgConfig": {
               "type": "flow",
@@ -5732,8 +5747,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
             "mode": "caviglioli_svg",
             "stat": "1924–29 Recovery • Broken by 1929 Crash",
-            "html": "Germany’s 1924–29 recovery under Dawes, Locarno, and League entry showed Versailles was <strong>workable</strong> until the 1929 Crash struck.",
-            "spoken": "Was Versailles Workable? The 1920s Recovery Test. Germany’s 1924–29 recovery under Dawes, Locarno, and League entry showed Versailles was workable until the 1929 Crash struck.",
+            "html": "Germany’s <strong>1924–29 recovery</strong> under the <strong>Dawes Plan</strong>, <strong>Locarno</strong>, and League entry showed Versailles worked until the <strong>1929 Crash</strong>.",
+            "spoken": "Workable Peace? 1920s Recovery. Germany’s 1924 to 1929 recovery under the Dawes Plan, Locarno, and League entry showed Versailles worked until the 1929 Crash.",
             "question": "What evidence from 1924–1929 suggests Versailles was actually workable?",
             "svgConfig": {
               "type": "flow",
@@ -5764,15 +5779,15 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l02_b1_versailles_treaty_cover_1919.jpg",
             "mode": "contain",
             "stat": "Too Harsh to Heal • Too Mild to Cripple",
-            "html": "Many historians conclude the <strong>Treaty of Versailles</strong> was deeply flawed in the middle, yet peace only failed when 1930s crises hit.",
-            "spoken": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain. Many historians conclude the Treaty of Versailles was deeply flawed in the middle, yet peace only failed when 1930s crises hit.",
+            "html": "Many historians conclude Versailles was <strong>too harsh to win forgiveness</strong>, yet <strong>too mild to weaken Germany</strong> permanently.",
+            "spoken": "Fatal Flaw: Harsh Yet Enforceable? Many historians conclude Versailles was too harsh to win forgiveness, yet too mild to weaken Germany permanently.",
             "question": "Why do historians judge Versailles flawed yet not the only cause of war?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 1.4 Exam Link",
-            "date": "AQA 8145/1B/B • KT 1.4",
-            "img": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
+            "heading": "Peace Depended on the 1930s",
+            "date": "1919–1939 Link",
+            "img": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -5796,13 +5811,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link The Case Against <strong>Versailles</strong>: Keynes & <strong>Economic</strong> Ruin through to The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 1.4. Link The Case Against Versailles: Keynes & Economic Ruin through to The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain with precise dates and source provenance."
+            "stat": "Recovery + Enforcement Both Cracked",
+            "html": "Versailles did not make war automatic—lasting peace failed only when the <strong>Great Depression</strong> and weak 1930s enforcement cracked both pillars.",
+            "spoken": "Peace Depended on the 1930s. Versailles did not make war automatic—lasting peace failed only when the Great Depression and weak 1930s enforcement cracked both pillars."
           }
         ],
-        "takeaway": "Across 1919 Context, many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures.",
-        "spokenTakeaway": "Across 1919 Context, many historians argue Versailles was neither completely fair nor monstrous: its real flaw was sitting awkwardly in the middle—harsh enough to fuel German resentment yet leaving Germany intact and strong—while war ultimately depended on 1930s failures.",
+        "takeaway": "Judged in the panic of 1919, Versailles was fairer than Germany’s 1918 Brest-Litovsk treaty and proved workable during 1924–29 recovery—yet sitting awkwardly in the middle left it vulnerable when 1930s crises hit.",
+        "spokenTakeaway": "Judged in the panic of 1919, Versailles was fairer than Germany’s 1918 Brest-Litovsk treaty and proved workable during 1924 to 1929 recovery—yet sitting awkwardly in the middle left it vulnerable when 1930s crises hit.",
         "vocab": [
           {
             "term": "Diktat",
@@ -7001,11 +7016,11 @@ window.UNIT_DATA = {
             "badge": "Stage 1",
             "heading": "Birth of the League & Covenant",
             "date": "Jan 1920",
-            "img": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+            "img": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
             "mode": "caviglioli_svg",
             "stat": "Jan 1920 • 42 Founding Members in Geneva",
-            "html": "The League <strong>Covenant</strong> pledged <strong>collective security</strong>, <strong>disarmament</strong>, <strong>improving living conditions</strong>, and <strong>upholding Versailles</strong>.",
-            "spoken": "Birth of the League & the Covenant Aims. The League Covenant pledged collective security, disarmament, improving living conditions, and upholding Versailles .",
+            "html": "Opening in <strong>Geneva</strong>, the League <strong>Covenant</strong> pledged <strong>collective security</strong>, <strong>disarmament</strong>, better living conditions, and upholding Versailles.",
+            "spoken": "Birth of the League and Covenant. Opening in Geneva, the League Covenant pledged collective security, disarmament, better living conditions, and upholding Versailles.",
             "question": "What four core aims did the League of Nations Covenant set out in 1920?",
             "svgConfig": {
               "type": "flow",
@@ -7033,22 +7048,22 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "Assembly, Council & World Court",
             "date": "1920",
-            "img": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
+            "img": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
             "mode": "contain",
             "stat": "Assembly • Council • Hague Court • Secretariat",
-            "html": "The League ran through its <strong>Assembly</strong>, great-power <strong>Council</strong>, <strong>Permanent Court of International Justice</strong>, and <strong>Secretariat</strong>.",
-            "spoken": "Assembly, Council, Court & Secretariat. The League ran through its Assembly, great-power Council, Permanent Court of International Justice, and Secretariat .",
+            "html": "The League ran through its annual <strong>Assembly</strong>, great-power <strong>Council</strong>, <strong>Permanent Court of International Justice</strong>, and <strong>Secretariat</strong>.",
+            "spoken": "Assembly, Council and World Court. The League ran through its annual Assembly, great-power Council, Permanent Court of International Justice, and Secretariat.",
             "question": "How did the main bodies inside the League of Nations share responsibilities?"
           },
           {
             "badge": "Stage 3",
             "heading": "Enforcement: Moral & Trade Powers",
             "date": "1920",
-            "img": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+            "img": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "Moral Condemnation • Sanctions • No Army",
-            "html": "The League relied on <strong>moral condemnation</strong> and <strong>economic sanctions</strong> despite its lack of a <strong>standing army</strong>.",
-            "spoken": "Powers of Enforcement: Moral Pressure & Sanctions. The League relied on moral condemnation and economic sanctions despite its lack of a standing army .",
+            "html": "Under Article 16, Geneva relied on <strong>moral condemnation</strong> and <strong>economic sanctions</strong> because it had <strong>no standing army</strong>.",
+            "spoken": "Enforcement: Moral and Trade Powers. Under Article 16, Geneva relied on moral condemnation and economic sanctions because it had no standing army.",
             "question": "What powers could the League use to stop an aggressor, and what was missing?",
             "svgConfig": {
               "type": "flow",
@@ -7076,11 +7091,11 @@ window.UNIT_DATA = {
             "badge": "Stage 4",
             "heading": "Missing Powers: USA, USSR, Germany",
             "date": "1920–1926",
-            "img": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
+            "img": "/images/aqa_conflict_interwar/l05_src_d_us_senate_league_cartoon_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "USA Never Joined • Germany (1926) • USSR (1934)",
-            "html": "The <strong>absence of the USA</strong>, <strong>USSR</strong>, and <strong>Germany</strong> crippled sanctions and left war-weary Britain and France in charge.",
-            "spoken": "Missing Great Powers: USA, USSR & Germany. The absence of the USA, USSR, and Germany crippled sanctions and left war-weary Britain and France in charge.",
+            "html": "The <strong>absence of the USA</strong>, <strong>USSR</strong>, and <strong>Germany</strong> gutted sanctions and left war-weary Britain and France in charge.",
+            "spoken": "Missing Powers: USA, USSR and Germany. The absence of the USA, USSR, and Germany gutted sanctions and left war-weary Britain and France in charge.",
             "question": "Why did the absence of the USA, USSR, and Germany weaken the League from birth?",
             "svgConfig": {
               "type": "balance",
@@ -7115,15 +7130,15 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
             "mode": "contain",
             "stat": "Unanimity Rule • Permanent Council Veto",
-            "html": "Deep <strong>structural weaknesses</strong>—especially the <strong>unanimity rule</strong> and Council vetoes—made rapid crisis action almost impossible.",
-            "spoken": "The Unanimity Rule & Paralysing Structural Weaknesses. Deep structural weaknesses —especially the unanimity rule and Council vetoes—made rapid crisis action almost impossible.",
+            "html": "The <strong>unanimity rule</strong> and <strong>Council vetoes</strong> meant one stubborn nation could stall or block emergency League action.",
+            "spoken": "Unanimity Rule and Weak Structure. The unanimity rule and Council vetoes meant one stubborn nation could stall or block emergency League action.",
             "question": "How did the unanimity rule and voting structure paralyse the League?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 2.1 Exam Link",
-            "date": "AQA 8145/1B/B • KT 2.1",
-            "img": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+            "heading": "High Ideals Built on Shaky Foundations",
+            "date": "By 1920",
+            "img": "/images/aqa_conflict_interwar/ki_woodrow_wilson.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -7147,13 +7162,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Birth of the League & the Covenant Aims</strong> through to The Unanimity Rule & Paralysing Structural <strong>Weaknesses</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 2.1. Link Birth of the League & the Covenant Aims through to The Unanimity Rule & Paralysing Structural Weaknesses with precise dates and source provenance."
+            "stat": "Goodwill Needed • No Force to Back Rules",
+            "html": "With <strong>Britain and France</strong> divided and America outside, Geneva could keep peace only when nations chose to cooperate.",
+            "spoken": "High Ideals Built on Shaky Foundations. With Britain and France divided and America outside, Geneva could keep peace only when nations chose to cooperate."
           }
         ],
-        "takeaway": "Across 1920, because the Assembly met only once a year and decisions in both Assembly and Council required the unanimity rule—plus permanent Council vetoes—a single nation could stall or block emergency action.",
-        "spokenTakeaway": "Across 1920, because the Assembly met only once a year and decisions in both Assembly and Council required the unanimity rule—plus permanent Council vetoes—a single nation could stall or block emergency action.",
+        "takeaway": "Without the USA, USSR, or Germany at first, and crippled by zero standing army, annual Assembly meetings, and the unanimity veto rule, the League struggled whenever powerful nations defied Geneva.",
+        "spokenTakeaway": "Without the USA, USSR, or Germany at first, and crippled by zero standing army, annual Assembly meetings, and the unanimity veto rule, the League struggled whenever powerful nations defied Geneva.",
         "vocab": [
           {
             "term": "Covenant",
@@ -8382,11 +8397,11 @@ window.UNIT_DATA = {
             "badge": "Stage 1",
             "heading": "Successes: Aaland & Upper Silesia",
             "date": "1921",
-            "img": "/images/aqa_conflict_interwar/l05_b3_peace_palace_hague.jpg",
+            "img": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
             "mode": "caviglioli_svg",
             "stat": "1921 • Aaland Islands & Upper Silesia Solved",
-            "html": "Early League successes resolved the <strong>Aaland Islands (1921)</strong> and partitioned <strong>Upper Silesia (1921)</strong> peacefully.",
-            "spoken": "Border Successes: Aaland Islands & Upper Silesia. Early League successes resolved the Aaland Islands (1921) and partitioned Upper Silesia (1921) peacefully.",
+            "html": "Early League arbitration settled the <strong>Aaland Islands (1921)</strong> for Finland and partitioned <strong>Upper Silesia (1921)</strong> peacefully.",
+            "spoken": "Successes: Aaland Islands and Upper Silesia. Early League arbitration settled the Aaland Islands in 1921 for Finland and partitioned Upper Silesia peacefully.",
             "question": "How did the League resolve Aaland Islands and Upper Silesia in 1921?",
             "svgConfig": {
               "type": "flow",
@@ -8414,11 +8429,11 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "First Failure: Seizure of Vilna",
             "date": "1920",
-            "img": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+            "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
             "mode": "caviglioli_svg",
             "stat": "1920 Vilna • Strategic Self-Interest Won",
-            "html": "At <strong>Vilna (1920)</strong>, the League failed to stop Polish aggression because France shielded its eastern ally against Germany.",
-            "spoken": "First Failure: The Polish Seizure of Vilna. At Vilna (1920), the League failed to stop Polish aggression because France shielded its eastern ally against Germany.",
+            "html": "At <strong>Vilna (1920)</strong>, the League failed to reverse <strong>Polish invasion</strong> because France shielded its eastern ally against Germany.",
+            "spoken": "First Failure: Seizure of Vilna. At Vilna in 1920, the League failed to reverse Polish invasion because France shielded its eastern ally against Germany.",
             "question": "Why did the League fail to reverse Poland’s seizure of Vilna in 1920?",
             "svgConfig": {
               "type": "balance",
@@ -8450,11 +8465,11 @@ window.UNIT_DATA = {
             "badge": "Stage 3",
             "heading": "Corfu 1923: Mussolini Defies League",
             "date": "Aug–Sep 1923",
-            "img": "/images/aqa_conflict_interwar/l06_b3_corfu_italian_occupation_1923.jpg",
+            "img": "/images/aqa_conflict_interwar/ki_benito_mussolini.jpg",
             "mode": "contain",
             "stat": "Aug 1923 Corfu • 50m Lire Paid to Italy",
-            "html": "In <strong>Corfu (1923)</strong>, Mussolini bombarded Greece and bypassed Geneva, exposing how great powers could bully smaller states.",
-            "spoken": "The Corfu Incident: Mussolini Bullies Geneva. In Corfu (1923), Mussolini bombarded Greece and bypassed Geneva, exposing how great powers could bully smaller states.",
+            "html": "In <strong>Corfu (1923)</strong>, Mussolini bombarded Greece and bypassed Geneva, exposing how <strong>great powers</strong> could bully smaller states.",
+            "spoken": "Corfu 1923: Mussolini Defies League. In Corfu in 1923, Mussolini bombarded Greece and bypassed Geneva, exposing how great powers could bully smaller states.",
             "question": "Why was the 1923 Corfu Crisis such a damaging failure for the League?"
           },
           {
@@ -8464,8 +8479,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/ki_aristide_briand.jpg",
             "mode": "caviglioli_svg",
             "stat": "Oct 1925 Bulgaria • Halted in Days",
-            "html": "In <strong>Bulgaria (1925)</strong>, the League swiftly forced invading Greece back—yet exposed double standards after Corfu.",
-            "spoken": "The Bulgarian Crisis: Swift Success—With Double Standards. In Bulgaria (1925), the League swiftly forced invading Greece back—yet exposed double standards after Corfu.",
+            "html": "In <strong>Bulgaria (1925)</strong>, Geneva swiftly forced invading Greece back—yet exposed <strong>double standards</strong> after letting Italy off at Corfu.",
+            "spoken": "Bulgaria 1925: Quick Yet Unequal. In Bulgaria in 1925, Geneva swiftly forced invading Greece back—yet exposed double standards after letting Italy off at Corfu.",
             "question": "Why did the League succeed in Bulgaria in 1925, yet still face criticism?",
             "svgConfig": {
               "type": "flow",
@@ -8496,15 +8511,15 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l06_b5_nansen_passport_refugees.jpg",
             "mode": "contain",
             "stat": "400k Prisoners • 200k Freed • Nansen Passports",
-            "html": "<strong>Humanitarian commissions</strong> achieved lasting gains for <strong>refugees</strong>, global <strong>health</strong>, ending <strong>slavery</strong>, and workers’ rights via the <strong>ILO</strong>.",
-            "spoken": "Unsung Triumphs: Humanitarian Commissions & the ILO. Humanitarian commissions achieved lasting gains for refugees, global health, ending slavery, and workers’ rights via the ILO .",
+            "html": "<strong>Humanitarian commissions</strong> saved <strong>refugees</strong> via Nansen Passports, freed <strong>200,000 slaves</strong>, fought disease, and improved work via the <strong>ILO</strong>.",
+            "spoken": "Humanitarian Commissions Succeed. Humanitarian commissions saved refugees via Nansen Passports, freed 200,000 slaves, fought disease, and improved work via the ILO.",
             "question": "What did the League’s humanitarian commissions and ILO achieve?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 2.2 Exam Link",
-            "date": "AQA 8145/1B/B • KT 2.2",
-            "img": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
+            "heading": "Humanitarian Gains, Political Warning",
+            "date": "By 1925",
+            "img": "/images/aqa_conflict_interwar/ki_rachel_crowdy.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -8528,13 +8543,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Border Successes: Aaland Islands & Upper Silesia</strong> through to Unsung Triumphs: <strong>Humanitarian</strong> Commissions & the ILO with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 2.2. Link Border Successes: Aaland Islands & Upper Silesia through to Unsung Triumphs: Humanitarian Commissions & the ILO with precise dates and source provenance."
+            "stat": "Strong on Welfare • Weak vs Great Powers",
+            "html": "By 1925, the League proved vital for <strong>world health and refugees</strong>, yet <strong>Corfu and Vilna</strong> warned bullies could bend the rules.",
+            "spoken": "Humanitarian Gains, Political Warning. By 1925, the League proved vital for world health and refugees, yet Corfu and Vilna warned bullies could bend the rules."
           }
         ],
-        "takeaway": "Across 1920–1925, the League’s humanitarian commissions freed 200,000 enslaved people in Sierra Leone, repatriated 400,000 prisoners and aided refugees via Nansen Passports, fought malaria and leprosy via the Health Committee, and improved working hours through the ILO.",
-        "spokenTakeaway": "Across 1920–1925, the League’s humanitarian commissions freed 200,000 enslaved people in Sierra Leone, repatriated 400,000 prisoners and aided refugees via Nansen Passports, fought malaria and leprosy via the Health Committee, and improved working hours through the ILO.",
+        "takeaway": "In the early 1920s, the League solved minor disputes like the Aaland Islands and Bulgaria and achieved lasting humanitarian gains, yet Vilna and Corfu proved great powers could still defy Geneva.",
+        "spokenTakeaway": "In the early 1920s, the League solved minor disputes like the Aaland Islands and Bulgaria and achieved lasting humanitarian gains, yet Vilna and Corfu proved great powers could still defy Geneva.",
         "vocab": [
           {
             "term": "Aaland Islands",
@@ -9740,13 +9755,13 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Locarno Treaties & the \"Spirit",
+            "heading": "Locarno Treaties & Locarno Spirit",
             "date": "Oct 1925",
-            "img": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
+            "img": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
             "mode": "contain",
             "stat": "Oct 1925 Locarno • 1926 German League Seat",
-            "html": "Negotiated via <strong>diplomacy outside the League</strong>, the <strong>Locarno Treaties 1925</strong> guaranteed western borders but left eastern borders unprotected.",
-            "spoken": "The Locarno Treaties & the \"Spirit of Locarno\". Negotiated via diplomacy outside the League, the Locarno Treaties 1925 guaranteed western borders but left eastern borders unprotected.",
+            "html": "Signed via <strong>diplomacy outside the League</strong>, the <strong>Locarno Treaties (1925)</strong> guaranteed western borders yet left eastern borders unprotected.",
+            "spoken": "Locarno Treaties and Locarno Spirit. Signed via diplomacy outside the League, the Locarno Treaties in 1925 guaranteed western borders yet left eastern borders unprotected.",
             "question": "What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?"
           },
           {
@@ -9756,8 +9771,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
             "mode": "caviglioli_svg",
             "stat": "Aug 1928 • 65 Nations • Zero Sanctions",
-            "html": "Sixty-five nations signed the <strong>Kellogg-Briand Pact 1928</strong> renouncing war, yet it had zero enforcement powers.",
-            "spoken": "The Kellogg-Briand Pact: Noble Promise, Zero Teeth. Sixty-five nations signed the Kellogg-Briand Pact 1928 renouncing war, yet it had zero enforcement powers.",
+            "html": "Sixty-five nations signed the <strong>Kellogg-Briand Pact (1928)</strong> renouncing war, yet it had <strong>zero sanctions</strong> and bypassed Geneva.",
+            "spoken": "Kellogg-Briand: Noble Yet Toothless. Sixty-five nations signed the Kellogg-Briand Pact in 1928 renouncing war, yet it had zero sanctions and bypassed Geneva.",
             "question": "Why did the 1928 Kellogg-Briand Pact prove symbolic rather than effective?",
             "svgConfig": {
               "type": "pact",
@@ -9777,22 +9792,22 @@ window.UNIT_DATA = {
             "badge": "Stage 3",
             "heading": "1929 Crash & Great Depression",
             "date": "Oct 1929–1932",
-            "img": "/images/aqa_conflict_interwar/l07_b4_wall_street_crash_1929.jpg",
+            "img": "/images/aqa_conflict_interwar/ki_gustav_stresemann.jpg",
             "mode": "contain",
             "stat": "Oct 1929 Crash • World Trade Halved",
-            "html": "The <strong>Great Depression</strong> recalled US loans, slashed world trade, and replaced <strong>international cooperation</strong> with selfish tariff walls.",
-            "spoken": "The Wall Street Crash & Impact of the Great Depression. The Great Depression recalled US loans, slashed world trade, and replaced international cooperation with selfish tariff walls.",
+            "html": "The <strong>Wall Street Crash (1929)</strong> recalled US loans, halved world trade, and replaced <strong>cooperation</strong> with selfish tariff walls.",
+            "spoken": "1929 Crash and Great Depression. The Wall Street Crash in 1929 recalled US loans, halved world trade, and replaced cooperation with selfish tariff walls.",
             "question": "How did the 1929 Great Depression shatter international cooperation?"
           },
           {
             "badge": "Stage 4",
             "heading": "Depression Fuels Extremism",
             "date": "1930–1933",
-            "img": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
+            "img": "/images/aqa_conflict_interwar/ki_adolf_hitler.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Japan, Germany & Italy Turn to Conquest",
-            "html": "Depression misery fuelled violent <strong>aggression</strong> in Japan, Italy, and Nazi Germany while leaving Britain and France unwilling to enforce sanctions.",
-            "spoken": "Depression Drives Extremism & Military Aggression. Depression misery fuelled violent aggression in Japan, Italy, and Nazi Germany while leaving Britain and France unwilling to enforce sanctions.",
+            "stat": "6m German Jobless • Hitler Chancellor 1933",
+            "html": "Depression misery drove aggression in <strong>Japan</strong>, <strong>Italy</strong>, and <strong>Nazi Germany</strong> while democracies grew too weak to enforce sanctions.",
+            "spoken": "Depression Fuels Extremism. Depression misery drove aggression in Japan, Italy, and Nazi Germany while democracies grew too weak to enforce sanctions.",
             "question": "Why did the Great Depression fuel aggression in Japan, Italy, and Germany?",
             "svgConfig": {
               "type": "flow",
@@ -9820,11 +9835,11 @@ window.UNIT_DATA = {
             "badge": "Stage 5",
             "heading": "Disarmament Conference Fails (1932)",
             "date": "1932–1933",
-            "img": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+            "img": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
             "mode": "caviglioli_svg",
             "stat": "1932–33 Geneva Talks • Hitler Walks Out",
-            "html": "At the 1932–33 World Disarmament Conference, French fears and Hitler’s October 1933 walkout killed <strong>disarmament</strong> completely.",
-            "spoken": "Failure of the World Disarmament Conference. At the 1932–33 World Disarmament Conference, French fears and Hitler’s October 1933 walkout killed disarmament completely.",
+            "html": "At the <strong>World Disarmament Conference</strong>, French fears and <strong>Hitler’s October 1933 walkout</strong> killed disarmament completely.",
+            "spoken": "Disarmament Conference Fails, 1932. At the World Disarmament Conference, French fears and Hitler’s October 1933 walkout killed disarmament completely.",
             "question": "Why did the League’s 1932–1933 World Disarmament Conference end in total failure?",
             "svgConfig": {
               "type": "gauge",
@@ -9840,9 +9855,9 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 2.3 Exam Link",
-            "date": "AQA 8145/1B/B • KT 2.3",
-            "img": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
+            "heading": "Peace Unravels Into an Arms Race",
+            "date": "By Oct 1933",
+            "img": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -9866,13 +9881,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link The <strong>Locarno Treaties</strong> & the \"Spirit of Locarno\" through to <strong>Failure of the World Disarmament Conference</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 2.3. Link The Locarno Treaties & the \"Spirit of Locarno\" through to Failure of the World Disarmament Conference with precise dates and source provenance."
+            "stat": "Germany Quits Geneva • Rearmament Begins",
+            "html": "Once Depression snapped goodwill, bypassing Geneva in the 1920s left the League powerless as Europe slid into a <strong>new arms race</strong>.",
+            "spoken": "Peace Unravels Into an Arms Race. Once Depression snapped goodwill, bypassing Geneva in the 1920s left the League powerless as Europe slid into a new arms race."
           }
         ],
-        "takeaway": "Across 1925–1933, Opening late in 1932 amid Depression suspicion, the Disarmament Conference collapsed because France refused to disarm without security guarantees, Germany demanded equal weapons, and Hitler walked out of both the conference and the League in October 1933.",
-        "spokenTakeaway": "Across 1925–1933, Opening late in 1932 amid Depression suspicion, the Disarmament Conference collapsed because France refused to disarm without security guarantees, Germany demanded equal weapons, and Hitler walked out of both the conference and the League in October 1933.",
+        "takeaway": "Although 1920s treaties outside Geneva created brief optimism, the 1929 Great Depression shattered cooperation—driving extremism in Japan, Italy, and Germany and sinking the 1932–33 Disarmament Conference.",
+        "spokenTakeaway": "Although 1920s treaties outside Geneva created brief optimism, the 1929 Great Depression shattered cooperation—driving extremism in Japan, Italy, and Germany and sinking the 1932 to 1933 Disarmament Conference.",
         "vocab": [
           {
             "term": "Locarno Treaties",
@@ -11100,11 +11115,11 @@ window.UNIT_DATA = {
             "badge": "Stage 1",
             "heading": "Mukden Incident & Manchuria (1931)",
             "date": "Sep 1931–Feb 1932",
-            "img": "/images/aqa_conflict_interwar/l08_b2_lytton_commission_manchuria_1932.jpg",
+            "img": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
             "mode": "contain",
             "stat": "Sep 1931 Mukden • Manchukuo Puppet State",
-            "html": "After staging the <strong>Mukden Incident (1931)</strong>, the <strong>Japanese invasion of Manchuria</strong> set up puppet Manchukuo and tested the League.",
-            "spoken": "The Mukden Incident & Japanese Invasion of Manchuria. After staging the Mukden Incident (1931), the Japanese invasion of Manchuria set up puppet Manchukuo and tested the League.",
+            "html": "After staging the <strong>Mukden Incident (1931)</strong>, Japan invaded <strong>Manchuria</strong>, set up puppet Manchukuo, and tested the League.",
+            "spoken": "Mukden Incident and Manchuria, 1931. After staging the Mukden Incident in 1931, Japan invaded Manchuria, set up puppet Manchukuo, and tested the League.",
             "question": "How did the 1931 Mukden Incident spark the Manchurian Crisis?"
           },
           {
@@ -11114,8 +11129,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
             "mode": "caviglioli_svg",
             "stat": "12-Month Delay • 42–1 Vote • Japan Walks Out",
-            "html": "After a year’s delay, the <strong>Lytton Report (1932)</strong> brought zero sanctions, leading to <strong>Japan leaving the League (1933)</strong>.",
-            "spoken": "The Lytton Report & Japan Leaving the League. After a year’s delay, the Lytton Report (1932) brought zero sanctions, leading to Japan leaving the League (1933) .",
+            "html": "After a year’s delay, the <strong>Lytton Report (1932)</strong> brought zero sanctions—and <strong>Japan walked out of the League</strong> in 1933.",
+            "spoken": "Lytton Report and Japan Exits League. After a year’s delay, the Lytton Report in 1932 brought zero sanctions—and Japan walked out of the League in 1933.",
             "question": "Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?",
             "svgConfig": {
               "type": "flow",
@@ -11146,19 +11161,19 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l08_b4_italian_troops_abyssinia_1935.jpg",
             "mode": "contain",
             "stat": "Oct 1935 Invasion • No Oil Ban • Suez Open",
-            "html": "Facing <strong>Mussolini</strong>’s <strong>invasion of Abyssinia (1935)</strong> and <strong>Haile Selassie</strong>’s <strong>appeal</strong>, Britain and France refused to close the <strong>Suez Canal</strong> or <strong>ban oil</strong>.",
-            "spoken": "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal. Facing Mussolini ’s invasion of Abyssinia (1935) and Haile Selassie ’s appeal, Britain and France refused to close the Suez Canal or ban oil .",
+            "html": "Despite <strong>Haile Selassie’s appeal</strong> against Italy’s 1935 invasion, Britain and France left the <strong>Suez Canal</strong> open and refused an <strong>oil ban</strong>.",
+            "spoken": "Abyssinia and Haile Selassie, 1935 to 1936. Despite Haile Selassie’s appeal against Italy’s 1935 invasion, Britain and France left the Suez Canal open and refused an oil ban.",
             "question": "Why did refusing to close Suez or ban oil doom Abyssinia?"
           },
           {
             "badge": "Stage 4",
-            "heading": "The Hoare-Laval Pact & Birth of",
+            "heading": "Hoare-Laval Pact & Rome-Berlin Axis",
             "date": "Dec 1935–Nov 1936",
-            "img": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+            "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
             "mode": "caviglioli_svg",
             "stat": "Dec 1935 Hoare-Laval • 1936 Rome-Berlin Axis",
-            "html": "The secret <strong>Hoare-Laval Pact (December 1935)</strong> betrayed Geneva, yet Italy still conquered Ethiopia and formed the <strong>Rome-Berlin Axis (1936)</strong>.",
-            "spoken": "The Hoare-Laval Pact & Birth of the Rome-Berlin Axis. The secret Hoare-Laval Pact (December 1935) betrayed Geneva, yet Italy still conquered Ethiopia and formed the Rome-Berlin Axis (1936) .",
+            "html": "The secret <strong>Hoare-Laval Pact (1935)</strong> betrayed Geneva, yet Italy conquered Abyssinia and forged the <strong>Rome-Berlin Axis (1936)</strong>.",
+            "spoken": "Hoare-Laval Pact and Rome-Berlin Axis. The secret Hoare-Laval Pact in 1935 betrayed Geneva, yet Italy conquered Abyssinia and forged the Rome-Berlin Axis in 1936.",
             "question": "How did the Hoare-Laval Pact destroy the League and backfire?",
             "svgConfig": {
               "type": "pact",
@@ -11181,8 +11196,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
             "mode": "caviglioli_svg",
             "stat": "1936 • Collective Security Dead",
-            "html": "Self-interest, Depression, missing powers, and dictators destroyed the League as a <strong>peacekeeping body</strong> by 1936.",
-            "spoken": "Why the League Failed as a Peacekeeping Body. Self-interest, Depression, missing powers, and dictators destroyed the League as a peacekeeping body by 1936.",
+            "html": "Self-interest, the <strong>Great Depression</strong>, missing powers, and ruthless dictators destroyed the League as a <strong>peacekeeping body</strong>.",
+            "spoken": "Why the League Failed to Keep Peace. Self-interest, the Great Depression, missing powers, and ruthless dictators destroyed the League as a peacekeeping body.",
             "question": "Why did the League of Nations ultimately fail as a peacekeeping body by 1936?",
             "svgConfig": {
               "type": "balance",
@@ -11212,9 +11227,9 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 2.4 Exam Link",
-            "date": "AQA 8145/1B/B • KT 2.4",
-            "img": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+            "heading": "Collective Security Dead by 1936",
+            "date": "By Jul 1936",
+            "img": "/images/aqa_conflict_interwar/ki_haile_selassie.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -11238,13 +11253,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Mukden Incident & Japanese Invasion of Manchuria</strong> through to <strong>Why the League Failed as a Peacekeeping Body</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 2.4. Link The Mukden Incident & Japanese Invasion of Manchuria through to Why the League Failed as a Peacekeeping Body with precise dates and source provenance."
+            "stat": "Sanctions Lifted • Small States Go Neutral",
+            "html": "When Geneva dropped Italian sanctions in <strong>July 1936</strong>, small nations abandoned collective security and Hitler knew nobody would stop him.",
+            "spoken": "Collective Security Dead by 1936. When Geneva dropped Italian sanctions in July 1936, small nations abandoned collective security and Hitler knew nobody would stop him."
           }
         ],
-        "takeaway": "Across 1931–1936, by 1936 the League had failed as a peacekeeping body because missing great powers (especially the USA), zero standing army, Great Depression poverty, Anglo-French self-interest (Hoare-Laval), and ruthless dictators combined to kill collective security.",
-        "spokenTakeaway": "Across 1931–1936, by 1936 the League had failed as a peacekeeping body because missing great powers (especially the USA), zero standing army, Great Depression poverty, Anglo-French self-interest (Hoare-Laval), and ruthless dictators combined to kill collective security.",
+        "takeaway": "By 1936, missing great powers, Depression fear, Anglo-French betrayal in the Hoare-Laval Pact, and ruthless aggression in Manchuria and Abyssinia killed the League as a peacekeeping body.",
+        "spokenTakeaway": "By 1936, missing great powers, Depression fear, Anglo-French betrayal in the Hoare-Laval Pact, and ruthless aggression in Manchuria and Abyssinia killed the League as a peacekeeping body.",
         "vocab": [
           {
             "term": "Mukden Incident",
@@ -12456,7 +12471,7 @@ window.UNIT_DATA = {
             "mode": "caviglioli_svg",
             "stat": "4 Core Aims • Smash Versailles & Expand East",
             "html": "Hitler aimed at <strong>overturning Versailles</strong>, creating <strong>Grossdeutschland</strong>, seizing eastern <strong>Lebensraum</strong>, and <strong>destroying Communism</strong>.",
-            "spoken": "Hitler’s Foreign Policy Aims in Mein Kampf. Hitler aimed at overturning Versailles, creating Grossdeutschland, seizing eastern Lebensraum, and destroying Communism .",
+            "spoken": "Hitler’s Aims in Mein Kampf. Hitler aimed at overturning Versailles, creating Grossdeutschland, seizing eastern Lebensraum, and destroying Communism.",
             "question": "What four core foreign policy aims drove Adolf Hitler from 1933?",
             "svgConfig": {
               "type": "flow",
@@ -12487,8 +12502,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
             "mode": "caviglioli_svg",
             "stat": "1933 Geneva Exit • 1934 Dollfuss Setback",
-            "html": "Hitler quit the <strong>Disarmament Conference (1933)</strong>, yet backed down in the <strong>Dollfuss Affair (1934)</strong> when Mussolini moved troops.",
-            "spoken": "Leaving Disarmament Talks & the Dollfuss Affair. Hitler quit the Disarmament Conference (1933), yet backed down in the Dollfuss Affair (1934) when Mussolini moved troops.",
+            "html": "Hitler quit the <strong>Disarmament Conference (1933)</strong>, yet backed down in the <strong>Dollfuss Affair (1934)</strong> when Mussolini rushed troops to Austria.",
+            "spoken": "Geneva Exit and Dollfuss Affair, 1934. Hitler quit the Disarmament Conference in 1933, yet backed down in the Dollfuss Affair in 1934 when Mussolini rushed troops to Austria.",
             "question": "What happened in Hitler’s 1933 exit and the 1934 Dollfuss Affair?",
             "svgConfig": {
               "type": "flow",
@@ -12519,19 +12534,19 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l09_b3_saar_plebiscite_1935.jpg",
             "mode": "contain",
             "stat": "90% Saar Vote (Jan 1935) • 550k Army (Mar 1935)",
-            "html": "Victory in the <strong>Saar Plebiscite (1935)</strong> boosted Hitler before he launched open <strong>German rearmament</strong> and conscription in March 1935.",
-            "spoken": "The Saar Plebiscite & Open German Rearmament. Victory in the Saar Plebiscite (1935) boosted Hitler before he launched open German rearmament and conscription in March 1935.",
+            "html": "Winning 90% in the <strong>Saar Plebiscite (1935)</strong> boosted Hitler before he launched open <strong>German rearmament</strong> and a 550,000-man army.",
+            "spoken": "Saar Plebiscite and Rearmament, 1935. Winning ninety per cent in the Saar Plebiscite in 1935 boosted Hitler before he launched open German rearmament and a 550,000-man army.",
             "question": "How did the 1935 Saar Plebiscite and open rearmament boost Hitler’s confidence?"
           },
           {
             "badge": "Stage 4",
             "heading": "Anglo-German Naval Agreement (1935)",
             "date": "Jun 1935",
-            "img": "/images/aqa_conflict_interwar/l09_b2_german_rearmament_1935.jpg",
+            "img": "/images/aqa_conflict_interwar/l02_b4_german_weapons_destroyed_1919.jpg",
             "mode": "caviglioli_svg",
             "stat": "Jun 1935 • 35% Fleet & 45% U-Boats Allowed",
-            "html": "The <strong>Anglo-German Naval Agreement (1935)</strong> broke Versailles legally, splitting Britain from France and shattering the Stresa Front.",
-            "spoken": "The Anglo-German Naval Agreement: Splitting the Allies. The Anglo-German Naval Agreement (1935) broke Versailles legally, splitting Britain from France and shattering the Stresa Front.",
+            "html": "The <strong>Anglo-German Naval Agreement (1935)</strong> broke Versailles legally, splitting Britain from France and shattering the <strong>Stresa Front</strong>.",
+            "spoken": "Anglo-German Naval Agreement, 1935. The Anglo-German Naval Agreement in 1935 broke Versailles legally, splitting Britain from France and shattering the Stresa Front.",
             "question": "Why did the June 1935 Anglo-German Naval Agreement shock France and help Hitler?",
             "svgConfig": {
               "type": "gauge",
@@ -12552,15 +12567,15 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
             "mode": "contain",
             "stat": "7 Mar 1936 • 22k Troops • Zero Resistance",
-            "html": "The <strong>Remilitarisation of the Rhineland (March 1936)</strong> succeeded solely through <strong>Allied inaction</strong>, giving Hitler his western shield.",
-            "spoken": "Remilitarisation of the Rhineland & Allied Inaction. The Remilitarisation of the Rhineland (March 1936) succeeded solely through Allied inaction, giving Hitler his western shield.",
+            "html": "On <strong>7 March 1936</strong>, Hitler sent 22,000 troops into the <strong>Rhineland</strong>; <strong>Allied inaction</strong> let him fortify Germany’s western border.",
+            "spoken": "Rhineland Gamble and Allied Inaction. On 7 March 1936, Hitler sent 22,000 troops into the Rhineland; Allied inaction let him fortify Germany’s western border.",
             "question": "Why was the March 1936 Remilitarisation of the Rhineland a turning point?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 3.1 Exam Link",
-            "date": "AQA 8145/1B/B • KT 3.1",
-            "img": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+            "heading": "Versailles Military Limits Broken",
+            "date": "By Mar 1936",
+            "img": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -12584,13 +12599,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Hitler’s Foreign Policy</strong> Aims in Mein Kampf through to <strong>Remilitarisation of the Rhineland & Allied Inaction</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 3.1. Link Hitler’s Foreign Policy Aims in Mein Kampf through to Remilitarisation of the Rhineland & Allied Inaction with precise dates and source provenance."
+            "stat": "Generals Silenced • Allies Viewed as Weak",
+            "html": "Winning the Rhineland unopposed silenced cautious German generals and convinced Hitler that <strong>Britain and France</strong> would never fight.",
+            "spoken": "Versailles Military Limits Broken. Winning the Rhineland unopposed silenced cautious German generals and convinced Hitler that Britain and France would never fight."
           }
         ],
-        "takeaway": "Across 1933–1936, in the March 1936 Remilitarisation of the Rhineland, Hitler sent just 22,000 lightly armed troops with orders to retreat if France resisted—yet Allied inaction let him fortify Germany’s western border and convinced him Britain and France were weak.",
-        "spokenTakeaway": "Across 1933–1936, in the March 1936 Remilitarisation of the Rhineland, Hitler sent just 22,000 lightly armed troops with orders to retreat if France resisted—yet Allied inaction let him fortify Germany’s western border and convinced him Britain and France were weak.",
+        "takeaway": "Step by step between 1933 and March 1936, Hitler used rearmament, the Saar plebiscite, the Anglo-German Naval Pact, and Allied inaction in the Rhineland to shred Versailles’s military limits.",
+        "spokenTakeaway": "Step by step between 1933 and March 1936, Hitler used rearmament, the Saar plebiscite, the Anglo-German Naval Pact, and Allied inaction in the Rhineland to shred Versailles’s military limits.",
         "vocab": [
           {
             "term": "Lebensraum",
@@ -13817,13 +13832,13 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Spanish Civil War & the Bombing",
+            "heading": "Spanish Civil War & Guernica (1937)",
             "date": "1936–1939",
             "img": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
             "mode": "contain",
             "stat": "Apr 1937 Guernica • Blitzkrieg Tested",
             "html": "In the <strong>Spanish Civil War</strong>, the Luftwaffe’s bombing of <strong>Guernica</strong> tested Blitzkrieg tactics and terrified European democracies.",
-            "spoken": "The Spanish Civil War & the Bombing of Guernica. In the Spanish Civil War, the Luftwaffe’s bombing of Guernica tested Blitzkrieg tactics and terrified European democracies.",
+            "spoken": "Spanish Civil War and Guernica, 1937. In the Spanish Civil War, the Luftwaffe’s bombing of Guernica tested Blitzkrieg tactics and terrified European democracies.",
             "question": "Why was Hitler’s intervention in Spain and Guernica so significant?"
           },
           {
@@ -13834,7 +13849,7 @@ window.UNIT_DATA = {
             "mode": "caviglioli_svg",
             "stat": "1936–37 • Germany + Italy + Japan United",
             "html": "The <strong>Rome-Berlin Axis</strong> and <strong>Anti-Comintern Pact (1936–37)</strong> united Germany, Italy, and Japan while stripping Austria of Italian protection.",
-            "spoken": "The Rome-Berlin Axis & Anti-Comintern Pact. The Rome-Berlin Axis and Anti-Comintern Pact (1936–37) united Germany, Italy, and Japan while stripping Austria of Italian protection.",
+            "spoken": "Rome-Berlin Axis and Anti-Comintern. The Rome-Berlin Axis and Anti-Comintern Pact in 1936 to 1937 united Germany, Italy, and Japan while stripping Austria of Italian protection.",
             "question": "How did the Axis and Anti-Comintern Pact shift power in 1936–37?",
             "svgConfig": {
               "type": "pact",
@@ -13852,13 +13867,13 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "Pressure on Schuschnigg & the Rigged",
+            "heading": "Pressure on Schuschnigg (1938)",
             "date": "Feb–Mar 1938",
             "img": "/images/aqa_conflict_interwar/ki_kurt_schuschnigg.jpg",
             "mode": "caviglioli_svg",
             "stat": "Feb–Mar 1938 • Schuschnigg Forced Out",
-            "html": "Hitler bullied Austrian Chancellor <strong>Schuschnigg</strong>, blocked his free independence <strong>plebiscite</strong>, and forced his resignation.",
-            "spoken": "Pressure on Schuschnigg & the Rigged Plebiscite. Hitler bullied Austrian Chancellor Schuschnigg, blocked his free independence plebiscite, and forced his resignation.",
+            "html": "Hitler bullied Austrian Chancellor <strong>Schuschnigg</strong>, blocked his free independence <strong>plebiscite</strong>, and forced his resignation on 11 March.",
+            "spoken": "Pressure on Schuschnigg, 1938. Hitler bullied Austrian Chancellor Schuschnigg, blocked his free independence plebiscite, and forced his resignation on 11 March.",
             "question": "How did Hitler corner Austrian Chancellor Kurt Schuschnigg in early 1938?",
             "svgConfig": {
               "type": "flow",
@@ -13889,8 +13904,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
             "mode": "caviglioli_svg",
             "stat": "12 Mar 1938 Anschluss • 99.7% Rigged Vote",
-            "html": "<strong>Anschluss with Austria (March 1938)</strong> won a rigged 99.7% <strong>plebiscite</strong> amid mild <strong>British/French reactions</strong>.",
-            "spoken": "Anschluss with Austria & British/French Reactions. Anschluss with Austria (March 1938) won a rigged 99.7% plebiscite amid mild British/French reactions .",
+            "html": "<strong>Anschluss with Austria (March 1938)</strong> ended in a rigged 99.7% <strong>plebiscite</strong> while Britain and France only protested.",
+            "spoken": "Anschluss with Austria, March 1938. Anschluss with Austria in March 1938 ended in a rigged 99.7 per cent plebiscite while Britain and France only protested.",
             "question": "How did Hitler achieve Anschluss, and how did Britain and France react?",
             "svgConfig": {
               "type": "gauge",
@@ -13906,20 +13921,20 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Czechoslovakia Surrounded: Rise of",
+            "heading": "Czechoslovakia Surrounded: Sudetenland",
             "date": "Apr–Sep 1938",
-            "img": "/images/aqa_conflict_interwar/ki_edvard_benes.jpg",
+            "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
             "mode": "contain",
-            "stat": "3m Sudeten Germans • Frontier Forts & Škoda",
-            "html": "With Austria absorbed, Hitler stirred up the <strong>Sudetenland Crisis</strong> against democratic Czechoslovakia, coveting its mountain forts and Škoda works.",
-            "spoken": "Czechoslovakia Surrounded: Rise of the Sudetenland Crisis. With Austria absorbed, Hitler stirred up the Sudetenland Crisis against democratic Czechoslovakia, coveting its mountain forts and Škoda works.",
+            "stat": "3m Sudeten Germans • Forts & Škoda Works",
+            "html": "With Austria absorbed, Hitler stirred the <strong>Sudetenland Crisis</strong> against encircled <strong>Czechoslovakia</strong>, eyeing its forts and Škoda arms works.",
+            "spoken": "Czechoslovakia Surrounded: Sudetenland. With Austria absorbed, Hitler stirred the Sudetenland Crisis against encircled Czechoslovakia, eyeing its forts and Skoda arms works.",
             "question": "Why was Czechoslovakia’s Sudetenland Hitler’s immediate next target after Austria?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 3.2 Exam Link",
-            "date": "AQA 8145/1B/B • KT 3.2",
-            "img": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
+            "heading": "Europe Pushed to the Brink of War",
+            "date": "By Sep 1938",
+            "img": "/images/aqa_conflict_interwar/l03_b4_masaryk_czechoslovakia_1918.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -13943,13 +13958,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Spanish Civil War & the Bombing of Guernica</strong> through to <strong>Czechoslovakia Surrounded: Rise of the Sudetenland Crisis</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 3.2. Link The Spanish Civil War & the Bombing of Guernica through to Czechoslovakia Surrounded: Rise of the Sudetenland Crisis with precise dates and source provenance."
+            "stat": "Czech Alliances Risked Wider War",
+            "html": "Unlike Austria, <strong>Czechoslovakia</strong> held defence pacts with <strong>France and the USSR</strong>—turning Hitler’s next demand into a war crisis.",
+            "spoken": "Europe Pushed to the Brink of War. Unlike Austria, Czechoslovakia held defence pacts with France and the USSR—turning Hitler’s next demand into a war crisis."
           }
         ],
-        "takeaway": "Across 1936–1938, Surrounded on three sides after Anschluss, democratic Czechoslovakia held over three million German speakers in the mountainous Sudetenland—alongside its frontier forts and huge Škoda arms factories—making it Hitler’s ideal next target.",
-        "spokenTakeaway": "Across 1936–1938, Surrounded on three sides after Anschluss, democratic Czechoslovakia held over three million German speakers in the mountainous Sudetenland—alongside its frontier forts and huge Škoda arms factories—making it Hitler’s ideal next target.",
+        "takeaway": "After testing Blitzkrieg at Guernica and forging the Axis pact with Italy and Japan, Hitler absorbed Austria in March 1938—surrounding democratic Czechoslovakia on three sides and igniting the Sudetenland Crisis.",
+        "spokenTakeaway": "After testing Blitzkrieg at Guernica and forging the Axis pact with Italy and Japan, Hitler absorbed Austria in March 1938, surrounding democratic Czechoslovakia on three sides and igniting the Sudetenland Crisis.",
         "vocab": [
           {
             "term": "Spanish Civil War",
@@ -15147,13 +15162,13 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Neville Chamberlain & Arguments",
+            "heading": "Chamberlain & Arguments for Appeasement",
             "date": "1937–1938",
             "img": "/images/aqa_conflict_interwar/ki_neville_chamberlain.jpg",
             "mode": "caviglioli_svg",
             "stat": "Buy Time • Avoid War • Versailles Guilt",
-            "html": "<strong>Neville Chamberlain</strong> defended <strong>Appeasement</strong> through <strong>arguments for and against</strong>: buying RAF time and avoiding WWI horror.",
-            "spoken": "Neville Chamberlain & Arguments For Appeasement. Neville Chamberlain defended Appeasement through arguments for and against : buying RAF time and avoiding WWI horror.",
+            "html": "<strong>Neville Chamberlain</strong> pursued <strong>Appeasement</strong> to avoid WWI horrors, buy time for <strong>RAF Spitfires</strong>, and right perceived Versailles wrongs.",
+            "spoken": "Chamberlain and Arguments for Appeasement. Neville Chamberlain pursued Appeasement to avoid First World War horrors, buy time for RAF Spitfires, and right perceived Versailles wrongs.",
             "question": "What were the main arguments for Neville Chamberlain’s policy of Appeasement?",
             "svgConfig": {
               "type": "balance",
@@ -15187,9 +15202,9 @@ window.UNIT_DATA = {
             "date": "1938",
             "img": "/images/aqa_conflict_interwar/ki_winston_churchill.jpg",
             "mode": "caviglioli_svg",
-            "stat": "Churchill & Rathbone Warn Against Feeding Hitler",
-            "html": "Critics like Winston Churchill and Eleanor Rathbone argued <strong>Appeasement</strong> emboldened Hitler, trusted a liar, and abandoned democratic allies.",
-            "spoken": "Critics of Appeasement: Churchill, Rathbone & Moral Danger. Critics like Winston Churchill and Eleanor Rathbone argued Appeasement emboldened Hitler, trusted a liar, and abandoned democratic allies.",
+            "stat": "Churchill & Rathbone Warn Against Trusting Hitler",
+            "html": "Critics like <strong>Winston Churchill</strong> and <strong>Eleanor Rathbone</strong> warned Appeasement fed a dictator’s appetite and betrayed small democracies.",
+            "spoken": "Critics: Churchill and Rathbone. Critics like Winston Churchill and Eleanor Rathbone warned Appeasement fed a dictator’s appetite and betrayed small democracies.",
             "question": "Why did Churchill and Eleanor Rathbone fiercely oppose Appeasement?",
             "svgConfig": {
               "type": "flow",
@@ -15215,24 +15230,24 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 3",
-            "heading": "The Sudetenland Crisis & the Munich",
+            "heading": "Sudetenland & Munich Agreement",
             "date": "Sep 1938",
-            "img": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+            "img": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
             "mode": "contain",
             "stat": "29–30 Sep 1938 • \"Peace For Our Time\"",
-            "html": "At the <strong>Munich Conference (September 1938)</strong> during the <strong>Sudetenland Crisis</strong>, Britain and France ceded the Sudetenland to Hitler.",
-            "spoken": "The Sudetenland Crisis & the Munich Conference. At the Munich Conference (September 1938) during the Sudetenland Crisis, Britain and France ceded the Sudetenland to Hitler.",
+            "html": "At the <strong>Munich Conference (September 1938)</strong>, Britain and France handed over the <strong>Sudetenland</strong> in return for Hitler’s empty promise.",
+            "spoken": "Sudetenland and Munich Agreement. At the Munich Conference in September 1938, Britain and France handed over the Sudetenland in return for Hitler’s empty promise.",
             "question": "What happened during the September 1938 Sudetenland Crisis and Munich Conference?"
           },
           {
             "badge": "Stage 4",
             "heading": "Czechs & USSR Excluded at Munich",
             "date": "Sep 1938",
-            "img": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+            "img": "/images/aqa_conflict_interwar/l11_src_c_appeasement_cartoon_berryman_1938.jpg",
             "mode": "caviglioli_svg",
             "stat": "Prague & Moscow Excluded • Stalin Distrusts West",
-            "html": "The <strong>exclusion of Czechoslovakia</strong> and the <strong>USSR</strong> left Prague defenceless and convinced Stalin to distrust the West.",
-            "spoken": "Exclusion of Czechoslovakia & the USSR: Fateful Consequences. The exclusion of Czechoslovakia and the USSR left Prague defenceless and convinced Stalin to distrust the West.",
+            "html": "Excluding <strong>Czechoslovakia</strong> and the <strong>USSR</strong> left Prague defenceless and convinced <strong>Stalin</strong> the West wanted Hitler pushed east.",
+            "spoken": "Czechs and USSR Excluded at Munich. Excluding Czechoslovakia and the USSR left Prague defenceless and convinced Stalin the West wanted Hitler pushed east.",
             "question": "Why was the exclusion of Czechoslovakia and the USSR at Munich so disastrous?",
             "svgConfig": {
               "type": "pact",
@@ -15250,20 +15265,20 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 5",
-            "heading": "Occupation of Prague & the End",
+            "heading": "Occupation of Prague Ends Policy",
             "date": "15 Mar 1939",
             "img": "/images/aqa_conflict_interwar/l11_b5_german_troops_prague_1939.jpg",
             "mode": "contain",
             "stat": "15 Mar 1939 Prague • Appeasement Dies",
-            "html": "Hitler’s <strong>occupation of the rest of Czechoslovakia (March 1939)</strong> exposed his lies and forced the <strong>end of Appeasement</strong>.",
-            "spoken": "Occupation of Prague & the End of Appeasement. Hitler’s occupation of the rest of Czechoslovakia (March 1939) exposed his lies and forced the end of Appeasement .",
+            "html": "Hitler’s <strong>March 1939 invasion of Prague</strong> smashed his Munich pledge, seized non-German Czechs, and forced the <strong>end of Appeasement</strong>.",
+            "spoken": "Occupation of Prague Ends Policy. Hitler’s March 1939 invasion of Prague smashed his Munich pledge, seized non-German Czechs, and forced the end of Appeasement.",
             "question": "Why did the March 1939 occupation of Czechoslovakia mark the end of Appeasement?"
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 3.3 Exam Link",
-            "date": "AQA 8145/1B/B • KT 3.3",
-            "img": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+            "heading": "Appeasement Shattered, War Looms",
+            "date": "By Mar 1939",
+            "img": "/images/aqa_conflict_interwar/ki_eleanor_rathbone.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -15287,13 +15302,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>Neville Chamberlain & Arguments For Appeasement</strong> through to <strong>Occupation of Prague & the End of Appeasement</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 3.3. Link Neville Chamberlain & Arguments For Appeasement through to Occupation of Prague & the End of Appeasement with precise dates and source provenance."
+            "stat": "Critics Proven Right • Poland Next Target",
+            "html": "By seizing non-German Czechs and Škoda factories, Hitler proved <strong>Churchill right</strong>—forcing Britain to rearm fast before <strong>Poland</strong> was attacked.",
+            "spoken": "Appeasement Shattered, War Looms. By seizing non-German Czechs and Skoda factories, Hitler proved Churchill right—forcing Britain to rearm fast before Poland was attacked."
           }
         ],
-        "takeaway": "Across 1938–Mar 1939, Hitler’s March 1939 occupation of the rest of Czechoslovakia smashed his Munich pledge, seized non-German Czechs and the Škoda arms works, proved he wanted European conquest rather than Versailles fairness, and triggered the end of Appeasement.",
-        "spokenTakeaway": "Across 1938–Mar 1939, Hitler’s March 1939 occupation of the rest of Czechoslovakia smashed his Munich pledge, seized non-German Czechs and the Škoda arms works, proved he wanted European conquest rather than Versailles fairness, and triggered the end of Appeasement.",
+        "takeaway": "Chamberlain traded away the Sudetenland at Munich in September 1938 to buy rearmament time and avoid war, yet excluding Prague and Stalin backfired when Hitler seized all Czechoslovakia in March 1939.",
+        "spokenTakeaway": "Chamberlain traded away the Sudetenland at Munich in September 1938 to buy rearmament time and avoid war, yet excluding Prague and Stalin backfired when Hitler seized all Czechoslovakia in March 1939.",
         "vocab": [
           {
             "term": "Appeasement",
@@ -16512,13 +16527,13 @@ window.UNIT_DATA = {
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "The Polish Guarantee & Breakdown",
+            "heading": "Polish Guarantee & Talks Breakdown",
             "date": "Mar–Aug 1939",
             "img": "/images/aqa_conflict_interwar/ki_joseph_stalin.jpg",
             "mode": "caviglioli_svg",
             "stat": "Mar 1939 Polish Guarantee • Aug 1939 Talks Fail",
-            "html": "After the <strong>British and French guarantee to Poland</strong>, the <strong>breakdown of Anglo-French-Soviet talks</strong> pushed Stalin toward Hitler.",
-            "spoken": "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks. After the British and French guarantee to Poland, the breakdown of Anglo-French-Soviet talks pushed Stalin toward Hitler.",
+            "html": "After the <strong>British and French guarantee to Poland</strong>, mutual distrust caused <strong>Anglo-French-Soviet talks</strong> to fail in summer 1939.",
+            "spoken": "Polish Guarantee and Talks Breakdown. After the British and French guarantee to Poland, mutual distrust caused Anglo-French-Soviet talks to fail in summer 1939.",
             "question": "Why did the Anglo-French-Soviet talks break down in summer 1939?",
             "svgConfig": {
               "type": "flow",
@@ -16546,11 +16561,11 @@ window.UNIT_DATA = {
             "badge": "Stage 2",
             "heading": "Nazi-Soviet Pact & Secret Protocol",
             "date": "23 Aug 1939",
-            "img": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+            "img": "/images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
             "mode": "caviglioli_svg",
             "stat": "23 Aug 1939 • Secret Polish Partition",
-            "html": "The <strong>Nazi-Soviet Pact (August 1939)</strong> matched cynical <strong>motives of Stalin and Hitler</strong> through a <strong>secret Polish partition</strong>.",
-            "spoken": "The Nazi-Soviet Pact: Motives & Secret Polish Partition. The Nazi-Soviet Pact (August 1939) matched cynical motives of Stalin and Hitler through a secret Polish partition .",
+            "html": "The <strong>Nazi-Soviet Pact (August 1939)</strong> united bitter enemies through a <strong>secret Polish partition</strong> to dodge a two-front war and buy Stalin time.",
+            "spoken": "Nazi-Soviet Pact and Secret Protocol. The Nazi-Soviet Pact in August 1939 united bitter enemies through a secret Polish partition to dodge a two-front war and buy Stalin time.",
             "question": "Why did Stalin and Hitler sign the August 1939 Nazi-Soviet Pact?",
             "svgConfig": {
               "type": "pact",
@@ -16573,8 +16588,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
             "mode": "contain",
             "stat": "1 Sep 1939 • 1.5m German Troops Invade",
-            "html": "Convinced Britain would retreat again, Hitler launched the <strong>Invasion of Poland (1 September 1939)</strong> with Blitzkrieg force.",
-            "spoken": "The Invasion of Poland Begins. Convinced Britain would retreat again, Hitler launched the Invasion of Poland (1 September 1939) with Blitzkrieg force.",
+            "html": "Sure Britain would cave again, Hitler launched the <strong>Invasion of Poland (1 September 1939)</strong> with 1.5 million troops and Blitzkrieg.",
+            "spoken": "The Invasion of Poland Begins. Sure Britain would cave again, Hitler launched the Invasion of Poland on 1 September 1939 with 1.5 million troops and Blitzkrieg.",
             "question": "How did Hitler launch the Invasion of Poland on 1 September 1939?"
           },
           {
@@ -16584,8 +16599,8 @@ window.UNIT_DATA = {
             "img": "/images/aqa_conflict_interwar/l12_b4_britain_declares_war_1939.jpg",
             "mode": "contain",
             "stat": "3 Sep 1939 • 11:15 AM Broadcast • WWII Begins",
-            "html": "Honouring their Polish pledge, <strong>British/French declarations of war (3 September 1939)</strong> stunned Hitler and began the Second World War.",
-            "spoken": "British & French Declarations of War. Honouring their Polish pledge, British/French declarations of war (3 September 1939) stunned Hitler and began the Second World War.",
+            "html": "Honouring their Polish pledge, <strong>Britain and France declared war (3 September 1939)</strong>—stunning Hitler and starting the Second World War.",
+            "spoken": "British and French Declarations of War. Honouring their Polish pledge, Britain and France declared war on 3 September 1939—stunning Hitler and starting the Second World War.",
             "question": "Why did Britain and France finally declare war on Germany on 3 September 1939?"
           },
           {
@@ -16594,9 +16609,9 @@ window.UNIT_DATA = {
             "date": "1918–1939 Synthesis",
             "img": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg",
             "mode": "caviglioli_svg",
-            "stat": "1918–1939 Synthesis • Primary vs Enabling Causes",
-            "html": "Versailles, Depression, League failure, Appeasement, and Stalin enabled war—yet Hitler’s relentless expansion bore primary responsibility.",
-            "spoken": "Historical Responsibility for the Outbreak of War. Versailles, Depression, League failure, Appeasement, and Stalin enabled war—yet Hitler’s relentless expansion bore primary responsibility.",
+            "stat": "Primary Cause vs Enabling Crises",
+            "html": "Versailles, Depression, League failure, Appeasement, and Stalin created openings—yet <strong>Hitler’s relentless expansion</strong> bore primary blame.",
+            "spoken": "Who Caused the Outbreak of the Second World War? Versailles, Depression, League failure, Appeasement, and Stalin created openings—yet Hitler’s relentless expansion bore primary blame.",
             "question": "How do historians weigh responsibility for war breaking out in 1939?",
             "svgConfig": {
               "type": "balance",
@@ -16626,9 +16641,9 @@ window.UNIT_DATA = {
           },
           {
             "badge": "Stage 6",
-            "heading": "KT 3.4 Exam Link",
-            "date": "AQA 8145/1B/B • KT 3.4",
-            "img": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+            "heading": "Hitler’s Aims Above Enabling Crises",
+            "date": "By Sep 1939",
+            "img": "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -16652,13 +16667,13 @@ window.UNIT_DATA = {
                 }
               ]
             },
-            "stat": "AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)",
-            "html": "For AQA Paper 1B, link <strong>The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks</strong> through to <strong>Historical Responsibility for the Outbreak of War</strong> with precise dates and source provenance.",
-            "spoken": "Exam Link for KT 3.4. Link The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks through to Historical Responsibility for the Outbreak of War with precise dates and source provenance."
+            "stat": "21-Year Chain • Hitler Chose Force",
+            "html": "Without Hitler’s drive for <strong>Lebensraum</strong> and military gamble against <strong>Poland</strong>, earlier crises alone would not have sparked global war.",
+            "spoken": "Hitler’s Aims Above Enabling Crises. Without Hitler’s drive for Lebensraum and military gamble against Poland, earlier crises alone would not have sparked global war."
           }
         ],
-        "takeaway": "Across Mar–Sep 1939, while Versailles grievances, the 1929 Great Depression, League collapse, Chamberlain’s Appeasement, and Stalin’s August 1939 pact all created the openings for war, most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims.",
-        "spokenTakeaway": "Across Mar–Sep 1939, while Versailles grievances, the 1929 Great Depression, League collapse, Chamberlain’s Appeasement, and Stalin’s August 1939 pact all created the openings for war, most historians place primary responsibility squarely on Adolf Hitler’s relentless expansionist aims.",
+        "takeaway": "After failed Moscow talks led to the August 1939 Nazi-Soviet Pact, Hitler’s 1 September invasion of Poland forced Britain and France to declare war—with Hitler bearing primary responsibility above enabling crises.",
+        "spokenTakeaway": "After failed Moscow talks led to the August 1939 Nazi-Soviet Pact, Hitler’s 1 September invasion of Poland forced Britain and France to declare war—with Hitler bearing primary responsibility above enabling crises.",
         "vocab": [
           {
             "term": "Polish Guarantee",

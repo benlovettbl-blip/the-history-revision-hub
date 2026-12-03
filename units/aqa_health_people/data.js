@@ -10003,7 +10003,22 @@ const unitData = {
             "text": "Helping elevate surgeons from barber-craftsmen into the respected Royal College of Surgeons (1800)."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_wright_air_pump",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=KLZpvlHHIbY",
+          "title": "The Gallery: Science or Cruelty in the Dark? Joseph Wright’s Air Pump (1768)",
+          "duration": "1:46",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original painting tour of Joseph Wright of Derby’s An Experiment on a Bird in the Air Pump (1768), examining Enlightenment curiosity alongside human anxiety.",
+          "viewing_task": "How do the contrasting reactions of the figures around the table reveal mixed attitudes toward 18th-century scientific progress?",
+          "model_answer": "While the boys stare in fascination and a man calmly times the vacuum experiment, the young girls recoil in distress, showing that Enlightenment science inspired both excitement and moral unease.",
+          "publish_at": "2026-12-10T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_8",

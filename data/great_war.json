@@ -1688,7 +1688,22 @@
       "card_image": "/images/great_war/gw1_l1_b1_bismarck_napoleon_iii_sedan_1870.jpg",
       "enquiry": "How did German unification in 1871 unsettle the balance of power in Europe?",
       "enquiry_question": "How did German unification in 1871 unsettle the balance of power in Europe?",
-      "banner_caption": "The Defence of Champigny, December 1870 (Édouard Detaille, 1879, Metropolitan Museum of Art): French troops defending the outskirts of Paris during the Franco-Prussian War that forged the unified German Empire."
+      "banner_caption": "The Defence of Champigny, December 1870 (Édouard Detaille, 1879, Metropolitan Museum of Art): French troops defending the outskirts of Paris during the Franco-Prussian War that forged the unified German Empire.",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_werner_versailles_1871",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=bvvp2VSmkPg",
+          "title": "The Gallery: Why Did Bismarck Wear White? The 1871 Hall of Mirrors Power Move",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Anton von Werner’s 1885 Friedrichsruh painting of the Proclamation of the German Empire (1871), revealing why Werner painted Bismarck in gleaming white inside Louis XIV’s French palace.",
+          "viewing_task": "Why did Anton von Werner repaint Bismarck in a white uniform in 1885, and what does the Versailles setting reveal about Franco-German rivalry?",
+          "model_answer": "Dressing Bismarck in white made him the visual architect of German unification rather than the Kaiser, while staging the proclamation inside Versailles deliberately humiliated France and fuelled revanchist tension before 1914.",
+          "publish_at": "2026-12-31T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_2",
