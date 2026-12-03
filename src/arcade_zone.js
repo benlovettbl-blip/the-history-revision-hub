@@ -822,7 +822,6 @@ export async function renderArcadeView(options = {}) {
           scope: currentScope,
           onRoundComplete: () => {
             awardArcadeRoundXp(unitId);
-            window.hhAwardXp?.({ amount: 25, source: 'arcade', unitId });
           },
         });
         activeGameCleanup = wrapMountResultCleanup(rawCleanup, stageEl);

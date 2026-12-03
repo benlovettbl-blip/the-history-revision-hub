@@ -1741,10 +1741,26 @@ window.selfQuizReset = function () {
 window.selfQuizMarkMastered = function () {
   const s = window._selfQuizState;
   if (!s || !s.cards || s.cards.length === 0) return;
+  const wasNew = !s.masteredSet.has(s.currentIndex);
   s.masteredSet.add(s.currentIndex);
   s.learningSet.delete(s.currentIndex);
   const countEl = document.getElementById('fc-mastered-count');
   if (countEl) countEl.textContent = s.masteredSet.size;
+  if (
+    wasNew &&
+    s.masteredSet.size > 0 &&
+    (s.masteredSet.size % 5 === 0 || s.masteredSet.size === s.cards.length)
+  ) {
+    window.hhRecordRetrievalXp?.({
+      mode: 'flashcards',
+      accuracy: 100,
+      score: Math.min(5, s.masteredSet.size),
+      total: Math.max(5, Math.min(10, s.cards.length)),
+      requestedPts: 15,
+      unitId: s.unitId || '',
+      alsoAwardLocalXp: true,
+    });
+  }
   window.selfQuizNextCard();
 };
 

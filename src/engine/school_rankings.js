@@ -393,14 +393,15 @@ export async function claimPupilPassportOnCloud(passport, { mode = 'new' } = {})
       house: existing?.house && mode === 'login' ? existing.house : cleanHouse,
       claimPin: cleanPin,
     });
+    const welcomePts = !existing ? 10 : 0;
     const localBoard = upsertLocalSchoolMirror({
       callsign: saved.callsign,
       yearGroup: saved.yearGroup,
       house: saved.house,
-      source: 'passport',
-      grantedPts: 0,
+      source: welcomePts > 0 ? 'study' : 'passport',
+      grantedPts: welcomePts,
     });
-    return { ok: true, board: localBoard, passport: saved };
+    return { ok: true, welcomePts, board: localBoard, passport: saved };
   }
 
   try {
@@ -447,7 +448,7 @@ export async function claimPupilPassportOnCloud(passport, { mode = 'new' } = {})
       claimPin: cleanPin,
     });
     writeLocalSchoolBoard(data);
-    return { ok: true, board: data, passport: saved };
+    return { ok: true, welcomePts: Number(data.welcomePts) || 0, board: data, passport: saved };
   } catch (_) {
     return {
       ok: false,
@@ -492,7 +493,7 @@ const PILLAR_META = {
     shortLabel: 'Academic',
     unitLabel: 'Academic Pts',
     description:
-      'Combined Season Active Retrieval points (Quizzing & Flashcards + Rapid Blitz + Siege Defense — 60%+ accuracy required). Counts toward the End-of-Term Prize.',
+      'Combined Season points across Quizzing & Flashcards, Arcade Games, Rapid Blitz, Siege Defense, plus Daily Login (+5) & Lesson Exploring (+5/page). Counts toward the End-of-Term Prize.',
   },
   weekly: {
     id: 'weekly',
@@ -504,11 +505,11 @@ const PILLAR_META = {
   },
   quiz: {
     id: 'quiz',
-    label: '🧠 Quizzing & Flashcards',
+    label: '🧠 Quizzing & Study',
     shortLabel: 'Quizzing',
-    unitLabel: 'Quiz Pts',
+    unitLabel: 'Quiz & Study Pts',
     description:
-      'Auto-banked points from 60%+ Quizzes, Flashcard decks, Gap Fills & Term Match across every unit (100 pts/day cap).',
+      'Auto-banked points from Quizzes, Flashcard decks, Gap Fills, Do Now Recall, Arcade games (150 pts/day cap) & active Lesson Exploring.',
   },
   blitz: {
     id: 'blitz',
@@ -738,11 +739,15 @@ function computeFilteredEntries(board, isKs2) {
 
 function buildBreakdownHtml(e, pillar) {
   const parts = [];
+  const pureQuiz = Number(e.quizPts) || 0;
+  const pureStudy = Number(e.studyPts) || 0;
   const quizPts = getQuizTotalPts(e);
   if (pillar === 'chess') {
     parts.push(`♟️ ${(Number(e.chessPts) || 0).toLocaleString()} Chess XP`);
   } else if (pillar === 'quiz' || pillar === 'study') {
-    parts.push(`🧠 ${getQuizzesCompletedCount(e)} rounds`);
+    if (pureQuiz > 0) parts.push(`🧠 ${pureQuiz} quiz`);
+    if (pureStudy > 0) parts.push(`📖 ${pureStudy} explore`);
+    if (!pureQuiz && !pureStudy) parts.push(`🧠 ${getQuizzesCompletedCount(e)} rounds`);
     if (e.weeklyPts) parts.push(`🔥 ${e.weeklyPts} wk`);
   } else if (pillar === 'blitz') {
     parts.push(`⚡ ${(Number(e.blitzPts) || 0).toLocaleString()} pts`);
@@ -756,10 +761,14 @@ function buildBreakdownHtml(e, pillar) {
     if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
     if (e.siegePts) parts.push(`🏰${e.siegePts}`);
   } else {
-    if (quizPts) parts.push(`🧠${quizPts}`);
+    if (pureQuiz) parts.push(`🧠${pureQuiz}`);
+    if (pureStudy) parts.push(`📖${pureStudy}`);
     if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
     if (e.siegePts) parts.push(`🏰${e.siegePts}`);
     if (pillar === 'weekly' && Number(e.maxCombo) > 0) parts.push(`🔥${e.maxCombo}×`);
+    if (parts.length === 0 && Number(e.chessPts) > 0) {
+      parts.push(`♟️${Number(e.chessPts)} Chess XP`);
+    }
   }
   return parts.join(' &bull; ') || 'Ready to climb';
 }
@@ -791,17 +800,21 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
       .filter((e) => e && (getAcademicSeasonTotal(e) > 0 || !e.chessPts))
       .sort((a, b) => getAcademicSeasonTotal(b) - getAcademicSeasonTotal(a));
     const myIdx = allAcademic.findIndex(
-      (e) =>
-        e.callsign &&
-        e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
-        e.yearGroup === passport.yearGroup,
+      (e) => e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
     );
-    const myEntry = myIdx >= 0 ? allAcademic[myIdx] : null;
+    const anyEntry = (Array.isArray(board.entries) ? board.entries : []).find(
+      (e) => e && e.callsign && e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
+    );
+    const myEntry = myIdx >= 0 ? allAcademic[myIdx] : anyEntry || null;
     const myHouse = SIEGE_HOUSES[myEntry?.house || passport.house] || SIEGE_HOUSES.victory;
     const mySeason = myEntry ? getAcademicSeasonTotal(myEntry) : 0;
     const myWeekly = myEntry ? Number(myEntry.weeklyPts) || 0 : 0;
+    const myChess = myEntry ? Number(myEntry.chessPts) || 0 : 0;
 
-    let chaseHint = 'Complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to earn your first points!';
+    let chaseHint =
+      myChess > 0
+        ? `♟️ You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab! Browse a lesson or play a Quiz, Blitz, or Siege round to climb the Academic Ladder.`
+        : 'Explore a lesson (+5 pts) or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb!';
     if (myIdx === 0 && mySeason > 0) {
       chaseHint = '👑 You currently hold #1 on the Whole-School Academic Ladder!';
     } else if (myIdx > 0 && mySeason > 0) {
@@ -1936,11 +1949,12 @@ if (typeof window !== 'undefined') {
         await window.hhFlushPendingStudyXp();
         rankingsState.board = await fetchWholeSchoolRankings();
       }
+      const bonusNote = res.welcomePts > 0 ? ` (+${res.welcomePts} Welcome Pts added!)` : '';
       rankingsState.statusMsg = {
         ok: true,
         text: wasLoginMode
-          ? `✅ Logged in as ${callsign} (${finalYear})! Your points & handle are now live on this device.`
-          : `✅ Saved & PIN-Locked! Remember your 4-digit PIN (${claimPin}) — your Quizzing, Flashcards, Rapid Blitz, Siege Defense & Chess scores now bank automatically.`,
+          ? `✅ Logged in as ${callsign} (${finalYear})${bonusNote}! Your points & handle are now live on this device.`
+          : `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${claimPin}) — your Browsing, Quizzes, Arcade, Blitz, Siege & Chess scores now bank automatically.`,
       };
     } else {
       if (res.board) rankingsState.board = res.board;

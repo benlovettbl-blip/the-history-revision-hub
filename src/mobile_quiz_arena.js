@@ -851,14 +851,16 @@ function renderMcqStage(rootEl) {
         source: mcq.isBlitz ? 'blitz' : 'quiz',
         unitId: arenaSession.unitId,
         lessonId: getScopedLessonId(),
+        skipCloudSync: true,
       });
       const accPct = Math.round((mcq.correctCount / Math.max(1, total)) * 100);
-      if (total >= 3 && accPct >= 60) {
+      if (total >= 1) {
         recordRetrievalXp({
           mode: mcq.isBlitz ? 'mobile_blitz' : 'quiz',
           accuracy: accPct,
           score: mcq.correctCount,
           total,
+          requestedPts: base,
           unitId: arenaSession.unitId,
         });
       }
@@ -1351,12 +1353,14 @@ function renderClozeStage(rootEl) {
           source: 'cloze',
           unitId: arenaSession.unitId,
           lessonId: cloze.lessonId,
+          skipCloudSync: true,
         });
         recordRetrievalXp({
           mode: 'cloze',
           accuracy: 100,
           score: totalSlots,
           total: totalSlots,
+          requestedPts: 25,
           unitId: arenaSession.unitId,
         });
       }
@@ -1403,13 +1407,15 @@ function renderFlashcardsStage(rootEl) {
         source: 'quiz',
         unitId: arenaSession.unitId,
         lessonId: getScopedLessonId(),
+        skipCloudSync: true,
       });
-      if (fc.totalInitial >= 3) {
+      if (fc.totalInitial >= 1) {
         recordRetrievalXp({
           mode: 'flashcards',
           accuracy: 100,
           score: fc.totalInitial,
           total: fc.totalInitial,
+          requestedPts: 20,
           unitId: arenaSession.unitId,
         });
       }
@@ -1573,18 +1579,18 @@ function renderTermMatchStage(rootEl) {
         source: 'quiz',
         unitId: arenaSession.unitId,
         lessonId: getScopedLessonId(),
+        skipCloudSync: true,
       });
       const matchAttempts = Math.max(1, m.pairs.length + m.mistakes);
       const matchAcc = Math.round((m.pairs.length / matchAttempts) * 100);
-      if (matchAcc >= 60) {
-        recordRetrievalXp({
-          mode: 'match',
-          accuracy: matchAcc,
-          score: m.pairs.length,
-          total: matchAttempts,
-          unitId: arenaSession.unitId,
-        });
-      }
+      recordRetrievalXp({
+        mode: 'match',
+        accuracy: matchAcc,
+        score: m.pairs.length,
+        total: matchAttempts,
+        requestedPts: m.xpAwarded,
+        unitId: arenaSession.unitId,
+      });
     }
 
     const totalAttempts = m.pairs.length + m.mistakes;

@@ -640,6 +640,18 @@ function renderQuickQuizDrawer(lessonId) {
         JSON.stringify({ score: state.score, total, pct, date: Date.now() }),
       );
     } catch (e) {}
+    if (!state._xpAwarded && total >= 1 && typeof window !== 'undefined') {
+      state._xpAwarded = true;
+      window.hhRecordRetrievalXp?.({
+        mode: 'quiz',
+        accuracy: pct,
+        score: state.score,
+        total,
+        requestedPts: pct >= 80 ? 20 : 15,
+        unitId: state.unitId,
+        alsoAwardLocalXp: true,
+      });
+    }
 
     bodyEl.innerHTML = `
       <div style="max-width: 620px; margin: 0 auto; text-align: center; padding: 8px 0;">
@@ -1019,6 +1031,18 @@ window.checkStationCloze = function (lessonId) {
     try {
       localStorage.setItem('history_cloze_' + lessonId, '1');
     } catch (e) {}
+    if (!c._xpAwarded && typeof window !== 'undefined') {
+      c._xpAwarded = true;
+      window.hhRecordRetrievalXp?.({
+        mode: 'cloze',
+        accuracy: 100,
+        score: c.answers.length,
+        total: c.answers.length,
+        requestedPts: 20,
+        unitId: state.unitId,
+        alsoAwardLocalXp: true,
+      });
+    }
   } else {
     const remaining = c.answers.length - correctCount;
     c.activeSlot = c.slots.findIndex((s, i) => s === null && !c.locked[i]);
@@ -1098,6 +1122,7 @@ window.restartStationQuiz = function (lessonId) {
   state.score = 0;
   state.answered = false;
   state.selectedOption = null;
+  state._xpAwarded = false;
   renderQuickQuizDrawer(lessonId);
 };
 

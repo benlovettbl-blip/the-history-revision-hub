@@ -776,14 +776,16 @@ export function renderQuizZone(container, unitData) {
   }
 
   function renderResults(score, total, fromLevels) {
-    const percentage = Math.round((score / total) * 100);
-    if (total >= 3 && percentage >= 60) {
+    const percentage = Math.round((score / Math.max(1, total)) * 100);
+    if (total >= 1) {
       recordRetrievalXp({
         mode: 'quiz',
         accuracy: percentage,
         score,
         total,
+        requestedPts: percentage >= 80 ? 20 : 15,
         unitId: curUnit,
+        alsoAwardLocalXp: true,
       });
     }
     let message = '';
@@ -1071,13 +1073,15 @@ export function renderQuizZone(container, unitData) {
     }
 
     function renderFlashcardResults() {
-      if (sessionQuestions.length >= 4) {
+      if (sessionQuestions.length >= 1) {
         recordRetrievalXp({
           mode: 'flashcards',
           accuracy: 100,
           score: sessionQuestions.length,
           total: sessionQuestions.length,
+          requestedPts: sessionQuestions.length >= 10 ? 20 : 15,
           unitId: curUnit,
+          alsoAwardLocalXp: true,
         });
       }
       let resHtml = `

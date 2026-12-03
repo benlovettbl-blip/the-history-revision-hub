@@ -104,6 +104,7 @@ if (typeof window !== 'undefined') {
 
     if (hasHandle) {
       let seasonPts = 0;
+      let chessPts = 0;
       try {
         const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
         const entries = Array.isArray(board?.entries) ? board.entries : [];
@@ -111,8 +112,7 @@ if (typeof window !== 'undefined') {
           (e) =>
             e &&
             e.callsign &&
-            e.callsign.toLowerCase() === String(passport.callsign).toLowerCase() &&
-            e.yearGroup === passport.yearGroup,
+            e.callsign.toLowerCase() === String(passport.callsign).toLowerCase(),
         );
         if (match) {
           seasonPts = Math.max(
@@ -124,11 +124,12 @@ if (typeof window !== 'undefined') {
                 (Number(match.studyPts) || 0),
             ),
           );
+          chessPts = Math.max(0, Math.floor(Number(match.chessPts) || 0));
         }
       } catch (_) {}
 
-      const displayPts = seasonPts > 0 ? seasonPts : gami.xp;
-      const ptsSuffix = seasonPts > 0 ? 'pts' : 'XP';
+      const displayPts = seasonPts > 0 ? seasonPts : chessPts > 0 ? chessPts : gami.xp;
+      const ptsSuffix = seasonPts > 0 ? 'pts' : chessPts > 0 ? 'Chess XP' : 'XP';
 
       btn.classList.add('is-logged-in');
       btn.title = `Logged in as ${passport.callsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
@@ -185,7 +186,7 @@ if (typeof window !== 'undefined') {
     import('./engine/study_xp_tracker.js')
       .then((mod) => mod.initStudyXpTracker?.())
       .catch(() => {});
-  }, 1500);
+  }, 250);
   window.openLiveWarRoomJoin = async (...args) => {
     const mod = await import('./live_war_room.js');
     mod.registerLiveWarRoomGlobals();

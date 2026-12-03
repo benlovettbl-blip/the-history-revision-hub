@@ -291,10 +291,12 @@ export function computeBlitzLadderRewards(cardsMastered, maxCombo, accuracy) {
   if (accuracy < 60) {
     return { eligible: false, ladderPts: 0, housePts: 0, scholarBonus: false };
   }
+  const safeCards = Math.max(1, Math.round(Number(cardsMastered) || 1));
+  const safeCombo = Math.max(1, Math.round(Number(maxCombo) || 1));
   const scholarBonus = accuracy >= 85;
-  const basePts = Math.min(320, Math.max(1, cardsMastered) * 12 + Math.min(15, Math.max(1, maxCombo)) * 6);
+  const basePts = Math.min(320, safeCards * 12 + Math.min(15, safeCombo) * 6);
   const ladderPts = Math.round(basePts * (scholarBonus ? 1.5 : 1.0));
-  const housePts = (cardsMastered >= 15 ? 4 : cardsMastered >= 10 ? 2 : 1) + (scholarBonus ? 1 : 0);
+  const housePts = (safeCards >= 15 ? 4 : safeCards >= 10 ? 2 : 1) + (scholarBonus ? 1 : 0);
   return { eligible: true, ladderPts, housePts, scholarBonus };
 }
 
@@ -792,12 +794,21 @@ function finalizeBlitzRunIfNeeded() {
   const elapsedSec = Math.max(1, Math.round((blitzState.finishedAt - blitzState.startedAt) / 1000));
   const completedCleanly = blitzState.masteredOrigIndices.size >= blitzState.totalInitial;
 
-  // Sync with Hub global XP & Daily Streak
+  const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
+  const willAutoBankBlitzLadder = Boolean(
+    accuracy >= 60 &&
+      savedPassport.callsign &&
+      /^\d{4}$/.test(savedPassport.claimPin) &&
+      !blitzState.lastSubmitStatus?.ok,
+  );
+
+  // Sync with Hub global XP & Daily Streak (also syncs participation XP to Rankings if <60% or not yet logged in)
   try {
     awardXp({
       amount: Math.max(15, Math.min(120, Math.round(blitzState.xpEarned / 2))),
-      source: 'recall_blitz',
+      source: willAutoBankBlitzLadder ? 'recall_blitz' : 'blitz',
       unitId: blitzState.unitId,
+      skipCloudSync: willAutoBankBlitzLadder,
     });
   } catch (_) {}
 
@@ -824,22 +835,16 @@ function finalizeBlitzRunIfNeeded() {
 
   // Auto-bank eligible 60%+ runs immediately for pupils already logged in with their Callsign & PIN (zero extra clicks!)
   // (Desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN.)
-  const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
-  if (
-    accuracy >= 60 &&
-    savedPassport.callsign &&
-    /^\d{4}$/.test(savedPassport.claimPin) &&
-    !blitzState.lastSubmitStatus?.ok
-  ) {
+  if (willAutoBankBlitzLadder) {
     submitRecallBlitzScore({
       callsign: savedPassport.callsign,
       yearGroup: savedPassport.yearGroup,
       house: savedPassport.house,
       claimPin: savedPassport.claimPin,
-      score: blitzState.xpEarned,
+      cardsMastered: Math.max(1, blitzState.masteredOrigIndices.size),
       accuracy,
       maxCombo: blitzState.maxCombo,
-      relicsCount: (stats.unlockedRelics || []).length,
+      relicsCount: Object.keys(stats.unlockedRelics || {}).length,
       unitId: blitzState.unitId,
     }).then((res) => {
       if (!blitzState) return;

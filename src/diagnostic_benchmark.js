@@ -1048,6 +1048,20 @@ export function submitDiagnosticBenchmark(forceSubmit = false) {
     }
   });
 
+  const diagTotal = Math.max(1, activeSession.questions.length);
+  const diagPct = Math.round((correctCount / diagTotal) * 100);
+  if (typeof window !== 'undefined') {
+    window.hhRecordRetrievalXp?.({
+      mode: 'quiz',
+      accuracy: diagPct,
+      score: correctCount,
+      total: diagTotal,
+      requestedPts: diagPct >= 80 ? 25 : diagPct >= 60 ? 20 : 15,
+      unitId: activeSession.unitId || '',
+      alsoAwardLocalXp: true,
+    });
+  }
+
   renderDiagnosticResultsReport({
     unitId: activeSession.unitId,
     unitTitle: activeSession.unitData.title || 'Curriculum Unit',

@@ -672,7 +672,13 @@ export function getGamificationSummary() {
  * Increments XP, updates daily streak (and Streak Freezes at 5-day milestones),
  * syncs legacy Solo Do Now streak, records lesson completion facet, and displays a non-blocking XP pill toast.
  */
-export function awardXp({ amount = 15, source = 'quiz', unitId = '', lessonId = '' } = {}) {
+export function awardXp({
+  amount = 15,
+  source = 'quiz',
+  unitId = '',
+  lessonId = '',
+  skipCloudSync = false,
+} = {}) {
   const current = loadAndReconcileState();
   const prevRank = computeRankInfo(current.xp).rank;
   const cleanAmount = Math.max(1, Math.round(Number(amount) || 15));
@@ -728,7 +734,15 @@ export function awardXp({ amount = 15, source = 'quiz', unitId = '', lessonId = 
   if (typeof window !== 'undefined') {
     window.dispatchEvent(
       new CustomEvent('hh-gamification-updated', {
-        detail: { amount: cleanAmount, xp: current.xp, streak: current.streak, source: srcNorm },
+        detail: {
+          amount: cleanAmount,
+          xp: current.xp,
+          streak: current.streak,
+          source: srcNorm,
+          unitId,
+          lessonId,
+          skipCloudSync: Boolean(skipCloudSync),
+        },
       }),
     );
   }
