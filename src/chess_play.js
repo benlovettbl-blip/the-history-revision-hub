@@ -2421,7 +2421,7 @@ function renderVirtualChessInner(chessState) {
       <div style="background: ${tappedPupil ? 'linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%)' : '#f8fafc'}; border: 1px solid ${tappedHouse ? tappedHouse.borderColor : '#e2e8f0'}; border-radius: 9px; padding: 5px 10px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;">
         <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; max-width: 100%;">
           <span style="font-size: 0.74rem; font-weight: 800; color: #334155;">👤</span>
-          <select class="vc-select-input" aria-label="Club Member Tap-In" onchange="window.setTappedInPupil(this.value)" style="padding: 4px 8px; border-radius: 7px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.79rem; font-weight: 800; color: #0f172a; cursor: pointer; max-width: 100%; min-width: 0; text-overflow: ellipsis;">
+          <select class="vc-select-input vc-tapin-select" aria-label="Club Member Tap-In" onchange="window.setTappedInPupil(this.value)" style="padding: 4px 8px; border-radius: 7px; border: 1.5px solid ${tappedPupil ? '#0284c7' : '#cbd5e1'}; background: #ffffff; font-size: 0.79rem; font-weight: 800; color: #0f172a; cursor: pointer; max-width: 100%; min-width: 0; text-overflow: ellipsis;">
             <option value="">Guest (Tap In for XP)</option>
             ${players
               .map((p) => {
@@ -2720,6 +2720,20 @@ function renderVirtualChessInner(chessState) {
                 !vc.onlineRoomCode
                   ? `
                 <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 10px; display: flex; flex-direction: column; gap: 8px;">
+                  <div style="background: ${tappedPupil ? '#f0fdf4' : '#fffbeb'}; border: 1.5px solid ${tappedPupil ? '#86efac' : '#f59e0b'}; border-radius: 8px; padding: 7px 8px; display: flex; flex-direction: column; gap: 5px;">
+                    <label style="font-size: 0.71rem; font-weight: 900; color: ${tappedPupil ? '#166534' : '#92400e'};">
+                      ${tappedPupil ? '✅ Your Live Callsign:' : '👤 Pick Your Callsign first (so your name shows on the board):'}
+                    </label>
+                    <select class="vc-select-input vc-tapin-select" aria-label="Live Duel Callsign" onchange="window.setTappedInPupil(this.value)" style="width: 100%; padding: 5px 8px; border-radius: 6px; border: 1.5px solid ${tappedPupil ? '#16a34a' : '#d97706'}; background: #ffffff; font-size: 16px; font-weight: 800; color: #0f172a; cursor: pointer;">
+                      <option value="">Guest (Tap In for XP)</option>
+                      ${players
+                        .map((p) => {
+                          const ph = HOUSES[p.house];
+                          return `<option value="${p.id}" ${vc.tappedInPlayerId === p.id ? 'selected' : ''}>${p.name} (${ph ? ph.name : p.house})</option>`;
+                        })
+                        .join('')}
+                    </select>
+                  </div>
                   <div style="display: flex; justify-content: space-between; align-items: center;">
                     <span style="font-size: 0.74rem; font-weight: 800; color: #0f172a;">1. Host a Live Duel:</span>
                     <div style="display: inline-flex; gap: 4px;">
@@ -3145,6 +3159,38 @@ export function registerVirtualChessHandlers(ctx) {
     postClubHighlightToCloud(item);
   };
 
+  const resolveTappedOrPassportPupil = (st, vc) => {
+    const tapped = vc.tappedInPlayerId
+      ? (st.players || []).find((p) => p.id === vc.tappedInPlayerId)
+      : null;
+    if (tapped) return tapped;
+    try {
+      const passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+      const cs = String(passport?.callsign || '').trim();
+      if (!cs) return null;
+      const onRoster = (st.players || []).find(
+        (p) => p && String(p.name || '').trim().toLowerCase() === cs.toLowerCase(),
+      );
+      if (onRoster) return onRoster;
+      let hNum = 148293;
+      for (let i = 0; i < cs.length; i++) {
+        hNum = (Math.imul(hNum, 31) + cs.toLowerCase().charCodeAt(i)) >>> 0;
+      }
+      const idDigits = String(10000000 + (hNum % 89999999));
+      const house = ['victory', 'warrior', 'dreadnought', 'invincible'].includes(passport.house)
+        ? passport.house
+        : 'victory';
+      return {
+        id: `p_${idDigits}`,
+        name: cs,
+        house,
+        practiceXp: 0,
+      };
+    } catch (_) {
+      return null;
+    }
+  };
+
   const bankPupilXpHelper = (pupil, rawXp, meta = {}) => {
     const todayKey = new Date().toISOString().slice(0, 10);
     const ledger = readLocalXpLedger();
@@ -3217,9 +3263,7 @@ export function registerVirtualChessHandlers(ctx) {
     }
     const accuracyPct = vc.gameReview?.accuracyPct ?? null;
 
-    const pupil = vc.tappedInPlayerId
-      ? (st.players || []).find((p) => p.id === vc.tappedInPlayerId)
-      : null;
+    const pupil = resolveTappedOrPassportPupil(st, vc);
 
     if (accuracyPct !== null) {
       updateLocalBestAccuracy(pupil ? pupil.id : 'guest', accuracyPct);
@@ -3302,9 +3346,10 @@ export function registerVirtualChessHandlers(ctx) {
       const hName = HOUSES[pupil.house]?.name || pupil.house;
       vc.lastXpNotice = {
         type: 'earned',
-        text: bankRes.directTeacherBanked
-          ? `🌐 Online Duel Complete! +${bankRes.grantedXp} XP & 🏆 +${bankRes.housePtsAwarded} ${hName} House Point(s) Banked!`
-          : `🌐 Online Duel Complete! +${bankRes.grantedXp} XP${bonusHousePts ? ` + 🏆 1 Extra ${hName} House Point` : ''} sent to Teacher Approval!`,
+        text:
+          bankRes.housePtsAwarded > 0
+            ? `🌐 Online Duel Complete! +${bankRes.grantedXp} XP & 🏆 +${bankRes.housePtsAwarded} ${hName} House Point${bankRes.housePtsAwarded === 1 ? '' : 's'} Banked Live!`
+            : `🌐 Online Duel Complete! +${bankRes.grantedXp} XP Banked Live!`,
       };
       return bankRes.housePtsAwarded > 0;
     }
@@ -3389,9 +3434,7 @@ export function registerVirtualChessHandlers(ctx) {
     const accTag = accBonus > 0 ? ` (incl. +${accBonus} Accuracy Bonus!)` : '';
     vc.lastXpNotice = {
       type: 'earned',
-      text: bankRes.directTeacherBanked
-        ? `⚡ +${bankRes.grantedXp} XP banked for ${pupil.name}${accTag}${hintCapNote}!${bankRes.housePtsAwarded > 0 ? ` · 🏆 +${bankRes.housePtsAwarded} ${hName} House Pt!` : ''}`
-        : `⚡ +${bankRes.grantedXp} XP earned by ${pupil.name}${accTag}${hintCapNote}! Sent to Teacher Inbox toward ${hName} House Points.`,
+      text: `⚡ +${bankRes.grantedXp} XP banked live for ${pupil.name}${accTag}${hintCapNote}!${bankRes.housePtsAwarded > 0 ? ` · 🏆 +${bankRes.housePtsAwarded} ${hName} House Pt!` : ''}`,
     };
     return bankRes.housePtsAwarded > 0;
   };
@@ -3408,7 +3451,7 @@ export function registerVirtualChessHandlers(ctx) {
     }
   };
 
-  const syncLocalStateFromRoom = (room, forceRender = false) => {
+  const syncLocalStateFromRoom = (room, forceRender = false, allowRollback = false) => {
     if (!room) return;
     const vc = getVc();
     const prevStatus = vc.onlineRoomData?.status;
@@ -3451,10 +3494,11 @@ export function registerVirtualChessHandlers(ctx) {
       forceRender = true;
     }
 
-    // Apply remote move or status transition
+    // Apply remote move, status transition, or authoritative conflict rollback
     if (
       room.moveLog &&
-      (room.moveLog.length > prevMoveCount ||
+      (allowRollback ||
+        room.moveLog.length > prevMoveCount ||
         (room.status !== 'waiting' && room.status !== vc.status))
     ) {
       // Snapshot pre-move board into vc.history if remote opponent just made 1 move
@@ -3601,7 +3645,12 @@ export function registerVirtualChessHandlers(ctx) {
         );
         return;
       }
-      if (res.ok && res.room && res.room.seq > vc.onlineSeq) {
+      if (
+        res.ok &&
+        res.room &&
+        (res.room.seq > vc.onlineSeq ||
+          (Array.isArray(res.room.moveLog) && res.room.moveLog.length > vc.moveLog.length))
+      ) {
         syncLocalStateFromRoom(res.room, true);
       }
     }, 1050);
@@ -3612,9 +3661,9 @@ export function registerVirtualChessHandlers(ctx) {
     if (vc.mode !== 'online' || !vc.onlineRoomCode) return;
     isBroadcastingOnlineMove = true;
     try {
-      const res = await pushOnlineDuelMove({
+      const buildMovePayload = (seqVal) => ({
         roomCode: vc.onlineRoomCode,
-        expectedSeq: vc.onlineSeq,
+        expectedSeq: seqVal,
         board: vc.board,
         turn: vc.turn,
         castling: vc.castling,
@@ -3631,11 +3680,41 @@ export function registerVirtualChessHandlers(ctx) {
         winner: vc.winner,
         drawOfferBy: null,
       });
+
+      let res = await pushOnlineDuelMove(buildMovePayload(vc.onlineSeq));
+
+      // If rejected only because a reaction/non-move bumped seq (server still behind our ply count), retry once immediately
+      if (
+        res.conflict &&
+        res.room &&
+        Array.isArray(res.room.moveLog) &&
+        res.room.moveLog.length < vc.moveLog.length
+      ) {
+        vc.onlineSeq = res.room.seq;
+        res = await pushOnlineDuelMove(buildMovePayload(res.room.seq));
+      }
+
+      // Transient Wi-Fi blip retry (up to 2 automatic retries before rolling back safely)
+      if (!res.ok && !res.conflict) {
+        for (const delayMs of [600, 1400]) {
+          await new Promise((r) => setTimeout(r, delayMs));
+          res = await pushOnlineDuelMove(buildMovePayload(vc.onlineSeq));
+          if (res.ok || res.conflict) break;
+        }
+      }
+
       if (res.ok && res.room) {
         vc.onlineSeq = res.room.seq;
         vc.onlineRoomData = res.room;
       } else if (res.conflict && res.room) {
-        syncLocalStateFromRoom(res.room, true);
+        syncLocalStateFromRoom(res.room, true, true);
+      } else {
+        // Network still unreachable: pull authoritative room state so the board never deadlocks out-of-sync
+        const freshPoll = await pollOnlineDuelRoom(vc.onlineRoomCode, vc.onlineSide || '');
+        if (freshPoll.ok && freshPoll.room) {
+          syncLocalStateFromRoom(freshPoll.room, true, true);
+        }
+        ctx.showChessToast('⚠️ Wi-Fi blip — move could not sync. Please make your move again.', 'warning');
       }
     } finally {
       isBroadcastingOnlineMove = false;
@@ -3845,9 +3924,7 @@ export function registerVirtualChessHandlers(ctx) {
       applyVirtualChessMove(vc, legal[0], false);
 
       const st = ctx.getState();
-      const pupil = vc.tappedInPlayerId
-        ? (st.players || []).find((p) => p.id === vc.tappedInPlayerId)
-        : null;
+      const pupil = resolveTappedOrPassportPupil(st, vc);
       const todayObj = getTodayDailyPuzzle();
       const isOfficialToday = vc.dailyPuzzleIdx === todayObj.index;
 
@@ -4252,9 +4329,7 @@ export function registerVirtualChessHandlers(ctx) {
   window.createLiveOnlineDuel = async function () {
     const st = ctx.getState();
     const vc = getVc();
-    const pupil = vc.tappedInPlayerId
-      ? (st.players || []).find((p) => p.id === vc.tappedInPlayerId)
-      : null;
+    const pupil = resolveTappedOrPassportPupil(st, vc);
     const btn = document.getElementById('btn-create-online-duel');
     if (btn) {
       btn.disabled = true;
@@ -4312,9 +4387,7 @@ export function registerVirtualChessHandlers(ctx) {
       return;
     }
 
-    const pupil = vc.tappedInPlayerId
-      ? (st.players || []).find((p) => p.id === vc.tappedInPlayerId)
-      : null;
+    const pupil = resolveTappedOrPassportPupil(st, vc);
     const btn = document.getElementById('btn-join-online-duel');
     if (btn) {
       btn.disabled = true;
@@ -4787,13 +4860,18 @@ export function registerVirtualChessHandlers(ctx) {
 
   window.setTappedInPupil = function (playerId) {
     const vc = getVc();
+    const pendingJoinCode = document.getElementById('vc-join-code-input')?.value || '';
     vc.tappedInPlayerId = playerId || '';
     saveTappedInPlayerId(vc.tappedInPlayerId);
     vc.lastXpNotice = null;
-    if ((vc.status !== 'playing' || vc.gameEndedOnce) && vc.mode !== 'spectate') {
+    if ((vc.status !== 'playing' || vc.gameEndedOnce) && vc.mode !== 'spectate' && vc.mode !== 'online') {
       window.startNewVirtualGame();
     } else {
       rerenderBoardOnly();
+      if (pendingJoinCode) {
+        const inputEl = document.getElementById('vc-join-code-input');
+        if (inputEl) inputEl.value = pendingJoinCode;
+      }
     }
     if (vc.tappedInPlayerId) {
       const p = (ctx.getState().players || []).find((x) => x.id === vc.tappedInPlayerId);

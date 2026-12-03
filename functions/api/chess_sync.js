@@ -257,6 +257,185 @@ function pickUniqueRoomCallsign(preferred, existingPupils, myId) {
 }
 
 const DAILY_CLOUD_XP_CAP = 150;
+const CHESS_SCORING = { WIN: 3, DRAW: 2, PARTICIPATION: 1 };
+
+function calculateClubPlayerPoints(p) {
+  if (!p) return 0;
+  return (
+    (Number(p.won) || 0) * CHESS_SCORING.WIN +
+    (Number(p.drawn) || 0) * CHESS_SCORING.DRAW +
+    ((Number(p.lost) || 0) + (Number(p.byesReceived) || 0)) * CHESS_SCORING.PARTICIPATION +
+    (Number(p.bonusPoints) || 0)
+  );
+}
+
+function sortClubPlayersInPlace(players) {
+  if (!Array.isArray(players) || players.length === 0) return;
+  players.sort((a, b) => {
+    const ptsDiff = calculateClubPlayerPoints(b) - calculateClubPlayerPoints(a);
+    if (ptsDiff !== 0) return ptsDiff;
+    const eloDiff = (Number(b.rating) || 1000) - (Number(a.rating) || 1000);
+    if (eloDiff !== 0) return eloDiff;
+    const winDiff = (Number(b.won) || 0) - (Number(a.won) || 0);
+    if (winDiff !== 0) return winDiff;
+    return String(a.name || '').localeCompare(String(b.name || ''));
+  });
+  players.forEach((p, idx) => {
+    p.rank = idx + 1;
+  });
+}
+
+function applyXpClaimToLiveClubState(liveData, claim) {
+  if (!liveData || !Array.isArray(liveData.players) || !claim) {
+    return { applied: false, housePtsAwarded: 0 };
+  }
+  const targetCallsign = String(claim.callsign || '').toLowerCase();
+  const player = liveData.players.find(
+    (p) =>
+      p &&
+      (p.id === claim.playerId ||
+        (targetCallsign && String(p.name || '').toLowerCase() === targetCallsign)),
+  );
+  if (!player) return { applied: false, housePtsAwarded: 0 };
+
+  const safeXp = Math.max(0, Number(claim.xp || 0));
+  const extraDuelPts = Math.max(0, Number(claim.bonusHousePts || 0));
+  const oldXp = Number(player.practiceXp || 0);
+  const newXp = oldXp + safeXp;
+  player.practiceXp = newXp;
+
+  if (
+    typeof claim.accuracyPct === 'number' &&
+    claim.accuracyPct > (Number(player.bestAccuracy) || 0)
+  ) {
+    player.bestAccuracy = Math.round(claim.accuracyPct);
+  }
+
+  if (claim.botConquered && ALLOWED_BOT_IDS.has(claim.botConquered)) {
+    if (
+      !player.conqueredBots ||
+      typeof player.conqueredBots !== 'object' ||
+      Array.isArray(player.conqueredBots)
+    ) {
+      player.conqueredBots = {};
+    }
+    const prev = player.conqueredBots[claim.botConquered] || { wins: 0, bestAccuracy: 0 };
+    player.conqueredBots[claim.botConquered] = {
+      wins: (Number(prev.wins) || 0) + 1,
+      bestAccuracy: Math.max(Number(prev.bestAccuracy) || 0, Number(claim.accuracyPct) || 0) || null,
+    };
+  }
+
+  const milestonePts = Math.max(0, Math.floor(newXp / 100) - Math.floor(oldXp / 100));
+  const housePtsAwarded = milestonePts + extraDuelPts;
+
+  if (housePtsAwarded > 0) {
+    player.bonusPoints = (Number(player.bonusPoints) || 0) + housePtsAwarded;
+    if (!Array.isArray(liveData.matches)) liveData.matches = [];
+    const bonusMatchId = `xp_b_${String(claim.claimId || Date.now()).replace(/[^a-zA-Z0-9_-]/g, '')}`;
+    if (!liveData.matches.some((m) => m && m.id === bonusMatchId)) {
+      const isDuelBonus = extraDuelPts > 0;
+      liveData.matches.unshift({
+        id: bonusMatchId,
+        date: isDuelBonus ? 'Live 2-Laptop Online Duel Bonus' : 'Virtual Chess Practice Milestone',
+        timestamp: Number(claim.createdAt) || Date.now(),
+        round: isDuelBonus ? 'Live Online Duel + Practice Bonus' : '100 XP Practice Bonus',
+        white: player.name,
+        black: claim.opponentCallsign || 'Computer Coach',
+        whiteId: player.id,
+        whiteHouse: player.house,
+        result: 'BONUS',
+        bonusPoints: housePtsAwarded,
+        opening: isDuelBonus ? 'Live Online Chess Duel' : 'Virtual Board Practice XP',
+      });
+    }
+    sortClubPlayersInPlace(liveData.players);
+  }
+
+  liveData.syncedAt = Date.now();
+  return { applied: true, housePtsAwarded, newXp };
+}
+
+function mergeMonotonicPracticeXpFromCloud(incoming, existing) {
+  if (
+    !incoming ||
+    incoming.isIntentionalReset ||
+    !Array.isArray(incoming.players) ||
+    incoming.players.length === 0 ||
+    !existing ||
+    !Array.isArray(existing.players)
+  ) {
+    return;
+  }
+
+  const existingById = new Map(
+    existing.players.filter((p) => p && p.id).map((p) => [p.id, p]),
+  );
+
+  if (!Array.isArray(incoming.matches)) incoming.matches = [];
+  const incomingMatchIds = new Set(incoming.matches.map((m) => m && m.id).filter(Boolean));
+  const missingBonusByPlayer = new Map();
+
+  if (Array.isArray(existing.matches)) {
+    for (const m of existing.matches) {
+      if (
+        m &&
+        m.result === 'BONUS' &&
+        typeof m.id === 'string' &&
+        m.id.startsWith('xp_b_') &&
+        !incomingMatchIds.has(m.id)
+      ) {
+        incoming.matches.unshift(m);
+        incomingMatchIds.add(m.id);
+        if (m.whiteId) {
+          missingBonusByPlayer.set(
+            m.whiteId,
+            (missingBonusByPlayer.get(m.whiteId) || 0) + (Number(m.bonusPoints) || 0),
+          );
+        }
+      }
+    }
+  }
+
+  let needsResort = false;
+  for (const p of incoming.players) {
+    if (!p || !p.id) continue;
+    const prev = existingById.get(p.id);
+    if (!prev) continue;
+
+    if ((Number(prev.practiceXp) || 0) > (Number(p.practiceXp) || 0)) {
+      p.practiceXp = Number(prev.practiceXp) || 0;
+    }
+    if ((Number(prev.bestAccuracy) || 0) > (Number(p.bestAccuracy) || 0)) {
+      p.bestAccuracy = Number(prev.bestAccuracy) || 0;
+    }
+    if (prev.conqueredBots && typeof prev.conqueredBots === 'object' && !Array.isArray(prev.conqueredBots)) {
+      const mergedBots =
+        p.conqueredBots && typeof p.conqueredBots === 'object' && !Array.isArray(p.conqueredBots)
+          ? { ...p.conqueredBots }
+          : {};
+      for (const [botId, stats] of Object.entries(prev.conqueredBots)) {
+        const cur = mergedBots[botId] || { wins: 0, bestAccuracy: null };
+        mergedBots[botId] = {
+          wins: Math.max(Number(cur.wins) || 0, Number(stats?.wins) || 0),
+          bestAccuracy:
+            Math.max(Number(cur.bestAccuracy) || 0, Number(stats?.bestAccuracy) || 0) || null,
+        };
+      }
+      p.conqueredBots = mergedBots;
+    }
+
+    const extraBonus = missingBonusByPlayer.get(p.id) || 0;
+    if (extraBonus > 0) {
+      p.bonusPoints = (Number(p.bonusPoints) || 0) + extraBonus;
+      needsResort = true;
+    }
+  }
+
+  if (needsResort) {
+    sortClubPlayersInPlace(incoming.players);
+  }
+}
 const DUEL_HOST_HEARTBEAT_TIMEOUT_MS = 45 * 1000; // Auto-close waiting lobby 45s after host closes tab/leaves
 const DUEL_WAITING_MAX_TTL_MS = 5 * 60 * 1000; // Auto-close unjoined waiting lobby after 5 mins max
 const DUEL_PLAYING_IDLE_TIMEOUT_MS = 12 * 60 * 1000; // Auto-close abandoned active game after 12 mins idle
@@ -713,9 +892,12 @@ export async function handleChessSyncRequest(request, env) {
               : `Wrong 4-digit PIN for "${callsign}" (${prevYear || yearGroup}). If this handle belongs to someone else, pick another Historical Callsign — or ask your teacher to unlock the PIN if you forgot it.`,
           };
         }
-        // Correct PIN entered in Returning Player login or score sync: preserve their registered Year Group if different
-        if (isDifferentYear && mode === 'login') {
+        // Correct PIN entered in Returning Player login or score sync: preserve their registered Year Group & House
+        if (isDifferentYear) {
           yearGroup = prevYear;
+          if (mode !== 'new' && prev.house && ALLOWED_HOUSES.has(prev.house)) {
+            house = prev.house;
+          }
         }
       }
 
@@ -805,7 +987,7 @@ export async function handleChessSyncRequest(request, env) {
     for (const item of entries) {
       const yg = item.yearGroup || 'Y11';
       perYear[yg] = (perYear[yg] || 0) + 1;
-      if (perYear[yg] <= 25 && trimmed.length < 180) {
+      if (perYear[yg] <= 250 && trimmed.length < 1000) {
         trimmed.push(item);
       }
     }
@@ -1005,14 +1187,18 @@ export async function handleChessSyncRequest(request, env) {
       if (pollSide === 'w' || pollSide === 'b') {
         if (room.status === 'waiting') {
           room.hostLastSeenAt = now;
-        }
-        room.lastPlayerSeenAt = now;
-        memoryFallbackMap.set(duelKey, room);
-        if (now - Number(room.lastHeartbeatPersistedAt || 0) >= 15000) {
-          room.lastHeartbeatPersistedAt = now;
-          const ttl = room.status === 'waiting' ? 600 : 7200;
-          await writeStoreAndMemory(kv, duelKey, room, ttl);
-          await upsertActiveDuelSummary(room);
+          room.lastPlayerSeenAt = now;
+          memoryFallbackMap.set(duelKey, room);
+          if (now - Number(room.lastHeartbeatPersistedAt || 0) >= 15000) {
+            room.lastHeartbeatPersistedAt = now;
+            await writeStoreAndMemory(kv, duelKey, room, 600);
+            await upsertActiveDuelSummary(room);
+          }
+        } else {
+          // NEVER overwrite an active playing room in KV from a GET poll — prevents eventual-consistency
+          // stale reads from clobbering concurrent moves. Moves themselves refresh lastPlayerSeenAt in KV.
+          room.lastPlayerSeenAt = now;
+          memoryFallbackMap.set(duelKey, room);
         }
       }
 
@@ -1095,7 +1281,30 @@ export async function handleChessSyncRequest(request, env) {
       });
     }
 
-    const pendingXpClaims = Array.isArray(xpInbox?.claims) ? xpInbox.claims : [];
+    // Auto-bank any legacy pending XP claims directly onto the live Club Ladder (zero teacher approval needed)
+    if (
+      data &&
+      Array.isArray(data.players) &&
+      Array.isArray(xpInbox?.claims) &&
+      xpInbox.claims.length > 0
+    ) {
+      const processedSet = new Set(Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : []);
+      for (const legacyClaim of xpInbox.claims) {
+        if (!legacyClaim || (legacyClaim.claimId && processedSet.has(legacyClaim.claimId))) continue;
+        applyXpClaimToLiveClubState(data, legacyClaim);
+        if (legacyClaim.claimId) processedSet.add(legacyClaim.claimId);
+      }
+      await Promise.all([
+        writeStoreAndMemory(kv, blobKey, data),
+        writeStoreAndMemory(kv, xpBlobKey, {
+          claims: [],
+          dailyTotals: xpInbox.dailyTotals || {},
+          processedIds: [...processedSet].slice(-300),
+        }),
+      ]);
+    }
+
+    const pendingXpClaims = [];
     const pendingJoinRequests = Array.isArray(joinInbox?.requests) ? joinInbox.requests : [];
     const clubFeed = Array.isArray(feedBox?.items) ? feedBox.items : [];
     const botStats = botBox?.bots && typeof botBox.bots === 'object' ? botBox.bots : {};
@@ -1887,7 +2096,26 @@ export async function handleChessSyncRequest(request, env) {
         });
       }
 
-      if (
+      const incomingMoveCount = Array.isArray(parsedPayload.moveLog)
+        ? parsedPayload.moveLog.length
+        : null;
+      const serverMoveCount = Array.isArray(room.moveLog) ? room.moveLog.length : 0;
+      const isBoardMoveUpdate = Array.isArray(parsedPayload.board) && incomingMoveCount !== null;
+
+      // For chess moves, validate monotonic ply progress rather than brittle seq equality so
+      // concurrent reactions or Quick-End offers can never reject a legal move with a 409 deadlock.
+      if (isBoardMoveUpdate) {
+        const isTerminalStatusUpdate =
+          typeof parsedPayload.status === 'string' &&
+          parsedPayload.status !== 'playing' &&
+          room.status === 'playing';
+        if (incomingMoveCount < serverMoveCount || (incomingMoveCount === serverMoveCount && !isTerminalStatusUpdate)) {
+          return new Response(JSON.stringify({ ok: false, conflict: true, room }), {
+            status: 409,
+            headers: secHeaders,
+          });
+        }
+      } else if (
         typeof parsedPayload.expectedSeq === 'number' &&
         parsedPayload.expectedSeq !== room.seq
       ) {
@@ -2322,8 +2550,12 @@ export async function handleChessSyncRequest(request, env) {
       }
 
       const todayKey = new Date().toISOString().slice(0, 10);
-      const xpInbox = await readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {} });
-      const claims = Array.isArray(xpInbox.claims) ? xpInbox.claims : [];
+      const [xpInbox, liveData] = await Promise.all([
+        readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {}, processedIds: [] }),
+        readStoreOrMemory(kv, blobKey, null),
+      ]);
+      const legacyClaims = Array.isArray(xpInbox.claims) ? xpInbox.claims : [];
+      const processedSet = new Set(Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : []);
       const dailyTotals =
         xpInbox.dailyTotals && typeof xpInbox.dailyTotals === 'object' ? xpInbox.dailyTotals : {};
 
@@ -2331,7 +2563,7 @@ export async function handleChessSyncRequest(request, env) {
         if (!k.startsWith(todayKey + ':')) delete dailyTotals[k];
       });
 
-      if (claims.some((c) => c.claimId === claimId)) {
+      if (processedSet.has(claimId) || legacyClaims.some((c) => c && c.claimId === claimId)) {
         return new Response(
           JSON.stringify({ success: true, duplicate: true, awardedXp: 0 }),
           { status: 200, headers: secHeaders },
@@ -2350,8 +2582,9 @@ export async function handleChessSyncRequest(request, env) {
 
       const grantedXp = Math.min(rawXp, remainingToday);
       dailyTotals[ledgerKey] = usedToday + grantedXp;
+      processedSet.add(claimId);
 
-      claims.push({
+      const claimRecord = {
         claimId,
         playerId,
         callsign,
@@ -2366,15 +2599,33 @@ export async function handleChessSyncRequest(request, env) {
         outcome,
         moves,
         createdAt: Date.now(),
-      });
+      };
+
+      // Auto-apply any leftover legacy claims + this new XP claim directly onto the live Club Ladder
+      let housePtsAwarded = bonusHousePts;
+      if (liveData && Array.isArray(liveData.players)) {
+        for (const oldClaim of legacyClaims) {
+          if (!oldClaim || (oldClaim.claimId && processedSet.has(oldClaim.claimId) && oldClaim.claimId !== claimId)) {
+            continue;
+          }
+          applyXpClaimToLiveClubState(liveData, oldClaim);
+          if (oldClaim.claimId) processedSet.add(oldClaim.claimId);
+        }
+        const liveRes = applyXpClaimToLiveClubState(liveData, claimRecord);
+        if (liveRes.applied) {
+          housePtsAwarded = liveRes.housePtsAwarded;
+        }
+        await writeStoreAndMemory(kv, blobKey, liveData);
+      }
 
       await writeStoreAndMemory(kv, xpBlobKey, {
-        claims: claims.slice(-150),
+        claims: [],
         dailyTotals,
+        processedIds: [...processedSet].slice(-300),
       });
 
       // Mirror Chess Club XP into Whole-School Rankings if Callsign is valid (creates unclaimed PIN slot if new!)
-      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && ALLOWED_HOUSES.has(house) && grantedXp > 0) {
+      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && ALLOWED_HOUSES.has(house) && (grantedXp > 0 || housePtsAwarded > 0)) {
         const sBoard = await readAndNormalizeSchoolBoard();
         const sEntries = Array.isArray(sBoard.entries) ? [...sBoard.entries] : [];
         const matchIdx = sEntries.findIndex(
@@ -2415,8 +2666,8 @@ export async function handleChessSyncRequest(request, env) {
           dreadnought: Number(sBoard.houseTotals?.dreadnought) || 0,
           invincible: Number(sBoard.houseTotals?.invincible) || 0,
         };
-        if (bonusHousePts > 0) {
-          nextHouseTotals[house] = (nextHouseTotals[house] || 0) + bonusHousePts;
+        if (housePtsAwarded > 0) {
+          nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePtsAwarded;
         }
         await writeStoreAndMemory(kv, schoolBoardKey, {
           ...sBoard,
@@ -2429,7 +2680,9 @@ export async function handleChessSyncRequest(request, env) {
       return new Response(
         JSON.stringify({
           success: true,
+          autoBanked: true,
           awardedXp: grantedXp,
+          housePtsAwarded,
           bonusHousePts,
           dailyTotal: dailyTotals[ledgerKey],
         }),
@@ -2473,15 +2726,44 @@ export async function handleChessSyncRequest(request, env) {
       const claimMode =
         parsedPayload.mode === 'new' || parsedPayload.mode === 'login' ? parsedPayload.mode : '';
 
+      // Award a starter/daily login check-in bonus (+10 pts for brand-new Callsign, +5 pts once/day on login)
+      // so every scholar who claims or logs into a Callsign immediately appears with points & a rank on the board.
+      const preBoard = await readAndNormalizeSchoolBoard();
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const rawStudyLedger =
+        preBoard.studyDailyLedger && typeof preBoard.studyDailyLedger === 'object'
+          ? { ...preBoard.studyDailyLedger }
+          : {};
+      for (const k of Object.keys(rawStudyLedger)) {
+        if (!k.startsWith(todayKey + ':')) delete rawStudyLedger[k];
+      }
+      const existingPre = (Array.isArray(preBoard.entries) ? preBoard.entries : []).find(
+        (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
+      );
+      const loginDayKey = `${todayKey}:${callsign.toLowerCase()}`;
+      const prevStudyRec = rawStudyLedger[loginDayKey] || { lessons: [] };
+      const prevSeenLessons = Array.isArray(prevStudyRec.lessons) ? [...prevStudyRec.lessons] : [];
+      const alreadyCheckedInToday = prevSeenLessons.includes('__daily_login__');
+
+      let welcomePts = 0;
+      let extraBoardUpdates = null;
+      if (!alreadyCheckedInToday) {
+        welcomePts = !existingPre ? 10 : 5;
+        prevSeenLessons.push('__daily_login__');
+        rawStudyLedger[loginDayKey] = { lessons: prevSeenLessons };
+        extraBoardUpdates = { studyDailyLedger: rawStudyLedger };
+      }
+
       const claimRes = await upsertUnifiedSchoolEntry({
         callsign,
         yearGroup,
         house,
         rawPin,
         mode: claimMode,
-        source: 'passport',
-        grantedPts: 0,
+        source: welcomePts > 0 ? 'study' : 'passport',
+        grantedPts: welcomePts,
         grantedHousePts: 0,
+        extraBoardUpdates,
       });
 
       if (!claimRes.ok) {
@@ -2492,6 +2774,7 @@ export async function handleChessSyncRequest(request, env) {
       return new Response(
         JSON.stringify({
           ok: true,
+          welcomePts,
           academicYear: claimRes.board.academicYear,
           weekKey: claimRes.board.weekKey,
           chessClaimWindowUntil: Number(claimRes.board.chessClaimWindowUntil || 0),
@@ -2505,7 +2788,8 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Anti-Spam Active Reader / Study XP Submission (25s+ active lesson engagement, max 8 unique lessons/day)
+    // Public Anti-Spam Daily Login Check-In & Active Browsing XP Submission
+    // (+5 pts daily login check-in + +5 pts per unique lesson/view explored, max 8 unique pages/day)
     if (effectiveAction === 'study_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
@@ -2529,9 +2813,9 @@ export async function handleChessSyncRequest(request, env) {
         if (!k.startsWith(todayKey + ':')) delete rawLedger[k];
       }
 
-      const slotKey = computePassportSlotKey(callsign, yearGroup);
-      const daySlotKey = `${todayKey}:${slotKey}`;
-      const prevRec = rawLedger[daySlotKey] || { lessons: [] };
+      const daySlotKey = `${todayKey}:${callsign.toLowerCase()}`;
+      const legacySlotKey = `${todayKey}:${computePassportSlotKey(callsign, yearGroup)}`;
+      const prevRec = rawLedger[daySlotKey] || rawLedger[legacySlotKey] || { lessons: [] };
       const seenLessons = Array.isArray(prevRec.lessons) ? [...prevRec.lessons] : [];
 
       if (seenLessons.includes(lessonKey)) {
@@ -2540,7 +2824,10 @@ export async function handleChessSyncRequest(request, env) {
           { status: 200, headers: secHeaders },
         );
       }
-      if (seenLessons.length >= 8) {
+
+      const isDailyLogin = lessonKey === '__daily_login__';
+      const browsedCount = seenLessons.filter((k) => k !== '__daily_login__').length;
+      if (!isDailyLogin && browsedCount >= 8) {
         return new Response(
           JSON.stringify({ ok: true, dailyCapped: true, grantedPts: 0 }),
           { status: 200, headers: secHeaders },
@@ -2549,8 +2836,11 @@ export async function handleChessSyncRequest(request, env) {
 
       seenLessons.push(lessonKey);
       rawLedger[daySlotKey] = { lessons: seenLessons };
-      const grantedPts = 10;
-      const grantedHousePts = seenLessons.length % 2 === 0 ? 1 : 0;
+      if (legacySlotKey !== daySlotKey) delete rawLedger[legacySlotKey];
+
+      const grantedPts = 5;
+      const nextBrowsedCount = isDailyLogin ? browsedCount : browsedCount + 1;
+      const grantedHousePts = !isDailyLogin && nextBrowsedCount > 0 && nextBrowsedCount % 4 === 0 ? 1 : 0;
 
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
@@ -2560,7 +2850,7 @@ export async function handleChessSyncRequest(request, env) {
         source: 'study',
         grantedPts,
         grantedHousePts,
-        lessonsIncrement: 1,
+        lessonsIncrement: isDailyLogin ? 0 : 1,
         unitId,
         extraBoardUpdates: { studyDailyLedger: rawLedger },
       });
@@ -2569,20 +2859,28 @@ export async function handleChessSyncRequest(request, env) {
         return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
       }
 
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
         JSON.stringify({
           ok: true,
           grantedPts,
           grantedHousePts,
-          lessonsToday: seenLessons.length,
+          isDailyLogin,
+          lessonsToday: nextBrowsedCount,
+          academicYear: syncRes.board.academicYear,
+          weekKey: syncRes.board.weekKey,
+          chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
           entries: syncRes.board.entries,
           houseTotals: syncRes.board.houseTotals,
+          alumniHall: Array.isArray(syncRes.board.alumniHall) ? syncRes.board.alumniHall : [],
+          updatedAt: syncRes.board.updatedAt,
         }),
         { status: 200, headers: secHeaders },
       );
     }
 
-    // Public Anti-Spam Active Retrieval Submission (Quizzing, Flashcards, Cloze & Term Match — 60%+ accuracy, 100 pts/day cap)
+    // Public Anti-Spam Active Retrieval & Arcade Submission (Quizzes, Flashcards, Cloze, Do Now, Arcade & Escape Rooms — 150 pts/day cap)
     if (effectiveAction === 'quiz_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
@@ -2592,6 +2890,7 @@ export async function handleChessSyncRequest(request, env) {
       const mode = sanitizeLabel(parsedPayload.mode || 'quiz', 24).toLowerCase();
       const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
       const totalItems = Math.max(1, Math.min(100, Math.round(Number(parsedPayload.total) || 5)));
+      const requestedPts = Math.max(0, Math.min(50, Math.round(Number(parsedPayload.requestedPts) || 0)));
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
       const sessionId = sanitizeLabel(parsedPayload.sessionId || '', 64);
 
@@ -2601,18 +2900,8 @@ export async function handleChessSyncRequest(request, env) {
           { status: 400, headers: secHeaders },
         );
       }
-      if (accuracy < 60) {
-        return new Response(
-          JSON.stringify({
-            ok: false,
-            belowThreshold: true,
-            error: 'Score at least 60% accuracy to earn School Rankings points!',
-          }),
-          { status: 400, headers: secHeaders },
-        );
-      }
 
-      const DAILY_QUIZ_CAP = 100;
+      const DAILY_QUIZ_CAP = 150;
       const board = await readAndNormalizeSchoolBoard();
       const todayKey = new Date().toISOString().slice(0, 10);
       const rawLedger =
@@ -2626,21 +2915,31 @@ export async function handleChessSyncRequest(request, env) {
       const seenSessions = Array.isArray(prevRec.sessions) ? [...prevRec.sessions] : [];
       const usedToday = Math.max(0, Number(prevRec.pts) || 0);
 
-      if (sessionId && seenSessions.includes(sessionId)) {
+      const effectiveSessionKey = mode === 'local_catchup' ? 'local_catchup' : sessionId;
+      if (effectiveSessionKey && seenSessions.includes(effectiveSessionKey)) {
         return new Response(
           JSON.stringify({ ok: true, duplicate: true, grantedPts: 0, grantedHousePts: 0, dailyTotal: usedToday }),
           { status: 200, headers: secHeaders },
         );
       }
 
-      // Server-computed points (prevents client-side tampering)
+      // Server-computed points (clamped & anti-tamper, while honouring genuine +10/+15/+20/+25 XP UI awards)
       let basePts = 15;
-      if (mode === 'flashcards') {
+      if (mode === 'local_catchup') {
+        basePts = Math.max(5, Math.min(45, requestedPts || 15));
+      } else if (mode === 'arcade' || mode === 'escape_room') {
+        basePts = Math.max(10, Math.min(30, requestedPts || 20));
+      } else if (mode === 'flashcards') {
         basePts = totalItems >= 10 ? 20 : 15;
       } else if (accuracy >= 95) {
-        basePts = 25;
+        basePts = Math.max(25, Math.min(30, requestedPts || 25));
       } else if (accuracy >= 80) {
-        basePts = 20;
+        basePts = Math.max(20, Math.min(25, requestedPts || 20));
+      } else if (accuracy >= 60) {
+        basePts = Math.max(15, Math.min(20, requestedPts || 15));
+      } else {
+        // Completed quiz/recall/exam practice round below 60% — award participation XP matching the +10/+15 XP receipt
+        basePts = Math.max(5, Math.min(15, requestedPts || 10));
       }
 
       const remaining = Math.max(0, DAILY_QUIZ_CAP - usedToday);
@@ -2648,13 +2947,13 @@ export async function handleChessSyncRequest(request, env) {
       const nextDailyTotal = usedToday + grantedPts;
       const dailyCapped = remaining <= 0;
 
-      // Award +1 House Point at 50 pts and 100 pts daily milestones (max +2 House Pts/day from quizzing)
+      // Award +1 House Point at every 50 pts daily milestone (50, 100, 150)
       const prevHouseMilestones = Math.floor(usedToday / 50);
       const nextHouseMilestones = Math.floor(nextDailyTotal / 50);
       const grantedHousePts = Math.max(0, nextHouseMilestones - prevHouseMilestones);
 
-      if (sessionId) seenSessions.push(sessionId);
-      rawLedger[daySlotKey] = { pts: nextDailyTotal, sessions: seenSessions.slice(-30) };
+      if (effectiveSessionKey) seenSessions.push(effectiveSessionKey);
+      rawLedger[daySlotKey] = { pts: nextDailyTotal, sessions: seenSessions.slice(-40) };
 
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
@@ -3269,6 +3568,7 @@ export async function handleChessSyncRequest(request, env) {
       await writeStoreAndMemory(kv, xpBlobKey, {
         claims: remaining,
         dailyTotals: xpInbox.dailyTotals || {},
+        processedIds: Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : [],
       });
       return new Response(
         JSON.stringify({ success: true, remainingCount: remaining.length }),
@@ -3280,10 +3580,15 @@ export async function handleChessSyncRequest(request, env) {
       parsedPayload.players.forEach((p) => {
         delete p.year;
       });
+      if (!parsedPayload.isIntentionalReset && parsedPayload.players.length > 0) {
+        const existingLive = await readStoreOrMemory(kv, blobKey, null);
+        mergeMonotonicPracticeXpFromCloud(parsedPayload, existingLive);
+      }
     }
 
+    const { isIntentionalReset: _omitResetFlag, ...cleanPayload } = parsedPayload;
     const stateToStore = {
-      ...parsedPayload,
+      ...cleanPayload,
       syncedAt: Date.now(),
     };
 

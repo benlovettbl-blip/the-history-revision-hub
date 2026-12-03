@@ -1223,15 +1223,28 @@ function initChessState(forceClean = false) {
   if (typeof window !== 'undefined' && !window.__chessSyncListenerStarted) {
     window.__chessSyncListenerStarted = true;
     startPupilRealtimeSync((remoteData) => {
-      // Sync incoming Pupil Practice XP claims & Club Join Requests for Teacher 1-click approval
+      // Auto-bank any legacy pending Practice XP claims silently; keep Club Join Requests for in-person Callsign check
       let xpInboxChanged = false;
-      if (remoteData && Array.isArray(remoteData.pendingXpClaims)) {
+      if (remoteData && Array.isArray(remoteData.pendingXpClaims) && remoteData.pendingXpClaims.length > 0) {
         const seen = new Set(chessState.processedXpClaimIds || []);
-        const filteredClaims = remoteData.pendingXpClaims.filter((c) => c && !seen.has(c.claimId));
-        if (filteredClaims.length !== (chessState.pendingXpClaims || []).length) {
-          chessState.pendingXpClaims = filteredClaims;
+        const unseenClaims = remoteData.pendingXpClaims.filter((c) => c && !seen.has(c.claimId));
+        if (unseenClaims.length > 0 && chessState.userRole === 'teacher') {
+          const claimIds = [];
+          let totalHousePts = 0;
+          unseenClaims.forEach((c) => {
+            claimIds.push(c.claimId);
+            const res = applyPracticeXpToCanonicalPlayer(c.playerId, Number(c.xp || 0), c);
+            totalHousePts += res.housePtsAwarded || 0;
+          });
+          chessState.processedXpClaimIds = [...(chessState.processedXpClaimIds || []), ...claimIds].slice(-200);
+          if (totalHousePts > 0) autoSortPlayersByPoints();
+          saveChessState();
+          clearPracticeXpClaimsFromCloud(claimIds);
           xpInboxChanged = true;
         }
+        chessState.pendingXpClaims = [];
+      } else if ((chessState.pendingXpClaims || []).length > 0) {
+        chessState.pendingXpClaims = [];
       }
       if (remoteData && Array.isArray(remoteData.pendingJoinRequests)) {
         const seenJoin = new Set(chessState.processedJoinRequestIds || []);
@@ -1261,12 +1274,31 @@ function initChessState(forceClean = false) {
         if (prevSig !== nextSig) liveDuelsChanged = true;
       }
 
-      // Apply remote data updates ONLY when cloud actually has newer standings/matches
+      const localPlayerIdsSig = (chessState.players || []).map((p) => p.id).sort().join(',');
+      const remotePlayerIdsSig = Array.isArray(remoteData?.players)
+        ? remoteData.players.map((p) => p.id).sort().join(',')
+        : '';
+      const hasNewRemotePlayers =
+        Boolean(remotePlayerIdsSig) &&
+        remoteData.players.length >= (chessState.players?.length || 0) &&
+        remotePlayerIdsSig !== localPlayerIdsSig;
+
+      const localTotalXp = (chessState.players || []).reduce(
+        (sum, p) => sum + (Number(p?.practiceXp) || 0),
+        0,
+      );
+      const remoteTotalXp = Array.isArray(remoteData?.players)
+        ? remoteData.players.reduce((sum, p) => sum + (Number(p?.practiceXp) || 0), 0)
+        : 0;
+
+      // Apply remote data updates ONLY when cloud actually has newer standings/matches/XP or newly approved players
       const hasRemoteStandings =
         remoteData &&
         ((remoteData.syncedAt && remoteData.syncedAt > (chessState.timestamp || 0)) ||
           (Array.isArray(remoteData.matches) &&
-            remoteData.matches.length > (chessState.matches?.length || 0)));
+            remoteData.matches.length > (chessState.matches?.length || 0)) ||
+          remoteTotalXp > localTotalXp ||
+          hasNewRemotePlayers);
 
       if (hasRemoteStandings) {
         if (Array.isArray(remoteData.players) && remoteData.players.length > 0) {
@@ -1291,13 +1323,34 @@ function initChessState(forceClean = false) {
           chessState.timestamp = remoteData.syncedAt;
         }
         if (chessState.userRole === 'teacher') {
-          saveChessState();
+          saveChessState(false, true);
         }
         // Hard Guardrail: NEVER hijack view if user is on another page or mid-chess-game on 'play' tab
         if (isChessViewActive()) {
           const onPlayTab = (chessState.activeTab || 'play') === 'play';
           if (!onPlayTab) {
             renderChessHubView();
+          } else if (typeof document !== 'undefined') {
+            // Surgically refresh Tap-In Callsign dropdowns in-place without disrupting any active chess game
+            const selects = document.querySelectorAll('select.vc-tapin-select');
+            if (selects.length > 0) {
+              const currentId = chessState.virtualChess?.tappedInPlayerId || '';
+              const optionsHtml =
+                '<option value="">Guest (Tap In for XP)</option>' +
+                (chessState.players || [])
+                  .map((p) => {
+                    const ph = HOUSES[p.house];
+                    const houseLabel = ph ? ph.name : p.house;
+                    const safeName = String(p.name || '').replace(/[<>"'&]/g, '');
+                    return `<option value="${p.id}" ${currentId === p.id ? 'selected' : ''}>${safeName} (${houseLabel})</option>`;
+                  })
+                  .join('');
+              selects.forEach((sel) => {
+                const prevVal = sel.value || currentId;
+                sel.innerHTML = optionsHtml;
+                if (prevVal) sel.value = prevVal;
+              });
+            }
           }
           showChessToast(
             chessState.userRole === 'teacher'
@@ -1338,7 +1391,7 @@ function initChessState(forceClean = false) {
   }
 }
 
-function saveChessState(isIntentionalReset = false) {
+function saveChessState(isIntentionalReset = false, skipCloudBroadcast = false) {
   const payload = {
     timestamp: Date.now(),
     players: chessState.players,
@@ -1371,8 +1424,13 @@ function saveChessState(isIntentionalReset = false) {
   persistToIndexedDB(payload);
 
   // Broadcast state to live cloud room for pupil devices if in teacher mode and not in Airgap mode
-  if (chessState.userRole === 'teacher' && !chessState.isPupilPreview && !isAirgapModeActive()) {
-    broadcastStateToCloud(chessState);
+  if (
+    !skipCloudBroadcast &&
+    chessState.userRole === 'teacher' &&
+    !chessState.isPupilPreview &&
+    !isAirgapModeActive()
+  ) {
+    broadcastStateToCloud(chessState, false, isIntentionalReset);
   }
 }
 
@@ -1772,9 +1830,6 @@ export function renderChessHubView() {
 
       <!-- Teacher Pending Club Join Requests Banner -->
       ${chessState.userRole === 'teacher' && Array.isArray(chessState.pendingJoinRequests) && chessState.pendingJoinRequests.length > 0 ? renderPendingJoinRequestsBanner() : ''}
-
-      <!-- Teacher Pending Practice XP Approval Banner -->
-      ${chessState.userRole === 'teacher' && Array.isArray(chessState.pendingXpClaims) && chessState.pendingXpClaims.length > 0 ? renderPendingXpClaimsBanner() : ''}
 
       <!-- Teacher Quick Desk Drawer (Tucked away until toggled) -->
       ${chessState.userRole === 'teacher' && chessState.showQuickDesk ? renderTeacherQuickDeskSection(filteredPlayers) : ''}
@@ -12421,99 +12476,15 @@ window.declineClubJoinRequest = function (requestId) {
 };
 
 function renderPendingXpClaimsBanner() {
-  const claims = chessState.pendingXpClaims || [];
-  if (claims.length === 0) return '';
-
-  const byPupil = new Map();
-  let totalXp = 0;
-  let totalExtraDuelPts = 0;
-  claims.forEach((c) => {
-    totalXp += Number(c.xp || 0);
-    totalExtraDuelPts += Number(c.bonusHousePts || 0);
-    const prev = byPupil.get(c.playerId) || {
-      callsign: c.callsign,
-      xp: 0,
-      extraPts: 0,
-      count: 0,
-    };
-    prev.xp += Number(c.xp || 0);
-    prev.extraPts += Number(c.bonusHousePts || 0);
-    prev.count += 1;
-    byPupil.set(c.playerId, prev);
-  });
-
-  const summaryPills = [...byPupil.values()]
-    .map(
-      (item) =>
-        `<span style="background: #ffffff; border: 1px solid #a7f3d0; color: #065f46; border-radius: 999px; padding: 2px 8px; font-size: 0.72rem; font-weight: 800;">${item.callsign}: +${item.xp} XP${item.extraPts > 0 ? ` · 🏆 +${item.extraPts} Duel House Pt` : ''}</span>`,
-    )
-    .join(' ');
-
-  return `
-    <div id="teacher-xp-inbox-banner" style="background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%); border: 1.5px solid #6ee7b7; border-radius: 11px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; box-shadow: 0 2px 8px rgba(16, 185, 129, 0.1);">
-      <div style="display: flex; flex-direction: column; gap: 5px;">
-        <div style="font-size: 0.82rem; font-weight: 800; color: #065f46;">
-          ✨ Practice XP &amp; Live Duel Rewards Ready (${claims.length} event${claims.length === 1 ? '' : 's'} · +${totalXp} XP${totalExtraDuelPts > 0 ? ` + 🏆 ${totalExtraDuelPts} Extra Duel House Pt${totalExtraDuelPts === 1 ? '' : 's'}` : ''})
-        </div>
-        <div style="display: flex; gap: 5px; flex-wrap: wrap;">
-          ${summaryPills}
-        </div>
-      </div>
-      <div style="display: flex; align-items: center; gap: 6px;">
-        <button type="button" onclick="window.approveAllPendingXpClaims()" style="background: #059669; color: #ffffff; border: none; border-radius: 7px; padding: 7px 13px; font-size: 0.78rem; font-weight: 800; cursor: pointer; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);">
-          ✓ Approve &amp; Bank XP
-        </button>
-        <button type="button" onclick="window.dismissAllPendingXpClaims()" style="background: #ffffff; color: #64748b; border: 1px solid #cbd5e1; border-radius: 7px; padding: 7px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer;">
-          ✕ Dismiss
-        </button>
-      </div>
-    </div>
-  `;
+  return '';
 }
 
 window.approveAllPendingXpClaims = function () {
-  if (chessState.userRole !== 'teacher') return;
-  const claims = chessState.pendingXpClaims || [];
-  if (claims.length === 0) return;
-
-  pushChessUndoSnapshot(`Approve Practice XP (${claims.length})`);
-  const claimIds = [];
-  let totalXp = 0;
-  let totalHousePts = 0;
-
-  claims.forEach((c) => {
-    claimIds.push(c.claimId);
-    totalXp += Number(c.xp || 0);
-    const res = applyPracticeXpToCanonicalPlayer(c.playerId, Number(c.xp || 0), c);
-    totalHousePts += res.housePtsAwarded || 0;
-  });
-
-  chessState.processedXpClaimIds = [...(chessState.processedXpClaimIds || []), ...claimIds].slice(-200);
   chessState.pendingXpClaims = [];
-
-  if (totalHousePts > 0) {
-    autoSortPlayersByPoints();
-  }
-  saveChessState();
-  clearPracticeXpClaimsFromCloud(claimIds);
-  renderChessHubView();
-  showChessToast(
-    totalHousePts > 0
-      ? `🏆 Banked +${totalXp} Practice XP & unlocked +${totalHousePts} Bonus House Point${totalHousePts === 1 ? '' : 's'}!`
-      : `⚡ Banked +${totalXp} Practice XP onto pupil profiles! (100 XP = +1 House Point)`,
-    'success',
-  );
 };
 
 window.dismissAllPendingXpClaims = function () {
-  if (chessState.userRole !== 'teacher') return;
-  const claims = chessState.pendingXpClaims || [];
-  const claimIds = claims.map((c) => c.claimId);
-  chessState.processedXpClaimIds = [...(chessState.processedXpClaimIds || []), ...claimIds].slice(-200);
   chessState.pendingXpClaims = [];
-  clearPracticeXpClaimsFromCloud(claimIds);
-  renderChessHubView();
-  showChessToast('Dismissed pending practice XP claims.', 'info');
 };
 
 window.openChessPlayerProfile = function (playerId) {
@@ -12560,10 +12531,19 @@ registerVirtualChessHandlers({
       if (res.housePtsAwarded > 0) {
         autoSortPlayersByPoints();
       }
-      saveChessState();
+      if (isAirgapModeActive()) {
+        saveChessState();
+      } else {
+        saveChessState(false, true);
+        submitPracticeXpClaimToCloud(claim);
+      }
       return { directTeacherBanked: true, housePtsAwarded: res.housePtsAwarded };
     }
+    const res = applyPracticeXpToCanonicalPlayer(claim.playerId, claim.xp, claim);
+    if (res.housePtsAwarded > 0) {
+      autoSortPlayersByPoints();
+    }
     submitPracticeXpClaimToCloud(claim);
-    return { directTeacherBanked: false, housePtsAwarded: 0 };
+    return { directTeacherBanked: true, housePtsAwarded: res.housePtsAwarded };
   },
 });

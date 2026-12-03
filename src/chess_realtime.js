@@ -54,7 +54,7 @@ export function getCloudSyncStatus() {
 /**
  * Teacher Mode: Broadcasts current chess state to the live cloud room
  */
-export async function broadcastStateToCloud(chessState, showToast = false) {
+export async function broadcastStateToCloud(chessState, showToast = false, isIntentionalReset = false) {
   if (!chessState) return;
 
   if (isAirgapModeActive()) {
@@ -177,6 +177,7 @@ export async function broadcastStateToCloud(chessState, showToast = false) {
           sessionTimeRemaining: chessState.sessionTimeRemaining,
           sessionActive: chessState.sessionActive,
           knockoutBracket: chessState.knockoutBracket || null,
+          isIntentionalReset: Boolean(isIntentionalReset),
         };
 
         const authHeader = getStaffSyncAuthHeader();
