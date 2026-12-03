@@ -986,22 +986,20 @@ function ensureGalleryStyles() {
       object-fit: contain;
       will-change: transform;
       transform-origin: 50% 50%;
-      transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
-      box-shadow: 0 20px 64px rgba(0, 0, 0, 0.85);
-    }
-    .hrh-cinema-img.is-pullback {
-      transition: transform 2.4s cubic-bezier(0.16, 1, 0.3, 1);
+      backface-visibility: hidden;
     }
 
-    /* Dedicated Letterbox Matte BELOW the Painting (0% Overlap on Artwork) */
+    /* Dedicated Letterbox Matte BELOW the Painting (0% Overlap on Artwork, Fixed Height = Zero Stage Shift) */
     .hrh-cinema-matte {
-      min-height: 52px;
-      padding: 10px 24px 6px;
+      height: 72px;
+      box-sizing: border-box;
+      padding: 6px 24px;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       background: #04060b;
+      overflow: hidden;
       z-index: 12;
     }
     .hrh-cinema-dare {
@@ -1981,22 +1979,106 @@ export async function openProjectorMode(targetItemOrId) {
   const getActiveTrack = () =>
     activeTrackMode === 'painter' && tour?.painterTrack ? tour.painterTrack : tour;
 
-  const computeTransform = (beat) => {
-    const scale = Math.max(1, Number(beat.scale) || 1);
-    if (scale <= 1.04) return 'translate3d(0px, 0px, 0) scale(1)';
-    const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
-    const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
+  let currentCam = { dx: 0, dy: 0, scale: 1 };
+  let activeCamAnim = null;
+
+  const fmtCamTransform = (cam) =>
+    `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
+
+  const readLiveCam = () => {
+    try {
+      const raw = window.getComputedStyle(imgEl).transform;
+      if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
+        const m = new DOMMatrix(raw);
+        if (Number.isFinite(m.a) && m.a > 0) {
+          return { dx: m.e, dy: m.f, scale: m.a };
+        }
+      }
+    } catch (_) {}
+    return { ...currentCam };
+  };
+
+  const clampCamForScale = (dx, dy, scale) => {
     const baseW = imgEl.offsetWidth || 800;
     const baseH = imgEl.offsetHeight || 600;
     const stageW = stageEl.clientWidth || window.innerWidth;
     const stageH = stageEl.clientHeight || window.innerHeight;
-    const idealDx = (0.5 - ox) * baseW * scale;
-    const idealDy = (0.5 - oy) * baseH * scale;
     const maxDx = Math.max(0, (baseW * scale - stageW * 0.9) / 2);
     const maxDy = Math.max(0, (baseH * scale - stageH * 0.9) / 2);
-    const dx = Math.max(-maxDx, Math.min(maxDx, idealDx));
-    const dy = Math.max(-maxDy, Math.min(maxDy, idealDy));
-    return `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(${scale})`;
+    return {
+      dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+      dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+      scale,
+    };
+  };
+
+  const computeCameraState = (beat) => {
+    const scale = Math.max(1, Number(beat?.scale) || 1);
+    if (scale <= 1.04) return { dx: 0, dy: 0, scale: 1 };
+    const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
+    const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
+    const baseW = imgEl.offsetWidth || 800;
+    const baseH = imgEl.offsetHeight || 600;
+    const idealDx = (0.5 - ox) * baseW * scale;
+    const idealDy = (0.5 - oy) * baseH * scale;
+    return clampCamForScale(idealDx, idealDy, scale);
+  };
+
+  const glideCameraTo = (target, { instant = false, pullingBack = false } = {}) => {
+    const prefersReduced =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const from = activeCamAnim ? readLiveCam() : { ...currentCam };
+
+    if (activeCamAnim) {
+      try {
+        activeCamAnim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    }
+
+    const samePos =
+      Math.abs(target.dx - from.dx) < 0.8 &&
+      Math.abs(target.dy - from.dy) < 0.8 &&
+      Math.abs(target.scale - from.scale) < 0.008;
+
+    if (instant || prefersReduced || samePos || typeof imgEl.animate !== 'function') {
+      currentCam = { ...target };
+      imgEl.style.transform = fmtCamTransform(target);
+      return;
+    }
+
+    const stageSpan = Math.max(stageEl.clientWidth || 1000, stageEl.clientHeight || 600, 600);
+    const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / stageSpan;
+    const scaleDelta = Math.abs(target.scale - from.scale);
+
+    const duration = pullingBack
+      ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
+      : Math.round(Math.min(3200, Math.max(1750, 1650 + panFrac * 1100 + scaleDelta * 550)));
+
+    const keyframes = [{ transform: fmtCamTransform(from) }];
+    if (!pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+      const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
+      const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+      keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
+    }
+    keyframes.push({ transform: fmtCamTransform(target) });
+
+    currentCam = { ...target };
+    const anim = imgEl.animate(keyframes, {
+      duration,
+      easing: 'cubic-bezier(0.45, 0.05, 0.25, 1)',
+      fill: 'forwards',
+    });
+    activeCamAnim = anim;
+    anim.onfinish = () => {
+      if (activeCamAnim !== anim) return;
+      imgEl.style.transform = fmtCamTransform(target);
+      try {
+        anim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    };
   };
 
   const renderRollingCaption = (beatIdx, currentTime = 0) => {
@@ -2014,22 +2096,42 @@ export async function openProjectorMode(targetItemOrId) {
     subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker || (isB ? 'Historian' : 'Painter’s Eye')}</span>${chunkText}`;
   };
 
-  const applyBeat = (idx, currentTime = 0) => {
+  const applyBeat = (idx, currentTime = 0, { instant = false } = {}) => {
     const track = getActiveTrack();
     if (!track) return;
     const beat = track.beats[idx] || track.beats[0];
     if (!beat) return;
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
-    imgEl.classList.toggle('is-pullback', pullingBack);
     currentBeatIdx = idx;
-    imgEl.style.transform = computeTransform(beat);
+    glideCameraTo(computeCameraState(beat), { instant, pullingBack });
     renderRollingCaption(idx, currentTime || beat.startSec);
     beatDots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
   };
 
+  let stageResizeObserver = null;
+  if (typeof ResizeObserver === 'function' && stageEl) {
+    let lastStageW = stageEl.clientWidth;
+    let lastStageH = stageEl.clientHeight;
+    stageResizeObserver = new ResizeObserver(() => {
+      const nextW = stageEl.clientWidth;
+      const nextH = stageEl.clientHeight;
+      if (Math.abs(nextW - lastStageW) < 2 && Math.abs(nextH - lastStageH) < 2) return;
+      lastStageW = nextW;
+      lastStageH = nextH;
+      const track = getActiveTrack();
+      if (track && currentBeatIdx >= 0 && track.beats[currentBeatIdx] && !activeCamAnim) {
+        glideCameraTo(computeCameraState(track.beats[currentBeatIdx]), { instant: true });
+      }
+    });
+    stageResizeObserver.observe(stageEl);
+  }
+
   if (tour) {
     audio = new Audio(getAssetUrl(tour.audio));
     audio.preload = 'auto';
+
+    let lastPlayBtnIcon = '';
+    let lastPlayBtnText = '';
 
     const syncPlayUi = () => {
       const track = getActiveTrack();
@@ -2040,9 +2142,30 @@ export async function openProjectorMode(targetItemOrId) {
           activeTrackMode === 'painter'
             ? `Listen (${fmtMmSs(track.durationSec)})`
             : tour.ctaLabel || `Listen (${fmtMmSs(tour.durationSec)})`;
-        playBtn.innerHTML = playing
-          ? `<i class="fa-solid fa-pause"></i><span>${fmtMmSs(audio.currentTime)} / ${fmtMmSs(audio.duration || track.durationSec)}</span>`
-          : `<i class="fa-solid fa-play"></i><span>${audio.ended ? 'Replay' : audio.currentTime > 0 ? 'Resume' : defaultLbl}</span>`;
+        const nextIcon = playing ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        const nextText = playing
+          ? `${fmtMmSs(audio.currentTime)} / ${fmtMmSs(audio.duration || track.durationSec)}`
+          : audio.ended
+            ? 'Replay'
+            : audio.currentTime > 0
+              ? 'Resume'
+              : defaultLbl;
+        const iconEl = playBtn.querySelector('i');
+        const labelEl = playBtn.querySelector('span');
+        if (iconEl && labelEl) {
+          if (nextIcon !== lastPlayBtnIcon) {
+            iconEl.className = nextIcon;
+            lastPlayBtnIcon = nextIcon;
+          }
+          if (nextText !== lastPlayBtnText) {
+            labelEl.textContent = nextText;
+            lastPlayBtnText = nextText;
+          }
+        } else {
+          playBtn.innerHTML = `<i class="${nextIcon}"></i><span>${nextText}</span>`;
+          lastPlayBtnIcon = nextIcon;
+          lastPlayBtnText = nextText;
+        }
       }
     };
 
@@ -2093,8 +2216,7 @@ export async function openProjectorMode(targetItemOrId) {
 
       const track = getActiveTrack();
       currentImgUrl = getAssetUrl(track.image);
-      imgEl.classList.remove('is-pullback');
-      imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+      glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
       imgEl.src = currentImgUrl;
       audio.src = getAssetUrl(track.audio);
 
@@ -2179,8 +2301,7 @@ export async function openProjectorMode(targetItemOrId) {
     audio.addEventListener('pause', syncPlayUi);
     audio.addEventListener('ended', () => {
       syncPlayUi();
-      imgEl.classList.add('is-pullback');
-      imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+      glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
       if (activeTrackMode === 'main' && challengeBtn) {
         challengeBtn.classList.add('is-visible');
       }
@@ -2340,8 +2461,7 @@ export async function openProjectorMode(targetItemOrId) {
       if (actBtn) {
         actBtn.onclick = () => {
           if (activeTrackMode === 'painter' && painterBtn) painterBtn.click();
-          imgEl.classList.add('is-pullback');
-          imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+          glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
           setSpotterActive(true);
           actBtn.innerHTML = '<i class="fa-solid fa-thumbtack" style="color:#dc2626;"></i> Spotter Active — Tap canvas on the left';
         };
@@ -2438,6 +2558,18 @@ export async function openProjectorMode(targetItemOrId) {
 
   activeCinemaCleanup = () => {
     document.removeEventListener('keydown', onKeyDown);
+    if (stageResizeObserver) {
+      try {
+        stageResizeObserver.disconnect();
+      } catch (_) {}
+      stageResizeObserver = null;
+    }
+    if (activeCamAnim) {
+      try {
+        activeCamAnim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    }
     pauseTimer();
     if (audio) {
       try {

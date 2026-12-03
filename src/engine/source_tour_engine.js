@@ -319,7 +319,7 @@ function ensureTourStyles() {
       display: block;
       transform-origin: 50% 50%;
       will-change: transform;
-      transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+      backface-visibility: hidden;
       user-select: none;
       -webkit-user-drag: none;
     }
@@ -332,14 +332,16 @@ function ensureTourStyles() {
     .hrh-tour-subtitle-bar {
       background: #1e293b;
       border-top: 1px solid rgba(148, 163, 184, 0.2);
-      padding: 13px 20px;
-      min-height: 60px;
+      padding: 10px 20px;
+      height: 76px;
+      box-sizing: border-box;
+      overflow-y: auto;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
       font-size: 1.02rem;
-      line-height: 1.48;
+      line-height: 1.42;
       color: #f8fafc;
       font-weight: 500;
     }
@@ -565,8 +567,46 @@ export function openSourceTour(tourId) {
     }
   };
 
-  const computeCameraTransform = (beat) => {
-    const scale = Math.max(1, Number(beat.scale) || 1.85);
+  let currentCam = { dx: 0, dy: 0, scale: 1 };
+  let activeCamAnim = null;
+
+  const fmtCamTransform = (cam) =>
+    `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
+
+  const readLiveCam = () => {
+    try {
+      const raw = window.getComputedStyle(imgEl).transform;
+      if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
+        const m = new DOMMatrix(raw);
+        if (Number.isFinite(m.a) && m.a > 0) {
+          return { dx: m.e, dy: m.f, scale: m.a };
+        }
+      }
+    } catch (_) {}
+    return { ...currentCam };
+  };
+
+  const clampCamForScale = (dx, dy, scale) => {
+    const stageW = stageEl?.clientWidth || 0;
+    const stageH = stageEl?.clientHeight || 0;
+    const natW = imgEl?.naturalWidth || 0;
+    const natH = imgEl?.naturalHeight || 0;
+    if (!stageW || !stageH || !natW || !natH) return { dx: 0, dy: 0, scale };
+    const fitRatio = Math.min(stageW / natW, stageH / natH);
+    const baseW = imgEl.offsetWidth > 0 ? imgEl.offsetWidth : natW * fitRatio;
+    const baseH = imgEl.offsetHeight > 0 ? imgEl.offsetHeight : natH * fitRatio;
+    const maxDx = Math.max(0, (baseW * scale - stageW) / 2);
+    const maxDy = Math.max(0, (baseH * scale - stageH) / 2);
+    return {
+      dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+      dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+      scale,
+    };
+  };
+
+  const computeCameraState = (beat) => {
+    const scale = Math.max(1, Number(beat?.scale) || 1.85);
+    if (scale <= 1.04) return { dx: 0, dy: 0, scale: 1 };
     const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
     const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
 
@@ -576,7 +616,7 @@ export function openSourceTour(tourId) {
     const natH = imgEl?.naturalHeight || 0;
 
     if (!stageW || !stageH || !natW || !natH) {
-      return `translate3d(0px, 0px, 0) scale(${scale})`;
+      return { dx: 0, dy: 0, scale };
     }
 
     const fitRatio = Math.min(stageW / natW, stageH / natH);
@@ -585,14 +625,64 @@ export function openSourceTour(tourId) {
 
     const idealDx = (0.5 - ox) * baseW * scale;
     const idealDy = (0.5 - oy) * baseH * scale;
+    return clampCamForScale(idealDx, idealDy, scale);
+  };
 
-    const maxDx = Math.max(0, (baseW * scale - stageW) / 2);
-    const maxDy = Math.max(0, (baseH * scale - stageH) / 2);
+  const glideCameraTo = (target, { instant = false, pullingBack = false } = {}) => {
+    const prefersReduced =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const from = activeCamAnim ? readLiveCam() : { ...currentCam };
 
-    const clampedDx = Math.max(-maxDx, Math.min(maxDx, idealDx));
-    const clampedDy = Math.max(-maxDy, Math.min(maxDy, idealDy));
+    if (activeCamAnim) {
+      try {
+        activeCamAnim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    }
 
-    return `translate3d(${clampedDx.toFixed(1)}px, ${clampedDy.toFixed(1)}px, 0) scale(${scale})`;
+    const samePos =
+      Math.abs(target.dx - from.dx) < 0.8 &&
+      Math.abs(target.dy - from.dy) < 0.8 &&
+      Math.abs(target.scale - from.scale) < 0.008;
+
+    if (instant || prefersReduced || samePos || typeof imgEl.animate !== 'function') {
+      currentCam = { ...target };
+      imgEl.style.transform = fmtCamTransform(target);
+      return;
+    }
+
+    const stageSpan = Math.max(stageEl?.clientWidth || 900, stageEl?.clientHeight || 500, 500);
+    const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / stageSpan;
+    const scaleDelta = Math.abs(target.scale - from.scale);
+
+    const duration = pullingBack
+      ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
+      : Math.round(Math.min(3200, Math.max(1850, 1750 + panFrac * 1100 + scaleDelta * 550)));
+
+    const keyframes = [{ transform: fmtCamTransform(from) }];
+    if (!pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+      const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
+      const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+      keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
+    }
+    keyframes.push({ transform: fmtCamTransform(target) });
+
+    currentCam = { ...target };
+    const anim = imgEl.animate(keyframes, {
+      duration,
+      easing: 'cubic-bezier(0.45, 0.05, 0.25, 1)',
+      fill: 'forwards',
+    });
+    activeCamAnim = anim;
+    anim.onfinish = () => {
+      if (activeCamAnim !== anim) return;
+      imgEl.style.transform = fmtCamTransform(target);
+      try {
+        anim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    };
   };
 
   let introHoldTimer = null;
@@ -606,12 +696,13 @@ export function openSourceTour(tourId) {
     introHoldActive = false;
   };
 
-  const applyBeat = (idx) => {
+  const applyBeat = (idx, { instant = false } = {}) => {
     const beat = tour.beats[idx] || tour.beats[0];
     if (!beat) return;
     cancelIntroHold();
+    const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
     currentBeatIdx = idx;
-    imgEl.style.transform = computeCameraTransform(beat);
+    glideCameraTo(computeCameraState(beat), { instant, pullingBack });
     subtitleEl.textContent = beat.subtitle;
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
   };
@@ -623,7 +714,7 @@ export function openSourceTour(tourId) {
     currentBeatIdx = 0;
     subtitleEl.textContent = hasStartedPlayback ? beat0.subtitle : '';
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
-    imgEl.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+    glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
     const b0Scale = Number(beat0.scale) || 1;
     if (startZoomTimer && b0Scale > 1.08) {
       introHoldActive = true;
@@ -631,15 +722,32 @@ export function openSourceTour(tourId) {
         introHoldTimer = null;
         introHoldActive = false;
         if (currentBeatIdx === 0 && !audio.paused) {
-          imgEl.style.transform = computeCameraTransform(beat0);
+          glideCameraTo(computeCameraState(beat0));
         }
       }, 2200);
     }
   };
 
   imgEl.addEventListener('load', () => {
-    if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx);
+    if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx, { instant: true });
   });
+
+  let stageResizeObserver = null;
+  if (typeof ResizeObserver === 'function' && stageEl) {
+    let lastStageW = stageEl.clientWidth;
+    let lastStageH = stageEl.clientHeight;
+    stageResizeObserver = new ResizeObserver(() => {
+      const nextW = stageEl.clientWidth;
+      const nextH = stageEl.clientHeight;
+      if (Math.abs(nextW - lastStageW) < 2 && Math.abs(nextH - lastStageH) < 2) return;
+      lastStageW = nextW;
+      lastStageH = nextH;
+      if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
+        glideCameraTo(computeCameraState(tour.beats[currentBeatIdx]), { instant: true });
+      }
+    });
+    stageResizeObserver.observe(stageEl);
+  }
 
   const syncBeatToTime = (t) => {
     let targetIdx = 0;
@@ -722,7 +830,7 @@ export function openSourceTour(tourId) {
   audio.addEventListener('ended', () => {
     updatePlayButton();
     imgEl.style.transformOrigin = '50% 50%';
-    imgEl.style.transform = 'scale(1)';
+    glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
   });
 
   playBtn.addEventListener('click', togglePlayPause);
@@ -776,6 +884,18 @@ export function openSourceTour(tourId) {
 
   activeTourCleanup = () => {
     cancelIntroHold();
+    if (stageResizeObserver) {
+      try {
+        stageResizeObserver.disconnect();
+      } catch (_) {}
+      stageResizeObserver = null;
+    }
+    if (activeCamAnim) {
+      try {
+        activeCamAnim.cancel();
+      } catch (_) {}
+      activeCamAnim = null;
+    }
     try {
       audio.pause();
       audio.src = '';
