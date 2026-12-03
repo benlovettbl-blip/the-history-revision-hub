@@ -5563,7 +5563,7 @@ export function renderLesson(lesson) {
         const topBannerHeadline =
           isAncientPolishPrototype && cleanHeadingTitle ? cleanHeadingTitle : cleanStageQ;
         headerBlockHtml = `
-          <div class="workbook-stage-question-banner unified-stage-header-card slim-stage-banner${isAncientPolishPrototype ? ' proto-title-top-banner' : ''}" id="stage-banner-${stageNum}" style="margin-bottom: 6px; background: #0f172a; border: 1px solid #334155; border-left: 4px solid #0284c7; border-radius: 7px; padding: 7px 12px; color: #ffffff; box-shadow: 0 2px 5px rgba(15,23,42,0.10);">
+          <div class="workbook-stage-question-banner unified-stage-header-card slim-stage-banner${isAncientPolishPrototype ? ' proto-title-top-banner' : ''}" id="stage-banner-${stageNum}">
             <div class="stage-header-single-row" style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
               <div class="stage-header-meta"${headingAnchorId && isAncientPolishPrototype ? ` id="${headingAnchorId}"` : ''} onclick="if(window.jumpToSpineCard){window.jumpToSpineCard(${stageNum});}" style="flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; cursor: pointer;">
                 <span class="stage-decimal-pill" style="background: #0284c7; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 900; padding: 2px 8px; border-radius: 4px; letter-spacing: 0.3px; flex-shrink: 0; white-space: nowrap;">
@@ -5631,10 +5631,13 @@ export function renderLesson(lesson) {
               : '';
 
       const hasHookOrSlideCol = hasStageHookMap || hasSlideCompare || hasConceptWidget;
+      const chunkFrameStyle = isHeaderUnified
+        ? `display: flex; flex-direction: column; margin-bottom: 0; padding: 18px 22px; background: ${bg}; border: 0; border-radius: 0; box-shadow: none; min-width: 0;`
+        : `display: flex; flex-direction: column; margin-bottom: ${hasSideMedia ? '0' : '6px'}; padding: 14px 18px; background: ${bg}; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #3b82f6; box-shadow: 0 2px 5px rgba(0,0,0,0.04); flex: ${hasHookOrSlideCol ? '1 1 46%' : '1 1 58%'}; min-width: 0;`;
       const narrativeChunkHtml = `
-              <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="display: flex; flex-direction: column; margin-bottom: ${hasSideMedia ? '0' : '6px'}; padding: 14px 18px; background: ${bg}; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #3b82f6; transition: all 0.3s ease; box-shadow: 0 2px 5px rgba(0,0,0,0.04); flex: ${hasHookOrSlideCol ? '1 1 46%' : '1 1 58%'}; min-width: 0;">
+              <div id="para-${index + 1}" class="narrative-chunk ${hasSideMedia ? '' : 'standalone-narrative-chunk'}${hasHookOrSlideCol ? ' stage-hook-narrative-chunk' : ''}" style="${chunkFrameStyle} transition: background-color 0.25s ease, box-shadow 0.25s ease;">
                 ${isHeaderUnified ? stageEyebrowHtml : headerBlockHtml}
-                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 880px;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.13rem;">${styledContent}</div>
+                <div class="narrative-text" style="width: 100%; ${hasSideMedia ? '' : 'max-width: 82ch;'} line-height: ${hasSideMedia ? '1.68' : '1.70'}; color: #0f172a; font-size: 1.12rem;">${styledContent}</div>
               </div>
       `;
 
@@ -5685,7 +5688,7 @@ export function renderLesson(lesson) {
 
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row has-dual-hook-modes">
+          <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}">
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col" id="${dualHookId}">
               <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
@@ -5738,7 +5741,7 @@ export function renderLesson(lesson) {
 
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row has-dual-hook-modes" style="${isReversed ? 'flex-direction: row-reverse;' : ''}">
+          <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col" id="${dualHookId}">
               <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
@@ -5761,7 +5764,7 @@ export function renderLesson(lesson) {
         });
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row">
+          <div class="stage-hook-map-row${isReversed ? ' row-reversed' : ''}">
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col">
               ${hookMapHtml}
@@ -5772,7 +5775,7 @@ export function renderLesson(lesson) {
         const slideCompareHtml = renderSlideCompareHTML(block.slide_compare, index);
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row slide-compare-only-row" style="${isReversed ? 'flex-direction: row-reverse;' : ''}">
+          <div class="stage-hook-map-row slide-compare-only-row${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col slide-compare-col">
               ${slideCompareHtml}
@@ -5782,7 +5785,7 @@ export function renderLesson(lesson) {
       } else if (hasConceptWidget && effectiveImage) {
         const conceptWidgetHtml = renderConceptWidgetHTML(block.concept_widget, index);
         const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
-        const plateMaxImgHeight = isSvgPlate ? '360px' : '260px';
+        const plateMaxImgHeight = isSvgPlate ? '360px' : '265px';
         const dualHookId = `dual-widget-plate-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
         const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
         const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
@@ -5790,7 +5793,7 @@ export function renderLesson(lesson) {
           <div class="narrative-visual-plate plate-standard${isSvgPlate ? ' plate-svg-map' : ''}" style="width: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
             <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" loading="lazy" fetchpriority="low" decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
             ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
-            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
+            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
         `;
 
@@ -5823,7 +5826,7 @@ export function renderLesson(lesson) {
 
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row has-dual-hook-modes" style="${isReversed ? 'flex-direction: row-reverse;' : ''}">
+          <div class="stage-hook-map-row has-dual-hook-modes${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col concept-widget-col" id="${dualHookId}">
               <div class="stage-hook-mode-bar no-print" role="group" aria-label="Stage visual mode">
@@ -5844,7 +5847,7 @@ export function renderLesson(lesson) {
         const conceptWidgetHtml = renderConceptWidgetHTML(block.concept_widget, index);
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="stage-hook-map-row concept-widget-only-row" style="${isReversed ? 'flex-direction: row-reverse;' : ''}">
+          <div class="stage-hook-map-row concept-widget-only-row${isReversed ? ' row-reversed' : ''}"${isHeaderUnified ? '' : ` style="${isReversed ? 'flex-direction: row-reverse;' : ''}"`}>
             ${narrativeChunkHtml}
             <div class="stage-hook-map-col concept-widget-col">
               ${conceptWidgetHtml}
@@ -5857,24 +5860,30 @@ export function renderLesson(lesson) {
         const hasMultipleParagraphs = /<br\s*\/?>\s*<br\s*\/?>|<\/p>\s*<p>/i.test(block.content || block.text || '');
         const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
         const isCompactNarrative = !isSvgPlate && (!hasMultipleParagraphs || rawWordCount < 165);
-        const plateMaxImgHeight = isSvgPlate ? '360px' : isCompactNarrative ? '240px' : '270px';
+        const plateMaxImgHeight = isSvgPlate ? '360px' : isCompactNarrative ? '255px' : '285px';
         const plateFlexBasis = isSvgPlate ? '380px' : isCompactNarrative ? '320px' : '360px';
         const plateMaxWidth = isSvgPlate ? '420px' : isCompactNarrative ? '355px' : '400px';
-        const platePadding = isCompactNarrative ? '12px 14px' : '14px 16px';
+        const platePadding = isCompactNarrative ? '14px 16px' : '16px 18px';
         const plateClass = `${isCompactNarrative ? 'narrative-visual-plate plate-compact' : 'narrative-visual-plate plate-standard'}${isSvgPlate ? ' plate-svg-map' : ''}`;
+        const legacyPlateInlineStyle = isHeaderUnified
+          ? `display: flex; flex-direction: column; justify-content: center; align-items: center; padding: ${platePadding}; text-align: center;`
+          : `flex: 0 0 ${plateFlexBasis}; max-width: ${plateMaxWidth}; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: ${platePadding}; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;`;
+        const legacyRowInlineStyle = isHeaderUnified
+          ? ''
+          : ` style="display: flex; gap: 18px; align-items: flex-start; margin-bottom: 6px; ${isReversed ? 'flex-direction: row-reverse;' : ''}"`;
 
         const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
         const plateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
         const visualPlateHtml = `
-          <div class="${plateClass}" style="flex: 0 0 ${plateFlexBasis}; max-width: ${plateMaxWidth}; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: ${platePadding}; box-shadow: 0 2px 5px rgba(0,0,0,0.04); text-align: center;">
+          <div class="${plateClass}" style="${legacyPlateInlineStyle}">
             <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
             ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
-            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #64748b; margin-top: 8px; font-style: italic; line-height: 1.4; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
+            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
           </div>
         `;
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
-          <div class="narrative-visual-row ${isReversed ? 'row-reversed' : ''}" style="display: flex; gap: 18px; align-items: flex-start; margin-bottom: 6px; ${isReversed ? 'flex-direction: row-reverse;' : ''}">
+          <div class="narrative-visual-row${isReversed ? ' row-reversed' : ''}${isSvgPlate ? ' has-svg-plate' : ''}"${legacyRowInlineStyle}>
             ${narrativeChunkHtml}
             ${visualPlateHtml}
           </div>
@@ -5922,8 +5931,16 @@ export function renderLesson(lesson) {
           `
           : '';
 
+      const stageContainerClasses = [
+        'standard-narrative-container',
+        isHeaderUnified ? 'is-unified-stage-card' : '',
+        hasSideMedia ? 'has-side-media' : 'is-prose-only-stage',
+      ]
+        .filter(Boolean)
+        .join(' ');
+
       htmlNarrative += `
-            <div class="standard-narrative-container" data-narrative-block-idx="${index}"${studioAudioAttr} style="margin-bottom: 20px;">
+            <div class="${stageContainerClasses}" data-narrative-block-idx="${index}"${studioAudioAttr}>
               ${topNarrativeHtml}
               ${bottomStageCheckHtml}
               ${blockSourceHtml}
