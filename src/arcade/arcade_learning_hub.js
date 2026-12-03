@@ -244,6 +244,8 @@ export function resolveNarrativeBlockForQuestion(unitData, qObj) {
   };
 }
 
+const GAMIFIED_DRAFT_EXCLUDED_IDS = new Set(['the_shoah']);
+
 /**
  * Returns KS2-safe adjacent & pinned unit suggestions for Siege Defense Campaign Draft.
  */
@@ -253,15 +255,20 @@ export function getUnitTrackSuggestions(currentUnitId, draftedUnitIds = new Set(
   const targetTrack = isKs2 ? 'ks2' : currentMeta?.track || 'edexcel_gcse';
   const targetGroup = isKs2 ? 'KS2' : currentMeta?.group || 'GCSE';
 
-  const trackUnits = ARCADE_COURSE_DIRECTORY.filter((c) => c.track === targetTrack);
-  const groupUnits = ARCADE_COURSE_DIRECTORY.filter((c) => (isKs2 ? c.group === 'KS2' : c.group === targetGroup));
+  const trackUnits = ARCADE_COURSE_DIRECTORY.filter(
+    (c) => c.track === targetTrack && !GAMIFIED_DRAFT_EXCLUDED_IDS.has(c.id),
+  );
+  const groupUnits = ARCADE_COURSE_DIRECTORY.filter(
+    (c) => (isKs2 ? c.group === 'KS2' : c.group === targetGroup) && !GAMIFIED_DRAFT_EXCLUDED_IDS.has(c.id),
+  );
   const curIdx = trackUnits.findIndex((c) => c.id === currentUnitId);
+  const trackOrderMap = new Map(trackUnits.map((c, idx) => [c.id, idx]));
 
   const pickedIds = new Set(draftedUnitIds);
   const cards = [];
 
   const pushCard = (course, role, tag, badge, goldMult, accent) => {
-    if (!course || pickedIds.has(course.id)) return false;
+    if (!course || pickedIds.has(course.id) || GAMIFIED_DRAFT_EXCLUDED_IDS.has(course.id)) return false;
     pickedIds.add(course.id);
     cards.push({
       id: course.id,
@@ -277,54 +284,92 @@ export function getUnitTrackSuggestions(currentUnitId, draftedUnitIds = new Set(
     return true;
   };
 
-  // 1. Prior unit in same track (Spaced Retrieval)
+  const pinnedIds = readPinnedCourseIds().filter(
+    (id) => !GAMIFIED_DRAFT_EXCLUDED_IDS.has(id) && (isKs2 ? String(id).toLowerCase().startsWith('ks2_') : true),
+  );
+  const pinnedSet = new Set(pinnedIds);
+
+  if (targetGroup === 'GCSE') {
+    if (pinnedIds.length > 0) {
+      // Strict GCSE Pinned-Course Fence: only offer pinned GCSE courses taught by the school
+      for (const pid of pinnedIds) {
+        const pCourse = COURSE_LOOKUP.get(pid);
+        if (pCourse && pCourse.group === 'GCSE') {
+          pushCard(pCourse, 'pinned', '📌 Pinned Paper • 70/30 Mix', '+30% Gold', 1.3, '#f59e0b');
+          if (cards.length >= 2) break;
+        }
+      }
+      const dropdownUnits = pinnedIds
+        .map((id) => COURSE_LOOKUP.get(id))
+        .filter((c) => c && c.group === 'GCSE' && !draftedUnitIds.has(c.id));
+      return { cards: cards.slice(0, 2), dropdownUnits };
+    }
+    // No pinned units set: stay strictly within the same exam board (zero cross-board papers)
+    for (const c of trackUnits) {
+      if (pushCard(c, 'sibling', '🏛️ Same-Board Paper • 70/30 Mix', '+25% Gold', 1.25, '#38bdf8')) {
+        if (cards.length >= 2) break;
+      }
+    }
+    const dropdownUnits = trackUnits.filter((c) => !draftedUnitIds.has(c.id));
+    return { cards: cards.slice(0, 2), dropdownUnits };
+  }
+
+  // KS3 & KS2: Prior-only spaced retrieval + pinned courses (ZERO untaught Next-Unit bribes!)
+  // 1. Immediate prior unit in same track
   if (curIdx > 0) {
     for (let i = curIdx - 1; i >= 0; i--) {
-      if (pushCard(trackUnits[i], 'prior', '⏪ Prior Unit • Spaced Retrieval', '+25% Gold', 1.25, '#38bdf8')) break;
+      if (pushCard(trackUnits[i], 'prior', '⏪ Prior Unit • 70/30 Spaced Mix', '+25% Gold', 1.25, '#38bdf8')) break;
     }
-  }
-
-  // 2. Next unit in same track (Stretch Preview)
-  if (curIdx >= 0 && curIdx < trackUnits.length - 1) {
-    for (let i = curIdx + 1; i < trackUnits.length; i++) {
-      if (pushCard(trackUnits[i], 'next', '⏩ Next Unit • Stretch Preview', '+50% Gold', 1.5, '#a855f7')) break;
-    }
-  }
-
-  // 3. Pinned course (same group, KS2-fenced) or sibling unit in same track/group
-  const pinnedIds = readPinnedCourseIds().filter((id) =>
-    isKs2 ? String(id).toLowerCase().startsWith('ks2_') : true,
-  );
-  let addedThird = false;
-  for (const pid of pinnedIds) {
-    const pCourse = COURSE_LOOKUP.get(pid);
-    if (pCourse && (isKs2 ? pCourse.group === 'KS2' : pCourse.group === targetGroup)) {
-      if (pushCard(pCourse, 'pinned', '📌 Pinned Course • Synoptic Mix', '+35% Gold', 1.35, '#f59e0b')) {
-        addedThird = true;
+  } else {
+    const rawCurIdx = ARCADE_COURSE_DIRECTORY.findIndex((c) => c.id === currentUnitId);
+    for (let i = rawCurIdx - 1; i >= 0; i--) {
+      const cand = ARCADE_COURSE_DIRECTORY[i];
+      if (
+        cand.track === targetTrack &&
+        pushCard(cand, 'prior', '⏪ Prior Unit • 70/30 Spaced Mix', '+25% Gold', 1.25, '#38bdf8')
+      ) {
         break;
       }
     }
   }
-  if (!addedThird) {
-    for (const c of [...trackUnits, ...groupUnits]) {
-      if (pushCard(c, 'sibling', '🏛️ Same-Track Challenge', '+35% Gold', 1.35, '#f59e0b')) break;
+
+  // 2. Pinned course in same group (KS2-fenced)
+  for (const pid of pinnedIds) {
+    const pCourse = COURSE_LOOKUP.get(pid);
+    if (pCourse && (isKs2 ? pCourse.group === 'KS2' : pCourse.group === targetGroup)) {
+      if (pushCard(pCourse, 'pinned', '📌 Pinned Course • 70/30 Mix', '+30% Gold', 1.3, '#f59e0b')) {
+        break;
+      }
     }
   }
 
-  // Build sorted dropdown units (all remaining unplayed in same group; strictly KS2-only on KS2)
-  const pinnedSet = new Set(pinnedIds);
+  // 3. Fallback to an earlier prior unit in the same track if fewer than 2 cards exist
+  if (cards.length < 2 && curIdx > 1) {
+    for (let i = curIdx - 1; i >= 0; i--) {
+      if (pushCard(trackUnits[i], 'prior', '⏪ Earlier Unit • 70/30 Mix', '+25% Gold', 1.25, '#38bdf8')) {
+        if (cards.length >= 2) break;
+      }
+    }
+  }
+
+  // Dropdown prioritizes pinned & prior units in same track/group
   const dropdownUnits = groupUnits
     .filter((c) => !draftedUnitIds.has(c.id))
     .sort((a, b) => {
       const aPin = pinnedSet.has(a.id) ? 0 : 1;
       const bPin = pinnedSet.has(b.id) ? 0 : 1;
       if (aPin !== bPin) return aPin - bPin;
+      const aIdx = trackOrderMap.has(a.id) ? trackOrderMap.get(a.id) : 999;
+      const bIdx = trackOrderMap.has(b.id) ? trackOrderMap.get(b.id) : 999;
+      const aPrior = curIdx >= 0 && aIdx < curIdx ? 0 : 1;
+      const bPrior = curIdx >= 0 && bIdx < curIdx ? 0 : 1;
+      if (aPrior !== bPrior) return aPrior - bPrior;
       const aTrack = a.track === targetTrack ? 0 : 1;
       const bTrack = b.track === targetTrack ? 0 : 1;
       return aTrack - bTrack;
     });
 
-  return { cards: cards.slice(0, 3), dropdownUnits };
+  return { cards: cards.slice(0, 2), dropdownUnits };
 }
 
 function localShuffle(arr) {

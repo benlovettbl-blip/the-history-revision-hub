@@ -142,12 +142,14 @@ const TOWER_TYPES = {
     swatchBg: '#065f46',
     swatchIcon: '🏹',
     role: 'Fast • Long Range',
-    cost: 40,
+    cost: 45,
+    unlockCorrect: 0,
+    requiresTrial: false,
     color: '#34d399',
     accent: '#065f46',
-    range: 172,
-    damage: 19,
-    fireRate: 0.5,
+    range: 170,
+    damage: 18,
+    fireRate: 0.52,
     projSpeed: 580,
     splash: 0,
     slow: 0,
@@ -159,12 +161,14 @@ const TOWER_TYPES = {
     swatchBg: '#0c4a6e',
     swatchIcon: '❄️',
     role: 'Slows 45%',
-    cost: 60,
+    cost: 85,
+    unlockCorrect: 5,
+    requiresTrial: false,
     color: '#38bdf8',
     accent: '#0c4a6e',
     range: 152,
-    damage: 15,
-    fireRate: 0.92,
+    damage: 14,
+    fireRate: 0.95,
     projSpeed: 440,
     splash: 44,
     slow: 0.45,
@@ -175,13 +179,15 @@ const TOWER_TYPES = {
     name: 'Bombard',
     swatchBg: '#7c2d12',
     swatchIcon: '💣',
-    role: 'Heavy Splash',
-    cost: 75,
+    role: 'Armour Breaker',
+    cost: 135,
+    unlockCorrect: 10,
+    requiresTrial: false,
     color: '#fb923c',
     accent: '#7c2d12',
     range: 158,
-    damage: 48,
-    fireRate: 1.42,
+    damage: 50,
+    fireRate: 1.45,
     projSpeed: 390,
     splash: 75,
     slow: 0,
@@ -192,26 +198,28 @@ const TOWER_TYPES = {
     name: 'Tesla Coil',
     swatchBg: '#4c1d95',
     swatchIcon: '⚡',
-    role: '3× Chain Zap',
-    cost: 110,
+    role: 'Chain Zap (2–4×)',
+    cost: 240,
+    unlockCorrect: 15,
+    requiresTrial: true,
     color: '#c084fc',
     accent: '#4c1d95',
-    range: 162,
-    damage: 35,
-    fireRate: 0.86,
+    range: 160,
+    damage: 28,
+    fireRate: 0.9,
     projSpeed: 999,
     splash: 0,
     slow: 0,
-    chain: 3,
+    chain: 2,
   },
 };
 
 const ENEMY_TYPES = {
-  scout: { name: 'Scout Raiders', hp: 38, speed: 95, reward: 10, dmg: 1, radius: 11, color: '#f59e0b', stroke: '#78350f' },
-  footman: { name: 'Vanguard Infantry', hp: 74, speed: 66, reward: 13, dmg: 1, radius: 13, color: '#ef4444', stroke: '#7f1d1d' },
-  knight: { name: 'Ironclad Knights', hp: 170, speed: 47, reward: 22, dmg: 2, radius: 15, color: '#cbd5e1', stroke: '#1e293b' },
-  ram: { name: 'Battering Rams', hp: 320, speed: 36, reward: 35, dmg: 3, radius: 18, color: '#a855f7', stroke: '#3b0764' },
-  boss: { name: 'Dread Juggernaut', hp: 850, speed: 32, reward: 125, dmg: 6, radius: 24, color: '#f43f5e', stroke: '#fde047', isBoss: true },
+  scout: { name: 'Scout Raiders', hp: 40, speed: 98, reward: 4, dmg: 1, radius: 11, color: '#f59e0b', stroke: '#78350f' },
+  footman: { name: 'Vanguard Infantry', hp: 78, speed: 68, reward: 6, dmg: 1, radius: 13, color: '#ef4444', stroke: '#7f1d1d' },
+  knight: { name: 'Ironclad Knights', hp: 175, speed: 49, reward: 10, dmg: 2, radius: 15, color: '#cbd5e1', stroke: '#1e293b', arrowResist: 0.45 },
+  ram: { name: 'Battering Rams', hp: 330, speed: 37, reward: 16, dmg: 3, radius: 18, color: '#a855f7', stroke: '#3b0764' },
+  boss: { name: 'Dread Juggernaut', hp: 880, speed: 33, reward: 55, dmg: 5, radius: 24, color: '#f43f5e', stroke: '#fde047', isBoss: true },
 };
 
 function getWaveThreatMeta(waveNum, isKs2) {
@@ -226,41 +234,45 @@ function getWaveThreatMeta(waveNum, isKs2) {
 function buildWaveQueue(waveNum, isKs2) {
   const { hpMult, speedMult } = getWaveThreatMeta(waveNum, isKs2);
   const queue = [];
-  const pushMany = (type, count, gap, extraHpMult = 1) => {
+  const pushMany = (type, count, gap, extraHpMult = 1, shieldedMode = false) => {
     for (let i = 0; i < count; i++) {
-      queue.push({ type, gap, hpMult: hpMult * extraHpMult, speedMult });
+      const shielded =
+        shieldedMode === 'all' || (shieldedMode === 'alt' && i % 2 === 1);
+      queue.push({ type, gap, hpMult: hpMult * extraHpMult, speedMult, shielded });
     }
   };
   if (waveNum === 1) {
-    pushMany('footman', 6, 1.05);
+    pushMany('footman', 7, 1.05);
   } else if (waveNum === 2) {
     pushMany('scout', 6, 0.72);
-    pushMany('footman', 5, 0.9);
+    pushMany('footman', 4, 0.9);
+    pushMany('knight', 2, 1.25);
   } else if (waveNum === 3) {
     pushMany('footman', 6, 0.85);
-    pushMany('knight', 3, 1.25);
-    pushMany('scout', 4, 0.65);
+    pushMany('knight', 4, 1.15);
+    pushMany('scout', 6, 0.65);
   } else if (waveNum === 4) {
-    pushMany('scout', 8, 0.55);
-    pushMany('knight', 5, 1.05);
+    pushMany('scout', 10, 0.52);
+    pushMany('knight', 6, 0.98);
+    pushMany('ram', 1, 1.4);
   } else if (waveNum === 5) {
     pushMany('footman', 6, 0.75);
-    pushMany('knight', 3, 1.0);
-    pushMany('boss', 1, 1.6);
-    pushMany('scout', 5, 0.6);
+    pushMany('knight', 4, 0.95);
+    pushMany('boss', 1, 1.6, 1, 'all');
+    pushMany('scout', 6, 0.58);
   } else if (waveNum === 6) {
-    pushMany('ram', 3, 1.5);
+    pushMany('ram', 3, 1.45, 1, 'alt');
     pushMany('scout', 10, 0.48);
-    pushMany('knight', 5, 0.95);
+    pushMany('knight', 6, 0.92);
   } else if (waveNum === 7) {
     pushMany('knight', 8, 0.85);
-    pushMany('ram', 4, 1.35);
+    pushMany('ram', 4, 1.35, 1, 'alt');
   } else if (waveNum === 8) {
     pushMany('scout', 14, 0.38);
-    pushMany('ram', 5, 1.15);
+    pushMany('ram', 5, 1.15, 1, 'alt');
     pushMany('knight', 6, 0.85);
   } else if (waveNum === 9) {
-    pushMany('ram', 6, 1.05);
+    pushMany('ram', 6, 1.05, 1, 'alt');
     pushMany('knight', 9, 0.75);
     pushMany('scout', 10, 0.4);
   } else {
@@ -273,32 +285,32 @@ function buildWaveQueue(waveNum, isKs2) {
       // Milestone Boss Siege (W10, W15, W20, W25...)
       const bossCount = 1 + Math.floor(tier / 2);
       pushMany('knight', 6 + tier, Math.max(0.38, 0.68 * gapScale));
-      pushMany('ram', 4 + Math.floor(tier * 0.8), Math.max(0.55, 0.98 * gapScale));
-      pushMany('boss', bossCount, Math.max(1.15, 2.0 * gapScale), 1.15);
+      pushMany('ram', 4 + Math.floor(tier * 0.8), Math.max(0.55, 0.98 * gapScale), 1, 'alt');
+      pushMany('boss', bossCount, Math.max(1.15, 2.0 * gapScale), 1.15, 'all');
       pushMany('scout', 10 + tier * 2, Math.max(0.22, 0.36 * gapScale));
     } else if (cycle === 1) {
       // High-Speed Raider Blitz (W11, W16, W21...)
       pushMany('scout', 16 + tier * 2, Math.max(0.2, 0.34 * gapScale));
       pushMany('knight', 6 + Math.floor(tier * 1.2), Math.max(0.38, 0.65 * gapScale));
-      if (waveNum >= 16) pushMany('boss', Math.floor(tier / 4), Math.max(1.2, 1.8 * gapScale));
+      if (waveNum >= 16) pushMany('boss', Math.floor(tier / 4), Math.max(1.2, 1.8 * gapScale), 1, 'all');
       pushMany('scout', 10 + tier, Math.max(0.2, 0.32 * gapScale));
     } else if (cycle === 2) {
       // Armoured Phalanx (W12, W17, W22...)
       pushMany('knight', 10 + Math.floor(tier * 1.5), Math.max(0.36, 0.62 * gapScale));
-      pushMany('ram', 5 + Math.floor(tier * 0.9), Math.max(0.52, 0.92 * gapScale));
-      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.2, 1.9 * gapScale));
+      pushMany('ram', 5 + Math.floor(tier * 0.9), Math.max(0.52, 0.92 * gapScale), 1, 'alt');
+      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.2, 1.9 * gapScale), 1, 'all');
     } else if (cycle === 3) {
       // Battering Siege Train (W13, W18, W23...)
-      pushMany('ram', 7 + tier, Math.max(0.5, 0.88 * gapScale));
+      pushMany('ram', 7 + tier, Math.max(0.5, 0.88 * gapScale), 1, 'alt');
       pushMany('footman', 10 + tier * 2, Math.max(0.25, 0.45 * gapScale));
-      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.15, 1.85 * gapScale));
+      pushMany('boss', Math.max(1, Math.floor(tier / 3)), Math.max(1.15, 1.85 * gapScale), 1, 'all');
       pushMany('knight', 6 + tier, Math.max(0.36, 0.6 * gapScale));
     } else {
       // Combined-Arms Overdrive (W14, W19, W24...)
       pushMany('scout', 12 + tier * 2, Math.max(0.22, 0.35 * gapScale));
-      pushMany('ram', 6 + Math.floor(tier * 0.9), Math.max(0.5, 0.9 * gapScale));
+      pushMany('ram', 6 + Math.floor(tier * 0.9), Math.max(0.5, 0.9 * gapScale), 1, 'alt');
       pushMany('knight', 8 + Math.floor(tier * 1.3), Math.max(0.35, 0.62 * gapScale));
-      pushMany('boss', 1 + Math.floor(tier / 3), Math.max(1.15, 1.8 * gapScale));
+      pushMany('boss', 1 + Math.floor(tier / 3), Math.max(1.15, 1.8 * gapScale), 1, 'all');
     }
   }
   return queue;
@@ -528,9 +540,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   }
 
   const isKs2 = String(ctx.unitId || '').toLowerCase().startsWith('ks2_');
-  const VOLLEY_COOLDOWN = 22;
+  const VOLLEY_NEEDED = 5;
   const biome = resolveUnitBiome(ctx.unitId);
   const terrainCanvas = createBiomeTerrainCanvas(biome);
+  const isCoarsePointer =
+    typeof window !== 'undefined' && Boolean(window.matchMedia?.('(pointer: coarse)')?.matches);
 
   let destroyed = false;
   let rafId = null;
@@ -538,10 +552,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let animClock = 0;
 
   // Game State
-  let phase = 'TITLE'; // TITLE | BUILD | WAVE | QUIZ | LEADERBOARD | GAMEOVER
-  let gold = 115;
-  let keepHp = 20;
-  const maxKeepHp = 20;
+  let phase = 'TITLE'; // TITLE | BUILD | WAVE | QUIZ | DRAFT | LEADERBOARD | VICTORY | GAMEOVER
+  let gold = 25;
+  const maxKeepHp = isKs2 ? 16 : 12;
+  let keepHp = maxKeepHp;
   let wave = 0;
   let score = 0;
   let kills = 0;
@@ -551,17 +565,26 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let shakeTimer = 0;
   let shakeAmp = 0;
 
-  // Active Volley Superpower
-  let volleyCd = 0;
+  // Quiz-Charged Volley + Tech Tree + Combat Boosts
+  let volleyCharges = 0;
   let aimingVolley = false;
   let mouseWorld = { x: WORLD_W / 2, y: WORLD_H / 2 };
   let incomingMeteors = []; // { sx, sy, tx, ty, progress, delay }
+  let teslaTrialPassed = false;
+  let trialCorrectCount = 0;
+  const trialRequired = isKs2 ? 2 : 3;
+  let bonusDrillUsedThisWave = false;
+  let overchargeUsedThisWave = 0;
+  let overchargeTimer = 0;
+  let enemySurgeTimer = 0;
+  let pendingUpgradeTower = null;
 
   // Wave Banner
   let waveBanner = { text: '', sub: '', timer: 0, maxTimer: 2.0 };
 
   let selectedTowerType = 'archer';
   let inspectedPadId = null;
+  let pendingPadId = null;
   let hoverPadId = null;
 
   let towers = [];
@@ -578,13 +601,26 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let nextEnemyId = 1;
 
   // Endless Supply Crates + Mid-Run Round 2+ Campaign Draft + Weak-Spot Seeding
-  const ROUND_DRAFT_THRESHOLD = 24;
+  const ROUND_DRAFT_THRESHOLD = 45;
+  const FOCUS_MODE_KEY = 'hh_siege_focus_mode_v1';
+  let unitFocusMode = (() => {
+    try {
+      return localStorage.getItem(FOCUS_MODE_KEY) === 'synoptic_mix' ? 'synoptic_mix' : 'unit_only';
+    } catch (_) {
+      return 'unit_only';
+    }
+  })();
   let roundNumber = 1;
   let questionsInRound = 0;
   let draftedUnitIds = new Set([ctx.unitId]);
+  let draftedFullUnit = false;
+  let homeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
+  let homeRawPool = rawPool;
+  let homeTimelinePool = Array.isArray(pools.timelinePool) ? pools.timelinePool : [];
   let activeDeckUnitId = ctx.unitId;
-  let activeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
-  let activeRawPool = rawPool;
+  let activeDeckTitle = homeDeckTitle;
+  let activeRawPool = homeRawPool;
+  let activeTimelinePool = homeTimelinePool;
   let activeGoldMult = 1.0;
   let activeOverdriveMode = false;
   const unitDataCache = new Map(ctx.unitData ? [[ctx.unitId, ctx.unitData]] : []);
@@ -596,7 +632,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let tier3Deck = [];
   let rematchQueue = []; // { qObj, returnAtWave }
   let missedFactsLog = []; // unique missed questions for End-of-Run Top-5 Debrief
-  let quizMode = 'GOLD_RUSH'; // WAR_CHEST | GOLD_RUSH | SUPPLY_DROP
+  let quizMode = 'GOLD_RUSH'; // WAR_CHEST | GOLD_RUSH | BONUS_DRILL | TESLA_TRIAL | UPGRADE_CHECK | BREACH | OVERCHARGE
   let quizRemaining = 0;
   let quizStreak = 0;
   let quizEarnedGold = 0;
@@ -605,6 +641,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   let currentIsRematch = false;
   let currentOpts = [];
   let quizLocked = false;
+  let awaitingLockIn = false;
   let quizTimerId = null;
   let readLockTimeoutId = null;
 
@@ -623,9 +660,14 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     roundNumber = 1;
     questionsInRound = 0;
     draftedUnitIds = new Set([ctx.unitId]);
+    draftedFullUnit = false;
+    homeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
+    homeRawPool = rawPool;
+    homeTimelinePool = Array.isArray(pools.timelinePool) ? pools.timelinePool : [];
     activeDeckUnitId = ctx.unitId;
-    activeDeckTitle = pools.unitTitle || COURSE_LOOKUP.get(ctx.unitId)?.title || ctx.unitId;
-    activeRawPool = rawPool;
+    activeDeckTitle = homeDeckTitle;
+    activeRawPool = homeRawPool;
+    activeTimelinePool = homeTimelinePool;
     activeGoldMult = 1.0;
     activeOverdriveMode = false;
     deckCycle = 1;
@@ -650,12 +692,44 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     }
   }
 
-  function drawNextQuestionForWave(curWave) {
+  function buildChronologyDuel() {
+    if (!Array.isArray(activeTimelinePool) || activeTimelinePool.length < 4) return null;
+    const poolShuffled = shuffleList(activeTimelinePool);
+    for (let i = 0; i < poolShuffled.length; i++) {
+      const a = poolShuffled[i];
+      for (let j = i + 1; j < poolShuffled.length; j++) {
+        const b = poolShuffled[j];
+        if (Math.abs((a.baseYear || 0) - (b.baseYear || 0)) >= 2) {
+          const earlier = a.baseYear < b.baseYear ? a : b;
+          const later = a.baseYear < b.baseYear ? b : a;
+          return {
+            id: `chrono_${earlier.id || earlier.baseYear}_${later.id || later.baseYear}`,
+            q: 'Which of these happened FIRST?',
+            promptTag: '⏳ CHRONOLOGY DUEL',
+            a: earlier.title,
+            distractors: [later.title],
+            options: [earlier.title, later.title],
+            explanation: `${earlier.title} (${earlier.dateDisplay || earlier.baseYear}) happened before ${later.title} (${later.dateDisplay || later.baseYear}).`,
+            source: earlier.lessonTitle || activeDeckTitle,
+            unitId: activeDeckUnitId,
+            unitTitle: activeDeckTitle,
+            tier: 2,
+            isChronologyDuel: true,
+          };
+        }
+      }
+    }
+    return null;
+  }
+
+  function drawNextQuestionForWave(curWave, forceTier = null) {
     // 1. Check Mistake Boomerang queue first (missed questions return 2 waves later for 2x Gold!)
-    const rematchIdx = rematchQueue.findIndex((r) => curWave >= r.returnAtWave);
-    if (rematchIdx >= 0) {
-      const [item] = rematchQueue.splice(rematchIdx, 1);
-      return { qObj: item.qObj, isRematch: true };
+    if (!forceTier) {
+      const rematchIdx = rematchQueue.findIndex((r) => curWave >= r.returnAtWave);
+      if (rematchIdx >= 0) {
+        const [item] = rematchQueue.splice(rematchIdx, 1);
+        return { qObj: item.qObj, isRematch: true };
+      }
     }
     // 2. If all decks are empty during a deep endless run, reshuffle the active pool for the next cycle
     if (getRemainingCratesCount() === 0 && activeRawPool.length > 0) {
@@ -663,14 +737,21 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       deckReshuffledBanner = true;
       populateTierDecks(activeRawPool, activeDeckUnitId, activeOverdriveMode);
     }
-    // 3. Pull from target tier (Overdrive locks to Tier 2 & 3 first), gracefully falling back
-    const order = activeOverdriveMode
-      ? [tier3Deck, tier2Deck, tier1Deck]
-      : curWave <= 3
-        ? [tier1Deck, tier2Deck, tier3Deck]
-        : curWave <= 7
-          ? [tier2Deck, tier1Deck, tier3Deck]
-          : [tier3Deck, tier2Deck, tier1Deck];
+    // 3. Pull from target tier (or forced mastery tier), gracefully falling back
+    let order;
+    if (forceTier === 3) {
+      order = [tier3Deck, tier2Deck, tier1Deck];
+    } else if (forceTier === 2) {
+      order = [tier2Deck, tier3Deck, tier1Deck];
+    } else if (activeOverdriveMode) {
+      order = [tier3Deck, tier2Deck, tier1Deck];
+    } else if (curWave <= 3) {
+      order = [tier1Deck, tier2Deck, tier3Deck];
+    } else if (curWave <= 7) {
+      order = [tier2Deck, tier1Deck, tier3Deck];
+    } else {
+      order = [tier3Deck, tier2Deck, tier1Deck];
+    }
     for (const deck of order) {
       if (deck.length > 0) return { qObj: deck.pop(), isRematch: false };
     }
@@ -691,23 +772,23 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   const pb = getArcadePersonalBest(ctx.unitId, 'siege', ctx.scope);
 
-  // Build Shell DOM
+  // Build Shell DOM (Overlay lives at .sd-shell root so it NEVER clips inside the small mobile canvas!)
   stageEl.innerHTML = `
     <div class="sd-shell" id="sd-shell">
       <div class="sd-hud">
         <div class="sd-hud-stats">
-          <span class="sd-pill gold" id="sd-gold">🪙 40g</span>
-          <span class="sd-pill hp" id="sd-hp">❤️ 20/20</span>
+          <span class="sd-pill gold" id="sd-gold">🪙 25g</span>
+          <span class="sd-pill hp" id="sd-hp">❤️ ${maxKeepHp}/${maxKeepHp}</span>
           <span class="sd-pill wave" id="sd-wave">⚔️ Wave 0</span>
-          <span class="sd-pill crates" id="sd-crates" title="Remaining Supply Crates before deck reshuffles">📦 ${getRemainingCratesCount()} Crates</span>
+          <span class="sd-pill crates sd-hide-mobile" id="sd-crates" title="Remaining Supply Crates before deck reshuffles">📦 ${getRemainingCratesCount()} Crates</span>
           <span class="sd-pill score" id="sd-score">⭐ 0</span>
         </div>
         <div class="sd-hud-actions">
-          <button type="button" class="sd-btn volley-btn" id="sd-volley-btn" title="Call down an area-of-effect Fire Volley anywhere on the road!">
-            🔥 Volley Ready
+          <button type="button" class="sd-btn volley-btn" id="sd-volley-btn" title="Answer 5 questions correctly to charge an area-of-effect Fire Volley!">
+            🔥 Volley 0/5
           </button>
-          <button type="button" class="sd-btn gold-btn" id="sd-quiz-btn" title="Answer fast history questions to earn Gold &amp; shave Volley cooldown">
-            ⚡ Gold Rush
+          <button type="button" class="sd-btn gold-btn" id="sd-quiz-btn" title="Answer history questions to earn Gold, Overcharge towers, or Breach shields">
+            ⚡ Bonus Drill
           </button>
           <button type="button" class="sd-btn" id="sd-speed-btn" title="Toggle 1x / 2x wave speed">
             ⏩ 1×
@@ -723,14 +804,15 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
       <div class="sd-stage-wrap">
         <canvas class="sd-canvas" id="sd-canvas"></canvas>
-        <div class="sd-overlay" id="sd-overlay">
-          <div class="sd-modal" id="sd-modal"></div>
-        </div>
       </div>
 
       <div class="sd-dock">
         <div class="sd-tower-shop" id="sd-shop"></div>
         <div id="sd-inspector-slot"></div>
+      </div>
+
+      <div class="sd-overlay" id="sd-overlay">
+        <div class="sd-modal" id="sd-modal"></div>
       </div>
     </div>
   `;
@@ -787,6 +869,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     floaters.push({ x, y, text, color, size, life: 0.85, maxLife: 0.85 });
   }
 
+  function isTowerUnlocked(spec) {
+    if (!spec) return false;
+    if (spec.requiresTrial) return questionsCorrect >= spec.unlockCorrect && teslaTrialPassed;
+    return questionsCorrect >= (spec.unlockCorrect || 0);
+  }
+
+  function isTeslaReadyForTrial(spec) {
+    return Boolean(spec?.requiresTrial && !teslaTrialPassed && questionsCorrect >= spec.unlockCorrect);
+  }
+
   function updateVolleyButton() {
     if (!volleyBtn) return;
     const playable = phase === 'BUILD' || phase === 'WAVE';
@@ -795,14 +887,14 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       volleyBtn.classList.remove('aiming');
       return;
     }
-    if (volleyCd > 0) {
+    if (volleyCharges < VOLLEY_NEEDED) {
       volleyBtn.disabled = true;
       volleyBtn.classList.remove('aiming');
-      volleyBtn.textContent = `🔥 Volley ${Math.ceil(volleyCd)}s`;
+      volleyBtn.textContent = `🔥 Volley ${volleyCharges}/${VOLLEY_NEEDED}`;
     } else {
       volleyBtn.disabled = false;
       volleyBtn.classList.toggle('aiming', aimingVolley);
-      volleyBtn.textContent = aimingVolley ? '🎯 Click Road!' : '🔥 Volley Ready';
+      volleyBtn.textContent = aimingVolley ? '🎯 Click Road!' : '🔥 Volley READY!';
     }
     canvas.classList.toggle('aiming-volley', aimingVolley);
   }
@@ -827,12 +919,32 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     }
     if (quizBtn) {
       const hasAnyQ = activeRawPool.length > 0;
-      quizBtn.disabled = (phase !== 'BUILD' && phase !== 'WAVE') || !hasAnyQ;
-      quizBtn.textContent = !hasAnyQ
-        ? '📦 0 Crates Left'
-        : phase === 'WAVE'
-          ? `⚡ +${Math.round(35 * activeGoldMult)}g Drop`
-          : '⚡ Gold Rush';
+      const hasShielded = phase === 'WAVE' && enemies.some((e) => !e.dead && e.shielded);
+      quizBtn.classList.remove('breach-btn');
+      if (!hasAnyQ || (phase !== 'BUILD' && phase !== 'WAVE')) {
+        quizBtn.disabled = true;
+        quizBtn.textContent = !hasAnyQ ? '📦 0 Crates' : '⚡ Bonus Drill';
+      } else if (phase === 'WAVE') {
+        if (hasShielded) {
+          quizBtn.disabled = false;
+          quizBtn.classList.add('breach-btn');
+          quizBtn.textContent = '🛡️ Breach Shield';
+        } else if (overchargeUsedThisWave < 2) {
+          quizBtn.disabled = false;
+          quizBtn.textContent = `⚡ Overcharge (${2 - overchargeUsedThisWave}/2)`;
+        } else {
+          quizBtn.disabled = true;
+          quizBtn.textContent = '✓ Overcharged';
+        }
+      } else {
+        if (!bonusDrillUsedThisWave) {
+          quizBtn.disabled = false;
+          quizBtn.textContent = '⚡ Bonus Drill';
+        } else {
+          quizBtn.disabled = true;
+          quizBtn.textContent = '✓ Drill Done';
+        }
+      }
     }
     if (speedBtn) {
       speedBtn.textContent = speedMult === 2 ? '⏩ 2× ON' : '⏩ 1×';
@@ -847,14 +959,19 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     if (!shopEl) return;
     shopEl.innerHTML = Object.values(TOWER_TYPES)
       .map((t) => {
-        const isSel = selectedTowerType === t.id && inspectedPadId === null;
-        const canAfford = gold >= t.cost;
+        const unlocked = isTowerUnlocked(t);
+        const trialReady = isTeslaReadyForTrial(t);
+        const isSel = selectedTowerType === t.id && inspectedPadId === null && unlocked;
+        const canAfford = unlocked && gold >= t.cost;
+        const lockLabel = trialReady
+          ? '⚡ Pass Trial'
+          : `🔒 ${Math.min(questionsCorrect, t.unlockCorrect)}/${t.unlockCorrect}✓`;
         return `
-          <button type="button" class="sd-tower-card ${isSel ? 'selected' : ''} ${canAfford ? '' : 'cant-afford'}" data-tower="${t.id}">
+          <button type="button" class="sd-tower-card ${isSel ? 'selected' : ''} ${!unlocked ? 'is-locked' : ''} ${trialReady ? 'is-trial-ready' : ''} ${unlocked && !canAfford ? 'cant-afford' : ''}" data-tower="${t.id}">
             <span class="sd-tower-swatch" style="background:${t.swatchBg};border-color:${t.color};">${t.swatchIcon}</span>
             <span class="sd-tower-meta">
               <span class="sd-tower-name">${t.name}</span>
-              <span class="sd-tower-cost">🪙 ${t.cost}g</span>
+              <span class="sd-tower-cost">${unlocked ? `🪙 ${t.cost}g` : lockLabel}</span>
               <span class="sd-tower-role">${t.role}</span>
             </span>
           </button>
@@ -864,7 +981,21 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     shopEl.querySelectorAll('.sd-tower-card').forEach((btn) => {
       btn.onclick = () => {
-        selectedTowerType = btn.dataset.tower;
+        const spec = TOWER_TYPES[btn.dataset.tower];
+        if (!spec) return;
+        if (isTeslaReadyForTrial(spec)) {
+          if (phase === 'BUILD' || phase === 'WAVE') {
+            openGoldRushQuiz(3, phase, 'TESLA_TRIAL');
+          }
+          return;
+        }
+        if (!isTowerUnlocked(spec)) {
+          const left = Math.max(1, spec.unlockCorrect - questionsCorrect);
+          addFloater(WORLD_W / 2, 120, `Answer ${left} more ${left === 1 ? 'Q' : 'Qs'} to unlock ${spec.name}!`, '#7dd3fc', 14);
+          arcadeAudio.wrong();
+          return;
+        }
+        selectedTowerType = spec.id;
         inspectedPadId = null;
         aimingVolley = false;
         updateHud();
@@ -884,15 +1015,77 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     return Math.round(totalSpent * 0.7);
   }
 
+  function tryBuildOnPad(pad) {
+    const spec = TOWER_TYPES[selectedTowerType];
+    if (!spec || !isTowerUnlocked(spec)) {
+      addFloater(pad.x, pad.y - 16, 'Tower Locked!', '#7dd3fc');
+      arcadeAudio.wrong();
+      return false;
+    }
+    if (gold < spec.cost) {
+      addFloater(pad.x, pad.y - 16, `Need ${spec.cost}g!`, '#fca5a5');
+      arcadeAudio.wrong();
+      return false;
+    }
+    gold -= spec.cost;
+    towers.push({
+      padId: pad.id,
+      x: pad.x,
+      y: pad.y,
+      type: spec.id,
+      level: 1,
+      cooldown: 0,
+      angle: 0,
+      recoil: 0,
+      muzzleTimer: 0,
+    });
+    inspectedPadId = null;
+    pendingPadId = null;
+    playTowerSfx('build');
+    spawnParticles(pad.x, pad.y, spec.color, 16, 130);
+    addFloater(pad.x, pad.y - 16, `-${spec.cost}g`, '#fde047');
+    updateHud();
+    return true;
+  }
+
   function renderInspector() {
     if (!inspectorSlot) return;
     if (aimingVolley) {
       inspectorSlot.innerHTML = `<span class="sd-tip-line" style="color:#fde047;">🎯 <strong>Tap anywhere on the road</strong> to rain down a Fire Volley!</span>`;
       return;
     }
+    if (pendingPadId !== null) {
+      const pad = BUILD_PADS.find((p) => p.id === pendingPadId);
+      const chosen = TOWER_TYPES[selectedTowerType];
+      if (!pad || !chosen || towers.some((t) => t.padId === pendingPadId)) {
+        pendingPadId = null;
+      } else {
+        inspectorSlot.innerHTML = `
+          <div class="sd-inspector">
+            <strong>${chosen.swatchIcon} ${chosen.name}</strong>
+            <button type="button" class="sd-btn primary" id="sd-confirm-build-btn" ${gold < chosen.cost ? 'disabled' : ''}>
+              ✅ Build (${chosen.cost}g)
+            </button>
+            <button type="button" class="sd-btn" id="sd-cancel-build-btn">✕</button>
+          </div>
+        `;
+        inspectorSlot.querySelector('#sd-confirm-build-btn')?.addEventListener('click', () => {
+          tryBuildOnPad(pad);
+        });
+        inspectorSlot.querySelector('#sd-cancel-build-btn')?.addEventListener('click', () => {
+          pendingPadId = null;
+          updateHud();
+        });
+        return;
+      }
+    }
     if (inspectedPadId === null) {
       const chosen = TOWER_TYPES[selectedTowerType];
-      inspectorSlot.innerHTML = `<span class="sd-tip-line">Tap a stone pad to build <strong>${chosen.name} (${chosen.cost}g)</strong> • Biome: <strong>${biome.label}</strong></span>`;
+      if (towers.length === 0 && gold < chosen.cost && !bonusDrillUsedThisWave) {
+        inspectorSlot.innerHTML = `<span class="sd-tip-line" style="color:#fde047;">💡 Need ${chosen.cost}g to build — tap <strong>⚡ Bonus Drill</strong> above to earn Gold!</span>`;
+      } else {
+        inspectorSlot.innerHTML = `<span class="sd-tip-line">Tap a pad to build <strong>${chosen.name} (${chosen.cost}g)</strong> • ${biome.label}</span>`;
+      }
       return;
     }
     const t = towers.find((tw) => tw.padId === inspectedPadId);
@@ -909,7 +1102,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       <div class="sd-inspector">
         <strong>${spec.name} Lv.${t.level}</strong>
         <button type="button" class="sd-btn gold-btn" id="sd-upg-btn" ${isMax || gold < upgCost ? 'disabled' : ''}>
-          ${isMax ? '★ MAXED' : `⬆ Upgrade (${upgCost}g)`}
+          ${isMax ? '★ MAXED' : `⬆ Upgrade (${upgCost}g + Q)`}
         </button>
         <button type="button" class="sd-btn danger" id="sd-sell-btn">
           Sell (+${sellVal}g)
@@ -921,12 +1114,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     if (upgBtn) {
       upgBtn.onclick = () => {
         if (t.level >= 3 || gold < upgCost) return;
-        gold -= upgCost;
-        t.level += 1;
-        playTowerSfx('build');
-        spawnParticles(t.x, t.y, '#fde047', 18, 150);
-        addFloater(t.x, t.y - 20, `LV.${t.level} UPGRADE!`, '#fde047');
-        updateHud();
+        pendingUpgradeTower = t;
+        openGoldRushQuiz(1, phase, 'UPGRADE_CHECK');
       };
     }
     if (sellBtn) {
@@ -942,12 +1131,15 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   function showTitleOverlay() {
     phase = 'TITLE';
+    modalEl.classList.remove('is-quiz-mode');
     overlayEl.classList.remove('hidden');
+    overlayEl.scrollTop = 0;
+    modalEl.scrollTop = 0;
     modalEl.innerHTML = `
       <span class="sd-modal-kicker">🏰 ${biome.label} • ${rawPool.length} Unit Questions</span>
       <h3>Siege Defense</h3>
       <p>
-        Command <strong>Ballistas, Frost Spires, Bombards &amp; Tesla Coils</strong> + call down <strong>🔥 Fire Volleys</strong> against <strong>endless, ever-harder waves</strong> until your Keep falls. Earn House Points for <strong>Victory, Invincible, Warrior &amp; Dreadnought</strong>!
+        Earn your arsenal through <strong>historical mastery</strong>! Answer questions to unlock <strong>Frost Spires (5✓), Bombards (10✓) &amp; Tesla Coils (15✓ + Trial)</strong>, upgrade via <strong>Mastery Checks</strong>, breach <strong>Boss Shields</strong>, and charge <strong>🔥 Fire Volleys</strong>!
       </p>
       <div class="sd-prize-banner">
         <span class="sd-prize-choc">🍫</span>
@@ -957,9 +1149,26 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       </div>
       <div class="sd-stat-grid">
         <div class="sd-stat-box"><strong>∞</strong><span>Endless Waves</span></div>
-        <div class="sd-stat-box"><strong>4</strong><span>Towers</span></div>
-        <div class="sd-stat-box"><strong>🔥</strong><span>Volley Power</span></div>
+        <div class="sd-stat-box"><strong>4</strong><span>Tech Towers</span></div>
+        <div class="sd-stat-box"><strong>5✓</strong><span>Volley Charge</span></div>
         <div class="sd-stat-box"><strong>${pb ? pb.toLocaleString() : '—'}</strong><span>Your Best</span></div>
+      </div>
+      <div class="sd-focus-wrap">
+        <div class="sd-focus-toggle" role="group" aria-label="Revision Question Scope">
+          <button type="button" class="sd-focus-pill ${unitFocusMode === 'unit_only' ? 'active' : ''}" data-focus="unit_only">
+            🔒 This Unit Only
+          </button>
+          <button type="button" class="sd-focus-pill ${unitFocusMode === 'synoptic_mix' ? 'active' : ''}" data-focus="synoptic_mix">
+            🌐 Synoptic Mix
+          </button>
+        </div>
+        <div class="sd-focus-note" id="sd-focus-note">
+          ${
+            unitFocusMode === 'unit_only'
+              ? `100% locked to <strong>${homeDeckTitle}</strong> — zero outside topics.`
+              : '70% current unit + 30% prior/pinned courses from Round 2+.'
+          }
+        </div>
       </div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
         <button type="button" class="sd-btn primary" id="sd-start-game-btn" style="padding:11px 24px;font-size:0.94rem;">
@@ -970,6 +1179,24 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         </button>
       </div>
     `;
+    modalEl.querySelectorAll('.sd-focus-pill').forEach((btn) => {
+      btn.onclick = () => {
+        unitFocusMode = btn.dataset.focus === 'synoptic_mix' ? 'synoptic_mix' : 'unit_only';
+        try {
+          localStorage.setItem(FOCUS_MODE_KEY, unitFocusMode);
+        } catch (_) {}
+        modalEl.querySelectorAll('.sd-focus-pill').forEach((p) => {
+          p.classList.toggle('active', p.dataset.focus === unitFocusMode);
+        });
+        const noteEl = modalEl.querySelector('#sd-focus-note');
+        if (noteEl) {
+          noteEl.innerHTML =
+            unitFocusMode === 'unit_only'
+              ? `100% locked to <strong>${homeDeckTitle}</strong> — zero outside topics.`
+              : '70% current unit + 30% prior/pinned courses from Round 2+.';
+        }
+      };
+    });
     modalEl.querySelector('#sd-start-game-btn').onclick = () => {
       arcadeAudio.ensureContext();
       arcadeAudio.levelUp();
@@ -981,7 +1208,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   async function openStandaloneLeaderboard(returnTo) {
     const prevPhase = returnTo || (phase === 'LEADERBOARD' ? 'BUILD' : phase);
     phase = 'LEADERBOARD';
+    modalEl.classList.remove('is-quiz-mode');
     overlayEl.classList.remove('hidden');
+    overlayEl.scrollTop = 0;
+    modalEl.scrollTop = 0;
     modalEl.innerHTML = `<p style="padding:20px 0;">Loading House Cup &amp; High Scores...</p>`;
     cachedBoard = await fetchSiegeLeaderboard();
     if (destroyed || phase !== 'LEADERBOARD') return;
@@ -1006,16 +1236,25 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   function resetGame() {
     clearQuizTimers();
-    gold = 40; // Safety floor so pupil can always place 1 Ballista; Opening War Chest earns up to +130g more!
+    gold = 25;
     keepHp = maxKeepHp;
     wave = 0;
     score = 0;
     kills = 0;
     questionsCorrect = 0;
     questionsTotal = 0;
-    volleyCd = 0;
+    volleyCharges = 0;
     aimingVolley = false;
     incomingMeteors = [];
+    teslaTrialPassed = false;
+    trialCorrectCount = 0;
+    bonusDrillUsedThisWave = false;
+    overchargeUsedThisWave = 0;
+    overchargeTimer = 0;
+    enemySurgeTimer = 0;
+    pendingUpgradeTower = null;
+    pendingPadId = null;
+    awaitingLockIn = false;
     towers = [];
     enemies = [];
     projectiles = [];
@@ -1029,7 +1268,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     selectedTowerType = 'archer';
     hasSubmittedThisRun = false;
     initRunDecks();
-    // Kick off immediately with the 3-Question Opening War Chest so factual recall funds your opening defences!
+    // Kick off immediately with the 3-Question Opening War Chest (max 95g total — Ballistas only!)
     openGoldRushQuiz(3, 'BUILD', 'WAR_CHEST');
   }
 
@@ -1039,6 +1278,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     wave += 1;
     phase = 'WAVE';
     inspectedPadId = null;
+    pendingPadId = null;
+    overchargeUsedThisWave = 0;
+    overchargeTimer = 0;
+    enemySurgeTimer = 0;
     spawnQueue = buildWaveQueue(wave, isKs2);
     spawnTimer = 0.35;
 
@@ -1072,7 +1315,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   function launchFireVolley(tx, ty) {
     aimingVolley = false;
-    volleyCd = VOLLEY_COOLDOWN;
+    volleyCharges = 0;
     playTowerSfx('volley');
     for (let i = 0; i < 8; i++) {
       const ox = (Math.random() - 0.5) * 115;
@@ -1089,65 +1332,144 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     updateHud();
   }
 
+  function getQuestionBaseReward(mode) {
+    if (mode === 'WAR_CHEST') return 20;
+    if (mode === 'BONUS_DRILL') return 25;
+    if (mode === 'BREACH') return 25;
+    if (mode === 'OVERCHARGE') return 20;
+    if (mode === 'TESLA_TRIAL') return 15;
+    if (mode === 'UPGRADE_CHECK') return 0;
+    return wave >= 8 ? 35 : 28;
+  }
+
   function openGoldRushQuiz(count, returnPhase, mode = 'GOLD_RUSH') {
     clearQuizTimers();
     aimingVolley = false;
+    pendingPadId = null;
     quizMode = mode;
     quizRemaining = count;
     quizStreak = 0;
     quizEarnedGold = 0;
     quizReturnPhase = returnPhase;
+    if (mode === 'TESLA_TRIAL') trialCorrectCount = 0;
+    if (mode === 'BONUS_DRILL') bonusDrillUsedThisWave = true;
+    if (mode === 'OVERCHARGE') overchargeUsedThisWave += 1;
     phase = 'QUIZ';
     quizLocked = false;
+    awaitingLockIn = false;
     overlayEl.classList.remove('hidden');
+    overlayEl.scrollTop = 0;
+    modalEl.classList.add('is-quiz-mode');
+    modalEl.scrollTop = 0;
     nextQuizQuestion();
     updateHud();
   }
 
   function nextQuizQuestion() {
     clearQuizTimers();
+    awaitingLockIn = false;
+    if (overlayEl) overlayEl.scrollTop = 0;
+    if (modalEl) modalEl.scrollTop = 0;
+
     if (quizRemaining <= 0) {
       finishQuizOverlay();
       return;
     }
-    const drawn = drawNextQuestionForWave(wave);
+
+    let drawn = null;
+    const useChronoDuel =
+      activeTimelinePool.length >= 4 &&
+      ((quizMode === 'BREACH' && Math.random() < 0.4) ||
+        (quizMode === 'GOLD_RUSH' && wave >= 2 && Math.random() < 0.2));
+
+    if (useChronoDuel) {
+      const duel = buildChronologyDuel();
+      if (duel) drawn = { qObj: duel, isRematch: false };
+    }
+
+    if (!drawn) {
+      let forceTier = null;
+      if (quizMode === 'TESLA_TRIAL') forceTier = wave >= 8 ? 3 : 2;
+      else if (quizMode === 'UPGRADE_CHECK') forceTier = pendingUpgradeTower?.level === 2 ? 3 : 2;
+      else if (quizMode === 'BREACH') forceTier = wave >= 8 ? 3 : 2;
+      drawn = drawNextQuestionForWave(wave, forceTier);
+    }
+
     if (!drawn) {
       finishQuizOverlay();
       return;
     }
+
     currentQ = drawn.qObj;
     currentIsRematch = drawn.isRematch;
     currentOpts = shuffleList(currentQ.options || []);
-    quizLocked = true; // Brief 0.85s read-lock so pupils read the historical stem before clicking!
+    quizLocked = true;
 
     const isWarChest = quizMode === 'WAR_CHEST';
     const isMidWave = quizReturnPhase === 'WAVE';
-    const rawBaseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const rawBaseReward = getQuestionBaseReward(quizMode);
     const baseReward = Math.round(rawBaseReward * activeGoldMult);
-    const rewardPerQ = currentIsRematch ? baseReward * 2 : baseReward;
-    const tierLabel = activeOverdriveMode
-      ? '🔥 Overdrive T2–3'
-      : wave <= 3
-        ? '▸ Core Recall'
-        : wave <= 7
-          ? '▸▸ Veteran'
-          : '▸▸▸ Boss Mastery';
-    const hasBossTimer = (wave >= 8 || activeOverdriveMode) && !isWarChest;
+    const rewardPerQ = currentIsRematch && baseReward > 0 ? baseReward * 2 : baseReward;
+
+    const modeTitle =
+      quizMode === 'WAR_CHEST'
+        ? '🪙 OPENING WAR CHEST'
+        : quizMode === 'TESLA_TRIAL'
+          ? `⚡ TESLA TRIAL (${trialCorrectCount}/${trialRequired}✓)`
+          : quizMode === 'UPGRADE_CHECK'
+            ? `⬆ LV.${(pendingUpgradeTower?.level || 1) + 1} MASTERY CHECK`
+            : quizMode === 'BREACH'
+              ? '🛡️ SHIELD BREACH'
+              : quizMode === 'OVERCHARGE'
+                ? '⚡ TOWER OVERCHARGE'
+                : quizMode === 'BONUS_DRILL'
+                  ? '⚡ BONUS DRILL'
+                  : '⚡ WAVE CLEAR RUSH';
+
+    // Strip synthetic "Identify this ...: " prefix into the category pill so the stem stays concise & clean
+    let displayQ = String(currentQ.q || '');
+    let categoryPill = currentQ.promptTag || '';
+    const prefixMatch = displayQ.match(
+      /^Identify this (?:historical concept|law or treaty|group or force|historical event or place|historical figure):\s*/i,
+    );
+    if (prefixMatch) {
+      displayQ = displayQ.slice(prefixMatch[0].length);
+      if (displayQ) displayQ = displayQ.charAt(0).toUpperCase() + displayQ.slice(1);
+    }
+
+    const tierLabel = categoryPill
+      ? categoryPill
+      : activeOverdriveMode
+        ? '🔥 Overdrive T2–3'
+        : (currentQ.tier || 2) >= 3
+          ? '▸▸▸ Mastery'
+          : (currentQ.tier || 2) === 2
+            ? '▸▸ Veteran'
+            : '▸ Core Recall';
+
+    const hasBossTimer = (wave >= 8 || activeOverdriveMode) && !isWarChest && quizMode !== 'UPGRADE_CHECK';
     const timerSecs = activeOverdriveMode ? 8 : wave >= 16 ? 8 : wave >= 12 ? 10 : wave >= 8 ? 12 : 0;
     const qUnitLabel = currentQ.unitTitle || activeDeckTitle;
+    const rewardChip =
+      quizMode === 'UPGRADE_CHECK'
+        ? '⬆ Upgrade'
+        : quizMode === 'BREACH'
+          ? '🛡️ Shatter +25g'
+          : quizMode === 'OVERCHARGE'
+            ? '⚡ 1.8× Speed +20g'
+            : `🪙 +${rewardPerQ}g`;
 
     modalEl.innerHTML = `
       <div class="sd-quiz-header">
         <span>
-          ${isWarChest ? '🪙 OPENING WAR CHEST' : isMidWave ? '⚡ SUPPLY DROP' : '⚡ GOLD RUSH'}
-          • ${quizRemaining} ${quizRemaining === 1 ? 'Q left' : 'Qs left'}
+          ${modeTitle} • ${quizRemaining} ${quizRemaining === 1 ? 'Q left' : 'Qs left'}
         </span>
         <span class="sd-tier-badge">${tierLabel}</span>
-        <span style="color:#fde047;">🪙 +${rewardPerQ}g</span>
+        <span style="color:#fde047;">${rewardChip}</span>
       </div>
       ${
         roundNumber > 1 || (currentQ.unitId && currentQ.unitId !== ctx.unitId)
-          ? `<div style="text-align:left;margin-bottom:6px;"><span class="sd-unit-badge">🌐 Round ${roundNumber} • ${qUnitLabel}</span></div>`
+          ? `<div style="text-align:left;margin-bottom:5px;"><span class="sd-unit-badge">🌐 Round ${roundNumber} • ${qUnitLabel}</span></div>`
           : ''
       }
       ${
@@ -1160,10 +1482,13 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           ? `<div class="sd-quiz-timer-bar"><div class="sd-quiz-timer-fill" id="sd-q-timer-fill" style="width:100%;"></div></div>`
           : ''
       }
-      <div class="sd-quiz-q">${currentQ.q}</div>
+      <div class="sd-quiz-q">${displayQ}</div>
       <div class="sd-quiz-opts read-locked" id="sd-quiz-opts">
         ${currentOpts
-          .map((opt, idx) => `<button type="button" class="sd-quiz-opt" data-idx="${idx}">${opt}</button>`)
+          .map(
+            (opt, idx) =>
+              `<button type="button" class="sd-quiz-opt" data-idx="${idx}"><span class="sd-opt-key">${idx + 1}</span><span class="sd-opt-text">${opt}</span></button>`,
+          )
           .join('')}
       </div>
       <div class="sd-quiz-feedback" id="sd-q-fb" style="color:#94a3b8;">Read the question carefully...</div>
@@ -1175,11 +1500,12 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       btn.onclick = () => handleQuizAnswer(Number(btn.dataset.idx));
     });
 
+    const lockMs = displayQ.length <= 85 ? 450 : 700;
     readLockTimeoutId = setTimeout(() => {
       if (destroyed || phase !== 'QUIZ') return;
       quizLocked = false;
       if (optsWrap) optsWrap.classList.remove('read-locked');
-      if (fb) fb.textContent = '';
+      if (fb) fb.textContent = isMidWave ? 'Answer accurately — mistakes trigger Enemy Surge!' : '';
       if (hasBossTimer) {
         let leftMs = timerSecs * 1000;
         const fillEl = modalEl.querySelector('#sd-q-timer-fill');
@@ -1196,90 +1522,168 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           }
         }, 100);
       }
-    }, 850);
+    }, lockMs);
   }
 
   function handleQuizAnswer(idx) {
-    if (quizLocked || !currentQ) return;
+    if (quizLocked || awaitingLockIn || !currentQ) return;
     clearQuizTimers();
     quizLocked = true;
     questionsTotal += 1;
     questionsInRound += 1;
     const chosen = idx >= 0 ? currentOpts[idx] : '';
-    const isCorrect = Boolean(chosen) && chosen.toLowerCase() === String(currentQ.a || '').toLowerCase();
-    const isWarChest = quizMode === 'WAR_CHEST';
-    const isMidWave = quizReturnPhase === 'WAVE';
-    const rawBaseReward = isWarChest ? 35 : isMidWave ? 35 : wave >= 8 ? 60 : 45;
+    const correctAnsLower = String(currentQ.a || '').toLowerCase();
+    const isCorrect = Boolean(chosen) && chosen.toLowerCase() === correctAnsLower;
+    const rawBaseReward = getQuestionBaseReward(quizMode);
     const baseReward = Math.round(rawBaseReward * activeGoldMult);
-    const reward = currentIsRematch ? baseReward * 2 : baseReward;
+    const reward = currentIsRematch && baseReward > 0 ? baseReward * 2 : baseReward;
     const fb = modalEl.querySelector('#sd-q-fb');
-    const btns = modalEl.querySelectorAll('.sd-quiz-opt');
+    const btns = Array.from(modalEl.querySelectorAll('.sd-quiz-opt'));
+    const correctIdx = currentOpts.findIndex((o) => String(o || '').toLowerCase() === correctAnsLower);
 
-    btns.forEach((b, i) => {
-      b.disabled = true;
-      if (currentOpts[i] && currentOpts[i].toLowerCase() === String(currentQ.a || '').toLowerCase()) {
-        b.classList.add('ok');
-      } else if (i === idx && !isCorrect) {
-        b.classList.add('err');
-      }
-    });
-
-    const qUnitId = currentQ.unitId || activeDeckUnitId || ctx.unitId;
-    recordQuestionResult(currentQ.id, isCorrect, currentQ, qUnitId);
+    if (!currentQ.isChronologyDuel) {
+      const qUnitId = currentQ.unitId || activeDeckUnitId || ctx.unitId;
+      recordQuestionResult(currentQ.id, isCorrect, currentQ, qUnitId);
+    }
 
     if (isCorrect) {
+      btns.forEach((b, i) => {
+        b.disabled = true;
+        if (i === correctIdx) b.classList.add('ok');
+      });
       questionsCorrect += 1;
       quizStreak += 1;
-      volleyCd = Math.max(0, volleyCd - 5);
-      const streakBonus = !isMidWave && quizStreak === 3 ? 25 : 0;
+      volleyCharges = Math.min(VOLLEY_NEEDED, volleyCharges + 1);
+      const streakBonus =
+        (quizMode === 'WAR_CHEST' || quizMode === 'GOLD_RUSH') && quizStreak === 3
+          ? quizMode === 'WAR_CHEST'
+            ? 10
+            : 15
+          : 0;
       const gained = reward + streakBonus;
       gold += gained;
       quizEarnedGold += gained;
-      score += currentIsRematch ? 120 : 80;
+      score += currentIsRematch ? 260 : 140;
       arcadeAudio.correct();
+
+      let extraMsg = '';
+      if (quizMode === 'TESLA_TRIAL') {
+        trialCorrectCount += 1;
+        if (trialCorrectCount >= trialRequired && !teslaTrialPassed) {
+          teslaTrialPassed = true;
+          score += 300;
+          extraMsg = ' ⚡ TESLA BLUEPRINT UNLOCKED!';
+          arcadeAudio.levelUp();
+        }
+      } else if (quizMode === 'UPGRADE_CHECK' && pendingUpgradeTower) {
+        const upgCost = getUpgradeCost(pendingUpgradeTower);
+        if (pendingUpgradeTower.level < 3 && gold >= upgCost) {
+          gold -= upgCost;
+          pendingUpgradeTower.level += 1;
+          score += 120;
+          playTowerSfx('build');
+          spawnParticles(pendingUpgradeTower.x, pendingUpgradeTower.y, '#fde047', 18, 150);
+          addFloater(pendingUpgradeTower.x, pendingUpgradeTower.y - 20, `LV.${pendingUpgradeTower.level} UPGRADE!`, '#fde047');
+          extraMsg = ` ⬆ ${TOWER_TYPES[pendingUpgradeTower.type].name} Lv.${pendingUpgradeTower.level}!`;
+        }
+        pendingUpgradeTower = null;
+      } else if (quizMode === 'BREACH') {
+        let shattered = 0;
+        enemies.forEach((e) => {
+          if (!e.dead && e.shielded) {
+            e.shielded = false;
+            e.stunTimer = Math.max(e.stunTimer || 0, 3.0);
+            shattered += 1;
+            shockwaves.push({ x: e.x, y: e.y, r: 8, maxR: 72, color: '#38bdf8', life: 0.35, maxLife: 0.35 });
+          }
+        });
+        score += 200;
+        arcadeAudio.levelUp();
+        extraMsg = shattered > 0 ? ` 🛡️ ${shattered} Shield${shattered === 1 ? '' : 's'} Shattered!` : ' 🛡️ Shield Breached!';
+      } else if (quizMode === 'OVERCHARGE') {
+        overchargeTimer = 8.0;
+        score += 100;
+        arcadeAudio.levelUp();
+        extraMsg = ' ⚡ Towers Overcharged (1.8× Speed for 8s)!';
+      }
+
       if (fb) {
         fb.style.color = '#4ade80';
-        fb.textContent = streakBonus
-          ? `🔥 3/3 STREAK! +${gained}g Gold & Volley Boost!`
-          : currentIsRematch
-            ? `🎯 REMATCH LOCKED IN! +${gained}g Double Gold!`
-            : `✅ Direct hit! +${gained}g Gold`;
+        fb.textContent = extraMsg
+          ? `✅ Direct hit!${gained > 0 ? ` +${gained}g` : ''}${extraMsg}`
+          : streakBonus
+            ? `🔥 3/3 STREAK! +${gained}g Gold & Volley ${volleyCharges}/${VOLLEY_NEEDED}!`
+            : currentIsRematch
+              ? `🎯 REMATCH LOCKED IN! +${gained}g Double Gold!`
+              : `✅ Direct hit! +${gained}g • Volley ${volleyCharges}/${VOLLEY_NEEDED}`;
       }
       updateHud();
       quizRemaining -= 1;
       setTimeout(() => {
         if (destroyed) return;
         nextQuizQuestion();
-      }, 520);
+      }, 540);
     } else {
       quizStreak = 0;
+      awaitingLockIn = true;
       arcadeAudio.wrong();
-      // Queue for Mistake Boomerang 2 waves later + log for End-of-Run Top-5 Debrief
-      if (!rematchQueue.some((r) => r.qObj.id === currentQ.id)) {
-        rematchQueue.push({ qObj: currentQ, returnAtWave: Math.max(1, wave) + 2 });
+
+      if (quizMode === 'UPGRADE_CHECK') {
+        const fee = Math.min(gold, 10);
+        gold -= fee;
+        pendingUpgradeTower = null;
+      } else if (quizMode === 'BREACH' || quizMode === 'OVERCHARGE') {
+        enemySurgeTimer = 4.0;
       }
-      const existingMiss = missedFactsLog.find((m) => m.id === currentQ.id);
-      if (existingMiss) {
-        existingMiss.missCount = (existingMiss.missCount || 1) + 1;
-      } else {
-        const uData = unitDataCache.get(qUnitId) || (qUnitId === ctx.unitId ? ctx.unitData : null);
-        missedFactsLog.push(
-          normalizeMissedFact(currentQ, qUnitId, uData, currentQ.unitTitle || activeDeckTitle),
-        );
+
+      if (!currentQ.isChronologyDuel) {
+        const qUnitId = currentQ.unitId || activeDeckUnitId || ctx.unitId;
+        if (!rematchQueue.some((r) => r.qObj.id === currentQ.id)) {
+          rematchQueue.push({ qObj: currentQ, returnAtWave: Math.max(1, wave) + 2 });
+        }
+        const existingMiss = missedFactsLog.find((m) => m.id === currentQ.id);
+        if (existingMiss) {
+          existingMiss.missCount = (existingMiss.missCount || 1) + 1;
+        } else {
+          const uData = unitDataCache.get(qUnitId) || (qUnitId === ctx.unitId ? ctx.unitData : null);
+          missedFactsLog.push(
+            normalizeMissedFact(currentQ, qUnitId, uData, currentQ.unitTitle || activeDeckTitle),
+          );
+        }
       }
+
+      btns.forEach((b, i) => {
+        if (i === correctIdx) {
+          b.disabled = false;
+          b.classList.add('ok', 'sd-lock-in');
+          b.onclick = () => {
+            if (!awaitingLockIn) return;
+            awaitingLockIn = false;
+            nextQuizQuestion();
+          };
+        } else {
+          b.disabled = true;
+          if (i === idx) b.classList.add('err');
+        }
+      });
+
       updateHud();
       quizRemaining -= 1;
+
+      const penaltyNote =
+        quizMode === 'UPGRADE_CHECK'
+          ? ' (-10g salvage fee)'
+          : quizMode === 'BREACH' || quizMode === 'OVERCHARGE'
+            ? ' (Enemy Surge +15% for 4s!)'
+            : '';
       if (fb) {
         fb.style.color = '#fca5a5';
         fb.innerHTML = `
-          <div style="margin-bottom:8px;">
-            ${idx === -1 ? '⏱ Time up! ' : ''}Correct answer: <strong style="color:#ffffff;">${currentQ.a}</strong>
-            ${currentQ.explanation ? `<div style="color:#cbd5e1;font-weight:600;font-size:0.75rem;margin-top:3px;">${currentQ.explanation}</div>` : ''}
+          <div>
+            ${idx === -1 ? '⏱ Time up!' : '❌ Not quite'}${penaltyNote} — <strong style="color:#86efac;">Tap the green answer to lock it in →</strong>
           </div>
-          <button type="button" class="sd-btn primary" id="sd-got-it-btn" style="padding:7px 18px;">Got it →</button>
+          ${currentQ.explanation ? `<div style="color:#cbd5e1;font-weight:600;font-size:0.74rem;margin-top:3px;">${currentQ.explanation}</div>` : ''}
         `;
-        const gotIt = fb.querySelector('#sd-got-it-btn');
-        if (gotIt) gotIt.onclick = () => nextQuizQuestion();
       }
     }
   }
@@ -1292,18 +1696,50 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     clearQuizTimers();
     aimingVolley = false;
     phase = 'DRAFT';
+    modalEl.classList.remove('is-quiz-mode');
     overlayEl.classList.remove('hidden');
+    overlayEl.scrollTop = 0;
+    modalEl.scrollTop = 0;
     arcadeAudio.levelUp();
 
-    const { cards, dropdownUnits } = getUnitTrackSuggestions(activeDeckUnitId, draftedUnitIds, isKs2);
+    const isScoped = Boolean(ctx.scope && ctx.scope !== 'all');
+    const allowExternalMix = unitFocusMode === 'synoptic_mix';
+    const { cards, dropdownUnits } = allowExternalMix
+      ? getUnitTrackSuggestions(ctx.unitId, draftedUnitIds, isKs2)
+      : { cards: [], dropdownUnits: [] };
+
+    const stayUnitCardHtml = `
+      <button type="button" class="sd-draft-card" id="sd-draft-stay-unit" style="--draft-accent:#38bdf8;">
+        <div class="sd-draft-card-top">
+          <span class="sd-draft-tag" style="color:#7dd3fc;">📚 Keep Mastering This Unit</span>
+          <span class="sd-draft-boost">+30% Gold</span>
+        </div>
+        <strong>${homeDeckTitle} (All Tiers • Standard Pace)</strong>
+      </button>
+    `;
+
+    const fullUnitCardHtml =
+      isScoped && !draftedFullUnit
+        ? `
+          <button type="button" class="sd-draft-card" id="sd-draft-full-unit" style="--draft-accent:#10b981;">
+            <div class="sd-draft-card-top">
+              <span class="sd-draft-tag" style="color:#34d399;">🔓 Full Unit • Spaced Retrieval</span>
+              <span class="sd-draft-boost">+25% Gold</span>
+            </div>
+            <strong>Unlock All Lessons in ${homeDeckTitle}</strong>
+          </button>
+        `
+        : '';
 
     modalEl.innerHTML = `
       <span class="sd-modal-kicker">⚔️ ROUND ${roundNumber} COMPLETE • CAMPAIGN DRAFT</span>
       <h3>Pick Your Round ${roundNumber + 1} Challenge</h3>
       <p>
-        You've conquered <strong>${activeDeckTitle}</strong>'s Round ${roundNumber} crates! Draft your next question deck to boost Gold rewards while keeping your missed questions in play.
+        You've cleared Round ${roundNumber} of <strong>${homeDeckTitle}</strong>! Choose how to push deeper into Round ${roundNumber + 1} while keeping your missed questions in play.
       </p>
       <div class="sd-draft-grid">
+        ${stayUnitCardHtml}
+        ${fullUnitCardHtml}
         ${cards
           .map(
             (c) => `
@@ -1312,7 +1748,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
               <span class="sd-draft-tag" style="color:${c.accent};">${c.tag}</span>
               <span class="sd-draft-boost">${c.badge}</span>
             </div>
-            <strong>${c.title}</strong>
+            <strong>70% ${homeDeckTitle} + 30% ${c.title}</strong>
           </button>
         `,
           )
@@ -1322,21 +1758,23 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
             <span class="sd-draft-tag" style="color:#fb923c;">🔥 Same Unit • Mastery Overdrive</span>
             <span class="sd-draft-boost">+40% Gold</span>
           </div>
-          <strong>${activeDeckTitle} (Tier 2 &amp; 3 Only • 8s Timer)</strong>
+          <strong>${homeDeckTitle} (Tier 2 &amp; 3 Only • 8s Timer)</strong>
         </button>
       </div>
       ${
-        dropdownUnits.length > 0
-          ? `
+        !allowExternalMix
+          ? `<div style="font-size:0.74rem;font-weight:700;color:#7dd3fc;margin-top:4px;">🔒 Unit-Lock Active — staying 100% inside <strong>${homeDeckTitle}</strong>.</div>`
+          : dropdownUnits.length > 0 && (!isScoped || draftedFullUnit)
+            ? `
         <div class="sd-draft-other-row">
-          <label for="sd-draft-other-sel" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;">Or pick another unit:</label>
+          <label for="sd-draft-other-sel" style="font-size:0.74rem;font-weight:800;color:#cbd5e1;">Or blend 70/30 with:</label>
           <select id="sd-draft-other-sel" class="sd-draft-select">
             ${dropdownUnits.map((u) => `<option value="${u.id}">${u.title}</option>`).join('')}
           </select>
-          <button type="button" class="sd-btn gold-btn" id="sd-draft-other-btn">Draft (+30% Gold)</button>
+          <button type="button" class="sd-btn gold-btn" id="sd-draft-other-btn">Blend (+30% Gold)</button>
         </div>
       `
-          : ''
+            : ''
       }
       <div class="sd-submit-err" id="sd-draft-err" style="margin-top:8px;"></div>
     `;
@@ -1347,13 +1785,16 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       });
     };
 
-    const draftExternalUnit = async (targetId, mult) => {
+    const blendExternalUnit = async (targetId, mult, isFullUnitUnlock = false) => {
       if (!targetId) return;
       const errEl = modalEl.querySelector('#sd-draft-err');
       if (errEl) errEl.textContent = 'Loading question bank...';
       setDraftBusy(true);
       try {
-        const rawLoaded = await ensureUnitLoaded(targetId);
+        const rawLoaded =
+          isFullUnitUnlock && unitDataCache.has(targetId)
+            ? unitDataCache.get(targetId)
+            : await ensureUnitLoaded(targetId);
         if (destroyed || phase !== 'DRAFT') return;
         const uData = rawLoaded?.lessons ? rawLoaded : rawLoaded?.data || rawLoaded;
         if (!uData || !Array.isArray(uData.lessons)) {
@@ -1364,17 +1805,38 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           throw new Error('No questions available in this unit yet.');
         }
         unitDataCache.set(targetId, uData);
-        draftedUnitIds.add(targetId);
-        activeDeckUnitId = targetId;
-        activeDeckTitle = nextPools.unitTitle || COURSE_LOOKUP.get(targetId)?.title || targetId;
-        activeRawPool = nextPools.sprintPool;
+
+        if (isFullUnitUnlock) {
+          draftedFullUnit = true;
+          homeRawPool = nextPools.sprintPool;
+          homeTimelinePool = Array.isArray(nextPools.timelinePool) ? nextPools.timelinePool : [];
+          homeDeckTitle = nextPools.unitTitle || COURSE_LOOKUP.get(targetId)?.title || targetId;
+          activeDeckUnitId = ctx.unitId;
+          activeDeckTitle = homeDeckTitle;
+          activeRawPool = homeRawPool;
+          activeTimelinePool = homeTimelinePool;
+        } else {
+          draftedUnitIds.add(targetId);
+          const extTitle = nextPools.unitTitle || COURSE_LOOKUP.get(targetId)?.title || targetId;
+          const extShortTitle = extTitle.replace(/\s*\([^)]*\)/g, '').trim();
+          const extCount = Math.min(
+            nextPools.sprintPool.length,
+            Math.max(10, Math.round(homeRawPool.length * 0.43)),
+          );
+          const extSample = shuffleList(nextPools.sprintPool).slice(0, extCount);
+          activeDeckUnitId = ctx.unitId;
+          activeDeckTitle = `${homeDeckTitle} + ${extShortTitle} (70/30)`;
+          activeRawPool = shuffleList([...homeRawPool, ...extSample]);
+          activeTimelinePool = [...homeTimelinePool, ...(nextPools.timelinePool || [])];
+        }
+
         activeGoldMult = Math.max(activeGoldMult, mult || 1.25);
         activeOverdriveMode = false;
         roundNumber += 1;
         questionsInRound = 0;
         deckCycle = 1;
         deckReshuffledBanner = false;
-        populateTierDecks(activeRawPool, activeDeckUnitId, false);
+        populateTierDecks(activeRawPool, ctx.unitId, false);
         phase = 'BUILD';
         overlayEl.classList.add('hidden');
         addFloater(
@@ -1392,9 +1854,31 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       }
     };
 
+    modalEl.querySelector('#sd-draft-stay-unit')?.addEventListener('click', () => {
+      activeDeckUnitId = ctx.unitId;
+      activeDeckTitle = homeDeckTitle;
+      activeRawPool = homeRawPool;
+      activeTimelinePool = homeTimelinePool;
+      activeOverdriveMode = false;
+      activeGoldMult = Math.max(activeGoldMult, 1.3);
+      roundNumber += 1;
+      questionsInRound = 0;
+      deckCycle += 1;
+      deckReshuffledBanner = false;
+      populateTierDecks(activeRawPool, ctx.unitId, false);
+      phase = 'BUILD';
+      overlayEl.classList.add('hidden');
+      addFloater(WORLD_W / 2, 105, `📚 ROUND ${roundNumber}: ${homeDeckTitle} (+30% GOLD)!`, '#7dd3fc', 14);
+      updateHud();
+    });
+
+    modalEl.querySelector('#sd-draft-full-unit')?.addEventListener('click', () => {
+      blendExternalUnit(ctx.unitId, 1.25, true);
+    });
+
     modalEl.querySelectorAll('.sd-draft-card[data-draft-unit]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        draftExternalUnit(btn.dataset.draftUnit, Number(btn.dataset.draftMult || 1.25));
+        blendExternalUnit(btn.dataset.draftUnit, Number(btn.dataset.draftMult || 1.25));
       });
     });
 
@@ -1405,7 +1889,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       questionsInRound = 0;
       deckCycle += 1;
       deckReshuffledBanner = false;
-      populateTierDecks(activeRawPool, activeDeckUnitId, true);
+      populateTierDecks(activeRawPool, ctx.unitId, true);
       phase = 'BUILD';
       overlayEl.classList.add('hidden');
       addFloater(WORLD_W / 2, 105, `🔥 ROUND ${roundNumber}: MASTERY OVERDRIVE (+40% GOLD)!`, '#fb923c', 15);
@@ -1415,14 +1899,17 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     modalEl.querySelector('#sd-draft-other-btn')?.addEventListener('click', () => {
       const sel = modalEl.querySelector('#sd-draft-other-sel');
       if (sel && sel.value) {
-        draftExternalUnit(sel.value, 1.3);
+        blendExternalUnit(sel.value, 1.3);
       }
     });
   }
 
   function finishQuizOverlay() {
     clearQuizTimers();
+    awaitingLockIn = false;
+    pendingUpgradeTower = null;
     phase = quizReturnPhase;
+    modalEl.classList.remove('is-quiz-mode');
     overlayEl.classList.add('hidden');
     if (deckReshuffledBanner) {
       deckReshuffledBanner = false;
@@ -1430,8 +1917,17 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     }
     if (quizMode === 'WAR_CHEST') {
       addFloater(WORLD_W / 2, 110, `WAR CHEST: ${gold}g READY!`, '#fde047', 16);
+    } else if (quizMode === 'TESLA_TRIAL') {
+      if (teslaTrialPassed) {
+        addFloater(WORLD_W / 2, 110, `⚡ TESLA COIL UNLOCKED (240g)!`, '#c084fc', 16);
+      } else {
+        addFloater(WORLD_W / 2, 110, `Tesla Trial: ${trialCorrectCount}/${trialRequired} — try again!`, '#fca5a5', 14);
+      }
     } else if (quizEarnedGold > 0) {
       addFloater(WORLD_W / 2, 110, `+${quizEarnedGold}g GOLD!`, '#fde047', 16);
+    }
+    if (enemySurgeTimer > 0) {
+      addFloater(WORLD_W / 2, 138, `⚠️ ENEMY SURGE (+15% SPD • 4s)!`, '#f87171', 14);
     }
     updateHud();
     if (phase === 'BUILD' && shouldTriggerCampaignDraft()) {
@@ -1441,8 +1937,10 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   async function showEndOverlay(won) {
     clearQuizTimers();
+    awaitingLockIn = false;
     phase = won ? 'VICTORY' : 'GAMEOVER';
     aimingVolley = false;
+    modalEl.classList.remove('is-quiz-mode');
     const acc = questionsTotal > 0 ? Math.round((questionsCorrect / questionsTotal) * 100) : 0;
     const rewards = computeRunRewards(score, Math.max(1, wave), acc);
     saveArcadePersonalBest(ctx.unitId, 'siege', ctx.scope, score);
@@ -1453,6 +1951,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     else arcadeAudio.wrong();
 
     overlayEl.classList.remove('hidden');
+    overlayEl.scrollTop = 0;
+    modalEl.scrollTop = 0;
     const saved = loadSavedPupilProfile(isKs2);
     let pickedCallsign = saved.callsign || '';
     let pickedHouse = saved.house;
@@ -1477,7 +1977,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           : `
         <div class="sd-submit-box">
           <div style="font-size:0.78rem;font-weight:900;color:#fde047;margin-bottom:7px;">
-            🏅 Bank +${rewards.ladderPts} Season Ladder Pts &amp; +${rewards.housePts} House ${rewards.housePts === 1 ? 'Pt' : 'Pts'} ${rewards.scholarBonus ? '✨ (1.5× Scholar Bonus!)' : ''}
+            🏅 Bank +${rewards.ladderPts} Season Ladder Pts &amp; +${rewards.housePts} House ${rewards.housePts === 1 ? 'Pt' : 'Pts'} ${rewards.bonusLabel ? `✨ (${rewards.bonusLabel})` : ''}
           </div>
           <div class="sd-submit-row" style="margin-bottom:6px;gap:6px;">
             <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;flex:1 1 260px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
@@ -1691,8 +2191,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   }
 
   function findPadAt(wx, wy) {
+    const hitRadius = isCoarsePointer ? 40 : 32;
     for (const pad of BUILD_PADS) {
-      if (Math.hypot(wx - pad.x, wy - pad.y) <= 30) return pad;
+      if (Math.hypot(wx - pad.x, wy - pad.y) <= hitRadius) return pad;
     }
     return null;
   }
@@ -1713,7 +2214,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     arcadeAudio.ensureContext();
     const { x, y } = getWorldCoords(e);
 
-    if (aimingVolley && volleyCd <= 0) {
+    if (aimingVolley && volleyCharges >= VOLLEY_NEEDED) {
       launchFireVolley(x, y);
       return;
     }
@@ -1721,12 +2222,14 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     const pad = findPadAt(x, y);
     if (!pad) {
       inspectedPadId = null;
+      pendingPadId = null;
       updateHud();
       return;
     }
 
     const existing = towers.find((t) => t.padId === pad.id);
     if (existing) {
+      pendingPadId = null;
       inspectedPadId = inspectedPadId === pad.id ? null : pad.id;
       updateHud();
       return;
@@ -1734,29 +2237,21 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     const spec = TOWER_TYPES[selectedTowerType];
     if (!spec) return;
-    if (gold < spec.cost) {
-      addFloater(pad.x, pad.y - 16, `Need ${spec.cost}g!`, '#fca5a5');
+    if (!isTowerUnlocked(spec)) {
+      const left = Math.max(1, spec.unlockCorrect - questionsCorrect);
+      addFloater(pad.x, pad.y - 16, `Locked (${left} Qs left)!`, '#7dd3fc');
       arcadeAudio.wrong();
       return;
     }
 
-    gold -= spec.cost;
-    towers.push({
-      padId: pad.id,
-      x: pad.x,
-      y: pad.y,
-      type: spec.id,
-      level: 1,
-      cooldown: 0,
-      angle: 0,
-      recoil: 0,
-      muzzleTimer: 0,
-    });
-    inspectedPadId = null;
-    playTowerSfx('build');
-    spawnParticles(pad.x, pad.y, spec.color, 16, 130);
-    addFloater(pad.x, pad.y - 16, `-${spec.cost}g`, '#fde047');
-    updateHud();
+    if (isCoarsePointer && pendingPadId !== pad.id) {
+      pendingPadId = pad.id;
+      inspectedPadId = null;
+      updateHud();
+      return;
+    }
+
+    tryBuildOnPad(pad);
   });
 
   // HUD Button Handlers
@@ -1766,13 +2261,19 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     updateHud();
   };
   quizBtn.onclick = () => {
-    if (phase === 'BUILD') openGoldRushQuiz(3, 'BUILD');
-    else if (phase === 'WAVE') openGoldRushQuiz(1, 'WAVE');
+    if (phase === 'BUILD') {
+      if (!bonusDrillUsedThisWave) openGoldRushQuiz(2, 'BUILD', 'BONUS_DRILL');
+    } else if (phase === 'WAVE') {
+      const hasShielded = enemies.some((e) => !e.dead && e.shielded);
+      if (hasShielded) openGoldRushQuiz(1, 'WAVE', 'BREACH');
+      else if (overchargeUsedThisWave < 2) openGoldRushQuiz(1, 'WAVE', 'OVERCHARGE');
+    }
   };
   volleyBtn.onclick = () => {
-    if ((phase === 'BUILD' || phase === 'WAVE') && volleyCd <= 0) {
+    if ((phase === 'BUILD' || phase === 'WAVE') && volleyCharges >= VOLLEY_NEEDED) {
       aimingVolley = !aimingVolley;
       inspectedPadId = null;
+      pendingPadId = null;
       updateHud();
     }
   };
@@ -1781,6 +2282,20 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       openStandaloneLeaderboard(phase);
     }
   };
+
+  function handleKeydown(e) {
+    if (destroyed || phase !== 'QUIZ') return;
+    if (e.key >= '1' && e.key <= '4') {
+      const targetIdx = Number(e.key) - 1;
+      const btns = modalEl?.querySelectorAll('.sd-quiz-opt');
+      const btn = btns?.[targetIdx];
+      if (btn && !btn.disabled) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  }
+  window.addEventListener('keydown', handleKeydown);
 
   // Simulation Helpers
   function getTowerStats(t) {
@@ -1793,19 +2308,26 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       projSpeed: base.projSpeed,
       splash: base.splash + lvlBonus * 10,
       slow: base.slow,
-      chain: base.chain + (t.level === 3 && base.chain > 0 ? 1 : 0),
+      chain: base.chain + (base.chain > 0 ? lvlBonus : 0),
     };
   }
 
-  function damageEnemy(enemy, dmg, slowAmt = 0) {
-    enemy.hp -= dmg;
+  function damageEnemy(enemy, dmg, slowAmt = 0, sourceKind = '') {
+    let finalDmg = dmg;
+    if (enemy.shielded) {
+      finalDmg = Math.max(1, Math.round(finalDmg * 0.3));
+    }
+    if (sourceKind === 'archer' && enemy.arrowResist) {
+      finalDmg = Math.max(1, Math.round(finalDmg * (1 - enemy.arrowResist)));
+    }
+    enemy.hp -= finalDmg;
     enemy.hitFlash = 0.075; // crisp 75ms white hit-flash!
     if (slowAmt > 0) enemy.slowTimer = Math.max(enemy.slowTimer, 2.3);
     if (enemy.hp <= 0 && !enemy.dead) {
       enemy.dead = true;
       kills += 1;
       gold += enemy.reward;
-      score += enemy.isBoss ? 550 : enemy.reward * 5;
+      score += enemy.isBoss ? 400 : enemy.reward * 4;
       spawnParticles(enemy.x, enemy.y, enemy.color, enemy.isBoss ? 32 : 12, enemy.isBoss ? 200 : 125);
       addFloater(enemy.x, enemy.y - 12, `+${enemy.reward}g`, '#fde047');
       if (enemy.isBoss) {
@@ -1828,10 +2350,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
     const dt = phase === 'WAVE' ? rawDt * speedMult : rawDt;
 
-    if ((phase === 'WAVE' || phase === 'BUILD') && volleyCd > 0) {
-      const prevCeil = Math.ceil(volleyCd);
-      volleyCd = Math.max(0, volleyCd - dt);
-      if (Math.ceil(volleyCd) !== prevCeil) updateVolleyButton();
+    if (phase === 'WAVE') {
+      if (overchargeTimer > 0) overchargeTimer = Math.max(0, overchargeTimer - dt);
+      if (enemySurgeTimer > 0) enemySurgeTimer = Math.max(0, enemySurgeTimer - dt);
     }
 
     // Visual effects update
@@ -1920,16 +2441,20 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           maxHp,
           speed: Math.round(spec.speed * (next.speedMult || 1)),
           slowTimer: 0,
+          stunTimer: 0,
           hitFlash: 0,
           reward: spec.reward,
           dmg: spec.dmg,
           radius: spec.radius,
           color: spec.color,
           stroke: spec.stroke,
+          arrowResist: spec.arrowResist || 0,
+          shielded: Boolean(next.shielded),
           isBoss: Boolean(spec.isBoss),
           dist: 0,
           dead: false,
         });
+        if (next.shielded) updateHud();
         spawnTimer = next.gap;
       }
     }
@@ -1939,7 +2464,12 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       if (e.dead) continue;
       if (e.hitFlash > 0) e.hitFlash = Math.max(0, e.hitFlash - rawDt);
       if (e.slowTimer > 0) e.slowTimer = Math.max(0, e.slowTimer - dt);
-      const curSpeed = e.slowTimer > 0 ? e.speed * 0.55 : e.speed;
+      if (e.stunTimer > 0) {
+        e.stunTimer = Math.max(0, e.stunTimer - dt);
+        continue;
+      }
+      const surgeMult = enemySurgeTimer > 0 ? 1.15 : 1.0;
+      const curSpeed = (e.slowTimer > 0 ? e.speed * 0.55 : e.speed) * surgeMult;
       let moveLeft = curSpeed * dt;
 
       if (e.type === 'scout' && Math.random() < dt * 8) {
@@ -2010,7 +2540,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
       if (bestTarget) {
         t.angle = Math.atan2(bestTarget.y - t.y, bestTarget.x - t.x);
-        t.cooldown = stats.fireRate;
+        t.cooldown = stats.fireRate / (overchargeTimer > 0 ? 1.8 : 1);
         t.recoil = 1;
         t.muzzleTimer = 0.09;
         playTowerSfx(t.type);
@@ -2036,7 +2566,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           const pts = [{ x: t.x, y: t.y - 6 }, ...hitList.map((h) => ({ x: h.x, y: h.y }))];
           lightningArcs.push({ points: pts, life: 0.17, maxLife: 0.17 });
           hitList.forEach((h, idx) => {
-            damageEnemy(h, Math.round(stats.damage * (idx === 0 ? 1 : 0.78)), 0);
+            damageEnemy(h, Math.round(stats.damage * (idx === 0 ? 1 : 0.78)), 0, 'tesla');
             spawnParticles(h.x, h.y, '#e879f9', 6, 95);
           });
         } else {
@@ -2092,12 +2622,12 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           });
           for (const e of enemies) {
             if (!e.dead && Math.hypot(e.x - p.tx, e.y - p.ty) <= p.splash) {
-              damageEnemy(e, p.damage, p.slow);
+              damageEnemy(e, p.damage, p.slow, p.kind);
             }
           }
           spawnParticles(p.tx, p.ty, p.color, p.kind === 'cannon' ? 14 : 8, 135);
         } else if (target) {
-          damageEnemy(target, p.damage, p.slow);
+          damageEnemy(target, p.damage, p.slow, p.kind);
           spawnParticles(p.tx, p.ty, p.color, 5, 85);
         }
         return false;
@@ -2112,9 +2642,13 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     // 5. Wave Clear (Infinite play — escalates until the Keep falls!)
     if (spawnQueue.length === 0 && enemies.length === 0) {
       const isMilestone = wave % 5 === 0;
-      const waveBonus = 25 + wave * 8 + (isMilestone ? 60 : 0);
+      const waveBonus = 12 + wave * 4 + (isMilestone ? 25 : 0);
       gold += waveBonus;
-      score += wave * 150 + (isMilestone ? wave * 25 : 0);
+      score += wave * 110 + (isMilestone ? wave * 20 : 0);
+      bonusDrillUsedThisWave = false;
+      overchargeUsedThisWave = 0;
+      overchargeTimer = 0;
+      enemySurgeTimer = 0;
       arcadeAudio.levelUp();
 
       phase = 'BUILD';
@@ -2257,6 +2791,17 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       g.strokeStyle = 'rgba(250, 204, 21, 0.7)';
       g.lineWidth = 1.6;
       g.stroke();
+    }
+
+    // Overcharge Golden Aura
+    if (overchargeTimer > 0) {
+      g.save();
+      g.strokeStyle = 'rgba(250, 204, 21, 0.85)';
+      g.lineWidth = 2.5;
+      g.beginPath();
+      g.arc(t.x, t.y, 28 + Math.sin(animClock * 14) * 2.5, 0, Math.PI * 2);
+      g.stroke();
+      g.restore();
     }
 
     // Tower ground shadow
@@ -2548,8 +3093,40 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     const by = e.y - e.radius - 11;
     g.fillStyle = 'rgba(15, 23, 42, 0.88)';
     g.fillRect(bx, by, bw, bh);
-    g.fillStyle = e.isBoss ? '#f43f5e' : '#4ade80';
+    g.fillStyle = e.shielded ? '#38bdf8' : e.isBoss ? '#f43f5e' : '#4ade80';
     g.fillRect(bx, by, bw * Math.max(0, e.hp / e.maxHp), bh);
+
+    // Shielded Hex Ring (Bosses & Armoured Rams)
+    if (e.shielded) {
+      g.save();
+      g.strokeStyle = '#38bdf8';
+      g.fillStyle = 'rgba(56, 189, 248, 0.14)';
+      g.lineWidth = 2.2;
+      const sr = e.radius + 7;
+      g.beginPath();
+      for (let k = 0; k < 6; k++) {
+        const a = animClock * 1.4 + (k * Math.PI) / 3;
+        const hx = e.x + Math.cos(a) * sr;
+        const hy = e.y + Math.sin(a) * sr;
+        if (k === 0) g.moveTo(hx, hy);
+        else g.lineTo(hx, hy);
+      }
+      g.closePath();
+      g.fill();
+      g.stroke();
+      g.restore();
+    }
+
+    // Stun Dizzy Stars
+    if (e.stunTimer > 0) {
+      g.fillStyle = '#fde047';
+      for (let s = 0; s < 3; s++) {
+        const sa = animClock * 8 + (s * Math.PI * 2) / 3;
+        g.beginPath();
+        g.arc(e.x + Math.cos(sa) * 10, e.y - e.radius - 16 + Math.sin(sa) * 3.5, 2.5, 0, Math.PI * 2);
+        g.fill();
+      }
+    }
     g.restore();
   }
 
@@ -2579,17 +3156,19 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     // 4. Empty Stone Build Pads
     for (const pad of BUILD_PADS) {
       if (towers.some((t) => t.padId === pad.id)) continue;
-      const isHover = hoverPadId === pad.id && !aimingVolley;
-      const canAfford = gold >= TOWER_TYPES[selectedTowerType].cost;
+      const spec = TOWER_TYPES[selectedTowerType];
+      const unlocked = isTowerUnlocked(spec);
+      const isPending = pendingPadId === pad.id && !aimingVolley;
+      const isHover = (hoverPadId === pad.id || isPending) && !aimingVolley;
+      const canAfford = unlocked && gold >= spec.cost;
 
       if (isHover) {
-        const spec = TOWER_TYPES[selectedTowerType];
         g.beginPath();
         g.arc(pad.x, pad.y, spec.range, 0, Math.PI * 2);
-        g.fillStyle = canAfford ? 'rgba(56, 189, 248, 0.13)' : 'rgba(239, 68, 68, 0.12)';
+        g.fillStyle = canAfford ? 'rgba(56, 189, 248, 0.14)' : 'rgba(239, 68, 68, 0.12)';
         g.fill();
-        g.strokeStyle = canAfford ? 'rgba(56, 189, 248, 0.65)' : 'rgba(239, 68, 68, 0.55)';
-        g.lineWidth = 1.6;
+        g.strokeStyle = isPending ? '#fde047' : canAfford ? 'rgba(56, 189, 248, 0.7)' : 'rgba(239, 68, 68, 0.55)';
+        g.lineWidth = isPending ? 2.2 : 1.6;
         g.stroke();
       }
 
@@ -2598,8 +3177,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       g.beginPath();
       g.arc(pad.x, pad.y, 22, 0, Math.PI * 2);
       g.fill();
-      g.strokeStyle = isHover ? '#38bdf8' : canAfford ? 'rgba(250, 204, 21, 0.62)' : 'rgba(148, 163, 184, 0.32)';
-      g.lineWidth = isHover ? 2.6 : 1.8;
+      g.strokeStyle = isPending ? '#fde047' : isHover ? '#38bdf8' : canAfford ? 'rgba(250, 204, 21, 0.62)' : 'rgba(148, 163, 184, 0.32)';
+      g.lineWidth = isPending || isHover ? 2.8 : 1.8;
       g.stroke();
 
       g.fillStyle = canAfford ? '#fde047' : '#64748b';
@@ -2793,6 +3372,21 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       g.restore();
     }
 
+    // Active Combat Buff / Surge Edge Indicator
+    if (enemySurgeTimer > 0) {
+      g.save();
+      g.strokeStyle = `rgba(239, 68, 68, ${0.35 + Math.sin(animClock * 12) * 0.15})`;
+      g.lineWidth = 6;
+      g.strokeRect(3, 3, WORLD_W - 6, WORLD_H - 6);
+      g.restore();
+    } else if (overchargeTimer > 0) {
+      g.save();
+      g.strokeStyle = `rgba(250, 204, 21, ${0.35 + Math.sin(animClock * 10) * 0.15})`;
+      g.lineWidth = 5;
+      g.strokeRect(2.5, 2.5, WORLD_W - 5, WORLD_H - 5);
+      g.restore();
+    }
+
     g.restore();
   }
 
@@ -2813,6 +3407,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
   return () => {
     destroyed = true;
     clearQuizTimers();
+    window.removeEventListener('keydown', handleKeydown);
     if (rafId) cancelAnimationFrame(rafId);
   };
 }

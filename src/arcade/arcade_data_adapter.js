@@ -220,6 +220,69 @@ function isQuestionOrVagueHeading(title) {
   return false;
 }
 
+function classifyVocabCategory(term = '', def = '') {
+  const t = String(term || '');
+  const d = String(def || '');
+  const td = `${t} ${d}`;
+  if (
+    !/^(?:the |a |an )?(?:act|treaty|law|group|army|party|force|battalion|system|policy|battle|war|movement|league|union|council|court)\b/i.test(
+      d,
+    ) &&
+    (/^(?:the |a |an )?(?:british |german |french |american |russian |soviet |roman |greek |egyptian |tudor |elizabethan |norman |anglo-saxon |medieval |english |scottish |spanish |persian |macedonian |nazi |royal |chief |senior |first |last )?(?:king|queen|lord|lady|general|field marshal|prime minister|president|chancellor|emperor|empress|pharaoh|tsar|duke|earl|baron|archbishop|bishop|pope|cardinal|minister|secretary of state|physician|surgeon|doctor|scientist|inventor|explorer|activist|leader|politician|monarch|ruler|commander|historian|writer|reformer|statesman|soldier|nurse|admiral|colonel|captain|philosopher|prophet|caliph|sultan|chief|mayor|mp|playwright|architect)\b/i.test(
+      d,
+    ) ||
+      /\bwho (?:led|founded|ruled|invented|discovered|launched|proposed|demanded|ordered|signed|created|wrote|fought|served|became|was appointed|built|introduced|campaigned|opposed)\b/i.test(
+        d,
+      ))
+  ) {
+    return 'person';
+  }
+  if (
+    /\b(?:act|treaty|law|charter|bill|code|edict|decree|statute|agreement|pact|declaration|petition|amendment|settlement|concordat|constitution|plan)\b/i.test(
+      t,
+    ) ||
+    /^(?:the |a |an )?(?:\d{4}\s+)?(?:act|treaty|law|charter|bill|code|edict|decree|statute|agreement|pact|declaration|petition|amendment|settlement|concordat|constitution)\b/i.test(
+      d,
+    )
+  ) {
+    return 'law_treaty';
+  }
+  if (
+    /\b(?:army|force|forces|battalion|battalions|party|league|union|parliament|council|court|movement|empire|church|order|society|company|committee|police|gestapo|regiment|squadron|fleet|alliance|coalition|organisation|organization|ministry|corps|brigade|division|government|senate|cabinet)\b/i.test(
+      t,
+    ) ||
+    /^(?:the |a |an )?(?:specially formed |secret |paramilitary |military |political |revolutionary |imperial )?(?:army|force|forces|battalion|battalions|party|league|union|parliament|council|court|movement|empire|church|order|society|company|committee|police|regiment|squadron|fleet|alliance|coalition|organisation|organization|ministry|corps|brigade|division|government|senate|cabinet)\b/i.test(
+      d,
+    )
+  ) {
+    return 'group_org';
+  }
+  if (
+    /\b(?:battle|war|revolt|rebellion|uprising|crisis|massacre|siege|raid|trail|front|route|camp|ghetto|prison|castle|palace|city|region|territory|march|strike|putsch|night|incident|affair|conference|congress|voyage|expedition)\b/i.test(
+      td,
+    )
+  ) {
+    return 'event_place';
+  }
+  return 'concept';
+}
+
+function formatPersonPrompt(cleanShortDef) {
+  const stem = String(cleanShortDef || '').replace(/[.?!]+$/, '').trim();
+  if (!stem) return 'Identify this historical figure:';
+  if (/^(?:the|a|an)\s+/i.test(stem)) {
+    return `Who was ${stem.charAt(0).toLowerCase() + stem.slice(1)}?`;
+  }
+  if (/^(?:led|fought|wrote|created|invented|built|signed|founded|campaigned|opposed|served|became|ruled)\b/i.test(stem)) {
+    return `Who ${stem.charAt(0).toLowerCase() + stem.slice(1)}?`;
+  }
+  const keepCap = /^(?:British|German|French|American|Russian|Soviet|Roman|Greek|Egyptian|Tudor|Elizabethan|Norman|Anglo-Saxon|Medieval|English|Scottish|Spanish|Persian|Macedonian|Nazi|US|UK|Prime|President|King|Queen|Lord|Lady|Field|Secretary)\b/.test(
+    stem,
+  );
+  const body = keepCap ? stem : stem.charAt(0).toLowerCase() + stem.slice(1);
+  return `Who was the ${body}?`;
+}
+
 function normalizeLessonQuizItem(rawQ, unitId, lessonTitle) {
   const qText = stripCleanText(rawQ.question || rawQ.q || '');
   if (!qText || qText === 'Who is this historical figure?') return null;
@@ -304,6 +367,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
           term,
           coreTerm,
           definition: def,
+          category: classifyVocabCategory(coreTerm, def),
           syllables: stripCleanText(v.syllables || ''),
           lessonTitle: lTitle,
           lessonIdx: idx,
@@ -327,6 +391,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
           term,
           coreTerm,
           definition: def,
+          category: classifyVocabCategory(coreTerm, def),
           syllables: stripCleanText(v.syllables || ''),
           lessonTitle: lTitle,
           lessonIdx: idx,
@@ -549,12 +614,19 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     if (isExamClinic) return 3;
     const stem = String(qObj.q || '');
     if (
-      /^(?:why|how did|what was the main (?:cause|reason|consequence|impact|significance)|which factor|explain)/i.test(stem) ||
-      stem.length >= 92
+      /^(?:why\b|explain\b|to what extent\b|how far\b|evaluate\b|what was the (?:main|primary|key|most significant) (?:cause|reason|consequence|impact|significance|result)|which factor\b)/i.test(
+        stem,
+      ) ||
+      stem.length >= 135
     ) {
       return 3;
     }
-    if (stem.startsWith('Which key term') || stem.length <= 58) {
+    if (
+      /^(?:who\b|when\b|in which year\b|what year\b|where\b|how many\b|approximately how many\b|what was the name\b|which (?:year|treaty|act|law|king|queen|monarch|leader|ruler|battle|city|country|empire|weapon|invention|document|organi[sz]ation|group|force|term)\b)/i.test(
+        stem,
+      ) ||
+      stem.length <= 78
+    ) {
       return 1;
     }
     return 2;
@@ -564,29 +636,96 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     .filter((q) => q.options.every((o) => o.length <= 95))
     .map((q) => ({
       ...q,
+      isAuthenticQuiz: true,
       tier: classifyQuestionTier(q, false),
     }));
 
-  uniqueVocab.forEach((v) => {
-    if (v.coreTerm.length <= 32) {
-      const wrongTerms = shuffleList(
+  const extractFirstSentenceRaw = (rawStr) => {
+    const prot = String(rawStr || '')
+      .replace(/(\d)\.(\d)/g, '$1_DOT_$2')
+      .replace(/\b(c|ca|Dr|Prof|St|Mr|Mrs|Gen|Lt|Col|Capt|Sgt|No|Nr|Cmd|Vol|e\.g|i\.e|vs)\.\s+/gi, '$1_DOT_ ')
+      .replace(/\b([A-Z])\.\s+/g, '$1_DOT_ ');
+    const m = prot.match(/^([^.!?]+[.!?])/);
+    return m ? m[1].replace(/_DOT_/g, '.').trim() : rawStr;
+  };
+
+  const VOCAB_PROMPT_META = {
+    person: { tag: '👤 HISTORICAL FIGURE' },
+    law_treaty: { tag: '📜 LAW & TREATY', prefix: 'Identify this law or treaty:' },
+    group_org: { tag: '⚔️ GROUP & FORCE', prefix: 'Identify this group or force:' },
+    event_place: { tag: '🗺️ EVENT & PLACE', prefix: 'Identify this historical event or place:' },
+    concept: { tag: '📖 CONCEPT CHECK', prefix: 'Identify this historical concept:' },
+  };
+
+  const maxSyntheticVocab = uniqueQuiz.length >= 40 ? 24 : uniqueVocab.length;
+  let addedSyntheticVocab = 0;
+
+  shuffleList(uniqueVocab).forEach((v) => {
+    if (addedSyntheticVocab >= maxSyntheticVocab) return;
+    if (v.coreTerm.length > 32) return;
+
+    let cleanDef = maskTermInClue(v.definition, v.term, v.coreTerm);
+    if (cleanDef.includes('[REDACTED]')) {
+      if (sprintPool.length >= 30) return;
+      cleanDef = cleanDef.replace(/\[REDACTED\]/g, '_____');
+    }
+    if (cleanDef.length > 135) {
+      cleanDef = extractFirstSentenceRaw(cleanDef);
+    }
+    if (!cleanDef || cleanDef.length > 155) return;
+
+    const vCategory = v.category || classifyVocabCategory(v.coreTerm, v.definition);
+    const sameCategoryWrong = shuffleList(
+      unitWideVocab
+        .filter(
+          (uv) =>
+            uv.coreTerm.toLowerCase() !== v.coreTerm.toLowerCase() &&
+            uv.coreTerm.length <= 32 &&
+            (uv.category || classifyVocabCategory(uv.coreTerm, uv.definition)) === vCategory,
+        )
+        .map((uv) => uv.coreTerm),
+    );
+    const uniqueSameCat = sameCategoryWrong.filter(
+      (t, idx, arr) => arr.findIndex((x) => x.toLowerCase() === t.toLowerCase()) === idx,
+    );
+    let wrongTerms = uniqueSameCat.slice(0, 3);
+    if (wrongTerms.length < 3) {
+      const topUp = shuffleList(
         unitWideVocab
-          .filter((uv) => uv.coreTerm.toLowerCase() !== v.coreTerm.toLowerCase() && uv.coreTerm.length <= 32)
+          .filter(
+            (uv) =>
+              uv.coreTerm.toLowerCase() !== v.coreTerm.toLowerCase() &&
+              uv.coreTerm.length <= 32 &&
+              !wrongTerms.some((w) => w.toLowerCase() === uv.coreTerm.toLowerCase()),
+          )
           .map((uv) => uv.coreTerm),
-      ).slice(0, 3);
-      if (wrongTerms.length === 3) {
-        sprintPool.push({
-          id: v.id,
-          q: `Which key term matches: "${maskTermInClue(v.definition, v.term, v.coreTerm)}"?`,
-          a: v.coreTerm,
-          distractors: wrongTerms,
-          options: [v.coreTerm, ...wrongTerms],
-          explanation: `${v.term}: ${v.definition}`,
-          source: v.lessonTitle,
-          lessonIdx: v.lessonIdx,
-          tier: 1,
-        });
+      );
+      for (const cand of topUp) {
+        if (!wrongTerms.some((w) => w.toLowerCase() === cand.toLowerCase())) {
+          wrongTerms.push(cand);
+          if (wrongTerms.length === 3) break;
+        }
       }
+    }
+
+    if (wrongTerms.length === 3) {
+      const meta = VOCAB_PROMPT_META[vCategory] || VOCAB_PROMPT_META.concept;
+      const promptQ =
+        vCategory === 'person' ? formatPersonPrompt(cleanDef) : `${meta.prefix} ${cleanDef}`;
+      sprintPool.push({
+        id: v.id,
+        q: promptQ,
+        promptTag: meta.tag,
+        isAuthenticQuiz: false,
+        a: v.coreTerm,
+        distractors: wrongTerms,
+        options: [v.coreTerm, ...wrongTerms],
+        explanation: `${v.term}: ${v.definition}`,
+        source: v.lessonTitle,
+        lessonIdx: v.lessonIdx,
+        tier: 1,
+      });
+      addedSyntheticVocab += 1;
     }
   });
 
@@ -1019,7 +1158,7 @@ function buildMythbusterPool(uniqueVocab, unitWideVocab, sprintPool, unitId, uni
 
   // 2. Quiz Claim Check Cards (Clean Question + Proposed Answer Box)
   sprintPool
-    .filter((q) => !q.q.startsWith('Which key term matches:'))
+    .filter((q) => q.isAuthenticQuiz !== false)
     .slice(0, 24)
     .forEach((q, idx) => {
       const makeTrue = idx % 2 === 0;

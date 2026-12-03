@@ -152,14 +152,17 @@ function resolveApiUrl(query = '') {
 
 export function computeRunRewards(score, wave, accuracy) {
   if (accuracy < 60) {
-    return { eligible: false, ladderPts: 0, housePts: 0, scholarBonus: false };
+    return { eligible: false, ladderPts: 0, housePts: 0, scholarBonus: false, accMult: 0, bonusLabel: '' };
   }
-  const scholarBonus = accuracy >= 85;
+  const accMult = accuracy >= 90 ? 1.5 : accuracy >= 75 ? 1.25 : 1.0;
+  const scholarBonus = accuracy >= 75;
+  const bonusLabel =
+    accuracy >= 90 ? '1.5× Grand Historian Bonus' : accuracy >= 75 ? '1.25× Historian Bonus' : '';
   const baseLadderPts = Math.min(450, Math.round(score / 12) + wave * 15);
-  const ladderPts = Math.round(baseLadderPts * (scholarBonus ? 1.5 : 1.0));
+  const ladderPts = Math.round(baseLadderPts * accMult);
   const housePts =
-    (wave >= 12 ? 8 : wave >= 10 ? 5 : wave >= 6 ? 2 : wave >= 3 ? 1 : 1) + (scholarBonus ? 1 : 0);
-  return { eligible: true, ladderPts, housePts, scholarBonus };
+    (wave >= 12 ? 8 : wave >= 10 ? 5 : wave >= 6 ? 2 : 1) + (accuracy >= 90 ? 2 : accuracy >= 75 ? 1 : 0);
+  return { eligible: true, ladderPts, housePts, scholarBonus, accMult, bonusLabel };
 }
 
 function mergeBoards(localB, remoteB) {
@@ -378,7 +381,7 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
           .map((e, i) => {
             const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
             const rankBadge = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
-            const rowKey = `${e.initials}_${e.yearGroup}_${e.house}`;
+            const rowKey = `${e.callsign || e.initials}_${e.yearGroup}_${e.house}`;
             const isMe = highlightKey && rowKey === highlightKey;
             const pts = Number(e.seasonPts ?? e.score) || 0;
             return `
