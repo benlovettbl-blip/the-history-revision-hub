@@ -17103,3 +17103,230 @@ blockquote {
     animation: none !important;
   }
 }
+
+/* =========================================================================
+   Split-Hero Lesson Banner (Editorial Left Title Panel + Right Framed Photo)
+   ========================================================================= */
+.lesson-hero.lesson-hero-split {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  height: auto;
+  min-height: 225px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.lesson-hero.lesson-hero-split.ks2-hero {
+  min-height: 230px;
+}
+
+.lesson-hero.lesson-hero-split .lesson-hero-content {
+  position: relative;
+  flex: 0 0 54%;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  padding: 1.25rem 1.75rem !important;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.lesson-hero.lesson-hero-split.has-hero-cameo .lesson-hero-content {
+  padding-right: 1.75rem !important;
+}
+
+.lesson-hero.lesson-hero-split .lesson-hero-media {
+  position: relative;
+  flex: 1 1 46%;
+  min-height: 225px;
+  padding: 0 !important;
+  overflow: hidden;
+  background: #0b1120;
+}
+
+.lesson-hero.lesson-hero-split .lesson-hero-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    90deg,
+    #1b2638 0%,
+    rgba(27, 38, 56, 0.52) 13%,
+    rgba(27, 38, 56, 0) 32%
+  );
+  pointer-events: none;
+}
+
+.lesson-hero.lesson-hero-split .lesson-hero-media .lesson-hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+}
+
+.lesson-hero.lesson-hero-split .lesson-hero-bottom-tools {
+  bottom: 10px;
+  right: 12px;
+  z-index: 9;
+}
+
+.lesson-hero.lesson-hero-split.has-hero-cameo .lesson-hero-bottom-tools {
+  right: 162px;
+}
+
+/* Quiet glass-pill Listen button tucked into photo corner */
+.btn-banner-listen {
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.btn-banner-listen i {
+  color: #e2e8f0;
+  font-size: 0.72rem;
+}
+
+.btn-banner-listen:hover {
+  background: rgba(15, 23, 42, 0.94);
+  border-color: rgba(255, 255, 255, 0.58);
+  transform: translateY(-1px);
+}
+
+/* Stacked mobile card (Photo cleanly on top, title card underneath) */
+@media (max-width: 768px) {
+  .lesson-hero.lesson-hero-split {
+    flex-direction: column-reverse !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  .lesson-hero.lesson-hero-split .lesson-hero-media {
+    flex: none !important;
+    width: 100% !important;
+    height: 185px !important;
+    min-height: 185px !important;
+  }
+
+  .lesson-hero.lesson-hero-split .lesson-hero-media::before {
+    background: linear-gradient(
+      to top,
+      #141e30 0%,
+      rgba(20, 30, 48, 0.35) 22%,
+      rgba(20, 30, 48, 0) 46%
+    );
+  }
+
+  .lesson-hero.lesson-hero-split .lesson-hero-content {
+    flex: none !important;
+    width: 100% !important;
+    padding: 0.9rem 1rem 1rem 1rem !important;
+  }
+
+  .lesson-hero.lesson-hero-split.has-hero-cameo .lesson-hero-content {
+    padding-right: 1rem !important;
+  }
+
+  .lesson-hero.lesson-hero-split .lesson-hero-bottom-tools,
+  .lesson-hero.lesson-hero-split.has-hero-cameo .lesson-hero-bottom-tools {
+    bottom: 8px !important;
+    right: 10px !important;
+  }
+}
+
+/* Slim optional media strip below Split-Hero (Portrait Audio + Masterpiece Story) */
+.lesson-hero-substrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px 0;
+  padding: 2px 0;
+}
+
+.lesson-hero-subchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px 4px 5px;
+  background: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.lesson-hero-subchip-art {
+  padding-left: 11px;
+}
+
+.lesson-hero-subchip-avatar {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  min-height: 0 !important;
+  max-height: 24px !important;
+  aspect-ratio: 1 / 1;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  flex-shrink: 0;
+  display: block;
+}
+
+.lesson-hero-subchip i {
+  color: #475569;
+  font-size: 0.74rem;
+}
+
+.lesson-hero-subchip:hover {
+  background: #f8fafc;
+  border-color: #64748b;
+  color: #0f172a;
+}
+
+.lesson-hero-subchip:hover i {
+  color: #0f172a;
+}
+
+@media (max-width: 768px) {
+  .lesson-hero-substrip {
+    margin: -4px 0 10px 0;
+    gap: 6px;
+  }
+
+  .lesson-hero-subchip {
+    font-size: 0.76rem;
+    padding: 4px 10px 4px 4px;
+  }
+
+  .lesson-hero-subchip-art {
+    padding-left: 10px;
+  }
+}

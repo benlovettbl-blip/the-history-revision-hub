@@ -915,7 +915,7 @@ export function renderLesson(lesson) {
     lesson.banner_position ||
     (typeof lesson.banner === 'object' && lesson.banner ? lesson.banner.position : null);
 
-  if (!bannerPosition) bannerPosition = isKs2 ? 'center 20%' : 'center center';
+  if (!bannerPosition) bannerPosition = isKs2 ? 'center 25%' : 'center 38%';
   bannerPosition = String(bannerPosition).replace(/\bcentre\b/gi, 'center');
   const isFamilyHero =
     lesson.id &&
@@ -981,13 +981,13 @@ export function renderLesson(lesson) {
 
   let enquirySubtitle = '';
   if (isKs2 && enquiryText) {
-    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.96rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.85);"><i class="fa-solid fa-circle-question" style="color: #fde047; font-size: 0.82rem; margin-right: 6px;"></i>Key Enquiry: &ldquo;${enquiryText}&rdquo;</p>`;
+    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.98rem; margin: 0.4rem 0 0 0; line-height: 1.38; text-shadow: 0 1px 4px rgba(0,0,0,0.75);">&ldquo;${enquiryText}&rdquo;</p>`;
   } else if (isHeadingAQuestion && lesson.subtitle) {
-    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #f1f5f9; font-size: 0.9rem; font-weight: 500; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.8);"><i class="fa-solid fa-compass" style="color: #60a5fa; font-size: 0.8rem; margin-right: 6px;"></i>${lesson.subtitle}</p>`;
+    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #e2e8f0; font-size: 0.9rem; font-weight: 500; margin: 0.4rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
   } else if (enquiryText && enquiryText !== cleanLessonHeading && !isHeadingAQuestion) {
-    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.95rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.8);"><i class="fa-solid fa-circle-question" style="color: #fde047; font-size: 0.82rem; margin-right: 6px;"></i>Key Enquiry: &ldquo;${enquiryText}&rdquo;</p>`;
+    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.98rem; margin: 0.4rem 0 0 0; line-height: 1.38; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">&ldquo;${enquiryText}&rdquo;</p>`;
   } else if (lesson.subtitle) {
-    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #e2e8f0; font-size: 0.88rem; margin: 0.3rem 0 0 0; line-height: 1.3; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">${lesson.subtitle}</p>`;
+    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #e2e8f0; font-size: 0.88rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
   }
 
   const unitBadgeTitle = activeUnit?.title
@@ -1028,9 +1028,13 @@ export function renderLesson(lesson) {
       : '';
   const heroCursorRule = bannerTour ? ' cursor: pointer;' : resolvedHeroImage ? ' cursor: zoom-in;' : '';
 
-  const heroContainerStyle = isKs2
-    ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
-    : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
+  const useSplitHero = Boolean(resolvedHeroImage && !isFamilyHero);
+
+  const heroContainerStyle = useSplitHero
+    ? `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; min-height: ${isKs2 ? '230px' : '225px'}; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); margin-bottom: ${isKs2 ? '0.6rem' : '0.5rem'}; border-radius: ${isKs2 ? '12px' : '10px'}; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.09);${heroCursorRule}`
+    : isKs2
+      ? `position: relative; width: 100%; margin-left: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.6rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15,23,42,0.12); box-shadow: 0 6px 18px rgba(15,23,42,0.12);${heroCursorRule}`
+      : `position: relative; width: 100%; margin-left: 0; margin-right: 0; margin-top: 0.25rem; height: ${heroBannerHeight}; background: #0f172a; margin-bottom: 0.5rem; border-radius: 10px; overflow: hidden; border: 1px solid rgba(15,23,42,0.14); box-shadow: 0 4px 16px rgba(0,0,0,0.08);${heroCursorRule}`;
   const heroBgImgHtml = resolvedHeroImage
     ? `<img class="lesson-hero-bg-img" src="${resolvedHeroImage}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: ${bannerPosition}; pointer-events: none; z-index: 0;" />`
     : '';
@@ -1045,9 +1049,9 @@ export function renderLesson(lesson) {
   const heroCameoHtml = hasHeroCameo
     ? cameoTour
       ? `
-      <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click for Guided Audio Tour" role="button" tabindex="0" style="cursor: pointer;">
+      <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click to Listen" role="button" tabindex="0" style="cursor: pointer;">
         <img src="${cameoImageUrl}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${cameoTour.id}" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" decoding="async" />
-        <span style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(15, 23, 42, 0.92); color: #fef3c7; border: 1px solid #fbbf24; border-radius: 999px; padding: 2px 8px; font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 800; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.5); pointer-events: none;"><i class="fas fa-headphones" style="color: #fbbf24; font-size: 0.6rem;"></i> Audio Tour</span>
+        <span style="position: absolute; bottom: 5px; left: 50%; transform: translateX(-50%); background: rgba(15, 23, 42, 0.88); color: #f8fafc; border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 2px 8px; font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 700; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.45); pointer-events: none;"><i class="fas fa-headphones" style="color: #e2e8f0; font-size: 0.6rem;"></i> Listen</span>
       </div>
     `
       : `
@@ -1057,44 +1061,82 @@ export function renderLesson(lesson) {
     `
     : '';
 
+  const bannerTourSolemn = bannerTour ? isSolemnTour(bannerTour, unitId) : false;
+  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
+
+  const bannerListenBtnHtml = bannerTour
+    ? `<button type="button" class="btn-banner-listen" data-action="open-source-tour" data-tour-id="${bannerTour.id}" title="${bannerTourSolemn ? 'Listen to archival context for this photograph' : 'Listen to short audio guide for this image'}">
+        <i class="fas fa-headphones" aria-hidden="true"></i>
+        <span>${bannerTourSolemn ? 'Archival Context' : 'Listen'}</span>
+      </button>`
+    : '';
+
   const bannerInspectHtml = resolvedHeroImage
     ? `
       <div class="lesson-hero-bottom-tools no-print">
-        ${hasHeroCameo ? '' : bannerGalleryBtn}
+        ${bannerListenBtnHtml}
+        ${useSplitHero ? bannerGalleryBtn : hasHeroCameo ? '' : bannerGalleryBtn}
         ${safeBannerCap ? `<div class="lesson-banner-tooltip" role="tooltip">${safeBannerCap}</div>` : ''}
       </div>
     `
     : '';
 
-  const bannerTourSolemn = bannerTour ? isSolemnTour(bannerTour, unitId) : false;
-  const cameoTourSolemn = cameoTour ? isSolemnTour(cameoTour, unitId) : false;
-  const bannerPillBorder = bannerTourSolemn ? '#cbd5e1' : '#fbbf24';
-  const bannerPillText = bannerTourSolemn ? '#f1f5f9' : '#fef3c7';
-  const bannerDefaultCta = bannerTourSolemn ? 'Archival Context' : 'Enter the Scene';
+  const cameoShortName = String(
+    (cameoTour && (cameoTour.shortTitle || cameoTour.title)) ||
+      (iconicVisuals && iconicVisuals.cameoAlt) ||
+      'Portrait Audio',
+  )
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/\s*[—–\-:].*$/, '')
+    .trim();
+
+  const heroSubStripItems = [];
+  if (useSplitHero && hasHeroCameo) {
+    if (cameoTour) {
+      heroSubStripItems.push(`
+        <button type="button" class="lesson-hero-subchip" data-action="open-source-tour" data-tour-id="${cameoTour.id}" title="${safeCameoAlt} — Listen to Portrait Audio">
+          <img class="lesson-hero-subchip-avatar" src="${cameoImageUrl}" alt="" aria-hidden="true" decoding="async" />
+          <i class="fas fa-headphones" aria-hidden="true"></i>
+          <span>Portrait Audio: ${cameoShortName}</span>
+        </button>
+      `);
+    } else {
+      heroSubStripItems.push(`
+        <button type="button" class="lesson-hero-subchip" data-action="open-modal" data-src="${cameoImageUrl}" data-caption="${safeCameoAlt}" title="${safeCameoAlt} (Click to inspect)">
+          <img class="lesson-hero-subchip-avatar" src="${cameoImageUrl}" alt="" aria-hidden="true" decoding="async" />
+          <span>Key Portrait: ${cameoShortName}</span>
+        </button>
+      `);
+    }
+  }
+  if (useSplitHero && lessonMasterpiece) {
+    heroSubStripItems.push(`
+      <button type="button" class="lesson-hero-subchip lesson-hero-subchip-art" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" title="Open Masterpiece Story: ${lessonMasterpiece.shortTitle}">
+        <i class="fas fa-palette" aria-hidden="true"></i>
+        <span>Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})</span>
+      </button>
+    `);
+  }
+
+  const heroSubStripHtml = heroSubStripItems.length
+    ? `<div class="lesson-hero-substrip no-print">${heroSubStripItems.join('')}</div>`
+    : '';
 
   const bannerTourPillHtml =
-    bannerTour || cameoTour || lessonMasterpiece
+    !useSplitHero && (cameoTour || lessonMasterpiece)
       ? `
       <div style="margin-top: 8px; pointer-events: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
         ${
-          bannerTour
-            ? `<button type="button" data-action="open-source-tour" data-tour-id="${bannerTour.id}" style="background: rgba(15, 23, 42, 0.88); color: ${bannerPillText}; border: 1.5px solid ${bannerPillBorder}; border-radius: 999px; padding: 6px 14px; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
-                <i class="fas fa-headphones" style="color: ${bannerPillBorder};"></i>
-                <span>${bannerTourSolemn ? 'Archival Context' : bannerTour.ctaLabel || bannerDefaultCta}</span>
-              </button>`
-            : ''
-        }
-        ${
           cameoTour
-            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.88); color: ${cameoTourSolemn ? '#f1f5f9' : '#fef3c7'}; border: 1.5px solid ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'}; border-radius: 999px; padding: 6px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
-                <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#fbbf24'};"></i>
+            ? `<button type="button" class="hrh-mobile-cameo-pill" data-action="open-source-tour" data-tour-id="${cameoTour.id}" style="background: rgba(15, 23, 42, 0.85); color: #f8fafc; border: 1px solid rgba(255,255,255,0.28); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.76rem; font-weight: 700; cursor: pointer; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
+                <i class="fas fa-user-circle" style="color: ${cameoTourSolemn ? '#cbd5e1' : '#e2e8f0'};"></i>
                 <span>Portrait Clue</span>
               </button>`
             : ''
         }
         ${
           lessonMasterpiece
-            ? `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.92); color: #fef3c7; border: 1.5px solid #f59e0b; border-radius: 999px; padding: 6px 14px; font-family: 'Inter', sans-serif; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); backdrop-filter: blur(4px);">
+            ? `<button type="button" class="hrh-lesson-masterpiece-pill" data-action="open-masterpiece" data-source-id="${lessonMasterpiece.id}" style="background: rgba(15, 23, 42, 0.9); color: #fef3c7; border: 1px solid rgba(251,191,36,0.55); border-radius: 999px; padding: 5px 12px; font-family: 'Inter', sans-serif; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 3px 10px rgba(0,0,0,0.35); backdrop-filter: blur(4px);">
                 <i class="fas fa-palette" style="color: #fbbf24;"></i>
                 <span>Masterpiece Story: ${lessonMasterpiece.shortTitle} (${lessonMasterpiece.duration})</span>
               </button>`
@@ -1104,7 +1146,24 @@ export function renderLesson(lesson) {
     `
       : '';
 
-  html += `
+  html += useSplitHero
+    ? `
+      <div class="lesson-hero lesson-hero-split${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
+        <div class="lesson-hero-content">
+          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
+            <span style="color: #cbd5e1; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6);">${heroEyebrow}</span>
+          </div>
+          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.56rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
+          ${enquirySubtitle}
+        </div>
+        <div class="lesson-hero-media">
+          ${heroBgImgHtml}
+          ${bannerInspectHtml}
+        </div>
+      </div>
+      ${heroSubStripHtml}
+    `
+    : `
       <div class="lesson-hero${heroExtraClass}${isKs2 ? ' ks2-hero' : ''}${hasHeroCameo ? ' has-hero-cameo' : ''}"${heroZoomAttrs} style="${heroContainerStyle}">
         ${heroBgImgHtml}
         <div style="${heroOverlayStyle}"></div>
