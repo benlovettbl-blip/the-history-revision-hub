@@ -1344,11 +1344,13 @@ async function mountActiveTabContent(options = {}) {
   const qWrap = document.getElementById('ehub-panel-questions');
   const sWrap = document.getElementById('ehub-panel-spec');
   const mWrap = document.getElementById('ehub-panel-mocks');
+  const rWrap = document.getElementById('ehub-panel-review');
   if (!qWrap || !sWrap || !mWrap) return;
 
   qWrap.style.display = tab === 'questions' ? 'block' : 'none';
   sWrap.style.display = tab === 'spec' ? 'block' : 'none';
   mWrap.style.display = tab === 'mocks' ? 'block' : 'none';
+  if (rWrap) rWrap.style.display = tab === 'review' ? 'block' : 'none';
 
   if (tab === 'questions') {
     const specTree = await loadUnitSpecTree(unitId);
@@ -1400,6 +1402,12 @@ async function mountActiveTabContent(options = {}) {
     await ensureUnitLoaded(unitId);
     const { renderMockExamsIntoContainer } = await import('./views.js');
     await renderMockExamsIntoContainer(mWrap, unitId);
+  } else if (tab === 'review') {
+    stopExamTrainerAudioAndTimers();
+    const urlParams =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+    const { renderMockReviewStudio } = await import('./mock_review_studio.js');
+    await renderMockReviewStudio('ehub-review-mount', { urlParams });
   }
 }
 
@@ -1482,6 +1490,15 @@ function renderHubShellDOM(mainEl) {
             <i class="fa-solid fa-file-pdf"></i>
             <span>3. Mock Papers &amp; Trends</span>
           </button>
+          <button
+            type="button"
+            class="ehub-tab-btn ${hubState.activeTab === 'review' ? 'is-active' : ''}"
+            data-ehub-action="switch-tab"
+            data-tab="review"
+          >
+            <i class="fa-solid fa-clipboard-check"></i>
+            <span>4. Mock Review</span>
+          </button>
         </div>
       </header>
 
@@ -1495,6 +1512,10 @@ function renderHubShellDOM(mainEl) {
       </div>
 
       <div id="ehub-panel-mocks" style="display:none;"></div>
+
+      <div id="ehub-panel-review" style="display:none;">
+        <div id="ehub-review-mount"></div>
+      </div>
     </div>
   `;
 
@@ -1595,15 +1616,25 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
 
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
-  const urlTab = urlParams?.get('tab') || '';
+  const urlTab = (urlParams?.get('tab') || '').toLowerCase();
+  const urlView = (urlParams?.get('view') || '').toLowerCase();
+  const urlSlot = urlParams?.get('slot') || '';
   const hasUrlEq = Boolean(urlParams?.get('eq') || options.questionNum || typeof options.lessonIndex === 'number');
 
   // Resolve initial tab:
-  // 1. Explicit option or URL param (?tab=spec | ?tab=mocks | ?tab=radar | ?tab=official)
+  // 1. Explicit option or URL param (?tab=spec | ?tab=mocks | ?tab=review | ?view=mock-review)
   // 2. Always default to Tab 1 ('questions' — Paper Blueprint & Quick Questions) so both Year 11s
   //    and teachers projecting in class land on instant questions first, with Tab 3 ('mocks') 1 click away!
-  if (options.initialTab && ['questions', 'spec', 'mocks'].includes(options.initialTab)) {
+  if (options.initialTab && ['questions', 'spec', 'mocks', 'review'].includes(options.initialTab)) {
     hubState.activeTab = options.initialTab;
+  } else if (
+    urlTab === 'review' ||
+    urlTab === 'mock-review' ||
+    urlView === 'mock-review' ||
+    urlView === 'mock_review' ||
+    urlView === 'mock-feedback'
+  ) {
+    hubState.activeTab = 'review';
   } else if (urlTab === 'spec' || urlTab === 'mindmap' || urlTab === 'checklist') {
     hubState.activeTab = 'spec';
   } else if (
@@ -1615,6 +1646,12 @@ export async function renderGcseExamSpecHub(rawUnitId, options = {}) {
     hubState.activeTab = 'mocks';
   } else {
     hubState.activeTab = 'questions';
+  }
+
+  if (options.slotId) {
+    hubState.activeSlotId = options.slotId;
+  } else if (urlSlot && hubState.activeTab === 'questions') {
+    hubState.activeSlotId = urlSlot;
   }
 
   if (isColdMobilePupilMode() && hubState.activeTab === 'mocks') {

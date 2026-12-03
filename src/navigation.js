@@ -1393,8 +1393,21 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (rawView === 'lesson' || rawView === 'lessons' || rawView === 'unit') {
     viewName = 'lessons';
     param = param || state.selectedUnitId || window.currentUnitId || 'great_war_part2';
-  } else if (rawView === 'trend-radar' || rawView === 'matrix' || rawView === 'exam-matrix') {
+  } else if (
+    rawView === 'trend-radar' ||
+    rawView === 'matrix' ||
+    rawView === 'exam-matrix' ||
+    rawView === 'mock-review' ||
+    rawView === 'mock_review' ||
+    rawView === 'mock-feedback'
+  ) {
     viewName = 'mock-exams';
+    if (
+      ['mock-review', 'mock_review', 'mock-feedback'].includes(rawView) &&
+      (!options || !options.initialTab)
+    ) {
+      options = { ...(options || {}), initialTab: 'review' };
+    }
   } else if (
     rawView === 'exam' ||
     rawView === 'exam-trainer' ||

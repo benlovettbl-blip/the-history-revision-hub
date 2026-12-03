@@ -1,0 +1,742 @@
+/* ==========================================================================
+   The History Revision Hub — GCSE Edexcel (1HI0) Mock Review & Revision Builder
+   100% Client-Side (Zero Server Upload / UK-GDPR Clean)
+   ========================================================================== */
+
+.mrs-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #0f172a;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.mrs-wrap *,
+.mrs-wrap *::before,
+.mrs-wrap *::after {
+  box-sizing: border-box;
+}
+
+.mrs-card {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.mrs-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.mrs-card-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mrs-privacy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.mrs-setup-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.mrs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mrs-label {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+}
+
+.mrs-input,
+.mrs-select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 11px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  background: #ffffff;
+  font-family: inherit;
+}
+
+.mrs-input:focus,
+.mrs-select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+/* 4-Paper Selector Grid */
+.mrs-paper-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mrs-paper-pick-box {
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  border-radius: 11px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.mrs-paper-pick-box.is-sat {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.mrs-paper-pick-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mrs-paper-pick-name {
+  font-size: 0.82rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.mrs-sat-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #1e40af;
+  cursor: pointer;
+}
+
+.mrs-sat-toggle input {
+  width: 17px;
+  height: 17px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+/* Revision Habits Multi-Tap Strip */
+.mrs-habits-wrap {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 12px;
+  margin-top: 4px;
+}
+
+.mrs-habits-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 7px;
+}
+
+.mrs-habit-chip {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.mrs-habit-chip:hover {
+  border-color: #64748b;
+}
+
+.mrs-habit-chip.is-active {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.mrs-habit-chip.is-warning.is-active {
+  background: #b45309;
+  border-color: #b45309;
+  color: #ffffff;
+}
+
+.mrs-setup-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.mrs-btn {
+  appearance: none;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.83rem;
+  font-weight: 800;
+  padding: 8px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.mrs-btn:hover {
+  transform: translateY(-1px);
+  background: #f8fafc;
+}
+
+.mrs-btn-primary {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  border-color: #1e40af;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+
+.mrs-btn-primary:hover {
+  background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+  color: #ffffff;
+}
+
+.mrs-btn-emerald {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  border-color: #047857;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.24);
+}
+
+.mrs-btn-emerald:hover {
+  background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+  color: #ffffff;
+}
+
+.mrs-toast {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #065f46;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* Paper Sub-Tabs */
+.mrs-paper-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mrs-paper-tab {
+  appearance: none;
+  flex: 1 1 170px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  border-radius: 11px;
+  padding: 10px 12px;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: all 0.14s ease;
+}
+
+.mrs-paper-tab.is-active {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+.mrs-paper-tab-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.mrs-paper-tab-sub {
+  font-size: 0.74rem;
+  opacity: 0.85;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Question Rows */
+.mrs-q-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.mrs-q-card {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.mrs-q-card.is-strong {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+.mrs-q-card.is-priority {
+  border-color: #fca5a5;
+  background: #fffbfb;
+}
+
+.mrs-q-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto minmax(0, 1.1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.mrs-q-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mrs-q-num {
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.mrs-q-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.mrs-q-hint {
+  font-size: 0.76rem;
+  color: #475569;
+  margin-top: 3px;
+}
+
+.mrs-score-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.mrs-mark-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 3px 8px;
+}
+
+.mrs-mark-input {
+  width: 54px;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: 900;
+  color: #0f172a;
+  text-align: center;
+  font-family: inherit;
+}
+
+.mrs-mark-input:focus {
+  outline: none;
+}
+
+.mrs-mark-max {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #64748b;
+}
+
+.mrs-q-badge-strong {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.mrs-q-auto-kt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #1e40af;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.mrs-q-choice-pills {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.mrs-choice-pill {
+  appearance: none;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.73rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mrs-choice-pill.is-active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.mrs-q-diag-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mrs-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.mrs-reason-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  cursor: pointer;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: #1e293b;
+}
+
+.mrs-reason-item.is-checked {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.mrs-reason-item input {
+  margin-top: 2px;
+  width: 16px;
+  height: 16px;
+  accent-color: #2563eb;
+  flex-shrink: 0;
+}
+
+.mrs-cat-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 900;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.mrs-cat-K {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.mrs-cat-T {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.mrs-cat-P {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.mrs-note-input {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #0f172a;
+  background: #ffffff;
+  font-family: inherit;
+}
+
+.mrs-collapse-toggle {
+  appearance: none;
+  border: 1px solid #bbf7d0;
+  background: #ffffff;
+  color: #166534;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* Dashboard & Revision Plan */
+.mrs-dash-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mrs-stat-box {
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 13px 14px;
+}
+
+.mrs-stat-big {
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.1;
+  margin: 4px 0;
+}
+
+.mrs-stat-sub {
+  font-size: 0.8rem;
+  color: #475569;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.mrs-bar-track {
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.mrs-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb 0%, #3b82f6 100%);
+  border-radius: 999px;
+}
+
+.mrs-shelves-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mrs-shelf {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 13px;
+  padding: 14px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mrs-shelf-title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 900;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mrs-plan-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #2563eb;
+  border-radius: 9px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mrs-plan-item.is-skill {
+  border-left-color: #d97706;
+}
+
+.mrs-plan-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mrs-plan-item-name {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.mrs-lost-pill {
+  font-size: 0.72rem;
+  font-weight: 900;
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.mrs-plan-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mrs-plan-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 4px 9px;
+  border-radius: 7px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mrs-plan-link:hover {
+  background: #dbeafe;
+}
+
+.mrs-spec-details summary {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #1e40af;
+  cursor: pointer;
+  margin-top: 2px;
+}
+
+.mrs-spec-details ul {
+  margin: 6px 0 0;
+  padding-left: 16px;
+  font-size: 0.76rem;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.mrs-export-bar {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mrs-export-copy h3 {
+  margin: 0 0 3px;
+  font-size: 0.98rem;
+  font-weight: 900;
+}
+
+.mrs-export-copy p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
+
+.mrs-export-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .mrs-setup-grid,
+  .mrs-paper-picker-grid,
+  .mrs-dash-grid,
+  .mrs-shelves-grid,
+  .mrs-reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mrs-q-top {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .mrs-card {
+    padding: 12px 12px;
+  }
+}

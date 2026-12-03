@@ -791,7 +791,14 @@ const bootHistoryHubApp = async () => {
     } else if (normView === 'lesson' || normView === 'lessons' || normView === 'unit') {
       normView = 'lessons';
       normUnit = normUnit || 'great_war_part2';
-    } else if (normView === 'trend-radar' || normView === 'matrix' || normView === 'exam-matrix') {
+    } else if (
+      normView === 'trend-radar' ||
+      normView === 'matrix' ||
+      normView === 'exam-matrix' ||
+      normView === 'mock-review' ||
+      normView === 'mock_review' ||
+      normView === 'mock-feedback'
+    ) {
       normView = 'mock-exams';
     } else if (
       normView === 'exam' ||
@@ -840,6 +847,7 @@ const bootHistoryHubApp = async () => {
     return { view: normView, unit: normUnit };
   };
 
+  const initialRawView = (view || '').toLowerCase().trim();
   const initialNorm = normalizeViewAndUnit(view, unit);
   view = initialNorm.view;
   unit = initialNorm.unit;
@@ -1004,6 +1012,8 @@ const bootHistoryHubApp = async () => {
       ...(initialArcadeGame ? { game: initialArcadeGame } : {}),
       lessonScope: urlParams.get('arcadeLesson') || 'all',
     });
+  } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
+    await switchView(view, unit, true, { initialTab: 'review' });
   } else {
     await switchView(view, unit, true);
   }
