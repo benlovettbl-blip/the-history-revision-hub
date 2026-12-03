@@ -32,6 +32,10 @@ const THUMB_CONFIG = {
   masterpiece_armada_portrait: { xPct: 48, yPct: 36, zoom: 1.25, line1: 'ROYAL', line2: 'PROPAGANDA' },
   masterpiece_wright_air_pump: { xPct: 50, yPct: 40, zoom: 1.45, line1: 'SCIENCE OR', line2: 'CRUELTY?' },
   masterpiece_sargent_gassed: { xPct: 48, yPct: 50, zoom: 1.35, line1: 'LOOK AT', line2: 'THE SKY' },
+  masterpiece_bayeux_tapestry: { xPct: 30, yPct: 44, zoom: 1.4, line1: 'HELMET OFF', line2: 'AT HASTINGS' },
+  masterpiece_charles_i_execution: { xPct: 50, yPct: 52, zoom: 1.5, line1: 'IMPOSSIBLE', line2: 'TIME GLITCH' },
+  masterpiece_hogarth_gin_lane: { xPct: 48, yPct: 60, zoom: 1.35, line1: 'DRUNK FOR', line2: 'A PENNY' },
+  masterpiece_versailles_1919: { xPct: 50, yPct: 74, zoom: 1.2, line1: 'WHY ARE THEY', line2: 'SO TINY?' },
 };
 
 function findChromePath() {

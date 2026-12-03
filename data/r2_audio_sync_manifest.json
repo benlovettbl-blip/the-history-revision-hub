@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-03T00:05:57.447Z",
+  "updatedAt": "2026-12-03T00:49:13.191Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -55853,57 +55853,113 @@
       "sha256": "a65c7d516b4dc55d82151daef0213aa9d71ccdd4fe663d846085367373fd2428",
       "md5": "6a56f0fed5aec337d3de4189f69d7ad1",
       "bytes": 886508,
-      "mtimeMs": 1796255805053,
+      "mtimeMs": 1796257995971,
       "uploadedAt": "2026-12-02T23:18:24.770Z"
     },
     "audio/source_tours/painter_holbein_v1.mp3": {
       "sha256": "3d9fde9f3fcacf89f744953dd8999802dbea2283e58bb7530b09c550ea50fb06",
       "md5": "98fc9e87ab4915d58a8aca04599e0914",
       "bytes": 383084,
-      "mtimeMs": 1796255799239,
+      "mtimeMs": 1796257993636,
       "uploadedAt": "2026-12-02T23:18:24.775Z"
     },
     "audio/source_tours/painter_sargent_v1.mp3": {
       "sha256": "5a4e73463305ed74674010f1cde903ad473bed4fee4cefac50926f54f6c02721",
       "md5": "23f219a794561c8deac807ddadaaf6a3",
       "bytes": 396332,
-      "mtimeMs": 1796255806710,
+      "mtimeMs": 1796257997108,
       "uploadedAt": "2026-12-02T23:18:24.785Z"
     },
     "audio/source_tours/masterpiece_holbein_ambassadors_v4.mp3": {
       "sha256": "c46be2fa1af2b7d5493d6427b77a176b60c259d5ca208d5b5c477ddca09f2400",
       "md5": "998238866bac865c48caa45d240daa9b",
       "bytes": 977516,
-      "mtimeMs": 1796255797300,
+      "mtimeMs": 1796257992535,
       "uploadedAt": "2026-12-02T23:18:24.840Z"
     },
     "audio/source_tours/masterpiece_wright_air_pump_v4.mp3": {
       "sha256": "a94ba4304b989143b7b151f3eb01e197e9cd3127fa3f4646b5c58af07901c3a0",
       "md5": "17524c712115121f077a4ca5e3fc13e7",
       "bytes": 763244,
-      "mtimeMs": 1796255966584,
+      "mtimeMs": 1796257999292,
       "uploadedAt": "2026-12-03T00:05:57.371Z"
     },
     "audio/source_tours/masterpiece_armada_portrait_v4.mp3": {
       "sha256": "1ff6e4d27bf25d98bc978158a3180ae5625baecbbe582b89d95e0c553691678a",
       "md5": "7ac953942dbe5b5f5439446a47c82489",
       "bytes": 704492,
-      "mtimeMs": 1796256264261,
+      "mtimeMs": 1796258002523,
       "uploadedAt": "2026-12-03T00:05:57.373Z"
     },
     "audio/source_tours/painter_wright_v1.mp3": {
       "sha256": "170e01ca21fb51ed7c6f1389c16805ef2caf87bb6da6805619c703c843a4aa5f",
       "md5": "18d57feb7a42f71457f02ee06e50a824",
       "bytes": 348140,
-      "mtimeMs": 1796256118593,
+      "mtimeMs": 1796258000412,
       "uploadedAt": "2026-12-03T00:05:57.395Z"
     },
     "audio/source_tours/painter_gower_v1.mp3": {
       "sha256": "ca8770981f668081a01f3723a457a1a6ad81764905772ec9e6978bd3d7c8d577",
       "md5": "9dea2cdcf1f7996bab2748080ff98888",
       "bytes": 356972,
-      "mtimeMs": 1796256345844,
+      "mtimeMs": 1796258003771,
       "uploadedAt": "2026-12-03T00:05:57.446Z"
+    },
+    "audio/source_tours/painter_charles_print_v1.mp3": {
+      "sha256": "71f12d3024daece518d1c18e5ee1736f7c45e09560a52d729efd50e4f3fbda72",
+      "md5": "4df61e14d69c511c45ebe82ed8aefebf",
+      "bytes": 322028,
+      "mtimeMs": 1796258543047,
+      "uploadedAt": "2026-12-03T00:49:13.004Z"
+    },
+    "audio/source_tours/painter_bayeux_v1.mp3": {
+      "sha256": "ae67837b9311065c2fd767e1aed38a0acff6f685c9c0fc5b0abd9c88c83ecc88",
+      "md5": "7c45292a67a7bddfcc662f09d51cb19d",
+      "bytes": 370604,
+      "mtimeMs": 1796258233669,
+      "uploadedAt": "2026-12-03T00:49:13.007Z"
+    },
+    "audio/source_tours/masterpiece_bayeux_tapestry_v4.mp3": {
+      "sha256": "7e958f233228f71ed90e12f79e5edd185d787cfdf8339e73320d18623881d12f",
+      "md5": "a0bcc95ef762baaf4e2d13a0ac75de20",
+      "bytes": 668204,
+      "mtimeMs": 1796258109849,
+      "uploadedAt": "2026-12-03T00:49:13.018Z"
+    },
+    "audio/source_tours/masterpiece_hogarth_gin_lane_v4.mp3": {
+      "sha256": "ee34bf06feec50f663f41735abaa8b67aa115c7ff96576c3f577aef779460bb3",
+      "md5": "fb4dcdad466689ce52835a15daeb93aa",
+      "bytes": 769196,
+      "mtimeMs": 1796258626869,
+      "uploadedAt": "2026-12-03T00:49:13.044Z"
+    },
+    "audio/source_tours/masterpiece_versailles_1919_v4.mp3": {
+      "sha256": "e766fa4e88d620176a4fb144ee1c5eead82e7818fabe7b04c5a6b316c7d88030",
+      "md5": "4423289bad031fdc02e2631879555dd0",
+      "bytes": 930476,
+      "mtimeMs": 1796258802315,
+      "uploadedAt": "2026-12-03T00:49:13.066Z"
+    },
+    "audio/source_tours/masterpiece_charles_i_execution_v4.mp3": {
+      "sha256": "01fb724ec54c647189a9dbd0cd87abf16322c7ff1099625b5fe6ad491d0fa926",
+      "md5": "4036d2ee556f7067d10289ef28881f40",
+      "bytes": 848300,
+      "mtimeMs": 1796258361318,
+      "uploadedAt": "2026-12-03T00:49:13.100Z"
+    },
+    "audio/source_tours/painter_orpen_v1.mp3": {
+      "sha256": "f60cf3f30d8534c165fb75582ff741b66ca79cf81df931b0af4010e150f255b9",
+      "md5": "0b0bcbe1ac2177450e70f4f69c42f41e",
+      "bytes": 416876,
+      "mtimeMs": 1796258933920,
+      "uploadedAt": "2026-12-03T00:49:13.139Z"
+    },
+    "audio/source_tours/painter_hogarth_v1.mp3": {
+      "sha256": "e83a8e438949391fb3f4b041fff5e173968eefc9e59e9a045680ebb5182f6af6",
+      "md5": "9a3ee8856a2c78788020b6e77968d1bf",
+      "bytes": 365036,
+      "mtimeMs": 1796258709734,
+      "uploadedAt": "2026-12-03T00:49:13.190Z"
     }
   }
 }

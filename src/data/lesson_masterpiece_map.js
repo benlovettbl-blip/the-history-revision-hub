@@ -23,6 +23,11 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Armada Portrait',
       duration: '1:28',
     },
+    lesson_4: {
+      id: 'execution_charles_i_1649',
+      shortTitle: 'Execution of Charles I',
+      duration: '1:46',
+    },
   },
   eee: {
     lesson_2_4: {
@@ -63,12 +68,64 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Air Pump',
       duration: '1:35',
     },
+    lesson_3: {
+      id: 'hogarth_gin_lane',
+      shortTitle: 'Gin Lane',
+      duration: '1:36',
+    },
+  },
+  crime_punishment: {
+    lesson_3_1: {
+      id: 'hogarth_gin_lane',
+      shortTitle: 'Gin Lane',
+      duration: '1:36',
+    },
+  },
+  anglo_saxon_norman: {
+    lesson_4: {
+      id: 'bayeux_tapestry_1066',
+      shortTitle: 'The Bayeux Tapestry',
+      duration: '1:23',
+    },
+  },
+  medieval_england: {
+    lesson_1: {
+      id: 'bayeux_tapestry_1066',
+      shortTitle: 'The Bayeux Tapestry',
+      duration: '1:23',
+    },
+  },
+  ks2_anglo_saxons_vikings: {
+    lesson_6: {
+      id: 'bayeux_tapestry_1066',
+      shortTitle: 'The Bayeux Tapestry',
+      duration: '1:23',
+    },
   },
   great_war_part2: {
     lesson_2_trenches_haig: {
       id: 'sargent_gassed',
       shortTitle: 'Gassed',
       duration: '1:51',
+    },
+    lesson_5_versailles: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:56',
+    },
+  },
+  aqa_conflict_interwar: {
+    lesson_2: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:56',
+    },
+  },
+  weimar_nazi_germany: {
+    lesson_1_1: {
+      id: 'orpen_signing_treaty_versailles_1919',
+      shortTitle: 'Treaty of Versailles',
+      duration: '1:56',
     },
   },
 };

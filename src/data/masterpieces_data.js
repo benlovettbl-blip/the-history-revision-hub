@@ -1166,7 +1166,7 @@ export const MASTERPIECES_DATA = [
     medium: 'Engraving and broadside woodcut on paper',
     location: 'British Museum Department of Prints and Drawings, London',
     dimensions: '31 cm × 38 cm',
-    image: '/images/charles_i_execution.jpg',
+    image: '/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg',
     curatorBadge: 'Art Spotlight · Contemporary Regicide Broadside',
     curatorHook:
       'A rare contemporary visual record of the most shocking event in English constitutional history: the public beheading of an anointed monarch outside his own palace. Double ranks of Parliamentary cavalry cordon off the scaffold from the stunned London crowd.',

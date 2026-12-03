@@ -688,6 +688,682 @@
           "text": "England had barely scraped past an invasion thanks to Atlantic gales, yet this canvas sold the myth of an unstoppable empire. Every filtered power-post on your phone today is still running Elizabeth’s 1588 playbook."
         }
       ]
+    },
+    {
+      "id": "masterpiece_bayeux_tapestry",
+      "mode": "source_tour",
+      "title": "The Bayeux Tapestry: Norman Cavalry & The Shield Wall at Hastings",
+      "eyebrow": "Canterbury Embroiderers · c. 1070–1077",
+      "image": "/images/bayeux_william_hastings_wide.jpg",
+      "credit": "The Bayeux Tapestry (Scene 55: Duke William raises his helmet at the Battle of Hastings, c. 1070–1077), wool embroidery on linen. Bayeux Museum, Normandy (Public Domain).",
+      "visualDare": {
+        "prompt": "Helmet Off: Tap the exact warrior lifting his iron helmet to prove he is still alive — or press Listen.",
+        "targetX": 20,
+        "targetY": 38,
+        "radius": 14,
+        "hitText": "Spot on — that is Duke William pushing back his nasal bar so his panicking knights can see his face!",
+        "missText": "Scan just to the left of centre under the stitched Latin word WILLELM..."
+      },
+      "painterTrack": {
+        "id": "painter_bayeux",
+        "buttonLabel": "Meet the Stitchers",
+        "name": "The Canterbury Embroiderers",
+        "dates": "c. 1070–1077",
+        "image": "/images/bayeux_william_hastings_wide.jpg",
+        "caption": "Coloured wool thread on bleached linen strip (c. 1070–1077), Bayeux Museum, Normandy.",
+        "matPrompt": "Who actually stitched this 70-metre Norman victory comic strip — and why wasn’t it technically a ‘tapestry’?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Stitch, Not Weave",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "crisp, enthusiastic British textile detective busting a famous myth",
+            "scale": 2.1,
+            "originX": 50,
+            "originY": 48,
+            "text": "First confession: the Bayeux Tapestry isn’t actually a tapestry at all. A tapestry is woven on a loom, whereas this seventy-metre strip is pure wool embroidery, stitched by hand onto pale bleached linen."
+          },
+          {
+            "id": "p2",
+            "label": "2. Conquered Hands",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "reflective, intrigued British historian uncovering hidden makers",
+            "scale": 2.3,
+            "originX": 28,
+            "originY": 44,
+            "text": "And here is the twist: Normandy’s Bishop Odo ordered it to celebrate the conquest of England, yet the Latin spellings and world-famous needlework almost certainly came from conquered Anglo-Saxon women in Canterbury workshops."
+          },
+          {
+            "id": "p3",
+            "label": "3. Conquered Courage",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "warm, incisive British documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "That may explain why King Harold’s English soldiers look anything but cowardly on the linen — their own sisters and neighbours were holding the needles."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did Bishop Odo put his own half-brother Duke William lifting his helmet at the heart of this scene — right alongside rumours that Harold’s line was breaking?",
+          "tip": "Think about what happens to a medieval army the second soldiers believe their leader is dead."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "During the afternoon of 14 October 1066 at Hastings, rumour spread through the Norman left flank that Duke William had been killed, triggering a chaotic retreat down Senlac Hill.",
+            "The Bayeux embroidery was commissioned in the 1070s by William’s half-brother Bishop Odo of Bayeux and measures nearly 70 metres long in 58 numbered scenes.",
+            "English needlework (*opus anglicanum*) was prized across eleventh-century Europe, making Canterbury workshops the most likely makers."
+          ],
+          "task": "Write a 3-sentence exhibition label explaining how this stitched panel turns a panic at Hastings into Norman legitimacy. Use TWO facts above AND TWO visual details from the embroidery."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the gesture proving William is still alive, and Pin 2 showing combined-arms Norman tactics in action."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 50, "y": 88, "cue": "Bottom margin strip", "prompt": "Which group of Norman troops runs along the lower edge, and how are they armed?" },
+        { "num": 2, "x": 20, "y": 38, "cue": "Left rider under ‘WILLELM’", "prompt": "What is he doing with his iron helmet — and why right now?" },
+        { "num": 3, "x": 36, "y": 41, "cue": "Rider behind the banner", "prompt": "How is his gesture directing everyone else’s eyes across the cloth?" },
+        { "num": 4, "x": 68, "y": 46, "cue": "Right-hand horsemen", "prompt": "Look at their kite shields, lances, and chainmail: what makes cavalry lethal here?" },
+        { "num": 5, "x": 50, "y": 11, "cue": "Top margin border", "prompt": "Why do beasts and winged creatures prowl above the battle?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rain of Arrows",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "urgent, kinetic British sports-replay commentator opening low on the action",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 88,
+          "text": "Start right down in the bottom gutter! Nine tiny Norman archers sprinting barefoot or booted with full quivers, loosing volley after volley uphill."
+        },
+        {
+          "id": "b2",
+          "label": "2. Panic at the Line",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "brisk, breathless British historian calling a crisis on the battlefield",
+          "scale": 2.5,
+          "originX": 20,
+          "originY": 40,
+          "text": "Because the main battle has stalled — and panic is tearing through the Norman horses! Zoom up left to the man under the stitched letters WILLELM."
+        },
+        {
+          "id": "b3",
+          "label": "3. Helmet Off!",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, excited British critic breaking down the gesture frame-by-frame",
+          "scale": 2.5,
+          "originX": 20,
+          "originY": 40,
+          "text": "Look at his left hand! He is grabbing the iron nose-guard of his own conical helmet and wrenching it back off his face in the middle of a cavalry charge."
+        },
+        {
+          "id": "b4",
+          "label": "4. Look at the Duke",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "fast, authoritative British voice spotlighting the rallying figure",
+          "scale": 2.4,
+          "originX": 36,
+          "originY": 41,
+          "text": "And right behind him, Eustace of Boulogne clutches a papal-style banner in one hand and points dead straight at William’s bare face: ‘Look! The Duke still lives!’"
+        },
+        {
+          "id": "b5",
+          "label": "5. The Charge Locks In",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "rhythmic, dynamic British narrator riding the horizontal motion",
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 46,
+          "text": "Sweep right and the momentum flips instantly — red, blue, and rust-coloured stallions thundering forward under the stitched caption HIC FRANCI PUGNANT: Here the French fight."
+        },
+        {
+          "id": "b6",
+          "label": "6. Watching Monsters",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "curious, crisp British voice glancing upward",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 12,
+          "text": "Even the top margin turns wild: crouched lions and winged dragons prowl above the riders like ancient warnings that kingdoms only change hands by blood."
+        },
+        {
+          "id": "b7",
+          "label": "7. Who Stitched the Myth?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "incisive, memorable British documentary voice posing the big question",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Fourteen syllables of Latin, thousands of wool stitches, and one near-disaster turned into an unstoppable triumph. Notice how a single helmet lifted in linen still shapes who we think won Hastings easily."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_charles_i_execution",
+      "mode": "source_tour",
+      "title": "The Execution of King Charles I outside the Banqueting House, Whitehall",
+      "eyebrow": "German News Broadside · 1649",
+      "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+      "credit": "Contemporary German broadside engraving of the Execution of King Charles I outside Whitehall Banqueting House (dated 1649, lettered C.R.V.N.). British Museum / Public Domain.",
+      "visualDare": {
+        "prompt": "Time Glitch: Tap the impossible spot on the scaffold where two different moments happen at once — or press Listen.",
+        "targetX": 50,
+        "targetY": 54,
+        "radius": 14,
+        "hitText": "Got it! His body kneels bleeding on the block while his severed head is ALREADY held high beside it!",
+        "missText": "Zoom straight onto the dark wooden platform in front of the tall windows..."
+      },
+      "painterTrack": {
+        "id": "painter_charles_print",
+        "buttonLabel": "Meet the Printers",
+        "name": "Continental News Engravers",
+        "dates": "1649",
+        "image": "/images/ks3_mrp/mrp_l5_b3_execution_charles_i_whitehall_1649.jpg",
+        "caption": "Abscheulichste Unerhörte Execution (German printed news broadside, 1649).",
+        "matPrompt": "Why did foreign engravers rush prints of Charles I’s death into streets across Europe within weeks?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Viral Breaking News",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "urgent, streetwise British historian explaining early modern print news",
+            "scale": 2.0,
+            "originX": 50,
+            "originY": 16,
+            "text": "When Parliament chopped off Charles I’s head on 30 January 1649, there were no cameras — yet within weeks, broadsides like this German sheet sold out from Amsterdam to Frankfurt like breaking-news posters."
+          },
+          {
+            "id": "p2",
+            "label": "2. Cutting Copper Fast",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "sharp, pragmatic British narrator explaining workshop shortcuts",
+            "scale": 2.2,
+            "originX": 50,
+            "originY": 53,
+            "text": "Wait times killed sales. Foreign engravers had never seen Whitehall inside out, so they worked from breathless eyewitness pamphlets, sketched Inigo Jones’s Banqueting House, and etched the whole story onto one copper plate at top speed."
+          },
+          {
+            "id": "p3",
+            "label": "3. Sympathy & Shock",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "crisp, analytical British historian",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Notice the German headline doesn’t call it justice — it calls it an ‘abominable, unheard-of execution’. Europe’s kings were watching in terror."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "If you only used this German print as evidence for 30 January 1649, what would it get dead right — and why must historians treat its ‘martyr’ angle with caution?",
+          "tip": "Check who floats in the clouds at the top and what happens on the scaffold simultaneously."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 30 January 1649 at around 2 p.m., King Charles I was beheaded on a black-draped scaffold outside the Banqueting House in Whitehall, London, attended by Bishop Juxon and Parliamentary Colonels Tomlinson and Hacker.",
+            "Waiters and crowds watched from rooftops and windows while Parliamentary cavalry stood along the front railings to control the square.",
+            "This contemporary German broadside (‘Abscheulichste Unerhörte Execution’) was produced abroad immediately after news reached mainland Europe."
+          ],
+          "task": "Write a 3-sentence caption explaining why this engraving is vital yet tricky primary evidence. Include TWO facts above AND TWO visual clues from the print."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual cue treating Charles I as a martyr, and Pin 2 on a realistic crowd reaction below the scaffold."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 50, "y": 14, "cue": "Top clouds & ovals", "prompt": "Who are the three portraits framed above Whitehall — and why put Charles in clouds?" },
+        { "num": 2, "x": 50, "y": 54, "cue": "Centre scaffold (A & F)", "prompt": "Look carefully at the body and the severed head: what is physically impossible here?" },
+        { "num": 3, "x": 50, "y": 30, "cue": "Balcony & steep roof", "prompt": "What does the placement of spectators up here reveal about public curiosity?" },
+        { "num": 4, "x": 85, "y": 82, "cue": "Bottom-right crowd", "prompt": "What is happening to the woman in the foreground as the axe falls?" },
+        { "num": 5, "x": 50, "y": 96, "cue": "Printed legend strip (A–F)", "prompt": "How does numbering key figures like a diagram change how we use this print?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clouds Over Whitehall",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "inquisitive, crisp British myth-buster opening high on the sheet",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 14,
+          "text": "Wait — why is the most famous picture of an English king’s death printed in German? Look straight at the top sky: General Fairfax on the left, Oliver Cromwell on the right, and ‘Carolus Konig’ floating between angels in the clouds."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Impossible Glitch",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "shocked, forensic British art critic pointing out an optical blunder",
+          "scale": 2.6,
+          "originX": 50,
+          "originY": 54,
+          "text": "Forget the sky for a second — look at the scaffold itself. Right there at letter A, Charles’s headless neck is spurting blood onto the block… at the EXACT same instant executioner F holds his severed head up beside him!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Comic-Strip Time",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "brisk, fascinated British voice decoding early print storytelling",
+          "scale": 2.4,
+          "originX": 54,
+          "originY": 54,
+          "text": "Not a mistake — a clever two-for-one trick. The engraver crushed the fatal axe blow and the dramatic display of the head into one frame so buyers didn’t need two expensive prints."
+        },
+        {
+          "id": "b4",
+          "label": "4. Seats on the Roof",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, observant British critic scanning upward",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 31,
+          "text": "And look up past the ‘BANCKET HAVS’ sign. Ordinary Londoners are jammed shoulder to shoulder along the stone balustrade and perched perilously across the tiled roof just to get a view."
+        },
+        {
+          "id": "b5",
+          "label": "5. Groan & Collapse",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "hushed, vivid British narrator focusing on the foreground shock",
+          "scale": 2.5,
+          "originX": 84,
+          "originY": 83,
+          "text": "Eyewitnesses wrote that when the blade fell, a single dismal groan rose from Whitehall — and in the bottom-right corner, onlookers scramble to catch a fainting woman collapsing into the dirt."
+        },
+        {
+          "id": "b6",
+          "label": "6. Lettered Cast List",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "crisp, analytical British critic reading the bottom bar",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 96,
+          "text": "Down at the bottom runs a numbered cast list: A for His Majesty at the block, B for Bishop Juxon, C and D for Cromwell’s colonels, E and F for the two masked executioners."
+        },
+        {
+          "id": "b7",
+          "label": "7. Regicide or Martyr?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "incisive, resonant British historian landing the political contradiction",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Parliament had tried a king in open court like an ordinary citizen — yet prints like this immediately crowned Charles a martyr in Europe’s eyes. Two minutes past two on a freezing Tuesday, and the battle over who owned the story had already begun."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_hogarth_gin_lane",
+      "mode": "source_tour",
+      "title": "Gin Lane",
+      "eyebrow": "William Hogarth · 1751",
+      "image": "/images/masterpieces/hogarth_gin_lane.jpg",
+      "credit": "William Hogarth, Gin Lane (etching and engraving, published February 1751). British Museum / Public Domain.",
+      "visualDare": {
+        "prompt": "Who Profits?: Tap the one doorway on this ruined street where business is booming — or press Listen.",
+        "targetX": 16,
+        "targetY": 42,
+        "radius": 14,
+        "hitText": "Bingo — ‘S. GRIPE PAWNBROKER’, taking a carpenter’s saw and a mother’s cooking pot for gin money!",
+        "missText": "Look up on the left side under the three brass balls..."
+      },
+      "painterTrack": {
+        "id": "painter_hogarth",
+        "buttonLabel": "Meet Hogarth",
+        "name": "William Hogarth (Shilling Satirist)",
+        "dates": "1697–1764",
+        "image": "/images/masterpieces/hogarth_portrait.jpg",
+        "caption": "William Hogarth, The Painter and his Pug (1745), Tate Britain.",
+        "matPrompt": "Why did Hogarth print Gin Lane as a cheap one-shilling engraving instead of painting one expensive oil canvas?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Art for One Shilling",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "lively, punchy British art historian framing Hogarth’s media revolution",
+            "scale": 1.85,
+            "originX": 46,
+            "originY": 38,
+            "text": "This wasn’t meant for a duke’s dining room. William Hogarth — painter, printmaker, and lifelong enemy of snobs — etched Gin Lane onto copper in 1751 so he could sell hundreds of sheets for just one shilling each."
+          },
+          {
+            "id": "p2",
+            "label": "2. Companion Spin",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "sharp, humorous British critic explaining Hogarth’s double campaign",
+            "scale": 2.0,
+            "originX": 30,
+            "originY": 82,
+            "text": "See his pug dog Trump and his engraved palette? On the exact same day Hogarth published Gin Lane, he released a cheerful twin print called Beer Street — arguing British ale built sturdy workers while cheap foreign-style gin wrecked St Giles."
+          },
+          {
+            "id": "p3",
+            "label": "3. Pressing Parliament",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "pointed, energetic British documentary voice",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Hogarth wasn’t just drawing chaos — he was lobbying MPs. Four months after this print hit London’s shop windows, Parliament passed the Gin Act of 1751."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Is Hogarth being sympathetic to London’s desperate urban poor in Gin Lane — or is this middle-class fear-mongering that blames the poor for their own misery?",
+          "tip": "Look at BOTH the pawnbroker’s shop window and the grinning mother on the steps."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "During the 1730s–40s ‘Gin Craze’, unlicensed gin shops proliferated in slums like St Giles, Westminster, where spirits were often cheaper than clean water or small beer.",
+            "Hogarth sold Gin Lane alongside Beer Street in February 1751 for one shilling a print to reach ordinary Londoners and MPs.",
+            "The Gin Act of 1751 raised duties and restricted retail licences, helping halve recorded gin consumption within five years."
+          ],
+          "task": "Write a 3-sentence exhibition label explaining how Hogarth weaponised visual shock to change 18th-century law. Include TWO facts above AND TWO visual clues from the etching."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 showing the human cost of the Gin Craze, and Pin 2 showing a sharp social critique hidden in the background."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 40, "y": 23, "cue": "Stepped church spire", "prompt": "What calm London landmark rises far in the background while the foreground tears itself apart?" },
+        { "num": 2, "x": 46, "y": 67, "cue": "Woman on central steps", "prompt": "What is she reaching into instead of catching her falling baby — and what are those spots on her leg?" },
+        { "num": 3, "x": 17, "y": 85, "cue": "Bottom-left cellar sign", "prompt": "Read the rhyme carved beside the gin barrel: what three prices are advertised?" },
+        { "num": 4, "x": 16, "y": 44, "cue": "Doorway under three brass balls", "prompt": "What tools of survival are being traded to S. Gripe the pawnbroker?" },
+        { "num": 5, "x": 77, "y": 19, "cue": "Top-right attic rafters", "prompt": "Look above the barber’s pole: what collapsing street and grim detail hang right beside it?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Calm Spire",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "deceptively calm British art critic opening on clean Georgian geometry",
+          "scale": 2.35,
+          "originX": 40,
+          "originY": 24,
+          "text": "Wait — start with the one clean silhouette in the distance: Nicholas Hawksmoor’s brand-new church spire of St George’s Bloomsbury, standing cool and respectable above London."
+        },
+        {
+          "id": "b2",
+          "label": "2. Plunge Into Nightmare",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "shocked, sharp British voice snapping straight into the foreground",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 67,
+          "text": "Now crash straight down to street level — because respectable London never sets foot here! A dazed mother with syphilitic sores on her shin pauses for a pinch of snuff… while her screaming baby pitches headfirst over the stone rail."
+        },
+        {
+          "id": "b3",
+          "label": "3. Penny Prices",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "fast, stinging British critic reading carved text on the cellar wall",
+          "scale": 2.6,
+          "originX": 17,
+          "originY": 85,
+          "text": "Zoom to the bottom-left cellar stairs — Hogarth wants you to read the pitch under the tankard: ‘Drunk for a penny, dead drunk for twopence, clean straw for nothing.’"
+        },
+        {
+          "id": "b4",
+          "label": "4. Only One Winner",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "pointed, angry British social historian exposing exploitation",
+          "scale": 2.25,
+          "originX": 16,
+          "originY": 44,
+          "text": "Wait — don’t let Hogarth pin all the blame on the drinkers! Look left under those three golden balls: ‘S. GRIPE PAWNBROKER’ is the one thriving shop in St Giles, trading a carpenter’s saw and a woman’s cooking pot for gin cash."
+        },
+        {
+          "id": "b5",
+          "label": "5. Bricks Falling Down",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "fast, horrified British critic jumping across the skyline",
+          "scale": 2.3,
+          "originX": 74,
+          "originY": 20,
+          "text": "Jump top-right and the whole neighbourhood is literally buckling — brick walls splitting down the middle while through open attic rafters, the bankrupt barber hangs beside his own barber’s pole."
+        },
+        {
+          "id": "b6",
+          "label": "6. Madame Gin’s Downfall",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "gritty, incisive British voice eyeing the bottom-right corner",
+          "scale": 2.4,
+          "originX": 88,
+          "originY": 82,
+          "text": "Down in the right corner sits a hollow-eyed ballad-seller clutching a paper titled ‘The Downfall of Madam Gin’ beside an empty glass."
+        },
+        {
+          "id": "b7",
+          "label": "7. Crime, Poverty or Gin?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "provocative British critic handing the moral dilemma straight to viewers",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Parliament passed the 1751 Gin Act right after this sheet hit London’s streets. Looking at the whole scene, was cheap gin wrecking the poor — or did slum poverty push people toward the cellar?"
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_versailles_1919",
+      "mode": "source_tour",
+      "title": "The Signing of Peace in the Hall of Mirrors, Versailles (28 June 1919)",
+      "eyebrow": "Sir William Orpen · 1919",
+      "image": "/images/versailles_signing_1919_orpen.jpg",
+      "credit": "Sir William Orpen, The Signing of Peace in the Hall of Mirrors, Versailles, 28 June 1919 (oil on canvas, 1919). Imperial War Museum ART 2856 (Public Domain).",
+      "visualDare": {
+        "prompt": "Hidden Warning: Tap the golden royal motto hovering directly above the peacemakers’ heads — or press Listen.",
+        "targetX": 50,
+        "targetY": 10,
+        "radius": 14,
+        "hitText": "Sharp eyes — ‘LE ROY GOUVERNE PAR LUI MÊME’: Louis XIV’s boast of absolute power staring straight down at 1919 democracy!",
+        "missText": "Look right at the very top centre above the three huge arched mirrors..."
+      },
+      "painterTrack": {
+        "id": "painter_orpen",
+        "buttonLabel": "Meet Orpen",
+        "name": "Sir William Orpen (Reluctant Witness)",
+        "dates": "1878–1931",
+        "image": "/images/versailles_signing_1919_orpen.jpg",
+        "caption": "Sir William Orpen, The Signing of Peace in the Hall of Mirrors (1919), Imperial War Museum ART 2856.",
+        "matPrompt": "Why did official British war artist Sir William Orpen paint the Big Three so small — and what did he paint over them in his next canvas?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. The £3,000 Commission",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "wry, understated British documentary voice telling a bitter behind-the-scenes story",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 80,
+            "text": "The British government paid Dublin-born war artist Sir William Orpen three thousand pounds — a staggering sum in 1919 — to paint the politicians triumphantly signing peace at Versailles."
+          },
+          {
+            "id": "p2",
+            "label": "2. Fury at Vanity",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "quietly biting British historian conveying disillusionment",
+            "scale": 2.2,
+            "originX": 50,
+            "originY": 55,
+            "text": "Orpen had spent the war sketching shattered corpses in Flanders. Watching frock-coated diplomats haggle and preen for months disgusted him — so he deliberately banished them into the bottom quarter of this huge canvas."
+          },
+          {
+            "id": "p3",
+            "label": "3. Painted Out Forever",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "solemn, haunting British documentary voice",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Even more remarkably, when he painted his companion canvas of Versailles later on, Orpen painted every single politician OUT of the room — leaving only a coffin draped in a Union Flag guarded by two ghostly Tommies."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why is the Hall of Mirrors — the exact room where Germany was proclaimed an empire in 1871 — stacked toweringly high above these tiny politicians?",
+          "tip": "Think about revenge, humiliation, and how small 1919 diplomacy looks next to European history."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 28 June 1919 — five years to the day after Archduke Franz Ferdinand’s assassination — German delegates Hermann Müller and Johannes Bell signed the Treaty of Versailles in the Hall of Mirrors.",
+            "France deliberately chose the same hall where Bismarck had proclaimed the German Empire in January 1871 after defeating France.",
+            "Standing behind Clemenceau, Wilson, and Lloyd George in Orpen’s canvas is Maharaja Ganga Singh of Bikaner, representing India’s 1.3 million wartime troops."
+          ],
+          "task": "Write a 3-sentence museum wall label explaining how Orpen uses scale and setting to undermine triumphalism. Include TWO facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the humiliated German delegates with their backs turned, and Pin 2 on an imperial representative watching from behind the Big Three."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 50, "y": 42, "cue": "Towering upper wall", "prompt": "How much of this entire canvas is empty glass, marble, and gilt above the delegates’ heads?" },
+        { "num": 2, "x": 50, "y": 10, "cue": "Top dark cartouche", "prompt": "Look up at ‘LE ROY GOUVERNE PAR LUI MÊME’: which French king built this boast?" },
+        { "num": 3, "x": 53, "y": 89, "cue": "Man bent in golden chair", "prompt": "Why has Orpen turned Dr Johannes Bell’s back cleanly to the viewer?" },
+        { "num": 4, "x": 46, "y": 83, "cue": "Seated men facing him", "prompt": "Can you pick out Woodrow Wilson, Clemenceau’s grey moustache, and Lloyd George across the green baize?" },
+        { "num": 5, "x": 60, "y": 76, "cue": "Turbaned officer behind them", "prompt": "Who does Maharaja Ganga Singh of Bikaner represent at this European table?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Where Are the People?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "hushed, puzzled British documentary voice staring into vast empty glass",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 38,
+          "text": "This is supposed to be the greatest political group portrait of the twentieth century. So why are the top two-thirds of the canvas completely empty?"
+        },
+        {
+          "id": "b2",
+          "label": "2. Ghosts of Kings",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "quiet, chilling British art critic gliding upward",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 10,
+          "text": "Look way up at the golden ceiling arch: ‘LE ROY GOUVERNE PAR LUI MÊME’ — the King rules by himself. Louis XIV built this Hall of Mirrors, and in 1871 Prussia crowned its German Kaiser right underneath it. History hangs over the room like lead."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crushed at the Table",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "low, sharp British voice dropping straight to the bottom edge",
+          "scale": 2.4,
+          "originX": 53,
+          "originY": 88,
+          "text": "Drop right down to the bottom edge, because Orpen crushes the politicians like footnotes. With his back turned squarely to us sits German delegate Dr Johannes Bell, signing the Diktat while Foreign Minister Hermann Müller leans in beside him."
+        },
+        {
+          "id": "b4",
+          "label": "4. Across the Green Baize",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "cool, forensic British critic scanning the Big Three’s expressions",
+          "scale": 2.4,
+          "originX": 46,
+          "originY": 83,
+          "text": "Facing them across the table sit Woodrow Wilson reading his papers, white-moustached Clemenceau stiff with French vengeance, and David Lloyd George watching beside him — barely three inches tall on the canvas."
+        },
+        {
+          "id": "b5",
+          "label": "5. Empire in the Shadows",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, observant British historian lifting slightly above the seated leaders",
+          "scale": 2.5,
+          "originX": 60,
+          "originY": 76,
+          "text": "And look just over Lloyd George’s shoulder in his bright gold turban: Maharaja Ganga Singh of Bikaner, reminding Europe that over a million Indian soldiers also paid for this victory."
+        },
+        {
+          "id": "b6",
+          "label": "6. Cracked Reflections",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "soft, haunting British critic peering into the middle window-mirrors",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 58,
+          "text": "Look into the central tilted glass: tiny silhouettes of onlookers linger outside in the sunlight, blurred inside fractured panes."
+        },
+        {
+          "id": "b7",
+          "label": "7. Shrunken by History",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "hushed, unforgettable British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every mirror doubles the emptiness above their heads. Orpen got three thousand pounds to paint peacemakers — yet left us a haunting picture of tiny men dwarfed by the ghosts of empires to come."
+        }
+      ]
     }
   ]
 }

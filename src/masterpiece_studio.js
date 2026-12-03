@@ -25,6 +25,10 @@ const MASTERPIECE_TOUR_IDS = {
   sargent_gassed: 'masterpiece_sargent_gassed',
   wright_air_pump: 'masterpiece_wright_air_pump',
   gower_armada_portrait_1588: 'masterpiece_armada_portrait',
+  bayeux_tapestry_1066: 'masterpiece_bayeux_tapestry',
+  execution_charles_i_1649: 'masterpiece_charles_i_execution',
+  hogarth_gin_lane: 'masterpiece_hogarth_gin_lane',
+  orpen_signing_treaty_versailles_1919: 'masterpiece_versailles_1919',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -2238,11 +2242,17 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'wright_air_pump',
   'gower_armada_portrait_1588',
   'sargent_gassed',
+  'bayeux_tapestry_1066',
+  'execution_charles_i_1649',
+  'hogarth_gin_lane',
+  'orpen_signing_treaty_versailles_1919',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
   'wright_air_pump',
   'gower_armada_portrait_1588',
+  'bayeux_tapestry_1066',
+  'orpen_signing_treaty_versailles_1919',
 ];
 
 function getSpotlightPool(ks2Only = false) {
