@@ -638,7 +638,7 @@ function makeExtendedQuestionObj(extObj, vocabBank, calObj) {
     bullet_points: extObj.stimulus,
     model: modelHtml,
     scaffolding: {
-      acronym: '3 PEEL Reasons • Own Knowledge Required (Cap 6/12) • 15m',
+      acronym: '3 PEEL Reasons • Own Knowledge Required (Cap 8/12) • 15m',
       button_label: 'Starters & Word Bank',
       acronym_title: '',
       guidance: '',

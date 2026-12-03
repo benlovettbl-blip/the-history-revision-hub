@@ -163,15 +163,16 @@ export const sectionBGuide = `
     '12 Marks', '15-18 mins',
     'AO2 (Analyse causation) and AO1 (Demonstrate precise knowledge)',
     'The Three-Causal-Pillars Layout',
-    '<div style="display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px;"><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Introduction</div><div style="display: flex; gap: 10px; margin: 10px 0;"><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 1<br><small>Stimulus A</small></div><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 2<br><small>Stimulus B</small></div><div style="flex: 1; background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(16, 185, 129, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 3<br><small>Own Knowledge</small></div></div><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Conclusion</div></div>',
+    '<div style="display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px;"><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Separate Introduction</div><div style="display: flex; gap: 10px; margin: 10px 0;"><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 1<br><small>Stimulus A + Mini-Judgement</small></div><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 2<br><small>Stimulus B + Mini-Judgement</small></div><div style="flex: 1; background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(16, 185, 129, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 3<br><small>Own Knowledge + Mini-Judgement</small></div></div><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Separate 4th Conclusion — Finish EVERY paragraph with a mini-judgement back to the exact question!</div></div>',
     [
       '<strong>The Stimulus Cap:</strong> Failing to introduce an independent third factor from your own knowledge caps your mark at 8/12.',
-      '<strong>The Narrative Biography Trap:</strong> Writing a chronological story instead of explaining <em>why</em> their work led to rapid progress.'
+      '<strong>The Narrative Biography Trap:</strong> Writing a chronological story instead of explaining <em>why</em> their work led to rapid progress.',
+      '<strong>Ending on a Bare Fact:</strong> Stopping a paragraph after a date or detail without a closing mini-judgement showing how/why it answers the exact question.'
     ],
     [
-      '<strong>The Rule of Three:</strong> Have I structured my answer into exactly three separate paragraphs?',
+      '<strong>The Rule of Three:</strong> Have I structured my answer into exactly three separate paragraphs (with no separate 4th conclusion)?',
       '<strong>Causal Topic Openers:</strong> Does the first sentence of each paragraph state a clear, analytical cause?',
-      '<strong>Double Causal Connectives:</strong> Have I used the Edexcel Connective Chain ("Consequently...", "This meant that...") at least twice per paragraph?'
+      '<strong>End-of-Paragraph Mini-Judgement:</strong> Does EVERY paragraph finish with a clincher mini-judgement tying the evidence directly back to the exact question asked?'
     ]
   )}
 
@@ -242,15 +243,15 @@ export const middleEastGuide = `
     '16 Marks (2x8)', '25 mins',
     'AO1/AO2 (Knowledge & Analysis of Significance)',
     'The "X Linked to Y" Model',
-    '<div style="display: flex; flex-direction: column; gap: 12px;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">Para 1</span> Short-Term/Immediate Importance</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">Para 2</span> Long-Term/Strategic Importance</div></div>',
+    '<div style="display: flex; flex-direction: column; gap: 12px;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">Para 1</span> Short-Term Importance + Mini-Judgement linking X to Y</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">Para 2</span> Long-Term/Strategic Importance + Mini-Judgement linking X to Y</div></div>',
     [
       'Describing what the event/person did without explaining <em>why</em> it was important.',
-      'Not explicitly answering "what difference did this make?".'
+      'Not explicitly answering "what difference did this make?" at the end of BOTH paragraphs.'
     ],
     [
       'Did I write exactly two analytical paragraphs for each of the two topics?',
-      'Did I include analytical language like "This was highly important for X because..."?',
-      'Does my second paragraph end with a strong summary statement about long-term significance?'
+      'Did I include analytical language like "This was highly important for Y because..."?',
+      'Does EVERY paragraph finish with a clincher mini-judgement tying X directly back to the second half of the question ("for Y")?'
     ]
   )}
 
@@ -291,15 +292,15 @@ export const weimarGuide = `
     '12 Marks', '20 mins',
     'AO1 (Knowledge & Understanding) and AO2 (Analysis of Causation)',
     'The 3-Aspect Causation Framework',
-    '<div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Introduce Cause]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Deploy Precise Detail]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Link with Causation Connective: "As a result..."]</div></div>',
+    '<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;"><div style="background: rgba(255,255,255,0.1); padding: 8px 12px; border-radius: 6px;">[Point: Introduce Cause]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 12px; border-radius: 6px;">[Evidence: Precise Detail]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 12px; border-radius: 6px;">[Explain: How it caused change]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(16, 185, 129, 0.22); border: 1px solid rgba(16, 185, 129, 0.5); padding: 8px 12px; border-radius: 6px;">[Link / Mini-Judgement: Tie back to exact question]</div></div><div style="margin-top: 10px; font-size: 0.88rem; color: #94a3b8; font-style: italic;"><i class="fa-solid fa-circle-info"></i> No separate 4th conclusion paragraph is needed—put your clincher mini-judgement at the end of EVERY paragraph.</div>',
     [
       '<strong>The Stimulus Ceiling (Max 8 Marks):</strong> Relying only on the two provided bullet points. You must introduce at least one distinct factor of your own knowledge to address three aspects of content and unlock Level 4.',
       '<strong>Descriptive/Narrative Drift:</strong> Describing what happened rather than explaining how or why the event directly caused the outcome.',
-      '<strong>Prioritisation Waste:</strong> Trying to rank, balance, or link the causes in a conclusion. This question does not assess evaluation, so you get zero reward for doing so.'
+      '<strong>No 4th Conclusion (Use Paragraph Mini-Judgements Instead):</strong> Ranking causes in a separate 4th conclusion gets zero evaluation credit—instead, finish EACH of your 3 paragraphs with a sharp mini-judgement tying your evidence directly back to the exact question asked.'
     ],
     [
-      '<strong>Three Aspects of Content:</strong> Have I written three well-developed paragraphs covering three distinct aspects of the topic?',
-      '<strong>Causation Connectives:</strong> Does every paragraph end with an analytical link showing exactly how the cause led to the outcome?'
+      '<strong>Three Aspects of Content:</strong> Have I written three well-developed PEEL paragraphs covering three distinct causes (with no separate 4th conclusion)?',
+      '<strong>End-of-Paragraph Mini-Judgement:</strong> Does EVERY paragraph finish with a clincher mini-judgement explicitly showing how and why that evidence answers the exact question?'
     ]
   )}
 
@@ -402,17 +403,17 @@ export const elizabethGuide = `
     '12 Marks', '20 mins',
     'AO1 & AO2 (Knowledge and Analysis of Causation)',
     'The Three-Causal-Pillars Layout',
-    '<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;"><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(56, 189, 248, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #38bdf8;"><strong>Paragraph 1:</strong> Stimulus Point A</div><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(56, 189, 248, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #38bdf8;"><strong>Paragraph 2:</strong> Stimulus Point B</div><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(124, 58, 237, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #7c3aed;"><strong>Paragraph 3:</strong> <em>Your Own Knowledge</em></div></div>',
+    '<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;"><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(56, 189, 248, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #38bdf8;"><strong>Paragraph 1:</strong> Stimulus Point A + Mini-Judgement back to question</div><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(56, 189, 248, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #38bdf8;"><strong>Paragraph 2:</strong> Stimulus Point B + Mini-Judgement back to question</div><div style="display: flex; justify-content: space-between; align-items: center; background: rgba(124, 58, 237, 0.1); padding: 10px 15px; border-radius: 8px; border-left: 4px solid #7c3aed;"><strong>Paragraph 3:</strong> <em>Your Own Knowledge</em> + Mini-Judgement back to question</div><div style="font-size: 0.88rem; color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No separate 4th conclusion needed—every paragraph closes with its own mini-judgement.</div></div>',
     [
       '<strong>Storytelling Mode:</strong> Just describing what happened (the narrative) instead of explaining <em>why</em> the event happened. You must analyse causation.',
-      '<strong>Forgetting Own Knowledge:</strong> Only using the two stimulus points provided. If you don\'t add a third distinct factor of your own, your marks are heavily capped.',
-      '<strong>Missing the "So What?":</strong> Failing to link the end of your paragraph explicitly back to the question.'
+      '<strong>Forgetting Own Knowledge (Cap 8/12):</strong> Only using the two stimulus points provided caps your mark at 8/12. You must add a third distinct factor of your own knowledge to unlock Level 4.',
+      '<strong>Missing the End-of-Paragraph Mini-Judgement:</strong> Ending a paragraph on a bare fact instead of a closing mini-judgement tying your evidence directly back to the exact question asked.'
     ],
     [
-      'Did I use a PEEL structure (Point, Evidence, Explanation, Link) for every paragraph?',
-      'Are there three distinct paragraphs covering three separate causes/factors?',
+      'Did I use a PEEL structure (Point, Evidence, Explanation, Link / Mini-Judgement) for every paragraph?',
+      'Are there three distinct paragraphs covering three separate causes/factors (with no separate 4th conclusion)?',
       'Did I definitely include a third piece of "own knowledge" not given in the prompt?',
-      'Does every paragraph directly answer <em>why</em> this specific factor caused the outcome in the question?'
+      'Does EVERY paragraph finish with a clincher mini-judgement proving how and why that evidence answers the exact question?'
     ]
   )}
 

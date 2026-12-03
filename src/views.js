@@ -2609,7 +2609,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '14 mins',
         planSplit: '<strong>2 mins</strong> define criteria + 2 distinct impacts/consequences',
         writeSplit:
-          '<strong>12 mins</strong> 2 structured analytical paragraphs evaluating significance',
+          '<strong>12 mins</strong> 2 structured PEEL paragraphs, each closing with a mini-judgement linking X to Y',
         actionMins: 14,
         actionLabel: '8-Mark Importance Choice 1 (14m)',
       },
@@ -2619,7 +2619,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '14 mins',
         planSplit: '<strong>2 mins</strong> define criteria + 2 distinct impacts/consequences',
         writeSplit:
-          '<strong>12 mins</strong> 2 structured analytical paragraphs evaluating significance',
+          '<strong>12 mins</strong> 2 structured PEEL paragraphs, each closing with a mini-judgement linking X to Y',
         actionMins: 14,
         actionLabel: '8-Mark Importance Choice 2 (14m)',
       },
@@ -2641,7 +2641,7 @@ function getHubTimingStrategyRows(unitId) {
         type: 'Explain why... (Causation / Analytical Account - Q4b)',
         totalTime: '19 mins',
         planSplit: '<strong>3 mins</strong> select 3 distinct causes (2 stimulus + 1 own point)',
-        writeSplit: '<strong>16 mins</strong> 3 PEEL paragraphs with sustained causal links',
+        writeSplit: '<strong>16 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 19,
         actionLabel: '12-Mark Causation (19m)',
       },
@@ -2651,7 +2651,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '30 mins',
         planSplit: '<strong>5 mins</strong> define criteria + balance arguments + reach judgement',
         writeSplit:
-          '<strong>25 mins</strong> Intro + Agree argument + Counter argument + Justified Judgement',
+          '<strong>25 mins</strong> Intro + Agree + Counter + Own Factor (mini-judgement per paragraph) + Justified Judgement',
         actionMins: 30,
         actionLabel: '16-Mark Essay (30m)',
       },
@@ -2673,7 +2673,7 @@ function getHubTimingStrategyRows(unitId) {
         type: 'Explain why... (Causation / Analytical Account - Q2)',
         totalTime: '19 mins',
         planSplit: '<strong>3 mins</strong> select 3 distinct causes (2 stimulus + 1 own point)',
-        writeSplit: '<strong>16 mins</strong> 3 PEEL paragraphs with sustained causal links',
+        writeSplit: '<strong>16 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 19,
         actionLabel: '12-Mark Causation (19m)',
       },
@@ -2683,7 +2683,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '30 mins',
         planSplit: '<strong>5 mins</strong> define criteria + balance arguments + reach judgement',
         writeSplit:
-          '<strong>25 mins</strong> Intro + Agree argument + Counter argument + Justified Judgement',
+          '<strong>25 mins</strong> Intro + Agree + Counter + Own Factor (mini-judgement per paragraph) + Justified Judgement',
         actionMins: 30,
         actionLabel: '16-Mark Essay (30m)',
       },
@@ -2736,7 +2736,7 @@ function getHubTimingStrategyRows(unitId) {
         type: 'Explain why... (Causation / Analytical Account - Sec B: Q4)',
         totalTime: '18 mins',
         planSplit: '<strong>3 mins</strong> select 3 distinct factors (2 stimulus + 1 own point)',
-        writeSplit: '<strong>15 mins</strong> 3 PEEL paragraphs with sustained causal links',
+        writeSplit: '<strong>15 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 18,
         actionLabel: '12-Mark Causation (18m)',
       },
@@ -2746,7 +2746,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '31 mins',
         planSplit: '<strong>5 mins</strong> define criteria + balance factors + reach judgement',
         writeSplit:
-          '<strong>26 mins</strong> Intro + Agree + Counter + 3rd Factor + Sustained Judgement (SPaG)',
+          '<strong>26 mins</strong> Intro + Agree + Counter + 3rd Factor (mini-judgement per body paragraph) + Sustained Judgement (SPaG)',
         actionMins: 31,
         actionLabel: '16+4 SPaG Essay (31m)',
       },
@@ -2800,7 +2800,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '18 mins',
         planSplit: '<strong>3 mins</strong> select 3 distinct factors (2 stimulus + 1 own point)',
         writeSplit:
-          '<strong>15 mins</strong> 3 PEEL paragraphs with causal links and impact analysis',
+          '<strong>15 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 18,
         actionLabel: '12-Mark Causation (18m)',
       },
@@ -2810,7 +2810,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '31 mins',
         planSplit: '<strong>5 mins</strong> define criteria + balance both sides + plan judgement',
         writeSplit:
-          '<strong>26 mins</strong> Intro + Agree + Counter + Justified Judgement + SPaG check',
+          '<strong>26 mins</strong> Intro + Agree + Counter + 3rd Factor (mini-judgement per body paragraph) + Justified Judgement + SPaG check',
         actionMins: 31,
         actionLabel: '16+4 Mark Essay (31m)',
       },
@@ -2864,7 +2864,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '18 mins',
         planSplit: '<strong>3 mins</strong> select 3 distinct factors (2 stimulus + 1 own point)',
         writeSplit:
-          '<strong>15 mins</strong> 3 PEEL paragraphs with causal links and impact analysis',
+          '<strong>15 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 18,
         actionLabel: '12-Mark Causation (18m)',
       },
@@ -2874,7 +2874,7 @@ function getHubTimingStrategyRows(unitId) {
         totalTime: '31 mins',
         planSplit: '<strong>5 mins</strong> define criteria + balance both sides + plan judgement',
         writeSplit:
-          '<strong>26 mins</strong> Intro + Agree + Counter + Justified Judgement + SPaG check',
+          '<strong>26 mins</strong> Intro + Agree + Counter + 3rd Factor (mini-judgement per body paragraph) + Justified Judgement + SPaG check',
         actionMins: 31,
         actionLabel: '16+4 Mark Essay (31m)',
       },
@@ -2896,7 +2896,7 @@ function getHubTimingStrategyRows(unitId) {
         type: 'Explain why... (Causation / Analytical Account - Sec A: Q2)',
         totalTime: '24 mins',
         planSplit: '<strong>4 mins</strong> select 3 distinct causes (2 stimulus + 1 own point)',
-        writeSplit: '<strong>20 mins</strong> 3 sustained PEEL paragraphs with causal links',
+        writeSplit: '<strong>20 mins</strong> 3 PEEL paragraphs (no 4th conclusion — end every paragraph with a mini-judgement back to the exact question)',
         actionMins: 24,
         actionLabel: '12-Mark Causation (24m)',
       },
@@ -2938,7 +2938,7 @@ function getHubTimingStrategyRows(unitId) {
         planSplit:
           '<strong>6 mins</strong> define criteria + balance views against Interpretation 1',
         writeSplit:
-          '<strong>28 mins</strong> Intro + evaluate Int 2 + evaluate Int 1/context + Judgement + SPaG',
+          '<strong>28 mins</strong> Intro + evaluate Int 2 + evaluate Int 1/context (mini-judgement per body paragraph) + Judgement + SPaG',
         actionMins: 34,
         actionLabel: '16+4 Mark Essay (34m)',
       },
@@ -3230,119 +3230,115 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       ? window.getReturnOriginLabel(unitId, 'Return to Unit Overview')
       : 'Return to Unit Overview';
 
+  const formattedDefaultClock =
+    defaultMins === 55 ? '55:00' : defaultMins === 90 ? '01:30:00' : '01:20:00';
+
   let html = `
-    <!-- Docked Top Invigilator Toolbar -->
-    <div id="docked-invigilator-hud" style="position: sticky; top: 0; z-index: 1000; background: #000000; color: #ffffff; border-bottom: 2px solid #ffffff; box-shadow: 0 4px 20px rgba(0,0,0,0.5); padding: 12px 24px;">
-      <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
-        <div style="display: flex; align-items: center; gap: 18px;">
-          <div>
-            <div style="font-size: 0.68rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #9ca3af;">
-              PEARSON EXAM HALL CLOCK &bull; ${specPaperRef}
-            </div>
-            <div id="hub-exam-clock-display" style="font-size: 1.95rem; font-weight: 800; font-family: 'Courier New', Courier, monospace; letter-spacing: 2px; color: #ffffff; line-height: 1.05; margin-top: 2px;">
-              ${defaultMins === 55 ? '55:00' : defaultMins === 90 ? '01:30:00' : '01:20:00'}
-            </div>
-          </div>
-          <div style="border-left: 1px solid #374151; padding-left: 16px; font-size: 0.78rem; color: #d1d5db; line-height: 1.4;">
-            <div style="font-weight: 800; color: #ffffff; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.5px;">Pacing Schedule</div>
-            <div>${pacingSummary}</div>
-          </div>
+    <!-- Collapsible On-Demand Invigilator Exam Hall Clock -->
+    <div id="docked-invigilator-hud" style="position: relative; z-index: 40; background: #0f172a; color: #ffffff; border: 1.5px solid #1e293b; border-radius: 10px; padding: 10px 16px; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(15,23,42,0.12);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+          <span style="font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #93c5fd; display: inline-flex; align-items: center; gap: 6px;">
+            <i class="fa-solid fa-stopwatch"></i> Exam Hall Clock &bull; ${specPaperRef}
+          </span>
+          <span id="hub-exam-clock-display" style="font-size: 1.15rem; font-weight: 900; font-family: 'Courier New', Courier, monospace; letter-spacing: 1.5px; color: #ffffff; background: #000000; border: 1px solid #334155; padding: 2px 9px; border-radius: 5px;">
+            ${formattedDefaultClock}
+          </span>
+          <span style="font-size: 0.75rem; color: #cbd5e1;">${pacingSummary}</span>
         </div>
 
+        <button type="button" id="hub-exam-clock-drawer-toggle" onclick="(function(b){var body=document.getElementById('hub-exam-clock-body');var hud=document.getElementById('docked-invigilator-hud');if(!body)return;var open=body.style.display==='none';body.style.display=open?'block':'none';if(hud){hud.style.position=open?'sticky':'relative';hud.style.top=open?'0':'';}b.innerHTML=open?'Hide Clock Controls &#9652;':'Open Clock &amp; +20m (25%) &#9662;';})(this)" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.77rem; font-weight: 800; cursor: pointer; white-space: nowrap;">
+          Open Clock &amp; +20m (25%) &#9662;
+        </button>
+      </div>
+
+      <div id="hub-exam-clock-body" style="display: none; margin-top: 12px; padding-top: 12px; border-top: 1px solid #334155;">
         <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-          <button type="button" class="btn" id="hub-exam-clock-start" onclick="window.toggleHubExamClock('start', ${defaultMins})" style="background: #ffffff; color: #000000; padding: 7px 18px; border-radius: 3px; font-weight: 800; font-size: 0.85rem; border: 2px solid #ffffff; cursor: pointer;">
+          <button type="button" class="btn" id="hub-exam-clock-start" onclick="window.toggleHubExamClock('start', ${defaultMins})" style="background: #ffffff; color: #000000; padding: 7px 18px; border-radius: 5px; font-weight: 800; font-size: 0.84rem; border: 2px solid #ffffff; cursor: pointer;">
             Start Clock
           </button>
-          <button type="button" class="btn" id="hub-exam-clock-pause" onclick="window.toggleHubExamClock('pause')" style="background: #facc15; color: #000000; padding: 7px 14px; border-radius: 3px; font-weight: 800; font-size: 0.85rem; border: 2px solid #facc15; cursor: pointer; display: none;">
+          <button type="button" class="btn" id="hub-exam-clock-pause" onclick="window.toggleHubExamClock('pause')" style="background: #facc15; color: #000000; padding: 7px 14px; border-radius: 5px; font-weight: 800; font-size: 0.84rem; border: 2px solid #facc15; cursor: pointer; display: none;">
             Pause
           </button>
-          <button type="button" class="btn" id="hub-exam-clock-reset" onclick="window.toggleHubExamClock('reset', ${defaultMins})" style="background: transparent; color: #d1d5db; padding: 7px 12px; border-radius: 3px; font-weight: 700; font-size: 0.82rem; border: 1.5px solid #4b5563; cursor: pointer;">
+          <button type="button" class="btn" id="hub-exam-clock-reset" onclick="window.toggleHubExamClock('reset', ${defaultMins})" style="background: transparent; color: #d1d5db; padding: 7px 12px; border-radius: 5px; font-weight: 700; font-size: 0.82rem; border: 1.5px solid #4b5563; cursor: pointer;">
             Reset
           </button>
-          <button type="button" class="btn" onclick="window.toggleHubExamClock('add5')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 3px; font-weight: 700; font-size: 0.82rem; cursor: pointer;" title="Add 5 Minutes Extra Time">
+          <button type="button" class="btn" onclick="window.toggleHubExamClock('add5')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 5px; font-weight: 700; font-size: 0.82rem; cursor: pointer;" title="Add 5 Minutes Extra Time">
             +5m
           </button>
-          <button type="button" class="btn" onclick="window.toggleHubExamClock('add20')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 3px; font-weight: 700; font-size: 0.82rem; cursor: pointer;" title="Add 20 Minutes (25% Access Arrangements)">
+          <button type="button" class="btn" onclick="window.toggleHubExamClock('add20')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 5px; font-weight: 700; font-size: 0.82rem; cursor: pointer;" title="Add 20 Minutes (25% Access Arrangements)">
             +20m (25%)
           </button>
-          <button type="button" class="btn" id="hub-exam-clock-sound" onclick="window.toggleHubExamClock('toggleSound')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 3px; font-weight: 700; font-size: 0.82rem; cursor: pointer;">
+          <button type="button" class="btn" id="hub-exam-clock-sound" onclick="window.toggleHubExamClock('toggleSound')" style="background: transparent; color: #ffffff; border: 1.5px solid #6b7280; padding: 7px 11px; border-radius: 5px; font-weight: 700; font-size: 0.82rem; cursor: pointer;">
             🔊 Sound: On
           </button>
-          <button type="button" class="btn" id="hub-timing-strategy-btn" onclick="window.toggleHubTimingStrategy()" style="background: #111827; color: #38bdf8; border: 1.5px solid #0284c7; padding: 7px 14px; border-radius: 3px; font-weight: 800; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="View Exam Timing Strategy & Pacing Breakdown">
+          <button type="button" class="btn" id="hub-timing-strategy-btn" onclick="window.toggleHubTimingStrategy()" style="background: #111827; color: #38bdf8; border: 1.5px solid #0284c7; padding: 7px 14px; border-radius: 5px; font-weight: 800; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="View Exam Timing Strategy & Pacing Breakdown">
             <span>⏱ Timing Strategy</span> <span id="hub-strategy-arrow" style="font-size: 9px; transition: transform 0.2s ease;">▼</span>
           </button>
         </div>
-      </div>
-      <div id="hub-exam-clock-pacing-alert" style="max-width: 1200px; margin: 10px auto 0 auto; display: none;"></div>
 
-      <!-- Collapsible Timing Strategy Drawer (Pacing Matrix: 1 Mark ≈ 1.25 Mins) -->
-      <div id="hub-timing-strategy-drawer" style="display: none; max-width: 1200px; margin: 12px auto 0 auto; border-top: 1px solid #374151; padding-top: 12px;">
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
-          <div>
-            <div style="font-size: 0.78rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.8px;">
-              ⏱ Pearson GCSE History &bull; Exam Timing Strategy &amp; Pacing Matrix
+        <div id="hub-exam-clock-pacing-alert" style="margin: 10px auto 0 auto; display: none;"></div>
+
+        <!-- Collapsible Timing Strategy Drawer (Pacing Matrix: 1 Mark ≈ 1.25 Mins) -->
+        <div id="hub-timing-strategy-drawer" style="display: none; margin: 12px auto 0 auto; border-top: 1px solid #374151; padding-top: 12px;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+            <div>
+              <div style="font-size: 0.78rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.8px;">
+                ⏱ Pearson GCSE History &bull; Exam Timing Strategy &amp; Pacing Matrix
+              </div>
+              <div style="font-size: 0.78rem; color: #d1d5db; margin-top: 2px;">
+                <strong>The Golden Rule:</strong> 1 Mark &asymp; 1.25 Minutes. Protect your marks by adhering strictly to the recommended planning vs. writing splits below.
+              </div>
             </div>
-            <div style="font-size: 0.78rem; color: #d1d5db; margin-top: 2px;">
-              <strong>The Golden Rule:</strong> 1 Mark &asymp; 1.25 Minutes. Protect your marks by adhering strictly to the recommended planning vs. writing splits below.
+            <div style="font-size: 0.72rem; color: #9ca3af; background: #111827; padding: 4px 10px; border-radius: 3px; border: 1px solid #374151;">
+              💡 Tip: Click any row's <strong>[⏱ Time (Xm)]</strong> button to set the invigilator clock immediately.
             </div>
           </div>
-          <div style="font-size: 0.72rem; color: #9ca3af; background: #111827; padding: 4px 10px; border-radius: 3px; border: 1px solid #374151;">
-            💡 Tip: Click any row's <strong>[⏱ Time (Xm)]</strong> button to set the invigilator clock immediately.
-          </div>
-        </div>
 
-        <div style="overflow-x: auto;">
-          <table style="width: 100%; border-collapse: collapse; font-size: 0.78rem; text-align: left; background: #000000; border: 1px solid #374151; border-radius: 4px;">
-            <thead>
-              <tr style="background: #111827; color: #93c5fd; border-bottom: 1px solid #374151; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.5px;">
-                <th style="padding: 8px 12px;">Tariff</th>
-                <th style="padding: 8px 12px;">Question Type (Edexcel Specification)</th>
-                <th style="padding: 8px 12px;">Total Time</th>
-                <th style="padding: 8px 12px;">Planning &amp; Prep Split</th>
-                <th style="padding: 8px 12px;">Writing &amp; Evidence Split</th>
-                <th style="padding: 8px 12px; text-align: right;">Quick Action</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${getHubTimingStrategyRows(unitId)}
-            </tbody>
-          </table>
+          <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.78rem; text-align: left; background: #000000; border: 1px solid #374151; border-radius: 4px;">
+              <thead>
+                <tr style="background: #111827; color: #93c5fd; border-bottom: 1px solid #374151; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.5px;">
+                  <th style="padding: 8px 12px;">Tariff</th>
+                  <th style="padding: 8px 12px;">Question Type (Edexcel Specification)</th>
+                  <th style="padding: 8px 12px;">Total Time</th>
+                  <th style="padding: 8px 12px;">Planning &amp; Prep Split</th>
+                  <th style="padding: 8px 12px;">Writing &amp; Evidence Split</th>
+                  <th style="padding: 8px 12px; text-align: right;">Quick Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${getHubTimingStrategyRows(unitId)}
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
 
-    <div style="max-width: 1200px; margin: 0 auto; padding: 25px 15px 40px 15px;">
-      <div style="margin-bottom: 14px;">
-        <button type="button" id="mock-exams-return-btn" onclick="if(window.returnToSavedOrigin){window.returnToSavedOrigin('${unitId}');}else if(window.switchView){window.switchView('lessons', '${unitId}');}" style="background: #f8fafc; border: 1.5px solid #cbd5e1; color: #0f172a; border-radius: 8px; padding: 7px 14px; font-size: 0.84rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;">
-          <i class="fa-solid fa-arrow-left"></i>
-          <span>${mockReturnLabel}</span>
-        </button>
-      </div>
-      <!-- Hub Examination Masthead -->
-      <div style="background: #ffffff; color: #000000; border: 2px solid #000000; border-radius: 4px; padding: 26px 30px; margin-bottom: 24px;">
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 12px; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 0 40px 0;">
+      <!-- Compact Hub Examination Masthead -->
+      <div style="background: #ffffff; color: #000000; border: 2px solid #000000; border-radius: 6px; padding: 16px 20px; margin-bottom: 16px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 10px; flex-wrap: wrap; gap: 10px;">
           <div>
-            <div style="font-size: 0.78rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #000000;">
-              THE HISTORY REVISION HUB &bull; ALIGNED TO EDEXCEL GCSE (9–1)
+            <div style="font-size: 0.72rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: #334155;">
+              THE HISTORY REVISION HUB &bull; ${specTitle}
             </div>
-            <h1 style="margin: 4px 0 0 0; font-size: 1.9rem; font-weight: 900; line-height: 1.2; font-family: 'Outfit', sans-serif; color: #000000;">
+            <h2 style="margin: 2px 0 0 0; font-size: 1.45rem; font-weight: 900; line-height: 1.2; font-family: 'Outfit', sans-serif; color: #000000;">
               Mastery &amp; Mock Examination Papers
-            </h1>
+            </h2>
           </div>
           <div style="text-align: right;">
-            <span style="display: inline-block; background: #000000; color: #ffffff; font-weight: 800; font-size: 0.75rem; letter-spacing: 1px; padding: 4px 10px; text-transform: uppercase;">
+            <span style="display: inline-block; background: #000000; color: #ffffff; font-weight: 800; font-size: 0.73rem; letter-spacing: 0.8px; padding: 4px 10px; border-radius: 4px; text-transform: uppercase;">
               ${specPaperRef} &bull; ${defaultTime.toUpperCase()}
             </span>
-            <div style="font-size: 0.82rem; font-weight: 700; color: #000000; margin-top: 4px;">
+            <div style="font-size: 0.78rem; font-weight: 700; color: #334155; margin-top: 3px;">
               ${mocks.length} Practice Papers Available
             </div>
           </div>
         </div>
-        <div style="font-size: 1rem; font-weight: 700; color: #000000; margin-bottom: 6px;">
-          ${specTitle}
-        </div>
-        <p style="margin: 0; font-size: 0.92rem; color: #111827; max-width: 900px; line-height: 1.5;">
-          Original Hub exam-style practice papers featuring full source booklets, question papers, and comprehensive teacher mark schemes. Calibrated for timed classroom mock conditions and A4 printing.
+        <p style="margin: 0; font-size: 0.84rem; color: #334155; max-width: 900px; line-height: 1.45;">
+          Original Hub exam-style practice papers featuring full source booklets, question papers, and teacher mark schemes calibrated for timed classroom mock conditions and A4 printing.
         </p>
       </div>
 

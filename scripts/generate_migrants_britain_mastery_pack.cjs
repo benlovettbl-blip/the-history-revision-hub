@@ -791,7 +791,7 @@ function buildMockMarkSchemeHtml(mock) {
   <div class="q-card">
     <div class="q-hdr"><span>Section B &bull; Question 4: Explain Why</span><span>12 Marks (AO1: 6, AO2: 6)</span></div>
     <div class="stem">${esc(mock.q4.stem)}</div>
-    <div class="rubric"><strong>Level 4 (10–12 Marks):</strong> Three analytical causal paragraphs consistently directed at the conceptual focus, integrating independent own knowledge beyond the two stimulus bullets (capped at 6/12 if stimulus-only).</div>
+    <div class="rubric"><strong>Level 4 (10–12 Marks):</strong> Three analytical causal paragraphs consistently directed at the conceptual focus, integrating independent own knowledge beyond the two stimulus bullets (capped at 8/12 if stimulus-only), each ending with a mini-judgement back to the exact question.</div>
     <div class="wagoll">
       <div class="wagoll-lbl">Grade 9 Model Answer (12 / 12 Marks):</div>
       <div>${mock.q4.model}</div>

@@ -68,7 +68,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3 (Pick 2 of 3)',
         marksLabel: '16m (2 × 8m) · 28 mins',
         stem: 'Explain two: the importance of X for Y…',
-        formula: 'Choose 2 of 3! Every paragraph must link X directly to the second half ("for Y").',
+        formula: 'Choose 2 of 3! Finish every paragraph with a mini-judgement linking X directly to the second half ("for Y").',
         families: ['importance'],
       },
     ],
@@ -106,7 +106,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3 (Pick 2 of 3)',
         marksLabel: '16m (2 × 8m) · 28 mins',
         stem: 'Explain two: the importance of X for Y…',
-        formula: 'Choose 2 of 3! Link every paragraph directly to the second half ("for Y").',
+        formula: 'Choose 2 of 3! Finish every paragraph with a mini-judgement linking X directly to the second half ("for Y").',
         families: ['importance'],
       },
     ],
@@ -144,7 +144,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3 (Pick 2 of 3)',
         marksLabel: '16m (2 × 8m) · 28 mins',
         stem: 'Explain two: the importance of X for Y…',
-        formula: 'Choose 2 of 3! Link every paragraph directly to superpower relations / tensions.',
+        formula: 'Choose 2 of 3! Finish every paragraph with a mini-judgement linking directly to superpower relations / tensions.',
         families: ['importance'],
       },
     ],
@@ -174,7 +174,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4(b)',
         marksLabel: '12m · 18 mins',
         stem: 'Explain why…',
-        formula: '3 PEEL paragraphs explaining WHY (must include own knowledge beyond the 2 stimulus bullets).',
+        formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -182,7 +182,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4(c)(i)/(ii)',
         marksLabel: '16m (0 SPaG) · 30 mins',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Choose 1 of 2 essays only! Weigh FOR vs AGAINST across 3 paragraphs + sustained judgement.',
+        formula: 'Choose 1 of 2 essays only! Weigh FOR vs AGAINST across 3 paragraphs (each ending with a mini-judgement) + sustained verdict.',
         families: ['verdict'],
       },
     ],
@@ -212,7 +212,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4(b)',
         marksLabel: '12m · 18 mins',
         stem: 'Explain why…',
-        formula: '3 PEEL paragraphs explaining WHY (must include own knowledge beyond the 2 stimulus bullets).',
+        formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -220,7 +220,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4(c)(i)/(ii)',
         marksLabel: '16m (0 SPaG) · 30 mins',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Choose 1 of 2 essays only! Weigh FOR vs AGAINST across 3 paragraphs + sustained judgement.',
+        formula: 'Choose 1 of 2 essays only! Weigh FOR vs AGAINST across 3 paragraphs (each ending with a mini-judgement) + sustained verdict.',
         families: ['verdict'],
       },
     ],
@@ -250,7 +250,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q1(c) / Q2',
         marksLabel: '12m · 18 mins',
         stem: 'Explain why…',
-        formula: '3 PEEL paragraphs explaining WHY (must include own knowledge beyond the 2 bullets).',
+        formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -258,7 +258,7 @@ const PAPER_BLUEPRINTS = {
         qNum: '16m (Pick 1 of 2)',
         marksLabel: '16m (0 SPaG) · 30 mins',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Choose 1 essay only! Weigh FOR vs AGAINST across 3 paragraphs + sustained judgement.',
+        formula: 'Choose 1 essay only! Weigh FOR vs AGAINST across 3 paragraphs (each ending with a mini-judgement) + sustained verdict.',
         families: ['verdict'],
       },
     ],
@@ -312,7 +312,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 thematic PEEL paragraphs explaining WHY migration patterns, experiences, or impacts changed (2 stimulus + 1 own factor).',
+        formula: '3 thematic PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -320,7 +320,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q5 OR Q6',
         marksLabel: '16m + 4 SPaG · 30m',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 other factors across the period + criteria-led verdict + SPaG.',
+        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 alternatives (each body paragraph ending with a mini-judgement) + criteria verdict + SPaG.',
         families: ['verdict'],
       },
     ],
@@ -374,7 +374,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 thematic PEEL paragraphs explaining WHY change/continuity occurred (2 stimulus + 1 own factor).',
+        formula: '3 thematic PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -382,7 +382,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q5 OR Q6',
         marksLabel: '16m + 4 SPaG · 30m',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 other factors across the period + criteria-led verdict + SPaG.',
+        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 alternatives (each body paragraph ending with a mini-judgement) + criteria verdict + SPaG.',
         families: ['verdict'],
       },
     ],
@@ -436,7 +436,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 thematic PEEL paragraphs explaining WHY change/continuity occurred + own factor.',
+        formula: '3 thematic PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -444,7 +444,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q5 OR Q6',
         marksLabel: '16m + 4 SPaG · 30m',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 other factors across the period + criteria verdict.',
+        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 alternatives (each body paragraph ending with a mini-judgement) + criteria verdict + SPaG.',
         families: ['verdict'],
       },
     ],
@@ -474,7 +474,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q2',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 PEEL paragraphs explaining WHY (include own knowledge beyond the 2 bullets).',
+        formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -506,7 +506,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3(d)',
         marksLabel: '16m + 4 SPaG · 34m',
         stem: 'How far do you agree with Interpretation 2…?',
-        formula: 'Quote & evaluate Interp 2 + counter with Interp 1 + deep own knowledge + verdict.',
+        formula: 'Quote & evaluate Interp 2 + counter with Interp 1 + own knowledge (mini-judgement per body paragraph) + sustained verdict.',
         families: ['interp_verdict', 'verdict'],
       },
     ],
@@ -536,7 +536,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q2',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 PEEL paragraphs explaining WHY (include own knowledge beyond the 2 bullets).',
+        formula: '3 PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
         families: ['causation'],
       },
       {
@@ -568,7 +568,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3(d)',
         marksLabel: '16m + 4 SPaG · 34m',
         stem: 'How far do you agree with Interpretation 2…?',
-        formula: 'Quote & evaluate Interp 2 + counter with Interp 1 + deep own knowledge + verdict.',
+        formula: 'Quote & evaluate Interp 2 + counter with Interp 1 + own knowledge (mini-judgement per body paragraph) + sustained verdict.',
         families: ['interp_verdict', 'verdict'],
       },
     ],
@@ -985,12 +985,26 @@ const PAPER_BLUEPRINTS = {
 
 const hubState = {
   unitId: 'cme_new',
-  activeTab: 'questions', // 'questions' | 'spec' | 'mocks'
+  activeTab: 'questions', // 'questions' | 'spec' | 'mocks' | 'review'
   blueprintCollapsed: false,
   activeSlotId: null,
   weakFocusMode: false,
+  showAllBoards: false,
   lastOptions: {},
 };
+
+const BOARD_LABELS = {
+  edexcel: 'Edexcel 1HI0',
+  aqa: 'AQA 8145',
+  ocr: 'OCR J198',
+};
+
+function getCourseBoardKey(unitId) {
+  const id = String(unitId || '').toLowerCase();
+  if (id.startsWith('aqa_')) return 'aqa';
+  if (id.startsWith('ocr_')) return 'ocr';
+  return 'edexcel';
+}
 
 function escapeHtml(val) {
   return String(val || '')
@@ -1411,20 +1425,17 @@ async function mountActiveTabContent(options = {}) {
   }
 }
 
-function renderHubShellDOM(mainEl) {
-  const unitId = hubState.unitId;
-  const meta = getGcseCourseMeta(unitId);
-  const pinnedSet = new Set(getPinnedGcseCourseIds());
+function buildCourseStripHTML(unitId, pinnedSet) {
+  const activeBoard = getCourseBoardKey(unitId);
+  const visibleCourses = hubState.showAllBoards
+    ? GCSE_EXAM_COURSES
+    : GCSE_EXAM_COURSES.filter((c) => getCourseBoardKey(c.id) === activeBoard);
 
-  const returnLabel =
-    typeof window !== 'undefined' && typeof window.getReturnOriginLabel === 'function'
-      ? window.getReturnOriginLabel(unitId, 'Course Lessons')
-      : 'Course Lessons';
-
-  const coursePillsHtml = GCSE_EXAM_COURSES.map((c) => {
-    const active = c.id === unitId;
-    const pinned = pinnedSet.has(c.id);
-    return `
+  const pills = visibleCourses
+    .map((c) => {
+      const active = c.id === unitId;
+      const pinned = pinnedSet.has(c.id);
+      return `
       <button
         type="button"
         class="ehub-course-pill ${active ? 'is-active' : ''}"
@@ -1435,16 +1446,77 @@ function renderHubShellDOM(mainEl) {
         <span>${escapeHtml(c.pillLabel)}</span>
       </button>
     `;
-  }).join('');
+    })
+    .join('');
+
+  const toggleLabel = hubState.showAllBoards
+    ? `${BOARD_LABELS[activeBoard]} Only ▴`
+    : 'All Boards ▾';
+
+  return `
+    ${pills}
+    <button
+      type="button"
+      class="ehub-course-pill ehub-board-toggle-pill"
+      data-ehub-action="toggle-all-boards"
+      title="${hubState.showAllBoards ? 'Filter back to current exam board' : 'Show courses from Edexcel, AQA & OCR'}"
+    >
+      <span>${escapeHtml(toggleLabel)}</span>
+    </button>
+  `;
+}
+
+function syncHubHeaderForTab(root, unitId, meta) {
+  if (!root) return;
+  const isReview = hubState.activeTab === 'review';
+  const eyebrowEl = root.querySelector('#ehub-header-eyebrow');
+  const titleEl = root.querySelector('#ehub-header-title');
+  const subEl = root.querySelector('#ehub-header-sub');
+  const courseStripEl = root.querySelector('#ehub-course-strip');
+  const rescueBtnEl = root.querySelector('.ehub-rescue-btn');
+
+  if (eyebrowEl) {
+    eyebrowEl.textContent = isReview
+      ? 'EDEXCEL GCSE (9–1) · 1HI0 · ALL 4 PAPERS'
+      : `${meta.paperLabel}${meta.optionCode ? ` · ${meta.optionCode}` : ''}`;
+  }
+  if (titleEl) {
+    titleEl.textContent = isReview ? 'GCSE Mock Review & Revision Builder' : meta.fullTitle;
+  }
+  if (subEl) {
+    subEl.textContent = isReview
+      ? 'Log marks across all 4 GCSE papers, spot topic gaps & export your personalised revision plan (.docx)'
+      : 'Paper Structure, Filtered Exam Questions, Grade 9 Answers & Interactive Specification';
+  }
+  if (courseStripEl) {
+    courseStripEl.style.display = isReview ? 'none' : '';
+  }
+  if (rescueBtnEl) {
+    rescueBtnEl.style.display = isReview ? 'none' : '';
+  }
+}
+
+function renderHubShellDOM(mainEl) {
+  const unitId = hubState.unitId;
+  const meta = getGcseCourseMeta(unitId);
+  const pinnedSet = new Set(getPinnedGcseCourseIds());
+  const isEdexcel = getCourseBoardKey(unitId) === 'edexcel';
+
+  const returnLabel =
+    typeof window !== 'undefined' && typeof window.getReturnOriginLabel === 'function'
+      ? window.getReturnOriginLabel(unitId, 'Course Lessons')
+      : 'Course Lessons';
+
+  const coursePillsHtml = buildCourseStripHTML(unitId, pinnedSet);
 
   mainEl.innerHTML = `
     <div class="ehub-shell" id="ehub-root">
       <header class="ehub-header-card">
         <div class="ehub-top-bar">
           <div>
-            <div class="ehub-eyebrow">${escapeHtml(meta.paperLabel)} &bull; ${escapeHtml(meta.optionCode)}</div>
-            <h1 class="ehub-title">${escapeHtml(meta.fullTitle)}</h1>
-            <p class="ehub-sub">Paper Structure, Instant Filtered Exam Questions, Grade 9 Answers &amp; Interactive Specification</p>
+            <div class="ehub-eyebrow" id="ehub-header-eyebrow">${escapeHtml(meta.paperLabel)}${meta.optionCode ? ` &bull; ${escapeHtml(meta.optionCode)}` : ''}</div>
+            <h1 class="ehub-title" id="ehub-header-title">${escapeHtml(meta.fullTitle)}</h1>
+            <p class="ehub-sub" id="ehub-header-sub">Paper Structure, Filtered Exam Questions, Grade 9 Answers &amp; Interactive Specification</p>
           </div>
           <div class="ehub-header-actions">
             <button type="button" class="ehub-rescue-btn" data-ehub-action="open-rescue">
@@ -1458,7 +1530,7 @@ function renderHubShellDOM(mainEl) {
           </div>
         </div>
 
-        <div class="ehub-course-strip" role="tablist" aria-label="Switch GCSE History Course">
+        <div class="ehub-course-strip" id="ehub-course-strip" role="tablist" aria-label="Switch GCSE History Course">
           ${coursePillsHtml}
         </div>
 
@@ -1470,7 +1542,7 @@ function renderHubShellDOM(mainEl) {
             data-tab="questions"
           >
             <i class="fa-solid fa-bolt"></i>
-            <span>1. Paper &amp; Questions</span>
+            <span>Paper &amp; Questions</span>
           </button>
           <button
             type="button"
@@ -1479,7 +1551,7 @@ function renderHubShellDOM(mainEl) {
             data-tab="spec"
           >
             <i class="fa-solid fa-sitemap"></i>
-            <span>2. Spec &amp; Mind Map</span>
+            <span>Spec &amp; Mind Map</span>
           </button>
           <button
             type="button"
@@ -1488,7 +1560,7 @@ function renderHubShellDOM(mainEl) {
             data-tab="mocks"
           >
             <i class="fa-solid fa-file-pdf"></i>
-            <span>3. Mock Papers &amp; Trends</span>
+            <span>Mock Papers &amp; Trends</span>
           </button>
           <button
             type="button"
@@ -1497,7 +1569,7 @@ function renderHubShellDOM(mainEl) {
             data-tab="review"
           >
             <i class="fa-solid fa-clipboard-check"></i>
-            <span>4. Mock Review</span>
+            <span>${isEdexcel ? 'Mock Review' : 'Mock Review (Edexcel)'}</span>
           </button>
         </div>
       </header>
@@ -1520,10 +1592,20 @@ function renderHubShellDOM(mainEl) {
   `;
 
   const root = mainEl.querySelector('#ehub-root');
+  syncHubHeaderForTab(root, unitId, meta);
   root?.addEventListener('click', async (e) => {
     const btn = e.target.closest('[data-ehub-action]');
     if (!btn) return;
     const action = btn.getAttribute('data-ehub-action');
+
+    if (action === 'toggle-all-boards') {
+      hubState.showAllBoards = !hubState.showAllBoards;
+      const stripEl = root.querySelector('#ehub-course-strip');
+      if (stripEl) {
+        stripEl.innerHTML = buildCourseStripHTML(hubState.unitId, new Set(getPinnedGcseCourseIds()));
+      }
+      return;
+    }
 
     if (action === 'select-course') {
       const nextUnit = btn.getAttribute('data-unit-id');
@@ -1548,6 +1630,7 @@ function renderHubShellDOM(mainEl) {
         root.querySelectorAll('.ehub-tab-btn').forEach((b) => {
           b.classList.toggle('is-active', b.getAttribute('data-tab') === nextTab);
         });
+        syncHubHeaderForTab(root, hubState.unitId, getGcseCourseMeta(hubState.unitId));
         await mountActiveTabContent({});
       }
       return;

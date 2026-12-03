@@ -559,7 +559,7 @@ function buildThematic24PageHtml(thematicLessons) {
 
         <div class="strategy-card">
           <h3>Question 4 &bull; Explain Why... [12 Marks &bull; 18 Minutes]</h3>
-          <p><strong>Golden Rule:</strong> Write <strong>three distinct causal PEEL paragraphs</strong> (e.g. Economic Pull, Persecution/War Push, Government/Imperial Action). Two stimulus bullets are printed on the paper, yet answers that rely ONLY on those two bullets are <strong>capped at Level 2 (6/12)</strong>. Always bring in a third factor or independent named examples (acts, dates, case studies) and link every paragraph end directly back to the question stem (<em>‘Consequently, this caused...’</em>).</p>
+          <p><strong>Golden Rule:</strong> Write <strong>three distinct causal PEEL paragraphs</strong> (e.g. Economic Pull, Persecution/War Push, Government/Imperial Action) — no separate 4th conclusion is needed. Two stimulus bullets are printed on the paper, yet answers that rely ONLY on those two bullets are <strong>capped at Level 3 (8/12)</strong>. Always bring in a third factor or independent named examples (acts, dates, case studies) and finish every paragraph with a mini-judgement tying your evidence directly back to the exact question stem (<em>‘Therefore, this explains why...’</em>).</p>
         </div>
 
         <div class="strategy-card">

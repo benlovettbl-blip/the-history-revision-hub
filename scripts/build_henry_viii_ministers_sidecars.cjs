@@ -1309,7 +1309,7 @@ function buildMockExamBankJs() {
               score: '6 / 12 Marks',
               level: 'Level 2 (Stimulus Cap)',
               text: `<p>${item.l2}</p>`,
-              verdict: 'Level 2 (6/12) — Sound detail on both stimulus bullets; capped at 6/12 without a third independent factor.',
+              verdict: 'Level 2 (6/12) — Sound detail on both stimulus bullets; also note stimulus-only answers are capped at 8/12 without a third independent factor.',
             },
             tier_12m: {
               title: '12/12 Grade 9 Exam ★',

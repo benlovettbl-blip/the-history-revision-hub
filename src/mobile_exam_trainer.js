@@ -537,7 +537,7 @@ function renderPlanDrillHTML(q, ui) {
     feedbackHtml = `
       <div class="met-feedback-banner ${isStrongPlan ? 'is-success' : 'is-warn'}">
         <strong>${isStrongPlan ? 'Rapid Grade 9 Skeleton Locked!' : 'Plan Diagnostic:'}</strong>
-        ${escapeHtml(chosenConc?.feedback || 'Select the sustained judgement clincher highlighted in green.')}
+        ${escapeHtml(chosenConc?.feedback || 'Select the top-band clincher highlighted in green.')}
       </div>
     `;
   }
@@ -565,7 +565,7 @@ function renderPlanDrillHTML(q, ui) {
 
       ${evChipsHtml}
 
-      <div class="met-plan-section-lbl">3. Select the strongest sustained judgement:</div>
+      <div class="met-plan-section-lbl">${escapeHtml(q.drills.plan.step3Label || '3. Select the strongest sustained judgement:')}</div>
       <div class="met-choice-list">${concHtml}</div>
 
       ${feedbackHtml}
@@ -820,7 +820,9 @@ function renderWagollDrawerHTML(q, ui) {
 
   const segmentsHtml = q.wagollSegments
     .map((seg, idx) => {
-      const roleLower = seg.role.toLowerCase();
+      const roleLower = seg.role.startsWith('LINK')
+        ? 'link'
+        : seg.role.toLowerCase().replace(/[^a-z]+/g, '-');
       // Preserve individual chip reveal state if recallMode is active
       let segHtml = seg.html;
       if (ui.recallMode && ui.revealedChips.size > 0) {

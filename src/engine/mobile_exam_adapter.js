@@ -1250,14 +1250,32 @@ function wrapActiveRecallTokensInHtml(htmlSnippet, vocabTerms = []) {
 
 function classifySentenceRole(sentence, idx, totalInPara, isFinalJudgementPara, family) {
   const lower = sentence.toLowerCase();
+  const isMiniJudgementFamily =
+    family === 'causation' ||
+    family === 'importance' ||
+    family === 'verdict' ||
+    family === 'interp_verdict';
   if (
     isFinalJudgementPara ||
-    /^(?:overall|ultimately|in\s+conclusion|on\s+balance|therefore,?\s+while|to\s+conclude)\b/.test(lower)
+    (!isMiniJudgementFamily &&
+      /^(?:overall|ultimately|in\s+conclusion|on\s+balance|therefore,?\s+while|to\s+conclude)\b/.test(
+        lower,
+      ))
   ) {
     return 'JUDGEMENT';
   }
   if (idx === 0) {
     return 'POINT';
+  }
+  const hasMiniJudgementLink = /\b(?:therefore|thus|consequently|as\s+a\s+result|this\s+explains\s+why|this\s+meant|this\s+proved|this\s+was\s+(?:a\s+)?(?:crucial|vital|decisive|major|key|central|important|significant)|proving\s+why|in\s+this\s+way|hence|directly\s+(?:led|caused|drove|triggered|enabled|accelerated|prevented|ensured|explains)|showing\s+(?:how|why)|demonstrating\s+(?:how|why))\b/.test(
+    lower,
+  );
+  if (
+    isMiniJudgementFamily &&
+    idx === totalInPara - 1 &&
+    (totalInPara >= 3 || (totalInPara === 2 && hasMiniJudgementLink))
+  ) {
+    return 'LINK / MINI-JUDGEMENT';
   }
   if (
     /\b(?:this\s+meant\s+that|consequently|as\s+a\s+result|this\s+led\s+directly\s+to|this\s+was\s+(?:vital|crucial|important|decisive)\s+because|this\s+proved\s+that|this\s+made\s+the\s+source\s+useful|proving\s+that|forcing|accelerating|which\s+convinced|thereby)\b/.test(
@@ -1286,6 +1304,8 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
     if (!plainPara) return;
 
     const isFinalJudgementPara =
+      family !== 'causation' &&
+      family !== 'importance' &&
       rawParas.length >= 3 &&
       pIdx === rawParas.length - 1 &&
       (family === 'verdict' ||
@@ -1386,7 +1406,7 @@ function splitSentenceAtPivot(sentence) {
 /**
  * Builds Drill 1: PEEL Builder (4 ordered structural tiles + 2–3 tap-to-fill spec chips).
  */
-function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages = []) {
+function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages = [], family = '') {
   const paras = String(plainModel || '')
     .split(/\n{2,}/)
     .map((p) => p.replace(/\s+/g, ' ').trim())
@@ -1444,7 +1464,13 @@ function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages 
     }
   }
 
-  const roles = ['POINT', 'EVIDENCE', 'EXPLAIN', 'LINK / JUDGEMENT'];
+  const useMiniJudgementRole = ['causation', 'importance', 'verdict', 'interp_verdict'].includes(family);
+  const roles = [
+    'POINT',
+    'EVIDENCE',
+    'EXPLAIN',
+    useMiniJudgementRole ? 'LINK / MINI-JUDGEMENT' : 'LINK / JUDGEMENT',
+  ];
 
   // Extract 2–3 high-tariff dates or spec terms from the 4 tiles to turn into tap-to-fill blanks
   const blanks = [];
@@ -1660,44 +1686,102 @@ function buildPlanDrill(qInfo, lesson, unitLessons = []) {
     });
   }
 
-  // Sustained Judgement / Clincher options
+  // Sustained Judgement / Paragraph Mini-Judgement Clincher options
   const lastPara = paras[paras.length - 1] || qInfo.plainModelText || '';
-  const lastSentences = splitSentencesSafe(lastPara);
+  const firstPara = paras[0] || lastPara;
+  const targetPara =
+    qInfo.family === 'causation' || qInfo.family === 'importance' ? firstPara : lastPara;
+  const targetSentences = splitSentencesSafe(targetPara);
   const genuineClincher =
-    lastSentences[lastSentences.length - 1] ||
-    'Overall, the most decisive factor was the underlying catalyst that triggered and sustained the others across the whole period.';
+    targetSentences[targetSentences.length - 1] ||
+    'Therefore, this directly explains why the outcome developed across this period.';
+  const clippedClincher =
+    genuineClincher.length <= 210 ? genuineClincher : `${genuineClincher.slice(0, 205).trim()}...`;
 
-  const conclusions = [
-    {
-      id: 'conc_best',
-      text:
-        genuineClincher.length <= 210
-          ? genuineClincher
-          : `${genuineClincher.slice(0, 205).trim()}...`,
-      isBest: true,
-      feedback:
-        'Top-band clincher: reaches a clear, substantiated verdict directly tied to the analytical focus of the question.',
-    },
-    {
-      id: 'conc_fence',
-      text: 'Overall, all of these different points were equally important in their own way, so it is impossible to decide which mattered more.',
-      isBest: false,
-      feedback:
-        'Examiner trap: sitting on the fence ("all equally important") caps evaluative essays because it avoids applying clear judgement criteria.',
-    },
-    {
-      id: 'conc_vague',
-      text: 'In conclusion, many dramatic events happened during these years that made people very angry and changed life for everyone.',
-      isBest: false,
-      feedback:
-        'Examiner trap: vague assertion with zero specific historical terminology or causal link back to the question.',
-    },
-  ];
+  let step3Label = '3. Select the strongest sustained judgement:';
+  let conclusions;
+
+  if (qInfo.family === 'causation') {
+    step3Label = '3. Select the strongest end-of-paragraph mini-judgement (link back to the question):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Top-band paragraph clincher: ties your evidence directly back to the exact "why" question (no separate 4th conclusion paragraph needed on 12m!).',
+      },
+      {
+        id: 'conc_desc',
+        text: 'This event involved several major individuals, laws, and turning points during the period, which historians often study in detail.',
+        isBest: false,
+        feedback:
+          'Examiner trap: ending on a bare descriptive summary without linking back to WHY it caused the outcome caps causation marks.',
+      },
+      {
+        id: 'conc_wrong_q',
+        text: 'In conclusion, all three causes were equally important in their own way, although the first factor slightly outweighed the others.',
+        isBest: false,
+        feedback:
+          'Wrong question type: ranking causes in a separate 4th conclusion wastes time on a 12-mark "Explain why" — finish each of your 3 paragraphs with a mini-judgement back to the question instead.',
+      },
+    ];
+  } else if (qInfo.family === 'importance') {
+    step3Label = '3. Select the strongest end-of-paragraph mini-judgement (linking X to Y):';
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Top-band clincher: explicitly proves why X mattered for the second half of the question ("for Y").',
+      },
+      {
+        id: 'conc_desc',
+        text: 'This was a major historical event that involved important leaders and attracted widespread public attention at the time.',
+        isBest: false,
+        feedback:
+          'Examiner trap: describing X without linking back to WHY it mattered for the second half of the question ("for Y") caps your mark.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'Overall, this changed everything for everyone involved and made future events inevitable.',
+        isBest: false,
+        feedback:
+          'Examiner trap: sweeping generalisation with zero specific mechanism tying X to Y.',
+      },
+    ];
+  } else {
+    conclusions = [
+      {
+        id: 'conc_best',
+        text: clippedClincher,
+        isBest: true,
+        feedback:
+          'Top-band clincher: reaches a clear, substantiated verdict directly tied to the analytical focus of the question.',
+      },
+      {
+        id: 'conc_fence',
+        text: 'Overall, all of these different points were equally important in their own way, so it is impossible to decide which mattered more.',
+        isBest: false,
+        feedback:
+          'Examiner trap: sitting on the fence ("all equally important") caps evaluative essays because it avoids applying clear judgement criteria.',
+      },
+      {
+        id: 'conc_vague',
+        text: 'In conclusion, many dramatic events happened during these years that made people very angry and changed life for everyone.',
+        isBest: false,
+        feedback:
+          'Examiner trap: vague assertion with zero specific historical terminology or causal link back to the question.',
+      },
+    ];
+  }
 
   return {
     targetFactorCount: targetCount,
     factors,
     evidenceChips,
+    step3Label,
     conclusions,
   };
 }
@@ -1921,14 +2005,14 @@ function defaultExaminerTipForFamily(family, marks) {
     case 'narrative':
       return 'Organise 3 chronological paragraphs (Beginning → Catalyst/Development → Outcome) joined by causal connectives like "Consequently" and "As a direct result".';
     case 'importance':
-      return 'Write two analytical paragraphs explaining WHY X mattered for Y—never just tell the story of X without linking to the second half of the question.';
+      return 'Write two analytical paragraphs explaining WHY X mattered for Y—finish EVERY paragraph with a mini-judgement linking directly back to the second half of the question.';
     case 'utility':
       return 'Judge each source on BOTH Content (tested against your own contextual knowledge) and Provenance (author, date, purpose, audience).';
     case 'causation':
-      return 'Write 3 thematic PEEL paragraphs explaining WHY change/events happened, including own knowledge beyond the two stimulus bullets.';
+      return 'Write 3 PEEL paragraphs (2 stimulus + 1 own-knowledge factor; capped at 8/12 without a 3rd factor). No separate conclusion is needed, but finish EVERY paragraph with a mini-judgement tying your evidence back to the exact question.';
     case 'interp_verdict':
     case 'verdict':
-      return `Evaluate arguments FOR and AGAINST the statement across 3 paragraphs using own knowledge${family === 'interp_verdict' ? ' and BOTH interpretations' : ''}, finishing with a sustained judgement applying clear criteria.`;
+      return `Evaluate arguments FOR and AGAINST the statement across 3 paragraphs using own knowledge${family === 'interp_verdict' ? ' and BOTH interpretations' : ''}, finishing every body paragraph with a mini-judgement linking back to the statement before delivering a sustained criteria-led verdict.`;
     default:
       return `Support every analytical point with accurate dates and terminology tailored to this ${marks}-mark question.`;
   }
@@ -1953,7 +2037,7 @@ export function parseStemHighlight(questionStem, family) {
     if (impMatch) {
       return {
         html: `${escapeHtml(impMatch[1])}<span class="met-stem-topic">${escapeHtml(impMatch[2])}</span> <span class="met-stem-lens">${escapeHtml(impMatch[3].trim())}${escapeHtml(impMatch[4])}</span>`,
-        trapWarning: `Second-Half Rule: Don’t just tell the story of ${impMatch[2].replace(/the\s+/i, '')} — every paragraph MUST link directly "${impMatch[3].trim()}".`,
+        trapWarning: `Second-Half Rule: Don’t just tell the story of ${impMatch[2].replace(/the\s+/i, '')} — finish every paragraph with a mini-judgement linking directly "${impMatch[3].trim()}".`,
       };
     }
   }
@@ -2020,7 +2104,7 @@ export function parseStemHighlight(questionStem, family) {
     return {
       html: `${escapeHtml(whyMatch[1])}<span class="met-stem-topic">${escapeHtml(whyMatch[2])}</span>${periodSpan}`,
       trapWarning:
-        '3-Reason PEEL Rule: Explain 3 distinct reasons WHY (including own knowledge beyond the 2 prompt bullets) — do not write a chronological story.',
+        '3-Reason PEEL Rule: Write 3 paragraphs (2 stimulus + 1 own factor; max 8/12 without a 3rd factor). No 4th conclusion needed, but end EVERY paragraph with a mini-judgement tying your evidence back to the exact question.',
     };
   }
 
@@ -2276,7 +2360,7 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
         };
 
         const drills = {
-          peel: buildPeelDrill(plainModelText, questionStem, vocabChips, lessonStages),
+          peel: buildPeelDrill(plainModelText, questionStem, vocabChips, lessonStages, tariffMeta.family),
           plan: buildPlanDrill(baseInfo, lesson, rawLessons),
           examiner: buildExaminerDrill(rawQ, baseInfo),
           blurt: buildBlurtDrill(baseInfo, lesson),

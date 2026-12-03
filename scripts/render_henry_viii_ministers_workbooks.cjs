@@ -560,7 +560,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
           </div>
           <div style="padding: 2px 5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; line-height: 1.15;">
             <strong style="display: block; text-transform: uppercase;">Paragraph 3 &bull; Own Knowledge</strong>
-            <span>Third independent factor beyond the 2 stimulus bullets (capped at 6/12 without)</span>
+            <span>Third independent factor beyond the 2 stimulus bullets (capped at 8/12 without)</span>
           </div>
         </div>
         <div style="padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.2pt; color: #000000; line-height: 1.15;">

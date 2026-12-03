@@ -1825,10 +1825,13 @@ function renderCurrentItem() {
   }
 
   // Mobile Portrait Story-Card Carousel Check (< 768px portrait + lesson.visual_story_sheet.cards)
+  // Cinema Quick Stories natively handle portrait Top/Bottom layout, so render #infographic-frame directly!
   const mobileCarouselHost = modal.querySelector('#infographic-mobile-story-carousel');
   const btnMobileStoryToggle = modal.querySelector('#infographic-btn-mobile-story-toggle');
   const storySheetMatch = lookupLessonVisualStorySheet(currentItem);
-  const canUseMobileStoryCards = Boolean(storySheetMatch && isNarrowPortraitInfographicViewport());
+  const canUseMobileStoryCards = Boolean(
+    !currentItem.cinemaMode && storySheetMatch && isNarrowPortraitInfographicViewport(),
+  );
 
   if (btnMobileStoryToggle) {
     if (canUseMobileStoryCards) {
@@ -2006,7 +2009,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: 'Analytical Importance Formula',
         formula:
-          '2 distinct paragraphs explaining "what difference X made to Y". Focus on long-term consequences and diplomatic shifts.',
+          '2 distinct paragraphs explaining "what difference X made to Y". Finish EVERY paragraph with a mini-judgement linking X directly back to the second half of the question.',
         tip:
           q3.examiner_tip ||
           'Directly answer why this event mattered and how it altered the strategic balance of power.',
@@ -2050,8 +2053,8 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q2.prompt || null,
         formulaTitle: 'Three PEEL Causes Formula',
         formula:
-          '3 sustained PEEL paragraphs explaining WHY (2 stimulus bullets + 1 own-knowledge factor). Link each cause directly to the question.',
-        tip: q2.examiner_tip || 'Going beyond the two stimulus bullets with a third own-knowledge cause is mandatory for Level 4.',
+          '3 sustained PEEL paragraphs explaining WHY (2 stimulus bullets + 1 own-knowledge factor; cap 8/12 without). No 4th conclusion — finish every paragraph with a mini-judgement back to the exact question.',
+        tip: q2.examiner_tip || 'Going beyond the two stimulus bullets with a third own-knowledge cause (max 8/12 without) and ending every paragraph with a mini-judgement is essential for Level 4.',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2070,7 +2073,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: 'Balanced Judgement Essay Formula',
         formula:
-          'Weigh arguments FOR and AGAINST the statement across 3 PEEL paragraphs (including own knowledge), ending with a clear criteria-based verdict.',
+          'Weigh arguments FOR and AGAINST the statement across 3 PEEL paragraphs (each ending with a mini-judgement back to the statement) + criteria-based final verdict.',
         tip: q3.examiner_tip || 'Answer ONLY Q4(c)(i) OR Q4(c)(ii) — never both. Paper 2 carries 0 SPaG marks.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || null,
       });
@@ -2115,10 +2118,10 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q2.prompt || null,
         formulaTitle: 'Three PEEL Causal Paragraphs',
         formula:
-          '2 stimulus points + 1 own-knowledge point. Explicitly link each factor back to why it caused the outcome.',
+          '2 stimulus points + 1 own-knowledge point (cap 8/12 without). No 4th conclusion — finish every paragraph with a mini-judgement tying your evidence back to the exact question.',
         tip:
           q2.examiner_tip ||
-          'Use analytical connectives bridging factors (e.g. "This directly catalysed...").',
+          'End every paragraph with an analytical mini-judgement showing how/why the evidence answers the exact question.',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2142,7 +2145,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: is16 ? 'Substantiated Evaluation Formula' : 'Content & Provenance (COP) Formula',
         formula: is16
-          ? 'Evaluate Interpretation 1 against Interpretation 2 with own knowledge; reach a decisive conclusion.'
+          ? 'Evaluate Interpretation 1 against Interpretation 2 with own knowledge (ending each body paragraph with a mini-judgement); reach a decisive conclusion.'
           : 'Assess Content + Own Knowledge + Provenance (Nature, Origin, Purpose) for the enquiry line.',
         tip: q3.examiner_tip || 'Focus on how author motive and historical context shape usefulness or perspective.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
@@ -2191,10 +2194,10 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q2.prompt || null,
         formulaTitle: 'Three PEEL Factors Formula',
         formula:
-          '2 stimulus points + 1 independent own-knowledge factor. Explain how each factor directly drove continuity or change.',
+          '2 stimulus points + 1 own-knowledge factor (cap 8/12 without). No 4th conclusion — finish every paragraph with a mini-judgement linking back to the exact question.',
         tip:
           q2.examiner_tip ||
-          'Categorise factors clearly (Church, Monarchs/Government, Social Attitudes, Science & Technology, Reformers).',
+          'Categorise factors clearly and finish every paragraph with a mini-judgement back to the exact question.',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2218,7 +2221,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: isEssay ? 'Balanced Criteria Judgement Formula' : 'Content, Provenance & Context Formula',
         formula: isEssay
-          ? 'Weigh the named factor against two rival factors across the specified timeframe, concluding with a criteria-led verdict.'
+          ? 'Weigh the named factor against two rival factors (ending each body paragraph with a mini-judgement), concluding with a criteria-led verdict.'
           : 'Evaluate utility of both Sources A and B using Content, Provenance (NOP), and Whitechapel c1870–c1900 own knowledge.',
         tip: q3.examiner_tip || 'Reach a sustained judgement explaining why one factor was most decisive.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
@@ -2267,10 +2270,10 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q2.prompt || null,
         formulaTitle: 'Three PEEL Factors Formula',
         formula:
-          '2 stimulus points + 1 own-knowledge factor. Explain how each factor directly influenced medical progress or stagnation.',
+          '2 stimulus points + 1 own-knowledge factor (cap 8/12 without). No 4th conclusion — finish every paragraph with a mini-judgement back to the exact question.',
         tip:
           q2.examiner_tip ||
-          'Categorize factors (e.g. Science & Technology, Church, Individual Genius, Government, War).',
+          'Categorize factors (Science & Technology, Church, Individual Genius, Government, War) and close every paragraph with a mini-judgement.',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2293,7 +2296,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: isEssay ? 'Balanced Criteria Judgement Formula' : 'Content & Provenance Utility Formula',
         formula: isEssay
-          ? 'Argue both sides of the statement across time periods, concluding with a sustained criteria-led judgement.'
+          ? 'Argue both sides of the statement across time periods (ending each body paragraph with a mini-judgement), concluding with a sustained criteria-led judgement.'
           : 'Evaluate utility of both Sources A and B using Content, Own Knowledge, and Provenance.',
         tip: q3.examiner_tip || 'Sustained judgement: explain why one factor or period was most decisive.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || q3.model_tiers?.tier_8m?.text || null,
@@ -2338,10 +2341,10 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q2.prompt || null,
         formulaTitle: 'Three PEEL Paragraphs Formula',
         formula:
-          '2 stimulus points + 1 own-knowledge point. Show how causes interacted to produce the outcome.',
+          '2 stimulus points + 1 own-knowledge point (cap 8/12 without). No 4th conclusion — finish every paragraph with a mini-judgement tying your evidence back to the exact question.',
         tip:
           q2.examiner_tip ||
-          'Do not just describe. Show how and why each factor caused the historical outcome.',
+          'Do not just describe. End every paragraph with a mini-judgement showing how and why that factor caused the historical outcome.',
         model: q2.model || q2.model_tiers?.tier_12m?.text || null,
       });
     }
@@ -2360,7 +2363,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
         stimulus: q3.prompt || null,
         formulaTitle: 'Balanced Evaluation Formula',
         formula:
-          'Argue both sides of the statement, then reach a substantiated criteria-led judgement in the conclusion.',
+          'Argue both sides of the statement (ending each body paragraph with a mini-judgement), then reach a substantiated criteria-led judgement in the conclusion.',
         tip: q3.examiner_tip || 'Criteria-led judgement: explain which factor was most decisive and why.',
         model: q3.model || q3.model_tiers?.tier_16m?.text || null,
       });

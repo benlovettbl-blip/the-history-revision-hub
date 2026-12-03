@@ -453,7 +453,7 @@ function renderWeimarFrontCover(ktId, ktMeta, footerText, imgMap) {
               <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #0f766e;">15m</span>
             </div>
             <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.8pt; font-weight: 900; color: #0f284e; margin-bottom: 1.5px;">Explain Why</div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.18; color: #1e293b;">3 causal PEEL paragraphs adding own facts beyond stimulus.</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; line-height: 1.18; color: #1e293b;">3 causal PEEL paragraphs + own facts + mini-judgement per para.</div>
           </div>
           <div style="background: #ffffff; border: 1.1px solid #cbd5e1; border-top: 2.6px solid #2563eb; border-radius: 3px; padding: 4px 5.5px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
@@ -801,7 +801,7 @@ function renderModulePage2(cfg, ktNum, idxInKt, spinePageNum, pageNum, footerTex
         </div>
 
         <div style="border-top: 0.8px solid #999999; border-bottom: 0.8px solid #999999; padding: 2px 0; margin-bottom: 2px; font-family: 'Inter', sans-serif; font-size: 6.45pt; line-height: 1.22; color: #000000;">
-          <strong>Bridge From Page ${spinePageNum}:</strong> Pick 3 causal factors with exact dates and names. &bull; <strong>Analytical Connectives:</strong> <em>This created pressure because... &bull; Consequently... &bull; This directly accelerated...</em>
+          <strong>Bridge From Page ${spinePageNum}:</strong> Pick 3 causal factors with exact dates and names. &bull; <strong>Mini-Judgement Link:</strong> <em>Consequently... &bull; Therefore, this explains why...</em>
         </div>
 
         <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; color: #222222; margin-bottom: 1px; display: flex; justify-content: space-between;">

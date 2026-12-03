@@ -281,9 +281,9 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 3 (Modern Depth Study) Question 3(d): Evaluative essay evaluating Interpretation 2 using both interpretations and historical context.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Introduction:</strong> State the view given in Interpretation 2, contrast with Interpretation 1, and define your criteria for judging 'how far' you agree.</li>
-  <li><strong>Paragraph 1 (Support Interpretation 2):</strong> Detail the view in Interpretation 2 &bull; Quote specific phrasing &bull; Support with detailed own historical knowledge confirming this viewpoint.</li>
-  <li><strong>Paragraph 2 (Challenge Interpretation 2 / Support Interpretation 1):</strong> Detail the alternative view from Interpretation 1 &bull; Quote specific phrasing &bull; Support with own historical knowledge showing why this alternative perspective is valid.</li>
-  <li><strong>Paragraph 3 (Weighing Historical Context):</strong> Assess the strength of both arguments using in-depth context (was one interpretation looking at short-term vs long-term, or different social groups?).</li>
+  <li><strong>Paragraph 1 (Support Interpretation 2):</strong> Detail the view in Interpretation 2 &bull; Quote specific phrasing &bull; Support with own historical knowledge &bull; Close with a mini-judgement linking back to the question.</li>
+  <li><strong>Paragraph 2 (Challenge Interpretation 2 / Support Interpretation 1):</strong> Detail the alternative view from Interpretation 1 &bull; Quote specific phrasing &bull; Support with own historical knowledge &bull; Close with a mini-judgement back to the question.</li>
+  <li><strong>Paragraph 3 (Weighing Historical Context):</strong> Assess both interpretations using in-depth context &bull; Close with a mini-judgement tying your evidence back to the question.</li>
   <li><strong>Conclusion &amp; Judgement:</strong> Provide a sustained, substantiated judgement explaining <em>which interpretation is more convincing</em> overall and why.</li>
 </ul>`;
   }
@@ -339,10 +339,10 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     ((qNum.includes('3(A)') || qNum.includes('3(B)') || qNum === 'Q3') && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>8-Mark Importance Question Structure Strip:</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format.</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format (no separate conclusion needed).</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Reason 1 [4 Marks]:</strong> Identify a clear reason why the factor was significant + provide detailed contextual evidence + explain its specific impact on the specified issue.</li>
-  <li><strong>Reason 2 [4 Marks]:</strong> Identify a second distinct reason why it was important + provide independent contextual knowledge + explain the broader or long-term consequence.</li>
+  <li><strong>Reason 1 [4 Marks]:</strong> Identify a clear reason why X mattered for Y + precise contextual evidence + finish with a mini-judgement linking directly back to the second half of the question ("for Y").</li>
+  <li><strong>Reason 2 [4 Marks]:</strong> Identify a second distinct reason + independent contextual knowledge + finish with a mini-judgement proving long-term importance for the second half of the question.</li>
 </ul>`;
   }
 
@@ -383,12 +383,11 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     /explain why/i.test(qText)
   ) {
     return `<strong>12-Mark 'Explain Why' Structure Strip (PEEL):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2 Q2 (Elizabeth), and Paper 3 Q2 causation question format.</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2B Q2/Q4(b), and Paper 3 Q2 causation question format. No separate 4th conclusion paragraph is needed.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Cause 1 (Stimulus Point 1):</strong> Clear reason identified &bull; Specific dates/names &bull; Explain <em>how/why</em> this led to the outcome.</li>
-  <li><strong>Cause 2 (Stimulus Point 2):</strong> Second cause &bull; Detailed supporting facts &bull; Explain relative importance.</li>
-  <li><strong>Cause 3 (Own Knowledge — Mandatory!):</strong> Distinct cause not in stimulus &bull; Precise evidence &bull; Analytical link.</li>
-  <li><strong>Synthesis Link:</strong> Explain how these causes interacted (e.g. underlying catalyst vs immediate trigger).</li>
+  <li><strong>Cause 1 (Stimulus Point 1):</strong> Clear reason identified &bull; Specific dates/names &bull; Explain <em>how/why</em> this led to the outcome &bull; End with a mini-judgement tying your evidence back to the exact question.</li>
+  <li><strong>Cause 2 (Stimulus Point 2):</strong> Second cause &bull; Detailed supporting facts &bull; Explain <em>how/why</em> it caused the outcome &bull; End with a mini-judgement back to the exact question.</li>
+  <li><strong>Cause 3 (Own Knowledge — Mandatory, cap 8/12 without!):</strong> Distinct cause not in stimulus &bull; Precise evidence &bull; End with a mini-judgement showing how/why it answers the exact question asked.</li>
 </ul>`;
   }
 
@@ -400,11 +399,11 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     /how far do you agree|statement/i.test(qText)
   ) {
     return `<strong>16-Mark Essay Structure Strip (PEEL &bull; 4-Paragraph Rule):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q5/6 and Paper 2 Q3 (Elizabeth) 16-mark evaluative essay format (+4 SPaG).</div>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q5/6 and Paper 2B Q3/Q4(c) 16-mark evaluative essay format.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Paragraph 1 (Agreement &bull; Stimulus Point 1):</strong> Argue in support of the statement using the first bullet point. Provide precise PEEL evidence and explain why this validates the claim.</li>
-  <li><strong>Paragraph 2 (Disagreement &bull; Stimulus Point 2):</strong> Challenge the statement or present a counter-argument using the second bullet point. Provide precise PEEL counter-evidence and explain why this limits or contradicts the claim.</li>
-  <li><strong>Paragraph 3 (Third Factor &bull; Own Knowledge &bull; Mandatory):</strong> Introduce an independent factor from outside the stimulus (most effectively used to disagree or offer an alternative primary cause). Provide in-depth PEEL evidence.</li>
+  <li><strong>Paragraph 1 (Agreement &bull; Stimulus Point 1):</strong> Argue in support of the statement using the first bullet point &bull; Precise PEEL evidence &bull; Finish with a mini-judgement linking back to the statement.</li>
+  <li><strong>Paragraph 2 (Disagreement &bull; Stimulus Point 2):</strong> Challenge the statement using the second bullet point &bull; Precise PEEL counter-evidence &bull; Finish with a mini-judgement weighing this against the statement.</li>
+  <li><strong>Paragraph 3 (Third Factor &bull; Own Knowledge &bull; Mandatory):</strong> Introduce an independent factor from outside the stimulus &bull; In-depth PEEL evidence &bull; Finish with a mini-judgement linking back to the question.</li>
   <li><strong>Paragraph 4 (Conclusion &bull; Sustained Historical Verdict):</strong> Directly answer 'How far do you agree?' with a definitive judgement, weighing all three factors against clear historical criteria (e.g. scale of impact, short-term vs long-term).</li>
 </ul>`;
   }

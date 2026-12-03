@@ -36,7 +36,7 @@ function renderLessonMarkSchemeSection(lesson, leftPage, rightPage) {
   const isEval16 = lesson.extended.type === 'evaluative_16';
   const extRubric = isEval16
     ? `<strong>Edexcel Paper 2 Option B1 Q4(c) Evaluative Essay Tariff (16 Marks — AO1: 6, AO2: 10; 0 SPaG):</strong> Level 1 (1–4m): Simple assertions &bull; Level 2 (5–8m): Implicit balance (capped at 8/16 without own knowledge beyond stimulus) &bull; Level 3 (9–12m): Balanced explanation with own knowledge &bull; <strong>Level 4 (13–16m): Sustained evaluative judgement applying explicit criteria throughout across stated factor and counter-factors.</strong>`
-    : `<strong>Edexcel Paper 2 Option B1 Q4(b) Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links (capped at 6/12 without own knowledge beyond stimulus) &bull; Level 3 (7–9m): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge.</strong>`;
+    : `<strong>Edexcel Paper 2 Option B1 Q4(b) Explain Why Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m): Simple statements &bull; Level 2 (4–6m): Descriptive/causal links &bull; Level 3 (7–9m, capped at 8/12 without own knowledge beyond stimulus): Clear causal analysis &bull; <strong>Level 4 (10–12m): Three analytical PEEL paragraphs consistently directed at the question focus with independent own knowledge, each ending with a mini-judgement back to the exact question (no 4th conclusion needed).</strong>`;
 
   const q1BodyHtml =
     Array.isArray(lesson.q1.options) && lesson.q1.options.length >= 2
@@ -243,7 +243,7 @@ function renderColdMiniMockKeySection(booklet) {
             : ''
         }
         <div class="clue-box">
-          <strong>Level 4 (10–12 Marks):</strong> Three analytical PEEL causation paragraphs consistently directed at the question stem, integrating precise B1 detail and independent own knowledge beyond the two stimulus bullets (capped at 6/12 if stimulus-only).
+          <strong>Level 4 (10–12 Marks):</strong> Three analytical PEEL causation paragraphs consistently directed at the question stem, integrating precise B1 detail and independent own knowledge beyond the two stimulus bullets (capped at 8/12 if stimulus-only), each finishing with a mini-judgement back to the exact question (no 4th conclusion needed).
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>

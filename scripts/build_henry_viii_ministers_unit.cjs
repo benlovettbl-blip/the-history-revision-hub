@@ -374,12 +374,12 @@ function buildExamPracticeBlock(l, idx) {
       stimulus: q4b.stimulus,
       bullet_points: q4b.stimulus,
       prompt:
-        'Write 3 focused PEEL causal paragraphs • Include independent own knowledge beyond the two stimulus bullets (capped at Level 2 / 6m without own knowledge).',
+        'Write 3 focused PEEL causal paragraphs • Include independent own knowledge beyond the two stimulus bullets (capped at Level 3 / 8m without own knowledge).',
       examiner_tip:
         'Never just describe the two bullet points: explain HOW each factor caused the outcome in the question, and bring in a 3rd distinct factor from your own knowledge to unlock Level 3–4 (7–12 marks).',
       model: q4b.tier_l4,
       scaffolding: {
-        acronym: '3 PEEL Reasons • Own Knowledge Required (Cap 6/12) • 18 mins',
+        acronym: '3 PEEL Reasons • Own Knowledge Required (Cap 8/12) • 18 mins',
         button_label: 'Starters & Connectives',
         acronym_title: '',
         guidance: '',
@@ -414,7 +414,7 @@ function buildExamPracticeBlock(l, idx) {
           level: 'Level 2 (Stimulus-Bound Cap)',
           text: `<p>${q4b.tier_l2}</p>`,
           verdict:
-            'Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 6/12 without independent own knowledge beyond the stimulus and sustained causal links.',
+            'Level 2 (6/12) — Accurate factual knowledge on both stimulus bullets, but capped at 8/12 without independent own knowledge beyond the stimulus and sustained causal links.',
         },
         tier_12m: {
           title: '12/12 Grade 9 Exam ★',
@@ -747,7 +747,7 @@ function buildLessonObject(rawLesson, idx) {
       },
       {
         misconception: 'Relying only on the two printed stimulus bullets in Q4(b) (12m) or Q4(c) (16m) extended essays.',
-        correction: 'Edexcel caps responses without independent own knowledge beyond the stimulus at Level 2 (6/12 or 8/16); always plan a third distinct factor.',
+        correction: 'Edexcel caps responses without independent own knowledge beyond the stimulus at 8/12 (or 8/16 on essays); always plan a third distinct factor.',
       },
     ],
     send_adaptation:

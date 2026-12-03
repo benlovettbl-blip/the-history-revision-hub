@@ -29,7 +29,7 @@
       },
       "tier_6m": {
         "text": "<p>First, Henry VIII married Anne Boleyn in 1533 after breaking with Rome to divorce his first wife, Catherine of Aragon. The Pope refused to recognise this divorce, meaning devout Catholics believed Catherine was still Henry’s lawful wife when Elizabeth was born, and in 1536 Henry executed Anne Boleyn and passed an Act of Succession declaring Elizabeth illegitimate.</p><p>Second, severe financial weaknesses crippled the Crown when Elizabeth became queen in November 1558. She inherited a £300,000 debt from Mary I’s war against an ordinary annual royal income of roughly £286,000, worsened by decades of currency debasement and high-interest 14% loans from the Antwerp money market, leaving little money to fund armies without unpopular taxes.</p>",
-        "verdict": "Level 2 (6/12) — Accurate detail on both stimulus prompts (legitimacy and financial weaknesses), but capped at 6/12 without a 3rd own-knowledge point (e.g. the French Auld Alliance threat or doubts over a female ruler) and clear WHY links."
+        "verdict": "Level 2 (6/12) — Accurate detail on both stimulus prompts (legitimacy and financial weaknesses), but capped at 8/12 without a 3rd own-knowledge point (e.g. the French Auld Alliance threat or doubts over a female ruler) and clear WHY links."
       },
       "tier_12m_verdict": "Level 4 (12/12) — Three clear PEEL reasons combining precise Tudor detail with independent own knowledge beyond the stimulus (attitudes to female rulers, Mary I's failures, and Mary Stuart's claim)."
     }
@@ -64,7 +64,7 @@
       },
       "tier_6m": {
         "text": "<p>In 1558 England had deep religious divisions between Protestants and Catholics. London and the south-east contained many Protestants, whereas northern and western parishes still preferred Catholic Latin Mass, and Marian bishops sat in the House of Lords. In May 1559 Elizabeth passed the Act of Supremacy as Supreme Governor and the Act of Uniformity with a new Prayer Book and twelve-pence fines.</p><p>England also faced the French threat in 1558 and early 1559. Having lost Calais, England faced French troops stationed in Scotland backing Catholic Mary, Queen of Scots. Elizabeth kept church ornaments and clergy vestments in parishes while peace talks continued with France in early 1559.</p>",
-        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 6/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. keeping Philip II neutral or Elizabeth wanting bishops) and explain WHY."
+        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 8/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. keeping Philip II neutral or Elizabeth wanting bishops) and explain WHY."
       },
       "tier_12m_verdict": "Level 4 (12/12) — Three clear PEEL reasons combining precise Tudor detail with independent own knowledge beyond the stimulus (keeping Spain neutral and Elizabeth's insistence on bishops and royal control)."
     }
@@ -169,7 +169,7 @@
       },
       "tier_6m": {
         "text": "<p>One reason Mary, Queen of Scots was executed in 1587 was the Babington Plot in 1586. Anthony Babington planned for six Catholic gentlemen to murder Elizabeth and rescue Mary from captivity with foreign help. Mary wrote secret letters back agreeing to the plan to assassinate Elizabeth and replace her as queen.</p><p>Another reason was Walsingham’s spies. Sir Francis Walsingham used double agent Gilbert Gifford to intercept Mary’s coded letters that were hidden inside beer barrels at Chartley Manor. His codebreaker Thomas Phelippes decoded the letters proving Mary agreed to the plot, so Mary was put on trial at Fotheringhay Castle and executed.</p>",
-        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 6/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. open war with Spain from 1585 or the 1585 Act) and explain WHY."
+        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 8/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. open war with Spain from 1585 or the 1585 Act) and explain WHY."
       },
       "tier_12m_verdict": "Level 4 (12/12) — Three clear PEEL reasons combining precise Tudor detail with independent own knowledge beyond the stimulus (the 1584 Bond of Association, 1585 Act for the Queen's Safety, and war with Spain)."
     }
@@ -273,7 +273,7 @@
       },
       "tier_6m": {
         "text": "<p>One reason for the English victory in 1588 was Spain’s flawed invasion plans. Philip II ordered the Duke of Medina Sidonia’s 130 ships to sail up the Channel and meet the Duke of Parma’s 27,000 soldiers in the Netherlands, even though Spain controlled no deep-water ports there and Dutch ships blockaded Parma’s barges in shallow canals.</p><p>Another reason was English ship design and tactics. John Hawkins built fast, agile race-built galleons armed with long-range culverins on four-wheel carriages. On 7 August 1588, Lord Howard and Francis Drake sent eight burning fireships into Calais, forcing Spanish captains to cut their anchors before English broadsides battered them at Gravelines.</p>",
-        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 6/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. fierce Atlantic storms or rotting food in leaky barrels) and explain WHY."
+        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 8/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. fierce Atlantic storms or rotting food in leaky barrels) and explain WHY."
       },
       "tier_12m_verdict": "Level 4 (12/12) — Three clear PEEL reasons combining precise Tudor detail with independent own knowledge beyond the stimulus (leaky Spanish food barrels and Atlantic storms wrecking ships off Scotland and Ireland)."
     }
@@ -378,7 +378,7 @@
       },
       "tier_6m": {
         "text": "<p>During his 1577–80 circumnavigation aboard the Golden Hind, Francis Drake sailed through the Strait of Magellan into the Pacific Ocean and raided unguarded Spanish ports like Valparaiso. Off South America, he captured the Spanish treasure ship Cacafuego carrying £140,000 in silver and jewels, returning roughly £400,000 of Spanish treasure to Plymouth in September 1580 and giving Elizabeth and his investors a huge profit.</p><p>The voyage also boosted England's reputation as a sea power across Europe. Although four of Drake's five original ships were lost or turned back during fierce storms, the Golden Hind safely crossed both the Pacific and Indian Oceans, making Drake the first English captain to sail right around the world.</p>",
-        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 6/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. claiming Nova Albion or Drake's 1581 knighthood angering Spain) and explain WHY."
+        "verdict": "Level 2 (6/12) — Accurate detail, but capped at 8/12 for sticking only to the two stimulus bullets. Add a 3rd own-knowledge point (e.g. claiming Nova Albion or Drake's 1581 knighthood angering Spain) and explain WHY."
       },
       "tier_12m_verdict": "Level 4 (12/12) — Three clear PEEL reasons combining precise Tudor detail with independent own knowledge beyond the stimulus (claiming Nova Albion in 1579, new trading companies, and Spanish anger over Drake's 1581 knighthood)."
     }
