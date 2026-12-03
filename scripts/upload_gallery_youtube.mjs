@@ -281,6 +281,70 @@ Archival image credit: Eugène Delacroix, Liberty Leading the People (1830) — 
 #ArtHistory #FrenchRevolution #Delacroix #LibertyLeadingThePeople #Louvre #TheHistoryRevisionHub`,
     tags: ['Art History', 'Delacroix', 'Liberty Leading the People', '1830 Revolution', 'European History', 'Louvre', 'History Revision Hub'],
   },
+  {
+    tourId: 'masterpiece_family_of_henry_viii',
+    privacy: 'scheduled',
+    publishAt: '2027-01-28T18:00:00Z',
+    title: 'Why Did Henry VIII Paint His Dead Wife Into a Family Portrait? (c. 1545) | GCSE & KS3 History',
+    description: `Painted around 1545 while Catherine Parr was Henry VIII’s living queen, this colossal Whitehall canvas erases five wives and paints dead Jane Seymour back onto the throne beside eight-year-old Prince Edward — while half-sisters Mary and Elizabeth stand sidelined behind marble pillars.
+
+Explore the free interactive tour, Meet the Workshop audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Henry VIII & His Ministers (Edexcel 1HI0/B3) • Tudor Succession 1543–47
+Archival image credit: British School (c. 1545), The Family of Henry VIII — Royal Collection Trust (Public Domain).
+
+#GCSEHistory #HenryVIII #Tudors #EdexcelHistory #ArtHistory #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'Henry VIII', 'Tudor History', 'Jane Seymour', 'Edward VI', 'Edexcel 1HI0', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_brookes_slave_ship',
+    privacy: 'scheduled',
+    publishAt: '2027-01-31T18:00:00Z',
+    title: 'The Diagram That Shocked Parliament: Inside the Brookes Slave Ship Print (1788) | KS3 History',
+    description: `At first glance it reads like a dry naval cargo blueprint — until you zoom into Figures 1–5 and read the fine print at top right: 454 was the ‘reformed’ legal 1788 limit, whereas merchants had crammed 609 West African people inside this hull before Abolitionists armed Britain with Royal Navy measurements.
+
+Explore the free interactive tour, Meet the Abolitionists audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Transatlantic Slave Trade & Abolition (First British Empire, KS3) • Olaudah Equiano & 1807 Abolition Act
+Archival image credit: Stowage of the British Slave Ship Brookes (1788–89) — British Library (Public Domain).
+
+#KS3History #AbolitionOfSlavery #BrookesSlaveShip #MiddlePassage #BritishEmpire #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'Brookes Slave Ship', 'Transatlantic Slave Trade', 'Abolition', 'Olaudah Equiano', 'British Empire', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_goya_third_of_may',
+    privacy: 'scheduled',
+    publishAt: '2027-02-04T18:00:00Z',
+    title: 'One White Shirt Against Faceless Rifles: How Goya Changed War Art Forever | Third of May 1808',
+    description: `One giant square lantern sitting in the Madrid dirt lights a defiant white-shirted worker’s outstretched arms — while plunging Napoleon’s firing squad into faceless shadow. Why did Spain’s deaf former court painter shatter centuries of heroic war art in 1814?
+
+Explore the free interactive tour, Meet Goya audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Napoleonic Wars & Birth of Modern Protest Art (European History & Art History)
+Archival image credit: Francisco de Goya, The Third of May 1808 (1814) — Museo del Prado, Madrid (Public Domain).
+
+#ArtHistory #FranciscoGoya #ThirdOfMay1808 #AntiWarArt #MuseoDelPrado #TheHistoryRevisionHub`,
+    tags: ['Art History', 'Francisco Goya', 'Third of May 1808', 'Napoleonic Wars', 'Museo del Prado', 'Modern Art', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_declaration_independence',
+    privacy: 'scheduled',
+    publishAt: '2027-02-07T18:00:00Z',
+    title: 'Not 4 July! The Myths Hidden Inside America’s Declaration of Independence Painting (1819)',
+    description: `Check the wall trophies, check Thomas Jefferson’s boots, and check the real date: John Trumbull’s famous Capitol Rotunda painting isn’t the 4 July signing at all, and the ‘stepping on John Adams’s foot’ internet myth isn’t even real. Yet one profound contradiction shaped the room itself.
+
+Explore the free interactive tour, Meet Trumbull audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: American Revolution & 1776 Declaration (First British Empire, KS3) • National Foundation Myths
+Archival image credit: John Trumbull, Declaration of Independence (1819) — US Capitol Rotunda (Public Domain).
+
+#HistoryRevision #DeclarationOfIndependence #1776 #JohnTrumbull #AmericanRevolution #TheHistoryRevisionHub`,
+    tags: ['History Revision', 'Declaration of Independence', 'John Trumbull', 'American Revolution', 'Thomas Jefferson', '1776', 'History Revision Hub'],
+  },
 ];
 
 function loadClientConfig() {

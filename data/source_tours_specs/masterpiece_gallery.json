@@ -2716,6 +2716,684 @@
           "text": "Eighteen-thirty, not eighty-nine — yet its punch was so electric that France’s brand-new monarch bought the painting just to lock it in a cupboard for sixteen years. One flag, three social classes, and an image kings still feared to show."
         }
       ]
+    },
+    {
+      "id": "masterpiece_family_of_henry_viii",
+      "mode": "source_tour",
+      "title": "The Family of Henry VIII: An Allegory of the Tudor Succession",
+      "eyebrow": "Royal Tudor Workshop · c. 1545",
+      "image": "/images/family_of_henry_viii_c1545.jpg",
+      "credit": "British School (Royal Tudor Workshop), The Family of Henry VIII (oil on canvas, c. 1545). Royal Collection Trust / Hampton Court Palace (Public Domain).",
+      "visualDare": {
+        "prompt": "Spot the Ghost: Tap the royal family member sitting right beside Henry VIII who had already been dead for eight years — or press Listen.",
+        "targetX": 59,
+        "targetY": 62,
+        "radius": 12,
+        "hitText": "Bingo — that is Queen Jane Seymour, dead since October 1537, yet painted back onto the throne to prove Prince Edward’s claim!",
+        "missText": "Look just to the right of King Henry VIII’s golden sleeve on the crimson carpet..."
+      },
+      "painterTrack": {
+        "id": "painter_tudor_workshop",
+        "buttonLabel": "Meet the Workshop",
+        "name": "Royal Tudor Workshop (Whitehall Painters)",
+        "dates": "c. 1545",
+        "image": "/images/family_of_henry_viii_c1545.jpg",
+        "caption": "Monumental three-and-a-half-metre panoramic canvas painted for Whitehall Palace (c. 1545).",
+        "matPrompt": "Why did Henry VIII commission an anonymous royal workshop to paint an impossible room at Whitehall Palace?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Giant Billboard",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "brisk, authoritative British Tudor specialist opening on monumental scale",
+            "scale": 1.85,
+            "originX": 50,
+            "originY": 55,
+            "text": "Today we look at this on a screen, yet in 1545 it stretched more than three and a half metres wide inside Whitehall Palace. No artist even signed it — this was a royal workshop machine built strictly to intimidate visiting ambassadors."
+          },
+          {
+            "id": "p2",
+            "label": "2. Stitched From Patterns",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "sharp, detective-like British art historian explaining workshop tracing",
+            "scale": 2.3,
+            "originX": 52,
+            "originY": 54,
+            "text": "Because Hans Holbein the Younger had died in the 1543 plague, Whitehall’s junior painters literally traced older Holbein sketches of Henry and dead Jane Seymour, then copied fresh likenesses of his three children into one brand-new room."
+          },
+          {
+            "id": "p3",
+            "label": "3. Invented Architecture",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "incisive British documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Those gilded Renaissance columns and sunlit garden windows frame Whitehall as an imperial temple — proof Tudor spin relied on collective workshop illusion, not solo genius."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would Henry VIII order painters to erase his living wife, Queen Catherine Parr, and put dead Queen Jane Seymour next to him in 1545?",
+          "tip": "Look whose shoulder Henry’s arm rests upon — and why Mary and Elizabeth stand behind pillars."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "By c. 1545 Henry VIII was married to his sixth wife, Catherine Parr, while his third wife Jane Seymour had died in October 1537 twelve days after giving birth to Prince Edward.",
+            "Under the Third Succession Act (1543), Henry restored his previously disowned daughters Mary and Elizabeth to the line of succession behind young Edward.",
+            "Two famous real court figures stand in the open archways: Henry’s favourite court jester Will Somers on the right with a pet monkey, and female fool Jane the Fool on the left."
+          ],
+          "task": "Write a 3-sentence gallery label exposing how this family portrait is pure political fiction. Use TWO facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the dynastic ‘ghost’ sitting under the cloth of estate, and Pin 2 on a real Tudor servant tucked inside the outer garden archways."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 48, "y": 58, "cue": "Central throne & boy", "prompt": "Who holds centre stage under the gold canopy — and whose future crown sits in the balance?" },
+        { "num": 2, "x": 59, "y": 62, "cue": "Seated queen on right", "prompt": "Check the date (c. 1545): which queen is this, and where was Henry’s real living wife?" },
+        { "num": 3, "x": 22, "y": 64, "cue": "Left figure beside pillar", "prompt": "Notice the stone column separating Lady Mary from the central throne — why place her outside?" },
+        { "num": 4, "x": 77, "y": 66, "cue": "Young woman on right", "prompt": "Who is this red-haired princess — and which 1543 law put her back in line for England’s crown?" },
+        { "num": 5, "x": 89, "y": 60, "cue": "Right open garden arch", "prompt": "Spot the jester with a small monkey on his shoulder: why include real Tudor fools in a grand dynastic scene?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Heavyweight Father",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "bold, theatrical British Tudor historian locking onto Henry and Edward",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 60,
+          "text": "Dead centre beneath a cloth of gold sits King Henry VIII at his widest — resting one massive arm straight onto eight-year-old Prince Edward’s shoulder. Everything screams: my male heir is locked in."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wait — Check the Queen",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "shocked, forensic British art detective catching a glaring anachronism",
+          "scale": 2.6,
+          "originX": 59,
+          "originY": 64,
+          "text": "Hang on — check the year! This portrait was painted around 1545 when Henry was married to Queen Catherine Parr. Yet sitting beside him in full Tudor gable hood isn’t Catherine at all — it’s Jane Seymour, DEAD for eight long years!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Pure Boy-Heir Spin",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "pointed British voice unpacking royal logic",
+          "scale": 2.4,
+          "originX": 53,
+          "originY": 58,
+          "text": "Because Jane gave Henry his one legitimate son, painters wiped out five other wives and resurrected Jane onto the crimson carpet so nobody could ever question Edward’s bloodline."
+        },
+        {
+          "id": "b4",
+          "label": "4. Behind the Marble Pillars",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "observant British critic panning left to Lady Mary",
+          "scale": 2.5,
+          "originX": 22,
+          "originY": 64,
+          "text": "And look left beyond the towering gold-carved marble column: twenty-nine-year-old Lady Mary stands carefully separated outside the inner throne canopy, arms folded, half inside shadow."
+        },
+        {
+          "id": "b5",
+          "label": "5. Young Elizabeth Returns",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp British voice panning across to teenage Elizabeth",
+          "scale": 2.5,
+          "originX": 77,
+          "originY": 66,
+          "text": "Jump across to the right pillar: eleven-year-old Lady Elizabeth in red-brown velvet — only recently written BACK into the line of succession by the 1543 Third Succession Act."
+        },
+        {
+          "id": "b6",
+          "label": "6. Monks, Gardens & Fools",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "delighted, eagle-eyed British critic checking both outer doorways",
+          "scale": 2.6,
+          "originX": 89,
+          "originY": 60,
+          "text": "Even the outer doorways hold real court insiders: female jester Jane the Fool frames the left garden, while on the right stands Henry’s favourite jester Will Somers with a monkey perched on his shoulder — literally framing Whitehall’s private Tudor gardens behind them."
+        },
+        {
+          "id": "b7",
+          "label": "7. History Written Backwards",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "memorable, incisive British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "A living king, a dead mother, and two half-sisters parked behind pillars. Within fifteen years of Henry’s death, Edward died young and both ‘sidelined’ girls had taken the crown anyway."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_brookes_slave_ship",
+      "mode": "source_tour",
+      "title": "Stowage of the British Slave Ship Brookes Under the Regulated Slave Trade",
+      "eyebrow": "Plymouth & London Abolitionists · 1788",
+      "tone": "solemn",
+      "image": "/images/brookes_slave_ship.jpg",
+      "credit": "Society for Effecting the Abolition of the Slave Trade, ‘Stowage of the British Slave Ship Brookes under the Regulated Slave Trade Act of 1788’ (woodcut broadside, 1788–89). British Library / Public Domain.",
+      "visualDare": {
+        "prompt": "Chilling Legal Limit: Tap the top-right note revealing how many MORE people the Brookes had packed aboard before 1788 — or press Listen.",
+        "targetX": 86,
+        "targetY": 11,
+        "radius": 15,
+        "hitText": "Right here — the tiny note proves that while 1788 law capped it at 454, slave traders admitted previously packing 609 people inside this single hull.",
+        "missText": "Look straight up to the handwritten-style block of small print in the top-right corner..."
+      },
+      "painterTrack": {
+        "id": "painter_abolitionists",
+        "buttonLabel": "Meet the Abolitionists",
+        "name": "Plymouth & London Abolition Committee",
+        "dates": "1788–1789",
+        "image": "/images/brookes_slave_ship.jpg",
+        "caption": "Architectural woodcut broadside published in Plymouth (1788) and expanded by Thomas Clarkson’s London committee (1789).",
+        "matPrompt": "How did ordinary activists in Plymouth turn dry naval measurements into one of the most shocking campaign posters in British history?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Measured With Rulers",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "quiet, dignified, sombre British documentary voice respecting the evidence",
+            "scale": 1.85,
+            "originX": 50,
+            "originY": 44,
+            "text": "This wasn’t drawn by an artist chasing beauty. In late 1788, Royal Navy officers in Liverpool actually stepped aboard the slave ship Brookes with tape measures, handing exact timber measurements to Plymouth abolitionists who plotted human lives like cargo."
+          },
+          {
+            "id": "p2",
+            "label": "2. Every Wall in Britain",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "measured, deeply serious British historian describing mass campaigning",
+            "scale": 2.1,
+            "originX": 50,
+            "originY": 66,
+            "text": "Thomas Clarkson and the London Abolition Committee reprinted thousands of sheets. Working alongside formerly enslaved writers like Olaudah Equiano and Ottobah Cugoano, activists hung the *Brookes* print in coffee houses, chapels, and MP studies until nobody in Britain could plead ignorance."
+          },
+          {
+            "id": "p3",
+            "label": "3. Evidence That Spoke",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "solemn, dignified documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Slaving merchants hated the sheet because they couldn’t deny its maths — it used Parliament’s own numbers to expose an intolerable human trade."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did printing this cold, technical ship blueprint shock 18th-century British MPs and ordinary families even more effectively than emotional speeches alone?",
+          "tip": "Think about who provided the measurements — and what a 6-foot-by-16-inch space means for a living human being across two Atlantic months."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "The 1788 Regulated Slave Trade Act (Dolben’s Act) tried to soften Middle Passage conditions by capping the Liverpool-registered *Brookes* at 454 enslaved African captives.",
+            "Before the 1788 law, captain’s records admitted packing as many as 609 men, women, and children into the lower deck and 2-foot-7-inch wooden shelves.",
+            "Distributed alongside petitions and autobiographies by Olaudah Equiano (1789), the diagram helped build nationwide pressure leading to the 1807 Slave Trade Act."
+          ],
+          "task": "Write a calm, precise 3-sentence exhibition label explaining how cold geometry exposed the brutality of the Middle Passage. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 showing how shipbuilders multiplied capacity vertically inside the hold, and Pin 2 revealing this diagram wasn’t even the worst overcrowding."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 48, "y": 42, "cue": "Fig 2: Main lower deck plan", "prompt": "Look closely between each small figure here: how much room existed to roll over or stand?" },
+        { "num": 2, "x": 50, "y": 66, "cue": "Fig 3: Divided wing shelves", "prompt": "Read the three labels across the deck (`WOMEN`, `BOYS`, `MEN`) and check the headroom printed just above it." },
+        { "num": 3, "x": 30, "y": 16, "cue": "Fig 1: Side cutaway view", "prompt": "Look at the silhouettes standing hunched on the deck — what does this cutaway show about the ceiling height?" },
+        { "num": 4, "x": 86, "y": 11, "cue": "Top-right small text block", "prompt": "How many people did the *Brookes* carry BEFORE Parliament passed the 1788 Regulation Act?" },
+        { "num": 5, "x": 24, "y": 88, "cue": "Fig 4 & 5: Hull cross-sections", "prompt": "Notice the water barrels stowed directly underneath the floorboards — what was the ship’s real layout?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Dressed as a Blueprint",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "solemn, quiet, steady British historian opening over geometric woodcut lines",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 42,
+          "text": "No brushstrokes, no shouting colours — at first glance it looks like an engineer’s dry cargo plan. Look closer, and every neat little row is a living West African person chained inside the hull."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sixteen Inches Wide",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "hushed, grave British critic zooming tight into Fig 2",
+          "scale": 2.5,
+          "originX": 48,
+          "originY": 42,
+          "text": "Zoom straight into Figure Two, showing two hundred and ninety-two captives pressed across the lower deck: six feet by sixteen inches allotted to each adult man — narrower than the shoulders of most men, leaving zero bare wood between bodies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Feet Seven Inches High",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, deeply serious British voice dropping to Fig 3",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 66,
+          "text": "Drop to Figure Three, divided starkly into WOMEN, BOYS, and MEN. Carpenters built extra half-shelves around the walls so another hundred and thirty people lay stacked overhead with barely two feet seven inches of vertical clearance."
+        },
+        {
+          "id": "b4",
+          "label": "4. Side Cutaway",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "low, steady British critic lifting to the ship profile at top",
+          "scale": 2.5,
+          "originX": 30,
+          "originY": 16,
+          "text": "Even up in Figure One’s cutaway view, the figures crouched inside the hold cannot stand upright beneath the upper deck beams."
+        },
+        {
+          "id": "b5",
+          "label": "5. Even Worse Before 1788",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp, sobering British historian pinning the top-right fine print",
+          "scale": 2.7,
+          "originX": 86,
+          "originY": 11,
+          "text": "And read the most chilling line on the entire page tucked at top right: this plan shows only the ‘LEGAL’ cap of 454 imposed in 1788 — slave merchants confessed they had previously crammed 609 captives aboard this single vessel."
+        },
+        {
+          "id": "b6",
+          "label": "6. Hull Cross-Sections",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "quiet, deliberate British voice checking the bottom ship cross-sections",
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 88,
+          "text": "Down in Figures Four and Five, the curved ribs of the hull show double tiers stacked directly above water casks and ship stores rolling across the Atlantic for two months."
+        },
+        {
+          "id": "b7",
+          "label": "7. Proof From Within",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "solemn, dignified British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Abolitionists and survivors like Olaudah Equiano put this blueprint in shop windows and MPs’ hands because cold Royal Navy measurements stripped away every polite excuse about the Middle Passage."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_goya_third_of_may",
+      "mode": "source_tour",
+      "title": "The Third of May 1808 (The Executions)",
+      "eyebrow": "Francisco Goya · 1814",
+      "tone": "solemn",
+      "image": "/images/masterpieces/goya_third_of_may.jpg",
+      "credit": "Francisco de Goya, The Third of May 1808 in Madrid / El tres de mayo de 1808 (oil on canvas, 1814). Museo del Prado, Madrid (Public Domain).",
+      "visualDare": {
+        "prompt": "The Spotlight: Tap the single glowing object on the ground that lights the victims while hiding the soldiers’ faces — or press Listen.",
+        "targetX": 60,
+        "targetY": 73,
+        "radius": 13,
+        "hitText": "Spot on — that giant square military lantern floods the doomed Madrid civilians in blinding light while throwing the French firing squad into shadow!",
+        "missText": "Look just down between the soldiers’ boots and the kneeling crowd..."
+      },
+      "painterTrack": {
+        "id": "painter_goya",
+        "buttonLabel": "Meet Goya",
+        "name": "Francisco Goya (Witness to War)",
+        "dates": "1746–1828",
+        "image": "/images/masterpieces/goya_portrait.jpg",
+        "caption": "Vicente López Portaña, Portrait of Francisco de Goya aged eighty (1826), Museo del Prado.",
+        "matPrompt": "How did Spain’s deaf royal court painter go from rosy tapestries to tearing up heroic war art in 1814?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Deaf Witness at 62",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "serious, empathetic British art historian introducing late Goya",
+            "scale": 1.85,
+            "originX": 50,
+            "originY": 44,
+            "text": "Look at Francisco Goya’s furious, exhausted stare painted in his eighties. For thirty years he had been Spain’s well-paid royal court portraitist — until an illness in 1793 left him stone-deaf in a silent world, watching French troops occupy Madrid."
+          },
+          {
+            "id": "p2",
+            "label": "2. Asking to Paint Terror",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "intense, gripping British voice explaining 1814",
+            "scale": 2.1,
+            "originX": 52,
+            "originY": 38,
+            "text": "When Napoleon’s army finally retreated in 1814, Goya didn’t wait for a triumph order — he wrote directly to Spain’s new leaders begging for paint money so he could record the real terror Madrid civilians endured six years earlier."
+          },
+          {
+            "id": "p3",
+            "label": "3. Ending Heroic Myths",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "grave, resonant British documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "With raw smears and night darkness, Goya ended centuries of polite marble-statue war paintings — inventing modern anti-war art overnight."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Look at BOTH sides of this canvas: bright faces on the left versus dark turned-away backs on the right. How does Goya force you to identify with the Spanish civilians before a word is spoken?",
+          "tip": "Contrast body language, light direction, and whether you can see a single soldier’s face."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "After Madrid citizens rebelled against French occupation on 2 May 1808, Marshal Murat ordered hundreds of suspected rebels rounded up and executed on Príncipe Pío hill before dawn on 3 May.",
+            "Painted in 1814 after Napoleon’s defeat, Goya posed the white-shirted labourer with outstretched arms and a palm mark echoing Christ’s crucifixion.",
+            "Unlike neat Renaissance battle art, *The Third of May 1808* later directly inspired Édouard Manet and Pablo Picasso’s *Guernica*."
+          ],
+          "task": "Write a 3-sentence exhibition label explaining how Goya’s lighting and composition overturned traditional war painting. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the lighting trick creating instant moral drama, and Pin 2 showing the three stages of time moving left to right."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 32, "y": 52, "cue": "Figure in white shirt", "prompt": "What famous religious pose does his outstretched body mimic — and check his open right hand?" },
+        { "num": 2, "x": 60, "y": 73, "cue": "Box on the muddy ground", "prompt": "Look closely at the soldiers’ silhouettes vs. the victims’ faces: what does this lantern control?" },
+        { "num": 3, "x": 78, "y": 59, "cue": "Line of grey uniforms", "prompt": "Try to spot a single human eye or face in the firing squad — why hide all of them?" },
+        { "num": 4, "x": 23, "y": 82, "cue": "Bottom-left foreground", "prompt": "Notice the paint texture on the earth and bodies: how does Goya treat war casualties differently from earlier painters?" },
+        { "num": 5, "x": 62, "y": 31, "cue": "Dark distant skyline", "prompt": "What city landmark stands completely silent against the night sky behind the gunfire?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The White Target",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "urgent, poignant British art critic locking straight onto the bright centre figure",
+          "scale": 2.3,
+          "originX": 32,
+          "originY": 52,
+          "text": "This canvas explodes out of darkness onto one blinding white shirt. Arms flung wide like Christ on the cross — even look closely at the tiny mark carved into his open right palm — a nameless Spanish worker confronting death wide-eyed."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Box of Light",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp, dramatic British voice dropping straight to the lantern",
+          "scale": 2.6,
+          "originX": 60,
+          "originY": 73,
+          "text": "How is a midnight execution lit this starkly? Drop your eyes onto this glowing military box lantern sitting in the dirt: it throws full light straight onto the prisoners’ terror while plunging their killers into anonymous shadow."
+        },
+        {
+          "id": "b3",
+          "label": "3. Zero Faces, Pure Machine",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "chilling, clipped British critic panning onto the firing squad",
+          "scale": 2.2,
+          "originX": 78,
+          "originY": 59,
+          "text": "Swing right onto Napoleon’s soldiers: identical bearskin shakos, uniform grey backs, bayonets locked in one mechanical wall barely yards away — not a single face visible, turning men into an execution machine."
+        },
+        {
+          "id": "b4",
+          "label": "4. Before, During, After",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sombre, narrative British historian tracking the waiting line left",
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 54,
+          "text": "Look left along the hillside and Goya compresses time into three beats: fresh captives hiking uphill burying their faces, the kneeling man awaiting the trigger, and blood-soaked corpses already heaped below."
+        },
+        {
+          "id": "b5",
+          "label": "5. Mud and Paint",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "hushed, visceral British critic gazing onto the foreground bodies",
+          "scale": 2.3,
+          "originX": 23,
+          "originY": 82,
+          "text": "Old war painters showed nobles dying tidily without dirt or blood. Here Goya lays thick red crimson straight into the earth beneath a shattered skull and a monk clinging to prayer."
+        },
+        {
+          "id": "b6",
+          "label": "6. Silent City Behind",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "quiet, ominous British voice looking up to the church spire",
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 31,
+          "text": "High above the hill, Madrid’s silent buildings and church bell tower watch under a pitch-black 4 a.m. sky that refuses to intervene."
+        },
+        {
+          "id": "b7",
+          "label": "7. Birth of Modern Protest Art",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "gravity-filled, unforgettable British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Before 1814, war art praised conquering generals. Goya took one glowing lantern on a muddy Spanish hill and forced every painter after him — straight to Picasso — to look at who actually pays the price."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_declaration_independence",
+      "mode": "source_tour",
+      "title": "Declaration of Independence (July 4, 1776)",
+      "eyebrow": "John Trumbull · 1819",
+      "image": "/images/declaration_of_independence.jpg",
+      "credit": "John Trumbull, Declaration of Independence (oil on canvas, 1817–19, installed in the U.S. Capitol Rotunda). Architect of the Capitol (Public Domain).",
+      "visualDare": {
+        "prompt": "Fake Trophy: Tap the military wall decoration behind the Founders that NEVER existed inside Independence Hall in 1776 — or press Listen.",
+        "targetX": 46,
+        "targetY": 32,
+        "radius": 14,
+        "hitText": "Sharp eyes — captured British flags and a war drum weren’t even on the wall yet, because the war had barely begun!",
+        "missText": "Look straight up onto the pale plaster wall above the five standing delegates..."
+      },
+      "painterTrack": {
+        "id": "painter_trumbull",
+        "buttonLabel": "Meet Trumbull",
+        "name": "John Trumbull (Veteran Turned Chronicler)",
+        "dates": "1756–1843",
+        "image": "/images/declaration_of_independence.jpg",
+        "caption": "Detail of John Trumbull’s 1819 Capitol Rotunda mural painted forty-three years after 1776.",
+        "matPrompt": "Why did former Continental Army aide John Trumbull spend thirty years chasing surviving Founders for miniature face sketches?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Washington’s Former Aide",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "crisp, engaging British historian sketching the artist’s biography",
+            "scale": 1.9,
+            "originX": 60,
+            "originY": 54,
+            "text": "Every US $2 bill carries John Trumbull’s painting — yet Trumbull started out as George Washington’s young aide-de-camp in 1775, sketching British fortifications with a spyglass before losing part of one eye in childhood."
+          },
+          {
+            "id": "p2",
+            "label": "2. Hunting 42 Real Faces",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "admiring, brisk British storyteller explaining Trumbull’s obsessive fieldwork",
+            "scale": 2.2,
+            "originX": 26,
+            "originY": 60,
+            "text": "Starting in 1786 in Paris with Thomas Jefferson whispering instructions across a table, Trumbull travelled thousands of miles up and down America to paint thirty-six real portraits directly from life — refusing to invent faces if a sitter had already died."
+          },
+          {
+            "id": "p3",
+            "label": "3. Painted Forty Years On",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "incisive British documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Hung in the US Capitol in 1819, it became America’s favourite snapshot — not because all 42 men sat there on 4 July, but because Trumbull preserved their actual faces before the revolutionary generation vanished."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why does calling this ‘the signing of 4 July 1776’ mislead people — AND what huge silence sits right inside a room declaring ‘all men are created equal’?",
+          "tip": "Think both about dates (June vs. August) and whose voices were left outside Independence Hall."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Trumbull painted the Committee of Five (John Adams, Roger Sherman, Robert Livingston, Thomas Jefferson, Benjamin Franklin) presenting the draft on 28 June 1776 — NOT the formal signing, which took place mostly in August.",
+            "Of the 47 men pictured in Trumbull’s composition, 42 were signers and 5 — including John Dickinson, who opposed breaking with Britain in July — never signed the Declaration.",
+            "Around a third of the signers, including Thomas Jefferson himself, enslaved Black people at the very moment they endorsed ‘all men are created equal’."
+          ],
+          "task": "Write a balanced 3-sentence exhibition label separating historical myth from historical truth in Trumbull’s canvas. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the central Committee of Five delivering the draft, and Pin 2 on Trumbull’s anachronistic ‘captured flags’ staging."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 60, "y": 54, "cue": "Five men standing at table", "prompt": "Who are these five drafters delivering papers to John Hancock — and is this actually 4 July?" },
+        { "num": 2, "x": 52, "y": 82, "cue": "Shoes beneath bright red vest", "prompt": "Urban myth says Thomas Jefferson is stepping on John Adams’s boot — look closely: what is really happening?" },
+        { "num": 3, "x": 46, "y": 32, "cue": "Plaster wall trophy display", "prompt": "Check those captured British flags and drum: why couldn’t they have hung there in June 1776?" },
+        { "num": 4, "x": 22, "y": 60, "cue": "Left seated assembly", "prompt": "Did all forty-two signers ever sit together in Independence Hall at the same hour?" },
+        { "num": 5, "x": 76, "y": 58, "cue": "Entire room of delegates", "prompt": "Look around every face in Philadelphia’s room: who in 1776 North America is completely absent?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wrong Day, Wrong Event",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "energetic, myth-busting British critic zooming onto the central standing five",
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 54,
+          "text": "Quick myth-check: almost everyone calls this ‘Signing the Declaration of Independence on 4 July’. Wrong! This shows 28 June 1776 — when the five-man committee led by Thomas Jefferson in his bright red waistcoat handed the DRAFT paper to seated John Hancock."
+        },
+        {
+          "id": "b2",
+          "label": "2. Foot-Stamp Myth Busted",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "amused, brisk British historian inspecting the shoes on the floor",
+          "scale": 2.8,
+          "originX": 52,
+          "originY": 82,
+          "text": "And stop scrolling past those brown boots: a viral internet rumour claims Jefferson is stepping on John Adams’s foot! Zoom straight in — Adams stands slightly forward of Jefferson; it’s pure perspective overlap, not a Founders’ prank."
+        },
+        {
+          "id": "b3",
+          "label": "3. Phantom War Trophies",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, playful British detective tilting up to the back wall",
+          "scale": 2.5,
+          "originX": 46,
+          "originY": 32,
+          "text": "Check the upper wall too: crossed British regimental flags and a captured brass drum! Pure artistic licence — real Independence Hall had bare plaster walls, and Britain’s surrender flags weren’t even captured yet!"
+        },
+        {
+          "id": "b4",
+          "label": "4. Never In One Room",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "measured, corrective British historian sweeping left across the benches",
+          "scale": 2.1,
+          "originX": 22,
+          "originY": 60,
+          "text": "In reality, delegates signed piecemeal through August and autumn — and five men carefully painted into these seats actually refused to sign at all."
+        },
+        {
+          "id": "b5",
+          "label": "5. Whose Voices Are Missing?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "solemn, incisive British critic widening over the assembled hall",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 58,
+          "text": "And linger on who isn’t allowed through those two brown doors: zero women, zero Indigenous nations, and zero enslaved African Americans — even though Jefferson and around a third of the signers enslaved people themselves while declaring all men created equal."
+        },
+        {
+          "id": "b6",
+          "label": "6. Forty-Three Years Later",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "calm, observant British voice shifting to John Hancock & Charles Thomson",
+          "scale": 2.3,
+          "originX": 78,
+          "originY": 60,
+          "text": "Painted more than forty years after 1776 to hang in the US Capitol Rotunda, Trumbull deliberately dressed revolution in calm dark frock coats — soothing an anxious new republic."
+        },
+        {
+          "id": "b7",
+          "label": "7. History as a Stage Set",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "incisive, crisp British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Real Independence Day was humid, noisy, and fiercely divided. Trumbull turned a messy vote into marble stillness — reminding us how nations polish their own birth certificates decades later."
+        }
+      ]
     }
   ]
 }

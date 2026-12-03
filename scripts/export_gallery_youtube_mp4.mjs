@@ -44,6 +44,10 @@ const THUMB_CONFIG = {
   masterpiece_declaration_of_rights_1689: { xPct: 50, yPct: 44, zoom: 1.35, line1: 'STRINGS', line2: 'ATTACHED' },
   masterpiece_death_of_marat: { xPct: 52, yPct: 68, zoom: 1.35, line1: 'MURDER IN', line2: 'A BATHTUB' },
   masterpiece_liberty_leading_people: { xPct: 22, yPct: 18, zoom: 1.85, line1: 'NOT 1789!', line2: 'THE 1830 REVOLT' },
+  masterpiece_family_of_henry_viii: { xPct: 54, yPct: 58, zoom: 1.5, line1: 'THE DEAD', line2: 'QUEEN RETURNS' },
+  masterpiece_brookes_slave_ship: { xPct: 50, yPct: 44, zoom: 1.35, line1: 'THE DIAGRAM THAT', line2: 'SHOCKED BRITAIN' },
+  masterpiece_goya_third_of_may: { xPct: 38, yPct: 50, zoom: 1.35, line1: 'ONE WHITE SHIRT', line2: 'VS. FACELESS GUNS' },
+  masterpiece_declaration_independence: { xPct: 56, yPct: 52, zoom: 1.4, line1: 'NOT 4 JULY!', line2: 'THE 1776 MYTH' },
 };
 
 function findChromePath() {

@@ -6,6 +6,11 @@
 
 export const LESSON_MASTERPIECE_MAP = {
   henry_viii_ministers: {
+    lesson_6: {
+      id: 'family_of_henry_viii_c1545',
+      shortTitle: 'Family of Henry VIII',
+      duration: '1:55',
+    },
     lesson_9: {
       id: 'holbein_ambassadors',
       shortTitle: 'The Ambassadors',
@@ -149,10 +154,20 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Grant of the Diwani',
       duration: '1:54',
     },
+    lesson_2: {
+      id: 'brookes_slave_ship_broadside',
+      shortTitle: 'Slave Ship Brookes',
+      duration: '2:00',
+    },
     lesson_4: {
       id: 'revere_boston_massacre',
       shortTitle: 'The Boston Massacre',
       duration: '1:53',
+    },
+    lesson_5: {
+      id: 'trumbull_declaration_independence',
+      shortTitle: 'Declaration of 1776',
+      duration: '1:52',
     },
   },
   aqa_conflict_interwar: {
