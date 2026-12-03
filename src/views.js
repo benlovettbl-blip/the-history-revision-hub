@@ -100,10 +100,39 @@ export function renderDashboard() {
       </div>
   `;
 
+  const pinnedUnitsCount = getPinnedUnits().length;
+  const passportYearGroup = String(savedPassport?.yearGroup || '').toUpperCase();
+  const passportStageLabel = /^Y[3-6]$/.test(passportYearGroup)
+    ? 'KS2'
+    : /^Y[7-9]$/.test(passportYearGroup)
+      ? 'KS3'
+      : /^Y1[0-1]$/.test(passportYearGroup)
+        ? 'GCSE'
+        : 'History';
+
+  const unpinnedPassportPromptHtml =
+    hasPassportClaimed && pinnedUnitsCount === 0 && !isLockedKs2Dash
+      ? `
+      <div class="hh-unpinned-passport-cta no-print" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%); border: 1.5px solid #60a5fa; border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);">
+        <div style="display: flex; align-items: center; gap: 10px; flex: 1 1 320px; min-width: 0;">
+          <span style="font-size: 1.25rem; flex-shrink: 0;">📌</span>
+          <div style="font-size: 0.82rem; line-height: 1.35; color: #1e3a8a;">
+            <strong>Step 2 for ${passportLabel}:</strong> Pick your exact <strong>${passportStageLabel}</strong> courses once so your hub opens straight to your lessons every time.
+          </div>
+        </div>
+        <button type="button" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal({ onCompleteAction: 'dashboard' })" style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: #ffffff; border: none; border-radius: 999px; padding: 7px 15px; font-size: 0.79rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);">
+          <i class="fa-solid fa-thumbtack"></i>
+          <span>Pick My Courses</span>
+        </button>
+      </div>
+      `
+      : '';
+
   let html = `
     <div class="homepage-dashboard-container ${pinnedFocusClass}" style="max-width: 1240px; margin: 0 auto; padding: 0 20px 60px 20px;">
       ${mobileHeroHtml}
       ${termChallengeStripHtml}
+      ${unpinnedPassportPromptHtml}
       
       <!-- Single-Row Curriculum Filter Bar (Replaces competing stage + jump + sub-filter bars) -->
       <div class="homepage-nav-toolbar" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; background: var(--bg-card, #ffffff); border: 1.5px solid var(--border-glass, #e2e8f0); border-radius: 12px; padding: 8px 14px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
@@ -813,6 +842,17 @@ function attachDashboardStageFilter(container) {
     const searchPlaceholder = document.querySelector('#header-search-bar .search-placeholder');
     if (searchPlaceholder) {
       searchPlaceholder.textContent = 'Search keywords, lessons...';
+    }
+
+    // Auto-filter Dashboard to the pupil's Key Stage when they have a Callsign/Year Group but haven't pinned courses yet
+    if (getPinnedUnits().length === 0) {
+      try {
+        const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+        const yg = String(rawPass?.yearGroup || '').toUpperCase();
+        if (/^Y[3-6]$/.test(yg)) applyUnifiedFilter('ks2');
+        else if (/^Y[7-9]$/.test(yg)) applyUnifiedFilter('ks3');
+        else if (/^Y1[0-1]$/.test(yg)) applyUnifiedFilter('gcse');
+      } catch (_) {}
     }
   }
 }

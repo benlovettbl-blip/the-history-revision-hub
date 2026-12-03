@@ -882,6 +882,22 @@ export function openPinUnitsModal(options = {}) {
   const selectedSet = new Set(getPinnedUnits());
   const onCompleteAction = options.onCompleteAction || null;
 
+  // Derive sensible default Key Stage tab from pupil's registered Year Group when unpinned
+  let initialStage = options.initialStage || 'all';
+  if (initialStage === 'all' && selectedSet.size === 0) {
+    if (isKs2ActiveContext()) {
+      initialStage = 'ks2';
+    } else {
+      try {
+        const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+        const yg = String(rawPass?.yearGroup || '').toUpperCase();
+        if (/^Y[3-6]$/.test(yg)) initialStage = 'ks2';
+        else if (/^Y[7-9]$/.test(yg)) initialStage = 'ks3';
+        else if (/^Y1[0-1]$/.test(yg)) initialStage = 'gcse';
+      } catch (_) {}
+    }
+  }
+
   if (typeof window !== 'undefined' && window.history && typeof window.history.pushState === 'function') {
     try {
       window.history.pushState(
@@ -1012,22 +1028,30 @@ export function openPinUnitsModal(options = {}) {
     if (countLabel) countLabel.textContent = `${selectedSet.size} selected`;
   };
 
+  const applyPinStageFilter = (targetStage) => {
+    backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((b) => {
+      const isAct = (b.getAttribute('data-stage-filter') || 'all') === targetStage;
+      b.classList.toggle('active', isAct);
+      b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+    });
+    backdrop.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
+      const st = sec.getAttribute('data-stage');
+      sec.style.display = targetStage === 'all' || st === targetStage ? '' : 'none';
+    });
+    const bodyEl = backdrop.querySelector('.hh-modal-body');
+    if (bodyEl) bodyEl.scrollTop = 0;
+  };
+
   backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((pillBtn) => {
     pillBtn.addEventListener('click', () => {
       const targetStage = pillBtn.getAttribute('data-stage-filter') || 'all';
-      backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((b) => {
-        const isAct = b === pillBtn;
-        b.classList.toggle('active', isAct);
-        b.setAttribute('aria-selected', isAct ? 'true' : 'false');
-      });
-      backdrop.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
-        const st = sec.getAttribute('data-stage');
-        sec.style.display = targetStage === 'all' || st === targetStage ? '' : 'none';
-      });
-      const bodyEl = backdrop.querySelector('.hh-modal-body');
-      if (bodyEl) bodyEl.scrollTop = 0;
+      applyPinStageFilter(targetStage);
     });
   });
+
+  if (initialStage && initialStage !== 'all') {
+    applyPinStageFilter(initialStage);
+  }
 
   backdrop.querySelectorAll('.hh-pin-option input[type="checkbox"]').forEach((cb) => {
     cb.addEventListener('change', () => {
@@ -1115,11 +1139,16 @@ export function openPinUnitsModal(options = {}) {
     }
     const activeView =
       (typeof window !== 'undefined' && window.currentView) || state.currentView || 'dashboard';
-    if (activeView === 'dashboard' && typeof window.switchView === 'function') {
-      window.switchView('dashboard', null, true);
+    if (
+      (activeView === 'dashboard' || onCompleteAction === 'dashboard') &&
+      typeof window.switchView === 'function'
+    ) {
+      window.switchView('dashboard', null, activeView === 'dashboard');
     }
     showMobileShellToast(
-      saved.length > 0 ? `Pinned ${saved.length} ${saved.length === 1 ? 'course' : 'courses'}!` : 'Showing all 30 courses.',
+      saved.length > 0
+        ? `Pinned ${saved.length} ${saved.length === 1 ? 'course' : 'courses'}!`
+        : `Showing all ${CANONICAL_COURSES.length} courses.`,
     );
   });
 

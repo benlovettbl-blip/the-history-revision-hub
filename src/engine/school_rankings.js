@@ -764,6 +764,15 @@ function buildBreakdownHtml(e, pillar) {
   return parts.join(' &bull; ') || 'Ready to climb';
 }
 
+function getSavedPinnedCourseCount() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('hh_pinned_units') || '[]');
+    return Array.isArray(raw) ? raw.length : 0;
+  } catch (_) {
+    return 0;
+  }
+}
+
 function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true } = {}) {
   const passportYearChoices = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
   const isLoginMode = rankingsState.passportMode === 'login';
@@ -830,6 +839,13 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
             myIdx >= 0
               ? `<button type="button" class="wsr-action-btn" onclick="window.wsrJumpToMe();">
                   <i class="fa-solid fa-crosshairs"></i> Find Me
+                </button>`
+              : ''
+          }
+          ${
+            getSavedPinnedCourseCount() === 0
+              ? `<button type="button" class="wsr-action-btn" style="background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);border-color:#60a5fa;color:#ffffff;" onclick="window.wsrOpenCoursePicker();">
+                  <i class="fa-solid fa-thumbtack"></i> Pick My Courses
                 </button>`
               : ''
           }
@@ -915,8 +931,16 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
       </form>
       ${
         rankingsState.statusMsg
-          ? `<div style="margin-top:9px;font-size:0.81rem;font-weight:700;color:${rankingsState.statusMsg.ok ? '#6ee7b7' : '#fda4af'};">
-              ${escapeHtml(rankingsState.statusMsg.text)}
+          ? `<div style="margin-top:9px;font-size:0.81rem;font-weight:700;color:${rankingsState.statusMsg.ok ? '#6ee7b7' : '#fda4af'};display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+              <span>${escapeHtml(rankingsState.statusMsg.text)}</span>
+              ${
+                rankingsState.statusMsg.ok && getSavedPinnedCourseCount() === 0
+                  ? `<button type="button" onclick="window.wsrOpenCoursePicker();" style="background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);color:#ffffff;border:1px solid #60a5fa;border-radius:999px;padding:6px 13px;font-size:0.77rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;box-shadow:0 2px 8px rgba(37,99,235,0.35);">
+                      <i class="fa-solid fa-thumbtack"></i>
+                      <span>Step 2: Pick Your Courses &rarr;</span>
+                    </button>`
+                  : ''
+              }
             </div>`
           : ''
       }
@@ -1850,6 +1874,17 @@ if (typeof window !== 'undefined') {
   window.wsrSetSort = function (sortBy) {
     rankingsState.sortBy = sortBy || 'points';
     rerenderResultsOnly();
+  };
+
+  window.wsrOpenCoursePicker = function () {
+    if (document.getElementById('wsr-modal-backdrop') && typeof window.closeSchoolRankingsModal === 'function') {
+      window.closeSchoolRankingsModal();
+    }
+    if (typeof window.hhOpenPinUnitsModal === 'function') {
+      window.hhOpenPinUnitsModal({ onCompleteAction: 'dashboard' });
+    } else if (typeof window.switchView === 'function') {
+      window.switchView('dashboard');
+    }
   };
 
   window.wsrClearFilters = function () {

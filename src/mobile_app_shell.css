@@ -1063,7 +1063,14 @@
 .homepage-dashboard-container.hh-pinned-only-mode .homepage-nav-toolbar,
 .homepage-dashboard-container.hh-pinned-only-mode #block-ks2,
 .homepage-dashboard-container.hh-pinned-only-mode #block-ks3,
-.homepage-dashboard-container.hh-pinned-only-mode #block-gcse {
+.homepage-dashboard-container.hh-pinned-only-mode #block-gcse,
+.homepage-dashboard-container.hh-pinned-only-mode #block-aqa-gcse,
+.homepage-dashboard-container.hh-pinned-only-mode #block-ocr-ancient {
+  display: none !important;
+}
+
+/* Mobile pupil mode already renders its own 1-tap Choose Subjects card above the fold */
+body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   display: none !important;
 }
 
