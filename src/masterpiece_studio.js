@@ -2265,6 +2265,13 @@ export async function openProjectorMode(targetItemOrId) {
         switchTrackMode(activeTrackMode === 'painter' ? 'main' : 'painter');
       };
     }
+    if (subheadEl && tour?.painterTrack) {
+      subheadEl.style.cursor = 'pointer';
+      subheadEl.title = `Click to ${tour.painterTrack.buttonLabel || 'meet the artist'}`;
+      subheadEl.onclick = () => {
+        switchTrackMode(activeTrackMode === 'painter' ? 'main' : 'painter');
+      };
+    }
 
     audio.addEventListener('timeupdate', () => {
       const track = getActiveTrack();
