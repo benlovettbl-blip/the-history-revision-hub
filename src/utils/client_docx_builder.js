@@ -66,7 +66,7 @@ function createStoredZip(entries) {
     const ldv = new DataView(lfh.buffer);
     ldv.setUint32(0, 0x04034b50, true);
     ldv.setUint16(4, 20, true); // version needed
-    ldv.setUint16(6, 0x0800, true); // UTF-8 filename flag
+    ldv.setUint16(6, 0, true); // pure ASCII OOXML entry paths
     ldv.setUint16(8, 0, true); // compression 0 = STORED
     ldv.setUint16(10, dosTime, true);
     ldv.setUint16(12, dosDate, true);
@@ -85,7 +85,7 @@ function createStoredZip(entries) {
     cdv.setUint32(0, 0x02014b50, true);
     cdv.setUint16(4, 20, true);
     cdv.setUint16(6, 20, true);
-    cdv.setUint16(8, 0x0800, true);
+    cdv.setUint16(8, 0, true);
     cdv.setUint16(10, 0, true);
     cdv.setUint16(12, dosTime, true);
     cdv.setUint16(14, dosDate, true);
@@ -149,14 +149,16 @@ function wRun(text, opts = {}) {
     sizeHalfPts = 19, // 9.5pt
     color = '0F172A',
     underline = false,
+    rStyle = '',
   } = opts;
   const rPr = [
+    rStyle ? `<w:rStyle w:val="${rStyle}"/>` : '',
     '<w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>',
     bold ? '<w:b/>' : '',
     italic ? '<w:i/>' : '',
-    underline ? '<w:u w:val="single"/>' : '',
     `<w:color w:val="${color}"/>`,
     `<w:sz w:val="${sizeHalfPts}"/><w:szCs w:val="${sizeHalfPts}"/>`,
+    underline ? '<w:u w:val="single"/>' : '',
   ]
     .filter(Boolean)
     .join('');
@@ -226,7 +228,8 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     if (!clean) return null;
     const existing = hyperlinks.find((h) => h.url === clean);
     if (existing) return existing.rId;
-    const rId = `rId${hyperlinks.length + 1}`;
+    // rId1 = styles.xml, rId2 = ../customXml/item1.xml
+    const rId = `rId${hyperlinks.length + 3}`;
     hyperlinks.push({ rId, url: clean });
     return rId;
   };
@@ -235,6 +238,7 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     const rId = registerLink(url);
     if (!rId) return wRun(label, { sizeHalfPts, color: '1D4ED8' });
     return `<w:hyperlink r:id="${rId}" w:history="1">${wRun(label, {
+      rStyle: 'Hyperlink',
       bold: true,
       underline: true,
       sizeHalfPts,
@@ -252,17 +256,21 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
 
   const bodyParts = [];
 
-  // Masthead banner
-  bodyParts.push(
+  // Masthead banner (1-cell full-width dark-navy table for crisp padding in MS Word)
+  const bannerRow = `<w:tr>${wCell(
     wPara(
       wRun('THE HISTORY REVISION HUB  •  GCSE EDEXCEL (1HI0) MOCK REVIEW & REVISION PLAN', {
         bold: true,
-        sizeHalfPts: 24,
+        sizeHalfPts: 23,
         color: 'FFFFFF',
       }),
-      { shading: '0F172A', spaceBefore: 0, spaceAfter: 80, padLeft: 100 },
+      { spaceBefore: 0, spaceAfter: 0 },
     ),
-  );
+    10460,
+    { shading: '0F172A', padTop: 100, padBottom: 100, padLeft: 140, padRight: 140 },
+  )}</w:tr>`;
+  bodyParts.push(wTable([10460], bannerRow, { borderColor: '0F172A', borderSize: 6 }));
+  bodyParts.push(wPara('', { spaceBefore: 0, spaceAfter: 60 }));
 
   // Pupil & Setup Meta Table (10460 dxa total)
   const metaRows = [
@@ -650,6 +658,8 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     )}</w:tr>`,
   ].join('');
   bodyParts.push(wTable([10460], teacherRows, { borderColor: '0F172A', borderSize: 8 }));
+  // OOXML requires a paragraph after a final table before sectPr
+  bodyParts.push('<w:p/>');
 
   const documentXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
@@ -662,8 +672,35 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   </w:body>
 </w:document>`;
 
+  const stylesXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:docDefaults>
+    <w:rPrDefault>
+      <w:rPr>
+        <w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+      </w:rPr>
+    </w:rPrDefault>
+  </w:docDefaults>
+  <w:style w:type="paragraph" w:default="1" w:styleId="Normal">
+    <w:name w:val="Normal"/>
+    <w:qFormat/>
+  </w:style>
+  <w:style w:type="character" w:styleId="Hyperlink">
+    <w:name w:val="Hyperlink"/>
+    <w:basedOn w:val="DefaultParagraphFont"/>
+    <w:rPr>
+      <w:color w:val="1D4ED8"/>
+      <w:u w:val="single"/>
+    </w:rPr>
+  </w:style>
+</w:styles>`;
+
   const docRelsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>
+  <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXml" Target="../customXml/item1.xml"/>
 ${hyperlinks
   .map(
     (h) =>
@@ -676,7 +713,7 @@ ${hyperlinks
 <Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
   <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>
   <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/>
-  <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/custom-properties" Target="docProps/custom.xml"/>
+  <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/>
 </Relationships>`;
 
   const contentTypesXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -685,10 +722,12 @@ ${hyperlinks
   <Default Extension="xml" ContentType="application/xml"/>
   <Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
   <Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/>
-  <Override PartName="/docProps/custom.xml" ContentType="application/vnd.openxmlformats-package.custom-properties+xml"/>
+  <Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>
+  <Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/>
+  <Override PartName="/customXml/itemProps1.xml" ContentType="application/vnd.openxmlformats-officedocument.customXmlProperties+xml"/>
 </Types>`;
 
-  const nowIso = new Date().toISOString();
+  const nowIso = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
   const coreXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <dc:title>GCSE Edexcel History Mock Review</dc:title>
@@ -697,6 +736,11 @@ ${hyperlinks
   <dcterms:modified xsi:type="dcterms:W3CDTF">${nowIso}</dcterms:modified>
 </cp:coreProperties>`;
 
+  const appXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">
+  <Application>The History Revision Hub</Application>
+</Properties>`;
+
   const compactPayload = {
     schema: 'hh-gcse-mock-review-v1',
     exportedAt: nowIso,
@@ -704,24 +748,32 @@ ${hyperlinks
   };
   const jsonEscaped = escapeXml(JSON.stringify(compactPayload));
 
-  const customPropsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
-  <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="2" name="HH_MOCK_REVIEW_JSON">
-    <vt:lpwstr>${jsonEscaped}</vt:lpwstr>
-  </property>
-</Properties>`;
-
   const customItemXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<hhMockReview version="1">${jsonEscaped}</hhMockReview>`;
+<hhMockReview xmlns="urn:historyrevisionhub:mock-review:v1" version="1">${jsonEscaped}</hhMockReview>`;
+
+  const customItemPropsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ds:datastoreItem ds:itemID="{A1B2C3D4-E5F6-4789-ABCD-1234567890AB}" xmlns:ds="http://schemas.openxmlformats.org/officeDocument/2006/customXml">
+  <ds:schemaRefs>
+    <ds:schemaRef ds:uri="urn:historyrevisionhub:mock-review:v1"/>
+  </ds:schemaRefs>
+</ds:datastoreItem>`;
+
+  const customItemRelsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/customXmlProps" Target="itemProps1.xml"/>
+</Relationships>`;
 
   return createStoredZip([
     { name: '[Content_Types].xml', data: contentTypesXml },
     { name: '_rels/.rels', data: rootRelsXml },
     { name: 'word/_rels/document.xml.rels', data: docRelsXml },
     { name: 'word/document.xml', data: documentXml },
+    { name: 'word/styles.xml', data: stylesXml },
     { name: 'docProps/core.xml', data: coreXml },
-    { name: 'docProps/custom.xml', data: customPropsXml },
+    { name: 'docProps/app.xml', data: appXml },
     { name: 'customXml/item1.xml', data: customItemXml },
+    { name: 'customXml/itemProps1.xml', data: customItemPropsXml },
+    { name: 'customXml/_rels/item1.xml.rels', data: customItemRelsXml },
   ]);
 }
 

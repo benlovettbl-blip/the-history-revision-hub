@@ -73,13 +73,32 @@ function readZipEntries(buf) {
   return entries;
 }
 
+function decodeXmlBuffer(rawBuf) {
+  // Handle UTF-16 LE BOM (0xFF 0xFE) which MS Word occasionally emits on customXml parts
+  if (rawBuf.length >= 2 && rawBuf[0] === 0xff && rawBuf[1] === 0xfe) {
+    return rawBuf.subarray(2).toString('utf16le');
+  }
+  return rawBuf.toString('utf8');
+}
+
 function extractMockReviewFromDocx(filePath) {
   const buf = fs.readFileSync(filePath);
   const entries = readZipEntries(buf);
 
   let jsonStr = '';
-  if (entries.has('docProps/custom.xml')) {
-    const xml = entries.get('docProps/custom.xml')().toString('utf8');
+  for (const [entryName, loader] of entries.entries()) {
+    if (/^customXml\/item\d+\.xml$/i.test(entryName)) {
+      const xml = decodeXmlBuffer(loader());
+      const m = xml.match(/<hhMockReview[^>]*>([\s\S]*?)<\/hhMockReview>/i);
+      if (m) {
+        jsonStr = unescapeXml(m[1]);
+        break;
+      }
+    }
+  }
+
+  if (!jsonStr && entries.has('docProps/custom.xml')) {
+    const xml = decodeXmlBuffer(entries.get('docProps/custom.xml')());
     const propMatch = xml.match(
       /<property[^>]*name=["']HH_MOCK_REVIEW_JSON["'][^>]*>[\s\S]*?<vt:lpwstr>([\s\S]*?)<\/vt:lpwstr>/i,
     );
@@ -89,20 +108,7 @@ function extractMockReviewFromDocx(filePath) {
   }
 
   if (!jsonStr) {
-    for (const [entryName, loader] of entries.entries()) {
-      if (/^customXml\/item\d+\.xml$/i.test(entryName)) {
-        const xml = loader().toString('utf8');
-        const m = xml.match(/<hhMockReview[^>]*>([\s\S]*?)<\/hhMockReview>/i);
-        if (m) {
-          jsonStr = unescapeXml(m[1]);
-          break;
-        }
-      }
-    }
-  }
-
-  if (!jsonStr) {
-    throw new Error('No HH_MOCK_REVIEW_JSON metadata found inside .docx');
+    throw new Error('No hhMockReview / HH_MOCK_REVIEW_JSON metadata found inside .docx');
   }
 
   const parsed = JSON.parse(jsonStr);

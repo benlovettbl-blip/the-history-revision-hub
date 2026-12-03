@@ -1061,6 +1061,7 @@ let activeState = null;
 let activeMountId = 'ehub-review-mount';
 let activeTabPaper = 'p1';
 let toastTimer = null;
+let warnedMissingName = false;
 
 function esc(val) {
   return String(val ?? '')
@@ -1309,6 +1310,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache) {
 
   let totalScore = 0;
   let totalMax = 0;
+  let enteredQuestionsCount = 0;
+  let totalQuestionsCount = 0;
 
   for (const slot of satSlots) {
     const opt = OPTION_BY_CODE.get(st.selectedOptions[slot]);
@@ -1322,6 +1325,7 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache) {
     const questionsOut = [];
 
     for (const qDef of qDefs) {
+      totalQuestionsCount += 1;
       const resp = st.responses[qDef.id] || {};
       const hasScore = typeof resp.score === 'number' && !Number.isNaN(resp.score);
       const { raw, spag, total } = getRowEnteredTotal(qDef, resp);
@@ -1329,6 +1333,7 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache) {
       const lostMarks = hasScore ? Math.max(0, rowMax - total) : 0;
 
       if (hasScore) {
+        enteredQuestionsCount += 1;
         paperScore += total;
       }
 
@@ -1514,6 +1519,8 @@ export function buildReviewAnalysisPayload(st, loadedSpecs = specCache) {
       totalScore,
       totalMax,
       overallPct,
+      enteredQuestionsCount,
+      totalQuestionsCount,
       indicativeGrade: gradeInfo.indicativeGrade,
       nextGrade: gradeInfo.nextGrade,
       marksToNextGrade: gradeInfo.marksToNextGrade,
@@ -1638,12 +1645,17 @@ function renderDashboardAndShelvesHTML(analysis) {
       </div>
       <div class="mrs-dash-grid">
         <div class="mrs-stat-box">
-          <div class="mrs-label">Total Mock Score</div>
+          <div class="mrs-label">Total Mock Score (${summary.enteredQuestionsCount} of ${summary.totalQuestionsCount} questions entered)</div>
           <div class="mrs-stat-big">${summary.totalScore} / ${summary.totalMax} <span style="font-size:1rem;color:#2563eb;">(${summary.overallPct}%)</span></div>
           <div class="mrs-stat-sub">
             Indicative <strong>Grade ${esc(summary.indicativeGrade)}</strong> &bull; ${esc(nextMsg)}
             ${targetNote ? `<br/><span style="color:#0f172a;">${esc(targetNote)}</span>` : ''}
           </div>
+          ${
+            summary.enteredQuestionsCount > 0 && summary.enteredQuestionsCount < summary.totalQuestionsCount
+              ? `<div class="mrs-progress-pill">In progress &mdash; keep entering remaining papers for full grade</div>`
+              : ''
+          }
         </div>
         <div class="mrs-stat-box">
           <div class="mrs-label">Where Lost Marks Went</div>
@@ -1793,6 +1805,11 @@ function renderActivePaperQuestionsHTML(st) {
     .map((qDef) => renderQuestionRowHTML(qDef, opt, specJson, st.responses[qDef.id]))
     .join('');
 
+  const satSlots = ['p1', 'p2b', 'p2p', 'p3'].filter((s) => st.satPapers[s]);
+  const curIdx = satSlots.indexOf(slot);
+  const nextSlot = curIdx !== -1 && curIdx + 1 < satSlots.length ? satSlots[curIdx + 1] : null;
+  const nextMeta = nextSlot ? PAPER_META[nextSlot] : null;
+
   return `
     <div class="mrs-card-head">
       <div>
@@ -1801,6 +1818,15 @@ function renderActivePaperQuestionsHTML(st) {
       </div>
     </div>
     <div class="mrs-q-list">${rowsHtml}</div>
+    ${
+      nextSlot && nextMeta
+        ? `<div class="mrs-paper-next-row">
+            <button type="button" class="mrs-btn mrs-btn-primary" data-mrs-next-paper="${esc(nextSlot)}">
+              Next Paper: ${esc(nextMeta.label)} <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>`
+        : ''
+    }
   `;
 }
 
@@ -1889,6 +1915,7 @@ function renderFullStudio(root, st) {
           <div class="mrs-field">
             <label class="mrs-label" for="mrs-pupil-name">First Name + Initial</label>
             <input class="mrs-input" id="mrs-pupil-name" type="text" maxlength="60" value="${esc(st.pupilName)}" placeholder="e.g. Sam T" />
+            <div class="mrs-name-warn" id="mrs-name-warn" style="display:none;"></div>
           </div>
           <div class="mrs-field">
             <label class="mrs-label" for="mrs-class-name">Class</label>
@@ -1997,12 +2024,39 @@ function renderFullStudio(root, st) {
 }
 
 function handleDocxDownload(root) {
+  const nameInput = root.querySelector('#mrs-pupil-name');
+  const nameWarn = root.querySelector('#mrs-name-warn');
+  const trimmedName = String(activeState.pupilName || '').trim();
+
+  if (!trimmedName && !warnedMissingName) {
+    warnedMissingName = true;
+    if (nameInput) {
+      nameInput.classList.add('is-needs-attention');
+      nameInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      nameInput.focus();
+    }
+    if (nameWarn) {
+      nameWarn.textContent =
+        'Add your First Name + Initial above first so your teacher knows whose file this is — or click Download again to continue anyway.';
+      nameWarn.style.display = 'block';
+    }
+    showToast(root, 'Add your First Name + Initial first (or click Download again).');
+    return;
+  }
+
+  if (nameInput) nameInput.classList.remove('is-needs-attention');
+  if (nameWarn) nameWarn.style.display = 'none';
+
   saveState();
   const payload = buildReviewAnalysisPayload(activeState, specCache);
   const blob = buildMockReviewDocxBlob(payload);
-  const safeName = (activeState.pupilName || 'Pupil').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '') || 'Pupil';
+  const safeClass = (activeState.className || '')
+    .replace(/[^a-z0-9]+/gi, '_')
+    .replace(/^_+|_+$/g, '');
+  const safeName =
+    (activeState.pupilName || 'Pupil').replace(/[^a-z0-9]+/gi, '_').replace(/^_+|_+$/g, '') || 'Pupil';
   const datePart = new Date().toISOString().slice(0, 10);
-  const filename = `Mock_Review_${safeName}_${datePart}.docx`;
+  const filename = `Mock_Review_${safeClass ? `${safeClass}_` : ''}${safeName}_${datePart}.docx`;
 
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -2012,12 +2066,19 @@ function handleDocxDownload(root) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1500);
-  showToast(root, `Downloaded ${filename}`);
+  showToast(
+    root,
+    `Downloaded ${filename} — upload it to your class Teams / OneDrive assignment (or attach to email).`,
+  );
 }
 
 function bindStudioEvents(root) {
   root.querySelector('#mrs-pupil-name')?.addEventListener('input', (e) => {
     activeState.pupilName = e.target.value;
+    warnedMissingName = false;
+    e.target.classList.remove('is-needs-attention');
+    const nameWarn = root.querySelector('#mrs-name-warn');
+    if (nameWarn) nameWarn.style.display = 'none';
     saveState();
   });
   root.querySelector('#mrs-class-name')?.addEventListener('input', (e) => {
@@ -2193,6 +2254,20 @@ function bindStudioEvents(root) {
       const analysis = buildReviewAnalysisPayload(activeState, specCache);
       const tabsEl = root.querySelector('#mrs-paper-tabs');
       if (tabsEl) tabsEl.innerHTML = renderPaperTabsHTML(activeState, analysis);
+      return;
+    }
+
+    const nextPaperBtn = e.target.closest('[data-mrs-next-paper]');
+    if (nextPaperBtn) {
+      activeTabPaper = nextPaperBtn.getAttribute('data-mrs-next-paper') || 'p1';
+      const qMount = root.querySelector('#mrs-questions-mount');
+      if (qMount) qMount.innerHTML = renderActivePaperQuestionsHTML(activeState);
+      const analysis = buildReviewAnalysisPayload(activeState, specCache);
+      const tabsEl = root.querySelector('#mrs-paper-tabs');
+      if (tabsEl) {
+        tabsEl.innerHTML = renderPaperTabsHTML(activeState, analysis);
+        tabsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       return;
     }
 

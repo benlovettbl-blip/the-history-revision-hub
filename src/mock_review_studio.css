@@ -99,6 +99,39 @@
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
 }
 
+.mrs-input.is-needs-attention {
+  border-color: #d97706;
+  background: #fffbeb;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.22);
+}
+
+.mrs-name-warn {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #b45309;
+  margin-top: 2px;
+}
+
+.mrs-progress-pill {
+  display: inline-block;
+  margin-top: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.mrs-paper-next-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+}
+
 /* 4-Paper Selector Grid */
 .mrs-paper-picker-grid {
   display: grid;
