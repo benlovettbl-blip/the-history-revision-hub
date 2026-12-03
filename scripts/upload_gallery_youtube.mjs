@@ -152,6 +152,70 @@ Archival image credit: Sir William Orpen, The Signing of Peace in the Hall of Mi
 #GCSEHistory #TreatyOfVersailles #WW1History #WeimarGermany #WilliamOrpen #TheHistoryRevisionHub`,
     tags: ['GCSE History', 'Treaty of Versailles', 'William Orpen', 'Weimar Germany', 'AQA 8145', 'Edexcel 1HI0', 'History Revision Hub'],
   },
+  {
+    tourId: 'masterpiece_werner_versailles_1871',
+    privacy: 'scheduled',
+    publishAt: '2026-12-31T18:00:00Z',
+    title: 'Why Did Bismarck Wear White? The 1871 Hall of Mirrors Power Move | GCSE & KS3 History',
+    description: `Spot the trick inside Germany’s most famous foundation painting: everyone points straight at Otto von Bismarck in gleaming white — yet on 18 January 1871 Bismarck was wearing dark Prussian blue. Why did painter Anton von Werner rewrite history for Bismarck’s 70th birthday, inside Louis XIV’s French palace?
+
+Explore the free interactive tour, Meet Werner audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Origins of the First World War (KS3) • AQA GCSE Germany 1890–1945 (8145)
+Archival image credit: Anton von Werner, The Proclamation of the German Empire (1885 Friedrichsruh version) — Public Domain.
+
+#GCSEHistory #KS3History #Bismarck #GermanEmpire #WW1Origins #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'KS3 History', 'Otto von Bismarck', 'German Unification', '1871 Versailles', 'Anton von Werner', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_boston_massacre',
+    privacy: 'scheduled',
+    publishAt: '2027-01-03T18:00:00Z',
+    title: '5 Deliberate Lies Hidden in Paul Revere’s Boston Massacre Print (1770) | KS3 & GCSE History',
+    description: `Clear night sky? Bare cobbles? A neat firing squad? A phantom musket barrel from an upstairs window — and ‘BUTCHER’S HALL’ hanging right over the British Custom House? Unpick five deliberate inventions in Paul Revere’s 1770 engraving, including how Crispus Attucks was whitewashed out of frame.
+
+Explore the free interactive tour, Meet Revere audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: First British Empire & American Revolution (1763–1783) • Source Propaganda (KS3)
+Archival image credit: Paul Revere, The Bloody Massacre Perpetrated in King-Street, Boston (1770) — Library of Congress (Public Domain).
+
+#KS3History #BostonMassacre #PaulRevere #AmericanRevolution #CrispusAttucks #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'Boston Massacre', 'Paul Revere', 'American Revolution', 'First British Empire', 'Fake News', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_grant_of_diwani',
+    privacy: 'scheduled',
+    publishAt: '2027-01-07T18:00:00Z',
+    title: 'The Painting That Hid a Corporate Takeover: Clive & Mughal Bengal (1765) | KS3 Empire History',
+    description: `Marble arches, crimson canopies, and war elephants: Benjamin West painted Mughal Emperor Shah Alam II handing Bengal’s tax revenues to Robert Clive like serene palace theatre — even though West never visited India, and the real 1765 treaty took place inside Clive’s cramped military tent.
+
+Explore the free interactive tour, Meet West audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: East India Company & Mughal Bengal (First British Empire, KS3) • Imperial Gaze & Orientalism
+Archival image credit: Benjamin West, Shah Alam II Conveying the Grant of the Diwani to Lord Clive (1795) — British Library (Public Domain).
+
+#KS3History #BritishEmpire #EastIndiaCompany #MughalEmpire #Bengal #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'East India Company', 'Robert Clive', 'Shah Alam II', 'Diwani 1765', 'British Empire', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_kitchener_wants_you',
+    privacy: 'scheduled',
+    publishAt: '2027-01-10T18:00:00Z',
+    title: 'The Secret Hidden at the Bottom of ‘Lord Kitchener Wants You’ (1914) | GCSE & KS3 History',
+    description: `Read the tiny red print near the bottom right of the most famous war image in history: ‘Reproduced by permission of LONDON OPINION’. Alfred Leete didn’t draw this for Whitehall — it began as a penny humour magazine cover on 5 September 1914, packed with a clever optical trick still copied worldwide.
+
+Explore the free interactive tour, Meet Leete audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: 1914 Enlistment & First World War Propaganda (KS3 Great War) • History of Graphic Propaganda
+Archival image credit: Alfred Leete, Lord Kitchener Wants You (September 1914) — Imperial War Museum (Public Domain).
+
+#GCSEHistory #KS3History #WW1History #LordKitchener #Propaganda #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'GCSE History', 'Lord Kitchener', 'WW1 Propaganda', 'Alfred Leete', '1914 Enlistment', 'History Revision Hub'],
+  },
 ];
 
 function loadClientConfig() {

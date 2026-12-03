@@ -36,6 +36,10 @@ const THUMB_CONFIG = {
   masterpiece_charles_i_execution: { xPct: 50, yPct: 52, zoom: 1.5, line1: 'IMPOSSIBLE', line2: 'TIME GLITCH' },
   masterpiece_hogarth_gin_lane: { xPct: 48, yPct: 60, zoom: 1.35, line1: 'DRUNK FOR', line2: 'A PENNY' },
   masterpiece_versailles_1919: { xPct: 50, yPct: 74, zoom: 1.2, line1: 'WHY ARE THEY', line2: 'SO TINY?' },
+  masterpiece_werner_versailles_1871: { xPct: 58, yPct: 52, zoom: 1.45, line1: 'WHY BISMARCK', line2: 'WORE WHITE' },
+  masterpiece_boston_massacre: { xPct: 72, yPct: 58, zoom: 1.35, line1: '5 LIES IN ONE', line2: 'FAMOUS PRINT' },
+  masterpiece_grant_of_diwani: { xPct: 50, yPct: 55, zoom: 1.4, line1: 'A CORPORATE', line2: 'TAKEOVER' },
+  masterpiece_kitchener_wants_you: { xPct: 52, yPct: 48, zoom: 1.25, line1: 'THE POSTER', line2: 'MYTH BUSTED' },
 };
 
 function findChromePath() {
@@ -184,8 +188,10 @@ async function renderThumbnail({ tourId, tour, imgDataUrl, outThumbPath }) {
       ctx.fillText(c.line2, 64, 358);
       ctx.shadowBlur = 0;
 
-      // Short painter + date subline (auto-scaled if long)
-      ctx.fillStyle = '#cbd5e1';
+      // Short painter + date subline (auto-scaled if long, crisp drop-shadow on pale backgrounds)
+      ctx.shadowColor = 'rgba(0,0,0,0.9)';
+      ctx.shadowBlur = 10;
+      ctx.fillStyle = '#e2e8f0';
       const subText = t.title + '  •  ' + (t.eyebrow || '');
       let subPx = 26;
       ctx.font = `600 ${subPx}px Inter, "Segoe UI", sans-serif`;
@@ -194,6 +200,7 @@ async function renderThumbnail({ tourId, tour, imgDataUrl, outThumbPath }) {
         ctx.font = `600 ${subPx}px Inter, "Segoe UI", sans-serif`;
       }
       ctx.fillText(subText, 64, 424);
+      ctx.shadowBlur = 0;
 
       // Subtle site mark at bottom-left
       ctx.fillStyle = '#38bdf8';

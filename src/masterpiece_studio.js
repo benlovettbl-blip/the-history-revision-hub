@@ -29,6 +29,10 @@ const MASTERPIECE_TOUR_IDS = {
   execution_charles_i_1649: 'masterpiece_charles_i_execution',
   hogarth_gin_lane: 'masterpiece_hogarth_gin_lane',
   orpen_signing_treaty_versailles_1919: 'masterpiece_versailles_1919',
+  werner_proclamation_german_empire_1871: 'masterpiece_werner_versailles_1871',
+  revere_boston_massacre: 'masterpiece_boston_massacre',
+  west_grant_of_diwani: 'masterpiece_grant_of_diwani',
+  leete_kitchener_wants_you_1914: 'masterpiece_kitchener_wants_you',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -2246,6 +2250,10 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'execution_charles_i_1649',
   'hogarth_gin_lane',
   'orpen_signing_treaty_versailles_1919',
+  'werner_proclamation_german_empire_1871',
+  'revere_boston_massacre',
+  'west_grant_of_diwani',
+  'leete_kitchener_wants_you_1914',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -2253,6 +2261,9 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'gower_armada_portrait_1588',
   'bayeux_tapestry_1066',
   'orpen_signing_treaty_versailles_1919',
+  'werner_proclamation_german_empire_1871',
+  'west_grant_of_diwani',
+  'leete_kitchener_wants_you_1914',
 ];
 
 function getSpotlightPool(ks2Only = false) {

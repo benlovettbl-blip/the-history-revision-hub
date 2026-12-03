@@ -1316,7 +1316,7 @@ export const MASTERPIECES_DATA = [
     medium: 'Oil on canvas',
     location: 'British Library / FCO Collection, London',
     dimensions: '132 cm × 188 cm',
-    image: '/images/shah_alam_clive.jpg',
+    image: '/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg',
     curatorBadge: 'Georgian History Painting · Imperial Diplomacy',
     curatorHook:
       'A momentous constitutional handoff in an imperial tent: Mughal Emperor Shah Alam II formally surrenders the sovereign tax revenues of 20 million Bengalis to a private London commercial corporation.',
@@ -1902,7 +1902,7 @@ export const MASTERPIECES_DATA = [
     medium: 'Lithograph recruitment poster print',
     location: 'Imperial War Museum, London / National Portrait Gallery',
     dimensions: '75 cm × 50 cm',
-    image: '/images/gw_kitchener_poster.jpg',
+    image: '/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg',
     isArtwork: false,
     curatorBadge: 'WWI Propaganda · Mass Enlistment Icon',
     curatorHook:

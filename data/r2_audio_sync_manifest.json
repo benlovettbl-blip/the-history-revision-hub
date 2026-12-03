@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-03T00:49:13.191Z",
+  "updatedAt": "2026-12-03T07:53:37.926Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -55853,113 +55853,967 @@
       "sha256": "a65c7d516b4dc55d82151daef0213aa9d71ccdd4fe663d846085367373fd2428",
       "md5": "6a56f0fed5aec337d3de4189f69d7ad1",
       "bytes": 886508,
-      "mtimeMs": 1796257995971,
+      "mtimeMs": 1796283319867,
       "uploadedAt": "2026-12-02T23:18:24.770Z"
     },
     "audio/source_tours/painter_holbein_v1.mp3": {
       "sha256": "3d9fde9f3fcacf89f744953dd8999802dbea2283e58bb7530b09c550ea50fb06",
       "md5": "98fc9e87ab4915d58a8aca04599e0914",
       "bytes": 383084,
-      "mtimeMs": 1796257993636,
+      "mtimeMs": 1796283317557,
       "uploadedAt": "2026-12-02T23:18:24.775Z"
     },
     "audio/source_tours/painter_sargent_v1.mp3": {
       "sha256": "5a4e73463305ed74674010f1cde903ad473bed4fee4cefac50926f54f6c02721",
       "md5": "23f219a794561c8deac807ddadaaf6a3",
       "bytes": 396332,
-      "mtimeMs": 1796257997108,
+      "mtimeMs": 1796283320940,
       "uploadedAt": "2026-12-02T23:18:24.785Z"
     },
     "audio/source_tours/masterpiece_holbein_ambassadors_v4.mp3": {
       "sha256": "c46be2fa1af2b7d5493d6427b77a176b60c259d5ca208d5b5c477ddca09f2400",
       "md5": "998238866bac865c48caa45d240daa9b",
       "bytes": 977516,
-      "mtimeMs": 1796257992535,
+      "mtimeMs": 1796283316386,
       "uploadedAt": "2026-12-02T23:18:24.840Z"
     },
     "audio/source_tours/masterpiece_wright_air_pump_v4.mp3": {
       "sha256": "a94ba4304b989143b7b151f3eb01e197e9cd3127fa3f4646b5c58af07901c3a0",
       "md5": "17524c712115121f077a4ca5e3fc13e7",
       "bytes": 763244,
-      "mtimeMs": 1796257999292,
+      "mtimeMs": 1796283323210,
       "uploadedAt": "2026-12-03T00:05:57.371Z"
     },
     "audio/source_tours/masterpiece_armada_portrait_v4.mp3": {
       "sha256": "1ff6e4d27bf25d98bc978158a3180ae5625baecbbe582b89d95e0c553691678a",
       "md5": "7ac953942dbe5b5f5439446a47c82489",
       "bytes": 704492,
-      "mtimeMs": 1796258002523,
+      "mtimeMs": 1796283326917,
       "uploadedAt": "2026-12-03T00:05:57.373Z"
     },
     "audio/source_tours/painter_wright_v1.mp3": {
       "sha256": "170e01ca21fb51ed7c6f1389c16805ef2caf87bb6da6805619c703c843a4aa5f",
       "md5": "18d57feb7a42f71457f02ee06e50a824",
       "bytes": 348140,
-      "mtimeMs": 1796258000412,
+      "mtimeMs": 1796283324658,
       "uploadedAt": "2026-12-03T00:05:57.395Z"
     },
     "audio/source_tours/painter_gower_v1.mp3": {
       "sha256": "ca8770981f668081a01f3723a457a1a6ad81764905772ec9e6978bd3d7c8d577",
       "md5": "9dea2cdcf1f7996bab2748080ff98888",
       "bytes": 356972,
-      "mtimeMs": 1796258003771,
+      "mtimeMs": 1796283328117,
       "uploadedAt": "2026-12-03T00:05:57.446Z"
     },
     "audio/source_tours/painter_charles_print_v1.mp3": {
       "sha256": "71f12d3024daece518d1c18e5ee1736f7c45e09560a52d729efd50e4f3fbda72",
       "md5": "4df61e14d69c511c45ebe82ed8aefebf",
       "bytes": 322028,
-      "mtimeMs": 1796258543047,
+      "mtimeMs": 1796283335033,
       "uploadedAt": "2026-12-03T00:49:13.004Z"
     },
     "audio/source_tours/painter_bayeux_v1.mp3": {
       "sha256": "ae67837b9311065c2fd767e1aed38a0acff6f685c9c0fc5b0abd9c88c83ecc88",
       "md5": "7c45292a67a7bddfcc662f09d51cb19d",
       "bytes": 370604,
-      "mtimeMs": 1796258233669,
+      "mtimeMs": 1796283331519,
       "uploadedAt": "2026-12-03T00:49:13.007Z"
     },
     "audio/source_tours/masterpiece_bayeux_tapestry_v4.mp3": {
       "sha256": "7e958f233228f71ed90e12f79e5edd185d787cfdf8339e73320d18623881d12f",
       "md5": "a0bcc95ef762baaf4e2d13a0ac75de20",
       "bytes": 668204,
-      "mtimeMs": 1796258109849,
+      "mtimeMs": 1796283330399,
       "uploadedAt": "2026-12-03T00:49:13.018Z"
     },
     "audio/source_tours/masterpiece_hogarth_gin_lane_v4.mp3": {
       "sha256": "ee34bf06feec50f663f41735abaa8b67aa115c7ff96576c3f577aef779460bb3",
       "md5": "fb4dcdad466689ce52835a15daeb93aa",
       "bytes": 769196,
-      "mtimeMs": 1796258626869,
+      "mtimeMs": 1796283337347,
       "uploadedAt": "2026-12-03T00:49:13.044Z"
     },
     "audio/source_tours/masterpiece_versailles_1919_v4.mp3": {
       "sha256": "e766fa4e88d620176a4fb144ee1c5eead82e7818fabe7b04c5a6b316c7d88030",
       "md5": "4423289bad031fdc02e2631879555dd0",
       "bytes": 930476,
-      "mtimeMs": 1796258802315,
+      "mtimeMs": 1796283342011,
       "uploadedAt": "2026-12-03T00:49:13.066Z"
     },
     "audio/source_tours/masterpiece_charles_i_execution_v4.mp3": {
       "sha256": "01fb724ec54c647189a9dbd0cd87abf16322c7ff1099625b5fe6ad491d0fa926",
       "md5": "4036d2ee556f7067d10289ef28881f40",
       "bytes": 848300,
-      "mtimeMs": 1796258361318,
+      "mtimeMs": 1796283333883,
       "uploadedAt": "2026-12-03T00:49:13.100Z"
     },
     "audio/source_tours/painter_orpen_v1.mp3": {
       "sha256": "f60cf3f30d8534c165fb75582ff741b66ca79cf81df931b0af4010e150f255b9",
       "md5": "0b0bcbe1ac2177450e70f4f69c42f41e",
       "bytes": 416876,
-      "mtimeMs": 1796258933920,
+      "mtimeMs": 1796283343315,
       "uploadedAt": "2026-12-03T00:49:13.139Z"
     },
     "audio/source_tours/painter_hogarth_v1.mp3": {
       "sha256": "e83a8e438949391fb3f4b041fff5e173968eefc9e59e9a045680ebb5182f6af6",
       "md5": "9a3ee8856a2c78788020b6e77968d1bf",
       "bytes": 365036,
-      "mtimeMs": 1796258709734,
+      "mtimeMs": 1796283338859,
       "uploadedAt": "2026-12-03T00:49:13.190Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l02_cinema.mp3": {
+      "sha256": "9058c9548706bf56538d46cfbb29da880423674748f430ef7a1d115adb4025d7",
+      "md5": "657f4aa9ca172784bda65bf899a8f8e2",
+      "bytes": 1578668,
+      "mtimeMs": 1796261359289,
+      "uploadedAt": "2026-12-03T01:41:14.987Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l06_cinema.mp3": {
+      "sha256": "efbae2e81c83886ef0ab1d7d866820e28a19bef16017885de092cf0d79a3f005",
+      "md5": "11935cc2b82398026b01d836fbf26cd5",
+      "bytes": 1644716,
+      "mtimeMs": 1796261372575,
+      "uploadedAt": "2026-12-03T01:41:15.028Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l02_cinema.mp3": {
+      "sha256": "8dc5bd971037ca625ed21aca1aeba99ef3f08ac8d371693ac1eee28844d867e5",
+      "md5": "3c38d73de4941b77aca11e1bb35f09ca",
+      "bytes": 1545836,
+      "mtimeMs": 1796261019588,
+      "uploadedAt": "2026-12-03T01:41:15.068Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l04_cinema.mp3": {
+      "sha256": "a713c5a73c8cca6514c27c8d7cfd11b61fc6d58f7c6a89eeba119f5f5220dc84",
+      "md5": "f585975dadadf5d076e29ad97c8d0bea",
+      "bytes": 1515116,
+      "mtimeMs": 1796261026151,
+      "uploadedAt": "2026-12-03T01:41:15.093Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l01_cinema.mp3": {
+      "sha256": "c01cd99f098eba125efaec729e280d1aa5feed1d7e584dd31ee31087b614b0a9",
+      "md5": "eaa499186aaf7e0033ee94d9823e361c",
+      "bytes": 1582124,
+      "mtimeMs": 1796261356001,
+      "uploadedAt": "2026-12-03T01:41:15.102Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l07_cinema.mp3": {
+      "sha256": "a1e383526399ff4ebc52bbe7ac4aec508cad3254c82636e57df5e1ccac3becaf",
+      "md5": "1781d755d9b77b36fa80dab4f94b4620",
+      "bytes": 1659116,
+      "mtimeMs": 1796261375738,
+      "uploadedAt": "2026-12-03T01:41:15.169Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l08_cinema.mp3": {
+      "sha256": "b50ffc74b66f9f7b9c3853fc2b39b105c95e662ec84752e4cd71e2a2ffec62f0",
+      "md5": "68c5ecbb19e09a28db0c87e6a60837ea",
+      "bytes": 1693292,
+      "mtimeMs": 1796261378843,
+      "uploadedAt": "2026-12-03T01:41:15.192Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l01_cinema.mp3": {
+      "sha256": "cc67706c3600f6e06ad9417cc9bbccdcba306e4a2e3499011f291cdd74f1a6c8",
+      "md5": "13de8271ef906883c00c92a910983378",
+      "bytes": 1474604,
+      "mtimeMs": 1796261016286,
+      "uploadedAt": "2026-12-03T01:41:15.219Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l09_cinema.mp3": {
+      "sha256": "4c08c880c45283d94ed59746eeb4d53a5767760fa7bfba8cf8326e7e0eec277c",
+      "md5": "2e2a97a57ced936b15e3ac0ccccb9f97",
+      "bytes": 1637228,
+      "mtimeMs": 1796261381928,
+      "uploadedAt": "2026-12-03T01:41:15.244Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l03_cinema.mp3": {
+      "sha256": "394880aa4282862c713cccbb3da2af1d4415a33dca9451094219cc8b849ebd11",
+      "md5": "4d77a7370ed438e43dc4d88448ce6aac",
+      "bytes": 1625324,
+      "mtimeMs": 1796261022810,
+      "uploadedAt": "2026-12-03T01:41:15.272Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l06_cinema.mp3": {
+      "sha256": "a96eece69c1f687b5ae80f49796c3566cb6718da8aa6978d3e28c4cfe6d820f9",
+      "md5": "ca6569c1ed3e3055f5e3dec095b2a15a",
+      "bytes": 1618412,
+      "mtimeMs": 1796261032377,
+      "uploadedAt": "2026-12-03T01:41:15.342Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l11_cinema.mp3": {
+      "sha256": "98bb260779490c60a6ab8c0540e2f7a7fbe6c42506caa1ac193036b34d7182c5",
+      "md5": "f2d8d2b5398e2bdbf7bfb69e2be21c4d",
+      "bytes": 1673516,
+      "mtimeMs": 1796261388322,
+      "uploadedAt": "2026-12-03T01:41:15.368Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l04_cinema.mp3": {
+      "sha256": "861f3ec5d955047d95d0e746e8e0febfcdb36c28c7765459d75f6df4098cb3df",
+      "md5": "cd154cde8c711c1ddeaa53ccf3d1d55f",
+      "bytes": 1565420,
+      "mtimeMs": 1796261365856,
+      "uploadedAt": "2026-12-03T01:41:15.407Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l07_cinema.mp3": {
+      "sha256": "c8f7e9608fa1a4a4aef21e0cb5ae79d59562d6034f558e64e521af2e96ccce16",
+      "md5": "89d9685d105a0bb38736f40952055580",
+      "bytes": 1594604,
+      "mtimeMs": 1796261035600,
+      "uploadedAt": "2026-12-03T01:41:15.436Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l10_cinema.mp3": {
+      "sha256": "4f14d1f1a989acd6946c260dca2308f9f5fc2164bfa38411edfd2a5757e7b52b",
+      "md5": "e40b4d9aeae50c07a61f4e0a388e9f5e",
+      "bytes": 1578092,
+      "mtimeMs": 1796261045129,
+      "uploadedAt": "2026-12-03T01:41:15.465Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l12_cinema.mp3": {
+      "sha256": "9d4d82b1886b673c366590a1c69711fed174da79dafce7c41543e7fe59471a7c",
+      "md5": "8f2f1e3f878bbe9f5aaf71eb99503026",
+      "bytes": 1705388,
+      "mtimeMs": 1796261391498,
+      "uploadedAt": "2026-12-03T01:41:15.490Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l09_cinema.mp3": {
+      "sha256": "700c5f0f3c41a31d933342558b55a895911046208ac9cbe730da89642d6f8283",
+      "md5": "66c3541ea1ce3636b282f7d9080bf774",
+      "bytes": 1580204,
+      "mtimeMs": 1796261042002,
+      "uploadedAt": "2026-12-03T01:41:15.518Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l03_cinema.mp3": {
+      "sha256": "0d540cd661d84b595a8a2606f9d7cfe9489197d73c6927564294cf25bd745960",
+      "md5": "106dad9ee5076a6fd7f6ff3a90cefcfd",
+      "bytes": 1633964,
+      "mtimeMs": 1796261362677,
+      "uploadedAt": "2026-12-03T01:41:15.540Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l08_cinema.mp3": {
+      "sha256": "ad4b98d3e168f557c0cda6082fd7810255c4f65e1a382567c2e94196eec8207b",
+      "md5": "bc4cf7aa49dd3942c27ebba9433b7efe",
+      "bytes": 1681964,
+      "mtimeMs": 1796261038883,
+      "uploadedAt": "2026-12-03T01:41:15.568Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l12_cinema.mp3": {
+      "sha256": "05a902af7a8a5e2cf65369c407d3081d64f6b189af6240772ed568beb14228a1",
+      "md5": "acd1f81a4cb6762c6330546aa908f6ec",
+      "bytes": 1648364,
+      "mtimeMs": 1796261051281,
+      "uploadedAt": "2026-12-03T01:41:15.595Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l10_cinema.mp3": {
+      "sha256": "ab43e3f5a6083ac5f6dadd667daaf75dd0454a0151db3d6e76d906fce3fa677f",
+      "md5": "babc3329026b03faabcc3b6e9aec9c34",
+      "bytes": 1743212,
+      "mtimeMs": 1796261385114,
+      "uploadedAt": "2026-12-03T01:41:15.620Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l11_cinema.mp3": {
+      "sha256": "acbf3691a6797939f4b0df0a0c584158207c758d53c29577b1ab86aecfe52e45",
+      "md5": "7e5730a016a2ac34fcbbe5641b2056be",
+      "bytes": 1550636,
+      "mtimeMs": 1796261048210,
+      "uploadedAt": "2026-12-03T01:41:15.645Z"
+    },
+    "audio/visual_sheets/crime_punishment/l01_cinema.mp3": {
+      "sha256": "ee52323c2627cfab910eb3ace6f25f2e6d05203e127a2a65ec9ec8f3a604d331",
+      "md5": "a2272cc1c2ed037be27782c464ec03b0",
+      "bytes": 1562348,
+      "mtimeMs": 1796261628205,
+      "uploadedAt": "2026-12-03T01:41:15.681Z"
+    },
+    "audio/visual_sheets/crime_punishment/l02_cinema.mp3": {
+      "sha256": "73d0aff7d26b552b65c5c96e2c7718530f3087ecf3748e17cc1d946b94703065",
+      "md5": "9fce01b02d0a972916d5192291936aa2",
+      "bytes": 1508012,
+      "mtimeMs": 1796261631413,
+      "uploadedAt": "2026-12-03T01:41:15.706Z"
+    },
+    "audio/visual_sheets/crime_punishment/l03_cinema.mp3": {
+      "sha256": "0bccc2bc040f672275f1719143a8ebee0d2d2091543ed01959189c8b1f4c8ce2",
+      "md5": "b69775f469534412e5c82cc8389a6587",
+      "bytes": 1581356,
+      "mtimeMs": 1796261634671,
+      "uploadedAt": "2026-12-03T01:41:15.740Z"
+    },
+    "audio/visual_sheets/crime_punishment/l04_cinema.mp3": {
+      "sha256": "6d879f698ea0382055bcb5c406434171104b0421770c80cdca45ecacf6ab6c26",
+      "md5": "f476a14d6dbfb6572eccaf0a2fc82031",
+      "bytes": 1546796,
+      "mtimeMs": 1796261637949,
+      "uploadedAt": "2026-12-03T01:41:15.764Z"
+    },
+    "audio/visual_sheets/anglo_saxon_norman/l05_cinema.mp3": {
+      "sha256": "fd75878c3dae5d117188a77c5653f9041f40a42053eda6b95b1342c8fd67fb02",
+      "md5": "cb8acb557e8965ae2f6a31790094a8c8",
+      "bytes": 1676588,
+      "mtimeMs": 1796261369280,
+      "uploadedAt": "2026-12-03T01:41:15.802Z"
+    },
+    "audio/visual_sheets/crime_punishment/l05_cinema.mp3": {
+      "sha256": "fa58113bf942559debdf1ac9a3da413024a497ca41848ba8f65bddf957c14d6f",
+      "md5": "6a49a9e1cbe54c69092d7a36d5b5b4fa",
+      "bytes": 1569068,
+      "mtimeMs": 1796261641337,
+      "uploadedAt": "2026-12-03T01:41:15.827Z"
+    },
+    "audio/visual_sheets/crime_punishment/l07_cinema.mp3": {
+      "sha256": "5ae52b04491774a0a9d3ea8ee2ad86938014edb00a42ff5087f589e5976bca5c",
+      "md5": "a4d779c859bdea66804834762fe729e5",
+      "bytes": 1633004,
+      "mtimeMs": 1796261647814,
+      "uploadedAt": "2026-12-03T01:41:15.851Z"
+    },
+    "audio/visual_sheets/crime_punishment/l09_cinema.mp3": {
+      "sha256": "35378aff9c45329dff7c7137d5c2883acc484997fb1b91e30621478c295204ca",
+      "md5": "5482c7b79ed3afd9c7db21cd092f2b5b",
+      "bytes": 1542572,
+      "mtimeMs": 1796261654520,
+      "uploadedAt": "2026-12-03T01:41:15.872Z"
+    },
+    "audio/visual_sheets/crime_punishment/l08_cinema.mp3": {
+      "sha256": "8c13961b61be0884886a3fb6985d49650269592e4b7fb95deaf6732060862c7b",
+      "md5": "3884992e7e1fa0f999b3a506f99e57c7",
+      "bytes": 1587500,
+      "mtimeMs": 1796261651149,
+      "uploadedAt": "2026-12-03T01:41:15.894Z"
+    },
+    "audio/visual_sheets/crime_punishment/l11_cinema.mp3": {
+      "sha256": "3ef1aff1e1f6ba71e927f92e1caa98b548e45d32da43cdbacc348661497804c3",
+      "md5": "02952cc680bccd0e5f41b75024423f75",
+      "bytes": 1654124,
+      "mtimeMs": 1796261661389,
+      "uploadedAt": "2026-12-03T01:41:15.913Z"
+    },
+    "audio/visual_sheets/crime_punishment/l06_cinema.mp3": {
+      "sha256": "6ec517b6fa30be0af4cceef7cdb85e06209f2cde2fd0dfaa1586c89f9ec984c8",
+      "md5": "b703e2e11d1cc3bc9d39df0dea853efc",
+      "bytes": 1637804,
+      "mtimeMs": 1796261644616,
+      "uploadedAt": "2026-12-03T01:41:16.007Z"
+    },
+    "audio/visual_sheets/crime_punishment/l10_cinema.mp3": {
+      "sha256": "47078294aba344772230d3efae2ad2282b19b22ccc4d9043046f26ee17606663",
+      "md5": "a50fbcfd19e1a0a72ea51857949927d5",
+      "bytes": 1665068,
+      "mtimeMs": 1796261657958,
+      "uploadedAt": "2026-12-03T01:41:16.052Z"
+    },
+    "audio/visual_sheets/crime_punishment/l13_cinema.mp3": {
+      "sha256": "7327438edaa3cca5a97fd8b295774e96efdba6fa1fd27be9b3d2b983af1bf4ac",
+      "md5": "7717ce3c5b90e0d17dc9e96151401fe8",
+      "bytes": 1604204,
+      "mtimeMs": 1796261667880,
+      "uploadedAt": "2026-12-03T01:41:16.079Z"
+    },
+    "audio/visual_sheets/aqa_conflict_interwar/l05_cinema.mp3": {
+      "sha256": "dd04a8abca3d90070a5b7eb121aaef79ee9480aab029f271c98a66eb145e8f68",
+      "md5": "72adae80689f65dde1037494d278a611",
+      "bytes": 1544108,
+      "mtimeMs": 1796261029207,
+      "uploadedAt": "2026-12-03T01:41:16.103Z"
+    },
+    "audio/visual_sheets/crime_punishment/l12_cinema.mp3": {
+      "sha256": "9ddeb949625914ff83c7c35afcb65fb86643d99f2ba2d0b068be70b69149a553",
+      "md5": "9db269e6b1f201fb3c2de8a38c01fa83",
+      "bytes": 1708844,
+      "mtimeMs": 1796261664612,
+      "uploadedAt": "2026-12-03T01:41:16.125Z"
+    },
+    "audio/visual_sheets/crime_punishment/l14_cinema.mp3": {
+      "sha256": "9ac09f256e0ac6f6a54108640d924d7679a14b0c58dbc57e30973ec24ed22221",
+      "md5": "64854c1e842afcfc7c92eca485d592a8",
+      "bytes": 1634348,
+      "mtimeMs": 1796261670975,
+      "uploadedAt": "2026-12-03T01:41:16.144Z"
+    },
+    "audio/visual_sheets/crime_punishment/l17_cinema.mp3": {
+      "sha256": "53cc559dca9ffefa2fe739f0b22dff8064e95699e9b4d829ce654b05a1c75c4d",
+      "md5": "f762718a5d512b2c9b6309eb781b3a88",
+      "bytes": 1601708,
+      "mtimeMs": 1796261680521,
+      "uploadedAt": "2026-12-03T01:41:16.157Z"
+    },
+    "audio/visual_sheets/crime_punishment/l15_cinema.mp3": {
+      "sha256": "4b2c90132e2a2fad95d7c461d309cbbefb20aa3a50a1170009df286a57153ee7",
+      "md5": "84b4b04ea6168c69665946daaba56d57",
+      "bytes": 1706348,
+      "mtimeMs": 1796261674235,
+      "uploadedAt": "2026-12-03T01:41:16.185Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l03_cinema.mp3": {
+      "sha256": "5a51011df09cccf8c01e394d1560be0d3a834ae24ed3b8eb04a8a3fa61d244e3",
+      "md5": "342fe5fd82cf2de3fd8ccb6412fc233f",
+      "bytes": 1344044,
+      "mtimeMs": 1796261979147,
+      "uploadedAt": "2026-12-03T01:41:16.205Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l02_cinema.mp3": {
+      "sha256": "07f9ee5befbdf8cb39a3b8f62f14d87fad0c9c661aca6cd8a98faaed68d32c4c",
+      "md5": "8345426e48e89cbf77790374cf7bb03b",
+      "bytes": 1301228,
+      "mtimeMs": 1796261975970,
+      "uploadedAt": "2026-12-03T01:41:16.227Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l01_cinema.mp3": {
+      "sha256": "30b570f220b2344fbdd3e4a68706b1e59df2d1c3415fff32bc529c6f0c093ab1",
+      "md5": "a00c4cded694cff6a6b1314fa8f837d8",
+      "bytes": 1342892,
+      "mtimeMs": 1796261972969,
+      "uploadedAt": "2026-12-03T01:41:16.270Z"
+    },
+    "audio/visual_sheets/crime_punishment/l18_cinema.mp3": {
+      "sha256": "a2d5835b45f8f8c11d4b7752e6f08aadf37e480200381be56a923ac5c750f1d7",
+      "md5": "867679e539d3b6bd9532835a0938b75c",
+      "bytes": 1587884,
+      "mtimeMs": 1796261683664,
+      "uploadedAt": "2026-12-03T01:41:16.294Z"
+    },
+    "audio/visual_sheets/crime_punishment/l16_cinema.mp3": {
+      "sha256": "728f6448cf0d95f871e314d5b030785d5646f1bae780d48dc7770403dbd18d63",
+      "md5": "8740f02297c8a2cd3a65dad905d084cd",
+      "bytes": 1736684,
+      "mtimeMs": 1796261677440,
+      "uploadedAt": "2026-12-03T01:41:16.314Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l04_cinema.mp3": {
+      "sha256": "bbf6ee122448375e4fd1f6bf9d7a709e6cc5bc7895f2ba30aa58f018271a8945",
+      "md5": "65a65e96ab2b1785c3eab21b352c3ae2",
+      "bytes": 1303532,
+      "mtimeMs": 1796261982221,
+      "uploadedAt": "2026-12-03T01:41:16.336Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l06_cinema.mp3": {
+      "sha256": "e2f27871506ad9ceaca102036098b373616729fa4341663ac7625d95c9984b79",
+      "md5": "18546ed75a22f863978bc87916f7d71e",
+      "bytes": 1414700,
+      "mtimeMs": 1796261988521,
+      "uploadedAt": "2026-12-03T01:41:16.362Z"
+    },
+    "audio/visual_sheets/crime_punishment/l19_cinema.mp3": {
+      "sha256": "ffa7ceb7bceef7ddb97b3d2f783ff3ea9cffa638433e59b317004a809bc2843c",
+      "md5": "3340a21f2ee07ed238f9f03d2ebbaec8",
+      "bytes": 1622252,
+      "mtimeMs": 1796261687074,
+      "uploadedAt": "2026-12-03T01:41:16.407Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l05_cinema.mp3": {
+      "sha256": "9c84735a9b28944c2db958dfe8abac190dd69a57a025825ef101222fdcf10990",
+      "md5": "8a71b18f91d8a53c986ebe56a5a93797",
+      "bytes": 1354988,
+      "mtimeMs": 1796261985324,
+      "uploadedAt": "2026-12-03T01:41:16.445Z"
+    },
+    "audio/visual_sheets/crime_punishment/l20_cinema.mp3": {
+      "sha256": "4e8fe193e7eba1150220a66546ccd1e59df7be6a123e9223598e4c6dd29cb2b4",
+      "md5": "80f9c086ac171cb21d68ccc797a94623",
+      "bytes": 1508204,
+      "mtimeMs": 1796261690062,
+      "uploadedAt": "2026-12-03T01:41:16.476Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l09_cinema.mp3": {
+      "sha256": "ff4f0f292cd3c8a37c7a111daeffad69c3311603492a5d0108c800d34cc44069",
+      "md5": "cc27275addd661fe1751c20e747d47c4",
+      "bytes": 1356140,
+      "mtimeMs": 1796261997544,
+      "uploadedAt": "2026-12-03T01:41:16.500Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l12_cinema.mp3": {
+      "sha256": "7770b4136204158a1b83569b87ebb41bb934817f09829756172cd69648145ada",
+      "md5": "010901c41e9560c5867ece2634e5f116",
+      "bytes": 1421036,
+      "mtimeMs": 1796262007103,
+      "uploadedAt": "2026-12-03T01:41:16.525Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l08_cinema.mp3": {
+      "sha256": "2b18588aa81656a223fc4ef842d6f54abdf4cdf15fc9c66525a21a8fce5133f5",
+      "md5": "09c2f1e4fca2d9a64841a6c7785b2a4b",
+      "bytes": 1387244,
+      "mtimeMs": 1796261994453,
+      "uploadedAt": "2026-12-03T01:41:16.559Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l15_cinema.mp3": {
+      "sha256": "521e0ffa48472fe7cc94c06999481092699d9d612a175813413f80471cb525e6",
+      "md5": "9d0547d17a6dcaf8a757b4a8d8533d2a",
+      "bytes": 1443500,
+      "mtimeMs": 1796262016804,
+      "uploadedAt": "2026-12-03T01:41:16.581Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l13_cinema.mp3": {
+      "sha256": "44566f78d850401077dac2bef7f40bba805e35c9c9e0139ee606e20b99671e3b",
+      "md5": "b0deb0a6dffbd51f77e3d2e3c5f28134",
+      "bytes": 1470572,
+      "mtimeMs": 1796262010332,
+      "uploadedAt": "2026-12-03T01:41:16.608Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l11_cinema.mp3": {
+      "sha256": "b4d64466ae19850db2ea3b37794e0685f4e73657d59df93e8cbd773a6b7284ce",
+      "md5": "700306985e1f1a4e884ab191838a470b",
+      "bytes": 1477484,
+      "mtimeMs": 1796262004056,
+      "uploadedAt": "2026-12-03T01:41:16.635Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l07_cinema.mp3": {
+      "sha256": "d798356718e597b993e6b6d44e800c598cb835450b8c23a8f9c8fefd1d9ed357",
+      "md5": "2a446a190371994a126df70626d4c0fb",
+      "bytes": 1342892,
+      "mtimeMs": 1796261991418,
+      "uploadedAt": "2026-12-03T01:41:16.660Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l16_cinema.mp3": {
+      "sha256": "6c226c340a814fad4ea32892050509f1205e9cc1dc8e745022629a5197f80342",
+      "md5": "e98dc6a00db4b626bfdf168e2164d566",
+      "bytes": 1462892,
+      "mtimeMs": 1796262020106,
+      "uploadedAt": "2026-12-03T01:41:16.686Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l17_cinema.mp3": {
+      "sha256": "6eababe4008899dd5a5afcbefa9bcf05a20a56b00aa9550e9dfc435726cf71f1",
+      "md5": "3dcdc85dc4bed682f49707578c72c09f",
+      "bytes": 1434860,
+      "mtimeMs": 1796262023278,
+      "uploadedAt": "2026-12-03T01:41:16.707Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l18_cinema.mp3": {
+      "sha256": "a82f341c3c3fce13c7e7631ec1b35efc25181d50a213c35b32415eeb0a55542e",
+      "md5": "0e4bc227f9a0954d171262ff29c7fb30",
+      "bytes": 1649516,
+      "mtimeMs": 1796262026546,
+      "uploadedAt": "2026-12-03T01:41:16.733Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l20_cinema.mp3": {
+      "sha256": "d0c4309bf6c4f04c6ca062cca3f4d19e80ea87546a17c4e206b75cd517738b0e",
+      "md5": "bd1afbdf04989bf98f0d05b18b1da3d8",
+      "bytes": 1412396,
+      "mtimeMs": 1796262033052,
+      "uploadedAt": "2026-12-03T01:41:16.761Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l10_cinema.mp3": {
+      "sha256": "0aa39f9bb273a3c1ddcfd600cb2882011e69c66aaa0e21b7698a6906aba8731f",
+      "md5": "5642401fea879efa02358f1301daa284",
+      "bytes": 1442540,
+      "mtimeMs": 1796262000792,
+      "uploadedAt": "2026-12-03T01:41:16.782Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l21_cinema.mp3": {
+      "sha256": "a69016263d5d5777db075f486731aec8c6aebc39e37eabc86d29278034dd1d4d",
+      "md5": "5bf5a7cfc31453e368929daf764725e5",
+      "bytes": 1623980,
+      "mtimeMs": 1796262036600,
+      "uploadedAt": "2026-12-03T01:41:16.804Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l19_cinema.mp3": {
+      "sha256": "61b9f872c20169af77af026692f3690cb14db9f190021e0ca16a0e6590261aeb",
+      "md5": "b4ad1548ba7201587726f12ce251c370",
+      "bytes": 1550828,
+      "mtimeMs": 1796262029729,
+      "uploadedAt": "2026-12-03T01:41:16.828Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l14_cinema.mp3": {
+      "sha256": "e368894b92e207b8cfdf2b91e39262c8177735780c6b42a65853876cb34003cd",
+      "md5": "7b6c1d779fbd49243eaf5b53d229a3f1",
+      "bytes": 1558316,
+      "mtimeMs": 1796262013537,
+      "uploadedAt": "2026-12-03T01:41:16.854Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l25_cinema.mp3": {
+      "sha256": "6cf7fee7a9ddba30058c49097b7c3f3ee44dac8c55e36340f4401afb75d4e7bb",
+      "md5": "52b17c9e4e2192f6dc64132667dc9322",
+      "bytes": 1618028,
+      "mtimeMs": 1796262050101,
+      "uploadedAt": "2026-12-03T01:41:16.876Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l26_cinema.mp3": {
+      "sha256": "9cc451e4b94a60717b8b5dc591e67c48ff63e94b586a1271c11c78d3502b7215",
+      "md5": "88f9c2c70c1c8b38999d537a867a288f",
+      "bytes": 1614956,
+      "mtimeMs": 1796262053546,
+      "uploadedAt": "2026-12-03T01:41:16.903Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l22_cinema.mp3": {
+      "sha256": "03647f2e38618b8fd1466e730305efe85dc51231caf976e7a8b1e9c25af18b52",
+      "md5": "a31f1cf22a6804c1c33c8dd6d2df6562",
+      "bytes": 1554668,
+      "mtimeMs": 1796262039990,
+      "uploadedAt": "2026-12-03T01:41:16.938Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l23_cinema.mp3": {
+      "sha256": "70f7279e90f07bde3462bf14b5f9949641133e628112a3bbd8d24975a2ee8177",
+      "md5": "3dba1087dce3d69a4dd6f55e856675fa",
+      "bytes": 1525676,
+      "mtimeMs": 1796262043516,
+      "uploadedAt": "2026-12-03T01:41:16.960Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l01_cinema.mp3": {
+      "sha256": "ed13920aa2e8c362e551203fb80a074a15f9e1aa8686249eee8635fb282a9e79",
+      "md5": "fb26e43c7d235da088403bd293da439d",
+      "bytes": 1538348,
+      "mtimeMs": 1796261164628,
+      "uploadedAt": "2026-12-03T01:41:16.980Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l03_cinema.mp3": {
+      "sha256": "c200632aceb763c3937c5754c7d512a7d10438a399d56f0b846d36a468daf7aa",
+      "md5": "fac926d8e368c7f90cb03e9ab6bcbb67",
+      "bytes": 1530092,
+      "mtimeMs": 1796261171241,
+      "uploadedAt": "2026-12-03T01:41:17.004Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l02_cinema.mp3": {
+      "sha256": "b16a5acf8a80e0c36021969d7980648f4cbda3441b4f9d218885ef44dbfd89b9",
+      "md5": "278b0b0603051398be8d09440116f3d3",
+      "bytes": 1563308,
+      "mtimeMs": 1796261167969,
+      "uploadedAt": "2026-12-03T01:41:17.026Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l05_cinema.mp3": {
+      "sha256": "8837c9df17410f1d20999e2db9696d9a351410ab92fd6f0692b8b10610c89994",
+      "md5": "f97fce5bc91630e764f09e416c055319",
+      "bytes": 1559660,
+      "mtimeMs": 1796261177300,
+      "uploadedAt": "2026-12-03T01:41:17.050Z"
+    },
+    "audio/visual_sheets/edexcel_medicine/l24_cinema.mp3": {
+      "sha256": "bbed1dd8809755df1fc222260b885470fc3811e6edb5bab63af000d9d3697c2e",
+      "md5": "9d282d7f5558f00a585262b6eb056fb2",
+      "bytes": 1488812,
+      "mtimeMs": 1796262046744,
+      "uploadedAt": "2026-12-03T01:41:17.071Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l07_cinema.mp3": {
+      "sha256": "73bd1f0b060b4150395b297d4675b2dc1b4bdd65a3fafbc1cc95a9b62395d6ac",
+      "md5": "c2b9da88e4c572b9ba75af52364a4588",
+      "bytes": 1521452,
+      "mtimeMs": 1796261183381,
+      "uploadedAt": "2026-12-03T01:41:17.130Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l08_cinema.mp3": {
+      "sha256": "70e1761b746ebd034efae781f9431092e3d08b9dffd26f89de63d94e0f86159e",
+      "md5": "228f8f18cd79d28d053aa18f79dacc76",
+      "bytes": 1489388,
+      "mtimeMs": 1796261186409,
+      "uploadedAt": "2026-12-03T01:41:17.169Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l10_cinema.mp3": {
+      "sha256": "daf76c079dceb6e2bd7efb614967dbebb1aeaa159dac078213fa4cc5136da755",
+      "md5": "3ea78e3c3048b2ee38c84f8752242084",
+      "bytes": 1533548,
+      "mtimeMs": 1796261192591,
+      "uploadedAt": "2026-12-03T01:41:17.200Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l09_cinema.mp3": {
+      "sha256": "45a99be6ea92fde455b9cd2df9762ff86ec49b5d0d5a53c94f4a27b2eb8e4d03",
+      "md5": "f5aa0f2278f47b39b39bd6c6caa05098",
+      "bytes": 1586732,
+      "mtimeMs": 1796261189524,
+      "uploadedAt": "2026-12-03T01:41:17.226Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l12_cinema.mp3": {
+      "sha256": "a239c81e007f5188818ff8e266695cb93743cc073585841caecc971a758ed704",
+      "md5": "880e493f428b6839015eca08ed379de0",
+      "bytes": 1501676,
+      "mtimeMs": 1796261198673,
+      "uploadedAt": "2026-12-03T01:41:17.250Z"
+    },
+    "audio/visual_sheets/usa/l03_cinema.mp3": {
+      "sha256": "86a354860cacfc985dac285c53c9d869db4905616dd77845e96e7f97584f844b",
+      "md5": "421ce456783229f81e8c4069e0725be4",
+      "bytes": 1432364,
+      "mtimeMs": 1796259536029,
+      "uploadedAt": "2026-12-03T01:41:17.273Z"
+    },
+    "audio/visual_sheets/usa/l01_cinema.mp3": {
+      "sha256": "43e448682e27849d428857fd777085025a657b0a765c9ecabb746f0039a79d6d",
+      "md5": "6b59f16cdc732cf286b3e6b8f01f4886",
+      "bytes": 1388012,
+      "mtimeMs": 1796259526893,
+      "uploadedAt": "2026-12-03T01:41:17.299Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l04_cinema.mp3": {
+      "sha256": "cfc324f0d8394aec17f9b6da56d85cfe8d91c1fca7455dcd1c35462e69dd0b18",
+      "md5": "f2535537c537fa0156c3940c3a283819",
+      "bytes": 1539884,
+      "mtimeMs": 1796261174314,
+      "uploadedAt": "2026-12-03T01:41:17.324Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l11_cinema.mp3": {
+      "sha256": "4c3b5b42fe3f2523e9a738f83446e8150c1bd81d28d9372fcea4f67e4d8dc54a",
+      "md5": "4303bdefa369e8e56e72292653a031a0",
+      "bytes": 1523948,
+      "mtimeMs": 1796261195640,
+      "uploadedAt": "2026-12-03T01:41:17.345Z"
+    },
+    "audio/visual_sheets/usa/l07_cinema.mp3": {
+      "sha256": "9d4f4d1033945b2695b1272344419942ec78bbf19ed3abbb9e8703514d1f519c",
+      "md5": "da9339a69b6efedb553af52a6c938307",
+      "bytes": 1365548,
+      "mtimeMs": 1796259557273,
+      "uploadedAt": "2026-12-03T01:41:17.373Z"
+    },
+    "audio/visual_sheets/gcse_cold_war/l06_cinema.mp3": {
+      "sha256": "3c6a86b02f30f5aef5deaf9d58e6a19a7c4b63021623c6a25b2c04b4f1c19b43",
+      "md5": "06835fb7dbe79d576dbec83662ae3d35",
+      "bytes": 1529708,
+      "mtimeMs": 1796261180378,
+      "uploadedAt": "2026-12-03T01:41:17.397Z"
+    },
+    "audio/visual_sheets/usa/l08_cinema.mp3": {
+      "sha256": "01ab9089b9a4641bd6940e655425bb65666be168a2e8226531f67b3db836d510",
+      "md5": "33ce03a5ad11bc241f0c2bd27beca665",
+      "bytes": 1502828,
+      "mtimeMs": 1796259561374,
+      "uploadedAt": "2026-12-03T01:41:17.422Z"
+    },
+    "audio/visual_sheets/usa/l06_cinema.mp3": {
+      "sha256": "59bfec0645b556def60e66edc4b475c9ee020c2cee4b6f71f0b4e06fd37c8eec",
+      "md5": "c80d25e66276d62d485754a202815d16",
+      "bytes": 1501484,
+      "mtimeMs": 1796259552942,
+      "uploadedAt": "2026-12-03T01:41:17.446Z"
+    },
+    "audio/visual_sheets/usa/l05_cinema.mp3": {
+      "sha256": "d0e2f1f1632f63b3b7f587d4759aaeda1af6372e1df25583c8c780cfbc7fd715",
+      "md5": "45826e51abe098b1df63ea6022fc2c4e",
+      "bytes": 1435820,
+      "mtimeMs": 1796259547004,
+      "uploadedAt": "2026-12-03T01:41:17.472Z"
+    },
+    "audio/visual_sheets/usa/l02_cinema.mp3": {
+      "sha256": "38f7b1627e142ef4dd2d138d2d0e29498c179d617fd99efe0c71e01e723e593c",
+      "md5": "331251d17c3beeff8ad224e595877b5d",
+      "bytes": 1445612,
+      "mtimeMs": 1796259531241,
+      "uploadedAt": "2026-12-03T01:41:17.494Z"
+    },
+    "audio/visual_sheets/usa/l04_cinema.mp3": {
+      "sha256": "d378f9bd31d54b3d991a895bd3e3510aa72990d9bd8c65f87a07e580baffd2a0",
+      "md5": "6d96bbfc958e0a368d49f371dbea966b",
+      "bytes": 1440236,
+      "mtimeMs": 1796259541084,
+      "uploadedAt": "2026-12-03T01:41:17.518Z"
+    },
+    "audio/visual_sheets/usa/l11_cinema.mp3": {
+      "sha256": "cced29e9adc4577d5e3016d698d8463506d01cde39a71bdbf1a5f569a34163d6",
+      "md5": "5601f061a9dfcf8771e11d33d3a9e8ef",
+      "bytes": 1517228,
+      "mtimeMs": 1796259575353,
+      "uploadedAt": "2026-12-03T01:41:17.541Z"
+    },
+    "audio/visual_sheets/usa/l14_cinema.mp3": {
+      "sha256": "dbc67563d730960d1f6533da589d1e2e0302e1068b6ec9980da2772284cd93b5",
+      "md5": "6dc418f792ea30d68571fa067c946cf0",
+      "bytes": 1375340,
+      "mtimeMs": 1796259588689,
+      "uploadedAt": "2026-12-03T01:41:17.566Z"
+    },
+    "audio/visual_sheets/usa/l13_cinema.mp3": {
+      "sha256": "2bb4952c3ff71c59b8a95751a43c96a5754c47aa655ec5d89d18a6c1ea3dc6ef",
+      "md5": "9195a2fa4afa5388136bda89911c8942",
+      "bytes": 1494764,
+      "mtimeMs": 1796259584255,
+      "uploadedAt": "2026-12-03T01:41:17.594Z"
+    },
+    "audio/visual_sheets/usa/l10_cinema.mp3": {
+      "sha256": "556cdae2fe761284cd2eab9b4fe1b445f5e38939920e7a59f580ec6d5e228f26",
+      "md5": "112b1e24ef76a8cfe735aa684b4c3809",
+      "bytes": 1483244,
+      "mtimeMs": 1796259571286,
+      "uploadedAt": "2026-12-03T01:41:17.617Z"
+    },
+    "audio/visual_sheets/usa/l16_cinema.mp3": {
+      "sha256": "0ca31117415c04a4b943399ae0bdf12b5b98099600938359267b66fb2fb9ec0f",
+      "md5": "453a093978c3b62c24db09c0db6d4668",
+      "bytes": 1479404,
+      "mtimeMs": 1796260026252,
+      "uploadedAt": "2026-12-03T01:41:17.690Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l02_cinema.mp3": {
+      "sha256": "da5bf2d63549c8d70963392cea790e25aef4ae5ec783673e37063a601f10782e",
+      "md5": "73806f1df41e77dce6a93f1d74bdf2b9",
+      "bytes": 1570412,
+      "mtimeMs": 1796260805536,
+      "uploadedAt": "2026-12-03T01:41:17.740Z"
+    },
+    "audio/visual_sheets/usa/l09_cinema.mp3": {
+      "sha256": "aa8cb35938d84bf8a08adb284f628c5e5c6844c225190de4012be0252d46e747",
+      "md5": "3ab2c109f0f662ff33505c320e55d42f",
+      "bytes": 1523948,
+      "mtimeMs": 1796260023109,
+      "uploadedAt": "2026-12-03T01:41:17.776Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l04_cinema.mp3": {
+      "sha256": "1013cfa783578447dd72ee075a160640a071fe99a2e6d9d423680af34dcd8bf7",
+      "md5": "47e4f8a26f49646fcb53507ce4a8c288",
+      "bytes": 1582508,
+      "mtimeMs": 1796260812339,
+      "uploadedAt": "2026-12-03T01:41:17.802Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l03_cinema.mp3": {
+      "sha256": "ebf516546400f28c39467a8c7fefb73cfffdb5136e182e4dde40513930ff06bb",
+      "md5": "3ca6b073d513389d4f32bb989b4ed73c",
+      "bytes": 1614188,
+      "mtimeMs": 1796260808918,
+      "uploadedAt": "2026-12-03T01:41:17.831Z"
+    },
+    "audio/visual_sheets/usa/l15_cinema.mp3": {
+      "sha256": "1368178b32ec73851c2f72b8a2fde90cf9991b239d1b2d6ac160bf654e3e002e",
+      "md5": "87fa5def987afba6674dfd4b908d0c2a",
+      "bytes": 1632044,
+      "mtimeMs": 1796259593918,
+      "uploadedAt": "2026-12-03T01:41:17.831Z"
+    },
+    "audio/visual_sheets/usa/l12_cinema.mp3": {
+      "sha256": "1a22be5da92967b558350c14ba9d64e2bfd1e8ae6a133e0f7c432da44766a951",
+      "md5": "1ff2f54bf3b0d8c5f951183b0759a953",
+      "bytes": 1413356,
+      "mtimeMs": 1796259579842,
+      "uploadedAt": "2026-12-03T01:41:17.835Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l08_cinema.mp3": {
+      "sha256": "51d186a8ca9cfc4ae7d6401e5cb3028c9308897e5a3663782954d09a7e78e054",
+      "md5": "7187611246360d53fa19aa9e4340aa87",
+      "bytes": 1529708,
+      "mtimeMs": 1796260825653,
+      "uploadedAt": "2026-12-03T01:41:17.854Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l09_cinema.mp3": {
+      "sha256": "c2485425812d6b3eb4b2f733bfbbb7dbcdf62cd28eb4130d1e72a5e1ad5317cd",
+      "md5": "d917582e83fa0a2acaad37c2d48d5ea5",
+      "bytes": 1612076,
+      "mtimeMs": 1796260828821,
+      "uploadedAt": "2026-12-03T01:41:17.891Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l05_cinema.mp3": {
+      "sha256": "e2b1bf979c41b2288f5c70599bd79006469465a9856c0a3c6a71214f33fe687c",
+      "md5": "f363843e67e85c0df3d5b54f059e0617",
+      "bytes": 1512812,
+      "mtimeMs": 1796260815777,
+      "uploadedAt": "2026-12-03T01:41:17.893Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l07_cinema.mp3": {
+      "sha256": "e06462d596c71b0e7034adef8d64752e483d87472775cc63aaf618fef4d35333",
+      "md5": "bc4d8dcb15229bd294c5d6ea5cdfb485",
+      "bytes": 1575980,
+      "mtimeMs": 1796260822370,
+      "uploadedAt": "2026-12-03T01:41:17.912Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l12_cinema.mp3": {
+      "sha256": "93af2591be40986853372891dd2b1a4de1471dc621b30271505390c9b507c1e8",
+      "md5": "0f2c6bbe0e4ffbdc5f1572ffd9b817d4",
+      "bytes": 1630316,
+      "mtimeMs": 1796260838226,
+      "uploadedAt": "2026-12-03T01:41:17.956Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l11_cinema.mp3": {
+      "sha256": "433501ffd1627ba95120d62a23e47c07269a7254a060654bea48bd81282b775c",
+      "md5": "ebed85ee4675b170924e11944e169a1d",
+      "bytes": 1586348,
+      "mtimeMs": 1796260835060,
+      "uploadedAt": "2026-12-03T01:41:17.960Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l01_cinema.mp3": {
+      "sha256": "ae3fc9257206ddd0d7477dfc8ad0a2af8bac74f9c1ff5a267747ebc7d31c6b84",
+      "md5": "73df7e02b63756475abdb8581aab7d07",
+      "bytes": 1522796,
+      "mtimeMs": 1796260802148,
+      "uploadedAt": "2026-12-03T01:41:17.991Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l10_cinema.mp3": {
+      "sha256": "05feb2f0fe2d65dcb6739623bbee4f490f195774e2e9b7df2014fbea4c86b3c4",
+      "md5": "f2e9ba46514d8f8a3a64bf0161feeb5c",
+      "bytes": 1633964,
+      "mtimeMs": 1796260831923,
+      "uploadedAt": "2026-12-03T01:41:18.010Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l14_cinema.mp3": {
+      "sha256": "4256157fb09cf865eddcffda2fb57c2d5094117cadb7bf66691383fb9d464321",
+      "md5": "097c710e0a08da4905407e28f74c266d",
+      "bytes": 1528556,
+      "mtimeMs": 1796260844458,
+      "uploadedAt": "2026-12-03T01:41:18.031Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l13_cinema.mp3": {
+      "sha256": "84d6e204f6561108c0f6feb662c0336b27c4974824e69c419f5a2eb02f649133",
+      "md5": "4a6380610da1d09b792db8b2e6bceb45",
+      "bytes": 1572332,
+      "mtimeMs": 1796260841355,
+      "uploadedAt": "2026-12-03T01:41:18.097Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l15_cinema.mp3": {
+      "sha256": "e74acfee20149dd1d471e5ebb28d3c0b394d5c38259d80d777708116eced5f0e",
+      "md5": "0283b53f599601630d94367ae0ad3602",
+      "bytes": 1610540,
+      "mtimeMs": 1796260847739,
+      "uploadedAt": "2026-12-03T01:41:18.128Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l06_cinema.mp3": {
+      "sha256": "7655187f2138bb17356266de292d10a82859a59799911bc6e4d7759ca04836a2",
+      "md5": "292b37a07b9929f8035bd621741c2695",
+      "bytes": 1500524,
+      "mtimeMs": 1796260819057,
+      "uploadedAt": "2026-12-03T01:41:18.143Z"
+    },
+    "audio/visual_sheets/weimar_nazi_germany/l16_cinema.mp3": {
+      "sha256": "87a167cc461e364a267c28b467ecc2773a37fb7101a869d51bc8e11e7845f8b3",
+      "md5": "b43a69873c0ac06935854e2ac7597d3e",
+      "bytes": 1818476,
+      "mtimeMs": 1796260851100,
+      "uploadedAt": "2026-12-03T01:41:18.343Z"
+    },
+    "audio/source_tours/masterpiece_kitchener_wants_you_v4.mp3": {
+      "sha256": "bd49344a81905a2db3c5557466a357a7419998a09b2bd2041c738ea9cbd76ebd",
+      "md5": "bcc19c3d52d7551777b0dffc0c3103d1",
+      "bytes": 831020,
+      "mtimeMs": 1796284204005,
+      "uploadedAt": "2026-12-03T07:53:37.842Z"
+    },
+    "audio/source_tours/masterpiece_werner_versailles_1871_v4.mp3": {
+      "sha256": "b167285918d189a39895070ef06e5369254d0924cc7d867c846ce7fb89959501",
+      "md5": "458adf903851d245efc17e97ed522b36",
+      "bytes": 889580,
+      "mtimeMs": 1796283477349,
+      "uploadedAt": "2026-12-03T07:53:37.844Z"
+    },
+    "audio/source_tours/painter_west_v1.mp3": {
+      "sha256": "b14b4093f3093c1831c7cc917751ba53a2ce5ff96bfa7cd3a26f4ce54da2b830",
+      "md5": "02a2a87e385639830d07a9d7a9d7f4bb",
+      "bytes": 340460,
+      "mtimeMs": 1796284077230,
+      "uploadedAt": "2026-12-03T07:53:37.859Z"
+    },
+    "audio/source_tours/painter_werner_v1.mp3": {
+      "sha256": "c265bf03b170f5f87e41d0d78edee87b8046f6da8e0678a9cd5bad3066139bf2",
+      "md5": "118c0164b687068ab41dc5a5dece643c",
+      "bytes": 371756,
+      "mtimeMs": 1796283601011,
+      "uploadedAt": "2026-12-03T07:53:37.867Z"
+    },
+    "audio/source_tours/painter_revere_v1.mp3": {
+      "sha256": "f0a7d922b9d1bfe3c078de2e5c0728eb747d47c4fa3f3df057f723f213da8678",
+      "md5": "fe3891f290bab8fb236448c64d33c41a",
+      "bytes": 344684,
+      "mtimeMs": 1796283817597,
+      "uploadedAt": "2026-12-03T07:53:37.889Z"
+    },
+    "audio/source_tours/masterpiece_grant_of_diwani_v4.mp3": {
+      "sha256": "0d5485f8bfc176e699a1f2c4a6cbd98a40e1e5790d895ca8c06ab650fd2e6653",
+      "md5": "ce0efba9ffe49defaee6cb572fe7b424",
+      "bytes": 912428,
+      "mtimeMs": 1796283954087,
+      "uploadedAt": "2026-12-03T07:53:37.893Z"
+    },
+    "audio/source_tours/masterpiece_boston_massacre_v4.mp3": {
+      "sha256": "a5342502c94762f5f57f757d85f021367e63b630507d0b1da69422be71b76a4f",
+      "md5": "24301089f6cb2e01f7139d8e715a747f",
+      "bytes": 908204,
+      "mtimeMs": 1796283736278,
+      "uploadedAt": "2026-12-03T07:53:37.923Z"
+    },
+    "audio/source_tours/painter_leete_v1.mp3": {
+      "sha256": "df754de2ca9c1b1bf815835db664467e4150db7d33756c10bedbc2e8072c7d9c",
+      "md5": "258dd3eca0f88d490f29c9bea7eabc3b",
+      "bytes": 402668,
+      "mtimeMs": 1796284375442,
+      "uploadedAt": "2026-12-03T07:53:37.926Z"
     }
   }
 }

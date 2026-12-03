@@ -1364,6 +1364,682 @@
           "text": "Every mirror doubles the emptiness above their heads. Orpen got three thousand pounds to paint peacemakers — yet left us a haunting picture of tiny men dwarfed by the ghosts of empires to come."
         }
       ]
+    },
+    {
+      "id": "masterpiece_werner_versailles_1871",
+      "mode": "source_tour",
+      "title": "The Proclamation of the German Empire (18 January 1871)",
+      "eyebrow": "Anton von Werner · 1885",
+      "image": "/images/werner_versailles_1871_highres.jpg",
+      "credit": "Anton von Werner, The Proclamation of the German Empire (18 January 1871), Friedrichsruh version (oil on canvas, 1885). Bismarck Museum, Friedrichsruh (Public Domain).",
+      "visualDare": {
+        "prompt": "Spotlight Thief: Tap the one man wearing blinding white who steals the show from the new Emperor — or press Listen.",
+        "targetX": 58,
+        "targetY": 54,
+        "radius": 13,
+        "hitText": "Spot on — that is Otto von Bismarck in white, and Werner literally changed his uniform colour to flatter him!",
+        "missText": "Look just to the right of the red steps in the dead centre of the floor..."
+      },
+      "painterTrack": {
+        "id": "painter_werner",
+        "buttonLabel": "Meet Werner",
+        "name": "Anton von Werner (Imperial Court Artist)",
+        "dates": "1843–1915",
+        "image": "/images/werner_versailles_1871_highres.jpg",
+        "caption": "Anton von Werner, third (Friedrichsruh) version of the Proclamation at Versailles (1885).",
+        "matPrompt": "Why did Werner paint THREE different versions of this same 1871 room — and change Bismarck’s coat fourteen years later?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Eyewitness Turned Spin Doctor",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "crisp, conspiratorial British historian exposing how eyewitnesses rewrite history",
+            "scale": 2.0,
+            "originX": 58,
+            "originY": 55,
+            "text": "Anton von Werner was actually invited into the Hall of Mirrors on 18 January 1871 as a young Prussian war artist — so you would think his canvas is a photograph of what really happened. Far from it."
+          },
+          {
+            "id": "p2",
+            "label": "2. Paint to Order",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "sharp, lively British storyteller revealing a 70th-birthday gift",
+            "scale": 2.1,
+            "originX": 30,
+            "originY": 44,
+            "text": "Werner painted three versions for different royal buyers. For this 1885 version, commissioned as a seventieth-birthday present for Otto von Bismarck himself, Werner dropped the original crowd, shifted figures around, and repainted the Chancellor in gleaming parade white."
+          },
+          {
+            "id": "p3",
+            "label": "3. History Altered",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "incisive British documentary closer",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Today almost every history textbook prints this 1885 birthday gift as ‘the event’ — proving whoever pays for the third version owns the memory."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did proclaiming the new German Empire inside France’s royal palace — surrounded only by soldiers and princes — plant a ticking time-bomb between France and Germany?",
+          "tip": "Think of both where they are standing and who is cheering with drawn swords."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 18 January 1871, while Prussian armies still besieged starving Paris, German princes gathered in Louis XIV’s Hall of Mirrors at Versailles to proclaim King Wilhelm I of Prussia as Kaiser.",
+            "In Werner’s 1885 Friedrichsruh version — painted as a gift for Bismarck’s 70th birthday — Bismarck wears white even though he wore a dark blue coat at the actual ceremony.",
+            "Almost no ordinary German citizens or elected politicians attended the military proclamation; forty-eight years later, France forced Germany to sign the Treaty of Versailles in the same room."
+          ],
+          "task": "Write a 3-sentence exhibition label exposing this painting’s colour trick and long-term danger. Use TWO facts above AND TWO visual clues from the canvas."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on Werner’s artificial ‘spotlight’ distortion, and Pin 2 showing Prussia’s military grip over the new Germany."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 58, "y": 54, "cue": "Figure in white centre-floor", "prompt": "Why does your eye lock onto him first — and what is factually wrong about his coat?" },
+        { "num": 2, "x": 29, "y": 41, "cue": "Red dais on the left", "prompt": "Which ruler actually became Kaiser here, and why does he look weirdly sidelined?" },
+        { "num": 3, "x": 19, "y": 15, "cue": "Upper-left corner", "prompt": "What towering objects hang above the royal steps?" },
+        { "num": 4, "x": 58, "y": 22, "cue": "Tall arched windows", "prompt": "Which famous French palace room are these soldiers standing inside?" },
+        { "num": 5, "x": 82, "y": 53, "cue": "Right-hand uniforms", "prompt": "Count how many civilians you can see here versus officers waving blades and helmets." }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Follow the White Coat",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, intrigued British art critic locking straight onto the centre spotlight",
+          "scale": 2.5,
+          "originX": 58,
+          "originY": 55,
+          "text": "Quick test: glance at this huge room and name the Emperor. Nine out of ten people immediately point to this man dead-centre in blinding white with the gold sash."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Real Kaiser",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "brisk, corrective British voice swinging left up the red steps",
+          "scale": 2.3,
+          "originX": 29,
+          "originY": 41,
+          "text": "Wrong man! That’s Chancellor Otto von Bismarck stealing the light. The new Kaiser, Wilhelm the First, is shoved off-centre to the left in dark Prussian blue, reluctantly accepting a crown he privately feared would swallow Prussia."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Forest of Flags",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "dramatic, observant British critic tilting up",
+          "scale": 2.2,
+          "originX": 19,
+          "originY": 15,
+          "text": "Above Wilhelm’s head hang dozens of tattered Prussian regimental standards — crowded over a red dais so steep it looks more like a military altar than a parliament."
+        },
+        {
+          "id": "b4",
+          "label": "4. Wrong Country, Right Revenge",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "pointed, resonant British historian panning across the tall mirrored glass",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 22,
+          "text": "And check the arched windows behind them: this German Empire isn’t even being born in Berlin! They are inside Louis XIV’s gilded Hall of Mirrors at Versailles, twenty miles from a starving besieged Paris."
+        },
+        {
+          "id": "b5",
+          "label": "5. Not a Voter in Sight",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "rapid, cynical British critic sweeping across the right wing",
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 53,
+          "text": "Sweep right across the crowd — cheering generals raising sabres, spiked helmets thrust into the air, Field Marshal Moltke beside Bismarck — and barely a single ordinary citizen anywhere in the frame."
+        },
+        {
+          "id": "b6",
+          "label": "6. The 1885 Colour Hack",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "conspiratorial, punchy British myth-buster snapping back to centre",
+          "scale": 2.5,
+          "originX": 58,
+          "originY": 55,
+          "text": "Best trick of all? On 18 January 1871 Bismarck was actually wearing a dark blue everyday tunic! Werner painted him into gleaming dress white fourteen years later for Bismarck’s seventieth birthday — turning a messy ceremony into bronze hero worship."
+        },
+        {
+          "id": "b7",
+          "label": "7. Mirrors Remember",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "quiet, ominous British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Born by swords inside a conquered neighbour’s palace, dressed up later in spotless white — and forty-eight years later, France dragged Germany right back under these exact windows to sign the Treaty of Versailles."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_boston_massacre",
+      "mode": "source_tour",
+      "title": "The Bloody Massacre Perpetrated in King-Street, Boston",
+      "eyebrow": "Paul Revere · March 1770",
+      "image": "/images/boston_massacre.jpg",
+      "credit": "Paul Revere, The Bloody Massacre Perpetrated in King-Street, Boston on March 5th 1770 (hand-coloured copper engraving, 1770). Library of Congress / Public Domain.",
+      "visualDare": {
+        "prompt": "Fake Sign: Tap the insulting shop sign Paul Revere completely invented on the British building — or press Listen.",
+        "targetX": 89,
+        "targetY": 40,
+        "radius": 13,
+        "hitText": "Sharp eyes — Revere stamped ‘BUTCHER’S HALL’ straight onto the British Customs House!",
+        "missText": "Check the upper wall of the building right behind the redcoat officer’s raised sword..."
+      },
+      "painterTrack": {
+        "id": "painter_revere",
+        "buttonLabel": "Meet Revere",
+        "name": "Paul Revere (Silversmith & Propagandist)",
+        "dates": "1734–1818",
+        "image": "/images/boston_massacre.jpg",
+        "caption": "Paul Revere’s 1770 engraving (copied rapidly from fellow Boston artist Henry Pelham’s design).",
+        "matPrompt": "How did silversmith Paul Revere turn a chaotic street brawl into viral American revolutionary propaganda in 21 days?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Copy-Paste Speed",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "brisk, slightly wicked British art critic spilling workshop secrets",
+            "scale": 2.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Before Paul Revere made his famous midnight ride, he ran a busy Boston silver shop — and pulled one of the fastest copyright heists in American history."
+          },
+          {
+            "id": "p2",
+            "label": "2. Stolen Sketch, Sharper Spin",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "lively, pointed British voice tracing engraving speed",
+            "scale": 2.2,
+            "originX": 78,
+            "originY": 55,
+            "text": "Twenty-year-old artist Henry Pelham lent Revere his fresh drawing of the King-Street shooting. Revere quietly carved it onto copper first, added extra dramatic touches like that Butcher’s Hall sign, and had cheap hand-coloured copies selling across Boston just three weeks after the shots."
+          },
+          {
+            "id": "p3",
+            "label": "3. Going Viral in 1770",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "punchy British documentary voice",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Pelham was furious — he never forgave Revere — yet Revere’s pirated sheet went viral up and down the Thirteen Colonies long before the British soldiers’ trial even began."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "John Adams actually defended the British soldiers in court and proved Captain Preston didn’t order a volley. Why did Revere’s wildly inaccurate print still defeat the court verdict in public memory?",
+          "tip": "Compare dry courtroom testimony with a vivid colour print hanging in colonial taverns."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "At 9 p.m. on a freezing, snowy 5 March 1770 night, a crowd pelted eight British soldiers guarding Boston’s Custom House with snowballs, ice, and clubs before panicked, uncoordinated shots killed five colonists, starting with dockworker Crispus Attucks (of African and Wampanoag heritage).",
+            "Paul Revere’s print appeared three weeks later, copying Henry Pelham’s sketch while adding clear weather, orderly firing squads, and the fabricated ‘Butcher’s Hall’ sign.",
+            "In December 1770, future US President John Adams won acquittal for Captain Preston and six of the eight soldiers, proving no orderly firing order was given."
+          ],
+          "task": "Write a 3-sentence exhibition label cross-examining Revere’s print as 1770 ‘fake news’. Cite TWO historical facts above AND TWO deliberate visual distortions in the print."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a deliberate distortion painting British soldiers as cold-blooded murderers, and Pin 2 on someone or something noticeably missing or out of place."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 89, "y": 40, "cue": "Sign on right-hand facade", "prompt": "What two signs appear on the Customs House wall, and which one did Revere invent?" },
+        { "num": 2, "x": 82, "y": 68, "cue": "Line of redcoats & officer", "prompt": "How is Captain Preston positioned behind his men — and does eyewitness evidence agree?" },
+        { "num": 3, "x": 82, "y": 53, "cue": "Upper-right window", "prompt": "Spot the tiny puff of smoke here: what extra British ‘crime’ is Revere implying?" },
+        { "num": 4, "x": 20, "y": 84, "cue": "Left crowd & fallen bodies", "prompt": "How are the colonists dressed and armed here — and who has been whitewashed out?" },
+        { "num": 5, "x": 44, "y": 93, "cue": "Bottom foreground street", "prompt": "Notice the weather on the cobbles and that calm animal: what feels staged here?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lie One: The Street Sign",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, amused British prosecutor pointing out Exhibit A",
+          "scale": 2.6,
+          "originX": 89,
+          "originY": 44,
+          "text": "Exhibit A in Boston’s most famous piece of fake news! Look up on the British Custom House wall — right above the real sign, silversmith Paul Revere has slapped a brand-new signboard reading ‘BUTCHER’S HALL’."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lie Two: Daylight & Moonshine",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, cross-examining British historian checking weather and clock",
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 16,
+          "text": "And look left into the sky! Clear blue-grey light, a crescent moon floating gently overhead, bare clean cobbles — even though the real shooting happened after nine at night in ankle-deep freezing snow!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Lie Three: The Firing Squad",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "firm, forensic British lawyer challenging the military scene",
+          "scale": 2.25,
+          "originX": 82,
+          "originY": 68,
+          "text": "Now look at the redcoats. Levelled muskets, straight firing-squad posture, and Captain Preston standing coolly BEHIND them raising his sword to give the order. At trial, John Adams proved Preston actually stood IN FRONT desperately begging his panicked men NOT to fire!"
+        },
+        {
+          "id": "b4",
+          "label": "4. Lie Four: Phantom Sniper",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "quick, sharp British art detective catching a hidden detail",
+          "scale": 2.65,
+          "originX": 82,
+          "originY": 53,
+          "text": "Zoom right up into that second-floor Custom House window — someone even stuck a tiny musket barrel firing down from inside! Complete rumour, drawn straight onto copper."
+        },
+        {
+          "id": "b5",
+          "label": "5. Lie Five: Who Got Erased?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "pointed, serious British historian revealing racial erasure and missing clubs",
+          "scale": 2.3,
+          "originX": 20,
+          "originY": 84,
+          "text": "Now check the left side. No ice chunks, no wooden clubs, just helpless townsfolk — all pale-faced. Revere completely erased Crispus Attucks, the Black and Wampanoag dockworker who stood at the front and died first."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Weirdly Calm Spaniel",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "dry, bemused British critic zooming onto the bottom edge",
+          "scale": 2.75,
+          "originX": 44,
+          "originY": 93,
+          "text": "And right between dead colonists and crackling muskets sits a tiny spaniel dog, tail neatly tucked, gazing straight out like a peace symbol while bodies hit the dirt behind him."
+        },
+        {
+          "id": "b7",
+          "label": "7. Courtroom vs. Copperplate",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "incisive, memorable British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Six of the eight soldiers were acquitted in court — yet nobody hung a court transcript on their tavern wall. Across thirteen angry colonies, Paul Revere’s brilliant, shameless picture won the revolution before the facts ever caught up."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_grant_of_diwani",
+      "mode": "source_tour",
+      "title": "Shah Alam II Conveying the Grant of the Diwani to Lord Clive",
+      "eyebrow": "Benjamin West · 1795",
+      "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
+      "credit": "Benjamin West, Shah Alam, Mogul of Hindostan, Reviewing the East India Company’s Troops / Conveying the Grant of the Diwani to Lord Clive (c. 1795). British Library (Public Domain).",
+      "visualDare": {
+        "prompt": "Worth Millions: Tap the small white object changing hands that transferred Bengal’s taxes to a London company — or press Listen.",
+        "targetX": 48,
+        "targetY": 59,
+        "radius": 13,
+        "hitText": "Right on target — one folded parchment giving a private trading firm the taxes of 20 million people!",
+        "missText": "Look straight in the centre beneath the crimson canopy between the red coat and the golden robes..."
+      },
+      "painterTrack": {
+        "id": "painter_west",
+        "buttonLabel": "Meet West",
+        "name": "Benjamin West (Who Never Saw India)",
+        "dates": "1738–1820",
+        "image": "/images/ks3_sbe/sbe_l2_s0_shah_alam_clive_diwani_1765.jpg",
+        "caption": "Benjamin West’s London studio version of the 1765 Allahabad treaty (painted 1795, thirty years later).",
+        "matPrompt": "Why did American-born President of London’s Royal Academy invent a stone palace for an event that happened in Clive’s army tent?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Zero Miles in Bengal",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "wry, sharp British historian exposing distance between painter and subject",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 48,
+            "text": "Meet the painter of Britain’s most famous picture of Mughal India: Benjamin West, born in Pennsylvania, settled in London, President of the Royal Academy — and a man who never once set foot on Indian soil."
+          },
+          {
+            "id": "p2",
+            "label": "2. Ordered by Clive’s Son",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "pointed British narrator unpacking family reputation-laundering",
+            "scale": 2.2,
+            "originX": 46,
+            "originY": 58,
+            "text": "Painted in 1795 — thirty years after the real treaty and two decades after Robert Clive’s tragic suicide — this huge canvas was commissioned by Clive’s own son to defend his father’s battered reputation in Parliament."
+          },
+          {
+            "id": "p3",
+            "label": "3. Fantasy Palace",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "crisp, analytical British documentary voice",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Working from London sketches and studio props, West turned a tense surrender inside a hot canvas army tent into serene royal theatre."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why was turning a messy military takeover inside Clive’s tent into this polite, palatial handover so useful to the East India Company — and to Robert Clive’s family back in Britain?",
+          "tip": "Look at how politely Clive stands versus the defeated Mughal Emperor above him."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "After East India Company troops defeated the combined Mughal and Awadh armies at the Battle of Buxar (1764), Emperor Shah Alam II signed the Treaty of Allahabad on 12 August 1765.",
+            "The Treaty granted the Company the *Diwani* — the right to collect land taxes from Bengal, Bihar, and Orissa (~20–30 million inhabitants) inside Clive’s tent on an improvised dining-table throne.",
+            "Within five years of Company tax extraction, the devastating 1770 Bengal Famine killed millions while London investors drew vast dividends."
+          ],
+          "task": "Write a 3-sentence label contrasting West’s imperial stagecraft with the economic reality of the Diwani. Include TWO facts above AND TWO visual clues from the painting."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the tiny paper instrument transferring immense wealth, and Pin 2 exposing how West stages an ‘exotic’ London fantasy."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 48, "y": 59, "cue": "Folded white scroll", "prompt": "What specific tax right is being handed from Shah Alam II to Robert Clive?" },
+        { "num": 2, "x": 54, "y": 32, "cue": "Marble arches & canopy", "prompt": "Where did the real 1765 signing actually take place compared to this grand hall?" },
+        { "num": 3, "x": 22, "y": 36, "cue": "Flags raised top-left", "prompt": "Whose two flags fly right inside the Emperor’s supposed court?" },
+        { "num": 4, "x": 85, "y": 54, "cue": "Right background arches", "prompt": "What animals and processions did West pack into the edge to signal an ‘exotic East’?" },
+        { "num": 5, "x": 58, "y": 54, "cue": "Seated Mughal ruler", "prompt": "Why does Shah Alam II appear lofty on a dais even though his army had just lost at Buxar?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Follow the White Paper",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "crisp, forensic British historian locking tight onto a tiny detail",
+          "scale": 2.7,
+          "originX": 48,
+          "originY": 59,
+          "text": "Forget the elephants for three seconds and stare at this tiny white scroll passing between two hands. In August 1765, that scrap of paper handed a private London shipping firm the right to tax twenty million people in Bengal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spot the Staging Lie",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "sharp, sceptical British art critic sweeping out to the architecture",
+          "scale": 1.75,
+          "originX": 54,
+          "originY": 44,
+          "text": "And look at the set design! Carved red stone arches, towering marble columns, crimson velvet — yet West invented almost every inch of this palace. According to Indian chronicler Ghulam Husain Khan, the real ceremony happened inside Clive’s cramped military tent over a dining table covered with a rug!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Flags Move In",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "pointed British voice eyeing the top-left corner",
+          "scale": 2.2,
+          "originX": 22,
+          "originY": 38,
+          "text": "Look left through the Mughal arch: not just the British Union flag, but the striped banner of the East India Company itself, standing armed inside imperial space."
+        },
+        {
+          "id": "b4",
+          "label": "4. Polite Takeover",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "cool, incisive British critic looking at posture and gesture",
+          "scale": 2.25,
+          "originX": 26,
+          "originY": 72,
+          "text": "Notice how British officers stand crisp, upright, and unsmiling in scarlet coats while figures bow low beside them — West works hard to make conquest look like a polite gentlemen’s gift."
+        },
+        {
+          "id": "b5",
+          "label": "5. London’s ‘Oriental’ Backdrop",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "analytical British historian connecting art to Orientalism",
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 58,
+          "text": "Now sweep right: draped war elephants, curved sabres, silk standards — classic European Orientalism, framing India as timeless pageant so British corporate rule looks calm and rational."
+        },
+        {
+          "id": "b6",
+          "label": "6. Power Under the Canopy",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "quiet, sharp British critic zooming onto Shah Alam II",
+          "scale": 2.5,
+          "originX": 57,
+          "originY": 56,
+          "text": "Mughal Emperor Shah Alam sits higher than Clive on the wooden dais — yet after his defeat at Buxar, real cash and military muscle have already crossed the step."
+        },
+        {
+          "id": "b7",
+          "label": "7. Merchants Turned Kings",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "resonant, biting British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Painted safely in London thirty years later, this serene fantasy hides what came next: corporate tax collectors backed by redcoats, a Bengal famine within five years, and a trading company that quietly became an empire."
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_kitchener_wants_you",
+      "mode": "source_tour",
+      "title": "Lord Kitchener Wants You",
+      "eyebrow": "Alfred Leete · September 1914",
+      "image": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
+      "credit": "Alfred Leete, ‘Britons [Lord Kitchener] Wants You: Join Your Country’s Army!’ (1914 poster edition after London Opinion cover of 5 September 1914). Imperial War Museum (Public Domain).",
+      "visualDare": {
+        "prompt": "Magazine Secret: Tap the tiny red credit line near the bottom proving this did NOT start as a government poster — or press Listen.",
+        "targetX": 67,
+        "targetY": 95,
+        "radius": 15,
+        "hitText": "Nailed it — ‘Reproduced by permission of LONDON OPINION’: it began as a penny humour magazine cover!",
+        "missText": "Scan right down below ‘GOD SAVE THE KING’ near the bottom-right corner..."
+      },
+      "painterTrack": {
+        "id": "painter_leete",
+        "buttonLabel": "Meet Leete",
+        "name": "Alfred Leete (Cartoonist Turned Designer)",
+        "dates": "1882–1933",
+        "image": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
+        "caption": "Alfred Leete’s iconic 1914 lithograph, signed below Kitchener’s sleeve cuff.",
+        "matPrompt": "How did a comic magazine illustrator from Somerset accidentally design the most copied propaganda template of the twentieth century?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Not a Government Brief",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "lively, myth-busting British design historian",
+            "scale": 2.3,
+            "originX": 31,
+            "originY": 74,
+            "text": "Right under Kitchener’s cuff sits a tiny diamond signature: ALFRED LEETE. He wasn’t an army colonel or a Whitehall spin minister — he was a popular comic-strip cartoonist from Weston-super-Mare who drew cheeky weekly covers for London Opinion magazine."
+          },
+          {
+            "id": "p2",
+            "label": "2. Front-Cover Accident",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "fast, fascinated British storyteller unpacking graphic history",
+            "scale": 2.0,
+            "originX": 50,
+            "originY": 44,
+            "text": "When Lord Kitchener became War Secretary in August 1914, Leete mocked up that giant moustache and pointing finger for the 5 September front cover under the joke headline ‘Your Country Needs You’. Readers demanded wall copies — and Britain’s War Office simply bought permission to print it."
+          },
+          {
+            "id": "p3",
+            "label": "3. Cloned Worldwide",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "punchy British documentary voice",
+            "scale": 1.0,
+            "originX": 50,
+            "originY": 50,
+            "text": "Three years later America’s James Montgomery Flagg copied Leete’s exact pointing pose for Uncle Sam — followed by Red Army posters, German posters, and memes you still scroll past today."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why does pointing straight out of the paper with a single huge word — ‘YOU’ — create stronger psychological pressure on a street corner than listing facts about Belgium or wages?",
+          "tip": "Stand two paces left or right of the screen and test what Kitchener’s eyes and finger appear to do."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Alfred Leete first drew Lord Kitchener pointing on the front cover of the penny humour magazine *London Opinion* on 5 September 1914, later reprinted in only ~10,000 official government poster copies.",
+            "Modern historians have shown the image was actually far less common on wartime walls than ‘Daddy, what did YOU do in the Great War?’ before becoming famous retrospectively after the war.",
+            "Kitchener’s piercing direct gaze relies on the optical ‘Mona Lisa effect’, making viewers across an entire street feel personally singled out."
+          ],
+          "task": "Write a 3-sentence exhibition label busting the myth around Kitchener’s poster while explaining its design genius. Use TWO facts above AND TWO visual clues from the print."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual trick making the poster feel alive as you walk past, and Pin 2 on the bottom clue busting the ‘Whitehall campaign’ myth."
+        }
+      },
+      "annotationHotspots": [
+        { "num": 1, "x": 52, "y": 42, "cue": "Face under peaked cap", "prompt": "Walk left or right while watching his pupils: what happens to his gaze?" },
+        { "num": 2, "x": 38, "y": 54, "cue": "Gloved foreground hand", "prompt": "How does Leete’s perspective use foreshortening to break the flat page?" },
+        { "num": 3, "x": 58, "y": 70, "cue": "Giant outline letters", "prompt": "Read the grammar straight down from his cap: what replaces Kitchener’s name?" },
+        { "num": 4, "x": 31, "y": 74, "cue": "Tiny diamond mark below elbow", "prompt": "Whose signature sits tucked beside Kitchener’s dark sleeve?" },
+        { "num": 5, "x": 67, "y": 95, "cue": "Fine print bottom-right", "prompt": "Which weekly magazine gave Whitehall permission to reprint this image?" }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stand Anywhere — He Sees You",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "playful, sharp British design expert testing an optical trick",
+          "scale": 2.6,
+          "originX": 52,
+          "originY": 42,
+          "text": "Quick experiment: lean three steps to the left of your screen, then three steps to the right. Notice how Field Marshal Kitchener’s pupils stay locked straight onto yours? That’s the ‘Mona Lisa effect’ engineered on paper."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breaking the Fourth Wall",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "brisk, energetic British voice zooming onto the foreshortened finger",
+          "scale": 2.55,
+          "originX": 38,
+          "originY": 54,
+          "text": "Pair those staring eyes with this massive gloved finger lunging straight out of the ink toward your chest — sudden 3D drama shoving past every dull notice board in 1914 Britain."
+        },
+        {
+          "id": "b3",
+          "label": "3. You Become the Sentence",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "crisp, fast British graphic-design analyst jumping top to middle",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 68,
+          "text": "Look at the lettering grammar: screaming scarlet BRITONS at the top, Kitchener’s own famous face acting as his name, then giant black letters punching home ‘WANTS YOU’ — zero paragraphs, read in half a second from a moving tram."
+        },
+        {
+          "id": "b4",
+          "label": "4. Tiny Diamond Signature",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "inquisitive, snappy British voice hunting the artist mark",
+          "scale": 2.9,
+          "originX": 31,
+          "originY": 74,
+          "text": "Squint under the crook of his dark sleeve: there is ALFRED LEETE, a comedic cartoonist from Somerset who never worked in government propaganda."
+        },
+        {
+          "id": "b5",
+          "label": "5. Wait — Read the Bottom Line!",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "triumphant, myth-busting British critic pointing to the fine print",
+          "scale": 2.5,
+          "originX": 67,
+          "originY": 95,
+          "text": "And here is the catch historians love! Read that tiny red credit at the bottom: ‘Reproduced by permission of LONDON OPINION’. This didn’t begin as a War Office poster at all — it began as a penny magazine cover in September 1914, and Whitehall only printed roughly ten thousand copies!"
+        },
+        {
+          "id": "b6",
+          "label": "6. Famous After the Fact",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "sharp, corrective British historian explaining hindsight distortion",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 84,
+          "text": "In 1914 itself, wordy white-feather posters about Belgium were plastered ten times thicker on British walls — yet Leete’s minimalist punch line became the poster nobody ever forgot."
+        },
+        {
+          "id": "b7",
+          "label": "7. Two Words and a Finger",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "isPullBack": true,
+          "style": "punchy, modern British documentary closer",
+          "scale": 1.0,
+          "originX": 50,
+          "originY": 50,
+          "text": "Uncle Sam stole it in 1917, Soviet Russia copied it in 1920, and advertisers still copy it today. Proof you don’t need a thousand words to recruit an army — just two eyes, two words, and a pointed finger."
+        }
+      ]
     }
   ]
 }

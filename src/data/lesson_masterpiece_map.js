@@ -103,6 +103,11 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   great_war_part2: {
+    lesson_1_enlistment: {
+      id: 'leete_kitchener_wants_you_1914',
+      shortTitle: 'Kitchener Wants You',
+      duration: '1:44',
+    },
     lesson_2_trenches_haig: {
       id: 'sargent_gassed',
       shortTitle: 'Gassed',
@@ -112,6 +117,32 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'orpen_signing_treaty_versailles_1919',
       shortTitle: 'Treaty of Versailles',
       duration: '1:56',
+    },
+  },
+  great_war: {
+    lesson_1: {
+      id: 'werner_proclamation_german_empire_1871',
+      shortTitle: 'Proclamation of 1871',
+      duration: '1:51',
+    },
+  },
+  aqa_germany: {
+    lesson_1: {
+      id: 'werner_proclamation_german_empire_1871',
+      shortTitle: 'Proclamation of 1871',
+      duration: '1:51',
+    },
+  },
+  first_british_empire: {
+    lesson_1: {
+      id: 'west_grant_of_diwani',
+      shortTitle: 'Grant of the Diwani',
+      duration: '1:54',
+    },
+    lesson_4: {
+      id: 'revere_boston_massacre',
+      shortTitle: 'The Boston Massacre',
+      duration: '1:53',
     },
   },
   aqa_conflict_interwar: {
