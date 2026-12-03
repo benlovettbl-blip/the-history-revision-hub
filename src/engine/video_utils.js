@@ -107,9 +107,22 @@ export function getSortedLessonVideos(lesson) {
     ).concat(lesson.extra_videos || []);
   }
 
-  return [...rawVideos].filter(Boolean).sort((a, b) => {
-    return parseDurationToSeconds(a && a.duration) - parseDurationToSeconds(b && b.duration);
-  });
+  const nowMs = Date.now();
+  return [...rawVideos]
+    .filter((v) => {
+      if (!v) return false;
+      if (v.publish_at) {
+        const pubMs = Date.parse(v.publish_at);
+        if (!Number.isNaN(pubMs) && nowMs < pubMs) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      const aHub = a && a.hub_original ? 0 : 1;
+      const bHub = b && b.hub_original ? 0 : 1;
+      if (aHub !== bHub) return aHub - bHub;
+      return parseDurationToSeconds(a && a.duration) - parseDurationToSeconds(b && b.duration);
+    });
 }
 
 /**

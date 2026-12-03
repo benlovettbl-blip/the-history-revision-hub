@@ -3149,6 +3149,15 @@ export function renderLessonVideos(videos, lesson, unitId) {
         <div class="video-shelf-card-info">
           <div class="video-shelf-card-tags">
             ${
+              vid.hub_original
+                ? `
+              <span class="video-shelf-hub-badge" style="display:inline-flex;align-items:center;gap:4px;background:#fef3c7;color:#92400e;border:1px solid #f59e0b;padding:2px 8px;border-radius:999px;font-size:0.72rem;font-weight:800;letter-spacing:0.2px;" title="Original Painting Tour by The History Revision Hub">
+                <i class="fa-solid fa-star" style="color:#d97706;"></i> Hub Original
+              </span>
+            `
+                : ''
+            }
+            ${
               prominentDur
                 ? `
               <span class="video-shelf-duration-badge" title="Exact Runtime: ${vid.duration || prominentDur}">

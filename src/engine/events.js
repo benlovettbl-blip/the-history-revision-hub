@@ -893,9 +893,13 @@ export function initEventDelegation() {
                   ${duration ? `<span class="video-shelf-duration-badge" style="flex-shrink: 0; font-size: 0.76rem; color: #94a3b8; background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 12px;"><i class="fa-solid fa-clock"></i> ${duration}</span>` : ''}
                 </div>
                 <div class="video-theater-controls" style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
-                  <a href="https://www.youtube.com/watch?v=${youtubeId}" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1; font-size: 0.78rem; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 5px; background: rgba(255,255,255,0.08); display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(255,255,255,0.12); transition: background 0.15s ease;" title="Open video directly on YouTube">
+                  ${
+                    document.body && document.body.classList.contains('staff-mode-active')
+                      ? `<a href="https://www.youtube.com/watch?v=${youtubeId}" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1; font-size: 0.78rem; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 5px; background: rgba(255,255,255,0.08); display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(255,255,255,0.12); transition: background 0.15s ease;" title="Open video directly on YouTube (Staff Only)">
                     <i class="fa-brands fa-youtube" style="color: #ef4444;"></i> Open on YouTube
-                  </a>
+                  </a>`
+                      : ''
+                  }
                   <button type="button" class="btn-close-theater" style="background: none; border: 1px solid rgba(255,255,255,0.2); color: #cbd5e1; font-size: 0.82rem; font-weight: 700; cursor: pointer; padding: 5px 12px; border-radius: 5px;" title="Press ESC to close">&times; Close (Esc)</button>
                 </div>
               </div>
