@@ -8192,7 +8192,22 @@ export default {
             "def": "Execution on 17 May 1536 of courtiers Henry Norris, William Brereton, Francis Weston, an."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_family_of_henry_viii",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=tIa3hqyaTBw",
+          "title": "The Gallery: Why Did Henry VIII Paint His Dead Wife Into a Family Portrait? (c. 1545)",
+          "duration": "2:06",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of The Family of Henry VIII (c. 1545), revealing why Jane Seymour was resurrected eight years after her death while Mary and Elizabeth were positioned outside the central canopy.",
+          "viewing_task": "Why did Henry VIII’s workshop paint the long-dead Jane Seymour beside him in 1545 instead of his living wife Catherine Parr?",
+          "model_answer": "Jane Seymour was the mother of Henry’s only legitimate son, Prince Edward, so placing her at the centre reinforced Edward’s undisputed right to inherit the Tudor throne.",
+          "publish_at": "2027-01-28T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_7",

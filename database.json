@@ -263704,6 +263704,19 @@
           "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)",
           "extra_videos": [
             {
+              "id": "hub_gallery_brookes_slave_ship",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=ptEna7kjeuI",
+              "title": "The Gallery: The Diagram That Shocked Parliament — Inside the Brookes Slave Ship Print (1788)",
+              "duration": "2:21",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
+              "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
+              "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
+              "publish_at": "2027-01-31T18:00:00Z"
+            },
+            {
               "type": "youtube",
               "url": "https://www.youtube.com/watch?v=dnV_MTFEGIY",
               "title": "The Atlantic Slave Trade: Crash Course World History #24",
@@ -269800,6 +269813,19 @@
           },
           "extra_videos": [
             {
+              "id": "hub_gallery_declaration_independence",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=7j2H6oJ7UjQ",
+              "title": "The Gallery: Not 4 July! The Myths Hidden Inside America’s Declaration of Independence Painting",
+              "duration": "2:10",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original tour of John Trumbull’s 1819 Capitol Rotunda painting, separating the 28 June draft presentation from 4 July myths and examining whose voices were excluded from Independence Hall.",
+              "viewing_task": "Identify two historical myths exposed in Trumbull’s 1819 painting and explain whose voices are missing from the room.",
+              "model_answer": "The painting shows the 28 June draft handover rather than a single 4 July signing and invents captured British flags on the wall, while excluding women, Indigenous nations, and enslaved African Americans.",
+              "publish_at": "2027-02-07T18:00:00Z"
+            },
+            {
               "type": "youtube",
               "url": "https://www.youtube.com/watch?v=HlUiSBXQHCw",
               "title": "Tea, Taxes, and The American Revolution: Crash Course World History #28",
@@ -271260,6 +271286,19 @@
           "prologue_audio": "/audio/lessons/first_british_empire/lesson_6_prologue.mp3",
           "prologue_voice_label": "Studio Cold-Open · Historian",
           "extra_videos": [
+            {
+              "id": "hub_gallery_brookes_slave_ship",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=ptEna7kjeuI",
+              "title": "The Gallery: The Diagram That Shocked Parliament — Inside the Brookes Slave Ship Print (1788)",
+              "duration": "2:21",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
+              "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
+              "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
+              "publish_at": "2027-01-31T18:00:00Z"
+            },
             {
               "type": "youtube",
               "url": "https://www.youtube.com/watch?v=ITtNDpkW26c",
@@ -320957,7 +320996,22 @@
                 "def": "Execution on 17 May 1536 of courtiers Henry Norris, William Brereton, Francis Weston, an."
               }
             ]
-          }
+          },
+          "extra_videos": [
+            {
+              "id": "hub_gallery_family_of_henry_viii",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=tIa3hqyaTBw",
+              "title": "The Gallery: Why Did Henry VIII Paint His Dead Wife Into a Family Portrait? (c. 1545)",
+              "duration": "2:06",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original tour of The Family of Henry VIII (c. 1545), revealing why Jane Seymour was resurrected eight years after her death while Mary and Elizabeth were positioned outside the central canopy.",
+              "viewing_task": "Why did Henry VIII’s workshop paint the long-dead Jane Seymour beside him in 1545 instead of his living wife Catherine Parr?",
+              "model_answer": "Jane Seymour was the mother of Henry’s only legitimate son, Prince Edward, so placing her at the centre reinforced Edward’s undisputed right to inherit the Tudor throne.",
+              "publish_at": "2027-01-28T18:00:00Z"
+            }
+          ]
         },
         {
           "id": "lesson_7",
@@ -431829,7 +431883,22 @@
           "enquiryQuestion": "Was Magna Carta a victory for liberty or a barons’ power grab?",
           "banner_caption": "Henry B. Wimbush’s watercolour of Magna Carta Island at Runnymede (c. 1903), beside the Thames meadow where rebel barons forced King John to seal Magna Carta in June 1215.",
           "prologue_audio": "/audio/lessons/medieval_england/lesson_4_prologue.mp3",
-          "prologue_voice_label": "Studio Cold-Open · Historian"
+          "prologue_voice_label": "Studio Cold-Open · Historian",
+          "extra_videos": [
+            {
+              "id": "hub_gallery_magna_carta_1215",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=epUqvObk_0Y",
+              "title": "The Gallery: Why Does Magna Carta Look Like a Rush Job? Secrets of the 1215 Parchment",
+              "duration": "2:12",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original tour of the 1215 Magna Carta parchment, inspecting its cramped Latin block, marginal correction, Great Seal fold, and why Henry III’s reissue turned an annulled truce into lasting law.",
+              "viewing_task": "What physical clues on the 1215 parchment show that Magna Carta was drafted in haste, and who did its \"free man\" clause originally protect?",
+              "model_answer": "The cramped, gapless Latin text and a forgotten clause squeezed beneath the bottom margin reveal a rushed emergency deal, originally written to protect rebel barons rather than unfree English villeins.",
+              "publish_at": "2027-01-14T18:00:00Z"
+            }
+          ]
         },
         {
           "id": "lesson_5",
@@ -474047,7 +474116,22 @@
           "enquiryQuestion": "Which turning point shifted power most decisively from monarchs to Parliament?",
           "banner_caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
           "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_5_prologue.mp3",
-          "prologue_voice_label": "Studio Cold-Open · Historian"
+          "prologue_voice_label": "Studio Cold-Open · Historian",
+          "extra_videos": [
+            {
+              "id": "hub_gallery_declaration_of_rights_1689",
+              "type": "youtube",
+              "hub_original": true,
+              "url": "https://www.youtube.com/watch?v=MN_-MCETE7c",
+              "title": "The Gallery: Why Parliament Held Back the Crown in 1689 | Glorious Revolution Explained",
+              "duration": "2:02",
+              "pathway": "Source Analysis",
+              "teacher_guidance": "Two-voice Hub Original tour of Edward Matthew Ward’s 1858 Whitehall painting, unpacking the withheld crown, the Declaration of Rights, and the contrast between London’s ceremony and conflict in Scotland and Ireland.",
+              "viewing_task": "Why is the royal crown held back on a cushion in the foreground, and what conditions did William and Mary have to accept?",
+              "model_answer": "Holding back the crown symbolises that monarchy was now conditional on Parliament’s terms: no monarch could suspend laws, raise taxes, or maintain an army without Parliamentary consent.",
+              "publish_at": "2027-01-17T18:00:00Z"
+            }
+          ]
         }
       ],
       "homepage_background": "/images/family_of_henry_viii_c1545.jpg",

@@ -7848,7 +7848,22 @@
       "enquiryQuestion": "Was Magna Carta a victory for liberty or a barons’ power grab?",
       "banner_caption": "Henry B. Wimbush’s watercolour of Magna Carta Island at Runnymede (c. 1903), beside the Thames meadow where rebel barons forced King John to seal Magna Carta in June 1215.",
       "prologue_audio": "/audio/lessons/medieval_england/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_magna_carta_1215",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=epUqvObk_0Y",
+          "title": "The Gallery: Why Does Magna Carta Look Like a Rush Job? Secrets of the 1215 Parchment",
+          "duration": "2:12",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of the 1215 Magna Carta parchment, inspecting its cramped Latin block, marginal correction, Great Seal fold, and why Henry III’s reissue turned an annulled truce into lasting law.",
+          "viewing_task": "What physical clues on the 1215 parchment show that Magna Carta was drafted in haste, and who did its \"free man\" clause originally protect?",
+          "model_answer": "The cramped, gapless Latin text and a forgotten clause squeezed beneath the bottom margin reveal a rushed emergency deal, originally written to protect rebel barons rather than unfree English villeins.",
+          "publish_at": "2027-01-14T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_5",

@@ -4450,7 +4450,22 @@
         },
         "live_lab": false
       },
-      "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)"
+      "cornell_cue_prompt": "Triangular Trade • Royal African Company Guineas • Middle Passage • 1781 Zong & Granville Sharp (1783)",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_brookes_slave_ship",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=ptEna7kjeuI",
+          "title": "The Gallery: The Diagram That Shocked Parliament — Inside the Brookes Slave Ship Print (1788)",
+          "duration": "2:21",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
+          "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
+          "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
+          "publish_at": "2027-01-31T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_3",
@@ -10513,7 +10528,22 @@
           "**British Strategic Blunders:** Distance across 3,000 miles of ocean—and **Lord Dunmore’s 1775 Proclamation** alienating southern slaveholders while 20,000 Black Loyalists sought freedom—undermined Crown authority."
         ],
         "criteria_prompt": "Link both sides to reach **Greater Depth**: Patriot resistance from 1775 to **Saratoga (1777)** prevented British victory and *unlocked* French entry—and **French sea power at Yorktown (1781)** then delivered the decisive military knockout."
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_declaration_independence",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=7j2H6oJ7UjQ",
+          "title": "The Gallery: Not 4 July! The Myths Hidden Inside America’s Declaration of Independence Painting",
+          "duration": "2:10",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of John Trumbull’s 1819 Capitol Rotunda painting, separating the 28 June draft presentation from 4 July myths and examining whose voices were excluded from Independence Hall.",
+          "viewing_task": "Identify two historical myths exposed in Trumbull’s 1819 painting and explain whose voices are missing from the room.",
+          "model_answer": "The painting shows the 28 June draft handover rather than a single 4 July signing and invents captured British flags on the wall, while excluding women, Indigenous nations, and enslaved African Americans.",
+          "publish_at": "2027-02-07T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_6",
@@ -11952,7 +11982,22 @@
         ]
       },
       "prologue_audio": "/audio/lessons/first_british_empire/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_brookes_slave_ship",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=ptEna7kjeuI",
+          "title": "The Gallery: The Diagram That Shocked Parliament — Inside the Brookes Slave Ship Print (1788)",
+          "duration": "2:21",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
+          "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
+          "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
+          "publish_at": "2027-01-31T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_7",

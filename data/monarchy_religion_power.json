@@ -9582,7 +9582,22 @@
       "enquiryQuestion": "Which turning point shifted power most decisively from monarchs to Parliament?",
       "banner_caption": "Wenceslaus Hollar, Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (1647, British Museum / Metropolitan Museum of Art): New Palace Yard and Westminster Hall, seat of England's royal law courts, parliamentary state trials, and constitutional struggle.",
       "prologue_audio": "/audio/lessons/monarchy_religion_power/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "extra_videos": [
+        {
+          "id": "hub_gallery_declaration_of_rights_1689",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=MN_-MCETE7c",
+          "title": "The Gallery: Why Parliament Held Back the Crown in 1689 | Glorious Revolution Explained",
+          "duration": "2:02",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Edward Matthew Ward’s 1858 Whitehall painting, unpacking the withheld crown, the Declaration of Rights, and the contrast between London’s ceremony and conflict in Scotland and Ireland.",
+          "viewing_task": "Why is the royal crown held back on a cushion in the foreground, and what conditions did William and Mary have to accept?",
+          "model_answer": "Holding back the crown symbolises that monarchy was now conditional on Parliament’s terms: no monarch could suspend laws, raise taxes, or maintain an army without Parliamentary consent.",
+          "publish_at": "2027-01-17T18:00:00Z"
+        }
+      ]
     }
   ],
   "homepage_background": "/images/family_of_henry_viii_c1545.jpg",
