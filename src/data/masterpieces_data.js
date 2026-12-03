@@ -1695,7 +1695,7 @@ export const MASTERPIECES_DATA = [
     medium: 'Iron gall ink on sheepskin parchment with Great Seal of King John',
     location: 'The British Library, London / Salisbury Cathedral / Lincoln Cathedral',
     dimensions: '44 cm × 32 cm',
-    image: '/images/magna_carta_1215.jpg',
+    image: '/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg',
     artistPortrait: '/images/king_john_matthew_paris.jpg',
     artistPortraitCaption: 'King John, depicted in Matthew Paris’s Chronica Majora (c. 1250)',
     curatorBadge: 'Foundational Constitutional Charter · Legal Manuscript',

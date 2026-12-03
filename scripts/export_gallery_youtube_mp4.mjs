@@ -40,6 +40,10 @@ const THUMB_CONFIG = {
   masterpiece_boston_massacre: { xPct: 72, yPct: 58, zoom: 1.35, line1: '5 LIES IN ONE', line2: 'FAMOUS PRINT' },
   masterpiece_grant_of_diwani: { xPct: 50, yPct: 55, zoom: 1.4, line1: 'A CORPORATE', line2: 'TAKEOVER' },
   masterpiece_kitchener_wants_you: { xPct: 52, yPct: 48, zoom: 1.25, line1: 'THE POSTER', line2: 'MYTH BUSTED' },
+  masterpiece_magna_carta_1215: { xPct: 48, yPct: 78, zoom: 1.45, line1: 'A MEDIEVAL', line2: 'RUSH JOB?' },
+  masterpiece_declaration_of_rights_1689: { xPct: 50, yPct: 44, zoom: 1.35, line1: 'STRINGS', line2: 'ATTACHED' },
+  masterpiece_death_of_marat: { xPct: 52, yPct: 68, zoom: 1.35, line1: 'MURDER IN', line2: 'A BATHTUB' },
+  masterpiece_liberty_leading_people: { xPct: 22, yPct: 18, zoom: 1.85, line1: 'NOT 1789!', line2: 'THE 1830 REVOLT' },
 };
 
 function findChromePath() {

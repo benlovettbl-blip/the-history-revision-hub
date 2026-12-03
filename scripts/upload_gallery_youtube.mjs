@@ -11,6 +11,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -215,6 +216,70 @@ Archival image credit: Alfred Leete, Lord Kitchener Wants You (September 1914) �
 
 #GCSEHistory #KS3History #WW1History #LordKitchener #Propaganda #TheHistoryRevisionHub`,
     tags: ['KS3 History', 'GCSE History', 'Lord Kitchener', 'WW1 Propaganda', 'Alfred Leete', '1914 Enlistment', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_magna_carta_1215',
+    privacy: 'scheduled',
+    publishAt: '2027-01-14T18:00:00Z',
+    title: 'Why Does Magna Carta Look Like a Rush Job? Secrets of the 1215 Parchment | KS3 & GCSE History',
+    description: `Solid Latin ink from top to bottom, zero gold leaf, no numbered clauses — and a frantic handwritten correction jammed outside the bottom margin! Inspect Cotton MS Augustus II.106 up close to bust the myths about Runnymede (King John never signed it with a pen!) and discover why Clause 39 outlived civil war.
+
+Explore the free interactive tour, Meet the Scribes audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: King John & Magna Carta (KS3 Medieval England) • Medieval Law & Constitutional History
+Archival image credit: Magna Carta, 15 June 1215 (Cotton MS Augustus II.106) — British Library (Public Domain).
+
+#KS3History #GCSEHistory #MagnaCarta #KingJohn #MedievalHistory #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'GCSE History', 'Magna Carta', '1215', 'King John', 'Runnymede', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_declaration_of_rights_1689',
+    privacy: 'scheduled',
+    publishAt: '2027-01-17T18:00:00Z',
+    title: 'Why Parliament Held Back the Crown in 1689 | Glorious Revolution Explained — KS3 History',
+    description: `Look down at the bottom-left cushion: Parliament literally parked England’s royal crown on velvet until a clerk finished reading out the rules! Zoom into Edward Matthew Ward’s dramatic Whitehall Banqueting House scene to read the contrasting faces of William of Orange and Mary II.
+
+Explore the free interactive tour, Meet Ward audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Glorious Revolution & Bill of Rights 1689 (KS3 Monarchy, Religion & Power)
+Archival image credit: Edward Matthew Ward, William and Mary Receiving the Declaration of Rights (1858) — Parliamentary Art Collection (Public Domain).
+
+#KS3History #GloriousRevolution #BillOfRights1689 #WilliamAndMary #ParliamentaryHistory #TheHistoryRevisionHub`,
+    tags: ['KS3 History', 'Glorious Revolution', 'Bill of Rights', 'William and Mary', '1689', 'British Constitution', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_death_of_marat',
+    privacy: 'scheduled',
+    publishAt: '2027-01-21T18:00:00Z',
+    title: 'Murder in a Bathtub: How David Turned a Radical Into a Saint | Death of Marat (1793)',
+    description: `One bloody kitchen knife on the floorboards, a deceptive French note signed 13 July 1793 by Charlotte Corday, and an empty chapel-quiet wall above Jean-Paul Marat’s tub. How did Jacques-Louis David wipe away Marat’s brutal skin disease and turn a ruthless journalist into a martyr of the French Revolution?
+
+Explore the free interactive tour, Meet David audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: French Revolution & Reign of Terror (European Revolution & Art History)
+Archival image credit: Jacques-Louis David, The Death of Marat (1793) — Royal Museums of Fine Arts of Belgium (Public Domain).
+
+#ArtHistory #FrenchRevolution #DeathOfMarat #JacquesLouisDavid #ReignOfTerror #TheHistoryRevisionHub`,
+    tags: ['Art History', 'French Revolution', 'Death of Marat', 'Jacques-Louis David', 'Charlotte Corday', 'Reign of Terror', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_liberty_leading_people',
+    privacy: 'scheduled',
+    publishAt: '2027-01-24T18:00:00Z',
+    title: 'Everyone Gets the Year Wrong! Secrets Inside ‘Liberty Leading the People’ (1830)',
+    description: `Almost everyone points to Eugène Delacroix’s barricade painting and guesses 1789 — wrong revolution! Painted for the Three Glorious Days of July 1830, this canvas pairs a top-hatted gentleman, a factory labourer, and the teenage inspiration for Gavroche beneath a hidden Tricolour flying from Notre-Dame.
+
+Explore the free interactive tour, Meet Delacroix audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: European Revolutions (1830) • Political Art & Romanticism
+Archival image credit: Eugène Delacroix, Liberty Leading the People (1830) — Musée du Louvre, Paris (Public Domain).
+
+#ArtHistory #FrenchRevolution #Delacroix #LibertyLeadingThePeople #Louvre #TheHistoryRevisionHub`,
+    tags: ['Art History', 'Delacroix', 'Liberty Leading the People', '1830 Revolution', 'European History', 'Louvre', 'History Revision Hub'],
   },
 ];
 
@@ -504,6 +569,8 @@ async function main() {
   }
 
   console.log(`\n🎉 Gallery YouTube launch complete! Receipt saved to ${RECEIPT_PATH}`);
+  console.log('\n🔄 Auto-syncing uploaded Gallery videos into matching app lessons...');
+  execSync('node scripts/sync_gallery_videos_to_lessons.cjs', { stdio: 'inherit', cwd: ROOT });
 }
 
 main().catch((err) => {

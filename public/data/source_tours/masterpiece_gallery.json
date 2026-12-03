@@ -2715,6 +2715,906 @@
           "subtitle": "Uncle Sam stole it in 1917, Soviet Russia copied it in 1920, and advertisers still copy it today. Proof you don’t need a thousand words to recruit an army — just two eyes, two words, and a pointed finger."
         }
       ]
+    },
+    "masterpiece_magna_carta_1215": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:55)",
+      "matchSourceIds": [
+        "masterpiece_magna_carta_1215"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Magna Carta (The Great Charter of 1215)",
+      "eyebrow": "Royal Chancery Scribes · 15 June 1215",
+      "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+      "audio": "/audio/source_tours/masterpiece_magna_carta_1215_v4.mp3",
+      "credit": "Magna Carta, 1215 (Cotton MS Augustus II.106), iron gall ink on sheepskin parchment. British Library (Public Domain).",
+      "durationSec": 115.4,
+      "visualDare": {
+        "prompt": "Rush-Job Proof: Tap the frantic handwritten correction scribes squeezed BELOW the main block of text — or press Listen.",
+        "targetX": 26,
+        "targetY": 91,
+        "radius": 14,
+        "hitText": "Sharp eyes — royal clerks literally ran out of room and jammed an urgent fix straight into the bottom margin!",
+        "missText": "Look just under the main rectangle of dense Latin text near the bottom left..."
+      },
+      "painterTrack": {
+        "id": "painter_magna_carta",
+        "buttonLabel": "Meet the Scribes (0:54)",
+        "name": "King John’s Chancery Clerks",
+        "dates": "June 1215",
+        "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+        "caption": "Close-up of Cotton MS Augustus II.106, penned in cramped medieval court shorthand on cured sheepskin.",
+        "matPrompt": "Who actually wrote Magna Carta at Runnymede in June 1215 — and how many copies survive today?",
+        "audio": "/audio/source_tours/painter_magna_carta_v1.mp3",
+        "durationSec": 54.1,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Mud, Tents & Goose Quills",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 19.01,
+            "isPullBack": false,
+            "scale": 2.3,
+            "originX": 25,
+            "originY": 16,
+            "subtitle": "Magna Carta wasn’t carved onto marble in a grand courtroom. In June 1215, King John’s royal Chancery clerks sat in damp Thameside tents at Runnymede, frantically scratching cramped Latin abbreviations with goose quills onto treated sheepskin."
+          },
+          {
+            "id": "p2",
+            "label": "2. Burned & Saved",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 19.01,
+            "durSec": 22.93,
+            "isPullBack": false,
+            "scale": 2.2,
+            "originX": 62,
+            "originY": 86,
+            "subtitle": "Clerks rushed out at least thirteen official copies for sheriffs and cathedrals across England. Only four survived — and this exact Cotton manuscript barely escaped a roaring London library fire in 1731, leaving its edges singed and shrunk forever."
+          },
+          {
+            "id": "p3",
+            "label": "3. Ink of Survival",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 41.94,
+            "durSec": 12.18,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "No gold paint, no fancy borders — just acidic oak-gall ink bitten into sheepskin at speed so rebel barons couldn’t tear up the deal overnight."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "King John swore under oath at Runnymede, then immediately asked Pope Innocent III to cancel Magna Carta ten weeks later. How can a failed 10-week peace deal still be one of the most important documents in world history?",
+          "tip": "Think about what young King Henry III had to reissue in 1216 and 1225 to keep his throne."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 15 June 1215 at Runnymede, rebel barons forced King John to seal Magna Carta without paragraphs or numbered clauses; later historians divided it into 63 clauses.",
+            "Clause 39 guaranteed no ‘free man’ could be imprisoned without lawful judgement — yet in 1215 most ordinary English peasants were unfree villeins excluded from that promise.",
+            "Pope Innocent III annulled Magna Carta in August 1215, sparking civil war; after John died, his son Henry III reissued it to win back the realm."
+          ],
+          "task": "Write a 3-sentence exhibition label busting two myths about Magna Carta while explaining why it endured. Include TWO facts above AND TWO visual clues from the parchment."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on physical proof this document was rushed under pressure, and Pin 2 showing why medieval viewers needed expert help even to read it."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 14,
+          "y": 10,
+          "cue": "Top-left corner opening",
+          "prompt": "Where are the chapter headings, pictures, or bullet points you might expect in a great royal law?"
+        },
+        {
+          "num": 2,
+          "x": 35,
+          "y": 56,
+          "cue": "Dense middle lines",
+          "prompt": "Hidden inside this solid block sits Clause 39 — who in 1215 actually counted as a ‘free man’?"
+        },
+        {
+          "num": 3,
+          "x": 26,
+          "y": 91,
+          "cue": "Bottom margin beneath block",
+          "prompt": "Why is an extra line of tiny handwriting jammed outside the neat column here?"
+        },
+        {
+          "num": 4,
+          "x": 62,
+          "y": 86,
+          "cue": "Lower-right closing words",
+          "prompt": "Spot the meadow date and year here: did King John ever sign his name with a pen?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 96,
+          "cue": "Torn lower edge",
+          "prompt": "What heavy wax object once hung from silk cords below this bottom fold?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Zero Gold, Zero Gaps",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 16.32,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 14,
+          "originY": 10,
+          "subtitle": "If you expect gold crowns and grand paragraphs on the world’s most famous legal charter, look closer. Just a solid brick of eighty cramped Latin lines packed margin to margin without a single gap."
+        },
+        {
+          "id": "b2",
+          "label": "2. Who Counts as ‘Free’?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 16.32,
+          "durSec": 20.87,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 35,
+          "originY": 56,
+          "subtitle": "Buried midway down sits the line that echoed around the globe: no free man shall be seized or ruined except by lawful judgement of his equals. Only catch? In 1215, most English villagers were unfree villeins — rebel barons wrote this charter first to save their own necks and castles."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Panic Postscript",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 37.19,
+          "durSec": 16.06,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 26,
+          "originY": 91,
+          "subtitle": "And stop right here under the bottom margin! Someone forgot a line while the barons stood waiting — so the tired scribe crammed an urgent correction outside the block with tiny cross-marks showing where to stitch it back in!"
+        },
+        {
+          "id": "b4",
+          "label": "4. Date at Runnymede",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 53.25,
+          "durSec": 13.75,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 62,
+          "originY": 86,
+          "subtitle": "Follow the ink right to the closing phrase: given by our hand in the meadow called Runnymede between Windsor and Staines on 15 June, in the seventeenth year of our reign."
+        },
+        {
+          "id": "b5",
+          "label": "5. Myth of the Pen",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 67,
+          "durSec": 15.67,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 96,
+          "subtitle": "Notice there is NO signature anywhere. King John didn’t touch a pen — clerks attached his heavy green beeswax Great Seal down at this folded bottom lip, and ten weeks later Pope Innocent III declared the whole parchment null and void."
+        },
+        {
+          "id": "b6",
+          "label": "6. Scars of Survival",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 82.67,
+          "durSec": 16.45,
+          "isPullBack": false,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Look at the deep folding creases and fire-blackened crust along the borders. John’s nine-year-old son Henry III reissued it to win back England — turning an emergency truce into permanent royal law."
+        },
+        {
+          "id": "b7",
+          "label": "7. Above the Crown",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 99.12,
+          "durSec": 16.26,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Messy, rushed, and annulled before autumn — yet once ink hit sheepskin in 1215, England never forgot the dangerous idea that even a king obeys the law."
+        }
+      ]
+    },
+    "masterpiece_declaration_of_rights_1689": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:43)",
+      "matchSourceIds": [
+        "masterpiece_declaration_of_rights_1689"
+      ],
+      "matchImageSubstrings": [],
+      "title": "William and Mary Receiving the Declaration of Rights (1689)",
+      "eyebrow": "Edward Matthew Ward · 1858",
+      "image": "/images/william_mary_declaration_of_rights_1689.jpg",
+      "audio": "/audio/source_tours/masterpiece_declaration_of_rights_1689_v4.mp3",
+      "credit": "Edward Matthew Ward, William and Mary Receiving the Declaration of Rights from the Lords and Commons in the Banqueting House (oil sketch/mural, 1858). Parliamentary Art Collection (Public Domain).",
+      "durationSec": 102.7,
+      "visualDare": {
+        "prompt": "Strings Attached: Tap the glittering royal object Parliament is deliberately holding BACK until the rules are read — or press Listen.",
+        "targetX": 32,
+        "targetY": 57,
+        "radius": 13,
+        "hitText": "Spot on — Parliament keeps the Crown parked on a cushion until William and Mary accept the Declaration of Rights!",
+        "missText": "Look just to the left of Queen Mary’s lilac sleeves on a blue cushion..."
+      },
+      "painterTrack": {
+        "id": "painter_ward",
+        "buttonLabel": "Meet Ward (0:48)",
+        "name": "Edward Matthew Ward (Westminster Muralist)",
+        "dates": "1816–1879",
+        "image": "/images/william_mary_declaration_of_rights_1689.jpg",
+        "caption": "Edward Matthew Ward’s dramatic corridor mural design for the Houses of Parliament (1858).",
+        "matPrompt": "Why did Queen Victoria’s Parliament pay Ward 170 years later to paint 1689 along Westminster’s corridors?",
+        "audio": "/audio/source_tours/painter_ward_v1.mp3",
+        "durationSec": 47.8,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Building Westminster’s Myth",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 0,
+            "durSec": 19.47,
+            "isPullBack": false,
+            "scale": 1.85,
+            "originX": 50,
+            "originY": 44,
+            "subtitle": "This wasn’t painted in 1689 at all! When Parliament rebuilt Westminster Palace in the 1850s after a fire, MPs hired Victorian history painter Edward Matthew Ward to line the Commons corridor with heroic milestones of British liberty."
+          },
+          {
+            "id": "p2",
+            "label": "2. Clean Stagecraft",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 19.47,
+            "durSec": 16.45,
+            "isPullBack": false,
+            "scale": 2.2,
+            "originX": 54,
+            "originY": 42,
+            "subtitle": "Ward set this quiet handover right inside Whitehall Banqueting House — the exact palace where Charles I had stepped out to the execution block forty years earlier — to prove Britain solved kingship peacefully through MPs, not revolutions."
+          },
+          {
+            "id": "p3",
+            "label": "3. Who Got Left Out",
+            "speaker": "Historian",
+            "voiceKey": "male_historian",
+            "startSec": 35.92,
+            "durSec": 11.92,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Yet painting 1689 inside Parliament’s hallways quietly smoothed over the bloody wars in Ireland and Scotland that immediately followed."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Look at Mary’s eyes versus William’s stare — and where the Crown is sitting. Why did 1689 permanently shift real power away from monarchs and toward Parliament?",
+          "tip": "Notice who holds the parchment and who is waiting for the reading to finish."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 13 February 1689 inside Whitehall Banqueting House, the Lords and Commons read out the Declaration of Rights to William of Orange and Mary II before offering them the joint English crown.",
+            "Enacted as the Bill of Rights (1689), it banned kings from suspending laws, raising taxes without Parliament, or keeping a peacetime standing army without MPs’ consent.",
+            "While England called 1688–89 the ‘Glorious Revolution’ because few died there, William had invaded with 15,000 Dutch troops and fought fierce wars in Scotland and Ireland."
+          ],
+          "task": "Write a 3-sentence caption explaining how this painting captures Parliament’s victory over absolute monarchy — and what it hides. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest symbol that Parliament sets the terms here, and Pin 2 on the contrasting emotions on the two royal faces."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 32,
+          "y": 57,
+          "cue": "Blue cushion bottom-left",
+          "prompt": "Where is the royal Crown resting right now — and why isn’t it on anyone’s head yet?"
+        },
+        {
+          "num": 2,
+          "x": 56,
+          "y": 51,
+          "cue": "Figure with back turned",
+          "prompt": "What white document is the clerk reading out aloud between the new monarchs?"
+        },
+        {
+          "num": 3,
+          "x": 42,
+          "y": 27,
+          "cue": "Queen in purple & pearl silk",
+          "prompt": "Read Mary’s facial expression: how did taking her own father’s throne feel?"
+        },
+        {
+          "num": 4,
+          "x": 70,
+          "y": 27,
+          "cue": "Prince in dark wig & ermine",
+          "prompt": "Compare William’s stance and gaze with Mary’s — what did he actually want from England?"
+        },
+        {
+          "num": 5,
+          "x": 58,
+          "y": 12,
+          "cue": "Gold embroidery behind thrones",
+          "prompt": "Whose royal coat of arms still hangs over this room?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wait for the Crown",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 12.31,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 32,
+          "originY": 57,
+          "subtitle": "Forget the velvet drapes for one second and lock onto this blue velvet cushion. England’s royal crown is being held BACK in the foreground — nobody wears it until the terms are agreed."
+        },
+        {
+          "id": "b2",
+          "label": "2. The White Parchment",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 12.31,
+          "durSec": 13.71,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 51,
+          "subtitle": "Standing dead-centre between them, a Parliamentary clerk reads aloud the white Declaration of Rights: no king may suspend laws, tax citizens, or keep an army without Parliament’s consent."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Daughter’s Guilt",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 26.02,
+          "durSec": 17.09,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 42,
+          "originY": 27,
+          "subtitle": "Look into Queen Mary the Second’s pale, lowered eyes. She has just agreed to replace her own overthrown Catholic father, James II — Ward catches every ounce of family grief in her tightly clasped hands."
+        },
+        {
+          "id": "b4",
+          "label": "4. Ice-Cold Bargain",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 43.11,
+          "durSec": 18.17,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 70,
+          "originY": 27,
+          "subtitle": "Now snap across to Dutch prince William of Orange. Tight jaw, steady black wig, zero sentiment: he sailed across the Channel with fifteen thousand soldiers mainly to drag England’s navy into his war against France."
+        },
+        {
+          "id": "b5",
+          "label": "5. Shadow of 1649",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 61.28,
+          "durSec": 15.42,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 12,
+          "subtitle": "Above their heads glows the gold Stuart motto, HONI SOIT QUI MAL Y PENSE, inside Whitehall’s exact Banqueting House where Mary’s grandfather Charles I was led out to die."
+        },
+        {
+          "id": "b6",
+          "label": "6. Careful Choreography",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 76.7,
+          "durSec": 8.95,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 18,
+          "originY": 60,
+          "subtitle": "Lords and Beefeaters flank the door while the Marquess of Halifax waits patiently to offer the throne — every step scripted so nobles avoid another civil war."
+        },
+        {
+          "id": "b7",
+          "label": "7. Not So ‘Bloodless’ Everywhere",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 85.64,
+          "durSec": 17.06,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Victorians hung this calm ceremony in Parliament as the ‘Glorious Revolution’. Yet while the crown stayed constitutional in London, fierce wars quickly erupted across Scotland and Ireland over who had the right to rule."
+        }
+      ]
+    },
+    "masterpiece_death_of_marat": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (2:00)",
+      "matchSourceIds": [
+        "masterpiece_death_of_marat"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Death of Marat",
+      "eyebrow": "Jacques-Louis David · 1793",
+      "image": "/images/masterpieces/david_death_of_marat.jpg",
+      "audio": "/audio/source_tours/masterpiece_death_of_marat_v4.mp3",
+      "credit": "Jacques-Louis David, The Death of Marat / La Mort de Marat (oil on canvas, 1793). Royal Museums of Fine Arts of Belgium, Brussels (Public Domain).",
+      "durationSec": 120.4,
+      "visualDare": {
+        "prompt": "The Murder Weapon: Tap the blood-stained clue Charlotte Corday dropped right beside Marat’s quill pen — or press Listen.",
+        "targetX": 19,
+        "targetY": 96,
+        "radius": 13,
+        "hitText": "Dead on — the pale-handled kitchen knife stained crimson at the tip lies abandoned on the floorboards!",
+        "missText": "Look right along the very bottom-left floorboard beneath his hanging arm..."
+      },
+      "painterTrack": {
+        "id": "painter_david",
+        "buttonLabel": "Meet David (0:49)",
+        "name": "Jacques-Louis David (Painter of the Terror)",
+        "dates": "1748–1825",
+        "image": "/images/masterpieces/david_portrait.jpg",
+        "caption": "Jacques-Louis David, Self-Portrait (1794), painted from prison after the fall of Robespierre.",
+        "matPrompt": "Why did France’s supreme classical painter paint his murdered friend like a saint — and end up jailed for it?",
+        "audio": "/audio/source_tours/painter_david_v1.mp3",
+        "durationSec": 49.5,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Artist on the Committee",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 15.17,
+            "isPullBack": false,
+            "scale": 1.75,
+            "originX": 50,
+            "originY": 40,
+            "subtitle": "Jacques-Louis David wasn’t hiding in a quiet studio during the French Revolution. He was a radical MP who voted to guillotine King Louis XVI — and later sat on committees sending political enemies to death during the Reign of Terror."
+          },
+          {
+            "id": "p2",
+            "label": "2. Visiting the Dead Man",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 15.17,
+            "durSec": 19.11,
+            "isPullBack": false,
+            "scale": 2,
+            "originX": 46,
+            "originY": 32,
+            "subtitle": "David had visited Jean-Paul Marat just days before the murder and saw him soaking in his wooden crate-desk bath. Within hours of Marat’s stabbing, the revolutionary government begged David to paint an icon the whole nation could worship."
+          },
+          {
+            "id": "p3",
+            "label": "3. Saved by His Brush",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 34.28,
+            "durSec": 15.18,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "When Robespierre fell in 1794, David barely escaped the guillotine himself — before reinventing himself once again as official court painter to Emperor Napoleon."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Marat’s newspaper regularly demanded hundreds of executions — yet David’s painting hides every trace of violence except one small stab wound. Why is peaceful silence far stronger propaganda here than gore?",
+          "tip": "Think of how Christians painted martyrs — and what viewers see on that wooden crate."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 13 July 1793, Girondin sympathiser Charlotte Corday gained entry to Jacobin journalist Jean-Paul Marat’s Paris apartment with a petition and fatally stabbed him in his medicinal bath.",
+            "Marat suffered from a painful chronic skin disease, yet Jacques-Louis David smoothed his skin cleanly and posed his arm like Michelangelo’s *Pietà* to turn him into a revolutionary martyr.",
+            "Corday stayed calmly in the flat and went to the guillotine four days later believing killing one radical would stop civil war — instead it accelerated the Reign of Terror."
+          ],
+          "task": "Write a 3-sentence exhibition label showing how David turned a brutal political assassination into Jacobin propaganda. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the bait note Corday used to get past the door, and Pin 2 showing how David proves Marat died ‘pure and poor’."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 24,
+          "cue": "Dark empty upper half",
+          "prompt": "Why does David leave the entire top half of this painting totally blank?"
+        },
+        {
+          "num": 2,
+          "x": 22,
+          "y": 55,
+          "cue": "Face & slumped arm",
+          "prompt": "Marat actually suffered from severe skin disease — what has David changed on his body?"
+        },
+        {
+          "num": 3,
+          "x": 28,
+          "y": 93,
+          "cue": "Floor below right hand",
+          "prompt": "Notice the two tools side by side here: what moral contrast is David building?"
+        },
+        {
+          "num": 4,
+          "x": 76,
+          "y": 57,
+          "cue": "Paper gripped in left hand",
+          "prompt": "Who signed this French petition dated 13 July 1793 — and what plea opened the door?"
+        },
+        {
+          "num": 5,
+          "x": 72,
+          "y": 82,
+          "cue": "Rough wooden crate",
+          "prompt": "Check both the note on top and the words carved near the bottom — why paint bare pine wood?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cathedral Silence",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 14.89,
+          "isPullBack": false,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Nothing shouts. Look at the entire top half of this canvas: pure dark emptiness, swallowing the noisy Paris street outside like a quiet stone chapel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Airbrushing the Martyr",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 14.89,
+          "durSec": 20.51,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 22,
+          "originY": 55,
+          "subtitle": "Drop to the white tub. Jean-Paul Marat bathed for hours every day to soothe agonising skin sores — yet David wipes his skin spotless as marble, draping his arm straight down like Christ in Michelangelo’s Pietà, leaving just one clean stab wound."
+        },
+        {
+          "id": "b3",
+          "label": "3. Feather vs. Blade",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 35.4,
+          "durSec": 14.99,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 30,
+          "originY": 92,
+          "subtitle": "Look where his right hand rests: Marat’s pale fingers still grip his feather writing-quill, inches away from Charlotte Corday’s wooden kitchen knife glistening crimson on the floor."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Bait Letter",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 50.39,
+          "durSec": 21.69,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 76,
+          "originY": 57,
+          "subtitle": "Follow his left hand onto this crisp sheet dated 13 juillet 1793: ‘Il suffit que je sois bien malheureuse pour avoir droit à votre bienveillance’ — It is enough that I am deeply unhappy to earn your kindness. Corday’s deadly bait note."
+        },
+        {
+          "id": "b5",
+          "label": "5. Poor Man’s Desk",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 72.08,
+          "durSec": 15.24,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 72,
+          "originY": 72,
+          "subtitle": "And look closely at what Marat wrote on: not mahogany, just an unpainted packing crate full of nail holes, holding an inkpot and cash meant for a war widow — David wants you to see a selfless man who died poor."
+        },
+        {
+          "id": "b6",
+          "label": "6. Carved in Stone",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 87.32,
+          "durSec": 13.67,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 72,
+          "originY": 92,
+          "subtitle": "Down at the base, that wooden box suddenly turns into a monument: ‘À MARAT, DAVID. L’AN DEUX’ — Year Two of the new revolutionary calendar."
+        },
+        {
+          "id": "b7",
+          "label": "7. Saint of the Terror",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 100.99,
+          "durSec": 19.43,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Marat’s own newspaper had demanded thousands of heads — yet Corday’s knife gave David the perfect silent saint to justify the Reign of Terror. Never trust a quiet crime scene without checking who held the brush."
+        }
+      ]
+    },
+    "masterpiece_liberty_leading_people": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:52)",
+      "matchSourceIds": [
+        "masterpiece_liberty_leading_people"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Liberty Leading the People (28 July 1830)",
+      "eyebrow": "Eugène Delacroix · 1830",
+      "image": "/images/masterpieces/delacroix_liberty.jpg",
+      "audio": "/audio/source_tours/masterpiece_liberty_leading_people_v4.mp3",
+      "credit": "Eugène Delacroix, Liberty Leading the People / La Liberté guidant le peuple (oil on canvas, 1830). Musée du Louvre, Paris (Public Domain).",
+      "durationSec": 111.7,
+      "visualDare": {
+        "prompt": "Second Flag: Tap the tiny hidden Tricolour flying far away through the smoke on Paris’s famous cathedral — or press Listen.",
+        "targetX": 88,
+        "targetY": 42,
+        "radius": 13,
+        "hitText": "Dead on — right between the distant gunsmoke rises Notre-Dame de Paris with a second Tricolour planted on top!",
+        "missText": "Look far right past the street boy’s raised pistol into the grey city skyline..."
+      },
+      "painterTrack": {
+        "id": "painter_delacroix",
+        "buttonLabel": "Meet Delacroix (0:52)",
+        "name": "Eugène Delacroix (Watchful Romantic)",
+        "dates": "1798–1863",
+        "image": "/images/masterpieces/delacroix_portrait.jpg",
+        "caption": "Eugène Delacroix, salt-paper photograph by Félix Nadar (c. 1858).",
+        "matPrompt": "Did Delacroix actually fight on the Paris barricades in July 1830 — and why did France’s new king hide this canvas away?",
+        "audio": "/audio/source_tours/painter_delacroix_v1.mp3",
+        "durationSec": 51.7,
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Paint Instead of Powder",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 0,
+            "durSec": 16.49,
+            "isPullBack": false,
+            "scale": 1.85,
+            "originX": 48,
+            "originY": 38,
+            "subtitle": "Eugène Delacroix — dandy, Romantic genius, hero of rebellious colour — watched Paris erupt from street corners in July 1830 and wrote straight to his brother: ‘Even if I haven’t fought for my country, at least I will paint for her.’"
+          },
+          {
+            "id": "p2",
+            "label": "2. Locked in Storage",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 16.49,
+            "durSec": 21.06,
+            "isPullBack": false,
+            "scale": 2,
+            "originX": 50,
+            "originY": 45,
+            "subtitle": "Wait for the irony: the brand-new King Louis-Philippe bought this canvas in 1831 to show he supported the revolution… then quietly stashed it in a back store-room and rolled it up for sixteen years because his ministers feared looking at it would start another riot!"
+          },
+          {
+            "id": "p3",
+            "label": "3. Sparks Stay Live",
+            "speaker": "Painter’s Eye",
+            "voiceKey": "female_historian",
+            "startSec": 37.55,
+            "durSec": 14.17,
+            "isPullBack": true,
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "subtitle": "Turns out you can roll up a canvas, not the idea — in 1848 revolutionaries tore down Paris again and dragged Delacroix’s painting straight back into the light."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Look at the fighters charging beside Liberty: a top-hatted gentleman, a workshop labourer, and a street boy. Why did Delacroix pack completely different social classes shoulder-to-shoulder on one barricade?",
+          "tip": "Ask how King Charles X alienated rich newspaper editors AND poor workers in the same week."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "This canvas shows the ‘Three Glorious Days’ of 27–29 July 1830 — NOT the 1789 Storming of the Bastille — when Parisians toppled Bourbon King Charles X after he crushed press freedom and voting rights.",
+            "Delacroix’s central figure wearing a red Phrygian freedom cap is an allegory of Liberty (Marianne), not a real historical soldier, uniting bourgeois, workers, and students.",
+            "Victor Hugo knew this painting well when he created street urchin Gavroche in his novel *Les Misérables*."
+          ],
+          "task": "Write a 3-sentence exhibition label correcting the ‘1789’ mistake and decoding the class alliance on the barricade. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 contrasting two fighters from completely different social classes, and Pin 2 spotting a distant clue grounding this battle in real 1830 Paris."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 48,
+          "y": 14,
+          "cue": "Flag blazing against blue",
+          "prompt": "Which three colours — banned since Napoleon’s defeat — burst back above the smoke here?"
+        },
+        {
+          "num": 2,
+          "x": 57,
+          "y": 34,
+          "cue": "Central striding figure",
+          "prompt": "Is she a real Parisian fighter or an allegory — and what is that red cap on her head?"
+        },
+        {
+          "num": 3,
+          "x": 22,
+          "y": 46,
+          "cue": "Two men on left slope",
+          "prompt": "Compare their hats, coats, and weapons: which two social classes have teamed up?"
+        },
+        {
+          "num": 4,
+          "x": 74,
+          "y": 46,
+          "cue": "Boy waving twin pistols",
+          "prompt": "Look at his black velvet beret and satchel: who does this teenager inspire in literature?"
+        },
+        {
+          "num": 5,
+          "x": 88,
+          "y": 42,
+          "cue": "Distant right horizon",
+          "prompt": "Peering through gunsmoke on the right edge, what Paris monument anchors the date?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wrong Year, Right Flag",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 15.99,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 48,
+          "originY": 13,
+          "subtitle": "Stop right there — everybody guesses 1789, the Storming of the Bastille! Completely wrong year! This is 28 July 1830, when Paris exploded again to overthrow King Charles X and raise that banned Tricolour flag."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flesh vs. Symbol",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 15.99,
+          "durSec": 17.21,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 57,
+          "originY": 34,
+          "subtitle": "Notice how real grit meets pure symbol: striding barefoot over shattered cobbles stands Liberty herself — wearing the red Phrygian cap freed Roman slaves once wore, gripping a bayoneted musket in one hand and history in the other."
+        },
+        {
+          "id": "b3",
+          "label": "3. Top Hat Meets Sabre",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 33.2,
+          "durSec": 16.58,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 22,
+          "originY": 44,
+          "subtitle": "Now look left — this is why Delacroix’s painting terrified kings! A prosperous middle-class man in a black top hat and cravat holds a double-barrelled shotgun shoulder-to-shoulder with a poor factory worker swinging a curved sabre."
+        },
+        {
+          "id": "b4",
+          "label": "4. Boy with Two Pistols",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 49.78,
+          "durSec": 12.61,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 74,
+          "originY": 46,
+          "subtitle": "Right on her left flank charges a street kid in a student’s cap and oversized cartridge bag waving twin pistols — Victor Hugo saw this exact kid and later wrote him into Les Misérables as young Gavroche."
+        },
+        {
+          "id": "b5",
+          "label": "5. Smoke Over Notre-Dame",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 62.39,
+          "durSec": 16.38,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 89,
+          "originY": 43,
+          "subtitle": "Squint past his raised pistol through swirling gunpowder: on the sunlit horizon rise the twin stone towers of Notre-Dame — and fluttering tiny from the roof is a second Tricolour proving rebels had seized the heart of Paris."
+        },
+        {
+          "id": "b6",
+          "label": "6. Cost Underfoot",
+          "speaker": "Painter’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 78.77,
+          "durSec": 13.77,
+          "isPullBack": false,
+          "scale": 2,
+          "originX": 50,
+          "originY": 84,
+          "subtitle": "Delacroix never pretends revolution is clean. Look along the floorboards and paving stones: dead Swiss Guards in crisp epaulettes lie tangled right beside fallen workers in blue socks."
+        },
+        {
+          "id": "b7",
+          "label": "7. Too Dangerous to Hang",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 92.54,
+          "durSec": 19.14,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Eighteen-thirty, not eighty-nine — yet its punch was so electric that France’s brand-new monarch bought the painting just to lock it in a cupboard for sixteen years. One flag, three social classes, and an image kings still feared to show."
+        }
+      ]
     }
   }
 }

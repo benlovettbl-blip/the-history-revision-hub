@@ -33,6 +33,10 @@ const MASTERPIECE_TOUR_IDS = {
   revere_boston_massacre: 'masterpiece_boston_massacre',
   west_grant_of_diwani: 'masterpiece_grant_of_diwani',
   leete_kitchener_wants_you_1914: 'masterpiece_kitchener_wants_you',
+  magna_carta_1215: 'masterpiece_magna_carta_1215',
+  ward_declaration_of_rights_1689: 'masterpiece_declaration_of_rights_1689',
+  david_death_of_marat: 'masterpiece_death_of_marat',
+  delacroix_liberty_leading_people: 'masterpiece_liberty_leading_people',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -2254,6 +2258,10 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'revere_boston_massacre',
   'west_grant_of_diwani',
   'leete_kitchener_wants_you_1914',
+  'magna_carta_1215',
+  'ward_declaration_of_rights_1689',
+  'david_death_of_marat',
+  'delacroix_liberty_leading_people',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -2264,6 +2272,8 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'werner_proclamation_german_empire_1871',
   'west_grant_of_diwani',
   'leete_kitchener_wants_you_1914',
+  'magna_carta_1215',
+  'ward_declaration_of_rights_1689',
 ];
 
 function getSpotlightPool(ks2Only = false) {

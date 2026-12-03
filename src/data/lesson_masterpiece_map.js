@@ -28,6 +28,11 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Execution of Charles I',
       duration: '1:46',
     },
+    lesson_5: {
+      id: 'ward_declaration_of_rights_1689',
+      shortTitle: 'Declaration of Rights',
+      duration: '1:43',
+    },
   },
   eee: {
     lesson_2_4: {
@@ -93,6 +98,11 @@ export const LESSON_MASTERPIECE_MAP = {
       id: 'bayeux_tapestry_1066',
       shortTitle: 'The Bayeux Tapestry',
       duration: '1:23',
+    },
+    lesson_4: {
+      id: 'magna_carta_1215',
+      shortTitle: 'Magna Carta 1215',
+      duration: '1:55',
     },
   },
   ks2_anglo_saxons_vikings: {
