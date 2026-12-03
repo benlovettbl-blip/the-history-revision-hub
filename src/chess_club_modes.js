@@ -4,6 +4,32 @@
  */
 
 import { HOUSES, SCORING_RULES, BETH_HARMON_PUZZLES, BEGINNER_ROOKIE_PUZZLES } from './chess_data.js';
+import {
+  ALL_STORM_PUZZLES,
+  STORM_TIER1_MATES,
+  STORM_TIER2_TACTICS,
+  BLUNDER_PUZZLES,
+  MATE_IN_2_PUZZLES,
+  getLegalMovesSimple,
+  applySimpleMove,
+  isCheckmatePosition,
+} from './chess_puzzle_bank.js';
+import {
+  createDefaultMiniChallengesState,
+  ensureMiniState,
+  renderClubRecordConfettiBanner,
+  evaluateHighScoreRecord,
+  renderPuzzleSurvivalMode,
+  renderSquareSniperMode,
+  renderKnightSprintMode,
+  renderSpotBlunderMode,
+  renderSoloChessMode,
+  renderDodgeSnipersMode,
+  renderMemoryBoardMode,
+  renderPawnBreakoutMode,
+  tickMiniChallengesClock,
+  registerMiniChallengeHandlers,
+} from './chess_mini_challenges.js';
 
 // ============================================================================
 // SOUND EFFECTS (Pure Web Audio API — Zero External Assets Required)
@@ -231,310 +257,9 @@ export const CLUB_BOUNTIES = [
 ];
 
 // ============================================================================
-// 3. PUZZLE STORM — FAST 1-MOVE TACTICAL DECK (20 Instant Touch-TV Positions)
+// 3. PUZZLE STORM — 90 VERIFIED TACTICAL, BLUNDER & MATE-IN-2 PUZZLES
 // ============================================================================
-export const PUZZLE_STORM_DECK = [
-  {
-    id: 'ps_1',
-    prompt: 'WHITE TO MOVE: Checkmate in 1! (Back-Rank Slam)',
-    side: 'w',
-    board: [
-      ['.', '.', '.', '.', '.', 'p', 'k', 'p'],
-      ['.', '.', '.', '.', '.', 'p', 'p', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', 'R', '.', '.', 'K', '.'],
-    ],
-    // Wait: g8 king has f7,g7,h8 — let's make pure airtight back-rank mate: King on g8, pawns on f7, g7, h7!
-    overrideBoard: [
-      ['.', '.', '.', '.', '.', '.', 'k', '.'],
-      ['.', '.', '.', '.', '.', 'p', 'p', 'p'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', '.', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', 'R', '.', '.', 'K', '.'],
-    ],
-    from: [7, 3],
-    to: [[0, 3]],
-    tag: 'Back-Rank Mate',
-  },
-  {
-    id: 'ps_2',
-    prompt: 'WHITE TO MOVE: Checkmate in 1! (Queen Kiss of Death)',
-    side: 'w',
-    overrideBoard: [
-      ['r', '.', 'b', 'q', 'k', 'b', 'n', 'r'],
-      ['p', 'p', 'p', 'p', '.', 'p', 'p', 'p'],
-      ['.', '.', 'n', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', 'p', '.', '.', 'Q'],
-      ['.', '.', 'B', '.', 'P', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', 'P', '.', 'P', 'P', 'P'],
-      ['R', 'N', 'B', '.', 'K', '.', 'N', 'R'],
-    ],
-    from: [3, 7],
-    to: [[1, 5]],
-    tag: 'Scholar’s Mate',
-  },
-  {
-    id: 'ps_3',
-    prompt: 'WHITE TO MOVE: Lawn-Mower Checkmate in 1!',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', 'k', '.', '.', '.'],
-      ['R', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', 'R', '.', '.', 'K', '.', '.', '.'],
-    ],
-    from: [7, 1],
-    to: [[0, 1]],
-    tag: 'Ladder Mate',
-  },
-  {
-    id: 'ps_4',
-    prompt: 'WHITE TO MOVE: Royal Knight Fork! (Attack King & Queen!)',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', 'k', '.', '.', '.'],
-      ['.', '.', 'q', '.', '.', 'p', 'p', 'p'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', 'N', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', 'K', '.', '.', '.'],
-    ],
-    from: [5, 2],
-    to: [[3, 3]],
-    tag: 'Knight Fork',
-  },
-  {
-    id: 'ps_5',
-    prompt: 'WHITE TO MOVE: Snatch the Undefended Black Queen!',
-    side: 'w',
-    overrideBoard: [
-      ['r', '.', 'b', '.', 'k', 'b', 'n', 'r'],
-      ['p', 'p', 'p', 'p', '.', 'p', 'p', 'p'],
-      ['.', '.', 'n', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', 'q', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', 'N', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', 'P', 'P', 'P', 'P', 'P'],
-      ['R', '.', 'B', 'Q', 'K', 'B', 'N', 'R'],
-    ],
-    from: [5, 2],
-    to: [[3, 3]],
-    tag: 'Free Queen!',
-  },
-  {
-    id: 'ps_6',
-    prompt: 'WHITE TO MOVE: Checkmate in 1 on g7! (Queen + Pawn Helper)',
-    side: 'w',
-    overrideBoard: [
-      ['r', '.', '.', '.', '.', 'r', 'k', '.'],
-      ['p', 'p', 'p', '.', '.', 'p', '.', 'p'],
-      ['.', '.', '.', 'p', '.', 'P', '.', 'Q'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', '.', 'P', 'P'],
-      ['.', '.', '.', '.', 'R', '.', 'K', '.'],
-    ],
-    from: [2, 7],
-    to: [[1, 6]],
-    tag: 'Lolli’s Mate',
-  },
-  {
-    id: 'ps_7',
-    prompt: 'WHITE TO MOVE: Crown Your Pawn to Deliver Check!',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', '.', '.', 'k', '.'],
-      ['.', 'P', '.', '.', '.', 'p', 'p', 'p'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    from: [1, 1],
-    to: [[0, 1]],
-    tag: 'Coronation Mate!',
-  },
-  {
-    id: 'ps_8',
-    prompt: 'WHITE TO MOVE: Smothered Knight Checkmate in the Corner!',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', '.', '.', 'r', 'k'],
-      ['.', '.', '.', '.', '.', '.', 'p', 'p'],
-      ['.', '.', '.', '.', '.', 'N', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', '.', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    // Wait: f6 knight to f7? f6 is [2,5]; f7 is [1,5] (attacks h8!); wait from e5 [3,4] -> f7 [1,5]# ! Let's put White Knight on g5 [3,6] -> f7 [1,5]#!
-    from: [2, 5],
-    to: [[1, 5]],
-    // Wait: Knight on f6 [2,5] CANNOT jump to f7 [1,5]! Let's put Knight on g5 [3,6]!
-    fixKnight: true,
-    tag: 'Smothered Mate!',
-  },
-  {
-    id: 'ps_9',
-    prompt: 'WHITE TO MOVE: Arabian Checkmate in 1! (Rook + Knight)',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', '.', '.', '.', 'k'],
-      ['.', 'R', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', 'N', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    from: [1, 1],
-    to: [[1, 7]],
-    tag: 'Arabian Mate',
-  },
-  {
-    id: 'ps_10',
-    prompt: 'WHITE TO MOVE: Bishop Laser Skewer! Attack King & Win Queen!',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', '.', '.', '.', 'k', '.'],
-      ['.', '.', '.', '.', '.', 'q', '.', 'p'],
-      ['.', '.', '.', '.', '.', '.', 'p', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', 'B', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    // Wait: g8 [0,6], f7 [1,5] -> c4 [4,2] attacks f7+g8 (that's a pin if f7 is in front, or put King on e6 [2,4] and Queen on g8 [0,6], Bishop on b3 [5,1] -> c4 [4,2]+ skewers King on e6 & Queen on g8!)
-    skewerFix: true,
-    from: [5, 1],
-    to: [[4, 2]],
-    tag: 'Laser Skewer',
-  },
-  {
-    id: 'ps_11',
-    prompt: 'BLACK TO MOVE: Back-Rank Checkmate in 1!',
-    side: 'b',
-    overrideBoard: [
-      ['.', '.', '.', 'r', '.', '.', 'k', '.'],
-      ['p', 'p', 'p', '.', '.', 'p', 'p', 'p'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    from: [0, 3],
-    to: [[7, 3]],
-    tag: 'Back-Rank Mate',
-  },
-  {
-    id: 'ps_12',
-    prompt: 'WHITE TO MOVE: Queen + Bishop Checkmate on b7!',
-    side: 'w',
-    overrideBoard: [
-      ['.', 'k', 'r', '.', '.', '.', '.', '.'],
-      ['p', 'p', 'p', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', 'Q', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', 'B', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    from: [4, 1],
-    to: [[1, 1]],
-    tag: 'Battery Mate',
-  },
-  {
-    id: 'ps_13',
-    prompt: 'WHITE TO MOVE: Fork Both Black Rooks with Your Knight!',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', 'r', '.', '.', '.', 'k', '.'],
-      ['p', 'p', '.', '.', 'r', 'p', 'p', 'p'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', 'N', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', '.', '.', 'K', '.'],
-    ],
-    // Knight on e5 [3,4] -> d7 [1,3]? Wait d7 [1,3] attacks c5,b6,b8,f8,f6,e5. What square forks c8 [0,2] and e7 [1,4]? No, c8 [0,2] and f7 [1,5] are forked by d6 [2,3]! Let's put Black Rooks on c8 [0,2] and f7 [1,5], White Knight on e4 [4,4] -> d6 [2,3]!
-    forkRooksFix: true,
-    from: [4, 4],
-    to: [[2, 3]],
-    tag: 'Double Rook Fork',
-  },
-  {
-    id: 'ps_14',
-    prompt: 'WHITE TO MOVE: Epaulette Checkmate in 1! (King Boxed In by Own Rooks)',
-    side: 'w',
-    overrideBoard: [
-      ['.', '.', '.', 'r', 'k', 'r', '.', '.'],
-      ['p', 'p', '.', '.', '.', '.', 'p', 'p'],
-      ['.', '.', '.', '.', 'Q', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['.', '.', '.', '.', '.', '.', '.', '.'],
-      ['P', 'P', 'P', '.', '.', 'P', 'P', 'P'],
-      ['.', '.', '.', '.', 'R', '.', 'K', '.'],
-    ],
-    // Queen on d5 [3,3] -> e6 [2,4]# (guarded by Re1 [7,4], King on e8 [0,4] blocked by d8/f8 rooks, e7 empty so King could go d7/f7 unless Queen is on e6 [2,4]! Wait: Queen on e6 [2,4] attacks d7, e7, f7, e8!! YES! e6 [2,4] attacks e8, d7, e7, f7, and d8/f8 have Black Rooks! Pure Epaulette Mate!)
-    epauletteFix: true,
-    from: [3, 3],
-    to: [[2, 4]],
-    tag: 'Epaulette Mate',
-  },
-].map((p) => {
-  const b = JSON.parse(JSON.stringify(p.overrideBoard || p.board));
-  if (p.fixKnight) {
-    b[2][5] = '.';
-    b[3][6] = 'N'; // g5 -> f7#
-    p.from = [3, 6];
-    p.to = [[1, 5]];
-  }
-  if (p.skewerFix) {
-    for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) b[r][c] = '.';
-    b[0][6] = 'q'; // g8
-    b[2][4] = 'k'; // e6
-    b[5][1] = 'B'; // b3 -> c4+ skewers Ke6 & Qg8!
-    b[6][2] = 'P'; // c2 guards b3
-    b[7][7] = 'K'; // h1 (off the g-file!)
-  }
-  if (p.forkRooksFix) {
-    b[0][2] = 'r'; // c8
-    b[1][4] = '.';
-    b[1][5] = 'r'; // f7
-    b[3][4] = '.';
-    b[4][4] = 'N'; // e4 -> d6 forks Rc8 and Rf7!
-  }
-  if (p.epauletteFix) {
-    b[2][4] = '.';
-    b[3][3] = 'Q'; // Qd5 -> Qe6#
-  }
-  return { ...p, board: b };
-});
+export const PUZZLE_STORM_DECK = ALL_STORM_PUZZLES;
 
 // ============================================================================
 // 4. COMPLETE LEGAL CHESS ENGINE FOR TOUCH-TV 5-SECOND RELAY BULLET
@@ -984,11 +709,16 @@ export function createDefaultClubModesState() {
 
     // 6. House Puzzle Storm
     stormHouse: 'victory',
+    stormTier: 'standard', // 'standard' | 'grandmaster'
     stormRunning: false,
     stormTimeLeft: 120,
     stormDuration: 120,
     stormLives: 3,
     stormScore: 0,
+    stormStreak: 0,
+    stormBestStreak: 0,
+    stormSubStep: 0,
+    stormLastOppMove: null,
     stormDeckOrder: [],
     stormDeckPos: 0,
     stormBoard: null,
@@ -1000,37 +730,66 @@ export function createDefaultClubModesState() {
       dreadnought: 0,
       invincible: 0,
     },
+    stormGrandmasterHighScores: {
+      victory: 0,
+      warrior: 0,
+      dreadnought: 0,
+      invincible: 0,
+    },
+    stormRecordBanner: null,
 
     // 7. Bounty Board
     bountySelectedPlayerId: '',
     bountyClaimsLog: [],
+
+    // 8. 8 Quick-Fire Mini-Challenges Arcade
+    miniChallenges: createDefaultMiniChallengesState(),
   };
 }
 
 // ============================================================================
-// 6. SHARED UI HELPERS (GIANT SIMPLE 1-2-3 BANNER + TOP NAV)
+// 6. SHARED UI HELPERS (PLAIN-ENGLISH HYBRID GUIDE + TOP NAV)
 // ============================================================================
-function renderSimpleThreeRulesStrip(title, step1, step2, step3, accent = '#0284c7', compact = false) {
+function renderHybridModeGuideCard({
+  title,
+  modeType = 'both', // 'both' | 'physical'
+  staffSteps = [],
+  physicalSteps = '',
+  laptopSteps = '',
+  accent = '#0284c7',
+  compact = false,
+}) {
+  const isBoth = modeType === 'both';
+  const badgeHtml = isBoth
+    ? `<span style="background: #dcfce7; color: #166534; border: 1px solid #86efac; padding: 2px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 900;">♟️ + 💻 BOTH Physical Boards &amp; Laptops</span>`
+    : `<span style="background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; padding: 2px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 900;">♟️ Physical Boards + Touch TV</span>`;
+
   return `
-    <div style="background: #ffffff; border: 2px solid ${accent}; border-radius: 12px; padding: ${compact ? '8px 14px' : '12px 16px'}; margin-bottom: ${compact ? '10px' : '14px'}; box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);">
-      <div style="font-size: 0.72rem; font-weight: 900; color: ${accent}; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: ${compact ? '5px' : '8px'};">
-        📢 ${title} — Read Out Loud in 10 Seconds:
+    <details open style="background: #ffffff; border: 2px solid ${accent}; border-radius: 12px; padding: ${compact ? '8px 14px' : '10px 16px'}; margin-bottom: ${compact ? '10px' : '14px'}; box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);">
+      <summary style="cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-weight: 900; color: #0f172a; font-size: 0.84rem;">
+        <span style="display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span style="color: ${accent};">📢 ${title}</span>
+          ${badgeHtml}
+        </span>
+        <span style="font-size: 0.72rem; color: #64748b; font-weight: 800;">▾ Tap to hide / show instructions</span>
+      </summary>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #e2e8f0;">
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 9px; padding: 9px 11px;">
+          <div style="font-size: 0.72rem; font-weight: 900; color: ${accent}; text-transform: uppercase; margin-bottom: 4px;">🧑‍🏫 For You (Staff)</div>
+          <div style="font-size: 0.81rem; font-weight: 700; color: #0f172a; line-height: 1.4;">
+            ${staffSteps.map((s, idx) => `<div><strong>${idx + 1}.</strong> ${s}</div>`).join('')}
+          </div>
+        </div>
+        <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 9px; padding: 9px 11px;">
+          <div style="font-size: 0.72rem; font-weight: 900; color: #92400e; text-transform: uppercase; margin-bottom: 4px;">♟️ Pupils on Physical Boards</div>
+          <div style="font-size: 0.81rem; font-weight: 700; color: #0f172a; line-height: 1.4;">${physicalSteps}</div>
+        </div>
+        <div style="background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 9px; padding: 9px 11px;">
+          <div style="font-size: 0.72rem; font-weight: 900; color: #0369a1; text-transform: uppercase; margin-bottom: 4px;">💻 Pupils on Laptops</div>
+          <div style="font-size: 0.81rem; font-weight: 700; color: #0f172a; line-height: 1.4;">${laptopSteps}</div>
+        </div>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: ${compact ? '8px' : '10px'};">
-        <div style="display: flex; align-items: flex-start; gap: 8px; background: #f8fafc; padding: ${compact ? '6px 9px' : '8px 10px'}; border-radius: 8px;">
-          <span style="width: 24px; height: 24px; border-radius: 50%; background: ${accent}; color: #ffffff; font-weight: 900; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</span>
-          <span style="font-size: ${compact ? '0.8rem' : '0.86rem'}; font-weight: 700; color: #0f172a; line-height: 1.3;">${step1}</span>
-        </div>
-        <div style="display: flex; align-items: flex-start; gap: 8px; background: #f8fafc; padding: ${compact ? '6px 9px' : '8px 10px'}; border-radius: 8px;">
-          <span style="width: 24px; height: 24px; border-radius: 50%; background: ${accent}; color: #ffffff; font-weight: 900; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</span>
-          <span style="font-size: ${compact ? '0.8rem' : '0.86rem'}; font-weight: 700; color: #0f172a; line-height: 1.3;">${step2}</span>
-        </div>
-        <div style="display: flex; align-items: flex-start; gap: 8px; background: #f8fafc; padding: ${compact ? '6px 9px' : '8px 10px'}; border-radius: 8px;">
-          <span style="width: 24px; height: 24px; border-radius: 50%; background: ${accent}; color: #ffffff; font-weight: 900; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</span>
-          <span style="font-size: ${compact ? '0.8rem' : '0.86rem'}; font-weight: 700; color: #0f172a; line-height: 1.3;">${step3}</span>
-        </div>
-      </div>
-    </div>
+    </details>
   `;
 }
 
@@ -1097,6 +856,8 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
   const undoCount = Array.isArray(chessState.undoStack) ? chessState.undoStack.length : 0;
   const isFs = Boolean(cms.tvFullscreen);
   const topClk = formatClubRoundClock(chessState, 8);
+  const liveSessionMode = chessState.clubSession?.activeMode || 'none';
+  const isBroadcasting = liveSessionMode && liveSessionMode !== 'none';
   return `
     <div style="background: #0f172a; color: #ffffff; border-radius: 12px; padding: 8px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border: 2px solid #334155;">
       <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
@@ -1104,7 +865,7 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
           cms.activeMode !== 'hub'
             ? `
           <button type="button" onclick="window.selectClubGameMode('hub')" style="background: #334155; color: #ffffff; border: 1.5px solid #64748b; padding: 7px 13px; border-radius: 8px; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            ← All 7 Games
+            ← All Club Games
           </button>
         `
             : ''
@@ -1115,6 +876,20 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
             ${modeTitle}
           </span>
         </div>
+        ${
+          isBroadcasting
+            ? `
+          <div style="display: inline-flex; align-items: center; gap: 6px; background: rgba(220, 38, 38, 0.2); border: 1px solid #f87171; border-radius: 999px; padding: 3px 10px; font-size: 0.72rem; font-weight: 900; color: #fecaca;">
+            <span>🔴 LIVE ON PUPIL LAPTOPS</span>
+            ${
+              chessState.userRole === 'teacher'
+                ? `<button type="button" onclick="window.stopLiveClubSession()" style="background: #dc2626; color: #ffffff; border: none; border-radius: 999px; padding: 2px 7px; font-size: 0.68rem; font-weight: 900; cursor: pointer;">⏹ Stop</button>`
+                : ''
+            }
+          </div>
+        `
+            : ''
+        }
       </div>
 
       ${
@@ -1134,6 +909,15 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
       }
 
       <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+        ${
+          chessState.userRole === 'teacher'
+            ? `
+          <button type="button" onclick="if (window.toggleClubModesFullscreen && ${isFs}) window.toggleClubModesFullscreen(false); window.openLogMatchModal && window.openLogMatchModal();" style="background: #10b981; color: #ffffff; border: 1.5px solid #34d399; padding: 7px 12px; border-radius: 8px; font-weight: 900; font-size: 0.82rem; cursor: pointer;">
+            ⚡ Log Match
+          </button>
+        `
+            : ''
+        }
         ${
           topClk.hasActiveOrPausedRound
             ? `
@@ -1165,66 +949,27 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
 // ============================================================================
 
 function renderClubModesHub(cms) {
-  const boardModes = [
-    {
-      id: 'chaos',
-      icon: '🎡',
-      title: '1. Chaos Wheel & Chair-Swap Gong',
-      where: 'Real Chessboards + TV Spinner',
-      desc: 'Spin the giant wheel for wild rules (No Queens, King of the Hill, or the hilarious Secret Chair-Swap Gong)!',
-      bg: '#fef2f2',
-      border: '#fca5a5',
-      btnBg: '#dc2626',
-    },
-    {
-      id: 'bughouse',
-      icon: '🤝',
-      title: '2. 2v2 "Bughouse" Pass-the-Piece',
-      where: '2 Side-by-Side Real Boards',
-      desc: 'Pairs 1 top player + 1 newer player per team! Hand captured pieces to your teammate to drop onto their board!',
-      bg: '#f0fdf4',
-      border: '#86efac',
-      btnBg: '#16a34a',
-    },
-    {
-      id: 'throne',
-      icon: '👑',
-      title: '3. Hold the Throne (Boss Gauntlet)',
-      where: 'Board 1 Boss + Live Queue',
-      desc: 'Winner stays on Board 1! Every win adds an automatic handicap (lose Knight → Rook → Queen) + Giant-Slayer Bounties!',
-      bg: '#fffbeb',
-      border: '#fcd34d',
-      btnBg: '#d97706',
-    },
+  const hybridModes = [
     {
       id: 'civilwar',
       icon: '⚔️',
-      title: '4. House Civil War (Tug-of-War)',
-      where: '2 Giant Alliances Across Room',
-      desc: 'Splits the room into 2 massive House Alliances with a live Tug-of-War rope bar shifting across the TV!',
+      title: 'House Civil War (Tug-of-War)',
+      where: '♟️ + 💻 BOTH Together',
+      whereBg: '#dcfce7',
+      whereColor: '#166534',
+      desc: 'Splits the 4 Houses into 2 giant alliances! Every physical board win tapped on the projector AND every laptop win pulls the live rope automatically.',
       bg: '#eff6ff',
       border: '#93c5fd',
       btnBg: '#2563eb',
     },
-  ];
-
-  const tvModes = [
-    {
-      id: 'relay',
-      icon: '🏃‍♂️',
-      title: '5. 5-Second Relay Chess ON THE TV!',
-      where: 'Two Queues Tapping the Smartboard',
-      desc: 'Full playable chessboard on the TV! Two lines — tap 1 legal move before the buzzer, sprint to the back of the line, zero talking!',
-      bg: '#faf5ff',
-      border: '#d8b4fe',
-      btnBg: '#7c3aed',
-    },
     {
       id: 'storm',
       icon: '⚡',
-      title: '6. House Puzzle Storm (2-Min Blitz)',
-      where: 'Whole House at the Touch TV',
-      desc: '3 lives, 2 minutes! Solve fast 1-move Checkmates & Forks right on the TV to beat the Club High Score & bank House Points!',
+      title: '2-Min House Puzzle Storm (90 Puzzles!)',
+      where: '♟️ + 💻 BOTH Together',
+      whereBg: '#dcfce7',
+      whereColor: '#166534',
+      desc: 'Now with 90 verified puzzles, Standard & Grandmaster Mate-in-2 Tiers, 10x Streak Bonus Time (+5s), and a Confetti Club Record Banner!',
       bg: '#ecfeff',
       border: '#67e8f9',
       btnBg: '#0891b2',
@@ -1232,33 +977,185 @@ function renderClubModesHub(cms) {
     {
       id: 'bounties',
       icon: '🎯',
-      title: '7. Live Bounty Hunter Board',
-      where: 'Leave Up on TV During Any Session',
-      desc: 'Pupils bring their opponent up as a witness & tap to claim bonus House Points for Pawn Mates, Knight Forks & Coaching!',
+      title: 'Live Bounty Hunter Board',
+      where: '♟️ + 💻 BOTH Together',
+      whereBg: '#dcfce7',
+      whereColor: '#166534',
+      desc: 'Bonus House Points + XP for cool tricks (Pawn Checkmate, Knight Fork, Coaching). Tap on the TV or claim straight from a pupil laptop!',
       bg: '#fdf2f8',
       border: '#f9a8d4',
       btnBg: '#db2777',
     },
+    {
+      id: 'chaos',
+      icon: '🎡',
+      title: 'Chaos Wheel & Chair-Swap Gong',
+      where: '♟️ + 💻 BOTH Together',
+      whereBg: '#dcfce7',
+      whereColor: '#166534',
+      desc: 'Spin the wheel on the projector for wild rules (No Queens, King of the Hill, Chair-Swap Gong)—flashes onto pupil laptops automatically!',
+      bg: '#fef2f2',
+      border: '#fca5a5',
+      btnBg: '#dc2626',
+    },
+  ];
+
+  const tvOnlyModes = [
+    {
+      id: 'throne',
+      icon: '👑',
+      title: 'Hold the Throne (Boss Gauntlet)',
+      where: '♟️ Physical Board 1 + TV',
+      whereBg: '#fef3c7',
+      whereColor: '#92400e',
+      desc: 'Winner stays on Board 1 with bigger handicaps each win (lose Knight → Rook → Queen) while the rest of the room plays practice games.',
+      bg: '#fffbeb',
+      border: '#fcd34d',
+      btnBg: '#d97706',
+    },
+    {
+      id: 'bughouse',
+      icon: '🤝',
+      title: '2v2 "Bughouse" Pass-the-Piece',
+      where: '♟️ 2 Physical Boards + TV',
+      whereBg: '#fef3c7',
+      whereColor: '#92400e',
+      desc: 'Put 2 real boards side-by-side! Hand captured pieces to your teammate to drop onto their board. Tap the winning team on the TV.',
+      bg: '#f0fdf4',
+      border: '#86efac',
+      btnBg: '#16a34a',
+    },
+    {
+      id: 'relay',
+      icon: '🏃‍♂️',
+      title: '5-Second Touch-TV Relay Chess',
+      where: '📺 Whole Class at Touch TV',
+      whereBg: '#f3e8ff',
+      whereColor: '#6b21a8',
+      desc: 'Two silent lines at the interactive board—tap 1 move before the shot clock hits 0 and sprint to the back! Great for the last 10 minutes.',
+      bg: '#faf5ff',
+      border: '#d8b4fe',
+      btnBg: '#7c3aed',
+    },
+  ];
+
+  const miniChallengeModes = [
+    {
+      id: 'survival',
+      icon: '💀',
+      title: 'Puzzle Survival (No Clock)',
+      where: '📺 3 Lives · Tier 1 → Mate-in-2',
+      whereBg: '#fee2e2',
+      whereColor: '#991b1b',
+      desc: 'No timer! Climb from Rookie Mates through Tactics, Blunders & Forced Mate-in-2s until 3 strikes!',
+      bg: '#fef2f2',
+      border: '#fca5a5',
+      btnBg: '#dc2626',
+    },
+    {
+      id: 'sniper_sq',
+      icon: '🎯',
+      title: 'Square Sniper (60s Vision Blitz)',
+      where: '📺 60s · Coords Toggle & Flip',
+      whereBg: '#e0f2fe',
+      whereColor: '#075985',
+      desc: 'Tap the called square (like f6) as fast as possible with coordinates hidden! 10x streak adds +3s!',
+      bg: '#f0f9ff',
+      border: '#7dd3fc',
+      btnBg: '#0284c7',
+    },
+    {
+      id: 'knight_sprint',
+      icon: '🐴',
+      title: "Knight's Tour Sprint",
+      where: '📺 90s · Shortest-Path Par',
+      whereBg: '#d1fae5',
+      whereColor: '#065f46',
+      desc: 'Hop your Knight in L-shapes to collect all gold ⭐ Stars while dodging red traps! Beat Par for +5s!',
+      bg: '#ecfdf5',
+      border: '#6ee7b7',
+      btnBg: '#059669',
+    },
+    {
+      id: 'blunder',
+      icon: '🚨',
+      title: 'Spot the Blunder',
+      where: '📺 90s · 3 Lives · 20 Traps',
+      whereBg: '#ffe4e6',
+      whereColor: '#9f1239',
+      desc: 'Your opponent just played a terrible ?? move (marked in RED)! Punish it immediately for House points!',
+      bg: '#fff1f2',
+      border: '#fda4af',
+      btnBg: '#e11d48',
+    },
+    {
+      id: 'solo_chess',
+      icon: '🧩',
+      title: 'Solo Chess (Last Piece Standing)',
+      where: '📺 20 Verified Brain-Teasers',
+      whereBg: '#f3e8ff',
+      whereColor: '#6b21a8',
+      desc: 'Every move must capture another piece (max 2 moves per piece) until only ONE piece remains!',
+      bg: '#faf5ff',
+      border: '#d8b4fe',
+      btnBg: '#7c3aed',
+    },
+    {
+      id: 'dodge_snipers',
+      icon: '🛡️',
+      title: 'Dodge the Snipers',
+      where: '📺 60s · Crossfire Survival',
+      whereBg: '#ffedd5',
+      whereColor: '#9a3412',
+      desc: 'Hidden Bishops, Rooks & Knights surround your King — tap the ONLY safe escape square in 60 seconds!',
+      bg: '#fff7ed',
+      border: '#fdba74',
+      btnBg: '#ea580c',
+    },
+    {
+      id: 'memory_board',
+      icon: '🧠',
+      title: '5-Second Memory Board',
+      where: '📺 5s Flash · Rebuild Challenge',
+      whereBg: '#e0e7ff',
+      whereColor: '#3730a3',
+      desc: 'Memorise a chess position in 5 seconds before it vanishes — then rebuild it from the tray!',
+      bg: '#eef2ff',
+      border: '#a5b4fc',
+      btnBg: '#4f46e5',
+    },
+    {
+      id: 'pawn_breakout',
+      icon: '🏃',
+      title: 'Pawn Breakout vs. Mini-Bot',
+      where: '📺 15 Endgame Micro-Duels',
+      whereBg: '#fef3c7',
+      whereColor: '#92400e',
+      desc: 'Promote just ONE pawn past the smart Black Defender Bot across 15 classic endgame breakthroughs!',
+      bg: '#fffbeb',
+      border: '#fcd34d',
+      btnBg: '#b45309',
+    },
   ];
 
   const renderCard = (m) => `
-    <div style="background: ${m.bg}; border: 2px solid ${m.border}; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
+    <div style="background: ${m.bg}; border: 2px solid ${m.border}; border-radius: 14px; padding: 15px 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 11px; box-shadow: 0 4px 10px rgba(0,0,0,0.03);">
       <div>
-        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
-          <span style="font-size: 2rem; line-height: 1;">${m.icon}</span>
-          <span style="background: rgba(15, 23, 42, 0.08); color: #1e293b; font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 20px; text-transform: uppercase;">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;">
+          <span style="font-size: 1.9rem; line-height: 1;">${m.icon}</span>
+          <span style="background: ${m.whereBg}; color: ${m.whereColor}; border: 1px solid rgba(15,23,42,0.12); font-size: 0.7rem; font-weight: 900; padding: 3px 9px; border-radius: 20px;">
             ${m.where}
           </span>
         </div>
-        <h3 style="margin: 0 0 6px 0; font-size: 1.12rem; font-weight: 900; color: #0f172a;">
+        <h3 style="margin: 0 0 6px 0; font-size: 1.08rem; font-weight: 900; color: #0f172a;">
           ${m.title}
         </h3>
-        <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.4;">
+        <p style="margin: 0; font-size: 0.84rem; color: #334155; line-height: 1.4;">
           ${m.desc}
         </p>
       </div>
-      <button type="button" onclick="window.selectClubGameMode('${m.id}')" style="width: 100%; background: ${m.btnBg}; color: #ffffff; border: none; border-radius: 9px; padding: 12px 14px; font-size: 0.95rem; font-weight: 900; cursor: pointer; box-shadow: 0 3px 8px rgba(0,0,0,0.15);">
-        ▶ LAUNCH THIS GAME
+      <button type="button" onclick="window.selectClubGameMode('${m.id}')" style="width: 100%; background: ${m.btnBg}; color: #ffffff; border: none; border-radius: 9px; padding: 11px 14px; font-size: 0.92rem; font-weight: 900; cursor: pointer; box-shadow: 0 3px 8px rgba(0,0,0,0.15);">
+        ▶ Open This Mode
       </button>
     </div>
   `;
@@ -1266,26 +1163,33 @@ function renderClubModesHub(cms) {
   return `
     <div>
       <div style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff; border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; border: 1.5px solid #334155;">
-        <div style="font-size: 1.02rem; font-weight: 800; color: #fbbf24; margin-bottom: 3px;">
-          👋 Zero Chess Expertise Needed! Pick Any Game Below:
+        <div style="font-size: 1.02rem; font-weight: 900; color: #fbbf24; margin-bottom: 4px;">
+          👋 Zero Prep Needed! Every Mode Banks Both House Points &amp; Chess XP Automatically
         </div>
-        <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.4;">
-          Every game puts <strong>3 simple rules in huge writing on your TV</strong> and gives pupils big touch buttons to score their own House points! (And if anyone taps the wrong button, just hit <strong>↩️ Undo</strong> at the top.)
+        <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.45;">
+          Pick a mode below. Each one opens with <strong>simple step-by-step instructions</strong> for you, physical-board pupils, and laptop pupils—plus big touch buttons for the projector and <strong>↩️ Undo</strong> at the top if anyone mis-taps.
         </div>
       </div>
 
-      <div style="font-size: 0.8rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #475569; margin-bottom: 8px;">
-        ♟️ Part A: Play on Your Real Classroom Chessboards (Guided by TV)
+      <div style="font-size: 0.82rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #166534; margin-bottom: 8px;">
+        ♟️ + 💻 Best for Mixed Rooms (Physical Boards + Laptops Live Together)
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 14px; margin-bottom: 20px;">
-        ${boardModes.map(renderCard).join('')}
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 14px; margin-bottom: 20px;">
+        ${hybridModes.map(renderCard).join('')}
       </div>
 
-      <div style="font-size: 0.8rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #475569; margin-bottom: 8px;">
-        📺 Part B: Play Directly on the Big Touch-Screen TV (Amazing for Last 15 Mins!)
+      <div style="font-size: 0.82rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #475569; margin-bottom: 8px;">
+        ♟️ Physical Boards &amp; Whole-Room Touch TV Classics
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
-        ${tvModes.map(renderCard).join('')}
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 14px; margin-bottom: 22px;">
+        ${tvOnlyModes.map(renderCard).join('')}
+      </div>
+
+      <div style="font-size: 0.82rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: #7c3aed; margin-bottom: 8px;">
+        🕹️ Quick-Fire Touch-TV Mini-Challenges Arcade (8 New Modes!)
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px;">
+        ${miniChallengeModes.map(renderCard).join('')}
       </div>
     </div>
   `;
@@ -1304,13 +1208,18 @@ function renderChaosWheelMode(cms, chessState, getShortName) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Run Chaos Wheel',
-      'Tap "SPIN THE CHAOS WHEEL" below on the TV.',
-      'Everyone sets up real boards & plays an 8-minute game using that rule!',
-      'When finished, walk up to the TV and tap the winner below!',
-      twist.color,
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How Chaos Wheel Works',
+      modeType: 'both',
+      staffSteps: [
+        'Tap <strong>🎡 SPIN THE CHAOS WHEEL!</strong> below (it broadcasts the rule to open pupil laptops automatically).',
+        'Optional: tap <strong>⏱ Start 8-Min Round Clock</strong>.',
+        'When games finish, tap the winner below (or let laptop/board players log their own result).',
+      ],
+      physicalSteps: 'Set up your real chessboard using the rule shown on the big screen. When you finish, tap your winner on the board OR tap "🤝 Log Board Match" on a laptop.',
+      laptopSteps: 'Check the rule banner at the top of your screen, then play a Live Online Duel or Bot using that fun rule (where possible)—your XP and House Points bank automatically!',
+      accent: twist.color,
+    })}
 
     ${
       cms.gongFiredBanner
@@ -1464,13 +1373,18 @@ function renderBughouseMode(cms) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Play 2v2 Pass-the-Piece ("Bughouse")',
-      'Put 2 boards next to each other! Teammates sit side-by-side (one plays White, partner plays Black).',
-      'When you capture an enemy piece, HAND IT TO YOUR TEAMMATE! On their turn, they can DROP it onto any empty square (no pawns on first/last row)!',
-      'The FIRST checkmate on EITHER board wins the whole match for BOTH teammates (+3 House pts each)!',
-      '#16a34a',
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How 2v2 Bughouse Works',
+      modeType: 'physical',
+      staffSteps: [
+        'Tap <strong>⚡ Auto-Build Fair 2v2 Teams!</strong> to pair stronger + newer pupils together.',
+        'Tell each 4-player group to push <strong>2 real chessboards side-by-side</strong>.',
+        'Tap <strong>🏆 Team Alpha Won</strong> or <strong>Team Bravo Won</strong> when either board checkmates.',
+      ],
+      physicalSteps: 'Sit next to your teammate (one plays White, one plays Black). Whenever you capture an enemy piece, hand it to your teammate—on their turn they can drop it onto any empty square!',
+      laptopSteps: 'This is a physical-board team game—join a 4-player table on the wooden boards, or play Practice / Bots on your laptop if tables are full!',
+      accent: '#16a34a',
+    })}
 
     <div style="background: #ffffff; border: 2px solid #86efac; border-radius: 14px; padding: 16px 18px;">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
@@ -1585,13 +1499,17 @@ function renderHoldTheThroneMode(cms, chessState) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Play Hold the Throne',
-      'Board 1 is THE THRONE! Monarch sits at Board 1; Challengers play 5-min games to dethrone them!',
-      'Every time the Monarch wins, the TV gives them a BIGGER handicap (no Knight → no Rook → no Queen)!',
-      'Walk up & tap who won below — the next Challenger in the queue steps straight onto Board 1!',
-      '#d97706',
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How Hold the Throne Works',
+      modeType: 'physical',
+      staffSteps: [
+        'Tap <strong>👑 Launch Throne &amp; Challenger Queue!</strong> to put #1 seed on Board 1.',
+        'When the Board 1 game finishes, tap who won—the next challenger steps straight up.',
+      ],
+      physicalSteps: 'Board 1 is The Throne! Watch the handicap banner (the longer the Monarch wins, the more pieces they lose at the start). Waiting pupils play friendly games on spare boards.',
+      laptopSteps: 'Play Bots, Daily Puzzles, or Online Duels while waiting for your turn on Board 1—all your wins still bank live XP and House Points!',
+      accent: '#d97706',
+    })}
 
     ${
       !monarch
@@ -1686,7 +1604,7 @@ function renderHoldTheThroneMode(cms, chessState) {
 }
 
 // MODE 4: HOUSE CIVIL WAR (TUG-OF-WAR)
-function renderCivilWarMode(cms, getShortName) {
+function renderCivilWarMode(cms, getShortName, chessState) {
   const sA = cms.civilWarScoreA || 0;
   const sB = cms.civilWarScoreB || 0;
   const total = sA + sB;
@@ -1698,6 +1616,9 @@ function renderCivilWarMode(cms, getShortName) {
     .map((h) => HOUSES[h]?.name || h)
     .join(' + ');
   const boards = cms.civilWarBoards || [];
+  const recentPulls = Array.isArray(chessState?.clubSession?.civilWar?.recentEvents)
+    ? chessState.clubSession.civilWar.recentEvents
+    : [];
 
   return `
     <style>
@@ -1706,13 +1627,18 @@ function renderCivilWarMode(cms, getShortName) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Play House Civil War (Tug-of-War)',
-      `Today the room is split into 2 GIANT ALLIANCES: ${teamANames} vs ${teamBNames}!`,
-      'Tap "Pair Alliance Clashes" to match opponents from opposite sides across boards.',
-      'Every win pulls the giant Tug-of-War bar (+3 pts) AND adds to real House Points!',
-      '#2563eb',
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How House Civil War Works',
+      modeType: 'both',
+      staffSteps: [
+        'All 4 Houses are split into 2 giant alliances: <strong>' + teamANames + '</strong> vs <strong>' + teamBNames + '</strong>.',
+        'Optional: tap <strong>⚔️ Pair New Alliance Clashes!</strong> to pair physical boards—or just tap the giant <strong>+3 Win</strong> buttons below when any board finishes!',
+        'Leave this up on the board: every laptop win AND every physical board win pulls the rope live automatically!',
+      ],
+      physicalSteps: 'Play anyone from the other Alliance on a real board. When you finish, tap your Alliance button below on the big screen OR tap "🤝 Log Board Match" on a laptop (gives +3 House Pts & +30 XP)!',
+      laptopSteps: 'Play a Live Online Duel, beat a History Bot, or claim a Bounty—every win pulls the Tug-of-War rope live on the projector automatically!',
+      accent: '#2563eb',
+    })}
 
     <!-- GIANT LIVE TUG-OF-WAR ROPE BAR -->
     <div style="background: #0f172a; color: #ffffff; border-radius: 16px; padding: 18px 20px; margin-bottom: 16px; border: 2px solid #334155;">
@@ -1721,7 +1647,7 @@ function renderCivilWarMode(cms, getShortName) {
           <div style="font-size: 0.74rem; font-weight: 900; color: #60a5fa; text-transform: uppercase;">⚓ FLEET ALLIANCE</div>
           <div style="font-size: 1.25rem; font-weight: 900;">${teamANames} — <span style="color: #60a5fa;">${sA} PTS</span></div>
         </div>
-        <div style="display: flex; gap: 8px;">
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" onclick="window.rotateCivilWarAlliances()" style="background: #1e293b; color: #cbd5e1; border: 1px solid #475569; border-radius: 7px; padding: 7px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
             🔄 Swap House Alliances
           </button>
@@ -1746,6 +1672,36 @@ function renderCivilWarMode(cms, getShortName) {
           ⚔️
         </div>
       </div>
+
+      <!-- Giant Touch-Projector Quick-Pull Buttons for Unpaired Physical Boards -->
+      <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; margin-top: 12px;">
+        <button type="button" onclick="window.recordCivilWarTouchWin('A')" style="background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%); color: #ffffff; border: 1.5px solid #93c5fd; border-radius: 10px; padding: 12px 10px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
+          ⚓ +3 Fleet Physical Board Win
+        </button>
+        <button type="button" onclick="window.recordCivilWarTouchWin('draw')" style="background: #334155; color: #fde68a; border: 1.5px solid #64748b; border-radius: 10px; padding: 12px 14px; font-size: 0.85rem; font-weight: 900; cursor: pointer;">
+          🤝 Draw (+1 Each)
+        </button>
+        <button type="button" onclick="window.recordCivilWarTouchWin('B')" style="background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); color: #ffffff; border: 1.5px solid #fca5a5; border-radius: 10px; padding: 12px 10px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
+          🔥 +3 Iron Physical Board Win
+        </button>
+      </div>
+
+      ${
+        recentPulls.length > 0
+          ? `
+        <div style="margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+          <span style="font-size: 0.68rem; font-weight: 900; color: #94a3b8; text-transform: uppercase;">Live Pulls:</span>
+          ${recentPulls
+            .slice(0, 6)
+            .map((ev) => {
+              const badgeColor = ev.alliance === 'A' ? '#60a5fa' : ev.alliance === 'B' ? '#f87171' : '#fde047';
+              return `<span style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); color: ${badgeColor}; border-radius: 999px; padding: 2px 9px; font-size: 0.72rem; font-weight: 800;">${ev.label} (+${ev.pts})</span>`;
+            })
+            .join('')}
+        </div>
+      `
+          : ''
+      }
     </div>
 
     <!-- Alliance Clash Boards -->
@@ -1863,14 +1819,18 @@ function renderRelayChessMode(cms) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Play Touch-TV Relay Bullet',
-      'Make 2 lines in front of the TV (White Queue on Left, Black Queue on Right). ZERO TALKING!',
-      'Tap your piece → tap a GREEN DOT to make 1 move before the Shot Clock hits 0, then sprint to the back of your line!',
-      'If the Shot Clock hits 0, the TV makes a random panic move for you! Checkmate wins +5 House Points!',
-      '#7c3aed',
-      true,
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How 5-Second Touch-TV Relay Works',
+      modeType: 'physical',
+      staffSteps: [
+        'Pick the 2 Houses at top-left, then tap <strong>▶ START RELAY CLOCK!</strong>',
+        'When checkmate happens (or time runs out), tap <strong>🏆 Award House Points!</strong>',
+      ],
+      physicalSteps: 'Stand in 2 silent lines in front of the big Touch TV (White on the left, Black on the right). Tap 1 legal move before the shot clock hits 0, then sprint to the back of your line!',
+      laptopSteps: 'This is a whole-class Touch TV relay! Join one of the 2 lines at the front of the room.',
+      accent: '#7c3aed',
+      compact: true,
+    })}
 
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
       <!-- Left Control & Shot Clock Panel -->
@@ -1976,12 +1936,17 @@ function renderRelayChessMode(cms) {
   `;
 }
 
-// MODE 6: HOUSE PUZZLE STORM (2-MIN SURVIVAL BLITZ ON TOUCH TV)
-function renderPuzzleStormMode(cms) {
+// MODE 6: HOUSE PUZZLE STORM (2-MIN HYBRID TOUCH-TV + LIVE LAPTOP RACE)
+function renderPuzzleStormMode(cms, chessState) {
   const curPuzzle =
     PUZZLE_STORM_DECK[cms.stormDeckOrder?.[cms.stormDeckPos] ?? 0] || PUZZLE_STORM_DECK[0];
   const board = cms.stormBoard || curPuzzle.board;
   const h = HOUSES[cms.stormHouse] || HOUSES.victory;
+  const tierMode = cms.stormTier === 'grandmaster' ? 'grandmaster' : 'standard';
+  const highScoresMap =
+    tierMode === 'grandmaster'
+      ? cms.stormGrandmasterHighScores || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 }
+      : cms.stormHighScores || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 };
 
   let squaresHtml = '';
   for (let r = 0; r < 8; r++) {
@@ -1990,7 +1955,17 @@ function renderPuzzleStormMode(cms) {
       const ch = board[r][c];
       const glyph = PIECE_UNICODE[ch] || '';
       const isSel = cms.stormSelected && cms.stormSelected[0] === r && cms.stormSelected[1] === c;
-      const bg = isSel ? '#38bdf8' : isLight ? '#eadbc2' : '#8b5e3c';
+      const isOppFrom =
+        cms.stormLastOppMove && cms.stormLastOppMove.from[0] === r && cms.stormLastOppMove.from[1] === c;
+      const isOppTo =
+        cms.stormLastOppMove && cms.stormLastOppMove.to[0] === r && cms.stormLastOppMove.to[1] === c;
+      const bg = isSel
+        ? '#38bdf8'
+        : isOppFrom || isOppTo
+          ? '#fde047'
+          : isLight
+            ? '#eadbc2'
+            : '#8b5e3c';
       const pColor = isWhiteCode(ch) ? '#ffffff' : '#0f172a';
       const pStroke = isWhiteCode(ch)
         ? '-webkit-text-stroke: 1.8px #0f172a; paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45));'
@@ -2009,6 +1984,25 @@ function renderPuzzleStormMode(cms) {
   const s = (cms.stormTimeLeft || 0) % 60;
   const timeFmt = `${m}:${String(s).padStart(2, '0')}`;
 
+  const liveStorm =
+    chessState?.clubSession?.activeMode === 'storm' ? chessState.clubSession.storm : null;
+  const liveStormSecsLeft =
+    liveStorm && liveStorm.endsAt
+      ? Math.max(0, Math.ceil((Number(liveStorm.endsAt) - Date.now()) / 1000))
+      : 0;
+  const liveStormActive = Boolean(liveStorm && liveStormSecsLeft > 0);
+  const liveHouseTotals = liveStorm?.houseTotals || {
+    victory: 0,
+    warrior: 0,
+    dreadnought: 0,
+    invincible: 0,
+  };
+  const liveTopPupils = liveStorm?.pupilScores
+    ? Object.values(liveStorm.pupilScores)
+        .sort((a, b) => (b.solved || 0) - (a.solved || 0))
+        .slice(0, 8)
+    : [];
+
   return `
     <style>
       @keyframes relayPieceSlide {
@@ -2016,20 +2010,84 @@ function renderPuzzleStormMode(cms) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How to Play House Puzzle Storm',
-      'Pick which House is stepping up to the Touch TV & hit "START 2-MIN STORM!"',
-      'Tap the winning piece, then tap the target square to solve 1-move Checkmates & Forks!',
-      '3 Strikes = Run Over! Every 3 puzzles solved automatically banks +1 Bonus House Point!',
-      '#0891b2',
-      true,
-    )}
+    ${renderClubRecordConfettiBanner(cms.stormRecordBanner, 'window.dismissStormRecordBanner()')}
+    ${renderHybridModeGuideCard({
+      title: 'How 2-Min House Puzzle Storm Works',
+      modeType: 'both',
+      staffSteps: [
+        'For <strong>laptops + projector together</strong>, tap <strong>🚀 START LIVE 2-MIN LAPTOP + TV STORM!</strong>',
+        'For a <strong>single House taking turns on the big TV</strong>, pick their House and tap <strong>Start Touch-TV Run</strong>.',
+        'Every puzzle solved banks <strong>+10 XP</strong>, and every 3 puzzles banks <strong>+1 House Point</strong> automatically!',
+      ],
+      physicalSteps: 'Step up to the Touch TV when your House is called (or play on a spare laptop): tap the winning piece, then tap the target square!',
+      laptopSteps: 'Watch the green banner at the top of your Chess screen—tap <strong>▶ Play Puzzle Storm on My Laptop</strong> as soon as the 2-minute round starts!',
+      accent: '#0891b2',
+      compact: true,
+    })}
+
+    <!-- Live Laptop + Projector Hybrid Race Banner -->
+    <div style="background: linear-gradient(135deg, #0c4a6e 0%, #0f172a 100%); color: #ffffff; border: 2px solid #38bdf8; border-radius: 14px; padding: 12px 16px; margin-bottom: 14px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <div style="font-size: 0.72rem; font-weight: 900; color: #7dd3fc; text-transform: uppercase;">
+            💻 + 📺 LIVE WHOLE-ROOM PUZZLE STORM RACE
+          </div>
+          <div style="font-size: 0.95rem; font-weight: 800; color: #ffffff;">
+            ${
+              liveStormActive
+                ? `🔥 LIVE NOW — ${Math.floor(liveStormSecsLeft / 60)}:${String(liveStormSecsLeft % 60).padStart(2, '0')} left! Pupil laptops are racing live!`
+                : 'Launch a 2-minute storm so EVERY pupil laptop races live on this scoreboard!'
+            }
+          </div>
+        </div>
+        <button type="button" onclick="window.startLiveClubPuzzleStorm()" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: 2px solid #6ee7b7; border-radius: 10px; padding: 10px 18px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
+          ${liveStormActive ? '🔄 Restart 2-Min Laptop Storm' : '🚀 START LIVE 2-MIN LAPTOP + TV STORM!'}
+        </button>
+      </div>
+
+      ${
+        liveStorm
+          ? `
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-top: 10px;">
+          ${Object.values(HOUSES)
+            .map(
+              (ho) => `
+            <div style="background: rgba(255,255,255,0.08); border: 1.5px solid ${ho.color}; border-radius: 9px; padding: 7px 10px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: 800; font-size: 0.82rem;">${ho.name}</span>
+              <span style="font-family: monospace; font-size: 1.1rem; font-weight: 900; color: #fbbf24;">⚡ ${liveHouseTotals[ho.id] || 0}</span>
+            </div>
+          `,
+            )
+            .join('')}
+        </div>
+        ${
+          liveTopPupils.length > 0
+            ? `
+          <div style="margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center;">
+            <span style="font-size: 0.7rem; font-weight: 900; color: #bae6fd; text-transform: uppercase;">Top Solvers:</span>
+            ${liveTopPupils
+              .map(
+                (ps, i) => `
+              <span style="background: #ffffff; color: #0f172a; border-radius: 999px; padding: 2px 9px; font-size: 0.74rem; font-weight: 800;">
+                #${i + 1} ${ps.callsign}: ${ps.solved} (${ps.xpAwarded || ps.solved * 10} XP)
+              </span>
+            `,
+              )
+              .join('')}
+          </div>
+        `
+            : ''
+        }
+      `
+          : ''
+      }
+    </div>
 
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
       <!-- Left Score & House Leaderboard -->
       <div style="background: #0f172a; color: #ffffff; border-radius: 16px; padding: 16px; border: 2px solid #06b6d4; display: flex; flex-direction: column; gap: 12px;">
         <div>
-          <div style="font-size: 0.72rem; font-weight: 900; color: #67e8f9; margin-bottom: 6px;">1. SELECT HOUSE AT THE TV:</div>
+          <div style="font-size: 0.72rem; font-weight: 900; color: #67e8f9; margin-bottom: 6px;">TOUCH-TV SOLO SQUAD HOUSE:</div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
             ${Object.values(HOUSES)
               .map(
@@ -2043,36 +2101,49 @@ function renderPuzzleStormMode(cms) {
           </div>
         </div>
 
+        <div>
+          <div style="font-size: 0.72rem; font-weight: 900; color: #67e8f9; margin-bottom: 6px;">PUZZLE STORM TIER (90 PUZZLES):</div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
+            <button type="button" onclick="window.setStormTier('standard')" ${cms.stormRunning ? 'disabled' : ''} style="background: ${tierMode === 'standard' ? '#0891b2' : '#1e293b'}; color: #ffffff; border: 2px solid ${tierMode === 'standard' ? '#fde047' : '#334155'}; border-radius: 8px; padding: 7px 6px; font-weight: 900; font-size: 0.76rem; cursor: pointer;">
+              ⚡ Standard Ramp
+            </button>
+            <button type="button" onclick="window.setStormTier('grandmaster')" ${cms.stormRunning ? 'disabled' : ''} style="background: ${tierMode === 'grandmaster' ? '#7c3aed' : '#1e293b'}; color: #ffffff; border: 2px solid ${tierMode === 'grandmaster' ? '#fde047' : '#334155'}; border-radius: 8px; padding: 7px 6px; font-weight: 900; font-size: 0.76rem; cursor: pointer;">
+              👑 GM (Mate-in-2s)
+            </button>
+          </div>
+        </div>
+
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: center;">
           <div style="background: #020617; border: 1.5px solid #334155; border-radius: 10px; padding: 10px;">
-            <div style="font-size: 0.68rem; color: #94a3b8; font-weight: 800;">CLOCK</div>
+            <div style="font-size: 0.68rem; color: #94a3b8; font-weight: 800;">TV CLOCK</div>
             <div id="storm-clock-readout" style="font-family: monospace; font-size: 2rem; font-weight: 900; color: #4ade80;">${timeFmt}</div>
           </div>
           <div style="background: #020617; border: 1.5px solid #334155; border-radius: 10px; padding: 10px;">
-            <div style="font-size: 0.68rem; color: #94a3b8; font-weight: 800;">SOLVED</div>
+            <div style="font-size: 0.68rem; color: #94a3b8; font-weight: 800;">TV SOLVED</div>
             <div style="font-family: monospace; font-size: 2rem; font-weight: 900; color: #fbbf24;">⚡ ${cms.stormScore}</div>
           </div>
         </div>
 
-        <div style="background: #1e293b; border-radius: 8px; padding: 8px; text-align: center; font-size: 1.25rem;">
-          Lives: ${'❤️'.repeat(Math.max(0, cms.stormLives))}${'🖤'.repeat(Math.max(0, 3 - cms.stormLives))}
+        <div style="background: #1e293b; border-radius: 8px; padding: 8px; text-align: center; font-size: 1.15rem; display: flex; justify-content: space-around; align-items: center;">
+          <span>${'❤️'.repeat(Math.max(0, cms.stormLives))}${'🖤'.repeat(Math.max(0, 3 - cms.stormLives))}</span>
+          <span style="font-size: 0.92rem; font-weight: 900; color: ${(cms.stormStreak || 0) >= 5 ? '#fb923c' : '#cbd5e1'};">🔥 x${cms.stormStreak || 0}</span>
         </div>
 
-        <button type="button" onclick="window.startPuzzleStormRun()" style="background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); color: #ffffff; border: 2px solid #bae6fd; border-radius: 10px; padding: 13px; font-size: 1.02rem; font-weight: 900; cursor: pointer;">
-          ${cms.stormRunning ? '🔄 Restart Run' : `🚀 START 2-MIN STORM (${h.name})!`}
+        <button type="button" onclick="window.startPuzzleStormRun()" style="background: linear-gradient(135deg, #06b6d4 0%, #0284c7 100%); color: #ffffff; border: 2px solid #bae6fd; border-radius: 10px; padding: 13px; font-size: 1rem; font-weight: 900; cursor: pointer;">
+          ${cms.stormRunning ? '🔄 Restart Touch-TV Run' : `📺 Start Touch-TV Run (${h.name})`}
         </button>
 
         <!-- Club High Score Table -->
         <div style="background: rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px;">
           <div style="font-size: 0.72rem; font-weight: 900; color: #fde68a; text-transform: uppercase; margin-bottom: 6px;">
-            🏆 Club Storm Record Board:
+            🏆 ${tierMode === 'grandmaster' ? 'GM Tier Record Board:' : 'Touch-TV Record Board:'}
           </div>
           ${Object.values(HOUSES)
             .map(
               (ho) => `
             <div style="display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 800; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,0.06);">
               <span>${ho.name}</span>
-              <span style="color: #fbbf24;">${cms.stormHighScores?.[ho.id] || 0} puzzles</span>
+              <span style="color: #fbbf24;">${highScoresMap?.[ho.id] || 0} puzzles</span>
             </div>
           `,
             )
@@ -2082,8 +2153,14 @@ function renderPuzzleStormMode(cms) {
 
       <!-- Right: Giant Storm Board -->
       <div>
-        <div style="background: ${cms.stormRunning ? '#0891b2' : '#334155'}; color: #ffffff; border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; font-weight: 900; font-size: 0.98rem; text-align: center;">
-          ${cms.stormRunning ? `🎯 ${curPuzzle.prompt}` : cms.stormFeedback || 'Tap "🚀 START 2-MIN STORM" on the left when your House is ready!'}
+        <div style="background: ${cms.stormRunning ? (cms.stormSubStep === 1 ? '#7c3aed' : '#0891b2') : '#334155'}; color: #ffffff; border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; font-weight: 900; font-size: 0.96rem; text-align: center;">
+          ${
+            cms.stormRunning
+              ? cms.stormSubStep === 1
+                ? '🔥 MATE-IN-2 (MOVE 2 OF 2): Deliver Checkmate NOW!'
+                : `🎯 [Tier ${curPuzzle.tier || 1}] ${curPuzzle.prompt}`
+              : cms.stormFeedback || 'Tap "📺 Start Touch-TV Run" for board pupils or "🚀 START LIVE LAPTOP STORM" for everyone!'
+          }
         </div>
         <div style="width: 100%; aspect-ratio: 1; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); border: 5px solid #0f172a; border-radius: 10px; overflow: hidden; opacity: ${cms.stormRunning ? '1' : '0.65'}; pointer-events: ${cms.stormRunning ? 'auto' : 'none'};">
           ${squaresHtml}
@@ -2097,7 +2174,16 @@ function renderPuzzleStormMode(cms) {
 function renderBountyBoardMode(cms, chessState) {
   const players = chessState.players || [];
   const selectedId = cms.bountySelectedPlayerId || (players[0]?.id || '');
-  const log = cms.bountyClaimsLog || [];
+  const cloudClaims = Array.isArray(chessState?.clubSession?.bounties?.recentClaims)
+    ? chessState.clubSession.bounties.recentClaims
+    : [];
+  const seenClaimIds = new Set();
+  const log = [];
+  [...cloudClaims, ...(cms.bountyClaimsLog || [])].forEach((item) => {
+    if (!item || seenClaimIds.has(item.id)) return;
+    seenClaimIds.add(item.id);
+    log.push(item);
+  });
 
   return `
     <style>
@@ -2106,13 +2192,17 @@ function renderBountyBoardMode(cms, chessState) {
         to { transform: translate(0%, 0%); }
       }
     </style>
-    ${renderSimpleThreeRulesStrip(
-      'How the Live Bounty Board Works',
-      'Leave this screen up on the TV while everyone plays chess around the room!',
-      'Did you pull off one of the 8 tricks below? Walk up WITH YOUR OPPONENT as your witness!',
-      'Pick your name in Step A, then tap the Bounty Card in Step B to claim instant House Points!',
-      '#db2777',
-    )}
+    ${renderHybridModeGuideCard({
+      title: 'How the Live Bounty Hunter Board Works',
+      modeType: 'both',
+      staffSteps: [
+        'Leave this screen up on the big board while everyone plays (it stays open on pupil laptops too!).',
+        'For physical boards, pupils tap their name in Step A, then tap the trick card in Step B—both House Points &amp; XP bank automatically!',
+      ],
+      physicalSteps: 'Pulled off a trick below? Bring your opponent up as a witness, tap your Callsign in Step A, then tap the Bounty Card in Step B!',
+      laptopSteps: 'Spot a trick in your game? Tap <strong>🎉 Claim a Bounty</strong> on the pink banner at the top of your laptop screen—it pops straight onto the big screen!',
+      accent: '#db2777',
+    })}
 
     <!-- Step A: Pupil Name Picker -->
     <div style="background: #fdf2f8; border: 2.5px solid #ec4899; border-radius: 14px; padding: 14px 18px; margin-bottom: 16px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
@@ -2170,7 +2260,7 @@ function renderBountyBoardMode(cms, chessState) {
             .map(
               (item) => `
             <span style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 20px; padding: 4px 12px; font-size: 0.8rem; font-weight: 800; color: #0f172a;">
-              ${item.icon} <strong>${item.playerName}</strong>: ${item.title} (+${item.pts} ${item.houseName})
+              ${item.icon} <strong>${item.playerName}</strong>: ${item.title} (+${item.pts} ${item.houseName || HOUSES[item.house]?.name || item.house || ''} · +${item.xpAwarded || item.pts * 15} XP)
             </span>
           `,
             )
@@ -2194,14 +2284,22 @@ export function renderClubGameModesView(chessState, helpers) {
   const getShortName = helpers.getPlayerButtonShortName;
 
   const titles = {
-    hub: ['7 Club Game Modes (Anti-Boredom Arcade!)', '🎮'],
+    hub: ['Club Game Modes & Mini-Challenges Arcade!', '🎮'],
     chaos: ['Chaos Wheel & Secret Chair-Swap Gong', '🎡'],
     bughouse: ['2v2 "Bughouse" Pass-the-Piece Arena', '🤝'],
     throne: ['Hold the Throne (Board 1 Boss Gauntlet)', '👑'],
     civilwar: ['House Civil War (Live Tug-of-War)', '⚔️'],
     relay: ['5-Second Touch-TV Relay Chess', '🏃‍♂️'],
-    storm: ['House Puzzle Storm (2-Min TV Blitz)', '⚡'],
+    storm: ['House Puzzle Storm (90 Puzzles · 2-Min Blitz)', '⚡'],
     bounties: ['Live Bounty Hunter Board', '🎯'],
+    survival: ['Puzzle Survival (No Clock · Tier 1 → Mate-in-2)', '💀'],
+    sniper_sq: ['Square Sniper (60s Board-Vision Blitz)', '🎯'],
+    knight_sprint: ["Knight's Tour Sprint (90s Shortest-Path Par)", '🐴'],
+    blunder: ['Spot the Blunder (90s Tactical Punishment)', '🚨'],
+    solo_chess: ['Solo Chess (Last Piece Standing)', '🧩'],
+    dodge_snipers: ['Dodge the Snipers (60s Crossfire Escape)', '🛡️'],
+    memory_board: ['5-Second Memory Board', '🧠'],
+    pawn_breakout: ['Pawn Breakout vs. Defender Mini-Bot', '🏃'],
   };
   const [title, icon] = titles[cms.activeMode] || titles.hub;
 
@@ -2209,10 +2307,18 @@ export function renderClubGameModesView(chessState, helpers) {
   if (cms.activeMode === 'chaos') bodyHtml = renderChaosWheelMode(cms, chessState, getShortName);
   else if (cms.activeMode === 'bughouse') bodyHtml = renderBughouseMode(cms);
   else if (cms.activeMode === 'throne') bodyHtml = renderHoldTheThroneMode(cms, chessState);
-  else if (cms.activeMode === 'civilwar') bodyHtml = renderCivilWarMode(cms, getShortName);
+  else if (cms.activeMode === 'civilwar') bodyHtml = renderCivilWarMode(cms, getShortName, chessState);
   else if (cms.activeMode === 'relay') bodyHtml = renderRelayChessMode(cms);
-  else if (cms.activeMode === 'storm') bodyHtml = renderPuzzleStormMode(cms);
+  else if (cms.activeMode === 'storm') bodyHtml = renderPuzzleStormMode(cms, chessState);
   else if (cms.activeMode === 'bounties') bodyHtml = renderBountyBoardMode(cms, chessState);
+  else if (cms.activeMode === 'survival') bodyHtml = renderPuzzleSurvivalMode(cms);
+  else if (cms.activeMode === 'sniper_sq') bodyHtml = renderSquareSniperMode(cms);
+  else if (cms.activeMode === 'knight_sprint') bodyHtml = renderKnightSprintMode(cms);
+  else if (cms.activeMode === 'blunder') bodyHtml = renderSpotBlunderMode(cms);
+  else if (cms.activeMode === 'solo_chess') bodyHtml = renderSoloChessMode(cms);
+  else if (cms.activeMode === 'dodge_snipers') bodyHtml = renderDodgeSnipersMode(cms);
+  else if (cms.activeMode === 'memory_board') bodyHtml = renderMemoryBoardMode(cms);
+  else if (cms.activeMode === 'pawn_breakout') bodyHtml = renderPawnBreakoutMode(cms);
   else bodyHtml = renderClubModesHub(cms);
 
   if (cms.tvFullscreen) {
@@ -2254,13 +2360,54 @@ export function registerClubGameModeHandlers(ctx) {
     return true;
   };
 
+  const broadcastHybridSession = (patch) => {
+    const st = ctx.getState();
+    if (st.userRole !== 'teacher' || typeof ctx.updateClubSessionToCloud !== 'function') return;
+    ctx.updateClubSessionToCloud(patch).then((res) => {
+      if (res?.ok && res.clubSession) {
+        st.clubSession = res.clubSession;
+      }
+    });
+  };
+
+  const creditPlayersXpAndHouse = (credits = [], houseBonuses = [], civilWarPull = null) => {
+    const st = ctx.getState();
+    for (const c of credits) {
+      if (!c || !c.player) continue;
+      const canon = st.players.find((p) => p.id === c.player.id) || c.player;
+      if (c.xp > 0) {
+        canon.practiceXp = (Number(canon.practiceXp) || 0) + c.xp;
+      }
+    }
+    ctx.autoSortPlayersByPoints();
+    if (st.userRole === 'teacher' && typeof ctx.creditClubActivityToCloud === 'function') {
+      ctx
+        .creditClubActivityToCloud({
+          credits: credits.map((c) => ({
+            callsign: c.player?.name,
+            house: c.player?.house,
+            xp: c.xp || 0,
+            housePts: c.housePts || 0,
+          })),
+          houseBonuses,
+          civilWarPull,
+        })
+        .then((res) => {
+          if (res?.ok && res.clubSession) {
+            st.clubSession = res.clubSession;
+          }
+        });
+    }
+  };
+
   const awardHouseBonusMatch = (player, bonusPts, label) => {
     const st = ctx.getState();
     const canon = st.players.find((p) => p.id === player.id) || player;
-    // Record bonus in matches array + bonusPoints field so calculateHouseTotals & calculatePlayerPoints credit it cleanly!
+    const xpEarned = bonusPts * 15;
+    // Record bonus in matches array + bonusPoints; creditPlayersXpAndHouse adds xpEarned to practiceXp + syncs Rankings!
     canon.bonusPoints = (canon.bonusPoints || 0) + bonusPts;
     st.matches.unshift({
-      id: 'club_bonus_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+      id: 'xp_b_mode_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
       date: 'Thursday Period 6 Club Mode',
       timestamp: Date.now(),
       round: label,
@@ -2273,7 +2420,8 @@ export function registerClubGameModeHandlers(ctx) {
       bonusPoints: bonusPts,
       opening: label,
     });
-    ctx.autoSortPlayersByPoints();
+    creditPlayersXpAndHouse([{ player: canon, xp: xpEarned, housePts: bonusPts }]);
+    return xpEarned;
   };
 
   const getArrivedPool = () => {
@@ -2298,6 +2446,18 @@ export function registerClubGameModeHandlers(ctx) {
         cms.gongFireAt = 0;
         cms.gongFiredBanner = true;
         playClubSound('gong');
+        const twist =
+          CHAOS_WHEEL_TWISTS.find((t) => t.id === cms.chaosSelectedId) || CHAOS_WHEEL_TWISTS[0];
+        broadcastHybridSession({
+          activeMode: 'chaos',
+          chaos: {
+            twistId: twist.id,
+            title: twist.title,
+            pupilRule: twist.pupilRule,
+            icon: twist.icon,
+            gongFiredAt: Date.now(),
+          },
+        });
         ctx.saveChessState();
         ctx.renderChessHubView();
         ctx.showChessToast('🚨 CHAIR-SWAP GONG!! Everyone swap chairs with your opponent!', 'warning');
@@ -2351,15 +2511,62 @@ export function registerClubGameModeHandlers(ctx) {
           window.finishPuzzleStormRun('⏰ TIME UP!');
         }
       }
+
+      // 4. Tick All 8 Mini-Challenges Clocks
+      tickMiniChallengesClock(cms, st, ctx, playClubSound);
     }, 1000);
   }
 
   window.selectClubGameMode = function (modeId) {
     const cms = getCms();
+    const st = ctx.getState();
     cms.activeMode = modeId || 'hub';
-    ctx.getState().activeTab = 'modes';
+    st.activeTab = 'modes';
+    if (st.userRole === 'teacher') {
+      if (modeId === 'chaos') {
+        const twist =
+          CHAOS_WHEEL_TWISTS.find((t) => t.id === cms.chaosSelectedId) || CHAOS_WHEEL_TWISTS[0];
+        broadcastHybridSession({
+          activeMode: 'chaos',
+          chaos: {
+            twistId: twist.id,
+            title: twist.title,
+            pupilRule: twist.pupilRule,
+            icon: twist.icon,
+            gongFiredAt: 0,
+          },
+        });
+      } else if (modeId === 'civilwar') {
+        broadcastHybridSession({
+          activeMode: 'civilwar',
+          civilWar: {
+            teamA: cms.civilWarTeamA || ['victory', 'dreadnought'],
+            teamB: cms.civilWarTeamB || ['warrior', 'invincible'],
+            scoreA: cms.civilWarScoreA || 0,
+            scoreB: cms.civilWarScoreB || 0,
+            recentEvents: st.clubSession?.civilWar?.recentEvents || [],
+          },
+        });
+      } else if (modeId === 'bounties') {
+        broadcastHybridSession({
+          activeMode: 'bounties',
+          bounties: {
+            recentClaims: st.clubSession?.bounties?.recentClaims || [],
+          },
+        });
+      }
+    }
     ctx.saveChessState();
     ctx.renderChessHubView();
+  };
+
+  window.stopLiveClubSession = function () {
+    if (!ensureClassroomTvUnlocked()) return;
+    const st = ctx.getState();
+    st.clubSession = { activeMode: 'none', updatedAt: Date.now() };
+    broadcastHybridSession({ activeMode: 'none' });
+    ctx.renderChessHubView();
+    ctx.showChessToast('⏹ Stopped live laptop broadcast for this mode.', 'info');
   };
 
   window.toggleClubModesFullscreen = function (force) {
@@ -2396,10 +2603,20 @@ export function registerClubGameModeHandlers(ctx) {
       } else {
         cms.chaosSpinning = false;
         playClubSound('win');
+        const chosen = CHAOS_WHEEL_TWISTS[idx];
+        broadcastHybridSession({
+          activeMode: 'chaos',
+          chaos: {
+            twistId: chosen.id,
+            title: chosen.title,
+            pupilRule: chosen.pupilRule,
+            icon: chosen.icon,
+            gongFiredAt: 0,
+          },
+        });
         ctx.saveChessState();
         ctx.renderChessHubView();
-        const chosen = CHAOS_WHEEL_TWISTS[idx];
-        ctx.showChessToast(`🎡 Chaos Rule: ${chosen.title}`, 'success');
+        ctx.showChessToast(`🎡 Chaos Rule: ${chosen.title} (Sent to Pupil Laptops!)`, 'success');
       }
     };
     spinStep();
@@ -2409,6 +2626,17 @@ export function registerClubGameModeHandlers(ctx) {
     const cms = getCms();
     cms.chaosSelectedId = id;
     cms.gongFiredBanner = false;
+    const chosen = CHAOS_WHEEL_TWISTS.find((t) => t.id === id) || CHAOS_WHEEL_TWISTS[0];
+    broadcastHybridSession({
+      activeMode: 'chaos',
+      chaos: {
+        twistId: chosen.id,
+        title: chosen.title,
+        pupilRule: chosen.pupilRule,
+        icon: chosen.icon,
+        gongFiredAt: 0,
+      },
+    });
     ctx.saveChessState();
     ctx.renderChessHubView();
   };
@@ -2437,6 +2665,18 @@ export function registerClubGameModeHandlers(ctx) {
     cms.gongFireAt = 0;
     cms.gongFiredBanner = true;
     playClubSound('gong');
+    const twist =
+      CHAOS_WHEEL_TWISTS.find((t) => t.id === cms.chaosSelectedId) || CHAOS_WHEEL_TWISTS[0];
+    broadcastHybridSession({
+      activeMode: 'chaos',
+      chaos: {
+        twistId: twist.id,
+        title: twist.title,
+        pupilRule: twist.pupilRule,
+        icon: twist.icon,
+        gongFiredAt: Date.now(),
+      },
+    });
     ctx.renderChessHubView();
   };
 
@@ -2514,13 +2754,16 @@ export function registerClubGameModeHandlers(ctx) {
     if (winnerTeam === 'draw') {
       ctx.applyCanonicalPlayerMatchStats(m.teamA[0], m.teamB[0], 'draw', 0, 0);
       ctx.applyCanonicalPlayerMatchStats(m.teamA[1], m.teamB[1], 'draw', 0, 0);
-      ctx.getState().matches.push(
+      ctx.getState().matches.unshift(
         {
           id: 'bug_m1_' + Date.now(),
           date: 'Thursday Period 6 Bughouse',
+          timestamp: Date.now(),
           round: '2v2 Bughouse Table',
           white: m.teamA[0].name,
           black: m.teamB[0].name,
+          whiteId: m.teamA[0].id,
+          blackId: m.teamB[0].id,
           whiteHouse: m.teamA[0].house,
           blackHouse: m.teamB[0].house,
           result: '½-½',
@@ -2529,27 +2772,39 @@ export function registerClubGameModeHandlers(ctx) {
         {
           id: 'bug_m2_' + Date.now(),
           date: 'Thursday Period 6 Bughouse',
+          timestamp: Date.now(),
           round: '2v2 Bughouse Table',
           white: m.teamB[1].name,
           black: m.teamA[1].name,
+          whiteId: m.teamB[1].id,
+          blackId: m.teamA[1].id,
           whiteHouse: m.teamB[1].house,
           blackHouse: m.teamA[1].house,
           result: '½-½',
           opening: '2v2 Bughouse',
         },
       );
+      creditPlayersXpAndHouse([
+        { player: m.teamA[0], xp: 20, housePts: 2 },
+        { player: m.teamA[1], xp: 20, housePts: 2 },
+        { player: m.teamB[0], xp: 20, housePts: 2 },
+        { player: m.teamB[1], xp: 20, housePts: 2 },
+      ]);
     } else {
       const winPair = winnerTeam === 'A' ? m.teamA : m.teamB;
       const losePair = winnerTeam === 'A' ? m.teamB : m.teamA;
       ctx.applyCanonicalPlayerMatchStats(winPair[0], losePair[0], 'p1', 10, 8);
       ctx.applyCanonicalPlayerMatchStats(winPair[1], losePair[1], 'p1', 10, 8);
-      ctx.getState().matches.push(
+      ctx.getState().matches.unshift(
         {
           id: 'bug_m1_' + Date.now(),
           date: 'Thursday Period 6 Bughouse',
+          timestamp: Date.now(),
           round: '2v2 Bughouse Table',
           white: winPair[0].name,
           black: losePair[0].name,
+          whiteId: winPair[0].id,
+          blackId: losePair[0].id,
           whiteHouse: winPair[0].house,
           blackHouse: losePair[0].house,
           result: '1-0',
@@ -2558,21 +2813,30 @@ export function registerClubGameModeHandlers(ctx) {
         {
           id: 'bug_m2_' + Date.now(),
           date: 'Thursday Period 6 Bughouse',
+          timestamp: Date.now(),
           round: '2v2 Bughouse Table',
           white: winPair[1].name,
           black: losePair[1].name,
+          whiteId: winPair[1].id,
+          blackId: losePair[1].id,
           whiteHouse: winPair[1].house,
           blackHouse: losePair[1].house,
           result: '1-0',
           opening: '2v2 Bughouse',
         },
       );
+      creditPlayersXpAndHouse([
+        { player: winPair[0], xp: 30, housePts: 3 },
+        { player: winPair[1], xp: 30, housePts: 3 },
+        { player: losePair[0], xp: 15, housePts: 1 },
+        { player: losePair[1], xp: 15, housePts: 1 },
+      ]);
     }
 
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
-    ctx.showChessToast('🏆 2v2 Bughouse points awarded to both teammates!', 'success');
+    ctx.showChessToast('🏆 2v2 Bughouse House Points + XP awarded to all 4 players!', 'success');
   };
 
   // --- MODE 3: HOLD THE THRONE ---
@@ -2623,37 +2887,51 @@ export function registerClubGameModeHandlers(ctx) {
 
     if (winnerRole === 'monarch') {
       ctx.applyCanonicalPlayerMatchStats(monarch, challenger, 'p1', 10, 6);
-      st.matches.push({
+      st.matches.unshift({
         id: 'throne_' + Date.now(),
         date: 'Thursday Period 6 Throne',
+        timestamp: Date.now(),
         round: 'Hold the Throne',
         white: monarch.name,
         black: challenger.name,
+        whiteId: monarch.id,
+        blackId: challenger.id,
         whiteHouse: monarch.house,
         blackHouse: challenger.house,
         result: '1-0',
         opening: 'Hold the Throne',
       });
+      creditPlayersXpAndHouse([
+        { player: monarch, xp: 30, housePts: 3 },
+        { player: challenger, xp: 15, housePts: 1 },
+      ]);
       cms.throneStreak = streakBefore + 1;
       cms.throneQueueIds = [...cms.throneQueueIds.slice(1), challenger.id];
       playClubSound('win');
       ctx.showChessToast(
-        `👑 ${monarch.name} holds The Throne! (Streak: ${cms.throneStreak})`,
+        `👑 ${monarch.name} holds The Throne! (+3 House Pts · +30 XP, Streak: ${cms.throneStreak})`,
         'success',
       );
     } else {
       ctx.applyCanonicalPlayerMatchStats(challenger, monarch, 'p1', 15, 8);
-      st.matches.push({
+      st.matches.unshift({
         id: 'throne_' + Date.now(),
         date: 'Thursday Period 6 Throne',
+        timestamp: Date.now(),
         round: 'Dethroned Boss!',
         white: challenger.name,
         black: monarch.name,
+        whiteId: challenger.id,
+        blackId: monarch.id,
         whiteHouse: challenger.house,
         blackHouse: monarch.house,
         result: '1-0',
         opening: 'Hold the Throne',
       });
+      creditPlayersXpAndHouse([
+        { player: challenger, xp: 30, housePts: 3 },
+        { player: monarch, xp: 15, housePts: 1 },
+      ]);
       if (extraBounty > 0) {
         awardHouseBonusMatch(challenger, extraBounty, 'Giant-Slayer Throne Bounty');
       }
@@ -2662,7 +2940,7 @@ export function registerClubGameModeHandlers(ctx) {
       cms.throneQueueIds = [...cms.throneQueueIds.slice(1), monarch.id];
       playClubSound('bounty');
       ctx.showChessToast(
-        `⚔️ NEW MONARCH! ${challenger.name} claims The Throne (+${3 + extraBounty} House pts)!`,
+        `⚔️ NEW MONARCH! ${challenger.name} claims The Throne (+${3 + extraBounty} House pts · +${30 + extraBounty * 15} XP)!`,
         'success',
       );
     }
@@ -2686,8 +2964,89 @@ export function registerClubGameModeHandlers(ctx) {
       cms.civilWarTeamB = ['warrior', 'invincible'];
     }
     cms.civilWarBoards = [];
+    broadcastHybridSession({
+      activeMode: 'civilwar',
+      civilWar: {
+        teamA: cms.civilWarTeamA,
+        teamB: cms.civilWarTeamB,
+        scoreA: cms.civilWarScoreA || 0,
+        scoreB: cms.civilWarScoreB || 0,
+        recentEvents: ctx.getState().clubSession?.civilWar?.recentEvents || [],
+      },
+    });
     ctx.saveChessState();
     ctx.renderChessHubView();
+  };
+
+  window.recordCivilWarTouchWin = function (outcome) {
+    if (!ensureClassroomTvUnlocked()) return;
+    const st = ctx.getState();
+    const cms = getCms();
+    ctx.pushChessUndoSnapshot(`Civil War Touch Pull (${outcome})`);
+    const teamA = cms.civilWarTeamA || ['victory', 'dreadnought'];
+    const teamB = cms.civilWarTeamB || ['warrior', 'invincible'];
+
+    let label = '';
+    let houseBonuses = [];
+    if (outcome === 'A') {
+      cms.civilWarScoreA = (cms.civilWarScoreA || 0) + 3;
+      label = '⚓ Fleet Physical Board Win';
+      houseBonuses = [{ house: teamA[0], housePts: 3 }];
+      st.matches.unshift({
+        id: 'cw_touch_' + Date.now(),
+        date: 'Thursday Period 6 Civil War',
+        timestamp: Date.now(),
+        round: 'House Civil War',
+        white: `${HOUSES[teamA[0]]?.name || teamA[0]} Alliance Board`,
+        black: 'Physical Board Clash',
+        whiteHouse: teamA[0],
+        blackHouse: 'none',
+        result: 'BONUS',
+        bonusPoints: 3,
+        opening: 'Civil War Tug-of-War',
+      });
+    } else if (outcome === 'B') {
+      cms.civilWarScoreB = (cms.civilWarScoreB || 0) + 3;
+      label = '🔥 Iron Physical Board Win';
+      houseBonuses = [{ house: teamB[0], housePts: 3 }];
+      st.matches.unshift({
+        id: 'cw_touch_' + Date.now(),
+        date: 'Thursday Period 6 Civil War',
+        timestamp: Date.now(),
+        round: 'House Civil War',
+        white: `${HOUSES[teamB[0]]?.name || teamB[0]} Alliance Board`,
+        black: 'Physical Board Clash',
+        whiteHouse: teamB[0],
+        blackHouse: 'none',
+        result: 'BONUS',
+        bonusPoints: 3,
+        opening: 'Civil War Tug-of-War',
+      });
+    } else {
+      cms.civilWarScoreA = (cms.civilWarScoreA || 0) + 1;
+      cms.civilWarScoreB = (cms.civilWarScoreB || 0) + 1;
+      label = '🤝 Physical Board Draw';
+      houseBonuses = [
+        { house: teamA[0], housePts: 1 },
+        { house: teamB[0], housePts: 1 },
+      ];
+    }
+
+    creditPlayersXpAndHouse([], houseBonuses, {
+      house: outcome === 'B' ? teamB[0] : teamA[0],
+      pts: outcome === 'draw' ? 1 : 3,
+      allianceOverride: outcome === 'draw' ? 'draw' : outcome,
+      label,
+    });
+    playClubSound('win');
+    ctx.saveChessState();
+    ctx.renderChessHubView();
+    ctx.showChessToast(
+      outcome === 'draw'
+        ? '🤝 +1 Tug-of-War & House Pt for both Alliances!'
+        : `⚔️ ${label} (+3 Tug-of-War & House Pts)!`,
+      'success',
+    );
   };
 
   window.pairCivilWarBoards = function () {
@@ -2739,46 +3098,79 @@ export function registerClubGameModeHandlers(ctx) {
     if (outcome === 'A') {
       cms.civilWarScoreA = (cms.civilWarScoreA || 0) + 3;
       ctx.applyCanonicalPlayerMatchStats(b.pA, b.pB, 'p1', 12, 10);
-      st.matches.push({
+      st.matches.unshift({
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
+        timestamp: Date.now(),
         round: 'House Civil War',
         white: b.pA.name,
         black: b.pB.name,
+        whiteId: b.pA.id,
+        blackId: b.pB.id,
         whiteHouse: b.pA.house,
         blackHouse: b.pB.house,
         result: '1-0',
         opening: 'Civil War Clash',
       });
+      creditPlayersXpAndHouse(
+        [
+          { player: b.pA, xp: 30, housePts: 3 },
+          { player: b.pB, xp: 15, housePts: 1 },
+        ],
+        [],
+        { house: b.pA.house, pts: 3, allianceOverride: 'A', label: `${b.pA.name} Clash Win` },
+      );
     } else if (outcome === 'B') {
       cms.civilWarScoreB = (cms.civilWarScoreB || 0) + 3;
       ctx.applyCanonicalPlayerMatchStats(b.pA, b.pB, 'p2', 12, 10);
-      st.matches.push({
+      st.matches.unshift({
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
+        timestamp: Date.now(),
         round: 'House Civil War',
         white: b.pA.name,
         black: b.pB.name,
+        whiteId: b.pA.id,
+        blackId: b.pB.id,
         whiteHouse: b.pA.house,
         blackHouse: b.pB.house,
         result: '0-1',
         opening: 'Civil War Clash',
       });
+      creditPlayersXpAndHouse(
+        [
+          { player: b.pB, xp: 30, housePts: 3 },
+          { player: b.pA, xp: 15, housePts: 1 },
+        ],
+        [],
+        { house: b.pB.house, pts: 3, allianceOverride: 'B', label: `${b.pB.name} Clash Win` },
+      );
     } else {
       cms.civilWarScoreA = (cms.civilWarScoreA || 0) + 1;
       cms.civilWarScoreB = (cms.civilWarScoreB || 0) + 1;
       ctx.applyCanonicalPlayerMatchStats(b.pA, b.pB, 'draw', 0, 0);
-      st.matches.push({
+      st.matches.unshift({
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
+        timestamp: Date.now(),
         round: 'House Civil War',
         white: b.pA.name,
         black: b.pB.name,
+        whiteId: b.pA.id,
+        blackId: b.pB.id,
         whiteHouse: b.pA.house,
         blackHouse: b.pB.house,
         result: '½-½',
         opening: 'Civil War Clash',
       });
+      creditPlayersXpAndHouse(
+        [
+          { player: b.pA, xp: 20, housePts: 2 },
+          { player: b.pB, xp: 20, housePts: 2 },
+        ],
+        [],
+        { house: b.pA.house, pts: 1, allianceOverride: 'draw', label: `${b.pA.name} vs ${b.pB.name} Draw` },
+      );
     }
 
     playClubSound('win');
@@ -2910,6 +3302,7 @@ export function registerClubGameModeHandlers(ctx) {
       st.matches.unshift({
         id: 'relay_win_' + Date.now(),
         date: 'Thursday Period 6 TV Relay',
+        timestamp: Date.now(),
         round: '5-Second TV Relay',
         white: `${HOUSES[winHouse]?.name || winHouse} Relay Squad`,
         black: 'TV Relay Victory',
@@ -2919,12 +3312,14 @@ export function registerClubGameModeHandlers(ctx) {
         bonusPoints: 5,
         opening: '5-Second Relay Chess',
       });
+      creditPlayersXpAndHouse([], [{ house: winHouse, housePts: 5 }]);
       ctx.showChessToast(`🏆 +5 House Points awarded to ${HOUSES[winHouse]?.name || winHouse}!`, 'success');
     } else {
       [g.whiteHouse, g.blackHouse].forEach((hId) => {
         st.matches.unshift({
           id: 'relay_draw_' + Date.now() + '_' + hId,
           date: 'Thursday Period 6 TV Relay',
+          timestamp: Date.now(),
           round: '5-Second TV Relay',
           white: `${HOUSES[hId]?.name || hId} Relay Squad`,
           black: 'TV Relay Draw',
@@ -2935,6 +3330,10 @@ export function registerClubGameModeHandlers(ctx) {
           opening: '5-Second Relay Chess',
         });
       });
+      creditPlayersXpAndHouse([], [
+        { house: g.whiteHouse, housePts: 2 },
+        { house: g.blackHouse, housePts: 2 },
+      ]);
       ctx.showChessToast('🤝 +2 House Points awarded to both Relay Houses!', 'info');
     }
 
@@ -2946,6 +3345,60 @@ export function registerClubGameModeHandlers(ctx) {
   };
 
   // --- MODE 6: HOUSE PUZZLE STORM ---
+  window.startLiveClubPuzzleStorm = function () {
+    if (!ensureClassroomTvUnlocked()) return;
+    const st = ctx.getState();
+    const runId = `storm_${Date.now()}`;
+    const startedAt = Date.now();
+    const endsAt = startedAt + 120 * 1000;
+    const stormPayload = {
+      runId,
+      startedAt,
+      endsAt,
+      houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+      pupilScores: {},
+    };
+    st.clubSession = {
+      ...(st.clubSession || {}),
+      activeMode: 'storm',
+      storm: stormPayload,
+      updatedAt: startedAt,
+    };
+    broadcastHybridSession({ activeMode: 'storm', storm: stormPayload });
+    playClubSound('win');
+    ctx.renderChessHubView();
+    ctx.showChessToast('🚀 LIVE 2-MIN PUZZLE STORM STARTED! Pupils can tap Play on their laptops now!', 'success');
+  };
+
+  // --- MODE 6: HOUSE PUZZLE STORM (90 PUZZLES, TIERS, STREAK COMBOS & RECORD BANNER) ---
+  function buildStormDeckOrder(tierMode = 'standard') {
+    const idMap = new Map();
+    PUZZLE_STORM_DECK.forEach((p, idx) => idMap.set(p.id, idx));
+    const shuffleIndices = (arr) =>
+      arr
+        .map((p) => idMap.get(p.id))
+        .filter((idx) => typeof idx === 'number')
+        .sort(() => 0.5 - Math.random());
+
+    const t1 = shuffleIndices(STORM_TIER1_MATES);
+    const t2 = shuffleIndices(STORM_TIER2_TACTICS);
+    const t3 = shuffleIndices(BLUNDER_PUZZLES);
+    const t4 = shuffleIndices(MATE_IN_2_PUZZLES);
+
+    if (tierMode === 'grandmaster') {
+      return [...t4, ...t3.slice(0, 10), ...t2.slice(0, 12), ...t3.slice(10), ...t2.slice(12), ...t1];
+    }
+    return [
+      ...t1.slice(0, 8),
+      ...t2.slice(0, 12),
+      ...t3.slice(0, 12),
+      ...t4,
+      ...t1.slice(8),
+      ...t2.slice(12),
+      ...t3.slice(12),
+    ];
+  }
+
   window.setStormHouse = function (houseId) {
     const cms = getCms();
     if (cms.stormRunning) return;
@@ -2953,18 +3406,36 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.renderChessHubView();
   };
 
+  window.setStormTier = function (tierMode) {
+    const cms = getCms();
+    if (cms.stormRunning) return;
+    cms.stormTier = tierMode === 'grandmaster' ? 'grandmaster' : 'standard';
+    ctx.renderChessHubView();
+  };
+
+  window.dismissStormRecordBanner = function () {
+    const cms = getCms();
+    cms.stormRecordBanner = null;
+    ctx.renderChessHubView();
+  };
+
   window.startPuzzleStormRun = function () {
     const cms = getCms();
-    const order = PUZZLE_STORM_DECK.map((_, idx) => idx).sort(() => 0.5 - Math.random());
+    const tierMode = cms.stormTier === 'grandmaster' ? 'grandmaster' : 'standard';
+    const order = buildStormDeckOrder(tierMode);
     cms.stormDeckOrder = order;
     cms.stormDeckPos = 0;
     cms.stormBoard = cloneBoard(PUZZLE_STORM_DECK[order[0]].board);
     cms.stormSelected = null;
     cms.stormLives = 3;
     cms.stormScore = 0;
+    cms.stormStreak = 0;
+    cms.stormSubStep = 0;
+    cms.stormLastOppMove = null;
     cms.stormTimeLeft = 120;
     cms.stormRunning = true;
     cms.stormFeedback = '';
+    cms.stormRecordBanner = null;
     playClubSound('move');
     ctx.renderChessHubView();
   };
@@ -2977,10 +3448,21 @@ export function registerClubGameModeHandlers(ctx) {
 
     const hId = cms.stormHouse || 'victory';
     const hName = HOUSES[hId]?.name || hId;
-    if (!cms.stormHighScores) cms.stormHighScores = {};
-    if (cms.stormScore > (cms.stormHighScores[hId] || 0)) {
-      cms.stormHighScores[hId] = cms.stormScore;
+    const tierMode = cms.stormTier === 'grandmaster' ? 'grandmaster' : 'standard';
+    if (!cms.stormHighScores) cms.stormHighScores = { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 };
+    if (!cms.stormGrandmasterHighScores) {
+      cms.stormGrandmasterHighScores = { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 };
     }
+    const targetScoreMap =
+      tierMode === 'grandmaster' ? cms.stormGrandmasterHighScores : cms.stormHighScores;
+    const rec = evaluateHighScoreRecord(
+      targetScoreMap,
+      hId,
+      cms.stormScore,
+      tierMode === 'grandmaster' ? 'GM Puzzle Storm' : 'Puzzle Storm',
+      'puzzles',
+    );
+    if (rec) cms.stormRecordBanner = rec;
 
     const housePtsEarned = Math.floor(cms.stormScore / 3);
     if (housePtsEarned > 0) {
@@ -2988,6 +3470,7 @@ export function registerClubGameModeHandlers(ctx) {
       st.matches.unshift({
         id: 'storm_' + Date.now(),
         date: 'Thursday Period 6 Puzzle Storm',
+        timestamp: Date.now(),
         round: 'House Puzzle Storm',
         white: `${hName} Storm Squad (${cms.stormScore} solved)`,
         black: 'Puzzle Storm',
@@ -2997,6 +3480,7 @@ export function registerClubGameModeHandlers(ctx) {
         bonusPoints: housePtsEarned,
         opening: 'Puzzle Storm',
       });
+      creditPlayersXpAndHouse([], [{ house: hId, housePts: housePtsEarned }]);
     }
 
     cms.stormFeedback = `${reason} ${hName} solved ${cms.stormScore} puzzles${housePtsEarned > 0 ? ` → +${housePtsEarned} House Points Banked!` : '!'}`;
@@ -3005,6 +3489,31 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.renderChessHubView();
     ctx.showChessToast(cms.stormFeedback, 'success');
   };
+
+  function advancePuzzleStorm(cms) {
+    cms.stormScore++;
+    cms.stormStreak = (cms.stormStreak || 0) + 1;
+    if (cms.stormStreak > (cms.stormBestStreak || 0)) cms.stormBestStreak = cms.stormStreak;
+    cms.stormSubStep = 0;
+    cms.stormLastOppMove = null;
+    cms.stormSelected = null;
+
+    if (cms.stormStreak > 0 && cms.stormStreak % 10 === 0) {
+      cms.stormTimeLeft = (cms.stormTimeLeft || 0) + 5;
+      playClubSound('bounty');
+      ctx.showChessToast(`🔥 ${cms.stormStreak}x STREAK COMBO! +5 Bonus Seconds!`, 'success');
+    } else {
+      playClubSound('win');
+    }
+
+    const nextPos = (cms.stormDeckPos + 1) % cms.stormDeckOrder.length;
+    if (nextPos === 0) {
+      cms.stormDeckOrder = buildStormDeckOrder(cms.stormTier);
+    }
+    cms.stormDeckPos = nextPos;
+    cms.stormBoard = cloneBoard(PUZZLE_STORM_DECK[cms.stormDeckOrder[cms.stormDeckPos]].board);
+    ctx.renderChessHubView();
+  }
 
   window.handleStormSquareTap = function (r, c) {
     const cms = getCms();
@@ -3035,22 +3544,67 @@ export function registerClubGameModeHandlers(ctx) {
       return;
     }
 
+    const opp = puz.side === 'w' ? 'b' : 'w';
+    const legalMoves = getLegalMovesSimple(cms.stormBoard, puz.side);
+    const chosen = legalMoves.find((m) => m.fromR === sr && m.fromC === sc && m.toR === r && m.toC === c);
+
+    // Move 2 of Mate-in-2: accept any legal checkmate
+    if (puz.movesRequired === 2 && cms.stormSubStep === 1) {
+      const after2 = chosen ? applySimpleMove(cms.stormBoard, sr, sc, r, c) : null;
+      if (chosen && isCheckmatePosition(after2, opp)) {
+        advancePuzzleStorm(cms);
+      } else {
+        cms.stormLives--;
+        cms.stormStreak = 0;
+        cms.stormSelected = null;
+        playClubSound('wrong');
+        if (cms.stormLives <= 0) {
+          window.finishPuzzleStormRun('💥 3 STRIKES!');
+        } else {
+          ctx.showChessToast(`❌ Deliver Checkmate! ${cms.stormLives} ❤️ left!`, 'warning');
+          ctx.renderChessHubView();
+        }
+      }
+      return;
+    }
+
     const matchFrom = puz.from[0] === sr && puz.from[1] === sc;
     const matchTo = puz.to.some(([tr, tc]) => tr === r && tc === c);
-
-    if (matchFrom && matchTo) {
-      cms.stormScore++;
-      playClubSound('win');
-      const nextPos = (cms.stormDeckPos + 1) % cms.stormDeckOrder.length;
-      if (nextPos === 0) {
-        cms.stormDeckOrder = PUZZLE_STORM_DECK.map((_, idx) => idx).sort(() => 0.5 - Math.random());
+    let isAltMate = false;
+    if (puz.isMate && puz.movesRequired === 1 && chosen) {
+      if (isCheckmatePosition(applySimpleMove(cms.stormBoard, sr, sc, r, c), opp)) {
+        isAltMate = true;
       }
-      cms.stormDeckPos = nextPos;
-      cms.stormBoard = cloneBoard(PUZZLE_STORM_DECK[cms.stormDeckOrder[cms.stormDeckPos]].board);
-      cms.stormSelected = null;
-      ctx.renderChessHubView();
+    }
+
+    if ((matchFrom && matchTo) || isAltMate) {
+      if (puz.movesRequired === 2) {
+        const after1 = applySimpleMove(cms.stormBoard, sr, sc, r, c);
+        cms.stormBoard = after1;
+        cms.stormSelected = null;
+        const oppReplies = getLegalMovesSimple(after1, opp);
+        if (oppReplies.length === 0) {
+          advancePuzzleStorm(cms);
+          return;
+        }
+        const rep = oppReplies[0];
+        const snapPos = cms.stormDeckPos;
+        playClubSound('move');
+        ctx.renderChessHubView();
+        setTimeout(() => {
+          if (!cms.stormRunning || cms.stormDeckPos !== snapPos) return;
+          cms.stormBoard = applySimpleMove(cms.stormBoard, rep.fromR, rep.fromC, rep.toR, rep.toC);
+          cms.stormLastOppMove = { from: [rep.fromR, rep.fromC], to: [rep.toR, rep.toC] };
+          cms.stormSubStep = 1;
+          playClubSound('tick');
+          ctx.renderChessHubView();
+        }, 300);
+      } else {
+        advancePuzzleStorm(cms);
+      }
     } else {
       cms.stormLives--;
+      cms.stormStreak = 0;
       cms.stormSelected = null;
       playClubSound('wrong');
       if (cms.stormLives <= 0) {
@@ -3082,7 +3636,7 @@ export function registerClubGameModeHandlers(ctx) {
     }
 
     ctx.pushChessUndoSnapshot(`Bounty: ${player.name} (${bounty.title})`);
-    awardHouseBonusMatch(player, bounty.pts, `Bounty: ${bounty.title}`);
+    const xpEarned = awardHouseBonusMatch(player, bounty.pts, `Bounty: ${bounty.title}`);
 
     const hName = HOUSES[player.house]?.name || player.house;
     if (!Array.isArray(cms.bountyClaimsLog)) cms.bountyClaimsLog = [];
@@ -3093,14 +3647,22 @@ export function registerClubGameModeHandlers(ctx) {
       title: bounty.title,
       icon: bounty.icon,
       pts: bounty.pts,
+      xpAwarded: xpEarned,
     });
 
     playClubSound('bounty');
     ctx.saveChessState();
     ctx.renderChessHubView();
     ctx.showChessToast(
-      `🎉 BOUNTY CLAIMED! ${player.name} earned +${bounty.pts} pts for ${hName}!`,
+      `🎉 BOUNTY CLAIMED! ${player.name} earned +${bounty.pts} House Pts & +${xpEarned} XP for ${hName}!`,
       'success',
     );
   };
+
+  // --- 8 QUICK-FIRE MINI-CHALLENGES ARCADE ---
+  registerMiniChallengeHandlers(ctx, {
+    playClubSound,
+    ensureClassroomTvUnlocked,
+    creditPlayersXpAndHouse,
+  });
 }

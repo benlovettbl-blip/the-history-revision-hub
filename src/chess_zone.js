@@ -35,6 +35,11 @@ import {
   clearPracticeXpClaimsFromCloud,
   submitClubJoinRequestToCloud,
   clearClubJoinRequestsFromCloud,
+  updateClubSessionToCloud,
+  creditClubActivityToCloud,
+  submitOtbSelfLogToCloud,
+  submitClubBountyClaimToCloud,
+  submitClubStormSolveToCloud,
 } from './chess_realtime.js';
 import { verifyStaffPasskeySync } from './engine/staff_auth.js';
 import QRCode from 'qrcode';
@@ -42,6 +47,9 @@ import {
   createDefaultClubModesState,
   renderClubGameModesView,
   registerClubGameModeHandlers,
+  PUZZLE_STORM_DECK,
+  CLUB_BOUNTIES,
+  playClubSound,
 } from './chess_club_modes.js';
 import {
   createDefaultVirtualChessState,
@@ -619,6 +627,10 @@ let chessState = {
   processedJoinRequestIds: [],
   clubFeed: [],
   botStats: {},
+  clubSession: null,
+  laptopStorm: null,
+  seenBountyClaimIds: [],
+  lastSeenGongAt: 0,
   feedFilter: 'all',
   activePuzzleBoard: null,
   activePuzzleIndex: 0,
@@ -1262,6 +1274,52 @@ function initChessState(forceClean = false) {
       if (remoteData && remoteData.botStats && typeof remoteData.botStats === 'object') {
         chessState.botStats = remoteData.botStats;
       }
+      let clubSessionChanged = false;
+      if (remoteData && remoteData.clubSession && typeof remoteData.clubSession === 'object') {
+        const prevSessSig = chessState.clubSession
+          ? `${chessState.clubSession.activeMode}:${chessState.clubSession.updatedAt || 0}`
+          : '';
+        const nextSessSig = `${remoteData.clubSession.activeMode || 'none'}:${remoteData.clubSession.updatedAt || 0}`;
+        chessState.clubSession = remoteData.clubSession;
+        if (prevSessSig !== nextSessSig) {
+          clubSessionChanged = true;
+          const sess = remoteData.clubSession;
+          if (sess.civilWar && chessState.clubModes) {
+            if (Array.isArray(sess.civilWar.teamA)) chessState.clubModes.civilWarTeamA = sess.civilWar.teamA;
+            if (Array.isArray(sess.civilWar.teamB)) chessState.clubModes.civilWarTeamB = sess.civilWar.teamB;
+            if (typeof sess.civilWar.scoreA === 'number') chessState.clubModes.civilWarScoreA = sess.civilWar.scoreA;
+            if (typeof sess.civilWar.scoreB === 'number') chessState.clubModes.civilWarScoreB = sess.civilWar.scoreB;
+          }
+          const newestBounty = Array.isArray(sess.bounties?.recentClaims)
+            ? sess.bounties.recentClaims[0]
+            : null;
+          if (
+            newestBounty &&
+            newestBounty.id &&
+            !(chessState.seenBountyClaimIds || []).includes(newestBounty.id)
+          ) {
+            chessState.seenBountyClaimIds = [
+              ...(chessState.seenBountyClaimIds || []),
+              newestBounty.id,
+            ].slice(-60);
+            if (Date.now() - Number(newestBounty.createdAt || 0) < 25000 && isChessViewActive()) {
+              playClubSound('bounty');
+              showChessToast(
+                `🎉 LIVE BOUNTY! ${newestBounty.playerName} claimed ${newestBounty.title} (+${newestBounty.pts} House Pts · +${newestBounty.xpAwarded || newestBounty.pts * 15} XP)!`,
+                'success',
+              );
+            }
+          }
+          const gongAt = Number(sess.chaos?.gongFiredAt || 0);
+          if (gongAt > (chessState.lastSeenGongAt || 0)) {
+            chessState.lastSeenGongAt = gongAt;
+            if (Date.now() - gongAt < 30000 && isChessViewActive() && chessState.userRole !== 'teacher') {
+              playClubSound('gong');
+              showChessToast('🚨 CHAIR-SWAP GONG!! Swap seats / boards!', 'warning');
+            }
+          }
+        }
+      }
       let liveDuelsChanged = false;
       if (remoteData && Array.isArray(remoteData.activeDuels)) {
         const prevSig = JSON.stringify(
@@ -1359,8 +1417,17 @@ function initChessState(forceClean = false) {
             'info',
           );
         }
-      } else if (xpInboxChanged && chessState.userRole === 'teacher' && isChessViewActive()) {
-        renderChessHubView();
+      } else if (
+        (xpInboxChanged || clubSessionChanged) &&
+        isChessViewActive()
+      ) {
+        const onPlayTab = (chessState.activeTab || 'play') === 'play';
+        if (onPlayTab && !chessState.clubModes?.tvFullscreen) {
+          const slot = document.getElementById('live-club-session-banner-slot');
+          if (slot) slot.innerHTML = renderLiveClubSessionBanner();
+        } else {
+          renderChessHubView();
+        }
       } else if (liveDuelsChanged && isChessViewActive()) {
         const inOnlineLobby =
           (chessState.activeTab || 'play') === 'play' &&
@@ -1748,18 +1815,23 @@ export function renderChessHubView() {
           ${
             chessState.userRole === 'teacher'
               ? `
-            <button type="button" onclick="window.toggleQuickDeskDrawer()" style="background: ${chessState.showQuickDesk ? '#0284c7' : '#f8fafc'}; color: ${chessState.showQuickDesk ? '#ffffff' : '#1e293b'}; border: 1px solid ${chessState.showQuickDesk ? '#0284c7' : '#cbd5e1'}; font-weight: 800; font-size: 0.75rem; padding: 5px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
-              <span>⚡</span> Quick Desk
+            <button type="button" onclick="window.toggleQuickDeskDrawer()" style="background: ${chessState.showQuickDesk ? '#0284c7' : '#10b981'}; color: #ffffff; border: 1px solid ${chessState.showQuickDesk ? '#0284c7' : '#059669'}; font-weight: 800; font-size: 0.78rem; padding: 6px 12px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 4px rgba(16,185,129,0.2);">
+              <span>⚡</span> Log Match
+            </button>
+
+            <button type="button" onclick="window.switchChessTab('modes')" style="background: ${isModesGroup ? '#7c3aed' : '#f8fafc'}; color: ${isModesGroup ? '#ffffff' : '#1e293b'}; border: 1px solid ${isModesGroup ? '#7c3aed' : '#cbd5e1'}; font-weight: 800; font-size: 0.78rem; padding: 6px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+              <span>🎮</span> Club Modes
+            </button>
+
+            <button type="button" onclick="window.toggleChessWhiteboardMode()" style="background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; font-weight: 800; font-size: 0.78rem; padding: 6px 11px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+              <span>📺</span> Big Screen
             </button>
 
             <div style="position: relative; display: inline-block;">
-              <button id="btn-chess-admin-menu" type="button" onclick="window.toggleChessAdminDropdown(event)" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; font-weight: 700; font-size: 0.75rem; padding: 5px 10px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
-                <span>⚙️</span> Tools ▾
+              <button id="btn-chess-admin-menu" type="button" onclick="window.toggleChessAdminDropdown(event)" style="background: #ffffff; color: #475569; border: 1px solid #cbd5e1; font-weight: 700; font-size: 0.76rem; padding: 6px 10px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
+                <span>⚙️</span> More ▾
               </button>
               <div id="chess-admin-dropdown" style="display: ${chessState.showAdminDropdown ? 'block' : 'none'}; position: absolute; right: 0; top: calc(100% + 4px); background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 10px; box-shadow: 0 10px 28px rgba(0,0,0,0.18); z-index: 9999; min-width: 225px; overflow: hidden;">
-                <button type="button" onclick="window.closeChessAdminDropdownOnly(); window.toggleChessWhiteboardMode();" style="width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid #f1f5f9; color: #0284c7; padding: 9px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px;">
-                  <span>📺</span> Whiteboard Display (W)
-                </button>
                 <button type="button" onclick="window.closeChessAdminDropdownOnly(); window.openPupilQrModal();" style="width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid #f1f5f9; color: #334155; padding: 9px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px;">
                   <span>📱</span> Show Pupil QR Code
                 </button>
@@ -1781,17 +1853,19 @@ export function renderChessHubView() {
                 `
                     : ''
                 }
-                <button type="button" onclick="window.closeChessAdminDropdownOnly(); window.resetClubDataToCleanSlate();" style="width: 100%; text-align: left; background: transparent; border: none; color: #dc2626; padding: 9px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px;">
+                <button type="button" onclick="window.closeChessAdminDropdownOnly(); window.resetClubDataToCleanSlate();" style="width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid #f1f5f9; color: #dc2626; padding: 9px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px;">
                   <span>✕</span> Reset Roster to Clean Slate
+                </button>
+                <button type="button" onclick="window.closeChessAdminDropdownOnly(); window.lockTeacherMode();" style="width: 100%; text-align: left; background: #fef2f2; border: none; color: #dc2626; padding: 9px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer; display: flex; align-items: center; gap: 8px;">
+                  <span>🔒</span> Lock Teacher Mode
                 </button>
               </div>
             </div>
-
-            <button type="button" onclick="window.lockTeacherMode()" style="background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; font-weight: 700; font-size: 0.74rem; padding: 5px 9px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 3px;" title="Lock back to Pupil View">
-              <span>🔒</span> Lock
-            </button>
           `
               : `
+            <button type="button" onclick="window.openOtbSelfLogModal()" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; font-weight: 800; font-size: 0.78rem; padding: 6px 12px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 1px 4px rgba(16,185,129,0.25);">
+              <span>🤝</span> Log Board Match
+            </button>
             <button type="button" onclick="window.openTeacherUnlockModal()" style="background: transparent; color: #94a3b8; border: 1px solid #cbd5e1; font-weight: 600; font-size: 0.74rem; padding: 5px 10px; border-radius: 7px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;" title="Teacher administrative access">
               <span>🔒</span> Teacher
             </button>
@@ -1836,6 +1910,9 @@ export function renderChessHubView() {
       `
           : ''
       }
+
+      <!-- Live Hybrid Club Session Banner (Broadcasted to Laptops) -->
+      <div id="live-club-session-banner-slot">${!isModesGroup ? renderLiveClubSessionBanner() : ''}</div>
 
       <!-- Dynamic Tab Content Routing -->
       <div id="chess-tab-content">
@@ -2063,7 +2140,66 @@ function renderChampionshipPodium(players) {
   `;
 }
 
-// 0. Teacher Quick Desk Section (1-Tap Match & Points Logger - Compact)
+function creditTeacherMatchAndSyncRankings(pWhite, pBlack, resultStr, isCoachMatch = false) {
+  if (!pWhite) return;
+  const credits = [];
+  let civilWarPull = null;
+
+  if (resultStr === '1-0') {
+    pWhite.practiceXp = (Number(pWhite.practiceXp) || 0) + 30;
+    credits.push({ callsign: pWhite.name, house: pWhite.house, xp: 30, housePts: 3 });
+    if (pBlack && !isCoachMatch) {
+      pBlack.practiceXp = (Number(pBlack.practiceXp) || 0) + 15;
+      credits.push({ callsign: pBlack.name, house: pBlack.house, xp: 15, housePts: 1 });
+    }
+    if (chessState.clubSession?.activeMode === 'civilwar') {
+      civilWarPull = { house: pWhite.house, pts: 3, label: `${pWhite.name} Board Win` };
+    }
+  } else if (resultStr === '0-1') {
+    pWhite.practiceXp = (Number(pWhite.practiceXp) || 0) + 15;
+    credits.push({ callsign: pWhite.name, house: pWhite.house, xp: 15, housePts: 1 });
+    if (pBlack && !isCoachMatch) {
+      pBlack.practiceXp = (Number(pBlack.practiceXp) || 0) + 30;
+      credits.push({ callsign: pBlack.name, house: pBlack.house, xp: 30, housePts: 3 });
+      if (chessState.clubSession?.activeMode === 'civilwar') {
+        civilWarPull = { house: pBlack.house, pts: 3, label: `${pBlack.name} Board Win` };
+      }
+    }
+  } else {
+    pWhite.practiceXp = (Number(pWhite.practiceXp) || 0) + 20;
+    credits.push({ callsign: pWhite.name, house: pWhite.house, xp: 20, housePts: 2 });
+    if (pBlack && !isCoachMatch) {
+      pBlack.practiceXp = (Number(pBlack.practiceXp) || 0) + 20;
+      credits.push({ callsign: pBlack.name, house: pBlack.house, xp: 20, housePts: 2 });
+    }
+    if (chessState.clubSession?.activeMode === 'civilwar') {
+      civilWarPull = {
+        house: pWhite.house,
+        pts: 1,
+        allianceOverride: 'draw',
+        label: `${pWhite.name} Draw`,
+      };
+    }
+  }
+
+  if (!isAirgapModeActive()) {
+    creditClubActivityToCloud({ credits, civilWarPull }).then((res) => {
+      if (res?.ok && res.clubSession) {
+        chessState.clubSession = res.clubSession;
+        if (res.clubSession.civilWar && chessState.clubModes) {
+          if (typeof res.clubSession.civilWar.scoreA === 'number') {
+            chessState.clubModes.civilWarScoreA = res.clubSession.civilWar.scoreA;
+          }
+          if (typeof res.clubSession.civilWar.scoreB === 'number') {
+            chessState.clubModes.civilWarScoreB = res.clubSession.civilWar.scoreB;
+          }
+        }
+      }
+    });
+  }
+}
+
+// 0. Teacher Quick Desk Section (1-Tap Match & Points Logger - Touch Friendly)
 function renderTeacherQuickDeskSection(players) {
   const allPlayers = [...chessState.players].sort((a, b) => {
     const ptsDiff = calculatePlayerPoints(b) - calculatePlayerPoints(a);
@@ -2075,99 +2211,102 @@ function renderTeacherQuickDeskSection(players) {
   const lastMatch = chessState.matches && chessState.matches[0];
 
   return `
-    <div id="teacher-quick-desk" style="background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border: 1.5px solid #38bdf8; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; color: #ffffff; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25); animation: fadeIn 0.2s ease-out;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 6px;">
-        <div style="display: flex; align-items: center; gap: 8px;">
-          <div style="width: 26px; height: 26px; border-radius: 6px; background: #0284c7; border: 1px solid #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 0.95rem;">
+    <div id="teacher-quick-desk" style="background: linear-gradient(135deg, #1c1917 0%, #292524 100%); border: 2px solid #38bdf8; border-radius: 12px; padding: 12px 16px; margin-bottom: 12px; color: #ffffff; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); animation: fadeIn 0.2s ease-out;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+        <div style="display: flex; align-items: center; gap: 9px;">
+          <div style="width: 30px; height: 30px; border-radius: 7px; background: #0284c7; border: 1px solid #38bdf8; display: flex; align-items: center; justify-content: center; font-size: 1rem;">
             ⚡
           </div>
           <div>
-            <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 0.95rem; color: #fafaf9; font-weight: 700;">
-              Teacher Quick Desk · 1-Tap Match &amp; Points Logger
+            <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1rem; color: #fafaf9; font-weight: 800;">
+              Quick Match Logger · Tap Who Won!
             </h3>
+            <div style="font-size: 0.72rem; color: #cbd5e1; font-weight: 600;">
+              Banks House Points + Individual Chess XP straight into Club Ladder &amp; School Rankings.
+            </div>
           </div>
         </div>
-        <div style="display: flex; gap: 6px; align-items: center;">
-          <button type="button" onclick="window.sortLadderByPoints()" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #ffffff; border: 1px solid #fbbf24; font-weight: 800; font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;" title="Automatically sort all pupils by total points (largest to smallest)">
-            <span>⚡</span> Auto-Sort
+        <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
+          <button type="button" onclick="window.sortLadderByPoints()" style="background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); color: #ffffff; border: 1px solid #fbbf24; font-weight: 800; font-size: 0.74rem; padding: 5px 10px; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;" title="Automatically sort all pupils by total points">
+            <span>⚡</span> Sort
           </button>
-          <button onclick="window.openAddPlayerModal()" style="background: #10b981; color: #ffffff; border: 1px solid #34d399; font-weight: 800; font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
-            <span>+</span> Register Pupil
+          <button onclick="window.openAddPlayerModal()" style="background: #10b981; color: #ffffff; border: 1px solid #34d399; font-weight: 800; font-size: 0.74rem; padding: 5px 10px; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
+            <span>+</span> Add Pupil
           </button>
-          <button type="button" onclick="window.toggleQuickDeskDrawer()" style="background: rgba(255,255,255,0.1); color: #e2e8f0; border: 1px solid #57534e; font-weight: 700; font-size: 0.72rem; padding: 3px 8px; border-radius: 4px; cursor: pointer;">
+          <button type="button" onclick="window.toggleQuickDeskDrawer()" style="background: rgba(255,255,255,0.1); color: #e2e8f0; border: 1px solid #57534e; font-weight: 700; font-size: 0.74rem; padding: 5px 10px; border-radius: 6px; cursor: pointer;">
             ✕ Hide
           </button>
         </div>
       </div>
 
-      <!-- Player Selector Grid -->
-      <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-bottom: 8px;">
+      <!-- Player Selector Grid (Touch-friendly 16px selects) -->
+      <div style="display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin-bottom: 10px;">
         <div>
-          <label style="display: block; font-size: 0.68rem; font-weight: 800; color: #93c5fd; text-transform: uppercase; margin-bottom: 3px; letter-spacing: 0.04em;">
+          <label style="display: block; font-size: 0.7rem; font-weight: 800; color: #93c5fd; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.04em;">
             White ♔
           </label>
-          <select id="quickdesk-p1" onchange="chessState.quickDeskP1Id = this.value" style="width: 100%; background: #0c0a09; border: 1px solid #57534e; color: #f8fafc; border-radius: 5px; padding: 5px 8px; font-size: 0.8rem; font-weight: 700; outline: none;">
+          <select id="quickdesk-p1" onchange="chessState.quickDeskP1Id = this.value" style="width: 100%; min-height: 44px; background: #0c0a09; border: 1.5px solid #57534e; color: #f8fafc; border-radius: 7px; padding: 8px 10px; font-size: 16px; font-weight: 700; outline: none;">
             <option value="">-- Choose White --</option>
             ${allPlayers
               .map((p) => {
                 const h = HOUSES[p.house];
                 const isSelected = p.id === p1Id ? 'selected' : '';
                 const pts = calculatePlayerPoints(p);
-                return `<option value="${p.id}" ${isSelected}>#${p.rank} ${p.name} · ${pts} pts (${h ? h.name : p.house} · Elo ${p.rating})</option>`;
+                return `<option value="${p.id}" ${isSelected}>#${p.rank} ${p.name} · ${pts} pts (${h ? h.name : p.house})</option>`;
               })
               .join('')}
           </select>
         </div>
 
-        <div style="text-align: center; padding-top: 14px;">
-          <button type="button" onclick="window.swapQuickDeskPlayers()" title="Swap White and Black" style="background: #292524; color: #cbd5e1; border: 1px solid #57534e; width: 28px; height: 28px; border-radius: 50%; font-size: 0.95rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: all 0.15s;">
+        <div style="text-align: center; padding-top: 18px;">
+          <button type="button" onclick="window.swapQuickDeskPlayers()" title="Swap White and Black" style="background: #292524; color: #cbd5e1; border: 1px solid #57534e; width: 34px; height: 34px; border-radius: 50%; font-size: 1rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
             ⇄
           </button>
         </div>
 
         <div>
-          <label style="display: block; font-size: 0.68rem; font-weight: 800; color: #fdba74; text-transform: uppercase; margin-bottom: 3px; letter-spacing: 0.04em;">
+          <label style="display: block; font-size: 0.7rem; font-weight: 800; color: #fdba74; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.04em;">
             Black ♚
           </label>
-          <select id="quickdesk-p2" onchange="chessState.quickDeskP2Id = this.value" style="width: 100%; background: #0c0a09; border: 1px solid #57534e; color: #f8fafc; border-radius: 5px; padding: 5px 8px; font-size: 0.8rem; font-weight: 700; outline: none;">
+          <select id="quickdesk-p2" onchange="chessState.quickDeskP2Id = this.value" style="width: 100%; min-height: 44px; background: #0c0a09; border: 1.5px solid #57534e; color: #f8fafc; border-radius: 7px; padding: 8px 10px; font-size: 16px; font-weight: 700; outline: none;">
             <option value="">-- Choose Black --</option>
             ${allPlayers
               .map((p) => {
                 const h = HOUSES[p.house];
                 const isSelected = p.id === p2Id ? 'selected' : '';
                 const pts = calculatePlayerPoints(p);
-                return `<option value="${p.id}" ${isSelected}>#${p.rank} ${p.name} · ${pts} pts (${h ? h.name : p.house} · Elo ${p.rating})</option>`;
+                return `<option value="${p.id}" ${isSelected}>#${p.rank} ${p.name} · ${pts} pts (${h ? h.name : p.house})</option>`;
               })
               .join('')}
           </select>
         </div>
       </div>
 
-      <!-- 3 Instant Result Buttons -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 6px;">
-        <button type="button" onclick="window.recordDirectTeacherMatch('p1')" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: 1px solid #34d399; border-radius: 5px; padding: 6px 6px; font-weight: 800; font-size: 0.78rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
-          <span>🏆 White Won (+3 pts)</span>
+      <!-- 3 Giant Touch-Friendly Result Buttons -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin-bottom: 8px;">
+        <button type="button" onclick="window.recordDirectTeacherMatch('p1')" style="min-height: 46px; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: 1.5px solid #34d399; border-radius: 8px; padding: 10px 8px; font-weight: 900; font-size: 0.85rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
+          <span>🏆 White Won (+3 Pts · +30 XP)</span>
         </button>
 
-        <button type="button" onclick="window.recordDirectTeacherMatch('draw')" style="background: linear-gradient(135deg, #44403c 0%, #292524 100%); color: #ffffff; border: 1px solid #78716c; border-radius: 5px; padding: 6px 6px; font-weight: 800; font-size: 0.78rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
-          <span>🤝 Draw (+2 each)</span>
+        <button type="button" onclick="window.recordDirectTeacherMatch('draw')" style="min-height: 46px; background: linear-gradient(135deg, #44403c 0%, #292524 100%); color: #ffffff; border: 1.5px solid #78716c; border-radius: 8px; padding: 10px 8px; font-weight: 900; font-size: 0.85rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
+          <span>🤝 Draw (+2 Pts · +20 XP each)</span>
         </button>
 
-        <button type="button" onclick="window.recordDirectTeacherMatch('p2')" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: 1px solid #34d399; border-radius: 5px; padding: 6px 6px; font-weight: 800; font-size: 0.78rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
-          <span>🏆 Black Won (+3 pts)</span>
+        <button type="button" onclick="window.recordDirectTeacherMatch('p2')" style="min-height: 46px; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: 1.5px solid #34d399; border-radius: 8px; padding: 10px 8px; font-weight: 900; font-size: 0.85rem; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 4px;">
+          <span>🏆 Black Won (+3 Pts · +30 XP)</span>
         </button>
       </div>
 
       <!-- Desk Footer: Undo & Hint -->
-      <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.7rem; color: #a8a29e; flex-wrap: wrap; gap: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.08);">
+      <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.72rem; color: #a8a29e; flex-wrap: wrap; gap: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.08);">
         <div>
-          💡 <em>Tap <strong>[ ⚡ ]</strong> on any pupil below to load them into White!</em>
+          💡 <em>Tip: Pupils with laptops can also tap <strong>🤝 Log Board Match</strong> themselves!</em>
         </div>
         ${
           lastMatch
             ? `
-          <button type="button" onclick="window.undoQuickDeskMatch('${lastMatch.id}')" style="background: rgba(239, 68, 68, 0.15); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); padding: 3px 8px; border-radius: 4px; font-size: 0.68rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
-            <span>↺</span> Undo: ${lastMatch.white} vs ${lastMatch.black} (${lastMatch.result})
+          <button type="button" onclick="window.undoQuickDeskMatch('${lastMatch.id}')" style="background: rgba(239, 68, 68, 0.15); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); padding: 4px 10px; border-radius: 5px; font-size: 0.72rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
+            <span>↺</span> Undo Last: ${lastMatch.white} vs ${lastMatch.black} (${lastMatch.result})
           </button>
         `
             : ''
@@ -4409,10 +4548,7 @@ function renderSignInTab(players = []) {
                       borderColor: '#d6d3d1',
                     };
                     const isCheckedIn = chessState.checkedInPlayerIds.includes(p.id);
-                    const totalPts =
-                      p.won * SCORING_RULES.WIN +
-                      p.drawn * SCORING_RULES.DRAW +
-                      p.lost * SCORING_RULES.PARTICIPATION;
+                    const totalPts = calculatePlayerPoints(p);
                     const rankBadge =
                       idx === 0
                         ? '<span style="color: #c5a059; font-weight: 800; font-family: monospace;">★ 1</span>'
@@ -6120,7 +6256,7 @@ window.handleTeacherUnlockSubmit = function (e) {
     chessState.showQuickDesk = false;
     window.closeChessModal();
     renderChessHubView();
-    showChessToast('🔓 Teacher Mode Unlocked! Tap "⚡ Quick Desk" anytime to log matches.', 'success');
+    showChessToast('🔓 Teacher Mode Unlocked! Tap "⚡ Log Match" anytime to log matches.', 'success');
   } else {
     if (err) err.style.display = 'block';
     inp.style.borderColor = '#ef4444';
@@ -7081,7 +7217,7 @@ window.recordDirectTeacherMatch = function (outcome) {
     p2.rating = Math.max(800, (p2.rating || 1000) - 15);
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🏆 ${p1.name} (${h1}) won vs ${p2.name} (${h2})! +3 House Pts`;
+    toastMsg = `🏆 ${p1.name} (${h1}) won vs ${p2.name} (${h2})! +3 House Pts · +30 XP`;
   } else if (outcome === 'p2') {
     resultStr = '0-1';
     p2.won = (p2.won || 0) + 1;
@@ -7090,15 +7226,17 @@ window.recordDirectTeacherMatch = function (outcome) {
     p1.rating = Math.max(800, (p1.rating || 1000) - 15);
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🏆 ${p2.name} (${h2}) won vs ${p1.name} (${h1})! +3 House Pts`;
+    toastMsg = `🏆 ${p2.name} (${h2}) won vs ${p1.name} (${h1})! +3 House Pts · +30 XP`;
   } else {
     resultStr = '½-½';
     p1.drawn = (p1.drawn || 0) + 1;
     p2.drawn = (p2.drawn || 0) + 1;
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🤝 Draw: ${p1.name} (${h1}) ½–½ ${p2.name} (${h2})! +2 House Pts each`;
+    toastMsg = `🤝 Draw: ${p1.name} (${h1}) ½–½ ${p2.name} (${h2})! +2 House Pts · +20 XP each`;
   }
+
+  creditTeacherMatchAndSyncRankings(p1, p2, resultStr, false);
 
   // Automatically calibrate & sort all pupils by total points (largest to smallest)
   autoSortPlayersByPoints();
@@ -7293,7 +7431,7 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
       pBlack.rating = Math.max(800, (pBlack.rating || 1000) - 15);
     }
     const hName = HOUSES[pWhite.house]?.name || pWhite.house;
-    showChessToast(`🏆 Board ${boardNum}: ${pWhite.name} (${hName}) won! +3 House Pts`, 'success');
+    showChessToast(`🏆 Board ${boardNum}: ${pWhite.name} (${hName}) won! +3 House Pts · +30 XP`, 'success');
   } else if (resultWinner === 'black') {
     resultStr = '0-1';
     winnerName = pBlack.name;
@@ -7305,7 +7443,7 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
       pBlack.rating = (pBlack.rating || 1000) + 15;
     }
     const hName = isCoachMatch ? 'Coach' : HOUSES[pBlack.house]?.name || pBlack.house;
-    showChessToast(`🏆 Board ${boardNum}: ${pBlack.name} (${hName}) won!`, 'success');
+    showChessToast(`🏆 Board ${boardNum}: ${pBlack.name} (${hName}) won! +3 House Pts · +30 XP`, 'success');
   } else {
     resultStr = '½-½';
     winnerName = 'Draw';
@@ -7313,19 +7451,24 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
     pWhite.drawn = (pWhite.drawn || 0) + 1;
     if (!isCoachMatch) pBlack.drawn = (pBlack.drawn || 0) + 1;
     const wH = HOUSES[pWhite.house]?.name || pWhite.house;
-    showChessToast(`🤝 Board ${boardNum}: Draw! +2 House Pts for ${wH}`, 'info');
+    showChessToast(`🤝 Board ${boardNum}: Draw! +2 House Pts · +20 XP for ${wH}`, 'info');
   }
+
+  creditTeacherMatchAndSyncRankings(pWhite, pBlack, resultStr, isCoachMatch);
 
   // Automate pupil ranking strictly by points (largest to smallest)
   autoSortPlayersByPoints();
 
   const matchId = 'm_' + Date.now();
-  chessState.matches.push({
+  chessState.matches.unshift({
     id: matchId,
     date: 'Thursday Period 6',
+    timestamp: Date.now(),
     round: `Period 6 Board ${boardNum}`,
     white: pWhite.name,
     black: pBlack.name,
+    whiteId: pWhite.id,
+    blackId: pBlack.id,
     whiteHouse: pWhite.house,
     blackHouse: pBlack.house || 'coach',
     result: resultStr,
@@ -10199,6 +10342,10 @@ window.prefillMatchModal = function (wId, bId, boardNum = null) {
 };
 
 window.closeChessModal = function () {
+  if (typeof window !== 'undefined' && window.__laptopStormClockInterval) {
+    clearInterval(window.__laptopStormClockInterval);
+    window.__laptopStormClockInterval = null;
+  }
   const modalCont = getChessModalContainer();
   if (modalCont) modalCont.innerHTML = '';
 };
@@ -10251,15 +10398,20 @@ window.handleMatchSubmit = function (e) {
     pBlack.drawn++;
   }
 
+  creditTeacherMatchAndSyncRankings(pWhite, pBlack, result, false);
+
   // Automate pupil ranking strictly by points (largest to smallest)
   autoSortPlayersByPoints();
 
-  chessState.matches.push({
+  chessState.matches.unshift({
     id: 'm_' + Date.now(),
     date: 'Thursday Period 6',
+    timestamp: Date.now(),
     round: 'Period 6 Session',
     white: pWhite.name,
     black: pBlack.name,
+    whiteId: pWhite.id,
+    blackId: pBlack.id,
     whiteHouse: pWhite.house,
     blackHouse: pBlack.house,
     result: result,
@@ -12309,7 +12461,504 @@ registerClubGameModeHandlers({
     applyCanonicalPlayerMatchStats(pA, pB, out, ew, el),
   autoSortPlayersByPoints: () => autoSortPlayersByPoints(),
   isChessViewActive: () => isChessViewActive(),
+  updateClubSessionToCloud: (patch) => updateClubSessionToCloud(patch),
+  creditClubActivityToCloud: (payload) => creditClubActivityToCloud(payload),
 });
+
+// ============================================================================
+// HYBRID LIVE CLUB SESSION BANNER + PUPIL SELF-LOG, STORM & BOUNTY MODALS
+// ============================================================================
+function resolveActivePupilProfile() {
+  const players = chessState.players || [];
+  const tappedId = chessState.virtualChess?.tappedInPlayerId || '';
+  if (tappedId) {
+    const hit = players.find((p) => p.id === tappedId);
+    if (hit) return hit;
+  }
+  try {
+    const passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
+    const cs = String(passport?.callsign || '').trim().toLowerCase();
+    if (cs) {
+      const match = players.find((p) => p && String(p.name || '').trim().toLowerCase() === cs);
+      if (match) return match;
+    }
+  } catch (_) {}
+  return null;
+}
+
+function renderLiveClubSessionBanner() {
+  const sess = chessState.clubSession;
+  if (!sess || !sess.activeMode || sess.activeMode === 'none') return '';
+
+  if (sess.activeMode === 'chaos' && sess.chaos) {
+    const gongRecent =
+      Number(sess.chaos.gongFiredAt || 0) > 0 &&
+      Date.now() - Number(sess.chaos.gongFiredAt || 0) < 90000;
+    return `
+      <div style="background: ${gongRecent ? 'linear-gradient(135deg, #dc2626 0%, #991b1b 100%)' : 'linear-gradient(135deg, #fef2f2 0%, #fff1f2 100%)'}; color: ${gongRecent ? '#ffffff' : '#881337'}; border: 2px solid ${gongRecent ? '#fde047' : '#fda4af'}; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="font-size: 1.5rem;">${gongRecent ? '🚨' : sess.chaos.icon || '🎡'}</span>
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em;">
+              ${gongRecent ? 'CHAIR-SWAP GONG RUNG! SWAP SEATS!' : 'LIVE CLUB RULE · CHAOS WHEEL'}
+            </div>
+            <div style="font-size: 0.92rem; font-weight: 900;">${sess.chaos.title || 'Chaos Rule Active'}</div>
+            <div style="font-size: 0.78rem; font-weight: 700; opacity: 0.9;">${sess.chaos.pupilRule || ''}</div>
+          </div>
+        </div>
+        ${
+          chessState.userRole === 'teacher'
+            ? `<button type="button" onclick="window.switchChessTab('modes')" style="background: #0f172a; color: #ffffff; border: none; border-radius: 7px; padding: 6px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">Open Chaos Board →</button>`
+            : `<button type="button" onclick="window.openOtbSelfLogModal()" style="background: #059669; color: #ffffff; border: none; border-radius: 7px; padding: 7px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">🤝 Log Board Result</button>`
+        }
+      </div>
+    `;
+  }
+
+  if (sess.activeMode === 'civilwar' && sess.civilWar) {
+    const cw = sess.civilWar;
+    const sA = Number(cw.scoreA || 0);
+    const sB = Number(cw.scoreB || 0);
+    const tot = sA + sB;
+    const pctA = tot === 0 ? 50 : Math.max(12, Math.min(88, Math.round((sA / tot) * 100)));
+    const tA = (cw.teamA || ['victory', 'dreadnought']).map((h) => HOUSES[h]?.name || h).join(' + ');
+    const tB = (cw.teamB || ['warrior', 'invincible']).map((h) => HOUSES[h]?.name || h).join(' + ');
+    return `
+      <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; border: 2px solid #38bdf8; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+          <div style="font-size: 0.82rem; font-weight: 900; color: #7dd3fc;">
+            ⚔️ LIVE HOUSE CIVIL WAR · Every Win Pulls the Rope! (⚓ ${tA}: ${sA} vs 🔥 ${tB}: ${sB})
+          </div>
+          ${
+            chessState.userRole !== 'teacher'
+              ? `<button type="button" onclick="window.openOtbSelfLogModal()" style="background: #10b981; color: #ffffff; border: none; border-radius: 7px; padding: 5px 11px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">🤝 Log Physical Board Win</button>`
+              : `<button type="button" onclick="window.switchChessTab('modes')" style="background: #2563eb; color: #ffffff; border: none; border-radius: 7px; padding: 5px 11px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">View Big Rope →</button>`
+          }
+        </div>
+        <div style="width: 100%; height: 14px; background: #dc2626; border-radius: 999px; overflow: hidden; display: flex; border: 1.5px solid #ffffff;">
+          <div style="width: ${pctA}%; background: #2563eb; height: 100%; transition: width 0.35s ease;"></div>
+        </div>
+      </div>
+    `;
+  }
+
+  if (sess.activeMode === 'storm' && sess.storm) {
+    const secsLeft = Math.max(0, Math.ceil((Number(sess.storm.endsAt || 0) - Date.now()) / 1000));
+    if (secsLeft <= 0) return '';
+    return `
+      <div style="background: linear-gradient(135deg, #ecfeff 0%, #cffafe 100%); border: 2px solid #06b6d4; color: #0e7490; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <div style="font-size: 0.74rem; font-weight: 900; text-transform: uppercase;">⚡ LIVE 2-MIN HOUSE PUZZLE STORM · ${Math.floor(secsLeft / 60)}:${String(secsLeft % 60).padStart(2, '0')} LEFT</div>
+          <div style="font-size: 0.88rem; font-weight: 800; color: #0f172a;">Solve 1-move checkmates &amp; forks on your laptop! (+10 XP each · 3 solved = +1 House Point)</div>
+        </div>
+        <button type="button" onclick="window.openLaptopPuzzleStormModal()" style="background: linear-gradient(135deg, #0891b2 0%, #0284c7 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 16px; font-size: 0.84rem; font-weight: 900; cursor: pointer; box-shadow: 0 3px 10px rgba(8,145,178,0.3);">
+          ⚡ Play on My Laptop Now!
+        </button>
+      </div>
+    `;
+  }
+
+  if (sess.activeMode === 'bounties') {
+    return `
+      <div style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%); border: 2px solid #ec4899; color: #831843; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+        <div>
+          <div style="font-size: 0.74rem; font-weight: 900; text-transform: uppercase;">🎯 LIVE BOUNTY HUNTER BOARD IS OPEN!</div>
+          <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Pulled off a Pawn Checkmate, Knight Fork, or Coaching match? Claim bonus House Points + XP!</div>
+        </div>
+        <button type="button" onclick="window.openPupilBountyClaimModal()" style="background: linear-gradient(135deg, #db2777 0%, #be185d 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 15px; font-size: 0.82rem; font-weight: 900; cursor: pointer;">
+          🎉 Claim a Bounty Trick
+        </button>
+      </div>
+    `;
+  }
+
+  return '';
+}
+
+window.openOtbSelfLogModal = function () {
+  const modalCont = getChessModalContainer();
+  if (!modalCont) return;
+  const players = [...(chessState.players || [])].sort((a, b) =>
+    String(a.name || '').localeCompare(String(b.name || '')),
+  );
+  if (players.length < 2) {
+    showChessToast('Need at least 2 players on the Club Ladder to log a board match.', 'warning');
+    return;
+  }
+  const me = resolveActivePupilProfile();
+  const optionsHtml = players
+    .map((p) => {
+      const h = HOUSES[p.house];
+      return `<option value="${p.id}">${p.name} (${h ? h.name : p.house})</option>`;
+    })
+    .join('');
+
+  modalCont.innerHTML = `
+    <div style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; z-index: 99999; padding: 16px;" onclick="if(event.target === this) window.closeChessModal();">
+      <div style="background: #ffffff; border: 2px solid #10b981; border-radius: 14px; max-width: 470px; width: 100%; padding: 22px; box-shadow: 0 20px 45px rgba(0,0,0,0.35); font-family: 'Outfit', sans-serif;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 900; color: #059669; text-transform: uppercase;">♟️ Physical Chessboard Logger</div>
+            <h2 style="margin: 2px 0 0 0; font-size: 1.25rem; font-weight: 900; color: #0f172a;">Log Your Board Game</h2>
+          </div>
+          <button type="button" onclick="window.closeChessModal()" style="background: #f1f5f9; border: none; width: 32px; height: 32px; border-radius: 8px; font-size: 1.2rem; cursor: pointer;">&times;</button>
+        </div>
+
+        <p style="margin: 0 0 14px 0; font-size: 0.84rem; color: #475569; line-height: 1.4;">
+          Played on a wooden board? Log your result here—<strong>both players</strong> immediately earn live <strong>House Points + Chess XP</strong>!
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px;">
+          <div>
+            <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 4px;">1. Your Callsign</label>
+            <select id="otb-self-p1" style="width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 16px; font-weight: 700; color: #0f172a; background: #f8fafc;">
+              <option value="">-- Choose Your Callsign --</option>
+              ${players
+                .map((p) => {
+                  const h = HOUSES[p.house];
+                  return `<option value="${p.id}" ${me && me.id === p.id ? 'selected' : ''}>${p.name} (${h ? h.name : p.house})</option>`;
+                })
+                .join('')}
+            </select>
+          </div>
+
+          <div>
+            <label style="display: block; font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 4px;">2. Who Did You Play?</label>
+            <select id="otb-self-p2" style="width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 16px; font-weight: 700; color: #0f172a; background: #ffffff;">
+              <option value="">-- Choose Opponent Callsign --</option>
+              ${optionsHtml}
+            </select>
+          </div>
+        </div>
+
+        <div style="font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px;">3. Tap Your Result:</div>
+        <div style="display: grid; grid-template-columns: 1fr; gap: 8px;">
+          <button type="button" onclick="window.submitOtbSelfLog('win')" style="min-height: 46px; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; border-radius: 9px; padding: 10px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
+            🏆 I Won (+3 House Pts · +30 XP)
+          </button>
+          <button type="button" onclick="window.submitOtbSelfLog('draw')" style="min-height: 44px; background: #f59e0b; color: #0f172a; border: none; border-radius: 9px; padding: 10px; font-size: 0.9rem; font-weight: 900; cursor: pointer;">
+            🤝 We Drew (+2 House Pts · +20 XP each)
+          </button>
+          <button type="button" onclick="window.submitOtbSelfLog('loss')" style="min-height: 44px; background: #334155; color: #ffffff; border: none; border-radius: 9px; padding: 10px; font-size: 0.88rem; font-weight: 800; cursor: pointer;">
+            ♟️ I Lost (+1 Participation Pt · +15 XP)
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+};
+
+window.submitOtbSelfLog = async function (outcome) {
+  const p1Id = document.getElementById('otb-self-p1')?.value || '';
+  const p2Id = document.getElementById('otb-self-p2')?.value || '';
+  if (!p1Id || !p2Id) {
+    showChessToast('Please pick both your Callsign and your opponent!', 'warning');
+    return;
+  }
+  if (p1Id === p2Id) {
+    showChessToast('You cannot log a game against yourself!', 'warning');
+    return;
+  }
+  const p1 = (chessState.players || []).find((p) => p.id === p1Id);
+  const p2 = (chessState.players || []).find((p) => p.id === p2Id);
+  if (!p1 || !p2) return;
+
+  if (!chessState.virtualChess) chessState.virtualChess = createDefaultVirtualChessState();
+  chessState.virtualChess.tappedInPlayerId = p1.id;
+
+  const claimId = `otb_${p1.id}_${Date.now()}_${Math.floor(Math.random() * 999)}`;
+  const res = await submitOtbSelfLogToCloud({
+    claimId,
+    playerId: p1.id,
+    callsign: p1.name,
+    opponentId: p2.id,
+    opponentCallsign: p2.name,
+    outcome,
+  });
+
+  if (!res.ok) {
+    showChessToast(res.error || 'Could not log board match right now.', 'error');
+    return;
+  }
+
+  // Update local view immediately so the pupil sees their points straight away
+  p1.games = (Number(p1.games) || 0) + 1;
+  p2.games = (Number(p2.games) || 0) + 1;
+  if (outcome === 'win') {
+    p1.won = (Number(p1.won) || 0) + 1;
+    p2.lost = (Number(p2.lost) || 0) + 1;
+  } else if (outcome === 'loss') {
+    p2.won = (Number(p2.won) || 0) + 1;
+    p1.lost = (Number(p1.lost) || 0) + 1;
+  } else {
+    p1.drawn = (Number(p1.drawn) || 0) + 1;
+    p2.drawn = (Number(p2.drawn) || 0) + 1;
+  }
+  p1.practiceXp = (Number(p1.practiceXp) || 0) + (res.xpAwarded || 0);
+  p2.practiceXp = (Number(p2.practiceXp) || 0) + (res.oppXpAwarded || 0);
+  autoSortPlayersByPoints();
+
+  playClubSound('win');
+  window.closeChessModal();
+  renderChessHubView();
+  showChessToast(
+    `✅ Logged! ${p1.name}: +${res.housePtsAwarded} House Pts · +${res.xpAwarded} XP (Opponent: +${res.oppHousePtsAwarded} Pt · +${res.oppXpAwarded} XP)`,
+    'success',
+  );
+};
+
+window.openPupilBountyClaimModal = function () {
+  const modalCont = getChessModalContainer();
+  if (!modalCont) return;
+  const players = [...(chessState.players || [])].sort((a, b) =>
+    String(a.name || '').localeCompare(String(b.name || '')),
+  );
+  const me = resolveActivePupilProfile();
+
+  modalCont.innerHTML = `
+    <div style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; z-index: 99999; padding: 16px;" onclick="if(event.target === this) window.closeChessModal();">
+      <div style="background: #ffffff; border: 2px solid #ec4899; border-radius: 14px; max-width: 680px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 20px; box-shadow: 0 20px 45px rgba(0,0,0,0.35); font-family: 'Outfit', sans-serif;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 900; color: #db2777; text-transform: uppercase;">🎯 Live Bounty Hunter Board</div>
+            <h2 style="margin: 2px 0 0 0; font-size: 1.25rem; font-weight: 900; color: #0f172a;">Claim a Chess Trick!</h2>
+          </div>
+          <button type="button" onclick="window.closeChessModal()" style="background: #f1f5f9; border: none; width: 32px; height: 32px; border-radius: 8px; font-size: 1.2rem; cursor: pointer;">&times;</button>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-bottom: 14px;">
+          <div>
+            <label style="display: block; font-size: 0.74rem; font-weight: 800; color: #334155; margin-bottom: 4px;">Your Callsign</label>
+            <select id="bounty-pupil-select" style="width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 16px; font-weight: 700;">
+              <option value="">-- Choose Your Callsign --</option>
+              ${players
+                .map(
+                  (p) =>
+                    `<option value="${p.id}" ${me && me.id === p.id ? 'selected' : ''}>${p.name} (${HOUSES[p.house]?.name || p.house})</option>`,
+                )
+                .join('')}
+            </select>
+          </div>
+          <div>
+            <label style="display: block; font-size: 0.74rem; font-weight: 800; color: #334155; margin-bottom: 4px;">Witness / Opponent (Optional)</label>
+            <input id="bounty-witness-input" type="text" placeholder="e.g. opponent Callsign" style="width: 100%; min-height: 44px; padding: 8px 10px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 16px; box-sizing: border-box;" />
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px;">
+          ${CLUB_BOUNTIES.map(
+            (b) => `
+            <button type="button" onclick="window.submitPupilBountyClaim('${b.id}')" style="text-align: left; background: #fdf2f8; border: 1.5px solid ${b.color}; border-radius: 10px; padding: 11px; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between; gap: 6px;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-size: 1.4rem;">${b.icon}</span>
+                <span style="background: ${b.color}; color: #ffffff; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 900;">+${b.pts} Pts · +${b.pts * 15} XP</span>
+              </div>
+              <div style="font-size: 0.88rem; font-weight: 900; color: #0f172a;">${b.title}</div>
+              <div style="font-size: 0.76rem; color: #475569; line-height: 1.3;">${b.desc}</div>
+            </button>
+          `,
+          ).join('')}
+        </div>
+      </div>
+    </div>
+  `;
+};
+
+window.submitPupilBountyClaim = async function (bountyId) {
+  const pId = document.getElementById('bounty-pupil-select')?.value || '';
+  const witness = document.getElementById('bounty-witness-input')?.value?.trim() || '';
+  const p = (chessState.players || []).find((x) => x.id === pId);
+  if (!p) {
+    showChessToast('Choose your Callsign first!', 'warning');
+    return;
+  }
+  const res = await submitClubBountyClaimToCloud({
+    claimId: `bty_${p.id}_${bountyId}_${Date.now()}`,
+    playerId: p.id,
+    callsign: p.name,
+    house: p.house,
+    bountyId,
+    witnessCallsign: witness,
+  });
+  if (!res.ok) {
+    showChessToast(res.error || 'Could not claim bounty right now.', 'error');
+    return;
+  }
+  if (res.clubSession) chessState.clubSession = res.clubSession;
+  p.bonusPoints = (Number(p.bonusPoints) || 0) + (res.housePtsAwarded || 0);
+  p.practiceXp = (Number(p.practiceXp) || 0) + (res.xpAwarded || 0);
+  autoSortPlayersByPoints();
+  playClubSound('bounty');
+  window.closeChessModal();
+  renderChessHubView();
+  showChessToast(
+    `🎉 BOUNTY CLAIMED! +${res.housePtsAwarded} House Pts & +${res.xpAwarded} XP banked live!`,
+    'success',
+  );
+};
+
+window.openLaptopPuzzleStormModal = function () {
+  const storm = chessState.clubSession?.storm;
+  if (!storm || chessState.clubSession?.activeMode !== 'storm' || Date.now() > Number(storm.endsAt || 0)) {
+    showChessToast('No live 2-Min Puzzle Storm is running right now.', 'info');
+    return;
+  }
+  const me = resolveActivePupilProfile();
+  if (!me) {
+    showChessToast('Tap your Callsign in the dropdown first so your points count!', 'warning');
+    return;
+  }
+  if (!chessState.laptopStorm || chessState.laptopStorm.runId !== storm.runId) {
+    const order = PUZZLE_STORM_DECK.map((_, idx) => idx).sort(() => 0.5 - Math.random());
+    chessState.laptopStorm = {
+      runId: storm.runId,
+      order,
+      pos: 0,
+      selected: null,
+      solved: Number(storm.pupilScores?.[me.id]?.solved || 0),
+    };
+  }
+  renderLaptopPuzzleStormModal();
+};
+
+function renderLaptopPuzzleStormModal() {
+  const modalCont = getChessModalContainer();
+  if (!modalCont) return;
+  const storm = chessState.clubSession?.storm;
+  const ls = chessState.laptopStorm;
+  if (!storm || !ls) return;
+
+  const secsLeft = Math.max(0, Math.ceil((Number(storm.endsAt || 0) - Date.now()) / 1000));
+  const puz = PUZZLE_STORM_DECK[ls.order[ls.pos]] || PUZZLE_STORM_DECK[0];
+  const glyphMap = {
+    K: '♔', Q: '♕', R: '♖', B: '♗', N: '♘', P: '♙',
+    k: '♚', q: '♛', r: '♜', b: '♝', n: '♞', p: '♟',
+  };
+
+  let squaresHtml = '';
+  for (let r = 0; r < 8; r++) {
+    for (let c = 0; c < 8; c++) {
+      const ch = puz.board[r][c];
+      const isLight = (r + c) % 2 === 0;
+      const isSel = ls.selected && ls.selected[0] === r && ls.selected[1] === c;
+      const bg = isSel ? '#38bdf8' : isLight ? '#eadbc2' : '#8b5e3c';
+      const isW = ch !== '.' && ch === ch.toUpperCase();
+      squaresHtml += `
+        <div onclick="window.handleLaptopStormSquareTap(${r}, ${c})" style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.5rem, 5vw, 2.3rem); cursor: pointer; user-select: none; color: ${isW ? '#ffffff' : '#0f172a'}; -webkit-text-stroke: ${isW ? '1.5px #0f172a' : '1px rgba(255,255,255,0.85)'};">
+          ${glyphMap[ch] || ''}
+        </div>
+      `;
+    }
+  }
+
+  modalCont.innerHTML = `
+    <div style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.84); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; z-index: 99999; padding: 14px;" onclick="if(event.target === this) window.closeChessModal();">
+      <div style="background: #0f172a; color: #ffffff; border: 2px solid #06b6d4; border-radius: 14px; max-width: 440px; width: 100%; padding: 16px; font-family: 'Outfit', sans-serif;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+          <div id="laptop-storm-clock" style="font-size: 0.84rem; font-weight: 900; color: ${secsLeft <= 15 ? '#f87171' : '#38bdf8'};">⚡ LIVE PUZZLE STORM · ${Math.floor(secsLeft / 60)}:${String(secsLeft % 60).padStart(2, '0')}</div>
+          <div style="font-size: 0.84rem; font-weight: 900; color: #fbbf24;">Solved: ${ls.solved} (${ls.solved * 10} XP)</div>
+          <button type="button" onclick="window.closeChessModal()" style="background: #1e293b; color: #ffffff; border: none; width: 28px; height: 28px; border-radius: 6px; cursor: pointer;">&times;</button>
+        </div>
+        <div style="background: #0891b2; border-radius: 8px; padding: 8px 10px; font-size: 0.85rem; font-weight: 900; text-align: center; margin-bottom: 10px;">
+          ${secsLeft <= 0 ? '⏰ TIME UP! Great work—check the big screen!' : puz.prompt}
+        </div>
+        <div style="width: 100%; aspect-ratio: 1; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); border: 3px solid #334155; border-radius: 8px; overflow: hidden; ${secsLeft <= 0 ? 'pointer-events: none; opacity: 0.6;' : ''}">
+          ${squaresHtml}
+        </div>
+      </div>
+    </div>
+  `;
+
+  if (typeof window !== 'undefined') {
+    if (window.__laptopStormClockInterval) {
+      clearInterval(window.__laptopStormClockInterval);
+      window.__laptopStormClockInterval = null;
+    }
+    if (secsLeft > 0) {
+      window.__laptopStormClockInterval = setInterval(() => {
+        const clkEl = document.getElementById('laptop-storm-clock');
+        const curStorm = chessState.clubSession?.storm;
+        if (!clkEl || !curStorm) {
+          clearInterval(window.__laptopStormClockInterval);
+          window.__laptopStormClockInterval = null;
+          return;
+        }
+        const rem = Math.max(0, Math.ceil((Number(curStorm.endsAt || 0) - Date.now()) / 1000));
+        clkEl.textContent = `⚡ LIVE PUZZLE STORM · ${Math.floor(rem / 60)}:${String(rem % 60).padStart(2, '0')}`;
+        clkEl.style.color = rem <= 15 ? '#f87171' : '#38bdf8';
+        if (rem <= 0) {
+          clearInterval(window.__laptopStormClockInterval);
+          window.__laptopStormClockInterval = null;
+          renderLaptopPuzzleStormModal();
+        }
+      }, 1000);
+    }
+  }
+}
+
+window.handleLaptopStormSquareTap = async function (r, c) {
+  const ls = chessState.laptopStorm;
+  const storm = chessState.clubSession?.storm;
+  if (!ls || !storm) return;
+  const puz = PUZZLE_STORM_DECK[ls.order[ls.pos]];
+  if (!puz) return;
+
+  const ch = puz.board[r][c];
+  const side = ch === '.' ? null : ch === ch.toUpperCase() ? 'w' : 'b';
+
+  if (!ls.selected) {
+    if (side === puz.side) {
+      ls.selected = [r, c];
+      renderLaptopPuzzleStormModal();
+    }
+    return;
+  }
+  const [sr, sc] = ls.selected;
+  if (sr === r && sc === c) {
+    ls.selected = null;
+    renderLaptopPuzzleStormModal();
+    return;
+  }
+  if (side === puz.side) {
+    ls.selected = [r, c];
+    renderLaptopPuzzleStormModal();
+    return;
+  }
+
+  const matchFrom = puz.from[0] === sr && puz.from[1] === sc;
+  const matchTo = puz.to.some(([tr, tc]) => tr === r && tc === c);
+  ls.selected = null;
+
+  if (matchFrom && matchTo) {
+    playClubSound('win');
+    ls.solved += 1;
+    ls.pos = (ls.pos + 1) % ls.order.length;
+    renderLaptopPuzzleStormModal();
+    const me = resolveActivePupilProfile();
+    if (me) {
+      const res = await submitClubStormSolveToCloud({
+        runId: storm.runId,
+        solveId: `stm_${me.id}_${ls.solved}_${Date.now()}`,
+        playerId: me.id,
+        callsign: me.name,
+        house: me.house,
+      });
+      if (res.ok) {
+        if (res.clubSession) chessState.clubSession = res.clubSession;
+        me.practiceXp = (Number(me.practiceXp) || 0) + (res.xpAwarded || 0);
+        if (res.housePtsAwarded > 0) {
+          me.bonusPoints = (Number(me.bonusPoints) || 0) + res.housePtsAwarded;
+          autoSortPlayersByPoints();
+          showChessToast(`🏆 3 Puzzles Solved! +10 XP & +1 Bonus House Point!`, 'success');
+        }
+      }
+    }
+  } else {
+    playClubSound('wrong');
+    showChessToast('❌ Try again — look for the winning move!', 'warning');
+    renderLaptopPuzzleStormModal();
+  }
+};
 
 // ============================================================================
 // PRACTICE XP -> HOUSE POINTS ENGINE & TEACHER 1-CLICK APPROVAL INBOX

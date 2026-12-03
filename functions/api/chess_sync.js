@@ -258,6 +258,16 @@ function pickUniqueRoomCallsign(preferred, existingPupils, myId) {
 
 const DAILY_CLOUD_XP_CAP = 150;
 const CHESS_SCORING = { WIN: 3, DRAW: 2, PARTICIPATION: 1 };
+const ALLOWED_CLUB_BOUNTIES = {
+  b_pawn_mate: { id: 'b_pawn_mate', title: 'Humble Pawn Checkmate', icon: '♟️', pts: 4 },
+  b_knight_fork: { id: 'b_knight_fork', title: 'Royal Knight Fork', icon: '🐴', pts: 3 },
+  b_giant_slayer: { id: 'b_giant_slayer', title: 'Giant Slayer', icon: '🗡️', pts: 4 },
+  b_castle_win: { id: 'b_castle_win', title: 'Fortress Commander', icon: '🏰', pts: 2 },
+  b_twin_towers: { id: 'b_twin_towers', title: 'Twin Towers Survivor', icon: '♖', pts: 2 },
+  b_double_queen: { id: 'b_double_queen', title: 'Double Queen Coronation', icon: '👑', pts: 3 },
+  b_coach_buddy: { id: 'b_coach_buddy', title: 'Grandmaster Coach', icon: '🤝', pts: 3 },
+  b_center_mate: { id: 'b_center_mate', title: 'Middle-of-the-Board Mate', icon: '🎯', pts: 3 },
+};
 
 function calculateClubPlayerPoints(p) {
   if (!p) return 0;
@@ -375,16 +385,12 @@ function mergeMonotonicPracticeXpFromCloud(incoming, existing) {
   if (!Array.isArray(incoming.matches)) incoming.matches = [];
   const incomingMatchIds = new Set(incoming.matches.map((m) => m && m.id).filter(Boolean));
   const missingBonusByPlayer = new Map();
+  const missingOtbMatches = [];
 
   if (Array.isArray(existing.matches)) {
     for (const m of existing.matches) {
-      if (
-        m &&
-        m.result === 'BONUS' &&
-        typeof m.id === 'string' &&
-        m.id.startsWith('xp_b_') &&
-        !incomingMatchIds.has(m.id)
-      ) {
+      if (!m || typeof m.id !== 'string' || incomingMatchIds.has(m.id)) continue;
+      if (m.result === 'BONUS' && m.id.startsWith('xp_b_')) {
         incoming.matches.unshift(m);
         incomingMatchIds.add(m.id);
         if (m.whiteId) {
@@ -393,11 +399,45 @@ function mergeMonotonicPracticeXpFromCloud(incoming, existing) {
             (missingBonusByPlayer.get(m.whiteId) || 0) + (Number(m.bonusPoints) || 0),
           );
         }
+      } else if (m.id.startsWith('otb_')) {
+        incoming.matches.unshift(m);
+        incomingMatchIds.add(m.id);
+        missingOtbMatches.push(m);
       }
     }
   }
 
   let needsResort = false;
+  const incomingById = new Map(incoming.players.filter((p) => p && p.id).map((p) => [p.id, p]));
+  for (const m of missingOtbMatches) {
+    const pw = m.whiteId ? incomingById.get(m.whiteId) : null;
+    const pb = m.blackId ? incomingById.get(m.blackId) : null;
+    if (pw) pw.games = (Number(pw.games) || 0) + 1;
+    if (pb) pb.games = (Number(pb.games) || 0) + 1;
+    if (m.result === '1-0') {
+      if (pw) {
+        pw.won = (Number(pw.won) || 0) + 1;
+        pw.rating = (Number(pw.rating) || 1000) + 15;
+      }
+      if (pb) {
+        pb.lost = (Number(pb.lost) || 0) + 1;
+        pb.rating = Math.max(800, (Number(pb.rating) || 1000) - 15);
+      }
+    } else if (m.result === '0-1') {
+      if (pb) {
+        pb.won = (Number(pb.won) || 0) + 1;
+        pb.rating = (Number(pb.rating) || 1000) + 15;
+      }
+      if (pw) {
+        pw.lost = (Number(pw.lost) || 0) + 1;
+        pw.rating = Math.max(800, (Number(pw.rating) || 1000) - 15);
+      }
+    } else {
+      if (pw) pw.drawn = (Number(pw.drawn) || 0) + 1;
+      if (pb) pb.drawn = (Number(pb.drawn) || 0) + 1;
+    }
+    needsResort = true;
+  }
   for (const p of incoming.players) {
     if (!p || !p.id) continue;
     const prev = existingById.get(p.id);
@@ -633,9 +673,60 @@ export async function handleChessSyncRequest(request, env) {
   const feedBlobKey = scopedKey('club_feed', roomParam);
   const botBlobKey = scopedKey('bot_stats', roomParam);
   const activeDuelsKey = scopedKey('active_duels', roomParam);
+  const clubSessionKey = scopedKey('club_session', roomParam);
   const siegeBoardKey = scopedKey('siege_leaderboard_v1', roomParam);
   const recallBoardKey = scopedKey('recall_leaderboard_v1', roomParam);
   const schoolBoardKey = scopedKey('school_rankings_v1', roomParam);
+
+  function maybePullCivilWarRope(clubSession, { house, pts = 3, label = '', allianceOverride = null }) {
+    if (!clubSession || clubSession.activeMode !== 'civilwar' || !clubSession.civilWar) {
+      return false;
+    }
+    const cw = clubSession.civilWar;
+    const teamA = Array.isArray(cw.teamA) ? cw.teamA : ['victory', 'dreadnought'];
+    const teamB = Array.isArray(cw.teamB) ? cw.teamB : ['warrior', 'invincible'];
+    const recent = Array.isArray(cw.recentEvents) ? [...cw.recentEvents] : [];
+    const safePts = Math.max(1, Math.min(10, Math.round(Number(pts) || 1)));
+
+    if (allianceOverride === 'draw') {
+      cw.scoreA = (Number(cw.scoreA) || 0) + 1;
+      cw.scoreB = (Number(cw.scoreB) || 0) + 1;
+      recent.unshift({
+        id: `cw_ev_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        label: label || 'Draw (+1 each)',
+        house: house || 'victory',
+        alliance: 'draw',
+        pts: 1,
+        at: Date.now(),
+      });
+    } else if (allianceOverride === 'A' || (house && teamA.includes(house))) {
+      cw.scoreA = (Number(cw.scoreA) || 0) + safePts;
+      recent.unshift({
+        id: `cw_ev_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        label: label || 'Fleet Alliance Point',
+        house: house || teamA[0],
+        alliance: 'A',
+        pts: safePts,
+        at: Date.now(),
+      });
+    } else if (allianceOverride === 'B' || (house && teamB.includes(house))) {
+      cw.scoreB = (Number(cw.scoreB) || 0) + safePts;
+      recent.unshift({
+        id: `cw_ev_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+        label: label || 'Iron Alliance Point',
+        house: house || teamB[0],
+        alliance: 'B',
+        pts: safePts,
+        at: Date.now(),
+      });
+    } else {
+      return false;
+    }
+
+    cw.recentEvents = recent.slice(0, 14);
+    clubSession.updatedAt = Date.now();
+    return true;
+  }
 
   function computeCurrentMondayIso(d = new Date()) {
     const dow = d.getUTCDay() || 7;
@@ -763,6 +854,85 @@ export async function handleChessSyncRequest(request, env) {
       await writeStoreAndMemory(kv, schoolBoardKey, board);
     }
     return board;
+  }
+
+  async function creditSchoolRankingsBatch(credits = [], houseBonuses = []) {
+    const validCredits = (Array.isArray(credits) ? credits : []).filter(
+      (c) => c && (Number(c.xp) > 0 || Number(c.housePts) > 0),
+    );
+    const validBonuses = (Array.isArray(houseBonuses) ? houseBonuses : []).filter(
+      (b) => b && ALLOWED_HOUSES.has(b.house) && Number(b.housePts) > 0,
+    );
+    if (validCredits.length === 0 && validBonuses.length === 0) return;
+
+    const sBoard = await readAndNormalizeSchoolBoard();
+    const sEntries = Array.isArray(sBoard.entries) ? [...sBoard.entries] : [];
+    const nextHouseTotals = {
+      victory: Number(sBoard.houseTotals?.victory) || 0,
+      warrior: Number(sBoard.houseTotals?.warrior) || 0,
+      dreadnought: Number(sBoard.houseTotals?.dreadnought) || 0,
+      invincible: Number(sBoard.houseTotals?.invincible) || 0,
+    };
+
+    for (const c of validCredits) {
+      const callsign = String(c.callsign || '').trim();
+      const house = String(c.house || '').trim().toLowerCase();
+      const xp = Math.max(0, Math.min(200, Math.round(Number(c.xp) || 0)));
+      const housePts = Math.max(0, Math.min(15, Math.round(Number(c.housePts) || 0)));
+      if (!ALLOWED_HOUSES.has(house)) continue;
+
+      if (housePts > 0) {
+        nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePts;
+      }
+
+      if (ALLOWED_JOIN_CALLSIGNS.has(callsign) && xp > 0) {
+        const matchIdx = sEntries.findIndex(
+          (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase(),
+        );
+        if (matchIdx >= 0) {
+          const prev = sEntries[matchIdx];
+          sEntries[matchIdx] = {
+            ...prev,
+            chessPts: (Number(prev.chessPts) || 0) + xp,
+            updatedAt: Date.now(),
+          };
+        } else {
+          sEntries.push({
+            id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+            slotKey: `cs:${callsign.toLowerCase()}::UNSET`,
+            pinHash: '',
+            callsign,
+            initials: '',
+            house,
+            yearGroup: 'Y9',
+            seasonPts: 0,
+            weeklyPts: 0,
+            blitzPts: 0,
+            siegePts: 0,
+            studyPts: 0,
+            lessonsRead: 0,
+            chessPts: xp,
+            runs: 1,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+          });
+        }
+      }
+    }
+
+    for (const b of validBonuses) {
+      const housePts = Math.max(0, Math.min(20, Math.round(Number(b.housePts) || 0)));
+      if (housePts > 0) {
+        nextHouseTotals[b.house] = (nextHouseTotals[b.house] || 0) + housePts;
+      }
+    }
+
+    await writeStoreAndMemory(kv, schoolBoardKey, {
+      ...sBoard,
+      entries: sEntries,
+      houseTotals: nextHouseTotals,
+      updatedAt: Date.now(),
+    });
   }
 
   function sanitizeSchoolEntriesForPublic(entries) {
@@ -1266,13 +1436,14 @@ export async function handleChessSyncRequest(request, env) {
       });
     }
 
-    const [data, xpInbox, joinInbox, feedBox, botBox, activeDuels] = await Promise.all([
+    const [data, xpInbox, joinInbox, feedBox, botBox, activeDuels, clubSession] = await Promise.all([
       readStoreOrMemory(kv, blobKey, null),
       readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {} }),
       readStoreOrMemory(kv, joinBlobKey, { requests: [] }),
       readStoreOrMemory(kv, feedBlobKey, { items: [] }),
       readStoreOrMemory(kv, botBlobKey, { bots: {} }),
       pruneAndReadActiveDuels(),
+      readStoreOrMemory(kv, clubSessionKey, { activeMode: 'none', updatedAt: 0 }),
     ]);
 
     if (data && Array.isArray(data.players)) {
@@ -1374,6 +1545,7 @@ export async function handleChessSyncRequest(request, env) {
           clubFeed,
           botStats,
           activeDuels,
+          clubSession,
         }),
         { status: 200, headers: secHeaders },
       );
@@ -1387,6 +1559,7 @@ export async function handleChessSyncRequest(request, env) {
           clubFeed,
           botStats,
           activeDuels,
+          clubSession,
           kvReady: Boolean(kv),
         }
       : {
@@ -1396,6 +1569,7 @@ export async function handleChessSyncRequest(request, env) {
           clubFeed,
           botStats,
           activeDuels,
+          clubSession,
           kvReady: Boolean(kv),
         };
 
@@ -2677,6 +2851,20 @@ export async function handleChessSyncRequest(request, env) {
         });
       }
 
+      if ((outcome === 'win' || outcome === 'draw') && ALLOWED_HOUSES.has(house)) {
+        const clubSession = await readStoreOrMemory(kv, clubSessionKey, { activeMode: 'none', updatedAt: 0 });
+        if (
+          maybePullCivilWarRope(clubSession, {
+            house,
+            pts: outcome === 'win' ? 3 : 1,
+            allianceOverride: outcome === 'draw' ? 'draw' : null,
+            label: `${callsign} (${source === 'online_duel' ? 'Live Duel' : 'Bot Win'})`,
+          })
+        ) {
+          await writeStoreAndMemory(kv, clubSessionKey, clubSession);
+        }
+      }
+
       return new Response(
         JSON.stringify({
           success: true,
@@ -2686,6 +2874,478 @@ export async function handleChessSyncRequest(request, env) {
           bonusHousePts,
           dailyTotal: dailyTotals[ledgerKey],
         }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Pupil Self-Log for Physical Over-the-Board Games (Auto-Live XP + House Points)
+    if (effectiveAction === 'otb_self_log') {
+      const playerId = String(parsedPayload.playerId || '').trim();
+      const opponentId = String(parsedPayload.opponentId || '').trim();
+      const callsign = sanitizeLabel(parsedPayload.callsign, 48);
+      const opponentCallsign = sanitizeLabel(parsedPayload.opponentCallsign, 48);
+      const outcome = ['win', 'draw', 'loss'].includes(parsedPayload.outcome)
+        ? parsedPayload.outcome
+        : '';
+      const rawClaimId = String(parsedPayload.claimId || `otb_${Date.now()}`).slice(0, 64);
+      const cleanClaimId = rawClaimId.replace(/[^a-zA-Z0-9_-]/g, '');
+
+      if (
+        !/^p_\d{4,20}$/.test(playerId) ||
+        !/^p_\d{4,20}$/.test(opponentId) ||
+        playerId === opponentId ||
+        !outcome
+      ) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Please choose your opponent and match result.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const [xpInbox, liveData, clubSession] = await Promise.all([
+        readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {}, processedIds: [], dailyOtbLogs: {} }),
+        readStoreOrMemory(kv, blobKey, null),
+        readStoreOrMemory(kv, clubSessionKey, { activeMode: 'none', updatedAt: 0 }),
+      ]);
+
+      const processedSet = new Set(Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : []);
+      if (processedSet.has(rawClaimId)) {
+        return new Response(
+          JSON.stringify({ ok: true, duplicate: true, xpAwarded: 0, housePtsAwarded: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      const dailyOtbLogs =
+        xpInbox.dailyOtbLogs && typeof xpInbox.dailyOtbLogs === 'object' ? { ...xpInbox.dailyOtbLogs } : {};
+      Object.keys(dailyOtbLogs).forEach((k) => {
+        if (!k.startsWith(todayKey + ':')) delete dailyOtbLogs[k];
+      });
+      const otbKey = `${todayKey}:${playerId}`;
+      const loggedToday = Number(dailyOtbLogs[otbKey] || 0);
+      if (loggedToday >= 6) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            capped: true,
+            error: "You've logged 6 physical board games today — great session!",
+          }),
+          { status: 429, headers: secHeaders },
+        );
+      }
+
+      if (!liveData || !Array.isArray(liveData.players)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Club Ladder is not synced yet.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const p1 = liveData.players.find(
+        (p) =>
+          p &&
+          (p.id === playerId || (callsign && String(p.name || '').toLowerCase() === callsign.toLowerCase())),
+      );
+      const p2 = liveData.players.find(
+        (p) =>
+          p &&
+          (p.id === opponentId ||
+            (opponentCallsign && String(p.name || '').toLowerCase() === opponentCallsign.toLowerCase())),
+      );
+      if (!p1 || !p2 || p1.id === p2.id) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Both players must be on the Club Ladder.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      let resultStr = '1-0';
+      let xpAwarded = 15;
+      let housePtsAwarded = 1;
+      let oppXpAwarded = 15;
+      let oppHousePtsAwarded = 1;
+
+      p1.games = (Number(p1.games) || 0) + 1;
+      p2.games = (Number(p2.games) || 0) + 1;
+
+      if (outcome === 'win') {
+        resultStr = '1-0';
+        p1.won = (Number(p1.won) || 0) + 1;
+        p2.lost = (Number(p2.lost) || 0) + 1;
+        p1.rating = (Number(p1.rating) || 1000) + 15;
+        p2.rating = Math.max(800, (Number(p2.rating) || 1000) - 15);
+        xpAwarded = 30;
+        housePtsAwarded = 3;
+        oppXpAwarded = 15;
+        oppHousePtsAwarded = 1;
+      } else if (outcome === 'loss') {
+        resultStr = '0-1';
+        p2.won = (Number(p2.won) || 0) + 1;
+        p1.lost = (Number(p1.lost) || 0) + 1;
+        p2.rating = (Number(p2.rating) || 1000) + 15;
+        p1.rating = Math.max(800, (Number(p1.rating) || 1000) - 15);
+        xpAwarded = 15;
+        housePtsAwarded = 1;
+        oppXpAwarded = 30;
+        oppHousePtsAwarded = 3;
+      } else {
+        resultStr = '½-½';
+        p1.drawn = (Number(p1.drawn) || 0) + 1;
+        p2.drawn = (Number(p2.drawn) || 0) + 1;
+        xpAwarded = 20;
+        housePtsAwarded = 2;
+        oppXpAwarded = 20;
+        oppHousePtsAwarded = 2;
+      }
+
+      p1.practiceXp = (Number(p1.practiceXp) || 0) + xpAwarded;
+      p2.practiceXp = (Number(p2.practiceXp) || 0) + oppXpAwarded;
+
+      if (!Array.isArray(liveData.matches)) liveData.matches = [];
+      liveData.matches.unshift({
+        id: `otb_${cleanClaimId}`,
+        date: 'Physical Board (Self-Logged)',
+        timestamp: Date.now(),
+        round: 'Period 6 Board',
+        white: p1.name,
+        black: p2.name,
+        whiteId: p1.id,
+        blackId: p2.id,
+        whiteHouse: p1.house,
+        blackHouse: p2.house,
+        result: resultStr,
+        opening: 'Physical Board Match',
+      });
+      sortClubPlayersInPlace(liveData.players);
+      liveData.syncedAt = Date.now();
+
+      processedSet.add(rawClaimId);
+      dailyOtbLogs[otbKey] = loggedToday + 1;
+
+      const writes = [
+        writeStoreAndMemory(kv, blobKey, liveData),
+        writeStoreAndMemory(kv, xpBlobKey, {
+          ...xpInbox,
+          claims: Array.isArray(xpInbox.claims) ? xpInbox.claims : [],
+          dailyTotals: xpInbox.dailyTotals || {},
+          dailyOtbLogs,
+          processedIds: [...processedSet].slice(-300),
+        }),
+        creditSchoolRankingsBatch([
+          { callsign: p1.name, house: p1.house, xp: xpAwarded, housePts: housePtsAwarded },
+          { callsign: p2.name, house: p2.house, xp: oppXpAwarded, housePts: oppHousePtsAwarded },
+        ]),
+      ];
+
+      if (
+        maybePullCivilWarRope(clubSession, {
+          house: outcome === 'loss' ? p2.house : p1.house,
+          pts: outcome === 'draw' ? 1 : 3,
+          allianceOverride: outcome === 'draw' ? 'draw' : null,
+          label:
+            outcome === 'draw'
+              ? `${p1.name} vs ${p2.name} Draw`
+              : `${outcome === 'win' ? p1.name : p2.name} Board Win`,
+        })
+      ) {
+        writes.push(writeStoreAndMemory(kv, clubSessionKey, clubSession));
+      }
+
+      await Promise.all(writes);
+
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          xpAwarded,
+          housePtsAwarded,
+          oppXpAwarded,
+          oppHousePtsAwarded,
+          syncedAt: liveData.syncedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Pupil Live Bounty Claim (Server-Validated Bounty Points -> House Pts + XP)
+    if (effectiveAction === 'club_bounty_claim') {
+      const playerId = String(parsedPayload.playerId || '').trim();
+      const callsign = sanitizeLabel(parsedPayload.callsign, 48);
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const bountyId = String(parsedPayload.bountyId || '').trim();
+      const witnessCallsign = sanitizeLabel(parsedPayload.witnessCallsign || '', 48);
+      const rawClaimId = String(parsedPayload.claimId || `bty_${Date.now()}`).slice(0, 64);
+      const cleanClaimId = rawClaimId.replace(/[^a-zA-Z0-9_-]/g, '');
+
+      const bounty = ALLOWED_CLUB_BOUNTIES[bountyId];
+      if (!/^p_\d{4,20}$/.test(playerId) || !callsign || !bounty) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Invalid bounty claim.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const [xpInbox, liveData, clubSession] = await Promise.all([
+        readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {}, processedIds: [], dailyBounties: {} }),
+        readStoreOrMemory(kv, blobKey, null),
+        readStoreOrMemory(kv, clubSessionKey, { activeMode: 'none', updatedAt: 0 }),
+      ]);
+
+      const processedSet = new Set(Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : []);
+      if (processedSet.has(rawClaimId)) {
+        return new Response(
+          JSON.stringify({ ok: true, duplicate: true, xpAwarded: 0, housePtsAwarded: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      const dailyBounties =
+        xpInbox.dailyBounties && typeof xpInbox.dailyBounties === 'object' ? { ...xpInbox.dailyBounties } : {};
+      Object.keys(dailyBounties).forEach((k) => {
+        if (!k.startsWith(todayKey + ':')) delete dailyBounties[k];
+      });
+      const countKey = `${todayKey}:${playerId}`;
+      const sameKey = `${todayKey}:${playerId}:${bountyId}`;
+      if (Number(dailyBounties[sameKey] || 0) >= 1) {
+        return new Response(
+          JSON.stringify({ ok: false, error: `You've already claimed "${bounty.title}" today!` }),
+          { status: 429, headers: secHeaders },
+        );
+      }
+      if (Number(dailyBounties[countKey] || 0) >= 3) {
+        return new Response(
+          JSON.stringify({ ok: false, error: "You've claimed 3 Bounties today — save some for next week!" }),
+          { status: 429, headers: secHeaders },
+        );
+      }
+
+      const xpAwarded = bounty.pts * 15;
+      const housePtsAwarded = bounty.pts;
+      let resolvedHouse = ALLOWED_HOUSES.has(house) ? house : 'victory';
+      let resolvedName = callsign;
+
+      if (liveData && Array.isArray(liveData.players)) {
+        const player = liveData.players.find(
+          (p) =>
+            p &&
+            (p.id === playerId || String(p.name || '').toLowerCase() === callsign.toLowerCase()),
+        );
+        if (player) {
+          resolvedHouse = ALLOWED_HOUSES.has(player.house) ? player.house : resolvedHouse;
+          resolvedName = player.name || resolvedName;
+          player.practiceXp = (Number(player.practiceXp) || 0) + xpAwarded;
+          player.bonusPoints = (Number(player.bonusPoints) || 0) + housePtsAwarded;
+          if (!Array.isArray(liveData.matches)) liveData.matches = [];
+          liveData.matches.unshift({
+            id: `xp_b_bty_${cleanClaimId}`,
+            date: 'Thursday Period 6 Bounty',
+            timestamp: Date.now(),
+            round: `Bounty: ${bounty.title}`,
+            white: player.name,
+            black: witnessCallsign || 'Live Bounty Board',
+            whiteId: player.id,
+            whiteHouse: resolvedHouse,
+            blackHouse: 'none',
+            result: 'BONUS',
+            bonusPoints: housePtsAwarded,
+            opening: bounty.title,
+          });
+          sortClubPlayersInPlace(liveData.players);
+          liveData.syncedAt = Date.now();
+        }
+      }
+
+      if (!clubSession.bounties || typeof clubSession.bounties !== 'object') {
+        clubSession.bounties = { recentClaims: [] };
+      }
+      const recentClaims = Array.isArray(clubSession.bounties.recentClaims)
+        ? [...clubSession.bounties.recentClaims]
+        : [];
+      recentClaims.unshift({
+        id: `bc_${cleanClaimId}`,
+        playerId,
+        playerName: resolvedName,
+        house: resolvedHouse,
+        bountyId: bounty.id,
+        title: bounty.title,
+        icon: bounty.icon,
+        pts: housePtsAwarded,
+        xpAwarded,
+        witness: witnessCallsign || null,
+        createdAt: Date.now(),
+      });
+      clubSession.bounties.recentClaims = recentClaims.slice(0, 16);
+      clubSession.updatedAt = Date.now();
+
+      maybePullCivilWarRope(clubSession, {
+        house: resolvedHouse,
+        pts: housePtsAwarded,
+        label: `${resolvedName}: ${bounty.title}`,
+      });
+
+      processedSet.add(rawClaimId);
+      dailyBounties[countKey] = Number(dailyBounties[countKey] || 0) + 1;
+      dailyBounties[sameKey] = 1;
+
+      const writes = [
+        writeStoreAndMemory(kv, clubSessionKey, clubSession),
+        writeStoreAndMemory(kv, xpBlobKey, {
+          ...xpInbox,
+          claims: Array.isArray(xpInbox.claims) ? xpInbox.claims : [],
+          dailyTotals: xpInbox.dailyTotals || {},
+          dailyBounties,
+          processedIds: [...processedSet].slice(-300),
+        }),
+        creditSchoolRankingsBatch([
+          { callsign: resolvedName, house: resolvedHouse, xp: xpAwarded, housePts: housePtsAwarded },
+        ]),
+      ];
+      if (liveData && Array.isArray(liveData.players)) {
+        writes.push(writeStoreAndMemory(kv, blobKey, liveData));
+      }
+      await Promise.all(writes);
+
+      return new Response(
+        JSON.stringify({ ok: true, bounty, xpAwarded, housePtsAwarded, clubSession }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Pupil Live 2-Min Puzzle Storm Solve (+10 XP per puzzle + 1 House Pt per 3 puzzles)
+    if (effectiveAction === 'club_storm_solve') {
+      const runId = sanitizeLabel(parsedPayload.runId, 64);
+      const solveId = sanitizeLabel(parsedPayload.solveId || `stm_${Date.now()}`, 64);
+      const cleanSolveId = solveId.replace(/[^a-zA-Z0-9_-]/g, '');
+      const playerId = String(parsedPayload.playerId || '').trim();
+      const callsign = sanitizeLabel(parsedPayload.callsign, 48);
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+
+      if (!runId || !/^p_\d{4,20}$/.test(playerId) || !callsign) {
+        return new Response(JSON.stringify({ ok: false, error: 'Invalid puzzle solve payload' }), {
+          status: 400,
+          headers: secHeaders,
+        });
+      }
+
+      const [clubSession, xpInbox, liveData] = await Promise.all([
+        readStoreOrMemory(kv, clubSessionKey, { activeMode: 'none', updatedAt: 0 }),
+        readStoreOrMemory(kv, xpBlobKey, { claims: [], dailyTotals: {}, processedIds: [] }),
+        readStoreOrMemory(kv, blobKey, null),
+      ]);
+
+      const storm = clubSession?.storm;
+      if (
+        clubSession?.activeMode !== 'storm' ||
+        !storm ||
+        storm.runId !== runId ||
+        Date.now() > Number(storm.endsAt || 0) + 8000
+      ) {
+        return new Response(
+          JSON.stringify({ ok: false, expired: true, error: 'This Puzzle Storm round has ended!' }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+
+      const processedSet = new Set(Array.isArray(xpInbox.processedIds) ? xpInbox.processedIds : []);
+      if (processedSet.has(solveId)) {
+        return new Response(
+          JSON.stringify({ ok: true, duplicate: true, xpAwarded: 0, housePtsAwarded: 0, clubSession }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      if (!storm.houseTotals || typeof storm.houseTotals !== 'object') {
+        storm.houseTotals = { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 };
+      }
+      if (!storm.pupilScores || typeof storm.pupilScores !== 'object') {
+        storm.pupilScores = {};
+      }
+
+      const prevEntry = storm.pupilScores[playerId] || {
+        playerId,
+        callsign,
+        house: ALLOWED_HOUSES.has(house) ? house : 'victory',
+        solved: 0,
+        xpAwarded: 0,
+      };
+      if (Number(prevEntry.solved || 0) >= 40) {
+        return new Response(
+          JSON.stringify({ ok: true, capped: true, xpAwarded: 0, housePtsAwarded: 0, clubSession }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      const resolvedHouse = ALLOWED_HOUSES.has(prevEntry.house)
+        ? prevEntry.house
+        : ALLOWED_HOUSES.has(house)
+          ? house
+          : 'victory';
+      const nextSolved = Number(prevEntry.solved || 0) + 1;
+      const housePtsAwarded = nextSolved % 3 === 0 ? 1 : 0;
+      const xpAwarded = 10;
+
+      storm.pupilScores[playerId] = {
+        playerId,
+        callsign: prevEntry.callsign || callsign,
+        house: resolvedHouse,
+        solved: nextSolved,
+        xpAwarded: Number(prevEntry.xpAwarded || 0) + xpAwarded,
+      };
+      storm.houseTotals[resolvedHouse] = (Number(storm.houseTotals[resolvedHouse]) || 0) + 1;
+      clubSession.updatedAt = Date.now();
+
+      if (liveData && Array.isArray(liveData.players)) {
+        const player = liveData.players.find(
+          (p) =>
+            p &&
+            (p.id === playerId || String(p.name || '').toLowerCase() === callsign.toLowerCase()),
+        );
+        if (player) {
+          player.practiceXp = (Number(player.practiceXp) || 0) + xpAwarded;
+          if (housePtsAwarded > 0) {
+            player.bonusPoints = (Number(player.bonusPoints) || 0) + housePtsAwarded;
+            if (!Array.isArray(liveData.matches)) liveData.matches = [];
+            liveData.matches.unshift({
+              id: `xp_b_stm_${cleanSolveId}`,
+              date: 'Live Puzzle Storm Bonus',
+              timestamp: Date.now(),
+              round: 'Live 2-Min Puzzle Storm (3 Solved)',
+              white: player.name,
+              black: 'Laptop Puzzle Storm',
+              whiteId: player.id,
+              whiteHouse: resolvedHouse,
+              blackHouse: 'none',
+              result: 'BONUS',
+              bonusPoints: housePtsAwarded,
+              opening: 'Live Puzzle Storm',
+            });
+            sortClubPlayersInPlace(liveData.players);
+          }
+          liveData.syncedAt = Date.now();
+        }
+      }
+
+      processedSet.add(solveId);
+      const writes = [
+        writeStoreAndMemory(kv, clubSessionKey, clubSession),
+        writeStoreAndMemory(kv, xpBlobKey, {
+          ...xpInbox,
+          claims: Array.isArray(xpInbox.claims) ? xpInbox.claims : [],
+          dailyTotals: xpInbox.dailyTotals || {},
+          processedIds: [...processedSet].slice(-300),
+        }),
+        creditSchoolRankingsBatch([
+          { callsign, house: resolvedHouse, xp: xpAwarded, housePts: housePtsAwarded },
+        ]),
+      ];
+      if (liveData && Array.isArray(liveData.players)) {
+        writes.push(writeStoreAndMemory(kv, blobKey, liveData));
+      }
+      await Promise.all(writes);
+
+      return new Response(
+        JSON.stringify({ ok: true, solved: nextSolved, xpAwarded, housePtsAwarded, clubSession }),
         { status: 200, headers: secHeaders },
       );
     }
@@ -3360,6 +4020,83 @@ export async function handleChessSyncRequest(request, env) {
     if (!authorized) {
       return new Response(JSON.stringify({ error: 'Unauthorized teacher passkey' }), {
         status: 401,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'club_session_update') {
+      const prevSession = await readStoreOrMemory(kv, clubSessionKey, {
+        activeMode: 'none',
+        updatedAt: 0,
+      });
+      const allowedModes = new Set([
+        'none',
+        'chaos',
+        'civilwar',
+        'storm',
+        'bounties',
+        'throne',
+        'bughouse',
+        'relay',
+      ]);
+      const nextMode = allowedModes.has(parsedPayload.activeMode)
+        ? parsedPayload.activeMode
+        : prevSession.activeMode || 'none';
+
+      const nextSession = {
+        ...prevSession,
+        activeMode: nextMode,
+        updatedAt: Date.now(),
+      };
+      if (parsedPayload.chaos && typeof parsedPayload.chaos === 'object') {
+        nextSession.chaos = parsedPayload.chaos;
+      }
+      if (parsedPayload.civilWar && typeof parsedPayload.civilWar === 'object') {
+        const prevRecent = Array.isArray(prevSession.civilWar?.recentEvents)
+          ? prevSession.civilWar.recentEvents
+          : [];
+        nextSession.civilWar = {
+          ...parsedPayload.civilWar,
+          recentEvents: Array.isArray(parsedPayload.civilWar.recentEvents)
+            ? parsedPayload.civilWar.recentEvents.slice(0, 14)
+            : prevRecent,
+        };
+      }
+      if (parsedPayload.storm && typeof parsedPayload.storm === 'object') {
+        nextSession.storm = parsedPayload.storm;
+      }
+      if (parsedPayload.bounties && typeof parsedPayload.bounties === 'object') {
+        nextSession.bounties = parsedPayload.bounties;
+      }
+
+      await writeStoreAndMemory(kv, clubSessionKey, nextSession);
+      return new Response(JSON.stringify({ ok: true, clubSession: nextSession }), {
+        status: 200,
+        headers: secHeaders,
+      });
+    }
+
+    if (effectiveAction === 'club_activity_credit') {
+      const credits = Array.isArray(parsedPayload.credits) ? parsedPayload.credits.slice(0, 12) : [];
+      const houseBonuses = Array.isArray(parsedPayload.houseBonuses)
+        ? parsedPayload.houseBonuses.slice(0, 8)
+        : [];
+      await creditSchoolRankingsBatch(credits, houseBonuses);
+
+      let updatedSession = null;
+      if (parsedPayload.civilWarPull && typeof parsedPayload.civilWarPull === 'object') {
+        const clubSession = await readStoreOrMemory(kv, clubSessionKey, {
+          activeMode: 'none',
+          updatedAt: 0,
+        });
+        if (maybePullCivilWarRope(clubSession, parsedPayload.civilWarPull)) {
+          await writeStoreAndMemory(kv, clubSessionKey, clubSession);
+          updatedSession = clubSession;
+        }
+      }
+
+      return new Response(JSON.stringify({ ok: true, clubSession: updatedSession }), {
+        status: 200,
         headers: secHeaders,
       });
     }

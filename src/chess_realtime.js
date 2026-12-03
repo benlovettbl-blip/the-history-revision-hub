@@ -24,6 +24,7 @@ let lastKnownJoinSig = '';
 let lastKnownFeedSig = '';
 let lastKnownBotSig = '';
 let lastKnownDuelsSig = '';
+let lastKnownClubSessionSig = '';
 let pollingIntervalId = null;
 let isPushing = false;
 let pushDebounceTimer = null;
@@ -279,6 +280,7 @@ export function startPupilRealtimeSync(onUpdateReceived) {
           !Array.isArray(remoteData.pendingJoinRequests) &&
           !Array.isArray(remoteData.clubFeed) &&
           !Array.isArray(remoteData.activeDuels) &&
+          !remoteData.clubSession &&
           !remoteData.botStats)
       ) {
         currentSyncStatus = 'idle';
@@ -310,12 +312,16 @@ export function startPupilRealtimeSync(onUpdateReceived) {
             .map((d) => `${d.roomCode}:${d.seq || 0}:${d.status}`)
             .join('|')
         : '';
+      const clubSessionSig = remoteData.clubSession
+        ? `${remoteData.clubSession.activeMode || 'none'}:${remoteData.clubSession.updatedAt || 0}`
+        : '';
       const hasChangedInbox =
         claimsSig !== lastKnownClaimsSig ||
         joinSig !== lastKnownJoinSig ||
         feedSig !== lastKnownFeedSig ||
         botSig !== lastKnownBotSig ||
-        duelsSig !== lastKnownDuelsSig;
+        duelsSig !== lastKnownDuelsSig ||
+        clubSessionSig !== lastKnownClubSessionSig;
 
       if (hasNewSync || hasChangedInbox) {
         if (hasNewSync) {
@@ -326,6 +332,7 @@ export function startPupilRealtimeSync(onUpdateReceived) {
         lastKnownFeedSig = feedSig;
         lastKnownBotSig = botSig;
         lastKnownDuelsSig = duelsSig;
+        lastKnownClubSessionSig = clubSessionSig;
         if (typeof onUpdateReceived === 'function') {
           onUpdateReceived(remoteData);
         }
@@ -678,5 +685,93 @@ export async function recordBotResultToCloud(payload) {
     return { ok: res.ok, botStats: data.botStats };
   } catch {
     return { ok: false };
+  }
+}
+
+export async function updateClubSessionToCloud(sessionPatch) {
+  if (!sessionPatch || isAirgapModeActive()) return { ok: false, offline: true };
+  try {
+    const authHeader = getStaffSyncAuthHeader();
+    const res = await fetch(buildActionUrl('club_session_update'), {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-teacher-passkey': authHeader,
+      },
+      body: JSON.stringify({ action: 'club_session_update', ...sessionPatch }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error };
+    return { ok: true, clubSession: data.clubSession };
+  } catch {
+    return { ok: false, offline: true };
+  }
+}
+
+export async function creditClubActivityToCloud(payload) {
+  if (!payload || isAirgapModeActive()) return { ok: false, offline: true };
+  try {
+    const authHeader = getStaffSyncAuthHeader();
+    const res = await fetch(buildActionUrl('club_activity_credit'), {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-teacher-passkey': authHeader,
+      },
+      body: JSON.stringify({ action: 'club_activity_credit', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error };
+    return { ok: true, clubSession: data.clubSession };
+  } catch {
+    return { ok: false, offline: true };
+  }
+}
+
+export async function submitOtbSelfLogToCloud(payload) {
+  if (!payload || isAirgapModeActive()) return { ok: false, error: 'Cloud Sync is offline.' };
+  try {
+    const res = await fetch(buildActionUrl('otb_self_log'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'otb_self_log', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error || 'Could not log board match.' };
+    return { ok: true, ...data };
+  } catch {
+    return { ok: false, error: 'Network offline — check school Wi-Fi.' };
+  }
+}
+
+export async function submitClubBountyClaimToCloud(payload) {
+  if (!payload || isAirgapModeActive()) return { ok: false, error: 'Cloud Sync is offline.' };
+  try {
+    const res = await fetch(buildActionUrl('club_bounty_claim'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'club_bounty_claim', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error || 'Could not claim bounty.' };
+    return { ok: true, ...data };
+  } catch {
+    return { ok: false, error: 'Network offline — check school Wi-Fi.' };
+  }
+}
+
+export async function submitClubStormSolveToCloud(payload) {
+  if (!payload || isAirgapModeActive()) return { ok: false, error: 'Cloud Sync is offline.' };
+  try {
+    const res = await fetch(buildActionUrl('club_storm_solve'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'club_storm_solve', ...payload }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: data.error || 'Could not record solve.', expired: Boolean(data.expired) };
+    return { ok: true, ...data };
+  } catch {
+    return { ok: false, error: 'Network offline — check school Wi-Fi.' };
   }
 }
