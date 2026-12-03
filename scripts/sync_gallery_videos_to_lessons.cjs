@@ -279,6 +279,85 @@ const GALLERY_CATALOG = {
     model_answer: '',
     placements: [],
   },
+  masterpiece_van_eyck_arnolfini: {
+    id: 'hub_gallery_van_eyck_arnolfini',
+    title: 'The Gallery: Who Is Hidden Inside the Mirror? — The Arnolfini Portrait (1434)',
+    fallbackDuration: '2:15',
+    teacher_guidance:
+      'Two-voice Hub Original tour of Jan van Eyck’s The Arnolfini Portrait (1434), unpacking medieval Bruges merchant wealth, imported luxuries, the single candle, and Van Eyck’s Latin witness signature.',
+    viewing_task:
+      'Identify two signs of international merchant wealth in 1434 Bruges and explain what Van Eyck’s convex mirror and wall inscription reveal.',
+    model_answer:
+      'Imported Mediterranean oranges and fur-lined dyed wool display Bruges mercantile wealth, while the convex mirror and Latin inscription ("Jan van Eyck was here 1434") cast the artist as a legal witness to the oath.',
+    placements: [['migrants_britain', 'lesson_2']],
+  },
+  masterpiece_cranach_luther_1529: {
+    id: 'hub_gallery_cranach_luther_1529',
+    title: 'The Gallery: Europe’s First Political Brand? — Cranach’s Martin Luther (1529)',
+    fallbackDuration: '1:53',
+    teacher_guidance:
+      'Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.',
+    viewing_task:
+      'How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?',
+    model_answer:
+      'Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.',
+    placements: [
+      ['henry_viii_ministers', 'lesson_9'],
+      ['henry_viii_ministers', 'lesson_10'],
+      ['crime_punishment', 'lesson_2_1'],
+      ['monarchy_religion_power', 'lesson_1'],
+    ],
+  },
+  masterpiece_peake_elizabeth_procession: {
+    id: 'hub_gallery_peake_elizabeth_procession',
+    title: 'The Gallery: Why Was a 67-Year-Old Queen Painted Youthful? — Elizabeth I Procession (c. 1601)',
+    fallbackDuration: '1:54',
+    teacher_guidance:
+      'Two-voice Hub Original tour of the Procession Portrait of Queen Elizabeth I (c. 1601), analysing the official "Mask of Youth", Garter Knights, and late-Elizabethan factional politics.',
+    viewing_task:
+      'Why was Elizabeth I painted with unblemished youthful features around 1600–1601, and what do the Garter Knights around her litter reveal?',
+    model_answer:
+      'The "Mask of Youth" hid the ageing monarch’s frailty to calm succession fears, while the Earl of Worcester and Garter Knights displayed united aristocratic loyalty on the eve of the 1601 Essex Rebellion.',
+    placements: [
+      ['aqa_elizabethan_england', 'lesson_3'],
+      ['aqa_elizabethan_england', 'lesson_4'],
+    ],
+  },
+  masterpiece_loutherbourg_gravelines_1588: {
+    id: 'hub_gallery_loutherbourg_gravelines_1588',
+    title: 'The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada',
+    fallbackDuration: '2:02',
+    teacher_guidance:
+      'Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.',
+    viewing_task:
+      'Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?',
+    model_answer:
+      'Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.',
+    placements: [
+      ['eee', 'lesson_2_4'],
+      ['aqa_elizabethan_england', 'lesson_12'],
+      ['aqa_elizabethan_england', 'lesson_13'],
+      ['monarchy_religion_power', 'lesson_3'],
+    ],
+  },
+  masterpiece_velazquez_meninas: {
+    id: 'hub_gallery_velazquez_meninas',
+    title: 'The Gallery: Who Are They Really Looking At? — Velázquez’s Las Meninas (1656)',
+    fallbackDuration: '2:11',
+    teacher_guidance: 'Standalone Gallery enrichment work.',
+    viewing_task: '',
+    model_answer: '',
+    placements: [],
+  },
+  masterpiece_brueghel_village_lawyer: {
+    id: 'hub_gallery_brueghel_village_lawyer',
+    title: 'The Gallery: Bribes in the Tax Office — Brueghel’s The Village Lawyer (c. 1618)',
+    fallbackDuration: '1:53',
+    teacher_guidance: 'Standalone Gallery enrichment work.',
+    viewing_task: '',
+    model_answer: '',
+    placements: [],
+  },
 };
 
 function getSrtDuration(tourId, fallback) {

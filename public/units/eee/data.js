@@ -14908,6 +14908,19 @@ export default {
       ],
       "extra_videos": [
         {
+          "id": "hub_gallery_loutherbourg_gravelines_1588",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=ICcftICwHsk",
+          "title": "The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada",
+          "duration": "2:03",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
+          "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
+          "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
+          "publish_at": "2027-02-28T18:00:00Z"
+        },
+        {
           "id": "hub_gallery_armada_portrait",
           "type": "youtube",
           "hub_original": true,

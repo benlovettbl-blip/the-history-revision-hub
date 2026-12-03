@@ -4541,6 +4541,1310 @@
           "pauseAfterSec": 2
         }
       ]
+    },
+    {
+      "id": "masterpiece_van_eyck_arnolfini",
+      "mode": "source_tour",
+      "title": "The Arnolfini Portrait",
+      "eyebrow": "Jan van Eyck · 1434",
+      "image": "/images/masterpieces/van_eyck_arnolfini.jpg",
+      "credit": "Jan van Eyck, The Arnolfini Portrait (1434), oil on oak panel. National Gallery, London (Public Domain).",
+      "visualDare": {
+        "prompt": "Hidden Witnesses: Tap the back-wall mirror that reveals who else walked into this private room — or press Listen.",
+        "targetX": 50,
+        "targetY": 29,
+        "radius": 13,
+        "hitText": "Sharp eyes — look right inside that curved glass! Two extra visitors stand in the open doorway.",
+        "missText": "Look straight between their joined hands onto the plaster wall behind them..."
+      },
+      "painterTrack": {
+        "id": "painter_van_eyck",
+        "buttonLabel": "Meet Van Eyck",
+        "name": "Jan van Eyck",
+        "dates": "c. 1390–1441",
+        "image": "/images/masterpieces/van_eyck_portrait.jpg",
+        "caption": "Jan van Eyck, Portrait of a Man in a Red Turban (1433) — widely accepted as his self-portrait.",
+        "matPrompt": "Why did Duke Philip the Good send his court painter on secret diplomatic missions across Europe?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. The Red Chaperon",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 24,
+            "text": "Look at that dazzling crimson turban — a chaperon hood twisted up in Bruges in 1433. Jan van Eyck painted himself in microscopic detail right down to the faint stubble on his chin."
+          },
+          {
+            "id": "p2",
+            "label": "2. Painter and Secret Envoy",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.2,
+            "originX": 43,
+            "originY": 40,
+            "text": "Van Eyck was no starving attic dreamer. Serving Philip the Good, Duke of Burgundy, he drew a top noble salary and sailed to Portugal in 1428 on confidential royal marriage negotiations — trusted with state secrets as well as oil glazes."
+          },
+          {
+            "id": "p3",
+            "label": "3. As Best I Can",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "He signed his frames with a modest pun in Dutch — Als Ich Can, meaning ‘As best I can’. Five centuries on, his oil glazes still glow as if he laid them down yesterday."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why would a rich Italian merchant in Bruges pay for an expensive oil portrait packed with oranges, fur, a single lit candle, and a Latin witness signature?",
+          "tip": "Think about both private promises (faith and marriage) and public status (showing off international trading wealth)."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Giovanni di Nicolao Arnolfini was a wealthy Italian banker and silk merchant from Lucca living in Bruges, Flanders’ booming trade hub.",
+            "In 1434, wool, fur, and imported Mediterranean oranges were extreme status luxuries reserved for Europe’s richest mercantile households.",
+            "Jan van Eyck signed the wall above the convex mirror in legal-style Latin: ‘Johannes de eyck fuit hic. 1434’ (Jan van Eyck was here)."
+          ],
+          "task": "Write a sharp 3-sentence exhibition plaque explaining how Van Eyck combines merchant wealth with solemn witness symbolism. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the clearest visual proof of international trade wealth, and Pin 2 on Van Eyck’s strangest optical or religious clue."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 29,
+          "cue": "Convex wall mirror",
+          "prompt": "Who are the two figures reflected standing in the doorway — and why frame them with ten tiny Passion scenes?"
+        },
+        {
+          "num": 2,
+          "x": 49,
+          "y": 21,
+          "cue": "Latin calligraphy",
+          "prompt": "Why did Van Eyck write ‘Jan van Eyck was here 1434’ right on the plaster wall instead of on the wooden frame?"
+        },
+        {
+          "num": 3,
+          "x": 74,
+          "y": 42,
+          "cue": "Fur-lined green robe",
+          "prompt": "She looks expectant, yet why is she actually gathering metres of heavy green wool in front of her stomach?"
+        },
+        {
+          "num": 4,
+          "x": 42,
+          "y": 7,
+          "cue": "Single lit candle",
+          "prompt": "Only one candle burns in a six-branch brass chandelier in broad daylight — what oath or memory might it mark?"
+        },
+        {
+          "num": 5,
+          "x": 9,
+          "y": 51,
+          "cue": "Oranges by the window",
+          "prompt": "Why paint three Mediterranean oranges casually sitting on a wooden sill and chest in chilly Flanders?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Bruges, 1434",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Bruges, 1434 — <short pause> Europe’s richest medieval wool and banking crossroads."
+        },
+        {
+          "id": "b1",
+          "label": "1. Inside the Mirror",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 3.2,
+          "originX": 50,
+          "originY": 29,
+          "text": "Forget the couple for one second and zoom straight into the tiny round mirror on the back wall. <short pause> Framed by ten miniature scenes of Christ’s Passion, the curved glass reveals two extra visitors standing right inside the doorway — looking into the room with us.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Legal Wall Graffiti",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.8,
+          "originX": 49,
+          "originY": 21,
+          "text": "Now read the crisp Gothic script flourished directly above that glass: <short pause> Johannes de eyck fuit hic, 1434 — Jan van Eyck was here. That isn’t a modest artist’s autograph; it reads like a formal legal witness statement.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. The Green Dress Myth",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 74,
+          "originY": 42,
+          "text": "Everyone glances at her emerald gown and assumes she’s pregnant. <short pause> Not so fast — gathering huge folds of imported dyed wool lined with squirrel fur was pure 1430s high fashion, designed to scream staggering wealth.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. One Lonely Flame",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.8,
+          "originX": 42,
+          "originY": 7,
+          "text": "Tilt up to the gleaming brass chandelier above them. <short pause> Out of six holders, only one single candle burns on the left in broad daylight — a symbol of God witnessing their oath, or perhaps a quiet memorial for a departed wife.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.9
+        },
+        {
+          "id": "b5",
+          "label": "5. Tropical Fruit Flex",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.5,
+          "originX": 9,
+          "originY": 51,
+          "text": "Look left beneath the open shutter: <short pause> bright oranges resting casually on the chest and windowsill. In fifteenth-century Flanders, shipping fresh Mediterranean fruit north cost a small fortune — a quiet brag from Italian merchant Giovanni Arnolfini.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b6",
+          "label": "6. Clogs and Fidelity",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 8,
+          "originY": 90,
+          "text": "Drop to the oak floorboards: discarded muddy wooden clogs kicked aside on holy domestic ground, <short pause> while a tiny Brussels griffon terrier stands guard between them as the age-old emblem of loyalty.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b7",
+          "label": "7. Oath or Status Boast?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back from the oak panel. <short pause> Did Van Eyck paint a sacred marriage contract, a merchant’s billion-franc boast, or the most convincing optical illusion of the medieval world?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_cranach_luther_1529",
+      "mode": "source_tour",
+      "title": "Portrait of Martin Luther",
+      "eyebrow": "Lucas Cranach the Elder · 1529",
+      "image": "/images/martin_luther_portrait.jpg",
+      "credit": "Lucas Cranach the Elder, Portrait of Martin Luther (1529), oil on beechwood panel. Uffizi Galleries / Germanisches Nationalmuseum (Public Domain).",
+      "visualDare": {
+        "prompt": "Workshop Trademark: Tap the tiny pale winged serpent and date hidden beside Luther’s collar — or press Listen.",
+        "targetX": 7,
+        "targetY": 48,
+        "radius": 13,
+        "hitText": "Eagle eyes — right on Cranach’s tiny winged dragon signet and 1529 date! Listen to why his workshop stamped it there.",
+        "missText": "Check the flat turquoise strip right next to his dark collar on the far left edge..."
+      },
+      "painterTrack": {
+        "id": "painter_cranach",
+        "buttonLabel": "Meet Cranach",
+        "name": "Lucas Cranach the Elder",
+        "dates": "1472–1553",
+        "image": "/images/martin_luther_portrait.jpg",
+        "caption": "Painted in Lucas Cranach’s Wittenberg workshop, signed with his winged-serpent emblem and dated 1529.",
+        "matPrompt": "How did Wittenberg’s richest painter, mayor, and apothecary become Martin Luther’s chief image-maker?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. The Winged Serpent",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.8,
+            "originX": 7,
+            "originY": 48,
+            "text": "That tiny crowned winged serpent dated 1529 belongs to Lucas Cranach the Elder — court painter in Wittenberg, twice elected mayor, town pharmacist, and Martin Luther’s close personal friend and godfather to his eldest son."
+          },
+          {
+            "id": "p2",
+            "label": "2. Reformation Production Line",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 38,
+            "text": "Cranach wasn’t just a painter; he ran a roaring printing press and painting factory. When Luther translated the New Testament into German, Cranach illustrated the woodcuts — and his workshop churned out matching panels of Luther and his wife by the dozen."
+          },
+          {
+            "id": "p3",
+            "label": "3. Image as Doctrine",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Without Cranach’s sharp visual branding, Europe might have dismissed Luther as a wild rabble-rouser. Cranach gave the Protestant Reformation an unforgettable face."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why was it so politically smart in 1529 to paint Martin Luther in a plain black scholar’s gown with full hair instead of a monk’s robes or golden saintly halo?",
+          "tip": "Contrast Protestant emphasis on university Scripture study against Catholic papal splendour and monastic vows."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "After triggering the Reformation in 1517, Martin Luther broke with the Catholic Church, renounced his vows as an Augustinian friar, and married former nun Katharina von Bora in 1525.",
+            "In 1529, the Diet of Speyer saw German Protestant princes formally protest against imperial bans on Lutheran teaching.",
+            "Lucas Cranach’s Wittenberg workshop mass-produced small beechwood panels of Luther on flat turquoise grounds for princes, scholars, and town halls."
+          ],
+          "task": "Write a crisp 3-sentence exhibition label showing how Cranach rebranded Luther for 1529 Europe. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 proving this came from a fast, repeatable workshop, and Pin 2 showing Luther’s deliberate break from medieval monk imagery."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 7,
+          "y": 48,
+          "cue": "Winged serpent & 1529",
+          "prompt": "What is this tiny pale dragon mark — and why stamp an exact year beside Luther’s shoulder?"
+        },
+        {
+          "num": 2,
+          "x": 48,
+          "y": 16,
+          "cue": "Black beret & dark curls",
+          "prompt": "Notice his thick curly hair beneath the scholar’s cap — what monastic hairstyle has completely disappeared?"
+        },
+        {
+          "num": 3,
+          "x": 54,
+          "y": 29,
+          "cue": "Direct sideways gaze",
+          "prompt": "Why paint Luther looking steadily out of the frame with jaw set rather than praying upward?"
+        },
+        {
+          "num": 4,
+          "x": 50,
+          "y": 68,
+          "cue": "Plain black wool gown",
+          "prompt": "Why strip away gold brocade, scarlet robes, and halos in favour of pitch-black academic wool?"
+        },
+        {
+          "num": 5,
+          "x": 82,
+          "y": 30,
+          "cue": "Flat turquoise panel",
+          "prompt": "Why place Luther against a bright, simple blue-green backdrop with zero furniture or church walls?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Wittenberg, 1529",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Wittenberg, 1529 — <short pause> twelve years after one German monk split Western Christianity in two."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Dragon Stamp",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 3.1,
+          "originX": 7,
+          "originY": 48,
+          "text": "Start on the far left edge, right beside his dark collar. <short pause> Painted in delicate pale strokes is a tiny winged serpent above the year 1529 — Lucas Cranach’s personal trademark.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Goodbye Monk’s Tonsure",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 16,
+          "text": "Now look at his head: a wide black doctor’s beret over thick dark curls. <short pause> Where is the shaved Catholic monk’s ring? By 1529, Luther had torn off his friar’s habit and married former nun Katharina von Bora.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. Eyes of Conviction",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 54,
+          "originY": 29,
+          "text": "Cranach turns Luther’s chin slightly left so those dark, steady eyes lock onto yours. <short pause> Zero ecstatic visions, zero saintly halo — just an immovable university professor.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. No Gold, No Velvet",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2,
+          "originX": 50,
+          "originY": 68,
+          "text": "Drop to his clothing: <short pause> heavy, pitch-black wool buttoned tight to the throat. Every inch rejects the gold brocade and crimson silk of Renaissance popes — preaching Scripture alone in visual form.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b5",
+          "label": "5. Mass-Produced Brand",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2,
+          "originX": 82,
+          "originY": 30,
+          "text": "And that flat turquoise background wasn’t laziness. <short pause> Simple blocks of black and blue let Cranach’s assistants trace and repaint dozens of matching panels fast — turning Luther’s face into Europe’s first mass-produced political brand.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b6",
+          "label": "6. Prophet or Spin?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at the whole small panel again. <short pause> Are you looking at an honest likeness of a stubborn reformer, or the sixteenth century’s slickest piece of Protestant branding?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_velazquez_meninas",
+      "mode": "source_tour",
+      "title": "Las Meninas (The Ladies-in-Waiting)",
+      "eyebrow": "Diego Velázquez · 1656",
+      "image": "/images/masterpieces/velazquez_meninas.jpg",
+      "credit": "Diego Velázquez, Las Meninas (1656), oil on canvas. Museo del Prado, Madrid (Public Domain).",
+      "visualDare": {
+        "prompt": "Optical Trap: Tap the glowing back-wall rectangle that reveals who is standing in YOUR exact spot — or press Listen.",
+        "targetX": 42,
+        "targetY": 56,
+        "radius": 12,
+        "hitText": "Bingo — that glowing mirror reflects King Philip IV and Queen Mariana, standing right where you are looking!",
+        "missText": "Look along the dark rear wall just to the left of the bright open doorway..."
+      },
+      "painterTrack": {
+        "id": "painter_velazquez",
+        "buttonLabel": "Meet Velázquez",
+        "name": "Diego Velázquez",
+        "dates": "1599–1660",
+        "image": "/images/masterpieces/velazquez_portrait.jpg",
+        "caption": "Diego Velázquez, Self-Portrait (c. 1643), wearing the stiff white golilla court collar of Madrid.",
+        "matPrompt": "Why did Spain’s greatest painter spend decades fighting snobbish courtiers just to prove painting wasn’t a lowly manual craft?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. The Painter’s Gaze",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.9,
+            "originX": 50,
+            "originY": 46,
+            "text": "This fierce, curled-moustache gaze belongs to Diego Velázquez — painted at forty-four in Madrid’s stiff white court collar, long after he gave up painting tavern kitchens in Seville to serve King Philip the Fourth."
+          },
+          {
+            "id": "p2",
+            "label": "2. Palace Chamberlain",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2,
+            "originX": 42,
+            "originY": 68,
+            "text": "Inside the Habsburg palace, painters were legally taxed like cobblers and barbers — manual tradesmen, not gentlemen. Velázquez spent thirty years climbing the royal ladder until Philip made him Palace Chamberlain, running the king’s keys, rooms, and treasures."
+          },
+          {
+            "id": "p3",
+            "label": "3. Knighthood After All",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "In 1659, one year before he died, Velázquez finally won knighthood in the noble Order of Santiago — proving once and for all that a paintbrush belonged beside a royal sword."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Velázquez puts himself, his giant easel, and a red knighthood cross right inside the royal princess’s studio. Is this painting really about the royal family — or about the power of the artist?",
+          "tip": "Look at who stands taller than the princess, who shares our eye-line, and how the King and Queen only appear in a tiny distant mirror."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1656, Spain’s Habsburg empire was battered by wars and succession anxiety, leaving five-year-old Infanta Margaret Theresa as a vital royal heir.",
+            "Diego Velázquez served as both court painter and Palace Chamberlain (Aposentador Mayor) inside Madrid’s Royal Alcázar.",
+            "The scarlet Cross of the Order of Santiago on Velázquez’s tunic could not have been painted in 1656 — he was only knighted into that noble order in November 1659."
+          ],
+          "task": "Write a tight 3-sentence gallery plaque explaining how Velázquez turns a royal snapshot into a puzzle about power and status. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the visual trick that puts the viewer inside the King’s shoes, and Pin 2 on the badge added years after 1656."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 42,
+          "y": 56,
+          "cue": "Back-wall mirror",
+          "prompt": "Who is reflected inside this glowing rectangle — and where must they be standing in the room?"
+        },
+        {
+          "num": 2,
+          "x": 24,
+          "y": 60,
+          "cue": "Red Cross of Santiago",
+          "prompt": "Velázquez wasn’t knighted until 1659 — so how did this scarlet cross end up in a 1656 painting?"
+        },
+        {
+          "num": 3,
+          "x": 48,
+          "y": 74,
+          "cue": "Infanta Margaret Theresa",
+          "prompt": "Why does the five-year-old princess stand dead centre in bright ivory silk, flanked by kneeling attendants?"
+        },
+        {
+          "num": 4,
+          "x": 56,
+          "y": 59,
+          "cue": "Sunlit doorway figure",
+          "prompt": "Who is the Queen’s chamberlain pausing on the stairs in bright daylight, and what does he add to the space?"
+        },
+        {
+          "num": 5,
+          "x": 84,
+          "y": 77,
+          "cue": "Maribárbola & mastiff",
+          "prompt": "Notice how dignified German court dwarf Maribárbola meets our eye directly beside the sleeping mastiff."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Madrid, 1656",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Madrid’s Royal Alcázar, 1656 — <short pause> the glittering, anxious heart of Habsburg Spain."
+        },
+        {
+          "id": "b1",
+          "label": "1. Who Is in the Mirror?",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 3,
+          "originX": 42,
+          "originY": 56,
+          "text": "Start straight at the glowing rectangle on the rear wall. <short pause> Those two blurred faces inside the glass are King Philip the Fourth and Queen Mariana — which means the royal monarchs are standing exactly where YOU are right now.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Five-Year-Old Star",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.5,
+          "originX": 48,
+          "originY": 74,
+          "text": "Drop to the spotlight in front: five-year-old Princess Margaret Theresa, <short pause> glowing in stiff ivory satin while one kneeling lady-in-waiting offers a red clay cup and another curtsies beside her.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. The Hidden Canvas",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 21,
+          "originY": 58,
+          "text": "Now sweep left past that towering wooden stretcher. <short pause> Diego Velázquez himself steps back with brush and palette, staring straight past the princess at the King — hiding whatever he’s painting on that huge mystery canvas.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. The 1659 Time Glitch",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 3.1,
+          "originX": 24,
+          "originY": 60,
+          "text": "Zoom tighter onto his black chest: <short pause> that scarlet Cross of Santiago shouldn’t be there in 1656! Velázquez wasn’t knighted until 1659 — legend even claims the King picked up a brush himself to paint it on later.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.9
+        },
+        {
+          "id": "b5",
+          "label": "5. Light on the Stairs",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.8,
+          "originX": 56,
+          "originY": 59,
+          "text": "Jump to the blazing doorway at the rear: <short pause> the Queen’s chamberlain José Nieto pauses mid-step on the stairs, holding back a curtain so daylight floods across the ceiling and turns flat paint into real air.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b6",
+          "label": "6. Unflinching Company",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.2,
+          "originX": 84,
+          "originY": 77,
+          "text": "Slide right to the edge: <short pause> court dwarf Maribárbola meets our gaze with calm, unflinching dignity, while young Nicolasito nudges a vast sleepy mastiff with his boot.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b7",
+          "label": "7. Who Owns the Room?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step right back and notice half the canvas is soaring shadowy ceiling. <short pause> Did Velázquez paint a tender snapshot of the royal princess — or an audacious manifesto proving the painter belongs right beside the crown?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_brueghel_village_lawyer",
+      "mode": "source_tour",
+      "title": "The Village Lawyer (The Tax Collector’s Office)",
+      "eyebrow": "Pieter Brueghel the Younger · c. 1618–1620",
+      "image": "/images/masterpieces/brueghel_village_lawyer.jpg",
+      "credit": "Pieter Brueghel the Younger, The Village Lawyer (c. 1618–1620), oil on oak panel. Museum of Fine Arts, Ghent (Public Domain).",
+      "visualDare": {
+        "prompt": "Ceiling Clue: Tap the strange cloth pouches dangling from the wooden rafters that explain why lawsuits took forever — or press Listen.",
+        "targetX": 35,
+        "targetY": 16,
+        "radius": 15,
+        "hitText": "Got them — each tied linen bag holds a stalled legal case! Listen to the old Dutch idiom hidden in those rafters.",
+        "missText": "Look right up near the dark wooden beams above the crowded room..."
+      },
+      "painterTrack": {
+        "id": "painter_brueghel",
+        "buttonLabel": "Meet Brueghel",
+        "name": "Pieter Brueghel the Younger",
+        "dates": "1564–1638",
+        "image": "/images/masterpieces/brueghel_portrait.jpg",
+        "caption": "Pieter Brueghel the Younger, etching from life by Sir Anthony van Dyck (c. 1630s).",
+        "matPrompt": "Why did wealthy Antwerp merchants buy dozens of copies of this same crowded peasant lawsuit scene?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Son of a Titan",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.85,
+            "originX": 52,
+            "originY": 22,
+            "text": "This sharp etched portrait by Anthony van Dyck shows Pieter Brueghel the Younger in his sixties — eldest son of the great Flemish master Pieter Bruegel the Elder, who died when Pieter was just five years old."
+          },
+          {
+            "id": "p2",
+            "label": "2. Bestseller Workshop",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1.9,
+            "originX": 60,
+            "originY": 72,
+            "text": "Running a bustling Antwerp workshop, Pieter the Younger realised rich town merchants couldn’t get enough of razor-sharp village satire. His studio painted over twenty-five surviving versions of The Village Lawyer alone."
+          },
+          {
+            "id": "p3",
+            "label": "3. Sharp Comic Bite",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Every sagging wicker basket, inkpot, and anxious face gave city buyers a mirror of early modern bureaucracy — funny on the surface, deadly serious underneath."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Urban merchants bought dozens of copies of this painting. Is Brueghel attacking greedy officials who bled poor villagers dry — or mocking ignorant peasants who thought poultry could buy justice?",
+          "tip": "Compare the villagers’ anxious faces and humble farm gifts against the lawyer’s warm cap and mountainous paperwork."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In early modern Flanders, village disputes over tithes, boundaries, and local taxes were recorded in Latin or legal French that ordinary peasants could not read.",
+            "Clients routinely paid court scribes and lawyers ‘gifts in kind’ — eggs, ducks, and capons — alongside cash fees.",
+            "The cloth pouches hanging from the rafters are sacquets de procès (lawsuit sacks), inspiring the Dutch saying that a stalled case was ‘stuck in the bag’."
+          ],
+          "task": "Write a vivid 3-sentence exhibition label explaining how this chaotic room exposes power and literacy in early modern Europe. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on proof that paperwork moved agonisingly slowly, and Pin 2 on a peasant offering ‘payment in kind’."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 35,
+          "y": 16,
+          "cue": "Hanging lawsuit sacks",
+          "prompt": "Why are dozens of tagged linen pouches suspended from the rafters above the desks?"
+        },
+        {
+          "num": 2,
+          "x": 82,
+          "y": 36,
+          "cue": "Lawyer & whisperer",
+          "prompt": "What is the black-capped lawyer reading, and why is someone leaning in to whisper right behind his desk?"
+        },
+        {
+          "num": 3,
+          "x": 57,
+          "y": 62,
+          "cue": "Farmer in red vest",
+          "prompt": "Look at his removed hat and the dead bird tucked by his leg — how does he treat this official?"
+        },
+        {
+          "num": 4,
+          "x": 38,
+          "y": 67,
+          "cue": "Woman with eggs",
+          "prompt": "What is inside the baskets at her feet, and why bring farm produce into a legal office?"
+        },
+        {
+          "num": 5,
+          "x": 83,
+          "y": 92,
+          "cue": "Floor piles of deeds",
+          "prompt": "Look beneath the desk at the snowstorm of crumpled papers and stacked sacks — is this office efficient or buried?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Flanders, c. 1618",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Rural Flanders, around 1618 — <short pause> where peasants who couldn’t read Latin met the grinding gears of early modern law."
+        },
+        {
+          "id": "b1",
+          "label": "1. Stuck in the Bag",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.5,
+          "originX": 35,
+          "originY": 16,
+          "text": "Start straight up in the timber rafters. <short pause> Dozens of bulging, tagged linen pouches dangle overhead — every single sack stores an unfinished lawsuit, giving us the old Dutch proverb of leaving a problem stuck in the bag.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Drowning in Parchment",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 82,
+          "originY": 36,
+          "text": "Pan right to the black-capped lawyer behind a desk buried under tied white deeds. <short pause> One client whispers urgently over his shoulder while a clerk scribbles flat-out across the room — nobody gets justice without paying for ink.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. Payment in Poultry",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 57,
+          "originY": 62,
+          "text": "Drop to the grey-bearded farmer in the bright red waistcoat. <short pause> Hats off in nervous respect, clutching a slip of paper — and notice the limp dead bird hanging beside his coat to sweeten the lawyer’s mood.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. Basketfuls of Eggs",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.5,
+          "originX": 38,
+          "originY": 67,
+          "text": "Slide left to the stooping woman in a white headscarf. <short pause> One basket brims with fresh white eggs while she reaches into a second hamper — villagers literally handing over the week’s food just to stay on the right side of the law.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b5",
+          "label": "5. Buried Alive in Paper",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 14,
+          "originY": 62,
+          "text": "Scan the anxious queue by the doorway, twisting their wool hats in weathered hands, <short pause> while torn scraps and heaps of abandoned sacks spill across the floorboards.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b6",
+          "label": "6. Who Is the Joke On?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across the packed room. <short pause> Wealthy city merchants hung this satire on their parlour walls — so ask yourself: is Brueghel defending exploited country folk, or laughing at both sides at once?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_peake_elizabeth_procession",
+      "mode": "source_tour",
+      "title": "The Procession Portrait of Queen Elizabeth I",
+      "eyebrow": "Robert Peake the Elder (attributed) · c. 1601",
+      "image": "/images/elizabeth_procession_1601.jpg",
+      "credit": "Attributed to Robert Peake the Elder, The Procession Portrait of Queen Elizabeth I (c. 1601), oil on canvas. Sherborne Castle Collection (Public Domain).",
+      "visualDare": {
+        "prompt": "Royal Illusion: Tap the 67-year-old Queen’s impossibly smooth porcelain face — the famous Mask of Youth — or press Listen.",
+        "targetX": 58,
+        "targetY": 31,
+        "radius": 13,
+        "hitText": "Spot on — not a single wrinkle! Listen to why Tudor artists painted an ageing monarch like a twenty-year-old goddess.",
+        "missText": "Look beneath the floral canopy right at the glowing white queen carried shoulder-high..."
+      },
+      "painterTrack": {
+        "id": "painter_peake",
+        "buttonLabel": "Meet Peake",
+        "name": "Robert Peake the Elder",
+        "dates": "c. 1551–1619",
+        "image": "/images/elizabeth_procession_1601.jpg",
+        "caption": "Detail of Elizabethan ceremonial court portraiture from the workshop attributed to Robert Peake the Elder (c. 1601).",
+        "matPrompt": "Why did Queen Elizabeth’s Privy Council try to burn unflattering portraits of the ageing Queen in the 1590s?",
+        "voiceKey": "female_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Master of Pageantry",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.1,
+            "originX": 58,
+            "originY": 42,
+            "text": "Robert Peake the Elder rose from London’s Goldsmiths’ Company to become one of late Tudor England’s most sought-after theatrical designers and court portraitists — later appointed Serjeant Painter to King James the First."
+          },
+          {
+            "id": "p2",
+            "label": "2. Strict Image Control",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.4,
+            "originX": 58,
+            "originY": 31,
+            "text": "In 1596, the Privy Council ordered officials to hunt down and destroy any portrait showing Elizabeth looking old or deformed. Peake’s studio obeyed the official pattern: luminous white lead paint, red-gold curls, and dazzling pearl embroidery."
+          },
+          {
+            "id": "p3",
+            "label": "3. Theatrical Politics",
+            "voiceKey": "female_historian",
+            "speaker": "Painter’s Eye",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Peake didn’t paint a quiet private woman; he painted a living political stage-set meant to project unshakeable order."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "In 1600–1601, Elizabeth was nearly seventy, England was hit by bad harvests and war in Ireland, and Essex launched a rebellion. Why paint her glowing in white like a timeless goddess?",
+          "tip": "Think about succession anxiety: if the Queen looked frail and dying, noble factions might fight for the throne."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Actually depicting a June 1600 Blackfriars court wedding (Edward Somerset’s son marrying Anne Russell), the canvas was commissioned by Somerset’s family to display royal favour.",
+            "By 1600 Elizabeth I was sixty-six, had suffered smallpox scars and blackened teeth, and wore a red-gold wig, yet official policy enforced the timeless ‘Mask of Youth’.",
+            "In February 1601, the Earl of Essex led a desperate armed rebellion in London, exposing bitter late-Elizabethan factional rivalry."
+          ],
+          "task": "Write a crisp 3-sentence exhibition label explaining how this procession portrait masks late-Tudor anxiety with royal theatre. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the strongest proof of the ‘Mask of Youth’ cult, and Pin 2 showing how courtiers competed to be near the Queen."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 58,
+          "y": 31,
+          "cue": "The Mask of Youth",
+          "prompt": "Why does a nearly seventy-year-old queen appear with unblemished skin and glowing golden-red hair?"
+        },
+        {
+          "num": 2,
+          "x": 54,
+          "y": 64,
+          "cue": "Litter-bearers & Garter collar",
+          "prompt": "Look at the nobleman in pink silk and a heavy gold chain right in front — why did his family pay for this painting?"
+        },
+        {
+          "num": 3,
+          "x": 19,
+          "y": 55,
+          "cue": "Knights of the Garter",
+          "prompt": "Spot the blue silk garters buckled below their left knees — what elite brotherhood do they represent?"
+        },
+        {
+          "num": 4,
+          "x": 88,
+          "y": 58,
+          "cue": "Bride Anne Russell",
+          "prompt": "Who is the young woman in glowing white satin on the right — and what real 1600 event is happening?"
+        },
+        {
+          "num": 5,
+          "x": 84,
+          "y": 12,
+          "cue": "Windows above the street",
+          "prompt": "Peer into the dark upper windows on the right: who is craning down to watch the procession?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. London, June 1600",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "London, June 1600 — <short pause> the final, fragile twilight of Elizabeth the First’s reign."
+        },
+        {
+          "id": "b1",
+          "label": "1. The Mask of Youth",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 3,
+          "originX": 58,
+          "originY": 31,
+          "text": "Zoom straight beneath that embroidered canopy. <short pause> Flawless porcelain skin, bright red-gold hair, not a single wrinkle — yet the real Queen in 1600 was nearly sixty-seven, frail, with blackened teeth and a wig. Welcome to the Mask of Youth.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Carried Like an Idol",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 64,
+          "text": "Drop down to the pearl-covered silk litter. <short pause> Young noblemen hoist Elizabeth high above the cobblestones while the Earl of Worcester marches proudly out front in his gold collar — turning access to the Queen into supreme court currency.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. Knights of the Garter",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 19,
+          "originY": 55,
+          "text": "Pan left across the leading courtiers: <short pause> blue silk garters buckled below their left knees and gold Saint George medallions glinting on black velvet cloaks — every inch screaming aristocratic loyalty.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. A Royal Wedding Stage",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 88,
+          "originY": 58,
+          "text": "Sweep right behind the canopy to spot the real occasion: <short pause> Anne Russell glowing in white satin with the Ladies of the Bedchamber on her Blackfriars wedding day — which Worcester’s family turned into an eternal trophy of royal favour.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b5",
+          "label": "5. Watching From Above",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.6,
+          "originX": 84,
+          "originY": 12,
+          "text": "Tilt up into the shadowy upper gallery windows: <short pause> tiny spectators lean out to catch a glimpse of Gloriana passing below, framed against an idealised fairytale castle skyline on the left.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b6",
+          "label": "6. Power or Panic?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back across the whole pageant. <short pause> With succession panic mounting and the Earl of Essex’s rebellion about to erupt in 1601, is this portrait celebrating unshakeable Tudor unity — or desperately hiding a court cracking at the seams?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
+    },
+    {
+      "id": "masterpiece_loutherbourg_gravelines_1588",
+      "mode": "source_tour",
+      "title": "The Defeat of the Spanish Armada (Battle of Gravelines)",
+      "eyebrow": "Philip James de Loutherbourg · 1796",
+      "image": "/images/battle_of_gravelines_1588.jpg",
+      "credit": "Philip James de Loutherbourg, The Defeat of the Spanish Armada (1796), oil on canvas. National Maritime Museum, Greenwich (Public Domain).",
+      "visualDare": {
+        "prompt": "Date Trap: Tap the tiny signature along the bottom-right rim proving this 1588 sea battle wasn’t painted in Tudor England — or press Listen.",
+        "targetX": 74,
+        "targetY": 98,
+        "radius": 14,
+        "hitText": "Brilliant spot — ‘P. J. de Loutherbourg R.A. 1796’! Painted 208 years after the Armada sailed.",
+        "missText": "Check the dark green waves right along the very bottom edge, to the right of centre..."
+      },
+      "painterTrack": {
+        "id": "painter_loutherbourg",
+        "buttonLabel": "Meet Loutherbourg",
+        "name": "Philip James de Loutherbourg",
+        "dates": "1740–1812",
+        "image": "/images/battle_of_gravelines_1588.jpg",
+        "caption": "Signed ‘P. J. de Loutherbourg R.A. 1796’ — London’s master Drury Lane stage designer turned dramatic battle painter.",
+        "matPrompt": "How did a London theatre special-effects genius turn a 1588 battle into 1796 blockbuster propaganda?",
+        "voiceKey": "male_historian",
+        "beats": [
+          {
+            "id": "p1",
+            "label": "1. Drury Lane Wizard",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.2,
+            "originX": 22,
+            "originY": 48,
+            "text": "Before painting this raging sea inferno, Philip James de Loutherbourg was London’s wizard of special effects — designing thunder, coloured firelight, and crashing stage waves for actor David Garrick at Drury Lane Theatre."
+          },
+          {
+            "id": "p2",
+            "label": "2. The 1796 Invasion Scare",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 2.3,
+            "originX": 88,
+            "originY": 44,
+            "text": "He even invented the Eidophusikon — a mechanical mini-cinema using moving canvases, smoke, and sound effects. So in 1796, when Revolutionary France and Spain threatened a fresh invasion of Britain, Loutherbourg staged 1588 like an explosive morale-boosting thriller."
+          },
+          {
+            "id": "p3",
+            "label": "3. Theatre Meets History",
+            "voiceKey": "male_historian",
+            "speaker": "Historian",
+            "isPullBack": true,
+            "style": "clear, engaging British BBC Radio 4 biographer speaking at normal broadcast volume with crisp, unhurried academic authority",
+            "scale": 1,
+            "originX": 50,
+            "originY": 50,
+            "text": "Georgian audiences cheered every cannon flash — which is exactly why historians have to check the date on the canvas before treating it as Tudor evidence."
+          }
+        ]
+      },
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "This famous battle painting was painted in 1796 — over two hundred years after 1588, right when Britain feared a French-Spanish invasion. How does that 1796 context shape what Loutherbourg chose to paint?",
+          "tip": "Look at the heroic spotlight on the English ship on the right versus the fiery chaos engulfing the Spanish fleet on the left."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On the night of 7 August 1588, Sir Francis Drake sent eight burning fireships into the Spanish anchorage off Calais, forcing the Armada to cut anchor cables before the Battle of Gravelines on 8 August.",
+            "English race-built galleons out-manoeuvred towering Spanish vessels and fired rapid culverin broadsides at stand-off range, though fierce North Sea gales later wrecked dozens of Spanish ships off Scotland and Ireland.",
+            "Philip James de Loutherbourg painted this canvas in 1796 during the French Revolutionary Wars, when Britain again faced a continental invasion threat."
+          ],
+          "task": "Write a sharp 3-sentence exhibition label explaining both the real 1588 Gravelines tactics AND why a 1796 Georgian painter dramatised them. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the signature proving this is a 1796 interpretation, and Pin 2 on the sharp contrast between sunlit English galleon and burning Spanish ships."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 74,
+          "y": 98,
+          "cue": "Signature & 1796 date",
+          "prompt": "Check the date signed beside Loutherbourg’s name — why is it a huge trap for students who assume this is Tudor?"
+        },
+        {
+          "num": 2,
+          "x": 22,
+          "y": 48,
+          "cue": "Blazing fireship inferno",
+          "prompt": "How did Drake’s Calais fireships trigger panic inside the Spanish crescent formation?"
+        },
+        {
+          "num": 3,
+          "x": 24,
+          "y": 72,
+          "cue": "Overloaded boat",
+          "prompt": "Look at the sailors frantically rowing out of the flames — what happens when huge ships cut their anchors in panic?"
+        },
+        {
+          "num": 4,
+          "x": 38,
+          "y": 14,
+          "cue": "Papal & Spanish banners",
+          "prompt": "Spot the white papal flag with crossed keys above the red-and-gold standards — what religious crusade drove Philip II’s fleet?"
+        },
+        {
+          "num": 5,
+          "x": 88,
+          "y": 44,
+          "cue": "Sunlit English warship",
+          "prompt": "Notice the sudden patch of blue sky and Tudor Royal Arms glowing over the English ship — is that weather, or stage lighting?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "0. Off Gravelines, 1588",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at normal broadcast volume, setting the historical time and place cleanly",
+          "pauseBeforeSec": 0.4,
+          "pauseAfterSec": 0.85,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Off Gravelines, August 1588 — <short pause> yet pause one second before trusting this blazing scene as an eyewitness Tudor snapshot."
+        },
+        {
+          "id": "b1",
+          "label": "1. The 1796 Reveal",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 3.2,
+          "originX": 74,
+          "originY": 98,
+          "text": "Drop straight down to the bottom-right rim and read the wet green paint: <short pause> P. J. de Loutherbourg R.A., 1796. This wasn’t painted in Elizabeth’s reign at all — it’s a Georgian blockbuster painted two hundred and eight years later, just as France and Spain threatened to invade Britain again.",
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b2",
+          "label": "2. Calais Fireship Hell",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, authoritative British BBC Radio 4 historian speaking at a brisk, incisive pace at normal broadcast volume",
+          "scale": 2.3,
+          "originX": 22,
+          "originY": 48,
+          "text": "Now whip left into the orange furnace. <short pause> Eight English fireships sent drifting into the Spanish anchorage off Calais turn rigging into roaring flame, forcing terrified crews to hack their anchor cables and scatter into the Battle of Gravelines.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b3",
+          "label": "3. Struggling in the Swell",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 24,
+          "originY": 72,
+          "text": "Drop into the dark-green Channel swell below: <short pause> an overloaded longboat fights the waves under raised halberds, pulling panicked sailors clear of falling sparks and splintering timber.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.8
+        },
+        {
+          "id": "b4",
+          "label": "4. Flags of a Crusade",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, deliberate pace at normal broadcast volume",
+          "scale": 2.4,
+          "originX": 42,
+          "originY": 22,
+          "text": "Pan up through the gunsmoke to the highest white standard: <short pause> the papal tiara and crossed keys snapping beside Spanish red-and-gold stripes — reminding viewers Philip the Second framed his invasion as a Catholic crusade.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 0.85
+        },
+        {
+          "id": "b5",
+          "label": "5. Theatre Spotlight",
+          "voiceKey": "female_historian",
+          "speaker": "Painter’s Eye",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a natural conversational pace at normal broadcast volume",
+          "scale": 2.2,
+          "originX": 88,
+          "originY": 44,
+          "text": "Then sweep right into that dramatic shaft of blue sky. <short pause> A sleek English warship thunders past under Saint George’s cross and Tudor Royal Arms emblazoned on her sunlit mainsail, pounding broadsides straight into the gloom.",
+          "pauseBeforeSec": 0.55,
+          "pauseAfterSec": 1.15
+        },
+        {
+          "id": "b6",
+          "label": "6. History or Morale Boost?",
+          "voiceKey": "male_historian",
+          "speaker": "Historian",
+          "isPullBack": true,
+          "style": "clear, authoritative British BBC Radio 4 historian speaking slowly and clearly at normal broadcast volume, landing a measured closing question",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back and admire the lighting. <short pause> Loutherbourg was London’s top theatre designer — so does this canvas show us how Gravelines actually looked in 1588, or how Georgian Britain needed to feel in 1796?",
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 2
+        }
+      ]
     }
   ]
 }

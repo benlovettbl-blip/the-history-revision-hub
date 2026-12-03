@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-03T13:22:08.270Z",
+  "updatedAt": "2026-12-03T19:21:02.923Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -57353,6 +57353,90 @@
       "bytes": 830252,
       "mtimeMs": 1796304006991,
       "uploadedAt": "2026-12-03T13:22:08.270Z"
+    },
+    "audio/source_tours/masterpiece_loutherbourg_gravelines_1588_v7.mp3": {
+      "sha256": "684293f7fd897be52234dd36caafc30f53710ae7cd6dc8abbacf8b6b6774c0b0",
+      "md5": "ab81feae8b5c25752b27b716da67256d",
+      "bytes": 978668,
+      "mtimeMs": 1796325489295,
+      "uploadedAt": "2026-12-03T19:21:02.684Z"
+    },
+    "audio/source_tours/masterpiece_cranach_luther_1529_v7.mp3": {
+      "sha256": "6e773e1ba7c0ebbbf2852852bfb00eff4b9dbde3a6aadf2d7ebe35c1ef286b62",
+      "md5": "db6cbe78fa604e2a59e430b3b82c4f6c",
+      "bytes": 903404,
+      "mtimeMs": 1796325084695,
+      "uploadedAt": "2026-12-03T19:21:02.691Z"
+    },
+    "audio/source_tours/masterpiece_peake_elizabeth_procession_v7.mp3": {
+      "sha256": "322ece1e65c002846bcf3728174ce1cf929677ecdd0c1d28dcf51d1e1bb12662",
+      "md5": "bc80360885738ff0411d672615ac25bd",
+      "bytes": 914156,
+      "mtimeMs": 1796325329252,
+      "uploadedAt": "2026-12-03T19:21:02.714Z"
+    },
+    "audio/source_tours/painter_van_eyck_v2.mp3": {
+      "sha256": "15deb5f407d3588c78539bc75f7c6e1fef612308b4369f25bed36d3cfff22c41",
+      "md5": "f0f4ac9b92bad3ecfdf2f0dc209674fc",
+      "bytes": 380396,
+      "mtimeMs": 1796325052965,
+      "uploadedAt": "2026-12-03T19:21:02.715Z"
+    },
+    "audio/source_tours/masterpiece_velazquez_meninas_v7.mp3": {
+      "sha256": "6d1001ec440d772c70b6d4323914677a991c951619af216c52550eac807cc923",
+      "md5": "d53b1577b194817a5259aeaffbfa1b49",
+      "bytes": 1046828,
+      "mtimeMs": 1796325132325,
+      "uploadedAt": "2026-12-03T19:21:02.789Z"
+    },
+    "audio/source_tours/masterpiece_brueghel_village_lawyer_v7.mp3": {
+      "sha256": "28345e81c231cc55fbfabff027ba31c37002665027f5ca239e184aa5f96926b9",
+      "md5": "730b92c5e919d54f62fc8b448d4dbecd",
+      "bytes": 901292,
+      "mtimeMs": 1796325178247,
+      "uploadedAt": "2026-12-03T19:21:02.820Z"
+    },
+    "audio/source_tours/painter_peake_v2.mp3": {
+      "sha256": "a0c5eb0edba2b0f58e00675ae7f64f5ac821e35e88e7ca4c1490a14af646da86",
+      "md5": "299188f50e3cad424adacb20c3b12791",
+      "bytes": 370604,
+      "mtimeMs": 1796325458126,
+      "uploadedAt": "2026-12-03T19:21:02.822Z"
+    },
+    "audio/source_tours/painter_brueghel_v2.mp3": {
+      "sha256": "004a80a2de3cd775f97626ba8457f1e47e6f98a3307c9ff3c8983284fc91b2d1",
+      "md5": "ce51a16a2526fb6b6b3cac7792fa950b",
+      "bytes": 349676,
+      "mtimeMs": 1796325189268,
+      "uploadedAt": "2026-12-03T19:21:02.871Z"
+    },
+    "audio/source_tours/masterpiece_van_eyck_arnolfini_v7.mp3": {
+      "sha256": "2dc328b3eb04dc0b10f7b5540525bf29f18c03d93e402fa173fdcf81576acdcd",
+      "md5": "c7cf6c88294b5b018283192163c676f1",
+      "bytes": 1077164,
+      "mtimeMs": 1796325041890,
+      "uploadedAt": "2026-12-03T19:21:02.886Z"
+    },
+    "audio/source_tours/painter_cranach_v2.mp3": {
+      "sha256": "84533b5ebbb3cb6337d19d0921a55c94cadc8232c4b90ce495f0a4e198f06fc2",
+      "md5": "683a4f4d3c838a3bfa519b13dc3c8a8d",
+      "bytes": 375212,
+      "mtimeMs": 1796325096094,
+      "uploadedAt": "2026-12-03T19:21:02.888Z"
+    },
+    "audio/source_tours/painter_loutherbourg_v2.mp3": {
+      "sha256": "92911ae707449b74e43b44fda958257a18971dfea399edc76b7f41915668e5b3",
+      "md5": "dc9900108ddf5be45defb2ae4b6f06d1",
+      "bytes": 404396,
+      "mtimeMs": 1796325646715,
+      "uploadedAt": "2026-12-03T19:21:02.922Z"
+    },
+    "audio/source_tours/painter_velazquez_v2.mp3": {
+      "sha256": "f38d2815e1997199ea5daa6b2841ae10bca5296b7600b93afc30f2a67082056d",
+      "md5": "a4f0c63b7fd70167fc8ffe58dca5393d",
+      "bytes": 396716,
+      "mtimeMs": 1796325145859,
+      "uploadedAt": "2026-12-03T19:21:02.923Z"
     }
   }
 }

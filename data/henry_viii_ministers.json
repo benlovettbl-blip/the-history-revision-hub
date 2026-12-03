@@ -12149,6 +12149,19 @@
       },
       "extra_videos": [
         {
+          "id": "hub_gallery_cranach_luther_1529",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=n0FZbX7xchU",
+          "title": "The Gallery: Europe’s First Political Brand? — Cranach’s Martin Luther (1529)",
+          "duration": "1:53",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.",
+          "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
+          "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
+          "publish_at": "2027-02-14T18:00:00Z"
+        },
+        {
           "id": "hub_gallery_holbein_ambassadors",
           "type": "youtube",
           "hub_original": true,
@@ -13457,7 +13470,22 @@
             "def": "Humanist scholar and former Lord Chancellor executed in July 1535 after refusing in sile."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_cranach_luther_1529",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=n0FZbX7xchU",
+          "title": "The Gallery: Europe’s First Political Brand? — Cranach’s Martin Luther (1529)",
+          "duration": "1:53",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.",
+          "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
+          "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
+          "publish_at": "2027-02-14T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_11",

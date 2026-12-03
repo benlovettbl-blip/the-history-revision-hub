@@ -41,6 +41,12 @@ const MASTERPIECE_TOUR_IDS = {
   brookes_slave_ship_broadside: 'masterpiece_brookes_slave_ship',
   goya_third_of_may: 'masterpiece_goya_third_of_may',
   trumbull_declaration_independence: 'masterpiece_declaration_independence',
+  van_eyck_arnolfini: 'masterpiece_van_eyck_arnolfini',
+  cranach_martin_luther_1529: 'masterpiece_cranach_luther_1529',
+  velazquez_meninas: 'masterpiece_velazquez_meninas',
+  brueghel_village_lawyer: 'masterpiece_brueghel_village_lawyer',
+  peake_elizabeth_procession_1601: 'masterpiece_peake_elizabeth_procession',
+  loutherbourg_gravelines_1588: 'masterpiece_loutherbourg_gravelines_1588',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -2866,6 +2872,12 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'brookes_slave_ship_broadside',
   'goya_third_of_may',
   'trumbull_declaration_independence',
+  'van_eyck_arnolfini',
+  'cranach_martin_luther_1529',
+  'velazquez_meninas',
+  'brueghel_village_lawyer',
+  'peake_elizabeth_procession_1601',
+  'loutherbourg_gravelines_1588',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -2880,6 +2892,11 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'ward_declaration_of_rights_1689',
   'family_of_henry_viii_c1545',
   'trumbull_declaration_independence',
+  'van_eyck_arnolfini',
+  'cranach_martin_luther_1529',
+  'velazquez_meninas',
+  'brueghel_village_lawyer',
+  'peake_elizabeth_procession_1601',
 ];
 
 function getSpotlightPool(ks2Only = false) {

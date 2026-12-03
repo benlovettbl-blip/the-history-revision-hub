@@ -16,6 +16,11 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Ambassadors',
       duration: '2:02',
     },
+    lesson_10: {
+      id: 'cranach_martin_luther_1529',
+      shortTitle: 'Martin Luther (1529)',
+      duration: '1:53',
+    },
   },
   monarchy_religion_power: {
     lesson_1: {
@@ -47,10 +52,25 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   aqa_elizabethan_england: {
+    lesson_3: {
+      id: 'peake_elizabeth_procession_1601',
+      shortTitle: 'Elizabeth’s Procession',
+      duration: '1:54',
+    },
+    lesson_4: {
+      id: 'peake_elizabeth_procession_1601',
+      shortTitle: 'Elizabeth’s Procession',
+      duration: '1:54',
+    },
     lesson_12: {
       id: 'gower_armada_portrait_1588',
       shortTitle: 'The Armada Portrait',
       duration: '1:28',
+    },
+    lesson_13: {
+      id: 'loutherbourg_gravelines_1588',
+      shortTitle: 'Battle of Gravelines',
+      duration: '2:02',
     },
   },
   edexcel_medicine: {
@@ -85,10 +105,22 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   crime_punishment: {
+    lesson_2_1: {
+      id: 'cranach_martin_luther_1529',
+      shortTitle: 'Martin Luther (1529)',
+      duration: '1:53',
+    },
     lesson_3_1: {
       id: 'hogarth_gin_lane',
       shortTitle: 'Gin Lane',
       duration: '1:36',
+    },
+  },
+  migrants_britain: {
+    lesson_2: {
+      id: 'van_eyck_arnolfini',
+      shortTitle: 'The Arnolfini Portrait',
+      duration: '2:15',
     },
   },
   anglo_saxon_norman: {

@@ -345,6 +345,102 @@ Archival image credit: John Trumbull, Declaration of Independence (1819) — US 
 #HistoryRevision #DeclarationOfIndependence #1776 #JohnTrumbull #AmericanRevolution #TheHistoryRevisionHub`,
     tags: ['History Revision', 'Declaration of Independence', 'John Trumbull', 'American Revolution', 'Thomas Jefferson', '1776', 'History Revision Hub'],
   },
+  {
+    tourId: 'masterpiece_van_eyck_arnolfini',
+    privacy: 'scheduled',
+    publishAt: '2027-02-11T18:00:00Z',
+    title: 'Who Is Hidden Inside the Mirror? | The Arnolfini Portrait (1434) — GCSE & KS3 History',
+    description: `Zoom past the fur robes and single lit candle straight into the tiny convex mirror on the back wall of Jan van Eyck’s 1434 Bruges bedchamber — two extra witnesses stand inside the doorway beneath legal Latin graffiti reading ‘Jan van Eyck was here’. Wealth flex, marriage oath, or medieval optical marvel?
+
+Explore the free interactive tour, Meet Van Eyck audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Medieval Trade & Migration (Edexcel 1HI0/13 Migrants in Britain) • Northern Renaissance
+Archival image credit: Jan van Eyck, The Arnolfini Portrait (1434) — National Gallery, London (Public Domain).
+
+#KS3History #GCSEHistory #ArnolfiniPortrait #JanVanEyck #MedievalHistory #ArtHistory #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'KS3 History', 'Arnolfini Portrait', 'Jan van Eyck', '1434', 'Northern Renaissance', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_cranach_luther_1529',
+    privacy: 'scheduled',
+    publishAt: '2027-02-14T18:00:00Z',
+    title: 'Europe’s First Political Brand? | Cranach’s Martin Luther (1529) — GCSE History',
+    description: `Look at the tiny pale winged dragon and ‘1529’ hidden beside Martin Luther’s black collar. Lucas Cranach’s Wittenberg workshop stripped away the monk’s tonsure and papal gold, mass-producing Luther’s steady scholar’s gaze on flat turquoise panels across Reformation Europe.
+
+Explore the free interactive tour, Meet Cranach audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Henry VIII & His Ministers (Edexcel 1HI0/B3) • Crime & Punishment (Heresy) • Reformation (KS3)
+Archival image credit: Lucas Cranach the Elder, Portrait of Martin Luther (1529) — Uffizi Galleries / Germanisches Nationalmuseum (Public Domain).
+
+#GCSEHistory #Reformation #MartinLuther #LucasCranach #TudorHistory #EdexcelHistory #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'Martin Luther', 'Lucas Cranach', 'Reformation', '1529', 'Tudor History', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_velazquez_meninas',
+    privacy: 'scheduled',
+    publishAt: '2027-02-18T18:00:00Z',
+    title: 'Who Are They Really Looking At? | Velázquez’s Las Meninas (1656) — Art & History',
+    description: `Look past five-year-old Princess Margaret Theresa straight to the glowing mirror on the back wall of Madrid’s Royal Alcázar: King Philip IV and Queen Mariana are standing exactly where YOU are — while Velázquez paints an impossible 1659 knighthood cross onto his 1656 chest.
+
+Explore the free interactive tour, Meet Velázquez audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Habsburg Spain & Early Modern Monarchy • Art History & Royal Power
+Archival image credit: Diego Velázquez, Las Meninas (1656) — Museo del Prado, Madrid (Public Domain).
+
+#ArtHistory #LasMeninas #Velazquez #SpanishGoldenAge #MuseoDelPrado #TheHistoryRevisionHub`,
+    tags: ['Art History', 'Las Meninas', 'Diego Velazquez', '1656', 'Habsburg Spain', 'Museo del Prado', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_brueghel_village_lawyer',
+    privacy: 'scheduled',
+    publishAt: '2027-02-21T18:00:00Z',
+    title: 'Bribes in the Tax Office: Brueghel’s The Village Lawyer (c. 1618) | History',
+    description: `Dozens of tagged linen bags hang from the wooden rafters overhead while anxious villagers clutch dead poultry and baskets of white eggs before a desk buried in Latin deeds. Unpack the old Dutch proverb hidden in Pieter Brueghel the Younger’s razor-sharp satire of early modern bureaucracy.
+
+Explore the free interactive tour, Meet Brueghel audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Curriculum links: Early Modern Society, Literacy & Bureaucracy • Flemish Golden Age Art
+Archival image credit: Pieter Brueghel the Younger, The Village Lawyer (c. 1618–1620) — Museum of Fine Arts, Ghent (Public Domain).
+
+#ArtHistory #PieterBrueghel #EarlyModernHistory #SocialHistory #KS3History #TheHistoryRevisionHub`,
+    tags: ['Art History', 'Pieter Brueghel', 'The Village Lawyer', 'Early Modern History', 'Flemish Art', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_peake_elizabeth_procession',
+    privacy: 'scheduled',
+    publishAt: '2027-02-25T18:00:00Z',
+    title: 'Why Was a 67-Year-Old Queen Painted Youthful? | Elizabeth I Procession (c. 1601)',
+    description: `In 1600, Queen Elizabeth I was sixty-six, frail, and wearing a wig — yet Robert Peake’s glittering procession canvas portrays unblemished porcelain youth carried shoulder-high by Garter Knights. Discover the ‘Mask of Youth’ behind this royal Blackfriars wedding on the eve of the 1601 Essex Rebellion.
+
+Explore the free interactive tour, Meet Peake audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Exam specification links: AQA GCSE 8145/2B/C (Elizabethan England — Court Culture, Propaganda & Essex’s Rebellion 1601)
+Archival image credit: Attributed to Robert Peake the Elder, The Procession Portrait of Queen Elizabeth I (c. 1601) — Sherborne Castle Collection (Public Domain).
+
+#GCSEHistory #ElizabethI #AQAHistory #TudorHistory #MaskOfYouth #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'Elizabeth I', 'Robert Peake', 'AQA 8145', 'Essex Rebellion', 'Tudor Propaganda', 'History Revision Hub'],
+  },
+  {
+    tourId: 'masterpiece_loutherbourg_gravelines_1588',
+    privacy: 'scheduled',
+    publishAt: '2027-02-28T18:00:00Z',
+    title: '1588 Sea Battle Painted in 1796?! | Defeat of the Spanish Armada — GCSE History',
+    description: `Blazing English fireships, papal banners in the gunsmoke, and a sunlit Tudor galleon roaring in from the right — until you spot the tiny green signature at bottom right: ‘P. J. de Loutherbourg R.A. 1796’. Why did London’s master stage-effects wizard re-stage 1588 two centuries later?
+
+Explore the free interactive tour, Meet Loutherbourg audio, and printable 1-page A4 Study Mat on The History Revision Hub:
+https://historyrevisionhub.co.uk/?view=masterpiece
+
+Exam specification links: Pearson Edexcel 1HI0/B4 (Early Elizabethan England) • AQA 8145/2B/C (Spanish Armada)
+Archival image credit: Philip James de Loutherbourg, The Defeat of the Spanish Armada (1796) — National Maritime Museum, Greenwich (Public Domain).
+
+#GCSEHistory #SpanishArmada #Gravelines #ElizabethanEngland #EdexcelHistory #AQAHistory #TheHistoryRevisionHub`,
+    tags: ['GCSE History', 'Spanish Armada', 'Battle of Gravelines', 'Loutherbourg', 'Edexcel 1HI0', 'AQA 8145', 'History Revision Hub'],
+  },
 ];
 
 function loadClientConfig() {

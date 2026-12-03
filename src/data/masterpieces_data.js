@@ -869,7 +869,7 @@ export const MASTERPIECES_DATA = [
     image: '/images/martin_luther_portrait.jpg',
     curatorBadge: 'Masterpiece Studio · Protestant Iconography',
     curatorHook:
-      'Lucas Cranach’s definitive portrait of the reformer. Clothed in sober academic black wool rather than papal vestments, Luther fixes the viewer with intense, penetrating eyes, clutching his vernacular German Bible.',
+      'Lucas Cranach’s definitive portrait of the reformer. Clothed in a sober black academic gown and doctor’s beret rather than papal vestments, Luther fixes the viewer with an intense sideways gaze against a vivid turquoise panel, marked on the left edge with Cranach’s tiny winged-serpent workshop signet and the date 1529.',
     thematicLinks: [
       'The Protestant Reformation & 95 Theses (1517)',
       'Vernacular Scripture vs Papal Authority',

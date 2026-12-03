@@ -4040,7 +4040,22 @@
             "summary": "Preserved total female independence at the cost of an unsettled heir."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_peake_elizabeth_procession",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=4lrVH8zCqDk",
+          "title": "The Gallery: Why Was a 67-Year-Old Queen Painted Youthful? — Elizabeth I Procession (c. 1601)",
+          "duration": "1:55",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of the Procession Portrait of Queen Elizabeth I (c. 1601), analysing the official \"Mask of Youth\", Garter Knights, and late-Elizabethan factional politics.",
+          "viewing_task": "Why was Elizabeth I painted with unblemished youthful features around 1600–1601, and what do the Garter Knights around her litter reveal?",
+          "model_answer": "The \"Mask of Youth\" hid the ageing monarch’s frailty to calm succession fears, while the Earl of Worcester and Garter Knights displayed united aristocratic loyalty on the eve of the 1601 Essex Rebellion.",
+          "publish_at": "2027-02-25T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_4",
@@ -5217,7 +5232,22 @@
             "summary": "Ageing queen relied heavily on Cecil preparing quietly for James VI."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_peake_elizabeth_procession",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=4lrVH8zCqDk",
+          "title": "The Gallery: Why Was a 67-Year-Old Queen Painted Youthful? — Elizabeth I Procession (c. 1601)",
+          "duration": "1:55",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of the Procession Portrait of Queen Elizabeth I (c. 1601), analysing the official \"Mask of Youth\", Garter Knights, and late-Elizabethan factional politics.",
+          "viewing_task": "Why was Elizabeth I painted with unblemished youthful features around 1600–1601, and what do the Garter Knights around her litter reveal?",
+          "model_answer": "The \"Mask of Youth\" hid the ageing monarch’s frailty to calm succession fears, while the Earl of Worcester and Garter Knights displayed united aristocratic loyalty on the eve of the 1601 Essex Rebellion.",
+          "publish_at": "2027-02-25T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_5",
@@ -15019,6 +15049,19 @@
       },
       "extra_videos": [
         {
+          "id": "hub_gallery_loutherbourg_gravelines_1588",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=ICcftICwHsk",
+          "title": "The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada",
+          "duration": "2:03",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
+          "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
+          "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
+          "publish_at": "2027-02-28T18:00:00Z"
+        },
+        {
           "id": "hub_gallery_armada_portrait",
           "type": "youtube",
           "hub_original": true,
@@ -16273,7 +16316,22 @@
             "shortLabel": "Burghley’s Almshouses"
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_loutherbourg_gravelines_1588",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=ICcftICwHsk",
+          "title": "The Gallery: 1588 Sea Battle Painted in 1796?! — Defeat of the Spanish Armada",
+          "duration": "2:03",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
+          "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
+          "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
+          "publish_at": "2027-02-28T18:00:00Z"
+        }
+      ]
     }
   ]
 }

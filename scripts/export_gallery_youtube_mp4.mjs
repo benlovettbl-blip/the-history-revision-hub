@@ -48,6 +48,12 @@ const THUMB_CONFIG = {
   masterpiece_brookes_slave_ship: { xPct: 50, yPct: 44, zoom: 1.35, line1: 'THE DIAGRAM THAT', line2: 'SHOCKED BRITAIN' },
   masterpiece_goya_third_of_may: { xPct: 38, yPct: 50, zoom: 1.35, line1: 'ONE WHITE SHIRT', line2: 'VS. FACELESS GUNS' },
   masterpiece_declaration_independence: { xPct: 56, yPct: 52, zoom: 1.4, line1: 'NOT 4 JULY!', line2: 'THE 1776 MYTH' },
+  masterpiece_van_eyck_arnolfini: { xPct: 50, yPct: 30, zoom: 1.55, line1: 'WHO IS IN', line2: 'THE MIRROR?' },
+  masterpiece_cranach_luther_1529: { xPct: 48, yPct: 32, zoom: 1.3, line1: 'THE REBEL', line2: 'BRANDED' },
+  masterpiece_velazquez_meninas: { xPct: 46, yPct: 64, zoom: 1.4, line1: 'WHO ARE THEY', line2: 'LOOKING AT?' },
+  masterpiece_brueghel_village_lawyer: { xPct: 62, yPct: 52, zoom: 1.35, line1: 'BRIBES IN', line2: 'THE OFFICE' },
+  masterpiece_peake_elizabeth_procession: { xPct: 58, yPct: 36, zoom: 1.45, line1: 'THE MASK', line2: 'OF YOUTH' },
+  masterpiece_loutherbourg_gravelines_1588: { xPct: 32, yPct: 50, zoom: 1.35, line1: '1588 PAINTED', line2: 'IN 1796?!' },
 };
 
 function findChromePath() {

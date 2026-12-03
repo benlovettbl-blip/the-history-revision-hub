@@ -3228,7 +3228,22 @@
             "def": "Arbitrary royal tax levied at will by medieval English kings upon Jewish communities and."
           }
         ]
-      }
+      },
+      "extra_videos": [
+        {
+          "id": "hub_gallery_van_eyck_arnolfini",
+          "type": "youtube",
+          "hub_original": true,
+          "url": "https://www.youtube.com/watch?v=dZ6LrM3CP6o",
+          "title": "The Gallery: Who Is Hidden Inside the Mirror? — The Arnolfini Portrait (1434)",
+          "duration": "2:15",
+          "pathway": "Source Analysis",
+          "teacher_guidance": "Two-voice Hub Original tour of Jan van Eyck’s The Arnolfini Portrait (1434), unpacking medieval Bruges merchant wealth, imported luxuries, the single candle, and Van Eyck’s Latin witness signature.",
+          "viewing_task": "Identify two signs of international merchant wealth in 1434 Bruges and explain what Van Eyck’s convex mirror and wall inscription reveal.",
+          "model_answer": "Imported Mediterranean oranges and fur-lined dyed wool display Bruges mercantile wealth, while the convex mirror and Latin inscription (\"Jan van Eyck was here 1434\") cast the artist as a legal witness to the oath.",
+          "publish_at": "2027-02-11T18:00:00Z"
+        }
+      ]
     },
     {
       "id": "lesson_3",
