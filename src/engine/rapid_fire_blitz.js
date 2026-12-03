@@ -823,11 +823,9 @@ function finalizeBlitzRunIfNeeded() {
   }
 
   // Auto-bank eligible 60%+ runs immediately for pupils already logged in with their Callsign & PIN (zero extra clicks!)
-  const isStaff =
-    typeof document !== 'undefined' && Boolean(document.body?.classList.contains('staff-mode-active'));
+  // (Desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN.)
   const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
   if (
-    !isStaff &&
     accuracy >= 60 &&
     savedPassport.callsign &&
     /^\d{4}$/.test(savedPassport.claimPin) &&

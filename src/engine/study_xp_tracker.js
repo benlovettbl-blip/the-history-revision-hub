@@ -208,9 +208,6 @@ export async function recordRetrievalXp({
   total = 5,
   unitId = '',
 } = {}) {
-  if (typeof document !== 'undefined' && document.body?.classList.contains('staff-mode-active')) {
-    return { ok: false, skippedStaff: true };
-  }
   const cleanAcc = Math.max(0, Math.min(100, Math.round(Number(accuracy) || 0)));
   const cleanTotal = Math.max(1, Math.round(Number(total) || 5));
   if (cleanAcc < 60) {

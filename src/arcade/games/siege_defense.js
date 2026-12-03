@@ -1651,10 +1651,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     updateHud();
 
     // Auto-bank eligible 60%+ Siege runs automatically if pupil is already logged in with their Callsign & PIN
-    const isStaff =
-      typeof document !== 'undefined' && Boolean(document.body?.classList.contains('staff-mode-active'));
+    // (Note: desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN rather than staff-mode-active.)
     if (
-      !isStaff &&
       rewards.eligible &&
       !hasSubmittedThisRun &&
       pickedCallsign &&
