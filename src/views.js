@@ -1728,6 +1728,12 @@ window.selfQuizShuffle = function () {
   }
   s.cards = arr;
   s.currentIndex = 0;
+  if (s.masteredSet) s.masteredSet.clear();
+  if (s.learningSet) s.learningSet.clear();
+  const mEl = document.getElementById('fc-mastered-count');
+  const lEl = document.getElementById('fc-learning-count');
+  if (mEl) mEl.textContent = '0';
+  if (lEl) lEl.textContent = '0';
   window.selfQuizUpdateCardDisplay();
 };
 
@@ -1735,6 +1741,12 @@ window.selfQuizReset = function () {
   const s = window._selfQuizState;
   if (!s) return;
   s.currentIndex = 0;
+  if (s.masteredSet) s.masteredSet.clear();
+  if (s.learningSet) s.learningSet.clear();
+  const mEl = document.getElementById('fc-mastered-count');
+  const lEl = document.getElementById('fc-learning-count');
+  if (mEl) mEl.textContent = '0';
+  if (lEl) lEl.textContent = '0';
   window.selfQuizUpdateCardDisplay();
 };
 

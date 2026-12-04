@@ -2,8 +2,10 @@
  * Unified Active Retrieval, Game, Login Check-In & Active Browsing Cloud Sync Engine
  * The History Revision Hub (historyrevisionhub.co.uk)
  *
- * - Bridges ALL local `awardXp()` events (Quizzing, Flashcards, Gap Fill, Term Match, Solo Do Now,
- *   Arcade Games, Escape Rooms & Exam Practice) to Cloudflare (`action=quiz_submit`, 200 pts/day cap).
+ * - Bridges ALL local `awardXp()` events:
+ *   • Pure Retrieval (Quizzes, Flashcards, Gap Fill, Term Match, Solo Do Now, Exam Practice):
+ *     Full XP up to 300 pts/day, then +10 XP Repetition Mastery Bonus up to 600 pts/day (`action=quiz_submit`).
+ *   • Arcade Mini-Games & Escape Rooms: Separate 120 pts/day cap so pure quizzing always leads.
  * - Awards +5 Daily Login Check-In points once per day (`__daily_login__`) plus +15 Active Browsing
  *   points per unique lesson/gallery/timeline/mindmap explored (`action=study_submit`, up to 8 pages/day).
  * - Queues points earned BEFORE claiming a Callsign (plus one-time local XP catch-up) and flushes
@@ -24,11 +26,18 @@ const DAILY_RETRIEVAL_KEY = 'hh_retrieval_xp_daily_v1';
 const DAILY_STUDY_KEY = 'hh_study_xp_daily_v1';
 const LOCAL_CATCHUP_KEY = 'hh_local_xp_caught_up_v1';
 
-const DAILY_QUIZ_CAP = 200;
+const DAILY_QUIZ_FULL_CAP = 300;
+const DAILY_QUIZ_SAFETY_MAX = 600;
+const DAILY_ARCADE_CAP = 120;
 const REQUIRED_BROWSE_SECONDS = 12;
 const MAX_DAILY_BROWSE_PAGES = 8;
 const DAILY_LOGIN_PTS = 5;
 const BROWSE_PTS_PER_PAGE = 15;
+
+function isArcadeRetrievalMode(mode = '') {
+  const m = String(mode || '').toLowerCase();
+  return m === 'arcade' || m === 'escape_room';
+}
 
 function getTodayIso() {
   return new Date().toISOString().slice(0, 10);
@@ -39,14 +48,20 @@ function readDailyRetrievalLog() {
   try {
     const parsed = JSON.parse(localStorage.getItem(DAILY_RETRIEVAL_KEY) || 'null');
     if (parsed && parsed.date === today) {
+      const legacyPts = Math.max(0, Number(parsed.ptsToday) || 0);
       return {
         date: today,
-        ptsToday: Math.max(0, Number(parsed.ptsToday) || 0),
+        ptsToday: legacyPts,
+        quizPtsToday:
+          typeof parsed.quizPtsToday === 'number'
+            ? Math.max(0, parsed.quizPtsToday)
+            : legacyPts,
+        arcadePtsToday: Math.max(0, Number(parsed.arcadePtsToday) || 0),
         pendingCloud: Array.isArray(parsed.pendingCloud) ? parsed.pendingCloud : [],
       };
     }
   } catch (_) {}
-  return { date: today, ptsToday: 0, pendingCloud: [] };
+  return { date: today, ptsToday: 0, quizPtsToday: 0, arcadePtsToday: 0, pendingCloud: [] };
 }
 
 function writeDailyRetrievalLog(log) {
@@ -97,17 +112,40 @@ function computeExpectedRetrievalPts(mode = 'quiz', accuracy = 100, total = 5, r
 async function postRetrievalSessionToCloud(passport, session) {
   if (isLocalDevWithoutFunctions()) {
     const log = readDailyRetrievalLog();
+    const arcadeMode = isArcadeRetrievalMode(session.mode);
     const expected = computeExpectedRetrievalPts(
       session.mode,
       session.accuracy,
       session.total,
       session.requestedPts,
     );
-    const remaining = Math.max(0, DAILY_QUIZ_CAP - log.ptsToday);
-    const grantedPts = Math.min(expected, remaining);
-    const nextTotal = log.ptsToday + grantedPts;
-    const grantedHousePts = Math.max(0, Math.floor(nextTotal / 50) - Math.floor(log.ptsToday / 50));
-    log.ptsToday = nextTotal;
+    let grantedPts = 0;
+    let dailyCapped = false;
+    let isRepetitionBonus = false;
+
+    if (arcadeMode) {
+      const rem = Math.max(0, DAILY_ARCADE_CAP - log.arcadePtsToday);
+      grantedPts = Math.min(expected, rem);
+      dailyCapped = rem <= 0;
+      log.arcadePtsToday += grantedPts;
+    } else if (log.quizPtsToday < DAILY_QUIZ_FULL_CAP) {
+      const remFull = DAILY_QUIZ_FULL_CAP - log.quizPtsToday;
+      grantedPts = Math.min(expected, Math.max(10, remFull));
+      log.quizPtsToday += grantedPts;
+    } else if (log.quizPtsToday < DAILY_QUIZ_SAFETY_MAX) {
+      const repBonus = Number(session.accuracy) >= 60 ? 10 : 5;
+      grantedPts = Math.min(repBonus, DAILY_QUIZ_SAFETY_MAX - log.quizPtsToday);
+      isRepetitionBonus = grantedPts > 0;
+      dailyCapped = grantedPts <= 0;
+      log.quizPtsToday += grantedPts;
+    } else {
+      dailyCapped = true;
+    }
+
+    const prevCombined = log.ptsToday;
+    const nextCombined = log.quizPtsToday + log.arcadePtsToday;
+    const grantedHousePts = Math.max(0, Math.floor(nextCombined / 60) - Math.floor(prevCombined / 60));
+    log.ptsToday = nextCombined;
     writeDailyRetrievalLog(log);
     if (grantedPts > 0) {
       upsertLocalSchoolMirror({
@@ -124,8 +162,10 @@ async function postRetrievalSessionToCloud(passport, session) {
       ok: true,
       grantedPts,
       grantedHousePts,
-      dailyCapped: remaining <= 0,
-      dailyTotal: nextTotal,
+      dailyCapped,
+      isArcadeMode: arcadeMode,
+      isRepetitionBonus,
+      dailyTotal: arcadeMode ? log.arcadePtsToday : log.quizPtsToday,
     };
   }
 
@@ -165,17 +205,24 @@ async function postRetrievalSessionToCloud(passport, session) {
       });
     }
     const log = readDailyRetrievalLog();
+    if (typeof data.quizPtsToday === 'number') log.quizPtsToday = data.quizPtsToday;
+    if (typeof data.arcadePtsToday === 'number') log.arcadePtsToday = data.arcadePtsToday;
     if (typeof data.dailyTotal === 'number') {
-      log.ptsToday = data.dailyTotal;
-      writeDailyRetrievalLog(log);
+      log.ptsToday =
+        typeof data.quizPtsToday === 'number'
+          ? data.quizPtsToday + (data.arcadePtsToday || 0)
+          : data.dailyTotal;
     }
+    writeDailyRetrievalLog(log);
     return {
       ok: true,
       duplicate: Boolean(data.duplicate),
       grantedPts: Number(data.grantedPts) || 0,
       grantedHousePts: Number(data.grantedHousePts) || 0,
       dailyCapped: Boolean(data.dailyCapped),
-      dailyTotal: Number(data.dailyTotal) || log.ptsToday,
+      isArcadeMode: Boolean(data.isArcadeMode ?? isArcadeRetrievalMode(session.mode)),
+      isRepetitionBonus: Boolean(data.isRepetitionBonus),
+      dailyTotal: Number(data.dailyTotal) || log.quizPtsToday,
     };
   } catch (_) {
     return { ok: false, networkError: true };
@@ -320,6 +367,8 @@ function showRetrievalXpToast({
   grantedHousePts = 0,
   dailyCapped = false,
   dailyTotal = 0,
+  isArcadeMode = false,
+  isRepetitionBonus = false,
   hasPassport = false,
   queuedPts = 0,
 }) {
@@ -332,17 +381,35 @@ function showRetrievalXpToast({
     return;
   }
   if (dailyCapped || grantedPts <= 0) {
+    if (isArcadeMode) {
+      showRankingsSyncToast({
+        icon: '🕹️',
+        headline: `Arcade Cap Reached (${DAILY_ARCADE_CAP}/${DAILY_ARCADE_CAP} Pts Today)`,
+        subline: 'Practise Quizzes, Flashcards or explore Lessons to keep earning Academic Points!',
+      });
+    } else {
+      showRankingsSyncToast({
+        icon: '🌟',
+        headline: `Incredible Revision Marathon! (${dailyTotal} Quiz Pts Today)`,
+        subline: 'Every extra round still sharpens your Weak Spots & long-term memory!',
+      });
+    }
+    return;
+  }
+  if (isRepetitionBonus) {
     showRankingsSyncToast({
-      icon: '✅',
-      headline: `Great Revision! (${DAILY_QUIZ_CAP}/${DAILY_QUIZ_CAP} Daily Quiz Cap)`,
-      subline: 'Play Rapid Blitz or Siege Defense to climb even higher today!',
+      icon: '🔁',
+      headline: `+${grantedPts} Repetition Mastery Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
+      subline: `Spaced repetition banked to School Rankings (${dailyTotal} Quiz Pts today)`,
     });
     return;
   }
   showRankingsSyncToast({
     icon: '🏆',
     headline: `🧠 +${grantedPts} Academic Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
-    subline: `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_CAP} quiz & game pts today)`,
+    subline: isArcadeMode
+      ? `Auto-banked to School Rankings (${dailyTotal}/${DAILY_ARCADE_CAP} Arcade pts today)`
+      : `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_FULL_CAP} full-rate Quiz pts today, then +10/round)`,
   });
 }
 
@@ -412,6 +479,8 @@ export async function recordRetrievalXp({
         grantedHousePts: res.grantedHousePts,
         dailyCapped: res.dailyCapped,
         dailyTotal: res.dailyTotal,
+        isArcadeMode: res.isArcadeMode,
+        isRepetitionBonus: res.isRepetitionBonus,
       });
     }
     return res;

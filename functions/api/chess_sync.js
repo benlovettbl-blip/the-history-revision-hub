@@ -805,7 +805,7 @@ export async function handleChessSyncRequest(request, env) {
     return {
       academicYear: targetAcademicYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 2,
+      rebalanceVersion: 3,
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
@@ -839,13 +839,21 @@ export async function handleChessSyncRequest(request, env) {
     'john snow': 60,
   };
 
+  const SCHOOL_V3_CATCHUP_DELTAS = {
+    'marie curie': { addQuiz: 0, addQuizzesCompleted: 0, addStudy: 5, addLessonsRead: 0 },
+    'red cloud': { addQuiz: 40, addQuizzesCompleted: 4, addStudy: 5, addLessonsRead: 0 },
+    'elizabeth fry': { addQuiz: 75, addQuizzesCompleted: 5, addStudy: 0, addLessonsRead: 0 },
+    'robert dudley': { addQuiz: 0, addQuizzesCompleted: 0, addStudy: 20, addLessonsRead: 1 },
+    'the golden stresemann': { addQuiz: 0, addQuizzesCompleted: 0, addStudy: 5, addLessonsRead: 0 },
+  };
+
   async function readAndNormalizeSchoolBoard() {
     const currentAcadYear = computeAcademicYearKey();
     const currentWeekKey = computeCurrentMondayIso();
     let board = await readStoreOrMemory(kv, schoolBoardKey, {
       academicYear: currentAcadYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 2,
+      rebalanceVersion: 3,
       entries: [],
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       alumniHall: [],
@@ -911,6 +919,89 @@ export async function handleChessSyncRequest(request, env) {
         entries: migratedEntries,
         houseTotals: { invincible: 20, warrior: 13, victory: 8, dreadnought: 2 },
         quizDailyLedger: {},
+        updatedAt: Date.now(),
+      };
+      dirty = true;
+    }
+
+    if ((Number(board.rebalanceVersion) || 0) < 3) {
+      const todayIso = new Date().toISOString().slice(0, 10);
+      const nextQuizLedger =
+        board.quizDailyLedger && typeof board.quizDailyLedger === 'object'
+          ? { ...board.quizDailyLedger }
+          : {};
+      const v3Entries = (Array.isArray(board.entries) ? board.entries : []).map((e) => {
+        if (!e || !e.callsign) return e;
+        const lower = String(e.callsign).trim().toLowerCase();
+        const explicitDelta = SCHOOL_V3_CATCHUP_DELTAS[lower];
+        const ledgerKey = `${todayIso}:${lower}`;
+        const ledgerRec = nextQuizLedger[ledgerKey];
+
+        let addQuiz = explicitDelta?.addQuiz || 0;
+        let addQuizzesCompleted = explicitDelta?.addQuizzesCompleted || 0;
+        const addStudy = explicitDelta?.addStudy || 0;
+        const addLessonsRead = explicitDelta?.addLessonsRead || 0;
+
+        // Catch any scholar who hit the 200-pt wall right during deploy
+        if (!explicitDelta && ledgerRec && Number(ledgerRec.pts) >= 200) {
+          const sessCount = Array.isArray(ledgerRec.sessions) ? ledgerRec.sessions.length : 0;
+          if (sessCount > 8) {
+            const extraRounds = sessCount - 8;
+            addQuiz = Math.min(100, extraRounds * 15);
+            addQuizzesCompleted = extraRounds;
+          }
+        }
+
+        if (addQuiz === 0 && addStudy === 0 && addQuizzesCompleted === 0 && addLessonsRead === 0) {
+          return e;
+        }
+
+        if (ledgerRec && addQuiz > 0) {
+          const nextPts = Math.min(300, (Number(ledgerRec.pts) || 0) + addQuiz);
+          nextQuizLedger[ledgerKey] = {
+            ...ledgerRec,
+            pts: nextPts,
+            quizPts: nextPts,
+            arcadePts: Number(ledgerRec.arcadePts) || 0,
+          };
+        }
+
+        const nextQuizPts = (Number(e.quizPts) || 0) + addQuiz;
+        const nextStudyPts = (Number(e.studyPts) || 0) + addStudy;
+        const nextSiegePts = Number(e.siegePts) || 0;
+        const nextBlitzPts = Number(e.blitzPts) || 0;
+        const nextTotal = nextSiegePts + nextBlitzPts + nextQuizPts + nextStudyPts;
+
+        return {
+          ...e,
+          quizPts: nextQuizPts,
+          quizzesCompleted: (Number(e.quizzesCompleted) || 0) + addQuizzesCompleted,
+          studyPts: nextStudyPts,
+          lessonsRead: (Number(e.lessonsRead) || 0) + addLessonsRead,
+          seasonPts: nextTotal,
+          weeklyPts: (Number(e.weeklyPts) || 0) + addQuiz + addStudy,
+        };
+      });
+
+      v3Entries.sort(
+        (a, b) =>
+          (Number(b?.seasonPts) || 0) - (Number(a?.seasonPts) || 0) ||
+          (Number(b?.chessPts) || 0) - (Number(a?.chessPts) || 0) ||
+          (Number(b?.updatedAt) || 0) - (Number(a?.updatedAt) || 0),
+      );
+
+      const prevHouses = board.houseTotals || {};
+      board = {
+        ...board,
+        rebalanceVersion: 3,
+        entries: v3Entries,
+        quizDailyLedger: nextQuizLedger,
+        houseTotals: {
+          victory: Number(prevHouses.victory) || 0,
+          warrior: (Number(prevHouses.warrior) || 0) + 1,
+          dreadnought: Number(prevHouses.dreadnought) || 0,
+          invincible: (Number(prevHouses.invincible) || 0) + 1,
+        },
         updatedAt: Date.now(),
       };
       dirty = true;
@@ -3652,7 +3743,9 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Anti-Spam Active Retrieval & Arcade Submission (Quizzes, Flashcards, Cloze, Do Now, Arcade & Escape Rooms — 200 pts/day cap)
+    // Public Anti-Spam Active Retrieval & Arcade Submission:
+    // - Pure Retrieval (Quizzes, Flashcards, Cloze, Match, Solo Do Now): 300 pts/day full XP, then +10 XP Repetition Bonus up to 600 pts/day.
+    // - Arcade & Escape Rooms: Separate 120 pts/day cap so pure revision always leads.
     if (effectiveAction === 'quiz_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
@@ -3673,7 +3766,11 @@ export async function handleChessSyncRequest(request, env) {
         );
       }
 
-      const DAILY_QUIZ_CAP = 200;
+      const DAILY_QUIZ_FULL_CAP = 300;
+      const DAILY_QUIZ_SAFETY_MAX = 600;
+      const DAILY_ARCADE_CAP = 120;
+      const isArcadeMode = mode === 'arcade' || mode === 'escape_room';
+
       const board = await readAndNormalizeSchoolBoard();
       const todayKey = new Date().toISOString().slice(0, 10);
       const rawLedger =
@@ -3683,14 +3780,28 @@ export async function handleChessSyncRequest(request, env) {
       }
 
       const daySlotKey = `${todayKey}:${callsign.toLowerCase()}`;
-      const prevRec = rawLedger[daySlotKey] || { pts: 0, sessions: [] };
+      const prevRec = rawLedger[daySlotKey] || { pts: 0, quizPts: 0, arcadePts: 0, sessions: [] };
       const seenSessions = Array.isArray(prevRec.sessions) ? [...prevRec.sessions] : [];
-      const usedToday = Math.max(0, Number(prevRec.pts) || 0);
+      const prevQuizPts =
+        typeof prevRec.quizPts === 'number'
+          ? Math.max(0, prevRec.quizPts)
+          : Math.max(0, Number(prevRec.pts) || 0);
+      const prevArcadePts = Math.max(0, Number(prevRec.arcadePts) || 0);
+      const prevCombinedPts = prevQuizPts + prevArcadePts;
 
       const effectiveSessionKey = mode === 'local_catchup' ? 'local_catchup' : sessionId;
       if (effectiveSessionKey && seenSessions.includes(effectiveSessionKey)) {
         return new Response(
-          JSON.stringify({ ok: true, duplicate: true, grantedPts: 0, grantedHousePts: 0, dailyTotal: usedToday }),
+          JSON.stringify({
+            ok: true,
+            duplicate: true,
+            grantedPts: 0,
+            grantedHousePts: 0,
+            isArcadeMode,
+            quizPtsToday: prevQuizPts,
+            arcadePtsToday: prevArcadePts,
+            dailyTotal: isArcadeMode ? prevArcadePts : prevQuizPts,
+          }),
           { status: 200, headers: secHeaders },
         );
       }
@@ -3699,7 +3810,7 @@ export async function handleChessSyncRequest(request, env) {
       let basePts = 15;
       if (mode === 'local_catchup') {
         basePts = Math.max(5, Math.min(45, requestedPts || 15));
-      } else if (mode === 'arcade' || mode === 'escape_room') {
+      } else if (isArcadeMode) {
         basePts = Math.max(10, Math.min(30, requestedPts || 20));
       } else if (mode === 'flashcards') {
         basePts = totalItems >= 10 ? 20 : 15;
@@ -3710,22 +3821,49 @@ export async function handleChessSyncRequest(request, env) {
       } else if (accuracy >= 60) {
         basePts = Math.max(15, Math.min(20, requestedPts || 15));
       } else {
-        // Completed quiz/recall/exam practice round below 60% — award participation XP matching the +10/+15 XP receipt
         basePts = Math.max(5, Math.min(15, requestedPts || 10));
       }
 
-      const remaining = Math.max(0, DAILY_QUIZ_CAP - usedToday);
-      const grantedPts = Math.min(basePts, remaining);
-      const nextDailyTotal = usedToday + grantedPts;
-      const dailyCapped = remaining <= 0;
+      let grantedPts = 0;
+      let dailyCapped = false;
+      let isRepetitionBonus = false;
+      let nextQuizPts = prevQuizPts;
+      let nextArcadePts = prevArcadePts;
 
-      // Award +1 House Point at every 50 pts daily milestone (50, 100, 150)
-      const prevHouseMilestones = Math.floor(usedToday / 50);
-      const nextHouseMilestones = Math.floor(nextDailyTotal / 50);
+      if (isArcadeMode) {
+        const remArcade = Math.max(0, DAILY_ARCADE_CAP - prevArcadePts);
+        grantedPts = Math.min(basePts, remArcade);
+        dailyCapped = remArcade <= 0;
+        nextArcadePts = prevArcadePts + grantedPts;
+      } else if (prevQuizPts < DAILY_QUIZ_FULL_CAP) {
+        const remFull = DAILY_QUIZ_FULL_CAP - prevQuizPts;
+        grantedPts = Math.min(basePts, Math.max(10, remFull));
+        nextQuizPts = prevQuizPts + grantedPts;
+      } else if (prevQuizPts < DAILY_QUIZ_SAFETY_MAX) {
+        const repBonus = accuracy >= 60 ? 10 : 5;
+        grantedPts = Math.min(repBonus, DAILY_QUIZ_SAFETY_MAX - prevQuizPts);
+        isRepetitionBonus = grantedPts > 0;
+        dailyCapped = grantedPts <= 0;
+        nextQuizPts = prevQuizPts + grantedPts;
+      } else {
+        dailyCapped = true;
+      }
+
+      const nextCombinedPts = nextQuizPts + nextArcadePts;
+      const nextBucketTotal = isArcadeMode ? nextArcadePts : nextQuizPts;
+
+      // Award +1 House Point at every 60 pts combined daily retrieval milestone
+      const prevHouseMilestones = Math.floor(prevCombinedPts / 60);
+      const nextHouseMilestones = Math.floor(nextCombinedPts / 60);
       const grantedHousePts = Math.max(0, nextHouseMilestones - prevHouseMilestones);
 
       if (effectiveSessionKey) seenSessions.push(effectiveSessionKey);
-      rawLedger[daySlotKey] = { pts: nextDailyTotal, sessions: seenSessions.slice(-40) };
+      rawLedger[daySlotKey] = {
+        pts: nextCombinedPts,
+        quizPts: nextQuizPts,
+        arcadePts: nextArcadePts,
+        sessions: seenSessions.slice(-70),
+      };
 
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
@@ -3752,8 +3890,12 @@ export async function handleChessSyncRequest(request, env) {
           grantedPts,
           grantedHousePts,
           dailyCapped,
-          dailyTotal: nextDailyTotal,
-          dailyCap: DAILY_QUIZ_CAP,
+          isArcadeMode,
+          isRepetitionBonus,
+          quizPtsToday: nextQuizPts,
+          arcadePtsToday: nextArcadePts,
+          dailyTotal: nextBucketTotal,
+          dailyCap: isArcadeMode ? DAILY_ARCADE_CAP : DAILY_QUIZ_FULL_CAP,
           academicYear: syncRes.board.academicYear,
           weekKey: syncRes.board.weekKey,
           chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),

@@ -509,7 +509,7 @@ const PILLAR_META = {
     shortLabel: 'Quizzing',
     unitLabel: 'Quiz & Study Pts',
     description:
-      'Auto-banked points from Quizzes, Flashcard decks, Gap Fills, Do Now Recall, Arcade games (200 pts/day cap) & active Lesson Exploring (+15/lesson).',
+      'Auto-banked points from Quizzes, Flashcards, Gap Fills & Do Now Recall (300 pts/day full XP + +10 XP Repetition Bonus per extra round), Arcade games (120 pts/day) & Lesson Exploring (+15/lesson).',
   },
   blitz: {
     id: 'blitz',

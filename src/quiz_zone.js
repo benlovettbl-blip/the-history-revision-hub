@@ -628,21 +628,24 @@ export function renderQuizZone(container, unitData) {
         bossCard.style.transform = 'translateY(0) scale(1)';
       });
       bossCard.addEventListener('click', () => {
-        const bQuestions = isExamClinic
-          ? [...examClinicPack].sort(() => 0.5 - Math.random()).slice(0, 15)
-          : bossQuestions;
         const bTitle = isExamClinic ? 'Exam Clinic Grand Master' : 'The Ultimate Test';
-        startQuiz(bQuestions, bTitle, true);
+        const dealFreshBossRound = () => {
+          const pool = isExamClinic ? examClinicPack : quizPack;
+          const bQuestions = shuffleArray([...pool]).slice(0, 15);
+          startQuiz(bQuestions, bTitle, true, dealFreshBossRound);
+        };
+        dealFreshBossRound();
       });
     }
   }
 
-  function startQuiz(questionsSet, title, trackProgress) {
+  function startQuiz(questionsSet, title, trackProgress, onReplay = null) {
     let currentIndex = 0;
     let score = 0;
 
     const allAnswers = questionsSet.map((q) => q.a);
-    const sessionQuestions = questionsSet.map((q) => {
+    const orderedQuestions = shuffleArray([...questionsSet]);
+    const sessionQuestions = orderedQuestions.map((q) => {
       let options = q.options;
       if (!options) {
         const wrongAnswers = allAnswers
@@ -657,7 +660,11 @@ export function renderQuizZone(container, unitData) {
 
     function renderQuestion() {
       if (currentIndex >= sessionQuestions.length) {
-        renderResults(score, sessionQuestions.length, trackProgress);
+        const replayHandler =
+          typeof onReplay === 'function'
+            ? onReplay
+            : () => startQuiz(questionsSet, title, trackProgress);
+        renderResults(score, sessionQuestions.length, trackProgress, replayHandler);
         return;
       }
 
@@ -775,7 +782,7 @@ export function renderQuizZone(container, unitData) {
     renderQuestion();
   }
 
-  function renderResults(score, total, fromLevels) {
+  function renderResults(score, total, fromLevels, onReplay = null) {
     const percentage = Math.round((score / Math.max(1, total)) * 100);
     if (total >= 1) {
       recordRetrievalXp({
@@ -783,7 +790,7 @@ export function renderQuizZone(container, unitData) {
         accuracy: percentage,
         score,
         total,
-        requestedPts: percentage >= 80 ? 20 : 15,
+        requestedPts: percentage >= 95 ? 25 : percentage >= 80 ? 20 : 15,
         unitId: curUnit,
         alsoAwardLocalXp: true,
       });
@@ -797,11 +804,11 @@ export function renderQuizZone(container, unitData) {
       color = '#16a34a'; // green
       icon = 'fa-trophy';
     } else if (percentage >= 50) {
-      message = "Good effort! A little more revision and you'll master it.";
+      message = "Good effort! Practise again now while it's fresh to lock in 100%.";
       color = '#ca8a04'; // yellow
       icon = 'fa-star';
     } else {
-      message = 'Keep practising! Review your notes and try again.';
+      message = 'Keep practising! Review the answers and run it again shuffled.';
       color = '#dc2626'; // red
       icon = 'fa-book-open';
     }
@@ -813,21 +820,32 @@ export function renderQuizZone(container, unitData) {
                 <div style="font-size: 3rem; font-weight: 800; color: ${color}; margin-bottom: 10px;">${score} / ${total}</div>
                 <p style="color: #64748b; font-size: 1.1rem; margin-bottom: 30px;">${message}</p>
                 
-                <button id="back-to-menu-btn" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer; margin-right: 10px;">
-                    <i class="fa-solid fa-list"></i> Main Menu
-                </button>
-                ${
-                  fromLevels
-                    ? `
-                <button id="back-to-levels-btn" style="background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
-                    <i class="fa-solid fa-arrow-left"></i> Back to Levels
-                </button>`
-                    : ''
-                }
+                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                  ${
+                    typeof onReplay === 'function'
+                      ? `<button id="replay-quiz-btn" style="background: #16a34a; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(22,163,74,0.28);">
+                          <i class="fa-solid fa-rotate-right"></i> Practise Again (Shuffled)
+                        </button>`
+                      : ''
+                  }
+                  ${
+                    fromLevels
+                      ? `<button id="back-to-levels-btn" style="background: #3b82f6; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
+                          <i class="fa-solid fa-arrow-left"></i> Back to Levels
+                        </button>`
+                      : ''
+                  }
+                  <button id="back-to-menu-btn" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
+                      <i class="fa-solid fa-list"></i> Main Menu
+                  </button>
+                </div>
             </div>
         `;
     uiContainer.innerHTML = resHtml;
 
+    uiContainer.querySelector('#replay-quiz-btn')?.addEventListener('click', () => {
+      onReplay();
+    });
     uiContainer.querySelector('#back-to-menu-btn').addEventListener('click', () => {
       uiContainer.style.display = 'none';
       modeSelect.style.display = 'block';
@@ -1090,15 +1108,24 @@ export function renderQuizZone(container, unitData) {
                     <h2 style="font-size: 2rem; color: #0f172a; margin-bottom: 10px;">Deck Complete!</h2>
                     <p style="color: #64748b; font-size: 1.1rem; margin-bottom: 30px;">You've reviewed all cards in this topic.</p>
                     
-                    <button id="back-to-menu-btn" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer; margin-right: 10px;">
-                        <i class="fa-solid fa-list"></i> Main Menu
-                    </button>
-                    <button id="back-to-levels-btn" style="background: #f59e0b; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
-                        <i class="fa-solid fa-arrow-left"></i> Back to Decks
-                    </button>
+                    <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                      <button id="replay-flashcards-btn" style="background: #16a34a; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(22,163,74,0.28);">
+                          <i class="fa-solid fa-rotate-right"></i> Practise Deck Again (Shuffled)
+                      </button>
+                      <button id="back-to-levels-btn" style="background: #f59e0b; color: white; border: none; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
+                          <i class="fa-solid fa-arrow-left"></i> Back to Decks
+                      </button>
+                      <button id="back-to-menu-btn" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 12px 25px; border-radius: 6px; font-size: 1rem; font-weight: bold; cursor: pointer;">
+                          <i class="fa-solid fa-list"></i> Main Menu
+                      </button>
+                    </div>
                 </div>
             `;
       uiContainer.innerHTML = resHtml;
+
+      uiContainer.querySelector('#replay-flashcards-btn')?.addEventListener('click', () => {
+        startFlashcardUI(questionsSet, title);
+      });
 
       uiContainer.querySelector('#back-to-menu-btn').addEventListener('click', () => {
         uiContainer.style.display = 'none';
@@ -1214,7 +1241,7 @@ export function renderQuizZone(container, unitData) {
       if (correct === 5) {
         feedback.style.color = '#16a34a';
         feedback.innerText = 'Perfect! 5/5 Correct.';
-        setTimeout(() => renderResults(5, 5, false), 2000);
+        setTimeout(() => renderResults(5, 5, false, () => startVocabMatchUp()), 1200);
       } else {
         feedback.style.color = '#dc2626';
         feedback.innerText = `You got ${correct}/5 correct. Check the red boxes and try again!`;

@@ -1064,6 +1064,7 @@ window.resetStationCloze = function (lessonId) {
   c.locked = new Array(c.answers.length).fill(false);
   c.activeSlot = 0;
   c.completed = false;
+  c._xpAwarded = false;
   c.feedbackMsg = '';
   c.chips = [...c.chips].sort(() => Math.random() - 0.5);
   renderQuickQuizDrawer(lessonId);
