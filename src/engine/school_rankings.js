@@ -1165,6 +1165,11 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
                   const lockIcon = e.pinLocked
                     ? '<span title="Protected by 4-digit PIN" style="font-size:0.72rem;color:#34d399;margin-left:4px;">🔒</span>'
                     : '<span title="Unclaimed PIN — claim above to lock!" style="font-size:0.72rem;color:#fbbf24;margin-left:4px;">🔓</span>';
+                  const multiDeviceBadge =
+                    staffOn &&
+                    Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
+                      ? '<span title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes" style="font-size:0.65rem;font-weight:800;color:#fde68a;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.55);border-radius:999px;padding:1px 6px;margin-left:5px;">⚠️ 2+ devices</span>'
+                      : '';
                   const quickLoginBtn =
                     !isMe && e.callsign && rankingsState.pillar !== 'alumni'
                       ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${escapeHtml(e.callsign).replace(/'/g, "\\'")}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
@@ -1182,7 +1187,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
                     <tr class="${hasScore && i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
                       <td data-label="Rank" style="font-weight:900;white-space:nowrap;">${rankLbl}</td>
                       <th scope="row">
-                        <span>${displayHandle}</span>${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
+                        <span>${displayHandle}</span>${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
                       </th>
                       <td data-label="Year" style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup || '—')}</td>
                       <td data-label="House">

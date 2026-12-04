@@ -1312,6 +1312,7 @@ export async function handleChessSyncRequest(request, env) {
     accuracy = 0,
     relicsCount = 0,
     unitId = '',
+    multiDeviceFlagAt = 0,
     extraBoardUpdates = null,
   }) {
     if (!callsign || !ALLOWED_JOIN_CALLSIGNS.has(callsign)) {
@@ -1429,6 +1430,7 @@ export async function handleChessSyncRequest(request, env) {
         relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
         runs: (Number(prev.runs) || 0) + (source === 'passport' || source === 'study' ? 0 : 1),
         unitId: unitId || prev.unitId || '',
+        multiDeviceFlagAt: Math.max(Number(prev.multiDeviceFlagAt) || 0, Number(multiDeviceFlagAt) || 0),
         updatedAt: Date.now(),
       };
     } else {
@@ -3707,6 +3709,21 @@ export async function handleChessSyncRequest(request, env) {
       const claimMode =
         parsedPayload.mode === 'new' || parsedPayload.mode === 'login' ? parsedPayload.mode : '';
 
+      // Anti-brute-force PIN lockout (5 wrong tries -> 5-minute cooldown per Callsign)
+      const pinLockKey = scopedKey(`pin_lockout_${callsign.toLowerCase()}`, roomParam);
+      const pinLockRec = await readStoreOrMemory(kv, pinLockKey, { fails: 0, lockedUntil: 0 });
+      if (Number(pinLockRec?.lockedUntil || 0) > Date.now()) {
+        const minsLeft = Math.max(1, Math.ceil((Number(pinLockRec.lockedUntil) - Date.now()) / 60000));
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            pinLocked: true,
+            error: `Too many wrong PIN attempts for "${callsign}". Please wait ${minsLeft} minute${minsLeft === 1 ? '' : 's'} — or ask your teacher to unlock it in Staff Mode.`,
+          }),
+          { status: 429, headers: secHeaders },
+        );
+      }
+
       // Award a starter/daily login check-in bonus (+10 pts for brand-new Callsign, +5 pts once/day on login)
       // so every scholar who claims or logs into a Callsign immediately appears with points & a rank on the board.
       const preBoard = await readAndNormalizeSchoolBoard();
@@ -3748,7 +3765,15 @@ export async function handleChessSyncRequest(request, env) {
       });
 
       if (!claimRes.ok) {
+        if (claimRes.wrongPin) {
+          const nextFails = (Number(pinLockRec?.fails) || 0) + 1;
+          const lockedUntil = nextFails >= 5 ? Date.now() + 5 * 60 * 1000 : 0;
+          await writeStoreAndMemory(kv, pinLockKey, { fails: nextFails, lockedUntil }, 600);
+        }
         return new Response(JSON.stringify(claimRes), { status: 409, headers: secHeaders });
+      }
+      if ((Number(pinLockRec?.fails) || 0) > 0 || Number(pinLockRec?.lockedUntil || 0) > 0) {
+        await writeStoreAndMemory(kv, pinLockKey, { fails: 0, lockedUntil: 0 }, 60);
       }
 
       const reservedChessCallsigns = await getReservedChessCallsignsList();
@@ -3784,6 +3809,14 @@ export async function handleChessSyncRequest(request, env) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport & lesson key required for Study XP.' }),
           { status: 400, headers: secHeaders },
+        );
+      }
+
+      // Block Y7-Y11 secondary scholars from farming KS2 primary units for leaderboard points
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedPts: 0 }),
+          { status: 200, headers: secHeaders },
         );
       }
 
@@ -3884,6 +3917,22 @@ export async function handleChessSyncRequest(request, env) {
         );
       }
 
+      // Block Y7-Y11 secondary scholars from farming KS2 primary quizzes
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      // Enforce 60%+ accuracy floor on scored quizzes/arcade (matching the prize banner)
+      if (mode !== 'flashcards' && mode !== 'local_catchup' && accuracy < 60) {
+        return new Response(
+          JSON.stringify({ ok: true, belowAccuracyFloor: true, grantedPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
       const DAILY_QUIZ_FULL_CAP = 300;
       const DAILY_QUIZ_SAFETY_MAX = 600;
       const DAILY_ARCADE_CAP = 120;
@@ -3898,7 +3947,7 @@ export async function handleChessSyncRequest(request, env) {
       }
 
       const daySlotKey = `${todayKey}:${callsign.toLowerCase()}`;
-      const prevRec = rawLedger[daySlotKey] || { pts: 0, quizPts: 0, arcadePts: 0, sessions: [] };
+      const prevRec = rawLedger[daySlotKey] || { pts: 0, quizPts: 0, arcadePts: 0, sessions: [], lastSubmitAt: 0, recentDevices: [] };
       const seenSessions = Array.isArray(prevRec.sessions) ? [...prevRec.sessions] : [];
       const prevQuizPts =
         typeof prevRec.quizPts === 'number'
@@ -3906,6 +3955,33 @@ export async function handleChessSyncRequest(request, env) {
           : Math.max(0, Number(prevRec.pts) || 0);
       const prevArcadePts = Math.max(0, Number(prevRec.arcadePts) || 0);
       const prevCombinedPts = prevQuizPts + prevArcadePts;
+
+      // 20-second cooldown between quiz submissions to stop rapid/simultaneous multi-device farming
+      const nowMs = Date.now();
+      if (mode !== 'local_catchup' && nowMs - Number(prevRec.lastSubmitAt || 0) < 20000) {
+        return new Response(
+          JSON.stringify({
+            ok: true,
+            cooldown: true,
+            grantedPts: 0,
+            grantedHousePts: 0,
+            isArcadeMode,
+            quizPtsToday: prevQuizPts,
+            arcadePtsToday: prevArcadePts,
+            dailyTotal: isArcadeMode ? prevArcadePts : prevQuizPts,
+          }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      // Anonymous daily device fingerprint hash (never stores raw IP or User-Agent) to flag multi-device sharing in Staff Mode
+      const clientIp = request.headers.get('cf-connecting-ip') || request.headers.get('x-forwarded-for') || '';
+      const clientUa = (request.headers.get('user-agent') || '').slice(0, 120);
+      const deviceFp = (await computeDigest(`dev:${todayKey}:${clientIp}:${clientUa}`)).slice(0, 10);
+      const recentDevices = (Array.isArray(prevRec.recentDevices) ? prevRec.recentDevices : [])
+        .filter((d) => d && d.fp && nowMs - Number(d.at || 0) < 10 * 60 * 1000 && d.fp !== deviceFp);
+      recentDevices.push({ fp: deviceFp, at: nowMs });
+      const multiDeviceFlagAt = recentDevices.length >= 2 ? nowMs : 0;
 
       const effectiveSessionKey = mode === 'local_catchup' ? 'local_catchup' : sessionId;
       if (effectiveSessionKey && seenSessions.includes(effectiveSessionKey)) {
@@ -3981,6 +4057,8 @@ export async function handleChessSyncRequest(request, env) {
         quizPts: nextQuizPts,
         arcadePts: nextArcadePts,
         sessions: seenSessions.slice(-70),
+        lastSubmitAt: nowMs,
+        recentDevices: recentDevices.slice(-5),
       };
 
       const syncRes = await upsertUnifiedSchoolEntry({
@@ -3994,6 +4072,7 @@ export async function handleChessSyncRequest(request, env) {
         quizzesIncrement: grantedPts > 0 ? 1 : 0,
         accuracy,
         unitId,
+        multiDeviceFlagAt,
         extraBoardUpdates: { quizDailyLedger: rawLedger },
       });
 
@@ -4057,6 +4136,12 @@ export async function handleChessSyncRequest(request, env) {
           { status: 400, headers: secHeaders },
         );
       }
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedLadderPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
       if (!/^\d{4}$/.test(rawPin)) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Valid 4-digit Claim PIN required.' }),
@@ -4070,6 +4155,13 @@ export async function handleChessSyncRequest(request, env) {
             error: 'Reach at least 60% quiz accuracy to earn Season Ladder & House Points!',
           }),
           { status: 400, headers: secHeaders },
+        );
+      }
+
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedLadderPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
         );
       }
 
@@ -4224,6 +4316,12 @@ export async function handleChessSyncRequest(request, env) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose a valid Year group.' }),
           { status: 400, headers: secHeaders },
+        );
+      }
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedLadderPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
         );
       }
       if (!/^\d{4}$/.test(rawPin)) {
@@ -4543,11 +4641,16 @@ export async function handleChessSyncRequest(request, env) {
     if (effectiveAction === 'school_reset_pin') {
       const entryId = String(parsedPayload.entryId || '');
       const board = await readAndNormalizeSchoolBoard();
+      const targetEntry = (board.entries || []).find((e) => e && e.id === entryId);
       const nextEntries = (board.entries || []).map((e) =>
         e && e.id === entryId ? { ...e, pinHash: '', updatedAt: Date.now() } : e,
       );
       const nextBoard = { ...board, entries: nextEntries, updatedAt: Date.now() };
       await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      if (targetEntry?.callsign) {
+        const pinLockKey = scopedKey(`pin_lockout_${String(targetEntry.callsign).trim().toLowerCase()}`, roomParam);
+        await writeStoreAndMemory(kv, pinLockKey, { fails: 0, lockedUntil: 0 }, 60);
+      }
       return new Response(
         JSON.stringify({
           ok: true,
