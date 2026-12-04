@@ -1332,6 +1332,25 @@ function buildHtml(targetUnitId = null) {
   return html;
 }
 
+async function renderPdfToFile(page, targetPath) {
+  const buf = await page.pdf({
+    format: 'A4',
+    printBackground: true,
+    margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
+  });
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    try {
+      fs.writeFileSync(targetPath, buf);
+      return;
+    } catch (err) {
+      lastErr = err;
+      await new Promise((r) => setTimeout(r, attempt * 500));
+    }
+  }
+  throw lastErr;
+}
+
 async function renderRegister() {
   console.log('🚀 Generating Master Rights & Provenance Register HTML...');
   const html = buildHtml();
@@ -1351,17 +1370,7 @@ async function renderRegister() {
   await new Promise((r) => setTimeout(r, 1200));
 
   // Render Master PDF
-  await page.pdf({
-    path: masterPdfPath,
-    format: 'A4',
-    printBackground: true,
-    margin: {
-      top: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-      right: '0mm',
-    },
-  });
+  await renderPdfToFile(page, masterPdfPath);
   // Compress object streams via pdf-lib so the Master Register stays well under Cloudflare Pages' 25 MiB single-file limit
   try {
     const { PDFDocument } = require('pdf-lib');
@@ -1374,9 +1383,15 @@ async function renderRegister() {
   console.log(`🎉 Successfully rendered Master PDF: ${masterPdfPath}`);
   await page.close();
 
-  const unitArg = process.argv.find((a) => a.startsWith('--unit='));
-  if (unitArg) {
-    const targetUnits = unitArg.split('=')[1].split(',').map((s) => s.trim()).filter(Boolean);
+  const unitEqArg = process.argv.find((a) => a.startsWith('--unit='));
+  const unitFlagIdx = process.argv.indexOf('--unit');
+  const unitVal = unitEqArg
+    ? unitEqArg.split('=')[1]
+    : unitFlagIdx >= 0 && process.argv[unitFlagIdx + 1]
+      ? process.argv[unitFlagIdx + 1]
+      : '';
+  if (unitVal) {
+    const targetUnits = unitVal.split(',').map((s) => s.trim()).filter(Boolean);
     for (const targetUnit of targetUnits) {
       if (db.units && db.units[targetUnit]) {
         console.log(`🖨️ Rendering Standalone ${targetUnit} Unit Source Bibliography...`);
@@ -1388,12 +1403,7 @@ async function renderRegister() {
         await uPage.setContent(uHtml, { waitUntil: 'domcontentloaded' });
         await uPage.evaluateHandle('document.fonts.ready');
         await new Promise((r) => setTimeout(r, 800));
-        await uPage.pdf({
-          path: uPdfPath,
-          format: 'A4',
-          printBackground: true,
-          margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
-        });
+        await renderPdfToFile(uPage, uPdfPath);
         console.log(`🎉 Successfully rendered ${targetUnit} Unit PDF: ${uPdfPath}`);
         await uPage.close();
       }
