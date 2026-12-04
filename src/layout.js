@@ -8,6 +8,190 @@ import { switchView } from './navigation.js';
 import { renderSidebarVideoBadgeHTML } from './engine/video_utils.js';
 import { getSidebarUnitTitle } from './data/unit_titles.js';
 
+export function refreshSidebarUnits() {
+  // Render Sidebar Units
+  const sidebarUnitsContainer = document.getElementById('sidebar-unit-links');
+  const sidebarUnitsHeader = document.getElementById('sidebar-units-header');
+
+  if (sidebarUnitsContainer) {
+    sidebarUnitsContainer.innerHTML = '';
+
+    const urlParams =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const isLocked =
+      urlParams &&
+      (urlParams.get('locked') === 'true' ||
+        urlParams.get('mode') === 'pupil' ||
+        urlParams.get('safeguard') === 'true');
+    const isInitialKs2Unit = Boolean(
+      urlParams && urlParams.get('unit') && urlParams.get('unit').startsWith('ks2_'),
+    );
+
+    // In Safeguard Lockdown Mode (e.g. KS2 primary pupils or teacher-locked sessions):
+    // Completely hide cross-unit links and accordions so pupils cannot escape their designated unit.
+    if (isLocked) {
+      sidebarUnitsContainer.style.display = 'none';
+      if (sidebarUnitsHeader) sidebarUnitsHeader.style.display = 'none';
+      return;
+    }
+
+    if (sidebarUnitsHeader) {
+      sidebarUnitsHeader.style.display = 'block';
+    }
+    sidebarUnitsContainer.style.display = 'flex';
+
+    const units = getUnits();
+    const getOrderedUnits = (orderArray) => {
+      return units
+        .filter((u) => u && u.id && orderArray.includes(u.id))
+        .sort((a, b) => orderArray.indexOf(a.id) - orderArray.indexOf(b.id));
+    };
+
+    const renderAccordionGroup = (title, unitList, defaultOpen = false) => {
+      if (unitList.length === 0) return;
+
+      const header = document.createElement('div');
+      header.innerHTML = `<span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); font-weight: 600; display: flex; align-items: center; justify-content: space-between;"><span style="flex-grow: 1;">${title}</span><i class="fa-solid fa-chevron-${defaultOpen ? 'up' : 'down'}" style="transition: transform 0.2s; font-size: 0.7rem;"></i></span>`;
+      header.style.margin = '10px 16px 8px';
+      header.style.cursor = 'pointer';
+
+      const content = document.createElement('div');
+      content.className = 'accordion-content';
+      content.style.display = defaultOpen ? 'block' : 'none';
+      content.style.transition = 'all 0.3s ease';
+
+      header.addEventListener('click', () => {
+        const isOpen = content.style.display === 'block';
+        content.style.display = isOpen ? 'none' : 'block';
+        const icon = header.querySelector('i');
+        if (isOpen) {
+          icon.classList.remove('fa-chevron-up');
+          icon.classList.add('fa-chevron-down');
+        } else {
+          icon.classList.remove('fa-chevron-down');
+          icon.classList.add('fa-chevron-up');
+        }
+      });
+
+      sidebarUnitsContainer.appendChild(header);
+      sidebarUnitsContainer.appendChild(content);
+
+      unitList.forEach((unit) => {
+        const link = document.createElement('div');
+        link.className = 'nav-item';
+        link.setAttribute('data-unit-id', unit.id);
+        link.style.cursor = 'pointer';
+        link.style.display = 'flex';
+        link.style.alignItems = 'center';
+        link.style.gap = '8px';
+        link.style.padding = '8px 16px';
+        link.style.borderRadius = '6px';
+        link.style.margin = '0 8px 4px 8px';
+        link.style.color = 'rgba(255,255,255,0.85)';
+
+        link.addEventListener('mouseenter', () => {
+          if (!link.classList.contains('active-unit-tree-item')) {
+            link.style.background = 'rgba(255,255,255,0.1)';
+            link.style.color = '#fff';
+          }
+        });
+        link.addEventListener('mouseleave', () => {
+          if (!link.classList.contains('active-unit-tree-item')) {
+            link.style.background = 'transparent';
+            link.style.color = 'rgba(255,255,255,0.85)';
+          }
+        });
+
+        const sidebarLabel = getSidebarUnitTitle(unit.id, unit.title);
+        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.7; width: 20px; text-align: center;"></i> <span style="font-size: 0.85rem; line-height: 1.2;">${sidebarLabel}</span>`;
+        link.addEventListener('click', () => {
+          if (window.launchSubApp) window.launchSubApp(unit.id);
+        });
+        content.appendChild(link);
+      });
+    };
+
+    if (sidebarUnitsHeader) {
+      const titleSpan = sidebarUnitsHeader.querySelector('span');
+      if (titleSpan) titleSpan.textContent = 'Units of Study';
+    }
+
+    const ks3Units = getOrderedUnits([
+      'water_and_sanitation',
+      'medieval_england',
+      'monarchy_religion_power',
+      'first_british_empire',
+      'industrialisation_and_empire',
+      'second_british_empire',
+      'australia',
+      'great_war',
+      'great_war_part2',
+      'the_shoah',
+      'cold_war',
+      'post_war_britain',
+    ]);
+    const gcseUnits = getOrderedUnits([
+      'crime_punishment',
+      'edexcel_medicine',
+      'migrants_britain',
+      'anglo_saxon_norman',
+      'henry_viii_ministers',
+      'eee',
+      'american_west',
+      'gcse_cold_war',
+      'cme_new',
+      'weimar_nazi_germany',
+      'usa',
+    ]);
+    const aqaGcseUnits = getOrderedUnits([
+      'aqa_germany',
+      'aqa_conflict_interwar',
+      'aqa_health_people',
+      'aqa_elizabethan_england',
+    ]);
+    const ocrAncientUnits = getOrderedUnits([
+      'ocr_persian_empire',
+      'ocr_alexander',
+      'ocr_foundations_of_rome',
+      'ocr_cleopatra',
+    ]);
+    const ks2Units = getOrderedUnits([
+      'ks2_stone_to_iron_age',
+      'ks2_romans',
+      'ks2_anglo_saxons_vikings',
+      'ks2_victorian_britain',
+      'ks2_ww2',
+      'ks2_crime_and_punishment',
+      'ks2_local_history_detective',
+      'ks2_ancient_egypt',
+      'ks2_ancient_greece',
+      'ks2_early_islamic_baghdad',
+      'ks2_kingdom_of_benin',
+      'ks2_maya_civilisation',
+    ]);
+
+    if (ks2Units.length > 0) {
+      renderAccordionGroup('Key Stage 2 (Primary)', ks2Units, isInitialKs2Unit);
+    }
+    if (ks3Units.length > 0) {
+      renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);
+    }
+    if (gcseUnits.length > 0) {
+      renderAccordionGroup('Edexcel GCSE (1HI0)', gcseUnits, false);
+    }
+    if (aqaGcseUnits.length > 0) {
+      renderAccordionGroup('AQA GCSE (8145)', aqaGcseUnits, false);
+    }
+    if (ocrAncientUnits.length > 0) {
+      renderAccordionGroup('OCR Ancient History (J198)', ocrAncientUnits, false);
+    }
+  }
+}
+
+if (typeof window !== 'undefined') {
+  window.refreshSidebarUnits = refreshSidebarUnits;
+}
+
 export function bindEvents() {
   // Back button click handler delegates exclusively to navigation.js's unified handleHeaderBackClick
   const backBtn = document.getElementById('header-back-btn');
@@ -367,178 +551,7 @@ export function bindEvents() {
   }
 
   // Render Sidebar Units
-  const sidebarUnitsContainer = document.getElementById('sidebar-unit-links');
-  const sidebarUnitsHeader = document.getElementById('sidebar-units-header');
-
-  if (sidebarUnitsContainer) {
-    sidebarUnitsContainer.innerHTML = '';
-
-    const urlParams =
-      typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
-    const isLocked =
-      urlParams &&
-      (urlParams.get('locked') === 'true' ||
-        urlParams.get('mode') === 'pupil' ||
-        urlParams.get('safeguard') === 'true');
-    const isInitialKs2Unit = Boolean(
-      urlParams && urlParams.get('unit') && urlParams.get('unit').startsWith('ks2_'),
-    );
-
-    // In Safeguard Lockdown Mode (e.g. KS2 primary pupils or teacher-locked sessions):
-    // Completely hide cross-unit links and accordions so pupils cannot escape their designated unit.
-    if (isLocked) {
-      sidebarUnitsContainer.style.display = 'none';
-      if (sidebarUnitsHeader) sidebarUnitsHeader.style.display = 'none';
-      return;
-    }
-
-    if (sidebarUnitsHeader) {
-      sidebarUnitsHeader.style.display = 'block';
-    }
-    sidebarUnitsContainer.style.display = 'flex';
-
-    const units = getUnits();
-    const getOrderedUnits = (orderArray) => {
-      return units
-        .filter((u) => u && u.id && orderArray.includes(u.id))
-        .sort((a, b) => orderArray.indexOf(a.id) - orderArray.indexOf(b.id));
-    };
-
-    const renderAccordionGroup = (title, unitList, defaultOpen = false) => {
-      if (unitList.length === 0) return;
-
-      const header = document.createElement('div');
-      header.innerHTML = `<span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); font-weight: 600; display: flex; align-items: center; justify-content: space-between;"><span style="flex-grow: 1;">${title}</span><i class="fa-solid fa-chevron-${defaultOpen ? 'up' : 'down'}" style="transition: transform 0.2s; font-size: 0.7rem;"></i></span>`;
-      header.style.margin = '10px 16px 8px';
-      header.style.cursor = 'pointer';
-
-      const content = document.createElement('div');
-      content.className = 'accordion-content';
-      content.style.display = defaultOpen ? 'block' : 'none';
-      content.style.transition = 'all 0.3s ease';
-
-      header.addEventListener('click', () => {
-        const isOpen = content.style.display === 'block';
-        content.style.display = isOpen ? 'none' : 'block';
-        const icon = header.querySelector('i');
-        if (isOpen) {
-          icon.classList.remove('fa-chevron-up');
-          icon.classList.add('fa-chevron-down');
-        } else {
-          icon.classList.remove('fa-chevron-down');
-          icon.classList.add('fa-chevron-up');
-        }
-      });
-
-      sidebarUnitsContainer.appendChild(header);
-      sidebarUnitsContainer.appendChild(content);
-
-      unitList.forEach((unit) => {
-        const link = document.createElement('div');
-        link.className = 'nav-item';
-        link.setAttribute('data-unit-id', unit.id);
-        link.style.cursor = 'pointer';
-        link.style.display = 'flex';
-        link.style.alignItems = 'center';
-        link.style.gap = '8px';
-        link.style.padding = '8px 16px';
-        link.style.borderRadius = '6px';
-        link.style.margin = '0 8px 4px 8px';
-        link.style.color = 'rgba(255,255,255,0.85)';
-
-        link.addEventListener('mouseenter', () => {
-          if (!link.classList.contains('active-unit-tree-item')) {
-            link.style.background = 'rgba(255,255,255,0.1)';
-            link.style.color = '#fff';
-          }
-        });
-        link.addEventListener('mouseleave', () => {
-          if (!link.classList.contains('active-unit-tree-item')) {
-            link.style.background = 'transparent';
-            link.style.color = 'rgba(255,255,255,0.85)';
-          }
-        });
-
-        const sidebarLabel = getSidebarUnitTitle(unit.id, unit.title);
-        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.7; width: 20px; text-align: center;"></i> <span style="font-size: 0.85rem; line-height: 1.2;">${sidebarLabel}</span>`;
-        link.addEventListener('click', () => {
-          if (window.launchSubApp) window.launchSubApp(unit.id);
-        });
-        content.appendChild(link);
-      });
-    };
-
-    if (sidebarUnitsHeader) {
-      const titleSpan = sidebarUnitsHeader.querySelector('span');
-      if (titleSpan) titleSpan.textContent = 'Units of Study';
-    }
-
-    const ks3Units = getOrderedUnits([
-      'water_and_sanitation',
-      'medieval_england',
-      'monarchy_religion_power',
-      'first_british_empire',
-      'industrialisation_and_empire',
-      'second_british_empire',
-      'australia',
-      'great_war',
-      'great_war_part2',
-      'the_shoah',
-      'cold_war',
-      'post_war_britain',
-    ]);
-    const gcseUnits = getOrderedUnits([
-      'crime_punishment',
-      'edexcel_medicine',
-      'migrants_britain',
-      'anglo_saxon_norman',
-      'henry_viii_ministers',
-      'eee',
-      'american_west',
-      'gcse_cold_war',
-      'cme_new',
-      'weimar_nazi_germany',
-      'usa',
-    ]);
-    const aqaGcseUnits = getOrderedUnits([
-      'aqa_germany',
-      'aqa_conflict_interwar',
-      'aqa_health_people',
-      'aqa_elizabethan_england',
-    ]);
-    const ocrAncientUnits = getOrderedUnits([
-      'ocr_persian_empire',
-      'ocr_alexander',
-      'ocr_foundations_of_rome',
-      'ocr_cleopatra',
-    ]);
-    const ks2Units = getOrderedUnits([
-      'ks2_stone_to_iron_age',
-      'ks2_romans',
-      'ks2_anglo_saxons_vikings',
-      'ks2_victorian_britain',
-      'ks2_ww2',
-      'ks2_crime_and_punishment',
-      'ks2_local_history_detective',
-      'ks2_ancient_egypt',
-      'ks2_ancient_greece',
-      'ks2_early_islamic_baghdad',
-      'ks2_kingdom_of_benin',
-      'ks2_maya_civilisation',
-    ]);
-
-    if (ks2Units.length > 0) {
-      renderAccordionGroup('Key Stage 2 (Primary)', ks2Units, isInitialKs2Unit);
-    }
-    renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);
-    renderAccordionGroup('Edexcel GCSE (1HI0)', gcseUnits, false);
-    if (aqaGcseUnits.length > 0) {
-      renderAccordionGroup('AQA GCSE (8145)', aqaGcseUnits, false);
-    }
-    if (ocrAncientUnits.length > 0) {
-      renderAccordionGroup('OCR Ancient History (J198)', ocrAncientUnits, false);
-    }
-  }
+  refreshSidebarUnits();
 }
 
 // Active Unit Highlighting & Auto-Expansion in Lower Sidebar

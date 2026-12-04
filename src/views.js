@@ -31,6 +31,16 @@ import {
   CURRICULAR_PILLARS_CATALOG,
 } from './engine/hero_launchpad.js';
 import { getUnitCatalogEntry, isStaffModeActive } from './data/unit_resources_catalog.js';
+import {
+  isUnitAllowedForSchool,
+  isRankingsBannerEnabledForSchool,
+  isChessClubEnabledForSchool,
+  getActiveSchoolConfig,
+  getActiveSchoolSlug,
+  isStaffShowAllOverride,
+  setStaffShowAllOverride,
+  applySchoolBrandingAndNavGuards,
+} from './engine/school_config.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getCleanPathForLesson as buildCleanLessonPath } from './data/seo_routes.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
@@ -42,16 +52,18 @@ import {
   sampleDiagnosticQuestions,
 } from './diagnostic_benchmark.js';
 
-export function getUnits() {
+export function getUnits({ includeHidden = false } = {}) {
   if (!window.db) return [];
-  return Object.keys(window.db).map((k) => {
-    const raw = window.db[k] || {};
-    const unitObj = raw.data || raw;
-    return {
-      id: k,
-      ...unitObj,
-    };
-  });
+  return Object.keys(window.db)
+    .filter((k) => includeHidden || isUnitAllowedForSchool(k))
+    .map((k) => {
+      const raw = window.db[k] || {};
+      const unitObj = raw.data || raw;
+      return {
+        id: k,
+        ...unitObj,
+      };
+    });
 }
 
 export function renderDashboard() {
@@ -81,7 +93,8 @@ export function renderDashboard() {
     ? `${savedPassport.callsign} • ${savedPassport.yearGroup || ''}`
     : '';
 
-  const termChallengeStripHtml = `
+  const termChallengeStripHtml = isRankingsBannerEnabledForSchool()
+    ? `
       <div class="hh-term-challenge-strip no-print" style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 1.5px solid #f59e0b; border-radius: 12px; padding: 9px 14px; margin-bottom: 14px; box-shadow: 0 2px 8px rgba(245, 158, 11, 0.14);">
         <div style="display: flex; align-items: center; gap: 10px; flex: 1 1 320px; min-width: 0;">
           <span style="font-size: 1.35rem; flex-shrink: 0;">🍫</span>
@@ -98,7 +111,8 @@ export function renderDashboard() {
           <span>${hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
         </button>
       </div>
-  `;
+  `
+    : '';
 
   const pinnedUnitsCount = getPinnedUnits().length;
   const passportYearGroup = String(savedPassport?.yearGroup || '').toUpperCase();
@@ -128,9 +142,37 @@ export function renderDashboard() {
       `
       : '';
 
+  const activeSchoolCfg = getActiveSchoolConfig();
+  const activeSchoolSlug = getActiveSchoolSlug();
+  const totalCatalogueUnits = Object.keys(window.db || {}).length || units.length;
+  const staffShowingAll = isStaffShowAllOverride();
+  const schoolBannerHtml =
+    isStaffModeActive() &&
+    !isLockedKs2Dash &&
+    (Array.isArray(activeSchoolCfg?.enabledUnits) || activeSchoolSlug !== 'default')
+      ? `
+      <div class="hh-school-portal-banner no-print" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:11px;padding:8px 14px;margin-bottom:14px;font-size:0.8rem;color:#065f46;">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <i class="fa-solid fa-school" style="color:#059669;"></i>
+          <strong>${String(activeSchoolCfg?.schoolName || 'School Portal').replace(/</g, '&lt;')}</strong>
+          <span>&bull; ${staffShowingAll ? `Staff View: All ${totalCatalogueUnits} courses` : `Showing ${units.length} of ${totalCatalogueUnits} courses`}</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <button type="button" id="hh-toggle-staff-show-all" style="padding:4px 10px;font-size:0.74rem;font-weight:700;background:#ffffff;color:#047857;border:1px solid #6ee7b7;border-radius:7px;cursor:pointer;">
+            ${staffShowingAll ? 'Filter to School Courses' : 'Show All Courses (Staff)'}
+          </button>
+          <button type="button" onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()" style="padding:4px 10px;font-size:0.74rem;font-weight:700;background:#059669;color:#ffffff;border:none;border-radius:7px;cursor:pointer;">
+            School Controls
+          </button>
+        </div>
+      </div>
+    `
+      : '';
+
   let html = `
     <div class="homepage-dashboard-container ${pinnedFocusClass}" style="max-width: 1240px; margin: 0 auto; padding: 0 20px 60px 20px;">
       ${mobileHeroHtml}
+      ${schoolBannerHtml}
       ${termChallengeStripHtml}
       ${unpinnedPassportPromptHtml}
       
@@ -469,7 +511,7 @@ export function renderDashboard() {
               Medieval, Early Modern &amp; Modern World
             </h3>
           </div>
-          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">12 Curriculum Units</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">${ks3Units.length} Curriculum ${ks3Units.length === 1 ? 'Unit' : 'Units'}</span>
         </div>
 
         <div class="modules-grid ks3-modules-grid" style="margin-bottom: 1.5rem;">
@@ -628,6 +670,9 @@ export function renderDashboard() {
           </button>
         </div>
 
+        ${
+          isChessClubEnabledForSchool()
+            ? `
         <!-- Chess Club Spotlight -->
         <div style="background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%); border: 1.5px solid #ddd6fe; border-radius: 14px; padding: 18px 20px; box-shadow: 0 4px 14px rgba(139, 92, 246, 0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
           <div style="display: flex; align-items: center; gap: 12px; min-width: 220px; flex: 1;">
@@ -649,6 +694,9 @@ export function renderDashboard() {
             <i class="fa-solid fa-arrow-right"></i>
           </button>
         </div>
+        `
+            : ''
+        }
 
       </div>
     </div>
@@ -657,6 +705,46 @@ export function renderDashboard() {
 
   html += `</div>`;
   container.innerHTML = html;
+
+  const showAllBtn = container.querySelector('#hh-toggle-staff-show-all');
+  if (showAllBtn) {
+    showAllBtn.addEventListener('click', () => {
+      setStaffShowAllOverride(!isStaffShowAllOverride());
+      if (typeof window.refreshSidebarUnits === 'function') window.refreshSidebarUnits();
+      renderDashboard();
+      applySchoolBrandingAndNavGuards();
+    });
+  }
+
+  // Dynamically hide empty filter pills & GCSE Exam Hub button when units are filtered out for this school
+  const hasKs2Any = ks2Units.length > 0;
+  const hasKs3Any = ks3Units.length > 0;
+  const hasKs3Early = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-early');
+  const hasKs3Empire = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-empire');
+  const hasKs3Modern = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-modern');
+  const hasEdexcelGcse = gcseUnits.length > 0;
+  const hasAqaGcse = aqaGcseUnits.length > 0;
+  const hasOcrGcse = ocrAncientUnits.length > 0;
+  const pillAvailability = {
+    ks2: hasKs2Any,
+    ks3: hasKs3Any,
+    'ks3-early': hasKs3Early,
+    'ks3-empire': hasKs3Empire,
+    'ks3-modern': hasKs3Modern,
+    gcse: hasEdexcelGcse,
+    'aqa-gcse': hasAqaGcse,
+    'ocr-ancient': hasOcrGcse,
+  };
+  container.querySelectorAll('.course-filter-pill').forEach((pill) => {
+    const key = pill.dataset.filter;
+    if (key && key !== 'all' && Object.prototype.hasOwnProperty.call(pillAvailability, key)) {
+      pill.style.display = pillAvailability[key] ? '' : 'none';
+    }
+  });
+  const gcseHubBtn = container.querySelector('button[onclick*="mock-exams"]');
+  if (gcseHubBtn && !hasEdexcelGcse && !hasAqaGcse && !hasOcrGcse) {
+    gcseHubBtn.style.display = 'none';
+  }
 
   const stripRoot = document.getElementById('masterpiece-starter-strip-root');
   if (stripRoot) {
@@ -849,12 +937,13 @@ function attachDashboardStageFilter(container) {
       try {
         const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
         const yg = String(rawPass?.yearGroup || '').toUpperCase();
-        if (/^Y[3-6]$/.test(yg)) applyUnifiedFilter('ks2');
-        else if (/^Y[7-9]$/.test(yg)) applyUnifiedFilter('ks3');
-        else if (/^Y1[0-1]$/.test(yg)) applyUnifiedFilter('gcse');
+        if (/^Y[3-6]$/.test(yg) && container.querySelector('.stage-block-ks2')) applyUnifiedFilter('ks2');
+        else if (/^Y[7-9]$/.test(yg) && container.querySelector('.stage-block-ks3')) applyUnifiedFilter('ks3');
+        else if (/^Y1[0-1]$/.test(yg) && container.querySelector('.stage-block-gcse')) applyUnifiedFilter('gcse');
       } catch (_) {}
     }
   }
+  applySchoolBrandingAndNavGuards();
 }
 
 export async function renderMasterpieceView() {

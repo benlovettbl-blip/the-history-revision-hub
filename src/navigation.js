@@ -20,6 +20,14 @@ import {
   renderMarkingView,
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import {
+  isUnitAllowedForSchool,
+  isGamesHubEnabledForSchool,
+  isEscapeRoomsEnabledForSchool,
+  isChessClubEnabledForSchool,
+  isRankingsBannerEnabledForSchool,
+  applySchoolBrandingAndNavGuards,
+} from './engine/school_config.js';
 import { getCanonicalUnitTitle, getSidebarUnitTitle } from './data/unit_titles.js';
 import {
   getCleanPathForUnit,
@@ -1504,7 +1512,61 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     (viewName === 'mock-exams' || viewName === 'exam-practice' || viewName === 'exam-trainer') &&
     !param
   ) {
-    param = state.selectedUnitId || window.currentUnitId || 'cme_new';
+    const dbKeys = Object.keys((typeof window !== 'undefined' && window.db) || state.db || {});
+    const allowedFallback =
+      dbKeys.find((id) => isUnitAllowedForSchool(id) && (id === 'cme_new' || id.startsWith('gcse_') || id.startsWith('aqa_') || id.startsWith('ocr_'))) ||
+      dbKeys.find((id) => isUnitAllowedForSchool(id)) ||
+      'cme_new';
+    param = state.selectedUnitId || window.currentUnitId || allowedFallback;
+  }
+
+  // Multi-school tenant feature & course guards
+  if (viewName === 'arcade') {
+    const requestedGameId = options?.game || urlParams?.get('game') || '';
+    const isEscapeGame = Boolean(requestedGameId && getEscapeRoomById(requestedGameId));
+    if (isEscapeGame && !isEscapeRoomsEnabledForSchool()) {
+      viewName = 'dashboard';
+      param = null;
+    } else if (!isEscapeGame && !isGamesHubEnabledForSchool()) {
+      viewName = 'dashboard';
+      param = null;
+    }
+  } else if (viewName === 'escape-rooms' && !isEscapeRoomsEnabledForSchool()) {
+    viewName = 'dashboard';
+    param = null;
+  } else if (viewName === 'chess' && !isChessClubEnabledForSchool()) {
+    viewName = 'dashboard';
+    param = null;
+  } else if (viewName === 'rankings' && !isRankingsBannerEnabledForSchool()) {
+    viewName = 'dashboard';
+    param = null;
+  }
+
+  const unitScopedViews = new Set([
+    'lessons',
+    'interactive',
+    'timeline',
+    'mindmap',
+    'booklet',
+    'reading',
+    'marking',
+    'exam-trainer',
+    'exam-practice',
+    'mock-exams',
+    'arcade',
+    'reader',
+    'textbook-reader',
+    'decisions',
+    'taboo',
+    'individuals',
+  ]);
+  if (unitScopedViews.has(viewName)) {
+    const rawParamUnit =
+      typeof param === 'string' && param.includes(':') ? param.split(':')[0] : param;
+    if (rawParamUnit && rawParamUnit !== 'all' && !isUnitAllowedForSchool(rawParamUnit)) {
+      viewName = 'dashboard';
+      param = null;
+    }
   }
 
   // Stop active speech playback & sweep any lingering fullscreen modals/backdrops/locks on view transition
@@ -2673,9 +2735,15 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navMindmap.style.display = 'none';
   }
 
-  // Universal Games Hub (visible across all curriculum units)
+  // Universal Games Hub (visible across all curriculum units unless paused for school)
   if (navArcade) {
-    navArcade.style.display = 'flex';
+    if (isGamesHubEnabledForSchool()) {
+      navArcade.style.display = 'flex';
+      delete navArcade.dataset.hhHiddenBySchool;
+    } else {
+      navArcade.style.display = 'none';
+      navArcade.dataset.hhHiddenBySchool = '1';
+    }
     delete navArcade.dataset.action;
     navArcade.dataset.view = 'arcade';
     navArcade.dataset.unit = unitId;
@@ -2686,6 +2754,14 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       saveUnitReturnOrigin();
       switchView('arcade', unitId, false, { lessonScope: 'all', game: 'lobby' });
     };
+  }
+  const navUnitEscapeRooms = document.getElementById('nav-unit-escape-rooms');
+  if (navUnitEscapeRooms) {
+    navUnitEscapeRooms.style.display = isEscapeRoomsEnabledForSchool() ? 'flex' : 'none';
+  }
+  const navUnitRankings = document.getElementById('nav-unit-school-rankings');
+  if (navUnitRankings) {
+    navUnitRankings.style.display = isRankingsBannerEnabledForSchool() ? 'flex' : 'none';
   }
 
   // Interactive Quizzing & Flashcards
@@ -2859,6 +2935,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (typeof window.highlightActiveSidebarUnit === 'function') {
     window.highlightActiveSidebarUnit(unitId);
   }
+  applySchoolBrandingAndNavGuards();
 }
 
 function ensureRelearnHighlightStyles() {
@@ -2953,6 +3030,7 @@ if (typeof window !== 'undefined') {
     });
   };
   window.openGlobalGamesHub = function () {
+    if (!isGamesHubEnabledForSchool()) return;
     const curView = window.currentView || appStore?.state?.currentView || state.currentView || 'dashboard';
     saveUnitReturnOrigin(
       curView === 'escape-rooms'
@@ -2962,15 +3040,22 @@ if (typeof window !== 'undefined') {
     let pinned = [];
     try {
       const parsed = JSON.parse(localStorage.getItem('hh_pinned_units') || '[]');
-      if (Array.isArray(parsed)) pinned = parsed.filter((id) => typeof id === 'string' && id);
+      if (Array.isArray(parsed)) {
+        pinned = parsed.filter((id) => typeof id === 'string' && id && isUnitAllowedForSchool(id));
+      }
     } catch (_) {}
     const params = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
     const isKs2Portal = params?.get('portal') === 'ks2' || document.body?.classList.contains('ks2-mode');
+    const dbKeys = Object.keys((typeof window !== 'undefined' && window.db) || state.db || {}).filter((id) =>
+      isUnitAllowedForSchool(id),
+    );
     const ks2Pinned = pinned.find((id) => id.toLowerCase().startsWith('ks2_'));
+    const ks2Fallback = dbKeys.find((id) => id.toLowerCase().startsWith('ks2_')) || 'ks2_romans';
     const curUnit = state.selectedUnitId || window.currentUnitId || '';
+    const allowedCurUnit = curUnit && isUnitAllowedForSchool(curUnit) ? curUnit : '';
     const targetUnit = isKs2Portal
-      ? (curUnit.toLowerCase().startsWith('ks2_') ? curUnit : ks2Pinned || 'ks2_romans')
-      : curUnit || pinned[0] || 'edexcel_medicine';
+      ? (allowedCurUnit.toLowerCase().startsWith('ks2_') ? allowedCurUnit : ks2Pinned || ks2Fallback)
+      : allowedCurUnit || pinned[0] || dbKeys[0] || 'edexcel_medicine';
 
     const sidebar = document.getElementById('app-sidebar');
     if (sidebar) sidebar.classList.remove('open');

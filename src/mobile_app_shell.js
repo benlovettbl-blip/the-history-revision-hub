@@ -7,6 +7,8 @@
 import './mobile_app_shell.css';
 import { state } from './state.js';
 import { getWeakSpots, ensureUnitLoaded } from './storage.js';
+import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 
@@ -109,6 +111,7 @@ function normalizeUnitId(rawId) {
 
 function isValidUnitId(unitId) {
   if (!unitId || !/^[a-z0-9_]+$/.test(unitId)) return false;
+  if (!isUnitAllowedForSchool(unitId)) return false;
   if (COURSE_MAP.has(unitId)) return true;
   const dbObj = (typeof window !== 'undefined' && window.db) || state.db;
   return Boolean(dbObj && typeof dbObj === 'object' && dbObj[unitId]);
@@ -394,16 +397,21 @@ function resolveBestGcseTargetUnitId() {
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
     '';
-  if (current && isGcseCourseId(current)) return normalizeUnitId(current);
+  if (current && isGcseCourseId(current) && isUnitAllowedForSchool(current)) return normalizeUnitId(current);
   const last = getLastVisitedLesson();
-  if (last && last.unitId && isGcseCourseId(last.unitId)) return normalizeUnitId(last.unitId);
+  if (last && last.unitId && isGcseCourseId(last.unitId) && isUnitAllowedForSchool(last.unitId)) {
+    return normalizeUnitId(last.unitId);
+  }
   const pinnedGcse = getPinnedUnits().find((id) => isGcseCourseId(id));
   if (pinnedGcse) return pinnedGcse;
-  return 'cme_new';
+  const firstAllowedGcse = CANONICAL_COURSES.find((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id));
+  return firstAllowedGcse ? firstAllowedGcse.id : '';
 }
 
 function shouldShowMobileExamTab() {
   if (isKs2ActiveContext()) return false;
+  const hasAnyAllowedGcse = CANONICAL_COURSES.some((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id));
+  if (!hasAnyAllowedGcse) return false;
   const current =
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
@@ -455,11 +463,21 @@ function isStandaloneDisplayMode() {
   );
 }
 
-function isIosSafariInstallCandidate() {
-  if (typeof window === 'undefined' || typeof navigator === 'undefined') return false;
-  if (isStandaloneDisplayMode()) return false;
+function getIosInstallState() {
+  if (typeof window === 'undefined' || typeof navigator === 'undefined') return null;
+  if (isStandaloneDisplayMode()) return null;
   const ua = navigator.userAgent || '';
-  return /iPhone|iPad|iPod/i.test(ua);
+  const isIosDevice =
+    /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === 'MacIntel' && Number(navigator.maxTouchPoints || 0) > 1);
+  if (!isIosDevice) return null;
+
+  const isThirdPartyOrInApp =
+    /CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|FBAN|FBAV|Instagram|Line\/|MicroMessenger|Snapchat|WhatsApp|Teams|DuckDuckGo|YaBrowser|wv\b/i.test(
+      ua,
+    );
+  const hasSafariToken = /Safari\//i.test(ua) && /Version\//i.test(ua);
+  return !isThirdPartyOrInApp && hasSafariToken ? 'safari' : 'non-safari';
 }
 
 function isInstallBannerDismissed() {
@@ -628,7 +646,8 @@ export function renderMobileHomeHeroHTML(units = []) {
     });
   }
 
-  const showIosInstall = !isInstallBannerDismissed() && isIosSafariInstallCandidate();
+  const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
+  const showIosInstall = Boolean(iosInstallState);
   const showAndroidInstall =
     !isInstallBannerDismissed() && Boolean(deferredInstallPrompt) && !isStandaloneDisplayMode();
   const hasAnyPersonalState =
@@ -660,12 +679,16 @@ export function renderMobileHomeHeroHTML(units = []) {
       </div>
     `;
   } else if (showIosInstall) {
+    const iosInstallCopy =
+      iosInstallState === 'non-safari'
+        ? `<strong>Install App:</strong> Open this page in <strong>Safari</strong>, then tap <strong>Share</strong> <i class="fa-solid fa-share-from-square" style="margin: 0 2px;"></i> &rarr; scroll down &rarr; <strong>Add to Home Screen</strong>.`
+        : `<strong>Add App:</strong> Tap <strong>Share</strong> <i class="fa-solid fa-share-from-square" style="margin: 0 2px;"></i> &rarr; scroll down &rarr; <strong>Add to Home Screen</strong>.`;
     installHtml = `
       <div class="hh-install-banner" id="hh-install-banner">
         <div class="hh-install-banner-main">
           <div class="hh-install-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
           <div class="hh-install-copy">
-            <strong>Add App:</strong> Tap <strong>Share</strong> <i class="fa-solid fa-share-from-square" style="margin: 0 2px;"></i> + <strong>Add to Home Screen</strong>.
+            ${iosInstallCopy}
           </div>
         </div>
         <div class="hh-install-actions">
@@ -687,7 +710,7 @@ export function renderMobileHomeHeroHTML(units = []) {
         </span>
         <span class="hh-gami-pill xp" title="Pinned &amp; Available History Courses">
           <i class="fa-solid fa-compass"></i>
-          <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : '30 Courses'} &middot; KS2&ndash;GCSE</span>
+          <span>${pinnedIds.length > 0 ? `${pinnedIds.length} Pinned` : `${Math.max(1, units.length || CANONICAL_COURSES.filter((c) => isUnitAllowedForSchool(c.id)).length)} Courses`} &middot; KS2&ndash;GCSE</span>
         </span>
       </div>
       <button type="button" class="hh-gami-backup-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
@@ -910,7 +933,9 @@ export function openPinUnitsModal(options = {}) {
   }
 
   const renderGroup = (groupKey, groupTitle, filterFn = null) => {
-    const list = CANONICAL_COURSES.filter((c) => (filterFn ? filterFn(c) : c.group === groupKey));
+    const list = CANONICAL_COURSES.filter(
+      (c) => isUnitAllowedForSchool(c.id) && (filterFn ? filterFn(c) : c.group === groupKey),
+    );
     if (list.length === 0) return '';
     return `
       <div class="hh-pin-stage-section" data-stage="${escapeHtml(groupKey)}">
@@ -1473,7 +1498,9 @@ function handleBottomNavExamTrainer() {
 }
 
 function handleBottomNavArcade() {
-  const targetUnit = resolveBestTargetUnitId() || 'cme_new';
+  if (!isGamesHubEnabledForSchool()) return;
+  const fallbackCourse = CANONICAL_COURSES.find((c) => isUnitAllowedForSchool(c.id));
+  const targetUnit = resolveBestTargetUnitId() || (fallbackCourse ? fallbackCourse.id : 'cme_new');
   const lessonIndex = getContextualLessonIndexForTool(targetUnit);
   if (typeof window.switchView === 'function') {
     window.switchView('arcade', targetUnit, false, {
@@ -1487,6 +1514,11 @@ export function syncMobileBottomNavActiveState(explicitView = null) {
   if (typeof document === 'undefined') return;
   const nav = document.getElementById('hh-mobile-bottom-nav');
   if (!nav) return;
+
+  const arcadeBtn = nav.querySelector('#hh-bnav-arcade');
+  if (arcadeBtn) {
+    arcadeBtn.style.display = isGamesHubEnabledForSchool() ? '' : 'none';
+  }
 
   const showExam = shouldShowMobileExamTab();
   nav.classList.toggle('hh-bnav-4col', !showExam);

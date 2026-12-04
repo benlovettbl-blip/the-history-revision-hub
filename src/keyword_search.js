@@ -5,6 +5,7 @@
  */
 
 import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
+import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
@@ -1007,6 +1008,7 @@ function searchCurriculumWithCounts(
   for (let i = 0; i < index.length; i++) {
     const item = index[i];
     if (item.staffOnly && !staffActive) continue;
+    if (item.unitId && !isUnitAllowedForSchool(item.unitId)) continue;
     // Primary School Safeguarding Fence: never surface KS3/GCSE hits to KS2 pupils
     if (enforceKs2SafeguardFence) {
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;

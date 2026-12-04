@@ -417,6 +417,15 @@
               </div>
               <div
                 class="nav-item"
+                id="nav-school-controls"
+                onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
+                style="opacity: 0.92"
+              >
+                <i class="fa-solid fa-sliders" style="color: #34d399"></i>
+                <span>School Controls</span>
+              </div>
+              <div
+                class="nav-item"
                 id="nav-masterpiece"
                 onclick="window.switchView('masterpiece')"
                 style="opacity: 0.9"
@@ -616,6 +625,30 @@
             <div class="header-mobile-brand" id="header-mobile-brand">
               <i class="fa-solid fa-graduation-cap" style="color: #3b82f6"></i>
               <span>History Hub</span>
+            </div>
+            <div
+              id="hh-top-school-brand-pill"
+              style="
+                display: none;
+                align-items: center;
+                gap: 6px;
+                padding: 4px 11px;
+                border-radius: 999px;
+                background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+                border: 1px solid #93c5fd;
+                color: #1e3a8a;
+                font-size: 0.76rem;
+                font-weight: 800;
+                letter-spacing: 0.01em;
+                white-space: nowrap;
+                max-width: 240px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+              "
+              title="Active School Portal"
+            >
+              <i class="fa-solid fa-school" style="color: #2563eb; font-size: 0.74rem; flex-shrink: 0;"></i>
+              <span id="hh-top-school-brand-text" style="overflow: hidden; text-overflow: ellipsis;"></span>
             </div>
             <button class="back-btn" id="header-back-btn" style="display: none">
               <i class="fa-solid fa-arrow-left"></i> <span>Dashboard</span>
@@ -928,6 +961,8 @@
               <a href="mailto:contact@historyrevisionhub.co.uk" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">contact@historyrevisionhub.co.uk</a>
               &bull;
               <a href="https://the-english-revision-hub.pages.dev" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">English Revision Hub</a>
+              &bull;
+              <a href="#" id="footer-school-code-link" onclick="event.preventDefault(); window.openSchoolCodeModal && window.openSchoolCodeModal();" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">School Code</a>
               <span class="staff-only-footer-link">
                 &bull;
                 <a href="https://www.youtube.com/@TheHistoryRevisionHub" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">

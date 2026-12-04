@@ -10,6 +10,7 @@ import {
   preloadUnitSourceTours,
 } from './source_tour_engine.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor, getWorkbookTaskAnchor } from './workbook_page_map.js';
+import { resolveLessonPdfSliceInfo, openSlicedLessonPdf } from './lesson_pdf_slicer.js';
 import {
   renderClassroomDeskLocatorHTML,
   renderStageSpotlightBtnHTML,
@@ -846,18 +847,29 @@ export function renderLesson(lesson) {
       }
               <button type="button" class="btn btn-teacher-guidance-launcher no-print" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" style="display: ${isStaffModeActive() ? 'inline-flex' : 'none'}; padding: 6px 12px; font-size: 0.86rem; background: #fdf2f8; color: #9d174d; border: 1.5px solid #fbcfe8; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(157, 23, 77, 0.1); align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Walk-In Teacher Guidance, Misconceptions, 2-Lesson Plan &amp; Answer Key"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>
               ${isKs2
-        ? `
+        ? (() => {
+            const ks2Slice = resolveLessonPdfSliceInfo(unitId, lesson, currentIndex);
+            const ks2LessonIdJs = String(lesson.id || `lesson_${currentIndex + 1}`).replace(/'/g, "\\'");
+            const ks2SliceBtn =
+              ks2Slice && isStaffModeActive()
+                ? `<button type="button" class="btn btn-lesson-workbook-pdf no-print" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${ks2LessonIdJs}', ${currentIndex}, this)" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Download printable ${ks2Slice.pageCount}-page Lesson Worksheet (${ks2Slice.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${ks2Slice.pageCount}p)</span></button>`
+                : '';
+            return `
+                    ${ks2SliceBtn}
                     <a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" class="btn btn-ks2-workbook-launcher" style="padding: 6px 12px; font-size: 0.88rem; background: #f0fdf4; color: #166534; border: 1.5px solid #bbf7d0; font-weight: 700; text-decoration: none; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: inline-flex; align-items: center; gap: 6px;" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>
                     <button type="button" class="btn btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });" style="padding: 6px 12px; font-size: 0.88rem; background: #fffbeb; color: #92400e; border: 1.5px solid #fde68a; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(146, 64, 14, 0.1); display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Jump straight to the 5-Question Lesson Quiz"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>
-                  `
+                  `;
+          })()
         : (() => {
             const topWbAnchor = getWorkbookTaskAnchor(unitId, lesson, currentIndex);
+            const sliceInfo = resolveLessonPdfSliceInfo(unitId, lesson, currentIndex);
             const hasWorkbookStation = Boolean(
               lesson.workbook_recto || (Array.isArray(lesson.tasks) && lesson.tasks.length) || lesson.exam_practice,
             );
-            const pgCount = topWbAnchor?.lessonPageCount || 4;
-            const pdfBtnHtml = topWbAnchor?.lessonPdf
-              ? `<a href="${topWbAnchor.lessonPdf}" target="_blank" rel="noopener" class="btn btn-lesson-workbook-pdf no-print" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; text-decoration: none; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;" title="Open printable ${pgCount}-page Lesson Workbook (${topWbAnchor.spread}) — print all ${pgCount} pages as 1 folded A3 sheet, or Page 3 only for exercise books"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></a>`
+            const pgCount = sliceInfo?.pageCount || topWbAnchor?.lessonPageCount || 2;
+            const safeLessonIdJs = String(lesson.id || `lesson_${currentIndex + 1}`).replace(/'/g, "\\'");
+            const pdfBtnHtml = sliceInfo
+              ? `<button type="button" class="btn btn-lesson-workbook-pdf no-print" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" style="padding: 6px 12px; font-size: 0.86rem; background: #eff6ff; color: #1e3a8a; border: 1.5px solid #93c5fd; font-weight: 700; border-radius: 6px; box-shadow: 0 1px 3px rgba(30, 58, 138, 0.08); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`
               : '';
             const jumpLabel = topWbAnchor?.taskSpread
               ? `Workbook (${topWbAnchor.taskSpread})`

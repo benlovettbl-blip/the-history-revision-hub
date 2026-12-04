@@ -161,14 +161,27 @@ export function getScopedChessEndpoint(baseEndpoint = '/api/chess_sync', extraQu
   }
   try {
     const params = new URLSearchParams(window.location.search);
-    const rawRoom = params.get('room') || params.get('school') || localStorage.getItem('chess_room_slug') || '';
+    let rawRoom = params.get('room') || params.get('school') || localStorage.getItem('chess_room_slug') || '';
+    if (!rawRoom || rawRoom === 'reset' || rawRoom === 'default') {
+      const host = (window.location.hostname || '').toLowerCase();
+      if (host.endsWith('.historyrevisionhub.co.uk')) {
+        const sub = host.slice(0, -'.historyrevisionhub.co.uk'.length).split('.')[0];
+        if (sub && sub !== 'www' && sub !== 'demo') rawRoom = sub;
+      }
+    }
+    if (!rawRoom) {
+      const storedSchool = sessionStorage.getItem('hh_session_school_slug') || localStorage.getItem('hh_active_school_slug') || '';
+      if (storedSchool && storedSchool !== 'default' && storedSchool !== 'demo') {
+        rawRoom = storedSchool;
+      }
+    }
     const slug = String(rawRoom)
       .trim()
       .toLowerCase()
       .replace(/[^a-z0-9_-]+/g, '_')
       .replace(/^_+|_+$/g, '')
       .slice(0, 48);
-    if (slug) {
+    if (slug && slug !== 'default' && slug !== 'reset') {
       const roomPart = `room=${encodeURIComponent(slug)}`;
       return `${baseEndpoint}?${roomPart}${cleanExtra ? `&${cleanExtra}` : ''}`;
     }

@@ -6,6 +6,11 @@
 
 import './arcade/escape_rooms_gallery.css';
 import {
+  isUnitAllowedForSchool,
+  isGamesHubEnabledForSchool,
+  isEscapeRoomsEnabledForSchool,
+} from './engine/school_config.js';
+import {
   ESCAPE_ROOMS_CATALOG,
   getEscapeRoomCleanPath,
 } from './data/escape_rooms_catalog.js';
@@ -120,9 +125,31 @@ export function renderEscapeRoomsGallery(options = {}) {
         new URLSearchParams(window.location.search).get('portal') === 'ks2'),
   );
 
-  const visibleCatalog = isKs2Fenced
-    ? ESCAPE_ROOMS_CATALOG.filter((item) => item.isKs2Safe)
-    : ESCAPE_ROOMS_CATALOG;
+  const visibleCatalog = (
+    isKs2Fenced ? ESCAPE_ROOMS_CATALOG.filter((item) => item.isKs2Safe) : ESCAPE_ROOMS_CATALOG
+  ).filter(
+    (item) =>
+      isUnitAllowedForSchool(item.defaultUnitId) ||
+      (Array.isArray(item.featuredUnits) && item.featuredUnits.some((u) => isUnitAllowedForSchool(u))),
+  );
+
+  if (!isEscapeRoomsEnabledForSchool()) {
+    container.innerHTML = `
+      <div style="max-width:560px;margin:48px auto;padding:28px 24px;background:#ffffff;border:1.5px solid #e2e8f0;border-radius:16px;text-align:center;box-shadow:0 10px 28px rgba(15,23,42,0.06);">
+        <div style="width:52px;height:52px;border-radius:14px;background:#fef3c7;color:#d97706;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
+          <i class="fa-solid fa-key"></i>
+        </div>
+        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Escape Rooms Paused for Your School</h2>
+        <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
+          Your school has turned off Escape Rooms &amp; Missions for now. Ask your History teacher or head back to your lessons.
+        </p>
+        <button type="button" onclick="window.switchView && window.switchView('dashboard')" style="padding:10px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">
+          Back to Dashboard
+        </button>
+      </div>
+    `;
+    return;
+  }
 
   let activeCategory = options.category || 'all'; // all | escape | simulation | lab
   let activeStage = isKs2Fenced ? 'KS2' : options.stage || 'all'; // all | GCSE | KS3 | KS2

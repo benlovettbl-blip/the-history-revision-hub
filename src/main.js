@@ -24,6 +24,14 @@ import {
 } from './keyword_search.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
+  initSchoolConfig,
+  applySchoolBrandingAndNavGuards,
+  ensureSchoolAccessGate,
+  openSchoolCodeModal,
+  isRankingsBannerEnabledForSchool,
+} from './engine/school_config.js';
+import { openSchoolControlsModal } from './school_controls_modal.js';
+import {
   resolveUnitIdFromPathname,
   resolveRouteFromPathname,
   resolveReadingPathname,
@@ -47,11 +55,16 @@ if (typeof window !== 'undefined') {
     return mod.openUnifiedTeacherGuidance(...args);
   };
   window.openSchoolRankingsModal = async (...args) => {
+    if (!isRankingsBannerEnabledForSchool()) return null;
     const mod = await import('./engine/school_rankings.js');
-    window.openSchoolRankingsModal = mod.openSchoolRankingsModal;
+    window.openSchoolRankingsModal = (...innerArgs) => {
+      if (!isRankingsBannerEnabledForSchool()) return null;
+      return mod.openSchoolRankingsModal(...innerArgs);
+    };
     return mod.openSchoolRankingsModal(...args);
   };
   window.openSchoolRankingsPage = async (opts = {}) => {
+    if (!isRankingsBannerEnabledForSchool()) return null;
     const isAlreadyOnRankings =
       (window.currentView === 'rankings' || document.getElementById('wsr-page-root')) &&
       typeof window.wsrOpenPassportEditor === 'function';
@@ -343,6 +356,7 @@ export function syncStaffUiState() {
     });
   }
   if (typeof syncStaffAddressBarSeed === 'function') syncStaffAddressBarSeed();
+  applySchoolBrandingAndNavGuards();
 }
 
 if (typeof window !== 'undefined' && !window.__hhStaffResizeBound) {
@@ -617,6 +631,8 @@ const bootHistoryHubApp = async () => {
   // Bind global helper routing BEFORE mounting navigation / mobile bottom bar
   window.switchView = switchView;
   window.state = state;
+  window.openSchoolControlsModal = openSchoolControlsModal;
+  window.openSchoolCodeModal = openSchoolCodeModal;
 
   // Initialize iOS audio session & UI subscribers
   initIosAudioUnlock();
@@ -642,6 +658,7 @@ const bootHistoryHubApp = async () => {
   const bootTargetUnit = rawBootUnit ? String(rawBootUnit).split(':')[0] : null;
 
   await Promise.all([
+    initSchoolConfig(),
     loadDatabaseIndex(),
     bootTargetUnit ? ensureUnitLoaded(bootTargetUnit) : Promise.resolve(),
     bootTargetUnit ? import('./engine/lesson_renderer.js') : Promise.resolve(),
@@ -652,6 +669,9 @@ const bootHistoryHubApp = async () => {
       ? import('./ocr_prescribed_sources_vault.js')
       : Promise.resolve(),
   ]);
+
+  applySchoolBrandingAndNavGuards();
+  ensureSchoolAccessGate();
 
   // Register Ctrl+K / '/' search shortcut immediately; full curriculum index builds in idle time
   initKeywordSearch(state.db, { deferIndex: true });

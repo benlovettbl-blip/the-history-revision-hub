@@ -23,6 +23,12 @@ import { mountBossSprint } from './arcade/games/boss_sprint.js';
 import { mountArchiveDetective } from './arcade/games/archive_detective.js';
 import { mountFactOrFallacy } from './arcade/games/fact_or_fallacy.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
+import {
+  isUnitAllowedForSchool,
+  isGamesHubEnabledForSchool,
+  isArcadeGameAllowedForSchool,
+  isEscapeRoomsEnabledForSchool,
+} from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
 import {
@@ -486,10 +492,48 @@ export async function renderArcadeView(options = {}) {
   if (currentGameId !== 'lobby' && !ALL_MOUNTABLE_GAMES.some((g) => g.id === currentGameId)) {
     currentGameId = 'lobby';
   }
+  const initialEscapeDef = getEscapeRoomById(currentGameId);
+  if (initialEscapeDef && !isEscapeRoomsEnabledForSchool()) {
+    container.innerHTML = `
+      <div style="max-width:560px;margin:48px auto;padding:28px 24px;background:#ffffff;border:1.5px solid #e2e8f0;border-radius:16px;text-align:center;box-shadow:0 10px 28px rgba(15,23,42,0.06);">
+        <div style="width:52px;height:52px;border-radius:14px;background:#fef3c7;color:#d97706;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
+          <i class="fa-solid fa-key"></i>
+        </div>
+        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Escape Rooms Paused for Your School</h2>
+        <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
+          Your school has turned off Escape Rooms &amp; Missions for now. Head back to your History lessons.
+        </p>
+        <button type="button" onclick="window.switchView && window.switchView('dashboard')" style="padding:10px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">
+          Back to Dashboard
+        </button>
+      </div>
+    `;
+    return;
+  }
+  if (!initialEscapeDef && !isGamesHubEnabledForSchool()) {
+    container.innerHTML = `
+      <div style="max-width:560px;margin:48px auto;padding:28px 24px;background:#ffffff;border:1.5px solid #e2e8f0;border-radius:16px;text-align:center;box-shadow:0 10px 28px rgba(15,23,42,0.06);">
+        <div style="width:52px;height:52px;border-radius:14px;background:#e0f2fe;color:#0284c7;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
+          <i class="fa-solid fa-gamepad"></i>
+        </div>
+        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Games Hub Paused for Your School</h2>
+        <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
+          The Games Hub is currently turned off for your school. Your lessons, audio, primary sources, and quizzes are ready on the Dashboard.
+        </p>
+        <button type="button" onclick="window.switchView && window.switchView('dashboard')" style="padding:10px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">
+          Back to Dashboard
+        </button>
+      </div>
+    `;
+    return;
+  }
+  if (!initialEscapeDef && currentGameId !== 'lobby' && !isArcadeGameAllowedForSchool(currentGameId)) {
+    currentGameId = 'lobby';
+  }
 
   function buildCourseSwitcherHtml() {
     const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
-    const rawPinnedIds = readPinnedCourseIds();
+    const rawPinnedIds = readPinnedCourseIds().filter((id) => isUnitAllowedForSchool(id));
     const pinnedIds = enforceKs2Fence
       ? rawPinnedIds.filter((id) => String(id).toLowerCase().startsWith('ks2_'))
       : rawPinnedIds;
@@ -508,7 +552,10 @@ export async function renderArcadeView(options = {}) {
     const visibleGroups = enforceKs2Fence ? ['KS2'] : ['GCSE', 'KS3', 'KS2'];
     visibleGroups.forEach((grp) => {
       const items = ARCADE_COURSE_DIRECTORY.filter(
-        (c) => c.group === grp && !(pinnedIds.length > 0 && (pinnedSet.has(c.id) || c.id === unitId)),
+        (c) =>
+          isUnitAllowedForSchool(c.id) &&
+          c.group === grp &&
+          !(pinnedIds.length > 0 && (pinnedSet.has(c.id) || c.id === unitId)),
       );
       if (items.length > 0) {
         optionsMarkup += `<optgroup label="${grp === 'KS2' && enforceKs2Fence ? 'Primary History Topics' : `${grp} Courses`}">`;
@@ -562,7 +609,13 @@ export async function renderArcadeView(options = {}) {
 
     const pools = buildArcadePools(unitData, unitId, currentScope);
     const totalUnitPts = getUnitArcadeTotalScore(unitId);
-    const featuredShowcase = VISUAL_SHOWCASES.find((s) => s.featuredUnits.includes(unitId));
+    const featuredShowcase = isEscapeRoomsEnabledForSchool()
+      ? VISUAL_SHOWCASES.find(
+          (s) =>
+            s.featuredUnits.includes(unitId) &&
+            s.featuredUnits.some((u) => isUnitAllowedForSchool(u)),
+        )
+      : null;
     const activeGameDef = ALL_MOUNTABLE_GAMES.find((g) => g.id === currentGameId) || null;
 
     const returnLabel =
@@ -700,7 +753,7 @@ export async function renderArcadeView(options = {}) {
           `
               : ''
           }
-          ${ARCADE_GAMES_CATALOG.map((rawG) => {
+          ${ARCADE_GAMES_CATALOG.filter((rawG) => isArcadeGameAllowedForSchool(rawG.id)).map((rawG) => {
             const g = getArcadeGameMeta(rawG, isKs2Context);
             return `
               <button type="button" class="arcade-tab-chip ${currentGameId === g.id ? 'active' : ''}" data-game="${g.id}">
@@ -835,11 +888,13 @@ export async function renderArcadeView(options = {}) {
   function renderLobbyGrid(viewport, pools, featuredShowcase) {
     if (!viewport) return;
 
-    const siegeGame = getArcadeGameMeta(
-      ARCADE_GAMES_CATALOG.find((g) => g.id === 'siege'),
-      isKs2Context,
+    const siegeDef = isArcadeGameAllowedForSchool('siege')
+      ? ARCADE_GAMES_CATALOG.find((g) => g.id === 'siege')
+      : null;
+    const siegeGame = siegeDef ? getArcadeGameMeta(siegeDef, isKs2Context) : null;
+    const coreGames = ARCADE_GAMES_CATALOG.filter(
+      (g) => g.id !== 'siege' && isArcadeGameAllowedForSchool(g.id),
     );
-    const coreGames = ARCADE_GAMES_CATALOG.filter((g) => g.id !== 'siege');
     const telemetry = getUnitHubTelemetry(unitId, pools);
     const siegeBest = getArcadePersonalBest(unitId, 'siege', currentScope);
 
@@ -959,11 +1014,17 @@ export async function renderArcadeView(options = {}) {
         .join('');
 
     const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
-    const missionCount = enforceKs2Fence
-      ? ESCAPE_ROOMS_CATALOG.filter((s) => s.isKs2Safe).length
-      : ESCAPE_ROOMS_CATALOG.length;
+    const filteredMissions = ESCAPE_ROOMS_CATALOG.filter(
+      (s) =>
+        (!enforceKs2Fence || s.isKs2Safe) &&
+        (isUnitAllowedForSchool(s.defaultUnitId) ||
+          (Array.isArray(s.featuredUnits) && s.featuredUnits.some((u) => isUnitAllowedForSchool(u)))),
+    );
+    const missionCount = filteredMissions.length;
 
-    const escapeGalleryBridgeHtml = `
+    const escapeGalleryBridgeHtml =
+      isEscapeRoomsEnabledForSchool() && missionCount > 0
+        ? `
       <div class="arcade-escape-bridge">
         <div class="arcade-escape-bridge-copy">
           <span class="arcade-flagship-badge is-gold"><i class="fa-solid fa-key"></i> Dedicated Front-Cover Gallery</span>
@@ -974,23 +1035,37 @@ export async function renderArcadeView(options = {}) {
           <i class="fa-solid fa-key"></i> Browse Escape Rooms <i class="fa-solid fa-arrow-right"></i>
         </button>
       </div>
-    `;
+    `
+        : '';
 
+    const hasAnyCoreOrSiege = Boolean(siegeFlagshipHtml || featuredShowcaseHtml || coreGames.length > 0);
     viewport.innerHTML = `
       ${telemetryBarHtml}
-      <div class="arcade-spotlight-row ${featuredShowcase ? 'has-two' : 'has-one'}">
-        ${siegeFlagshipHtml}
-        ${featuredShowcaseHtml}
-      </div>
-      <div class="arcade-section-head" style="margin-top:22px;">
-        <div>
-          <h2>🎯 ${isKs2Context ? 'History Revision Games' : 'Core Retrieval &amp; Revision Games'}</h2>
-          <p>Every game draws directly from your chosen unit and seeds weak spots automatically.</p>
+      ${
+        siegeFlagshipHtml || featuredShowcaseHtml
+          ? `<div class="arcade-spotlight-row ${siegeFlagshipHtml && featuredShowcaseHtml ? 'has-two' : 'has-one'}">
+              ${siegeFlagshipHtml}
+              ${featuredShowcaseHtml}
+            </div>`
+          : ''
+      }
+      ${
+        coreGames.length > 0
+          ? `
+        <div class="arcade-section-head" style="margin-top:22px;">
+          <div>
+            <h2>🎯 ${isKs2Context ? 'History Revision Games' : 'Core Retrieval &amp; Revision Games'}</h2>
+            <p>Every game draws directly from your chosen unit and seeds weak spots automatically.</p>
+          </div>
         </div>
-      </div>
-      <div class="arcade-lobby-grid">
-        ${renderCatalogCards(coreGames)}
-      </div>
+        <div class="arcade-lobby-grid">
+          ${renderCatalogCards(coreGames)}
+        </div>
+      `
+          : !hasAnyCoreOrSiege
+            ? `<div style="padding:28px 20px;border:1px solid rgba(255,255,255,0.14);border-radius:14px;text-align:center;margin-top:16px;color:#cbd5e1;">All individual Arcade games are currently locked for your school.</div>`
+            : ''
+      }
       ${escapeGalleryBridgeHtml}
     `;
 
