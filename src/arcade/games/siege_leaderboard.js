@@ -154,42 +154,38 @@ export function computeRunRewards(score, wave, accuracy) {
   if (accuracy < 60) {
     return { eligible: false, ladderPts: 0, housePts: 0, scholarBonus: false, accMult: 0, bonusLabel: '' };
   }
-  const accMult = accuracy >= 90 ? 1.5 : accuracy >= 75 ? 1.25 : 1.0;
+  const accMult = accuracy >= 85 ? 1.5 : accuracy >= 75 ? 1.2 : 1.0;
   const scholarBonus = accuracy >= 75;
   const bonusLabel =
-    accuracy >= 90 ? '1.5× Grand Historian Bonus' : accuracy >= 75 ? '1.25× Historian Bonus' : '';
-  const baseLadderPts = Math.min(450, Math.round(score / 12) + wave * 15);
+    accuracy >= 85 ? '1.5× Grand Historian Bonus' : accuracy >= 75 ? '1.2× Historian Bonus' : '';
+  const baseLadderPts = Math.min(60, Math.round(score / 2200) + wave * 2);
   const ladderPts = Math.round(baseLadderPts * accMult);
-  const housePts =
-    (wave >= 12 ? 8 : wave >= 10 ? 5 : wave >= 6 ? 2 : 1) + (accuracy >= 90 ? 2 : accuracy >= 75 ? 1 : 0);
+  const housePts = Math.max(1, (wave >= 12 ? 1 : 0) + (accuracy >= 85 ? 1 : 0));
   return { eligible: true, ladderPts, housePts, scholarBonus, accMult, bonusLabel };
 }
 
 function mergeBoards(localB, remoteB) {
   if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
-  const map = new Map();
-  for (const item of [...(localB.entries || []), ...(remoteB.entries || [])]) {
-    if (!item || !item.callsign || !SIEGE_HOUSES[item.house]) continue;
-    const key = item.pinTag || `${item.callsign.toLowerCase()}_${item.yearGroup}_${item.house}`;
-    const prev = map.get(key);
-    const curPts = Number(item.seasonPts ?? item.score) || 0;
-    const prevPts = prev ? Number(prev.seasonPts ?? prev.score) || 0 : -1;
-    if (!prev || curPts > prevPts) {
-      map.set(key, { ...item, seasonPts: curPts });
-    }
-  }
-  const entries = Array.from(map.values())
+  const entries = remoteB.entries
+    .filter((item) => item && item.callsign && SIEGE_HOUSES[item.house])
+    .map((item) => ({ ...item, seasonPts: Number(item.seasonPts ?? item.score) || 0 }))
     .sort((a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || b.wave - a.wave)
     .slice(0, 20);
 
   const houseTotals = {
-    victory: Math.max(Number(localB.houseTotals?.victory) || 0, Number(remoteB.houseTotals?.victory) || 0),
-    invincible: Math.max(Number(localB.houseTotals?.invincible) || 0, Number(remoteB.houseTotals?.invincible) || 0),
-    warrior: Math.max(Number(localB.houseTotals?.warrior) || 0, Number(remoteB.houseTotals?.warrior) || 0),
-    dreadnought: Math.max(Number(localB.houseTotals?.dreadnought) || 0, Number(remoteB.houseTotals?.dreadnought) || 0),
+    victory: Number(remoteB.houseTotals?.victory) || 0,
+    invincible: Number(remoteB.houseTotals?.invincible) || 0,
+    warrior: Number(remoteB.houseTotals?.warrior) || 0,
+    dreadnought: Number(remoteB.houseTotals?.dreadnought) || 0,
   };
 
-  const merged = { entries, houseTotals, dailyRuns: localB.dailyRuns || {}, updatedAt: Date.now() };
+  const merged = {
+    entries,
+    houseTotals,
+    dailyRuns: localB.dailyRuns || {},
+    rebalanceVersion: Number(remoteB.rebalanceVersion) || 2,
+    updatedAt: remoteB.updatedAt || Date.now(),
+  };
   writeLocalBoard(merged);
   return merged;
 }

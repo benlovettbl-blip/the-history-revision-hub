@@ -111,7 +111,7 @@ export function mountRedactedDossier(stageEl, pools, ctx) {
       arcadeAudio.wrong();
       if (strikes >= MAX_STRIKES) {
         roundStatus = 'LOST';
-        const { best } = saveArcadePersonalBest(ctx.unitId, 'redacted', ctx.scope, score);
+        const best = getArcadePersonalBest(ctx.unitId, 'redacted', ctx.scope);
         ctx.onRoundComplete?.();
         pb = best;
         recordQuestionResult(

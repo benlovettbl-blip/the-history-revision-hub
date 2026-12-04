@@ -805,6 +805,7 @@ export async function handleChessSyncRequest(request, env) {
     return {
       academicYear: targetAcademicYear,
       weekKey: currentWeekKey,
+      rebalanceVersion: 2,
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
@@ -815,12 +816,36 @@ export async function handleChessSyncRequest(request, env) {
     };
   }
 
+  const SCHOOL_V2_SCORE_OVERRIDES = {
+    'marie curie': { siegePts: 0, blitzPts: 0, quizPts: 380, quizzesCompleted: 19, studyPts: 165, lessonsRead: 11, runs: 19 },
+    'the camp david mediator': { siegePts: 360, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 0, lessonsRead: 0, runs: 5 },
+    'red cloud': { siegePts: 150, blitzPts: 0, quizPts: 60, quizzesCompleted: 3, studyPts: 45, lessonsRead: 3, runs: 5 },
+    'the helsinki accord envoy': { siegePts: 210, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 0, lessonsRead: 0, runs: 3 },
+    'the little rock nine': { siegePts: 90, blitzPts: 0, quizPts: 30, quizzesCompleted: 2, studyPts: 15, lessonsRead: 1, runs: 3 },
+    'john snow': { siegePts: 60, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 0, lessonsRead: 0, runs: 1 },
+    'the golden stresemann': { siegePts: 0, blitzPts: 0, quizPts: 45, quizzesCompleted: 2, studyPts: 15, lessonsRead: 1, runs: 2 },
+    'u thant': { siegePts: 0, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 45, lessonsRead: 3, runs: 0 },
+    'sir francis drake': { siegePts: 0, blitzPts: 0, quizPts: 25, quizzesCompleted: 1, studyPts: 15, lessonsRead: 1, runs: 1 },
+    'octavia hill': { siegePts: 0, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 30, lessonsRead: 2, runs: 0 },
+    'queen elizabeth i': { siegePts: 0, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 15, lessonsRead: 1, runs: 0 },
+    'robert dudley': { siegePts: 0, blitzPts: 0, quizPts: 0, quizzesCompleted: 0, studyPts: 15, lessonsRead: 1, runs: 0 },
+  };
+
+  const SIEGE_V2_SCORE_OVERRIDES = {
+    'the camp david mediator': 360,
+    'the helsinki accord envoy': 210,
+    'red cloud': 150,
+    'the little rock nine': 90,
+    'john snow': 60,
+  };
+
   async function readAndNormalizeSchoolBoard() {
     const currentAcadYear = computeAcademicYearKey();
     const currentWeekKey = computeCurrentMondayIso();
     let board = await readStoreOrMemory(kv, schoolBoardKey, {
       academicYear: currentAcadYear,
       weekKey: currentWeekKey,
+      rebalanceVersion: 2,
       entries: [],
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       alumniHall: [],
@@ -834,6 +859,60 @@ export async function handleChessSyncRequest(request, env) {
     } else if (board.academicYear !== currentAcadYear) {
       // Automatic August 15th Rollover: graduate Y11 (freeing names) & move Y3..Y10 up +1 year!
       board = performYearUpPromotion(board, currentAcadYear, currentWeekKey);
+      dirty = true;
+    }
+
+    if ((Number(board.rebalanceVersion) || 0) < 2) {
+      const migratedEntries = (Array.isArray(board.entries) ? board.entries : []).map((e) => {
+        if (!e || !e.callsign) return e;
+        const lower = String(e.callsign).trim().toLowerCase();
+        const ov = SCHOOL_V2_SCORE_OVERRIDES[lower];
+        if (ov) {
+          const total = ov.siegePts + ov.blitzPts + ov.quizPts + ov.studyPts;
+          return {
+            ...e,
+            siegePts: ov.siegePts,
+            blitzPts: ov.blitzPts,
+            quizPts: ov.quizPts,
+            quizzesCompleted: ov.quizzesCompleted,
+            studyPts: ov.studyPts,
+            lessonsRead: ov.lessonsRead,
+            runs: ov.runs,
+            seasonPts: total,
+            weeklyPts: total,
+          };
+        }
+        const prevSiege = Number(e.siegePts) || 0;
+        const prevBlitz = Number(e.blitzPts) || 0;
+        const prevQuiz = Number(e.quizPts) || 0;
+        const lessons = Number(e.lessonsRead) || 0;
+        const nextSiege = prevSiege > 0 ? Math.max(15, Math.round((prevSiege / 7.5) / 5) * 5) : 0;
+        const nextBlitz = prevBlitz > 0 ? Math.max(10, Math.round((prevBlitz / 8) / 5) * 5) : 0;
+        const nextStudy = Math.max(Number(e.studyPts) || 0, lessons * 15);
+        const total = nextSiege + nextBlitz + prevQuiz + nextStudy;
+        return {
+          ...e,
+          siegePts: nextSiege,
+          blitzPts: nextBlitz,
+          studyPts: nextStudy,
+          seasonPts: total,
+          weeklyPts: total,
+        };
+      });
+      migratedEntries.sort(
+        (a, b) =>
+          (Number(b?.seasonPts) || 0) - (Number(a?.seasonPts) || 0) ||
+          (Number(b?.chessPts) || 0) - (Number(a?.chessPts) || 0) ||
+          (Number(b?.updatedAt) || 0) - (Number(a?.updatedAt) || 0),
+      );
+      board = {
+        ...board,
+        rebalanceVersion: 2,
+        entries: migratedEntries,
+        houseTotals: { invincible: 20, warrior: 13, victory: 8, dreadnought: 2 },
+        quizDailyLedger: {},
+        updatedAt: Date.now(),
+      };
       dirty = true;
     }
 
@@ -854,6 +933,42 @@ export async function handleChessSyncRequest(request, env) {
       await writeStoreAndMemory(kv, schoolBoardKey, board);
     }
     return board;
+  }
+
+  async function readAndNormalizeSiegeBoard() {
+    let sBoard = await readStoreOrMemory(kv, siegeBoardKey, {
+      rebalanceVersion: 2,
+      entries: [],
+      houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+      dailyRuns: {},
+      updatedAt: 0,
+    });
+    if ((Number(sBoard.rebalanceVersion) || 0) < 2) {
+      const migrated = (Array.isArray(sBoard.entries) ? sBoard.entries : [])
+        .map((e) => {
+          if (!e) return e;
+          const lower = String(e.callsign || '').trim().toLowerCase();
+          const prevPts = Number(e.seasonPts ?? e.score) || 0;
+          const nextPts =
+            SIEGE_V2_SCORE_OVERRIDES[lower] ??
+            (prevPts > 0 ? Math.max(15, Math.round((prevPts / 7.5) / 5) * 5) : 0);
+          return {
+            ...e,
+            seasonPts: nextPts,
+            score: nextPts,
+          };
+        })
+        .sort((a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || b.wave - a.wave);
+      sBoard = {
+        ...sBoard,
+        rebalanceVersion: 2,
+        entries: migrated,
+        houseTotals: { victory: 8, invincible: 12, warrior: 0, dreadnought: 0 },
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, siegeBoardKey, sBoard);
+    }
+    return sBoard;
   }
 
   async function creditSchoolRankingsBatch(credits = [], houseBonuses = []) {
@@ -1502,14 +1617,11 @@ export async function handleChessSyncRequest(request, env) {
     }
 
     if (actionParam === 'siege_leaderboard') {
-      const board = await readStoreOrMemory(kv, siegeBoardKey, {
-        entries: [],
-        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
-        updatedAt: 0,
-      });
+      const board = await readAndNormalizeSiegeBoard();
       return new Response(
         JSON.stringify({
           ok: true,
+          rebalanceVersion: Number(board.rebalanceVersion) || 2,
           entries: Array.isArray(board.entries) ? board.entries.slice(0, 20) : [],
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           updatedAt: board.updatedAt || 0,
@@ -3449,7 +3561,7 @@ export async function handleChessSyncRequest(request, env) {
     }
 
     // Public Anti-Spam Daily Login Check-In & Active Browsing XP Submission
-    // (+5 pts daily login check-in + +5 pts per unique lesson/view explored, max 8 unique pages/day)
+    // (+5 pts daily login check-in + +15 pts per unique lesson/view explored, max 8 unique pages/day)
     if (effectiveAction === 'study_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
@@ -3498,7 +3610,7 @@ export async function handleChessSyncRequest(request, env) {
       rawLedger[daySlotKey] = { lessons: seenLessons };
       if (legacySlotKey !== daySlotKey) delete rawLedger[legacySlotKey];
 
-      const grantedPts = 5;
+      const grantedPts = isDailyLogin ? 5 : 15;
       const nextBrowsedCount = isDailyLogin ? browsedCount : browsedCount + 1;
       const grantedHousePts = !isDailyLogin && nextBrowsedCount > 0 && nextBrowsedCount % 4 === 0 ? 1 : 0;
 
@@ -3540,7 +3652,7 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
-    // Public Anti-Spam Active Retrieval & Arcade Submission (Quizzes, Flashcards, Cloze, Do Now, Arcade & Escape Rooms — 150 pts/day cap)
+    // Public Anti-Spam Active Retrieval & Arcade Submission (Quizzes, Flashcards, Cloze, Do Now, Arcade & Escape Rooms — 200 pts/day cap)
     if (effectiveAction === 'quiz_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
@@ -3561,7 +3673,7 @@ export async function handleChessSyncRequest(request, env) {
         );
       }
 
-      const DAILY_QUIZ_CAP = 150;
+      const DAILY_QUIZ_CAP = 200;
       const board = await readAndNormalizeSchoolBoard();
       const todayKey = new Date().toISOString().slice(0, 10);
       const rawLedger =
@@ -3706,19 +3818,12 @@ export async function handleChessSyncRequest(request, env) {
       const pinDigest = await computeDigest(`siege_pin:${callsign.toLowerCase()}:${yearGroup}:${house}:${rawPin}`);
       const pinTag = pinDigest.slice(0, 10);
 
-      const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
-      const baseLadderPts = Math.min(450, Math.round(clampedScore / 12) + wave * 15);
+      const scholarMult = accuracy >= 85 ? 1.5 : accuracy >= 75 ? 1.2 : 1.0;
+      const baseLadderPts = Math.min(60, Math.round(clampedScore / 2200) + wave * 2);
       const rawLadderPts = Math.round(baseLadderPts * scholarMult);
-      const rawHousePts =
-        (wave >= 12 ? 8 : wave >= 10 ? 5 : wave >= 6 ? 2 : wave >= 3 ? 1 : 1) +
-        (accuracy >= 85 ? 1 : 0);
+      const rawHousePts = Math.max(1, (wave >= 12 ? 1 : 0) + (accuracy >= 85 ? 1 : 0));
 
-      const board = await readStoreOrMemory(kv, siegeBoardKey, {
-        entries: [],
-        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
-        dailyRuns: {},
-        updatedAt: 0,
-      });
+      const board = await readAndNormalizeSiegeBoard();
 
       const entries = Array.isArray(board.entries) ? [...board.entries] : [];
       const houseTotals = {
@@ -3798,6 +3903,7 @@ export async function handleChessSyncRequest(request, env) {
       const trimmedEntries = entries.slice(0, 30);
 
       const nextBoard = {
+        rebalanceVersion: 2,
         entries: trimmedEntries,
         houseTotals,
         dailyRuns,
@@ -3870,11 +3976,10 @@ export async function handleChessSyncRequest(request, env) {
       const pinDigest = await computeDigest(`recall_pin:${callsign.toLowerCase()}:${yearGroup}:${house}:${rawPin}`);
       const pinTag = pinDigest.slice(0, 10);
 
-      const scholarMult = accuracy >= 85 ? 1.5 : 1.0;
-      const basePts = Math.min(320, cardsMastered * 12 + Math.min(15, maxCombo) * 6);
-      const rawLadderPts = Math.round(basePts * scholarMult);
-      const rawHousePts =
-        (cardsMastered >= 15 ? 4 : cardsMastered >= 10 ? 2 : 1) + (accuracy >= 85 ? 1 : 0);
+      const scholarBonus = accuracy >= 85;
+      const basePts = Math.min(40, cardsMastered * 2 + Math.min(10, maxCombo));
+      const rawLadderPts = Math.round(basePts * (scholarBonus ? 1.5 : 1.0));
+      const rawHousePts = cardsMastered >= 12 && scholarBonus ? 2 : 1;
 
       // Compute Monday ISO week key (YYYY-MM-DD of current UTC Monday)
       const nowDate = new Date();
@@ -4115,7 +4220,8 @@ export async function handleChessSyncRequest(request, env) {
             entries: (board.entries || []).filter((e) => e.id !== targetId),
             updatedAt: Date.now(),
           }
-        : {
+          : {
+            rebalanceVersion: 2,
             entries: [],
             houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
             dailyLedger: {},

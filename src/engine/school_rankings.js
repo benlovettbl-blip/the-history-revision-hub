@@ -493,7 +493,7 @@ const PILLAR_META = {
     shortLabel: 'Academic',
     unitLabel: 'Academic Pts',
     description:
-      'Combined Season points across Quizzing & Flashcards, Arcade Games, Rapid Blitz, Siege Defense, plus Daily Login (+5) & Lesson Exploring (+5/page). Counts toward the End-of-Term Prize.',
+      'Combined Season points across Quizzing & Flashcards, Lesson Exploring (+15/lesson), Arcade Games, Rapid Blitz & Siege Defense, plus Daily Login (+5). Counts toward the End-of-Term Prize.',
   },
   weekly: {
     id: 'weekly',
@@ -509,7 +509,7 @@ const PILLAR_META = {
     shortLabel: 'Quizzing',
     unitLabel: 'Quiz & Study Pts',
     description:
-      'Auto-banked points from Quizzes, Flashcard decks, Gap Fills, Do Now Recall, Arcade games (150 pts/day cap) & active Lesson Exploring.',
+      'Auto-banked points from Quizzes, Flashcard decks, Gap Fills, Do Now Recall, Arcade games (200 pts/day cap) & active Lesson Exploring (+15/lesson).',
   },
   blitz: {
     id: 'blitz',

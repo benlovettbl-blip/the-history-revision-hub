@@ -3,8 +3,8 @@
  * The History Revision Hub (historyrevisionhub.co.uk)
  *
  * - Bridges ALL local `awardXp()` events (Quizzing, Flashcards, Gap Fill, Term Match, Solo Do Now,
- *   Arcade Games, Escape Rooms & Exam Practice) to Cloudflare (`action=quiz_submit`, 150 pts/day cap).
- * - Awards +5 Daily Login Check-In points once per day (`__daily_login__`) plus +5 Active Browsing
+ *   Arcade Games, Escape Rooms & Exam Practice) to Cloudflare (`action=quiz_submit`, 200 pts/day cap).
+ * - Awards +5 Daily Login Check-In points once per day (`__daily_login__`) plus +15 Active Browsing
  *   points per unique lesson/gallery/timeline/mindmap explored (`action=study_submit`, up to 8 pages/day).
  * - Queues points earned BEFORE claiming a Callsign (plus one-time local XP catch-up) and flushes
  *   them automatically as soon as the pupil claims or logs into their Callsign.
@@ -24,10 +24,11 @@ const DAILY_RETRIEVAL_KEY = 'hh_retrieval_xp_daily_v1';
 const DAILY_STUDY_KEY = 'hh_study_xp_daily_v1';
 const LOCAL_CATCHUP_KEY = 'hh_local_xp_caught_up_v1';
 
-const DAILY_QUIZ_CAP = 150;
+const DAILY_QUIZ_CAP = 200;
 const REQUIRED_BROWSE_SECONDS = 12;
 const MAX_DAILY_BROWSE_PAGES = 8;
-const BROWSE_PTS_PER_PAGE = 5;
+const DAILY_LOGIN_PTS = 5;
+const BROWSE_PTS_PER_PAGE = 15;
 
 function getTodayIso() {
   return new Date().toISOString().slice(0, 10);
@@ -195,19 +196,20 @@ async function postStudyItemToCloud(passport, lessonKey, unitId = '') {
     log.lessons.push(lessonKey);
     writeDailyStudyLog(log);
     const nextBrowsed = isDailyLogin ? browsedCount : browsedCount + 1;
+    const localGrantedPts = isDailyLogin ? DAILY_LOGIN_PTS : BROWSE_PTS_PER_PAGE;
     const grantedHousePts = !isDailyLogin && nextBrowsed > 0 && nextBrowsed % 4 === 0 ? 1 : 0;
     upsertLocalSchoolMirror({
       callsign: passport.callsign,
       yearGroup: passport.yearGroup,
       house: passport.house,
       source: 'study',
-      grantedPts: BROWSE_PTS_PER_PAGE,
+      grantedPts: localGrantedPts,
       grantedHousePts,
       lessonsIncrement: isDailyLogin ? 0 : 1,
     });
     return {
       ok: true,
-      grantedPts: BROWSE_PTS_PER_PAGE,
+      grantedPts: localGrantedPts,
       grantedHousePts,
       lessonsToday: nextBrowsed,
     };

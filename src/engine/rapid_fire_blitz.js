@@ -294,9 +294,9 @@ export function computeBlitzLadderRewards(cardsMastered, maxCombo, accuracy) {
   const safeCards = Math.max(1, Math.round(Number(cardsMastered) || 1));
   const safeCombo = Math.max(1, Math.round(Number(maxCombo) || 1));
   const scholarBonus = accuracy >= 85;
-  const basePts = Math.min(320, safeCards * 12 + Math.min(15, safeCombo) * 6);
+  const basePts = Math.min(40, safeCards * 2 + Math.min(10, safeCombo));
   const ladderPts = Math.round(basePts * (scholarBonus ? 1.5 : 1.0));
-  const housePts = (safeCards >= 15 ? 4 : safeCards >= 10 ? 2 : 1) + (scholarBonus ? 1 : 0);
+  const housePts = safeCards >= 12 && scholarBonus ? 2 : 1;
   return { eligible: true, ladderPts, housePts, scholarBonus };
 }
 
