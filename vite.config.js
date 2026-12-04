@@ -1153,6 +1153,40 @@ function cloudflarePagesAssetGuardPlugin() {
   };
 }
 
+function selectivePublicCopyPlugin() {
+  return {
+    name: 'selective-public-copy',
+    writeBundle() {
+      const pubDir = path.resolve(process.cwd(), 'public');
+      const distDir = path.resolve(process.cwd(), 'dist');
+      const keepAudio = process.env.KEEP_DIST_AUDIO === '1';
+      if (!fs.existsSync(pubDir)) return;
+      let copiedFiles = 0;
+      const copyFiltered = (src, dst, rel = '') => {
+        for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+          const childRel = rel ? `${rel}/${entry.name}` : entry.name;
+          if (!keepAudio && childRel === 'audio') continue;
+          if (childRel === 'database.json') continue;
+          const sPath = path.join(src, entry.name);
+          const dPath = path.join(dst, entry.name);
+          if (entry.isDirectory()) {
+            fs.mkdirSync(dPath, { recursive: true });
+            copyFiltered(sPath, dPath, childRel);
+          } else if (entry.isFile()) {
+            fs.copyFileSync(sPath, dPath);
+            copiedFiles++;
+          }
+        }
+      };
+      fs.mkdirSync(distDir, { recursive: true });
+      copyFiltered(pubDir, distDir);
+      console.log(
+        `[selective-public-copy] Copied ${copiedFiles.toLocaleString()} public asset(s) to dist/ (skipped public/audio/ & database.json upfront to save ~1.6 GB build disk).`,
+      );
+    },
+  };
+}
+
 function syncPublicStylePlugin() {
   const syncIfChanged = () => {
     const srcCss = path.resolve(process.cwd(), 'style.css');
@@ -1185,6 +1219,7 @@ export default defineConfig({
   root: '.',
   plugins: [
     syncPublicStylePlugin(),
+    selectivePublicCopyPlugin(),
     serviceWorkerVersionPlugin(),
     seoCoursePagesPlugin(),
     cloudflarePagesAssetGuardPlugin(),
@@ -1196,6 +1231,7 @@ export default defineConfig({
     cssTarget: 'safari14',
     outDir: 'dist',
     emptyOutDir: true,
+    copyPublicDir: false,
     chunkSizeWarningLimit: 500,
     rolldownOptions: {
       input: {

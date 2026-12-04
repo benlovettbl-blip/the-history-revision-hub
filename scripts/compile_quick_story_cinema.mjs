@@ -328,7 +328,7 @@ async function runBatchQueue(apiKey, voiceId, jobs, labelPrefix) {
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, chunks.length) }, (_, i) => worker(i)));
 }
 
-function stitchLessonMp3(unitId, lesson, rightsByPath = new Map()) {
+function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = '') {
   const numStr = String(lesson.num).padStart(2, '0');
   const outMp3Rel = `/audio/visual_sheets/${unitId}/l${numStr}_cinema.mp3`;
   const outMp3Disk = path.join(ROOT, 'public', outMp3Rel.replace(/^\/+/, ''));
@@ -432,7 +432,7 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map()) {
 
     return {
       ...lesson,
-      audio: outMp3Rel,
+      audio: versionTag ? `${outMp3Rel}?v=${versionTag}` : outMp3Rel,
       durationSec: Number(totalDur.toFixed(1)),
       beats: compiledBeats,
     };
@@ -502,6 +502,8 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
     const numStr = String(lesson.num).padStart(2, '0');
     const outMp3Disk = path.join(ROOT, 'public', 'audio', 'visual_sheets', unitId, `l${numStr}_cinema.mp3`);
     const lessonBeatSig = lesson.beats.map((b) => beatHashKey(b)).join(',');
+    const audioVer = sha256_18(lessonBeatSig).slice(0, 8);
+    const versionedAudioUrl = `/audio/visual_sheets/${unitId}/l${numStr}_cinema.mp3?v=${audioVer}`;
     nextUnitHashes[lesson.lessonId] = lessonBeatSig;
 
     const prevCompiledLesson = prevCompiled?.lessons?.find((l) => l.lessonId === lesson.lessonId);
@@ -552,12 +554,12 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
       });
       compiledLessons.push({
         ...lesson,
-        audio: prevCompiledLesson.audio,
+        audio: versionedAudioUrl,
         durationSec: prevCompiledLesson.durationSec,
         beats: mergedBeats,
       });
     } else {
-      compiledLessons.push(stitchLessonMp3(unitId, lesson, rightsByPath));
+      compiledLessons.push(stitchLessonMp3(unitId, lesson, rightsByPath, audioVer));
       rebuiltCount++;
     }
   }
