@@ -128,8 +128,12 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
     }
   }
 
-  // Banner & Cameo slots must match explicitly by slotId, never via loose image substrings
-  if (normId.endsWith('_banner') || normId.endsWith('_cameo')) {
+  // Banner, Cameo & Unit Cover slots must match explicitly by slotId, never via loose image substrings
+  if (
+    normId.endsWith('_banner') ||
+    normId.endsWith('_cameo') ||
+    normId.endsWith('_unit_cover')
+  ) {
     return null;
   }
 
@@ -146,7 +150,13 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
         ]
       : allTours;
     for (const tour of orderedTours) {
-      if (tour.mode === 'banner_intro' || tour.mode === 'cameo_intro') continue;
+      if (
+        tour.mode === 'banner_intro' ||
+        tour.mode === 'cameo_intro' ||
+        tour.mode === 'unit_cover_intro'
+      ) {
+        continue;
+      }
       if (
         isPlateSlot &&
         tour.matchSourceIds?.length > 0 &&
@@ -228,39 +238,124 @@ function ensureTourStyles() {
   const style = document.createElement('style');
   style.id = 'hrh-source-tour-styles';
   style.textContent = `
-    .hrh-tour-backdrop {
+    .hrh-tour-modal {
       position: fixed;
       inset: 0;
-      z-index: 100050;
-      background: rgba(15, 23, 42, 0.92);
-      backdrop-filter: blur(6px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      max-width: 100vw;
+      max-height: 100dvh;
+      margin: 0;
+      padding: 0;
+      border: none;
+      background: #020617;
+      color: #f8fafc;
+      overflow: hidden;
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
     }
+    .hrh-tour-modal:modal {
+      overscroll-behavior: contain;
+    }
+    .hrh-tour-modal::backdrop {
+      background: rgba(2, 6, 23, 0.96);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .hrh-tour-modal[open] {
+      display: flex;
+      flex-direction: column;
+    }
     .hrh-tour-dialog {
+      position: relative;
       width: 100%;
-      max-width: 980px;
-      max-height: 94vh;
-      background: #0f172a;
+      height: 100%;
+      background: #020617;
       color: #f8fafc;
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      border-radius: 16px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
     }
     .hrh-tour-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 14px 18px;
+      padding: 12px 20px;
       background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
       border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      flex-shrink: 0;
+      z-index: 20;
+      transition: opacity 0.3s ease, background 0.3s ease;
+    }
+    .hrh-tour-header-title-wrap {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+    .hrh-tour-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .hrh-tour-mode-switch {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .hrh-tour-mode-btn {
+      background: transparent;
+      color: #cbd5e1;
+      border: none;
+      border-radius: 7px;
+      padding: 6px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .hrh-tour-mode-btn:hover {
+      color: #ffffff;
+      background: rgba(148, 163, 184, 0.16);
+    }
+    .hrh-tour-mode-btn.is-active {
+      background: #f59e0b;
+      color: #0f172a;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-mode-btn.is-active {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .hrh-tour-header-play {
+      display: none;
+    }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(180deg, rgba(2, 6, 23, 0.86) 0%, rgba(2, 6, 23, 0.45) 68%, rgba(2, 6, 23, 0) 100%);
+      border-bottom-color: transparent;
+      padding: 14px 20px 26px;
+    }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-header-play {
+      display: inline-flex;
+    }
+    .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-header {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-subtitle-bar,
+    .hrh-tour-dialog.is-visual-only .hrh-tour-controls {
+      display: none;
     }
     .hrh-tour-eyebrow {
       font-size: 0.72rem;
@@ -269,20 +364,23 @@ function ensureTourStyles() {
       color: #fbbf24;
       text-transform: uppercase;
       margin-bottom: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .hrh-tour-dialog.is-solemn .hrh-tour-eyebrow {
       color: #cbd5e1;
-    }
-    .hrh-tour-dialog.is-preview .hrh-tour-subtitle-bar,
-    .hrh-tour-dialog.is-preview .hrh-tour-chapters {
-      display: none;
     }
     .hrh-tour-title {
       font-size: 1.05rem;
       font-weight: 700;
       color: #ffffff;
       margin: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
+    .hrh-tour-icon-btn,
     .hrh-tour-close {
       background: rgba(255, 255, 255, 0.1);
       color: #ffffff;
@@ -290,26 +388,34 @@ function ensureTourStyles() {
       border-radius: 8px;
       width: 36px;
       height: 36px;
-      font-size: 1.1rem;
+      font-size: 0.95rem;
       cursor: pointer;
-      display: flex;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
+      transition: background 0.18s ease;
     }
+    .hrh-tour-close {
+      font-size: 1.2rem;
+    }
+    .hrh-tour-icon-btn:hover,
     .hrh-tour-close:hover {
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.22);
     }
     .hrh-tour-stage {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9;
-      max-height: 54vh;
+      flex: 1 1 auto;
+      min-height: 0;
       background: #020617;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+    .hrh-tour-dialog.is-visual-only .hrh-tour-stage {
+      cursor: pointer;
     }
     .hrh-tour-img {
       max-width: 100%;
@@ -332,25 +438,32 @@ function ensureTourStyles() {
     .hrh-tour-subtitle-bar {
       background: #1e293b;
       border-top: 1px solid rgba(148, 163, 184, 0.2);
-      padding: 10px 20px;
-      height: 76px;
+      padding: 10px 28px;
+      height: 78px;
+      flex-shrink: 0;
       box-sizing: border-box;
       overflow-y: auto;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      font-size: 1.02rem;
+      font-size: 1.06rem;
       line-height: 1.42;
       color: #f8fafc;
       font-weight: 500;
     }
+    .hrh-tour-subtitle-bar.is-idle {
+      color: #94a3b8;
+      font-style: italic;
+      font-weight: 400;
+    }
     .hrh-tour-controls {
-      padding: 12px 18px 14px;
+      padding: 10px 20px 12px;
       background: #0f172a;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
+      flex-shrink: 0;
     }
     .hrh-tour-chapters {
       display: flex;
@@ -363,7 +476,7 @@ function ensureTourStyles() {
       color: #cbd5e1;
       border: 1px solid rgba(148, 163, 184, 0.25);
       border-radius: 999px;
-      padding: 5px 12px;
+      padding: 5px 13px;
       font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
@@ -387,6 +500,9 @@ function ensureTourStyles() {
       display: flex;
       align-items: center;
       gap: 10px;
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
     }
     .hrh-tour-btn {
       background: #2563eb;
@@ -430,7 +546,7 @@ function ensureTourStyles() {
       color: #94a3b8;
       text-align: center;
       border-top: 1px solid rgba(148, 163, 184, 0.12);
-      padding-top: 8px;
+      padding-top: 7px;
     }
     .hrh-mobile-cameo-pill {
       display: none !important;
@@ -439,13 +555,24 @@ function ensureTourStyles() {
       .hrh-mobile-cameo-pill {
         display: inline-flex !important;
       }
+      .hrh-tour-header {
+        padding: 10px 12px;
+        gap: 8px;
+      }
+      .hrh-tour-mode-btn span {
+        display: none;
+      }
+      .hrh-tour-mode-btn {
+        padding: 6px 9px;
+      }
     }
     @media (max-width: 640px) {
-      .hrh-tour-backdrop { padding: 8px; }
-      .hrh-tour-header { padding: 10px 14px; }
-      .hrh-tour-title { font-size: 0.92rem; }
-      .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 10px 12px; }
-      .hrh-tour-controls { padding: 10px 12px; }
+      .hrh-tour-title { font-size: 0.9rem; }
+      .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; height: 84px; }
+      .hrh-tour-controls { padding: 8px 12px 10px; gap: 7px; }
+      .hrh-tour-transport { flex-wrap: wrap; gap: 8px; }
+      .hrh-tour-progress { order: 10; flex: 1 1 100%; }
+      .hrh-tour-credit { font-size: 0.68rem; }
     }
   `;
   document.head.appendChild(style);
@@ -465,6 +592,17 @@ export function closeSourceTour() {
   }
 }
 
+const TOUR_VIEW_MODE_STORAGE_KEY = 'hrh_source_tour_view_mode';
+
+function getSavedTourViewMode() {
+  try {
+    const saved = window.localStorage.getItem(TOUR_VIEW_MODE_STORAGE_KEY);
+    return saved === 'visual' ? 'visual' : 'full';
+  } catch (_) {
+    return 'full';
+  }
+}
+
 export function openSourceTour(tourId) {
   const tour = SOURCE_TOUR_REGISTRY[tourId];
   if (!tour) return;
@@ -474,30 +612,44 @@ export function openSourceTour(tourId) {
   pauseAllOtherPageAudio();
 
   const solemn = isSolemnTour(tour);
+  let viewMode = getSavedTourViewMode(); // 'full' (Words & Controls) | 'visual' (Visual Only)
 
-  const backdrop = document.createElement('div');
-  backdrop.className = 'hrh-tour-backdrop';
-  backdrop.setAttribute('role', 'dialog');
-  backdrop.setAttribute('aria-modal', 'true');
-  backdrop.setAttribute('aria-label', tour.title);
+  const modal = document.createElement('dialog');
+  modal.className = 'hrh-tour-modal';
+  modal.setAttribute('aria-labelledby', 'hrh-tour-modal-title');
 
   const imgUrl = getAssetUrl(tour.image);
   const audioUrl = getAssetUrl(tour.audio);
+  const canFullscreen = Boolean(document.fullscreenEnabled || modal.requestFullscreen);
 
-  backdrop.innerHTML = `
-    <div class="hrh-tour-dialog is-preview ${solemn ? 'is-solemn' : ''}">
+  modal.innerHTML = `
+    <div class="hrh-tour-dialog ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
-        <div>
+        <div class="hrh-tour-header-title-wrap">
           <div class="hrh-tour-eyebrow">${tour.eyebrow}${tour.voice ? ` • ${tour.voice}` : ''}</div>
-          <h3 class="hrh-tour-title">${tour.title}</h3>
+          <h1 id="hrh-tour-modal-title" class="hrh-tour-title">${tour.title}</h1>
         </div>
-        <button type="button" class="hrh-tour-close" aria-label="Close Guided Tour" title="Close (Esc)">&times;</button>
+        <div class="hrh-tour-header-actions">
+          <button type="button" class="hrh-tour-btn hrh-tour-header-play" data-tour-header-play ${viewMode === 'visual' ? 'autofocus' : ''} title="Play / Pause (Space)">
+            <i class="fa-solid fa-play"></i><span>Play</span>
+          </button>
+          <div class="hrh-tour-mode-switch" role="group" aria-label="Presentation view">
+            <button type="button" class="hrh-tour-mode-btn ${viewMode === 'visual' ? 'is-active' : ''}" data-tour-mode="visual" aria-pressed="${viewMode === 'visual'}" title="Full screen visual source + audio only, no subtitles or bottom bar (Key: V)">
+              <i class="fa-solid fa-image"></i><span>Visual Only</span>
+            </button>
+            <button type="button" class="hrh-tour-mode-btn ${viewMode === 'full' ? 'is-active' : ''}" data-tour-mode="full" aria-pressed="${viewMode === 'full'}" title="Full screen with subtitles, chapter headings, and progress bar (Key: V)">
+              <i class="fa-solid fa-closed-captioning"></i><span>Words &amp; Controls</span>
+            </button>
+          </div>
+          ${canFullscreen ? `<button type="button" class="hrh-tour-icon-btn" data-tour-fullscreen aria-label="Toggle Browser Fullscreen" title="Browser Fullscreen (F)"><i class="fa-solid fa-expand"></i></button>` : ''}
+          <button type="button" class="hrh-tour-close" aria-label="Close Guided Tour" title="Close (Esc)">&times;</button>
+        </div>
       </div>
       <div class="hrh-tour-stage">
         <img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />
         <div class="hrh-tour-vignette"></div>
       </div>
-      <div class="hrh-tour-subtitle-bar" aria-live="polite"></div>
+      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">Press Play or Space to begin the Guided Source Tour&hellip;</div>
       <div class="hrh-tour-controls">
         <div class="hrh-tour-chapters">
           ${tour.beats
@@ -508,36 +660,45 @@ export function openSourceTour(tourId) {
             .join('')}
         </div>
         <div class="hrh-tour-transport">
-          <button type="button" class="hrh-tour-btn" data-tour-play title="Play / Pause (Space)">
-            <i class="fas fa-play"></i><span>Play</span>
+          <button type="button" class="hrh-tour-btn" data-tour-play ${viewMode === 'full' ? 'autofocus' : ''} title="Play / Pause (Space)">
+            <i class="fa-solid fa-play"></i><span>Play</span>
           </button>
           <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay title="Restart from beginning">
-            <i class="fas fa-redo"></i>
+            <i class="fa-solid fa-redo"></i>
           </button>
           <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-pause-predict aria-pressed="false" title="Auto-pause between beats for class questioning (Pause & Predict)">
-            <i class="fas fa-chalkboard-user"></i><span>Pause &amp; Predict</span>
+            <i class="fa-solid fa-chalkboard-user"></i><span>Pause &amp; Predict</span>
           </button>
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
         </div>
-        <div class="hrh-tour-credit">${tour.credit} • Keys: Space (Play/Pause), ←/→ (Chapters), Esc (Close)</div>
+        <div class="hrh-tour-credit">${tour.credit} • Keys: Space (Play/Pause), ←/→ (Chapters), V (Visual Only / Words), F (Fullscreen), Esc (Close)</div>
       </div>
     </div>
   `;
 
-  document.body.appendChild(backdrop);
+  document.body.appendChild(modal);
+  if (typeof modal.showModal === 'function') {
+    modal.showModal();
+  } else {
+    modal.setAttribute('open', '');
+  }
 
-  const dialogEl = backdrop.querySelector('.hrh-tour-dialog');
-  const stageEl = backdrop.querySelector('.hrh-tour-stage');
-  const imgEl = backdrop.querySelector('.hrh-tour-img');
-  const subtitleEl = backdrop.querySelector('.hrh-tour-subtitle-bar');
-  const playBtn = backdrop.querySelector('[data-tour-play]');
-  const replayBtn = backdrop.querySelector('[data-tour-replay]');
-  const pausePredictBtn = backdrop.querySelector('[data-tour-pause-predict]');
-  const progressEl = backdrop.querySelector('.hrh-tour-progress');
-  const timeEl = backdrop.querySelector('.hrh-tour-time');
-  const closeBtn = backdrop.querySelector('.hrh-tour-close');
-  const chapterBtns = Array.from(backdrop.querySelectorAll('.hrh-tour-chapter-btn'));
+  const dialogEl = modal.querySelector('.hrh-tour-dialog');
+  const headerEl = modal.querySelector('.hrh-tour-header');
+  const stageEl = modal.querySelector('.hrh-tour-stage');
+  const imgEl = modal.querySelector('.hrh-tour-img');
+  const subtitleEl = modal.querySelector('.hrh-tour-subtitle-bar');
+  const playBtn = modal.querySelector('[data-tour-play]');
+  const headerPlayBtn = modal.querySelector('[data-tour-header-play]');
+  const replayBtn = modal.querySelector('[data-tour-replay]');
+  const pausePredictBtn = modal.querySelector('[data-tour-pause-predict]');
+  const fullscreenBtn = modal.querySelector('[data-tour-fullscreen]');
+  const modeBtns = Array.from(modal.querySelectorAll('[data-tour-mode]'));
+  const progressEl = modal.querySelector('.hrh-tour-progress');
+  const timeEl = modal.querySelector('.hrh-tour-time');
+  const closeBtn = modal.querySelector('.hrh-tour-close');
+  const chapterBtns = Array.from(modal.querySelectorAll('.hrh-tour-chapter-btn'));
 
   const audio = new Audio(audioUrl);
   audio.preload = 'auto';
@@ -548,6 +709,91 @@ export function openSourceTour(tourId) {
   let hasStartedPlayback = false;
   let pauseBetweenBeats = false;
   let pausedAtBeatIdx = -1;
+  let chromeIdleTimer = null;
+  let pointerInHeader = false;
+
+  const clearChromeIdleTimer = () => {
+    if (chromeIdleTimer) {
+      clearTimeout(chromeIdleTimer);
+      chromeIdleTimer = null;
+    }
+  };
+
+  const wakeVisualChrome = () => {
+    clearChromeIdleTimer();
+    if (dialogEl) dialogEl.classList.remove('is-chrome-idle');
+    if (viewMode === 'visual' && !audio.paused && !pointerInHeader) {
+      chromeIdleTimer = setTimeout(() => {
+        if (viewMode === 'visual' && !audio.paused && !pointerInHeader && dialogEl) {
+          dialogEl.classList.add('is-chrome-idle');
+        }
+      }, 2400);
+    }
+  };
+
+  const setViewMode = (nextMode) => {
+    viewMode = nextMode === 'visual' ? 'visual' : 'full';
+    try {
+      window.localStorage.setItem(TOUR_VIEW_MODE_STORAGE_KEY, viewMode);
+    } catch (_) {}
+    if (dialogEl) {
+      dialogEl.classList.toggle('is-visual-only', viewMode === 'visual');
+      if (viewMode === 'full') dialogEl.classList.remove('is-chrome-idle');
+    }
+    modeBtns.forEach((btn) => {
+      const active = btn.dataset.tourMode === viewMode;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    wakeVisualChrome();
+  };
+
+  modeBtns.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setViewMode(btn.dataset.tourMode);
+    });
+  });
+
+  const updateFullscreenIcon = () => {
+    if (!fullscreenBtn) return;
+    const isFs = document.fullscreenElement === modal;
+    fullscreenBtn.innerHTML = isFs
+      ? '<i class="fa-solid fa-compress"></i>'
+      : '<i class="fa-solid fa-expand"></i>';
+    fullscreenBtn.title = isFs ? 'Exit Browser Fullscreen (F)' : 'Browser Fullscreen (F)';
+  };
+
+  const toggleBrowserFullscreen = () => {
+    if (!canFullscreen) return;
+    if (document.fullscreenElement === modal) {
+      document.exitFullscreen?.().catch(() => {});
+    } else {
+      modal.requestFullscreen?.().catch(() => {});
+    }
+  };
+
+  if (fullscreenBtn) {
+    fullscreenBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleBrowserFullscreen();
+    });
+  }
+  document.addEventListener('fullscreenchange', updateFullscreenIcon);
+
+  if (headerEl) {
+    headerEl.addEventListener('pointerenter', () => {
+      pointerInHeader = true;
+      wakeVisualChrome();
+    });
+    headerEl.addEventListener('pointerleave', () => {
+      pointerInHeader = false;
+      wakeVisualChrome();
+    });
+  }
+  modal.addEventListener('pointermove', () => {
+    if (viewMode === 'visual') wakeVisualChrome();
+  });
 
   if (pausePredictBtn) {
     pausePredictBtn.addEventListener('click', () => {
@@ -563,7 +809,7 @@ export function openSourceTour(tourId) {
   const revealTourNarration = () => {
     if (!hasStartedPlayback) {
       hasStartedPlayback = true;
-      if (dialogEl) dialogEl.classList.remove('is-preview');
+      if (subtitleEl) subtitleEl.classList.remove('is-idle');
     }
   };
 
@@ -712,7 +958,13 @@ export function openSourceTour(tourId) {
     if (!beat0) return;
     cancelIntroHold();
     currentBeatIdx = 0;
-    subtitleEl.textContent = hasStartedPlayback ? beat0.subtitle : '';
+    if (hasStartedPlayback) {
+      subtitleEl.classList.remove('is-idle');
+      subtitleEl.textContent = beat0.subtitle;
+    } else {
+      subtitleEl.classList.add('is-idle');
+      subtitleEl.textContent = 'Press Play or Space to begin the Guided Source Tour…';
+    }
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
     glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
     const b0Scale = Number(beat0.scale) || 1;
@@ -775,11 +1027,12 @@ export function openSourceTour(tourId) {
   };
 
   const updatePlayButton = () => {
-    if (audio.paused) {
-      playBtn.innerHTML = '<i class="fas fa-play"></i><span>Play</span>';
-    } else {
-      playBtn.innerHTML = '<i class="fas fa-pause"></i><span>Pause</span>';
-    }
+    const html = audio.paused
+      ? '<i class="fa-solid fa-play"></i><span>Play</span>'
+      : '<i class="fa-solid fa-pause"></i><span>Pause</span>';
+    if (playBtn) playBtn.innerHTML = html;
+    if (headerPlayBtn) headerPlayBtn.innerHTML = html;
+    wakeVisualChrome();
   };
 
   const togglePlayPause = () => {
@@ -834,6 +1087,19 @@ export function openSourceTour(tourId) {
   });
 
   playBtn.addEventListener('click', togglePlayPause);
+  if (headerPlayBtn) {
+    headerPlayBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      togglePlayPause();
+    });
+  }
+  if (stageEl) {
+    stageEl.addEventListener('click', () => {
+      if (viewMode === 'visual') {
+        togglePlayPause();
+      }
+    });
+  }
 
   replayBtn.addEventListener('click', () => {
     pauseAllOtherPageAudio(audio);
@@ -856,34 +1122,37 @@ export function openSourceTour(tourId) {
     });
   });
 
-  // Teacher Whiteboard Clicker & Keyboard Navigation (Space, Left/Right, Esc)
+  // Teacher Whiteboard Clicker & Keyboard Navigation (Space, Left/Right, V, F; Esc handled natively by <dialog>)
   const onKeyDown = (e) => {
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      closeSourceTour();
-    } else if (e.key === ' ' || e.code === 'Space') {
-      if (e.target && e.target.tagName === 'INPUT') return;
+    if (e.target && e.target.tagName === 'INPUT') return;
+    if (e.key === ' ' || e.code === 'Space') {
       e.preventDefault();
       togglePlayPause();
     } else if (e.key === 'ArrowRight') {
-      if (e.target && e.target.tagName === 'INPUT') return;
       e.preventDefault();
       jumpToBeat(Math.max(0, currentBeatIdx) + 1);
     } else if (e.key === 'ArrowLeft') {
-      if (e.target && e.target.tagName === 'INPUT') return;
       e.preventDefault();
       jumpToBeat(Math.max(0, currentBeatIdx) - 1);
+    } else if (e.key === 'v' || e.key === 'V') {
+      e.preventDefault();
+      setViewMode(viewMode === 'visual' ? 'full' : 'visual');
+    } else if (e.key === 'f' || e.key === 'F') {
+      e.preventDefault();
+      toggleBrowserFullscreen();
     }
   };
   document.addEventListener('keydown', onKeyDown);
 
   closeBtn.addEventListener('click', closeSourceTour);
-  backdrop.addEventListener('click', (e) => {
-    if (e.target === backdrop) closeSourceTour();
-  });
+  modal.addEventListener('close', closeSourceTour);
 
+  let isCleanedUp = false;
   activeTourCleanup = () => {
+    if (isCleanedUp) return;
+    isCleanedUp = true;
     cancelIntroHold();
+    clearChromeIdleTimer();
     if (stageResizeObserver) {
       try {
         stageResizeObserver.disconnect();
@@ -903,7 +1172,16 @@ export function openSourceTour(tourId) {
     if (activeTourAudioEl === audio) activeTourAudioEl = null;
     if (window.__hrhActiveTourAudio === audio) window.__hrhActiveTourAudio = null;
     document.removeEventListener('keydown', onKeyDown);
-    backdrop.remove();
+    document.removeEventListener('fullscreenchange', updateFullscreenIcon);
+    if (document.fullscreenElement === modal) {
+      document.exitFullscreen?.().catch(() => {});
+    }
+    if (modal.open && typeof modal.close === 'function') {
+      try {
+        modal.close();
+      } catch (_) {}
+    }
+    modal.remove();
   };
 
   startWithEstablishingShot(false);
