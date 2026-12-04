@@ -813,8 +813,13 @@ export function ensureSchoolAccessGate() {
           Unlock School Portal
         </button>
       </form>
-      <div style="margin-top:16px;padding-top:12px;border-top:1px solid #e2e8f0;font-size:0.78rem;color:#64748b;">
-        Teacher? <a href="#" id="hh-access-gate-staff-link" style="color:#2563eb;font-weight:700;text-decoration:underline;">Open Staff Login</a>
+      <div style="margin-top:16px;padding-top:12px;border-top:1px solid #e2e8f0;font-size:0.78rem;color:#64748b;display:flex;flex-direction:column;gap:8px;">
+        <div>
+          Teacher at this school? <a href="#" id="hh-access-gate-staff-link" style="color:#2563eb;font-weight:700;text-decoration:underline;">Open Staff Login</a>
+        </div>
+        <div>
+          Visiting teacher or prospective school? <a href="https://demo.historyrevisionhub.co.uk" style="color:#059669;font-weight:700;text-decoration:underline;">Explore the open Demo Hub &rarr;</a>
+        </div>
       </div>
     </div>
   `;
