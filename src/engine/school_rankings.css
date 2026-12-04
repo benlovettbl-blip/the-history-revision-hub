@@ -765,9 +765,10 @@
 }
 
 @media (max-width: 720px) {
+  /* On narrow viewports the table below renders as full stacked cards (#1, #2, #3…),
+     so hide the duplicate Podium stack to prevent #1–#3 appearing twice in two styles. */
   .wsr-podium {
-    grid-template-columns: 1fr;
-    gap: 8px;
+    display: none;
   }
 }
 
@@ -1027,6 +1028,12 @@
     border-radius: 13px;
     background: rgba(30, 41, 59, 0.8);
     padding: 10px 12px;
+  }
+
+  .wsr-data-table tbody tr.top-one {
+    border-color: rgba(251, 191, 36, 0.72);
+    background: linear-gradient(180deg, rgba(245, 158, 11, 0.18) 0%, rgba(15, 23, 42, 0.94) 100%);
+    box-shadow: 0 6px 18px rgba(245, 158, 11, 0.12);
   }
 
   .wsr-data-table tbody th,

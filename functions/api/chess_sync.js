@@ -805,7 +805,7 @@ export async function handleChessSyncRequest(request, env) {
     return {
       academicYear: targetAcademicYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 3,
+      rebalanceVersion: 4,
       entries: promotedEntries,
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
@@ -853,7 +853,7 @@ export async function handleChessSyncRequest(request, env) {
     let board = await readStoreOrMemory(kv, schoolBoardKey, {
       academicYear: currentAcadYear,
       weekKey: currentWeekKey,
-      rebalanceVersion: 3,
+      rebalanceVersion: 4,
       entries: [],
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       alumniHall: [],
@@ -1007,6 +1007,74 @@ export async function handleChessSyncRequest(request, env) {
       dirty = true;
     }
 
+    if ((Number(board.rebalanceVersion) || 0) < 4) {
+      const liveChess = await readStoreOrMemory(kv, blobKey, null);
+      const chessPlayers = Array.isArray(liveChess?.players) ? liveChess.players : [];
+      const v4Entries = Array.isArray(board.entries) ? [...board.entries] : [];
+
+      for (const cp of chessPlayers) {
+        if (!cp) continue;
+        const cpName = String(cp.name || cp.callsign || '').trim();
+        const cpXp = Math.max(0, Math.round(Number(cp.practiceXp) || 0));
+        if (!cpName || cpXp <= 0 || !ALLOWED_JOIN_CALLSIGNS.has(cpName)) continue;
+
+        const lower = cpName.toLowerCase();
+        const idx = v4Entries.findIndex(
+          (e) => e && e.callsign && String(e.callsign).trim().toLowerCase() === lower,
+        );
+        if (idx >= 0) {
+          const prev = v4Entries[idx];
+          const nextChessPts = Math.max(Number(prev.chessPts) || 0, cpXp);
+          if (nextChessPts !== (Number(prev.chessPts) || 0)) {
+            v4Entries[idx] = {
+              ...prev,
+              chessPts: nextChessPts,
+              updatedAt: Date.now(),
+            };
+          }
+        } else {
+          const cpHouse = ALLOWED_HOUSES.has(String(cp.house || '').toLowerCase())
+            ? String(cp.house).toLowerCase()
+            : 'victory';
+          v4Entries.push({
+            id: `sr_ch_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+            slotKey: `cs:${lower}::UNSET`,
+            pinHash: '',
+            callsign: cpName,
+            house: cpHouse,
+            yearGroup: 'Y9',
+            seasonPts: 0,
+            weeklyPts: 0,
+            blitzPts: 0,
+            siegePts: 0,
+            quizPts: 0,
+            quizzesCompleted: 0,
+            studyPts: 0,
+            lessonsRead: 0,
+            chessPts: cpXp,
+            runs: 1,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+          });
+        }
+      }
+
+      v4Entries.sort(
+        (a, b) =>
+          (Number(b?.seasonPts) || 0) - (Number(a?.seasonPts) || 0) ||
+          (Number(b?.chessPts) || 0) - (Number(a?.chessPts) || 0) ||
+          (Number(b?.updatedAt) || 0) - (Number(a?.updatedAt) || 0),
+      );
+
+      board = {
+        ...board,
+        rebalanceVersion: 4,
+        entries: v4Entries,
+        updatedAt: Date.now(),
+      };
+      dirty = true;
+    }
+
     if (board.weekKey !== currentWeekKey) {
       board = {
         ...board,
@@ -1028,12 +1096,13 @@ export async function handleChessSyncRequest(request, env) {
 
   async function readAndNormalizeSiegeBoard() {
     let sBoard = await readStoreOrMemory(kv, siegeBoardKey, {
-      rebalanceVersion: 2,
+      rebalanceVersion: 3,
       entries: [],
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       dailyRuns: {},
       updatedAt: 0,
     });
+    let dirty = false;
     if ((Number(sBoard.rebalanceVersion) || 0) < 2) {
       const migrated = (Array.isArray(sBoard.entries) ? sBoard.entries : [])
         .map((e) => {
@@ -1057,6 +1126,55 @@ export async function handleChessSyncRequest(request, env) {
         houseTotals: { victory: 8, invincible: 12, warrior: 0, dreadnought: 0 },
         updatedAt: Date.now(),
       };
+      dirty = true;
+    }
+
+    // v3: Merge any duplicate Siege rows split by a PIN reset (deduplicate by Callsign)
+    if ((Number(sBoard.rebalanceVersion) || 0) < 3) {
+      const byKey = new Map();
+      for (const raw of Array.isArray(sBoard.entries) ? sBoard.entries : []) {
+        if (!raw) continue;
+        const lower = String(raw.callsign || '').trim().toLowerCase();
+        const key = lower || String(raw.pinTag || raw.id || '');
+        if (!key) continue;
+        const prev = byKey.get(key);
+        if (!prev) {
+          byKey.set(key, { ...raw });
+        } else {
+          const rawIsNewer = (Number(raw.updatedAt) || 0) >= (Number(prev.updatedAt) || 0);
+          const mergedPts = (Number(prev.seasonPts ?? prev.score) || 0) + (Number(raw.seasonPts ?? raw.score) || 0);
+          byKey.set(key, {
+            ...(rawIsNewer ? raw : prev),
+            id: rawIsNewer ? raw.id : prev.id,
+            pinTag: rawIsNewer ? raw.pinTag || prev.pinTag : prev.pinTag || raw.pinTag,
+            callsign: raw.callsign || prev.callsign,
+            house: rawIsNewer ? raw.house || prev.house : prev.house || raw.house,
+            yearGroup: rawIsNewer ? raw.yearGroup || prev.yearGroup : prev.yearGroup || raw.yearGroup,
+            seasonPts: mergedPts,
+            score: mergedPts,
+            bestScore: Math.max(Number(prev.bestScore) || 0, Number(raw.bestScore) || 0),
+            wave: Math.max(Number(prev.wave) || 1, Number(raw.wave) || 1),
+            runs: (Number(prev.runs) || 1) + (Number(raw.runs) || 1),
+            accuracy: Math.max(Number(prev.accuracy) || 0, Number(raw.accuracy) || 0),
+            unitId: (rawIsNewer ? raw.unitId : prev.unitId) || prev.unitId || raw.unitId || '',
+            createdAt: Math.min(Number(prev.createdAt) || Date.now(), Number(raw.createdAt) || Date.now()),
+            updatedAt: Math.max(Number(prev.updatedAt) || 0, Number(raw.updatedAt) || 0),
+          });
+        }
+      }
+      const deduped = Array.from(byKey.values()).sort(
+        (a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || (b.wave || 0) - (a.wave || 0),
+      );
+      sBoard = {
+        ...sBoard,
+        rebalanceVersion: 3,
+        entries: deduped,
+        updatedAt: Date.now(),
+      };
+      dirty = true;
+    }
+
+    if (dirty) {
       await writeStoreAndMemory(kv, siegeBoardKey, sBoard);
     }
     return sBoard;
@@ -3990,19 +4108,28 @@ export async function handleChessSyncRequest(request, env) {
         houseTotals[house] = (houseTotals[house] || 0) + grantedHousePts;
       }
 
-      const existingIdx = entries.findIndex((e) => e.pinTag === pinTag);
+      const callsignLower = callsign.toLowerCase();
+      const existingIdx = entries.findIndex(
+        (e) =>
+          e &&
+          ((e.callsign && String(e.callsign).trim().toLowerCase() === callsignLower) ||
+            e.pinTag === pinTag),
+      );
       if (existingIdx >= 0) {
         const prev = entries[existingIdx];
         entries[existingIdx] = {
           ...prev,
+          pinTag,
           callsign: callsign || prev.callsign || '',
+          house,
+          yearGroup,
           seasonPts: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
           bestScore: Math.max(Number(prev.bestScore) || Number(prev.score) || 0, clampedScore),
           score: (Number(prev.seasonPts) || Number(prev.score) || 0) + grantedLadderPts,
           wave: Math.max(Number(prev.wave) || 1, wave),
           runs: (Number(prev.runs) || 1) + 1,
           accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
-          unitId,
+          unitId: unitId || prev.unitId || '',
           updatedAt: Date.now(),
         };
       } else {
@@ -4045,7 +4172,7 @@ export async function handleChessSyncRequest(request, env) {
       const trimmedEntries = entries.slice(0, 30);
 
       const nextBoard = {
-        rebalanceVersion: 2,
+        rebalanceVersion: 3,
         entries: trimmedEntries,
         houseTotals,
         dailyRuns,
