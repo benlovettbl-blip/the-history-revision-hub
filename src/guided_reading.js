@@ -2,6 +2,14 @@ import { getAssetUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { LITERARY_FURTHER_READING } from './data/literary_further_reading.js';
 import {
+  loadUnifiedPupilPassport,
+  openSchoolRankingsModal,
+} from './engine/school_rankings.js';
+import {
+  isReadingStoryCreditedForCallsign,
+  recordLiteraryCompanionXp,
+} from './engine/study_xp_tracker.js';
+import {
   getCleanPathForReading,
   buildCleanReadingPageTitle,
 } from './data/seo_routes.js';
@@ -1186,6 +1194,84 @@ function renderCollapsibleHowToHTML(isUpperKs3, noun) {
   `;
 }
 
+function escapeReadingHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null) {
+  const cleanUnit = String(unitId || '').trim();
+  const isKs2 = cleanUnit.toLowerCase().startsWith('ks2_');
+  const passport = loadUnifiedPupilPassport(isKs2);
+  const hasPassport = Boolean(passport?.callsign && /^\d{4}$/.test(passport?.claimPin || ''));
+  const storyKey = `lc:${cleanUnit}__${lessonIndex}`;
+
+  if (statusOverride?.ks2CrossStageBlocked) {
+    return `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;color:#065f46;font-weight:700;">
+        <span>✓ Read-Aloud Complete! (KS2 stories are for Years 3–6 leaderboard points — great supporting reading!)</span>
+        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">Switch Callsign</button>
+      </div>
+    `;
+  }
+
+  if (statusOverride?.dailyCapped) {
+    return `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;color:#065f46;font-weight:700;">
+        <span>✓ Read-Aloud Complete! (Daily Reading XP limit reached for today — brilliant effort!)</span>
+        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">Switch Callsign</button>
+      </div>
+    `;
+  }
+
+  if (!hasPassport) {
+    return `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+        <span style="font-size:0.82rem;font-weight:800;color:#065f46;">🏆 +25 Reading Points ready!</span>
+        <button type="button" class="lc-bank-xp-btn" data-action="bank-login" style="background:#059669;color:#ffffff;border:1px solid #047857;padding:8px 14px;border-radius:8px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 6px rgba(5,150,105,0.22);">
+          🏆 Bank +25 Points to Your Callsign &rarr;
+        </button>
+      </div>
+    `;
+  }
+
+  const safeCallsign = escapeReadingHtml(passport.callsign);
+  const safeYear = escapeReadingHtml(passport.yearGroup || '');
+  const alreadyCredited =
+    Boolean(statusOverride?.alreadyCredited) ||
+    Number(statusOverride?.grantedPts || 0) > 0 ||
+    isReadingStoryCreditedForCallsign(passport.callsign, storyKey);
+
+  if (alreadyCredited) {
+    const houseNote = Number(statusOverride?.grantedHousePts || 0) > 0 ? ` (+${statusOverride.grantedHousePts} House Pt!)` : '';
+    return `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+        <span style="font-size:0.82rem;font-weight:700;color:#065f46;">
+          ✅ +25 Reading Pts banked to <strong>${safeCallsign}</strong>${safeYear ? ` (${safeYear})` : ''}${houseNote}
+        </span>
+        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;white-space:nowrap;">
+          Switch Callsign
+        </button>
+      </div>
+    `;
+  }
+
+  return `
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <button type="button" class="lc-bank-xp-btn" data-action="bank-now" style="background:#059669;color:#ffffff;border:1px solid #047857;padding:8px 14px;border-radius:8px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 6px rgba(5,150,105,0.22);">
+        🏆 Bank +25 Reading Pts for ${safeCallsign}
+      </button>
+      <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;white-space:nowrap;">
+        Switch Callsign
+      </button>
+    </div>
+  `;
+}
+
 function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
   if (!Array.isArray(storyCheck) || storyCheck.length === 0) return '';
   const storageKey = `hh_lc_done_${unitId}_${lessonIndex}`;
@@ -1197,7 +1283,7 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
   const letters = ['A', 'B', 'C', 'D'];
 
   return `
-    <div class="reading-story-check-card" data-storage-key="${storageKey}" style="margin-top: 22px; background: #faf5ff; border: 1.5px solid #d8b4fe; border-left: 5px solid #7c3aed; border-radius: 10px; padding: 18px 20px;">
+    <div class="reading-story-check-card" data-storage-key="${storageKey}" data-unit-id="${escapeReadingHtml(unitId)}" data-lesson-index="${lessonIndex}" style="margin-top: 22px; background: #faf5ff; border: 1.5px solid #d8b4fe; border-left: 5px solid #7c3aed; border-radius: 10px; padding: 18px 20px;">
       <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px;">
         <div style="display: flex; align-items: center; gap: 10px;">
           <div style="width: 28px; height: 28px; border-radius: 50%; background: #7c3aed; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 900; flex-shrink: 0;">
@@ -1208,7 +1294,7 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
               60-Second ${noun.title} Check (Tap A, B, C or D)
             </h3>
             <div style="font-size: 0.8rem; color: #581c87;">
-              Answer all 3 quick checks on the ${noun.lower} above to earn your Read-Aloud Complete badge.
+              Answer all 3 quick checks on the ${noun.lower} above to earn your Read-Aloud Complete badge &amp; +25 Reading Points.
             </div>
           </div>
         </div>
@@ -1242,6 +1328,15 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
         `
           )
           .join('')}
+      </div>
+
+      <div id="story-check-xp-panel" class="no-print" style="display: ${alreadyDone ? 'block' : 'none'}; margin-top: 14px; background: #ecfdf5; border: 1.5px solid #86efac; border-radius: 9px; padding: 12px 14px;">
+        <p style="margin: 0 0 9px 0; font-size: 0.83rem; color: #065f46; line-height: 1.45;">
+          <strong>📖 Literacy Impact:</strong> Reading aloud together builds historical vocabulary, fluency, and background knowledge — even 5–8 minutes a week makes a real difference.
+        </p>
+        <div id="story-check-xp-actions">
+          ${buildReadingXpActionRowHtml(unitId, lessonIndex)}
+        </div>
       </div>
     </div>
   `;
@@ -2323,20 +2418,67 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       printBtn.onclick = () => { window.print(); };
     }
 
-    // Wire 3-Question 2x2 A/B/C/D Comprehension Check + Bottom Bar Sync
+    // Wire 3-Question 2x2 A/B/C/D Comprehension Check + Bottom Bar Sync + Literary XP Banking
     const storyCard = target.querySelector('.reading-story-check-card');
     if (storyCard) {
       const blocks = Array.from(storyCard.querySelectorAll('.story-mcq-block'));
       const badge = storyCard.querySelector('#story-check-badge');
+      const xpPanel = storyCard.querySelector('#story-check-xp-panel');
+      const xpActions = storyCard.querySelector('#story-check-xp-actions');
       const bottomBar = target.querySelector('#reading-bottom-bar');
       const bottomIcon = target.querySelector('#bottom-bar-icon-box');
       const bottomHeading = target.querySelector('#bottom-bar-heading');
       const sKey = storyCard.dataset.storageKey;
+      const cardUnitId = storyCard.dataset.unitId || unitId;
+      const cardLessonIdx = parseInt(storyCard.dataset.lessonIndex || String(lessonIdx), 10);
+      let readingXpSubmittedForRender = false;
 
-      const checkCompletion = () => {
+      const wireXpActionButtons = () => {
+        if (!xpActions) return;
+        xpActions.querySelectorAll('[data-action="bank-login"], [data-action="switch-callsign"]').forEach((btn) => {
+          btn.onclick = () => {
+            openSchoolRankingsModal('ALL', { openPassport: true, passportMode: 'login' });
+          };
+        });
+        const bankNowBtn = xpActions.querySelector('[data-action="bank-now"]');
+        if (bankNowBtn) {
+          bankNowBtn.onclick = async () => {
+            bankNowBtn.disabled = true;
+            bankNowBtn.textContent = 'Banking…';
+            const res = await recordLiteraryCompanionXp({
+              unitId: cardUnitId,
+              lessonIndex: cardLessonIdx,
+            });
+            refreshXpPanel(res);
+          };
+        }
+      };
+
+      const refreshXpPanel = (statusOverride = null) => {
+        if (!xpActions) return;
+        xpActions.innerHTML = buildReadingXpActionRowHtml(cardUnitId, cardLessonIdx, statusOverride);
+        wireXpActionButtons();
+      };
+
+      wireXpActionButtons();
+
+      const onPassportOrReadingSync = () => {
+        if (!storyCard.isConnected) {
+          window.removeEventListener('hh-passport-updated', onPassportOrReadingSync);
+          window.removeEventListener('hh-reading-xp-banked', onPassportOrReadingSync);
+          return;
+        }
+        readingXpSubmittedForRender = false;
+        refreshXpPanel();
+      };
+      window.addEventListener('hh-passport-updated', onPassportOrReadingSync);
+      window.addEventListener('hh-reading-xp-banked', onPassportOrReadingSync);
+
+      const checkCompletion = async () => {
         const allCorrect = blocks.every((b) => b.dataset.solved === '1');
         if (allCorrect) {
           if (badge) badge.style.display = 'inline-flex';
+          if (xpPanel) xpPanel.style.display = 'block';
           if (bottomBar) {
             bottomBar.style.background = '#f0fdf4';
             bottomBar.style.borderColor = '#86efac';
@@ -2353,6 +2495,15 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
           try {
             if (sKey) localStorage.setItem(sKey, '1');
           } catch (_) {}
+
+          if (!readingXpSubmittedForRender) {
+            readingXpSubmittedForRender = true;
+            const res = await recordLiteraryCompanionXp({
+              unitId: cardUnitId,
+              lessonIndex: cardLessonIdx,
+            });
+            refreshXpPanel(res);
+          }
         }
       };
 

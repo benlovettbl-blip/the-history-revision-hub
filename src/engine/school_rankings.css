@@ -551,6 +551,12 @@
   color: #5eead4;
 }
 
+.wsr-clue-reading {
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.48);
+  color: #6ee7b7;
+}
+
 .wsr-clue-blitz {
   background: rgba(245, 158, 11, 0.18);
   border: 1px solid rgba(251, 191, 36, 0.48);
@@ -1471,6 +1477,36 @@ dialog.wsr-profile-dialog[open]:where(:not([data-closing]))::backdrop {
   color: #ffffff;
 }
 
+.wsr-prof-mode-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.wsr-prof-mode-pill {
+  border: 1px solid rgba(148, 163, 184, 0.34);
+  background: rgba(15, 23, 42, 0.72);
+  color: #cbd5e1;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.wsr-prof-mode-pill:hover {
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.wsr-prof-mode-pill.is-active {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: #fbbf24;
+  color: #fde68a;
+}
+
 .wsr-prof-audio-track {
   width: 100%;
   height: 7px;
@@ -1619,6 +1655,95 @@ dialog.wsr-profile-dialog[open]:where(:not([data-closing]))::backdrop {
   .wsr-podium-card.place-3 {
     order: 3;
   }
+}
+
+/* Callsign Portrait & Monogram Thumbnails in Podium / Table / Standing */
+.wsr-avatar-btn {
+  padding: 0;
+  margin: 0;
+  border: 1.5px solid rgba(251, 191, 36, 0.45);
+  background: #0f172a;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(2, 6, 23, 0.45);
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.wsr-avatar-btn:hover {
+  transform: scale(1.06);
+  border-color: #fbbf24;
+}
+
+.wsr-avatar-podium {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+}
+
+.wsr-avatar-row {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border-color: rgba(148, 163, 184, 0.42);
+}
+
+.wsr-avatar-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+.wsr-avatar-mono {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 40% 35%, var(--med-bg2, #17325c), var(--med-bg1, #0f2447));
+  color: var(--med-accent, #fde68a);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  font-size: 0.72rem;
+}
+
+.wsr-avatar-podium .wsr-avatar-mono {
+  font-size: 0.96rem;
+}
+
+.wsr-podium-identity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.wsr-podium-identity-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wsr-row-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.wsr-row-identity-main {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 5px;
 }
 
 .wsr-podium-rank {
@@ -2070,4 +2195,256 @@ dialog.wsr-profile-dialog[open]:where(:not([data-closing]))::backdrop {
     width: 100%;
     flex: 1 1 100%;
   }
+}
+
+/* --------------------------------------------------------------------------
+   10. WHOLE-SCHOOL MILESTONE BAR, PRIVATE RANK & STEALTH MODE
+   -------------------------------------------------------------------------- */
+.wsr-milestone-card {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.96) 0%, rgba(30, 41, 59, 0.94) 100%);
+  border: 1.5px solid rgba(56, 189, 248, 0.28);
+  border-radius: 16px;
+  padding: 15px 18px 14px;
+  color: #f8fafc;
+  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wsr-milestone-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wsr-milestone-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.wsr-milestone-unlocked {
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(52, 211, 153, 0.48);
+  color: #6ee7b7;
+}
+
+.wsr-milestone-counter {
+  font-size: 0.84rem;
+  color: #cbd5e1;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-milestone-counter strong {
+  color: #fde68a;
+  font-size: 0.98rem;
+}
+
+.wsr-milestone-bar-track {
+  width: 100%;
+  height: 11px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.18);
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.wsr-milestone-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0284c7 0%, #10b981 55%, #f59e0b 100%);
+  transition: width 0.5s ease;
+}
+
+.wsr-milestone-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.wsr-milestone-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  background: rgba(51, 65, 85, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.wsr-milestone-eef {
+  font-size: 0.73rem;
+  color: #94a3b8;
+  line-height: 1.45;
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+  padding-top: 7px;
+}
+
+.wsr-avatar-stealth {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 35% 35%, #334155, #0f172a);
+  border: 1.5px solid rgba(148, 163, 184, 0.45);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.wsr-avatar-stealth.is-podium {
+  width: 44px;
+  height: 44px;
+  font-size: 1.3rem;
+}
+
+.wsr-stealth-name {
+  font-weight: 800;
+  color: #e2e8f0;
+}
+
+.wsr-stealth-staff-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.22);
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  border-radius: 999px;
+  padding: 1px 7px;
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+.wsr-stealth-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(51, 65, 85, 0.7);
+  color: #e2e8f0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.wsr-stealth-btn:hover {
+  border-color: rgba(167, 139, 250, 0.65);
+  background: rgba(71, 85, 105, 0.85);
+}
+
+.wsr-stealth-btn.is-on {
+  background: linear-gradient(135deg, rgba(109, 40, 217, 0.45) 0%, rgba(79, 70, 229, 0.45) 100%);
+  border-color: rgba(167, 139, 250, 0.7);
+  color: #ede9fe;
+}
+
+.wsr-my-effort-line {
+  font-size: 0.76rem;
+  color: #6ee7b7;
+  font-weight: 700;
+  margin-top: 3px;
+}
+
+.wsr-private-rank-card {
+  margin-top: 12px;
+  padding: 13px 16px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, rgba(14, 116, 144, 0.22) 0%, rgba(30, 41, 59, 0.88) 100%);
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wsr-private-rank-left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wsr-private-rank-title {
+  font-size: 0.88rem;
+  font-weight: 900;
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.wsr-private-rank-sub {
+  font-size: 0.77rem;
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+.wsr-private-rank-right {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.wsr-private-rank-right strong {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 900;
+  color: #fde68a;
+}
+
+.wsr-private-rank-right span {
+  font-size: 0.71rem;
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.wsr-privacy-note {
+  margin-top: 10px;
+  padding: 9px 13px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  color: #94a3b8;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.wsr-stealth-signup-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #cbd5e1;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.wsr-stealth-signup-check input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  accent-color: #7c3aed;
+  cursor: pointer;
 }

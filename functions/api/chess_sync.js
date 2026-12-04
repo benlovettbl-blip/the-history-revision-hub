@@ -724,7 +724,9 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
       .slice(0, 3);
     if (top3.length < 2) return null;
 
-    const topThreeKey = top3.map((e) => e.callsign).join('|');
+    const topThreeKey = top3
+      .map((e, idx) => (e.stealth ? `stealth:${e.id || idx}` : e.callsign))
+      .join('|');
     const prevMeta = board.podiumAudio || {};
     const prevUpdatedAt = Number(prevMeta.updatedAt || 0);
     if (!force) {
@@ -739,13 +741,24 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
     const nextCursors = { ...prevCursors };
 
     const spotlightPayload = top3.map((e, idx) => {
+      const place = idx === 0 ? 'first place' : idx === 1 ? 'second place' : 'third place';
+      if (e.stealth) {
+        return {
+          place,
+          callsign: 'a Mystery Scholar',
+          points: Number(e.seasonPts) || 0,
+          era: '',
+          dates: '',
+          freshHistoricalFact: 'A quiet scholar revising in Stealth Mode.',
+        };
+      }
       const info = CALLSIGN_AUDIO_FACTS[e.callsign] || { era: '', dates: '', facts: [] };
       const facts = Array.isArray(info.facts) && info.facts.length > 0 ? info.facts : [];
       const prevCursor = typeof prevCursors[e.callsign] === 'number' ? prevCursors[e.callsign] : -1;
       const nextCursor = facts.length > 0 ? (prevCursor + 1) % facts.length : 0;
       nextCursors[e.callsign] = nextCursor;
       return {
-        place: idx === 0 ? 'first place' : idx === 1 ? 'second place' : 'third place',
+        place,
         callsign: e.callsign,
         points: Number(e.seasonPts) || 0,
         era: info.era || '',
@@ -857,7 +870,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     const podiumAudio = {
       id: audioId,
       topThreeKey,
-      callsigns: top3.map((e) => e.callsign),
+      callsigns: top3.map((e) => (e.stealth ? 'Mystery Scholar' : e.callsign)),
       transcript,
       updatedAt: nowTs,
       voiceIndex: nextVoiceIdx,
@@ -970,6 +983,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         callsign: e.callsign || 'Historical Scholar',
         house: e.house || 'victory',
         seasonPts: Number(e.seasonPts) || 0,
+        stealth: Boolean(e.stealth),
         graduatedYear: board.academicYear || targetAcademicYear,
       }));
 
@@ -992,7 +1006,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         quizzesCompleted: 0,
         studyPts: 0,
         lessonsRead: 0,
+        readingPts: 0,
+        storiesCompleted: 0,
         chessPts: 0,
+        stealth: Boolean(item.stealth),
         updatedAt: Date.now(),
       });
     }
@@ -1005,6 +1022,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
       studyDailyLedger: {},
       quizDailyLedger: {},
+      readingStoryLedger: {},
+      readingDailyLedger: {},
       chessClaimWindowUntil: 0,
       alumniHall: [...graduatedY11, ...prevAlumni].slice(0, 20),
       updatedAt: Date.now(),
@@ -1461,6 +1480,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         const { pinHash, initials, ...rest } = e || {};
         return {
           ...rest,
+          readingPts: Number(rest.readingPts) || 0,
+          storiesCompleted: Number(rest.storiesCompleted) || 0,
+          stealth: Boolean(rest.stealth),
           pinLocked: Boolean(pinHash),
         };
       });
@@ -1497,11 +1519,13 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     house,
     rawPin,
     mode = '', // '' | 'new' | 'login'
-    source = 'blitz', // 'blitz' | 'siege' | 'quiz' | 'study' | 'passport'
+    source = 'blitz', // 'blitz' | 'siege' | 'quiz' | 'study' | 'reading' | 'passport'
     grantedPts = 0,
     grantedHousePts = 0,
     lessonsIncrement = 0,
     quizzesIncrement = 0,
+    storiesIncrement = 0,
+    stealth = undefined,
     maxCombo = 0,
     wave = 0,
     accuracy = 0,
@@ -1598,7 +1622,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         (Number(prev.blitzPts) || 0) +
         (Number(prev.siegePts) || 0) +
         (Number(prev.quizPts) || 0) +
-        (Number(prev.studyPts) || 0);
+        (Number(prev.studyPts) || 0) +
+        (Number(prev.readingPts) || 0);
       const nextSeason = prevAcademicSeason + grantedPts;
       const nextWeekly = (Number(prev.weeklyPts) || 0) + grantedPts;
       const { initials: _dropOldInit, ...prevClean } = prev;
@@ -1618,6 +1643,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         quizzesCompleted: (Number(prev.quizzesCompleted) || 0) + quizzesIncrement,
         studyPts: (Number(prev.studyPts) || 0) + (source === 'study' ? grantedPts : 0),
         lessonsRead: (Number(prev.lessonsRead) || 0) + lessonsIncrement,
+        readingPts: (Number(prev.readingPts) || 0) + (source === 'reading' ? grantedPts : 0),
+        storiesCompleted: (Number(prev.storiesCompleted) || 0) + storiesIncrement,
+        stealth: typeof stealth === 'boolean' ? stealth : Boolean(prev.stealth),
         chessPts: Number(prev.chessPts) || 0,
         maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
         bestWave: Math.max(Number(prev.bestWave) || 0, wave),
@@ -1644,6 +1672,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         quizzesCompleted: quizzesIncrement,
         studyPts: source === 'study' ? grantedPts : 0,
         lessonsRead: lessonsIncrement,
+        readingPts: source === 'reading' ? grantedPts : 0,
+        storiesCompleted: storiesIncrement,
+        stealth: Boolean(stealth),
         chessPts: 0,
         maxCombo,
         bestWave: wave,
@@ -3984,6 +4015,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         source: welcomePts > 0 ? 'study' : 'passport',
         grantedPts: welcomePts,
         grantedHousePts: 0,
+        stealth: typeof parsedPayload.stealth === 'boolean' ? parsedPayload.stealth : undefined,
         extraBoardUpdates,
       });
 
@@ -4013,6 +4045,83 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           houseTotals: claimRes.board.houseTotals,
           alumniHall: Array.isArray(claimRes.board.alumniHall) ? claimRes.board.alumniHall : [],
           updatedAt: claimRes.board.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public PIN-Verified Stealth Mode Toggle (Mystery Scholar mask in Top 10)
+    if (effectiveAction === 'passport_stealth') {
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const nextStealth = Boolean(parsedPayload.stealth);
+
+      if (!callsign || !/^\d{4}$/.test(rawPin)) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid Historical Callsign and 4-digit PIN required.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      const board = await readAndNormalizeSchoolBoard();
+      const entries = Array.isArray(board.entries) ? [...board.entries] : [];
+      const lower = callsign.toLowerCase();
+      const idx = entries.findIndex((e) => e && e.callsign && e.callsign.toLowerCase() === lower);
+      if (idx < 0) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Could not find that Callsign on the board.' }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+
+      const target = entries[idx];
+      const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
+      if (target.pinHash && target.pinHash !== pinHash) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Could not verify your Callsign and 4-digit PIN.' }),
+          { status: 409, headers: secHeaders },
+        );
+      }
+
+      entries[idx] = {
+        ...target,
+        stealth: nextStealth,
+        updatedAt: Date.now(),
+      };
+      const nextBoard = {
+        ...board,
+        entries,
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+
+      const top3Ids = [...entries]
+        .filter((e) => e && (Number(e.seasonPts) || 0) > 0)
+        .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
+        .slice(0, 3)
+        .map((e) => String(e.callsign || '').toLowerCase());
+      if (top3Ids.includes(lower)) {
+        const audioJob = maybeGenerateTopThreeAudio(nextBoard, { force: true }).catch(() => null);
+        if (ctx && typeof ctx.waitUntil === 'function') {
+          ctx.waitUntil(audioJob);
+        }
+      }
+
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          stealth: nextStealth,
+          academicYear: nextBoard.academicYear,
+          weekKey: nextBoard.weekKey,
+          chessClaimWindowUntil: Number(nextBoard.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
+          podiumAudio: sanitizePodiumAudioForPublic(nextBoard.podiumAudio),
+          entries: sanitizeSchoolEntriesForPublic(entries),
+          houseTotals: nextBoard.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          alumniHall: Array.isArray(nextBoard.alumniHall) ? nextBoard.alumniHall : [],
+          updatedAt: nextBoard.updatedAt,
         }),
         { status: 200, headers: secHeaders },
       );
@@ -4105,6 +4214,108 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           grantedHousePts,
           isDailyLogin,
           lessonsToday: nextBrowsedCount,
+          academicYear: syncRes.board.academicYear,
+          weekKey: syncRes.board.weekKey,
+          chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
+          reservedChessCallsigns,
+          podiumAudio: syncRes.board.podiumAudio || null,
+          entries: syncRes.board.entries,
+          houseTotals: syncRes.board.houseTotals,
+          alumniHall: Array.isArray(syncRes.board.alumniHall) ? syncRes.board.alumniHall : [],
+          updatedAt: syncRes.board.updatedAt,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    // Public Anti-Spam Literary Companion Read-Aloud XP (+25 Reading Pts per unique story, max 4 stories/day)
+    if (effectiveAction === 'reading_submit') {
+      const rawCallsign = String(parsedPayload.callsign || '').trim();
+      const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
+      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
+      const storyKey = sanitizeLabel(parsedPayload.storyKey || '', 72);
+      const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
+
+      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !storyKey) {
+        return new Response(
+          JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport, 4-digit PIN, and story key required for Reading XP.' }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+
+      // Block Y7-Y11 secondary scholars from farming KS2 primary stories for leaderboard points
+      if (unitId.toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(yearGroup)) {
+        return new Response(
+          JSON.stringify({ ok: true, ks2CrossStageBlocked: true, grantedPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      const board = await readAndNormalizeSchoolBoard();
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const lower = callsign.toLowerCase();
+
+      const readingStoryLedger =
+        board.readingStoryLedger && typeof board.readingStoryLedger === 'object'
+          ? { ...board.readingStoryLedger }
+          : {};
+      const seenStories = Array.isArray(readingStoryLedger[lower]) ? [...readingStoryLedger[lower]] : [];
+      if (seenStories.includes(storyKey)) {
+        return new Response(
+          JSON.stringify({ ok: true, alreadyCredited: true, grantedPts: 0, grantedHousePts: 0 }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      const readingDailyLedger =
+        board.readingDailyLedger && typeof board.readingDailyLedger === 'object'
+          ? { ...board.readingDailyLedger }
+          : {};
+      for (const k of Object.keys(readingDailyLedger)) {
+        if (!k.startsWith(todayKey + ':')) delete readingDailyLedger[k];
+      }
+      const dailySlotKey = `${todayKey}:${lower}`;
+      const todayCount = Number(readingDailyLedger[dailySlotKey]) || 0;
+      if (todayCount >= 4) {
+        return new Response(
+          JSON.stringify({ ok: true, dailyCapped: true, grantedPts: 0, grantedHousePts: 0, storiesToday: todayCount }),
+          { status: 200, headers: secHeaders },
+        );
+      }
+
+      seenStories.push(storyKey);
+      readingStoryLedger[lower] = seenStories.slice(-120);
+      readingDailyLedger[dailySlotKey] = todayCount + 1;
+
+      const grantedPts = 25;
+      const grantedHousePts = seenStories.length % 2 === 0 ? 1 : 0;
+
+      const syncRes = await upsertUnifiedSchoolEntry({
+        callsign,
+        yearGroup,
+        house,
+        rawPin,
+        source: 'reading',
+        grantedPts,
+        grantedHousePts,
+        storiesIncrement: 1,
+        unitId,
+        extraBoardUpdates: { readingStoryLedger, readingDailyLedger },
+      });
+
+      if (!syncRes.ok) {
+        return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
+      }
+
+      const reservedChessCallsigns = await getReservedChessCallsignsList();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          grantedPts,
+          grantedHousePts,
+          storiesToday: todayCount + 1,
           academicYear: syncRes.board.academicYear,
           weekKey: syncRes.board.weekKey,
           chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
@@ -4944,7 +5155,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         quizzesCompleted: 0,
         studyPts: 0,
         lessonsRead: 0,
+        readingPts: 0,
+        storiesCompleted: 0,
         chessPts: 0,
+        stealth: Boolean(e.stealth),
         updatedAt: Date.now(),
       }));
       const nextBoard = {
@@ -4952,6 +5166,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         entries: nextEntries,
         studyDailyLedger: {},
         quizDailyLedger: {},
+        readingStoryLedger: {},
+        readingDailyLedger: {},
         houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
         updatedAt: Date.now(),
       };

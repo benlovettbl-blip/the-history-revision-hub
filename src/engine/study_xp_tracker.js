@@ -28,14 +28,19 @@ import {
 const DAILY_RETRIEVAL_KEY = 'hh_retrieval_xp_daily_v1';
 const DAILY_STUDY_KEY = 'hh_study_xp_daily_v1';
 const LOCAL_CATCHUP_KEY = 'hh_local_xp_caught_up_v1';
+const READING_CREDITED_KEY = 'hh_reading_xp_credited_v1';
+const READING_PENDING_KEY = 'hh_reading_xp_pending_v1';
+const READING_DAILY_KEY = 'hh_reading_xp_daily_v1';
 
 const DAILY_QUIZ_FULL_CAP = 300;
 const DAILY_QUIZ_SAFETY_MAX = 600;
 const DAILY_ARCADE_CAP = 120;
 const REQUIRED_BROWSE_SECONDS = 12;
 const MAX_DAILY_BROWSE_PAGES = 8;
+const MAX_DAILY_READING_STORIES = 4;
 const DAILY_LOGIN_PTS = 5;
 const BROWSE_PTS_PER_PAGE = 15;
+const READING_PTS_PER_STORY = 25;
 
 function isArcadeRetrievalMode(mode = '') {
   const m = String(mode || '').toLowerCase();
@@ -314,6 +319,154 @@ async function postStudyItemToCloud(passport, lessonKey, unitId = '') {
   }
 }
 
+function readReadingCreditedList() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(READING_CREDITED_KEY) || '[]');
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function markReadingStoryCredited(callsign, storyKey) {
+  const lower = String(callsign || '').trim().toLowerCase();
+  if (!lower || !storyKey) return;
+  const token = `${lower}:${storyKey}`;
+  const list = readReadingCreditedList();
+  if (!list.includes(token)) {
+    list.push(token);
+    try {
+      localStorage.setItem(READING_CREDITED_KEY, JSON.stringify(list.slice(-240)));
+    } catch (_) {}
+  }
+}
+
+export function isReadingStoryCreditedForCallsign(callsign, storyKey) {
+  const lower = String(callsign || '').trim().toLowerCase();
+  if (!lower || !storyKey) return false;
+  return readReadingCreditedList().includes(`${lower}:${storyKey}`);
+}
+
+function readPendingReadingStories() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(READING_PENDING_KEY) || '[]');
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function writePendingReadingStories(items) {
+  try {
+    localStorage.setItem(READING_PENDING_KEY, JSON.stringify((items || []).slice(-10)));
+  } catch (_) {}
+}
+
+function readDailyReadingLog() {
+  const today = getTodayIso();
+  try {
+    const parsed = JSON.parse(localStorage.getItem(READING_DAILY_KEY) || 'null');
+    if (parsed && parsed.date === today && typeof parsed.counts === 'object') {
+      return { date: today, counts: parsed.counts || {} };
+    }
+  } catch (_) {}
+  return { date: today, counts: {} };
+}
+
+function writeDailyReadingLog(log) {
+  try {
+    localStorage.setItem(READING_DAILY_KEY, JSON.stringify(log));
+  } catch (_) {}
+}
+
+async function postReadingStoryToCloud(passport, storyKey, unitId = '') {
+  const lower = String(passport?.callsign || '').trim().toLowerCase();
+  if (!lower || !storyKey) {
+    return { ok: false, error: 'Missing Callsign or story key.' };
+  }
+  if (String(unitId || '').toLowerCase().startsWith('ks2_') && ['Y7', 'Y8', 'Y9', 'Y10', 'Y11'].includes(passport.yearGroup)) {
+    return { ok: true, ks2CrossStageBlocked: true, grantedPts: 0, grantedHousePts: 0 };
+  }
+
+  if (isLocalDevWithoutFunctions()) {
+    if (isReadingStoryCreditedForCallsign(passport.callsign, storyKey)) {
+      return { ok: true, alreadyCredited: true, grantedPts: 0, grantedHousePts: 0 };
+    }
+    const dailyLog = readDailyReadingLog();
+    const todayCount = Number(dailyLog.counts[lower]) || 0;
+    if (todayCount >= MAX_DAILY_READING_STORIES) {
+      return { ok: true, dailyCapped: true, grantedPts: 0, grantedHousePts: 0, storiesToday: todayCount };
+    }
+    dailyLog.counts[lower] = todayCount + 1;
+    writeDailyReadingLog(dailyLog);
+    markReadingStoryCredited(passport.callsign, storyKey);
+    const totalCreditedForUser = readReadingCreditedList().filter((t) => t.startsWith(`${lower}:`)).length;
+    const grantedHousePts = totalCreditedForUser % 2 === 0 ? 1 : 0;
+    upsertLocalSchoolMirror({
+      callsign: passport.callsign,
+      yearGroup: passport.yearGroup,
+      house: passport.house,
+      source: 'reading',
+      grantedPts: READING_PTS_PER_STORY,
+      grantedHousePts,
+      storiesIncrement: 1,
+    });
+    return {
+      ok: true,
+      grantedPts: READING_PTS_PER_STORY,
+      grantedHousePts,
+      storiesToday: todayCount + 1,
+    };
+  }
+
+  try {
+    const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=reading_submit'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        action: 'reading_submit',
+        callsign: passport.callsign || '',
+        yearGroup: passport.yearGroup,
+        house: passport.house,
+        claimPin: passport.claimPin,
+        storyKey,
+        unitId: unitId || '',
+      }),
+    });
+    const data = await res.json().catch(() => null);
+    if (!res.ok || !data?.ok) {
+      return { ok: false, error: data?.error || 'Could not sync Reading points.' };
+    }
+    if (Array.isArray(data.entries)) {
+      writeLocalSchoolBoard(data);
+    } else if (data.grantedPts > 0) {
+      upsertLocalSchoolMirror({
+        callsign: passport.callsign,
+        yearGroup: passport.yearGroup,
+        house: passport.house,
+        source: 'reading',
+        grantedPts: data.grantedPts,
+        grantedHousePts: data.grantedHousePts || 0,
+        storiesIncrement: 1,
+      });
+    }
+    if (data.alreadyCredited || Number(data.grantedPts) > 0) {
+      markReadingStoryCredited(passport.callsign, storyKey);
+    }
+    return {
+      ok: true,
+      alreadyCredited: Boolean(data.alreadyCredited),
+      dailyCapped: Boolean(data.dailyCapped),
+      ks2CrossStageBlocked: Boolean(data.ks2CrossStageBlocked),
+      grantedPts: Number(data.grantedPts) || 0,
+      grantedHousePts: Number(data.grantedHousePts) || 0,
+      storiesToday: Number(data.storiesToday) || 0,
+    };
+  } catch (_) {
+    return { ok: false, networkError: true };
+  }
+}
+
 function showRankingsSyncToast({
   icon = '🏆',
   headline = '',
@@ -371,7 +524,8 @@ function getEntryAcademicPts(entry) {
     (Number(entry.blitzPts) || 0) +
     (Number(entry.siegePts) || 0) +
     (Number(entry.quizPts) || 0) +
-    (Number(entry.studyPts) || 0);
+    (Number(entry.studyPts) || 0) +
+    (Number(entry.readingPts) || 0);
   return sum > 0 ? sum : Math.max(0, (Number(entry.seasonPts) || 0) - (Number(entry.chessPts) || 0));
 }
 
@@ -385,7 +539,7 @@ function snapshotAcademicStanding(callsign) {
   const idx = ordered.findIndex((e) => String(e.callsign || '').trim().toLowerCase() === lower);
   return {
     rank: idx >= 0 ? idx + 1 : 0,
-    ordered: ordered.map((e) => String(e.callsign)),
+    ordered: ordered.map((e) => ({ callsign: String(e.callsign), stealth: Boolean(e.stealth) })),
   };
 }
 
@@ -407,21 +561,26 @@ async function computeRivalOvertakeNote(prevSnap, callsign) {
     (prevSnap.rank === 0 && curSnap.rank <= prevSnap.ordered.length);
   if (!climbed) return '';
 
+  const prevSet = new Set(prevSnap.ordered.map((item) => item.callsign));
   const passedIdx = curSnap.ordered.findIndex(
-    (cs, idx) => idx >= curSnap.rank && cs.toLowerCase() !== lower && prevSnap.ordered.includes(cs),
+    (item, idx) => idx >= curSnap.rank && item.callsign.toLowerCase() !== lower && prevSet.has(item.callsign),
   );
-  const overtaken = passedIdx >= 0 ? curSnap.ordered[passedIdx] : '';
-  if (!overtaken) return '';
+  const overtaken = passedIdx >= 0 ? curSnap.ordered[passedIdx] : null;
+  if (!overtaken?.callsign) return '';
+
+  const ordinal = formatOrdinalRank(curSnap.rank);
+  if (overtaken.stealth) {
+    return `You just passed a Mystery Scholar for ${ordinal} on School Rankings.`;
+  }
 
   await loadCallsignDossiers().catch(() => ({}));
-  const dossier = getCallsignDossierSync(overtaken);
+  const dossier = getCallsignDossierSync(overtaken.callsign);
   const ks2Lock = isKs2SafeguardActive();
   const teaserOk =
     dossier?.teaser && (!ks2Lock || !dossier.unitId || String(dossier.unitId).startsWith('ks2_'));
-  const ordinal = formatOrdinalRank(curSnap.rank);
   return teaserOk
-    ? `You just passed ${overtaken} for ${ordinal} — ${dossier.teaser}`
-    : `You just passed ${overtaken} for ${ordinal} on School Rankings.`;
+    ? `You just passed ${overtaken.callsign} for ${ordinal} — ${dossier.teaser}`
+    : `You just passed ${overtaken.callsign} for ${ordinal} on School Rankings.`;
 }
 
 function showRetrievalXpToast({
@@ -564,6 +723,81 @@ export async function recordRetrievalXp({
   return res;
 }
 
+/**
+ * Call when a pupil completes all 3 Quick Checks on a Literary Companion story.
+ * Queues +25 Reading Pts if completed on a logged-out parent's phone, then flushes on login.
+ */
+export async function recordLiteraryCompanionXp({
+  unitId = '',
+  lessonIndex = 0,
+  storyKey = '',
+  alsoAwardLocalXp = true,
+} = {}) {
+  const cleanUnit = String(unitId || (typeof window !== 'undefined' ? window.currentUnitId || '' : '')).trim();
+  const cleanIdx = Number.isFinite(Number(lessonIndex)) ? Number(lessonIndex) : 0;
+  const cleanKey = String(storyKey || `lc:${cleanUnit}__${cleanIdx}`).trim();
+
+  const passport = loadUnifiedPupilPassport(cleanUnit.toLowerCase().startsWith('ks2_'));
+  const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
+
+  if (!hasPassport) {
+    const pending = readPendingReadingStories();
+    if (!pending.some((item) => item && item.storyKey === cleanKey)) {
+      pending.push({ storyKey: cleanKey, unitId: cleanUnit });
+      writePendingReadingStories(pending);
+      if (alsoAwardLocalXp) {
+        try {
+          awardXp({
+            amount: READING_PTS_PER_STORY,
+            source: 'literary_reading',
+            unitId: cleanUnit,
+            skipCloudSync: true,
+          });
+        } catch (_) {}
+      }
+    }
+    return { ok: true, queued: true, queuedPts: READING_PTS_PER_STORY, storyKey: cleanKey };
+  }
+
+  if (isReadingStoryCreditedForCallsign(passport.callsign, cleanKey)) {
+    return { ok: true, alreadyCredited: true, grantedPts: 0, callsign: passport.callsign, storyKey: cleanKey };
+  }
+
+  const prevStanding = snapshotAcademicStanding(passport.callsign);
+  const res = await postReadingStoryToCloud(passport, cleanKey, cleanUnit);
+  if (res.ok) {
+    if (res.grantedPts > 0) {
+      if (alsoAwardLocalXp) {
+        try {
+          awardXp({
+            amount: res.grantedPts,
+            source: 'literary_reading',
+            unitId: cleanUnit,
+            skipCloudSync: true,
+          });
+        } catch (_) {}
+      }
+      const overtakeNote = await computeRivalOvertakeNote(prevStanding, passport.callsign);
+      showRankingsSyncToast({
+        icon: '📖',
+        headline: `+${res.grantedPts} Reading Pts${res.grantedHousePts > 0 ? ` & +${res.grantedHousePts} House Pt` : ''}!`,
+        subline: overtakeNote || `Banked to ${passport.callsign} for completing the Read-Aloud!`,
+        durationMs: overtakeNote ? 5400 : 4000,
+      });
+    }
+    return { ...res, callsign: passport.callsign, storyKey: cleanKey };
+  }
+
+  if (res.networkError) {
+    const pending = readPendingReadingStories();
+    if (!pending.some((item) => item && item.storyKey === cleanKey)) {
+      pending.push({ storyKey: cleanKey, unitId: cleanUnit });
+      writePendingReadingStories(pending);
+    }
+  }
+  return { ...res, callsign: passport.callsign, storyKey: cleanKey };
+}
+
 async function syncOneTimePreLoginLocalXpCatchup(passport) {
   if (!passport?.callsign || !/^\d{4}$/.test(passport.claimPin)) return;
   const callsignLower = passport.callsign.trim().toLowerCase();
@@ -668,6 +902,34 @@ export async function flushPendingStudyXpToCloud() {
     writeDailyStudyLog(updatedS);
   }
 
+  // 2.5 Flush queued Literary Companion Read-Aloud stories (e.g. completed on parent's phone before login)
+  const pendingReading = readPendingReadingStories();
+  if (pendingReading.length > 0) {
+    const remainingReading = [];
+    let bankedCount = 0;
+    for (const item of pendingReading) {
+      const sKey = typeof item === 'string' ? item : item?.storyKey || '';
+      const uId = typeof item === 'object' ? item?.unitId || '' : '';
+      if (!sKey) continue;
+      const res = await postReadingStoryToCloud(passport, sKey, uId);
+      if (res.ok && res.grantedPts > 0) {
+        bankedCount += 1;
+      } else if (!res.ok && res.networkError) {
+        remainingReading.push(item);
+      } else if (!res.ok && !res.networkError && !res.error) {
+        remainingReading.push(item);
+      }
+    }
+    writePendingReadingStories(remainingReading);
+    if (bankedCount > 0 && typeof window !== 'undefined') {
+      window.dispatchEvent(
+        new CustomEvent('hh-reading-xp-banked', {
+          detail: { callsign: passport.callsign, bankedCount },
+        }),
+      );
+    }
+  }
+
   // 3. One-time catch-up for pupils who earned local +15 XP before logging into their Callsign
   await syncOneTimePreLoginLocalXpCatchup(passport);
 }
@@ -696,7 +958,17 @@ function detectCurrentBrowseContext() {
     };
   }
 
-  // 2. Gallery, Living Timeline, Mind Map, Key Individuals, or Unit Reading Hub
+  // 2. Per-story Literary Companion active reading card (grants unique per-story Explore XP)
+  const storyCard = document.querySelector('.reading-story-check-card[data-unit-id][data-lesson-index]');
+  if (storyCard && storyCard.offsetParent !== null) {
+    const uId = String(storyCard.getAttribute('data-unit-id') || '').trim();
+    const lIdx = String(storyCard.getAttribute('data-lesson-index') || '').trim();
+    if (uId && lIdx !== '') {
+      return { unitId: uId, pageKey: `reading:${uId}__${lIdx}` };
+    }
+  }
+
+  // 3. Gallery, Living Timeline, Mind Map, Key Individuals, or Unit Reading Hub
   const view = String(window.currentView || '').toLowerCase();
   const unitId = String(window.currentUnitId || '').trim();
   if (view === 'masterpiece') {
@@ -714,13 +986,14 @@ export function initStudyXpTracker() {
   window._hhStudyXpTrackerAttached = true;
   window.hhFlushPendingStudyXp = flushPendingStudyXpToCloud;
   window.hhRecordRetrievalXp = recordRetrievalXp;
+  window.hhRecordLiteraryCompanionXp = recordLiteraryCompanionXp;
 
   // 1. Bridge all local `awardXp()` events (Arcade, Escape Rooms, Solo Do Now, Exam Practice) to Cloud Rankings
   window.addEventListener('hh-gamification-updated', (ev) => {
     const detail = ev?.detail;
     if (!detail || detail.skipCloudSync) return;
     const src = String(detail.source || 'quiz').toLowerCase();
-    if (['daily_login', 'active_reading', 'browsing', 'recall_blitz'].includes(src)) return;
+    if (['daily_login', 'active_reading', 'browsing', 'recall_blitz', 'literary_reading'].includes(src)) return;
 
     let mode = 'quiz';
     if (['blitz_enigma', 'cme_courtyard', 'quacks_and_cures', 'weimar_desk'].includes(src)) {
