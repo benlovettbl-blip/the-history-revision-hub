@@ -7056,19 +7056,19 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Source A Detail",
-          "date": "Dorset St c.1900",
+          "badge": "Opening Enquiry",
+          "date": "Whitechapel c.1870–1900",
           "top": {
             "kicker": "‘THE WORST STREET IN LONDON’",
-            "title": "Brick Lodging Houses & Cobbles",
-            "sub": "Captures **gas lamps**, close **doss-house fronts** & families outdoors",
+            "title": "Dorset Street’s Crammed Fronts",
+            "sub": "Gas lamps, cobbles & women with babies along crowded **doss-house kerbs**",
             "tone": "blue"
           },
           "connector": "↓",
           "bottom": {
-            "kicker": "OUTDOOR DAYLIGHT LIMIT",
-            "title": "Hides Indoor Crowding & Sewage",
-            "sub": "Cannot show **8–9 per damp room** or overflowing **privies**",
+            "kicker": "CORE ENQUIRY QUESTION",
+            "title": "How Did Slums Fuel Survival Crime?",
+            "sub": "Follow housing, workhouses & **Booth’s survey** behind closed doors",
             "tone": "gold"
           }
         },
@@ -7185,7 +7185,7 @@
           "type": "verdict3",
           "variant": "source_utility",
           "badge": "Evidence Verdict",
-          "date": "Source A",
+          "date": "Dorset St Photo",
           "cards": [
             {
               "kicker": "CONTENT",
@@ -7205,37 +7205,63 @@
               "sub": "Follow up **occupation counts** & **workhouse admission books**",
               "tone": "blue"
             }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did George Peabody’s 1881 model flats fail to house Whitechapel’s poorest dockers?",
+          "opts": [
+            "They had no clean water or shared laundries",
+            "Weekly rents of 3 to 6 shillings in advance priced out irregular workers",
+            "Parliament banned labourers from living near Royal Mint Street"
           ],
-          "quickCheck": {
-            "prompt": "Which archival record best tests indoor overcrowding hidden by Source A?",
-            "items": [
-              "1891 Census returns & Charles Booth survey notebooks (occupants, trades & room density per house)",
-              "Only another exterior photograph of Spitalfields taken ten years later",
-              "A Victorian royal coronation souvenir programme"
-            ]
-          }
+          "ans": 1,
+          "fb": "Peabody flats were healthy and well-built, but demanding steady advance rent excluded casual dockers and pushed them into overcrowded doss-houses."
+        },
+        {
+          "q": "2. What did Charles Booth prove by shading Dorset Street solid black in 1889?",
+          "opts": [
+            "That 35.7% of East Londoners lived in poverty, peaking in lowest-tier rookeries",
+            "That everyone in Spitalfields earned steady factory wages",
+            "That Whitechapel’s workhouses held plenty of spare charity rooms"
+          ],
+          "ans": 0,
+          "fb": "Booth’s house-by-house notebooks shocked Britain by documenting severe, structural poverty across 35.7% of East Londoners."
+        },
+        {
+          "q": "3. Which archival record best tests indoor overcrowding hidden behind Dorset Street’s brick fronts?",
+          "opts": [
+            "Another outdoor street postcard from ten years later",
+            "A Victorian railway timetable for Bishopsgate Station",
+            "1891 Census returns & Booth notebooks listing occupants and trades per house"
+          ],
+          "ans": 2,
+          "fb": "A daylight exterior photograph hides indoor rooms; pairing it with census schedules and Booth notebooks exposes exact household density and trades."
         }
       ],
       "beats": [
         {
           "id": "b0",
+          "label": "1. Whitechapel Slums Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.6,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
           "graphicIdx": 0,
           "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Source A — Dorset Street, Spitalfields (c.1900)",
+          "caption": "Dorset Street, Spitalfields (c.1900) — London’s Most Notorious Rookery",
           "sourceTag": "Source A • Dorset Street, Spitalfields",
           "sourceMeta": "Wikimedia Commons • c.1900",
-          "text": "Source A — Dorset Street in Spitalfields around 1900, known as London's worst rookery."
+          "text": "Whitechapel, East London, between 1870 and 1900 — <short pause> how did Britain's worst slums trap families in poverty and survival crime? Our enquiry begins along Dorset Street."
         },
         {
           "id": "b1",
+          "label": "2. Closer Look: Dorset Street",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7246,13 +7272,14 @@
           "scale": 1.62,
           "originX": 20,
           "originY": 78,
-          "caption": "Source A Detail — Women Seated Outside Brick Lodging Houses",
-          "sourceTag": "Source A Detail • Kerb & Facades",
-          "sourceMeta": "Dorset Street • c.1900",
-          "text": "Notice women sitting on stone along the kerb beneath towering brick lodging houses. <short pause> Daytime streets capture Dorset Street outside, yet hide indoor squalor behind closed doors."
+          "caption": "Street Detail — Women Seated Outside Brick Lodging Houses",
+          "sourceTag": "Kerb & Facades • Dorset Street",
+          "sourceMeta": "Spitalfields • c.1900",
+          "text": "Look down at the bottom-left kerb of Dorset Street. A mother sits on cold stone cradling an infant beside worn brick lodging houses and flickering gas lamps — <short pause> inside those narrow terraces, survival hung by a thread."
         },
         {
           "id": "b2",
+          "label": "3. Rookeries & Disease",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7270,6 +7297,7 @@
         },
         {
           "id": "b3",
+          "label": "4. Peabody Flats Paradox",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7287,6 +7315,7 @@
         },
         {
           "id": "b4",
+          "label": "5. Workhouses vs Barnardo",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7310,6 +7339,7 @@
         },
         {
           "id": "b5",
+          "label": "6. Booth’s 1889 Poverty Map",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7333,6 +7363,7 @@
         },
         {
           "id": "b6",
+          "label": "7. Survival Crime & Streets",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7350,6 +7381,7 @@
         },
         {
           "id": "b7",
+          "label": "8. Comparing Maps & Survey",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7360,7 +7392,7 @@
           "scale": 1.12,
           "originX": 50,
           "originY": 48,
-          "caption": "Comparing Source A with Maps, Peabody Flats & Booth’s Survey",
+          "caption": "Comparing Dorset Street with Maps, Peabody Flats & Booth’s Survey",
           "sourceTag": "Source Comparison • Whitechapel Housing",
           "sourceMeta": "1881–1894 Evidence",
           "compareImages": [
@@ -7377,10 +7409,11 @@
               "label": "Booth Poverty Map (1889)"
             }
           ],
-          "text": "Place Source A beside the 1894 street map, Peabody flats, and Booth’s survey. Together they expose what daylight bricks conceal: why clearances failed casual dockers and which black-coded courts bred crime."
+          "text": "Place the Dorset Street photograph beside the 1894 street map, Peabody flats, and Booth’s survey. Together they expose what daylight bricks conceal: why clearances failed casual dockers and which black-coded courts bred crime."
         },
         {
           "id": "b8",
+          "label": "9. Weighing the Photograph",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7392,13 +7425,14 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Return to Source A — Dorset Street Streetscape & Utility Limits",
-          "sourceTag": "Source A • Utility Evaluation",
-          "sourceMeta": "Dorset Street • c.1900",
-          "text": "Step back to Source A. This c.1900 photograph offers reliable physical proof of Dorset Street’s cramped lodging houses, cobbles, and outdoor destitution — <short pause> yet as a quiet daytime shot taken after 1888, it misses indoor rooms and Peabody rents."
+          "caption": "Return to Dorset Street — Streetscape Evidence & Utility Limits",
+          "sourceTag": "Dorset Street • Utility Evaluation",
+          "sourceMeta": "Spitalfields • c.1900",
+          "text": "Step back to the Dorset Street photograph. Taken around 1900, it offers reliable visual proof of cramped brick lodging houses, cobbles, and outdoor destitution — <short pause> yet as a quiet daytime shot taken after 1888, it misses indoor rooms and Peabody rents."
         },
         {
           "id": "b9",
+          "label": "10. Archival Follow-Up",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7410,10 +7444,10 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Following Source A into Booth’s Survey & 1891 Census Records",
+          "caption": "Following Dorset Street into Booth’s Survey & 1891 Census Records",
           "sourceTag": "Archival Follow-Up • Booth & Census",
           "sourceMeta": "London Metropolitan Archives",
-          "text": "To test living conditions behind those doors, pair Source A with Charles Booth’s 1889 notebooks, 1891 census schedules, and Whitechapel workhouse admission books — <short pause> revealing exact family sizes, irregular trades, and poverty inside."
+          "text": "To test living conditions behind those closed doors, pair this photograph with Charles Booth’s 1889 notebooks, 1891 census schedules, and Whitechapel workhouse admission books — <short pause> revealing exact family sizes, irregular trades, and poverty inside."
         }
       ]
     },
@@ -7433,19 +7467,19 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Source A Detail",
+          "badge": "Opening Enquiry",
           "date": "Wentworth St 1872",
           "top": {
-            "kicker": "BUSY OUTDOOR MARKET",
-            "title": "Stalls, Barrows & Policemen",
+            "kicker": "EAST END PAVEMENT HUSTLE",
+            "title": "Stalls, Barrows & Constables",
             "sub": "Captures **crowded trade**, child poverty & constant **foot traffic**",
             "tone": "blue"
           },
           "connector": "↓",
           "bottom": {
-            "kicker": "DRAMATIC 1872 PRINT",
-            "title": "Pre-Dates 1880s Refugees",
-            "sub": "Drawn **9 years before 1881 pogroms**; omits indoor **sweatshops**",
+            "kicker": "CORE ENQUIRY QUESTION",
+            "title": "Who Lived There—and Why Clash?",
+            "sub": "Trace **casual docks**, **doss-houses** & Irish and **Jewish migration**",
             "tone": "gold"
           }
         },
@@ -7562,7 +7596,7 @@
           "type": "verdict3",
           "variant": "source_utility",
           "badge": "Evidence Verdict",
-          "date": "Source A",
+          "date": "Doré Print (1872)",
           "cards": [
             {
               "kicker": "CONTENT",
@@ -7582,37 +7616,63 @@
               "sub": "Follow up **birthplace tables**, **dock rolls** & **H Division logs**",
               "tone": "blue"
             }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did Whitechapel’s 200+ common lodging houses make policing so difficult?",
+          "opts": [
+            "Over 8,500 transient dossers paid 4d nightly under nicknames and left by morning",
+            "Lodging houses required police permits and passport checks every evening",
+            "Each lodging house held fewer than five permanent residents"
           ],
-          "quickCheck": {
-            "prompt": "Why must Source A (1872) be cross-checked before assessing 1888 migrant tensions?",
-            "items": [
-              "Doré sketched Wentworth Street nine years before 1881 Russian pogroms triggered mass Eastern European settlement — check 1891 census birthplaces",
-              "Doré drew Paris rather than London streets and never visited Whitechapel",
-              "Wentworth Street had no market stalls or lodging houses in the 1880s"
-            ]
-          }
+          "ans": 0,
+          "fb": "A shifting population at McCarthy’s and Crossingham’s gave aliases and moved constantly, shattering stable neighbourhood witness knowledge."
+        },
+        {
+          "q": "2. Why did tensions rise against Whitechapel’s Jewish community during the 1880s?",
+          "opts": [
+            "Jewish arrivals were given free Peabody model flats before local dockers",
+            "Locals resented sweated workshop competition, Sunday shop rules & radical Yiddish clubs",
+            "Russian immigrants controlled Metropolitan Police recruitment at Leman Street"
+          ],
+          "ans": 1,
+          "fb": "Economic rivalry over rents and tailoring pay, Sabbath differences, and fear of Berner Street anarchist papers fuelled bitter antisemitism in 1888."
+        },
+        {
+          "q": "3. Why must Doré’s 1872 Wentworth Street print be paired with later archives when studying 1888 tensions?",
+          "opts": [
+            "Doré drew Wentworth Street nine years before 1881 Russian pogroms reshaped the quarter",
+            "Doré worked exclusively inside the Houses of Parliament",
+            "Wentworth Street contained no street stalls or market carts in the 1870s"
+          ],
+          "ans": 0,
+          "fb": "Sketched in 1872 for wealthy buyers, Doré’s print pre-dates the 1881+ Jewish refugee wave — making 1891 census birthplaces essential."
         }
       ],
       "beats": [
         {
           "id": "b0",
+          "label": "1. Migration & Tensions Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.6,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
           "graphicIdx": 0,
           "image": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Source A — Gustave Doré, Wentworth Street (1872)",
+          "caption": "Gustave Doré, Wentworth Street, Whitechapel (1872)",
           "sourceTag": "Source A • Doré’s Wentworth Street",
           "sourceMeta": "London: A Pilgrimage • 1872",
-          "text": "Source A — Gustave Doré’s 1872 engraving of Wentworth Street, pulsing with traders and crowds."
+          "text": "Whitechapel in the 1870s and 1880s — <short pause> how did casual labour, crowded lodging houses, and waves of migration spark fierce tensions? Start here on busy Wentworth Street."
         },
         {
           "id": "b1",
+          "label": "2. Closer Look: Market Crowd",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7623,13 +7683,14 @@
           "scale": 1.56,
           "originX": 48,
           "originY": 62,
-          "caption": "Source A Detail — Market Crowd, Handcarts & Watching Constables",
-          "sourceTag": "Source A Detail • Outdoor Market",
-          "sourceMeta": "Wentworth Street • 1872",
-          "text": "Zoom straight into the street crowd: hawkers, ragged children, and watchful constables squeeze between stalls. <short pause> Vivid firsthand proof of pavement hustle, yet drawn nine years before 1880s refugee arrivals."
+          "caption": "Street Detail — Market Crowd, Handcarts & Watching Constables",
+          "sourceTag": "Wentworth Street • Outdoor Market",
+          "sourceMeta": "London: A Pilgrimage • 1872",
+          "text": "Zoom straight into Gustave Doré’s market crowd. Ragged children, pushcarts, and tired hawkers pack every inch between brick shops while uniformed constables watch overhead — <short pause> a dense, restless neighbourhood fighting for daily survival."
         },
         {
           "id": "b2",
+          "label": "3. Docks & Sweated Trades",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7653,6 +7714,7 @@
         },
         {
           "id": "b3",
+          "label": "4. Shifting Lodging Houses",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7670,6 +7732,7 @@
         },
         {
           "id": "b4",
+          "label": "5. Irish Settlement & Fenians",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7687,6 +7750,7 @@
         },
         {
           "id": "b5",
+          "label": "6. 1880s Jewish Refugees",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7710,6 +7774,7 @@
         },
         {
           "id": "b6",
+          "label": "7. Economic & Radical Sparks",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7727,6 +7792,7 @@
         },
         {
           "id": "b7",
+          "label": "8. Comparing Migrant Records",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7737,7 +7803,7 @@
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "caption": "Comparing Source A with Docks, Shelters & Petticoat Lane",
+          "caption": "Comparing Wentworth Street with Docks, Shelters & Petticoat Lane",
           "sourceTag": "Source Comparison • Whitechapel People",
           "sourceMeta": "1872–1900 Records",
           "compareImages": [
@@ -7758,6 +7824,7 @@
         },
         {
           "id": "b8",
+          "label": "9. Weighing Doré’s 1872 Print",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7769,13 +7836,14 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Return to Source A — Provenance & Limits of Doré’s 1872 Plate",
-          "sourceTag": "Source A • Utility Evaluation",
+          "caption": "Return to Wentworth Street — Provenance & Limits of Doré’s 1872 Plate",
+          "sourceTag": "Doré Print • Utility Evaluation",
           "sourceMeta": "Wentworth Street • 1872",
-          "text": "Step back to Source A. Doré sketched Whitechapel streets firsthand, offering genuine proof of crowded market stalls and child poverty — <short pause> yet he sold dramatic chiaroscuro prints to wealthy buyers in 1872, before 1881 pogroms reshaped Whitechapel."
+          "text": "Step back to Doré’s engraving. He sketched Whitechapel streets firsthand, offering genuine proof of crowded market stalls and child poverty — <short pause> yet he sold dramatic chiaroscuro prints to wealthy buyers in 1872, before 1881 pogroms reshaped Whitechapel."
         },
         {
           "id": "b9",
+          "label": "10. Archival Follow-Up",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -7787,10 +7855,10 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Following Source A into 1891 Census Birthplaces & Dock Registers",
+          "caption": "Following Doré into 1891 Census Birthplaces & Dock Registers",
           "sourceTag": "Archival Follow-Up • Census & Docks",
           "sourceMeta": "London Metropolitan Archives",
-          "text": "To trace 1880s residents accurately, follow Source A with 1891 census returns listing birthplaces and lodgers, London Docks employment ledgers, and H Division police logs — <short pause> testing Victorian artwork against living population data."
+          "text": "To trace 1880s residents accurately, follow Doré’s engraving with 1891 census returns listing birthplaces and lodgers, London Docks employment ledgers, and H Division police logs — <short pause> testing Victorian artwork against living population data."
         }
       ]
     },
@@ -7810,19 +7878,19 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Source A Detail",
+          "badge": "Opening Enquiry",
           "date": "Punch • 22 Sept 1888",
           "top": {
-            "kicker": "SATIRICAL MOCKERY",
-            "title": "Blindfolded Constable & Posters",
-            "sub": "Shows **public ridicule** as a youth taunts with a **MURDER** notice",
+            "kicker": "PUBLIC OUTRAGE IN PRINT",
+            "title": "Blindfolded Met & Taunts",
+            "sub": "Captures **middle-class ridicule** as a suspect posts **MURDER** undisturbed",
             "tone": "blue"
           },
           "connector": "↓",
           "bottom": {
-            "kicker": "CARICATURE BIAS",
-            "title": "Hides Real Patrol Odds",
-            "sub": "Exaggerates stupidity; ignores **1:300 staffing** & **alley darkness**",
+            "kicker": "CORE ENQUIRY QUESTION",
+            "title": "Why Was H Division Struggling?",
+            "sub": "Uncover **1:300 staffing**, **Bloody Sunday anger** & dark **alley mazes**",
             "tone": "gold"
           }
         },
@@ -7939,7 +8007,7 @@
           "type": "verdict3",
           "variant": "source_utility",
           "badge": "Evidence Verdict",
-          "date": "Source A",
+          "date": "Punch • Sept 1888",
           "cards": [
             {
               "kicker": "CONTENT",
@@ -7959,37 +8027,63 @@
               "sub": "Follow up **H Division Occurrence Books** & **Thames Police Court**",
               "tone": "blue"
             }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. Why did East Enders fiercely distrust Met Commissioner Sir Charles Warren after November 1887?",
+          "opts": [
+            "He abolished H Division and closed Leman Street station",
+            "He sent 4,000 police and soldiers to crush the Bloody Sunday Trafalgar Square rally",
+            "He replaced uniformed night constables with Yiddish-speaking detectives"
           ],
-          "quickCheck": {
-            "prompt": "Which two local sources best check whether Punch’s \"blind\" accusation was fair?",
-            "items": [
-              "Leman Street H Division Occurrence Books & Thames Police Court charge sheets (shift logs & extortion cases)",
-              "Only a second Punch cartoon drawn one week later",
-              "National census birth tables for rural Oxfordshire"
-            ]
-          }
+          "ans": 1,
+          "fb": "Bloody Sunday batons on 13 November 1887 convinced many working-class Londoners that Warren’s Met protected elites rather than ordinary residents."
+        },
+        {
+          "q": "2. Why was patrolling Whitechapel’s side courts physically hazardous for H Division beat officers?",
+          "opts": [
+            "Dark coal-fog alleys had cellar escapes, heavy boots warned lookouts & crowds pelted lone officers",
+            "Beat officers patrolled silently in rubber shoes at six miles per hour",
+            "H Division deployed two constables for every ten Whitechapel residents"
+          ],
+          "ans": 0,
+          "fb": "Barely 575 H Division men covered 176,000 locals; noisy boots, unlit alleys, and hostile crowds forced constables into paired patrols."
+        },
+        {
+          "q": "3. Which archival pair best checks whether Tenniel’s ‘Blind-Man’s Buff’ cartoon judged H Division fairly?",
+          "opts": [
+            "Another weekly Punch caricature published in October 1888",
+            "An Ordnance Survey map of rural Oxfordshire villages",
+            "Leman Street Occurrence Books & Thames Police Court charge sheets logging actual shift strains"
+          ],
+          "ans": 2,
+          "fb": "Satire exaggerated failure for laughs; Leman Street’s shift logs and Thames Police Court records prove the daily strain on real beats."
         }
       ],
       "beats": [
         {
           "id": "b0",
+          "label": "1. Policing Whitechapel Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.6,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
           "graphicIdx": 0,
           "image": "/images/crime_punishment/kt5_punch_blind_mans_buff_1888.jpg",
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Source A — Sir John Tenniel, ‘Blind-Man’s Buff’, Punch (22 Sept 1888)",
+          "caption": "Sir John Tenniel, ‘Blind-Man’s Buff’, Punch (22 Sept 1888)",
           "sourceTag": "Source A • Punch Magazine",
           "sourceMeta": "Sir John Tenniel • 22 Sept 1888",
-          "text": "Source A — John Tenniel's September 1888 Punch cartoon mocking Scotland Yard at Blind-Man's Buff."
+          "text": "Whitechapel in autumn 1888 — <short pause> why was this single East End district so difficult for H Division constables to police? Look at how Punch magazine pictured them."
         },
         {
           "id": "b1",
+          "label": "2. Closer Look: Blindfolded Police",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8000,13 +8094,14 @@
           "scale": 1.56,
           "originX": 52,
           "originY": 46,
-          "caption": "Source A Detail — Blindfolded Constable & Grinning Suspect",
-          "sourceTag": "Source A Detail • Satirical Metaphor",
+          "caption": "Cartoon Detail — Blindfolded Constable & Grinning Suspect",
+          "sourceTag": "Cartoon Detail • Satirical Metaphor",
           "sourceMeta": "Punch • Sept 1888",
-          "text": "Focus on the blindfolded constable groping helplessly while a grinning youth pins up a murder poster. <short pause> Sharp proof of middle-class outrage in September 1888 — yet caricature hides far deeper obstacles."
+          "text": "Focus on that blindfolded Metropolitan constable groping blindly through empty air while a grinning youth pins a murder notice right behind his helmet. <short pause> By September 1888, London’s press openly ridiculed the force’s failure."
         },
         {
           "id": "b2",
+          "label": "3. Met Numbers & 1878 CID",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8030,6 +8125,7 @@
         },
         {
           "id": "b3",
+          "label": "4. Warren & Bloody Sunday",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8053,6 +8149,7 @@
         },
         {
           "id": "b4",
+          "label": "5. H Division Beat Reality",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8072,10 +8169,12 @@
           "midCaption": "Victorian Beat Officer’s Wooden Truncheon & Alarm Rattle",
           "midSourceTag": "Police Artefacts • Truncheon",
           "midSourceMeta": "Wikimedia Commons",
-          "text": "Policing Whitechapel fell to Leman Street’s H Division: barely 575 men for 176,000 inhabitants. <short pause> Marching eight-hour beats at two-and-a-half miles an hour with truncheons, new 1884 whistles, and lanterns, sergeants recorded shifts in Occurrence Books."
+          "text": "Policing Whitechapel fell to Leman Street’s H Division: barely 575 men for 176,000 inhabitants. <short pause> Marching eight-hour beats at two-and-a-half miles an hour with truncheons, new 1884 whistles, and lanterns, sergeants recorded shifts in Occurrence Books.",
+          "ttsText": "Policing Whitechapel fell to Leeman Street’s H Division: barely 575 men for 176,000 inhabitants. <short pause> Marching eight-hour beats at two-and-a-half miles an hour with truncheons, new 1884 whistles, and lanterns, sergeants recorded shifts in Occurrence Books."
         },
         {
           "id": "b5",
+          "label": "6. Rookery Alley Traps",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8093,6 +8192,7 @@
         },
         {
           "id": "b6",
+          "label": "7. Gangs & Yiddish Barrier",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8116,6 +8216,7 @@
         },
         {
           "id": "b7",
+          "label": "8. Comparing Police Pressure",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8126,7 +8227,7 @@
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "caption": "Comparing Source A with Leman Street HQ, 1887 Clash & Night Beats",
+          "caption": "Comparing Punch with Leman Street HQ, 1887 Clash & Night Beats",
           "sourceTag": "Source Comparison • H Division Obstacles",
           "sourceMeta": "1872–1888 Evidence",
           "compareImages": [
@@ -8143,10 +8244,12 @@
               "label": "Night Lantern Beats"
             }
           ],
-          "text": "Put Punch beside Leman Street HQ, Bloody Sunday, and Doré’s night beat. Together they expose what a blindfold leaves out: 575 undermanned officers, political bitterness, and dark escape alleys."
+          "text": "Put Punch beside Leman Street HQ, Bloody Sunday, and Doré’s night beat. Together they expose what a blindfold leaves out: 575 undermanned officers, political bitterness, and dark escape alleys.",
+          "ttsText": "Put Punch beside Leeman Street HQ, Bloody Sunday, and Doré’s night beat. Together they expose what a blindfold leaves out: 575 undermanned officers, political bitterness, and dark escape alleys."
         },
         {
           "id": "b8",
+          "label": "9. Weighing Punch’s Satire",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8158,13 +8261,14 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Return to Source A — Provenance & Purpose of Punch (22 Sept 1888)",
-          "sourceTag": "Source A • Utility Evaluation",
+          "caption": "Return to Punch — Provenance & Purpose of ‘Blind-Man’s Buff’ (22 Sept 1888)",
+          "sourceTag": "Punch Cartoon • Utility Evaluation",
           "sourceMeta": "Punch • 22 Sept 1888",
-          "text": "Step back to Punch’s cartoon. Drawn on 22 September 1888 between the third and fourth murders, Source A powerfully proves middle-class press scorn — <short pause> yet because Punch sold satire, it twists structural limits into slapstick folly."
+          "text": "Step back to Punch’s cartoon. Drawn on 22 September 1888 between the third and fourth murders, Tenniel’s etching powerfully proves middle-class press scorn — <short pause> yet because Punch sold satire, it twists structural limits into slapstick folly."
         },
         {
           "id": "b9",
+          "label": "10. Archival Follow-Up",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8176,10 +8280,11 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Following Source A into H Division Occurrence Books & Court Sheets",
+          "caption": "Following Punch into H Division Occurrence Books & Court Sheets",
           "sourceTag": "Archival Follow-Up • H Division Logs",
           "sourceMeta": "The National Archives / LMA",
-          "text": "To replace satire with real patrol evidence, check Leman Street’s H Division Occurrence Books and Thames Police Court charge sheets — <short pause> proving actual shift workloads, violent arrests, and gang intimidation."
+          "text": "To replace satire with real patrol evidence, check Leman Street’s H Division Occurrence Books and Thames Police Court charge sheets — <short pause> proving actual shift workloads, violent arrests, and gang intimidation.",
+          "ttsText": "To replace satire with real patrol evidence, check Leeman Street’s H Division Occurrence Books and Thames Police Court charge sheets — <short pause> proving actual shift workloads, violent arrests, and gang intimidation."
         }
       ]
     },
@@ -8199,7 +8304,7 @@
       "graphics": [
         {
           "type": "pair",
-          "badge": "Source A Detail",
+          "badge": "Opening Enquiry",
           "date": "30 Sept 1888",
           "top": {
             "kicker": "‘TO THE OCCUPIER’ HANDBILL",
@@ -8209,9 +8314,9 @@
           },
           "connector": "↓",
           "bottom": {
-            "kicker": "APPEAL LEAFLET LIMIT",
-            "title": "Silent on Replies & Rivalry",
-            "sub": "Cannot reveal **who responded**, Met–City clashes or **300+ hoaxes**",
+            "kicker": "CORE ENQUIRY QUESTION",
+            "title": "Why Did Enquiries Fail—How Trace?",
+            "sub": "Follow **1888 CID tools**, **force rivalry** & **12 archives**",
             "tone": "gold"
           }
         },
@@ -8328,7 +8433,7 @@
           "type": "verdict3",
           "variant": "source_utility",
           "badge": "Evidence Verdict",
-          "date": "Source A",
+          "date": "30 Sept Notice",
           "cards": [
             {
               "kicker": "CONTENT",
@@ -8348,37 +8453,63 @@
               "sub": "Follow up **CID memos**, **Goulston order** & **Coroner Baxter’s files**",
               "tone": "blue"
             }
+          ]
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "1. What crippled cooperation between the Met and City Police after the 30 September 1888 Double Event?",
+          "opts": [
+            "Sir Charles Warren erased the Goulston Street chalk message before City detectives photographed it",
+            "Both forces lacked telegraphs or pencils to write down witness names",
+            "The Home Office banned Inspector Abberline from reading inquest reports"
           ],
-          "quickCheck": {
-            "prompt": "Which archival pair best reveals what happened after Source A’s 80,000 leaflets went out?",
-            "items": [
-              "National Archives MEPO 3 CID dossiers (lead responses, Warren’s Goulston order) & Coroner Wynne Baxter’s sworn inquests",
-              "Re-reading the exact same 30 September appeal handbill without external records",
-              "Old Bailey trial transcripts from the 1790s Bow Street Runners"
-            ]
-          }
+          "ans": 0,
+          "fb": "Stride fell in Met-patrolled Berner Street while Eddowes died inside the separate City jurisdiction; jurisdictional pride and erasing the chalk clue wasted leads."
+        },
+        {
+          "q": "2. Why should a historian never throw away a likely journalist hoax like the ‘Dear Boss’ letter?",
+          "opts": [
+            "Because newspaper hoaxes always identify the true killer’s handwriting",
+            "Although useless for killer identity, it proves how sensational press noise disrupted police enquiries",
+            "Because Old Bailey juries accepted unsigned press letters as sworn evidence"
+          ],
+          "ans": 1,
+          "fb": "A forged letter cannot prove who killed the victims, yet it is valuable evidence of the 300+ hoax letters and public panic overwhelming detectives."
+        },
+        {
+          "q": "3. Which archival pair reveals what happened after Scotland Yard delivered 80,000 handbills on 30 September?",
+          "opts": [
+            "Old Bailey felony transcripts from the 1790s Bow Street era",
+            "Printing another identical copy of the 30 September appeal leaflet",
+            "National Archives MEPO 3 CID dossiers & Coroner Wynne Baxter’s sworn inquests"
+          ],
+          "ans": 2,
+          "fb": "National Archives MEPO 3 CID files log handbill leads, hoax chaos, and Warren’s Goulston order alongside Coroner Baxter’s medical evidence."
         }
       ],
       "beats": [
         {
           "id": "b0",
+          "label": "1. 1888 Investigation Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "pauseBeforeSec": 0.4,
-          "pauseAfterSec": 0.6,
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
           "graphicIdx": 0,
           "image": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Source A — Metropolitan Police Appeal Handbill (30 September 1888)",
+          "caption": "Metropolitan Police Appeal Handbill (30 September 1888)",
           "sourceTag": "Source A • Scotland Yard Appeal Notice",
           "sourceMeta": "30 September 1888",
-          "text": "Source A — Scotland Yard's 30 September 1888 appeal delivered to eighty thousand Whitechapel doors."
+          "text": "Whitechapel in autumn 1888 — <short pause> why couldn't Victorian detectives catch the killer, and how do historians test their archives? Start with Scotland Yard's urgent street handbill."
         },
         {
           "id": "b1",
+          "label": "2. Closer Look: ‘TO THE OCCUPIER’",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8389,13 +8520,14 @@
           "scale": 1.58,
           "originX": 50,
           "originY": 36,
-          "caption": "Source A Detail — ‘TO THE OCCUPIER’ Header & Absence of Reward",
-          "sourceTag": "Source A Detail • 30 Sept Appeal",
+          "caption": "Handbill Detail — ‘TO THE OCCUPIER’ Appeal Across Eighty Thousand Doors",
+          "sourceTag": "Handbill Detail • 30 Sept Appeal",
           "sourceMeta": "Home Office No-Reward Policy",
-          "text": "Read the bold lines dated 30 September 1888 — the morning two women died: ‘TO THE OCCUPIER’. <short pause> Notice what is absent: no cash reward, because Home Office officials feared bounties sparked false accusations."
+          "text": "Read those bold black lines posted on Sunday 30 September 1888 — the exact morning two women were murdered: ‘TO THE OCCUPIER’. <short pause> Scotland Yard begged neighbours to report suspicious lodgers, yet offered zero cash reward."
         },
         {
           "id": "b2",
+          "label": "3. 1888 CID Methods",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8419,6 +8551,7 @@
         },
         {
           "id": "b3",
+          "label": "4. Met vs City Rivalry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8442,6 +8575,7 @@
         },
         {
           "id": "b4",
+          "label": "5. Press Hoaxes & Vigilance",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8465,6 +8599,7 @@
         },
         {
           "id": "b5",
+          "label": "6. Eight Local Archives",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8484,10 +8619,12 @@
           "midCaption": "The London Hospital, Whitechapel Road (Hospital & Inquest Records)",
           "midSourceTag": "London Hospital • Whitechapel",
           "midSourceMeta": "Archival Engraving • V0013774",
-          "text": "Historians balance eight local East End archives carefully. <short pause> Housing, council, and workhouse books clarify poverty alongside Booth’s survey and census returns — though fourpenny dossers dodged clerks — while Leman Street logs, court sheets, coroners’ files, and London papers check street policing."
+          "text": "Historians balance eight local East End archives carefully. <short pause> Housing, council, and workhouse books clarify poverty alongside Booth’s survey and census returns — though fourpenny dossers dodged clerks — while Leman Street logs, court sheets, coroners’ files, and London papers check street policing.",
+          "ttsText": "Historians balance eight local East End archives carefully. <short pause> Housing, council, and workhouse books clarify poverty alongside Booth’s survey and census returns — though fourpenny dossers dodged clerks — while Leeman Street logs, court sheets, coroners’ files, and London papers check street policing."
         },
         {
           "id": "b6",
+          "label": "7. Four National Archives",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8505,6 +8642,7 @@
         },
         {
           "id": "b7",
+          "label": "8. Testing Biased & Forged Clues",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8536,6 +8674,7 @@
         },
         {
           "id": "b8",
+          "label": "9. Weighing the 30 Sept Notice",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8547,13 +8686,14 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Return to Source A — Operational Purpose of the 30 Sept Notice",
-          "sourceTag": "Source A • Utility Evaluation",
+          "caption": "Return to Handbill — Operational Purpose of the 30 Sept Notice",
+          "sourceTag": "Police Notice • Utility Evaluation",
           "sourceMeta": "30 September 1888",
-          "text": "Step back to Source A. Issued directly on 30 September 1888, this notice is solid operational proof that Scotland Yard hunted a Whitechapel lodger without offering bounties — <short pause> yet one printed appeal cannot reveal public replies or force rivalry."
+          "text": "Step back to Scotland Yard’s notice. Issued directly on 30 September 1888, this handbill is solid operational proof that detectives hunted a Whitechapel lodger without offering bounties — <short pause> yet one printed appeal cannot reveal public replies or force rivalry."
         },
         {
           "id": "b9",
+          "label": "10. Archival Follow-Up",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -8565,10 +8705,10 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "caption": "Following Source A into Scotland Yard CID Dossiers & Inquests",
+          "caption": "Following the Handbill into Scotland Yard CID Dossiers & Inquests",
           "sourceTag": "Archival Follow-Up • Kew & Coroner",
           "sourceMeta": "The National Archives (MEPO 3 / HO 144)",
-          "text": "Follow Source A into National Archives detective dossiers — tracking handbill tips, Goulston Street orders, and hoax floods — alongside Coroner Wynne Baxter’s sworn inquests, <short pause> completing our journey from Anglo-Saxon tithings to modern policing."
+          "text": "Follow this handbill into National Archives detective dossiers — tracking handbill tips, Goulston Street orders, and hoax floods — alongside Coroner Wynne Baxter’s sworn inquests, <short pause> completing our journey from Anglo-Saxon tithings to modern policing."
         }
       ]
     }

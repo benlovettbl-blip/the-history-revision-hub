@@ -84,9 +84,7 @@ const MONTH_PATTERN =
   '(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan\\.?|Feb\\.?|Mar\\.?|Apr\\.?|Jun\\.?|Jul\\.?|Aug\\.?|Sept\\.?|Sep\\.?|Oct\\.?|Nov\\.?|Dec\\.?)';
 
 function shouldOmitLeadingArticle(prefix) {
-  // Already preceded by "the " (e.g. "the 10 June ceasefire", "the 9 April 1948 Deir Yassin")
-  if (/\bthe\s+$/i.test(prefix)) return true;
-  // Preceded by "a " or "a <adj> " (e.g. "a 1 June 1586 ambush", "a pre-emptive 1 June 1586 ambush")
+  if (/(?:['’]s|\b(?:the|its|his|her|their|our|your|this|that))\s+$/i.test(prefix)) return true;
   if (/\b(?:a|an)\s+(?:[A-Za-z-]+\s+)?$/i.test(prefix)) return true;
   return false;
 }

@@ -99,7 +99,7 @@ function renderGraphicHtml(g) {
         <div style="display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin:2px 0;">${dots}</div>
         <div class="sg-card k-step-reveal" data-part="1" style="width:100%;background:${t.bg};border:2px solid ${t.border};">
           <div class="sg-title" style="color:#ffffff;">${escHtml(g.card?.title)}</div>
-          ${g.card?.sub ? `<div class="sg-sub" style="color:${t.sub};">${escHtml(g.card.sub)}</div>` : ''}
+          ${g.card?.sub ? `<div class="sg-sub" style="color:${t.sub};">${renderRichInline(g.card.sub)}</div>` : ''}
         </div>
       </div>`;
   }
@@ -114,13 +114,13 @@ function renderGraphicHtml(g) {
         <div class="sg-card k-step-reveal is-lit" data-part="0" style="background:${tTop.bg};border:2px solid ${tTop.border};">
           ${g.top?.kicker ? `<div class="sg-kicker" style="color:${tTop.kicker};">${escHtml(g.top.kicker)}</div>` : ''}
           <div class="big-num" style="color:#ffffff;">${escHtml(g.top?.num)}</div>
-          ${g.top?.sub ? `<div class="sg-sub" style="color:${tTop.sub};">${escHtml(g.top.sub)}</div>` : ''}
+          ${g.top?.sub ? `<div class="sg-sub" style="color:${tTop.sub};">${renderRichInline(g.top.sub)}</div>` : ''}
         </div>
         <div class="sg-connector" style="color:${tTop.kicker};">${escHtml(g.connector || '↓')}</div>
         <div class="sg-card k-step-reveal" data-part="1" style="background:${tBot.bg};border:2px solid ${tBot.border};">
           ${g.bottom?.kicker ? `<div class="sg-kicker" style="color:${tBot.kicker};">${escHtml(g.bottom.kicker)}</div>` : ''}
           <div class="big-num" style="color:${tBot.stat};">${escHtml(g.bottom?.num)}</div>
-          ${g.bottom?.sub ? `<div class="sg-sub" style="color:${tBot.sub};">${escHtml(g.bottom.sub)}</div>` : ''}
+          ${g.bottom?.sub ? `<div class="sg-sub" style="color:${tBot.sub};">${renderRichInline(g.bottom.sub)}</div>` : ''}
           <div style="width:82%;height:8px;background:#1e293b;border-radius:999px;overflow:hidden;margin-top:4px;">
             <div style="width:${pct}%;height:100%;background:${escHtml(barColor)};"></div>
           </div>
@@ -136,7 +136,7 @@ function renderGraphicHtml(g) {
         <div class="sg-card k-step-reveal is-lit" data-part="0" style="background:${tTop.bg};border:2px solid ${tTop.border};">
           ${g.top?.kicker ? `<div class="sg-kicker" style="color:${tTop.kicker};">${escHtml(g.top.kicker)}</div>` : ''}
           ${g.top?.num ? `<div class="big-num" style="color:${tTop.stat};">${escHtml(g.top.num)}</div>` : `<div class="sg-title">${escHtml(g.top?.title)}</div>`}
-          ${g.top?.sub ? `<div class="sg-sub" style="color:${tTop.sub};">${escHtml(g.top.sub)}</div>` : ''}
+          ${g.top?.sub ? `<div class="sg-sub" style="color:${tTop.sub};">${renderRichInline(g.top.sub)}</div>` : ''}
         </div>
         <div class="sg-connector" style="font-size:12.5px;background:${escHtml(g.pillBg || '#dc2626')};color:#ffffff;padding:5px 16px;border-radius:999px;letter-spacing:0.06em;">${escHtml(g.pill || 'VS')}</div>
         <div class="sg-card k-step-reveal" data-part="1" style="background:${tBot.bg};border:2px solid ${tBot.border};">
@@ -1313,7 +1313,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       if (sig === lastRenderedChunk) return;
       lastRenderedChunk = sig;
       const isB = beat.voiceKey === 'male_historian';
-      subEl.innerHTML = \`<span class="hrh-speaker-tag \${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● \${beat.speaker}</span>\${chunkText}\`;
+      subEl.innerHTML = \`<span class="hrh-speaker-tag \${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● \${beat.speaker}</span> \${chunkText}\`;
     }
 
     function updateTopStepReveal(beatIdx, currentTime = 0) {
@@ -1398,8 +1398,14 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       }
     }
 
+    function escAttr(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
     dotsWrap.innerHTML = TOUR_DATA.beats
-      .map((b, i) => \`<button type="button" class="hrh-beat-dot \${i === 0 ? 'is-active' : ''}" title="\${b.label}" onclick="jumpToBeat(\${i})"></button>\`)
+      .map((b, i) => {
+        const lbl = escAttr(b.label || \`Beat \${i + 1} of \${TOUR_DATA.beats.length}\`);
+        return \`<button type="button" class="hrh-beat-dot \${i === 0 ? 'is-active' : ''}" title="\${lbl}" aria-label="\${lbl}" onclick="jumpToBeat(\${i})"></button>\`;
+      })
       .join('');
     TOUR_DATA.beats.forEach((b) => {
       const im = new Image(); im.src = b.image;
@@ -1547,6 +1553,10 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
 
     window.addEventListener('beforeunload', stopAllAudio);
     window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const qm = document.getElementById('qc-modal');
+        if (qm && qm.classList.contains('is-open')) { closeQuickCheck(); return; }
+      }
       if (document.body.dataset.view !== 'story') return;
       if (e.key === ' ') { e.preventDefault(); startOrToggle(); }
       else if (e.key === 'ArrowRight') jumpToBeat(Math.min(TOUR_DATA.beats.length - 1, currentBeatIdx + 1));

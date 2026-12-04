@@ -35,7 +35,7 @@ Read the matching `SKILL.md` in `.agents/skills/` before running specialized wor
 - **GCSE 28-Page Master Textbooks (Zero Maps on p.3):** `.agents/skills/gcse-classroom-textbook-engine/SKILL.md`
 - **Exam Spec Word-Lock (`Edexcel/AQA/OCR/iGCSE/A-Level`):** `.agents/skills/exam-specification-word-lock-engine/SKILL.md`
 - **Pupil Workbooks, Retrieval Companions & Literary Companions:** `.agents/skills/pupil-workbook-engine/SKILL.md`, `.agents/skills/retrieval-companion-engine/SKILL.md`, `.agents/skills/literary-companion-engine/SKILL.md`
-- **Guided Documentary Audio Tours (Banners, Cameos & In-Lesson Sources):** `.agents/skills/guided-source-tour-engine/SKILL.md`
+- **Guided Source Tours & 10-Beat Cinema Quick Stories:** `.agents/skills/guided-source-tour-engine/SKILL.md` & `.agents/skills/cinema-quick-story-engine/SKILL.md`
 - **Quiz/Vocab & Pre-Production Release Gate:** `.agents/skills/auto-quiz-generator/SKILL.md`, `.agents/skills/auto-vocab-generator/SKILL.md`, `.agents/skills/production-release-gate/SKILL.md`
 
 ---

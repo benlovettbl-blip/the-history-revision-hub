@@ -86,7 +86,35 @@ function auditVisualIntegrity(unitId, spec, rightsByPath, strictVisuals) {
     };
 
     checkReg(lesson.cover?.image, 'cover.image');
+    if (!Array.isArray(lesson.quickCheck) || lesson.quickCheck.length !== 3) {
+      errors.push(`[${unitId}/${lesson.lessonId}] lesson.quickCheck must have 3 questions ({ q, opts, ans, fb })`);
+    } else {
+      lesson.quickCheck.forEach((qc, qIdx) => {
+        if (
+          !qc?.q ||
+          !Array.isArray(qc.opts) ||
+          qc.opts.length !== 3 ||
+          !Number.isInteger(qc.ans) ||
+          qc.ans < 0 ||
+          qc.ans > 2 ||
+          !qc.fb
+        ) {
+          errors.push(`[${unitId}/${lesson.lessonId}] quickCheck[${qIdx}] invalid shape`);
+        }
+      });
+    }
+    (lesson.graphics || []).forEach((g, gIdx) => {
+      if (g?.type === 'strip3' && (!Array.isArray(g.rows) || g.rows.length !== 3)) {
+        errors.push(`[${unitId}/${lesson.lessonId}] graphics[${gIdx}] strip3 must define rows[3]`);
+      }
+      if (g?.type === 'verdict3' && (!Array.isArray(g.cards) || g.cards.length !== 3)) {
+        errors.push(`[${unitId}/${lesson.lessonId}] graphics[${gIdx}] verdict3 must define cards[3]`);
+      }
+    });
     lesson.beats.forEach((b, idx) => {
+      if (/\bSource\s+[A-F]\b/i.test(String(b.text || '')) || /\bSource\s+[A-F]\b/i.test(String(b.ttsText || ''))) {
+        errors.push(`[${unitId}/${lesson.lessonId}] b${idx}: spoken "Source X" label banned in audio; describe the source naturally`);
+      }
       checkReg(b.image, `b${idx}.image`);
       if (b.midImage) checkReg(b.midImage, `b${idx}.midImage`);
       if (Array.isArray(b.compareImages)) {
@@ -136,9 +164,13 @@ function cleanSubtitleText(text) {
     .trim();
 }
 
+function speechSourceOf(b) {
+  return String(b?.ttsText || b?.text || '');
+}
+
 function beatHashKey(b) {
   const pauseTag = b.pauseBeforeSec || b.pauseAfterSec ? `|${b.pauseBeforeSec || 0}|${b.pauseAfterSec || 0}` : '';
-  return sha256_18(`${b.voiceKey}|${b.style}|${b.text}${pauseTag}`);
+  return sha256_18(`${b.voiceKey}|${b.style}|${speechSourceOf(b)}${pauseTag}`);
 }
 
 function getDurationSec(filePath) {
@@ -306,7 +338,7 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map()) {
     const normWavs = [];
     const beatDurations = [];
     lesson.beats.forEach((b, idx) => {
-      const hash = sha256_18(`${b.voiceKey}|${b.style}|${b.text}`);
+      const hash = sha256_18(`${b.voiceKey}|${b.style}|${speechSourceOf(b)}`);
       const cachedWav = path.join(BEAT_WAV_CACHE_DIR, `${hash}.wav`);
       if (!fs.existsSync(cachedWav) || fs.statSync(cachedWav).size < 4000) {
         throw new Error(`Missing cached WAV for ${unitId}/${lesson.lessonId} beat ${idx + 1}: ${cachedWav}`);
@@ -427,7 +459,7 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
 
   for (const lesson of spec.lessons) {
     lesson.beats.forEach((b, idx) => {
-      const hash = sha256_18(`${b.voiceKey}|${b.style}|${b.text}`);
+      const hash = sha256_18(`${b.voiceKey}|${b.style}|${speechSourceOf(b)}`);
       const cachedWav = path.join(BEAT_WAV_CACHE_DIR, `${hash}.wav`);
       if (!fs.existsSync(cachedWav) || fs.statSync(cachedWav).size < 4000) {
         if (!seenHashes.has(hash)) {
@@ -437,7 +469,7 @@ async function compileUnit(unitId, apiKey, maleId, femaleId, dryRun, strictVisua
             beatIdx: idx,
             vKey: b.voiceKey,
             style: b.style,
-            spokenText: expandBritishDatesForSpeech(b.text),
+            spokenText: expandBritishDatesForSpeech(speechSourceOf(b)),
             cachedWav,
           });
         }
