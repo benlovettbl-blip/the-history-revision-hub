@@ -221,6 +221,8 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   const papers = Array.isArray(reviewPayload.papers) ? reviewPayload.papers : [];
   const topTopics = Array.isArray(reviewPayload.topWeakTopics) ? reviewPayload.topWeakTopics : [];
   const topSkills = Array.isArray(reviewPayload.topSkillFixes) ? reviewPayload.topSkillFixes : [];
+  const grade79Guidance = Array.isArray(reviewPayload.grade79Guidance) ? reviewPayload.grade79Guidance : [];
+  const revisionUpgrades = summary.revisionUpgrades || { headline: '', tips: [] };
 
   const hyperlinks = [];
   const registerLink = (url) => {
@@ -249,10 +251,11 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
   const dateLabel =
     reviewPayload.dateLabel ||
     new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-  const habitsText =
-    Array.isArray(pupil.revisionHabits) && pupil.revisionHabits.length > 0
-      ? pupil.revisionHabits.join(' · ')
-      : 'Not recorded';
+  const habitParts = Array.isArray(pupil.revisionHabits) ? [...pupil.revisionHabits] : [];
+  if (pupil.revisionHabitOther) {
+    habitParts.push(`Other: ${pupil.revisionHabitOther}`);
+  }
+  const habitsText = habitParts.length > 0 ? habitParts.join(' · ') : 'Not recorded';
 
   const bodyParts = [];
 
@@ -416,21 +419,24 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
 
   bodyParts.push(wTable([6260, 2100, 2100], summaryHeader + paperRows + summaryFooterRow));
 
-  const split = summary.lostByCategory || { K: 0, T: 0, P: 0 };
-  bodyParts.push(
-    wPara(
-      wRun('Where Lost Marks Went (by ticked reasons): ', {
-        bold: true,
-        sizeHalfPts: 18,
-        color: '334155',
-      }) +
-        wRun(
-          `Knowledge Gaps [K]: ${split.K} marks   •   Exam Technique [T]: ${split.T} marks   •   Timing / Pacing [P]: ${split.P} marks`,
-          { bold: true, sizeHalfPts: 18, color: '0F172A' },
-        ),
-      { spaceBefore: 70, spaceAfter: 70, shading: 'F8FAFC' },
-    ),
-  );
+  const pc = summary.patternCounts || { K: 0, T: 0, P: 0, flaggedQuestions: 0 };
+  if (pc.flaggedQuestions > 0) {
+    const qWord = (n) => `${n} question${n === 1 ? '' : 's'}`;
+    bodyParts.push(
+      wPara(
+        wRun('Patterns You Flagged: ', {
+          bold: true,
+          sizeHalfPts: 18,
+          color: '334155',
+        }) +
+          wRun(
+            `Topic Facts: ${qWord(pc.K)}   •   How You Answered: ${qWord(pc.T)}   •   Timing & Pacing: ${qWord(pc.P)}`,
+            { bold: true, sizeHalfPts: 18, color: '0F172A' },
+          ),
+        { spaceBefore: 70, spaceAfter: 70, shading: 'F8FAFC' },
+      ),
+    );
+  }
 
   // Personalised Revision Plan (Real clickable hyperlinks)
   bodyParts.push(
@@ -513,6 +519,74 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     }
   }
 
+  if (grade79Guidance.length > 0) {
+    bodyParts.push(
+      wPara(
+        wRun('Sustaining & Pushing Grade 7–9 (Fine-Margin Targets):', {
+          bold: true,
+          sizeHalfPts: 19,
+          color: '5B21B6',
+        }),
+        { spaceBefore: 60, spaceAfter: 30, keepNext: true },
+      ),
+    );
+    grade79Guidance.forEach((g, idx) => {
+      const wagollXml = g.wagollUrl
+        ? wRun('  →  ', { sizeHalfPts: 17, color: '475569' }) +
+          wHyperlink(g.wagollLabel || 'View Grade 9 WAGOLL', g.wagollUrl, 17)
+        : '';
+      bodyParts.push(
+        wPara(
+          wRun(`${idx + 1}. ${g.paperShort} • ${g.qLabel} (${g.scoreLabel}): `, {
+            bold: true,
+            sizeHalfPts: 18,
+            color: '0F172A',
+          }) +
+            wRun(g.tip, { sizeHalfPts: 18, color: '334155' }) +
+            wagollXml,
+          { spaceBefore: 20, spaceAfter: 40 },
+        ),
+      );
+    });
+  }
+
+  if (Array.isArray(revisionUpgrades.tips) && revisionUpgrades.tips.length > 0) {
+    bodyParts.push(
+      wPara(
+        wRun('Upgrade How You Revise (Evidence-Based Next Steps):', {
+          bold: true,
+          sizeHalfPts: 19,
+          color: '065F46',
+        }),
+        { spaceBefore: 60, spaceAfter: 25, keepNext: true },
+      ),
+    );
+    if (revisionUpgrades.headline) {
+      bodyParts.push(
+        wPara(wRun(revisionUpgrades.headline, { italic: true, sizeHalfPts: 17, color: '334155' }), {
+          spaceBefore: 0,
+          spaceAfter: 30,
+          keepNext: true,
+        }),
+      );
+    }
+    revisionUpgrades.tips.forEach((tip, idx) => {
+      const linkXml = tip.linkUrl
+        ? wRun('  →  ', { sizeHalfPts: 17, color: '475569' }) +
+          wHyperlink(tip.linkLabel || 'Open Hub Practice', tip.linkUrl, 17)
+        : '';
+      bodyParts.push(
+        wPara(
+          wRun(`${idx + 1}. ${tip.title}: `, { bold: true, sizeHalfPts: 18, color: '0F172A' }) +
+            wRun(`${tip.how} `, { sizeHalfPts: 18, color: '1E293B' }) +
+            wRun(`(${tip.why})`, { italic: true, sizeHalfPts: 17, color: '475569' }) +
+            linkXml,
+          { spaceBefore: 15, spaceAfter: 35 },
+        ),
+      );
+    });
+  }
+
   // Question-by-Question Breakdown per paper
   bodyParts.push(
     wPara(
@@ -563,7 +637,8 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
     const qRows = (paper.questions || [])
       .map((q, idx) => {
         const bg = idx % 2 === 0 ? 'FFFFFF' : 'F8FAFC';
-        const reasonTexts = (q.selectedReasons || []).map((r) => `[${r.cat}] ${r.label}`);
+        const catNames = { K: 'Facts', T: 'Answer Craft', P: 'Timing' };
+        const reasonTexts = (q.selectedReasons || []).map((r) => `[${catNames[r.cat] || r.cat}] ${r.label}`);
         const noteText = q.note ? `Note: ${q.note}` : '';
         const diagParagraphs = [
           reasonTexts.length > 0
@@ -582,11 +657,18 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
         const fallbackDiag =
           diagParagraphs ||
           wPara(
-            wRun(q.score >= q.maxMarks * 0.8 ? 'Strong answer (≥80%)' : 'No reason ticked', {
-              italic: true,
-              sizeHalfPts: 17,
-              color: '64748B',
-            }),
+            wRun(
+              q.entered && q.lostMarks === 0
+                ? 'Full marks (100%)'
+                : q.entered
+                  ? 'No reason ticked'
+                  : 'Score not entered',
+              {
+                italic: true,
+                sizeHalfPts: 17,
+                color: q.entered && q.lostMarks === 0 ? '166534' : '64748B',
+              },
+            ),
             { spaceAfter: 0 },
           );
 
@@ -594,6 +676,20 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
           typeof q.spagScore === 'number'
             ? `${q.score}/${q.maxMarks} (+${q.spagScore}/${q.spagMax} SPaG)`
             : `${q.score}/${q.maxMarks}`;
+
+        const ktCellParts = [
+          wPara(wRun(q.keyTopicTitle || '—', { sizeHalfPts: 17, color: '334155' }), {
+            spaceAfter: q.questionStem ? 20 : 0,
+          }),
+        ];
+        if (q.questionStem) {
+          const shortStem = q.questionStem.length > 88 ? `${q.questionStem.slice(0, 85)}…` : q.questionStem;
+          ktCellParts.push(
+            wPara(wRun(`Q: ${shortStem}`, { italic: true, sizeHalfPts: 15, color: '64748B' }), {
+              spaceAfter: 0,
+            }),
+          );
+        }
 
         return `<w:tr>${wCell(
           wPara(wRun(q.label, { bold: true, sizeHalfPts: 17 }), { spaceAfter: 0 }),
@@ -606,58 +702,13 @@ export function buildMockReviewDocxBytes(reviewPayload = {}) {
           }),
           900,
           { shading: bg },
-        )}${wCell(
-          wPara(wRun(q.keyTopicTitle || '—', { sizeHalfPts: 17, color: '334155' }), { spaceAfter: 0 }),
-          2300,
-          { shading: bg },
-        )}${wCell(fallbackDiag, 5500, { shading: bg })}</w:tr>`;
+        )}${wCell(ktCellParts.join(''), 2300, { shading: bg })}${wCell(fallbackDiag, 5500, { shading: bg })}</w:tr>`;
       })
       .join('');
 
     bodyParts.push(wTable([1760, 900, 2300, 5500], qHeader + qRows));
   }
 
-  // Compact Teacher WWW / EBI Box
-  bodyParts.push(
-    wPara(
-      wRun('4. TEACHER FEEDBACK & TARGET CHECK', {
-        bold: true,
-        sizeHalfPts: 20,
-        color: '0F172A',
-      }),
-      { spaceBefore: 140, spaceAfter: 40, keepNext: true },
-    ),
-  );
-  const teacherRows = [
-    `<w:tr>${wCell(
-      wPara(
-        wRun('WWW (What Went Well): ', { bold: true, sizeHalfPts: 18 }) +
-          wRun('___________________________________________________________________________', {
-            sizeHalfPts: 18,
-            color: '94A3B8',
-          }),
-        { spaceAfter: 40 },
-      ) +
-        wPara(
-          wRun('EBI (Even Better If): ', { bold: true, sizeHalfPts: 18 }) +
-            wRun('_____________________________________________________________________________', {
-              sizeHalfPts: 18,
-              color: '94A3B8',
-            }),
-          { spaceAfter: 40 },
-        ) +
-        wPara(
-          wRun('Checked by Teacher: ', { bold: true, sizeHalfPts: 18 }) +
-            wRun('______________________     ', { sizeHalfPts: 18, color: '94A3B8' }) +
-            wRun('Follow-up Date: ', { bold: true, sizeHalfPts: 18 }) +
-            wRun('__________________', { sizeHalfPts: 18, color: '94A3B8' }),
-          { spaceAfter: 0 },
-        ),
-      10460,
-      { shading: 'F8FAFC', padTop: 90, padBottom: 90 },
-    )}</w:tr>`,
-  ].join('');
-  bodyParts.push(wTable([10460], teacherRows, { borderColor: '0F172A', borderSize: 8 }));
   // OOXML requires a paragraph after a final table before sectPr
   bodyParts.push('<w:p/>');
 
