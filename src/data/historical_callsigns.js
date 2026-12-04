@@ -257,6 +257,7 @@ export const MASTER_HISTORICAL_CALLSIGNS = [
   'Queen Elizabeth I',
   'Catherine of Aragon',
   'Anne Boleyn',
+  'Jane Seymour',
   'Catherine Parr',
   'Lady Margaret Beaufort',
   'Thomas More',
@@ -464,6 +465,7 @@ export const MASTER_HISTORICAL_CALLSIGNS = [
   'Leonidas of Sparta',
   'Gorgo of Sparta',
   'Socrates of Athens',
+  'Aphrodite',
   'Aristotle of Stagira',
   'Archimedes of Syracuse',
   'Eratosthenes of Cyrene',
@@ -646,6 +648,7 @@ export const ERA_PRIORITY_CALLSIGNS = {
   henry_viii_ministers: [
     'Catherine of Aragon',
     'Anne Boleyn',
+    'Jane Seymour',
     'Catherine Parr',
     'Thomas More',
     'William Tyndale',
