@@ -16,6 +16,9 @@ import { awardXp } from '../mobile_gamification.js';
 import { getScopedChessEndpoint } from './staff_auth.js';
 import {
   fetchWholeSchoolRankings,
+  formatOrdinalRank,
+  getCallsignDossierSync,
+  loadCallsignDossiers,
   loadUnifiedPupilPassport,
   readLocalSchoolBoard,
   upsertLocalSchoolMirror,
@@ -362,6 +365,65 @@ function showRankingsSyncToast({
   }, durationMs);
 }
 
+function getEntryAcademicPts(entry) {
+  if (!entry) return 0;
+  const sum =
+    (Number(entry.blitzPts) || 0) +
+    (Number(entry.siegePts) || 0) +
+    (Number(entry.quizPts) || 0) +
+    (Number(entry.studyPts) || 0);
+  return sum > 0 ? sum : Math.max(0, (Number(entry.seasonPts) || 0) - (Number(entry.chessPts) || 0));
+}
+
+function snapshotAcademicStanding(callsign) {
+  const lower = String(callsign || '').trim().toLowerCase();
+  if (!lower) return { rank: 0, ordered: [] };
+  const board = readLocalSchoolBoard();
+  const ordered = (Array.isArray(board?.entries) ? board.entries : [])
+    .filter((e) => e && e.callsign && getEntryAcademicPts(e) > 0)
+    .sort((a, b) => getEntryAcademicPts(b) - getEntryAcademicPts(a));
+  const idx = ordered.findIndex((e) => String(e.callsign || '').trim().toLowerCase() === lower);
+  return {
+    rank: idx >= 0 ? idx + 1 : 0,
+    ordered: ordered.map((e) => String(e.callsign)),
+  };
+}
+
+function isKs2SafeguardActive() {
+  if (typeof window === 'undefined') return false;
+  if (typeof document !== 'undefined' && document.body?.classList.contains('ks2-mode-active')) return true;
+  const uid = String(window.currentUnitId || '').toLowerCase();
+  return uid.startsWith('ks2_') || window.location.search.includes('portal=ks2');
+}
+
+async function computeRivalOvertakeNote(prevSnap, callsign) {
+  const lower = String(callsign || '').trim().toLowerCase();
+  if (!lower || !prevSnap || prevSnap.ordered.length === 0) return '';
+  const curSnap = snapshotAcademicStanding(callsign);
+  if (!curSnap.rank) return '';
+
+  const climbed =
+    (prevSnap.rank > 0 && curSnap.rank < prevSnap.rank) ||
+    (prevSnap.rank === 0 && curSnap.rank <= prevSnap.ordered.length);
+  if (!climbed) return '';
+
+  const passedIdx = curSnap.ordered.findIndex(
+    (cs, idx) => idx >= curSnap.rank && cs.toLowerCase() !== lower && prevSnap.ordered.includes(cs),
+  );
+  const overtaken = passedIdx >= 0 ? curSnap.ordered[passedIdx] : '';
+  if (!overtaken) return '';
+
+  await loadCallsignDossiers().catch(() => ({}));
+  const dossier = getCallsignDossierSync(overtaken);
+  const ks2Lock = isKs2SafeguardActive();
+  const teaserOk =
+    dossier?.teaser && (!ks2Lock || !dossier.unitId || String(dossier.unitId).startsWith('ks2_'));
+  const ordinal = formatOrdinalRank(curSnap.rank);
+  return teaserOk
+    ? `You just passed ${overtaken} for ${ordinal} — ${dossier.teaser}`
+    : `You just passed ${overtaken} for ${ordinal} on School Rankings.`;
+}
+
 function showRetrievalXpToast({
   grantedPts = 0,
   grantedHousePts = 0,
@@ -371,6 +433,7 @@ function showRetrievalXpToast({
   isRepetitionBonus = false,
   hasPassport = false,
   queuedPts = 0,
+  overtakeNote = '',
 }) {
   if (!hasPassport) {
     showRankingsSyncToast({
@@ -404,12 +467,14 @@ function showRetrievalXpToast({
     });
     return;
   }
+  const baseSub = isArcadeMode
+    ? `Auto-banked to School Rankings (${dailyTotal}/${DAILY_ARCADE_CAP} Arcade pts today)`
+    : `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_FULL_CAP} full-rate Quiz pts today, then +10/round)`;
   showRankingsSyncToast({
     icon: '🏆',
     headline: `🧠 +${grantedPts} Academic Pts${grantedHousePts > 0 ? ` & +${grantedHousePts} House Pt` : ''}!`,
-    subline: isArcadeMode
-      ? `Auto-banked to School Rankings (${dailyTotal}/${DAILY_ARCADE_CAP} Arcade pts today)`
-      : `Auto-banked to School Rankings (${dailyTotal}/${DAILY_QUIZ_FULL_CAP} full-rate Quiz pts today, then +10/round)`,
+    subline: overtakeNote || baseSub,
+    durationMs: overtakeNote ? 5600 : 4200,
   });
 }
 
@@ -470,9 +535,11 @@ export async function recordRetrievalXp({
     return { ok: true, queued: true, queuedPts: expectedPts };
   }
 
+  const prevStanding = snapshotAcademicStanding(passport.callsign);
   const res = await postRetrievalSessionToCloud(passport, session);
   if (res.ok) {
     if (!res.duplicate) {
+      const overtakeNote = res.grantedPts > 0 ? await computeRivalOvertakeNote(prevStanding, passport.callsign) : '';
       showRetrievalXpToast({
         hasPassport: true,
         grantedPts: res.grantedPts,
@@ -481,6 +548,7 @@ export async function recordRetrievalXp({
         dailyTotal: res.dailyTotal,
         isArcadeMode: res.isArcadeMode,
         isRepetitionBonus: res.isRepetitionBonus,
+        overtakeNote,
       });
     }
     return res;
@@ -748,13 +816,15 @@ export function initStudyXpTracker() {
       const hasPassport = Boolean(passport.callsign && /^\d{4}$/.test(passport.claimPin));
 
       if (hasPassport) {
+        const prevStanding = snapshotAcademicStanding(passport.callsign);
         const res = await postStudyItemToCloud(passport, currentPageKey, currentUnitId);
         if (res.ok && res.grantedPts > 0) {
+          const overtakeNote = await computeRivalOvertakeNote(prevStanding, passport.callsign);
           showRankingsSyncToast({
             icon: '📖',
             headline: `+${res.grantedPts} Explore Pts${res.grantedHousePts > 0 ? ` & +${res.grantedHousePts} House Pt` : ''}!`,
-            subline: `Banked to School Rankings (${res.lessonsToday}/${MAX_DAILY_BROWSE_PAGES} pages explored today)`,
-            durationMs: 3400,
+            subline: overtakeNote || `Banked to School Rankings (${res.lessonsToday}/${MAX_DAILY_BROWSE_PAGES} pages explored today)`,
+            durationMs: overtakeNote ? 5400 : 3400,
           });
         } else if (!res.ok && res.networkError) {
           const fresh = readDailyStudyLog();

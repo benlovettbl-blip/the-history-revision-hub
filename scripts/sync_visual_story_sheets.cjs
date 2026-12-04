@@ -27,6 +27,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { renderCinemaQuickStoryHtml } = require('./components/render_cinema_quick_story.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'data');
@@ -1285,6 +1286,15 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
   const nonStorySheetItems = existingManifestList.filter((it) => it && it.type !== 'visual_story_sheet');
   const nextManifestItems = [];
 
+  const compiledCinemaPath = path.join(ROOT, 'public', 'data', 'quick_story_cinema', `${unitId}.json`);
+  const sourceCinemaPath = path.join(ROOT, 'data', 'quick_story_cinema', `${unitId}.json`);
+  const cinemaDoc = fs.existsSync(compiledCinemaPath)
+    ? JSON.parse(fs.readFileSync(compiledCinemaPath, 'utf8'))
+    : fs.existsSync(sourceCinemaPath)
+      ? JSON.parse(fs.readFileSync(sourceCinemaPath, 'utf8'))
+      : null;
+  const cinemaMap = new Map((cinemaDoc?.lessons || []).map((cl) => [String(cl.lessonId), cl]));
+
   let updatedHtml = 0;
   let bespokePreserved = 0;
 
@@ -1293,6 +1303,7 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       ...sheet,
       num: sheet.num != null ? String(sheet.num) : String(idx + 1).padStart(2, '0'),
     };
+    const cinemaLesson = cinemaMap.get(String(lesson.id)) || null;
 
     // Preserve exact filename from infographics_manifest.json when mapped
     const prevManifestEntry = existingManifestList.find(
@@ -1342,7 +1353,9 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       }
     }
 
-    const html = renderVisualStorySheetHtml(unitId, courseFooterTitle, sheetCopy);
+    const html = cinemaLesson
+      ? renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheetCopy, cinemaLesson)
+      : renderVisualStorySheetHtml(unitId, courseFooterTitle, sheetCopy);
     const pubChanged = writeIfChanged(pubFile, html, dryRun);
     const srcChanged = shouldMirrorSrc ? writeIfChanged(srcFile, html, dryRun) : false;
     if (pubChanged || srcChanged) updatedHtml++;
@@ -1354,6 +1367,7 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       title: `${sheetCopy.title} (${sheetCopy.datesBadge})`,
       topic: sheetCopy.topicLabel || lesson.title,
       type: 'visual_story_sheet',
+      ...(cinemaLesson ? { cinemaMode: true } : {}),
       aspect: 'landscape',
       image: '',
       thumbUrl: sheetCopy.thumbUrl || lesson.card_image,

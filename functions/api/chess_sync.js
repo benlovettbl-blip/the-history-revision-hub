@@ -11,6 +11,8 @@
  * 5. Teacher-Authenticated Live Ladder Broadcast & Inbox Management.
  */
 
+import { CALLSIGN_AUDIO_FACTS } from './_callsign_facts_compact.js';
+
 const memoryFallbackMap = new Map();
 const SALT_PREFIX = 'hrh_staff_v1:';
 const DEFAULT_STAFF_DIGESTS = [
@@ -25,7 +27,7 @@ const MASTER_CALLSIGN_POOL = [
   "Louis Pasteur", "Edward Jenner", "Mary Seacole", "James Simpson",
   "Aneurin Bevan", "Francis Walsingham", "Sir Walter Raleigh", "Lord Burghley",
   "Robert Dudley", "The Enigma Codebreaker", "The Berlin Airlift", "The Iron Curtain",
-  "The Marshall Planner", "The Prague Spring", "Dietrich Bonhoeffer", "Rosa Parks",
+  "The Marshall Planner", "The Prague Spring", "Rosa Parks",
   "The Little Rock Nine", "The Freedom Rider", "Admiral Nelson", "The Duke of Wellington",
   "William Marshal", "Eleanor of Aquitaine", "The Domesday Commissioner", "The Silk Road Envoy",
   "The House of Wisdom", "The Bletchley Park Analyst", "The Western Front Sapper", "The Archival Detective",
@@ -52,16 +54,16 @@ const MASTER_CALLSIGN_POOL = [
   "The Arras Quarry Sapper", "The Jutland Signaller", "The Atlantic Convoy Escort", "The Munitionette Inspector",
   "The Land Army Ploughwoman", "The Sopwith Camel Pilot", "The Cambrai Tank Pioneer", "The Casualty Clearing Nurse",
   "Alan Turing", "Joan Clarke", "Mavis Batey", "Bill Tutte",
-  "Tommy Flowers", "Noor Inayat Khan", "Violette Szabo", "Odette Hallowes",
-  "Nancy Wake", "Irena Sendler", "Sir Nicholas Winton", "Janusz Korczak",
-  "Chiune Sugihara", "Raoul Wallenberg", "Sophie Scholl", "The Spitfire Ferry Pilot",
+  "Tommy Flowers", "Odette Hallowes",
+  "Nancy Wake", "Irena Sendler", "Sir Nicholas Winton",
+  "Chiune Sugihara", "Raoul Wallenberg", "The Spitfire Ferry Pilot",
   "The Blitz Air-Raid Warden", "The Mulberry Harbour Engineer", "The Dunkirk Little Ship", "The Dowding System Plotter",
   "The Navajo Code Talker", "The Normandy Pathfinder", "The Billeting Officer", "Hippocrates of Cos",
   "Claudius Galen", "Ibn Sina", "Al-Razi", "Ibn al-Nafis",
   "Lady Grace Mildmay", "Thomas Sydenham", "Nicholas Culpeper", "Ambroise Pare",
   "John Hunter", "Elizabeth Garrett Anderson", "Sophia Jex-Blake", "Ignaz Semmelweis",
   "Paul Ehrlich", "Sahachiro Hata", "Gerhard Domagk", "Archibald McIndoe",
-  "Marie Curie", "Irene Joliot-Curie", "Francis Crick", "James Watson",
+  "Marie Curie", "Irene Joliot-Curie", "Francis Crick",
   "Maurice Wilkins", "Dorothy Hodgkin", "Tu Youyou", "Charles Drew",
   "Dame Cicely Saunders", "Willem Kolff", "Christiaan Barnard", "Patrick Steptoe",
   "Jean Purdy", "The Monastery Herbalist", "The Guild Barber-Surgeon", "The Tudor Apothecary",
@@ -82,7 +84,7 @@ const MASTER_CALLSIGN_POOL = [
   "Thomas More", "William Tyndale", "Thomas Cranmer", "John Blanke",
   "Jacques Francis", "Diego the Circumnavigator", "Catalina of Motril", "Bess of Hardwick",
   "William Shakespeare", "Christopher Marlowe", "Ben Jonson", "Nicholas Hilliard",
-  "John Dee", "Martin Frobisher", "John Hawkins", "Richard Hakluyt",
+  "John Dee", "Martin Frobisher", "Richard Hakluyt",
   "Ralph Lane", "Thomas Harriot", "Manteo of Croatoan", "John Hampden",
   "John Pym", "Sir Thomas Fairfax", "Lucy Hutchinson", "Brilliana Harley",
   "Aphra Behn", "John Lilburne", "Richard Overton", "Gerrard Winstanley",
@@ -109,7 +111,7 @@ const MASTER_CALLSIGN_POOL = [
   "Constance Baker Motley", "Ella Baker", "Fannie Lou Hamer", "Diane Nash",
   "John Lewis", "Ruby Bridges", "Elizabeth Eckford", "Minnijean Brown",
   "Septima Clark", "Jo Ann Robinson", "Claudette Colvin", "Bayard Rustin",
-  "Coretta Scott King", "Dorothy Height", "Shirley Chisholm", "Fred Hampton",
+  "Coretta Scott King", "Dorothy Height", "Shirley Chisholm",
   "Cesar Chavez", "Dolores Huerta", "Chief Joseph", "Red Cloud",
   "Sitting Bull", "Crazy Horse", "Black Kettle", "Little Crow",
   "Sacagawea", "Sarah Winnemucca", "Suzette La Flesche", "Susan La Flesche Picotte",
@@ -656,7 +658,7 @@ function computeDuelMaterialAdjudication(board) {
   };
 }
 
-export async function handleChessSyncRequest(request, env) {
+export async function handleChessSyncRequest(request, env, ctx = null) {
   const secHeaders = buildSecurityHeaders(request.headers.get('origin'));
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: secHeaders });
@@ -677,6 +679,199 @@ export async function handleChessSyncRequest(request, env) {
   const siegeBoardKey = scopedKey('siege_leaderboard_v1', roomParam);
   const recallBoardKey = scopedKey('recall_leaderboard_v1', roomParam);
   const schoolBoardKey = scopedKey('school_rankings_v1', roomParam);
+  const podiumAudioKey = scopedKey('school_podium_audio_v1', roomParam);
+
+  const PODIUM_COOLDOWN_MS = 90 * 60 * 1000;
+  const PODIUM_VOICES = [
+    {
+      id: 'voice_inkr8t8ddbka',
+      style: 'warm, clear, unhurried British history teacher and documentary narrator',
+    },
+    {
+      id: 'voice_tczb0ecz48f4',
+      style: 'warm, clear, unhurried British history teacher and documentary narrator',
+    },
+  ];
+
+  function sanitizePodiumAudioForPublic(pa) {
+    if (!pa || typeof pa !== 'object') return null;
+    return {
+      id: String(pa.id || ''),
+      callsigns: Array.isArray(pa.callsigns) ? pa.callsigns.slice(0, 3) : [],
+      transcript: String(pa.transcript || ''),
+      updatedAt: Number(pa.updatedAt || 0),
+      hasAudio: Boolean(pa.hasAudio && pa.id),
+    };
+  }
+
+  function decodeBase64ToBytes(b64) {
+    const bin = atob(b64);
+    const len = bin.length;
+    const bytes = new Uint8Array(len);
+    for (let i = 0; i < len; i++) {
+      bytes[i] = bin.charCodeAt(i);
+    }
+    return bytes;
+  }
+
+  async function maybeGenerateTopThreeAudio(board, { force = false } = {}) {
+    const apiKey = String(env?.GEMINI_API_KEY || '').trim();
+    if (!apiKey || !board || !Array.isArray(board.entries)) return null;
+
+    const top3 = [...board.entries]
+      .filter((e) => e && e.callsign && (Number(e.seasonPts) || 0) > 0)
+      .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
+      .slice(0, 3);
+    if (top3.length < 2) return null;
+
+    const topThreeKey = top3.map((e) => e.callsign).join('|');
+    const prevMeta = board.podiumAudio || {};
+    const prevUpdatedAt = Number(prevMeta.updatedAt || 0);
+    if (!force) {
+      if (topThreeKey === prevMeta.topThreeKey) return null;
+      if (prevUpdatedAt > 0 && Date.now() - prevUpdatedAt < PODIUM_COOLDOWN_MS) return null;
+    }
+
+    const prevCursors =
+      prevMeta.factCursorByCallsign && typeof prevMeta.factCursorByCallsign === 'object'
+        ? { ...prevMeta.factCursorByCallsign }
+        : {};
+    const nextCursors = { ...prevCursors };
+
+    const spotlightPayload = top3.map((e, idx) => {
+      const info = CALLSIGN_AUDIO_FACTS[e.callsign] || { era: '', dates: '', facts: [] };
+      const facts = Array.isArray(info.facts) && info.facts.length > 0 ? info.facts : [];
+      const prevCursor = typeof prevCursors[e.callsign] === 'number' ? prevCursors[e.callsign] : -1;
+      const nextCursor = facts.length > 0 ? (prevCursor + 1) % facts.length : 0;
+      nextCursors[e.callsign] = nextCursor;
+      return {
+        place: idx === 0 ? 'first place' : idx === 1 ? 'second place' : 'third place',
+        callsign: e.callsign,
+        points: Number(e.seasonPts) || 0,
+        era: info.era || '',
+        dates: info.dates || '',
+        freshHistoricalFact: facts[nextCursor] || '',
+      };
+    });
+
+    const scriptPrompt = `Write a short, warm, British BBC-style school history bulletin (strictly 55 to 70 words total) announcing the current top ${top3.length} academic revision leaders.
+
+STRICT RULES:
+1. Third-person documentary narrator voice only.
+2. NEVER include hashtags (#), abbreviations like "pts" or "Y10", House names, emojis, or narrator/voice credits.
+3. Spell out ordinals ("first place", "second place", "third place"), numbers, and years naturally for broadcast speech (e.g. "eight hundred and forty points", "nineteen seventeen").
+4. Weave in the exact \`freshHistoricalFact\` for each scholar so pupils learn something new every time the podium changes.
+
+CURRENT LEADERS:
+${JSON.stringify(spotlightPayload, null, 2)}
+
+Return ONLY the spoken script text with no quotes or markdown.`;
+
+    let transcript = '';
+    try {
+      const scriptRes = await fetch(
+        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+        {
+          method: 'POST',
+          headers: {
+            'x-goog-api-key': apiKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            contents: [{ role: 'user', parts: [{ text: scriptPrompt }] }],
+            generationConfig: { temperature: 0.35, maxOutputTokens: 220 },
+          }),
+        },
+      );
+      if (!scriptRes.ok) return null;
+      const scriptJson = await scriptRes.json();
+      transcript = String(scriptJson?.candidates?.[0]?.content?.parts?.[0]?.text || '')
+        .replace(/#(\d+)/g, '$1')
+        .replace(/\s+/g, ' ')
+        .trim();
+    } catch {
+      return null;
+    }
+    if (!transcript) return null;
+
+    const nextVoiceIdx = ((Number(prevMeta.voiceIndex) || 0) + 1) % PODIUM_VOICES.length;
+    const voice = PODIUM_VOICES[nextVoiceIdx];
+
+    let audioBase64 = '';
+    for (const modelName of ['gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-tts']) {
+      try {
+        const ttsRes = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+          method: 'POST',
+          headers: {
+            'x-goog-api-key': apiKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            model: modelName,
+            store: false,
+            input: [
+              {
+                type: 'user_input',
+                content: [
+                  {
+                    type: 'text',
+                    text: `${transcript} <short pause>`,
+                    annotations: [{ type: 'speech_metadata', style: voice.style }],
+                  },
+                ],
+              },
+            ],
+            response_format: { type: 'audio' },
+            generation_config: {
+              speech_config: [{ voice: voice.id }],
+            },
+          }),
+        });
+        if (!ttsRes.ok) continue;
+        const ttsJson = await ttsRes.json();
+        const audioPart = (ttsJson.steps || [])
+          .filter((s) => s.type === 'model_output')
+          .flatMap((s) => s.content || [])
+          .filter((c) => c.type === 'audio')
+          .pop();
+        if (audioPart?.data) {
+          audioBase64 = audioPart.data;
+          break;
+        }
+      } catch {
+        // try next TTS model
+      }
+    }
+
+    if (!audioBase64) return null;
+
+    const nowTs = Date.now();
+    const audioId = `pa_${nowTs}`;
+    await writeStoreAndMemory(kv, podiumAudioKey, {
+      id: audioId,
+      mimeType: 'audio/wav',
+      dataBase64: audioBase64,
+      updatedAt: nowTs,
+    });
+
+    const podiumAudio = {
+      id: audioId,
+      topThreeKey,
+      callsigns: top3.map((e) => e.callsign),
+      transcript,
+      updatedAt: nowTs,
+      voiceIndex: nextVoiceIdx,
+      factCursorByCallsign: nextCursors,
+      hasAudio: true,
+    };
+
+    const latestBoard = await readAndNormalizeSchoolBoard();
+    await writeStoreAndMemory(kv, schoolBoardKey, {
+      ...latestBoard,
+      podiumAudio,
+    });
+    return podiumAudio;
+  }
 
   function maybePullCivilWarRope(clubSession, { house, pts = 3, label = '', allianceOverride = null }) {
     if (!clubSession || clubSession.activeMode !== 'civilwar' || !clubSession.civilWar) {
@@ -1496,10 +1691,17 @@ export async function handleChessSyncRequest(request, env) {
       updatedAt: Date.now(),
     };
     await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+    if (grantedPts > 0) {
+      const audioJob = maybeGenerateTopThreeAudio(nextBoard).catch(() => null);
+      if (ctx && typeof ctx.waitUntil === 'function') {
+        ctx.waitUntil(audioJob);
+      }
+    }
     return {
       ok: true,
       board: {
         ...nextBoard,
+        podiumAudio: sanitizePodiumAudioForPublic(nextBoard.podiumAudio),
         entries: sanitizeSchoolEntriesForPublic(trimmed),
       },
     };
@@ -1806,6 +2008,26 @@ export async function handleChessSyncRequest(request, env) {
     const clubFeed = Array.isArray(feedBox?.items) ? feedBox.items : [];
     const botStats = botBox?.bots && typeof botBox.bots === 'object' ? botBox.bots : {};
 
+    if (actionParam === 'school_podium_audio') {
+      const audioBox = await readStoreOrMemory(kv, podiumAudioKey, null);
+      if (!audioBox?.dataBase64) {
+        return new Response(JSON.stringify({ ok: false, error: 'No podium audio cached yet.' }), {
+          status: 404,
+          headers: secHeaders,
+        });
+      }
+      const bytes = decodeBase64ToBytes(audioBox.dataBase64);
+      const audioHeaders = {
+        ...secHeaders,
+        'Content-Type': audioBox.mimeType || 'audio/wav',
+        'Cache-Control': 'public, max-age=3600',
+      };
+      delete audioHeaders.Pragma;
+      delete audioHeaders.Expires;
+      delete audioHeaders['Surrogate-Control'];
+      return new Response(bytes, { status: 200, headers: audioHeaders });
+    }
+
     if (actionParam === 'school_rankings') {
       const [board, reservedChessCallsigns] = await Promise.all([
         readAndNormalizeSchoolBoard(),
@@ -1818,6 +2040,7 @@ export async function handleChessSyncRequest(request, env) {
           weekKey: board.weekKey,
           chessClaimWindowUntil: Number(board.chessClaimWindowUntil || 0),
           reservedChessCallsigns,
+          podiumAudio: sanitizePodiumAudioForPublic(board.podiumAudio),
           entries: sanitizeSchoolEntriesForPublic(board.entries),
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           alumniHall: Array.isArray(board.alumniHall) ? board.alumniHall : [],
@@ -3785,6 +4008,7 @@ export async function handleChessSyncRequest(request, env) {
           weekKey: claimRes.board.weekKey,
           chessClaimWindowUntil: Number(claimRes.board.chessClaimWindowUntil || 0),
           reservedChessCallsigns,
+          podiumAudio: claimRes.board.podiumAudio || null,
           entries: claimRes.board.entries,
           houseTotals: claimRes.board.houseTotals,
           alumniHall: Array.isArray(claimRes.board.alumniHall) ? claimRes.board.alumniHall : [],
@@ -3885,6 +4109,7 @@ export async function handleChessSyncRequest(request, env) {
           weekKey: syncRes.board.weekKey,
           chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
           reservedChessCallsigns,
+          podiumAudio: syncRes.board.podiumAudio || null,
           entries: syncRes.board.entries,
           houseTotals: syncRes.board.houseTotals,
           alumniHall: Array.isArray(syncRes.board.alumniHall) ? syncRes.board.alumniHall : [],
@@ -4097,6 +4322,7 @@ export async function handleChessSyncRequest(request, env) {
           weekKey: syncRes.board.weekKey,
           chessClaimWindowUntil: Number(syncRes.board.chessClaimWindowUntil || 0),
           reservedChessCallsigns,
+          podiumAudio: syncRes.board.podiumAudio || null,
           entries: syncRes.board.entries,
           houseTotals: syncRes.board.houseTotals,
           alumniHall: Array.isArray(syncRes.board.alumniHall) ? syncRes.board.alumniHall : [],
@@ -4757,6 +4983,34 @@ export async function handleChessSyncRequest(request, env) {
       );
     }
 
+    if (effectiveAction === 'school_refresh_podium_audio') {
+      const board = await readAndNormalizeSchoolBoard();
+      const podiumAudio = await maybeGenerateTopThreeAudio(board, { force: true });
+      if (!podiumAudio) {
+        return new Response(
+          JSON.stringify({
+            ok: false,
+            error: 'Requires at least 2 scored scholars and GEMINI_API_KEY configured in Cloudflare.',
+          }),
+          { status: 400, headers: secHeaders },
+        );
+      }
+      const refreshedBoard = await readAndNormalizeSchoolBoard();
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: refreshedBoard.academicYear,
+          weekKey: refreshedBoard.weekKey,
+          podiumAudio: sanitizePodiumAudioForPublic(podiumAudio),
+          entries: sanitizeSchoolEntriesForPublic(refreshedBoard.entries),
+          houseTotals: refreshedBoard.houseTotals,
+          alumniHall: Array.isArray(refreshedBoard.alumniHall) ? refreshedBoard.alumniHall : [],
+          updatedAt: refreshedBoard.updatedAt || 0,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
     if (effectiveAction === 'clear_join_requests') {
       const idsToClear = Array.isArray(parsedPayload.requestIds)
         ? new Set(parsedPayload.requestIds)
@@ -4823,18 +5077,18 @@ export async function handleChessSyncRequest(request, env) {
 
 // Cloudflare Pages Functions exports
 export async function onRequestOptions(context) {
-  return handleChessSyncRequest(context.request, context.env);
+  return handleChessSyncRequest(context.request, context.env, context);
 }
 export async function onRequestGet(context) {
-  return handleChessSyncRequest(context.request, context.env);
+  return handleChessSyncRequest(context.request, context.env, context);
 }
 export async function onRequestPost(context) {
-  return handleChessSyncRequest(context.request, context.env);
+  return handleChessSyncRequest(context.request, context.env, context);
 }
 
 // Cloudflare Workers default export
 export default {
-  async fetch(request, env) {
-    return handleChessSyncRequest(request, env);
+  async fetch(request, env, ctx) {
+    return handleChessSyncRequest(request, env, ctx);
   },
 };

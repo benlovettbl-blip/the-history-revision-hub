@@ -12,6 +12,7 @@
 
 import './school_rankings.css';
 import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../data/historical_callsigns.js';
+import { getAssetUrl } from './assets.js';
 import { getScopedChessEndpoint, getStaffSyncAuthHeader } from './staff_auth.js';
 import { SIEGE_HOUSES, checkSafeThreeInitials } from '../arcade/games/siege_leaderboard.js';
 
@@ -486,10 +487,65 @@ async function runStaffModerationAction(action, payload = {}) {
    SHARED STATE & HELPERS (FULL-PAGE HUB + QUICK-PEEK MODAL)
    ========================================================================== */
 
+let callsignDossiersCache = null;
+let callsignDossiersPromise = null;
+
+export async function loadCallsignDossiers() {
+  if (callsignDossiersCache) return callsignDossiersCache;
+  if (callsignDossiersPromise) return callsignDossiersPromise;
+  if (typeof fetch !== 'function') return {};
+  const url = getAssetUrl('/data/callsign_dossiers.json') || '/data/callsign_dossiers.json';
+  callsignDossiersPromise = fetch(url, { headers: { Accept: 'application/json' } })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (data && typeof data === 'object') {
+        callsignDossiersCache = data;
+        return data;
+      }
+      return {};
+    })
+    .catch(() => ({}))
+    .finally(() => {
+      callsignDossiersPromise = null;
+    });
+  return callsignDossiersPromise;
+}
+
+export function getCallsignDossierSync(callsign) {
+  if (!callsign || !callsignDossiersCache) return null;
+  if (callsignDossiersCache[callsign]) return callsignDossiersCache[callsign];
+  const lower = String(callsign).trim().toLowerCase();
+  const matchedKey = Object.keys(callsignDossiersCache).find((k) => k.toLowerCase() === lower);
+  return matchedKey ? callsignDossiersCache[matchedKey] : null;
+}
+
+export function formatOrdinalRank(n) {
+  const num = Math.max(1, Math.round(Number(n) || 1));
+  const mod100 = num % 100;
+  if (mod100 >= 11 && mod100 <= 13) return `${num}th`;
+  const mod10 = num % 10;
+  if (mod10 === 1) return `${num}st`;
+  if (mod10 === 2) return `${num}nd`;
+  if (mod10 === 3) return `${num}rd`;
+  return `${num}th`;
+}
+
+function computeMonogram(name) {
+  const words = String(name || '')
+    .replace(/^The\s+/i, '')
+    .replace(/[^A-Za-z0-9\s-]/g, '')
+    .trim()
+    .split(/[\s-]+/)
+    .filter(Boolean);
+  if (words.length === 0) return 'HR';
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase();
+}
+
 const PILLAR_META = {
   academic: {
     id: 'academic',
-    label: '🎓 Academic Overall',
+    label: 'Academic Overall',
     shortLabel: 'Academic',
     unitLabel: 'Academic Pts',
     description:
@@ -497,15 +553,15 @@ const PILLAR_META = {
   },
   weekly: {
     id: 'weekly',
-    label: '🔥 This Week',
+    label: 'This Week',
     shortLabel: 'Weekly',
     unitLabel: 'Weekly Pts',
     description:
-      'Live 7-day sprint leaderboard (resets every Monday) — gives every scholar a fresh shot at #1 each week.',
+      'Live 7-day sprint leaderboard (resets every Monday) — gives every scholar a fresh shot at 1st place each week.',
   },
   quiz: {
     id: 'quiz',
-    label: '🧠 Quizzing & Study',
+    label: 'Quizzing & Study',
     shortLabel: 'Quizzing',
     unitLabel: 'Quiz & Study Pts',
     description:
@@ -513,7 +569,7 @@ const PILLAR_META = {
   },
   blitz: {
     id: 'blitz',
-    label: '⚡ Rapid Blitz',
+    label: 'Rapid Blitz',
     shortLabel: 'Blitz',
     unitLabel: 'Blitz Pts',
     description:
@@ -521,7 +577,7 @@ const PILLAR_META = {
   },
   siege: {
     id: 'siege',
-    label: '🏰 Siege Defense',
+    label: 'Siege Defense',
     shortLabel: 'Siege',
     unitLabel: 'Siege Pts',
     description:
@@ -529,7 +585,7 @@ const PILLAR_META = {
   },
   chess: {
     id: 'chess',
-    label: '♟️ Chess Club',
+    label: 'Chess Club',
     shortLabel: 'Chess',
     unitLabel: 'Chess XP',
     description:
@@ -537,7 +593,7 @@ const PILLAR_META = {
   },
   alumni: {
     id: 'alumni',
-    label: '🏛️ Hall of Fame',
+    label: 'Hall of Fame',
     shortLabel: 'Alumni',
     unitLabel: 'Final Pts',
     description:
@@ -558,6 +614,8 @@ let rankingsState = {
   loginPrefill: null, // { callsign, yearGroup, house }
   statusMsg: null, // { ok, text }
   isRefreshing: false,
+  transcriptOpen: false,
+  audioPlaying: false,
 };
 
 function isStaffActive() {
@@ -737,40 +795,66 @@ function computeFilteredEntries(board, isKs2) {
     );
 }
 
-function buildBreakdownHtml(e, pillar) {
-  const parts = [];
+function buildBreakdownHtml(e, pillar, maxPills = 99) {
+  const pills = [];
   const pureQuiz = Number(e.quizPts) || 0;
   const pureStudy = Number(e.studyPts) || 0;
   const quizPts = getQuizTotalPts(e);
+  const addPill = (kind, label) => {
+    pills.push(`<span class="wsr-clue-pill wsr-clue-${kind}">${label}</span>`);
+  };
+
   if (pillar === 'chess') {
-    parts.push(`♟️ ${(Number(e.chessPts) || 0).toLocaleString()} Chess XP`);
+    addPill('chess', `Chess ${(Number(e.chessPts) || 0).toLocaleString()} XP`);
   } else if (pillar === 'quiz' || pillar === 'study') {
-    if (pureQuiz > 0) parts.push(`🧠 ${pureQuiz} quiz`);
-    if (pureStudy > 0) parts.push(`📖 ${pureStudy} explore`);
-    if (!pureQuiz && !pureStudy) parts.push(`🧠 ${getQuizzesCompletedCount(e)} rounds`);
-    if (e.weeklyPts) parts.push(`🔥 ${e.weeklyPts} wk`);
+    if (pureQuiz > 0) addPill('quiz', `Quiz ${pureQuiz}`);
+    if (pureStudy > 0) addPill('explore', `Explore ${pureStudy}`);
+    if (!pureQuiz && !pureStudy) addPill('quiz', `${getQuizzesCompletedCount(e)} rounds`);
+    if (e.weeklyPts) addPill('blitz', `Week ${e.weeklyPts}`);
   } else if (pillar === 'blitz') {
-    parts.push(`⚡ ${(Number(e.blitzPts) || 0).toLocaleString()} pts`);
-    if (Number(e.maxCombo) > 0) parts.push(`🔥 ${e.maxCombo}× streak`);
+    addPill('blitz', `Blitz ${(Number(e.blitzPts) || 0).toLocaleString()}`);
+    if (Number(e.maxCombo) > 0) addPill('streak', `${e.maxCombo}x streak`);
   } else if (pillar === 'siege') {
-    parts.push(`🏰 ${(Number(e.siegePts) || 0).toLocaleString()} pts`);
-    if (Number(e.bestWave) > 0) parts.push(`🌊 Wave ${e.bestWave}`);
+    addPill('siege', `Siege ${(Number(e.siegePts) || 0).toLocaleString()}`);
+    if (Number(e.bestWave) > 0) addPill('streak', `Wave ${e.bestWave}`);
   } else if (pillar === 'alumni') {
-    if (e.academicYear) parts.push(`🎓 Class of ${escapeHtml(e.academicYear)}`);
-    if (quizPts) parts.push(`🧠${quizPts}`);
-    if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
-    if (e.siegePts) parts.push(`🏰${e.siegePts}`);
+    if (e.academicYear) addPill('chess', `Class of ${escapeHtml(e.academicYear)}`);
+    if (quizPts) addPill('quiz', `Quiz ${quizPts}`);
+    if (e.blitzPts) addPill('blitz', `Blitz ${e.blitzPts}`);
+    if (e.siegePts) addPill('siege', `Siege ${e.siegePts}`);
   } else {
-    if (pureQuiz) parts.push(`🧠${pureQuiz}`);
-    if (pureStudy) parts.push(`📖${pureStudy}`);
-    if (e.blitzPts) parts.push(`⚡${e.blitzPts}`);
-    if (e.siegePts) parts.push(`🏰${e.siegePts}`);
-    if (pillar === 'weekly' && Number(e.maxCombo) > 0) parts.push(`🔥${e.maxCombo}×`);
-    if (parts.length === 0 && Number(e.chessPts) > 0) {
-      parts.push(`♟️${Number(e.chessPts)} Chess XP`);
+    if (pureQuiz) addPill('quiz', `Quiz ${pureQuiz}`);
+    if (pureStudy) addPill('explore', `Explore ${pureStudy}`);
+    if (e.blitzPts) addPill('blitz', `Blitz ${e.blitzPts}`);
+    if (e.siegePts) addPill('siege', `Siege ${e.siegePts}`);
+    if (pillar === 'weekly' && Number(e.maxCombo) > 0) addPill('streak', `${e.maxCombo}x streak`);
+    if (pills.length === 0 && Number(e.chessPts) > 0) {
+      addPill('chess', `Chess ${Number(e.chessPts)} XP`);
     }
   }
-  return parts.join(' &bull; ') || 'Ready to climb';
+  if (pills.length === 0) {
+    return '<span class="wsr-clue-pill wsr-clue-chess">Ready to climb</span>';
+  }
+  return `<div class="wsr-clue-list">${pills.slice(0, maxPills).join('')}</div>`;
+}
+
+function buildSignupTeaserInnerHtml(callsign) {
+  if (!callsign) {
+    return '<span style="color:#94a3b8;">Select any Historical Callsign above to preview who they were before locking your handle.</span>';
+  }
+  const d = getCallsignDossierSync(callsign);
+  if (!d) {
+    return `<strong style="color:#fde68a;">${escapeHtml(callsign)}</strong> — click <strong>Read profile</strong> to discover their story.`;
+  }
+  const safeAttr = escapeHtml(callsign).replace(/'/g, "\\'");
+  return `
+    <span style="flex:1 1 240px;min-width:0;">
+      <strong style="color:#fde68a;">${escapeHtml(callsign)} (${escapeHtml(d.era || '')}):</strong> ${escapeHtml(d.teaser || '')}
+    </span>
+    <button type="button" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" style="border:none;background:none;color:#38bdf8;font-weight:800;cursor:pointer;padding:0;font-size:inherit;white-space:nowrap;">
+      Read profile →
+    </button>
+  `;
 }
 
 function getSavedPinnedCourseCount() {
@@ -813,31 +897,33 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
 
     let chaseHint =
       myChess > 0
-        ? `♟️ You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab! Browse a lesson or play a Quiz, Blitz, or Siege round to climb the Academic Ladder.`
-        : 'Explore a lesson (+5 pts) or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb!';
+        ? `You have <strong>${myChess.toLocaleString()} Chess XP</strong> on the Chess Club tab. Browse a lesson or play a Quiz, Blitz, or Siege round to climb the Academic Ladder.`
+        : 'Explore a lesson (+15 pts) or play any Quiz, Flashcard deck, Arcade game, Rapid Blitz, or Siege round to climb.';
     if (myIdx === 0 && mySeason > 0) {
-      chaseHint = '👑 You currently hold #1 on the Whole-School Academic Ladder!';
+      chaseHint = 'You currently hold 1st place on the Whole-School Academic Ladder.';
     } else if (myIdx > 0 && mySeason > 0) {
       const above = allAcademic[myIdx - 1];
       const gap = Math.max(1, getAcademicSeasonTotal(above) - mySeason);
-      chaseHint = `Only <strong>${gap.toLocaleString()} pts</strong> behind <strong>#${myIdx}</strong> (${escapeHtml(above.callsign)}) — keep climbing!`;
+      chaseHint = `Only <strong>${gap.toLocaleString()} pts</strong> behind <strong>${formatOrdinalRank(myIdx)}</strong> (${escapeHtml(above.callsign)}) — keep climbing!`;
     }
 
+    const safeMyCallsignAttr = escapeHtml(passport.callsign).replace(/'/g, "\\'");
     standingHtml = `
       <div class="wsr-my-standing">
         <div class="wsr-my-standing-id">
           <div class="wsr-my-standing-name">
-            <span>🪪 ${escapeHtml(passport.callsign)}</span>
+            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
+            <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">Bio</button>
             <span style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,0.2);color:#7dd3fc;">${escapeHtml(passport.yearGroup)}</span>
             <span class="wsr-house-badge" style="border-color:${myHouse.border};background:${myHouse.badgeBg};color:${myHouse.text};">
-              ${myHouse.icon} ${myHouse.name}
+              ${myHouse.name}
             </span>
           </div>
           <div class="wsr-my-standing-hint">${chaseHint}</div>
         </div>
         <div class="wsr-my-standing-metrics">
           <div class="wsr-my-metric">
-            <strong>${myIdx >= 0 && mySeason > 0 ? `#${myIdx + 1}` : '—'}</strong>
+            <strong>${myIdx >= 0 && mySeason > 0 ? formatOrdinalRank(myIdx + 1) : '—'}</strong>
             <span>School Rank</span>
           </div>
           <div class="wsr-my-metric">
@@ -869,10 +955,10 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
 
   return `
     ${standingHtml}
-    <details class="wsr-passport-box" id="wsr-passport-box" ${rankingsState.passportOpen || !passport.callsign ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
+    <details class="wsr-passport-box" id="wsr-passport-box" ${rankingsState.passportOpen ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
       <summary class="wsr-passport-summary">
         <div>
-          <strong style="color:#38bdf8;font-size:0.86rem;">🪪 My Unified Pupil Passport:</strong>
+          <strong style="color:#38bdf8;font-size:0.86rem;">My Pupil Passport:</strong>
           <span style="color:#f8fafc;font-weight:700;font-size:0.86rem;margin-left:6px;">${passportSummaryLabel}</span>
         </div>
         <span style="font-size:0.75rem;font-weight:800;color:#7dd3fc;">
@@ -913,6 +999,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true 
             </select>
           </div>
           <div id="wsr-callsign-taken-hint" style="display:none;margin-top:6px;font-size:0.76rem;font-weight:700;color:#fde68a;line-height:1.4;"></div>
+          <div id="wsr-signup-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml(formCallsign)}</div>
         </div>
         <div class="wsr-field">
           <label for="wsr-inp-year">Year Group</label>
@@ -996,11 +1083,11 @@ function buildHouseCupHtml(board, isKs2) {
               title="Click to filter the leaderboard to House ${h.name}"
             >
               <div class="wsr-house-card-top" style="color:${h.text};">
-                <strong>${h.icon} ${h.name}</strong>
+                <strong>${h.name}</strong>
                 ${
                   idx === 0 && pts > 0
-                    ? '<span style="font-size:0.66rem;font-weight:900;color:#fde68a;">👑 #1 LEADING</span>'
-                    : `<span style="font-size:0.68rem;font-weight:800;opacity:0.85;">${pts > 0 ? `#${idx + 1}` : '—'}</span>`
+                    ? '<span style="font-size:0.66rem;font-weight:900;color:#fde68a;">1st Leading</span>'
+                    : `<span style="font-size:0.68rem;font-weight:800;opacity:0.85;">${pts > 0 ? formatOrdinalRank(idx + 1) : '—'}</span>`
                 }
               </div>
               <div class="wsr-house-card-pts">
@@ -1021,8 +1108,129 @@ function buildHouseCupHtml(board, isKs2) {
   `;
 }
 
-function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = true } = {}) {
-  const allMatches = computeFilteredEntries(board, isKs2);
+function buildFallbackPodiumTranscript(topThree) {
+  if (!Array.isArray(topThree) || topThree.length < 2) return '';
+  const ordinals = ['first place', 'second place', 'third place'];
+  return topThree
+    .slice(0, 3)
+    .map((e, idx) => {
+      const d = getCallsignDossierSync(e.callsign);
+      const fact = d?.audioFacts?.[0] || d?.teaser || '';
+      const ptsWord = `${(Number(e.displayPts) || 0).toLocaleString()} points`;
+      return `In ${ordinals[idx]} is ${e.callsign} on ${ptsWord}.${fact ? ` ${fact}` : ''}`;
+    })
+    .join(' ');
+}
+
+function buildPodiumAudioBarHtml(board, topThree) {
+  if (
+    rankingsState.pillar !== 'academic' ||
+    rankingsState.yearFilter !== 'ALL' ||
+    rankingsState.houseFilter !== 'ALL' ||
+    rankingsState.searchQuery.trim() ||
+    topThree.length < 2
+  ) {
+    return '';
+  }
+
+  const pa = board?.podiumAudio || null;
+  const names = (pa?.callsigns?.length >= 2 ? pa.callsigns : topThree.map((e) => e.callsign))
+    .filter(Boolean)
+    .slice(0, 3);
+  const transcript = String(pa?.transcript || '').trim() || buildFallbackPodiumTranscript(topThree);
+  const hasLiveAudio = Boolean((pa?.hasAudio && pa?.id) || (typeof window !== 'undefined' && window.__LOCAL_PODIUM_AUDIO_URL__));
+
+  if (!hasLiveAudio && !transcript) return '';
+
+  return `
+    <div class="wsr-podium-audio-bar ${rankingsState.audioPlaying ? 'is-playing' : ''}" id="wsr-podium-audio-bar">
+      <div class="wsr-audio-left">
+        <div class="wsr-eq" aria-hidden="true">
+          <span class="wsr-eq-bar"></span>
+          <span class="wsr-eq-bar" style="height:7px;"></span>
+          <span class="wsr-eq-bar" style="height:10px;"></span>
+        </div>
+        <div style="min-width:0;font-size:0.77rem;line-height:1.35;">
+          <strong style="color:#fde68a;">Top-Three Historical Audio</strong>
+          <span style="color:#64748b;margin:0 5px;">&bull;</span>
+          <span style="color:#cbd5e1;">${names.map(escapeHtml).join(' &bull; ')}</span>
+        </div>
+      </div>
+
+      <div class="wsr-audio-controls">
+        ${
+          hasLiveAudio
+            ? `<button type="button" id="wsr-audio-play-btn" class="wsr-audio-play-btn" onclick="window.wsrTogglePodiumAudio();">
+                ${rankingsState.audioPlaying ? 'Pause' : 'Listen'}
+              </button>
+              <div class="wsr-audio-track" aria-hidden="true">
+                <div class="wsr-audio-fill" id="wsr-audio-fill"></div>
+              </div>
+              <span id="wsr-audio-timer" style="font-size:0.72rem;font-family:monospace;color:#94a3b8;">0:00</span>`
+            : ''
+        }
+        ${
+          transcript
+            ? `<button type="button" onclick="window.wsrTogglePodiumTranscript();" style="border:none;background:none;color:#7dd3fc;font-size:0.74rem;font-weight:800;cursor:pointer;padding:0;">
+                ${rankingsState.transcriptOpen ? 'Hide transcript' : 'Transcript'}
+              </button>`
+            : ''
+        }
+      </div>
+      ${
+        transcript && rankingsState.transcriptOpen
+          ? `<div class="wsr-audio-transcript">${escapeHtml(transcript)}</div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
+function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = true } = {}) {
+  const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
+  if (!showPodium || scoredMatches.length < 2 || rankingsState.searchQuery.trim()) return '';
+  const topThree = scoredMatches.slice(0, 3);
+  const placeBadges = ['1st Place · Prize Leader', '2nd Place', '3rd Place'];
+  const badgeColors = ['#fde68a', '#e2e8f0', '#fdba74'];
+  return `
+    <div class="wsr-podium-wrap">
+      <div class="wsr-podium" aria-label="Top ranked scholars">
+        ${topThree
+          .map((e, idx) => {
+            const rawName = String(e.callsign || 'Historical Scholar');
+            const displayHandle = escapeHtml(rawName);
+            const safeAttr = escapeHtml(rawName).replace(/'/g, "\\'");
+            const d = getCallsignDossierSync(rawName);
+            const subLine = d ? `${escapeHtml(d.era || '')} &bull; ${escapeHtml(d.dates || '')}` : '';
+            return `
+              <article class="wsr-podium-card place-${idx + 1}">
+                <div class="wsr-podium-rank" style="color:${badgeColors[idx] || '#fde68a'};">
+                  <span>${placeBadges[idx]}</span>
+                  <span style="color:#7dd3fc;">${escapeHtml(e.yearGroup || '—')}</span>
+                </div>
+                <div class="wsr-podium-name">
+                  <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
+                  <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">Bio</button>
+                </div>
+                ${subLine ? `<div class="wsr-podium-sub">${subLine}</div>` : ''}
+                <div class="wsr-podium-pts">
+                  ${e.displayPts.toLocaleString()} <span>${escapeHtml(activeMeta.unitLabel)}</span>
+                </div>
+                <div class="wsr-podium-meta">
+                  ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
+                </div>
+              </article>
+            `;
+          })
+          .join('')}
+      </div>
+      ${buildPodiumAudioBarHtml(board, topThree)}
+    </div>
+  `;
+}
+
+function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches = null } = {}) {
+  const allMatches = precomputedMatches || computeFilteredEntries(board, isKs2);
   const visibleRows = allMatches.slice(0, rankingsState.visibleLimit);
   const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
   const hasFilters =
@@ -1064,42 +1272,6 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
     `
     : '';
 
-  // Top-3 Podium Showcase (full page when >= 2 scored scholars and not text-searching)
-  let podiumHtml = '';
-  const scoredMatches = allMatches.filter((e) => rankingsState.pillar === 'alumni' || e.displayPts > 0);
-  if (showPodium && scoredMatches.length >= 2 && !rankingsState.searchQuery.trim()) {
-    const topThree = scoredMatches.slice(0, 3);
-    const medals = ['🥇 #1', '🥈 #2', '🥉 #3'];
-    podiumHtml = `
-      <div class="wsr-podium" aria-label="Top ranked scholars">
-        ${topThree
-          .map((e, idx) => {
-            const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
-            const displayHandle = escapeHtml(e.callsign || 'Historical Scholar');
-            return `
-              <div class="wsr-podium-card place-${idx + 1}">
-                <div class="wsr-podium-rank">
-                  <span>${medals[idx]}</span>
-                  <span style="color:#7dd3fc;">${escapeHtml(e.yearGroup || '—')}</span>
-                </div>
-                <div class="wsr-podium-name">${displayHandle}</div>
-                <div class="wsr-podium-pts">
-                  ${e.displayPts.toLocaleString()} <span>${escapeHtml(activeMeta.unitLabel)}</span>
-                </div>
-                <div class="wsr-podium-meta">
-                  <span class="wsr-house-badge" style="border-color:${h.border};background:${h.badgeBg};color:${h.text};">
-                    ${h.icon} ${h.name}
-                  </span>
-                  <span>${buildBreakdownHtml(e, rankingsState.pillar)}</span>
-                </div>
-              </div>
-            `;
-          })
-          .join('')}
-      </div>
-    `;
-  }
-
   const ptsHeader =
     rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
       ? 'Rounds'
@@ -1113,14 +1285,13 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
     visibleRows.length === 0
       ? `
         <div class="wsr-empty-state">
-          <div style="font-size:1.6rem;margin-bottom:6px;">🏆</div>
           No scholars match <strong>${escapeHtml(activeMeta.shortLabel)}</strong>${
             filterDescParts.length ? ` (${filterDescParts.join(', ')})` : ''
           } yet.<br />
           ${
             hasFilters
               ? `<button type="button" class="wsr-clear-btn" style="margin-top:10px;" onclick="window.wsrClearFilters();">Clear Filters to See Everyone</button>`
-              : 'Claim your Callsign above and complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to take <strong>#1</strong>!'
+              : 'Claim your Callsign and complete a 60%+ Quiz, Flashcard deck, Rapid Blitz, or Siege Defense round to take <strong>1st place</strong>.'
           }
         </div>
       `
@@ -1132,11 +1303,11 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
             </caption>
             <thead>
               <tr>
-                <th scope="col" style="width:74px;">Rank</th>
+                <th scope="col" style="width:74px;">Place</th>
                 <th scope="col">Historical Callsign</th>
                 <th scope="col" style="width:72px;">Year</th>
-                <th scope="col" style="width:138px;">House</th>
-                <th scope="col">Breakdown</th>
+                <th scope="col" style="width:132px;">House</th>
+                <th scope="col">Points Breakdown</th>
                 <th scope="col" class="col-num" style="width:118px;">${escapeHtml(ptsHeader)}</th>
                 ${staffOn && rankingsState.pillar !== 'alumni' ? '<th scope="col" class="col-num" style="width:128px;">Staff</th>' : ''}
               </tr>
@@ -1149,31 +1320,36 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
                   const rankLbl = !hasScore
                     ? '<span style="color:#64748b;font-weight:700;" title="Score points to earn a rank">—</span>'
                     : i === 0
-                      ? '🥇 #1'
+                      ? '<span class="wsr-rk-badge wsr-rk-1">1st</span>'
                       : i === 1
-                        ? '🥈 #2'
+                        ? '<span class="wsr-rk-badge wsr-rk-2">2nd</span>'
                         : i === 2
-                          ? '🥉 #3'
-                          : `#${i + 1}`;
+                          ? '<span class="wsr-rk-badge wsr-rk-3">3rd</span>'
+                          : `<span style="padding-left:6px;font-weight:800;color:#cbd5e1;font-variant-numeric:tabular-nums;">${i + 1}</span>`;
                   const isMe = Boolean(
                     passport.callsign &&
                       e.callsign &&
                       e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
                       e.yearGroup === passport.yearGroup,
                   );
-                  const displayHandle = escapeHtml(e.callsign || 'Historical Scholar');
+                  const rawHandle = String(e.callsign || 'Historical Scholar');
+                  const displayHandle = escapeHtml(rawHandle);
+                  const safeHandleAttr = escapeHtml(rawHandle).replace(/'/g, "\\'");
                   const lockIcon = e.pinLocked
-                    ? '<span title="Protected by 4-digit PIN" style="font-size:0.72rem;color:#34d399;margin-left:4px;">🔒</span>'
-                    : '<span title="Unclaimed PIN — claim above to lock!" style="font-size:0.72rem;color:#fbbf24;margin-left:4px;">🔓</span>';
+                    ? '<span title="Protected by 4-digit PIN" style="font-size:0.68rem;color:#34d399;margin-left:5px;font-weight:800;">PIN</span>'
+                    : '';
                   const multiDeviceBadge =
                     staffOn &&
                     Number(e.multiDeviceFlagAt || 0) > Date.now() - 7 * 24 * 60 * 60 * 1000
-                      ? '<span title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes" style="font-size:0.65rem;font-weight:800;color:#fde68a;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.55);border-radius:999px;padding:1px 6px;margin-left:5px;">⚠️ 2+ devices</span>'
+                      ? '<span title="Staff Alert: 2+ devices submitted quiz XP on this Callsign within 10 minutes" style="font-size:0.65rem;font-weight:800;color:#fde68a;background:rgba(245,158,11,0.22);border:1px solid rgba(251,191,36,0.55);border-radius:999px;padding:1px 6px;margin-left:5px;">2+ devices</span>'
                       : '';
                   const quickLoginBtn =
                     !isMe && e.callsign && rankingsState.pillar !== 'alumni'
-                      ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${escapeHtml(e.callsign).replace(/'/g, "\\'")}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
+                      ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
                       : '';
+                  const bioBtn = e.callsign
+                    ? `<button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');" title="Read about ${displayHandle}">Bio</button>`
+                    : '';
                   const metricDisplay =
                     rankingsState.sortBy === 'quizzes' || rankingsState.sortBy === 'lessons'
                       ? `${getQuizzesCompletedCount(e)}`
@@ -1185,28 +1361,28 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
 
                   return `
                     <tr class="${hasScore && i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}" ${isMe ? 'id="wsr-my-row"' : ''}>
-                      <td data-label="Rank" style="font-weight:900;white-space:nowrap;">${rankLbl}</td>
+                      <td data-label="Place" style="font-weight:900;white-space:nowrap;">${rankLbl}</td>
                       <th scope="row">
-                        <span>${displayHandle}</span>${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
+                        <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
                       </th>
                       <td data-label="Year" style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup || '—')}</td>
                       <td data-label="House">
                         <span class="wsr-house-badge" style="border-color:${h.border};background:${h.badgeBg};color:${h.text};">
-                          ${h.icon} ${h.name}
+                          ${h.name}
                         </span>
                       </td>
-                      <td data-label="Breakdown" style="font-size:0.77rem;color:#94a3b8;">
+                      <td data-label="Breakdown">
                         ${buildBreakdownHtml(e, rankingsState.pillar)}
                       </td>
-                      <td data-label="${escapeHtml(ptsHeader)}" class="col-num" style="font-weight:900;color:#ffffff;font-size:0.92rem;">
+                      <td data-label="${escapeHtml(ptsHeader)}" class="col-num" style="font-weight:900;color:#ffffff;font-size:0.92rem;font-variant-numeric:tabular-nums;">
                         ${metricDisplay}
                       </td>
                       ${
                         staffOn && rankingsState.pillar !== 'alumni'
                           ? `<td data-label="Staff" class="col-num">
                               <span style="display:inline-flex;gap:5px;justify-content:flex-end;">
-                                <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">🔓 PIN</button>
-                                <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">🗑️</button>
+                                <button type="button" class="wsr-staff-mini-btn" title="Unlock PIN so genuine pupil can claim a new 4-digit PIN" onclick="window.wsrStaffResetPin('${escapeHtml(e.id)}');">Unlock PIN</button>
+                                <button type="button" class="wsr-staff-mini-btn danger" title="Remove entry" onclick="window.wsrStaffDeleteEntry('${escapeHtml(e.id)}');">Delete</button>
                               </span>
                             </td>`
                           : ''
@@ -1231,7 +1407,6 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium = 
 
   return `
     ${activeFilterBanner}
-    ${podiumHtml}
     <div class="wsr-table-region">
       ${tableHtml}
     </div>
@@ -1248,6 +1423,7 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
     rankingsState.pillar = 'academic';
   }
   const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
+  const allMatches = computeFilteredEntries(board, isKs2);
 
   return `
     <section class="wsr-board-card" aria-label="School Rankings Leaderboards">
@@ -1282,6 +1458,14 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
         </span>
       </div>
 
+      <div id="wsr-podium-slot">
+        ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium })}
+      </div>
+
+      <div class="wsr-house-strip" aria-label="House Cup Standings and Filter">
+        ${buildHouseCupHtml(board, isKs2)}
+      </div>
+
       <div class="wsr-controls-wrap">
         <div class="wsr-controls-row">
           <div class="wsr-pill-group" role="group" aria-label="Filter by Year Group">
@@ -1308,7 +1492,7 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
               id="wsr-board-search"
               class="wsr-search-input"
               aria-label="Search Historical Callsign"
-              placeholder="🔍 Find a Callsign…"
+              placeholder="Find a Callsign…"
               value="${escapeHtml(rankingsState.searchQuery)}"
               oninput="window.wsrSetSearch(this.value);"
             />
@@ -1326,38 +1510,10 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
             </select>
           </div>
         </div>
-
-        <div class="wsr-controls-row">
-          <div class="wsr-pill-group" role="group" aria-label="Filter by House">
-            <span class="wsr-filter-label">House:</span>
-            <button
-              type="button"
-              class="wsr-pill ${rankingsState.houseFilter === 'ALL' ? 'active' : ''}"
-              aria-pressed="${rankingsState.houseFilter === 'ALL'}"
-              onclick="window.wsrSetHouse('ALL');"
-            >
-              All Houses
-            </button>
-            ${Object.values(SIEGE_HOUSES)
-              .map(
-                (h) => `
-                <button
-                  type="button"
-                  class="wsr-pill ${rankingsState.houseFilter === h.id ? 'active' : ''}"
-                  aria-pressed="${rankingsState.houseFilter === h.id}"
-                  onclick="window.wsrSetHouse('${h.id}');"
-                >
-                  ${h.icon} ${h.name}
-                </button>
-              `,
-              )
-              .join('')}
-          </div>
-        </div>
       </div>
 
       <div id="wsr-results-region" role="tabpanel" aria-labelledby="wsr-tab-${rankingsState.pillar}">
-        ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { showPodium })}
+        ${buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMatches: allMatches })}
       </div>
     </section>
   `;
@@ -1372,23 +1528,26 @@ function buildStaffStripHtml(board, staffOn) {
     return `
       <div class="wsr-staff-bar">
         <div>
-          <strong style="color:#ddd6fe;">🛡️ Staff Controls:</strong>
+          <strong style="color:#ddd6fe;">Staff Controls:</strong>
           <span style="color:#cbd5e1;margin-left:4px;">
             ${
               chessWindowMinsLeft > 0
-                ? `<strong style="color:#6ee7b7;">🟢 Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Club members can lock their Reserved Callsigns now!`
-                : 'Chess Club roster Callsigns are 🛡️ Protected against squatting until you open the 10-Min Claim Window.'
+                ? `<strong style="color:#6ee7b7;">Chess Club Claim Window OPEN (${chessWindowMinsLeft}m left)</strong> — Club members can lock their Reserved Callsigns now.`
+                : 'Chess Club roster Callsigns are protected until you open the 10-Min Claim Window.'
             }
           </span>
         </div>
         <div style="display:inline-flex;gap:8px;flex-wrap:wrap;">
           ${
             chessWindowMinsLeft > 0
-              ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">🔒 Close Chess Window</button>`
-              : `<button type="button" class="wsr-staff-mini-btn" style="border-color:#34d399;color:#a7f3d0;background:rgba(16,185,129,0.18);" onclick="window.wsrStaffToggleChessWindow(10);">♟️ Open 10-Min Chess Claim Window</button>`
+              ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">Close Chess Window</button>`
+              : `<button type="button" class="wsr-staff-mini-btn" style="border-color:#34d399;color:#a7f3d0;background:rgba(16,185,129,0.18);" onclick="window.wsrStaffToggleChessWindow(10);">Open 10-Min Chess Window</button>`
           }
+          <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
+            Refresh Podium Audio
+          </button>
           <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffNewTermReset();">
-            🍫 Reset Scores for New Term (Keep PINs)
+            Reset Scores for New Term
           </button>
         </div>
       </div>
@@ -1399,8 +1558,8 @@ function buildStaffStripHtml(board, staffOn) {
     return `
       <div class="wsr-staff-bar" style="border-color:#34d399;background:rgba(16,185,129,0.18);">
         <div>
-          <strong style="color:#6ee7b7;">🟢 Chess Club 10-Minute Claim Window is OPEN (${chessWindowMinsLeft}m left)!</strong>
-          <span style="color:#e2e8f0;margin-left:4px;">Chess Team: pick your Club Callsign below and lock your 4-digit PIN now!</span>
+          <strong style="color:#6ee7b7;">Chess Club 10-Minute Claim Window is OPEN (${chessWindowMinsLeft}m left)</strong>
+          <span style="color:#e2e8f0;margin-left:4px;">Chess Team: pick your Club Callsign and lock your 4-digit PIN now.</span>
         </div>
       </div>
     `;
@@ -1429,18 +1588,19 @@ function renderSchoolRankingsPageDOM() {
   );
   const totalScholars = eligibleEntries.length;
   const totalAcademicPts = eligibleEntries.reduce((acc, e) => acc + getAcademicSeasonTotal(e), 0);
+  const safeMyHandleAttr = passport.callsign ? escapeHtml(passport.callsign).replace(/'/g, "\\'") : '';
 
   container.innerHTML = `
     <div class="wsr-page" id="wsr-page-root">
       <header class="wsr-hero">
         <div class="wsr-hero-left">
           <div class="wsr-hero-overline">
-            <i class="fa-solid fa-trophy"></i>
-            <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'} &bull; Auto Year-Up 15 Aug</span>
+            <span class="wsr-race-pill">End-of-Term Chocolate Bar Race</span>
+            <span>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Years 3–6' : 'Years 6–11'}</span>
           </div>
-          <h1>🏆 School Rankings &amp; House Cup</h1>
+          <h1>School Rankings &amp; House Cup</h1>
           <p class="wsr-hero-sub">
-            Live whole-school leaderboards across <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong>, <strong>Siege Defense</strong>, and <strong>Chess Club</strong> — 100% anonymous Historical Callsigns protected by your own 4-digit PIN.
+            Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win the <strong>Large Chocolate Bar</strong>. Click any Callsign to discover who they were in history.
           </p>
         </div>
 
@@ -1448,7 +1608,7 @@ function renderSchoolRankingsPageDOM() {
           <div class="wsr-hero-stats">
             <div class="wsr-stat-chip">
               <span class="wsr-stat-chip-val">${totalScholars.toLocaleString()}</span>
-              <span class="wsr-stat-chip-lbl">Active Scholars</span>
+              <span class="wsr-stat-chip-lbl">Scholars</span>
             </div>
             <div class="wsr-stat-chip">
               <span class="wsr-stat-chip-val">${totalAcademicPts.toLocaleString()}</span>
@@ -1456,9 +1616,17 @@ function renderSchoolRankingsPageDOM() {
             </div>
           </div>
           <div class="wsr-hero-actions">
+            ${
+              passport.callsign
+                ? `<button type="button" class="wsr-action-btn" onclick="window.wsrOpenCallsignProfile('${safeMyHandleAttr}');">
+                    <span>${escapeHtml(passport.callsign)} &bull; ${escapeHtml(passport.yearGroup)}</span>
+                    <span class="wsr-bio-btn" style="margin-left:2px;">Bio</span>
+                  </button>`
+                : ''
+            }
             <button type="button" class="wsr-action-btn" onclick="window.wsrRefreshLiveBoard();" ${rankingsState.isRefreshing ? 'disabled' : ''}>
               <i class="fa-solid fa-rotate ${rankingsState.isRefreshing ? 'fa-spin' : ''}"></i>
-              <span>${rankingsState.isRefreshing ? 'Syncing…' : 'Refresh Live Board'}</span>
+              <span>${rankingsState.isRefreshing ? 'Syncing…' : 'Refresh'}</span>
             </button>
             <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenPassportEditor();">
               <i class="fa-solid fa-id-badge"></i>
@@ -1468,26 +1636,11 @@ function renderSchoolRankingsPageDOM() {
         </div>
       </header>
 
-      <div class="wsr-prize-banner">
-        <span class="choc-emoji">🍫</span>
-        <div>
-          <strong style="color:#fde68a;">END-OF-TERM ACADEMIC REVISION PRIZE:</strong> Whoever holds <strong>#1 on the Academic Overall Rankings on the last day of term</strong> (Quizzing &amp; Flashcards + Rapid Blitz + Siege Defense, 60%+ accuracy required) wins a <strong>Large Chocolate Bar</strong> from their teacher! Chess Club is ranked on its own dedicated tab.
-        </div>
-      </div>
-
       ${buildStaffStripHtml(board, staffOn)}
 
-      ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: true })}
-
-      <section aria-label="Live House Cup">
-        <div class="wsr-section-header">
-          <h2>⚔️ Live House Cup Standings</h2>
-          <span class="wsr-section-hint">Click any House card to filter the leaderboard below</span>
-        </div>
-        ${buildHouseCupHtml(board, isKs2)}
-      </section>
-
       ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: true })}
+
+      ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: true })}
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
@@ -1496,15 +1649,15 @@ function renderSchoolRankingsPageDOM() {
         </summary>
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
-            <strong>🎓 Academic Overall vs Chess Club</strong>
-            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong> (100 pts/day cap), <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab so active revision always wins the term prize.
+            <strong>Academic Overall vs Chess Club</strong>
+            Your Academic score combines verified 60%+ <strong>Quizzing &amp; Flashcards</strong>, <strong>Lesson Exploring</strong>, <strong>Rapid Blitz</strong>, and <strong>Siege Defense</strong> — banked automatically once you log in. Chess Club XP lives on its own tab so active revision always wins the term prize.
           </div>
           <div class="wsr-guide-item">
-            <strong>🔒 100% Anonymous &amp; PIN-Protected</strong>
+            <strong>100% Anonymous &amp; PIN-Protected</strong>
             Zero real names or school emails are ever stored. Pick a Historical Callsign and a 4-digit PIN once — your PIN lets you log in on any phone, tablet, or classroom PC without teacher setup.
           </div>
           <div class="wsr-guide-item">
-            <strong>📅 Weekly Sprint &amp; 15 Aug Rollover</strong>
+            <strong>Weekly Sprint &amp; 15 Aug Rollover</strong>
             <strong>This Week</strong> resets every Monday for a fresh sprint. Every 15 August, Year 11 champions graduate into the Hall of Fame and Years 3–10 automatically move up a year group.
           </div>
         </div>
@@ -1536,6 +1689,10 @@ export async function renderSchoolRankingsPage(options = {}) {
   rankingsState.board = readLocalSchoolBoard();
   renderSchoolRankingsPageDOM();
 
+  loadCallsignDossiers().then(() => {
+    if (isPageMounted()) renderSchoolRankingsPageDOM();
+  });
+
   rankingsState.isRefreshing = true;
   const fresh = await fetchWholeSchoolRankings();
   rankingsState.isRefreshing = false;
@@ -1563,8 +1720,8 @@ function renderWholeSchoolModalDOM() {
     <div class="wsr-modal" role="dialog" aria-modal="true" aria-label="Whole-School Rankings and House Cup" onclick="event.stopPropagation();">
       <div class="wsr-header">
         <div class="wsr-title-wrap">
-          <h2>🏆 Whole-School Rankings &amp; House Cup</h2>
-          <p>Academic Year ${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; Quick View (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
+          <h2>School Rankings &amp; House Cup</h2>
+          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win the Large Chocolate Bar (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenFullPageFromModal();">
@@ -1577,20 +1734,11 @@ function renderWholeSchoolModalDOM() {
       </div>
 
       <div class="wsr-body">
-        <div class="wsr-prize-banner">
-          <span class="choc-emoji">🍫</span>
-          <div>
-            <strong style="color:#fde68a;">END-OF-TERM ACADEMIC REVISION PRIZE:</strong> Whoever holds <strong>#1 on the Academic Overall Rankings on the last day of term</strong> wins a <strong>Large Chocolate Bar</strong> from their teacher!
-          </div>
-        </div>
-
         ${buildStaffStripHtml(board, staffOn)}
 
-        ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: false })}
-
-        ${buildHouseCupHtml(board, isKs2)}
-
         ${buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium: false })}
+
+        ${buildPassportCardHtml(board, passport, isKs2, { includeStanding: false })}
       </div>
     </div>
   `;
@@ -1616,8 +1764,16 @@ function rerenderResultsOnly() {
   const isKs2 = isKs2Context();
   const staffOn = isStaffActive();
   const passport = loadUnifiedPupilPassport(isKs2);
+  const allMatches = computeFilteredEntries(board, isKs2);
+  const activeMeta = PILLAR_META[rankingsState.pillar] || PILLAR_META.academic;
+  const podiumSlot = document.getElementById('wsr-podium-slot');
+  if (podiumSlot) {
+    podiumSlot.innerHTML = buildPodiumSectionHtml(board, allMatches, activeMeta, {
+      showPodium: isPageMounted(),
+    });
+  }
   region.innerHTML = buildResultsRegionHtml(board, isKs2, staffOn, passport, {
-    showPodium: isPageMounted(),
+    precomputedMatches: allMatches,
   });
 }
 
@@ -1637,6 +1793,10 @@ export async function openSchoolRankingsModal(initialYear = 'ALL') {
   rankingsState.board = readLocalSchoolBoard();
   renderWholeSchoolModalDOM();
 
+  loadCallsignDossiers().then(() => {
+    if (isModalMounted()) renderWholeSchoolModalDOM();
+  });
+
   const fresh = await fetchWholeSchoolRankings();
   rankingsState.board = fresh;
   if (isModalMounted()) {
@@ -1648,6 +1808,139 @@ export function closeSchoolRankingsModal() {
   if (typeof document === 'undefined') return;
   const el = document.getElementById('wsr-modal-backdrop');
   if (el) el.remove();
+}
+
+let podiumAudioEl = null;
+
+function formatAudioClock(sec) {
+  if (!Number.isFinite(sec) || sec < 0) return '0:00';
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function stopPodiumAudioPlayback() {
+  if (podiumAudioEl) {
+    podiumAudioEl.pause();
+    podiumAudioEl.currentTime = 0;
+  }
+  rankingsState.audioPlaying = false;
+  const bar = document.getElementById('wsr-podium-audio-bar');
+  const btn = document.getElementById('wsr-audio-play-btn');
+  const fill = document.getElementById('wsr-audio-fill');
+  if (bar) bar.classList.remove('is-playing');
+  if (btn) btn.textContent = 'Listen';
+  if (fill) fill.style.width = '0%';
+}
+
+function updateSignupTeaserDom(callsign) {
+  const box = document.getElementById('wsr-signup-teaser');
+  if (!box) return;
+  box.innerHTML = buildSignupTeaserInnerHtml(callsign);
+}
+
+function ensureProfileDialog() {
+  if (typeof document === 'undefined') return null;
+  let dlg = document.getElementById('wsr-profile-dialog');
+  if (!dlg) {
+    dlg = document.createElement('dialog');
+    dlg.id = 'wsr-profile-dialog';
+    dlg.className = 'wsr-profile-dialog';
+    dlg.addEventListener('click', (ev) => {
+      if (ev.target === dlg && typeof dlg.close === 'function') {
+        dlg.close();
+      }
+    });
+    document.body.appendChild(dlg);
+  }
+  return dlg;
+}
+
+async function openCallsignProfileDialog(callsign) {
+  const cleanName = String(callsign || '').trim();
+  if (!cleanName || typeof document === 'undefined') return;
+  const dlg = ensureProfileDialog();
+  if (!dlg) return;
+
+  const dossiers = await loadCallsignDossiers();
+  const d =
+    dossiers[cleanName] ||
+    getCallsignDossierSync(cleanName) || {
+      monogram: computeMonogram(cleanName),
+      era: 'Historical Callsign',
+      dates: '',
+      tagline: 'Curriculum figure honoured on The History Revision Hub.',
+      p1: `${cleanName} is one of the anonymous Historical Callsigns available across The History Revision Hub.`,
+      p2: 'Earn points across Quizzing, Flashcards, Lesson Exploring, Rapid Blitz, and Siege Defense to climb the whole-school standings.',
+      legacy: 'Every Callsign connects your revision effort to a real person, role, or turning point in history.',
+      unitId: '',
+      unitLabel: '',
+      portrait: '',
+    };
+
+  const monogram = escapeHtml(d.monogram || computeMonogram(cleanName));
+  const portraitSrc = d.portrait ? escapeHtml(getAssetUrl(d.portrait)) : '';
+  const avatarInner = portraitSrc
+    ? `<img src="${portraitSrc}" alt="${escapeHtml(cleanName)}" onerror="this.parentElement.textContent='${monogram}';" />`
+    : monogram;
+
+  const isKs2 = isKs2Context();
+  const unitId = String(d.unitId || '').trim();
+  const allowCourseLink = Boolean(unitId) && (!isKs2 || unitId.startsWith('ks2_'));
+  const safeUnitAttr = escapeHtml(unitId).replace(/'/g, "\\'");
+
+  dlg.innerHTML = `
+    <div class="wsr-prof-header">
+      <div style="display:flex;align-items:center;gap:14px;min-width:0;">
+        <div class="wsr-prof-avatar">${avatarInner}</div>
+        <div style="min-width:0;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:0.72rem;">
+            <span style="font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#38bdf8;">${escapeHtml(d.era || 'History')}</span>
+            ${d.dates ? `<span style="color:#64748b;">&bull;</span><span style="font-weight:700;color:#cbd5e1;">${escapeHtml(d.dates)}</span>` : ''}
+          </div>
+          <h2 style="margin:3px 0 0;font-size:1.15rem;font-weight:900;color:#ffffff;line-height:1.2;">${escapeHtml(cleanName)}</h2>
+          ${d.tagline ? `<p style="margin:3px 0 0;font-size:0.76rem;color:#fde68a;line-height:1.35;">${escapeHtml(d.tagline)}</p>` : ''}
+        </div>
+      </div>
+      <button type="button" class="wsr-close-btn" onclick="document.getElementById('wsr-profile-dialog')?.close();">
+        Close
+      </button>
+    </div>
+
+    <div class="wsr-prof-body">
+      <p>${escapeHtml(d.p1 || '')}</p>
+      <p>${escapeHtml(d.p2 || '')}</p>
+      ${
+        d.legacy
+          ? `<div class="wsr-prof-legacy">
+              <strong>Defining Legacy</strong>
+              <span>${escapeHtml(d.legacy)}</span>
+            </div>`
+          : ''
+      }
+    </div>
+
+    <div class="wsr-prof-footer">
+      <span style="color:#94a3b8;font-weight:700;">
+        ${allowCourseLink ? `Studied in: ${escapeHtml(d.unitLabel || unitId)}` : 'The History Revision Hub Callsign'}
+      </span>
+      ${
+        allowCourseLink
+          ? `<button type="button" class="wsr-action-btn primary" onclick="window.wsrExploreDossierUnit('${safeUnitAttr}');">
+              Explore This Topic &rarr;
+            </button>`
+          : `<button type="button" class="wsr-action-btn" onclick="document.getElementById('wsr-profile-dialog')?.close();">
+              Back to Rankings
+            </button>`
+      }
+    </div>
+  `;
+
+  if (typeof dlg.showModal === 'function') {
+    if (!dlg.open) dlg.showModal();
+  } else {
+    dlg.setAttribute('open', 'true');
+  }
 }
 
 /* ==========================================================================
@@ -1743,6 +2036,71 @@ if (typeof window !== 'undefined') {
     }, 40);
   };
 
+  window.wsrOpenCallsignProfile = function (callsign) {
+    openCallsignProfileDialog(callsign);
+  };
+
+  window.wsrExploreDossierUnit = function (unitId) {
+    const dlg = document.getElementById('wsr-profile-dialog');
+    if (dlg && typeof dlg.close === 'function') dlg.close();
+    closeSchoolRankingsModal();
+    if (unitId && typeof window.switchView === 'function') {
+      window.switchView('lessons', unitId);
+    }
+  };
+
+  window.wsrTogglePodiumTranscript = function () {
+    rankingsState.transcriptOpen = !rankingsState.transcriptOpen;
+    rerenderResultsOnly();
+  };
+
+  window.wsrTogglePodiumAudio = function () {
+    const board = rankingsState.board || readLocalSchoolBoard();
+    const pa = board?.podiumAudio;
+    const src =
+      (typeof window !== 'undefined' && window.__LOCAL_PODIUM_AUDIO_URL__) ||
+      (pa?.hasAudio && pa?.id
+        ? getScopedChessEndpoint('/api/chess_sync', `action=school_podium_audio&id=${encodeURIComponent(pa.id)}`)
+        : '');
+    if (!src) return;
+
+    if (!podiumAudioEl) {
+      podiumAudioEl = new Audio();
+      podiumAudioEl.preload = 'auto';
+      podiumAudioEl.addEventListener('timeupdate', () => {
+        const dur = podiumAudioEl.duration || 0;
+        const cur = podiumAudioEl.currentTime || 0;
+        const fill = document.getElementById('wsr-audio-fill');
+        const timer = document.getElementById('wsr-audio-timer');
+        if (fill && dur > 0) fill.style.width = `${Math.min(100, (cur / dur) * 100)}%`;
+        if (timer) timer.textContent = dur > 0 ? `${formatAudioClock(cur)} / ${formatAudioClock(dur)}` : formatAudioClock(cur);
+      });
+      podiumAudioEl.addEventListener('ended', () => {
+        stopPodiumAudioPlayback();
+      });
+    }
+
+    if (podiumAudioEl.dataset.src !== src) {
+      podiumAudioEl.src = src;
+      podiumAudioEl.dataset.src = src;
+    }
+
+    const bar = document.getElementById('wsr-podium-audio-bar');
+    const btn = document.getElementById('wsr-audio-play-btn');
+
+    if (!podiumAudioEl.paused) {
+      podiumAudioEl.pause();
+      rankingsState.audioPlaying = false;
+      if (bar) bar.classList.remove('is-playing');
+      if (btn) btn.textContent = 'Resume';
+    } else {
+      podiumAudioEl.play().catch(() => {});
+      rankingsState.audioPlaying = true;
+      if (bar) bar.classList.add('is-playing');
+      if (btn) btn.textContent = 'Pause';
+    }
+  };
+
   window.wsrRollRandomCallsign = function (targetSelectId = 'wsr-inp-callsign') {
     const sel = document.getElementById(targetSelectId);
     if (!sel) return;
@@ -1753,9 +2111,11 @@ if (typeof window !== 'undefined') {
     sel.value = pick;
     const hint = document.getElementById('wsr-callsign-taken-hint');
     if (hint) hint.style.display = 'none';
+    if (targetSelectId === 'wsr-inp-callsign') updateSignupTeaserDom(pick);
   };
 
   window.wsrHandleCallsignChange = function (selectedVal) {
+    updateSignupTeaserDom(selectedVal);
     if (rankingsState.passportMode !== 'login' || !selectedVal) return;
     const claimedMap = getClaimedCallsignsMap();
     const info = claimedMap.get(String(selectedVal).trim().toLowerCase());
@@ -1792,6 +2152,9 @@ if (typeof window !== 'undefined') {
         const firstMatch = [...reserved, ...free].find((cs) => cs.toLowerCase().includes(q));
         if (firstMatch) sel.value = firstMatch;
       }
+    }
+    if (targetSelectId === 'wsr-inp-callsign') {
+      updateSignupTeaserDom(sel.value || '');
     }
 
     // If a New Player searches for an already-taken Callsign, tell them clearly instead of showing a blank dead end!
@@ -1997,6 +2360,16 @@ if (typeof window !== 'undefined') {
     if (!confirm('Remove this entry from the Whole-School Rankings?')) return;
     const res = await runStaffModerationAction('school_delete_entry', { entryId });
     if (res.board) rankingsState.board = res.board;
+    rerenderActiveRankingsSurface();
+  };
+
+  window.wsrStaffRefreshPodiumAudio = async function () {
+    const res = await runStaffModerationAction('school_refresh_podium_audio');
+    rankingsState.statusMsg = res.ok
+      ? { ok: true, text: 'Top-Three Historical Audio refreshed from live standings.' }
+      : { ok: false, text: `Warning: ${res.error}` };
+    if (res.board) rankingsState.board = res.board;
+    stopPodiumAudioPlayback();
     rerenderActiveRankingsSurface();
   };
 

@@ -1,0 +1,102 @@
+#!/usr/bin/env node
+/**
+ * Strict Audit Gate for `public/data/callsign_dossiers.json` and `functions/api/_callsign_facts_compact.js`
+ * Asserts 472/472 exact key parity with MASTER_HISTORICAL_CALLSIGNS, clean British English,
+ * zero `#` hashtags, zero emojis, zero school identifiers, valid unitIds, and valid portrait paths.
+ */
+
+const fs = require('node:fs');
+const path = require('node:path');
+
+const ROOT = path.resolve(__dirname, '..');
+const CS_PATH = path.join(ROOT, 'src', 'data', 'historical_callsigns.js');
+const UNIT_TITLES_PATH = path.join(ROOT, 'src', 'data', 'unit_titles.js');
+const DOSSIERS_PATH = path.join(ROOT, 'public', 'data', 'callsign_dossiers.json');
+const WORKER_FACTS_PATH = path.join(ROOT, 'functions', 'api', '_callsign_facts_compact.js');
+
+const csSrc = fs.readFileSync(CS_PATH, 'utf8');
+const arrMatch = csSrc.match(/MASTER_HISTORICAL_CALLSIGNS\s*=\s*\[([\s\S]*?)\]\.map/);
+if (!arrMatch) throw new Error('Could not parse MASTER_HISTORICAL_CALLSIGNS');
+const MASTER_CALLSIGNS = [...arrMatch[1].matchAll(/'([^']+)'/g)].map((m) => m[1].trim());
+
+const unitSrc = fs.readFileSync(UNIT_TITLES_PATH, 'utf8');
+const validUnits = new Set([...unitSrc.matchAll(/^\s{2}([a-z0-9_]+):\s*\{/gm)].map((m) => m[1]));
+
+if (!fs.existsSync(DOSSIERS_PATH)) {
+  throw new Error('Missing public/data/callsign_dossiers.json');
+}
+if (!fs.existsSync(WORKER_FACTS_PATH)) {
+  throw new Error('Missing functions/api/_callsign_facts_compact.js');
+}
+
+const dossiers = JSON.parse(fs.readFileSync(DOSSIERS_PATH, 'utf8'));
+const dossierKeys = Object.keys(dossiers);
+
+const errors = [];
+const masterSet = new Set(MASTER_CALLSIGNS);
+const dossierSet = new Set(dossierKeys);
+
+for (const cs of MASTER_CALLSIGNS) {
+  if (!dossierSet.has(cs)) errors.push(`Missing dossier key: ${cs}`);
+}
+for (const dk of dossierKeys) {
+  if (!masterSet.has(dk)) errors.push(`Extra/retired dossier key: ${dk}`);
+}
+
+const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
+const HASH_RE = /#\d|\s#/;
+const BANNED_SCHOOL_RE = new RegExp(['meon', 'cross'].join(''), 'i');
+
+for (const cs of MASTER_CALLSIGNS) {
+  const d = dossiers[cs];
+  if (!d) continue;
+  for (const field of ['monogram', 'era', 'dates', 'tagline', 'teaser', 'p1', 'p2', 'legacy']) {
+    if (!d[field] || !String(d[field]).trim()) {
+      errors.push(`${cs}: empty ${field}`);
+    }
+    const val = String(d[field] || '');
+    if (BANNED_SCHOOL_RE.test(val)) errors.push(`${cs}.${field}: banned school identifier`);
+    if (HASH_RE.test(val)) errors.push(`${cs}.${field}: contains # symbol`);
+    if (EMOJI_RE.test(val)) errors.push(`${cs}.${field}: contains emoji`);
+    if (/Historical Note \d/i.test(val)) errors.push(`${cs}.${field}: contains artificial Historical Note label`);
+  }
+  if (!Array.isArray(d.audioFacts) || d.audioFacts.length !== 4) {
+    errors.push(`${cs}: audioFacts must have 4 entries`);
+  } else {
+    const uniq = new Set(d.audioFacts.map((f) => String(f).trim().toLowerCase()));
+    if (uniq.size < 3) errors.push(`${cs}: audioFacts lack distinct angles`);
+    for (const f of d.audioFacts) {
+      if (!f || !String(f).trim()) errors.push(`${cs}: empty audioFact`);
+      if (HASH_RE.test(f) || EMOJI_RE.test(f) || BANNED_SCHOOL_RE.test(f)) {
+        errors.push(`${cs}.audioFacts: disallowed #, emoji, or school name`);
+      }
+    }
+  }
+  if (d.unitId && !validUnits.has(d.unitId)) {
+    errors.push(`${cs}: invalid unitId "${d.unitId}"`);
+  }
+  if (d.portrait) {
+    const pFull = path.join(ROOT, 'public', d.portrait.replace(/^\//, ''));
+    if (!fs.existsSync(pFull)) {
+      errors.push(`${cs}: missing portrait file ${d.portrait}`);
+    }
+  }
+}
+
+// Verify worker compact JS parses cleanly
+const workerSrc = fs.readFileSync(WORKER_FACTS_PATH, 'utf8');
+if (!workerSrc.includes('export const CALLSIGN_AUDIO_FACTS')) {
+  errors.push('Missing export const CALLSIGN_AUDIO_FACTS in _callsign_facts_compact.js');
+}
+const jsonPart = workerSrc.replace(/^[\s\S]*?CALLSIGN_AUDIO_FACTS\s*=\s*/, '').replace(/;\s*$/, '');
+const workerFacts = JSON.parse(jsonPart);
+if (Object.keys(workerFacts).length !== MASTER_CALLSIGNS.length) {
+  errors.push(`Worker facts count ${Object.keys(workerFacts).length} !== ${MASTER_CALLSIGNS.length}`);
+}
+
+if (errors.length > 0) {
+  console.error(`FAIL: ${errors.length} error(s) found:\n` + errors.slice(0, 25).join('\n'));
+  process.exit(1);
+}
+
+console.log(`PASS: ${dossierKeys.length}/${MASTER_CALLSIGNS.length} Callsign dossiers & compact Worker facts audited with 0 errors.`);

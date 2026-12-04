@@ -511,17 +511,18 @@
       "title": "Why Did the Medieval Church Control Beliefs About Disease? (c1250 – c1500)",
       "topic": "KT1.1: Supernatural & Religious Explanations of Disease (c1250–c1500)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/medieval_church_interior.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1250–1500): Sickness as Punishment for Sin — Sickness Viewed as God’s Test or Judgement",
+        "Stage 1 (c1250–1500): Sickness as Punishment for Sin — Illness Seen as God’s Test or Judgement",
         "Stage 2 (c1250–1500): Leprosy & Strict Isolation — Warning Bells Kept Sufferers Apart",
         "Stage 3 (1345): Zodiac Man & Planetary Blame — 1345 Alignment of Mars, Saturn & Jupiter",
         "Stage 4 (c1350): Pilgrimages, Relics & Prayers — Shrine of St Thomas Becket at Canterbury",
-        "Stage 5 (c1277–1400): Monks Copy Galen’s Books — Friar Roger Bacon Imprisoned c1277",
-        "⚡ Outcome (By c1500): 250 Years of Medical Stagnation — Questioning Galen Treated as Heresy"
+        "Stage 5 (c1277–1400): Monks Copy Galen’s Books — Friar Roger Bacon Jailed Around 1277",
+        "⚡ Outcome (By c1500): 250 Years of Continuity — Questioning Galen Treated as Heresy"
       ]
     },
     {
@@ -531,17 +532,18 @@
       "title": "How Did the Four Humours Explain Every Medieval Illness? (c1250 – c1500)",
       "topic": "KT1.2: Rational Explanations: Hippocrates, Galen & The Four Humours (c1250–c1500)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/medieval_urine_wheel_diagram.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1250–1500): Hippocrates & Bedside Method — Hippocratic Oath & Secular Observation",
+        "Stage 1 (c1250–1500): Hippocrates & Bedside Observation — Hippocratic Oath & Careful Symptom Notes",
         "Stage 2 (c1250): Balance of the Four Humours — Blood, Phlegm, Yellow Bile & Black Bile",
         "Stage 3 (c1250–1500): Galen’s Theory of Opposites — Hot Pepper for Chills; Cucumber for Fever",
-        "Stage 4 (c1300): Urine Charts & Diagnosis — Smell, Taste & Colour Checked on Charts",
-        "Stage 5 (c1350): Miasma & Corrupt Urban Air — Town Courts Fined Open Sewage & Offal",
-        "⚡ Outcome (By c1500): Logical Theory, Zero True Germs — 1,400 Years of Unchallenged Authority"
+        "Stage 4 (c1300): Urine Charts & Diagnosis — Colour, Smell & Taste Checked on Charts",
+        "Stage 5 (c1350): Miasma & Corrupt Town Air — Town Courts Fined Open Sewage & Offal",
+        "⚡ Outcome (By c1500): Logical Theory, Zero Germs — 1,400 Years of Unchallenged Authority"
       ]
     },
     {
@@ -551,17 +553,18 @@
       "title": "Why Did Medieval Treatments Often Endanger Patients’ Lives? (c1250 – c1500)",
       "topic": "KT1.3: Approaches to Prevention & Treatment: Rituals, Bleeding & Purging (c1250–c1500)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_banner_kt1_3_bloodletting.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1250–1349): Praying, Fasting & Flagellants — Street Processions Begged Divine Mercy",
+        "Stage 1 (c1250–1349): Praying, Fasting & Flagellants — Street Processions Begged God’s Mercy",
         "Stage 2 (c1300): Bloodletting: Veins, Leeches & Cups — Cutting a Vein, Leeches & Heated Cups",
-        "Stage 3 (c1320): Purging: Emetics & Laxatives — Bitter Herbs Forced Vomiting & Emptying",
+        "Stage 3 (c1320): Purging: Vomiting & Enemas — Bitter Herbs Forced Vomiting & Emptying",
         "Stage 4 (c1350): Herbal Remedies & Theriaca — Aloe Vera, Mint, Honey & 70-Spice Theriaca",
-        "Stage 5 (c1400): Regimen Sanitatis & Pomanders — Salerno Rules for Diet, Sleep & Fresh Air",
-        "⚡ Outcome (c1250–1500): Cures That Drained Vital Strength — Zero Cure for Deadly Bacterial Infections"
+        "Stage 5 (c1400): Regimen Sanitatis & Pomanders — Rules for Diet, Sleep, Exercise & Clean Air",
+        "⚡ Outcome (c1250–1500): Treatments That Weakened Patients — Zero Cure for Deadly Infections"
       ]
     },
     {
@@ -571,6 +574,7 @@
       "title": "Who Treated the Sick in Medieval England—and Who Missed Out? (c1250 – c1500)",
       "topic": "KT1.4: Medical Care Providers & Monastic Hospitals: ‘Care Not Cure’ (c1250–c1500)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/hotel_dieu_hospital.jpg",
@@ -580,8 +584,8 @@
         "Stage 2 (c1300): Town Guild Apothecaries — Apprentice-Trained Herbal & Spice Mixers",
         "Stage 3 (c1320): Practical Barber-Surgeons — Boiling Oil & Red-Hot Cautery Irons",
         "Stage 4 (By 1500): Monastic Hospitals: Care Not Cure — Over 1,100 Monastic Hospitals Across England",
-        "Stage 5 (c1400): Wise Women & Herbal Remedies — Over 90% of People Lived in Rural Villages",
-        "⚡ Outcome (By c1500): Care Shaped by Wealth & Faith — Rich Bought Theory; Poor Relied on Kin"
+        "Stage 5 (c1400): Wise Women & Home Nursing — Over 90% of People Lived in Villages",
+        "⚡ Outcome (By c1500): Care Shaped by Class & Faith — Rich Bought Theory; Poor Relied on Kin"
       ]
     },
     {
@@ -591,13 +595,14 @@
       "title": "Why Was Medieval England Powerless to Stop the Black Death? (1348 – 1350)",
       "topic": "KT1.5: Case Study: Dealing with the Black Death (1348–1349)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/plague_toggenburg_wide.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (June 1348): Trading Ships Reach Dorset — 1348 Plague Spread by Black Rats & Fleas",
-        "Stage 2 (Autumn 1348): Bubonic Buboes & Lung Plague — Pneumonic Victims Died Within 3 Days",
+        "Stage 1 (June 1348): Trading Ships Reach Dorset — 1348 Plague Spread by Rats & Fleas",
+        "Stage 2 (Autumn 1348): Buboes & Lung Plague — Pneumonic Victims Died Within 3 Days",
         "Stage 3 (Winter 1348): Plucked Hens, Bleeding & Whips — Live Hens, Crushed Gems & Bloodletting",
         "Stage 4 (1349): Quarantine & Edward III’s Orders — King Edward III Ordered Street Cleaning",
         "Stage 5 (1349–1351): Mass Pits & Rising Peasant Pay — 1/3 to 1/2 of England’s Population Died",
@@ -611,17 +616,18 @@
       "title": "How Did Printing and the Royal Society Challenge Old Medical Dogma? (c1500 – c1700)",
       "topic": "KT2.1: The New Spirit of Enquiry: Humanism, The Printing Press & The Royal Society (c1500–c1700)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/renaissance_printing_house_stradanus.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1440–1476): Gutenberg’s Movable-Type Press — Broke the Church Monopoly on Books",
-        "Stage 2 (c1500): Humanism Questions Ancient Texts — Fresh Greek Translations Exposed Errors",
+        "Stage 1 (c1440–1476): Gutenberg’s Printing Press — Ended Church Control Over Medical Books",
+        "Stage 2 (c1500): Humanism Questions Ancient Texts — Fresh Greek Copies Exposed Errors",
         "Stage 3 (1660–1662): Royal Society: Nullius in Verba — Chartered by King Charles II in 1662",
-        "Stage 4 (March 1665): Philosophical Transactions — World’s First Scientific Journal (1665)",
+        "Stage 4 (March 1665): Philosophical Transactions — World’s First Science Journal (1665)",
         "Stage 5 (1665–1676): Early Microscopes & Microbes — Hooke’s Micrographia (1665) Magnified Cells",
-        "⚡ Outcome (By c1700): New Science, Old Sickroom Cures — Communication & Method Leapt Ahead of Cures"
+        "⚡ Outcome (By c1700): New Science, Old Sickroom Cures — Ideas Changed Faster Than Cures"
       ]
     },
     {
@@ -631,16 +637,17 @@
       "title": "How Did Thomas Sydenham Transform Bedside Diagnosis? (1660s – 1689)",
       "topic": "KT2.2: Thomas Sydenham & The Art of Bedside Observation (1676)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/thomas_sydenham_portrait.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1660s): “The English Hippocrates” — Hands-On Symptom Logs Over Latin Books",
-        "Stage 2 (1666–1670s): Peruvian Bark Cures Malaria — Cinchona Quinine Targeted Ague Fevers",
-        "Stage 3 (c1670s): Cool Air Therapy for Smallpox — Open Windows Replaced Heavy Sweating Rugs",
+        "Stage 1 (1660s): “The English Hippocrates” — Hands-On Symptom Notes Over Latin Books",
+        "Stage 2 (1666–1670s): Peruvian Bark Cures Malaria — Cinchona Bark Treated Malaria Fevers",
+        "Stage 3 (c1670s): Cool Air Therapy for Smallpox — Open Windows Replaced Heavy Blankets",
         "Stage 4 (1676): Grouping Diseases Like Plants — Separated Measles From Scarlet Fever",
-        "Stage 5 (1680s): Establishment Scorn & Old Habits — Denied Senior Fellowship by Elite Peers",
+        "Stage 5 (1680s): Elite Scorn & Old Habits — Denied Top Fellowship by Traditional Peers",
         "⚡ Outcome (After 1676): Founder of Modern Clinical Study — Observationes Medicae Used for 200 Years"
       ]
     },
@@ -651,15 +658,16 @@
       "title": "How Did Andreas Vesalius Overturn 1,400 Years of Galenic Anatomy? (1537 – 1553)",
       "topic": "KT2.3: Andreas Vesalius & The Anatomical Revolution (1543)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/vesalius_fabrica_frontispiece.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1537): Hands-On Dissection at Padua — Stepped Down From the Professor’s Pulpit",
-        "Stage 2 (1543): De Humani Corporis Fabrica — Over 200 Precision Woodcut Illustrations",
-        "Stage 3 (1543): Jawbone, Sternum & Solid Septum — Proved Heart Septum Had Zero Invisible Pores",
-        "Stage 4 (1544): Galenist Fury & Padua Exit — Sylvius Claimed Human Bodies Had Changed!",
+        "Stage 1 (1537): Hands-On Dissection at Padua — Stepped Down From the Professor’s Chair",
+        "Stage 2 (1543): De Humani Corporis Fabrica — Over 200 Detailed Woodcut Drawings",
+        "Stage 3 (1543): Jawbone, Sternum & Solid Heart — Proved Heart Septum Had No Invisible Holes",
+        "Stage 4 (1544): Galenist Anger & Padua Exit — Sylvius Claimed Human Bodies Had Changed!",
         "Stage 5 (1545–1553): Vesalius Reaches Tudor England — 1545 London Prints Trained Barber-Surgeons",
         "⚡ Outcome (After 1543): Exact Map of the Human Body — Paved the Way for Harvey & Modern Surgery"
       ]
@@ -671,17 +679,18 @@
       "title": "How Did William Harvey Prove That Blood Circulates, and Why Did Doctors Resist Him? (1615 – 1661)",
       "topic": "KT2.4: William Harvey & The Circulation of the Blood (1628)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/harvey_de_motu_cordis_valves.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1615): Vein Valves & Cold Frog Hearts — Slow Reptile Hearts Revealed Pump Action",
-        "Stage 2 (1620s): Heart as Pump & Maths Proof — Over 500 Pints Pumped Every Single Hour",
+        "Stage 1 (c1615): Vein Valves & Cold Frog Hearts — Slow Reptile Hearts Showed Pump Action",
+        "Stage 2 (1620s): Heart as Pump & Volume Maths — Over 500 Pints Pumped Every Hour",
         "Stage 3 (1628): De Motu Cordis & Arm Ligature — Forearm Cord Proved One-Way Venous Flow",
         "Stage 4 (1630s–1650s): Mocked as a “Circulator” Quack — 50 Years Before Universities Taught It",
         "Stage 5 (1661): Malpighi Spots Tiny Capillaries — 1661 Microscope Closed Harvey’s One Gap",
-        "⚡ Outcome (After 1661): Physiology Reborn, Bleeding Kept — Cornerstone of Modern Heart & Blood Science"
+        "⚡ Outcome (After 1661): Physiology Reborn, Bleeding Kept — Base of Modern Heart & Blood Science"
       ]
     },
     {
@@ -691,6 +700,7 @@
       "title": "What Did the Great Plague of 1665 Reveal About Renaissance Medicine? (1665 – 1666)",
       "topic": "KT2.5: Continuity in Treatment & The Great Plague of London (1665)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/plague_doctor_schnabel.jpg",
@@ -700,8 +710,8 @@
         "Stage 2 (Summer 1665): God’s Wrath, Quacks & Pigeons — Live Plucked Pigeons Strapped to Buboes",
         "Stage 3 (Summer 1665): Locked Doors & Red Crosses — 40-Day Guarded Quarantine With Red Cross",
         "Stage 4 (Summer 1665): Beaked Masks, Fires & Pet Culls — 200,000 Dogs & Cats Killed—Helping Rats!",
-        "Stage 5 (Sept–Dec 1665): Midnight Dead Carts & Plague Pits — Over 8,000 Deaths a Week at Sept Peak",
-        "⚡ Outcome (Winter 1665): Better Policing, Zero Germ Cure — Over 100,000 Londoners Killed (Nearly 25%)"
+        "Stage 5 (Sept–Dec 1665): Midnight Dead Carts & Mass Pits — Over 8,000 Deaths a Week at Sept Peak",
+        "⚡ Outcome (Winter 1665): Stronger Policing, Zero Germ Cure — Over 100,000 Londoners Killed (Nearly 25%)"
       ]
     },
     {
@@ -711,6 +721,7 @@
       "title": "How Did Louis Pasteur and Robert Koch Prove That Specific Germs Cause Disease? (1861 – 1884)",
       "topic": "KT3.1: Ideas on Causes: Pasteur’s Germ Theory & Koch’s Microbe Hunters (c.1861–c.1883)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/pasteur_actual_flask.jpg",
@@ -719,7 +730,7 @@
         "Stage 1 (c1700–1850s): Spontaneous Generation & Miasma — Germs Mistaken for Result—Not Cause—of Rot",
         "Stage 2 (1861): Pasteur’s Swan-Neck Flask Proof — Curved Glass Neck Trapped Airborne Germs",
         "Stage 3 (1867–1876): Slow Acceptance in Britain — Many British Doctors Still Trusted Miasma",
-        "Stage 4 (1876–1882): Koch’s Agar & Chemical Dyes — Traced Anthrax Life Cycle First in 1876",
+        "Stage 4 (1876–1882): Koch’s Agar & Chemical Dyes — Found Anthrax Bacteria First in 1876",
         "Stage 5 (1882–1884): Spotting Tuberculosis & Cholera — TB (1882) & Waterborne Cholera (1883)",
         "⚡ Outcome (By c1885): True Cause Found at Last — Unlocked Vaccines, Antiseptics & Clean Water"
       ]
@@ -731,17 +742,18 @@
       "title": "Why Did Edward Jenner’s Smallpox Vaccine Face Such Fierce Opposition? (1796 – 1871)",
       "topic": "KT3.2 Case Study & Approaches to Prevention: Edward Jenner & Smallpox Vaccination (1796–1871)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/jenner_vaccinating_phipps.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1721–1795): Deadly Smallpox Inoculation — Smallpox Killed ~40,000 Britons Every Year",
+        "Stage 1 (1721–1795): Deadly Smallpox Inoculation — Smallpox Killed ~40,000 Britons Yearly",
         "Stage 2 (May 1796): Jenner Vaccinates James Phipps — Milkmaid Sarah Nelmes → Boy James Phipps",
         "Stage 3 (1798–1802): Gillray’s Cows & Clerical Anger — Jenner Could Not Explain HOW It Worked",
         "Stage 4 (1802–1840): £30,000 Grants & 1840 Ban — 1840 Act: Free Vaccine & Inoculation Banned",
-        "Stage 5 (1853–1871): Compulsory Laws & Enforcement — 1853 Mandatory Law & 1871 Vaccine Officers",
-        "⚡ Outcome (After 1871): A One-Off Triumph Before Germs — WHO Declared Global Eradication in 1980"
+        "Stage 5 (1853–1871): Compulsory Laws & Fines — 1853 Law & 1871 Vaccination Officers",
+        "⚡ Outcome (After 1871): A One-Off Triumph Before Germs — WHO Declared World Eradication in 1980"
       ]
     },
     {
@@ -751,17 +763,18 @@
       "title": "How Did Florence Nightingale Turn Filthy Victorian Wards into Clean Hospitals? (1854 – 1870s)",
       "topic": "KT3.3: Improvements in Hospital Care: Florence Nightingale, Mary Seacole & The Sanitary Revolution (1854–1863)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_banner_kt3_3_scutari_ward.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1700–1850): Septic Wards & Untrained Nurses — Blood-Stained Coats & Unwashed Bedding",
-        "Stage 2 (1854–1856): Scutari Deaths Plunge 42% to 2% — Mortality Fell From 42% to 2% in 6 Months",
+        "Stage 1 (c1700–1850): Filthy Wards & Untrained Nurses — Blood-Stained Coats & Unwashed Bedding",
+        "Stage 2 (1854–1856): Scutari Deaths Fall 42% to 2% — Death Rate Fell From 42% to 2% in 6 Months",
         "Stage 3 (1858–1859): Notes on Nursing (1859) — 1859 Best-Seller Demanded Fresh Air & Hygiene",
         "Stage 4 (1860s): Pavilion Plan Hospital Wings — Separate Wings, Tall Windows & Tiled Walls",
         "Stage 5 (1855–1860): St Thomas’ School & Mary Seacole — £44,000 Nightingale Fund Opened School (1860)",
-        "⚡ Outcome (By c1880): Respectable, Clean Modern Wards — Right Sanitary Habits—Even Before Germ Theory"
+        "⚡ Outcome (By c1880): Respectable, Clean Modern Wards — Right Sanitary Habits—Even Before Germs"
       ]
     },
     {
@@ -771,17 +784,18 @@
       "title": "Why Did Anaesthetics First Make Surgery More Dangerous? (1847 – 1890s)",
       "topic": "KT3.4: Simpson, Lister & The Conquest of Pain and Sepsis (1847–1890s)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_banner_kt3_4_lister_antiseptic.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_14_visual_story.html",
       "keyPoints": [
         "Stage 1 (c1700–1846): Raw Speed & Surgical Agony — Liston Amputated a Leg in Under 30 Seconds",
-        "Stage 2 (1847–1853): Simpson Discovers Chloroform — Queen Victoria Inhaled Chloroform in 1853",
-        "Stage 3 (1847–1865): The “Black Period” of Surgery — Up to 50% Died from Post-Operative Sepsis",
-        "Stage 4 (1865–1870s): Lister’s Carbolic Acid Spray — Death Rates Fell from 46% to 15% in 3 Years",
-        "Stage 5 (1880s–1890s): Antiseptic to Aseptic Theatres — Autoclaves Sterilised Tools With 140°C Steam",
-        "⚡ Outcome (By 1900): Pain and Sepsis Conquered — Safe Internal & Abdominal Surgery Unlocked"
+        "Stage 2 (1847–1853): Simpson Discovers Chloroform — Queen Victoria Used Chloroform in 1853",
+        "Stage 3 (1847–1865): The “Black Period” of Surgery — Up to 50% Died from Wound Infection",
+        "Stage 4 (1865–1870s): Lister’s Carbolic Acid Spray — Death Rates Fell From 46% to 15% in 3 Years",
+        "Stage 5 (1880s–1890s): Antiseptic to Aseptic Theatres — Steam Sterilisers Cleaned Tools at 140°C",
+        "⚡ Outcome (By 1900): Pain & Infection Conquered — Safe Internal Operations Unlocked"
       ]
     },
     {
@@ -791,17 +805,18 @@
       "title": "Why Did Britain Abandon Laissez-Faire for Compulsory Public Health? (1848 – 1875)",
       "topic": "KT3.5: Cholera, John Snow & The 1875 Public Health Act (1848–1875)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/bazalgette_sewer.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_15_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1831–1848): Industrial Slums & 1848 Act — Permissive 1848 Act Left Reforms Optional",
-        "Stage 2 (Aug–Sept 1854): John Snow & Broad Street Pump — Over 500 Soho Residents Died in 10 Days",
-        "Stage 3 (1854–1855): South London Water Comparison — 8x Higher Death Rate From Sewage-Fed Water",
-        "Stage 4 (1858–1865): Great Stink & London Sewers — 82 Miles of Brick Interceptor Sewers Built",
+        "Stage 1 (1831–1848): Industrial Slums & 1848 Act — Weak 1848 Act Left Reforms Optional",
+        "Stage 2 (Aug–Sept 1854): John Snow & Broad Street Pump — Over 500 Soho Deaths in 10 Days",
+        "Stage 3 (1854–1855): South London Water Study — 8x More Deaths From Sewage-Fed Water",
+        "Stage 4 (1858–1865): Great Stink & London Sewers — 82 Miles of Brick Sewers Built",
         "Stage 5 (1875): The 1875 Public Health Act — Compulsory Sewers & Clean Water Nationwide",
-        "⚡ Outcome (From 1875): State Duty Over Public Health — Cholera Eradicated From British Cities"
+        "⚡ Outcome (From 1875): Government Duty Over Health — Cholera Wiped Out in British Cities"
       ]
     },
     {
@@ -811,17 +826,18 @@
       "title": "How Did Unlocking DNA Transform Our Understanding of Disease? (1900 – Present)",
       "topic": "KT4.1: Genetics, DNA & The Human Genome Project (c1900–Present)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/dna_structure.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_16_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1900–1940s): Mendel & Hereditary Mystery — Germ Theory Could Not Explain Family Illness",
-        "Stage 2 (1951–1952): Rosalind Franklin & Photo 51 — 62-Hour X-Ray Exposure Revealed Helix X",
-        "Stage 3 (April 1953): Watson & Crick’s Double Helix — Base Pairs Copy Genetic Code in Every Cell",
-        "Stage 4 (1990–2003): The Human Genome Project — 3 Billion Base Pairs Mapped Across 13 Years",
-        "Stage 5 (2000s–Present): Screening & The Therapy Lag — Gene Tests Spot Inherited Cancer Risk Early",
-        "⚡ Outcome (21st Century): Precision Cause, Unfinished Cure — Over 4,000 Hereditary Conditions Identified"
+        "Stage 1 (c1900–1940s): Mendel & Family Illnesses — Germ Theory Could Not Explain Inherited Disease",
+        "Stage 2 (1951–1952): Rosalind Franklin & Photo 51 — X-Ray Beam Revealed Clear Helix Cross",
+        "Stage 3 (April 1953): Watson & Crick’s Double Helix — Base Pairs Copy Genetic Code in Cells",
+        "Stage 4 (1990–2003): The Human Genome Project — 3 Billion Base Pairs Mapped in 13 Years",
+        "Stage 5 (2000s–Present): Genetic Screening & Therapy Lag — Tests Spot Cancer & Cystic Fibrosis Risks",
+        "⚡ Outcome (21st Century): Exact Causes, Unfinished Cures — Over 4,000 Inherited Conditions Identified"
       ]
     },
     {
@@ -831,17 +847,18 @@
       "title": "How Did High-Tech Scans and Lifestyle Shifts Reshape Medicine? (1895 – Present)",
       "topic": "KT4.2: High-Tech Diagnosis & Lifestyle Factors (1895–Present)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/emi_ct_scanner_original.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_17_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1895–1918): Röntgen & Diagnostic X-Rays — 1895 Radiograph Revealed Bone Without Cutting",
-        "Stage 2 (1930s–1960s): Blood Tests & Endoscopes — Fibre-Optic Cameras Replaced Exploratory Cuts",
-        "Stage 3 (1971–1980s): Hounsfield, CT Scans & MRI — 1971 EMI CT Combined X-Rays With Computers",
-        "Stage 4 (c1950–1980s): Shift to Lifestyle Illnesses — UK Life Expectancy Rose Past 75 Years",
-        "Stage 5 (1983–Present): State Prevention Campaigns — 2007 Workplace Smoking Ban Cut Heart Attacks",
-        "⚡ Outcome (Today): Early Detection & Prevention — Non-Invasive Diagnosis + Public Health Laws"
+        "Stage 1 (1895–1918): Röntgen & Diagnostic X-Rays — 1895 X-Ray Showed Bone Without Cutting",
+        "Stage 2 (1930s–1960s): Blood Tests & Endoscopes — Camera Tubes Replaced Exploratory Cuts",
+        "Stage 3 (1971–1980s): Hounsfield, CT Scans & MRI — 1971 EMI CT Joined X-Rays With Computers",
+        "Stage 4 (c1950–1980s): Rise of Lifestyle Illnesses — UK Life Expectancy Rose Past 75 Years",
+        "Stage 5 (1983–Present): Government Health Campaigns — 2007 Smoking Ban Cut Heart Attacks",
+        "⚡ Outcome (Today): Early Scans Plus Public Laws — Painless Diagnosis + Lifestyle Prevention"
       ]
     },
     {
@@ -851,17 +868,18 @@
       "title": "How Did Magic Bullets and the NHS Transform British Healthcare? (1909 – Present)",
       "topic": "KT4.3: Magic Bullets, High-Tech Care & The Birth of the NHS (1909–Present)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/bevan_first_day_nhs_1948.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_18_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1906–1909): Ehrlich & Salvarsan 606 — 606th Arsenic Compound Cured Syphilis (1909)",
-        "Stage 2 (1932–1935): Domagk & Red Prontosil Dye — Sulphonamides Slashed Maternal Fever Deaths",
+        "Stage 1 (1906–1909): Ehrlich & Salvarsan 606 — 606th Arsenic Mix Cured Syphilis (1909)",
+        "Stage 2 (1932–1935): Domagk & Red Prontosil Dye — Sulphonamides Cut Maternal Fever Deaths",
         "Stage 3 (Nov–Dec 1942): The 1942 Beveridge Report — 600,000+ Copies Sold Fighting “Five Giants”",
-        "Stage 4 (5 July 1948): Bevan & Launch of the NHS — Tax-Funded Care Free at the Point of Delivery",
-        "Stage 5 (1950s–Present): High-Tech Surgery & Budgets — Dialysis, Transplants & Hip Replacements (1962)",
-        "⚡ Outcome (1948–Today): Science Plus Universal Access — Over 8 Million Gained Doctor Access Overnight"
+        "Stage 4 (5 July 1948): Bevan & Launch of the NHS — Free Care Paid Through National Taxes",
+        "Stage 5 (1950s–Present): High-Tech Surgery & NHS Costs — Dialysis, Transplants & Hip Replacements (1962)",
+        "⚡ Outcome (1948–Today): Wonder Drugs Plus Universal Care — 8 Million+ Gained Free Doctors Overnight"
       ]
     },
     {
@@ -871,17 +889,18 @@
       "title": "How Did an Accidental Mould Become Humanity’s First Antibiotic? (1928 – Present)",
       "topic": "KT4.4: Fleming, Florey & Chain and Penicillin (1928–Present)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/fleming_petri_dish.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_19_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1928–1929): Fleming’s Petri Dish Mould — Mould Halo Dissolved Staphylococcus Bacteria",
+        "Stage 1 (1928–1929): Fleming’s Petri Dish Mould — Mould Ring Killed Staphylococcus Germs",
         "Stage 2 (1938–1940): Florey, Chain & Oxford Team — Milk Churns & Bedpans Brewed Pure Powder",
-        "Stage 3 (1940–Feb 1941): Mice Trials & Albert Alexander — 4 Treated Mice Lived; Human Stock Ran Dry",
+        "Stage 3 (1940–Feb 1941): Mouse Trials & Albert Alexander — 4 Treated Mice Lived; Human Stock Ran Out",
         "Stage 4 (1941–June 1944): Peoria & US Mass Production — 2.3 Million Penicillin Doses Ready for D-Day",
-        "Stage 5 (1945–Present): Nobel Triumph & Superbugs — Overuse Bred Antibiotic-Resistant MRSA",
-        "⚡ Outcome (Since 1944): Chance Needed Big Industry — Estimated 200+ Million Lives Saved Worldwide"
+        "Stage 5 (1945–Present): Nobel Prize & MRSA Superbugs — Overuse Bred Resistant MRSA Germs",
+        "⚡ Outcome (Since 1944): Chance Needed War & Industry — Over 200 Million Lives Saved Worldwide"
       ]
     },
     {
@@ -891,17 +910,18 @@
       "title": "How Did Fighting Lung Cancer Drive High-tech Care and State Action? (c1950 – Present)",
       "topic": "KT4.5: Public Health & The Fight Against Lung Cancer (c1950–Present)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_stage_radiotherapy_linac.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_20_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1950–Present): Smoking & Late Diagnosis — Early Symptoms Mistaken for Everyday Coughs",
-        "Stage 2 (1970s–Present): CT Scans & Bronchoscopy — 3D Scans & Camera Tubes Spot Small Tumours",
-        "Stage 3 (1990s–Present): Surgery, Rays & Chemo — Keyhole Surgery, Radiotherapy & Chemotherapy",
-        "Stage 4 (2000s–Present): Genetic Research & Immunity — Testing Tumour DNA to Match Targeted Drugs",
-        "Stage 5 (1965–Present): Smoking Bans & Plain Packs — 2007 Ban + 2016 Plain Packs Cut UK Smoking",
-        "⚡ Outcome (21st Century): High-Tech Care Meets Law — UK Adult Smoking Fell Below 13% by the 2020s"
+        "Stage 1 (c1950–Present): Smoking & Late Diagnosis — Early Symptoms Looked Like Mild Coughs",
+        "Stage 2 (1970s–Present): CT Scans & Camera Tests — 3D Scans & Camera Tubes Spot Small Tumours",
+        "Stage 3 (1990s–Present): Keyhole Surgery, Rays & Chemo — Keyhole Cuts, Radiotherapy & Chemotherapy",
+        "Stage 4 (2000s–Present): Genetic Testing & Immunotherapy — Matching Drugs to Each Tumour’s DNA",
+        "Stage 5 (1965–Present): Smoking Bans & Plain Packs — 2007 Ban + 2016 Plain Packs Cut Smoking",
+        "⚡ Outcome (21st Century): High-Tech Care Meets Law — UK Adult Smoking Fell Below 13%"
       ]
     },
     {
@@ -911,17 +931,18 @@
       "title": "How Did Trench Geography Shape Medical Care on the Western Front? (1914 – 1918)",
       "topic": "KT5.1: The British Sector, Trench Geography & Battles (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_stage_trench_stretcher_bottleneck.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_21_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1914–1917): Flanders Clay & Ypres Salient — Surrounded on 3 Sides by German High Ridges",
-        "Stage 2 (1914–1918): Zig-Zag Trench Architecture — Right-Angled Traverses Blocked Blast Waves",
-        "Stage 3 (1915–1918): Communication Trench Jams — 4–6 Hours to Carry One Casualty Hundreds of Yards",
-        "Stage 4 (1916–April 1917): Arras Caves & Thompson’s Cave — 700-Bed Hospital 800 Yards From Frontline",
+        "Stage 1 (1914–1917): Flanders Clay & Ypres Salient — Surrounded on 3 Sides by German Ridges",
+        "Stage 2 (1914–1918): Zig-Zag Trench Layout — Square Corners Blocked Shell Blasts",
+        "Stage 3 (1915–1918): Communication Trench Jams — 4–6 Hours to Carry One Casualty",
+        "Stage 4 (1916–April 1917): Arras Caves & Thompson’s Cave — 700-Bed Hospital 800 Yards From Front",
         "Stage 5 (1916–Nov 1917): Somme & Cambrai Offensives — 57,470 British Casualties on 1 July 1916",
-        "⚡ Outcome (1914–1918): Geography Ruled Every Hour — Waterlogged Salients vs Bombproof Chalk Caves"
+        "⚡ Outcome (1914–1918): Terrain Ruled Every Hour — Flooded Ypres vs Bombproof Chalk Caves"
       ]
     },
     {
@@ -931,17 +952,18 @@
       "title": "How Did the Trench Environment Trigger Mass Non-Combat Illness? (1914 – 1918)",
       "topic": "KT5.2: Mud, Vermin, Trench Foot, Trench Fever & Shell Shock (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/divisional_baths_delousing.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_22_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Winter 1914–15): Freezing Mud & Trench Foot — 20,000+ Hospitalised in First Winter Alone",
-        "Stage 2 (1915–1918): Whale Oil & Buddy Checks — 10 Gallons of Whale Oil Per Battalion Daily",
+        "Stage 1 (Winter 1914–15): Freezing Mud & Trench Foot — 20,000+ Treated in First Winter Alone",
+        "Stage 2 (1915–1918): Whale Oil & Partner Checks — 10 Gallons of Whale Oil Per Battalion Daily",
         "Stage 3 (1914–1918): Body Lice & Trench Fever — Disabled Up to 15% of Frontline Troops",
-        "Stage 4 (1914–1918): Dysentery & Water Tanks — Chloride of Lime Purified Drinking Water Carts",
-        "Stage 5 (1914–1918): Shell Shock & NYDN Care — 80,000+ Diagnosed Cases of Shell Shock",
-        "⚡ Outcome (By 1918): Sanitation Preserved the Army — Preventive Hygiene Slashed Non-Combat Losses"
+        "Stage 4 (1914–1918): Dysentery & Water Carts — Chloride of Lime Cleaned Drinking Water",
+        "Stage 5 (1914–1918): Shell Shock & Rest Hospitals — 80,000+ Diagnosed Cases of Shell Shock",
+        "⚡ Outcome (By 1918): Hygiene Saved Fighting Divisions — Daily Prevention Cut Non-Battle Losses"
       ]
     },
     {
@@ -951,17 +973,18 @@
       "title": "How Did Industrial Weapons and Flanders Soil Create New Trauma? (1914 – 1918)",
       "topic": "KT5.3: High-Explosive Shrapnel, Soil Infection & Gas Warfare (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/med_banner_kt5_3_vickers_gas_helmets.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_23_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1914–1918): Artillery & Shrapnel Trauma — Artillery Shells Caused 58% of All Wounds",
+        "Stage 1 (1914–1918): Artillery & Shrapnel Wounds — Shells Caused 58% of All Wounds",
         "Stage 2 (1914–1918): Manured Soil & Gas Gangrene — Gas Gangrene Could Kill Within 24–48 Hours",
-        "Stage 3 (Apr–Dec 1915): Chlorine & Phosgene Clouds — April 1915 Ypres Chlorine Attack Shocked Allies",
-        "Stage 4 (Late 1915–1916): Head Wounds & Brodie Helmet — Cut Fatal Penetrating Head Wounds by 80%",
-        "Stage 5 (1916–1918): Mustard Gas & Box Respirator — Gas Caused Under 3% of Total British Deaths",
-        "⚡ Outcome (1914–1918): New Weapons Forced New Defences — Anti-Tetanus Serum + Helmets + Respirators"
+        "Stage 3 (Apr–Dec 1915): Chlorine & Phosgene Gas — April 1915 Ypres Gas Attack Shocked Allies",
+        "Stage 4 (Late 1915–1916): Head Wounds & Brodie Helmet — Cut Fatal Head Wounds by 80%",
+        "Stage 5 (1916–1918): Mustard Gas & Box Respirator — Gas Caused Under 3% of British Deaths",
+        "⚡ Outcome (1914–1918): New Weapons Forced New Gear — Tetanus Jabs + Steel Helmets + Masks"
       ]
     },
     {
@@ -971,17 +994,18 @@
       "title": "How Did the Chain of Evacuation Race Against Time to Save the Wounded? (1914 – 1918)",
       "topic": "KT5.4: Stretcher Bearers, RAP, Dressing Stations, CCS & Base Hospitals (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/stretcher_bearers_passchendaele.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_24_visual_story.html",
       "keyPoints": [
-        "Stage 1 (No Man’s Land): Stretcher Bearers Under Fire — Up to 6–8 Bearers Needed in Passchendaele Mud",
-        "Stage 2 (Within 200 Yards): Regimental Aid Post (RAP) — 1 Battalion Medical Officer + Stretcher Orderlies",
-        "Stage 3 (Half a Mile Back): Dressing Stations & Ambulances — Motor Ambulances Replaced Slow Horse Wagons",
-        "Stage 4 (7–12 Miles Back): Casualty Clearing Stations — 3-Way Triage Inside the 24-Hour Sepsis Window",
-        "Stage 5 (French Coast & UK): Trains, Barges & Base Ports — Smooth Canal Barges Protected Brain & Gut Wounds",
-        "⚡ Outcome (1914–1918): FANY Drivers & Forward Surgery — Forward CCS Surgery Beat Fatal Wound Sepsis"
+        "Stage 1 (No Man’s Land): Stretcher Bearers Under Fire — 6–8 Bearers Needed in Deep Mud",
+        "Stage 2 (Within 200 Yards): Regimental Aid Post (RAP) — 1 Medical Officer + Stretcher Orderlies",
+        "Stage 3 (Half a Mile Back): Dressing Stations & Ambulances — Motor Ambulances Beat Slow Horse Wagons",
+        "Stage 4 (7–12 Miles Back): Casualty Clearing Stations — 3-Way Sorting Inside 24-Hour Window",
+        "Stage 5 (French Coast & UK): Trains, Barges & Base Ports — Smooth Canal Barges Spared Head Wounds",
+        "⚡ Outcome (1914–1918): FANY Drivers & Forward Surgery — Forward CCS Surgery Beat Sepsis"
       ]
     },
     {
@@ -991,17 +1015,18 @@
       "title": "How Did Frontline Surgeons Conquer Wound Sepsis and Broken Femurs? (1914 – 1918)",
       "topic": "KT5.5: Debridement, Carrel-Dakin, The Thomas Splint & Mobile X-Rays (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/thomas_splint_authentic.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_25_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1914–1918): Wound Debridement & Excision — Wounds Left Open 48 Hours to Starve Gangrene",
-        "Stage 2 (1915–1918): Carrel-Dakin Tube Irrigation — Buffered Bleach Flushed Deep Wounds Every 2 Hrs",
-        "Stage 3 (Dec 1915–1916): The Thomas Splint Revolution — Femur Fracture Survival Jumped From 20% to 82%",
-        "Stage 4 (1914–1918): Mobile X-Ray Vans at CCSs — 2-Angle Plates Pinpointed Buried Shrapnel Depth",
-        "Stage 5 (1914–1918): Limits of Battlefield X-Rays — Glass Tubes Overheated & Missed Cloth Fragments",
-        "⚡ Outcome (By 1918): Limbs & Lives Saved at Scale — Tens of Thousands Spared Amputation or Sepsis"
+        "Stage 1 (1914–1918): Wound Debridement & Excision — Wounds Left Open to Starve Gangrene",
+        "Stage 2 (1915–1918): Carrel-Dakin Tube Flushing — Mild Bleach Flushed Deep Wounds Regularly",
+        "Stage 3 (Dec 1915–1916): The Thomas Splint Revolution — Thigh-Bone Survival Jumped 20% to 82%",
+        "Stage 4 (1914–1918): Mobile X-Ray Vans at CCSs — Two-Angle Plates Located Buried Shrapnel",
+        "Stage 5 (1914–1918): Limits of Battlefield X-Rays — Glass Tubes Overheated & Missed Cloth",
+        "⚡ Outcome (By 1918): Limbs & Lives Saved at Scale — Thousands Spared Amputation or Sepsis"
       ]
     },
     {
@@ -1011,17 +1036,18 @@
       "title": "How Did Western Front Casualties Spark Modern Surgery and Blood Banks? (1914 – 1918)",
       "topic": "KT5.6: Blood Banks, Brain Surgery & Plastic Reconstruction (1914–1918)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/robertson_blood_depot_1917.jpg",
       "interactiveUrl": "/units/edexcel_medicine/visual_sheets/lesson_26_visual_story.html",
       "keyPoints": [
         "Stage 1 (1914–1915): Blood Loss & Sodium Citrate — 0.2% Sodium Citrate Stopped Blood Clotting",
-        "Stage 2 (1916): Citrate-Glucose Cold Storage — Bottled Blood Stored Safely Up to 4 Weeks",
-        "Stage 3 (Nov 1917): Robertson’s Cambrai Blood Bank — 11 of 20 Dying Shock Casualties Saved at Cambrai",
-        "Stage 4 (1917–1918): Harvey Cushing’s Brain Surgery — Brain Surgery Deaths Cut From 54% Down to 29%",
+        "Stage 2 (1916): Citrate-Glucose Cold Storage — Bottled Blood Kept Safely Up to 4 Weeks",
+        "Stage 3 (Nov 1917): Robertson’s Cambrai Blood Bank — 11 of 20 Dying Shock Men Saved at Cambrai",
+        "Stage 4 (1917–1918): Harvey Cushing’s Brain Surgery — Brain Surgery Deaths Fell 54% Down to 29%",
         "Stage 5 (1917–1920s): Harold Gillies & Sidcup Grafts — 11,000+ Operations at Queen’s Hospital, Sidcup",
-        "⚡ Outcome (After 1918): Civilian Medicine Transformed — Blueprint for NHS Blood Banks & Trauma Centres"
+        "⚡ Outcome (After 1918): Peacetime Medicine Transformed — Blueprint for NHS Blood Banks & Trauma Care"
       ]
     }
   ],
@@ -1033,6 +1059,7 @@
       "title": "What Was the Position of Black Americans in the Early 1950s? (Early 1950s)",
       "topic": "Key Topic 1: The Development of the Civil Rights Movement, 1954–60",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/colored-waiting-room-sign.jpg",
@@ -1041,7 +1068,7 @@
         "Stage 1 (1896–1950s): Plessy v. Ferguson Precedent — 17 Southern states + D.C. enforced segregation",
         "Stage 2 (1900–1950): Daily Life Under Jim Crow — 0 Black jurors or local voters across Deep South",
         "Stage 3 (1910–1950): Blocking the Black Vote — 15th Amendment bypassed by taxes and tests",
-        "Stage 4 (1909–1950): Civil Rights Organisations — 1947 Journey of Reconciliation • 1950 court wins",
+        "Stage 4 (1909–1950): Civil Rights Organisations — 1947 CORE bus protest • 1950 court wins",
         "Stage 5 (1941–1948): WWII Veterans & Order 9981 — 1 million+ Black WWII troops • July 1948 order",
         "⚡ Outcome (By 1953): Two Strategies Ready for 1954 — Courtroom litigation + grassroots direct action"
       ]
@@ -1053,6 +1080,7 @@
       "title": "How Did Battles over Education Challenge Segregation Between 1954 and 1959? (1954–1959)",
       "topic": "Key Topic 1: The Development of the Civil Rights Movement, 1954–60",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/little-rock-nine-1957.jpg",
@@ -1061,8 +1089,8 @@
         "Stage 1 (17 May 1954): Brown v. Topeka Overturns Plessy — 9–0 unanimous US Supreme Court verdict",
         "Stage 2 (1955–1957): Southern Massive Resistance — 101 congressmen signed • Under 2% integrated",
         "Stage 3 (4 Sept 1957): Faubus Blocks Little Rock Nine — 9 Black teenagers blocked by state troops",
-        "Stage 4 (24 Sept 1957): Eisenhower Sends 101st Airborne — 1,000 paratroopers • Executive Order 10730",
-        "Stage 5 (1958–1959): The Lost Year & Cooper v. Aaron — 4 high schools shut • ~4,000 teenagers locked out",
+        "Stage 4 (24 Sept 1957): Eisenhower Sends 101st Airborne — 1,000 paratroopers sent by Eisenhower",
+        "Stage 5 (1958–1959): The Lost Year & Reopening — 4 high schools shut • ~4,000 teenagers locked out",
         "⚡ Outcome (By 1960): Federal Law Upheld, Pace Slow — Federal supremacy proven • Deep South stalled"
       ]
     },
@@ -1073,6 +1101,7 @@
       "title": "How Did the Montgomery Bus Boycott Defeat Segregation Between 1955 and 1956? (1955–1956)",
       "topic": "Key Topic 1: The Development of the Civil Rights Movement, 1954–60",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/rosa-parks-fingerprint.jpg",
@@ -1081,7 +1110,7 @@
         "Stage 1 (1 Dec 1955): Rosa Parks & WPC Leaflets — 35,000 boycott leaflets printed overnight",
         "Stage 2 (5 Dec 1955): MIA Elects Martin Luther King — Fined $10 • 26-year-old Dr King chosen",
         "Stage 3 (1955–1956): The 381-Day Carpool Network — 300-car pool • 65% transit revenue lost",
-        "Stage 4 (13 Nov 1956): Browder v. Gayle Court Victory — 14th Amendment ended bus segregation • SCLC 1957",
+        "Stage 4 (13 Nov 1956): Supreme Court Ends Bus Ban — Bus segregation ruled illegal • SCLC 1957",
         "Stage 5 (21 Dec 1956): Integrated Buses & KKK Bombs — 381 days completed • Front-row bus seats won",
         "⚡ Outcome (From 1957): Success & MLK Leadership — Economic boycott + federal lawsuit = victory"
       ]
@@ -1093,6 +1122,7 @@
       "title": "How and Why Did White Southerners Resist Integration Between 1954 and 1957? (1954–1957)",
       "topic": "Key Topic 1: The Development of the Civil Rights Movement, 1954–60",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/little-rock-protest-1957.jpg",
@@ -1113,6 +1143,7 @@
       "title": "How Did Sit-ins and Freedom Rides Force Federal Action Between 1960 and 1962? (1960–1962)",
       "topic": "Key Topic 2: Protest, Progress and Radicalism, 1960–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/greensboro-sit-in-counter.jpg",
@@ -1122,7 +1153,7 @@
         "Stage 2 (April 1960): Ella Baker & SNCC Founded — Shaw University conference • Grassroots youth",
         "Stage 3 (May 1961): CORE Launches Freedom Rides — 13 Black & white riders • Washington to Deep South",
         "Stage 4 (14 May 1961): KKK Violence & Anniston Bomb — Bus firebombed • 600 US Marshals deployed",
-        "Stage 5 (Sept–Nov 1961): ICC Desegregates All Terminals — 400+ Freedom Riders • Jim Crow signs removed",
+        "Stage 5 (Sept–Nov 1961): Federal Ban Enforced — 400+ Freedom Riders • Jim Crow signs removed",
         "⚡ Outcome (1960–1962): Confrontation Compels Washington — 100+ counters • ICC order • Meredith at Ole Miss"
       ]
     },
@@ -1133,6 +1164,7 @@
       "title": "How Did Protests in Birmingham and Selma Lead to the 1964 and 1965 Acts? (1963–1965)",
       "topic": "Key Topic 2: Protest, Progress and Radicalism, 1960–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg",
@@ -1153,6 +1185,7 @@
       "title": "What Was the Black Power Movement, and How Did It Differ from Non-violent Protest? (1952–1968)",
       "topic": "Key Topic 2: Protest, Progress and Radicalism, 1960–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/olympics-black-power-1968.jpg",
@@ -1173,17 +1206,18 @@
       "title": "Why Did Violent Riots Erupt in American Cities Between 1965 and 1968? (1965–1968)",
       "topic": "Key Topic 2: Protest, Progress and Radicalism, 1960–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/detroit-riot-guard-1967.jpg",
       "interactiveUrl": "/units/usa/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (11–17 Aug 1965): The Watts Riot in Los Angeles — 34 killed • $40m damage • 14,000 Guardsmen",
-        "Stage 2 (1966): King's Chicago Housing Campaign — Brick-throwing mobs in Marquette Park",
+        "Stage 2 (1966): King's Chicago Housing Campaign — Hostile white mobs stoned marchers in Chicago",
         "Stage 3 (July 1967): Detroit & Newark Rebellions — 26 dead in Newark • 43 dead in Detroit",
         "Stage 4 (Feb 1968): The Kerner Commission Warning — 'Two societies, one Black, one white'",
         "Stage 5 (4–11 April 1968): Martin Luther King Assassinated — Riots in 100+ cities • Act signed 11 April 1968",
-        "⚡ Outcome (Post-April 1968): Legal Equality vs De Facto Divide — Southern laws won • Urban de facto racism stayed"
+        "⚡ Outcome (Post-April 1968): Legal Equality vs De Facto Divide — Southern laws won • Urban poverty & racism stayed"
       ]
     },
     {
@@ -1193,6 +1227,7 @@
       "title": "Why Did the United States Support the Unpopular Government of Ngo Dinh Diem in South Vietnam? (1954–1963)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/ngo-dinh-diem-parade.jpg",
@@ -1202,7 +1237,7 @@
         "Stage 2 (1955–1956): Diem Blocks 1956 Elections — 98.2% claimed by Diem in rigged 1955 vote",
         "Stage 3 (December 1960): Birth of the Vietcong — 40,000+ political prisoners jailed by Diem",
         "Stage 4 (1962–1963): Strategic Hamlet Program — 4 million villagers forced into wired hamlets",
-        "Stage 5 (1–2 Nov 1963): US-Backed Saigon Coup — Cable 243 cleared ARVN generals to oust Diem",
+        "Stage 5 (1–2 Nov 1963): US-Backed Saigon Coup — US green light cleared generals to oust Diem",
         "⚡ Outcome (Late 1963): Deeper US Entanglement — 16,000+ US military advisers in South Vietnam"
       ]
     },
@@ -1213,6 +1248,7 @@
       "title": "Why Did the United States Send Combat Troops to Vietnam After the Gulf of Tonkin Incident? (1963–1965)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/b52_rolling_thunder_vietnam.jpg",
@@ -1233,6 +1269,7 @@
       "title": "Why Did US Military Tactics Fail to Defeat the Vietcong? (1965–1968)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/huey_combat_landing_vietnam.jpg",
@@ -1253,17 +1290,18 @@
       "title": "What Was President Nixon's Vietnamisation Policy, and Did It Achieve Peace with Honour? (1968–1972)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/walter_cronkite_vietnam_hue_1968.jpg",
       "interactiveUrl": "/units/usa/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (30–31 Jan 1968): Tet Offensive Shockwave — 80,000+ troops struck 100 cities & US Embassy",
-        "Stage 2 (Feb–March 1968): Cronkite & Credibility Gap — 50,000+ VC losses, yet a decisive media blow",
+        "Stage 2 (Feb–March 1968): Cronkite & Lost Public Trust — 50,000+ VC losses, yet a decisive media blow",
         "Stage 3 (1968–1971): Nixon Doctrine & Pullouts — US troops cut from 543,000 to <156,000 by 1971",
         "Stage 4 (1969–1970): Vietnamisation & Cambodia — Secret US B-52 Strikes Bombed Neutral Cambodia",
         "Stage 5 (1969–1972): US Morale Collapse & Fragging — 800+ 'fragging' grenade attacks on US officers",
-        "⚡ Outcome (1971–1972): Retreat Masked as Honour — Lam Son 719 exposed ARVN weakness without US"
+        "⚡ Outcome (1971–1972): Retreat Masked as Honour — 1971 Laos defeat exposed ARVN weakness without US"
       ]
     },
     {
@@ -1273,6 +1311,7 @@
       "title": "Why Did So Many Americans Oppose the War in Vietnam? (1965–1971)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/kent-state-protests-1970.jpg",
@@ -1293,6 +1332,7 @@
       "title": "Why Did Millions of Americans in the Silent Majority Support the Vietnam War? (1965–1972)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/hard-hat-riot-1970.jpg",
@@ -1313,6 +1353,7 @@
       "title": "How Did the United States Exit Vietnam, and Why Was South Vietnam Left so Vulnerable? (1969–1975)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/paris-peace-accords-signing.jpg",
@@ -1333,6 +1374,7 @@
       "title": "What Were the Main Reasons Why the United States Failed to Win the War in Vietnam? (1954–1975)",
       "topic": "THE USA, 1954–75",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/usa/assets/sources/ch53_frequent_wind_saigon_1975.jpg",
@@ -1341,7 +1383,7 @@
         "Stage 1 (Jan–March 1975): 1975 Spring Offensive — 100,000+ casualties on Highway 7 retreat",
         "Stage 2 (29–30 April 1975): The Fall of Saigon — 7,000+ evacuated by air before 30 April fall",
         "Stage 3 (1954–1975): Communist Strengths & Trail — 1m+ communist fighters died yet never yielded",
-        "Stage 4 (1965–1975): Failure of US Tactics & ARVN — Corrupt juntas & free-fire zones lost peasants",
+        "Stage 4 (1965–1975): Failure of US Tactics & ARVN — Corrupt rulers & village raids lost peasant support",
         "Stage 5 (1968–1975): Impact of US Opposition — 58,220 US dead & 300,000+ wounded broke trust",
         "⚡ Outcome (1954–1975): Why Superpower Might Failed — Military, political & social failures combined"
       ]
@@ -1356,17 +1398,18 @@
       "title": "How Was the Weimar Republic Born Out of War Defeat and Chaos? (1918 – 1919)",
       "topic": "Key Topic 1.1: The Origins of the Republic (1918–1919)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/kiel_mutiny_1918.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (Oct–Nov 1918): Kiel Mutiny & Starvation — 750,000+ Civilians Killed by Allied Blockade",
-        "Stage 2 (9 Nov 1918): Kaiser Abdicates & Flees — 9 Nov 1918: End of 500 Years of Royal Rule",
-        "Stage 3 (10–11 Nov 1918): Armistice & Army Pact — 11 Nov 1918: Erzberger Signs the Armistice",
+        "Stage 2 (9 Nov 1918): Kaiser Abdicates & Flees — 9 Nov 1918: End of Royal Rule",
+        "Stage 3 (10–11 Nov 1918): Armistice & Army Pact — 11 Nov 1918: Erzberger Signs Armistice",
         "Stage 4 (Jan–Feb 1919): Weimar National Assembly — 83% Voter Turnout Elects Moderate Coalition",
-        "Stage 5 (11 Aug 1919): Constitution & Fatal Flaws — Votes at Age 20+ • PR & Article 48 Decrees",
-        "⚡ Outcome (By Aug 1919): A Fragile Democratic Birth — Europe’s Freest Democracy Haunted by Defeat"
+        "Stage 5 (11 Aug 1919): Constitution & Fatal Flaws — Votes at Age 20+ • PR & Article 48",
+        "⚡ Outcome (By Aug 1919): A Fragile Democratic Birth — Freest Democracy Haunted by Defeat"
       ]
     },
     {
@@ -1376,6 +1419,7 @@
       "title": "How Did the Weimar Republic Survive Coups and Hyperinflation? (1919 – 1923)",
       "topic": "Key Topic 1.2: Early Challenges to the Republic (1919–1923)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/weimar_versailles_losses_1919_map_auth.png",
@@ -1384,7 +1428,7 @@
         "Stage 1 (Jan 1919): Spartacist Left Uprising — 100,000 Workers Strike • Freikorps Crush Revolt",
         "Stage 2 (28 Jun 1919): The Versailles Diktat — Article 231 Guilt • £6.6bn Bill • 13% Land Lost",
         "Stage 3 (Mar 1920): Kapp Putsch & Strike — 5,000 Freikorps Seize Berlin • Strike Saves State",
-        "Stage 4 (1921–1922): 350+ Political Murders — 350+ Assassinations • Erzberger & Rathenau Killed",
+        "Stage 4 (1921–1922): 350+ Political Murders — 350+ Murders • Erzberger & Rathenau Killed",
         "Stage 5 (Jan–Nov 1923): Ruhr & Hyperinflation — 60,000 Troops in Ruhr • Bread Hits 201bn Marks",
         "⚡ Outcome (Late 1923): Middle-Class Savings Lost — Life Savings & Pensions Wiped Out Overnight"
       ]
@@ -1396,17 +1440,18 @@
       "title": "Did Gustav Stresemann Truly Rescue the Weimar Republic? (1924 – 1929)",
       "topic": "Key Topic 1.3: The Recovery of the Republic (1924–1929)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/stresemann_geneva_league_of_nations_1926.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Nov 1923): Miracle of the Rentenmark — Nov 1923: Land-Backed Currency Halts Inflation",
-        "Stage 2 (Apr–Aug 1924): Dawes Plan & US Loans — 800m Gold Marks Loaned by Wall Street Banks",
-        "Stage 3 (Oct 1925): The Spirit of Locarno — Oct 1925: Western Borders Voluntarily Accepted",
+        "Stage 1 (Nov 1923): Miracle of the Rentenmark — Nov 1923: New Currency Halts Inflation",
+        "Stage 2 (Apr–Aug 1924): Dawes Plan & US Loans — 800m Marks Loaned by American Banks",
+        "Stage 3 (Oct 1925): The Spirit of Locarno — Oct 1925: Western Borders Accepted",
         "Stage 4 (Sep 1926): League of Nations Seat — Sep 1926: Permanent Seat on League Council",
         "Stage 5 (1928–1929): Kellogg-Briand & Young Plan — Reparations Cut From £6.6bn Down to £2bn",
-        "⚡ Outcome (Oct 1929): Dancing on a Volcano — Prosperity Built on Short-Term American Debt"
+        "⚡ Outcome (Oct 1929): Dancing on a Volcano — Recovery Built on Short-Term US Loans"
       ]
     },
     {
@@ -1416,17 +1461,18 @@
       "title": "Was Weimar’s 1920s “Golden Age” Shared by All Germans? (1924 – 1929)",
       "topic": "Key Topic 1.4: Changes in Society (1924–1929)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/bauhaus_dessau.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Wages & Welfare): Higher Wages & New Homes — 17m Covered by Dole Insurance • 2m+ New Homes",
-        "Stage 2 (The New Woman): Vote & the “New Woman” — Article 109 Equality • Dozens of Female MPs",
+        "Stage 1 (Wages & Welfare): Higher Wages & New Homes — 17m Insured Workers • 2m+ New Homes",
+        "Stage 2 (The New Woman): Vote & the “New Woman” — Article 109 Equality • 112 Female MPs Elected",
         "Stage 3 (Bauhaus Design): Walter Gropius & Bauhaus — Dessau 1925: Steel, Concrete & Glass Walls",
-        "Stage 4 (New Objectivity Art): Dix, Grosz & Gritty Art — New Objectivity Exposes War Trauma & Greed",
-        "Stage 5 (Cinema & Backlash): UFA Cinema & Rural Fury — 1927 Metropolis • Right Condemns “Degeneracy”",
-        "⚡ Outcome (By 1929): Modern Cities, Deep Divide — Urban Progress vs Rural & Nationalist Resentment"
+        "Stage 4 (Weimar Painting): Dix, Grosz & Gritty Art — Artists Expose War Trauma & Greed",
+        "Stage 5 (Cinema & Backlash): UFA Cinema & Rural Fury — 1927 Metropolis • Right Condemns City Culture",
+        "⚡ Outcome (By 1929): Modern Cities, Deep Divide — Urban Freedom vs Rural & Right-Wing Anger"
       ]
     },
     {
@@ -1436,17 +1482,18 @@
       "title": "How Did Hitler Turn a Tiny Munich Club Into the Nazi Party? (1919 – 1922)",
       "topic": "Key Topic 2.1: Early Development of the Nazi Party (1919–1922)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/hitler_munich_1920s.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Sep 1919): Army Spy Joins the DAP — Sep 1919: Just ~50 Members in Munich Beer Cellar",
-        "Stage 2 (Feb 1920): Twenty-Five Point Programme — 2,000 Hear Demands to Scrap Versailles & Citizenship",
-        "Stage 3 (1920–1921): Swastika & Party Newspaper — Dec 1920: Völkischer Beobachter Bought in Munich",
-        "Stage 4 (Jul 1921): Hitler Seizes Sole Power — Jul 1921: Führerprinzip Ends Internal Party Votes",
-        "Stage 5 (Aug 1921): Ernst Röhm & Brownshirts — 6,000+ Armed SA Stormtroopers by Late 1922",
-        "⚡ Outcome (By Late 1922): Bavaria’s Violent Machine — From 50 Beer-Hall Men to Armed Paramilitary Force"
+        "Stage 1 (Sep 1919): Army Spy Joins the DAP — Sep 1919: Just ~50 Members in Munich",
+        "Stage 2 (Feb 1920): Twenty-Five Point Programme — 2,000 Hear Demands to Scrap Versailles",
+        "Stage 3 (1920–1921): Swastika & Party Newspaper — Dec 1920: Völkischer Beobachter Bought",
+        "Stage 4 (Jul 1921): Hitler Seizes Sole Power — Jul 1921: Sole Leader Replaces Committee",
+        "Stage 5 (Aug 1921): Ernst Röhm & Brownshirts — 6,000+ Armed SA Stormtroopers by 1922",
+        "⚡ Outcome (By Late 1922): Bavaria’s Violent Machine — From 50 Men to Armed Bavarian Force"
       ]
     },
     {
@@ -1456,17 +1503,18 @@
       "title": "How Did the Failed Munich Putsch Reshape the Nazi Party? (1923 – 1929)",
       "topic": "Key Topic 2.2: The Munich Putsch & The Lean Years (1923–1929)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/munich_putsch_defendants.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (8–9 Nov 1923): Gunpoint Coup in Munich — 600 SA Storm Hall • 16 Nazis Shot Dead Next Day",
-        "Stage 2 (Feb–Mar 1924): Treason Trial Propaganda — Lenient 5-Year Sentence • Freed After 9 Months",
+        "Stage 1 (8–9 Nov 1923): Gunpoint Coup in Munich — 600 SA Storm Hall • 16 Nazis Shot Dead",
+        "Stage 2 (Feb–Mar 1924): Treason Trial Propaganda — Soft 5-Year Term • Freed After 9 Months",
         "Stage 3 (1924): Landsberg & Mein Kampf — Switch From Armed Coups to Legal Elections",
         "Stage 4 (1925–1926): Re-Founding & Bamberg — 1926 Bamberg: Strasser Defeated • SS Created",
         "Stage 5 (May 1928): 2.6% in the “Lean Years” — May 1928: Just 2.6% Vote (12 Seats) • 35 Gaue",
-        "⚡ Outcome (By Oct 1929): Ready When Disaster Struck — 100,000+ Disciplined Members Awaiting Crisis"
+        "⚡ Outcome (By Oct 1929): Ready When Disaster Struck — 100,000+ Members Waiting for Crisis"
       ]
     },
     {
@@ -1476,17 +1524,18 @@
       "title": "How Did the Great Depression Propel the Nazis to 230 Seats? (1929 – 1932)",
       "topic": "Key Topic 2.3: The Growth of Nazi Support (1929–1932)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/unemployment_berlin_1930.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Oct 1929): Wall Street Crash Hits — 50,000+ Bankruptcies • Factory Output Drops 40%",
-        "Stage 2 (1930–1932): Brüning & 6m Unemployed — 6 Million Unemployed • Rule by Article 48 Decree",
+        "Stage 1 (Oct 1929): Wall Street Crash Hits — 50,000+ Businesses Fail • Output Drops 40%",
+        "Stage 2 (1930–1932): Brüning & 6m Unemployed — 6 Million Unemployed • Article 48 Decrees",
         "Stage 3 (1930–1932): Red Threat & Rich Backers — KPD Passes 100 Seats • Thyssen Funds Nazis",
-        "Stage 4 (1930–1932): Goebbels: “Work and Bread” — Hitler Flies to 4–5 Cities in a Single Day",
-        "Stage 5 (Jul 1932): Breakthrough: 230 Seats — Jul 1932: 13.4m Votes (37.3%) • 230 Reichstag Seats",
-        "⚡ Outcome (Late 1932): Democracy Paralysed — Anti-Democratic Parties Hold Reichstag Majority"
+        "Stage 4 (1930–1932): Goebbels: “Work and Bread” — Hitler Flies to 4–5 Cities Every Day",
+        "Stage 5 (Jul 1932): Breakthrough: 230 Seats — Jul 1932: 37.3% Vote • 230 Reichstag Seats",
+        "⚡ Outcome (Late 1932): Democracy Paralysed — Extremist Parties Hold Over Half the Seats"
       ]
     },
     {
@@ -1496,17 +1545,18 @@
       "title": "Why Did Conservative Elites Hand Hitler the Chancellorship? (1932 – 1933)",
       "topic": "Key Topic 2.4: How Hitler Became Chancellor (1932–1933)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/weimar_torchlight_parade_30jan1933.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (Nov–Dec 1932): Nazi Setback & Split — Nov 1932: Nazis Lose 2m Votes & 34 Seats",
-        "Stage 2 (Jun–Dec 1932): Papen vs Schleicher — Dec 1932: Schleicher Replaces Unpopular Papen",
-        "Stage 3 (4 Jan 1933): Secret Deal in Cologne — 4 Jan 1933: Secret Meeting at Schröder’s Villa",
+        "Stage 2 (Jun–Dec 1932): Papen vs Schleicher — Dec 1932: Schleicher Replaces Papen",
+        "Stage 3 (4 Jan 1933): Secret Deal in Cologne — 4 Jan 1933: Secret Meeting in Cologne",
         "Stage 4 (20–28 Jan 1933): “Squeezing Hitler” Plan — Only 3 Nazis vs 8 Conservatives in Cabinet",
-        "Stage 5 (30 Jan 1933): Hitler Sworn In Legally — 30 Jan 1933: 25,000 March With Flaming Torches",
-        "⚡ Outcome (Jan 1933): A Fatal Miscalculation — Handed Power by Elites Who Thought He Was Tamed"
+        "Stage 5 (30 Jan 1933): Hitler Sworn In Legally — 30 Jan 1933: 25,000 March With Torches",
+        "⚡ Outcome (Jan 1933): A Fatal Miscalculation — Handed Power by Elites Who Thought Him Tamed"
       ]
     },
     {
@@ -1516,17 +1566,18 @@
       "title": "How Did Hitler Destroy Democracy in Just 18 Months? (1933 – 1934)",
       "topic": "Key Topic 3.1: The Creation of a Dictatorship (1933–1934)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/kroll_opera_enabling_act_1933.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
-        "Stage 1 (27 Feb 1933): The Reichstag Fire — 27 Feb 1933: Parliament Burns Four Weeks Into Rule",
+        "Stage 1 (27 Feb 1933): The Reichstag Fire — 27 Feb 1933: Parliament Burns 4 Weeks Into Rule",
         "Stage 2 (28 Feb–Jul 1933): Emergency Fire Decree — 4,000+ Communists Jailed • Rival Parties Banned",
         "Stage 3 (23 Mar 1933): The 1933 Enabling Act — Passed 444 to 94 • 4 Years of Solo Lawmaking",
         "Stage 4 (30 Jun 1934): Night of the Long Knives — ~400 Killed • Röhm, Schleicher & Strasser Shot",
-        "Stage 5 (2 Aug 1934): Führer & Army Loyalty Oath — 2 Aug 1934: President & Chancellor Roles Merged",
-        "⚡ Outcome (By Aug 1934): Dictatorship Locked In — One-Party Totalitarian State Forged in 18 Months"
+        "Stage 5 (2 Aug 1934): Führer & Army Loyalty Oath — 2 Aug 1934: President & Chancellor Combined",
+        "⚡ Outcome (By Aug 1934): Dictatorship Locked In — One-Party Dictatorship Built in 18 Months"
       ]
     },
     {
@@ -1536,17 +1587,18 @@
       "title": "How Did Hitler’s Police State Enforce Fear and Target Churches? (1933 – 1939)",
       "topic": "Key Topic 3.2: The Police State and Religion (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/weimar_individuals/heinrich_himmler.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Himmler’s SS): Himmler’s SS & Camps — 240,000 Black-Uniformed SS • Dachau Opened Mar 1933",
-        "Stage 2 (The Gestapo): Gestapo & Neighbour Spies — 32,000 Gestapo Agents Police 70 Million Germans",
+        "Stage 1 (Himmler’s SS): Himmler’s SS & Camps — 240,000 Black-Uniformed SS • Dachau 1933",
+        "Stage 2 (The Gestapo): Gestapo & Neighbour Spies — 32,000 Agents Rely on Public Informers",
         "Stage 3 (Nazified Courts): Nazified Courts & Judges — 1934 People’s Court: Secret Trials, Zero Juries",
-        "Stage 4 (Catholic Concordat): Broken Vatican Concordat — Jul 1933 Concordat Broken • Catholic Schools Shut",
-        "Stage 5 (Protestant Churches): Reich vs Confessional Church — 800+ Pastors Arrested • Niemöller Sent to Dachau",
-        "⚡ Outcome (By 1939): Open Dissent Paralysed — Suspicion & Camp Terror Silence Public Opposition"
+        "Stage 4 (Catholic Concordat): Broken Vatican Concordat — Jul 1933 Concordat Broken • Schools Shut",
+        "Stage 5 (Protestant Churches): Reich vs Confessing Church — 800+ Pastors Arrested • Niemöller in Dachau",
+        "⚡ Outcome (By 1939): Open Dissent Paralysed — Informers & Camps Silence Open Opposition"
       ]
     },
     {
@@ -1556,17 +1608,18 @@
       "title": "How Did Joseph Goebbels Shape Minds Across Nazi Germany? (1933 – 1939)",
       "topic": "Key Topic 3.3: Controlling and Influencing Attitudes (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/volksempfaenger_radio_1933.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Culture Chamber): Goebbels & Culture Chamber — 7 Cultural Branches • Jews & Modernists Banned",
-        "Stage 2 (Radio & Press): The People’s Receiver Radio — 70%+ Homes Own Radios • 6,000 Public Loudspeakers",
-        "Stage 3 (Nuremberg Rallies): Nuremberg “Cathedral of Light” — 500,000 Marchers • 152 Searchlights in Night Sky",
+        "Stage 1 (Culture Chamber): Goebbels & Culture Chamber — 7 Cultural Branches • Jews & Critics Banned",
+        "Stage 2 (Radio & Press): The People’s Receiver Radio — 70%+ Homes Own Radios • 6,000 Loudspeakers",
+        "Stage 3 (Nuremberg Rallies): Nuremberg “Cathedral of Light” — 500,000 Marchers • 152 Searchlights",
         "Stage 4 (1936 Olympics): 1936 Berlin Olympic Facade — 100,000-Seat Stadium • Jesse Owens Wins 4 Golds",
-        "Stage 5 (Purging the Arts): Bonfires & “Degenerate Art” — 20,000 Books Burned • Bauhaus & Jazz Outlawed",
-        "⚡ Outcome (By 1939): Manufacturing the Hitler Cult — Press, Radio, Film & Rallies Locked on One Voice"
+        "Stage 5 (Purging the Arts): Bonfires & Censored Arts — 20,000 Books Burned • Modern Art & Jazz Banned",
+        "⚡ Outcome (By 1939): Building the Hitler Cult — Press, Radio, Film & Rallies Locked on One Voice"
       ]
     },
     {
@@ -1576,17 +1629,18 @@
       "title": "Why Was Active Resistance to the Nazi Regime So Rare? (1933 – 1939)",
       "topic": "Key Topic 3.4: Opposition, Resistance and Conformity (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/reclam_tarnschrift_1935.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (Everyday Conformity): Jobs, Pride & Quiet Fear — Jobless Below 500k • Block Wardens Watch Streets",
-        "Stage 2 (Left-Wing Underground): Underground Left & Sabotage — SPD Smuggles Pamphlets • Gestapo Breaks Cells",
-        "Stage 3 (Edelweiss Pirates): The Edelweiss Pirates — Working-Class Teens Ambush Hitler Youth Patrols",
-        "Stage 4 (Swing Youth): Middle-Class Swing Youth — Banned US Jazz Clubs Raided by Himmler’s Gestapo",
+        "Stage 2 (Left-Wing Underground): Underground Left & Sabotage — SPD Smuggles Pamphlets • Gestapo Raids Cells",
+        "Stage 3 (Edelweiss Pirates): The Edelweiss Pirates — Working-Class Teens Ambush Hitler Youth",
+        "Stage 4 (Swing Youth): Middle-Class Swing Youth — Banned US Jazz Clubs Raided by Gestapo",
         "Stage 5 (Church Opposition): Niemöller & Church Courage — 1937 Papal Letter • 800+ Pastors Jailed",
-        "⚡ Outcome (By 1939): Courage Without a Coalition — Outward Compliance Keeps Regime Secure Before War"
+        "⚡ Outcome (By 1939): Courage Without a Coalition — Outward Compliance Keeps Regime Secure"
       ]
     },
     {
@@ -1596,17 +1650,18 @@
       "title": "Why Did Nazi Policies Towards Women Contradict Rearmament? (1933 – 1939)",
       "topic": "Key Topic 4.1: Nazi Policies Towards Women (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/bdm_domestic_skills.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Kinder, Küche, Kirche): Kinder, Küche, Kirche — 10% University Cap • 6m in Nazi Women’s League",
-        "Stage 2 (Marriage Loans): 1,000-Mark Marriage Loans — 25% Debt Cut Per Child • 4 Children Cancel Loan",
-        "Stage 3 (Mother’s Cross & Lebensborn): Mother’s Cross & Lebensborn — Gold Cross for 8+ Children • SS Lebensborn Clinics",
-        "Stage 4 (Eugenic Sterilisation): 400,000 Forced Sterilisations — 400,000+ Citizens Sterilised by Health Courts",
-        "Stage 5 (1937–39 Reversal): Rearmament & Duty Year — Female Workforce Rises From 11.6m to 14.6m (37%)",
-        "⚡ Outcome (By May 1939): Ideology Defeated by Arms — 37% of Germany’s Pre-War Workforce Was Female"
+        "Stage 1 (Kinder, Küche, Kirche): Kinder, Küche, Kirche — 10% University Cap • 6m in Women’s League",
+        "Stage 2 (Marriage Loans): 1,000-Mark Marriage Loans — 25% Debt Cut Per Child • 4 Children Clear Loan",
+        "Stage 3 (Mother’s Cross & Lebensborn): Mother’s Cross & Lebensborn — Gold Cross for 8+ Children • SS Lebensborn",
+        "Stage 4 (Forced Sterilisation): 400,000 Forced Sterilisations — 400,000+ People Sterilised Under 1933 Law",
+        "Stage 5 (1937–39 Reversal): Rearmament & Year of Duty — Working Women Rise From 11.6m to 14.6m",
+        "⚡ Outcome (By May 1939): Ideology Defeated by Arms — 37% of Germany’s Pre-War Workforce Female"
       ]
     },
     {
@@ -1616,17 +1671,18 @@
       "title": "How Did the Nazis Mould German Youth for War and Racism? (1933 – 1939)",
       "topic": "Key Topic 4.2: Nazi Policies Towards the Young (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/hitler_youth_march_1930s.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_14_visual_story.html",
       "keyPoints": [
         "Stage 1 (Hitler Youth (Boys)): Hitler Youth Battlefield Drill — Over 8 Million Young Germans Enrolled by 1939",
-        "Stage 2 (League of Maidens): League of German Maidens (BDM) — Ages 14–18: Fitness, Cooking & Race Charts",
-        "Stage 3 (Compulsory Membership): Rival Clubs Banned by Law — Dec 1936 Law & Mar 1939 Compulsory Membership",
-        "Stage 4 (Nazi Teachers): 97% of Teachers in the NSLB — 97% Teachers Enrolled • Hitler Salute Every Lesson",
-        "Stage 5 (Curriculum & Napolas): Eugenics & Elite Napolas — Compulsory Race Biology • SS-Backed Napola Schools",
-        "⚡ Outcome (By Sept 1939): A Generation Built for War — Schools + Compulsory Youth Groups Lock In Loyalty"
+        "Stage 2 (League of Maidens): League of German Maidens (BDM) — Ages 14–18: Fitness, Cooking & Race Studies",
+        "Stage 3 (Compulsory Membership): Rival Clubs Banned by Law — 1936 Law & Mar 1939 Compulsory Decree",
+        "Stage 4 (Nazi Teachers): 97% in Nazi Teachers’ League — 97% Teachers Join • Hitler Salute Every Class",
+        "Stage 5 (Curriculum & Napolas): Eugenics & Elite Napolas — Compulsory Eugenics • SS-Backed Napola Schools",
+        "⚡ Outcome (By Sept 1939): A Generation Built for War — Schools + Youth Groups Shape 8m+ Minds"
       ]
     },
     {
@@ -1636,6 +1692,7 @@
       "title": "Did Hitler’s “Economic Miracle” Really Improve Workers’ Lives? (1933 – 1939)",
       "topic": "Key Topic 4.3: Employment and Living Standards (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/autobahn_construction.jpg",
@@ -1643,9 +1700,9 @@
       "keyPoints": [
         "Stage 1 (DAF & Smashed Unions): Unions Crushed by the DAF — 2 May 1933: Unions Banned • Strikes Outlawed",
         "Stage 2 (RAD Labour Service): RAD Labour & Autobahns — Jul 1935: 6 Months Compulsory RAD for Men 18–25",
-        "Stage 3 (Invisible Unemployment): Rearmament & “Invisible” Cuts — 1.4m Conscripted • Jews & Women Hidden From Count",
-        "Stage 4 (KdF & Beauty of Labour): KdF & Beauty of Labour — 5 Marks/Week VW Scheme • Zero Cars Ever Delivered",
-        "Stage 5 (Four-Year Plan): Göring: “Guns Before Butter” — Hours Rise From 43 to 49/Week • Food Shortages",
+        "Stage 3 (Invisible Unemployment): Rearmament & “Invisible” Cuts — 1.4m Conscripted • Jews & Women Left Out",
+        "Stage 4 (KdF & Beauty of Labour): KdF & Beauty of Labour — 5 Marks/Week VW Scheme • Zero Cars Delivered",
+        "Stage 5 (Four-Year Plan): Göring: “Guns Before Butter” — Hours Rise 43 to 49/Week • Food Shortages",
         "⚡ Outcome (By Sept 1939): Jobs Regained, Freedom Lost — Official Jobless Under 300k • Zero Strike Rights"
       ]
     },
@@ -1656,17 +1713,18 @@
       "title": "How Did Nazi Persecution Escalate From Boycotts to Terror? (1933 – 1939)",
       "topic": "Key Topic 4.4: The Persecution of Minorities (1933–1939)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/kristallnacht_berlin_aftermath_1938.jpg",
       "interactiveUrl": "/units/weimar_nazi_germany/visual_sheets/lesson_16_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1933): 1933 Boycott & Sterilisation — Apr 1933 Boycott & Bans • July 1933 Sterilisation Law",
-        "Stage 2 (1933–1935): Persecution of Minorities — Slavs & Roma Targeted • Paragraph 175 Gay Arrests",
-        "Stage 3 (Sep 1935): The 1935 Nuremberg Laws — Sep 1935: Citizenship Stripped & Marriage Outlawed",
-        "Stage 4 (9–10 Nov 1938): Kristallnacht State Terror — 1,000+ Synagogues Burned • 30,000 Sent to Camps",
-        "Stage 5 (1938–1939): 1bn Fine & Aryanisation — 1bn Mark Collective Fine • Half of Jews Flee Reich",
-        "⚡ Outcome (By Sept 1939): Stateless on the Eve of War — Six Years of Escalation From Boycotts to Pogrom"
+        "Stage 1 (1933): 1933 Boycott & Sterilisation — Apr 1933 Boycott & Bans • Jul 1933 Sterilisation Law",
+        "Stage 2 (1933–1935): Persecution of Minorities — Slavs & Gypsies Targeted • Gay Men Jailed",
+        "Stage 3 (Sep 1935): The 1935 Nuremberg Laws — Sep 1935: Citizenship Lost & Marriage Banned",
+        "Stage 4 (9–10 Nov 1938): Kristallnacht State Terror — 1,000+ Synagogues Burned • 30,000 Arrested",
+        "Stage 5 (1938–1939): 1bn Fine & Forced Flight — 1bn Mark Fine • Over Half of Jews Flee Reich",
+        "⚡ Outcome (By Sept 1939): Stateless on the Eve of War — Six Years of Escalation From Boycott to Pogrom"
       ]
     }
   ],
@@ -3262,6 +3320,7 @@
       "title": "Why Did the Wartime Grand Alliance Unravel by August 1945? (1941 – Aug 1945)",
       "topic": "Key Topic 1.1: The Grand Alliance & Wartime Conferences",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/tehran_conference_1943.jpg",
@@ -3269,7 +3328,7 @@
       "keyPoints": [
         "Stage 1 (June–Dec 1941): Fragile Wartime Allies — Capitalism vs Communism",
         "Stage 2 (Nov 1943): Tehran Compromise — May 1944 Second Front Agreed",
-        "Stage 3 (Feb 1945): Yalta Accords & Poland — 4 Occupation Zones • $20bn Reparations",
+        "Stage 3 (Feb 1945): Yalta Accords & Poland — 4 Zones • Reparations Clash",
         "Stage 4 (July 1945): Potsdam Confrontation — Truman & Attlee Replace FDR & Churchill",
         "Stage 5 (Aug 1945): Hiroshima & Atomic Shock — 16 July Test • 6 & 9 Aug Bombings",
         "Stage 6 (1945–1949): Divided Ruined Berlin — 4 Sectors Inside Soviet Zone"
@@ -3282,17 +3341,18 @@
       "title": "How Did Europe Split Into Two Rival Political & Economic Blocs? (1946 – Jan 1949)",
       "topic": "Key Topic 1.1 & 1.2: Telegrams, Satellites, Truman & Marshall",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Feb–Sept 1946): 1946 Secret Telegrams — Kennan (Feb) vs Novikov (Sept)",
-        "Stage 2 (5 March 1946): Churchill’s Iron Curtain — Stettin to Trieste Divide",
-        "Stage 3 (Mar 1946–1947): Soviet Satellite States — Poland, Romania, Bulgaria & Hungary",
-        "Stage 4 (12 March 1947): The Truman Doctrine — $400m for Greece & Turkey",
+        "Stage 1 (Feb–Sept 1946): 1946 Secret Telegrams — Long Telegram vs Novikov Telegram",
+        "Stage 2 (5 March 1946): Churchill’s Iron Curtain — Divided Europe East & West",
+        "Stage 3 (1945–1948): Soviet Satellite States — Poland, Hungary, Romania & Bulgaria",
+        "Stage 4 (12 March 1947): The Truman Doctrine — $400m Aid • Official Containment",
         "Stage 5 (June 1947–1952): The Marshall Plan — $13bn+ Across 16 Western States",
-        "Stage 6 (1947–Jan 1949): Cominform & Comecon — Political & Economic Discipline"
+        "Stage 6 (1947–Jan 1949): Cominform & Comecon — Political & Trade Control"
       ]
     },
     {
@@ -3302,16 +3362,17 @@
       "title": "How Did the Berlin Crisis Produce Two Germanys & Two Nuclear Alliances? (1948 – May 1955)",
       "topic": "Key Topic 1.2 & 1.3: Berlin Crisis, NATO, Arms Race & Warsaw Pact",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (June 1948): Trizonia & Deutschmark — West Berlin 100 Miles Inside Soviet Zone",
+        "Stage 1 (June 1948): Western Zones & New Currency — West Berlin 100 Miles Inside Soviet Zone",
         "Stage 2 (June 1948–May 1949): The Berlin Airlift — 275,000+ Flights • 3 Air Corridors",
-        "Stage 3 (4 April 1949): NATO Collective Security — 12 Founding States • Article 5",
-        "Stage 4 (May–Oct 1949): Propaganda Victory & FRG/GDR — FRG (May 1949) vs GDR (Oct 1949)",
-        "Stage 5 (1949–1954): Thermonuclear Arms Race — 1949 Soviet A-Bomb • 1952–53 H-Bombs",
+        "Stage 3 (4 April 1949): NATO Collective Security — 12 Founding States • Mutual Defence",
+        "Stage 4 (May–Oct 1949): Two Rival Germanys — FRG (West) vs GDR (East)",
+        "Stage 5 (1949–1954): Nuclear Arms Race — 1949 Soviet A-Bomb • 1952–53 H-Bombs",
         "Stage 6 (14 May 1955): The Warsaw Pact — USSR + 7 Eastern Satellites"
       ]
     },
@@ -3322,17 +3383,18 @@
       "title": "Why Did Soviet Tanks Crush Hungary — and Why Did the West Stand Back? (Feb 1956 – June 1958)",
       "topic": "Key Topic 1.3: The Hungarian Uprising & International Reaction",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/soviet_tank_budapest_1956.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Feb–Oct 1956): Rákosi & Secret Speech — 380,000 Jailed Under ÁVH Terror",
+        "Stage 1 (Feb–Oct 1956): Rákosi & Secret Speech — Stalinist Rule • Oct 1956 Protests",
         "Stage 2 (24 Oct–1 Nov 1956): Imre Nagy’s Reforms — Leaves Warsaw Pact • 1 Nov 1956",
-        "Stage 3 (4 Nov 1956): Operation Whirlwind — 1,000+ Soviet Tanks Storm Budapest",
-        "Stage 4 (Nov 1956): Eisenhower & Suez Restraint — H-Bomb Deterrence + Suez Split",
+        "Stage 3 (4 Nov 1956): Soviet Tanks Invade — 1,000+ Soviet Tanks Storm Budapest",
+        "Stage 4 (Nov 1956): West Stands Back — Nuclear Fear + Suez Crisis",
         "Stage 5 (Nov 1956–June 1958): Street Fighting & Kádár — ~2,500 Killed • 200,000 Refugees",
-        "Stage 6 (Oct 1957–1958): Sputnik & Emboldened Moscow — 4 Oct 1957 ICBM Launch"
+        "Stage 6 (Oct 1957–1958): Sputnik & Soviet Confidence — 4 Oct 1957 Satellite Launch"
       ]
     },
     {
@@ -3342,16 +3404,17 @@
       "title": "Why Did Khrushchev Build the Berlin Wall in August 1961? (Nov 1958 – June 1963)",
       "topic": "Key Topic 2.1: The Berlin Crisis, Summits & The Berlin Wall",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1958 – Sept 1959): Camp David & Refugee Drain — 2.7–3m GDR Refugees • 6-Month Ultimatum",
-        "Stage 2 (1–16 May 1960): U-2 Crisis Wrecks Paris — Gary Powers Captured Alive",
-        "Stage 3 (June – July 1961): Vienna Summit Showdown — $3.2bn US Defence Hike • 250k Reservists",
-        "Stage 4 (13 August 1961): Sealing the Border — 3.6m Concrete Wall & Death Strip",
-        "Stage 5 (27–28 Oct 1961): Checkpoint Charlie Tanks — 18-Hour Standoff • 100 Metres Apart",
+        "Stage 1 (1958–Sept 1959): Refugee Crisis & Camp David — 2.7m+ GDR Refugees • 6-Month Ultimatum",
+        "Stage 2 (1–16 May 1960): U-2 Crisis Wrecks Paris — Gary Powers Shot Down",
+        "Stage 3 (June–July 1961): Vienna Summit Showdown — US Defence Hike • 30,000+ July Refugees",
+        "Stage 4 (13 August 1961): Building the Berlin Wall — Barbed Wire Turned to Concrete Wall",
+        "Stage 5 (27–28 Oct 1961): Checkpoint Charlie Tanks — 18-Hour Tank Standoff",
         "Stage 6 (26 June 1963): \"Ich bin ein Berliner\" — 120,000 Cheering West Berliners"
       ]
     },
@@ -3362,17 +3425,18 @@
       "title": "How Did the 1962 Cuban Crisis Lead to Nuclear Restraint? (1959 – 1968)",
       "topic": "Key Topic 2.2: Cuba, Bay of Pigs & The Thirteen Days",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Jan 1959 – 1960): Cuban Revolution — 90 Miles Off Florida • US Embargo",
-        "Stage 2 (17 April 1961): Bay of Pigs Fiasco — 1,400 Exiles Defeated in 72 Hours",
-        "Stage 3 (14 Oct 1962): U-2 Spots Missile Bases — San Cristóbal R-12 Launchers",
-        "Stage 4 (22–24 Oct 1962): 500-Mile Quarantine — DEFCON 2 • Soviet Ships Turn Back",
-        "Stage 5 (26–28 Oct 1962): Secret Turkish Swap — Cuban Pullout + Secret Turkey Deal",
-        "Stage 6 (1963 – 1968): Hotline & Test Ban — 1963 Hotline & LTBT • 1967 Space • 1968 NPT"
+        "Stage 1 (Jan 1959–1960): The Cuban Revolution — 90 Miles Off Florida • US Trade Ban",
+        "Stage 2 (17 April 1961): Bay of Pigs Fiasco — 1,400 Exiles Defeated in Days",
+        "Stage 3 (14 Oct 1962): U-2 Spots Cuban Missiles — Soviet Launchers 90 Miles Away",
+        "Stage 4 (22–24 Oct 1962): The Naval Blockade — 500-Mile Quarantine • Ships Turn Back",
+        "Stage 5 (26–28 Oct 1962): Secret Turkish Deal — Cuba Pullout + Secret Turkey Deal",
+        "Stage 6 (1963–1968): Hotline & Arms Control — 1963 Hotline & Test Ban • 1967–68 Treaties"
       ]
     },
     {
@@ -3382,17 +3446,18 @@
       "title": "Why Did Dubček’s \"Socialism With a Human Face\" Alarm Moscow? (1967 – Aug 1968)",
       "topic": "Key Topic 2.3: Opposition in Czechoslovakia & The Prague Spring",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/alexander_dubcek_portrait.png",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1960s–Oct 1967): Stagnation Under Novotný — Comecon Decline • StB Censorship",
-        "Stage 2 (Jan–April 1968): Dubček’s Action Programme — \"Socialism With a Human Face\"",
+        "Stage 1 (1960s–Oct 1967): Discontent Under Novotný — Economic Decline • Student Protests",
+        "Stage 2 (Jan–April 1968): Dubček’s Prague Spring — \"Socialism With a Human Face\"",
         "Stage 3 (April–June 1968): Remembering Hungary 1956 — Loyal to Warsaw Pact & Comecon",
-        "Stage 4 (June–July 1968): Brezhnev’s Contagion Fears — Ulbricht & Gomułka Demand Action",
-        "Stage 5 (July–13 Aug 1968): Warsaw Letter & Summits — 15 July Warning • Čierna & Bratislava",
-        "Stage 6 (17–20 Aug 1968): Countdown to Suppression — Politburo Votes for Force"
+        "Stage 4 (June–July 1968): Brezhnev Fears Spread — East German & Polish Pressure",
+        "Stage 5 (July–Aug 1968): Talks & Bratislava Warning — Warsaw Pact Summits • Press Still Free",
+        "Stage 6 (17–20 Aug 1968): Decision to Invade — Soviet Leadership Votes for Force"
       ]
     },
     {
@@ -3402,16 +3467,17 @@
       "title": "How Did the 1968 Invasion Reshape Eastern Europe & World Communism? (Aug 1968 – 1970)",
       "topic": "Key Topic 2.4: The Soviet Invasion & The Brezhnev Doctrine",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (20–21 Aug 1968): 500,000 Troops Invade — USSR, Poland, Hungary & Bulgaria",
-        "Stage 2 (Aug 1968): Passive Resistance — Fewer Than 100 Killed",
+        "Stage 2 (Aug 1968): Peaceful Protest in Prague — Non-Violent Defiance • Under 100 Killed",
         "Stage 3 (Sept–Nov 1968): The Brezhnev Doctrine — One-Party Rule Enforced Until 1989",
-        "Stage 4 (1968–1970): Husák & Normalisation — Jan Palach (1969) • ~500,000 Purged",
-        "Stage 5 (Aug–Dec 1968): US & International Reaction — 500,000 US Troops in Vietnam",
+        "Stage 4 (1968–1970): Dubček Removed & Husák Rule — Jan Palach (1969) • Strict Soviet Control",
+        "Stage 5 (Aug–Dec 1968): US & UN Reaction — 500,000 US Troops in Vietnam",
         "Stage 6 (1968–1970): World Communism Splits — Romania, China & Eurocommunism"
       ]
     },
@@ -3422,17 +3488,18 @@
       "title": "How Genuinely Did Détente Ease Superpower Rivalry in the 1970s? (1970 – June 1979)",
       "topic": "Key Topic 3.1: Détente in the 1970s — SALT 1, Helsinki & SALT 2",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1970–Feb 1972): Pressures for Détente — $150bn+ Vietnam • MAD • China 1972",
-        "Stage 2 (26 May 1972): SALT 1 in Moscow — 2 ABM Sites • 5-Yr ICBM/SLBM Freeze",
-        "Stage 3 (17 July 1975): Apollo–Soyuz Handshake — Stafford & Leonov Dock in Orbit",
-        "Stage 4 (Aug 1975): The Helsinki Accords — 35 Nations • Borders, Trade, Rights",
-        "Stage 5 (18 June 1979): SALT 2 Signed in Vienna — 2,400 Launcher Cap & MIRV Limits",
-        "Stage 6 (1977–Jan 1980): Carter & Strained Trust — Human Rights Clash • SALT 2 Withdrawn"
+        "Stage 1 (1970–Feb 1972): Why Both Sides Wanted Détente — Vietnam Costs • MAD • China 1972",
+        "Stage 2 (26 May 1972): SALT 1 in Moscow — ABM Limits • 5-Year Missile Freeze",
+        "Stage 3 (17 July 1975): Apollo–Soyuz Space Link-Up — US & Soviet Crews Dock in Orbit",
+        "Stage 4 (Aug 1975): The Helsinki Agreements — 35 Nations • Borders, Trade & Rights",
+        "Stage 5 (18 June 1979): SALT 2 Signed in Vienna — 2,400 Launcher Cap • Stalled in Senate",
+        "Stage 6 (1977–Jan 1980): Human Rights & Broken Trust — Rights Pressure • SALT 2 Withdrawn"
       ]
     },
     {
@@ -3442,17 +3509,18 @@
       "title": "Why Did Détente Collapse into a Dangerous ‘Second Cold War’ (1979–85)? (Dec 1979 – 1985)",
       "topic": "Key Topic 3.2: Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/gcse_cold_war/soviet_troops_helicopter_afghanistan.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (24–27 Dec 1979): Soviet Invasion of Afghanistan — Amin Killed • Babrak Karmal Installed",
-        "Stage 2 (23 Jan 1980): The Carter Doctrine — SALT 2 Shelved • Grain Embargo • CIA Aid",
+        "Stage 1 (24–27 Dec 1979): Soviet Invasion of Afghanistan — Amin Killed • Pro-Soviet Ruler Installed",
+        "Stage 2 (23 Jan 1980): The Carter Doctrine — SALT 2 Dropped • Grain Ban • US Aid",
         "Stage 3 (1980 & 1984): 1980 & 1984 Olympic Boycotts — 60+ Boycott Moscow • 14 Boycott LA",
-        "Stage 4 (1981–8 Mar 1983): Reagan’s Second Cold War — $1trn Build-Up • \"Evil Empire\" Speech",
-        "Stage 5 (23 Mar 1983): Star Wars (SDI) Announced — Orbital Laser Missile Shield",
-        "Stage 6 (1979–1989): The USSR’s Afghan Quagmire — 15,000 Soviet Dead • $8bn/Yr Drain"
+        "Stage 4 (1981–8 Mar 1983): Reagan’s Second Cold War — Huge US Rearmament • \"Evil Empire\"",
+        "Stage 5 (23 Mar 1983): Star Wars (SDI) Announced — Space Laser Missile Shield",
+        "Stage 6 (1979–1989): The USSR’s Afghan Quagmire — 15,000 Soviet Dead • Ruinous War Cost"
       ]
     },
     {
@@ -3462,17 +3530,18 @@
       "title": "How Did ‘New Thinking’ & Summits End Superpower Confrontation? (1985 – Dec 1989)",
       "topic": "Key Topic 3.2: Gorbachev’s ‘New Thinking’ & Superpower Summits",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/reagan_gorbachev_geneva_summit_1985.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
-        "Stage 1 (March 1985): Soviet Crisis & SDI Strain — 25% of GDP on Military • $8bn/yr Afghan War",
-        "Stage 2 (1985–1988): Perestroika, Glasnost & Chernobyl — Chernobyl (Apr 1986) Spurred Openness",
-        "Stage 3 (Nov 1985–Oct 1986): Geneva & Reykjavik Rapport — \"Nuclear War Cannot Be Won\"",
-        "Stage 4 (June–Dec 1987): Brandenburg Gate & INF Treaty — \"Tear Down This Wall!\" • 2,600+ Missiles Cut",
-        "Stage 5 (1988–Feb 1989): Exiting Afghanistan — $8bn/yr & 15,000 Soviet Dead Ended",
-        "Stage 6 (Dec 1989): Malta Summit & Cold War Ends — Dec 1989 Malta Summit • Rivalry Over"
+        "Stage 1 (March 1985): Soviet Economic Crisis — Huge Defence Burden • SDI Pressure",
+        "Stage 2 (1985–1988): Perestroika & Glasnost — \"New Thinking\" at Home",
+        "Stage 3 (Nov 1985–Oct 1986): Geneva & Reykjavik Summits — Personal Trust • Deep Cuts Discussed",
+        "Stage 4 (June–Dec 1987): Brandenburg Gate & INF Treaty — 2,600+ Land Missiles Scrapped",
+        "Stage 5 (1988–Feb 1989): Exiting Afghanistan — Troop Pullout • Red Army Cuts",
+        "Stage 6 (Dec 1989): Malta Summit & Cold War Ends — Gorbachev & Bush Declare Peace"
       ]
     },
     {
@@ -3482,17 +3551,18 @@
       "title": "Why Did the Berlin Wall Fall & the Soviet Union Collapse by 1991? (1989 – 25 Dec 1991)",
       "topic": "Key Topic 3.3: Fall of the Berlin Wall & Collapse of the USSR",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/cold_war/berlin_wall_fall_1989.jpg",
       "interactiveUrl": "/units/gcse_cold_war/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (May–Oct 1989): Sinatra Doctrine & 1989 — Solidarity Wins • Hungary Opens Border",
-        "Stage 2 (9 Nov 1989): Schabowski’s Blunder — \"Immediately, Without Delay\"",
+        "Stage 1 (May–Oct 1989): The Sinatra Doctrine — Solidarity Wins • Hungary Opens Border",
+        "Stage 2 (9 Nov 1989): Berlin Border Opens — East German Protests Topple Leaders",
         "Stage 3 (9–10 Nov 1989): Fall of the Berlin Wall — 28 Years of Division Ended Overnight",
-        "Stage 4 (Nov 1989–Oct 1990): Revolutions & German Unity — Velvet Revolution • 3 Oct 1990 Unity",
-        "Stage 5 (1990–Aug 1991): Shortages & August Coup — Pact Ends (July 1991) • Yeltsin Defeats Coup",
-        "Stage 6 (25 Dec 1991): Gorbachev Resigns — CIS Replaces USSR • 15 New States"
+        "Stage 4 (Nov 1989–Oct 1990): Eastern Europe & German Unity — Communist Rule Falls • 3 Oct 1990 Unity",
+        "Stage 5 (1990–Aug 1991): Shortages & August Coup — Warsaw Pact Ends • Yeltsin Stops Coup",
+        "Stage 6 (25 Dec 1991): Gorbachev Resigns — USSR Dissolved • 15 Independent States"
       ]
     }
   ],
@@ -5828,17 +5898,18 @@
       "title": "How was Anglo-Saxon England governed, structured, and enriched around c1060? (c1060)",
       "topic": "Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l01_banner_west_stow_village.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1060): Ranks of Anglo-Saxon Society — 4,000–5,000 Thegns & ~10% Enslaved Thralls",
-        "Stage 2 (1042–1060): Power of the English Monarchy — 1 Royal Coinage & Nationwide Geld Tax",
-        "Stage 3 (c1060): Earldoms & Local Shire Government — 40 Shires & Monthly Hundred Courts",
-        "Stage 4 (c1060): Blood Feud, Wergild & Ordeals — 1,200s Thegn Wergild vs 200s Ceorl Wergild",
-        "Stage 5 (c1060): Economy, Burhs & Church Influence — ~10% Living in Fortified Market Burhs",
-        "Stage 6 (Exam Link • KT 1.1): KT 1.1 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 1 (c1060): Ranks of Anglo-Saxon Society — 4,000–5,000 Thegns & ~10% Slaves",
+        "Stage 2 (1042–1060): Power of the English Monarchy — 60 Royal Mints & National Geld Tax",
+        "Stage 3 (c1060): Earldoms & Local Shire Rule — 40 Shires & Monthly Hundred Courts",
+        "Stage 4 (c1060): Tithings, Wergild & Ordeals — 1,200s Thegn Wergild vs 200s Ceorl",
+        "Stage 5 (c1060): Thriving Economy & Burhs — 6,000 Villages & ~10% in Market Burhs",
+        "Stage 6 (c1060): Influence of the Saxon Church — Rich Dioceses & Local Married Priests"
       ]
     },
     {
@@ -5848,17 +5919,18 @@
       "title": "Why did Godwin dominance and Tostig’s downfall plunge England into crisis by 5 January 1066? (1053–5 Jan 1066)",
       "topic": "Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1053–1063): Power of the House of Godwin — £7,500 Godwin Income vs £6,000 Crown Land",
+        "Stage 1 (1053–1063): Power of the House of Godwin — £7,500 Godwin Income vs £6,000 Crown",
         "Stage 2 (1064): Harold’s Embassy to Normandy — 1064 Channel Wreck & Rescue in Ponthieu",
-        "Stage 3 (1064): Breton Campaign & Sacred Oath — 2 Sacred Reliquaries & Papal Backing",
-        "Stage 4 (OCT–NOV 1065): Rising Against Tostig & Exile — Oct–Nov 1065: Morcar Installed & Tostig Exiled",
-        "Stage 5 (5 JAN 1066): Edward’s Death & Succession Crisis — 5 January 1066: Zero Children & 4 Rivals",
-        "Stage 6 (Exam Link • KT 1.2): KT 1.2 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 3 (1064): Breton Campaign & Sacred Oath — 2 Relic Chests & Norman Oath Claim",
+        "Stage 4 (OCT–NOV 1065): Rising Against Tostig & Exile — Oct 1065: Morcar Installed & Tostig Exiled",
+        "Stage 5 (5 JAN 1066): Edward’s Death & Succession Crisis — 5 January 1066: Childless King Dies",
+        "Stage 6 (6 JAN 1066): Crown Passes to King Harold II — 4 Rivals Ready to Fight for One Crown"
       ]
     },
     {
@@ -5868,17 +5940,18 @@
       "title": "How did Harold survive two rival invasions in September 1066 yet leave southern England exposed? (Jan–25 Sept 1066)",
       "topic": "Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l03_banner_bayeux_norman_fleet.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
-        "Stage 1 (JAN 1066): Four Rival Claimants in 1066 — 4 Contenders: Harold, Edgar, William & Hardrada",
-        "Stage 2 (6 JAN–8 SEPT 1066): Coronation & Southern Watch — 4 Months on Coast Guard Until 8 Sept 1066",
-        "Stage 3 (20 SEPT 1066): Battle of Gate Fulford — 20 Sept 1066: Heavy Northern Losses Outside York",
-        "Stage 4 (25 SEPT 1066): Battle of Stamford Bridge — 25 Sept 1066: Only 24 of 300 Ships Returned Home",
+        "Stage 1 (JAN 1066): Four Rival Claimants in 1066 — 4 Contenders: Harold, Edgar, William, Hardrada",
+        "Stage 2 (6 JAN–8 SEPT 1066): Coronation & Southern Watch — 4 Months on Coast Guard Until 8 Sept",
+        "Stage 3 (20 SEPT 1066): Battle of Gate Fulford — 20 Sept 1066: Heavy Losses Outside York",
+        "Stage 4 (25 SEPT 1066): Battle of Stamford Bridge — 25 Sept 1066: Only 24 of 300 Ships Returned",
         "Stage 5 (27–28 SEPT 1066): Impact of the Northern Battles — 28 Sept 1066: William Lands 250 Miles South",
-        "Stage 6 (Exam Link • KT 1.3): KT 1.3 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 6 (28 SEPT 1066): North Won, South Left Open — 2 Invasions Inside 8 Days Stretched England"
       ]
     },
     {
@@ -5888,17 +5961,18 @@
       "title": "Why did Duke William win the Battle of Hastings on 14 October 1066 and force England’s surrender? (28 Sept–Dec 1066)",
       "topic": "Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (28 SEPT–13 OCT 1066): Pevensey Raids & Harold’s Rush — 190 Miles South & Only 5 Days in London",
-        "Stage 2 (14 OCT 1066 • 9 AM): Norman & English Troops on Senlac — ~7,000 Foot Shield Wall vs ~2,000 Cavalry Knights",
-        "Stage 3 (14 OCT 1066 • NOON): Breton Panic & William Unmasked — Midday Turning Point: Helmet Raised & Fyrd Cut Down",
-        "Stage 4 (14 OCT 1066 • DUSK): Feigned Retreats & Harold’s Death — 2 Feigned Retreats & Death of King Harold at Dusk",
-        "Stage 5 (OCT–DEC 1066): The March on London — Oct–Dec 1066: Wide Scorched Loop to Berkhamsted",
-        "Stage 6 (Exam Link • KT 1.4): KT 1.4 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 2 (14 OCT 1066 • 9 AM): Saxon Shield Wall vs Knights — ~7,000 Foot Soldiers vs ~2,000 Knights",
+        "Stage 3 (14 OCT 1066 • NOON): Breton Panic & William Unmasked — Midday Turning Point on Senlac Slope",
+        "Stage 4 (14 OCT 1066 • DUSK): Feigned Retreats & Harold’s Death — 2 Feigned Retreats & King Harold Killed",
+        "Stage 5 (OCT–NOV 1066): London Defies the Conqueror — Edgar Aethling Proclaimed King in London",
+        "Stage 6 (DEC 1066): March on London Forces Surrender — Scorched Loop Ends at Berkhamsted"
       ]
     },
     {
@@ -5908,17 +5982,18 @@
       "title": "How did William secure initial control through oaths, Marcher earldoms, and castles between 1066 and 1068? (Dec 1066–1068)",
       "topic": "Key Topic 2: William I in power: securing the kingdom, 1066–87",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
-        "Stage 1 (DEC 1066): Earls Submit & 1066 Coronation — 25 Dec 1066: Crowned King by Archbishop Ealdred",
-        "Stage 2 (1066–1067): Rewarding Followers & 1067 Return — March 1067: Key English Earls Taken to Normandy",
-        "Stage 3 (1067–1071): Marcher Earldoms on the Borders — 3 Frontier Earldoms: Chester, Shrewsbury & Hereford",
-        "Stage 4 (1066–1087): Motte-and-Bailey Castle Features — 4–8 Months to Build • ~500 Castles Across England",
-        "Stage 5 (1066–1087): Military & Psychological Impact — 166 Lincoln Homes & 113 Norwich Homes Cleared",
-        "Stage 6 (Exam Link • KT 2.1): KT 2.1 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 1 (DEC 1066): Earls Submit & 1066 Coronation — 25 Dec 1066: Crowned by Archbishop Ealdred",
+        "Stage 2 (1066–1067): Rewarding Followers & 1067 Tour — March 1067: English Earls Taken as Hostages",
+        "Stage 3 (1067–1071): Marcher Earldoms on the Borders — 3 Border Earldoms: Chester, Shrewsbury, Hereford",
+        "Stage 4 (1066–1087): Motte-and-Bailey Castle Design — Built in Months • ~500 Castles Nationwide",
+        "Stage 5 (1066–1087): Military & Psychological Grip — 166 Lincoln & 113 Norwich Homes Cleared",
+        "Stage 6 (1066–1068): Force Backed Every Royal Oath — < 10,000 Normans Ruled ~2 Million English"
       ]
     },
     {
@@ -5928,17 +6003,18 @@
       "title": "Why did fierce Anglo-Saxon rebellions erupt across 1068–71 yet fail to overthrow King William? (1068–1071)",
       "topic": "Key Topic 2: William I in power: securing the kingdom, 1066–87",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l06_banner_ely_cathedral_fens.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (EARLY 1068): Gytha & the Siege of Exeter — 18-Day Siege of Exeter & Rougemont Castle Built",
-        "Stage 2 (SUMMER 1068): Revolt of Earls Edwin and Morcar — 1068: Castles Built at Warwick, Nottingham, York & Lincoln",
-        "Stage 3 (JAN–SEPT 1069): Edgar Aethling & Northern Revolt — Sept 1069: 240 Danish Ships + 3,000 Garrison Troops Slain",
-        "Stage 4 (1070–1071): Hereward the Wake & Revolt at Ely — 1070–71: Last Stand on the Marshy Isle of Ely",
-        "Stage 5 (1068–1071): Why Anglo-Saxon Resistance Failed — By 1071: Morcar Jailed, Edwin Dead & Resistance Broken",
-        "Stage 6 (Exam Link • KT 2.2): KT 2.2 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 1 (EARLY 1068): Gytha & the Siege of Exeter — 18-Day Siege & Rougemont Castle Built",
+        "Stage 2 (SUMMER 1068): Revolt of Earls Edwin and Morcar — Castles Built at Warwick, York & Lincoln",
+        "Stage 3 (1069): Edgar Aethling & Northern Revolt — 240 Danish Ships & 3,000 Normans Slain",
+        "Stage 4 (1070–1071): Hereward the Wake at Ely — 1070–71: Last Stand in the Marshy Fens",
+        "Stage 5 (1068–1071): Why English Resistance Failed — Divided Risings + Mercenary Danish Allies",
+        "Stage 6 (BY 1071): Last Saxon Hope Broken in 1071 — Morcar Jailed for Life & Edwin Killed"
       ]
     },
     {
@@ -5948,17 +6024,18 @@
       "title": "How did the Harrying of the North and the revolution in landownership secure William’s power by 1087? (1069–1087)",
       "topic": "Key Topic 2: William I in power: securing the kingdom, 1066–87",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (WINTER 1069–70): Reasons & Features of the Harrying — Winter 1069–70: Humber to Tees Systematically Scorched",
-        "Stage 2 (1070–1086): Immediate & Long-Term Impact — 1086 Domesday: ~60% of Yorkshire Still Recorded as Waste",
-        "Stage 3 (1066–1087): Shift in Landownership to Normans — By 1086: < 5% of Land Left in Anglo-Saxon Hands",
-        "Stage 4 (1066–1087): How Land Tenure Tightened Control — 100% of Land Held Directly or Indirectly From the King",
-        "Stage 5 (1066–1087): How William Maintained Royal Power — 3 Annual Crown-Wearings: Winchester, Westminster & Gloucester",
-        "Stage 6 (Exam Link • KT 2.3): KT 2.3 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 1 (WINTER 1069–70): Reasons & Scorch of the Harrying — Humber to Tees Systematically Scorched",
+        "Stage 2 (1070–1086): Immediate & Long-Term Impact — ~60% of Yorkshire Recorded as Waste in 1086",
+        "Stage 3 (1066–1087): Transfer of Land to Normans — < 5% of Land Left in English Hands by 1086",
+        "Stage 4 (1066–1087): How Land Tenure Tightened Control — 100% of Land Owned by the King",
+        "Stage 5 (1066–1087): Ceremony, Coins & Sealed Writs — 3 Annual Crown-Wearings + Latin Writs",
+        "Stage 6 (BY 1087): Terror & Tenure Locked England — Northumbria Never Rebelled Again After 1070"
       ]
     },
     {
@@ -5968,17 +6045,18 @@
       "title": "Why did two Norman earls and one Saxon earl rebel in 1075, and what did their defeat prove? (1075–1076)",
       "topic": "Key Topic 2: William I in power: securing the kingdom, 1066–87",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l08_banner_norwich_castle_keep.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
-        "Stage 1 (SPRING 1075): Conspirators & Causes of 1075 — Spring 1075: 3 Earls Plot to Split England in Three",
-        "Stage 2 (SUMMER 1075): Waltheof’s Confession & Lanfranc — Zero Need for William to Return Until Autumn 1075",
-        "Stage 3 (AUTUMN 1075–MAY 1076): Revolt Crushed & Waltheof Executed — 31 May 1076: Only Senior Noble Executed by William",
-        "Stage 4 (1076–1087): Effects on Anglo-Norman Power — 1075–87: Zero Further Rebellions Inside England",
-        "Stage 5 (1066–1087): Securing the Anglo-Norman Kingdom — 1076–87: ~75% of William’s Time Spent in Normandy",
-        "Stage 6 (Exam Link • KT 2.4): KT 2.4 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 1 (SPRING 1075): Conspirators & Causes of 1075 — 3 Earls Plot to Split England in Three",
+        "Stage 2 (SUMMER 1075): Waltheof Confesses & Lanfranc Acts — Regent Lanfranc Held Realm Without William",
+        "Stage 3 (1075–MAY 1076): Revolt Crushed & Waltheof Executed — 31 May 1076: Only Senior Noble Executed",
+        "Stage 4 (1076–1087): Effects on Anglo-Norman Power — 1075–87: Zero Further English Rebellions",
+        "Stage 5 (1066–1087): Securing the Kingdom, 1076–87 — ~75% of William’s Final Decade in Normandy",
+        "Stage 6 (1076–1087): No More Internal Revolts — Crown Survived Even Absent Across Channel"
       ]
     },
     {
@@ -5988,17 +6066,18 @@
       "title": "How deeply did feudalism and centralisation transform English landholding and government? (1066–1087)",
       "topic": "Key Topic 3: Norman England, 1066–88",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1066–1087): Feudal Hierarchy & Homage — 1 King → ~190 Tenants-in-Chief → ~5,000 Knights",
-        "Stage 2 (1066–1087): Knight Service & Peasant Labour — ~5,000 Knights Owing 40 Days Unpaid Service Yearly",
-        "Stage 3 (1066–1087): Centralised Power & Royal Demesne — Royal Demesne Doubled Edward’s Share + Regents Held Realm",
-        "Stage 4 (1066–1087): Transformed Office of Sheriff — By 1071: Almost 100% Norman Sheriffs Across Shires",
-        "Stage 5 (1066–1087): Continuity vs Change in Government — Kept Geld, Writs, Shires & Mints + Added Murdrum & Combat",
-        "Stage 6 (Exam Link • KT 3.1): KT 3.1 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 2 (1066–1087): Knight Service & Peasant Labour — ~5,000 Knights Owing 40 Days Duty Yearly",
+        "Stage 3 (1066–1087): Centralised Power & Royal Demesne — 20% Royal Demesne & Regents Held Realm",
+        "Stage 4 (1066–1087): Transformed Office of Sheriff — By 1071: Almost 100% Norman Sheriffs",
+        "Stage 5 (1066–1087): Continuity vs Change in Law — Kept Geld & Tithings; Added Murdrum & Combat",
+        "Stage 6 (BY 1087): Hybrid Rule, Royal Grip — Saxon Machinery + Norman Crown Monopoly"
       ]
     },
     {
@@ -6008,17 +6087,18 @@
       "title": "How did Lanfranc Normanise the English Church while aristocratic culture reshaped elite life? (1070–1087)",
       "topic": "Key Topic 3: Norman England, 1066–88",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1070–1080): Lanfranc’s Reforms & Organisation — By 1080: Only 1 Anglo-Saxon Bishop Left (Wulfstan)",
-        "Stage 2 (1070–1088): Building of Churches & Cathedrals — Every Major English Cathedral Rebuilt in Romanesque Stone",
-        "Stage 3 (1073–1087): Church-State Relations & William I — 1080: Paid Peter’s Pence Yet Refused Fealty to Rome",
-        "Stage 4 (1066–1088): Norman Aristocracy & Language — 3 Languages: French (Elite), Latin (Law/Church), English (Folk)",
-        "Stage 5 (1066–1088): Rise & Fall of Bishop Odo — 1082: Arrested as Earl of Kent & Jailed Until 1087",
-        "Stage 6 (Exam Link • KT 3.2): KT 3.2 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 1 (1070–1080): Lanfranc’s Church Reforms — By 1080: Only 1 Saxon Bishop Left (Wulfstan)",
+        "Stage 2 (1070–1088): Romanesque Cathedrals & Abbeys — Major Saxon Churches Rebuilt in Stone",
+        "Stage 3 (1073–1087): Church-State Power & Pope Gregory — 1080: Paid Peter’s Pence, Refused Fealty",
+        "Stage 4 (1066–1088): Norman Aristocracy & Language — French in Castles • Latin in Law • English Folk",
+        "Stage 5 (1066–1088): Rise & Fall of Bishop Odo — 1082: Arrested as Earl of Kent Until 1087",
+        "Stage 6 (BY 1087): King Above Both Church & Barons — 1/4 of Land in Church Hands Under Royal Eye"
       ]
     },
     {
@@ -6028,17 +6108,18 @@
       "title": "Why did William enforce harsh Forest laws and compile Domesday Book in 1086? (1079–Aug 1086)",
       "topic": "Key Topic 3: Norman England, 1066–88",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1079–1087): The Royal Forest & Forest Laws — c1079: ~30 Hampshire Villages Cleared for New Forest",
-        "Stage 2 (1079–1087): Significance of the Forest Laws — Blinding Penalty for Slaying the King’s Stag",
-        "Stage 3 (DEC 1085–AUG 1086): Why & How Domesday Was Compiled — 13,418 Settlements Surveyed Across 7 Circuits in 8 Months",
-        "Stage 4 (AUG 1086): Financial & Legal Significance — Zero Appeal: Nicknamed \"Domesday\" After Judgement Day",
-        "Stage 5 (1 AUG 1086): Military Impact & Salisbury Oath — 1 August 1086: Direct Oath of Fealty Sworn at Salisbury",
-        "Stage 6 (Exam Link • KT 3.3): KT 3.3 Exam Link — Paper 2 Option B1 • 4m + 12m"
+        "Stage 1 (c1079–1087): The Royal Forest & Forest Laws — c1079: ~30 Hampshire Villages Cleared",
+        "Stage 2 (1079–1087): Significance of the Forest Laws — Blinding Penalty for Slaying a Royal Stag",
+        "Stage 3 (DEC 1085–AUG 1086): Why & How Domesday Was Compiled — 13,418 Settlements Surveyed Across 7 Circuits",
+        "Stage 4 (AUG 1086): Financial & Legal Significance — Zero Appeal: Named “Domesday” After Judgement",
+        "Stage 5 (1 AUG 1086): Military Impact & Salisbury Oath — 1 August 1086: Direct Fealty Sworn at Salisbury",
+        "Stage 6 (BY AUG 1086): Total Audit, Direct Loyalty — Every Manor Mapped, Every Warrior Bound"
       ]
     },
     {
@@ -6048,17 +6129,18 @@
       "title": "Why did William I quarrel with Robert Curthose, and how did William Rufus defeat Odo’s 1088 rebellion? (1077–Summer 1088)",
       "topic": "Key Topic 3: Norman England, 1066–88",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/anglo_saxon_norman/l12_banner_abbaye_aux_hommes_caen.jpg",
       "interactiveUrl": "/units/anglo_saxon_norman/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1028–1087): William I’s Character & Rule — 1083 Death of Queen Matilda Removed Family Peacemaker",
-        "Stage 2 (1077–1080): Robert Curthose’s Normandy Revolt — Jan 1079 at Gerberoy: Robert Unhorses His Own Father!",
-        "Stage 3 (SEPT 1087): William’s Death & 1087 Succession — 9 Sept 1087: Normandy to Robert, England to Rufus, £5,000 to Henry",
-        "Stage 4 (SPRING–SUMMER 1088): Bishop Odo’s 1088 Rebellion — Easter 1088: Odo + 6 of Top 10 Barons Rebel for Robert",
-        "Stage 5 (SUMMER 1088): William Rufus Defeats Odo & Robert — Summer 1088: Odo Banished Forever as English Fyrd Cheers",
-        "Stage 6 (Exam Link • KT 3.4): KT 3.4 Exam Link — Paper 2 Option B1 • 4m + 16m"
+        "Stage 1 (1028–1087): William I’s Character & Rule — 1083 Death of Queen Matilda Removed Peacemaker",
+        "Stage 2 (1077–1080): Robert Curthose’s Normandy Revolt — Jan 1079 at Gerberoy: Robert Unhorsed William",
+        "Stage 3 (SEPT 1087): William’s Death & 1087 Succession — 9 Sept 1087: Normandy to Robert, England to Rufus",
+        "Stage 4 (SPRING–SUMMER 1088): Bishop Odo’s 1088 Rebellion — Easter 1088: Odo + 6 of Top 10 Barons Rebel",
+        "Stage 5 (SUMMER 1088): Rufus Defeats Odo & Robert — Summer 1088: Odo Exiled & Fyrd Celebrates",
+        "Stage 6 (BY LATE 1088): Rufus Secures the Norman Crown — 1088 Victory Ended Cross-Channel Revolt"
       ]
     }
   ],
@@ -6070,17 +6152,18 @@
       "title": "How Did Anglo-Saxon Communities & Kings Keep the Peace Before 1066? (c1000 – 1066)",
       "topic": "Key Topic 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/anglo_saxon_law_code_manuscript.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
-        "Stage 1 (c1000 • Rural Villages): Three Crime Categories — 90% Lived in Small Villages",
+        "Stage 1 (c.1000 • Rural Villages): Three Crime Categories — 90% Lived in Small Villages",
         "Stage 2 (Males Aged 12+): Tithings & Hue and Cry — 10 Free Men Per Tithing",
-        "Stage 3 (Hundred Courts & Church): Oaths & Trial by Ordeal — 3-Day Bandage Inspection",
+        "Stage 3 (Hundred Courts & Church): Oaths & Trial by Ordeal — 3-Day Bandage Check",
         "Stage 4 (Ending Blood Feuds): The Saxon Wergild — 1,200s Thane vs 200s Ceorl",
         "Stage 5 (Deterrence & Retribution): Stocks, Mutilation & Gallows — Zero Long-Term Prisons",
-        "Stage 6 (Paper 1 • Section B): Exam Link: Continuity Ahead — Baseline for 1066 Change"
+        "Stage 6 (Thematic Baseline): Continuity After 1066 — Village Policing Endured"
       ]
     },
     {
@@ -6090,17 +6173,18 @@
       "title": "How Far Did the Norman Conquest Transform Crime & Punishment? (1066 – c1150)",
       "topic": "Key Topic 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt1_bayeux_william_normans.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (1066–1071 Rebellions): Castles & Murdrum Fines — 46-Mark Collective Fine",
-        "Stage 2 (c1079 • Social Crime): William I’s Forest Laws — Nearly 30% of England",
+        "Stage 2 (c.1079 • Social Crime): William I’s Forest Laws — Nearly 30% of England",
         "Stage 3 (Continuity + Duel): Frankpledge & Combat — Tithings + Hue & Cry Stay",
-        "Stage 4 (c1070–1086): End of the Saxon Wergild — All Fines Go to the King",
+        "Stage 4 (c.1070–1086): End of the Saxon Wergild — All Fines Go to the King",
         "Stage 5 (1069–1100 Deterrence): Mutilation & Outlaws — Blinding, Hanging & Outlawry",
-        "Stage 6 (Top-Down vs Village): Q5 Exam Verdict — Elite Change • Parish Continuity"
+        "Stage 6 (1066 Verdict): Change vs Continuity — Top-Down Change • Local Continuity"
       ]
     },
     {
@@ -6110,17 +6194,18 @@
       "title": "How Did Royal Government Centralise Justice in Later Medieval England? (1154 – 1500)",
       "topic": "Key Topic 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (1166 • Common Law): Henry II & 1166 Assize — Royal Circuit Judges",
-        "Stage 2 (1194 & 1285 Winchester): Coroners & Parish Constable — 1-Year Unpaid Duty",
+        "Stage 2 (1194 & 1285 Acts): Coroners & Parish Constables — 1-Year Unpaid Duty",
         "Stage 3 (1361 JPs Act): Justices of the Peace — 4x Yearly Quarter Sessions",
-        "Stage 4 (1351 & 1401 Laws): Wage & Heresy Statutes — Post-Plague Social Control",
+        "Stage 4 (1351 & 1401 Statutes): Wage & Heresy Laws — Post-Plague Control",
         "Stage 5 (Ultimate Deterrence): 1351 High Treason Act — Hanged, Drawn & Quartered",
-        "Stage 6 (Paper 1 • Q4 Synthesis): Exam Link: Central + Local — Crown Rules • Unpaid Hands"
+        "Stage 6 (1154–1500 Synthesis): Central Crown + Local Hands — National Rules • Unpaid Help"
       ]
     },
     {
@@ -6130,6 +6215,7 @@
       "title": "How Did the Early 13th-Century Church Reshape Crime & Punishment? (1170 – 1219)",
       "topic": "Key Topic 1.4: Case Study — The Medieval Church, Sanctuary, Clergy & Ending Ordeal",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
@@ -6137,10 +6223,10 @@
       "keyPoints": [
         "Stage 1 (1170 Becket Aftermath): Separate Church Courts — Zero Death Sentences",
         "Stage 2 (Early 13th Century): 40 Days of Sanctuary — Trial or Abjure the Realm",
-        "Stage 3 (Psalm 51 \"Neck Verse\"): Benefit of Clergy — Women Excluded Completely",
+        "Stage 3 (Psalm 51 ‘Neck Verse’): Benefit of Clergy — Women Excluded Completely",
         "Stage 4 (Fourth Lateran Council): 1215 End of Ordeal — Pope Innocent III Ban",
-        "Stage 5 (Secular Replacement): 1219 Petty Trial Juries — 12 Local Freemen Judge",
-        "Stage 6 (Paper 1 • Q4 & Q5/6): Institutional Factor Link — Mercy vs Royal Gallows"
+        "Stage 5 (Secular Replacement): 1219 Trial by Jury — 12 Local Freemen Judge",
+        "Stage 6 (Mercy vs Gallows): Church Factor Verdict — Checked Crown • Birthed Juries"
       ]
     },
     {
@@ -6150,6 +6236,7 @@
       "title": "Why Did Heresy & Treason Surge in Early Modern England? (c1500 – 1671)",
       "topic": "Key Topic 2.1: Heresy, Treason & the Tudor Religious Rollercoaster",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
@@ -6160,7 +6247,7 @@
         "Stage 3 (1559–1603 Treason Shift): Elizabethan Recusants — £20 Fines & 1585 Priest Act",
         "Stage 4 (Closing Church Loopholes): Sanctuary Ended (1623) — Thumb Branding (M / T)",
         "Stage 5 (1671 Game Act & Duties): Poaching & Smuggling — £100 Landed Hunting Bar",
-        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Authority Peak — Crown Controls Both Altars & Courts"
+        "Stage 6 (c.1500–c.1700): Authority Peak Verdict — Crown Rules Altar & Court"
       ]
     },
     {
@@ -6170,17 +6257,18 @@
       "title": "Why Was Vagabondage Criminalised & How Were Towns Policed? (1495 – 1700)",
       "topic": "Key Topic 2.2: New Definitions of Crime, Corporal Punishment, Poor Laws & Law Enforcement",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/tudor_vagrant_whipped_woodcut.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
-        "Stage 1 (2.4m → 4.1m Population): Why Vagabondage Rose — Enclosures + Abbeys Shut",
-        "Stage 2 (1495, 1547 & 1572 Acts): Pamphlets & Whipping Laws — 1567 Harman Print Panic",
+        "Stage 1 (2.4m → 4.1m People): Why Vagabondage Rose — Enclosures + Abbeys Shut",
+        "Stage 2 (1495, 1547 & 1572 Acts): Print Panic & Whipping — 1567 Harman Print Panic",
         "Stage 3 (Relief vs Hard Labour): 1601 Poor Law & Bridewell — Deserving vs Sturdy Poor",
-        "Stage 4 (Bell, Lantern & Staff): Town Watchmen & Constables — Unpaid Civic Duty",
-        "Stage 5 (London Passes 500,000): Urban Strain & Thief-Takers — £40 Rewards & Jonathan Wild",
-        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Bridewell Legacy — Custodial Hard Labour Begins"
+        "Stage 4 (Bell, Lantern & Staff): Watchmen & Constables — Unpaid Civic Duty",
+        "Stage 5 (London Passes 500,000): London & Thief-Takers — £40 Rewards & Jonathan Wild",
+        "Stage 6 (1553–1700 Shift): Bridewell Prison Legacy — Custodial Hard Labour Begins"
       ]
     },
     {
@@ -6190,17 +6278,18 @@
       "title": "How Did 1605 Treason, Transportation & the Bloody Code Shape Punishment? (1605 – 1700)",
       "topic": "Key Topic 2.3: Gunpowder Plotters (1605), Transportation & Start of Bloody Code",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1604–1605 Conspiracy): Catesby & 36 Barrels — Target: 5 November 1605",
+        "Stage 1 (1604–1605 Plot): Catesby & 36 Barrels — Target: 5 November 1605",
         "Stage 2 (26 Oct – 9 Nov 1605): Monteagle & Tower Rack — Royal Torture Warrant",
-        "Stage 3 (30–31 January 1606): 1606 Spectacle & Laws — 1606 Popish Recusants Act",
-        "Stage 4 (Introduced c1615): Virginia Transportation — 50k–80k Sent to N. America",
-        "Stage 5 (1688 • ~50 Capital Crimes): Start of the Bloody Code — 5-Shilling Shoplifting = Death",
-        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Deterrence + Exile — North America ≠ Australia!"
+        "Stage 3 (30–31 January 1606): 1606 Execution & Laws — 1606 Popish Recusants Act",
+        "Stage 4 (Introduced c.1615): Virginia Transportation — 50k–80k Sent to N. America",
+        "Stage 5 (1688 • ~50 Capital Crimes): Start of the Bloody Code — 5-Shilling Theft = Death",
+        "Stage 6 (1615–1776 Trap): North America, Not Australia — Australia Started 1787"
       ]
     },
     {
@@ -6210,17 +6299,18 @@
       "title": "Why Were the 1645–47 Witch-Hunts So Intense & How Were Convicts Punished? (1542 – 1700)",
       "topic": "Case Study: Matthew Hopkins & the East Anglian Witch-Hunts (1645–47)",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/matthew_hopkins_witches_1647_woodcut.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (1563, 1597 & 1604): Daemonologie & 1604 Act — Capital Crime for Evil Spirits",
-        "Stage 2 (1642–47 East Anglia): Reasons for Intensity — 80%+ Suspects Poor Women",
+        "Stage 2 (1642–47 East Anglia): Civil War Tinderbox — 80%+ Suspects Poor Women",
         "Stage 3 (1645–47 • Up to £23 Fees): Hopkins’s Methods — 300+ Suspects Investigated",
-        "Stage 4 (Aug 1645 Bury St Edmunds): Punishment: Hanging! — 112–200 Hanged (NOT Burned)",
+        "Stage 4 (Aug 1645 Bury St Edmunds): Convicted Witches Were Hanged — 112–200 Hanged (NOT Burned)",
         "Stage 5 (1646–1685 Decline): Gaule & 1660 Royal Society — Last English Hanging: 1685",
-        "Stage 6 (Spark vs Preconditions): Q6 Exam Verdict — Heresy = Burned • Witch = Hanged"
+        "Stage 6 (Spark vs Preconditions): Burned vs Hanged Rule — Heresy = Burned • Witch = Hanged"
       ]
     },
     {
@@ -6230,6 +6320,7 @@
       "title": "Why Did Highwaymen, Smugglers & Poachers Boom — and Decline? (c1700 – 1840)",
       "topic": "Key Topic 3.1: Crimes Against the Person, Property & Authority — Highwaymen, Poaching & Smuggling",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
@@ -6239,8 +6330,8 @@
         "Stage 2 (1805 Patrol • Last Case 1831): Why Highwaymen Vanished — Banks, Fences & Steam Trains",
         "Stage 3 (1784 Pitt Cuts Tea Tax): Smuggling & Hawkhurst — Tea Tax Cut: 119% → 12.5%",
         "Stage 4 (50+ New Capital Crimes): 1723 Waltham Black Act — Blackened Face = Hanging",
-        "Stage 5 (\"Pious Perjury\" by Juries): Bloody Code Flaws — Juries Undervalue Stolen Goods",
-        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Prevention Wins — Patrols & Tax Cuts Beat Noose"
+        "Stage 5 (Jury ‘Pious Perjury’): Bloody Code Flaws — Juries Undervalued Goods",
+        "Stage 6 (c.1700–1840 Verdict): Prevention Beat the Noose — Patrols & Tax Cuts Worked"
       ]
     },
     {
@@ -6250,17 +6341,18 @@
       "title": "How Did Changing Attitudes Reshape Crime in 1736 & 1834–36? (1736 – 1839)",
       "topic": "Changing Definitions of Crime Exemplified in Ending Witchcraft & Treatment of the Tolpuddle Martyrs",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (Enlightenment & Science): 1736 Witchcraft Repeal — Max Penalty: 1 Yr for Fraud",
-        "Stage 2 (1833–34 • 7s Weekly Wage): Tolpuddle Friendly Society — Trade Unions Legal Since 1824",
+        "Stage 2 (1833–34 • 7s Weekly Wage): Tolpuddle Friendly Society — Unions Legal Since 1824",
         "Stage 3 (March 1834 Conviction): 1797 Secret Oath Trap — 7 Years’ Transportation",
-        "Stage 4 (1834–36 Mass Campaign): Copenhagen Fields & Press — 100k Marchers • 800k Signatures",
-        "Stage 5 (1837–39 Homecoming): Australia Return & Legacy — 5 Settled in Ontario, Canada",
-        "Stage 6 (Paper 1 • Q3 & Q4): Exam Link: Shifting Crime — Science + Class + Democracy"
+        "Stage 4 (1834–36 Mass Campaign): Copenhagen Fields & Press — 100k Marchers • 800k Names",
+        "Stage 5 (1837–39 Homecoming): Australia & Ontario Legacy — 5 Settled in Canada",
+        "Stage 6 (1736 vs 1834–36): Science + Public Opinion — Attitudes Redefined Crime"
       ]
     },
     {
@@ -6270,6 +6362,7 @@
       "title": "How Did Britain Build Professional Police Forces & the CID? (1749 – 1885)",
       "topic": "Authorities & Local Communities in Law Enforcement: Fieldings, Peel’s Met & Rise of CID",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
@@ -6277,10 +6370,10 @@
       "keyPoints": [
         "Stage 1 (1749 Runners • 1772 Paper): The Fielding Brothers — 1805 Mounted Horse Patrol",
         "Stage 2 (Home Secretary (1822–27)): Peel’s Penal Reforms — 100+ Capital Laws Repealed",
-        "Stage 3 (1,000 Unarmed \"Peelers\"): 1829 Metropolitan Police — Blue Coats • Prevention First",
+        "Stage 3 (1,000 Unarmed ‘Peelers’): 1829 Metropolitan Police — Blue Coats • Prevention First",
         "Stage 4 (After 1835/39 Optional Laws): 1856 Compulsory Act — HM Inspectors + 25% Grant",
-        "Stage 5 (Howard Vincent • Plain-Clothes): 1878 Rise of CID — 250 → 800 CID Detectives",
-        "Stage 6 (Blueprint vs Institution): Q5 Exam Verdict — 1829 Excludes City Square Mile!"
+        "Stage 5 (Howard Vincent • Detectives): 1878 Rise of CID — 250 → 800 CID Detectives",
+        "Stage 6 (1749–1878 Verdict): Blueprint vs Institution — City Square Mile Separate!"
       ]
     },
     {
@@ -6290,17 +6383,18 @@
       "title": "Why Did Prisons Triumph & How Did Pentonville’s Separate System Work? (1777 – 1877)",
       "topic": "Changing Views on the Purpose of Punishment & the Separate System in Operation at Pentonville",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (222 Crimes → 4 Crimes): Bloody Code & 1868 Act — Public Execution Ends 1868",
+        "Stage 1 (222 Crimes → 4 Crimes): Bloody Code & 1868 Act — Public Hanging Ends 1868",
         "Stage 2 (160,000+ Convicts Shipped): Australia Ends (1787–1868) — Settlers + 1851 Gold Rush",
         "Stage 3 (1777 Survey • 1813 Newgate): Howard & Elizabeth Fry — Inspired 1823 Gaols Act",
-        "Stage 4 (520-Cell Separate System): Pentonville (1842) Case Study — Clean Plumbing vs Insanity",
+        "Stage 4 (520-Cell Separate System): Pentonville (1842) Case Study — Clean Hygiene vs Madness",
         "Stage 5 (Hard Labour, Fare & Board): 1865 Silent System — Treadwheel, Crank & Oakum",
-        "Stage 6 (Reformers vs Necessity): Q6 Exam Verdict — 1868 = Double Turning Point"
+        "Stage 6 (1777–1877 Verdict): 1868 Double Turning Point — Prisons Replaced Noose & Exile"
       ]
     },
     {
@@ -6310,17 +6404,18 @@
       "title": "How Did Technology & Social Attitudes Redefine Crime in Modern Britain? (c1900 – Present)",
       "topic": "Key Topic 4.1: Modern Theft, Smuggling, Terrorism and Changing Definitions of Crime",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_7_july_2005_hyde_park_memorial.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
         "Stage 1 (Cars, Cards & Cybercrime): New Forms of Theft — Phishing, Hacking & Fraud",
-        "Stage 2 (Tobacco, Drugs & Trafficking): New Forms of Smuggling — Social Crime vs Exploitation",
+        "Stage 2 (Tobacco, Drugs & Trafficking): New Forms of Smuggling — Cartels & Exploitation",
         "Stage 3 (IRA & 7 July 2005): Modern Terrorism — 52 Killed on 7 July 2005",
         "Stage 4 (1934 Test • 1967 Breathalyser): Driving Offences — Speed, Insurance & Alcohol",
         "Stage 5 (1967–2006 Legal Shifts): Race, Drugs & 1967 Laws — Hate Laws vs 1967 Reforms",
-        "Stage 6 (Continuity vs Change): KT 4.1 Big Takeaway — Old Motives + New Boundaries"
+        "Stage 6 (c.1900–Present Verdict): Old Motives, New Tech — Tech + Shifting Values"
       ]
     },
     {
@@ -6330,6 +6425,7 @@
       "title": "How Did Science, Specialisation & Prevention Transform Modern Policing? (1901 – Present)",
       "topic": "Key Topic 4.2: Modern Policing — Neighbourhood Watch, Specialisation, Science & DNA",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_police_box_london.jpg",
@@ -6340,7 +6436,7 @@
         "Stage 3 (1937 999 • 1974 PNC): Cars, 999, PNC & ANPR — Instant National Tracking",
         "Stage 4 (Sir Alec Jeffreys • 1988): 1901 Prints & 1984 DNA — Colin Pitchfork Convicted",
         "Stage 5 (Security, E-Safety & Prevent): Move Towards Prevention — Stopping Crime Upfront",
-        "Stage 6 (Tech + Human Expertise): Q5 Evaluation Link — Interlocking Engine"
+        "Stage 6 (1901–Present Verdict): Tech + Human Policing — Forensics Needs Detectives"
       ]
     },
     {
@@ -6350,6 +6446,7 @@
       "title": "How Did Wartime Conscience & Rehabilitation Reshape Modern Punishment? (1902 – Present)",
       "topic": "Key Topic 4.3: Conscientious Objectors, Open Prisons, Young Offenders & Non-Custodial",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
@@ -6359,8 +6456,8 @@
         "Stage 2 (59,000+ • Civilian Tribunals): WWII COs (1939–45) — Farms & Blitz Civil Defence",
         "Stage 3 (Paterson • 1948 Act): Open Prisons (1933) — Hard Labour Ends 1948",
         "Stage 4 (1902 Borstal → 1982 YOIs): Young Offenders — Responsibility Age = 10",
-        "Stage 5 (1907 Probation • 1990s Tags): Non-Custodial Sentences — CSOs (1972), ASBOs & RJ",
-        "Stage 6 (State vs Public Opinion): Case Study Verdict — Rehabilitation Leads Policy"
+        "Stage 5 (1907 Probation • 1990s Tags): Non-Custodial Sentences — CSOs (1972) & Tagging",
+        "Stage 6 (1902–Present Verdict): State vs Public Attitudes — Rehabilitation Led Policy"
       ]
     },
     {
@@ -6370,6 +6467,7 @@
       "title": "How Significant Was the Derek Bentley Case for Ending the Death Penalty? (1908 – 1998)",
       "topic": "Key Topic 4.4: The Derek Bentley Case & Abolition of the Death Penalty",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt4_wandsworth_prison_london.jpg",
@@ -6379,8 +6477,8 @@
         "Stage 2 (Nov–Dec 1952 • Croydon): The Derek Bentley Case — Mental Age ~10 • Unarmed",
         "Stage 3 (Jan 1953 • July 1955): Wandsworth & Ruth Ellis — 200 MPs Protest Lottery",
         "Stage 4 (Sydney Silverman MP): 1957 & 1965–69 Abolition — Last UK Hanging: Aug 1964",
-        "Stage 5 (Iris Bentley • Royal Courts): 1998 Final Victory — Conviction Quashed 1998",
-        "Stage 6 (Catalyst + Liberal MPs): Q6 Exam Verdict — 12-Year Gap (1953 → 1965)"
+        "Stage 5 (Iris Bentley • Appeal Court): 1998 Final Victory — Conviction Quashed 1998",
+        "Stage 6 (1953 → 1965 Verdict): Catalyst + Liberal MPs — 12-Year Gap to Abolition"
       ]
     },
     {
@@ -6390,17 +6488,18 @@
       "title": "How Did Housing, Workhouses & Poverty Shape Crime in Whitechapel? (c1870 – c1900)",
       "topic": "Local context of Whitechapel: problems of housing, overcrowding, the Peabody Estate, workhouses & links between environment and crime",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_17_visual_story.html",
       "keyPoints": [
         "Stage 1 (Flower & Dean St • Dorset St): Rookeries & Overcrowding — 8–9 People Per Damp Room",
-        "Stage 2 (1875 Act • 286 Flats): 1881 Peabody Estate — 3s–6s Rent Priced Out Poorest",
+        "Stage 2 (1875 Act • 286 Flats): 1881 Peabody Estate — 3s–6s Rent Priced Out Poor",
         "Stage 3 (Baker’s Row • Barnardo 1870): Whitechapel Workhouses — Oakum-Picking vs Barnardo’s",
         "Stage 4 (Sweated Trades • 35.7% Poor): Booth’s 1889 Poverty Survey — 35.7% East London Poverty",
         "Stage 5 (4d Bed Money • ~1,200 Women): Environment & Crime Links — Theft, Prostitution & Alleys",
-        "Stage 6 (Q1 (4m) • Q2a (8m) • Q2b (4m)): Paper 1 Section A Focus — Booth Map + Census Follow-Up"
+        "Stage 6 (Historic Environment): Follow-Up Archival Sources — Booth Map + Census + Workhouse"
       ]
     },
     {
@@ -6410,17 +6509,18 @@
       "title": "Why Did Casual Work, Lodging Houses & Migration Spark Tensions? (c1870 – c1900)",
       "topic": "Inhabitants of Whitechapel: lack of employment opportunities, lodging houses, pubs & Irish and 1880s Jewish migration",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_wentworth_street_whitechapel_dore.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_18_visual_story.html",
       "keyPoints": [
         "Stage 1 (Dawn Call-On • Bell Foundry): Casual Docks & Sweatshops — Irregular Daily Pennies",
-        "Stage 2 (4d Single • 8d Double • 2d Rope): 200+ Lodging Houses & Pubs — ~8,500 Transient Beds",
+        "Stage 2 (4d Single • 8d Double • 2d Rope): 200+ Lodging Houses & Pubs — ~8,500 Nightly Beds",
         "Stage 3 (1840s+ • Special Branch 1883): Irish Migrants & Fenians — Dockers, Navvies & Surveillance",
-        "Stage 4 (1881 Pogroms • >30,000 Arrivals): 1880s Jewish Refugees — Up to 95% in Spitalfields Streets",
-        "Stage 5 (Berner St • Arbeter Fraint): Radicalism & Antisemitism — Sweatshop Rivalry & 1888 Riots",
-        "Stage 6 (Hoare 1888 + H Division Logs): Paper 1 Section A Focus — Follow-Up Local Police Records"
+        "Stage 4 (1881 Pogroms • >30,000 Arrivals): 1880s Jewish Refugees — Up to 95% in Some Streets",
+        "Stage 5 (Berner St • Arbeter Fraint): Radicalism & Antisemitism — Wage Rivalry & 1888 Riots",
+        "Stage 6 (Historic Environment): Follow-Up Local Records — Police, Job & Census Logs"
       ]
     },
     {
@@ -6430,17 +6530,18 @@
       "title": "Why Was Whitechapel So Difficult for H Division to Police? (1877 – 1890)",
       "topic": "National context of the Metropolitan Police, CID, Home Secretary & Sir Charles Warren; H Division beat constables, rookeries & policing problems",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_sir_charles_warren_portrait.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_19_visual_story.html",
       "keyPoints": [
-        "Stage 1 (13,319 Met Officers • 1878 CID): Met Recruits & 1878 CID — 1877 Scandal -> Vincent’s CID",
-        "Stage 2 (13 November 1887 Clash): Warren & Bloody Sunday — 4,000 Police & Cavalry Deployed",
+        "Stage 1 (13,319 Met • 1878 CID): Met Recruits & 1878 CID — 1877 Scandal → CID",
+        "Stage 2 (13 November 1887 Clash): Warren & Bloody Sunday — 4,000 Police & Cavalry",
         "Stage 3 (Leman St HQ • ~575 Officers): H Division Beat Constables — Truncheon, Whistle & Lantern",
-        "Stage 4 (Unlit Courts & Pea-Soup Fog): Policing Rookery Alleys — Lookouts & Double Patrols",
-        "Stage 5 (Bessarabian Tigers • ~1,200 Women): Gangs, Rackets & Disorder — Witness Fear & Yiddish Barrier",
-        "Stage 6 (Punch + Leman St Logs): Paper 1 Section A Focus — Satire vs Operational Records"
+        "Stage 4 (Unlit Courts & Fog): Policing Rookery Alleys — Lookouts & Paired Patrols",
+        "Stage 5 (Bessarabian Tigers • Pubs): Gangs, Rackets & Disorder — Witness Fear & Yiddish",
+        "Stage 6 (Historic Environment): Punch vs Leman Street Logs — Satire vs Operational Logs"
       ]
     },
     {
@@ -6450,17 +6551,18 @@
       "title": "Why Did 1888 Policing Fail — and How Do Historians Use Whitechapel Sources? (1888 – 1900)",
       "topic": "Investigative policing in Whitechapel, Met vs City cooperation, Ripper media, Vigilance Committee & local and national archival sources",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
       "thumbUrl": "/images/crime_punishment/kt5_frederick_abberline_portrait.jpg",
       "interactiveUrl": "/units/crime_punishment/visual_sheets/lesson_20_visual_story.html",
       "keyPoints": [
         "Stage 1 (Abberline • 80,000 Handbills): CID Detective Techniques — Sketches, Photos & Interviews",
-        "Stage 2 (30 Sept 1888 Double Event): Met, City & Yard Rivalry — Mitre Sq & Goulston St Chalk",
-        "Stage 3 (300+ Letters • 10 Sept 1888): Media Hoaxes & Lusk — \"Dear Boss\" & Vigilance Patrols",
-        "Stage 4 (Census • Booth • Coroner): 8 Local Source Types — Evaluating Strengths & Limits",
-        "Stage 5 (MEPO 3 • Old Bailey • Punch): 4 National Source Types — Targeted Q2(b) Follow-Up",
-        "Stage 6 (Paper 1 • Q2(a) & Q2(b)): Hoax Utility Exam Gold — Fake Confession = Real Disruption!"
+        "Stage 2 (30 Sept 1888 Double Event): Met, City & Yard Rivalry — Mitre Sq & Goulston St",
+        "Stage 3 (300+ Letters • 10 Sept 1888): Media Hoaxes & Vigilance — ‘Dear Boss’ & Lusk Patrols",
+        "Stage 4 (Census • Booth • Coroner): 8 Local Archive Sources — Strengths & Limitations",
+        "Stage 5 (MEPO 3 • Old Bailey • Punch): 4 National Archive Sources — Targeted Follow-Up",
+        "Stage 6 (Source Utility Gold): Hoax Letter Utility Rule — Fake Killer = Real Disruption"
       ]
     }
   ],
@@ -7330,29 +7432,35 @@
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_1",
+      "slug": "aqa_conflict_interwar_l01_visual_story_sheet",
       "title": "The Armistice & Aims of the Big Three: Clemenceau, Lloyd George & Wilson (1918–1919) (1918–1919)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (Nov 1918): The Armistice & Devastated Europe — 11 Nov 1918 • 10m+ Soldiers Dead",
         "Stage 2 (Jan 1919): Woodrow Wilson & the Fourteen Points — 14 Points • Self-Determination & League",
         "Stage 3 (Jan–Mar 1919): Georges Clemenceau & French Security — 1.4m French Dead • Invaded Twice",
         "Stage 4 (Jan–Mar 1919): David Lloyd George & British Realism — Middle Ground • Trade & Royal Navy",
-        "Stage 5 (Mar–Jun 1919): Clashes & Compromises in Paris — 5 Months of Clashes • Fragile Compromises",
-        "Stage 6 (AQA 8145/1B/B • KT 1.1): KT 1.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 5 (Mar–Jun 1919): Clashes & Compromises in Paris — 5 Months of Talks • Hard Compromises",
+        "Stage 6 (By Jun 1919): Fragile Compromises, Germany Excluded — Rhineland Demilitarised • Mandates Created"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_2",
+      "slug": "aqa_conflict_interwar_l02_visual_story_sheet",
       "title": "The Treaty of Versailles: Territorial Losses, War Guilt, Reparations & Disarmament (1919) (June 1919)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (28 Jun 1919): The Diktat in the Hall of Mirrors — 28 June 1919 • 440 Dictated Clauses",
@@ -7360,53 +7468,62 @@
         "Stage 3 (1919–1920): European Territorial Losses & Ban — 13% Land • 48% Iron • Ban on Anschluss",
         "Stage 4 (1919–1920): Severe Military Restrictions — 100,000 Army • 0 Planes/Subs • Rhineland",
         "Stage 5 (Jun 1919): League Covenant & Double Standards — League Tied to Versailles • Germany Barred",
-        "Stage 6 (AQA 8145/1B/B • KT 1.2): KT 1.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By Jun 1919): A Harsh Peace Built on Resentment — LAMB Clauses • Fuelled Bitter Grievances"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_3",
+      "slug": "aqa_conflict_interwar_l03_visual_story_sheet",
       "title": "Reactions to Versailles: German Outrage, Allied Disagreements & Wider Treaties (1919–1923) (1919–1923)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l03_banner_paris_treaties_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (1919–1920): German Outrage & Weimar’s Blow — 1920 Kapp Putsch • \"November Criminals\"",
-        "Stage 2 (1923): Reparations Default, Ruhr Crisis — Jan 1923 Ruhr • 200bn-Mark Bread",
+        "Stage 2 (1923): Reparations Default & Ruhr Crisis — Jan 1923 Ruhr • 200bn-Mark Bread",
         "Stage 3 (1919–1920): Mixed Allied Reactions — Clemenceau Voted Out • US Senate Rejects",
-        "Stage 4 (1919–1920): Wider Peace Treaties (1919–20) — 4 Sister Treaties • Empires Dismantled",
-        "Stage 5 (1919–1923): New States & Minority Tensions — 9 New States • 3m Sudeten Germans",
-        "Stage 6 (AQA 8145/1B/B • KT 1.3): KT 1.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 4 (1919–1920): Wider Peace Treaties (1919–20) — Saint-Germain • Trianon • Neuilly • Sèvres",
+        "Stage 5 (1919–1923): New States & Minority Tensions — Poland & Czechoslovakia • 3m Sudeten Germans",
+        "Stage 6 (By 1923): Fragile Borders Across Europe — Danzig, Sudetenland & Hungary Simmer"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_4",
+      "slug": "aqa_conflict_interwar_l04_visual_story_sheet",
       "title": "Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919) (1919 Context)",
       "topic": "Part 1 (KT1): Peacemaking, 1918–1919",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l04_banner_paris_conference_table_1919.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1919): The Case Against Versailles: Keynes — Keynes (1919) • \"Carthaginian Peace\"",
+        "Stage 1 (1919): Case Against Versailles: Keynes — Keynes (1919) • \"Carthaginian Peace\"",
         "Stage 2 (Mar 1918 vs Jun 1919): The Brest-Litovsk Comparison (1918) — Brest-Litovsk: 54% Industry vs Versailles 13% Land",
         "Stage 3 (Jan–Jun 1919): 1919 Context: Impossible Pressures — Context of 1919 • Famine, Voters & Speed",
         "Stage 4 (1924–1929): Workable Peace? 1920s Recovery — 1924–29 Recovery • Broken by 1929 Crash",
         "Stage 5 (1919 Verdict): Fatal Flaw: Harsh Yet Enforceable? — Too Harsh to Heal • Too Mild to Cripple",
-        "Stage 6 (AQA 8145/1B/B • KT 1.4): KT 1.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 6 (1919–1939 Link): Peace Depended on the 1930s — Recovery + Enforcement Both Cracked"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_5",
+      "slug": "aqa_conflict_interwar_l05_visual_story_sheet",
       "title": "Formation, Covenant, Structure & Weaknesses of the League of Nations (1920) (1920)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (Jan 1920): Birth of the League & Covenant — Jan 1920 • 42 Founding Members in Geneva",
@@ -7414,17 +7531,20 @@
         "Stage 3 (1920): Enforcement: Moral & Trade Powers — Moral Condemnation • Sanctions • No Army",
         "Stage 4 (1920–1926): Missing Powers: USA, USSR, Germany — USA Never Joined • Germany (1926) • USSR (1934)",
         "Stage 5 (1920): Unanimity Rule & Weak Structure — Unanimity Rule • Permanent Council Veto",
-        "Stage 6 (AQA 8145/1B/B • KT 2.1): KT 2.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By 1920): High Ideals Built on Shaky Foundations — Goodwill Needed • No Force to Back Rules"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_6",
+      "slug": "aqa_conflict_interwar_l06_visual_story_sheet",
       "title": "Early 1920s Successes & Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria & Commissions (1920–1925) (1920–1925)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l06_banner_upper_silesia_plebiscite_1921.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1921): Successes: Aaland & Upper Silesia — 1921 • Aaland Islands & Upper Silesia Solved",
@@ -7432,53 +7552,62 @@
         "Stage 3 (Aug–Sep 1923): Corfu 1923: Mussolini Defies League — Aug 1923 Corfu • 50m Lire Paid to Italy",
         "Stage 4 (Oct 1925): Bulgaria (1925): Quick Yet Unequal — Oct 1925 Bulgaria • Halted in Days",
         "Stage 5 (1920–1929): Humanitarian Commissions Succeed — 400k Prisoners • 200k Freed • Nansen Passports",
-        "Stage 6 (AQA 8145/1B/B • KT 2.2): KT 2.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By 1925): Humanitarian Gains, Political Warning — Strong on Welfare • Weak vs Great Powers"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_7",
+      "slug": "aqa_conflict_interwar_l07_visual_story_sheet",
       "title": "Diplomacy Outside the League: Locarno, Kellogg-Briand & the Great Depression (1925–1933) (1925–1933)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l07_banner_locarno_1925.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Oct 1925): The Locarno Treaties & the \"Spirit — Oct 1925 Locarno • 1926 German League Seat",
+        "Stage 1 (Oct 1925): Locarno Treaties & Locarno Spirit — Oct 1925 Locarno • 1926 German League Seat",
         "Stage 2 (Aug 1928): Kellogg-Briand: Noble Yet Toothless — Aug 1928 • 65 Nations • Zero Sanctions",
         "Stage 3 (Oct 1929–1932): 1929 Crash & Great Depression — Oct 1929 Crash • World Trade Halved",
-        "Stage 4 (1930–1933): Depression Fuels Extremism — Japan, Germany & Italy Turn to Conquest",
+        "Stage 4 (1930–1933): Depression Fuels Extremism — 6m German Jobless • Hitler Chancellor 1933",
         "Stage 5 (1932–1933): Disarmament Conference Fails (1932) — 1932–33 Geneva Talks • Hitler Walks Out",
-        "Stage 6 (AQA 8145/1B/B • KT 2.3): KT 2.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By Oct 1933): Peace Unravels Into an Arms Race — Germany Quits Geneva • Rearmament Begins"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_8",
+      "slug": "aqa_conflict_interwar_l08_visual_story_sheet",
       "title": "Collapse of Collective Security: Manchurian Crisis (1931–33) & Abyssinian Crisis (1935–36) (1931–1936)",
       "topic": "Part 2 (KT2): The League of Nations & International Peace, 1920–1936",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (Sep 1931–Feb 1932): Mukden Incident & Manchuria (1931) — Sep 1931 Mukden • Manchukuo Puppet State",
         "Stage 2 (Oct 1932–Mar 1933): Lytton Report & Japan Exits League — 12-Month Delay • 42–1 Vote • Japan Walks Out",
         "Stage 3 (Oct 1935–Jun 1936): Abyssinia & Haile Selassie (1935–36) — Oct 1935 Invasion • No Oil Ban • Suez Open",
-        "Stage 4 (Dec 1935–Nov 1936): The Hoare-Laval Pact & Birth of — Dec 1935 Hoare-Laval • 1936 Rome-Berlin Axis",
+        "Stage 4 (Dec 1935–Nov 1936): Hoare-Laval Pact & Rome-Berlin Axis — Dec 1935 Hoare-Laval • 1936 Rome-Berlin Axis",
         "Stage 5 (1936 Verdict): Why the League Failed to Keep Peace — 1936 • Collective Security Dead",
-        "Stage 6 (AQA 8145/1B/B • KT 2.4): KT 2.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By Jul 1936): Collective Security Dead by 1936 — Sanctions Lifted • Small States Go Neutral"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_9",
+      "slug": "aqa_conflict_interwar_l09_visual_story_sheet",
       "title": "Hitler’s Foreign Policy Aims, Rearmament, Saar Plebiscite & Rhineland (1933–1936) (1933–1936)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1933): Hitler’s Aims in Mein Kampf — 4 Core Aims • Smash Versailles & Expand East",
@@ -7486,61 +7615,70 @@
         "Stage 3 (Jan–Mar 1935): Saar Plebiscite & Rearmament (1935) — 90% Saar Vote (Jan 1935) • 550k Army (Mar 1935)",
         "Stage 4 (Jun 1935): Anglo-German Naval Agreement (1935) — Jun 1935 • 35% Fleet & 45% U-Boats Allowed",
         "Stage 5 (7 Mar 1936): Rhineland Gamble & Allied Inaction — 7 Mar 1936 • 22k Troops • Zero Resistance",
-        "Stage 6 (AQA 8145/1B/B • KT 3.1): KT 3.1 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 6 (By Mar 1936): Versailles Military Limits Broken — Generals Silenced • Allies Viewed as Weak"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_10",
+      "slug": "aqa_conflict_interwar_l10_visual_story_sheet",
       "title": "Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938) (1936–1938)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l10_banner_anschluss_vienna_1938.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1936–1939): The Spanish Civil War & the Bombing — Apr 1937 Guernica • Blitzkrieg Tested",
+        "Stage 1 (1936–1939): Spanish Civil War & Guernica (1937) — Apr 1937 Guernica • Blitzkrieg Tested",
         "Stage 2 (1936–1937): Rome-Berlin Axis & Anti-Comintern — 1936–37 • Germany + Italy + Japan United",
-        "Stage 3 (Feb–Mar 1938): Pressure on Schuschnigg & the Rigged — Feb–Mar 1938 • Schuschnigg Forced Out",
+        "Stage 3 (Feb–Mar 1938): Pressure on Schuschnigg (1938) — Feb–Mar 1938 • Schuschnigg Forced Out",
         "Stage 4 (Mar–Apr 1938): Anschluss with Austria (March 1938) — 12 Mar 1938 Anschluss • 99.7% Rigged Vote",
-        "Stage 5 (Apr–Sep 1938): Czechoslovakia Surrounded: Rise of — 3m Sudeten Germans • Frontier Forts & Škoda",
-        "Stage 6 (AQA 8145/1B/B • KT 3.2): KT 3.2 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 5 (Apr–Sep 1938): Czechoslovakia Surrounded: Sudetenland — 3m Sudeten Germans • Forts & Škoda Works",
+        "Stage 6 (By Sep 1938): Europe Pushed to the Brink of War — Czech Alliances Risked Wider War"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_11",
+      "slug": "aqa_conflict_interwar_l11_visual_story_sheet",
       "title": "Appeasement & the Munich Agreement (1938): Arguments, Critics & Prague (1938–1939) (1938–Mar 1939)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
-        "Stage 1 (1937–1938): Neville Chamberlain & Arguments — Buy Time • Avoid War • Versailles Guilt",
-        "Stage 2 (1938): Critics: Churchill & Rathbone — Churchill & Rathbone Warn Against Feeding Hitler",
-        "Stage 3 (Sep 1938): The Sudetenland Crisis & the Munich — 29–30 Sep 1938 • \"Peace For Our Time\"",
+        "Stage 1 (1937–1938): Chamberlain & Arguments for Appeasement — Buy Time • Avoid War • Versailles Guilt",
+        "Stage 2 (1938): Critics: Churchill & Rathbone — Churchill & Rathbone Warn Against Trusting Hitler",
+        "Stage 3 (Sep 1938): Sudetenland & Munich Agreement — 29–30 Sep 1938 • \"Peace For Our Time\"",
         "Stage 4 (Sep 1938): Czechs & USSR Excluded at Munich — Prague & Moscow Excluded • Stalin Distrusts West",
-        "Stage 5 (15 Mar 1939): Occupation of Prague & the End — 15 Mar 1939 Prague • Appeasement Dies",
-        "Stage 6 (AQA 8145/1B/B • KT 3.3): KT 3.3 Exam Link — AQA 1B • Q1 (4m) + Q3 Account (8m) + Q4 (16+4 SPaG)"
+        "Stage 5 (15 Mar 1939): Occupation of Prague Ends Policy — 15 Mar 1939 Prague • Appeasement Dies",
+        "Stage 6 (By Mar 1939): Appeasement Shattered, War Looms — Critics Proven Right • Poland Next Target"
       ]
     },
     {
       "unit": "aqa_conflict_interwar",
       "lessonId": "lesson_12",
+      "slug": "aqa_conflict_interwar_l12_visual_story_sheet",
       "title": "The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939) (Mar–Sep 1939)",
       "topic": "Part 3 (KT3): The Origins and Outbreak of the Second World War, 1933–1939",
       "type": "visual_story_sheet",
+      "cinemaMode": true,
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
       "interactiveUrl": "/units/aqa_conflict_interwar/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
-        "Stage 1 (Mar–Aug 1939): The Polish Guarantee & Breakdown — Mar 1939 Polish Guarantee • Aug 1939 Talks Fail",
+        "Stage 1 (Mar–Aug 1939): Polish Guarantee & Talks Breakdown — Mar 1939 Polish Guarantee • Aug 1939 Talks Fail",
         "Stage 2 (23 Aug 1939): Nazi-Soviet Pact & Secret Protocol — 23 Aug 1939 • Secret Polish Partition",
         "Stage 3 (1 Sep 1939): The Invasion of Poland Begins — 1 Sep 1939 • 1.5m German Troops Invade",
         "Stage 4 (3 Sep 1939): British & French Declarations of War — 3 Sep 1939 • 11:15 AM Broadcast • WWII Begins",
-        "Stage 5 (1918–1939 Synthesis): Who Caused the Outbreak of WWII? — 1918–1939 Synthesis • Primary vs Enabling Causes",
-        "Stage 6 (AQA 8145/1B/B • KT 3.4): KT 3.4 Exam Link — AQA 1B • Q1 (4m) + Q2 Utility (12m) + Q4 (16+4 SPaG)"
+        "Stage 5 (1918–1939 Synthesis): Who Caused the Outbreak of WWII? — Primary Cause vs Enabling Crises",
+        "Stage 6 (By Sep 1939): Hitler’s Aims Above Enabling Crises — 21-Year Chain • Hitler Chose Force"
       ]
     }
   ],
@@ -7838,11 +7976,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_1",
+      "slug": "aqa_elizabethan_england_l01_visual_story_sheet",
       "title": "Elizabeth I’s Background, Royal Court, Patronage & Key Ministers (c1568–1590s)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_01_visual_story.html",
       "keyPoints": [
         "Stage 1 (1533–1568): Background & Character — 6 Languages • Tower Survivor (1554)",
@@ -7856,11 +7996,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_2",
+      "slug": "aqa_elizabethan_england_l02_visual_story_sheet",
       "title": "The Privy Council, Parliament & Local Government (c1568–1601)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_02_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): The Privy Council’s Role & Daily — 12–19 Councillors • Met Almost Daily",
@@ -7874,11 +8016,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_3",
+      "slug": "aqa_elizabethan_england_l03_visual_story_sheet",
       "title": "Difficulties of a Female Ruler: Marriage, Suitors & Propaganda (c1558–1592)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_03_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1566): The Difficulties of a Female Ruler & — 1562 Smallpox Scare • No Named Heir",
@@ -7892,11 +8036,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_4",
+      "slug": "aqa_elizabethan_england_l04_visual_story_sheet",
       "title": "Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule (1590–1603)",
       "topic": "Part 1 (KT1): Elizabeth’s Court and Parliament, c1568–1603",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_04_visual_story.html",
       "keyPoints": [
         "Stage 1 (1588–1598): Declining Prestige & Loss of the Old — 1594–97 Famine • War Costs Soar",
@@ -7910,11 +8056,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_5",
+      "slug": "aqa_elizabethan_england_l05_visual_story_sheet",
       "title": "A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding (c1568–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_05_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): Great Chain & Living Standards — Top 5% Wealth • Bread & Pottage Diet",
@@ -7928,11 +8076,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_6",
+      "slug": "aqa_elizabethan_england_l06_visual_story_sheet",
       "title": "Culture, Pastimes & the Elizabethan Theatre (1576–1603)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_06_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1603): Pastimes, Music & Blood Sports — Hunting vs Bear-Baiting • Bankside",
@@ -7946,11 +8096,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_7",
+      "slug": "aqa_elizabethan_england_l07_visual_story_sheet",
       "title": "Poverty, Attitudes to the Poor & the 1601 Poor Law (1563–1601)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_07_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1597): Population, Inflation & Harvests — 3M → 4.2M People • 4x Failed Harvests",
@@ -7964,11 +8116,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_8",
+      "slug": "aqa_elizabethan_england_l08_visual_story_sheet",
       "title": "English Sailors: Hawkins, Drake, Raleigh & Global Trade (1562–1600)",
       "topic": "Part 2 (KT2): Life in Elizabethan Times",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_08_visual_story.html",
       "keyPoints": [
         "Stage 1 (1558–1580): New Maps & Race-Built Galleons — Astrolabes • Printed Atlases • Galleons",
@@ -7982,11 +8136,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_9",
+      "slug": "aqa_elizabethan_england_l09_visual_story_sheet",
       "title": "Religious Matters: The Middle Way, Jesuits & Catholic Threat (1559–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_09_visual_story.html",
       "keyPoints": [
         "Stage 1 (1559–1568): The 1559 Middle Way — 1559 Acts • Supreme Governor",
@@ -8000,11 +8156,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_10",
+      "slug": "aqa_elizabethan_england_l10_visual_story_sheet",
       "title": "The Puritan Challenge: Grindal, Whitgift & Limits of Dissent (1563–1603)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_10_visual_story.html",
       "keyPoints": [
         "Stage 1 (1559–1568): Geneva Exiles & Puritans — 1559 Exiles • Plain Bible Focus",
@@ -8018,11 +8176,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_11",
+      "slug": "aqa_elizabethan_england_l11_visual_story_sheet",
       "title": "Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution (1568–1587)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_11_visual_story.html",
       "keyPoints": [
         "Stage 1 (1568): 1568 Arrival & Royal Dilemma — 16 May 1568 • 19 Years Captive",
@@ -8036,11 +8196,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_12",
+      "slug": "aqa_elizabethan_england_l12_visual_story_sheet",
       "title": "Conflict with Spain & the Spanish Armada (1585–1588) (1585–1588)",
       "topic": "Part 3 (KT3): Troubles at Home and Abroad",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_12_visual_story.html",
       "keyPoints": [
         "Stage 1 (1568–1585): Road to War & 1585 Nonsuch — 1585 Treaty of Nonsuch • 7,000 Troops",
@@ -8054,11 +8216,13 @@
     {
       "unit": "aqa_elizabethan_england",
       "lessonId": "lesson_13",
+      "slug": "aqa_elizabethan_england_l13_visual_story_sheet",
       "title": "Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses (2027–2029 Exam Sites)",
       "topic": "Part 4 (KT4): The Historic Environment of Elizabethan England",
       "type": "visual_story_sheet",
       "aspect": "landscape",
       "image": "",
+      "thumbUrl": "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
       "interactiveUrl": "/units/aqa_elizabethan_england/visual_sheets/lesson_13_visual_story.html",
       "keyPoints": [
         "Stage 1 (2027–2029 Sites): 5 Historic Environment Lenses — 16 Marks • 10% of Total GCSE",

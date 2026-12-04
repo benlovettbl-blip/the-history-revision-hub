@@ -5,7 +5,7 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
-   1. FULL-PAGE HUB CONTAINER & HERO MASTHEAD
+   1. FULL-PAGE HUB CONTAINER & COMPACT CHAMPIONSHIP MASTHEAD
    -------------------------------------------------------------------------- */
 .wsr-page {
   max-width: 1180px;
@@ -13,7 +13,7 @@
   padding: 6px 20px 112px;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
   box-sizing: border-box;
   color: #0f172a;
 }
@@ -23,40 +23,49 @@
 }
 
 .wsr-hero {
-  background: linear-gradient(135deg, #0c2340 0%, #162e4d 58%, #1e293b 100%);
-  border: 1.5px solid rgba(212, 175, 55, 0.42);
-  border-left: 6px solid #f59e0b;
-  border-radius: 18px;
-  padding: 22px 24px;
+  background: linear-gradient(135deg, #0f2544 0%, #1c2f4a 60%, #2b2112 100%);
+  border: 1.5px solid rgba(245, 158, 11, 0.55);
+  border-left: 5px solid #f59e0b;
+  border-radius: 16px;
+  padding: 15px 20px;
   color: #f8fafc;
-  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.22);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.22);
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
 .wsr-hero-left {
-  flex: 1 1 380px;
+  flex: 1 1 360px;
   min-width: 0;
 }
 
 .wsr-hero-overline {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 8px;
+  flex-wrap: wrap;
   font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #fbbf24;
-  margin-bottom: 6px;
+  color: #cbd5e1;
+  margin-bottom: 4px;
+}
+
+.wsr-race-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.24);
+  border: 1px solid rgba(251, 191, 36, 0.6);
+  color: #fde68a;
 }
 
 .wsr-hero h1 {
   margin: 0;
-  font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
   font-weight: 900;
   line-height: 1.15;
   color: #ffffff;
@@ -64,18 +73,18 @@
 }
 
 .wsr-hero-sub {
-  margin: 8px 0 0;
-  font-size: 0.9rem;
-  line-height: 1.5;
-  color: #cbd5e1;
-  max-width: 660px;
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #fde68a;
+  max-width: 680px;
 }
 
 .wsr-hero-right {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 10px;
+  gap: 8px;
   flex-shrink: 0;
 }
 
@@ -89,15 +98,15 @@
 .wsr-stat-chip {
   background: rgba(15, 23, 42, 0.6);
   border: 1px solid rgba(148, 163, 184, 0.28);
-  border-radius: 12px;
-  padding: 7px 12px;
+  border-radius: 10px;
+  padding: 5px 10px;
   text-align: right;
-  min-width: 96px;
+  min-width: 82px;
 }
 
 .wsr-stat-chip-val {
   display: block;
-  font-size: 1.05rem;
+  font-size: 0.94rem;
   font-weight: 900;
   color: #ffffff;
   line-height: 1.15;
@@ -105,18 +114,19 @@
 
 .wsr-stat-chip-lbl {
   display: block;
-  font-size: 0.67rem;
+  font-size: 0.63rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: #94a3b8;
-  margin-top: 2px;
+  margin-top: 1px;
 }
 
 .wsr-hero-actions {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
+  align-items: center;
 }
 
 .wsr-action-btn {
@@ -418,42 +428,18 @@
 }
 
 /* --------------------------------------------------------------------------
-   4. LIVE HOUSE CUP INTERACTIVE CARDS
+   4. COMPACT HOUSE CUP CARDS (INSIDE BOARD) & COLOUR CLUE PILLS
    -------------------------------------------------------------------------- */
-.wsr-section-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-
-.wsr-section-header h2 {
-  margin: 0;
-  font-size: 1.08rem;
-  font-weight: 900;
-  color: inherit;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.wsr-section-hint {
-  font-size: 0.78rem;
-  color: #64748b;
-  font-weight: 600;
-}
-
-:root[data-theme='space'] .wsr-section-hint,
-.wsr-modal .wsr-section-hint {
-  color: #94a3b8;
+.wsr-house-strip {
+  padding: 12px 18px;
+  background: rgba(15, 23, 42, 0.72);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
 }
 
 .wsr-house-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
+  gap: 8px;
 }
 
 @media (max-width: 780px) {
@@ -463,9 +449,9 @@
 }
 
 .wsr-house-card {
-  border: 2px solid;
-  border-radius: 14px;
-  padding: 12px 14px;
+  border: 1.5px solid;
+  border-radius: 12px;
+  padding: 8px 12px;
   text-align: left;
   cursor: pointer;
   width: 100%;
@@ -482,7 +468,7 @@
 }
 
 .wsr-house-card.is-selected {
-  outline: 3px solid #38bdf8;
+  outline: 2.5px solid #38bdf8;
   outline-offset: 2px;
   transform: translateY(-2px);
 }
@@ -492,29 +478,29 @@
   justify-content: space-between;
   align-items: center;
   gap: 6px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
 }
 
 .wsr-house-card-pts {
-  font-size: 1.32rem;
+  font-size: 1.05rem;
   font-weight: 900;
   color: #ffffff;
-  margin-top: 6px;
+  margin-top: 3px;
   line-height: 1.15;
 }
 
 .wsr-house-card-pts span {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 700;
-  opacity: 0.9;
+  opacity: 0.85;
 }
 
 .wsr-house-bar-track {
-  height: 6px;
+  height: 4px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   overflow: hidden;
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .wsr-house-bar-fill {
@@ -528,10 +514,123 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 6px;
-  font-size: 0.7rem;
+  margin-top: 5px;
+  font-size: 0.68rem;
   color: rgba(255, 255, 255, 0.78);
   font-weight: 700;
+}
+
+/* Colour-Coded Activity Clue Pills */
+.wsr-clue-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+
+.wsr-clue-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.wsr-clue-quiz {
+  background: rgba(56, 189, 248, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  color: #7dd3fc;
+}
+
+.wsr-clue-explore {
+  background: rgba(20, 184, 166, 0.16);
+  border: 1px solid rgba(45, 212, 191, 0.4);
+  color: #5eead4;
+}
+
+.wsr-clue-blitz {
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(251, 191, 36, 0.48);
+  color: #fde68a;
+}
+
+.wsr-clue-siege {
+  background: rgba(244, 63, 94, 0.16);
+  border: 1px solid rgba(251, 113, 133, 0.42);
+  color: #fda4af;
+}
+
+.wsr-clue-streak {
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(192, 132, 252, 0.45);
+  color: #d8b4fe;
+}
+
+.wsr-clue-chess {
+  background: rgba(148, 163, 184, 0.16);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #cbd5e1;
+}
+
+.wsr-bio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+  color: #7dd3fc;
+  font-size: 0.68rem;
+  font-weight: 800;
+  cursor: pointer;
+  vertical-align: middle;
+  white-space: nowrap;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.wsr-bio-btn:hover {
+  background: rgba(56, 189, 248, 0.28);
+  border-color: #7dd3fc;
+  color: #ffffff;
+}
+
+.wsr-callsign-link {
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: underline dotted rgba(125, 211, 252, 0.55);
+  text-underline-offset: 3px;
+}
+
+.wsr-callsign-link:hover {
+  color: #7dd3fc;
+}
+
+.wsr-signup-teaser {
+  margin-top: 8px;
+  border-radius: 10px;
+  padding: 9px 12px;
+  background: rgba(30, 41, 59, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 /* --------------------------------------------------------------------------
@@ -754,51 +853,283 @@
 }
 
 /* --------------------------------------------------------------------------
-   6. TOP-3 PODIUM SHOWCASE
+   6. TOP-3 PODIUM SHOWCASE & SLIM 1-BAR STUDIO AUDIO
    -------------------------------------------------------------------------- */
+.wsr-podium-wrap {
+  padding: 16px 18px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
 .wsr-podium {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
-  padding: 18px 18px 10px;
   align-items: end;
 }
 
 @media (max-width: 720px) {
-  /* On narrow viewports the table below renders as full stacked cards (#1, #2, #3…),
-     so hide the duplicate Podium stack to prevent #1–#3 appearing twice in two styles. */
   .wsr-podium {
-    display: none;
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 }
 
 .wsr-podium-card {
   border-radius: 14px;
-  padding: 14px 15px;
+  padding: 13px 15px;
   border: 1.5px solid rgba(148, 163, 184, 0.28);
   background: linear-gradient(180deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.96) 100%);
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
 .wsr-podium-card.place-1 {
   order: 2;
-  border-color: rgba(251, 191, 36, 0.72);
-  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22) 0%, rgba(15, 23, 42, 0.96) 100%);
-  padding-top: 18px;
-  padding-bottom: 18px;
-  box-shadow: 0 8px 24px rgba(245, 158, 11, 0.14);
+  border-color: rgba(251, 191, 36, 0.78);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.22) 0%, rgba(15, 23, 42, 0.96) 85%);
+  padding-top: 17px;
+  padding-bottom: 16px;
+  box-shadow: 0 10px 26px rgba(245, 158, 11, 0.16);
 }
 
 .wsr-podium-card.place-2 {
   order: 1;
-  border-color: rgba(203, 213, 225, 0.45);
+  border-color: rgba(203, 213, 225, 0.52);
+  background: linear-gradient(180deg, rgba(148, 163, 184, 0.18) 0%, rgba(15, 23, 42, 0.96) 85%);
 }
 
 .wsr-podium-card.place-3 {
   order: 3;
-  border-color: rgba(217, 119, 6, 0.45);
+  border-color: rgba(217, 119, 6, 0.55);
+  background: linear-gradient(180deg, rgba(217, 119, 6, 0.16) 0%, rgba(15, 23, 42, 0.96) 85%);
+}
+
+.wsr-podium-sub {
+  font-size: 0.74rem;
+  color: #94a3b8;
+  line-height: 1.3;
+}
+
+.wsr-podium-audio-bar {
+  border-radius: 12px;
+  padding: 9px 14px;
+  background: linear-gradient(90deg, rgba(30, 41, 59, 0.92) 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.wsr-audio-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.wsr-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.wsr-eq-bar {
+  width: 3px;
+  height: 11px;
+  border-radius: 2px;
+  background: #fbbf24;
+  transform-origin: bottom;
+}
+
+@keyframes wsrEqPulse {
+  0%, 100% { transform: scaleY(0.38); }
+  50% { transform: scaleY(1); }
+}
+
+.wsr-podium-audio-bar.is-playing .wsr-eq-bar:nth-child(1) { animation: wsrEqPulse 0.55s infinite ease-in-out; }
+.wsr-podium-audio-bar.is-playing .wsr-eq-bar:nth-child(2) { animation: wsrEqPulse 0.55s infinite ease-in-out 0.18s; }
+.wsr-podium-audio-bar.is-playing .wsr-eq-bar:nth-child(3) { animation: wsrEqPulse 0.55s infinite ease-in-out 0.34s; }
+
+.wsr-audio-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wsr-audio-play-btn {
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(125, 211, 252, 0.5);
+  background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.wsr-audio-play-btn:hover {
+  filter: brightness(1.08);
+}
+
+.wsr-audio-track {
+  width: 68px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+
+.wsr-audio-fill {
+  height: 100%;
+  width: 0%;
+  background: #38bdf8;
+  transition: width 0.15s linear;
+}
+
+.wsr-audio-transcript {
+  width: 100%;
+  padding-top: 8px;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+/* Rank Badges */
+.wsr-rk-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 7px;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.wsr-rk-1 {
+  background: rgba(245, 158, 11, 0.24);
+  color: #fde68a;
+  border: 1px solid rgba(251, 191, 36, 0.55);
+}
+
+.wsr-rk-2 {
+  background: rgba(148, 163, 184, 0.24);
+  color: #e2e8f0;
+  border: 1px solid rgba(203, 213, 225, 0.45);
+}
+
+.wsr-rk-3 {
+  background: rgba(217, 119, 6, 0.22);
+  color: #fdba74;
+  border: 1px solid rgba(217, 119, 6, 0.45);
+}
+
+/* Native Historical Callsign Profile Dialog */
+dialog.wsr-profile-dialog {
+  width: min(540px, calc(100vw - 24px));
+  max-width: 540px;
+  margin: auto;
+  border-radius: 18px;
+  padding: 0;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1.5px solid rgba(56, 189, 248, 0.5);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+}
+
+dialog.wsr-profile-dialog::backdrop {
+  background: rgba(2, 6, 23, 0.75);
+  backdrop-filter: blur(6px);
+}
+
+.wsr-prof-header {
+  padding: 18px 20px;
+  background: linear-gradient(135deg, #0c2340 0%, #1e293b 100%);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.24);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.wsr-prof-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(245, 158, 11, 0.2);
+  border: 1.5px solid rgba(251, 191, 36, 0.65);
+  color: #fde68a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.92rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.wsr-prof-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.wsr-prof-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 0.86rem;
+  line-height: 1.58;
+  color: #e2e8f0;
+  max-height: 62vh;
+  overflow-y: auto;
+}
+
+.wsr-prof-body p {
+  margin: 0;
+}
+
+.wsr-prof-legacy {
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  color: #fef3c7;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.wsr-prof-legacy strong {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fbbf24;
+  margin-bottom: 3px;
+}
+
+.wsr-prof-footer {
+  padding: 13px 20px;
+  background: rgba(2, 6, 23, 0.55);
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
 }
 
 @media (max-width: 720px) {
@@ -1071,6 +1402,10 @@
   .wsr-data-table tbody td.col-num {
     text-align: right;
   }
+
+  .wsr-data-table tbody td .wsr-clue-list {
+    justify-content: flex-end;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -1201,6 +1536,10 @@
   border-color: #f87171;
 }
 
+.wsr-close-btn:focus:not(:focus-visible) {
+  outline: none;
+}
+
 .wsr-body {
   padding: 16px 20px 22px;
   display: flex;
@@ -1228,12 +1567,14 @@
   }
 
   .wsr-table-region,
-  .wsr-controls-wrap {
+  .wsr-controls-wrap,
+  .wsr-house-strip,
+  .wsr-podium-wrap {
     padding: 12px;
   }
 
   .wsr-podium {
-    padding: 12px 12px 4px;
+    padding: 0;
   }
 
   .wsr-tab {
