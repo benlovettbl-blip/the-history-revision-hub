@@ -128,6 +128,7 @@ export async function openSchoolControlsModal() {
   }
 
   function renderAuthGate() {
+    overlay.style.padding = '16px';
     const slug = getActiveSchoolSlug();
     const hostHint =
       slug === 'default' ? 'historyrevisionhub.co.uk' : `${slug}.historyrevisionhub.co.uk`;
@@ -243,7 +244,7 @@ export async function openSchoolControlsModal() {
               <button type="button" class="hh-sc-grp-none" data-group="${grp.key}" style="padding:3px 9px;font-size:0.72rem;font-weight:700;background:#f8fafc;color:#475569;border:1px solid #cbd5e1;border-radius:6px;cursor:pointer;">Clear</button>
             </div>
           </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;">
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;">
             ${list
               .map(
                 (c) => `
@@ -422,6 +423,7 @@ export async function openSchoolControlsModal() {
   }
 
   function renderBody() {
+    overlay.style.padding = '0';
     const isSuper = modalState.session?.role === 'super_admin';
     const cfg = modalState.config || getActiveSchoolConfig();
     const slugBadge =
@@ -430,49 +432,57 @@ export async function openSchoolControlsModal() {
         : `${modalState.editingSlug}.historyrevisionhub.co.uk`;
 
     overlay.innerHTML = `
-      <div style="background:#ffffff;color:#0f172a;border-radius:16px;max-width:860px;width:100%;max-height:90vh;display:flex;flex-direction:column;box-shadow:0 24px 64px rgba(0,0,0,0.36);border:1px solid #e2e8f0;overflow:hidden;">
-        <!-- Header -->
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid #e2e8f0;background:#f8fafc;">
-          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-            <span style="width:36px;height:36px;border-radius:10px;background:#ecfdf5;color:#059669;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;">
-              <i class="fa-solid fa-sliders"></i>
-            </span>
-            <div>
-              <h3 style="margin:0;font-size:1.1rem;font-weight:800;">School Controls</h3>
-              <div style="font-size:0.74rem;color:#64748b;font-weight:600;">${escHtml(slugBadge)}</div>
+      <div style="background:#f1f5f9;color:#0f172a;border-radius:0;max-width:none;width:100%;height:100%;max-height:none;display:flex;flex-direction:column;border:none;overflow:hidden;">
+        <!-- Full-Width Header -->
+        <div style="border-bottom:1px solid #e2e8f0;background:#ffffff;padding:14px 24px;flex-shrink:0;">
+          <div style="max-width:1160px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span style="width:38px;height:38px;border-radius:10px;background:#ecfdf5;color:#059669;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem;">
+                <i class="fa-solid fa-sliders"></i>
+              </span>
+              <div>
+                <h3 style="margin:0;font-size:1.15rem;font-weight:800;">School Controls</h3>
+                <div style="font-size:0.75rem;color:#64748b;font-weight:600;">${escHtml(slugBadge)}</div>
+              </div>
+              ${
+                isSuper
+                  ? `<div style="display:inline-flex;gap:4px;margin-left:8px;background:#e2e8f0;padding:3px;border-radius:9px;">
+                      <button type="button" id="hh-sc-tab-settings" style="padding:6px 13px;font-size:0.8rem;font-weight:700;border:none;border-radius:6px;cursor:pointer;background:${modalState.activeTab === 'settings' ? '#ffffff' : 'transparent'};color:#0f172a;box-shadow:${modalState.activeTab === 'settings' ? '0 1px 3px rgba(0,0,0,0.08)' : 'none'};">School Settings</button>
+                      <button type="button" id="hh-sc-tab-schools" style="padding:6px 13px;font-size:0.8rem;font-weight:700;border:none;border-radius:6px;cursor:pointer;background:${modalState.activeTab === 'schools' ? '#ffffff' : 'transparent'};color:#0f172a;box-shadow:${modalState.activeTab === 'schools' ? '0 1px 3px rgba(0,0,0,0.08)' : 'none'};">Pilot Schools (${modalState.schoolsList.length})</button>
+                    </div>`
+                  : ''
+              }
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <button type="button" id="hh-sc-lock" title="Lock School Controls" style="padding:7px 12px;font-size:0.78rem;font-weight:700;background:#f8fafc;color:#475569;border:1px solid #cbd5e1;border-radius:8px;cursor:pointer;">Lock</button>
+              <button type="button" id="hh-sc-close" aria-label="Back to Hub" style="padding:7px 14px;font-size:0.82rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
+                <i class="fa-solid fa-arrow-left"></i> <span>Back to Hub</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scrollable Full-Height Body -->
+        <div style="padding:24px;overflow-y:auto;flex:1;">
+          <div style="max-width:1160px;margin:0 auto;width:100%;">
+            ${modalState.activeTab === 'schools' && isSuper ? renderSchoolsTab() : renderSettingsTab(cfg)}
+          </div>
+        </div>
+
+        <!-- Pinned Full-Width Footer -->
+        <div style="border-top:1px solid #e2e8f0;background:#ffffff;padding:14px 24px;flex-shrink:0;">
+          <div style="max-width:1160px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div id="hh-sc-status" style="font-size:0.84rem;font-weight:600;color:${modalState.statusTone === 'error' ? '#dc2626' : '#059669'};">
+              ${escHtml(modalState.statusMsg)}
             </div>
             ${
-              isSuper
-                ? `<div style="display:inline-flex;gap:4px;margin-left:8px;background:#e2e8f0;padding:3px;border-radius:8px;">
-                    <button type="button" id="hh-sc-tab-settings" style="padding:5px 11px;font-size:0.78rem;font-weight:700;border:none;border-radius:6px;cursor:pointer;background:${modalState.activeTab === 'settings' ? '#ffffff' : 'transparent'};color:#0f172a;">School Settings</button>
-                    <button type="button" id="hh-sc-tab-schools" style="padding:5px 11px;font-size:0.78rem;font-weight:700;border:none;border-radius:6px;cursor:pointer;background:${modalState.activeTab === 'schools' ? '#ffffff' : 'transparent'};color:#0f172a;">Pilot Schools (${modalState.schoolsList.length})</button>
-                  </div>`
-                : ''
+              modalState.activeTab === 'settings'
+                ? `<button type="button" id="hh-sc-save-btn" style="padding:10px 22px;font-size:0.92rem;font-weight:800;background:#059669;color:#ffffff;border:none;border-radius:9px;cursor:pointer;box-shadow:0 2px 8px rgba(5,150,105,0.25);">
+                    Save &amp; Apply Live
+                  </button>`
+                : `<button type="button" id="hh-sc-done-btn" style="padding:10px 20px;font-size:0.9rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">Back to Hub</button>`
             }
           </div>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <button type="button" id="hh-sc-lock" title="Lock School Controls" style="padding:6px 10px;font-size:0.74rem;font-weight:700;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:8px;cursor:pointer;">Lock</button>
-            <button type="button" id="hh-sc-close" aria-label="Close" style="background:#f1f5f9;border:none;border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:1rem;color:#475569;">✕</button>
-          </div>
-        </div>
-
-        <!-- Scrollable Body -->
-        <div style="padding:18px 20px;overflow-y:auto;flex:1;">
-          ${modalState.activeTab === 'schools' && isSuper ? renderSchoolsTab() : renderSettingsTab(cfg)}
-        </div>
-
-        <!-- Footer -->
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #e2e8f0;background:#f8fafc;">
-          <div id="hh-sc-status" style="font-size:0.8rem;font-weight:600;color:${modalState.statusTone === 'error' ? '#dc2626' : '#059669'};">
-            ${escHtml(modalState.statusMsg)}
-          </div>
-          ${
-            modalState.activeTab === 'settings'
-              ? `<button type="button" id="hh-sc-save-btn" style="padding:9px 20px;font-size:0.9rem;font-weight:800;background:#059669;color:#ffffff;border:none;border-radius:9px;cursor:pointer;box-shadow:0 2px 8px rgba(5,150,105,0.25);">
-                  Save &amp; Apply Live
-                </button>`
-              : `<button type="button" id="hh-sc-done-btn" style="padding:9px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">Close</button>`
-          }
         </div>
       </div>
     `;
