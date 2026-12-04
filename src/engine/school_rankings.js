@@ -12,7 +12,7 @@
 
 import './school_rankings.css';
 import { MASTER_HISTORICAL_CALLSIGNS, getCallsignsForUnit } from '../data/historical_callsigns.js';
-import { getAssetUrl } from './assets.js';
+import { getAssetUrl, resolveAudioUrl } from './assets.js';
 import { getScopedChessEndpoint, getStaffSyncAuthHeader } from './staff_auth.js';
 import { SIEGE_HOUSES, checkSafeThreeInitials } from '../arcade/games/siege_leaderboard.js';
 
@@ -840,16 +840,17 @@ function buildBreakdownHtml(e, pillar, maxPills = 99) {
 
 function buildSignupTeaserInnerHtml(callsign) {
   if (!callsign) {
-    return '<span style="color:#94a3b8;">Select any Historical Callsign above to preview who they were before locking your handle.</span>';
+    return '<span style="color:#94a3b8;">Select any Historical Callsign above to preview who or what it represents before locking your handle.</span>';
   }
   const d = getCallsignDossierSync(callsign);
   if (!d) {
-    return `<strong style="color:#fde68a;">${escapeHtml(callsign)}</strong> — click <strong>Read profile</strong> to discover their story.`;
+    return `<strong style="color:#fde68a;">${escapeHtml(callsign)}</strong> — click <strong>Read profile</strong> to discover its story.`;
   }
   const safeAttr = escapeHtml(callsign).replace(/'/g, "\\'");
+  const contextBits = [d.kind && d.kind !== 'person' ? d.kindLabel : '', d.era].filter(Boolean).join(' • ');
   return `
     <span style="flex:1 1 240px;min-width:0;">
-      <strong style="color:#fde68a;">${escapeHtml(callsign)} (${escapeHtml(d.era || '')}):</strong> ${escapeHtml(d.teaser || '')}
+      <strong style="color:#fde68a;">${escapeHtml(callsign)}${contextBits ? ` (${escapeHtml(contextBits)})` : ''}:</strong> ${escapeHtml(d.teaser || '')}
     </span>
     <button type="button" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" style="border:none;background:none;color:#38bdf8;font-weight:800;cursor:pointer;padding:0;font-size:inherit;white-space:nowrap;">
       Read profile →
@@ -1833,6 +1834,108 @@ function stopPodiumAudioPlayback() {
   if (fill) fill.style.width = '0%';
 }
 
+let callsignBioAudioEl = null;
+let callsignBioAudioActiveSrc = '';
+
+function stopCallsignBioAudio() {
+  if (callsignBioAudioEl) {
+    callsignBioAudioEl.pause();
+    try {
+      callsignBioAudioEl.currentTime = 0;
+    } catch (_) {}
+  }
+  const card = document.getElementById('wsr-prof-audio-card');
+  const btn = document.getElementById('wsr-prof-audio-btn');
+  const fill = document.getElementById('wsr-prof-audio-fill');
+  const timer = document.getElementById('wsr-prof-audio-timer');
+  const status = document.getElementById('wsr-prof-audio-status');
+  if (card) card.classList.remove('is-playing');
+  if (btn) btn.innerHTML = '<i class="fa-solid fa-play" aria-hidden="true"></i><span>Listen &bull; Historian Intro</span>';
+  if (fill) fill.style.width = '0%';
+  if (timer) {
+    const dur = callsignBioAudioEl?.duration;
+    timer.textContent = Number.isFinite(dur) && dur > 0 ? `0:00 / ${formatAudioClock(dur)}` : '0:00';
+  }
+  if (status) status.textContent = '';
+}
+
+function getMedallionTheme(kind) {
+  const themes = {
+    person: { bg1: '#0f2447', bg2: '#17325c', accent: '#fbbf24', pillBg: 'rgba(251,191,36,0.16)', pillText: '#fde68a' },
+    movement: { bg1: '#3b1224', bg2: '#581c36', accent: '#fda4af', pillBg: 'rgba(244,63,94,0.18)', pillText: '#fecdd3' },
+    breakthrough: { bg1: '#0b2e26', bg2: '#134e4a', accent: '#5eead4', pillBg: 'rgba(20,184,166,0.18)', pillText: '#99f6e4' },
+    role: { bg1: '#1e293b', bg2: '#334155', accent: '#fde68a', pillBg: 'rgba(245,158,11,0.16)', pillText: '#fde68a' },
+    unit: { bg1: '#172554', bg2: '#1e3a8a', accent: '#93c5fd', pillBg: 'rgba(59,130,246,0.2)', pillText: '#bfdbfe' },
+    event: { bg1: '#311b10', bg2: '#522d16', accent: '#fdba74', pillBg: 'rgba(249,115,22,0.18)', pillText: '#fed7aa' },
+    myth: { bg1: '#22194d', bg2: '#37297a', accent: '#c4b5fd', pillBg: 'rgba(139,92,246,0.22)', pillText: '#ddd6fe' },
+  };
+  return themes[kind] || themes.role;
+}
+
+function buildCallsignMedallionHtml(cleanName, d) {
+  const monogram = escapeHtml(d.monogram || computeMonogram(cleanName));
+  const kindLabel = escapeHtml(d.kindLabel || 'Historical Callsign');
+  const era = escapeHtml(d.era || 'Archive Collection');
+  const theme = getMedallionTheme(d.kind);
+  return `
+    <div class="wsr-prof-medallion" style="--med-bg1:${theme.bg1};--med-bg2:${theme.bg2};--med-accent:${theme.accent};">
+      <svg class="wsr-prof-med-svg" viewBox="0 0 220 220" aria-hidden="true" focusable="false">
+        <circle cx="110" cy="110" r="98" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity="0.32" stroke-dasharray="3 5" />
+        <circle cx="110" cy="110" r="84" fill="rgba(2, 6, 23, 0.34)" stroke="currentColor" stroke-width="2" stroke-opacity="0.72" />
+        <circle cx="110" cy="110" r="74" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.28" />
+        <path d="M110 8 L113 20 L107 20 Z M110 212 L113 200 L107 200 Z M8 110 L20 107 L20 113 Z M212 110 L200 107 L200 113 Z" fill="currentColor" fill-opacity="0.55" />
+      </svg>
+      <div class="wsr-prof-med-center">
+        <span class="wsr-prof-med-mono">${monogram}</span>
+      </div>
+      <div class="wsr-prof-med-caption">
+        <span class="wsr-prof-med-kind">${kindLabel}</span>
+        <span class="wsr-prof-med-era">${era}</span>
+      </div>
+    </div>
+  `;
+}
+
+let supportsDisplayTransitionCache;
+function canTransitionDisplay() {
+  if (supportsDisplayTransitionCache !== undefined) return supportsDisplayTransitionCache;
+  if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) {
+    return false;
+  }
+  const probe = document.createElement('div');
+  probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;';
+  document.body.appendChild(probe);
+  getComputedStyle(probe).display;
+  probe.style.display = 'none';
+  supportsDisplayTransitionCache = getComputedStyle(probe).display === 'block';
+  probe.remove();
+  return supportsDisplayTransitionCache;
+}
+
+function supportsTopLayerExit() {
+  return Boolean(window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay());
+}
+
+async function closeProfileTopLayer(dlg) {
+  if (!dlg || !dlg.open) return;
+  stopCallsignBioAudio();
+  if (!supportsTopLayerExit()) {
+    dlg.setAttribute('data-closing', '');
+    const animations = typeof dlg.getAnimations === 'function' ? dlg.getAnimations({ subtree: true }) : [];
+    if (animations.length > 0) {
+      await Promise.race([
+        Promise.allSettled(animations.map((a) => a.finished)),
+        new Promise((r) => setTimeout(r, 400)),
+      ]);
+    }
+    if (!dlg.hasAttribute('data-closing')) return;
+    dlg.removeAttribute('data-closing');
+  }
+  if (typeof dlg.close === 'function' && dlg.open) {
+    dlg.close();
+  }
+}
+
 function updateSignupTeaserDom(callsign) {
   const box = document.getElementById('wsr-signup-teaser');
   if (!box) return;
@@ -1846,11 +1949,35 @@ function ensureProfileDialog() {
     dlg = document.createElement('dialog');
     dlg.id = 'wsr-profile-dialog';
     dlg.className = 'wsr-profile-dialog';
-    dlg.addEventListener('click', (ev) => {
-      if (ev.target === dlg && typeof dlg.close === 'function') {
-        dlg.close();
-      }
+    dlg.setAttribute('closedby', 'any');
+    dlg.setAttribute('aria-labelledby', 'wsr-prof-title');
+
+    dlg.addEventListener('cancel', (ev) => {
+      ev.preventDefault();
+      closeProfileTopLayer(dlg);
     });
+
+    dlg.addEventListener('close', () => {
+      dlg.removeAttribute('data-closing');
+      stopCallsignBioAudio();
+      dlg.returnValue = '';
+    });
+
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      let pressedOutside = false;
+      const isOutside = (e) => {
+        const r = dlg.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      dlg.addEventListener('pointerdown', (e) => {
+        pressedOutside = isOutside(e);
+      });
+      dlg.addEventListener('pointerup', (e) => {
+        if (pressedOutside && isOutside(e)) closeProfileTopLayer(dlg);
+        pressedOutside = false;
+      });
+    }
+
     document.body.appendChild(dlg);
   }
   return dlg;
@@ -1862,80 +1989,159 @@ async function openCallsignProfileDialog(callsign) {
   const dlg = ensureProfileDialog();
   if (!dlg) return;
 
+  stopCallsignBioAudio();
+
   const dossiers = await loadCallsignDossiers();
   const d =
     dossiers[cleanName] ||
     getCallsignDossierSync(cleanName) || {
+      slug: cleanName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''),
+      kind: 'person',
+      kindLabel: 'Historical Figure',
       monogram: computeMonogram(cleanName),
       era: 'Historical Callsign',
       dates: '',
       tagline: 'Curriculum figure honoured on The History Revision Hub.',
+      microIntro: `${cleanName} is one of the historical callsigns scholars can claim on The History Revision Hub while earning points across revision activities.`,
       p1: `${cleanName} is one of the anonymous Historical Callsigns available across The History Revision Hub.`,
       p2: 'Earn points across Quizzing, Flashcards, Lesson Exploring, Rapid Blitz, and Siege Defense to climb the whole-school standings.',
       legacy: 'Every Callsign connects your revision effort to a real person, role, or turning point in history.',
+      audioPath: '',
+      audioVoice: 'male_historian',
       unitId: '',
       unitLabel: '',
       portrait: '',
     };
 
-  const monogram = escapeHtml(d.monogram || computeMonogram(cleanName));
+  const theme = getMedallionTheme(d.kind);
   const portraitSrc = d.portrait ? escapeHtml(getAssetUrl(d.portrait)) : '';
-  const avatarInner = portraitSrc
-    ? `<img src="${portraitSrc}" alt="${escapeHtml(cleanName)}" onerror="this.parentElement.textContent='${monogram}';" />`
-    : monogram;
+  const safeCallsignAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
+  const visualFrameInner = portraitSrc
+    ? `<div class="wsr-prof-portrait-wrap">
+         <img src="${portraitSrc}" alt="${escapeHtml(cleanName)}" loading="eager" decoding="async" onerror="window._wsrPortraitFallback(this, '${safeCallsignAttr}');" />
+       </div>`
+    : buildCallsignMedallionHtml(cleanName, d);
 
   const isKs2 = isKs2Context();
   const unitId = String(d.unitId || '').trim();
   const allowCourseLink = Boolean(unitId) && (!isKs2 || unitId.startsWith('ks2_'));
   const safeUnitAttr = escapeHtml(unitId).replace(/'/g, "\\'");
+  const audioRelPath = d.audioPath || (d.slug ? `/audio/callsigns/${d.slug}.mp3` : '');
+  const audioSrc = audioRelPath ? resolveAudioUrl(audioRelPath) : '';
+  const voiceBadge = d.audioVoice === 'female_historian' ? 'British Female Historian' : 'British Male Historian';
+  const legacyHeading = d.kind === 'person' || !d.kind ? 'Why They Matter' : 'Why It Matters';
+
+  dlg.dataset.audioSrc = audioSrc;
 
   dlg.innerHTML = `
-    <div class="wsr-prof-header">
-      <div style="display:flex;align-items:center;gap:14px;min-width:0;">
-        <div class="wsr-prof-avatar">${avatarInner}</div>
-        <div style="min-width:0;">
-          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:0.72rem;">
-            <span style="font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#38bdf8;">${escapeHtml(d.era || 'History')}</span>
-            ${d.dates ? `<span style="color:#64748b;">&bull;</span><span style="font-weight:700;color:#cbd5e1;">${escapeHtml(d.dates)}</span>` : ''}
-          </div>
-          <h2 style="margin:3px 0 0;font-size:1.15rem;font-weight:900;color:#ffffff;line-height:1.2;">${escapeHtml(cleanName)}</h2>
-          ${d.tagline ? `<p style="margin:3px 0 0;font-size:0.76rem;color:#fde68a;line-height:1.35;">${escapeHtml(d.tagline)}</p>` : ''}
-        </div>
-      </div>
-      <button type="button" class="wsr-close-btn" onclick="document.getElementById('wsr-profile-dialog')?.close();">
-        Close
+    <header class="wsr-prof-topbar">
+      <button type="button" class="wsr-prof-back-btn" onclick="window.wsrCloseCallsignProfile();" ${!audioSrc ? 'autofocus' : ''}>
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+        <span>Back to Rankings</span>
       </button>
-    </div>
+      <div class="wsr-prof-topbar-meta">
+        <span>${escapeHtml(d.kindLabel || 'Historical Callsign')}</span>
+        <span aria-hidden="true">&bull;</span>
+        <span>${escapeHtml(d.era || 'History')}</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <span class="wsr-prof-esc-hint">Esc</span>
+        <button type="button" class="wsr-close-btn" aria-label="Close dossier" onclick="window.wsrCloseCallsignProfile();">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          <span>Close</span>
+        </button>
+      </div>
+    </header>
 
-    <div class="wsr-prof-body">
-      <p>${escapeHtml(d.p1 || '')}</p>
-      <p>${escapeHtml(d.p2 || '')}</p>
-      ${
-        d.legacy
-          ? `<div class="wsr-prof-legacy">
-              <strong>Defining Legacy</strong>
-              <span>${escapeHtml(d.legacy)}</span>
-            </div>`
-          : ''
-      }
-    </div>
+    <div class="wsr-prof-scroll">
+      <div class="wsr-prof-stage">
+        <aside class="wsr-prof-visual-col" aria-label="Archival Visual Plate">
+          ${visualFrameInner}
+          <div class="wsr-prof-plaque">
+            ${d.dates ? `<div class="wsr-prof-plaque-row"><span>Period</span><strong>${escapeHtml(d.dates)}</strong></div>` : ''}
+            <div class="wsr-prof-plaque-row"><span>Era</span><strong>${escapeHtml(d.era || 'Historical Study')}</strong></div>
+            ${
+              allowCourseLink
+                ? `<div class="wsr-prof-plaque-row"><span>Unit</span><strong>${escapeHtml(d.unitLabel || unitId)}</strong></div>`
+                : ''
+            }
+          </div>
+        </aside>
 
-    <div class="wsr-prof-footer">
-      <span style="color:#94a3b8;font-weight:700;">
-        ${allowCourseLink ? `Studied in: ${escapeHtml(d.unitLabel || unitId)}` : 'The History Revision Hub Callsign'}
-      </span>
-      ${
-        allowCourseLink
-          ? `<button type="button" class="wsr-action-btn primary" onclick="window.wsrExploreDossierUnit('${safeUnitAttr}');">
-              Explore This Topic &rarr;
-            </button>`
-          : `<button type="button" class="wsr-action-btn" onclick="document.getElementById('wsr-profile-dialog')?.close();">
-              Back to Rankings
-            </button>`
-      }
+        <article class="wsr-prof-content-col">
+          <div class="wsr-prof-eyebrow">
+            <span class="wsr-prof-kind-pill" style="background:${theme.pillBg};color:${theme.pillText};border-color:${theme.accent};">
+              ${escapeHtml(d.kindLabel || 'Historical Callsign')}
+            </span>
+            ${d.dates ? `<span class="wsr-prof-date-pill">${escapeHtml(d.dates)}</span>` : ''}
+          </div>
+
+          <h1 id="wsr-prof-title" class="wsr-prof-title">${escapeHtml(cleanName)}</h1>
+          ${d.tagline ? `<p class="wsr-prof-tagline">${escapeHtml(d.tagline)}</p>` : ''}
+
+          ${
+            audioSrc
+              ? `<section class="wsr-prof-audio-card" id="wsr-prof-audio-card" aria-label="Studio Historian Audio Introduction">
+                  <div class="wsr-prof-audio-top">
+                    <button type="button" id="wsr-prof-audio-btn" class="wsr-prof-audio-btn" onclick="window.wsrToggleCallsignAudio();" autofocus>
+                      <i class="fa-solid fa-play" aria-hidden="true"></i>
+                      <span>Listen &bull; Historian Intro</span>
+                    </button>
+                    <div class="wsr-prof-audio-meta">
+                      <div class="wsr-eq" aria-hidden="true">
+                        <span class="wsr-eq-bar"></span>
+                        <span class="wsr-eq-bar" style="height:7px;"></span>
+                        <span class="wsr-eq-bar" style="height:10px;"></span>
+                      </div>
+                      <span class="wsr-prof-voice-pill">${escapeHtml(voiceBadge)}</span>
+                      <span id="wsr-prof-audio-timer" class="wsr-prof-audio-timer">0:00</span>
+                      <button type="button" class="wsr-prof-replay-btn" onclick="window.wsrReplayCallsignAudio();" title="Replay Historian Intro" aria-label="Replay Historian Intro">
+                        <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="wsr-prof-audio-track" role="presentation" onclick="window.wsrSeekCallsignAudio(event);">
+                    <div class="wsr-prof-audio-fill" id="wsr-prof-audio-fill"></div>
+                  </div>
+                  ${d.microIntro ? `<p class="wsr-prof-audio-preview">${escapeHtml(d.microIntro)}</p>` : ''}
+                  <div id="wsr-prof-audio-status" class="wsr-sr-only" aria-live="polite"></div>
+                </section>`
+              : ''
+          }
+
+          <div class="wsr-prof-story">
+            <p>${escapeHtml(d.p1 || '')}</p>
+            <p>${escapeHtml(d.p2 || '')}</p>
+          </div>
+
+          ${
+            d.legacy
+              ? `<aside class="wsr-prof-legacy">
+                  <strong>${legacyHeading}</strong>
+                  <p>${escapeHtml(d.legacy)}</p>
+                </aside>`
+              : ''
+          }
+
+          <div class="wsr-prof-actions">
+            ${
+              allowCourseLink
+                ? `<button type="button" class="wsr-action-btn primary" onclick="window.wsrExploreDossierUnit('${safeUnitAttr}');">
+                    <span>Explore This Topic &rarr;</span>
+                  </button>`
+                : ''
+            }
+            <button type="button" class="wsr-action-btn" onclick="window.wsrCloseCallsignProfile();">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              <span>Back to Rankings</span>
+            </button>
+          </div>
+        </article>
+      </div>
     </div>
   `;
 
+  dlg.removeAttribute('data-closing');
   if (typeof dlg.showModal === 'function') {
     if (!dlg.open) dlg.showModal();
   } else {
@@ -2040,9 +2246,106 @@ if (typeof window !== 'undefined') {
     openCallsignProfileDialog(callsign);
   };
 
+  window.wsrCloseCallsignProfile = function () {
+    const dlg = document.getElementById('wsr-profile-dialog');
+    if (dlg) closeProfileTopLayer(dlg);
+  };
+
+  window._wsrPortraitFallback = function (imgEl, callsign) {
+    const wrap = imgEl?.parentElement;
+    if (!wrap) return;
+    const d = getCallsignDossierSync(callsign) || { kind: 'person', kindLabel: 'Historical Figure', era: 'Archive Collection' };
+    wrap.outerHTML = buildCallsignMedallionHtml(callsign, d);
+  };
+
+  function ensureBioAudioInstance(src) {
+    if (!callsignBioAudioEl) {
+      callsignBioAudioEl = new Audio();
+      callsignBioAudioEl.preload = 'auto';
+      callsignBioAudioEl.addEventListener('timeupdate', () => {
+        const dur = callsignBioAudioEl.duration || 0;
+        const cur = callsignBioAudioEl.currentTime || 0;
+        const fill = document.getElementById('wsr-prof-audio-fill');
+        const timer = document.getElementById('wsr-prof-audio-timer');
+        if (fill && dur > 0) fill.style.width = `${Math.min(100, (cur / dur) * 100)}%`;
+        if (timer) timer.textContent = dur > 0 ? `${formatAudioClock(cur)} / ${formatAudioClock(dur)}` : formatAudioClock(cur);
+      });
+      callsignBioAudioEl.addEventListener('loadedmetadata', () => {
+        const timer = document.getElementById('wsr-prof-audio-timer');
+        if (timer && Number.isFinite(callsignBioAudioEl.duration) && callsignBioAudioEl.duration > 0) {
+          timer.textContent = `0:00 / ${formatAudioClock(callsignBioAudioEl.duration)}`;
+        }
+      });
+      callsignBioAudioEl.addEventListener('ended', () => {
+        stopCallsignBioAudio();
+      });
+      callsignBioAudioEl.addEventListener('error', () => {
+        const status = document.getElementById('wsr-prof-audio-status');
+        const card = document.getElementById('wsr-prof-audio-card');
+        const btn = document.getElementById('wsr-prof-audio-btn');
+        if (card) card.classList.remove('is-playing');
+        if (btn) btn.innerHTML = '<i class="fa-solid fa-play" aria-hidden="true"></i><span>Listen &bull; Historian Intro</span>';
+        if (status) status.textContent = 'Audio clip unavailable right now.';
+      });
+    }
+    if (src && callsignBioAudioActiveSrc !== src) {
+      callsignBioAudioEl.src = src;
+      callsignBioAudioActiveSrc = src;
+    }
+    return callsignBioAudioEl;
+  }
+
+  window.wsrToggleCallsignAudio = function () {
+    const dlg = document.getElementById('wsr-profile-dialog');
+    const src = dlg?.dataset?.audioSrc || '';
+    if (!src) return;
+    stopPodiumAudioPlayback();
+    const audio = ensureBioAudioInstance(src);
+    const card = document.getElementById('wsr-prof-audio-card');
+    const btn = document.getElementById('wsr-prof-audio-btn');
+    const status = document.getElementById('wsr-prof-audio-status');
+
+    if (!audio.paused) {
+      audio.pause();
+      if (card) card.classList.remove('is-playing');
+      if (btn) btn.innerHTML = '<i class="fa-solid fa-play" aria-hidden="true"></i><span>Resume Intro</span>';
+      if (status) status.textContent = 'Historian intro paused.';
+    } else {
+      audio.play().catch(() => {});
+      if (card) card.classList.add('is-playing');
+      if (btn) btn.innerHTML = '<i class="fa-solid fa-pause" aria-hidden="true"></i><span>Pause</span>';
+      if (status) status.textContent = 'Playing Historian intro.';
+    }
+  };
+
+  window.wsrReplayCallsignAudio = function () {
+    const dlg = document.getElementById('wsr-profile-dialog');
+    const src = dlg?.dataset?.audioSrc || '';
+    if (!src) return;
+    stopPodiumAudioPlayback();
+    const audio = ensureBioAudioInstance(src);
+    audio.currentTime = 0;
+    const card = document.getElementById('wsr-prof-audio-card');
+    const btn = document.getElementById('wsr-prof-audio-btn');
+    if (card) card.classList.add('is-playing');
+    if (btn) btn.innerHTML = '<i class="fa-solid fa-pause" aria-hidden="true"></i><span>Pause</span>';
+    audio.play().catch(() => {});
+  };
+
+  window.wsrSeekCallsignAudio = function (ev) {
+    const track = ev?.currentTarget;
+    if (!track || !callsignBioAudioEl || !Number.isFinite(callsignBioAudioEl.duration) || callsignBioAudioEl.duration <= 0) {
+      return;
+    }
+    const rect = track.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (ev.clientX - rect.left) / Math.max(1, rect.width)));
+    callsignBioAudioEl.currentTime = ratio * callsignBioAudioEl.duration;
+  };
+
   window.wsrExploreDossierUnit = function (unitId) {
     const dlg = document.getElementById('wsr-profile-dialog');
-    if (dlg && typeof dlg.close === 'function') dlg.close();
+    stopCallsignBioAudio();
+    if (dlg && dlg.open && typeof dlg.close === 'function') dlg.close();
     closeSchoolRankingsModal();
     if (unitId && typeof window.switchView === 'function') {
       window.switchView('lessons', unitId);
@@ -2094,6 +2397,7 @@ if (typeof window !== 'undefined') {
       if (bar) bar.classList.remove('is-playing');
       if (btn) btn.textContent = 'Resume';
     } else {
+      stopCallsignBioAudio();
       podiumAudioEl.play().catch(() => {});
       rankingsState.audioPlaying = true;
       if (bar) bar.classList.add('is-playing');

@@ -46,11 +46,28 @@ for (const dk of dossierKeys) {
 const EMOJI_RE = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
 const HASH_RE = /#\d|\s#/;
 const BANNED_SCHOOL_RE = new RegExp(['meon', 'cross'].join(''), 'i');
+const VALID_KINDS = new Set(['person', 'role', 'movement', 'unit', 'breakthrough', 'event', 'myth']);
+const DIRTY_DATE_SUFFIX_RE = /\bHistorical\s+(?:Role|Event|Concept|Initiative|Campaign|Survey)\b/i;
+
+function slugifyCallsign(name) {
+  return String(name || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/['’]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+const seenSlugs = new Set();
+let maleCount = 0;
+let femaleCount = 0;
+let portraitCount = 0;
 
 for (const cs of MASTER_CALLSIGNS) {
   const d = dossiers[cs];
   if (!d) continue;
-  for (const field of ['monogram', 'era', 'dates', 'tagline', 'teaser', 'p1', 'p2', 'legacy']) {
+  for (const field of ['slug', 'kind', 'kindLabel', 'monogram', 'era', 'dates', 'tagline', 'teaser', 'microIntro', 'p1', 'p2', 'legacy', 'audioPath', 'audioVoice']) {
     if (!d[field] || !String(d[field]).trim()) {
       errors.push(`${cs}: empty ${field}`);
     }
@@ -60,6 +77,26 @@ for (const cs of MASTER_CALLSIGNS) {
     if (EMOJI_RE.test(val)) errors.push(`${cs}.${field}: contains emoji`);
     if (/Historical Note \d/i.test(val)) errors.push(`${cs}.${field}: contains artificial Historical Note label`);
   }
+  const expectedSlug = slugifyCallsign(cs);
+  if (d.slug !== expectedSlug) errors.push(`${cs}: slug "${d.slug}" !== "${expectedSlug}"`);
+  if (seenSlugs.has(d.slug)) errors.push(`${cs}: duplicate slug "${d.slug}"`);
+  seenSlugs.add(d.slug);
+
+  if (!VALID_KINDS.has(d.kind)) errors.push(`${cs}: invalid kind "${d.kind}"`);
+  if (DIRTY_DATE_SUFFIX_RE.test(d.dates || '')) errors.push(`${cs}: dirty dates suffix "${d.dates}"`);
+
+  const microWords = String(d.microIntro || '').trim().split(/\s+/).filter(Boolean).length;
+  if (microWords < 14 || microWords > 48) {
+    errors.push(`${cs}: microIntro word count ${microWords} outside 14..48`);
+  }
+
+  if (d.audioPath !== `/audio/callsigns/${expectedSlug}.mp3`) {
+    errors.push(`${cs}: unexpected audioPath "${d.audioPath}"`);
+  }
+  if (d.audioVoice === 'male_historian') maleCount++;
+  else if (d.audioVoice === 'female_historian') femaleCount++;
+  else errors.push(`${cs}: invalid audioVoice "${d.audioVoice}"`);
+
   if (!Array.isArray(d.audioFacts) || d.audioFacts.length !== 4) {
     errors.push(`${cs}: audioFacts must have 4 entries`);
   } else {
@@ -79,8 +116,13 @@ for (const cs of MASTER_CALLSIGNS) {
     const pFull = path.join(ROOT, 'public', d.portrait.replace(/^\//, ''));
     if (!fs.existsSync(pFull)) {
       errors.push(`${cs}: missing portrait file ${d.portrait}`);
+    } else {
+      portraitCount++;
     }
   }
+}
+if (Math.abs(maleCount - femaleCount) > 2) {
+  errors.push(`Voice balance skewed: male=${maleCount}, female=${femaleCount}`);
 }
 
 // Verify worker compact JS parses cleanly
@@ -99,4 +141,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`PASS: ${dossierKeys.length}/${MASTER_CALLSIGNS.length} Callsign dossiers & compact Worker facts audited with 0 errors.`);
+console.log(
+  `PASS: ${dossierKeys.length}/${MASTER_CALLSIGNS.length} Callsign dossiers & compact Worker facts audited with 0 errors (${portraitCount} portraits, voices ${maleCount}M/${femaleCount}F).`,
+);
