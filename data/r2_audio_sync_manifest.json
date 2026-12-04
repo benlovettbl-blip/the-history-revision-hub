@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-04T21:37:05.635Z",
+  "updatedAt": "2026-12-04T22:39:15.649Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -56228,11 +56228,11 @@
       "uploadedAt": "2026-12-04T19:38:21.040Z"
     },
     "audio/visual_sheets/crime_punishment/l17_cinema.mp3": {
-      "sha256": "32dc36579f6876b8c8b5f51c134a873abdd922a0071f75d42d89f90fc66a4cd2",
-      "md5": "df542634356b9cd1bd4ea6948903f041",
-      "bytes": 1422572,
-      "mtimeMs": 1796420213017,
-      "uploadedAt": "2026-12-04T21:37:05.634Z"
+      "sha256": "fc36775f74efcc1d875174927b8e20addd56ffb70a01fdf9e06349d33fa70bc0",
+      "md5": "652c7e653325cd40334a591c22dda819",
+      "bytes": 1540652,
+      "mtimeMs": 1796423927894,
+      "uploadedAt": "2026-12-04T22:39:15.649Z"
     },
     "audio/visual_sheets/crime_punishment/l15_cinema.mp3": {
       "sha256": "d64a4cc94a2688f9fb6ebaad22cfa072df95a6b460057d998aba64863db7d6db",
@@ -56263,11 +56263,11 @@
       "uploadedAt": "2026-12-04T08:53:58.660Z"
     },
     "audio/visual_sheets/crime_punishment/l18_cinema.mp3": {
-      "sha256": "2460419727783b93168fbec98611fa2d7a2e35eac291cb029376fa0e2886439b",
-      "md5": "760d66c8da089d12955794f3a5b84441",
-      "bytes": 1427564,
-      "mtimeMs": 1796420216711,
-      "uploadedAt": "2026-12-04T21:37:05.603Z"
+      "sha256": "e8819c10a67b1ab08aaa74ec17e441042d7f37be8d63dcc490169b54ace0ae49",
+      "md5": "84c89d626d07572085f605d310efe897",
+      "bytes": 1487276,
+      "mtimeMs": 1796423935094,
+      "uploadedAt": "2026-12-04T22:39:15.353Z"
     },
     "audio/visual_sheets/crime_punishment/l16_cinema.mp3": {
       "sha256": "dc5e8e65b914c22a426e0e4c9e0b01a05d99c0cf26bcef5fedc782ff6f345290",
@@ -56291,11 +56291,11 @@
       "uploadedAt": "2026-12-04T08:53:58.036Z"
     },
     "audio/visual_sheets/crime_punishment/l19_cinema.mp3": {
-      "sha256": "e988952eb2da95c6387beb28b9470f6080f3807cb0f30c60cd15fd010b8bd261",
-      "md5": "ed1ed42b4e908f5878cc1c0792c2b70b",
-      "bytes": 1440428,
-      "mtimeMs": 1796420220431,
-      "uploadedAt": "2026-12-04T21:37:05.527Z"
+      "sha256": "255875dabbbdf26092215a8b53b1e0be723cec51a76fd0fd60b2621a320e47d6",
+      "md5": "8d430777c8cb3c5d34432748a174e1e9",
+      "bytes": 1490156,
+      "mtimeMs": 1796423942449,
+      "uploadedAt": "2026-12-04T22:39:15.337Z"
     },
     "audio/visual_sheets/edexcel_medicine/l05_cinema.mp3": {
       "sha256": "25bd39f460a908027ce53b562d529304b53bbb03ee3d98a38f7010d48fcbff6c",
@@ -56305,11 +56305,11 @@
       "uploadedAt": "2026-12-04T08:53:58.629Z"
     },
     "audio/visual_sheets/crime_punishment/l20_cinema.mp3": {
-      "sha256": "b283aac64f5cdb3833155871d56165edba07b079ba4c6e49dcba6858f4d5ef52",
-      "md5": "fa7f3c4d1a6042531b25bd5d8b315262",
-      "bytes": 1539500,
-      "mtimeMs": 1796420224150,
-      "uploadedAt": "2026-12-04T21:37:05.557Z"
+      "sha256": "a92e40966b0105d489d5c06a9b9ff6a9b633c1dd4502e5f05744ffe1ab304c76",
+      "md5": "ed137c6ec34ff17ec9cefe5a7efe781d",
+      "bytes": 1581356,
+      "mtimeMs": 1796423949065,
+      "uploadedAt": "2026-12-04T22:39:15.548Z"
     },
     "audio/visual_sheets/edexcel_medicine/l09_cinema.mp3": {
       "sha256": "e0cc7b909d07456a1f62f1d685bdbaa5fdd3a87c51216e1d6cac4c4055a53275",
@@ -60790,6 +60790,3317 @@
       "bytes": 39020,
       "mtimeMs": 1796414316148,
       "uploadedAt": "2026-12-04T20:04:39.300Z"
+    },
+    "audio/callsigns/ada-lovelace_full.mp3": {
+      "sha256": "283f13a991eabfe651a487ebeb308b94b811325682318690c336a1b60ea27c2c",
+      "md5": "da124c0518ae1c34bbcb779fdbec45c7",
+      "bytes": 246956,
+      "mtimeMs": 1796422437116,
+      "uploadedAt": "2026-12-04T22:17:47.444Z"
+    },
+    "audio/callsigns/admiral-nelson_full.mp3": {
+      "sha256": "c21ef63b558448bebd37555e81f60e87ac9516265b5f2c5d6eaa69c46316a029",
+      "md5": "b1cd4b630b5a12d4ac102de53a852523",
+      "bytes": 217292,
+      "mtimeMs": 1796421873635,
+      "uploadedAt": "2026-12-04T22:17:47.452Z"
+    },
+    "audio/callsigns/a-philip-randolph_full.mp3": {
+      "sha256": "034f7aae10f4a1833cb81470df90feb471fcc06fca0457dc5e608302f5a08a94",
+      "md5": "7457cfa47cc140b1b8da54f3d0e0d53c",
+      "bytes": 215180,
+      "mtimeMs": 1796421465818,
+      "uploadedAt": "2026-12-04T22:17:47.472Z"
+    },
+    "audio/callsigns/alcuin-of-york_full.mp3": {
+      "sha256": "8452293b72bb4035296e36abba7e77dce885333d088508b004c3dec236b107ca",
+      "md5": "51e67995bff019f7c0037058d4987197",
+      "bytes": 221516,
+      "mtimeMs": 1796422277780,
+      "uploadedAt": "2026-12-04T22:17:47.484Z"
+    },
+    "audio/callsigns/al-jazari_full.mp3": {
+      "sha256": "6ba02930437cc529f266345d952ec920b9ff23e1379863ae6d89929ec060b2d3",
+      "md5": "d04075cb0fa0d0bae2c9f4c33eeca27b",
+      "bytes": 240236,
+      "mtimeMs": 1796422646983,
+      "uploadedAt": "2026-12-04T22:17:47.498Z"
+    },
+    "audio/callsigns/alan-turing_full.mp3": {
+      "sha256": "dc5e4d8d5c1e2ac3d468ebba6888bce3514acbd45f31ae093c4def4455c24125",
+      "md5": "c8575773220a232594d47be99b97e2f1",
+      "bytes": 251756,
+      "mtimeMs": 1796422067681,
+      "uploadedAt": "2026-12-04T22:17:47.519Z"
+    },
+    "audio/callsigns/alexander-dubcek_full.mp3": {
+      "sha256": "414902a97648e3d98a9df1ca54d436ea7dd8dd799c3a716360ddd3b9e29215ce",
+      "md5": "ef839fadb8adee123316cdacf3549969",
+      "bytes": 249932,
+      "mtimeMs": 1796422563457,
+      "uploadedAt": "2026-12-04T22:17:47.544Z"
+    },
+    "audio/callsigns/altheia-jones-lecointe_full.mp3": {
+      "sha256": "e19c941a47aef79f063e841092853492270e83c4c3199929d0f41c206c4b79f8",
+      "md5": "e77a77b6410dc8ecd5ef6a8a56967776",
+      "bytes": 209900,
+      "mtimeMs": 1796421502779,
+      "uploadedAt": "2026-12-04T22:17:47.562Z"
+    },
+    "audio/callsigns/alexei-leonov_full.mp3": {
+      "sha256": "0cbcdc0e8e7b94e996dffc44550960e1eea62a341ff41ec0feecab2d192644b7",
+      "md5": "93301596333276a996164d15ba627ed6",
+      "bytes": 228908,
+      "mtimeMs": 1796422614100,
+      "uploadedAt": "2026-12-04T22:17:47.576Z"
+    },
+    "audio/callsigns/al-khwarizmi_full.mp3": {
+      "sha256": "281e222fe00c71b70c36e10cc8c4598a36be870208221885cb99ca944506800d",
+      "md5": "37f6a7e70672be54a0bb6cec711835bc",
+      "bytes": 227372,
+      "mtimeMs": 1796421643419,
+      "uploadedAt": "2026-12-04T22:17:47.594Z"
+    },
+    "audio/callsigns/alexander-fleming_full.mp3": {
+      "sha256": "63da04b64142cea14d6454c75c5175e0bc94b5ea310f2b89810edca2778e770a",
+      "md5": "f9c7dc60d10cf1f508acb4b473e9144f",
+      "bytes": 208172,
+      "mtimeMs": 1796421886865,
+      "uploadedAt": "2026-12-04T22:17:47.639Z"
+    },
+    "audio/callsigns/aethelflaed-lady-of-mercia_full.mp3": {
+      "sha256": "b178da1a2d24c6f18d1817acdb3e7d2f438d0cac9ee5c185630372e443e9cebd",
+      "md5": "f03ce3ffcc17328e7668f857c2f67e8e",
+      "bytes": 212108,
+      "mtimeMs": 1796421214616,
+      "uploadedAt": "2026-12-04T22:17:47.649Z"
+    },
+    "audio/callsigns/alexander-of-macedon_full.mp3": {
+      "sha256": "eb94efdd86702bca4c2206ce65c4a6d65ab9662cafcdfb760cfe46de6a2cf2b6",
+      "md5": "18007a1df65acff9a3965745cdea269a",
+      "bytes": 260108,
+      "mtimeMs": 1796422631719,
+      "uploadedAt": "2026-12-04T22:17:47.673Z"
+    },
+    "audio/callsigns/al-razi_full.mp3": {
+      "sha256": "062aaeb9eedb29b238fcf082e1da709ec759e152e6d6666b8f3024897b9fd540",
+      "md5": "cb08fc59ca58942775289f8ba60e8b05",
+      "bytes": 270476,
+      "mtimeMs": 1796422074937,
+      "uploadedAt": "2026-12-04T22:17:47.684Z"
+    },
+    "audio/callsigns/alford-gardner_full.mp3": {
+      "sha256": "a3b1e0d77977e780463a4165e7f575efec16c23e87e05df0e13418851b613ad9",
+      "md5": "9160bb6410604d7fcdae9f7acdd7b935",
+      "bytes": 238412,
+      "mtimeMs": 1796421500601,
+      "uploadedAt": "2026-12-04T22:17:47.703Z"
+    },
+    "audio/callsigns/ambroise-pare_full.mp3": {
+      "sha256": "5a8307249d5beeb6299bf962f2e9884acdb25a30b1cb51d01d1e4083b8cb9b5f",
+      "md5": "abb13a5224eb09842bbb6a7883a62d57",
+      "bytes": 232172,
+      "mtimeMs": 1796421191859,
+      "uploadedAt": "2026-12-04T22:17:47.720Z"
+    },
+    "audio/callsigns/aphra-behn_full.mp3": {
+      "sha256": "c99f0bb7eac78f152394d306d8c561c18bdf87889b90be3855a5c63f8c4fbdf3",
+      "md5": "8ba36e8af5262c6f6646e646966e3902",
+      "bytes": 250796,
+      "mtimeMs": 1796421338554,
+      "uploadedAt": "2026-12-04T22:17:47.847Z"
+    },
+    "audio/callsigns/annie-kenney_full.mp3": {
+      "sha256": "14ebc1fdef11ef372eafcd880d4bf65a697e3a40ffcc47de81479d67a5493a9b",
+      "md5": "617a5eeef71c88ddb6e9fc1eaf868ba9",
+      "bytes": 214124,
+      "mtimeMs": 1796422435784,
+      "uploadedAt": "2026-12-04T22:17:47.869Z"
+    },
+    "audio/callsigns/aphrodite_full.mp3": {
+      "sha256": "0951eb537c9f9abf1a6a796f4130a9ca0162094b0a7c1e7fbde0ee75c1a39a8e",
+      "md5": "c2ea12eedd9a6eaa9dd634c205dd36dd",
+      "bytes": 262316,
+      "mtimeMs": 1796421637684,
+      "uploadedAt": "2026-12-04T22:17:47.895Z"
+    },
+    "audio/callsigns/archbishop-lanfranc_full.mp3": {
+      "sha256": "4a71d58fe5dcbf20b44dfc08901bb92fb3de003b1fc86be264d089ec80bf4697",
+      "md5": "f0159bcf21a795fca6e9b7f25fba0475",
+      "bytes": 233612,
+      "mtimeMs": 1796422285419,
+      "uploadedAt": "2026-12-04T22:17:47.909Z"
+    },
+    "audio/callsigns/archibald-mcindoe_full.mp3": {
+      "sha256": "4b6458354f393537d25e1e557a0d09e5d95363ae29fb35b174bdf800cfba586d",
+      "md5": "c83148aea96867eeb625e095943cc203",
+      "bytes": 239084,
+      "mtimeMs": 1796421194747,
+      "uploadedAt": "2026-12-04T22:17:47.920Z"
+    },
+    "audio/callsigns/aristotle-of-stagira_full.mp3": {
+      "sha256": "7f7cb5e0a1175f65dc0cc8ddafae9f7dc8b40d5899480c018522823736326b01",
+      "md5": "ca6604865e1a3d55f677e99f2c91c3a3",
+      "bytes": 270188,
+      "mtimeMs": 1796422628542,
+      "uploadedAt": "2026-12-04T22:17:47.960Z"
+    },
+    "audio/callsigns/archbishop-thomas-becket_full.mp3": {
+      "sha256": "5b225002a9515970a4ee86f875258315cd959f9e93f1ee09a15c5f5296158f71",
+      "md5": "16431d8d35bda27f325bf97fb1b83cec",
+      "bytes": 238412,
+      "mtimeMs": 1796422295492,
+      "uploadedAt": "2026-12-04T22:17:47.969Z"
+    },
+    "audio/callsigns/barbara-castle_full.mp3": {
+      "sha256": "528f68d87123deeb8b58c0b60790881c0105fde39a8f4a5dbf4f713ba5255b33",
+      "md5": "f93bf8c161d65b0a7ae37c0b27f57698",
+      "bytes": 238988,
+      "mtimeMs": 1796422411459,
+      "uploadedAt": "2026-12-04T22:17:47.979Z"
+    },
+    "audio/callsigns/archimedes-of-syracuse_full.mp3": {
+      "sha256": "b6c7c20dbef1c630e64cf186f6864f210c5d7028ae699e75b87d86b9a0baf014",
+      "md5": "e9c9e5b8a493f36923408a2d581da7eb",
+      "bytes": 272396,
+      "mtimeMs": 1796421638375,
+      "uploadedAt": "2026-12-04T22:17:47.990Z"
+    },
+    "audio/callsigns/b-r-ambedkar_full.mp3": {
+      "sha256": "fed0d46f67c38c55dd98ddc84a7db3f219bd5f24285413bf434bda93de797291",
+      "md5": "490ad69fd598ec4f03fd327eff9080bd",
+      "bytes": 276140,
+      "mtimeMs": 1796422548433,
+      "uploadedAt": "2026-12-04T22:17:48.030Z"
+    },
+    "audio/callsigns/andreas-vesalius_full.mp3": {
+      "sha256": "09afb1b221a303f31a26ae86a3dc7784701ce54ccd7e0bf89d1f1fcd8986743f",
+      "md5": "cfec326c41fd34354d091cbc6c29a37b",
+      "bytes": 215468,
+      "mtimeMs": 1796421886417,
+      "uploadedAt": "2026-12-04T22:17:48.065Z"
+    },
+    "audio/callsigns/bass-reeves_full.mp3": {
+      "sha256": "d540a0c11f0e471190996cde1865a1a4d86cfd39ec180207e1ff78da2dad7edc",
+      "md5": "f41c7d6f342af8159e8821e28daaebc5",
+      "bytes": 246380,
+      "mtimeMs": 1796422481108,
+      "uploadedAt": "2026-12-04T22:17:48.080Z"
+    },
+    "audio/callsigns/aneurin-bevan_full.mp3": {
+      "sha256": "0c389cd9513140c7bd07d52c4a008b886309e928aa1d291da42eca3bf842bb0d",
+      "md5": "781fc8bb28c005d0d020f589849ddedf",
+      "bytes": 192140,
+      "mtimeMs": 1796421000508,
+      "uploadedAt": "2026-12-04T22:17:48.115Z"
+    },
+    "audio/callsigns/bayard-rustin_full.mp3": {
+      "sha256": "3afad127ed1e50ada5b27f6457d8a5786eebbb90b7551a633d51e7e58ea8fc66",
+      "md5": "952071163dcfc95d0e4ca86dd29408a3",
+      "bytes": 238796,
+      "mtimeMs": 1796422466127,
+      "uploadedAt": "2026-12-04T22:17:48.142Z"
+    },
+    "audio/callsigns/andrei-sakharov_full.mp3": {
+      "sha256": "cdfc16be3b910644ef276ddc8ccc1c62d8014e86cd12c6fa52312065438d9f8f",
+      "md5": "d871b7fb7291f6f074dcd0f396edfe58",
+      "bytes": 256940,
+      "mtimeMs": 1796422610231,
+      "uploadedAt": "2026-12-04T22:17:48.195Z"
+    },
+    "audio/callsigns/anna-walentynowicz_full.mp3": {
+      "sha256": "a8e26be56edeecbd5609f5ec9b9ef81501afb82e59c8e1226c3a95aa24a82a63",
+      "md5": "a9951c91188724bf8e071cc4a0b821a7",
+      "bytes": 258956,
+      "mtimeMs": 1796421604915,
+      "uploadedAt": "2026-12-04T22:17:48.233Z"
+    },
+    "audio/callsigns/beachy-head-lady_full.mp3": {
+      "sha256": "e8d4ab10b181a893369c8cea95c85e516ff74397c5e940fb275f321e8e24c8a5",
+      "md5": "62ad8eb59bccb8baee3b02baa897f275",
+      "bytes": 251660,
+      "mtimeMs": 1796422637921,
+      "uploadedAt": "2026-12-04T22:17:48.264Z"
+    },
+    "audio/callsigns/anne-boleyn_full.mp3": {
+      "sha256": "b0c8e407781e1b7c148d00fa69895ebe55838b2a03d73d531cf4a44653ab2d19",
+      "md5": "6adb39589c8c8bc68d67b2c294fa0d09",
+      "bytes": 238412,
+      "mtimeMs": 1796422265983,
+      "uploadedAt": "2026-12-04T22:17:48.326Z"
+    },
+    "audio/callsigns/ben-jonson_full.mp3": {
+      "sha256": "874ce1f9fd348b756c9630a46a520f13d8ee114925678490eb656a9705b12ed2",
+      "md5": "b6e2d2f1d5012918e1c722d92d11585f",
+      "bytes": 220460,
+      "mtimeMs": 1796422322995,
+      "uploadedAt": "2026-12-04T22:17:48.355Z"
+    },
+    "audio/callsigns/bess-of-hardwick_full.mp3": {
+      "sha256": "e9734b3b930f56efed2f0affebfa9989d644ed221ee02834cfc5ce3c9f9f3c5a",
+      "md5": "e772aa0dbc182e4e23adc32c6ff0cbd8",
+      "bytes": 220364,
+      "mtimeMs": 1796421333472,
+      "uploadedAt": "2026-12-04T22:17:48.363Z"
+    },
+    "audio/callsigns/bill-tutte_full.mp3": {
+      "sha256": "95bcab041ef048ca1b0fd37eba6256249a680dbe7953c39ad892c60ef6fec4fc",
+      "md5": "e52a9966f0ac3ab6d5534fe55dfdc98f",
+      "bytes": 236876,
+      "mtimeMs": 1796421200933,
+      "uploadedAt": "2026-12-04T22:17:48.380Z"
+    },
+    "audio/callsigns/boudicca-of-the-iceni_full.mp3": {
+      "sha256": "9599b4e0b934b00edd4948a419b13d2c2e0eb42ff70e28e75cf0ad3b31e6394f",
+      "md5": "8bf643ec09b19a15a8b4577cabb575c4",
+      "bytes": 262412,
+      "mtimeMs": 1796422635904,
+      "uploadedAt": "2026-12-04T22:17:48.420Z"
+    },
+    "audio/callsigns/black-kettle_full.mp3": {
+      "sha256": "a54e0067e41f59f09b80fc99fb2f666dfbace9644453a52deb537ed1059ac33a",
+      "md5": "2e0da861790e8c19d720ae330c4cfdd0",
+      "bytes": 226316,
+      "mtimeMs": 1796422478623,
+      "uploadedAt": "2026-12-04T22:17:48.433Z"
+    },
+    "audio/callsigns/buzz-aldrin_full.mp3": {
+      "sha256": "396adb3a01bd026c807ac3d6c459efc1922f2b897bf61b4141b00e6b2dbe97d0",
+      "md5": "26816cb97600777ad4da773c865fb25b",
+      "bytes": 211244,
+      "mtimeMs": 1796422616118,
+      "uploadedAt": "2026-12-04T22:17:48.495Z"
+    },
+    "audio/callsigns/brilliana-harley_full.mp3": {
+      "sha256": "0768ecb56100bdf817318277007d39f30156f697bbe72ecdbe4f99dbb9f5b99d",
+      "md5": "93d1b06a2755fba9721ba55b376ca379",
+      "bytes": 256364,
+      "mtimeMs": 1796422334401,
+      "uploadedAt": "2026-12-04T22:17:48.565Z"
+    },
+    "audio/callsigns/catalina-of-motril_full.mp3": {
+      "sha256": "302f7a844b5e1d8fd2e6b155a7710fb832a84f49f19e6ff699bbaa4f21ee800b",
+      "md5": "e7786edecb540792d87111bf8be06aeb",
+      "bytes": 243788,
+      "mtimeMs": 1796422318299,
+      "uploadedAt": "2026-12-04T22:17:48.592Z"
+    },
+    "audio/callsigns/catherine-of-aragon_full.mp3": {
+      "sha256": "64e94184786ddacd7881647e09be93a78f5f32f135f58d3350085e0ae6b512c1",
+      "md5": "22e88d90165cc6ea4745dfc1b0602d02",
+      "bytes": 203948,
+      "mtimeMs": 1796421328991,
+      "uploadedAt": "2026-12-04T22:17:48.666Z"
+    },
+    "audio/callsigns/cartimandua-of-the-brigantes_full.mp3": {
+      "sha256": "081038c432c84e59b7397d5f50de45a74c9325b7a7e422ab0da99a5842353ba8",
+      "md5": "eedea9c74b0979e3e8f2cee390760df8",
+      "bytes": 264620,
+      "mtimeMs": 1796421641581,
+      "uploadedAt": "2026-12-04T22:17:48.747Z"
+    },
+    "audio/callsigns/catherine-parr_full.mp3": {
+      "sha256": "32e276f61a89f1eb8a9f9ab06291acde823fa82ae4366db209732b2a65a82b41",
+      "md5": "f156b07e7b1bbe6b3be2ccc0165e7a60",
+      "bytes": 217964,
+      "mtimeMs": 1796422270235,
+      "uploadedAt": "2026-12-04T22:17:48.796Z"
+    },
+    "audio/callsigns/cesar-chavez_full.mp3": {
+      "sha256": "29f1157999ebe8f2022703b736639b107047bf2513b2613bc1fbee2de1b0801a",
+      "md5": "5a716b02de575a28ef73d37e39312f73",
+      "bytes": 269708,
+      "mtimeMs": 1796422476315,
+      "uploadedAt": "2026-12-04T22:17:48.833Z"
+    },
+    "audio/callsigns/charles-booth_full.mp3": {
+      "sha256": "191794861f3dbcf9675c1d5331385de4e5face1143447534808797e476b0b259",
+      "md5": "e1efa181b1d3fe6e314bd7c9cd89a75f",
+      "bytes": 232748,
+      "mtimeMs": 1796421498578,
+      "uploadedAt": "2026-12-04T22:17:48.893Z"
+    },
+    "audio/callsigns/chief-joseph_full.mp3": {
+      "sha256": "827a58bf3c6dae47c83a67a29238d310c9187a40d0e3509aaf396b584058b8d2",
+      "md5": "206786d75f5ddd3b8215a1d5e2e78345",
+      "bytes": 240140,
+      "mtimeMs": 1796422477083,
+      "uploadedAt": "2026-12-04T22:17:48.916Z"
+    },
+    "audio/callsigns/charles-drew_full.mp3": {
+      "sha256": "eafcd5743881854221c9695c926411ded5543cd960d15cfb0204c913860a7a2f",
+      "md5": "4aeba56ef6522bb72a506a440e835567",
+      "bytes": 278732,
+      "mtimeMs": 1796422034774,
+      "uploadedAt": "2026-12-04T22:17:48.933Z"
+    },
+    "audio/callsigns/christopher-marlowe_full.mp3": {
+      "sha256": "cbb3118863c751c897078c3b74bd4ecfcaccc6579f323f3b7fdeb5dcd5baeeb4",
+      "md5": "5e5e166308ce9b283fa29d024f4ec8e9",
+      "bytes": 199916,
+      "mtimeMs": 1796421333959,
+      "uploadedAt": "2026-12-04T22:17:48.959Z"
+    },
+    "audio/callsigns/claudette-colvin_full.mp3": {
+      "sha256": "805136a4803cf8f1f5cb288a7ea28c9dd2ebbd8501390afa4fc271a44b6f039b",
+      "md5": "b8af7612482764e57821369ae78242c9",
+      "bytes": 201740,
+      "mtimeMs": 1796421468981,
+      "uploadedAt": "2026-12-04T22:17:48.991Z"
+    },
+    "audio/callsigns/claudia-jones_full.mp3": {
+      "sha256": "6000412f68a2d6bc747d9758b0c2938887e00b1f96d6ee7bf12a056739b249c1",
+      "md5": "1f1ba42df68009b15b679610ec4ac56e",
+      "bytes": 260780,
+      "mtimeMs": 1796421499964,
+      "uploadedAt": "2026-12-04T22:17:49.041Z"
+    },
+    "audio/callsigns/cleisthenes-of-athens_full.mp3": {
+      "sha256": "2c476f7b7022dd0ba4a33c4817cd7d42b6d72996be3bf5dbef7d61bfe403cbd8",
+      "md5": "dcb0cccba33a87cdb19b660997b321c9",
+      "bytes": 226700,
+      "mtimeMs": 1796421611175,
+      "uploadedAt": "2026-12-04T22:17:49.084Z"
+    },
+    "audio/callsigns/claudius-galen_full.mp3": {
+      "sha256": "0c825c66c3e9469468b37f1df6e5de06bafb0bb116c27c8bd019d8ffba0ec4f5",
+      "md5": "fca778d340cf76e38af5ebcdc587869f",
+      "bytes": 288140,
+      "mtimeMs": 1796422074302,
+      "uploadedAt": "2026-12-04T22:17:49.107Z"
+    },
+    "audio/callsigns/cleopatra-philopator_full.mp3": {
+      "sha256": "b09d9a840fdb4e5b58e15db18c7804d8d999504c06a8c071e109328c9d37c06e",
+      "md5": "e607a22af7fef986b09ac0828ebfbbd5",
+      "bytes": 253388,
+      "mtimeMs": 1796421639596,
+      "uploadedAt": "2026-12-04T22:17:49.121Z"
+    },
+    "audio/callsigns/coretta-scott-king_full.mp3": {
+      "sha256": "8fb46863609aed4031a5f6b47000b4a12747690bc34cc6087c0ce9fa12e945a1",
+      "md5": "c92676578652a7a6750aff172e75efb4",
+      "bytes": 210668,
+      "mtimeMs": 1796421469447,
+      "uploadedAt": "2026-12-04T22:17:49.180Z"
+    },
+    "audio/callsigns/constance-lytton_full.mp3": {
+      "sha256": "b492a9181c166f09e22277750b69a76e1dfb4fb51085ba1f2816b3a74acc3dae",
+      "md5": "d75889b515c554804b70d600f140007b",
+      "bytes": 231116,
+      "mtimeMs": 1796422436414,
+      "uploadedAt": "2026-12-04T22:17:49.213Z"
+    },
+    "audio/callsigns/cornelia-africana_full.mp3": {
+      "sha256": "356eab61aae5490c4eb3b6e3d6a78a5469557081b347c30231d8e660e9334ab1",
+      "md5": "d2b260c297517a7bf6c00a870299803f",
+      "bytes": 266156,
+      "mtimeMs": 1796422634578,
+      "uploadedAt": "2026-12-04T22:17:49.225Z"
+    },
+    "audio/callsigns/crazy-horse_full.mp3": {
+      "sha256": "dc5a2f3bd144e190b369f8050b992ca3a90c6b8aa305fff8769c047f1bb0b420",
+      "md5": "d6ffef65d065bef0d96c6c40fe775907",
+      "bytes": 199148,
+      "mtimeMs": 1796421479721,
+      "uploadedAt": "2026-12-04T22:17:49.275Z"
+    },
+    "audio/callsigns/cornelia-sorabji_full.mp3": {
+      "sha256": "810a557e4dd95f469b60c592b9fa8c9684bf1b180dfce5ec5d09f7f116f60bd8",
+      "md5": "1437655124254d39f6c113313a1a6edc",
+      "bytes": 255884,
+      "mtimeMs": 1796422545453,
+      "uploadedAt": "2026-12-04T22:17:49.325Z"
+    },
+    "audio/callsigns/cyrus-the-great_full.mp3": {
+      "sha256": "14300f9c9e45a1f832720f3514dd3a62beedf3e6bdfd3dab5c9852ba62ea1b08",
+      "md5": "7689497904ad6273080d4871439aa614",
+      "bytes": 233324,
+      "mtimeMs": 1796422618148,
+      "uploadedAt": "2026-12-04T22:17:49.348Z"
+    },
+    "audio/callsigns/constance-baker-motley_full.mp3": {
+      "sha256": "d23db96bb4231667b75070d51fbb882c99cb73a43ffbebe11753e5b3fc9f0c2f",
+      "md5": "43ec77e1eb6b64c4316d108426b6122c",
+      "bytes": 207212,
+      "mtimeMs": 1796421466281,
+      "uploadedAt": "2026-12-04T22:17:49.381Z"
+    },
+    "audio/callsigns/dadabhai-naoroji_full.mp3": {
+      "sha256": "5d444420a478d4fc0087c3afeabc09c7228544d20b848a7b7effceb0dc0370b6",
+      "md5": "85e6e9248bccc249454eb3f4e6da1248",
+      "bytes": 237068,
+      "mtimeMs": 1796421592703,
+      "uploadedAt": "2026-12-04T22:17:49.408Z"
+    },
+    "audio/callsigns/dag-hammarskjold_full.mp3": {
+      "sha256": "76492d4cc7b00c65f6da251b0f2e9a1233fb07b981942c71ea76a2a64f7042f6",
+      "md5": "829cdf94ba17866fa5a8db9aa45492cb",
+      "bytes": 259148,
+      "mtimeMs": 1796422560372,
+      "uploadedAt": "2026-12-04T22:17:49.436Z"
+    },
+    "audio/callsigns/darcus-howe_full.mp3": {
+      "sha256": "10e670379f93926049187731356265682b458e37af4f18b582423aac9dcf890d",
+      "md5": "d7254b2d3cdfa4933fd8c12f75a2b9b8",
+      "bytes": 227660,
+      "mtimeMs": 1796422414690,
+      "uploadedAt": "2026-12-04T22:17:49.503Z"
+    },
+    "audio/callsigns/dame-cicely-saunders_full.mp3": {
+      "sha256": "35e83a4c0022b4f02f9d6aebaabeffb6a79885b5445569557498b4f42ffffb65",
+      "md5": "ff5a5762a4d9d76cb09fd55d641ca423",
+      "bytes": 277196,
+      "mtimeMs": 1796421208954,
+      "uploadedAt": "2026-12-04T22:17:49.577Z"
+    },
+    "audio/callsigns/darius-the-great_full.mp3": {
+      "sha256": "f4c9bfd248e62d4a0eb5dae2c72978ca8a37d8524253bbf3f798fba92631626d",
+      "md5": "e99f42800ff969311881baaae3137b2e",
+      "bytes": 232268,
+      "mtimeMs": 1796421609321,
+      "uploadedAt": "2026-12-04T22:17:49.678Z"
+    },
+    "audio/callsigns/dolores-huerta_full.mp3": {
+      "sha256": "273b0f046b0d2e2787cfca6e2e599b696d4a3192842e2bcc354cc9ae54f63ee4",
+      "md5": "152bad7b4c7752764be401107e997ec8",
+      "bytes": 209612,
+      "mtimeMs": 1796421478264,
+      "uploadedAt": "2026-12-04T22:17:49.724Z"
+    },
+    "audio/callsigns/dick-whittington_full.mp3": {
+      "sha256": "566fc54dd379c45cf2f08681eb75dfc682d8c2aaf45fb44cfdca87531c21e3b5",
+      "md5": "c75d3932f12e144b7beecb11764d97ad",
+      "bytes": 226796,
+      "mtimeMs": 1796421324079,
+      "uploadedAt": "2026-12-04T22:17:49.746Z"
+    },
+    "audio/callsigns/diane-nash_full.mp3": {
+      "sha256": "f4f217dbdc5dea0f760fd0ff62341b49667f3655fb970a12ba66027cab397d40",
+      "md5": "af3efb8cf0a49610bf5e8c4342c52d3e",
+      "bytes": 248972,
+      "mtimeMs": 1796422463846,
+      "uploadedAt": "2026-12-04T22:17:49.756Z"
+    },
+    "audio/callsigns/diego-the-circumnavigator_full.mp3": {
+      "sha256": "a7b27658be52d1429642c8e7d6e2a9f4e5994071a9718b0aacb6a4b5acbbc034",
+      "md5": "6841398be47566db6890f9eb9248e998",
+      "bytes": 209132,
+      "mtimeMs": 1796421332905,
+      "uploadedAt": "2026-12-04T22:17:49.765Z"
+    },
+    "audio/callsigns/christine-de-pizan_full.mp3": {
+      "sha256": "33f4267d151c81ecdae33f9eff35dcd005e6d8409d5863f698d9836f372e5880",
+      "md5": "bda2e8582b975c522377bde0378a5315",
+      "bytes": 204044,
+      "mtimeMs": 1796421357856,
+      "uploadedAt": "2026-12-04T22:17:49.803Z"
+    },
+    "audio/callsigns/christiaan-barnard_full.mp3": {
+      "sha256": "cef3c41f5cbacb93b37cd534283e74c4141b68e4754d98d3ff30852b78bb863c",
+      "md5": "1b000cf66b95690a09a82e035c953cc2",
+      "bytes": 285164,
+      "mtimeMs": 1796421209818,
+      "uploadedAt": "2026-12-04T22:17:49.834Z"
+    },
+    "audio/callsigns/dorothy-height_full.mp3": {
+      "sha256": "a744730e2f8e08ed10a7a12763a12b9ac9b55f656de43b1d5ed9e06e6788a95b",
+      "md5": "8b9d5d165117348a640ef0513001a75c",
+      "bytes": 204332,
+      "mtimeMs": 1796422466617,
+      "uploadedAt": "2026-12-04T22:17:49.855Z"
+    },
+    "audio/callsigns/dorothy-hodgkin_full.mp3": {
+      "sha256": "2ca41360bc9a754342690d68e5290822c085cbc1f0fa9810b1a9d0d69bb89b5b",
+      "md5": "01f9e88a5289d6b2d7839b8260c642a1",
+      "bytes": 297644,
+      "mtimeMs": 1796422034214,
+      "uploadedAt": "2026-12-04T22:17:49.883Z"
+    },
+    "audio/callsigns/chiune-sugihara_full.mp3": {
+      "sha256": "0ad8b50dc8a2e05fdb0c6eb1214678042c3c259be101d8ee199dc8cea0adadcd",
+      "md5": "f6728e673aeecc1532411a865c618c6f",
+      "bytes": 232844,
+      "mtimeMs": 1796421202999,
+      "uploadedAt": "2026-12-04T22:17:49.921Z"
+    },
+    "audio/callsigns/dorothy-vaughan_full.mp3": {
+      "sha256": "2af31bf7a3ede2823448a0754fee2681b6222f2c810d5b7737227da27cb945e0",
+      "md5": "cf49aa8399f94fe7e0ad0bceef4f8132",
+      "bytes": 209036,
+      "mtimeMs": 1796421605989,
+      "uploadedAt": "2026-12-04T22:17:49.932Z"
+    },
+    "audio/callsigns/edgar-the-aetheling_full.mp3": {
+      "sha256": "cc2f295cebcdbbd105f93cf0890b3c15864f052124bbaee7a226a9a4c1b08eb9",
+      "md5": "167270f3339665fdbc9867963c8a3c28",
+      "bytes": 235052,
+      "mtimeMs": 1796422282636,
+      "uploadedAt": "2026-12-04T22:17:49.941Z"
+    },
+    "audio/callsigns/earl-harold-godwinson_full.mp3": {
+      "sha256": "db5dd4038bdb9a2399ba1f4dc6e40e213c316bb980c2b67d8b20d405fcbf5b5c",
+      "md5": "61ec9a99c2a29d9cb9850f5c39b2d7d7",
+      "bytes": 238316,
+      "mtimeMs": 1796421353261,
+      "uploadedAt": "2026-12-04T22:17:50.008Z"
+    },
+    "audio/callsigns/edith-cavell_full.mp3": {
+      "sha256": "a2b99214a7435bbe550c07c97c6f76fd4f9274332b1ee188016fa70838b89ee3",
+      "md5": "0bc6d3cfac673ba5a6398301eff71f6e",
+      "bytes": 225356,
+      "mtimeMs": 1796422057008,
+      "uploadedAt": "2026-12-04T22:17:50.034Z"
+    },
+    "audio/callsigns/edmond-halley_full.mp3": {
+      "sha256": "f2c2d4a487aac74b3f56576249434e386ae5ed42368eadaa6ef711581e2c2332",
+      "md5": "f34853827e8b6e8a276b8b7fe857e053",
+      "bytes": 247148,
+      "mtimeMs": 1796421343041,
+      "uploadedAt": "2026-12-04T22:17:50.047Z"
+    },
+    "audio/callsigns/booker-t-washington_full.mp3": {
+      "sha256": "e6478e0abcec8e3f0a935d7407015533d848774d61909020a4b42984b7ea4fce",
+      "md5": "009b2871c30c0462f17c81857acfdb2a",
+      "bytes": 233708,
+      "mtimeMs": 1796422462169,
+      "uploadedAt": "2026-12-04T22:17:50.120Z"
+    },
+    "audio/callsigns/edwin-chadwick_full.mp3": {
+      "sha256": "84cada85314e0fa84f6c8faa9a33a954a6a1095d34a355b06b0fe3c8c88f1ee0",
+      "md5": "8459cfad49d783095d29b1f49e549760",
+      "bytes": 241484,
+      "mtimeMs": 1796421860145,
+      "uploadedAt": "2026-12-04T22:17:50.157Z"
+    },
+    "audio/callsigns/eleanor-of-aquitaine_full.mp3": {
+      "sha256": "986de8f65fc86fd5656c442ff942d0cc41ef84a5833dec9489e173b7f39fee0c",
+      "md5": "9f8ff6444ac394f7d553e0b0985ab0d6",
+      "bytes": 234188,
+      "mtimeMs": 1796421016673,
+      "uploadedAt": "2026-12-04T22:17:50.174Z"
+    },
+    "audio/callsigns/edward-jenner_full.mp3": {
+      "sha256": "1fb0fe057c9f7665c2a6a5ebfdbd3d83fadbf1f673357028a7ea2ed8d8882c87",
+      "md5": "fb973869c103fd7a269cc1a6713ab25a",
+      "bytes": 211148,
+      "mtimeMs": 1796421889747,
+      "uploadedAt": "2026-12-04T22:17:50.221Z"
+    },
+    "audio/callsigns/eleanor-roosevelt_full.mp3": {
+      "sha256": "3ff94b1a006e2b9a01d6bd847522d8147746093c80d3771420636a645361ecbe",
+      "md5": "177391ead5566bd9b01ef9e1ac82d2a2",
+      "bytes": 240620,
+      "mtimeMs": 1796422558700,
+      "uploadedAt": "2026-12-04T22:17:50.251Z"
+    },
+    "audio/callsigns/elizabeth-eckford_full.mp3": {
+      "sha256": "2e784503d37235a521eb934e6e082737cc43c3f490b7f153a96668e98c17bc1e",
+      "md5": "ca45c10cf440bd36e7c2c0eedab3d1ba",
+      "bytes": 210092,
+      "mtimeMs": 1796421467866,
+      "uploadedAt": "2026-12-04T22:17:50.286Z"
+    },
+    "audio/callsigns/elizabeth-fry_full.mp3": {
+      "sha256": "36bbc8b1af178288614283253387b5051de88b601f1bdd0e07ed0869947ad399",
+      "md5": "10007a62f16fb898e498fbda2be29897",
+      "bytes": 225452,
+      "mtimeMs": 1796422239076,
+      "uploadedAt": "2026-12-04T22:17:50.335Z"
+    },
+    "audio/callsigns/elizabeth-garrett-anderson_full.mp3": {
+      "sha256": "deed48f9299af8afc67ad5edfbe3f09a206d8d2b015c80de94d0061145af07ce",
+      "md5": "de992cac74f4f17767a3c9ff43780f77",
+      "bytes": 231404,
+      "mtimeMs": 1796421192659,
+      "uploadedAt": "2026-12-04T22:17:50.356Z"
+    },
+    "audio/callsigns/elizabeth-heyrick_full.mp3": {
+      "sha256": "208635d86a29d77ea863a2e8df5f70bf46b07d03a90064ebfba4c5aab59f7b87",
+      "md5": "78ccb9f752bc9534762142f7c4d60700",
+      "bytes": 272780,
+      "mtimeMs": 1796421591741,
+      "uploadedAt": "2026-12-04T22:17:50.388Z"
+    },
+    "audio/callsigns/ella-baker_full.mp3": {
+      "sha256": "355a4f621dd027ac54aa652bc02dc7a4e36dec840209e62c9e3a6f234c808fa5",
+      "md5": "9c13b122bcae9061c1ae88b160a1aeda",
+      "bytes": 227180,
+      "mtimeMs": 1796422463203,
+      "uploadedAt": "2026-12-04T22:17:50.417Z"
+    },
+    "audio/callsigns/emmeline-pankhurst_full.mp3": {
+      "sha256": "7936369f18e3f23f6cb4d182318c83e5fa7e4b745873587dfaedaa8313f97a56",
+      "md5": "7a0919b862b65e92b4da7b6465a3d80d",
+      "bytes": 239852,
+      "mtimeMs": 1796422434709,
+      "uploadedAt": "2026-12-04T22:17:50.441Z"
+    },
+    "audio/callsigns/emily-wilding-davison_full.mp3": {
+      "sha256": "8505a93c8fab3169b9e2e135157cd935925d581dad0010b73bae9a4dbaeaf069",
+      "md5": "c79760459306023696a4823d0ae5722f",
+      "bytes": 230348,
+      "mtimeMs": 1796422435263,
+      "uploadedAt": "2026-12-04T22:17:50.473Z"
+    },
+    "audio/callsigns/eratosthenes-of-cyrene_full.mp3": {
+      "sha256": "2eb2ca9017e0892829fcbdc2049d7bff3b22701c7c55a81e63ebf9da8dc7e115",
+      "md5": "4deb2c22f792707273b66e82611f05bf",
+      "bytes": 246476,
+      "mtimeMs": 1796422629901,
+      "uploadedAt": "2026-12-04T22:17:50.565Z"
+    },
+    "audio/callsigns/empress-matilda_full.mp3": {
+      "sha256": "018d0ff0158878865eb1cf6471c60d57b955e35b466afa4a20492415f6545299",
+      "md5": "95d21b550e49767c1f6e9c11c7e5a921",
+      "bytes": 255116,
+      "mtimeMs": 1796422293070,
+      "uploadedAt": "2026-12-04T22:17:50.591Z"
+    },
+    "audio/callsigns/exoduster-pioneer_full.mp3": {
+      "sha256": "98c243aa733d08d71bfd5db1b16e9a658b87519b0cd3f5fec2bd34d339a80110",
+      "md5": "c90dede1546262191f06b6c6f1d6809a",
+      "bytes": 227852,
+      "mtimeMs": 1796421482625,
+      "uploadedAt": "2026-12-04T22:17:50.624Z"
+    },
+    "audio/callsigns/fannie-lou-hamer_full.mp3": {
+      "sha256": "6338b053a08171407bc2dbee2b0dea770f2f5ad3a377ca67cfaf54c4818d3db6",
+      "md5": "764b8dc389f76d395467444c0470844b",
+      "bytes": 243788,
+      "mtimeMs": 1796421466820,
+      "uploadedAt": "2026-12-04T22:17:50.652Z"
+    },
+    "audio/callsigns/ernst-chain_full.mp3": {
+      "sha256": "55605c3f5738851e5f7ae6475ff5f9efbab53e3c21172ef7747f5cd6f85b71c9",
+      "md5": "000977c1924cfbd775a14ca48ff29bcd",
+      "bytes": 226796,
+      "mtimeMs": 1796421860610,
+      "uploadedAt": "2026-12-04T22:17:50.707Z"
+    },
+    "audio/callsigns/fatima-al-fihri_full.mp3": {
+      "sha256": "b08b6625473057734ec7798f938314e33aabcae3e30f53f85b22d59a9e7796f1",
+      "md5": "080dd3063321fd473980c85b0c1aa852",
+      "bytes": 260204,
+      "mtimeMs": 1796422640020,
+      "uploadedAt": "2026-12-04T22:17:50.777Z"
+    },
+    "audio/callsigns/feargus-o-connor_full.mp3": {
+      "sha256": "e099d27f3c53a30f2c57e831399aaceb508fe7bc97dc381b8c0bd32be0ce2157",
+      "md5": "98ea9bb6dcd1aeb18de3dca02587805a",
+      "bytes": 233132,
+      "mtimeMs": 1796422434154,
+      "uploadedAt": "2026-12-04T22:17:50.796Z"
+    },
+    "audio/callsigns/flora-sandes_full.mp3": {
+      "sha256": "02cc20d36d97f121fd9b57b5338023246ac7fc081732a30c90664cfb07b01cd6",
+      "md5": "1ffe1c9bbdaf074bc7dc4620499d4432",
+      "bytes": 220076,
+      "mtimeMs": 1796421145061,
+      "uploadedAt": "2026-12-04T22:17:50.833Z"
+    },
+    "audio/callsigns/florence-nightingale_full.mp3": {
+      "sha256": "a41b523493bb8ebff961da6dd45713e17ee3ebd1b1ff6b2119236d75886381cf",
+      "md5": "f5f005d3d5d3b257f297f73b676d30ec",
+      "bytes": 229676,
+      "mtimeMs": 1796421888812,
+      "uploadedAt": "2026-12-04T22:17:50.845Z"
+    },
+    "audio/callsigns/francis-crick_full.mp3": {
+      "sha256": "89f1fa8c48f28728df7645870b704696b2a39008807fb1d67502ef91098dcd56",
+      "md5": "e08bba887410ab62b6426d23fe0b4cc8",
+      "bytes": 309452,
+      "mtimeMs": 1796422033567,
+      "uploadedAt": "2026-12-04T22:17:50.915Z"
+    },
+    "audio/callsigns/francis-walsingham_full.mp3": {
+      "sha256": "d40f8ad89552ae1736ca55a626707b84e7252340147e97dc44a045a3c620aa1d",
+      "md5": "70834f1309276ca540aef9d72e3eeda9",
+      "bytes": 242156,
+      "mtimeMs": 1796421890767,
+      "uploadedAt": "2026-12-04T22:17:50.924Z"
+    },
+    "audio/callsigns/funmilayo-ransome-kuti_full.mp3": {
+      "sha256": "0b0275e6f6a55ce00e63868fa8587e175cd77b83e6ce7a8de1a056dfaf9aec1a",
+      "md5": "fb71788732755533aa8b1e8163cece28",
+      "bytes": 230252,
+      "mtimeMs": 1796421595257,
+      "uploadedAt": "2026-12-04T22:17:50.952Z"
+    },
+    "audio/callsigns/frederick-douglass_full.mp3": {
+      "sha256": "6c3d28c1e0e876f7ef7fd59f7b382ce338b66c1de3784797fa65f1c5d4725554",
+      "md5": "78daf862322a400acda61e791fa02b2e",
+      "bytes": 228524,
+      "mtimeMs": 1796422461063,
+      "uploadedAt": "2026-12-04T22:17:50.957Z"
+    },
+    "audio/callsigns/geoffrey-chaucer_full.mp3": {
+      "sha256": "8cc41d1e78be289dafd3f767432f3c6534a9e4bce58cba040c902badedf4e0d0",
+      "md5": "418435d1faa595a0505384497754737b",
+      "bytes": 194636,
+      "mtimeMs": 1796422303189,
+      "uploadedAt": "2026-12-04T22:17:50.964Z"
+    },
+    "audio/callsigns/george-loveless_full.mp3": {
+      "sha256": "6051f210f7636f3ccc12baec6ccca05f0cc759acd0411c352575a15aefdb1612",
+      "md5": "54edd992cd84a0136316a6e004d29bc8",
+      "bytes": 190988,
+      "mtimeMs": 1796421347081,
+      "uploadedAt": "2026-12-04T22:17:50.981Z"
+    },
+    "audio/callsigns/gerhard-domagk_full.mp3": {
+      "sha256": "d6d1b9273ce6e76effb8ee8bea1891ded9505415e6368d48f26da4b2b0a04199",
+      "md5": "c93524a088731de76c18882df8d7c8cf",
+      "bytes": 237164,
+      "mtimeMs": 1796422078761,
+      "uploadedAt": "2026-12-04T22:17:50.989Z"
+    },
+    "audio/callsigns/george-stephenson_full.mp3": {
+      "sha256": "960dc120b141d39276924565d86158de3b5251dc601481d772ed9b00364beb49",
+      "md5": "7fa63a3b7b8d83ffbe53968aaf56359d",
+      "bytes": 309740,
+      "mtimeMs": 1796422438690,
+      "uploadedAt": "2026-12-04T22:17:51.000Z"
+    },
+    "audio/callsigns/gerrard-winstanley_full.mp3": {
+      "sha256": "61175801aaf63da71d33d0d228435d77dfd7e2d631a63c592670f1187681cc59",
+      "md5": "d78f54a3fd923438cf6a789f06d4ee55",
+      "bytes": 266540,
+      "mtimeMs": 1796422232922,
+      "uploadedAt": "2026-12-04T22:17:51.015Z"
+    },
+    "audio/callsigns/granville-sharp_full.mp3": {
+      "sha256": "f10740524fc536fcb6e08525a572151e2ae1b819911be617a743a6139ae34c31",
+      "md5": "0fe26c3d0b1a5e9031351b6a083c67cf",
+      "bytes": 248108,
+      "mtimeMs": 1796421882327,
+      "uploadedAt": "2026-12-04T22:17:51.021Z"
+    },
+    "audio/callsigns/gorgo-of-sparta_full.mp3": {
+      "sha256": "63c4a81e0c976e0f4af479111174f16ea6cede10fb12aa087e03a79cdbaa873d",
+      "md5": "c1ca42c98dc2e8c28e6f0f0cf5922b6c",
+      "bytes": 242060,
+      "mtimeMs": 1796421637072,
+      "uploadedAt": "2026-12-04T22:17:51.037Z"
+    },
+    "audio/callsigns/guy-bailey_full.mp3": {
+      "sha256": "ca36265d9565fe50791804c3d942c0c7f7e70b25672ccf826d39a9184df3c1cc",
+      "md5": "d8a5ac8b2d9961c275bbca09c0a697db",
+      "bytes": 209516,
+      "mtimeMs": 1796421501716,
+      "uploadedAt": "2026-12-04T22:17:51.067Z"
+    },
+    "audio/callsigns/hannah-mitchell_full.mp3": {
+      "sha256": "af2b308d66307af4a435f2066cc2ee543e6de00279c2190315474aa70913af4d",
+      "md5": "05232aaf3a5440ed037e160de7b8ad93",
+      "bytes": 225068,
+      "mtimeMs": 1796421508365,
+      "uploadedAt": "2026-12-04T22:17:51.072Z"
+    },
+    "audio/callsigns/hardit-singh-malik_full.mp3": {
+      "sha256": "e1ceb88ddc9cd40162275c96820f82819ea2d4fb0cfd9c861eb97c2442d98bfa",
+      "md5": "06c82415014baaed8738d218633a302c",
+      "bytes": 214988,
+      "mtimeMs": 1796422061881,
+      "uploadedAt": "2026-12-04T22:17:51.103Z"
+    },
+    "audio/callsigns/hannah-more_full.mp3": {
+      "sha256": "5e9c078e96a1fa8eb5511b8802e26948f51386defbe3f50c983c45495ef0758c",
+      "md5": "2abbb0be4929230f5e1a20c94d74c8f6",
+      "bytes": 253772,
+      "mtimeMs": 1796422543741,
+      "uploadedAt": "2026-12-04T22:17:51.107Z"
+    },
+    "audio/callsigns/hatshepsut-of-thebes_full.mp3": {
+      "sha256": "091b6419629d213c0b3095f387ba2e6049e13f7f405c918c24b38a4c3a7a6732",
+      "md5": "81866552ba47dd33e559d746532f91a2",
+      "bytes": 245324,
+      "mtimeMs": 1796421642864,
+      "uploadedAt": "2026-12-04T22:17:51.142Z"
+    },
+    "audio/callsigns/harriet-tubman_full.mp3": {
+      "sha256": "0a6329e7b8337534014cef656115f24ce1c911e3837f150646d6348760b314b0",
+      "md5": "528ad098cfc4a8f150d7698656e89466",
+      "bytes": 205676,
+      "mtimeMs": 1796421464186,
+      "uploadedAt": "2026-12-04T22:17:51.155Z"
+    },
+    "audio/callsigns/henry-fielding_full.mp3": {
+      "sha256": "420292aad30079f8955cd83f4fa302f95a90c7ab0c74027a93d3e7e54bcb0490",
+      "md5": "8ddcc7c12707a0956c93865be249c221",
+      "bytes": 191468,
+      "mtimeMs": 1796421346544,
+      "uploadedAt": "2026-12-04T22:17:51.163Z"
+    },
+    "audio/callsigns/helen-sharman_full.mp3": {
+      "sha256": "86f4826a8f891e14fcd78fc16d8a38400d400c02b2e2e55d28f015b69efa9485",
+      "md5": "8331e9a538313a4d7d5661f523c64153",
+      "bytes": 230732,
+      "mtimeMs": 1796421608776,
+      "uploadedAt": "2026-12-04T22:17:51.174Z"
+    },
+    "audio/callsigns/hereward-the-wake_full.mp3": {
+      "sha256": "d436031922cf717abdb90868a3639b88a102f6509d3a294307a9cf2a8d92a657",
+      "md5": "100e02bb4b383a950da842838b518f1b",
+      "bytes": 232460,
+      "mtimeMs": 1796421353790,
+      "uploadedAt": "2026-12-04T22:17:51.188Z"
+    },
+    "audio/callsigns/harold-gillies_full.mp3": {
+      "sha256": "58c26f624b02f5079f20e882868b935ab9bdaebfd167da8b426ac3383c3fa1fe",
+      "md5": "f8c9dec2327eb0f0e013720ebf3bd7c3",
+      "bytes": 277196,
+      "mtimeMs": 1796421143541,
+      "uploadedAt": "2026-12-04T22:17:51.201Z"
+    },
+    "audio/callsigns/henry-johnson_full.mp3": {
+      "sha256": "25e3ac9dc4d5a96788adf508343e8ffd49c1b2c0ad3a3f5bd27c0e7439ea1792",
+      "md5": "965fc01bf69829e077ce77c0eaad701d",
+      "bytes": 226604,
+      "mtimeMs": 1796421147294,
+      "uploadedAt": "2026-12-04T22:17:51.205Z"
+    },
+    "audio/callsigns/homestead-sodbuster_full.mp3": {
+      "sha256": "568ea10fb7e0983a87a6049c39718c6532ccb04b55d5dae6b21ad32429b24035",
+      "md5": "0d2d49567aa2f9cec5234e5c08520be0",
+      "bytes": 259628,
+      "mtimeMs": 1796422483226,
+      "uploadedAt": "2026-12-04T22:17:51.217Z"
+    },
+    "audio/callsigns/herodotus-of-halicarnassus_full.mp3": {
+      "sha256": "1ba99b861f0d0b6dbd15d3a24e95efbb0fb2f95763864945b7576129dbc2ffd2",
+      "md5": "7f5b10a9637232a32fedf78e7be359e4",
+      "bytes": 226508,
+      "mtimeMs": 1796421609888,
+      "uploadedAt": "2026-12-04T22:17:51.233Z"
+    },
+    "audio/callsigns/hild-of-whitby_full.mp3": {
+      "sha256": "7bc97a1de48d2ffba769e864cb7b25b9a28c515d81e610a832d64da9e5c2f47e",
+      "md5": "02757ad25bcaa48482fcbd0b96d794a2",
+      "bytes": 238316,
+      "mtimeMs": 1796421352705,
+      "uploadedAt": "2026-12-04T22:17:51.253Z"
+    },
+    "audio/callsigns/hippocrates-of-cos_full.mp3": {
+      "sha256": "a9483cb3ad6848c320f25509de564826f03777269e1386f69ca462e220453aed",
+      "md5": "fa0f6e01390e89f871876e0465d21b46",
+      "bytes": 241676,
+      "mtimeMs": 1796421187535,
+      "uploadedAt": "2026-12-04T22:17:51.289Z"
+    },
+    "audio/callsigns/hubert-walter_full.mp3": {
+      "sha256": "a9b364da4542f8a9c52b5282288e8445052b949e7cfb969ed67f822549d17a38",
+      "md5": "96c88ee2bfc7e7a05d9e14a9c41b7ebc",
+      "bytes": 218348,
+      "mtimeMs": 1796422298319,
+      "uploadedAt": "2026-12-04T22:17:51.295Z"
+    },
+    "audio/callsigns/elsie-inglis_full.mp3": {
+      "sha256": "a5ad223a7fee3d62956c2992d6b7fc1142c3a9effce2d798a0d8889086403c60",
+      "md5": "578b2b628fcc6d0bfff950993499b6c2",
+      "bytes": 288716,
+      "mtimeMs": 1796422060519,
+      "uploadedAt": "2026-12-04T22:17:51.302Z"
+    },
+    "audio/callsigns/ellen-wilkinson_full.mp3": {
+      "sha256": "d1bbcfb4aaaadbd07e16fe4b50849837fc9224c9e0a6123c684de1d7f1920fba",
+      "md5": "3c9cd68213d4516b880a07c9d6fd2021",
+      "bytes": 231308,
+      "mtimeMs": 1796421499277,
+      "uploadedAt": "2026-12-04T22:17:51.310Z"
+    },
+    "audio/callsigns/hypatia-of-alexandria_full.mp3": {
+      "sha256": "a35b09e4ff3e8d934877cd1b6f521c2668b24a694a1ca174c0f2f071f0eac3cd",
+      "md5": "c6bc4e6e34c858fb0358af8a26a89095",
+      "bytes": 246380,
+      "mtimeMs": 1796421639078,
+      "uploadedAt": "2026-12-04T22:17:51.328Z"
+    },
+    "audio/callsigns/howard-florey_full.mp3": {
+      "sha256": "69e37deaa7a02bff6a35fd977dbf9a2870bd28050aa23853aa627001c20b4d79",
+      "md5": "1caf4d4b62631ff0c0ac13ecc0be1c59",
+      "bytes": 225836,
+      "mtimeMs": 1796421038693,
+      "uploadedAt": "2026-12-04T22:17:51.333Z"
+    },
+    "audio/callsigns/ignatius-sancho_full.mp3": {
+      "sha256": "9695118431eb74f85a1ecc6afcced30cad837e8c9f5c8e58ec1931f8cece224d",
+      "md5": "9d0630c2e639b46b6f0159b09f4076f6",
+      "bytes": 230060,
+      "mtimeMs": 1796421483259,
+      "uploadedAt": "2026-12-04T22:17:51.356Z"
+    },
+    "audio/callsigns/ibn-battuta_full.mp3": {
+      "sha256": "46bc10358a93c99edbbe088f24c6f095b18c27328bb0c1e2ea3a152ed5225825",
+      "md5": "e95d00bf5506a2be02881f48d329da4e",
+      "bytes": 246092,
+      "mtimeMs": 1796422554171,
+      "uploadedAt": "2026-12-04T22:17:51.361Z"
+    },
+    "audio/callsigns/ibn-sina_full.mp3": {
+      "sha256": "b89c2a32ec2e62257736d5602f81824fe448470aa9a060ab17360f1d152dd4ff",
+      "md5": "94b19a67d851191a3b8145b44962eebf",
+      "bytes": 262220,
+      "mtimeMs": 1796421188285,
+      "uploadedAt": "2026-12-04T22:17:51.366Z"
+    },
+    "audio/callsigns/henry-fitzempress_full.mp3": {
+      "sha256": "9bbe7cfd33a615fc19adabd9cc59ac72380c164b2a9fa282089394ff9a0abeae",
+      "md5": "dc3b94bb9763084ee949b6c5dc39d488",
+      "bytes": 215660,
+      "mtimeMs": 1796421355357,
+      "uploadedAt": "2026-12-04T22:17:51.370Z"
+    },
+    "audio/callsigns/ignaz-semmelweis_full.mp3": {
+      "sha256": "b4ab6a696e98ddec4525cd64c40e9cfe875e2b13462c53f0c2a4229da9805519",
+      "md5": "f625da0b19032cb63d082a4c59568f7c",
+      "bytes": 243116,
+      "mtimeMs": 1796421193427,
+      "uploadedAt": "2026-12-04T22:17:51.374Z"
+    },
+    "audio/callsigns/ida-b-wells_full.mp3": {
+      "sha256": "1eaf4bd61dcaf77535c14ad68072866f30b56d529d398017de9d6ab8e272f438",
+      "md5": "16a3be071df920d625a8dd269d6b4a3e",
+      "bytes": 224012,
+      "mtimeMs": 1796422461607,
+      "uploadedAt": "2026-12-04T22:17:51.379Z"
+    },
+    "audio/callsigns/ibn-al-nafis_full.mp3": {
+      "sha256": "c1f05612a47ba3ee28e4603b366335b92464ae741265394a4a0d3686bf1468ed",
+      "md5": "bae2cef5a819beaaeb1258a73703baea",
+      "bytes": 241004,
+      "mtimeMs": 1796421189136,
+      "uploadedAt": "2026-12-04T22:17:51.383Z"
+    },
+    "audio/callsigns/imhotep-of-memphis_full.mp3": {
+      "sha256": "86906c426494cd4a5ca1fe0d45ecd1a4e1496ccaff703e6aaa725c124da614b6",
+      "md5": "6422a19c45d2ab3b3aea3689eb314dbd",
+      "bytes": 280364,
+      "mtimeMs": 1796422638944,
+      "uploadedAt": "2026-12-04T22:17:51.406Z"
+    },
+    "audio/callsigns/irena-sendler_full.mp3": {
+      "sha256": "518da0b1dab8238c41b5e28ac614d57d522fa0916585d689042f085544b2e0a1",
+      "md5": "cabbea2a29ebf8275fbc8d1227eab5a8",
+      "bytes": 234860,
+      "mtimeMs": 1796421202268,
+      "uploadedAt": "2026-12-04T22:17:51.429Z"
+    },
+    "audio/callsigns/isambard-kingdom-brunel_full.mp3": {
+      "sha256": "c6f4cf4911ce3346cbb3cec5b15fd35903352e2b7d28c80f59a1276940494de8",
+      "md5": "1d0480d5dfb75e36c928ea6fa24b2bec",
+      "bytes": 294476,
+      "mtimeMs": 1796421510573,
+      "uploadedAt": "2026-12-04T22:17:51.437Z"
+    },
+    "audio/callsigns/ivory-bangle-lady_full.mp3": {
+      "sha256": "5d84c6d56e409f93459649597f1ac43e6a257c5afbe391ffdc8fbf24ccf86371",
+      "md5": "2c0187fc0101d02f8cf0acc4e981e420",
+      "bytes": 256460,
+      "mtimeMs": 1796421642228,
+      "uploadedAt": "2026-12-04T22:17:51.471Z"
+    },
+    "audio/callsigns/james-simpson_full.mp3": {
+      "sha256": "261da1cb8202760189cc76e31cfe35151915a9993b93f190141901ac818e77bb",
+      "md5": "9dcc208d8e33c7412c47d64019013901",
+      "bytes": 207596,
+      "mtimeMs": 1796421890198,
+      "uploadedAt": "2026-12-04T22:17:51.488Z"
+    },
+    "audio/callsigns/john-blanke_full.mp3": {
+      "sha256": "6242270adace3086addce25facfda2a832a70f37f1585096b7fd8693c25b39bc",
+      "md5": "9a70cfe98f5b956f9c07f87d71427a7c",
+      "bytes": 229004,
+      "mtimeMs": 1796421332362,
+      "uploadedAt": "2026-12-04T22:17:51.509Z"
+    },
+    "audio/callsigns/jo-ann-robinson_full.mp3": {
+      "sha256": "4c532feb77588c72d3a511cdc42fd4e4502b0e4cfe4156e1f06f8710446e016d",
+      "md5": "05ea1d5e4e5283301e93dec04d84662b",
+      "bytes": 228620,
+      "mtimeMs": 1796422465520,
+      "uploadedAt": "2026-12-04T22:17:51.515Z"
+    },
+    "audio/callsigns/john-evelyn_full.mp3": {
+      "sha256": "95cfb4471903a06ff4062f0d6429054014277033cd96d54f3795ca57d555751c",
+      "md5": "efd5b47e8fc2ea8c54b39f5ff3b52bed",
+      "bytes": 281900,
+      "mtimeMs": 1796422233704,
+      "uploadedAt": "2026-12-04T22:17:51.522Z"
+    },
+    "audio/callsigns/jayaben-desai_full.mp3": {
+      "sha256": "24756d74db0155c5481d5519d43ecdad3b42ef2d2ffef15e9128788c3b4cb6dc",
+      "md5": "39c7d7bf4f8309a430c2e091aa6e5e36",
+      "bytes": 238796,
+      "mtimeMs": 1796422413921,
+      "uploadedAt": "2026-12-04T22:17:51.538Z"
+    },
+    "audio/callsigns/jacques-francis_full.mp3": {
+      "sha256": "6d893f4b6764ccb42cff373d1b41e569de8435dc931ca54af3f19117db8a0675",
+      "md5": "616279f4d368f47476b6f39428f53e9c",
+      "bytes": 233420,
+      "mtimeMs": 1796422315806,
+      "uploadedAt": "2026-12-04T22:17:51.545Z"
+    },
+    "audio/callsigns/jane-seymour_full.mp3": {
+      "sha256": "b492a507582d2b0dae5c8fd2cc5df6fbadfae3b1553732e3582e3fa7c38dfff3",
+      "md5": "9b488a4b60b0cf2a2e30d7d09a8402be",
+      "bytes": 197516,
+      "mtimeMs": 1796421329443,
+      "uploadedAt": "2026-12-04T22:17:51.551Z"
+    },
+    "audio/callsigns/joan-clarke_full.mp3": {
+      "sha256": "64e769b6e5f8392af0d4556bea6cc58af3d548b71cdbc3a2cd57389b47e929b7",
+      "md5": "f3063fabdb43b95fdd5a2cd4b220ac81",
+      "bytes": 242924,
+      "mtimeMs": 1796421200338,
+      "uploadedAt": "2026-12-04T22:17:51.558Z"
+    },
+    "audio/callsigns/james-watt_full.mp3": {
+      "sha256": "28a838bb27545894fe526e41236780f407e66b8e97379142680c768a23635a27",
+      "md5": "4cb8d3db8118cc2118a9e3fad43794d9",
+      "bytes": 276428,
+      "mtimeMs": 1796421511851,
+      "uploadedAt": "2026-12-04T22:17:51.573Z"
+    },
+    "audio/callsigns/jean-purdy_full.mp3": {
+      "sha256": "5d57107896816f342e44db1032b7def2daea4348a42fe9ed90fc022069104a90",
+      "md5": "cb4a51c69e0a08d3f621537bd21b7282",
+      "bytes": 250700,
+      "mtimeMs": 1796421210682,
+      "uploadedAt": "2026-12-04T22:17:51.584Z"
+    },
+    "audio/callsigns/irene-joliot-curie_full.mp3": {
+      "sha256": "00771bb5e8878509ae6718e473809698ae39b8588b67b72602f07d89f2664428",
+      "md5": "a11423873b651162bdddf85e82eef022",
+      "bytes": 292364,
+      "mtimeMs": 1796421205895,
+      "uploadedAt": "2026-12-04T22:17:51.600Z"
+    },
+    "audio/callsigns/john-hampden_full.mp3": {
+      "sha256": "5f6ee31654a1d0f61a1bcb22cabfaf6c1bc1cc770158c8b8bfe13b5f9e350fe7",
+      "md5": "a711e88191a5b5839ba0b06f299ac4bf",
+      "bytes": 277292,
+      "mtimeMs": 1796422332517,
+      "uploadedAt": "2026-12-04T22:17:51.608Z"
+    },
+    "audio/callsigns/john-fielding_full.mp3": {
+      "sha256": "16a75a4b70a6b8286ba78d66c232a7ac6addfa5f77fb87726d94ec09fc4a6d51",
+      "md5": "51b943a2e2017b96997e797bd9373d10",
+      "bytes": 205772,
+      "mtimeMs": 1796422240257,
+      "uploadedAt": "2026-12-04T22:17:51.619Z"
+    },
+    "audio/callsigns/john-dee_full.mp3": {
+      "sha256": "33f535ff2a3baa9c370e81784a85b9d4a4903cd8d64bdf26416e101760b50ebd",
+      "md5": "d423c2512dd7786ce105adcf1568eb2d",
+      "bytes": 242444,
+      "mtimeMs": 1796422325216,
+      "uploadedAt": "2026-12-04T22:17:51.629Z"
+    },
+    "audio/callsigns/john-hunter_full.mp3": {
+      "sha256": "c4b32ae15534fe13c499104295d761f92f4ce872a8187633290d56bb86dc7a63",
+      "md5": "ff69bcf986a0d16d1146b679619ae997",
+      "bytes": 266636,
+      "mtimeMs": 1796422077031,
+      "uploadedAt": "2026-12-04T22:17:51.639Z"
+    },
+    "audio/callsigns/john-lewis_full.mp3": {
+      "sha256": "bc8c6a49b49ffe39bb9028e09bee2a56cce2709a5ba29045c68664a2c02d2acf",
+      "md5": "ba7924598e101723e4cf7e01837ddcd7",
+      "bytes": 213164,
+      "mtimeMs": 1796421467332,
+      "uploadedAt": "2026-12-04T22:17:51.694Z"
+    },
+    "audio/callsigns/john-howard_full.mp3": {
+      "sha256": "a8018ace24a975ef42e81f252a0c35f91f43f4fa03938399e5c99ff3e87eff15",
+      "md5": "fc94f10f8e27a49190f89eac22a65a5e",
+      "bytes": 193772,
+      "mtimeMs": 1796421345647,
+      "uploadedAt": "2026-12-04T22:17:51.706Z"
+    },
+    "audio/callsigns/joseph-lister_full.mp3": {
+      "sha256": "f305be66bd73e6abf1c735f196c150a6804e4f3b939fdb70f3e489856604aa1b",
+      "md5": "9ca1777e88c87798b271249e29160915",
+      "bytes": 211916,
+      "mtimeMs": 1796420997623,
+      "uploadedAt": "2026-12-04T22:17:51.714Z"
+    },
+    "audio/callsigns/john-lilburne_full.mp3": {
+      "sha256": "6106107c366b850bcead81d28a2eb8a38ceeeea3259353af0a3954f7018b9d4a",
+      "md5": "1aad24e8e75e375f1f36a413b6877816",
+      "bytes": 267692,
+      "mtimeMs": 1796422335332,
+      "uploadedAt": "2026-12-04T22:17:51.721Z"
+    },
+    "audio/callsigns/josiah-henson_full.mp3": {
+      "sha256": "e5a5d6d66e80d0839e333114be217028c2eb19c600efb328aacbda86661e9b80",
+      "md5": "974c74db642812a4240ce1783315f4f6",
+      "bytes": 258188,
+      "mtimeMs": 1796421592243,
+      "uploadedAt": "2026-12-04T22:17:51.733Z"
+    },
+    "audio/callsigns/john-snow_full.mp3": {
+      "sha256": "afc65674de03c5ce0b1819d0499f5bcc323f6ce08054e8d3a2f10ed7b930390b",
+      "md5": "cbc5746d172927974204a474299d06d0",
+      "bytes": 215276,
+      "mtimeMs": 1796420998944,
+      "uploadedAt": "2026-12-04T22:17:51.740Z"
+    },
+    "audio/callsigns/julian-of-norwich_full.mp3": {
+      "sha256": "a711846fbe77fcf9d0b34ff39d1715bb34fd6e0926ee5e046d4786fc7e079ac2",
+      "md5": "9cafd1bd2b270b77057c09e8ca24b131",
+      "bytes": 204812,
+      "mtimeMs": 1796421357407,
+      "uploadedAt": "2026-12-04T22:17:51.747Z"
+    },
+    "audio/callsigns/joseph-bazalgette_full.mp3": {
+      "sha256": "b2448872a16af492b9a464a832a0a748377a7177c3db8f10927759b0716194e1",
+      "md5": "32e7ed69794699c8e4228dea2a69c5bc",
+      "bytes": 239948,
+      "mtimeMs": 1796421496852,
+      "uploadedAt": "2026-12-04T22:17:51.752Z"
+    },
+    "audio/callsigns/john-pym_full.mp3": {
+      "sha256": "bdd4b06ce5cd239d530e5064da7ca10b43e80df145ba46d12b16f00615ffe12c",
+      "md5": "f1c4bbd6aae4bd998935a407fb19a074",
+      "bytes": 242348,
+      "mtimeMs": 1796421337219,
+      "uploadedAt": "2026-12-04T22:17:51.770Z"
+    },
+    "audio/callsigns/king-alfred-the-great_full.mp3": {
+      "sha256": "a9d350d04a2a16d4d69f5e88050616c4e2a59b448fe2da7d1a243d36aa6363cc",
+      "md5": "d9504c09b96737261bc36747399b6eba",
+      "bytes": 285836,
+      "mtimeMs": 1796422039612,
+      "uploadedAt": "2026-12-04T22:17:51.777Z"
+    },
+    "audio/callsigns/josiah-wedgwood_full.mp3": {
+      "sha256": "78f6be92717ed26e77763a3705049d0502d72d3621102849e555a73f2e004ee5",
+      "md5": "86ed58c35ac8477f78aba111bc4a22bd",
+      "bytes": 277484,
+      "mtimeMs": 1796421512487,
+      "uploadedAt": "2026-12-04T22:17:51.780Z"
+    },
+    "audio/callsigns/katherine-johnson_full.mp3": {
+      "sha256": "162c3fce23118382f8be59c515842499456a52f80a881f058056d2c0fda6aceb",
+      "md5": "b2ce2d9c1d77c21bfd2d60d84454725c",
+      "bytes": 239852,
+      "mtimeMs": 1796422611126,
+      "uploadedAt": "2026-12-04T22:17:51.786Z"
+    },
+    "audio/callsigns/khudadad-khan_full.mp3": {
+      "sha256": "f7ab5cf8b222e753d73f42922a4283c043ebbdf79b373e3edada11c78d7e41f0",
+      "md5": "5d95a22b067f38addefe880a526633da",
+      "bytes": 239660,
+      "mtimeMs": 1796422061233,
+      "uploadedAt": "2026-12-04T22:17:51.790Z"
+    },
+    "audio/callsigns/josephine-butler_full.mp3": {
+      "sha256": "e062d072e91073b67709fe8ef4f0a95f9e05712b0c42b77905944bc0d1a0f73f",
+      "md5": "0a6976fda7e925258d564997a80750f4",
+      "bytes": 240908,
+      "mtimeMs": 1796421497638,
+      "uploadedAt": "2026-12-04T22:17:51.795Z"
+    },
+    "audio/callsigns/king-aethelstan_full.mp3": {
+      "sha256": "a83e7718d3fbe7babbbf5b860f54b04894f991052c19fd72ac0f9a17a06d036d",
+      "md5": "06b65f62451cef4a9971c9bfff3b22f3",
+      "bytes": 250796,
+      "mtimeMs": 1796422040271,
+      "uploadedAt": "2026-12-04T22:17:51.858Z"
+    },
+    "audio/callsigns/lady-grace-mildmay_full.mp3": {
+      "sha256": "95fc17eeb7cd1f04c8f5c72b688a5129c21937b71ce6e03e285e91f0c7be47f6",
+      "md5": "681b6d86f7691fd83dea2ca4ad19dfb7",
+      "bytes": 287948,
+      "mtimeMs": 1796422075765,
+      "uploadedAt": "2026-12-04T22:17:51.866Z"
+    },
+    "audio/callsigns/lady-six-sky_full.mp3": {
+      "sha256": "fa332798c1f0d3b2be2c33ac5b27e19f8560cff71a0882fbd3dbc5b425b660c2",
+      "md5": "f5b8173ea982896a5df2e33b3465b105",
+      "bytes": 241196,
+      "mtimeMs": 1796422648899,
+      "uploadedAt": "2026-12-04T22:17:51.880Z"
+    },
+    "audio/callsigns/lady-margaret-beaufort_full.mp3": {
+      "sha256": "681e9ca934938af2cb0f9aa0757e8228237dd05a9326eb28234fb147653cee57",
+      "md5": "8c48ca6b27a69d286b9f7ce9a46603af",
+      "bytes": 189644,
+      "mtimeMs": 1796421329913,
+      "uploadedAt": "2026-12-04T22:17:51.887Z"
+    },
+    "audio/callsigns/leonidas-of-sparta_full.mp3": {
+      "sha256": "9a323cf66b24d30e75c574ea6ad8cb80e8c252f314ebdb21ca5a7771598b54f0",
+      "md5": "13f5fd60fdf693824e1ce9e065d42047",
+      "bytes": 251180,
+      "mtimeMs": 1796422626249,
+      "uploadedAt": "2026-12-04T22:17:51.898Z"
+    },
+    "audio/callsigns/learie-constantine_full.mp3": {
+      "sha256": "2d8b4a962c4cc1fa4663a1177c922a856ce5cbb69fed6c6638ee062b834b9431",
+      "md5": "90d359b6f0377654ee9af10fd8624c40",
+      "bytes": 244172,
+      "mtimeMs": 1796422412585,
+      "uploadedAt": "2026-12-04T22:17:51.909Z"
+    },
+    "audio/callsigns/louis-pasteur_full.mp3": {
+      "sha256": "52bd81a69b260a5e29d5b956fb02c6fbca0afd30e7a8af69949dd9ddafeb0e60",
+      "md5": "1a6fbf123c28bcf2cda16bb9105b7071",
+      "bytes": 197708,
+      "mtimeMs": 1796420999474,
+      "uploadedAt": "2026-12-04T22:17:51.929Z"
+    },
+    "audio/callsigns/mairi-chisholm_full.mp3": {
+      "sha256": "d6e51414ca593ffc5059a1a5bd5b806cc7cda4b30f8a6ac7513916d6d35ccc9b",
+      "md5": "b8d20473fcea06ace475a8db45e3d732",
+      "bytes": 238412,
+      "mtimeMs": 1796421145720,
+      "uploadedAt": "2026-12-04T22:17:51.940Z"
+    },
+    "audio/callsigns/mansa-musa_full.mp3": {
+      "sha256": "b101dc1ec7e8ae42a7710bc377477cb8b8da71ff5b2205a7bb2eae406cb805b1",
+      "md5": "635e8c50bb0bf0a71bf5e6973ac9877b",
+      "bytes": 258572,
+      "mtimeMs": 1796422551293,
+      "uploadedAt": "2026-12-04T22:17:51.947Z"
+    },
+    "audio/callsigns/lucius-quinctius-cincinnatus_full.mp3": {
+      "sha256": "81beac354cbb0d68fc885bad5fa7fed0f5ebbce0dec838538982e05ffa90bfb9",
+      "md5": "7f5ae9fc061bab50addd6a92840745f0",
+      "bytes": 273548,
+      "mtimeMs": 1796422633148,
+      "uploadedAt": "2026-12-04T22:17:51.953Z"
+    },
+    "audio/callsigns/lord-burghley_full.mp3": {
+      "sha256": "29f49230030c242a133926e6629218d95afbe4a89c74f6c66467111fa70090cb",
+      "md5": "71569ac390ab169eb27d54a8e982a632",
+      "bytes": 209420,
+      "mtimeMs": 1796421891225,
+      "uploadedAt": "2026-12-04T22:17:51.958Z"
+    },
+    "audio/callsigns/lech-walesa_full.mp3": {
+      "sha256": "97a122421d3293ba691a1f0121be9f1699ce36802b3ccbbfcc3cd8d1321527f8",
+      "md5": "30107cda0cbf4e2c25cfda6499c163b8",
+      "bytes": 270092,
+      "mtimeMs": 1796422565307,
+      "uploadedAt": "2026-12-04T22:17:51.974Z"
+    },
+    "audio/callsigns/little-crow_full.mp3": {
+      "sha256": "82e0e742c019f0211c4ccadfcafa3137910678564be0f46279e42888effdc471",
+      "md5": "4b9ddc9c179ea384a27fedfdc12b36a1",
+      "bytes": 191180,
+      "mtimeMs": 1796421480202,
+      "uploadedAt": "2026-12-04T22:17:51.998Z"
+    },
+    "audio/callsigns/lilian-lenton_full.mp3": {
+      "sha256": "1deae76ce822346840371cdc3c369e8baf38dfe156f1c343ad521759f720e587",
+      "md5": "975c50ebadeb42fb7e68611eed2b6e6d",
+      "bytes": 214988,
+      "mtimeMs": 1796421508994,
+      "uploadedAt": "2026-12-04T22:17:52.011Z"
+    },
+    "audio/callsigns/lucy-hutchinson_full.mp3": {
+      "sha256": "2ee9708d98a977d3960ee4557ce2dd41e1c61a4c87c1976394700f611d5c070d",
+      "md5": "9f773d8a7cea4287028f270488b0e295",
+      "bytes": 252332,
+      "mtimeMs": 1796421337888,
+      "uploadedAt": "2026-12-04T22:17:52.020Z"
+    },
+    "audio/callsigns/manteo-of-croatoan_full.mp3": {
+      "sha256": "46cc8cbb395f967e239c460ce31644ebd17a616ee807aab4873e40644bb53016",
+      "md5": "50f5a68af0fad5363806eba0b219a96d",
+      "bytes": 251948,
+      "mtimeMs": 1796421336495,
+      "uploadedAt": "2026-12-04T22:17:52.025Z"
+    },
+    "audio/callsigns/lord-shaftesbury_full.mp3": {
+      "sha256": "021e32f0b705ea7f545a7bc539d4af0de234b7759965ab818fa90d7fd0829eec",
+      "md5": "d6273f5c8d8b7c0af2031ababe93bcb2",
+      "bytes": 309164,
+      "mtimeMs": 1796422441947,
+      "uploadedAt": "2026-12-04T22:17:52.030Z"
+    },
+    "audio/callsigns/mariam-al-asturlabi_full.mp3": {
+      "sha256": "0d0143d4a16a293ef7d69e6cb042d5a52c9d37cc18225511ec09786f5f0462c1",
+      "md5": "eed4ff489f7ddb64559e42981b80b780",
+      "bytes": 245228,
+      "mtimeMs": 1796421620693,
+      "uploadedAt": "2026-12-04T22:17:52.064Z"
+    },
+    "audio/callsigns/marie-curie_full.mp3": {
+      "sha256": "fc48ced22c4fa95278a78e0a3fc43c4b8fab49448d02620409d1007a1b614fd3",
+      "md5": "28f956d13fd85b31fe7f17999cd75581",
+      "bytes": 235148,
+      "mtimeMs": 1796422079312,
+      "uploadedAt": "2026-12-04T22:17:52.080Z"
+    },
+    "audio/callsigns/margaret-hamilton_full.mp3": {
+      "sha256": "bc2fe04f97e832fbb06c847d1bf418cd83fa206b3c505e75dad232b6598ffd79",
+      "md5": "1bb92b85f87323b3bbf3e117789d9160",
+      "bytes": 226028,
+      "mtimeMs": 1796421606602,
+      "uploadedAt": "2026-12-04T22:17:52.086Z"
+    },
+    "audio/callsigns/marcus-tullius-cicero_full.mp3": {
+      "sha256": "661e2f390daa2d336b6c9c4b5fc807b64f77f976fbc6e63033d185d5f8749ebf",
+      "md5": "36fe4dd624d671b09bf80133dd20bba6",
+      "bytes": 255308,
+      "mtimeMs": 1796421640820,
+      "uploadedAt": "2026-12-04T22:17:52.111Z"
+    },
+    "audio/callsigns/mary-anning_full.mp3": {
+      "sha256": "315cc1102c36308db262273bc80052715e4ad07711a2976df76ef79479017a64",
+      "md5": "0aa94be9cda3cb3158b7e28f951fa538",
+      "bytes": 308108,
+      "mtimeMs": 1796421509874,
+      "uploadedAt": "2026-12-04T22:17:52.118Z"
+    },
+    "audio/callsigns/martin-frobisher_full.mp3": {
+      "sha256": "0b87de2803e84c10d6ea98cbe223cad2bbeb605849e31d17ae702b2118c4a11e",
+      "md5": "b144364ed27ed93c178e4a7c394ed1b3",
+      "bytes": 260108,
+      "mtimeMs": 1796421335161,
+      "uploadedAt": "2026-12-04T22:17:52.124Z"
+    },
+    "audio/callsigns/margery-kempe_full.mp3": {
+      "sha256": "6ba2de7d871f927389e64eb19f42266fb1de200a2e4561d754fad910c4b23934",
+      "md5": "fd487fda8a5512f890439dc111b081cf",
+      "bytes": 225740,
+      "mtimeMs": 1796422306184,
+      "uploadedAt": "2026-12-04T22:17:52.129Z"
+    },
+    "audio/callsigns/mary-fields_full.mp3": {
+      "sha256": "5dfd6293758fab6f0a72d32b8c7ee637ee79673e6cb7b92f48c09a5654ea2a41",
+      "md5": "0120d8c4a6eed9099b0fe68d479c502b",
+      "bytes": 220748,
+      "mtimeMs": 1796421481922,
+      "uploadedAt": "2026-12-04T22:17:52.132Z"
+    },
+    "audio/callsigns/mary-somerville_full.mp3": {
+      "sha256": "5d5ce8994e038d16304f7eca21212f9b200aed82e1af651ca768530b62b7a5d5",
+      "md5": "e94f4b58691da7b53994a59c77a2efa6",
+      "bytes": 311660,
+      "mtimeMs": 1796422437977,
+      "uploadedAt": "2026-12-04T22:17:52.188Z"
+    },
+    "audio/callsigns/mary-jackson_full.mp3": {
+      "sha256": "ac1c88533243b746c7a4866f039f0dcd4d2ecc02225680eacde3e0331a7023e8",
+      "md5": "42c2864aeec328b8c1b7ff39fa72c691",
+      "bytes": 219692,
+      "mtimeMs": 1796422611874,
+      "uploadedAt": "2026-12-04T22:17:52.195Z"
+    },
+    "audio/callsigns/mavis-batey_full.mp3": {
+      "sha256": "8a0016ea2dc2dc191d8e680cf45755e6b8f032c4fc72bcdf2d6f4ee115e2cd59",
+      "md5": "38081b41c00ea7975cc2ca32b1d9c224",
+      "bytes": 253196,
+      "mtimeMs": 1796422068428,
+      "uploadedAt": "2026-12-04T22:17:52.211Z"
+    },
+    "audio/callsigns/mary-prince_full.mp3": {
+      "sha256": "47d5310d93b94629165d415bcfb5444e1898b5e91129553fd1723cb5c4358536",
+      "md5": "64464bfc7c0bdf18c5342e2a6ebfeb99",
+      "bytes": 249452,
+      "mtimeMs": 1796422484055,
+      "uploadedAt": "2026-12-04T22:17:52.231Z"
+    },
+    "audio/callsigns/maurice-wilkins_full.mp3": {
+      "sha256": "2b1ce689f3752f8766cc292ea8d56264c83c508430c0aafde20ba0d573f1dc93",
+      "md5": "006a5a5505a24b18b57c6e096ce783ac",
+      "bytes": 260876,
+      "mtimeMs": 1796421206618,
+      "uploadedAt": "2026-12-04T22:17:52.247Z"
+    },
+    "audio/callsigns/matthew-boulton_full.mp3": {
+      "sha256": "0d3a0f345194e722afbdbe46b4d397a040b8bd7888200a52c8ce84ecd47f8007",
+      "md5": "e933155612def5910906824c10da5799",
+      "bytes": 302924,
+      "mtimeMs": 1796422440491,
+      "uploadedAt": "2026-12-04T22:17:52.260Z"
+    },
+    "audio/callsigns/michael-collins_full.mp3": {
+      "sha256": "3e5dc0e027640f23e4d464b177509891d60b8532106733f21acdad211c4cfa25",
+      "md5": "99d95ba4ef5e0f688001d5f62748f3ec",
+      "bytes": 242348,
+      "mtimeMs": 1796421608223,
+      "uploadedAt": "2026-12-04T22:17:52.265Z"
+    },
+    "audio/callsigns/millicent-fawcett_full.mp3": {
+      "sha256": "5457d61c8ae56c9473418e613fb7f216bbac81d22bb4d78bc3d9db806a93611d",
+      "md5": "ec1c7300d76ffd1f7b1258319946cc5a",
+      "bytes": 241676,
+      "mtimeMs": 1796421506424,
+      "uploadedAt": "2026-12-04T22:17:52.275Z"
+    },
+    "audio/callsigns/neil-armstrong_full.mp3": {
+      "sha256": "4bda976083552f9cc43e1226501e6034f6c2ac3aa9d3cc61a15927a164d7322a",
+      "md5": "c427d6c2990501c593de1901e71a47ad",
+      "bytes": 201356,
+      "mtimeMs": 1796421607663,
+      "uploadedAt": "2026-12-04T22:17:52.336Z"
+    },
+    "audio/callsigns/mary-seacole_full.mp3": {
+      "sha256": "f8504be7d2e4ca285de3b70b4d7986a0864fd04f5a7ca8af944b1febb2f5d85f",
+      "md5": "5191c01653d77fe33f937e2ccab81951",
+      "bytes": 204908,
+      "mtimeMs": 1796420999976,
+      "uploadedAt": "2026-12-04T22:17:52.340Z"
+    },
+    "audio/callsigns/nat-love_full.mp3": {
+      "sha256": "5223693572360ed2f3f3ac1bf23aceae327ee9cf871bd4df03fadba53cb1362c",
+      "md5": "fd5605d2f99571c030018b0dad9b8e72",
+      "bytes": 231500,
+      "mtimeMs": 1796422482005,
+      "uploadedAt": "2026-12-04T22:17:52.345Z"
+    },
+    "audio/callsigns/mir-dast_full.mp3": {
+      "sha256": "07e11298efe1445eb369da1f94f574a96e9840788cf11ca6b79e52d64b755cd5",
+      "md5": "6ed4d7069c201bb7980411d55738af91",
+      "bytes": 226508,
+      "mtimeMs": 1796421146362,
+      "uploadedAt": "2026-12-04T22:17:52.351Z"
+    },
+    "audio/callsigns/michael-faraday_full.mp3": {
+      "sha256": "7c499ddf96646ea0805b7aa348f0271f0ab8200fa959720d89ba7dee3044ea53",
+      "md5": "7b1dce293d42e4eab8a1d49c253adb75",
+      "bytes": 325964,
+      "mtimeMs": 1796422439608,
+      "uploadedAt": "2026-12-04T22:17:52.359Z"
+    },
+    "audio/callsigns/minnijean-brown_full.mp3": {
+      "sha256": "001db620c6dfebe9f6d45fac521adce238d51a35eac44fa39adbe339b8ceb1e7",
+      "md5": "c556f9d8a6cede9ebc9328a27b9be516",
+      "bytes": 233900,
+      "mtimeMs": 1796422464984,
+      "uploadedAt": "2026-12-04T22:17:52.364Z"
+    },
+    "audio/callsigns/nancy-wake_full.mp3": {
+      "sha256": "8b5ea2d1097d981a1d7a8671ee2c564900f91580c427dd85d390578f623f136a",
+      "md5": "f3a94f184d23d75904b5cbea8edcbefa",
+      "bytes": 229868,
+      "mtimeMs": 1796422069577,
+      "uploadedAt": "2026-12-04T22:17:52.372Z"
+    },
+    "audio/callsigns/nicholas-culpeper_full.mp3": {
+      "sha256": "134e2e4e78e64c7654d132e7b56781a7360e267130274beacd97da0b5b894c86",
+      "md5": "d45c90e8622fe0e122b3bcbd4f677eff",
+      "bytes": 263852,
+      "mtimeMs": 1796422076438,
+      "uploadedAt": "2026-12-04T22:17:52.377Z"
+    },
+    "audio/callsigns/oba-ewuare-of-benin_full.mp3": {
+      "sha256": "09e5cb4562edf1effcbe497d03a32ec20dbab8a77582db5388edaad8f47fbac5",
+      "md5": "cbe3135b70eed738707eb9177b000d01",
+      "bytes": 231116,
+      "mtimeMs": 1796421621269,
+      "uploadedAt": "2026-12-04T22:17:52.383Z"
+    },
+    "audio/callsigns/nicholas-hilliard_full.mp3": {
+      "sha256": "b780be51c1bbf828cbf21e5beb34e415f4acacc2f0b8ec768ca44488a2c0380e",
+      "md5": "2a29e8531eaedbc89d558c21ffe64616",
+      "bytes": 211820,
+      "mtimeMs": 1796421334529,
+      "uploadedAt": "2026-12-04T22:17:52.389Z"
+    },
+    "audio/callsigns/odette-hallowes_full.mp3": {
+      "sha256": "ac84ec5a1ba1f80ff2356f36e712fe09bdfba62123f9921c3b3628ee9b6ffef3",
+      "md5": "79cbbf14cb948aa39a482d869c5a4c9e",
+      "bytes": 227468,
+      "mtimeMs": 1796421201518,
+      "uploadedAt": "2026-12-04T22:17:52.399Z"
+    },
+    "audio/callsigns/olaudah-equiano_full.mp3": {
+      "sha256": "45ab62d3d36d077aea55acc1c6b6bea5565f995e19235bb34b2619b4a1d661a4",
+      "md5": "8883182323dec50788676ac98f42c5f8",
+      "bytes": 214220,
+      "mtimeMs": 1796421026394,
+      "uploadedAt": "2026-12-04T22:17:52.427Z"
+    },
+    "audio/callsigns/octavia-hill_full.mp3": {
+      "sha256": "18e9f1c01037279ada84c5908279e98c5de1e739dd867f593d6f4d942dd6f04c",
+      "md5": "5927032e9ff35208a75fc72800262a40",
+      "bytes": 239372,
+      "mtimeMs": 1796422409458,
+      "uploadedAt": "2026-12-04T22:17:52.433Z"
+    },
+    "audio/callsigns/olive-morris_full.mp3": {
+      "sha256": "893f1761c1a07111dc9ee47ff3ba7bd1f90a7294f2d0f8be3137fae86c85cb81",
+      "md5": "fd52ff0bb98e1f67bace67f6f20d7c83",
+      "bytes": 224588,
+      "mtimeMs": 1796421502252,
+      "uploadedAt": "2026-12-04T22:17:52.447Z"
+    },
+    "audio/callsigns/noel-chavasse_full.mp3": {
+      "sha256": "753b0f2b7121255d3d7e3be149d11f23145c06dbb6a3f17b9a6fa1d2b6e3b883",
+      "md5": "599860418f8384427a66cb99f9d50998",
+      "bytes": 194540,
+      "mtimeMs": 1796421142618,
+      "uploadedAt": "2026-12-04T22:17:52.456Z"
+    },
+    "audio/callsigns/orderic-vitalis_full.mp3": {
+      "sha256": "2ebf7fea09717ae025340e5c25da38d7633351e78cefcefd9de9b47d5bdaaa29",
+      "md5": "8e75118cc4fc8bdc288aba16655be5dc",
+      "bytes": 244076,
+      "mtimeMs": 1796422289542,
+      "uploadedAt": "2026-12-04T22:17:52.476Z"
+    },
+    "audio/callsigns/owain-glyndwr_full.mp3": {
+      "sha256": "3beb2f8aed62dfad291cfc4e98282b5d1c3ca65ae482ffd1f3a86267c5e0d7af",
+      "md5": "020f1c580b02a3acac9a7f671d7ea4ee",
+      "bytes": 230348,
+      "mtimeMs": 1796422248925,
+      "uploadedAt": "2026-12-04T22:17:52.481Z"
+    },
+    "audio/callsigns/ottobah-cugoano_full.mp3": {
+      "sha256": "5c9b6955702fc39ace124d33ac5ef9aa3e849af0b2151bebb4e1b7088a226d7a",
+      "md5": "f623f51246ba2522d2d83b7c900f010d",
+      "bytes": 218732,
+      "mtimeMs": 1796421483855,
+      "uploadedAt": "2026-12-04T22:17:52.514Z"
+    },
+    "audio/callsigns/paul-stephenson_full.mp3": {
+      "sha256": "ade9f71a86348701595e1c46687e114f2f2bec64b50cad0e15beb3ee8f533de3",
+      "md5": "dd763e5347b4f11efdd3b111caf7e8e4",
+      "bytes": 237356,
+      "mtimeMs": 1796421501200,
+      "uploadedAt": "2026-12-04T22:17:52.526Z"
+    },
+    "audio/callsigns/pericles-of-athens_full.mp3": {
+      "sha256": "381cc63e47b4d0a6c672a069fa3c7b83afa79c48fa64ce85839de68a4a2e9961",
+      "md5": "be9e0b2aa953f519d50762acfaa7739e",
+      "bytes": 223820,
+      "mtimeMs": 1796422623269,
+      "uploadedAt": "2026-12-04T22:17:52.533Z"
+    },
+    "audio/callsigns/pakal-the-great_full.mp3": {
+      "sha256": "810df5f40bb6b61520944367a6d53c7b0d463148bb3008c5a55d416bfc26766e",
+      "md5": "4bc72116533ccccf1754ca65ae45c4dd",
+      "bytes": 247628,
+      "mtimeMs": 1796421621819,
+      "uploadedAt": "2026-12-04T22:17:52.545Z"
+    },
+    "audio/callsigns/phillis-wheatley_full.mp3": {
+      "sha256": "1082c69a88e9a68f88740d044e0746074c058871960491743d1f71fec06c0124",
+      "md5": "78f05ba8b5eeeda609b510f8bfac3953",
+      "bytes": 235628,
+      "mtimeMs": 1796422484679,
+      "uploadedAt": "2026-12-04T22:17:52.552Z"
+    },
+    "audio/callsigns/queen-elizabeth-i_full.mp3": {
+      "sha256": "0cd9631050ba0b47d3c46ffd04916f7fb5580f3263a23ea96111539b37cb3152",
+      "md5": "f10549122dbf881c0c2ab9b6951ad248",
+      "bytes": 236204,
+      "mtimeMs": 1796422261898,
+      "uploadedAt": "2026-12-04T22:17:52.558Z"
+    },
+    "audio/callsigns/patrick-steptoe_full.mp3": {
+      "sha256": "40b56fd9e47cb9d3f2ab8b25aab3489969fd6da546f98915155292c1a0a9d4f4",
+      "md5": "fdfeccd04bb3b59f2d707c9a86d65cb4",
+      "bytes": 302732,
+      "mtimeMs": 1796422035986,
+      "uploadedAt": "2026-12-04T22:17:52.573Z"
+    },
+    "audio/callsigns/queen-idia-of-benin_full.mp3": {
+      "sha256": "09de20562c512997d0d2168c352463282569803a925105e244ecada3289163af",
+      "md5": "f19699574dae50a6572db3505fee68dd",
+      "bytes": 233804,
+      "mtimeMs": 1796422647863,
+      "uploadedAt": "2026-12-04T22:17:52.579Z"
+    },
+    "audio/callsigns/queen-emma-of-normandy_full.mp3": {
+      "sha256": "265050f906522f7035f319cb1733e5278e130ae40b7a0c3e317e6ad4c83e7ee0",
+      "md5": "12fcfb3be85d0db416c9f11f9d006ee4",
+      "bytes": 266828,
+      "mtimeMs": 1796422280308,
+      "uploadedAt": "2026-12-04T22:17:52.585Z"
+    },
+    "audio/callsigns/queen-atossa_full.mp3": {
+      "sha256": "c0f92c5b874d1e8e9a799ca2ee106159be40aa410144b562a7c70596cafff2f5",
+      "md5": "316bcb53d854a2b832256202c2b2dcf3",
+      "bytes": 225164,
+      "mtimeMs": 1796422619338,
+      "uploadedAt": "2026-12-04T22:17:52.592Z"
+    },
+    "audio/callsigns/paul-ehrlich_full.mp3": {
+      "sha256": "0b373e17eb85b9d08616812ed6ed99655ea551c2991b4295edf400216ba7180c",
+      "md5": "e5bf9b18448c1737de41e141dad9a750",
+      "bytes": 246956,
+      "mtimeMs": 1796422078169,
+      "uploadedAt": "2026-12-04T22:17:52.612Z"
+    },
+    "audio/callsigns/queen-nanny_full.mp3": {
+      "sha256": "f6c7ec9a2e87e8c4ab4faff6f1f4f833d5b0276512ae22e1bfe2881ebefdd16b",
+      "md5": "c3b7995e1bcd667f03201a974a8887b8",
+      "bytes": 232748,
+      "mtimeMs": 1796421881777,
+      "uploadedAt": "2026-12-04T22:17:52.616Z"
+    },
+    "audio/callsigns/ralph-lane_full.mp3": {
+      "sha256": "2f766af5b5871fc0c5097fa363e9e7a206336beae838d99dd655873eff14f658",
+      "md5": "a03ab249b10d4af32c95aa6d126bac60",
+      "bytes": 257996,
+      "mtimeMs": 1796421335858,
+      "uploadedAt": "2026-12-04T22:17:52.628Z"
+    },
+    "audio/callsigns/raoul-wallenberg_full.mp3": {
+      "sha256": "1170b0af19fe5e6e89613e732efd42aae9f887b00dbbd1457ff064bb069bb4b8",
+      "md5": "a20d5157632bb4b2ebc145bb85761c3a",
+      "bytes": 250988,
+      "mtimeMs": 1796422070670,
+      "uploadedAt": "2026-12-04T22:17:52.680Z"
+    },
+    "audio/callsigns/raja-ram-mohan-roy_full.mp3": {
+      "sha256": "8c0f7e193ea0ddcdd90afaa3bcb4d8a8f62ea97130ff3292d8a70d60b8046889",
+      "md5": "9a9f153234f5fc5f33caaf116f0d31ce",
+      "bytes": 256652,
+      "mtimeMs": 1796422544489,
+      "uploadedAt": "2026-12-04T22:17:52.685Z"
+    },
+    "audio/callsigns/ralph-bunche_full.mp3": {
+      "sha256": "e9c8f44f3e9e80bd8fd41ed61d46972dfc1570154ff8bd20df8557058816a044",
+      "md5": "d4834d02a9751e63836dcd7974c65a77",
+      "bytes": 228044,
+      "mtimeMs": 1796421595702,
+      "uploadedAt": "2026-12-04T22:17:52.691Z"
+    },
+    "audio/callsigns/red-cloud_full.mp3": {
+      "sha256": "b105d9720c54386cbe67d73544282e2284b6d33895fe255eda1be4e972095154",
+      "md5": "6c796a8678b7f75ce6395463a414bbdb",
+      "bytes": 215468,
+      "mtimeMs": 1796421479118,
+      "uploadedAt": "2026-12-04T22:17:52.698Z"
+    },
+    "audio/callsigns/richard-hakluyt_full.mp3": {
+      "sha256": "3ad8eafae806e84933a5ece2485f53a5b74ed4685953c1edf454e3de2f2613e0",
+      "md5": "72cf6bf09783256afe80f7f3b2bff7c8",
+      "bytes": 277004,
+      "mtimeMs": 1796422330128,
+      "uploadedAt": "2026-12-04T22:17:52.705Z"
+    },
+    "audio/callsigns/richard-overton_full.mp3": {
+      "sha256": "f442c39f64708bf24bb98eae49f8920b339a31997881d7750a881e814b0c1b72",
+      "md5": "67098f09fbd0cce171fa313da280ab88",
+      "bytes": 247628,
+      "mtimeMs": 1796421340655,
+      "uploadedAt": "2026-12-04T22:17:52.720Z"
+    },
+    "audio/callsigns/robert-hooke_full.mp3": {
+      "sha256": "f316df73bfaf6ef2fb8e5e93844f02d6d7bfc18bbab0c64d1cdebfd5d0607598",
+      "md5": "7849c08dad73221ced4cbdb25e47027b",
+      "bytes": 236300,
+      "mtimeMs": 1796422234262,
+      "uploadedAt": "2026-12-04T22:17:52.738Z"
+    },
+    "audio/callsigns/robert-owen_full.mp3": {
+      "sha256": "663ba6532f5a9c5a81c705d0e795a51c16a533064918afbb55db4a78e67c2733",
+      "md5": "6968284870a86a323bc6d231bd0b8f69",
+      "bytes": 276140,
+      "mtimeMs": 1796421513115,
+      "uploadedAt": "2026-12-04T22:17:52.754Z"
+    },
+    "audio/callsigns/robert-boyle_full.mp3": {
+      "sha256": "7e9d24d8316ec2ad7542bdd335b143dc2dbe20d43e65a96e95ce1fee78155192",
+      "md5": "cba4ef854072be650bf922bb8f4ee8fa",
+      "bytes": 235628,
+      "mtimeMs": 1796421342410,
+      "uploadedAt": "2026-12-04T22:17:52.765Z"
+    },
+    "audio/callsigns/robert-stephenson_full.mp3": {
+      "sha256": "a61cb7edfca26d24e0a16be709ff838c1a7198935d9e9f131a100d65eb5cc07c",
+      "md5": "85f8373e0aec7e07ffc24829b61d663c",
+      "bytes": 266732,
+      "mtimeMs": 1796421511224,
+      "uploadedAt": "2026-12-04T22:17:52.771Z"
+    },
+    "audio/callsigns/robert-dudley_full.mp3": {
+      "sha256": "a244c7c869e51dd474bbdad172a9de05846c9375b1aa1e3a2407d6c628f40402",
+      "md5": "66e1b27bdf2720a4375d0146005a4baf",
+      "bytes": 243404,
+      "mtimeMs": 1796421012496,
+      "uploadedAt": "2026-12-04T22:17:52.777Z"
+    },
+    "audio/callsigns/robert-the-bruce_full.mp3": {
+      "sha256": "b04c8415fcb2d95458af791ff9e6d0f7790e87b6817e506f2fc0e7744b6b4298",
+      "md5": "e30698023a3f850b6f6d180b3514d239",
+      "bytes": 206156,
+      "mtimeMs": 1796421324745,
+      "uploadedAt": "2026-12-04T22:17:52.783Z"
+    },
+    "audio/callsigns/roger-bacon_full.mp3": {
+      "sha256": "d64216a319446b534b1c34fecb010d2b8bc2b12cb4c5397074abf5ef0084269a",
+      "md5": "a2e320b889d313878b98409255c709af",
+      "bytes": 232268,
+      "mtimeMs": 1796422300431,
+      "uploadedAt": "2026-12-04T22:17:52.789Z"
+    },
+    "audio/callsigns/robert-koch_full.mp3": {
+      "sha256": "e6341037a7a3738723876434f8af87d1d7f7fadf5eec90284e55e8218ad140be",
+      "md5": "411e788e67cb43ed7b9f281e4eb7be05",
+      "bytes": 217388,
+      "mtimeMs": 1796421889259,
+      "uploadedAt": "2026-12-04T22:17:52.795Z"
+    },
+    "audio/callsigns/robert-grosseteste_full.mp3": {
+      "sha256": "b71778b37fb0b53ab481fad60c54f5e0069e812d0c257990c8f0a5b6655b7a8f",
+      "md5": "78a0d9a21110a3775b4b59b8f83d935a",
+      "bytes": 205580,
+      "mtimeMs": 1796421356937,
+      "uploadedAt": "2026-12-04T22:17:52.804Z"
+    },
+    "audio/callsigns/rosa-parks_full.mp3": {
+      "sha256": "92798e9a04a32ee41d83fd7bc5323f9d5ff89c137950a68ccade0618fc459422",
+      "md5": "8ee68b9628a436da49706ad4e3037220",
+      "bytes": 226796,
+      "mtimeMs": 1796421014722,
+      "uploadedAt": "2026-12-04T22:17:52.827Z"
+    },
+    "audio/callsigns/rosalind-franklin_full.mp3": {
+      "sha256": "929b3a922b6b9dde08990d26a786d647a58cb940811bc4333cffd2b0a8adee35",
+      "md5": "5c0d6aa71954ce4536096e12607b2930",
+      "bytes": 216428,
+      "mtimeMs": 1796421038054,
+      "uploadedAt": "2026-12-04T22:17:52.837Z"
+    },
+    "audio/callsigns/roy-hackett_full.mp3": {
+      "sha256": "158edd2be26d81279771939268fc262439223e5b86b38bd0193aa404839ae944",
+      "md5": "163324e6ad3feba7ed53cf5b4b5618fa",
+      "bytes": 212876,
+      "mtimeMs": 1796422413146,
+      "uploadedAt": "2026-12-04T22:17:52.882Z"
+    },
+    "audio/callsigns/ruby-bridges_full.mp3": {
+      "sha256": "f81a6470993888f4fabc405e764828cc7b5ecbe0d3bfac633a1424b5bd4860e1",
+      "md5": "fd945b3bd453537ab8d99df6083d2454",
+      "bytes": 230732,
+      "mtimeMs": 1796422464441,
+      "uploadedAt": "2026-12-04T22:17:52.887Z"
+    },
+    "audio/callsigns/sahachiro-hata_full.mp3": {
+      "sha256": "1a85bacf8c116240f1c4ecb646479f587556e0426771c0d06856cfb93be7a0a9",
+      "md5": "e7a3cc3f9b7d1b7a82c6448af6e5da0f",
+      "bytes": 228620,
+      "mtimeMs": 1796421194079,
+      "uploadedAt": "2026-12-04T22:17:52.903Z"
+    },
+    "audio/callsigns/saint-anselm_full.mp3": {
+      "sha256": "f0b83d90dfedfed0290bb081b4f5f1850dfb141716ebd94d4dc060492ba42402",
+      "md5": "e4fe7b5e9282597bb4675d6ce350f93c",
+      "bytes": 249452,
+      "mtimeMs": 1796421354341,
+      "uploadedAt": "2026-12-04T22:17:52.908Z"
+    },
+    "audio/callsigns/sally-ride_full.mp3": {
+      "sha256": "d068ff00a4fdd7d5175bb76f00377aedceec7a8511ea546a6f066a7a62a3d5c8",
+      "md5": "8dc22bebc568ebb6f016bbc08043c0d9",
+      "bytes": 252428,
+      "mtimeMs": 1796422617133,
+      "uploadedAt": "2026-12-04T22:17:52.917Z"
+    },
+    "audio/callsigns/sacagawea_full.mp3": {
+      "sha256": "885fce4eeabccdb2e8b886c451190cdf6c3ac40490bb1a6a56b383f72b61c489",
+      "md5": "83401b29a97899a1cb4700fb93e076f3",
+      "bytes": 228908,
+      "mtimeMs": 1796422479255,
+      "uploadedAt": "2026-12-04T22:17:52.924Z"
+    },
+    "audio/callsigns/samuel-pepys_full.mp3": {
+      "sha256": "7e64156fafeb7342b6967ec405183bb30bd88f8d08a17bfaef52b3a5588ce663",
+      "md5": "4059379776707b5f181d022b2b0d056a",
+      "bytes": 251660,
+      "mtimeMs": 1796421341194,
+      "uploadedAt": "2026-12-04T22:17:52.933Z"
+    },
+    "audio/callsigns/sarojini-naidu_full.mp3": {
+      "sha256": "8be0bd40e40e6653b062374296122d103e69db4399e5c99520a4f92433d8578d",
+      "md5": "764de1d1ad35c2e0fc5739957748f321",
+      "bytes": 250316,
+      "mtimeMs": 1796421593275,
+      "uploadedAt": "2026-12-04T22:17:52.940Z"
+    },
+    "audio/callsigns/septima-clark_full.mp3": {
+      "sha256": "6f2fcd611301c10029b0bd5f48167a08e8dea5e51900022eb5246bdcf4ecac50",
+      "md5": "bafc4254b9f292b933947ec5bdbd6cdc",
+      "bytes": 221516,
+      "mtimeMs": 1796421468498,
+      "uploadedAt": "2026-12-04T22:17:52.953Z"
+    },
+    "audio/callsigns/sam-king_full.mp3": {
+      "sha256": "ab5bb485b7165050dbd933411a85bd2ce0225b158ef933b23d602508765d78f2",
+      "md5": "84a19aeb00b62f0690ff99d42cf14650",
+      "bytes": 244844,
+      "mtimeMs": 1796422412036,
+      "uploadedAt": "2026-12-04T22:17:52.976Z"
+    },
+    "audio/callsigns/septimius-severus_full.mp3": {
+      "sha256": "71f78235add7ff29c2a327c219af06acd6736588f7071010f5bac08f139920cc",
+      "md5": "36df33b1dec9c0ceeaf2ce083a7968b5",
+      "bytes": 267692,
+      "mtimeMs": 1796422637036,
+      "uploadedAt": "2026-12-04T22:17:52.982Z"
+    },
+    "audio/callsigns/scipio-africanus_full.mp3": {
+      "sha256": "07e002c70e8a306e670b649e7e089558fd6453aa532da456265cb592d1c31fd1",
+      "md5": "28133c8177288f4a424a140cd5787649",
+      "bytes": 296588,
+      "mtimeMs": 1796421640253,
+      "uploadedAt": "2026-12-04T22:17:52.988Z"
+    },
+    "audio/callsigns/sarah-winnemucca_full.mp3": {
+      "sha256": "4b43a42fb6f2e46ad53e541f8adbdb8b333248271284930a2e72cb013f494b07",
+      "md5": "182750712da723a2463b98a5d914eff2",
+      "bytes": 202508,
+      "mtimeMs": 1796421480720,
+      "uploadedAt": "2026-12-04T22:17:52.994Z"
+    },
+    "audio/callsigns/shirley-chisholm_full.mp3": {
+      "sha256": "447ef7133cd63c22a4fb47926b22ca95d70005b12a35080d45412d6177d2bdb6",
+      "md5": "59262cc1972c58097eaf885251223d6a",
+      "bytes": 237068,
+      "mtimeMs": 1796421477662,
+      "uploadedAt": "2026-12-04T22:17:53.000Z"
+    },
+    "audio/callsigns/seebohm-rowntree_full.mp3": {
+      "sha256": "2eda00bc0756ca9cbe5f9c0e55877d98f14142cbf963e0ea6ec495ee1a6eb6a3",
+      "md5": "580020575116ae77013e891de844455d",
+      "bytes": 238700,
+      "mtimeMs": 1796422410235,
+      "uploadedAt": "2026-12-04T22:17:53.005Z"
+    },
+    "audio/callsigns/siegfried-sassoon_full.mp3": {
+      "sha256": "dcf19ab652cb213dc33c0143e5e6bb2bf2ceec230be8cdce2948b1ebdca0cc04",
+      "md5": "686771f1d89c84eda50151ec36c1815b",
+      "bytes": 238028,
+      "mtimeMs": 1796422058983,
+      "uploadedAt": "2026-12-04T22:17:53.041Z"
+    },
+    "audio/callsigns/sir-isaac-newton_full.mp3": {
+      "sha256": "949abbbdc1c168bc884a63b5b149fca06c1ca66f2e38cf1c65e8802a9282d98b",
+      "md5": "1e311695953c2644e556832a0e5ccda7",
+      "bytes": 263852,
+      "mtimeMs": 1796422234845,
+      "uploadedAt": "2026-12-04T22:17:53.104Z"
+    },
+    "audio/callsigns/sir-thomas-fairfax_full.mp3": {
+      "sha256": "06472ee3ed651c81f31ae89c992e74f8a2503b522571888c378d1971a3ce65b2",
+      "md5": "64ceb6bbc903222cd8403a7c6b204994",
+      "bytes": 265388,
+      "mtimeMs": 1796422333368,
+      "uploadedAt": "2026-12-04T22:17:53.111Z"
+    },
+    "audio/callsigns/sir-nicholas-winton_full.mp3": {
+      "sha256": "0d081607c4fcbf0957e4cb1cafce2ac4dcb54c31670e39c67470ac05e89c62bb",
+      "md5": "d685057100e11766d1c875b23ed9fc87",
+      "bytes": 263564,
+      "mtimeMs": 1796422070152,
+      "uploadedAt": "2026-12-04T22:17:53.118Z"
+    },
+    "audio/callsigns/sir-christopher-wren_full.mp3": {
+      "sha256": "42a310276c592eea5f1549ec2e8962561959ec3969457fd63aa8d8bd8cc0858f",
+      "md5": "ff61790d2870cc542c67ab6a57520b54",
+      "bytes": 243404,
+      "mtimeMs": 1796421341785,
+      "uploadedAt": "2026-12-04T22:17:53.123Z"
+    },
+    "audio/callsigns/socrates-of-athens_full.mp3": {
+      "sha256": "c8cdbcf6cb3800533eb8c1541f19bdc96469f9fe9837a0607b04d7a0515adc90",
+      "md5": "5c6f64814c1fa63bb92ea2a0eaafb89c",
+      "bytes": 283148,
+      "mtimeMs": 1796422627324,
+      "uploadedAt": "2026-12-04T22:17:53.130Z"
+    },
+    "audio/callsigns/sophia-duleep-singh_full.mp3": {
+      "sha256": "b61159b34f411c8778c821b7c1f68339a3dc910d6ae145d9e058cf7d70f57359",
+      "md5": "a1154b95b56fbfa2e8e59ff660b64dbb",
+      "bytes": 212972,
+      "mtimeMs": 1796421507705,
+      "uploadedAt": "2026-12-04T22:17:53.135Z"
+    },
+    "audio/callsigns/sir-robert-peel_full.mp3": {
+      "sha256": "865754bfe03c65cddb0e07190128922396ba805542a554bfdea9b248b0c6bc5e",
+      "md5": "6dca76a09ddf62e015be07f02a86ac42",
+      "bytes": 201548,
+      "mtimeMs": 1796422239660,
+      "uploadedAt": "2026-12-04T22:17:53.147Z"
+    },
+    "audio/callsigns/sir-francis-drake_full.mp3": {
+      "sha256": "411ba3e04e3fe8cec6e21f10fe31a891e82f6429133724ce3bfbc3369b1f40c3",
+      "md5": "476a476a9504d9121cb428f4c50f214a",
+      "bytes": 201164,
+      "mtimeMs": 1796420996455,
+      "uploadedAt": "2026-12-04T22:17:53.153Z"
+    },
+    "audio/callsigns/sitting-bull_full.mp3": {
+      "sha256": "4b618d7e6f74e78a025dbc46f7517ca1c92fafbf8eeb4d10e61f765bccc53959",
+      "md5": "d21efdc10be4363aba93781b73c048f2",
+      "bytes": 230828,
+      "mtimeMs": 1796422477752,
+      "uploadedAt": "2026-12-04T22:17:53.158Z"
+    },
+    "audio/callsigns/simon-de-montfort_full.mp3": {
+      "sha256": "11d514035e1ecfcbd56b0addc2b611f5c56a74e3457d55d1ce52f5764da69acd",
+      "md5": "d5320aa5cffa0960f5585e8f01d91b85",
+      "bytes": 185324,
+      "mtimeMs": 1796421356526,
+      "uploadedAt": "2026-12-04T22:17:53.165Z"
+    },
+    "audio/callsigns/sophia-jex-blake_full.mp3": {
+      "sha256": "2024ffc9fa536da007f316ef88aa61abd3344e47983512ae3d92f36842b4ebe0",
+      "md5": "231ed58ef4ed5488aab4cd3ebaf63df0",
+      "bytes": 248108,
+      "mtimeMs": 1796422077582,
+      "uploadedAt": "2026-12-04T22:17:53.170Z"
+    },
+    "audio/callsigns/solon-of-athens_full.mp3": {
+      "sha256": "1e24d2a98038b705099f77274c110c46c43ea73edc269c96258802b362cd619c",
+      "md5": "673d8c9e1683617fc04f01c215d96694",
+      "bytes": 251468,
+      "mtimeMs": 1796422621583,
+      "uploadedAt": "2026-12-04T22:17:53.176Z"
+    },
+    "audio/callsigns/sojourner-truth_full.mp3": {
+      "sha256": "5efe2002775ad5d62ae1f264089a960b827cf5ab4b2be41dd5bd8142098f8056",
+      "md5": "70bd04594d66dceaae9257b1077a8c25",
+      "bytes": 210764,
+      "mtimeMs": 1796421464736,
+      "uploadedAt": "2026-12-04T22:17:53.185Z"
+    },
+    "audio/callsigns/stephen-langton_full.mp3": {
+      "sha256": "3a2391e727fc913313ae7996635703d75ab2f6240623f7cd884822031a8bdc4d",
+      "md5": "3ac9d279b84e7cfb359729684b2212bf",
+      "bytes": 200300,
+      "mtimeMs": 1796421355999,
+      "uploadedAt": "2026-12-04T22:17:53.197Z"
+    },
+    "audio/callsigns/sundiata-keita_full.mp3": {
+      "sha256": "48760c298ba42aa4e2491c6db9a9ace26712a1b171610351b5385599e53f7adc",
+      "md5": "d5f5fdd38b257d57905479c1aab32bd6",
+      "bytes": 241388,
+      "mtimeMs": 1796421594344,
+      "uploadedAt": "2026-12-04T22:17:53.202Z"
+    },
+    "audio/callsigns/sir-walter-raleigh_full.mp3": {
+      "sha256": "3e6d91dd968d617e7448c2b214a7ea26603803aada72bd21caf997c382a88422",
+      "md5": "b837e4387b4f8e20f9734d62a129df46",
+      "bytes": 196844,
+      "mtimeMs": 1796421001242,
+      "uploadedAt": "2026-12-04T22:17:53.269Z"
+    },
+    "audio/callsigns/the-agincourt-longbowman_full.mp3": {
+      "sha256": "0e19d2a8ee33bc21f88692244881f533c10404e140329056adea995119a16f33",
+      "md5": "ba589c114a6b5e4bf5489de7fe992265",
+      "bytes": 221708,
+      "mtimeMs": 1796422253667,
+      "uploadedAt": "2026-12-04T22:17:53.274Z"
+    },
+    "audio/callsigns/sylvia-pankhurst_full.mp3": {
+      "sha256": "f2424e368c64b313c879d31050a23d16fffd4c594ad7c464cf1ab9eb5222107c",
+      "md5": "8f6d6a3946dda3971cf8561ca6d0f4a7",
+      "bytes": 206348,
+      "mtimeMs": 1796421506983,
+      "uploadedAt": "2026-12-04T22:17:53.301Z"
+    },
+    "audio/callsigns/the-apollo-flight-director_full.mp3": {
+      "sha256": "266395a000f58af939a5004d80614315e59c860d9adaaf2661b646dbed21cff6",
+      "md5": "f6ed1778ec7f453e75d02e58993a64ec",
+      "bytes": 243788,
+      "mtimeMs": 1796422652176,
+      "uploadedAt": "2026-12-04T22:17:53.305Z"
+    },
+    "audio/callsigns/suzette-la-flesche_full.mp3": {
+      "sha256": "d86dff75d2e02e5c4a929d94bc4ab8cdd9c5b82a6bfe97c45dc7dcdbad38abbb",
+      "md5": "3f8d0df2f92d2be67d0680e7602edc8a",
+      "bytes": 240908,
+      "mtimeMs": 1796422480255,
+      "uploadedAt": "2026-12-04T22:17:53.311Z"
+    },
+    "audio/callsigns/the-abbey-illuminator_full.mp3": {
+      "sha256": "ccc3debcade54834e190da5a8b8e258c501ea39219169e0006ba7c554b675e3c",
+      "md5": "1fa8f8a81e07c30b6f66cb55c51ee38b",
+      "bytes": 235820,
+      "mtimeMs": 1796421033080,
+      "uploadedAt": "2026-12-04T22:17:53.315Z"
+    },
+    "audio/callsigns/the-athenian-trireme-trierarch_full.mp3": {
+      "sha256": "dd3ea5020e1c0e839379d2d0f878deb122b1ac684feaa76406f7e6efd3b9cefa",
+      "md5": "39c4ad0237541d74370c93da2bbd1fb3",
+      "bytes": 229868,
+      "mtimeMs": 1796421622879,
+      "uploadedAt": "2026-12-04T22:17:53.319Z"
+    },
+    "audio/callsigns/the-admiralty-surveyor_full.mp3": {
+      "sha256": "5f0630cd6d08c0895753a83be6ca088f41c0a5d8d8e89594706416ab656ae119",
+      "md5": "d1b0047a286ab53e98873bb9612cc5f8",
+      "bytes": 194540,
+      "mtimeMs": 1796421025581,
+      "uploadedAt": "2026-12-04T22:17:53.323Z"
+    },
+    "audio/callsigns/the-abolitionist-envoy_full.mp3": {
+      "sha256": "0c4b67e440c33fa997bb446e29ebffa174e3340f6ddc722b69e6f540d6ec7c68",
+      "md5": "bc66125074c033ee78e5d7914e8e0376",
+      "bytes": 210764,
+      "mtimeMs": 1796421876481,
+      "uploadedAt": "2026-12-04T22:17:53.330Z"
+    },
+    "audio/callsigns/susan-la-flesche-picotte_full.mp3": {
+      "sha256": "f92d24989e44aa8b976fad081ef40d72bf9233d40353f1047aa49a88f35797e3",
+      "md5": "eba2d3443bf195b71d6e00ad6b33edc0",
+      "bytes": 251564,
+      "mtimeMs": 1796421481337,
+      "uploadedAt": "2026-12-04T22:17:53.342Z"
+    },
+    "audio/callsigns/the-bar-lev-defender_full.mp3": {
+      "sha256": "f29167d6b24a41476df30804355c3495ab9726846b724b399410fc772c38b672",
+      "md5": "6230a3729d403d8279f9cf2c5005b279",
+      "bytes": 239468,
+      "mtimeMs": 1796420998327,
+      "uploadedAt": "2026-12-04T22:17:53.347Z"
+    },
+    "audio/callsigns/the-archival-detective_full.mp3": {
+      "sha256": "a808387a8ae8c983b1d24ff93914ae7232e195b488d2607663cd9416480074cf",
+      "md5": "11d00cd8f58129cd427019a4ea3012a6",
+      "bytes": 215660,
+      "mtimeMs": 1796421018359,
+      "uploadedAt": "2026-12-04T22:17:53.357Z"
+    },
+    "audio/callsigns/the-atlantic-convoy-escort_full.mp3": {
+      "sha256": "46d7aa10317e15552d3dc4310929032fb1c95e8041eec08486440c4da6c6d446",
+      "md5": "5e066fc7cc22b658df21f57ca5801b26",
+      "bytes": 284300,
+      "mtimeMs": 1796422065678,
+      "uploadedAt": "2026-12-04T22:17:53.362Z"
+    },
+    "audio/callsigns/the-arras-quarry-sapper_full.mp3": {
+      "sha256": "a613aad93a753bbad21ec103166e2d6fb538dd85c72dd85b28c4a1caf2b5b025",
+      "md5": "a5e7b7a24ed96d7f5e525065ecac5232",
+      "bytes": 253388,
+      "mtimeMs": 1796422064994,
+      "uploadedAt": "2026-12-04T22:17:53.374Z"
+    },
+    "audio/callsigns/the-bayeux-chronicler_full.mp3": {
+      "sha256": "110b0942aadced2522e32cb8708f41681351978e16761959261f126f822ed1ac",
+      "md5": "0f7b5c5358aa4f5f9f1f6258746c3324",
+      "bytes": 219692,
+      "mtimeMs": 1796421883258,
+      "uploadedAt": "2026-12-04T22:17:53.381Z"
+    },
+    "audio/callsigns/the-armada-fireship_full.mp3": {
+      "sha256": "2d0f7741fc7cf42e25f85a9cdc5c7ed23efabb57c697e6d9a46d6697f9065217",
+      "md5": "73c8c62ff1e6f4e1816a983614bfb6a1",
+      "bytes": 213164,
+      "mtimeMs": 1796421888328,
+      "uploadedAt": "2026-12-04T22:17:53.387Z"
+    },
+    "audio/callsigns/the-bletchley-park-analyst_full.mp3": {
+      "sha256": "fa2e2c0b205ece1bff123a49a917fc07250529e06f6ae5bf5f0dc9b0bd550bbc",
+      "md5": "d803eb8942f9bef613f1e98d9f8eef81",
+      "bytes": 210380,
+      "mtimeMs": 1796421017790,
+      "uploadedAt": "2026-12-04T22:17:53.456Z"
+    },
+    "audio/callsigns/the-blitz-air-raid-warden_full.mp3": {
+      "sha256": "6b1ae71993753c287f71c578857003bae461694c4ea804d426ef17be6a5a0673",
+      "md5": "c5b72642b3eae14d798a6730463d5552",
+      "bytes": 240908,
+      "mtimeMs": 1796422071230,
+      "uploadedAt": "2026-12-04T22:17:53.464Z"
+    },
+    "audio/callsigns/the-billeting-officer_full.mp3": {
+      "sha256": "06f1661cf775139d540126a9a4f92cd26f6608c38c5030b624db3bddde690e67",
+      "md5": "70aca0f25f054c021cc5e2e308ae3393",
+      "bytes": 282956,
+      "mtimeMs": 1796422073670,
+      "uploadedAt": "2026-12-04T22:17:53.477Z"
+    },
+    "audio/callsigns/the-blue-mountain-scout_full.mp3": {
+      "sha256": "26d1dc78221ad783321d54d5995e627165f5a4e73c49fbb1acd5e33657f99cc1",
+      "md5": "9d2685081f818952ac638bf0199fc48a",
+      "bytes": 206636,
+      "mtimeMs": 1796421024585,
+      "uploadedAt": "2026-12-04T22:17:53.482Z"
+    },
+    "audio/callsigns/the-bow-street-runner_full.mp3": {
+      "sha256": "4886f074b5bbbe488844426f60e066149de40aea2f9b1d82491e5a9b14ced6b4",
+      "md5": "ac3c234e47ef5e97a3ce0478e23aad11",
+      "bytes": 209996,
+      "mtimeMs": 1796421141548,
+      "uploadedAt": "2026-12-04T22:17:53.487Z"
+    },
+    "audio/callsigns/the-berlin-airlift_full.mp3": {
+      "sha256": "aad6802e8432d57f4d80d2ecf422ca1314bf9f193cdb3cadfef1211c175ad364",
+      "md5": "679d2512d152d49cae8e849d056abe69",
+      "bytes": 233612,
+      "mtimeMs": 1796421013313,
+      "uploadedAt": "2026-12-04T22:17:53.491Z"
+    },
+    "audio/callsigns/the-broad-street-mapper_full.mp3": {
+      "sha256": "c497446e7c2bfdfd40116b1aaeb4c066c2b8e413e64c493089b2254b8e2550fc",
+      "md5": "bad3c5192e41161952cf6753799d48c0",
+      "bytes": 218156,
+      "mtimeMs": 1796421040924,
+      "uploadedAt": "2026-12-04T22:17:53.507Z"
+    },
+    "audio/callsigns/the-border-warden_full.mp3": {
+      "sha256": "6cae7574338c598a83145fe66731171b274d1f048b28782cb16208b929817717",
+      "md5": "f0262923871c7f137e77bbd1ee90ef7b",
+      "bytes": 231308,
+      "mtimeMs": 1796421037262,
+      "uploadedAt": "2026-12-04T22:17:53.512Z"
+    },
+    "audio/callsigns/the-canterbury-pilgrim_full.mp3": {
+      "sha256": "1bf7af492dda283888d4b3567f21026ed919cb9088f453ce20d01758e2b3f35d",
+      "md5": "dacd041edfe31f0a85696eb9936c8fb1",
+      "bytes": 227372,
+      "mtimeMs": 1796421328520,
+      "uploadedAt": "2026-12-04T22:17:53.545Z"
+    },
+    "audio/callsigns/the-cambrai-tank-pioneer_full.mp3": {
+      "sha256": "4e0cb8d1ffe98cb1bdef429770012d7e3e1a8544411673595d19f93d879abd1a",
+      "md5": "8b1773a0cb31bd53c9588517284f4b2d",
+      "bytes": 248588,
+      "mtimeMs": 1796422067001,
+      "uploadedAt": "2026-12-04T22:17:53.550Z"
+    },
+    "audio/callsigns/the-chancery-scribe_full.mp3": {
+      "sha256": "53d0cc3e1bb78b4fbef4286b2e443da8ad7f751f75a156b42fca64e290a982b2",
+      "md5": "df03c6fabe95eebc36bd1c74079d35d1",
+      "bytes": 210764,
+      "mtimeMs": 1796421881215,
+      "uploadedAt": "2026-12-04T22:17:53.561Z"
+    },
+    "audio/callsigns/the-boston-printer_full.mp3": {
+      "sha256": "41361003554bca042f62229a37bdea054c5c3e1bca2ca559fdb56aebe6467697",
+      "md5": "95ad335e2371b29714f545f6df8706b4",
+      "bytes": 241388,
+      "mtimeMs": 1796421022507,
+      "uploadedAt": "2026-12-04T22:17:53.567Z"
+    },
+    "audio/callsigns/the-bryant-and-may-striker_full.mp3": {
+      "sha256": "4e192fe6e0e1305ce5eb48bcecc242d63b0c314f0a916749b0d2e180f182232b",
+      "md5": "210c768158ac88ec2f9ce201ff607a16",
+      "bytes": 207788,
+      "mtimeMs": 1796421503277,
+      "uploadedAt": "2026-12-04T22:17:53.574Z"
+    },
+    "audio/callsigns/the-casualty-clearing-nurse_full.mp3": {
+      "sha256": "c2e5399cc52a4bba27bcea97c5bf1022655a6894c0305050bf81fc58654c03f8",
+      "md5": "1f31f74e4ccfa698f2ba33622f1ed7d7",
+      "bytes": 239180,
+      "mtimeMs": 1796421199652,
+      "uploadedAt": "2026-12-04T22:17:53.584Z"
+    },
+    "audio/callsigns/the-camp-david-mediator_full.mp3": {
+      "sha256": "3d7fdf7f12cc26f08690938230fda288d95bd2f70e9c6dc4ea3c17761f892446",
+      "md5": "e2e7b2c2df12ce028127a94e75a9ded9",
+      "bytes": 233996,
+      "mtimeMs": 1796421862181,
+      "uploadedAt": "2026-12-04T22:17:53.591Z"
+    },
+    "audio/callsigns/the-calais-wool-stapler_full.mp3": {
+      "sha256": "28f92b4191c8e62562fc6daca5e438e0de2b7933be084bd8b6105966a9673fff",
+      "md5": "67177b8dd7e3ef5ea1784c4a69c24787",
+      "bytes": 222764,
+      "mtimeMs": 1796422252110,
+      "uploadedAt": "2026-12-04T22:17:53.596Z"
+    },
+    "audio/callsigns/the-cistercian-chronicler_full.mp3": {
+      "sha256": "61a4bc70b330cc412cd58567058941b7b63211a83216217ec7afca6ed6ffbd2d",
+      "md5": "d08190279c9aadf1f71a9cf307521258",
+      "bytes": 235148,
+      "mtimeMs": 1796422255436,
+      "uploadedAt": "2026-12-04T22:17:53.637Z"
+    },
+    "audio/callsigns/the-courtroom-chronicler_full.mp3": {
+      "sha256": "b7d0bce93bb3e33c0c50db277895212177326319bd88f5f3156bed605e11945b",
+      "md5": "df27face72dcefd569f64b72b2fd6a45",
+      "bytes": 208076,
+      "mtimeMs": 1796421018892,
+      "uploadedAt": "2026-12-04T22:17:53.645Z"
+    },
+    "audio/callsigns/the-clean-air-campaigner_full.mp3": {
+      "sha256": "f3891faeb658646cbe880f5567adc53ea73423c8c2a805fc90c3cb3a1b3c0a96",
+      "md5": "daaaf9c8ffa45e06eb334f3d5c1b5d7f",
+      "bytes": 251468,
+      "mtimeMs": 1796422038934,
+      "uploadedAt": "2026-12-04T22:17:53.668Z"
+    },
+    "audio/callsigns/the-cipher-secretary_full.mp3": {
+      "sha256": "a66d4a67d4a96cba1e7833fa080f227dbd82db8459f69342c226ea47d8744800",
+      "md5": "cf3c26d7bdf47f04ca26e24ee8126aa7",
+      "bytes": 245900,
+      "mtimeMs": 1796422236358,
+      "uploadedAt": "2026-12-04T22:17:53.673Z"
+    },
+    "audio/callsigns/the-clydeside-rent-striker_full.mp3": {
+      "sha256": "0d432f47b84e72e69a3ef26d87c4839b7f49fa4884d84bb05a8afd2f4fa49ea3",
+      "md5": "e8902282f934de0db6c3cd1653350696",
+      "bytes": 218156,
+      "mtimeMs": 1796422417915,
+      "uploadedAt": "2026-12-04T22:17:53.706Z"
+    },
+    "audio/callsigns/the-dowding-system-plotter_full.mp3": {
+      "sha256": "8ade8960d1b3b47a2769fdb1e8f87a394cc75aaee579d01802adaf1065111e18",
+      "md5": "fb1e0cd6c24d0a78a3960eccb5dcf35c",
+      "bytes": 245228,
+      "mtimeMs": 1796421185948,
+      "uploadedAt": "2026-12-04T22:17:53.723Z"
+    },
+    "audio/callsigns/the-domesday-scribe_full.mp3": {
+      "sha256": "4f4e5e3f49a01792925a3abc73d91b23ddd7ed1f47c8e7862af4986a16027a71",
+      "md5": "725de462a7772be2ff08be99882116ee",
+      "bytes": 219116,
+      "mtimeMs": 1796421029306,
+      "uploadedAt": "2026-12-04T22:17:53.733Z"
+    },
+    "audio/callsigns/the-exchequer-tally-clerk_full.mp3": {
+      "sha256": "6feea30036c7c078f0e3e25dd4134cbaf4fe2afe6d372191eb7aba7e791f440a",
+      "md5": "80f01dd7c95ebef1570dd46db23c34a3",
+      "bytes": 207884,
+      "mtimeMs": 1796422258188,
+      "uploadedAt": "2026-12-04T22:17:53.738Z"
+    },
+    "audio/callsigns/the-empire-windrush-pioneer_full.mp3": {
+      "sha256": "094701e04c7b3c4f78614ad9ddbf0626014cb0c6ea394e2405a3f7cd2791faa9",
+      "md5": "7ea4830f44d936dee8c4f8e38e5ad044",
+      "bytes": 222764,
+      "mtimeMs": 1796421503899,
+      "uploadedAt": "2026-12-04T22:17:53.748Z"
+    },
+    "audio/callsigns/the-enigma-codebreaker_full.mp3": {
+      "sha256": "d2d07ffdd3255c5e0e3820be1a2528f16323e984e51f6fd1176264c1fd513d9e",
+      "md5": "3887b3d1845d044e7dd5f2db81bb397a",
+      "bytes": 278924,
+      "mtimeMs": 1796421871664,
+      "uploadedAt": "2026-12-04T22:17:53.754Z"
+    },
+    "audio/callsigns/the-domesday-commissioner_full.mp3": {
+      "sha256": "8f0d6c322263b427ea53a209f9ec916a92e81c85a10fad5b2f107c85eeefc831",
+      "md5": "02ffc7875415a846967fa4d3751bc312",
+      "bytes": 212588,
+      "mtimeMs": 1796421874622,
+      "uploadedAt": "2026-12-04T22:17:53.761Z"
+    },
+    "audio/callsigns/the-cinque-ports-pilot_full.mp3": {
+      "sha256": "58ae218eea9c861628f21bb4b874bb3d0c2ddab674515039ec0e3c939f08b669",
+      "md5": "71906cd3782a6d2937fdbf1c14351c77",
+      "bytes": 212492,
+      "mtimeMs": 1796421327476,
+      "uploadedAt": "2026-12-04T22:17:53.768Z"
+    },
+    "audio/callsigns/the-dunkirk-little-ship_full.mp3": {
+      "sha256": "2d1811f9788aa2744ae06a0587d42f2e3fe56902e6d809fd4ec1bd83b96eb3e2",
+      "md5": "8917f6ab98dc4e59a6e27d239b187efd",
+      "bytes": 292940,
+      "mtimeMs": 1796422072415,
+      "uploadedAt": "2026-12-04T22:17:53.781Z"
+    },
+    "audio/callsigns/the-fany-ambulance-driver_full.mp3": {
+      "sha256": "7617acd956cde30d076a4bd09b447fd2a9f023c90fcede8c34af85b60c8d7888",
+      "md5": "d988053a51bfce3362f8dfad8c471fd0",
+      "bytes": 213452,
+      "mtimeMs": 1796421212614,
+      "uploadedAt": "2026-12-04T22:17:53.788Z"
+    },
+    "audio/callsigns/the-checkpoint-charlie-scout_full.mp3": {
+      "sha256": "17decbdbce72167a6f0219ae693ce3ef2f37d5d42012fb2d16acbcab2570e403",
+      "md5": "64c518fe1c5b5077e17d969700bc2c87",
+      "bytes": 221900,
+      "mtimeMs": 1796421861566,
+      "uploadedAt": "2026-12-04T22:17:53.802Z"
+    },
+    "audio/callsigns/the-duke-of-wellington_full.mp3": {
+      "sha256": "07ec311b5340fb8639941599687336bb1f63a1b10ffe2babd18afc491c2fa965",
+      "md5": "1033b85b1b976da0e147b822efe34a92",
+      "bytes": 196172,
+      "mtimeMs": 1796421015908,
+      "uploadedAt": "2026-12-04T22:17:53.807Z"
+    },
+    "audio/callsigns/the-feudal-baron_full.mp3": {
+      "sha256": "e2672992e4f0f6cb673862f310ffbeda0775113bcf57c2312b7cbdf84c321b25",
+      "md5": "2cde1686d3edc8102c04c9566d9ba5a9",
+      "bytes": 213740,
+      "mtimeMs": 1796421857681,
+      "uploadedAt": "2026-12-04T22:17:53.828Z"
+    },
+    "audio/callsigns/the-exchequer-clerk_full.mp3": {
+      "sha256": "e75e5aebd35d84d442bb508dd370215b368da72e09e37efdcf098dc2abe26182",
+      "md5": "b4799969bc44f6fc971b9bd90e6d74f2",
+      "bytes": 209324,
+      "mtimeMs": 1796421884695,
+      "uploadedAt": "2026-12-04T22:17:53.915Z"
+    },
+    "audio/callsigns/the-freedom-rider_full.mp3": {
+      "sha256": "d9550badfc4ed9983128df25c054012adec613582a2a14d28ce880bc81a21d2c",
+      "md5": "e0d427e2c63c6abd460a211be1f42f6e",
+      "bytes": 183020,
+      "mtimeMs": 1796421015230,
+      "uploadedAt": "2026-12-04T22:17:53.921Z"
+    },
+    "audio/callsigns/the-fyrd-watchman_full.mp3": {
+      "sha256": "7012db4d72d39e00fd395b5b45de2f0fc41231737b5901b1bef8236bae3fd8a9",
+      "md5": "5b2cfe4a5000eee79bc16819c72bb17d",
+      "bytes": 194540,
+      "mtimeMs": 1796421030709,
+      "uploadedAt": "2026-12-04T22:17:53.928Z"
+    },
+    "audio/callsigns/the-globe-stage-manager_full.mp3": {
+      "sha256": "bdb19258f8a0f21a7e8e6df5e1764c3de8d0a3af00d1365d282653e5879752e3",
+      "md5": "7e9bd2ed7c4400074fdc5c2cade6a1f7",
+      "bytes": 230924,
+      "mtimeMs": 1796421343605,
+      "uploadedAt": "2026-12-04T22:17:53.932Z"
+    },
+    "audio/callsigns/the-geneva-summit-envoy_full.mp3": {
+      "sha256": "39b105ba40732bd69d4e6eed9a7f710a44534ff19d7bd9b9cbf279005885a726",
+      "md5": "29295b999f26bcfd59202c54999c2ae1",
+      "bytes": 246284,
+      "mtimeMs": 1796421624244,
+      "uploadedAt": "2026-12-04T22:17:53.970Z"
+    },
+    "audio/callsigns/the-golden-stresemann_full.mp3": {
+      "sha256": "603fb2843cd38f2cc8e1e6e50dd6a2b486e36cc788d94d572d239e292fe346cf",
+      "md5": "e2820e787a7007adde28a1312390aded",
+      "bytes": 226604,
+      "mtimeMs": 1796421885970,
+      "uploadedAt": "2026-12-04T22:17:53.977Z"
+    },
+    "audio/callsigns/the-guildhall-alderman_full.mp3": {
+      "sha256": "c78f3861785b9f4dab794250a1770376e07080e4d9f0e4b96115f5786ef19a1e",
+      "md5": "27cd7adffce43d64f337351007aac4d7",
+      "bytes": 204524,
+      "mtimeMs": 1796421327978,
+      "uploadedAt": "2026-12-04T22:17:53.984Z"
+    },
+    "audio/callsigns/the-gdansk-shipyard-delegate_full.mp3": {
+      "sha256": "9d3464d508600f739ebf56ee9d6c09dc1d4a5cbb9e8780241604cc3a60e47c1d",
+      "md5": "67f71948a8b121808becfb319863188c",
+      "bytes": 241964,
+      "mtimeMs": 1796421624921,
+      "uploadedAt": "2026-12-04T22:17:53.990Z"
+    },
+    "audio/callsigns/the-golden-hind-navigator_full.mp3": {
+      "sha256": "ca0429c8e3922db1658a6ed76dbbe11b7a179341b0d50c94cfc4576c704b4289",
+      "md5": "15a483ae0a3fc95b5f969b3d63cdce44",
+      "bytes": 209228,
+      "mtimeMs": 1796421344157,
+      "uploadedAt": "2026-12-04T22:17:53.999Z"
+    },
+    "audio/callsigns/the-genome-researcher_full.mp3": {
+      "sha256": "c2748d1b6b0a672f8bb4799dd0d1c42905c4590c44c97de3b0231b9c32ad0f28",
+      "md5": "e3f1d6db6bb400a44494cce10f66e001",
+      "bytes": 235340,
+      "mtimeMs": 1796421214001,
+      "uploadedAt": "2026-12-04T22:17:54.062Z"
+    },
+    "audio/callsigns/the-flemish-clothier_full.mp3": {
+      "sha256": "ec2f7f9a7b5e545d138a376197729776d05ec56fd4b263799a51b5247727a99e",
+      "md5": "e365f2fa5e578b8ef62bae99b714c0cd",
+      "bytes": 234572,
+      "mtimeMs": 1796421463688,
+      "uploadedAt": "2026-12-04T22:17:54.070Z"
+    },
+    "audio/callsigns/the-hadrians-wall-centurion_full.mp3": {
+      "sha256": "bc5a215c8ee9fdde5d8169fed333db97c30bd2e225c41ec13155f8965744c467",
+      "md5": "b044040ba83d22a956f3348abd44664e",
+      "bytes": 231596,
+      "mtimeMs": 1796422650014,
+      "uploadedAt": "2026-12-04T22:17:54.088Z"
+    },
+    "audio/callsigns/the-guild-barber-surgeon_full.mp3": {
+      "sha256": "2fb20e1190bfaf891bce9bf7fb7e42aaabfbfb0f110459d3f7fc3bbd1dc40e49",
+      "md5": "ddd747f74815b3ac867de61db9e9fb01",
+      "bytes": 231596,
+      "mtimeMs": 1796421211346,
+      "uploadedAt": "2026-12-04T22:17:54.095Z"
+    },
+    "audio/callsigns/the-h-division-detective_full.mp3": {
+      "sha256": "f491d05500aa9a17667a4942fc5a9f78473138bfffeebe9834cddb7badb3534d",
+      "md5": "2d8379a865759d5c38415be25cd7ed25",
+      "bytes": 199916,
+      "mtimeMs": 1796421142083,
+      "uploadedAt": "2026-12-04T22:17:54.100Z"
+    },
+    "audio/callsigns/the-greenwich-astronomer_full.mp3": {
+      "sha256": "6dbe1ea47633256c4bd279d345a543db801009e8d26aa18228fcb7a293a15aac",
+      "md5": "a342161e231d6e73c6174c8518ad7ce0",
+      "bytes": 203948,
+      "mtimeMs": 1796421345149,
+      "uploadedAt": "2026-12-04T22:17:54.135Z"
+    },
+    "audio/callsigns/the-hampton-court-steward_full.mp3": {
+      "sha256": "4def4976e286990fa962ae44ce51c62e97d620d3310267f005a8a6bd49caa17f",
+      "md5": "17c0751c47d9d9ffa4af0a33bfb3e12e",
+      "bytes": 243212,
+      "mtimeMs": 1796422235483,
+      "uploadedAt": "2026-12-04T22:17:54.139Z"
+    },
+    "audio/callsigns/the-hansard-reporter_full.mp3": {
+      "sha256": "74c5037eb9dc328519676c9955c6e708bf362384b20aa4ba1f486864a9d078d7",
+      "md5": "caa68ebb8938549d02835cb74b8312c0",
+      "bytes": 213260,
+      "mtimeMs": 1796421024044,
+      "uploadedAt": "2026-12-04T22:17:54.194Z"
+    },
+    "audio/callsigns/the-house-of-wisdom_full.mp3": {
+      "sha256": "d693c86eddae7b708a4475247c9d57026fcb1e522a666af27a9888b9a78177be",
+      "md5": "b85f1c22057d5961aaa8f5db3237ab06",
+      "bytes": 199532,
+      "mtimeMs": 1796421875031,
+      "uploadedAt": "2026-12-04T22:17:54.198Z"
+    },
+    "audio/callsigns/the-helsinki-accord-envoy_full.mp3": {
+      "sha256": "56196a1c78f5077de43ea822ff880eff99124b154cc0f4a9251aabab7af39bae",
+      "md5": "37a11bcd3ad8058ee923bca9aba60d3f",
+      "bytes": 221708,
+      "mtimeMs": 1796421043413,
+      "uploadedAt": "2026-12-04T22:17:54.201Z"
+    },
+    "audio/callsigns/the-jutland-signaller_full.mp3": {
+      "sha256": "f868d9eac5b8f9666b2a8f5fed50aead735484cbc5f89126cf38fe4d12abc9cc",
+      "md5": "7496a3384e8f56bce0bcd2823712a35d",
+      "bytes": 253388,
+      "mtimeMs": 1796421197195,
+      "uploadedAt": "2026-12-04T22:17:54.208Z"
+    },
+    "audio/callsigns/the-iron-curtain_full.mp3": {
+      "sha256": "e365d7be3430d8c7516ebc365d7dc9e9bbacd8d3fb13fce502d487727037f8da",
+      "md5": "12a38357949113b955c96d11e4d6975c",
+      "bytes": 247340,
+      "mtimeMs": 1796421872235,
+      "uploadedAt": "2026-12-04T22:17:54.212Z"
+    },
+    "audio/callsigns/the-jarrow-marcher_full.mp3": {
+      "sha256": "076a89a48527253301b2aa4bc135b0e1585e4a28bcad1f55a381dc0e4aff9dcf",
+      "md5": "d0ace76dace521cb721b3f0c0da3a62c",
+      "bytes": 229772,
+      "mtimeMs": 1796422416500,
+      "uploadedAt": "2026-12-04T22:17:54.216Z"
+    },
+    "audio/callsigns/the-land-army-ploughwoman_full.mp3": {
+      "sha256": "c7192b2181190f16355824bc969614fe4e076b5a7b97814c85c9bfe35a9eb36e",
+      "md5": "415f33a2a3c80f2312e8dabffa9eb67e",
+      "bytes": 272972,
+      "mtimeMs": 1796422066398,
+      "uploadedAt": "2026-12-04T22:17:54.221Z"
+    },
+    "audio/callsigns/the-lascars-maritime-steward_full.mp3": {
+      "sha256": "880b4b582dc9c72c401a2c140db5104e00cf330b23649f03a7c34311aff30d48",
+      "md5": "6068f9baa9b00f0b96f100a8a8b4ad19",
+      "bytes": 235532,
+      "mtimeMs": 1796422460561,
+      "uploadedAt": "2026-12-04T22:17:54.225Z"
+    },
+    "audio/callsigns/the-little-rock-nine_full.mp3": {
+      "sha256": "2d0aaf4e93c0945af31faff6dc142f0fad4af3b3e9989995169388e9c74c0910",
+      "md5": "e720c8e8cb51ac2905436d7bc2a64043",
+      "bytes": 205580,
+      "mtimeMs": 1796421873118,
+      "uploadedAt": "2026-12-04T22:17:54.307Z"
+    },
+    "audio/callsigns/the-huguenot-master-silk-weaver_full.mp3": {
+      "sha256": "af5f4d05d6c43c06fefbfc3a87a6174d7d5c2c27ddd15b0f47264db4879f33f6",
+      "md5": "a02960ceb5fe775452b1fe498b298ac1",
+      "bytes": 233516,
+      "mtimeMs": 1796422418799,
+      "uploadedAt": "2026-12-04T22:17:54.319Z"
+    },
+    "audio/callsigns/the-lindisfarne-illuminator_full.mp3": {
+      "sha256": "c023e909ef9b207b1251d7b69815cca9e18aac5d475684cbd2a90c090f1f9cd4",
+      "md5": "90bb57d1cc1cbe1443e02d6af717e91b",
+      "bytes": 264140,
+      "mtimeMs": 1796422249754,
+      "uploadedAt": "2026-12-04T22:17:54.336Z"
+    },
+    "audio/callsigns/the-manor-reeve_full.mp3": {
+      "sha256": "b24d4526c02cf85b96a2fff85592255636d8d69f2a4b26b84d158440ce354539",
+      "md5": "d8ec23481f089c7f81a3764eade40176",
+      "bytes": 192908,
+      "mtimeMs": 1796421034659,
+      "uploadedAt": "2026-12-04T22:17:54.352Z"
+    },
+    "audio/callsigns/the-longboat-navigator_full.mp3": {
+      "sha256": "ce76ae6b7e9b217323c5c209c8bdb67274099be0c4b835963d3e6cd6769d3ca8",
+      "md5": "3d5be74f7a068295413a5a52b9b46d92",
+      "bytes": 246956,
+      "mtimeMs": 1796421859615,
+      "uploadedAt": "2026-12-04T22:17:54.374Z"
+    },
+    "audio/callsigns/the-marshall-planner_full.mp3": {
+      "sha256": "eb773b308a0026b1fa5940636d5a7f580c0e19d85b3952fa461f25da644b4dc3",
+      "md5": "5454fc8e1e501226e69d766447a65045",
+      "bytes": 234380,
+      "mtimeMs": 1796421014091,
+      "uploadedAt": "2026-12-04T22:17:54.384Z"
+    },
+    "audio/callsigns/the-maritime-cartographer_full.mp3": {
+      "sha256": "80735271bdb0723a2467329a78a4c1d6d7491b6d396f57b5de5c3edfad5165b6",
+      "md5": "664a9f9046903ec41b124e1f7891dc0e",
+      "bytes": 214412,
+      "mtimeMs": 1796421875957,
+      "uploadedAt": "2026-12-04T22:17:54.390Z"
+    },
+    "audio/callsigns/the-maroon-strategist_full.mp3": {
+      "sha256": "058b79fd626a1dc6aac705410af64faad4d9adb336efe2afcd4f7344e3200ca0",
+      "md5": "d761a47ff412677e6280a6844be0211d",
+      "bytes": 204812,
+      "mtimeMs": 1796421876950,
+      "uploadedAt": "2026-12-04T22:17:54.425Z"
+    },
+    "audio/callsigns/the-model-parliament-burgess_full.mp3": {
+      "sha256": "3b8c776086829a8afa2f688c368bd4e431e22458dc584ecd5cef8ef5beedd06e",
+      "md5": "aff820ddbbfbbeebb7ddd77d3d9749bc",
+      "bytes": 192236,
+      "mtimeMs": 1796421326534,
+      "uploadedAt": "2026-12-04T22:17:54.433Z"
+    },
+    "audio/callsigns/the-mulberry-harbour-engineer_full.mp3": {
+      "sha256": "ae45e4501fba59aca208260933c7b87066bcc25e8490f9f7cb5186d8242a86f8",
+      "md5": "5d6be74733fa88df05abbd10130d5e1a",
+      "bytes": 275852,
+      "mtimeMs": 1796421185138,
+      "uploadedAt": "2026-12-04T22:17:54.440Z"
+    },
+    "audio/callsigns/the-master-guild-weaver_full.mp3": {
+      "sha256": "f1867b8d3668e4b843d2a4a60230d6340a0f30eabb21b4a73de1294607f629ae",
+      "md5": "bfe2ea16044ab64b58a15a8e9f31dd63",
+      "bytes": 209708,
+      "mtimeMs": 1796421326988,
+      "uploadedAt": "2026-12-04T22:17:54.472Z"
+    },
+    "audio/callsigns/the-mughal-envoy_full.mp3": {
+      "sha256": "450052733c9bd1ce8885301a60376d0f0e985e85fa9ce5de5f0a73e68763fe99",
+      "md5": "c1169a85c4efea8d6aa4f326c764771a",
+      "bytes": 206828,
+      "mtimeMs": 1796421019429,
+      "uploadedAt": "2026-12-04T22:17:54.484Z"
+    },
+    "audio/callsigns/the-munitionette-inspector_full.mp3": {
+      "sha256": "dad86fa1bf0f4b4c578e58387c2cf172d1e4d10b0d39238729877cc35c04931e",
+      "md5": "72075827666fd6e7edbf30f92deb389e",
+      "bytes": 240524,
+      "mtimeMs": 1796421197957,
+      "uploadedAt": "2026-12-04T22:17:54.498Z"
+    },
+    "audio/callsigns/the-motte-and-bailey-builder_full.mp3": {
+      "sha256": "a86fc8b830b2b047c9d3453892ab6fa5bb7249b34d13084cae7d22f7d06b3376",
+      "md5": "9ea75bd6bc2bde9ef5324f84702272ff",
+      "bytes": 206732,
+      "mtimeMs": 1796421326060,
+      "uploadedAt": "2026-12-04T22:17:54.508Z"
+    },
+    "audio/callsigns/the-monastery-herbalist_full.mp3": {
+      "sha256": "229caa28953f75b6ede995be3e6803f40048337cb3409c225e3b2a953c8f1f3d",
+      "md5": "4a9fb80d97350b68914821b9063543ff",
+      "bytes": 308588,
+      "mtimeMs": 1796422036688,
+      "uploadedAt": "2026-12-04T22:17:54.524Z"
+    },
+    "audio/callsigns/the-newgate-reformer_full.mp3": {
+      "sha256": "bf5c8b0d86223e72b656be278192813fec65ef28318f1e98b4a4a1e7e09ed108",
+      "md5": "61af10f067e35a3e038d6559a13a66a4",
+      "bytes": 221228,
+      "mtimeMs": 1796422055917,
+      "uploadedAt": "2026-12-04T22:17:54.541Z"
+    },
+    "audio/callsigns/the-navajo-code-talker_full.mp3": {
+      "sha256": "c09597188455b738d3a9f746b31faeadf6e0813e29b588cb00973f997741a55c",
+      "md5": "8c463934db68175c5d75506584eb3126",
+      "bytes": 278348,
+      "mtimeMs": 1796422073016,
+      "uploadedAt": "2026-12-04T22:17:54.564Z"
+    },
+    "audio/callsigns/the-new-model-ironside_full.mp3": {
+      "sha256": "18848cab16c9a8f69eb047e73e4e5fc25f4c990fc8025d45abdf81fc1daf45c1",
+      "md5": "3d99ec732991da8da07955c8b2b23aab",
+      "bytes": 204620,
+      "mtimeMs": 1796421344655,
+      "uploadedAt": "2026-12-04T22:17:54.606Z"
+    },
+    "audio/callsigns/the-nhs-district-midwife_full.mp3": {
+      "sha256": "0e539049f8273365d1ad8bc43ef39b1442b1fa53c529476ea5a317b30cd8a071",
+      "md5": "d7bd2bb5ba8832125d85229042ca7460",
+      "bytes": 211052,
+      "mtimeMs": 1796421213389,
+      "uploadedAt": "2026-12-04T22:17:54.618Z"
+    },
+    "audio/callsigns/the-oregon-trail-scout_full.mp3": {
+      "sha256": "612727d93d3f67ef522327fb15ec344e43de4c0aa1f178acb2f842eb9fb28eab",
+      "md5": "d01961e1bd1c1571cbf2fb98da69a27c",
+      "bytes": 227564,
+      "mtimeMs": 1796421140160,
+      "uploadedAt": "2026-12-04T22:17:54.637Z"
+    },
+    "audio/callsigns/the-normandy-pathfinder_full.mp3": {
+      "sha256": "8ed26dcf0f1138343505a63f282ae40ae52cfefcd21ea8bd241bd9241bf0ab07",
+      "md5": "e9e36689e63fe93bf26c9314d4236cf2",
+      "bytes": 241292,
+      "mtimeMs": 1796421186768,
+      "uploadedAt": "2026-12-04T22:17:54.673Z"
+    },
+    "audio/callsigns/the-norman-archer_full.mp3": {
+      "sha256": "acb88bca3c7dfb9e18cfecf36d92800cb5efd569148790404c3d6c4b339c73c7",
+      "md5": "30ad954e0162564667763a59c085275a",
+      "bytes": 200108,
+      "mtimeMs": 1796421884152,
+      "uploadedAt": "2026-12-04T22:17:54.696Z"
+    },
+    "audio/callsigns/the-ostpolitik-diplomat_full.mp3": {
+      "sha256": "34bdc21d91e746016b13e31cc6158fd91025a1c0c8f7043a8798e89bced4568d",
+      "md5": "3fa0d2b6934838ae67d47638b50c0a7d",
+      "bytes": 254348,
+      "mtimeMs": 1796422653052,
+      "uploadedAt": "2026-12-04T22:17:54.704Z"
+    },
+    "audio/callsigns/the-pamphlet-publisher_full.mp3": {
+      "sha256": "b3c7714c96e0f0a1b8253f432f8f056c122532be5865c15d5c9209c97710d2df",
+      "md5": "b67dd23081a7cd1588319af1157f04b5",
+      "bytes": 219980,
+      "mtimeMs": 1796421879825,
+      "uploadedAt": "2026-12-04T22:17:54.724Z"
+    },
+    "audio/callsigns/the-passchendaele-runner_full.mp3": {
+      "sha256": "73a1692d8ed1fa0b959a5238c62f7c4c1a009a6491c5dc614376a8091ba7ba1e",
+      "md5": "8b7d66f931af086bb2e296e9a100cd0b",
+      "bytes": 255212,
+      "mtimeMs": 1796422064363,
+      "uploadedAt": "2026-12-04T22:17:54.732Z"
+    },
+    "audio/callsigns/the-penicillin-lab-chemist_full.mp3": {
+      "sha256": "69b2392cabbf6fb9aba7743b383d6b27d05fe9a76e8b442ae7efde49f497cabf",
+      "md5": "843ffe890de0dc9d524822a3631a5a68",
+      "bytes": 247148,
+      "mtimeMs": 1796422038321,
+      "uploadedAt": "2026-12-04T22:17:54.739Z"
+    },
+    "audio/callsigns/the-parliamentary-clerk_full.mp3": {
+      "sha256": "698813e43cdbe2d2dc288134b0666661fbfe6d062824096156befaed3ce6e4a9",
+      "md5": "befb7b2c2a70d60e7a17174c298f96cd",
+      "bytes": 241580,
+      "mtimeMs": 1796421879299,
+      "uploadedAt": "2026-12-04T22:17:54.745Z"
+    },
+    "audio/callsigns/the-persepolis-royal-envoy_full.mp3": {
+      "sha256": "d56a6aa3d84ec9d8155d85ed8c7c8cabc33bbe8fab48a6db7db33823c1a851bd",
+      "md5": "52633dae21cdb854afdc8905101818f5",
+      "bytes": 257132,
+      "mtimeMs": 1796422651206,
+      "uploadedAt": "2026-12-04T22:17:54.751Z"
+    },
+    "audio/callsigns/the-papal-envoy_full.mp3": {
+      "sha256": "0a7afe452643daf65347e71b85e7fc742221a0b74c7edaf08687c72123ae9916",
+      "md5": "58eb22fee9db4f24fc088df1c42f601a",
+      "bytes": 216716,
+      "mtimeMs": 1796421030013,
+      "uploadedAt": "2026-12-04T22:17:54.762Z"
+    },
+    "audio/callsigns/the-petition-organiser_full.mp3": {
+      "sha256": "68529153908960d24c71a66c9e21c88fc98d49ce7df714c02e13b2cd72a1eac7",
+      "md5": "1b77addb4d53020ec97f09ed4ed04eef",
+      "bytes": 217196,
+      "mtimeMs": 1796421880779,
+      "uploadedAt": "2026-12-04T22:17:54.779Z"
+    },
+    "audio/callsigns/the-pony-express-rider_full.mp3": {
+      "sha256": "fdf03fdf3134fa817e4aa94819c3b071eb79210ad79c4eccb0efee295f2fbcbe",
+      "md5": "29ee782aa79257f9cadc02602536a8b0",
+      "bytes": 254156,
+      "mtimeMs": 1796422054312,
+      "uploadedAt": "2026-12-04T22:17:54.815Z"
+    },
+    "audio/callsigns/the-pevensey-pilot_full.mp3": {
+      "sha256": "2856b725afd9959fceafd78c7e8fa177ec0ab31e2dd8103d94a436d5e463db8e",
+      "md5": "629f52892b82509ed8d3d3843b0f3768",
+      "bytes": 203948,
+      "mtimeMs": 1796421035710,
+      "uploadedAt": "2026-12-04T22:17:54.822Z"
+    },
+    "audio/callsigns/the-port-ledger-clerk_full.mp3": {
+      "sha256": "04ef8e2eae9cb295633e90491a1e02f530bbd94b4bcb8fe5a88b71a9ae541313",
+      "md5": "f6ae00929dd4134e61e7f53bbfa43635",
+      "bytes": 246188,
+      "mtimeMs": 1796421880324,
+      "uploadedAt": "2026-12-04T22:17:54.871Z"
+    },
+    "audio/callsigns/the-portchester-garrison_full.mp3": {
+      "sha256": "613a202308a6b6298b483d00867ab71d459d22efd350a359ec37a6fc479629ba",
+      "md5": "78dfd1a8009374e19b14d36592320f26",
+      "bytes": 213548,
+      "mtimeMs": 1796421858159,
+      "uploadedAt": "2026-12-04T22:17:54.880Z"
+    },
+    "audio/callsigns/the-prague-spring_full.mp3": {
+      "sha256": "56b0fa64a0667822cbb2c2d961910b36443cad982339062e1440714435928fc3",
+      "md5": "d7553bfe9e01776a714c9d3917475972",
+      "bytes": 203852,
+      "mtimeMs": 1796421872659,
+      "uploadedAt": "2026-12-04T22:17:54.927Z"
+    },
+    "audio/callsigns/the-public-health-inspector_full.mp3": {
+      "sha256": "33a32bf2caf64e611702aaa0969a076af8643b65286f3b2dbf9ae426a9904219",
+      "md5": "e8e8a7989f659b0e9f43f464bdf71006",
+      "bytes": 262604,
+      "mtimeMs": 1796422037736,
+      "uploadedAt": "2026-12-04T22:17:54.933Z"
+    },
+    "audio/callsigns/the-reliquary-keeper_full.mp3": {
+      "sha256": "25556b6f541df0a1f90cfda262f89243f8a130aa266e19484e5f8e81908b024a",
+      "md5": "6dda7e57c23ed0331aebcedda8d2dbd0",
+      "bytes": 203852,
+      "mtimeMs": 1796421036525,
+      "uploadedAt": "2026-12-04T22:17:54.943Z"
+    },
+    "audio/callsigns/the-putney-debater_full.mp3": {
+      "sha256": "3a3befb4371c7f26ed40a17808fed65d5d3b18e3dafdd0a267cfe2f17595995a",
+      "md5": "8a1226aee13781b4732b20f50653736e",
+      "bytes": 210188,
+      "mtimeMs": 1796422238383,
+      "uploadedAt": "2026-12-04T22:17:54.951Z"
+    },
+    "audio/callsigns/the-ramc-field-medic_full.mp3": {
+      "sha256": "bad62a038a63563532f26c803dbb3185afec1a396a236497ad444e5caf373e1b",
+      "md5": "ae42adc60eef5aca5b88facfba818891",
+      "bytes": 208844,
+      "mtimeMs": 1796420994690,
+      "uploadedAt": "2026-12-04T22:17:54.960Z"
+    },
+    "audio/callsigns/the-rosetta-hieroglyphist_full.mp3": {
+      "sha256": "b738052e7ffbb7489ec117f7f09c43987d68fe58f14c04da04385806e98ad6ed",
+      "md5": "a0cc2f5df27e1d9a2dc0f60c663cb9e6",
+      "bytes": 282188,
+      "mtimeMs": 1796421623549,
+      "uploadedAt": "2026-12-04T22:17:54.965Z"
+    },
+    "audio/callsigns/the-royal-society-fellow_full.mp3": {
+      "sha256": "6a9ae6e48c3a5aa6417ef5968a9a79c266f572da89cc3b7f594094ccd522719e",
+      "md5": "71558c1aa2ab7b5472e8712001a1bfec",
+      "bytes": 249356,
+      "mtimeMs": 1796421212049,
+      "uploadedAt": "2026-12-04T22:17:54.991Z"
+    },
+    "audio/callsigns/the-royal-marshal_full.mp3": {
+      "sha256": "8d91cdd946507d88ad50d0477a8b0bf9649ac11bec80862be51ff7ee28d9e5b3",
+      "md5": "bd9c5d1768a5b34f800796ae7959943b",
+      "bytes": 205772,
+      "mtimeMs": 1796421859071,
+      "uploadedAt": "2026-12-04T22:17:54.996Z"
+    },
+    "audio/callsigns/the-royal-castellan_full.mp3": {
+      "sha256": "291511713ffe206c9a85e9e9c4f80fe706ca08522afcef11898e42336b7ef0f1",
+      "md5": "9259f1bec56199e56fdb036f081c20fb",
+      "bytes": 225164,
+      "mtimeMs": 1796421027659,
+      "uploadedAt": "2026-12-04T22:17:55.001Z"
+    },
+    "audio/callsigns/the-roanoke-naturalist_full.mp3": {
+      "sha256": "edc9cc3a59822799501d03e06079ef783ef3f97862baa729b241655146ee1e57",
+      "md5": "0f5b2615d34394c2fe302e19dbe638bf",
+      "bytes": 227084,
+      "mtimeMs": 1796422237720,
+      "uploadedAt": "2026-12-04T22:17:55.008Z"
+    },
+    "audio/callsigns/the-saxon-housecarl_full.mp3": {
+      "sha256": "4c6457f766bbfb0561b545d2df7d8d68cb145506541e2c0a51d83f472e0c5cb3",
+      "md5": "19832228c33c644f5dc22b3da7431115",
+      "bytes": 214508,
+      "mtimeMs": 1796421028627,
+      "uploadedAt": "2026-12-04T22:17:55.013Z"
+    },
+    "audio/callsigns/the-runnymede-witness_full.mp3": {
+      "sha256": "3b65c55a727d81fd6735f874ab069ab2e0503a9b46cb40e18821413a4032d42b",
+      "md5": "32b79a3525d24abf1572c69deb013efc",
+      "bytes": 207020,
+      "mtimeMs": 1796422251212,
+      "uploadedAt": "2026-12-04T22:17:55.019Z"
+    },
+    "audio/callsigns/the-shield-wall-captain_full.mp3": {
+      "sha256": "000fb424993747ecf49b236523b8a785e5342e3fa208187934307d765c948dab",
+      "md5": "6d2c89efd1495cd48fd15c8b8f9fa465",
+      "bytes": 213260,
+      "mtimeMs": 1796421883722,
+      "uploadedAt": "2026-12-04T22:17:55.040Z"
+    },
+    "audio/callsigns/the-shire-reeve_full.mp3": {
+      "sha256": "d678d1f9701c8d6a9591dd15db5934b7bdbbec8f26fdb082d3fe93384d5de137",
+      "md5": "442241fd5bb99c6ac4381347e9ccd228",
+      "bytes": 237356,
+      "mtimeMs": 1796421032259,
+      "uploadedAt": "2026-12-04T22:17:55.112Z"
+    },
+    "audio/callsigns/the-silk-road-envoy_full.mp3": {
+      "sha256": "b4ae8fec7108807be722ed83064f3c1fdd345bc815e7d3e1cc07f31ed5abdaeb",
+      "md5": "05136560ea03cfbaeadc23d28ac3c37f",
+      "bytes": 221132,
+      "mtimeMs": 1796421017278,
+      "uploadedAt": "2026-12-04T22:17:55.121Z"
+    },
+    "audio/callsigns/the-scutari-matron_full.mp3": {
+      "sha256": "12fa6b3f05a0da38a9f27aa3ad2bc130f278bc25823a9dba4d583f39634a15fd",
+      "md5": "7e63ed2097153de34dca00c088f23c9a",
+      "bytes": 234956,
+      "mtimeMs": 1796421861097,
+      "uploadedAt": "2026-12-04T22:17:55.128Z"
+    },
+    "audio/callsigns/the-stamford-scout_full.mp3": {
+      "sha256": "985a581f94862f13ef84e45ddc52d013f2d0192ea9015a00bf0db84ebcd16fe3",
+      "md5": "57e180d4845400c757acc27e0cf0c23e",
+      "bytes": 205100,
+      "mtimeMs": 1796421033846,
+      "uploadedAt": "2026-12-04T22:17:55.149Z"
+    },
+    "audio/callsigns/the-shuttle-diplomat_full.mp3": {
+      "sha256": "3b1541def0b8922eef7edf739144983dd10dc0b03c7fa9edb42dec14293e6fc1",
+      "md5": "29ffecb142b13f0109f6607e92e283e2",
+      "bytes": 224396,
+      "mtimeMs": 1796420995324,
+      "uploadedAt": "2026-12-04T22:17:55.154Z"
+    },
+    "audio/callsigns/the-sinai-peacekeeper_full.mp3": {
+      "sha256": "abe85cf38da9660d25995fbd9a0e5a5df9e979d217b8fe1f9277412839340db0",
+      "md5": "adeb88727a6c76949db6132ab8d825f2",
+      "bytes": 235148,
+      "mtimeMs": 1796421139427,
+      "uploadedAt": "2026-12-04T22:17:55.162Z"
+    },
+    "audio/callsigns/the-thomas-splint_full.mp3": {
+      "sha256": "1b6f8597286dcb653845fcdbf30c806990d44187067c2fd42be91be3bd512c4d",
+      "md5": "4f18ca409e60c3933690c51a626db3db",
+      "bytes": 198860,
+      "mtimeMs": 1796420997006,
+      "uploadedAt": "2026-12-04T22:17:55.174Z"
+    },
+    "audio/callsigns/the-spitfire-ferry-pilot_full.mp3": {
+      "sha256": "4c79ba8c0cb278760a23f8568b2bc5d7cb36e8218f249037c6aeb1fb6503edc2",
+      "md5": "63e46dccc05bf1f09c9b458d972179fb",
+      "bytes": 247148,
+      "mtimeMs": 1796421203821,
+      "uploadedAt": "2026-12-04T22:17:55.187Z"
+    },
+    "audio/callsigns/the-sopwith-camel-pilot_full.mp3": {
+      "sha256": "5fb04abd467bfb3d9444bc3e484b5e3415f33803b84a9bbc212bd649657f92d0",
+      "md5": "ba6915eaba4b7d2cb28a44402acf83f2",
+      "bytes": 232364,
+      "mtimeMs": 1796421198692,
+      "uploadedAt": "2026-12-04T22:17:55.227Z"
+    },
+    "audio/callsigns/the-somme-stretcher-bearer_full.mp3": {
+      "sha256": "227ff29af76bd763949f501407cd4e7d4ed031ffd0b8d9cb5ca7a0e5c777182c",
+      "md5": "d03575eb699f42cb1b6ff88aac13cda1",
+      "bytes": 247148,
+      "mtimeMs": 1796422062464,
+      "uploadedAt": "2026-12-04T22:17:55.240Z"
+    },
+    "audio/callsigns/the-tilbury-standard-bearer_full.mp3": {
+      "sha256": "bac9570f689280e3ef022c20cbdbfb43ff37516f2e4481e09e39fda66c6cd8d9",
+      "md5": "c5692f13c0c404b4a6fbeb93f697d3e4",
+      "bytes": 216332,
+      "mtimeMs": 1796421042080,
+      "uploadedAt": "2026-12-04T22:17:55.245Z"
+    },
+    "audio/callsigns/the-tower-mason_full.mp3": {
+      "sha256": "b8dde5ae9350513d1b346cf033f162ceea36a16c12ae31e1457eae68f38a023d",
+      "md5": "9aea7ffd1442076ef35003124e55c118",
+      "bytes": 243308,
+      "mtimeMs": 1796421856716,
+      "uploadedAt": "2026-12-04T22:17:55.252Z"
+    },
+    "audio/callsigns/the-tolpuddle-martyr_full.mp3": {
+      "sha256": "cf6d2955b706ca69d14a06e4def51aae9c4aca2b4156acaf3759f1f5d337a4a1",
+      "md5": "f3270a70672e8ad55d9d8645a650beec",
+      "bytes": 203948,
+      "mtimeMs": 1796422240828,
+      "uploadedAt": "2026-12-04T22:17:55.260Z"
+    },
+    "audio/callsigns/the-suffragette-printer_full.mp3": {
+      "sha256": "dd51aa67c6a9102fcdfe6d0e4c1293f7d16904c6a3e8dcde6465544323a02647",
+      "md5": "79c9a74a122c655ed809ef8b20c1d3a0",
+      "bytes": 212012,
+      "mtimeMs": 1796422055418,
+      "uploadedAt": "2026-12-04T22:17:55.273Z"
+    },
+    "audio/callsigns/the-sutton-hoo-master_full.mp3": {
+      "sha256": "6ab48e293384568a1048e1a99ecf653d401c9a658deb2da8b1502d01cac782c8",
+      "md5": "50b6a8005dce51b761cc56a711bec7cf",
+      "bytes": 216908,
+      "mtimeMs": 1796421325328,
+      "uploadedAt": "2026-12-04T22:17:55.279Z"
+    },
+    "audio/callsigns/the-senlac-standard-bearer_full.mp3": {
+      "sha256": "e51fbf0fb1d7a52ba14d86c1a02514984c53298ebe2491bd8fd99540202a35d1",
+      "md5": "5f1bc052590fb2143896c77437a4be14",
+      "bytes": 224588,
+      "mtimeMs": 1796421857197,
+      "uploadedAt": "2026-12-04T22:17:55.291Z"
+    },
+    "audio/callsigns/the-tudor-apothecary_full.mp3": {
+      "sha256": "adb8f88617edd4722962a9f8b5df86b88b1ed76fb6dd6d7794c0a659dbbde411",
+      "md5": "2970b50dd1f3b963919736b80453bfdd",
+      "bytes": 253772,
+      "mtimeMs": 1796422037213,
+      "uploadedAt": "2026-12-04T22:17:55.299Z"
+    },
+    "audio/callsigns/the-treaty-negotiator_full.mp3": {
+      "sha256": "4246b756fb1853c18f9b9233f13a91784cf378ea1acba09f898ec7d1e9cc174d",
+      "md5": "d81e21fd858dcafb261fce0e75fc8122",
+      "bytes": 224300,
+      "mtimeMs": 1796421023279,
+      "uploadedAt": "2026-12-04T22:17:55.310Z"
+    },
+    "audio/callsigns/the-transcontinental-surveyor_full.mp3": {
+      "sha256": "36d41e9a4200b02941188a4706e5f20a47ca022b5b92ed9b7923a85ea89c3d5f",
+      "md5": "d5eea98f8961e0acab98f89fd52a15bd",
+      "bytes": 219116,
+      "mtimeMs": 1796422054899,
+      "uploadedAt": "2026-12-04T22:17:55.329Z"
+    },
+    "audio/callsigns/the-tudor-spymaster_full.mp3": {
+      "sha256": "8bff8b344b18862cdadad5d65834678a999b682a0b4215f54394cb28f99eb672",
+      "md5": "63f97e76f889706dd968f2687cecf335",
+      "bytes": 219308,
+      "mtimeMs": 1796420995906,
+      "uploadedAt": "2026-12-04T22:17:55.345Z"
+    },
+    "audio/callsigns/the-venerable-bede_full.mp3": {
+      "sha256": "60a58acd5ec418288cdaa99a1c31b3535b61fd34db4832dffb0d31e2cda62a5c",
+      "md5": "015ed04a4dac2d8ce46158b63fb6505f",
+      "bytes": 268844,
+      "mtimeMs": 1796421352170,
+      "uploadedAt": "2026-12-04T22:17:55.374Z"
+    },
+    "audio/callsigns/the-vimy-ridge-mapper_full.mp3": {
+      "sha256": "97893016fa4e3d48678a8ed09ff35323b9d91b2add52846db9befa4b47b04a83",
+      "md5": "ff64bd2a23dc02dfbd8aff815e10ad63",
+      "bytes": 240332,
+      "mtimeMs": 1796421196509,
+      "uploadedAt": "2026-12-04T22:17:55.380Z"
+    },
+    "audio/callsigns/the-vindolanda-scribe_full.mp3": {
+      "sha256": "9a697f613a9939aee43d9141c19ff38618c92c6d5ef912b311e6e288edc5e6c4",
+      "md5": "257c8ee75a9c671dd0e389556453709b",
+      "bytes": 237260,
+      "mtimeMs": 1796421622371,
+      "uploadedAt": "2026-12-04T22:17:55.391Z"
+    },
+    "audio/callsigns/the-western-front-sapper_full.mp3": {
+      "sha256": "1fcbd8bc88351bfe28243dc33c0cdd1e30bd95390dff68fd1c9cf38212fef8a7",
+      "md5": "988d4ac2eca904166336e89fad148a16",
+      "bytes": 201068,
+      "mtimeMs": 1796421875483,
+      "uploadedAt": "2026-12-04T22:17:55.403Z"
+    },
+    "audio/callsigns/the-wessex-burh-captain_full.mp3": {
+      "sha256": "228641e0e2ef575bd24d1b4a94c2b8f500a056683a133c7986020ed1a93ee3f2",
+      "md5": "3f87e32cb731d6c28e7c1b49b4e0a5ac",
+      "bytes": 222476,
+      "mtimeMs": 1796422250523,
+      "uploadedAt": "2026-12-04T22:17:55.414Z"
+    },
+    "audio/callsigns/the-weimar-envoy_full.mp3": {
+      "sha256": "cfc316e8b897e4762012f88967a14953672cf85862e33872ef022a5d10fdddb6",
+      "md5": "07045100176adc81519a6769c7fd08ad",
+      "bytes": 215756,
+      "mtimeMs": 1796421140890,
+      "uploadedAt": "2026-12-04T22:17:55.430Z"
+    },
+    "audio/callsigns/the-ypres-tunneller_full.mp3": {
+      "sha256": "f5d5a74d3fe2ed933d5442c2a4796b1842ae9d25bc4c64c135a960aacfb902a9",
+      "md5": "c5f0009c7c17f69865c68699389274cc",
+      "bytes": 248396,
+      "mtimeMs": 1796421195779,
+      "uploadedAt": "2026-12-04T22:17:55.443Z"
+    },
+    "audio/callsigns/the-westminster-monk_full.mp3": {
+      "sha256": "d3b368b00f8fc2ca949a03f23e356eefbc524909fd379956ca0ac62e3f09a29b",
+      "md5": "a80115d4c179950bdc4b09b6d9b15339",
+      "bytes": 201836,
+      "mtimeMs": 1796421858606,
+      "uploadedAt": "2026-12-04T22:17:55.448Z"
+    },
+    "audio/callsigns/the-witan-elder_full.mp3": {
+      "sha256": "940380443e034bbc7117225c2fc02ec6daffd927a1a1da9b38f62b3c453882cf",
+      "md5": "6c77357668dde514457e3591b8f003bf",
+      "bytes": 223244,
+      "mtimeMs": 1796421882801,
+      "uploadedAt": "2026-12-04T22:17:55.458Z"
+    },
+    "audio/callsigns/themistocles-of-athens_full.mp3": {
+      "sha256": "ea05990a73103477a57b1b27cd8d4d73b180082cc09296787144f05c9c57307e",
+      "md5": "29a60b7c453bd316fe6d7aeaddadf2c2",
+      "bytes": 260012,
+      "mtimeMs": 1796421636534,
+      "uploadedAt": "2026-12-04T22:17:55.479Z"
+    },
+    "audio/callsigns/the-white-rose_full.mp3": {
+      "sha256": "4f24c142a2d8a742f9d6f30ba29ec03da2fd5a21ba80eac679bb8de8d32a7707",
+      "md5": "ca9b4ba7fa1cfb2ac76e8b0dc3e9db09",
+      "bytes": 188876,
+      "mtimeMs": 1796421887311,
+      "uploadedAt": "2026-12-04T22:17:55.493Z"
+    },
+    "audio/callsigns/thomas-clarkson_full.mp3": {
+      "sha256": "c4ec07051bb2449e95e08e4340e28b8414080b14f3128ff167789441608dcb65",
+      "md5": "c9e90b241f12bccfc68773d8710315f0",
+      "bytes": 244748,
+      "mtimeMs": 1796422485372,
+      "uploadedAt": "2026-12-04T22:17:55.498Z"
+    },
+    "audio/callsigns/thomas-more_full.mp3": {
+      "sha256": "7c0b5d7a9afbac9e6cf36accd0b378c042977b984bb3580204b80ed5874e2e44",
+      "md5": "aacae06fca1c3efc414a8d552c087ce4",
+      "bytes": 224972,
+      "mtimeMs": 1796422273679,
+      "uploadedAt": "2026-12-04T22:17:55.505Z"
+    },
+    "audio/callsigns/thomas-sydenham_full.mp3": {
+      "sha256": "b4bff9fe12cb98c5ca403db866808d71e514e71b6de3c84a5c9cde4692f577e8",
+      "md5": "651b76ebfaa5428b472d7bf0b6e357fa",
+      "bytes": 281516,
+      "mtimeMs": 1796421190391,
+      "uploadedAt": "2026-12-04T22:17:55.513Z"
+    },
+    "audio/callsigns/thomas-harriot_full.mp3": {
+      "sha256": "08990ea73e7d8814608cc0cc604fb124150ab722f2dc3cd9793208072e0aa7b3",
+      "md5": "f855068ced2da3ca6e524a2176e5259c",
+      "bytes": 253196,
+      "mtimeMs": 1796422331411,
+      "uploadedAt": "2026-12-04T22:17:55.546Z"
+    },
+    "audio/callsigns/thurgood-marshall_full.mp3": {
+      "sha256": "027e89a8a08d0927a06f96869349cf398622040cf98d4d1a3c8440215ebda853",
+      "md5": "72dc509bb27f4c08df2ddf635b11b61c",
+      "bytes": 247340,
+      "mtimeMs": 1796422462688,
+      "uploadedAt": "2026-12-04T22:17:55.554Z"
+    },
+    "audio/callsigns/thomas-cranmer_full.mp3": {
+      "sha256": "2a709c44f899a7ad28c6c6705422e10bf18209458c83f91e33b29b81bb81574f",
+      "md5": "02ee94c9c46829235ad1697a3bdd15e9",
+      "bytes": 235148,
+      "mtimeMs": 1796422312722,
+      "uploadedAt": "2026-12-04T22:17:55.560Z"
+    },
+    "audio/callsigns/tommy-flowers_full.mp3": {
+      "sha256": "b4033bfb7fe401dffaa8d9b8f386d03492a5ff2f0d4468bed48cc2d9d47ccff5",
+      "md5": "5773ab96e301273023dfa49b1e837cb1",
+      "bytes": 251468,
+      "mtimeMs": 1796422069035,
+      "uploadedAt": "2026-12-04T22:17:55.566Z"
+    },
+    "audio/callsigns/titus-salt_full.mp3": {
+      "sha256": "daa93b577d84e1bf7dcea6c85229cbe0cfdf10326592a769e9ad4243b016ebb0",
+      "md5": "bf5118bb2408dbb1eb3759588abb3402",
+      "bytes": 314636,
+      "mtimeMs": 1796422441213,
+      "uploadedAt": "2026-12-04T22:17:55.580Z"
+    },
+    "audio/callsigns/toussaint-louverture_full.mp3": {
+      "sha256": "b12ce8b049eb561f30bde0c905607516a37d608ae747528f22bc26f5d9b0906c",
+      "md5": "8f00d6c9dea8bcfc0e188e41831df863",
+      "bytes": 240332,
+      "mtimeMs": 1796421027055,
+      "uploadedAt": "2026-12-04T22:17:55.596Z"
+    },
+    "audio/callsigns/u-thant_full.mp3": {
+      "sha256": "a5f2b3336ac0a29fb37ff0577f30d57f04090f067e7c2bf30cc5a82a2895357b",
+      "md5": "a602244c8b2038687999e3f3118dcb42",
+      "bytes": 230156,
+      "mtimeMs": 1796421596247,
+      "uploadedAt": "2026-12-04T22:17:55.642Z"
+    },
+    "audio/callsigns/vera-brittain_full.mp3": {
+      "sha256": "ba36719b0ab17a82d58b863bd62330a7d6972d809790b6a029016b281d595503",
+      "md5": "3aa323fc9c65f260e8310fa7456a04f7",
+      "bytes": 262508,
+      "mtimeMs": 1796422058338,
+      "uploadedAt": "2026-12-04T22:17:55.661Z"
+    },
+    "audio/callsigns/thucydides-of-athens_full.mp3": {
+      "sha256": "732e10cdb9fba463a1bfd35d10483aaee1e9f135c6735ac1b69025b72fe83ef4",
+      "md5": "b326f4855f38df8e696cb3b9fa7be6af",
+      "bytes": 236300,
+      "mtimeMs": 1796422620340,
+      "uploadedAt": "2026-12-04T22:17:55.666Z"
+    },
+    "audio/callsigns/w-e-b-du-bois_full.mp3": {
+      "sha256": "499857d86b940e54f307bed06b4d9e91af3d796c083a8331b4a43c0ac8c5d4f5",
+      "md5": "64100a7f5933c65e9c4ff9f9eaff031a",
+      "bytes": 200300,
+      "mtimeMs": 1796421465348,
+      "uploadedAt": "2026-12-04T22:17:55.691Z"
+    },
+    "audio/callsigns/walter-tull_full.mp3": {
+      "sha256": "116d6d28c2377a066d2deed45bbf1e8bfefb826df259f7626b3a964622b2c5cb",
+      "md5": "cf6305223d637a32a664ef3660848c95",
+      "bytes": 212876,
+      "mtimeMs": 1796422057601,
+      "uploadedAt": "2026-12-04T22:17:55.697Z"
+    },
+    "audio/callsigns/valentina-tereshkova_full.mp3": {
+      "sha256": "83017123419a736de8809bf37d1d874bf6699b61fb3ee648000c794cff3e3734",
+      "md5": "2415f06e2eba1adc3cb4c3b28a8e4842",
+      "bytes": 195788,
+      "mtimeMs": 1796421607127,
+      "uploadedAt": "2026-12-04T22:17:55.702Z"
+    },
+    "audio/callsigns/vijaya-lakshmi-pandit_full.mp3": {
+      "sha256": "07eac91901f43c93ceb391a8f196d758481b5fe6bd0ef42bb98d3b3e911e2288",
+      "md5": "ad6cf52a64211cbe0e810551aa51f302",
+      "bytes": 243308,
+      "mtimeMs": 1796422562030,
+      "uploadedAt": "2026-12-04T22:17:55.706Z"
+    },
+    "audio/callsigns/wangari-maathai_full.mp3": {
+      "sha256": "d0cddfbe87c439107056adf306f72829113c7798392073eea5791356e3d7bc9d",
+      "md5": "478b105e018984418373dadd7d0e3da7",
+      "bytes": 271436,
+      "mtimeMs": 1796422556954,
+      "uploadedAt": "2026-12-04T22:17:55.711Z"
+    },
+    "audio/callsigns/vaclav-havel_full.mp3": {
+      "sha256": "91929cfa5820656f3def4451bb223c53cec4a2ed1f43330418833c6383fabfcb",
+      "md5": "9a879b24903f44a4d5750daf57d13796",
+      "bytes": 223916,
+      "mtimeMs": 1796421597379,
+      "uploadedAt": "2026-12-04T22:17:55.716Z"
+    },
+    "audio/callsigns/wilfred-owen_full.mp3": {
+      "sha256": "c3a34e7e00e5a2ceca78b63fbe7d67478b2078ed70e8745f1d602a86771f267c",
+      "md5": "0d8a106e2294d7f40119362e3f04500a",
+      "bytes": 242156,
+      "mtimeMs": 1796421144392,
+      "uploadedAt": "2026-12-04T22:17:55.728Z"
+    },
+    "audio/callsigns/william-beveridge_full.mp3": {
+      "sha256": "cdc0564525906ae7ef59eb4bd459d42f3ddbcc0a22f7869f8964a233a240f0e1",
+      "md5": "4bfc1a8eccc47f57361480f1e88d6c2b",
+      "bytes": 245516,
+      "mtimeMs": 1796422410893,
+      "uploadedAt": "2026-12-04T22:17:55.733Z"
+    },
+    "audio/callsigns/tu-youyou_full.mp3": {
+      "sha256": "7ec62eeb76765966777a7a5b70835d91044f4299902023ba41441df3fbd1a43b",
+      "md5": "9ef838679ff9cb01f3743321c61ae5c6",
+      "bytes": 287372,
+      "mtimeMs": 1796421207455,
+      "uploadedAt": "2026-12-04T22:17:55.738Z"
+    },
+    "audio/callsigns/the-velvet-revolution-chronicler_full.mp3": {
+      "sha256": "d90496ff226a81cdb631e368e9703f02dee1db25f4cd1c470e3362c3b9286edd",
+      "md5": "d03fc90d10fa1a01b02623ef62506a8d",
+      "bytes": 246188,
+      "mtimeMs": 1796422653824,
+      "uploadedAt": "2026-12-04T22:17:55.758Z"
+    },
+    "audio/callsigns/william-caxton_full.mp3": {
+      "sha256": "f0cba56cdaa3b6ed7883aee3c5dc0b1ac0fb301949be11aeaf6e383688ebe31a",
+      "md5": "af53e55c0c76a8732dd8cf5c70bbef84",
+      "bytes": 202796,
+      "mtimeMs": 1796422308656,
+      "uploadedAt": "2026-12-04T22:17:55.758Z"
+    },
+    "audio/callsigns/willem-kolff_full.mp3": {
+      "sha256": "c37f861148d984575df812d27d27d773404ff859c19e4b68700a252207c05ce3",
+      "md5": "2e9fed519df720d18adb5bd358efda8a",
+      "bytes": 283820,
+      "mtimeMs": 1796422035350,
+      "uploadedAt": "2026-12-04T22:17:55.780Z"
+    },
+    "audio/callsigns/william-harvey_full.mp3": {
+      "sha256": "c5a2df289c110895f64a5747b95e3270e438f8b023d91903715de5af75630c9b",
+      "md5": "1c98282fb7b1e5278cb34ded90d3c641",
+      "bytes": 208652,
+      "mtimeMs": 1796421887779,
+      "uploadedAt": "2026-12-04T22:17:55.786Z"
+    },
+    "audio/callsigns/william-cuffay_full.mp3": {
+      "sha256": "f50e4bc6b4a82eb1f944e822b2cae677dc3cbbd056817d5673ce5da21566e1be",
+      "md5": "3669a5c7ff255605a771c494e0c3fa10",
+      "bytes": 223052,
+      "mtimeMs": 1796421505721,
+      "uploadedAt": "2026-12-04T22:17:55.801Z"
+    },
+    "audio/callsigns/william-of-malmesbury_full.mp3": {
+      "sha256": "c01af5f97955dc6b941eee65e2f61cf8851b6ce6645848200af03848f014143d",
+      "md5": "89928d606133302c61a0d50ba47d7b07",
+      "bytes": 224588,
+      "mtimeMs": 1796421354845,
+      "uploadedAt": "2026-12-04T22:17:55.822Z"
+    },
+    "audio/callsigns/william-shakespeare_full.mp3": {
+      "sha256": "805a78e45ac7b24efbb4dbdea05e4dee814c33fd8f5c6d8c5dba41fcdb46b0f9",
+      "md5": "9f0ae2fac56ca10df826825805ca16a7",
+      "bytes": 241868,
+      "mtimeMs": 1796422320299,
+      "uploadedAt": "2026-12-04T22:17:55.834Z"
+    },
+    "audio/callsigns/willy-brandt_full.mp3": {
+      "sha256": "2bbd3336a5898d45ec3d6ff4d85cfb42f5f3f3fb7e0bb72d4436cbc2dc20cb6a",
+      "md5": "9cf23c9f3c4f89300171a6bbee60f31d",
+      "bytes": 232172,
+      "mtimeMs": 1796421596868,
+      "uploadedAt": "2026-12-04T22:17:55.871Z"
+    },
+    "audio/callsigns/william-wilberforce_full.mp3": {
+      "sha256": "7507b87dac413725ed3ff30e4103f2e2c7ddc81eb887a866cba262c01a14063f",
+      "md5": "920d539ec9072c70c7366b92ca620e9c",
+      "bytes": 236780,
+      "mtimeMs": 1796421484510,
+      "uploadedAt": "2026-12-04T22:17:55.877Z"
+    },
+    "audio/callsigns/yuri-gagarin_full.mp3": {
+      "sha256": "6588a1c2fc054b192299f9dfb3c3dde997835f599193fc3a2ff206259d06af80",
+      "md5": "a97a96cc553dd92f5e5e7cde1f7db8e1",
+      "bytes": 230252,
+      "mtimeMs": 1796422613033,
+      "uploadedAt": "2026-12-04T22:17:55.882Z"
+    },
+    "audio/callsigns/yelena-bonner_full.mp3": {
+      "sha256": "aec78496f800e079d3ca437bfdd1c6d6018aba22e622cd1105e34d9b4260b810",
+      "md5": "0c5f5b0218bd45976adc20f2049d87fd",
+      "bytes": 226604,
+      "mtimeMs": 1796421605490,
+      "uploadedAt": "2026-12-04T22:17:55.882Z"
+    },
+    "audio/callsigns/william-tyndale_full.mp3": {
+      "sha256": "736d0a9b1c3f935508cd6b530d29383b0c95404275faea8664caa3fee5522ba9",
+      "md5": "0313f9b9f8c9fd84ce6ec0ef04eb4488",
+      "bytes": 285068,
+      "mtimeMs": 1796421331745,
+      "uploadedAt": "2026-12-04T22:17:55.883Z"
+    },
+    "audio/callsigns/william-marshal_full.mp3": {
+      "sha256": "4e453f143cdca0371e0c96cf14ed9854b1c1bba5463190811be9ad505673823d",
+      "md5": "ccfa8fcdeefbdde054da380111c32522",
+      "bytes": 231788,
+      "mtimeMs": 1796421874166,
+      "uploadedAt": "2026-12-04T22:17:55.893Z"
+    },
+    "audio/callsigns/yaa-asantewaa_full.mp3": {
+      "sha256": "b3a7767b4aeb7515beb82855f0dc88c9f913dc1d302996d9a745058135575d30",
+      "md5": "2ee623da0531d9b97be8d2c0fa3bbedb",
+      "bytes": 232364,
+      "mtimeMs": 1796421593807,
+      "uploadedAt": "2026-12-04T22:17:55.898Z"
+    },
+    "audio/callsigns/zheng-he_full.mp3": {
+      "sha256": "87390075d9d129e4c475de498d96075aeb925197e147ec1a8d514f8b7567bfd5",
+      "md5": "5f5339b6a36841920a6c5a06efd658c5",
+      "bytes": 242252,
+      "mtimeMs": 1796421594812,
+      "uploadedAt": "2026-12-04T22:17:55.898Z"
+    },
+    "audio/callsigns/xenophon-of-athens_full.mp3": {
+      "sha256": "5e70de521b590699df438847e6b167920a636dc258ac90e01b5929ab3bc75197",
+      "md5": "f5de90f537c55da292b3d7c0469e8cce",
+      "bytes": 228332,
+      "mtimeMs": 1796421610511,
+      "uploadedAt": "2026-12-04T22:17:55.917Z"
+    },
+    "audio/source_tours/iae_unit_cover.mp3": {
+      "sha256": "b68a3001cd53aab35b5cfe984f6c7249231462e7202835492fe2e86e230a83d0",
+      "md5": "cfc045dd25650343c0921ab478563d68",
+      "bytes": 229196,
+      "mtimeMs": 1796422737309,
+      "uploadedAt": "2026-12-04T22:19:19.624Z"
     }
   }
 }
