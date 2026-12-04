@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-04T22:39:15.649Z",
+  "updatedAt": "2026-12-04T23:00:03.704Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -64101,6 +64101,20 @@
       "bytes": 229196,
       "mtimeMs": 1796422737309,
       "uploadedAt": "2026-12-04T22:19:19.624Z"
+    },
+    "audio/source_tours/iae_unit_cover_voice.mp3": {
+      "sha256": "b3211377094b97feadb69d323e32979f6e64d25336c94ad523ed0b1518ad729b",
+      "md5": "31b82a9e664cf14885573ebb9dfd36a6",
+      "bytes": 939884,
+      "mtimeMs": 1796425144971,
+      "uploadedAt": "2026-12-04T23:00:03.678Z"
+    },
+    "audio/source_tours/iae_unit_cover_score.mp3": {
+      "sha256": "e43d335fed7569cb3eb7c229a6302ccc8b431a8db63ac28f2a986475095a35cf",
+      "md5": "282e761fbb3ce46a1fe4ba1b1dc0875a",
+      "bytes": 1408462,
+      "mtimeMs": 1796425182430,
+      "uploadedAt": "2026-12-04T23:00:03.704Z"
     }
   }
 }

@@ -225,6 +225,23 @@ function buildExpandedPortraitMap() {
     }
   }
 
+  const batchMap = new Map();
+  for (const metaFile of ['.callsign_portraits_batch1_meta.json', '.callsign_portraits_batch2_meta.json']) {
+    const p = path.join(__dirname, metaFile);
+    if (!fs.existsSync(p)) continue;
+    try {
+      const bm = JSON.parse(fs.readFileSync(p, 'utf8'));
+      for (const m of bm.localMatches || []) {
+        const res = resolvePhysicalPortrait(m.assetPath, '');
+        if (res) batchMap.set(m.callsign.toLowerCase(), res);
+      }
+      for (const s of Object.values(bm.sourced || {})) {
+        const res = resolvePhysicalPortrait(s.assetPath, '');
+        if (res) batchMap.set(s.callsign.toLowerCase(), res);
+      }
+    } catch (_) {}
+  }
+
   return function findPortrait(callsign, existingPortrait) {
     const lower = String(callsign || '').trim().toLowerCase();
     const alias = CURATED_PORTRAIT_ALIASES[lower];
@@ -232,6 +249,7 @@ function buildExpandedPortraitMap() {
       const resolved = resolvePhysicalPortrait(alias, '');
       if (resolved) return resolved;
     }
+    if (batchMap.has(lower)) return batchMap.get(lower);
     if (existingPortrait) {
       const checked = resolvePhysicalPortrait(existingPortrait, '');
       if (checked) return checked;
@@ -598,6 +616,7 @@ async function main() {
       legacy: cleanFieldText((isArch && p1c?.legacy) || cur.legacy),
       audioFacts: (cur.audioFacts || []).map(cleanFieldText),
       audioPath: `/audio/callsigns/${slug}.mp3`,
+      fullAudioPath: `/audio/callsigns/${slug}_full.mp3`,
       audioVoice,
       unitId,
       unitLabel,

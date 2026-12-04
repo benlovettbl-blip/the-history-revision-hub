@@ -22,7 +22,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-ramc-field-medic.jpg",
+    "fullAudioPath": "/audio/callsigns/the-ramc-field-medic_full.mp3"
   },
   "The Golden Stresemann": {
     "slug": "the-golden-stresemann",
@@ -47,7 +48,8 @@
     "audioVoice": "female_historian",
     "unitId": "weimar_nazi_germany",
     "unitLabel": "Weimar & Nazi Germany (1918–1939)",
-    "portrait": "/images/aqa_conflict_interwar/ki_gustav_stresemann.jpg"
+    "portrait": "/images/aqa_conflict_interwar/ki_gustav_stresemann.jpg",
+    "fullAudioPath": "/audio/callsigns/the-golden-stresemann_full.mp3"
   },
   "The Shuttle Diplomat": {
     "slug": "the-shuttle-diplomat",
@@ -72,7 +74,8 @@
     "audioVoice": "male_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-shuttle-diplomat_full.mp3"
   },
   "Andreas Vesalius": {
     "slug": "andreas-vesalius",
@@ -97,7 +100,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_vesalius.jpg"
+    "portrait": "/images/aqa_health_people/ki_vesalius.jpg",
+    "fullAudioPath": "/audio/callsigns/andreas-vesalius_full.mp3"
   },
   "The Tudor Spymaster": {
     "slug": "the-tudor-spymaster",
@@ -122,7 +126,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-tudor-spymaster_full.mp3"
   },
   "Alexander Fleming": {
     "slug": "alexander-fleming",
@@ -147,7 +152,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_fleming.jpg"
+    "portrait": "/images/med_person_fleming.jpg",
+    "fullAudioPath": "/audio/callsigns/alexander-fleming_full.mp3"
   },
   "Sir Francis Drake": {
     "slug": "sir-francis-drake",
@@ -172,7 +178,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/sir_francis_drake.jpg"
+    "portrait": "/images/sir_francis_drake.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-francis-drake_full.mp3"
   },
   "The White Rose": {
     "slug": "the-white-rose",
@@ -197,7 +204,8 @@
     "audioVoice": "female_historian",
     "unitId": "weimar_nazi_germany",
     "unitLabel": "Weimar & Nazi Germany (1918–1939)",
-    "portrait": ""
+    "portrait": "/images/white_rose_leaflet_scholl_1943.jpg",
+    "fullAudioPath": "/audio/callsigns/the-white-rose_full.mp3"
   },
   "The Thomas Splint": {
     "slug": "the-thomas-splint",
@@ -222,7 +230,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/edexcel_medicine/kt5/med_kt5_l55_b4_thomas_splint_wellcome_l0057928.jpg",
+    "fullAudioPath": "/audio/callsigns/the-thomas-splint_full.mp3"
   },
   "William Harvey": {
     "slug": "william-harvey",
@@ -247,7 +256,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_harvey.jpg"
+    "portrait": "/images/aqa_health_people/ki_harvey.jpg",
+    "fullAudioPath": "/audio/callsigns/william-harvey_full.mp3"
   },
   "Joseph Lister": {
     "slug": "joseph-lister",
@@ -272,7 +282,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_lister.jpg"
+    "portrait": "/images/aqa_health_people/ki_lister.jpg",
+    "fullAudioPath": "/audio/callsigns/joseph-lister_full.mp3"
   },
   "The Armada Fireship": {
     "slug": "the-armada-fireship",
@@ -297,7 +308,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/monarchy_religion_power/armada_fireships_calais_1588.jpg",
+    "fullAudioPath": "/audio/callsigns/the-armada-fireship_full.mp3"
   },
   "The Bar Lev Defender": {
     "slug": "the-bar-lev-defender",
@@ -322,7 +334,8 @@
     "audioVoice": "male_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-bar-lev-defender_full.mp3"
   },
   "Florence Nightingale": {
     "slug": "florence-nightingale",
@@ -347,7 +360,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/nightingale.jpg"
+    "portrait": "/images/nightingale.jpg",
+    "fullAudioPath": "/audio/callsigns/florence-nightingale_full.mp3"
   },
   "John Snow": {
     "slug": "john-snow",
@@ -372,7 +386,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/john_snow.jpg"
+    "portrait": "/images/john_snow.jpg",
+    "fullAudioPath": "/audio/callsigns/john-snow_full.mp3"
   },
   "Robert Koch": {
     "slug": "robert-koch",
@@ -397,7 +412,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_koch.jpg"
+    "portrait": "/images/med_person_koch.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-koch_full.mp3"
   },
   "Louis Pasteur": {
     "slug": "louis-pasteur",
@@ -422,7 +438,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": "/images/aqa_health_people/ki_pasteur.jpg"
+    "portrait": "/images/aqa_health_people/ki_pasteur.jpg",
+    "fullAudioPath": "/audio/callsigns/louis-pasteur_full.mp3"
   },
   "Edward Jenner": {
     "slug": "edward-jenner",
@@ -447,7 +464,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": "/images/aqa_health_people/ki_jenner.jpg"
+    "portrait": "/images/aqa_health_people/ki_jenner.jpg",
+    "fullAudioPath": "/audio/callsigns/edward-jenner_full.mp3"
   },
   "Mary Seacole": {
     "slug": "mary-seacole",
@@ -472,7 +490,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_seacole.jpg"
+    "portrait": "/images/med_person_seacole.jpg",
+    "fullAudioPath": "/audio/callsigns/mary-seacole_full.mp3"
   },
   "James Simpson": {
     "slug": "james-simpson",
@@ -497,7 +516,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/james_young_simpson_portrait.jpg"
+    "portrait": "/images/james_young_simpson_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/james-simpson_full.mp3"
   },
   "Aneurin Bevan": {
     "slug": "aneurin-bevan",
@@ -522,7 +542,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_bevan.jpg"
+    "portrait": "/images/med_person_bevan.jpg",
+    "fullAudioPath": "/audio/callsigns/aneurin-bevan_full.mp3"
   },
   "Francis Walsingham": {
     "slug": "francis-walsingham",
@@ -547,7 +568,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_walsingham.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_walsingham.jpg",
+    "fullAudioPath": "/audio/callsigns/francis-walsingham_full.mp3"
   },
   "Sir Walter Raleigh": {
     "slug": "sir-walter-raleigh",
@@ -572,7 +594,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_walter_raleigh.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_walter_raleigh.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-walter-raleigh_full.mp3"
   },
   "Lord Burghley": {
     "slug": "lord-burghley",
@@ -597,7 +620,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_william_cecil.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_william_cecil.jpg",
+    "fullAudioPath": "/audio/callsigns/lord-burghley_full.mp3"
   },
   "Robert Dudley": {
     "slug": "robert-dudley",
@@ -622,7 +646,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_robert_dudley.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_robert_dudley.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-dudley_full.mp3"
   },
   "The Enigma Codebreaker": {
     "slug": "the-enigma-codebreaker",
@@ -647,7 +672,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/units/ks2_ww2/assets/enigma_machine_bletchley.jpg",
+    "fullAudioPath": "/audio/callsigns/the-enigma-codebreaker_full.mp3"
   },
   "The Berlin Airlift": {
     "slug": "the-berlin-airlift",
@@ -672,7 +698,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
+    "fullAudioPath": "/audio/callsigns/the-berlin-airlift_full.mp3"
   },
   "The Iron Curtain": {
     "slug": "the-iron-curtain",
@@ -697,7 +724,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-iron-curtain_full.mp3"
   },
   "The Marshall Planner": {
     "slug": "the-marshall-planner",
@@ -722,7 +750,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
+    "fullAudioPath": "/audio/callsigns/the-marshall-planner_full.mp3"
   },
   "The Prague Spring": {
     "slug": "the-prague-spring",
@@ -747,7 +776,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/gcse_cold_war/kt2/cw_l7_srcd_prague_spring_rip_may_1968.jpg",
+    "fullAudioPath": "/audio/callsigns/the-prague-spring_full.mp3"
   },
   "Rosa Parks": {
     "slug": "rosa-parks",
@@ -772,7 +802,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": "/units/usa/assets/sources/portraits/rosa_parks.jpg"
+    "portrait": "/units/usa/assets/sources/portraits/rosa_parks.jpg",
+    "fullAudioPath": "/audio/callsigns/rosa-parks_full.mp3"
   },
   "The Little Rock Nine": {
     "slug": "the-little-rock-nine",
@@ -797,7 +828,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg"
+    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
+    "fullAudioPath": "/audio/callsigns/the-little-rock-nine_full.mp3"
   },
   "The Freedom Rider": {
     "slug": "the-freedom-rider",
@@ -822,7 +854,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-freedom-rider.jpg",
+    "fullAudioPath": "/audio/callsigns/the-freedom-rider_full.mp3"
   },
   "Admiral Nelson": {
     "slug": "admiral-nelson",
@@ -847,7 +880,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": "/images/ks3_sbe/sbe_l1_cameo_horatio_nelson_abbott.jpg"
+    "portrait": "/images/ks3_sbe/sbe_l1_cameo_horatio_nelson_abbott.jpg",
+    "fullAudioPath": "/audio/callsigns/admiral-nelson_full.mp3"
   },
   "The Duke of Wellington": {
     "slug": "the-duke-of-wellington",
@@ -872,7 +906,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-duke-of-wellington.jpg",
+    "fullAudioPath": "/audio/callsigns/the-duke-of-wellington_full.mp3"
   },
   "William Marshal": {
     "slug": "william-marshal",
@@ -897,7 +932,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/william-marshal.jpg",
+    "fullAudioPath": "/audio/callsigns/william-marshal_full.mp3"
   },
   "Eleanor of Aquitaine": {
     "slug": "eleanor-of-aquitaine",
@@ -922,7 +958,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/eleanor-of-aquitaine.jpg",
+    "fullAudioPath": "/audio/callsigns/eleanor-of-aquitaine_full.mp3"
   },
   "The Domesday Commissioner": {
     "slug": "the-domesday-commissioner",
@@ -947,7 +984,8 @@
     "audioVoice": "female_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
+    "fullAudioPath": "/audio/callsigns/the-domesday-commissioner_full.mp3"
   },
   "The Silk Road Envoy": {
     "slug": "the-silk-road-envoy",
@@ -972,7 +1010,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-silk-road-envoy_full.mp3"
   },
   "The House of Wisdom": {
     "slug": "the-house-of-wisdom",
@@ -997,7 +1036,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-house-of-wisdom.jpg",
+    "fullAudioPath": "/audio/callsigns/the-house-of-wisdom_full.mp3"
   },
   "The Bletchley Park Analyst": {
     "slug": "the-bletchley-park-analyst",
@@ -1022,7 +1062,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/units/ks2_ww2/assets/bletchley_park_wrens.jpg",
+    "fullAudioPath": "/audio/callsigns/the-bletchley-park-analyst_full.mp3"
   },
   "The Western Front Sapper": {
     "slug": "the-western-front-sapper",
@@ -1047,7 +1088,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-western-front-sapper_full.mp3"
   },
   "The Archival Detective": {
     "slug": "the-archival-detective",
@@ -1072,7 +1114,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_local_history_detective",
     "unitLabel": "History on Our Doorstep (Local Study)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-archival-detective_full.mp3"
   },
   "The Maritime Cartographer": {
     "slug": "the-maritime-cartographer",
@@ -1097,7 +1140,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-maritime-cartographer_full.mp3"
   },
   "The Courtroom Chronicler": {
     "slug": "the-courtroom-chronicler",
@@ -1122,7 +1166,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-courtroom-chronicler_full.mp3"
   },
   "The Abolitionist Envoy": {
     "slug": "the-abolitionist-envoy",
@@ -1147,7 +1192,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-abolitionist-envoy_full.mp3"
   },
   "The Mughal Envoy": {
     "slug": "the-mughal-envoy",
@@ -1172,7 +1218,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-mughal-envoy_full.mp3"
   },
   "The Maroon Strategist": {
     "slug": "the-maroon-strategist",
@@ -1197,7 +1244,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-maroon-strategist_full.mp3"
   },
   "The Boston Printer": {
     "slug": "the-boston-printer",
@@ -1222,7 +1270,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-boston-printer_full.mp3"
   },
   "The Parliamentary Clerk": {
     "slug": "the-parliamentary-clerk",
@@ -1247,7 +1296,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-parliamentary-clerk_full.mp3"
   },
   "The Treaty Negotiator": {
     "slug": "the-treaty-negotiator",
@@ -1272,7 +1322,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-treaty-negotiator_full.mp3"
   },
   "The Pamphlet Publisher": {
     "slug": "the-pamphlet-publisher",
@@ -1297,7 +1348,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-pamphlet-publisher_full.mp3"
   },
   "The Hansard Reporter": {
     "slug": "the-hansard-reporter",
@@ -1322,7 +1374,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-hansard-reporter_full.mp3"
   },
   "The Port Ledger Clerk": {
     "slug": "the-port-ledger-clerk",
@@ -1347,7 +1400,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-port-ledger-clerk_full.mp3"
   },
   "The Blue Mountain Scout": {
     "slug": "the-blue-mountain-scout",
@@ -1372,7 +1426,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-blue-mountain-scout_full.mp3"
   },
   "The Petition Organiser": {
     "slug": "the-petition-organiser",
@@ -1397,7 +1452,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-petition-organiser_full.mp3"
   },
   "The Admiralty Surveyor": {
     "slug": "the-admiralty-surveyor",
@@ -1422,7 +1478,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-admiralty-surveyor_full.mp3"
   },
   "The Chancery Scribe": {
     "slug": "the-chancery-scribe",
@@ -1447,7 +1504,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-chancery-scribe_full.mp3"
   },
   "Olaudah Equiano": {
     "slug": "olaudah-equiano",
@@ -1472,7 +1530,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg"
+    "portrait": "/images/ks3_fbe/fbe_l2_s3_olaudah_equiano_frontispiece_1789.jpg",
+    "fullAudioPath": "/audio/callsigns/olaudah-equiano_full.mp3"
   },
   "Queen Nanny": {
     "slug": "queen-nanny",
@@ -1497,7 +1556,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/queen-nanny.jpg",
+    "fullAudioPath": "/audio/callsigns/queen-nanny_full.mp3"
   },
   "Toussaint Louverture": {
     "slug": "toussaint-louverture",
@@ -1522,7 +1582,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg"
+    "portrait": "/images/ks3_fbe/fbe_ki_toussaint_louverture_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/toussaint-louverture_full.mp3"
   },
   "Granville Sharp": {
     "slug": "granville-sharp",
@@ -1547,7 +1608,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/granville-sharp.jpg",
+    "fullAudioPath": "/audio/callsigns/granville-sharp_full.mp3"
   },
   "The Royal Castellan": {
     "slug": "the-royal-castellan",
@@ -1572,7 +1634,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-royal-castellan_full.mp3"
   },
   "The Witan Elder": {
     "slug": "the-witan-elder",
@@ -1597,7 +1660,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-witan-elder_full.mp3"
   },
   "The Saxon Housecarl": {
     "slug": "the-saxon-housecarl",
@@ -1622,7 +1686,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-saxon-housecarl_full.mp3"
   },
   "The Bayeux Chronicler": {
     "slug": "the-bayeux-chronicler",
@@ -1647,7 +1712,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/anglo_saxon_norman/l04_banner_bayeux_scene50_charge.jpg",
+    "fullAudioPath": "/audio/callsigns/the-bayeux-chronicler_full.mp3"
   },
   "The Domesday Scribe": {
     "slug": "the-domesday-scribe",
@@ -1672,7 +1738,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-domesday-scribe_full.mp3"
   },
   "The Shield-Wall Captain": {
     "slug": "the-shield-wall-captain",
@@ -1697,7 +1764,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-shield-wall-captain_full.mp3"
   },
   "The Papal Envoy": {
     "slug": "the-papal-envoy",
@@ -1722,7 +1790,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-papal-envoy_full.mp3"
   },
   "The Norman Archer": {
     "slug": "the-norman-archer",
@@ -1747,7 +1816,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-norman-archer_full.mp3"
   },
   "The Fyrd Watchman": {
     "slug": "the-fyrd-watchman",
@@ -1772,7 +1842,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-fyrd-watchman_full.mp3"
   },
   "The Exchequer Clerk": {
     "slug": "the-exchequer-clerk",
@@ -1797,7 +1868,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-exchequer-clerk_full.mp3"
   },
   "The Shire Reeve": {
     "slug": "the-shire-reeve",
@@ -1822,7 +1894,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-shire-reeve_full.mp3"
   },
   "The Tower Mason": {
     "slug": "the-tower-mason",
@@ -1847,7 +1920,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-tower-mason_full.mp3"
   },
   "The Abbey Illuminator": {
     "slug": "the-abbey-illuminator",
@@ -1872,7 +1946,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-abbey-illuminator_full.mp3"
   },
   "The Senlac Standard-Bearer": {
     "slug": "the-senlac-standard-bearer",
@@ -1897,7 +1972,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-senlac-standard-bearer_full.mp3"
   },
   "The Stamford Scout": {
     "slug": "the-stamford-scout",
@@ -1922,7 +1998,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-stamford-scout_full.mp3"
   },
   "The Feudal Baron": {
     "slug": "the-feudal-baron",
@@ -1947,7 +2024,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-feudal-baron_full.mp3"
   },
   "The Manor Reeve": {
     "slug": "the-manor-reeve",
@@ -1972,7 +2050,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-manor-reeve_full.mp3"
   },
   "The Portchester Garrison": {
     "slug": "the-portchester-garrison",
@@ -1997,7 +2076,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-portchester-garrison_full.mp3"
   },
   "The Pevensey Pilot": {
     "slug": "the-pevensey-pilot",
@@ -2022,7 +2102,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-pevensey-pilot_full.mp3"
   },
   "The Westminster Monk": {
     "slug": "the-westminster-monk",
@@ -2047,7 +2128,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-westminster-monk_full.mp3"
   },
   "The Reliquary Keeper": {
     "slug": "the-reliquary-keeper",
@@ -2072,7 +2154,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-reliquary-keeper_full.mp3"
   },
   "The Royal Marshal": {
     "slug": "the-royal-marshal",
@@ -2097,7 +2180,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-royal-marshal_full.mp3"
   },
   "The Border Warden": {
     "slug": "the-border-warden",
@@ -2122,7 +2206,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-border-warden_full.mp3"
   },
   "The Longboat Navigator": {
     "slug": "the-longboat-navigator",
@@ -2147,7 +2232,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-longboat-navigator_full.mp3"
   },
   "Rosalind Franklin": {
     "slug": "rosalind-franklin",
@@ -2172,7 +2258,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_rosalind_franklin.jpg"
+    "portrait": "/images/aqa_health_people/ki_rosalind_franklin.jpg",
+    "fullAudioPath": "/audio/callsigns/rosalind-franklin_full.mp3"
   },
   "Edwin Chadwick": {
     "slug": "edwin-chadwick",
@@ -2197,7 +2284,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_chadwick.jpg"
+    "portrait": "/images/aqa_health_people/ki_chadwick.jpg",
+    "fullAudioPath": "/audio/callsigns/edwin-chadwick_full.mp3"
   },
   "Howard Florey": {
     "slug": "howard-florey",
@@ -2222,7 +2310,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/edexcel_medicine/kt4/med_kt4_4_cameo_howard_florey_1960.jpg",
+    "fullAudioPath": "/audio/callsigns/howard-florey_full.mp3"
   },
   "Ernst Chain": {
     "slug": "ernst-chain",
@@ -2247,7 +2336,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ernst-chain.jpg",
+    "fullAudioPath": "/audio/callsigns/ernst-chain_full.mp3"
   },
   "The Broad Street Mapper": {
     "slug": "the-broad-street-mapper",
@@ -2272,7 +2362,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-broad-street-mapper_full.mp3"
   },
   "The Scutari Matron": {
     "slug": "the-scutari-matron",
@@ -2297,7 +2388,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-scutari-matron_full.mp3"
   },
   "The Tilbury Standard-Bearer": {
     "slug": "the-tilbury-standard-bearer",
@@ -2322,7 +2414,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-tilbury-standard-bearer_full.mp3"
   },
   "The Checkpoint Charlie Scout": {
     "slug": "the-checkpoint-charlie-scout",
@@ -2347,7 +2440,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/gcse_cold_war/checkpoint_charlie_tanks_1961.jpg",
+    "fullAudioPath": "/audio/callsigns/the-checkpoint-charlie-scout_full.mp3"
   },
   "The Helsinki Accord Envoy": {
     "slug": "the-helsinki-accord-envoy",
@@ -2372,7 +2466,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-helsinki-accord-envoy_full.mp3"
   },
   "The Camp David Mediator": {
     "slug": "the-camp-david-mediator",
@@ -2397,7 +2492,8 @@
     "audioVoice": "female_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-camp-david-mediator_full.mp3"
   },
   "The Sinai Peacekeeper": {
     "slug": "the-sinai-peacekeeper",
@@ -2422,7 +2518,8 @@
     "audioVoice": "male_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-sinai-peacekeeper_full.mp3"
   },
   "The Pony Express Rider": {
     "slug": "the-pony-express-rider",
@@ -2447,7 +2544,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-pony-express-rider_full.mp3"
   },
   "The Oregon Trail Scout": {
     "slug": "the-oregon-trail-scout",
@@ -2472,7 +2570,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-oregon-trail-scout_full.mp3"
   },
   "The Transcontinental Surveyor": {
     "slug": "the-transcontinental-surveyor",
@@ -2497,7 +2596,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-transcontinental-surveyor_full.mp3"
   },
   "The Weimar Envoy": {
     "slug": "the-weimar-envoy",
@@ -2522,7 +2622,8 @@
     "audioVoice": "male_historian",
     "unitId": "weimar_nazi_germany",
     "unitLabel": "Weimar & Nazi Germany (1918–1939)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-weimar-envoy_full.mp3"
   },
   "The Suffragette Printer": {
     "slug": "the-suffragette-printer",
@@ -2547,7 +2648,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-suffragette-printer_full.mp3"
   },
   "The Bow Street Runner": {
     "slug": "the-bow-street-runner",
@@ -2572,7 +2674,8 @@
     "audioVoice": "male_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
+    "fullAudioPath": "/audio/callsigns/the-bow-street-runner_full.mp3"
   },
   "The Newgate Reformer": {
     "slug": "the-newgate-reformer",
@@ -2597,7 +2700,8 @@
     "audioVoice": "female_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
+    "fullAudioPath": "/audio/callsigns/the-newgate-reformer_full.mp3"
   },
   "The H Division Detective": {
     "slug": "the-h-division-detective",
@@ -2622,7 +2726,8 @@
     "audioVoice": "male_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-h-division-detective_full.mp3"
   },
   "Edith Cavell": {
     "slug": "edith-cavell",
@@ -2647,7 +2752,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/edith-cavell.jpg",
+    "fullAudioPath": "/audio/callsigns/edith-cavell_full.mp3"
   },
   "Noel Chavasse": {
     "slug": "noel-chavasse",
@@ -2672,7 +2778,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/noel-chavasse.jpg",
+    "fullAudioPath": "/audio/callsigns/noel-chavasse_full.mp3"
   },
   "Walter Tull": {
     "slug": "walter-tull",
@@ -2697,7 +2804,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": "/images/upgraded/ks3-empire-gw/gw2_l3_srcc_walter_tull_1917.jpg"
+    "portrait": "/images/upgraded/ks3-empire-gw/gw2_l3_srcc_walter_tull_1917.jpg",
+    "fullAudioPath": "/audio/callsigns/walter-tull_full.mp3"
   },
   "Harold Gillies": {
     "slug": "harold-gillies",
@@ -2722,7 +2830,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_gillies.jpg"
+    "portrait": "/images/med_person_gillies.jpg",
+    "fullAudioPath": "/audio/callsigns/harold-gillies_full.mp3"
   },
   "Vera Brittain": {
     "slug": "vera-brittain",
@@ -2747,7 +2856,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/vera-brittain.jpg",
+    "fullAudioPath": "/audio/callsigns/vera-brittain_full.mp3"
   },
   "Wilfred Owen": {
     "slug": "wilfred-owen",
@@ -2772,7 +2882,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/wilfred-owen.jpg",
+    "fullAudioPath": "/audio/callsigns/wilfred-owen_full.mp3"
   },
   "Siegfried Sassoon": {
     "slug": "siegfried-sassoon",
@@ -2797,7 +2908,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/siegfried-sassoon.jpg",
+    "fullAudioPath": "/audio/callsigns/siegfried-sassoon_full.mp3"
   },
   "Flora Sandes": {
     "slug": "flora-sandes",
@@ -2822,7 +2934,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/flora-sandes.jpg",
+    "fullAudioPath": "/audio/callsigns/flora-sandes_full.mp3"
   },
   "Elsie Inglis": {
     "slug": "elsie-inglis",
@@ -2847,7 +2960,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/elsie-inglis.jpg",
+    "fullAudioPath": "/audio/callsigns/elsie-inglis_full.mp3"
   },
   "Mairi Chisholm": {
     "slug": "mairi-chisholm",
@@ -2872,7 +2986,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mairi-chisholm.jpg",
+    "fullAudioPath": "/audio/callsigns/mairi-chisholm_full.mp3"
   },
   "Khudadad Khan": {
     "slug": "khudadad-khan",
@@ -2897,7 +3012,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": "/images/great_war_part2/gw2_ki3_khudadad_khan_vc_1915.jpg"
+    "portrait": "/images/great_war_part2/gw2_ki3_khudadad_khan_vc_1915.jpg",
+    "fullAudioPath": "/audio/callsigns/khudadad-khan_full.mp3"
   },
   "Mir Dast": {
     "slug": "mir-dast",
@@ -2922,7 +3038,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/mir-dast_full.mp3"
   },
   "Hardit Singh Malik": {
     "slug": "hardit-singh-malik",
@@ -2947,7 +3064,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/hardit-singh-malik_full.mp3"
   },
   "Henry Johnson": {
     "slug": "henry-johnson",
@@ -2972,7 +3090,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/henry-johnson.jpg",
+    "fullAudioPath": "/audio/callsigns/henry-johnson_full.mp3"
   },
   "The Somme Stretcher-Bearer": {
     "slug": "the-somme-stretcher-bearer",
@@ -2997,7 +3116,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-somme-stretcher-bearer_full.mp3"
   },
   "The Ypres Tunneller": {
     "slug": "the-ypres-tunneller",
@@ -3022,7 +3142,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-ypres-tunneller_full.mp3"
   },
   "The Passchendaele Runner": {
     "slug": "the-passchendaele-runner",
@@ -3047,7 +3168,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-passchendaele-runner_full.mp3"
   },
   "The Vimy Ridge Mapper": {
     "slug": "the-vimy-ridge-mapper",
@@ -3072,7 +3194,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-vimy-ridge-mapper_full.mp3"
   },
   "The Arras Quarry Sapper": {
     "slug": "the-arras-quarry-sapper",
@@ -3097,7 +3220,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-arras-quarry-sapper_full.mp3"
   },
   "The Jutland Signaller": {
     "slug": "the-jutland-signaller",
@@ -3122,7 +3246,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-jutland-signaller_full.mp3"
   },
   "The Atlantic Convoy Escort": {
     "slug": "the-atlantic-convoy-escort",
@@ -3147,7 +3272,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war_part2",
     "unitLabel": "The Great War (1914–1919)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-atlantic-convoy-escort_full.mp3"
   },
   "The Munitionette Inspector": {
     "slug": "the-munitionette-inspector",
@@ -3172,7 +3298,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-munitionette-inspector_full.mp3"
   },
   "The Land Army Ploughwoman": {
     "slug": "the-land-army-ploughwoman",
@@ -3197,7 +3324,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg"
+    "portrait": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
+    "fullAudioPath": "/audio/callsigns/the-land-army-ploughwoman_full.mp3"
   },
   "The Sopwith Camel Pilot": {
     "slug": "the-sopwith-camel-pilot",
@@ -3222,7 +3350,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war_part2",
     "unitLabel": "The Great War (1914–1919)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-sopwith-camel-pilot_full.mp3"
   },
   "The Cambrai Tank Pioneer": {
     "slug": "the-cambrai-tank-pioneer",
@@ -3247,7 +3376,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-cambrai-tank-pioneer_full.mp3"
   },
   "The Casualty Clearing Nurse": {
     "slug": "the-casualty-clearing-nurse",
@@ -3272,7 +3402,8 @@
     "audioVoice": "male_historian",
     "unitId": "great_war",
     "unitLabel": "Causes of the Great War (1890–1914)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-casualty-clearing-nurse_full.mp3"
   },
   "Alan Turing": {
     "slug": "alan-turing",
@@ -3297,7 +3428,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": "/units/ks2_ww2/assets/alan_turing_portrait.jpg"
+    "portrait": "/units/ks2_ww2/assets/alan_turing_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/alan-turing_full.mp3"
   },
   "Joan Clarke": {
     "slug": "joan-clarke",
@@ -3322,7 +3454,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/joan-clarke_full.mp3"
   },
   "Mavis Batey": {
     "slug": "mavis-batey",
@@ -3347,7 +3480,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/mavis-batey_full.mp3"
   },
   "Bill Tutte": {
     "slug": "bill-tutte",
@@ -3372,7 +3506,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/bill-tutte_full.mp3"
   },
   "Tommy Flowers": {
     "slug": "tommy-flowers",
@@ -3397,7 +3532,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/tommy-flowers.jpg",
+    "fullAudioPath": "/audio/callsigns/tommy-flowers_full.mp3"
   },
   "Odette Hallowes": {
     "slug": "odette-hallowes",
@@ -3422,7 +3558,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/odette-hallowes.jpg",
+    "fullAudioPath": "/audio/callsigns/odette-hallowes_full.mp3"
   },
   "Nancy Wake": {
     "slug": "nancy-wake",
@@ -3447,7 +3584,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/nancy-wake.jpg",
+    "fullAudioPath": "/audio/callsigns/nancy-wake_full.mp3"
   },
   "Irena Sendler": {
     "slug": "irena-sendler",
@@ -3472,7 +3610,8 @@
     "audioVoice": "male_historian",
     "unitId": "weimar_nazi_germany",
     "unitLabel": "Weimar & Nazi Germany (1918–1939)",
-    "portrait": ""
+    "portrait": "/images/callsigns/irena-sendler.jpg",
+    "fullAudioPath": "/audio/callsigns/irena-sendler_full.mp3"
   },
   "Sir Nicholas Winton": {
     "slug": "sir-nicholas-winton",
@@ -3497,7 +3636,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": "/units/ks2_ww2/assets/sir_nicholas_winton_portrait_2007.jpg"
+    "portrait": "/units/ks2_ww2/assets/sir_nicholas_winton_portrait_2007.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-nicholas-winton_full.mp3"
   },
   "Chiune Sugihara": {
     "slug": "chiune-sugihara",
@@ -3522,7 +3662,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/chiune-sugihara.jpg",
+    "fullAudioPath": "/audio/callsigns/chiune-sugihara_full.mp3"
   },
   "Raoul Wallenberg": {
     "slug": "raoul-wallenberg",
@@ -3547,7 +3688,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/raoul-wallenberg.jpg",
+    "fullAudioPath": "/audio/callsigns/raoul-wallenberg_full.mp3"
   },
   "The Spitfire Ferry Pilot": {
     "slug": "the-spitfire-ferry-pilot",
@@ -3572,7 +3714,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-spitfire-ferry-pilot_full.mp3"
   },
   "The Blitz Air-Raid Warden": {
     "slug": "the-blitz-air-raid-warden",
@@ -3597,7 +3740,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
+    "fullAudioPath": "/audio/callsigns/the-blitz-air-raid-warden_full.mp3"
   },
   "The Mulberry Harbour Engineer": {
     "slug": "the-mulberry-harbour-engineer",
@@ -3622,7 +3766,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-mulberry-harbour-engineer_full.mp3"
   },
   "The Dunkirk Little Ship": {
     "slug": "the-dunkirk-little-ship",
@@ -3647,7 +3792,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-dunkirk-little-ship.jpg",
+    "fullAudioPath": "/audio/callsigns/the-dunkirk-little-ship_full.mp3"
   },
   "The Dowding System Plotter": {
     "slug": "the-dowding-system-plotter",
@@ -3672,7 +3818,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-dowding-system-plotter_full.mp3"
   },
   "The Navajo Code Talker": {
     "slug": "the-navajo-code-talker",
@@ -3697,7 +3844,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-navajo-code-talker.jpg",
+    "fullAudioPath": "/audio/callsigns/the-navajo-code-talker_full.mp3"
   },
   "The Normandy Pathfinder": {
     "slug": "the-normandy-pathfinder",
@@ -3722,7 +3870,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-normandy-pathfinder_full.mp3"
   },
   "The Billeting Officer": {
     "slug": "the-billeting-officer",
@@ -3747,7 +3896,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-billeting-officer_full.mp3"
   },
   "Hippocrates of Cos": {
     "slug": "hippocrates-of-cos",
@@ -3772,7 +3922,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": "/units/ks2_ancient_greece/assets/hippocrates_inscribed_bust.jpg"
+    "portrait": "/units/ks2_ancient_greece/assets/hippocrates_inscribed_bust.jpg",
+    "fullAudioPath": "/audio/callsigns/hippocrates-of-cos_full.mp3"
   },
   "Claudius Galen": {
     "slug": "claudius-galen",
@@ -3797,7 +3948,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_galen.jpg"
+    "portrait": "/images/med_person_galen.jpg",
+    "fullAudioPath": "/audio/callsigns/claudius-galen_full.mp3"
   },
   "Ibn Sina": {
     "slug": "ibn-sina",
@@ -3822,7 +3974,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg"
+    "portrait": "/images/aqa_health_people/l02_b1_avicenna_ibn_sina.jpg",
+    "fullAudioPath": "/audio/callsigns/ibn-sina_full.mp3"
   },
   "Al-Razi": {
     "slug": "al-razi",
@@ -3847,7 +4000,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
+    "fullAudioPath": "/audio/callsigns/al-razi_full.mp3"
   },
   "Ibn al-Nafis": {
     "slug": "ibn-al-nafis",
@@ -3872,7 +4026,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ibn-al-nafis.jpg",
+    "fullAudioPath": "/audio/callsigns/ibn-al-nafis_full.mp3"
   },
   "Lady Grace Mildmay": {
     "slug": "lady-grace-mildmay",
@@ -3897,7 +4052,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/lady-grace-mildmay.jpg",
+    "fullAudioPath": "/audio/callsigns/lady-grace-mildmay_full.mp3"
   },
   "Thomas Sydenham": {
     "slug": "thomas-sydenham",
@@ -3922,7 +4078,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_sydenham.jpg"
+    "portrait": "/images/med_person_sydenham.jpg",
+    "fullAudioPath": "/audio/callsigns/thomas-sydenham_full.mp3"
   },
   "Nicholas Culpeper": {
     "slug": "nicholas-culpeper",
@@ -3947,7 +4104,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/nicholas-culpeper.jpg",
+    "fullAudioPath": "/audio/callsigns/nicholas-culpeper_full.mp3"
   },
   "Ambroise Pare": {
     "slug": "ambroise-pare",
@@ -3972,7 +4130,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/aqa_health_people/l05_b3_ambroise_pare.jpg",
+    "fullAudioPath": "/audio/callsigns/ambroise-pare_full.mp3"
   },
   "John Hunter": {
     "slug": "john-hunter",
@@ -3997,7 +4156,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": "/images/aqa_health_people/l07_b2_john_hunter_portrait.jpg"
+    "portrait": "/images/aqa_health_people/l07_b2_john_hunter_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/john-hunter_full.mp3"
   },
   "Elizabeth Garrett Anderson": {
     "slug": "elizabeth-garrett-anderson",
@@ -4022,7 +4182,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_elizabeth_garrett_anderson.jpg"
+    "portrait": "/images/aqa_health_people/ki_elizabeth_garrett_anderson.jpg",
+    "fullAudioPath": "/audio/callsigns/elizabeth-garrett-anderson_full.mp3"
   },
   "Sophia Jex-Blake": {
     "slug": "sophia-jex-blake",
@@ -4047,7 +4208,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sophia-jex-blake.jpg",
+    "fullAudioPath": "/audio/callsigns/sophia-jex-blake_full.mp3"
   },
   "Ignaz Semmelweis": {
     "slug": "ignaz-semmelweis",
@@ -4072,7 +4234,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ignaz-semmelweis.jpg",
+    "fullAudioPath": "/audio/callsigns/ignaz-semmelweis_full.mp3"
   },
   "Paul Ehrlich": {
     "slug": "paul-ehrlich",
@@ -4097,7 +4260,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
+    "fullAudioPath": "/audio/callsigns/paul-ehrlich_full.mp3"
   },
   "Sahachiro Hata": {
     "slug": "sahachiro-hata",
@@ -4122,7 +4286,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sahachiro-hata.jpg",
+    "fullAudioPath": "/audio/callsigns/sahachiro-hata_full.mp3"
   },
   "Gerhard Domagk": {
     "slug": "gerhard-domagk",
@@ -4147,7 +4312,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_domagk.jpg"
+    "portrait": "/images/med_person_domagk.jpg",
+    "fullAudioPath": "/audio/callsigns/gerhard-domagk_full.mp3"
   },
   "Archibald McIndoe": {
     "slug": "archibald-mcindoe",
@@ -4172,7 +4338,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/archibald-mcindoe.jpg",
+    "fullAudioPath": "/audio/callsigns/archibald-mcindoe_full.mp3"
   },
   "Marie Curie": {
     "slug": "marie-curie",
@@ -4197,7 +4364,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_curie.jpg"
+    "portrait": "/images/med_person_curie.jpg",
+    "fullAudioPath": "/audio/callsigns/marie-curie_full.mp3"
   },
   "Irene Joliot-Curie": {
     "slug": "irene-joliot-curie",
@@ -4222,7 +4390,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/irene-joliot-curie.jpg",
+    "fullAudioPath": "/audio/callsigns/irene-joliot-curie_full.mp3"
   },
   "Francis Crick": {
     "slug": "francis-crick",
@@ -4247,7 +4416,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/edexcel_medicine/kt4/med_kt4_1_cameo_francis_crick_wellcome.jpg",
+    "fullAudioPath": "/audio/callsigns/francis-crick_full.mp3"
   },
   "Maurice Wilkins": {
     "slug": "maurice-wilkins",
@@ -4272,7 +4442,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/maurice-wilkins.jpg",
+    "fullAudioPath": "/audio/callsigns/maurice-wilkins_full.mp3"
   },
   "Dorothy Hodgkin": {
     "slug": "dorothy-hodgkin",
@@ -4297,7 +4468,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dorothy-hodgkin.jpg",
+    "fullAudioPath": "/audio/callsigns/dorothy-hodgkin_full.mp3"
   },
   "Tu Youyou": {
     "slug": "tu-youyou",
@@ -4322,7 +4494,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/tu-youyou.jpg",
+    "fullAudioPath": "/audio/callsigns/tu-youyou_full.mp3"
   },
   "Charles Drew": {
     "slug": "charles-drew",
@@ -4347,7 +4520,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/charles-drew_full.mp3"
   },
   "Dame Cicely Saunders": {
     "slug": "dame-cicely-saunders",
@@ -4372,7 +4546,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/dame-cicely-saunders_full.mp3"
   },
   "Willem Kolff": {
     "slug": "willem-kolff",
@@ -4397,7 +4572,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/willem-kolff.jpg",
+    "fullAudioPath": "/audio/callsigns/willem-kolff_full.mp3"
   },
   "Christiaan Barnard": {
     "slug": "christiaan-barnard",
@@ -4422,7 +4598,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/christiaan-barnard.jpg",
+    "fullAudioPath": "/audio/callsigns/christiaan-barnard_full.mp3"
   },
   "Patrick Steptoe": {
     "slug": "patrick-steptoe",
@@ -4447,7 +4624,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/patrick-steptoe.jpg",
+    "fullAudioPath": "/audio/callsigns/patrick-steptoe_full.mp3"
   },
   "Jean Purdy": {
     "slug": "jean-purdy",
@@ -4472,7 +4650,8 @@
     "audioVoice": "male_historian",
     "unitId": "aqa_health_people",
     "unitLabel": "Britain: Health & the People (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/jean-purdy_full.mp3"
   },
   "The Monastery Herbalist": {
     "slug": "the-monastery-herbalist",
@@ -4497,7 +4676,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-monastery-herbalist_full.mp3"
   },
   "The Guild Barber-Surgeon": {
     "slug": "the-guild-barber-surgeon",
@@ -4522,7 +4702,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-guild-barber-surgeon_full.mp3"
   },
   "The Tudor Apothecary": {
     "slug": "the-tudor-apothecary",
@@ -4547,7 +4728,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-tudor-apothecary_full.mp3"
   },
   "The Royal Society Fellow": {
     "slug": "the-royal-society-fellow",
@@ -4572,7 +4754,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-royal-society-fellow_full.mp3"
   },
   "The Public Health Inspector": {
     "slug": "the-public-health-inspector",
@@ -4597,7 +4780,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-public-health-inspector_full.mp3"
   },
   "The FANY Ambulance Driver": {
     "slug": "the-fany-ambulance-driver",
@@ -4622,7 +4806,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-fany-ambulance-driver_full.mp3"
   },
   "The Penicillin Lab Chemist": {
     "slug": "the-penicillin-lab-chemist",
@@ -4647,7 +4832,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-penicillin-lab-chemist_full.mp3"
   },
   "The NHS District Midwife": {
     "slug": "the-nhs-district-midwife",
@@ -4672,7 +4858,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-nhs-district-midwife_full.mp3"
   },
   "The Clean Air Campaigner": {
     "slug": "the-clean-air-campaigner",
@@ -4697,7 +4884,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-clean-air-campaigner_full.mp3"
   },
   "The Genome Researcher": {
     "slug": "the-genome-researcher",
@@ -4722,7 +4910,8 @@
     "audioVoice": "male_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-genome-researcher_full.mp3"
   },
   "King Alfred the Great": {
     "slug": "king-alfred-the-great",
@@ -4747,7 +4936,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_statue_winchester.jpg"
+    "portrait": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_statue_winchester.jpg",
+    "fullAudioPath": "/audio/callsigns/king-alfred-the-great_full.mp3"
   },
   "Aethelflaed Lady of Mercia": {
     "slug": "aethelflaed-lady-of-mercia",
@@ -4772,7 +4962,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/aethelflaed-lady-of-mercia.jpg",
+    "fullAudioPath": "/audio/callsigns/aethelflaed-lady-of-mercia_full.mp3"
   },
   "King Aethelstan": {
     "slug": "king-aethelstan",
@@ -4797,7 +4988,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/king-aethelstan.jpg",
+    "fullAudioPath": "/audio/callsigns/king-aethelstan_full.mp3"
   },
   "The Venerable Bede": {
     "slug": "the-venerable-bede",
@@ -4822,7 +5014,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": "/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg"
+    "portrait": "/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg",
+    "fullAudioPath": "/audio/callsigns/the-venerable-bede_full.mp3"
   },
   "Alcuin of York": {
     "slug": "alcuin-of-york",
@@ -4847,7 +5040,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/alcuin-of-york.jpg",
+    "fullAudioPath": "/audio/callsigns/alcuin-of-york_full.mp3"
   },
   "Hild of Whitby": {
     "slug": "hild-of-whitby",
@@ -4872,7 +5066,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hild-of-whitby.jpg",
+    "fullAudioPath": "/audio/callsigns/hild-of-whitby_full.mp3"
   },
   "Queen Emma of Normandy": {
     "slug": "queen-emma-of-normandy",
@@ -4897,7 +5092,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/queen-emma-of-normandy.jpg",
+    "fullAudioPath": "/audio/callsigns/queen-emma-of-normandy_full.mp3"
   },
   "Earl Harold Godwinson": {
     "slug": "earl-harold-godwinson",
@@ -4922,7 +5118,8 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": "/images/anglo_saxon_norman/ki_harold_godwinson_penny.jpg"
+    "portrait": "/images/anglo_saxon_norman/ki_harold_godwinson_penny.jpg",
+    "fullAudioPath": "/audio/callsigns/earl-harold-godwinson_full.mp3"
   },
   "Edgar the Aetheling": {
     "slug": "edgar-the-aetheling",
@@ -4947,7 +5144,8 @@
     "audioVoice": "female_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/callsigns/edgar-the-aetheling.jpg",
+    "fullAudioPath": "/audio/callsigns/edgar-the-aetheling_full.mp3"
   },
   "Hereward the Wake": {
     "slug": "hereward-the-wake",
@@ -4972,7 +5170,8 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hereward-the-wake.jpg",
+    "fullAudioPath": "/audio/callsigns/hereward-the-wake_full.mp3"
   },
   "Archbishop Lanfranc": {
     "slug": "archbishop-lanfranc",
@@ -4997,7 +5196,8 @@
     "audioVoice": "female_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/callsigns/archbishop-lanfranc.jpg",
+    "fullAudioPath": "/audio/callsigns/archbishop-lanfranc_full.mp3"
   },
   "Saint Anselm": {
     "slug": "saint-anselm",
@@ -5022,7 +5222,8 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/callsigns/saint-anselm.jpg",
+    "fullAudioPath": "/audio/callsigns/saint-anselm_full.mp3"
   },
   "Orderic Vitalis": {
     "slug": "orderic-vitalis",
@@ -5047,7 +5248,8 @@
     "audioVoice": "female_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "/images/callsigns/orderic-vitalis.jpg",
+    "fullAudioPath": "/audio/callsigns/orderic-vitalis_full.mp3"
   },
   "William of Malmesbury": {
     "slug": "william-of-malmesbury",
@@ -5072,7 +5274,8 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/william-of-malmesbury_full.mp3"
   },
   "Empress Matilda": {
     "slug": "empress-matilda",
@@ -5097,7 +5300,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/empress-matilda.jpg",
+    "fullAudioPath": "/audio/callsigns/empress-matilda_full.mp3"
   },
   "Henry FitzEmpress": {
     "slug": "henry-fitzempress",
@@ -5122,7 +5326,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/henry-fitzempress.jpg",
+    "fullAudioPath": "/audio/callsigns/henry-fitzempress_full.mp3"
   },
   "Archbishop Thomas Becket": {
     "slug": "archbishop-thomas-becket",
@@ -5147,7 +5352,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": "/images/ks3_med7/med7_l3_cameo_thomas_becket_stained_glass.jpg"
+    "portrait": "/images/ks3_med7/med7_l3_cameo_thomas_becket_stained_glass.jpg",
+    "fullAudioPath": "/audio/callsigns/archbishop-thomas-becket_full.mp3"
   },
   "Stephen Langton": {
     "slug": "stephen-langton",
@@ -5172,7 +5378,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/stephen-langton.jpg",
+    "fullAudioPath": "/audio/callsigns/stephen-langton_full.mp3"
   },
   "Hubert Walter": {
     "slug": "hubert-walter",
@@ -5197,7 +5404,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hubert-walter.jpg",
+    "fullAudioPath": "/audio/callsigns/hubert-walter_full.mp3"
   },
   "Simon de Montfort": {
     "slug": "simon-de-montfort",
@@ -5222,7 +5430,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/simon-de-montfort.jpg",
+    "fullAudioPath": "/audio/callsigns/simon-de-montfort_full.mp3"
   },
   "Roger Bacon": {
     "slug": "roger-bacon",
@@ -5247,7 +5456,8 @@
     "audioVoice": "female_historian",
     "unitId": "edexcel_medicine",
     "unitLabel": "Medicine in Britain & the Western Front (c. 1250–Present)",
-    "portrait": "/images/med_person_bacon.jpg"
+    "portrait": "/images/med_person_bacon.jpg",
+    "fullAudioPath": "/audio/callsigns/roger-bacon_full.mp3"
   },
   "Robert Grosseteste": {
     "slug": "robert-grosseteste",
@@ -5272,7 +5482,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/robert-grosseteste.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-grosseteste_full.mp3"
   },
   "Geoffrey Chaucer": {
     "slug": "geoffrey-chaucer",
@@ -5297,7 +5508,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/geoffrey-chaucer.jpg",
+    "fullAudioPath": "/audio/callsigns/geoffrey-chaucer_full.mp3"
   },
   "Julian of Norwich": {
     "slug": "julian-of-norwich",
@@ -5322,7 +5534,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/julian-of-norwich.jpg",
+    "fullAudioPath": "/audio/callsigns/julian-of-norwich_full.mp3"
   },
   "Margery Kempe": {
     "slug": "margery-kempe",
@@ -5347,7 +5560,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/margery-kempe_full.mp3"
   },
   "Christine de Pizan": {
     "slug": "christine-de-pizan",
@@ -5372,7 +5586,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/christine-de-pizan.jpg",
+    "fullAudioPath": "/audio/callsigns/christine-de-pizan_full.mp3"
   },
   "William Caxton": {
     "slug": "william-caxton",
@@ -5397,7 +5612,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/william-caxton.jpg",
+    "fullAudioPath": "/audio/callsigns/william-caxton_full.mp3"
   },
   "Dick Whittington": {
     "slug": "dick-whittington",
@@ -5422,7 +5638,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dick-whittington.jpg",
+    "fullAudioPath": "/audio/callsigns/dick-whittington_full.mp3"
   },
   "Owain Glyndwr": {
     "slug": "owain-glyndwr",
@@ -5447,7 +5664,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/owain-glyndwr.jpg",
+    "fullAudioPath": "/audio/callsigns/owain-glyndwr_full.mp3"
   },
   "Robert the Bruce": {
     "slug": "robert-the-bruce",
@@ -5472,7 +5690,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "/images/callsigns/robert-the-bruce.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-the-bruce_full.mp3"
   },
   "The Lindisfarne Illuminator": {
     "slug": "the-lindisfarne-illuminator",
@@ -5497,7 +5716,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-lindisfarne-illuminator_full.mp3"
   },
   "The Sutton Hoo Master": {
     "slug": "the-sutton-hoo-master",
@@ -5522,7 +5742,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-sutton-hoo-master.jpg",
+    "fullAudioPath": "/audio/callsigns/the-sutton-hoo-master_full.mp3"
   },
   "The Wessex Burh Captain": {
     "slug": "the-wessex-burh-captain",
@@ -5547,7 +5768,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_anglo_saxons_vikings",
     "unitLabel": "Anglo-Saxons & Vikings (AD 410–1066)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-wessex-burh-captain_full.mp3"
   },
   "The Motte-and-Bailey Builder": {
     "slug": "the-motte-and-bailey-builder",
@@ -5572,7 +5794,8 @@
     "audioVoice": "male_historian",
     "unitId": "anglo_saxon_norman",
     "unitLabel": "Anglo-Saxon & Norman England (c. 1060–1088)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-motte-and-bailey-builder_full.mp3"
   },
   "The Runnymede Witness": {
     "slug": "the-runnymede-witness",
@@ -5597,7 +5820,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-runnymede-witness_full.mp3"
   },
   "The Model Parliament Burgess": {
     "slug": "the-model-parliament-burgess",
@@ -5622,7 +5846,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-model-parliament-burgess_full.mp3"
   },
   "The Calais Wool Stapler": {
     "slug": "the-calais-wool-stapler",
@@ -5647,7 +5872,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-calais-wool-stapler_full.mp3"
   },
   "The Master Guild Weaver": {
     "slug": "the-master-guild-weaver",
@@ -5672,7 +5898,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-master-guild-weaver_full.mp3"
   },
   "The Agincourt Longbowman": {
     "slug": "the-agincourt-longbowman",
@@ -5697,7 +5924,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-agincourt-longbowman_full.mp3"
   },
   "The Cinque Ports Pilot": {
     "slug": "the-cinque-ports-pilot",
@@ -5722,7 +5950,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-cinque-ports-pilot_full.mp3"
   },
   "The Cistercian Chronicler": {
     "slug": "the-cistercian-chronicler",
@@ -5747,7 +5976,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-cistercian-chronicler_full.mp3"
   },
   "The Guildhall Alderman": {
     "slug": "the-guildhall-alderman",
@@ -5772,7 +6002,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-guildhall-alderman_full.mp3"
   },
   "The Exchequer Tally-Clerk": {
     "slug": "the-exchequer-tally-clerk",
@@ -5797,7 +6028,8 @@
     "audioVoice": "female_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-exchequer-tally-clerk_full.mp3"
   },
   "The Canterbury Pilgrim": {
     "slug": "the-canterbury-pilgrim",
@@ -5822,7 +6054,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-canterbury-pilgrim_full.mp3"
   },
   "Queen Elizabeth I": {
     "slug": "queen-elizabeth-i",
@@ -5847,7 +6080,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/elizabeth_pelican_portrait.jpg"
+    "portrait": "/images/aqa_elizabethan_england/elizabeth_pelican_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/queen-elizabeth-i_full.mp3"
   },
   "Catherine of Aragon": {
     "slug": "catherine-of-aragon",
@@ -5872,7 +6106,8 @@
     "audioVoice": "male_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg"
+    "portrait": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/catherine-of-aragon_full.mp3"
   },
   "Anne Boleyn": {
     "slug": "anne-boleyn",
@@ -5897,7 +6132,8 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg"
+    "portrait": "/images/henry_viii_ministers/ki_anne_boleyn_npg_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/anne-boleyn_full.mp3"
   },
   "Jane Seymour": {
     "slug": "jane-seymour",
@@ -5922,7 +6158,8 @@
     "audioVoice": "male_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/henry_viii_ministers/ki_jane_seymour_holbein_1536.jpg"
+    "portrait": "/images/henry_viii_ministers/ki_jane_seymour_holbein_1536.jpg",
+    "fullAudioPath": "/audio/callsigns/jane-seymour_full.mp3"
   },
   "Catherine Parr": {
     "slug": "catherine-parr",
@@ -5947,7 +6184,8 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": ""
+    "portrait": "/images/callsigns/catherine-parr.jpg",
+    "fullAudioPath": "/audio/callsigns/catherine-parr_full.mp3"
   },
   "Lady Margaret Beaufort": {
     "slug": "lady-margaret-beaufort",
@@ -5972,7 +6210,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/lady-margaret-beaufort.jpg",
+    "fullAudioPath": "/audio/callsigns/lady-margaret-beaufort_full.mp3"
   },
   "Thomas More": {
     "slug": "thomas-more",
@@ -5997,7 +6236,8 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg"
+    "portrait": "/images/henry_viii_ministers/ki_sir_thomas_more_holbein_1527.jpg",
+    "fullAudioPath": "/audio/callsigns/thomas-more_full.mp3"
   },
   "William Tyndale": {
     "slug": "william-tyndale",
@@ -6022,7 +6262,8 @@
     "audioVoice": "male_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": ""
+    "portrait": "/images/henry_viii_ministers/l10_src_d_william_tyndale_portrait_engraving.jpg",
+    "fullAudioPath": "/audio/callsigns/william-tyndale_full.mp3"
   },
   "Thomas Cranmer": {
     "slug": "thomas-cranmer",
@@ -6047,7 +6288,8 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg"
+    "portrait": "/images/henry_viii_ministers/ki_thomas_cranmer_flicke.jpg",
+    "fullAudioPath": "/audio/callsigns/thomas-cranmer_full.mp3"
   },
   "John Blanke": {
     "slug": "john-blanke",
@@ -6072,7 +6314,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg"
+    "portrait": "/images/migrants_britain/ki_john_blanke_tournament_roll.jpg",
+    "fullAudioPath": "/audio/callsigns/john-blanke_full.mp3"
   },
   "Jacques Francis": {
     "slug": "jacques-francis",
@@ -6097,7 +6340,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/jacques-francis_full.mp3"
   },
   "Diego the Circumnavigator": {
     "slug": "diego-the-circumnavigator",
@@ -6122,7 +6366,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/diego-the-circumnavigator.jpg",
+    "fullAudioPath": "/audio/callsigns/diego-the-circumnavigator_full.mp3"
   },
   "Catalina of Motril": {
     "slug": "catalina-of-motril",
@@ -6147,7 +6392,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/catalina-of-motril_full.mp3"
   },
   "Bess of Hardwick": {
     "slug": "bess-of-hardwick",
@@ -6172,7 +6418,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_bess_of_hardwick.jpg",
+    "fullAudioPath": "/audio/callsigns/bess-of-hardwick_full.mp3"
   },
   "William Shakespeare": {
     "slug": "william-shakespeare",
@@ -6197,7 +6444,8 @@
     "audioVoice": "female_historian",
     "unitId": "aqa_elizabethan_england",
     "unitLabel": "Elizabethan England (c. 1568–1603)",
-    "portrait": "/images/aqa_elizabethan_england/ki_shakespeare.jpg"
+    "portrait": "/images/aqa_elizabethan_england/ki_shakespeare.jpg",
+    "fullAudioPath": "/audio/callsigns/william-shakespeare_full.mp3"
   },
   "Christopher Marlowe": {
     "slug": "christopher-marlowe",
@@ -6222,7 +6470,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/christopher-marlowe.jpg",
+    "fullAudioPath": "/audio/callsigns/christopher-marlowe_full.mp3"
   },
   "Ben Jonson": {
     "slug": "ben-jonson",
@@ -6247,7 +6496,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ben-jonson.jpg",
+    "fullAudioPath": "/audio/callsigns/ben-jonson_full.mp3"
   },
   "Nicholas Hilliard": {
     "slug": "nicholas-hilliard",
@@ -6272,7 +6522,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/nicholas-hilliard.jpg",
+    "fullAudioPath": "/audio/callsigns/nicholas-hilliard_full.mp3"
   },
   "John Dee": {
     "slug": "john-dee",
@@ -6297,7 +6548,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-dee.jpg",
+    "fullAudioPath": "/audio/callsigns/john-dee_full.mp3"
   },
   "Martin Frobisher": {
     "slug": "martin-frobisher",
@@ -6322,7 +6574,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/martin-frobisher.jpg",
+    "fullAudioPath": "/audio/callsigns/martin-frobisher_full.mp3"
   },
   "Richard Hakluyt": {
     "slug": "richard-hakluyt",
@@ -6347,7 +6600,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "/images/callsigns/richard-hakluyt.jpg",
+    "fullAudioPath": "/audio/callsigns/richard-hakluyt_full.mp3"
   },
   "Ralph Lane": {
     "slug": "ralph-lane",
@@ -6372,7 +6626,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/ralph-lane_full.mp3"
   },
   "Thomas Harriot": {
     "slug": "thomas-harriot",
@@ -6397,7 +6652,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": "/images/thomas_harriot.jpg"
+    "portrait": "/images/thomas_harriot.jpg",
+    "fullAudioPath": "/audio/callsigns/thomas-harriot_full.mp3"
   },
   "Manteo of Croatoan": {
     "slug": "manteo-of-croatoan",
@@ -6422,7 +6678,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/manteo-of-croatoan_full.mp3"
   },
   "John Hampden": {
     "slug": "john-hampden",
@@ -6447,7 +6704,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-hampden.jpg",
+    "fullAudioPath": "/audio/callsigns/john-hampden_full.mp3"
   },
   "John Pym": {
     "slug": "john-pym",
@@ -6472,7 +6730,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-pym.jpg",
+    "fullAudioPath": "/audio/callsigns/john-pym_full.mp3"
   },
   "Sir Thomas Fairfax": {
     "slug": "sir-thomas-fairfax",
@@ -6497,7 +6756,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/sir-thomas-fairfax_full.mp3"
   },
   "Lucy Hutchinson": {
     "slug": "lucy-hutchinson",
@@ -6522,7 +6782,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/lucy-hutchinson.jpg",
+    "fullAudioPath": "/audio/callsigns/lucy-hutchinson_full.mp3"
   },
   "Brilliana Harley": {
     "slug": "brilliana-harley",
@@ -6547,7 +6808,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/brilliana-harley_full.mp3"
   },
   "Aphra Behn": {
     "slug": "aphra-behn",
@@ -6572,7 +6834,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/aphra-behn.jpg",
+    "fullAudioPath": "/audio/callsigns/aphra-behn_full.mp3"
   },
   "John Lilburne": {
     "slug": "john-lilburne",
@@ -6597,7 +6860,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-lilburne.jpg",
+    "fullAudioPath": "/audio/callsigns/john-lilburne_full.mp3"
   },
   "Richard Overton": {
     "slug": "richard-overton",
@@ -6622,7 +6886,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/richard-overton_full.mp3"
   },
   "Gerrard Winstanley": {
     "slug": "gerrard-winstanley",
@@ -6647,7 +6912,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/gerrard-winstanley_full.mp3"
   },
   "Samuel Pepys": {
     "slug": "samuel-pepys",
@@ -6672,7 +6938,8 @@
     "audioVoice": "male_historian",
     "unitId": "water_and_sanitation",
     "unitLabel": "Water & Sanitation Through Time (1250–Present)",
-    "portrait": "/images/ks3_was/was_l3_b3_samuel_pepys_hayls_1666.jpg"
+    "portrait": "/images/ks3_was/was_l3_b3_samuel_pepys_hayls_1666.jpg",
+    "fullAudioPath": "/audio/callsigns/samuel-pepys_full.mp3"
   },
   "John Evelyn": {
     "slug": "john-evelyn",
@@ -6697,7 +6964,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-evelyn.jpg",
+    "fullAudioPath": "/audio/callsigns/john-evelyn_full.mp3"
   },
   "Sir Christopher Wren": {
     "slug": "sir-christopher-wren",
@@ -6722,7 +6990,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sir-christopher-wren.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-christopher-wren_full.mp3"
   },
   "Robert Hooke": {
     "slug": "robert-hooke",
@@ -6747,7 +7016,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/med_stage_hooke_microscope.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-hooke_full.mp3"
   },
   "Robert Boyle": {
     "slug": "robert-boyle",
@@ -6772,7 +7042,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/edexcel_medicine/kt12/med_l2_1_cameo_robert_boyle_shannon.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-boyle_full.mp3"
   },
   "Sir Isaac Newton": {
     "slug": "sir-isaac-newton",
@@ -6797,7 +7068,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/isaac_newton.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-isaac-newton_full.mp3"
   },
   "Edmond Halley": {
     "slug": "edmond-halley",
@@ -6822,7 +7094,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "/images/callsigns/edmond-halley.jpg",
+    "fullAudioPath": "/audio/callsigns/edmond-halley_full.mp3"
   },
   "The Hampton Court Steward": {
     "slug": "the-hampton-court-steward",
@@ -6847,7 +7120,8 @@
     "audioVoice": "female_historian",
     "unitId": "henry_viii_ministers",
     "unitLabel": "Henry VIII & his Ministers (1509–1540)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-hampton-court-steward_full.mp3"
   },
   "The Globe Stage Manager": {
     "slug": "the-globe-stage-manager",
@@ -6872,7 +7146,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-globe-stage-manager_full.mp3"
   },
   "The Cipher Secretary": {
     "slug": "the-cipher-secretary",
@@ -6897,7 +7172,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-cipher-secretary_full.mp3"
   },
   "The Golden Hind Navigator": {
     "slug": "the-golden-hind-navigator",
@@ -6922,7 +7198,8 @@
     "audioVoice": "male_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-golden-hind-navigator_full.mp3"
   },
   "The Roanoke Naturalist": {
     "slug": "the-roanoke-naturalist",
@@ -6947,7 +7224,8 @@
     "audioVoice": "female_historian",
     "unitId": "eee",
     "unitLabel": "Early Elizabethan England (1558–1588)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-roanoke-naturalist_full.mp3"
   },
   "The New Model Ironside": {
     "slug": "the-new-model-ironside",
@@ -6972,7 +7250,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-new-model-ironside_full.mp3"
   },
   "The Putney Debater": {
     "slug": "the-putney-debater",
@@ -6997,7 +7276,8 @@
     "audioVoice": "female_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-putney-debater_full.mp3"
   },
   "The Greenwich Astronomer": {
     "slug": "the-greenwich-astronomer",
@@ -7022,7 +7302,8 @@
     "audioVoice": "male_historian",
     "unitId": "monarchy_religion_power",
     "unitLabel": "Crown, Church & Parliament (1517–1689)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-greenwich-astronomer_full.mp3"
   },
   "Elizabeth Fry": {
     "slug": "elizabeth-fry",
@@ -7047,7 +7328,8 @@
     "audioVoice": "female_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": "/units/ks2_crime_and_punishment/assets/ki_elizabeth_fry.jpg"
+    "portrait": "/units/ks2_crime_and_punishment/assets/ki_elizabeth_fry.jpg",
+    "fullAudioPath": "/audio/callsigns/elizabeth-fry_full.mp3"
   },
   "John Howard": {
     "slug": "john-howard",
@@ -7072,7 +7354,8 @@
     "audioVoice": "male_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": "/images/crime_punishment/kt3_john_howard_portrait.jpg"
+    "portrait": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/john-howard_full.mp3"
   },
   "Sir Robert Peel": {
     "slug": "sir-robert-peel",
@@ -7097,7 +7380,8 @@
     "audioVoice": "female_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg"
+    "portrait": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
+    "fullAudioPath": "/audio/callsigns/sir-robert-peel_full.mp3"
   },
   "Henry Fielding": {
     "slug": "henry-fielding",
@@ -7122,7 +7406,8 @@
     "audioVoice": "male_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": "/images/crime_punishment/kt3_henry_fielding_portrait.jpg"
+    "portrait": "/images/crime_punishment/kt3_henry_fielding_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/henry-fielding_full.mp3"
   },
   "John Fielding": {
     "slug": "john-fielding",
@@ -7147,7 +7432,8 @@
     "audioVoice": "female_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-fielding.jpg",
+    "fullAudioPath": "/audio/callsigns/john-fielding_full.mp3"
   },
   "George Loveless": {
     "slug": "george-loveless",
@@ -7172,7 +7458,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/george-loveless_full.mp3"
   },
   "The Tolpuddle Martyr": {
     "slug": "the-tolpuddle-martyr",
@@ -7197,7 +7484,8 @@
     "audioVoice": "female_historian",
     "unitId": "crime_punishment",
     "unitLabel": "Crime & Punishment in Britain (c. 1000–Present)",
-    "portrait": ""
+    "portrait": "/images/ks3_ind/ind_l4_b4_tolpuddle_martyrs_march_1834.jpg",
+    "fullAudioPath": "/audio/callsigns/the-tolpuddle-martyr_full.mp3"
   },
   "William Cuffay": {
     "slug": "william-cuffay",
@@ -7222,7 +7510,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/william-cuffay.jpg",
+    "fullAudioPath": "/audio/callsigns/william-cuffay_full.mp3"
   },
   "Feargus O Connor": {
     "slug": "feargus-o-connor",
@@ -7247,7 +7536,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/feargus-o-connor.jpg",
+    "fullAudioPath": "/audio/callsigns/feargus-o-connor_full.mp3"
   },
   "Millicent Fawcett": {
     "slug": "millicent-fawcett",
@@ -7272,7 +7562,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": "/images/post_war_britain/millicent_fawcett_portrait.jpg"
+    "portrait": "/images/post_war_britain/millicent_fawcett_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/millicent-fawcett_full.mp3"
   },
   "Emmeline Pankhurst": {
     "slug": "emmeline-pankhurst",
@@ -7297,7 +7588,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": "/images/post_war_britain/pwb_l1_cameo_emmeline_pankhurst_1913.jpg"
+    "portrait": "/images/post_war_britain/pwb_l1_cameo_emmeline_pankhurst_1913.jpg",
+    "fullAudioPath": "/audio/callsigns/emmeline-pankhurst_full.mp3"
   },
   "Sylvia Pankhurst": {
     "slug": "sylvia-pankhurst",
@@ -7322,7 +7614,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sylvia-pankhurst.jpg",
+    "fullAudioPath": "/audio/callsigns/sylvia-pankhurst_full.mp3"
   },
   "Emily Wilding Davison": {
     "slug": "emily-wilding-davison",
@@ -7347,7 +7640,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
+    "fullAudioPath": "/audio/callsigns/emily-wilding-davison_full.mp3"
   },
   "Sophia Duleep Singh": {
     "slug": "sophia-duleep-singh",
@@ -7372,7 +7666,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sophia-duleep-singh.jpg",
+    "fullAudioPath": "/audio/callsigns/sophia-duleep-singh_full.mp3"
   },
   "Annie Kenney": {
     "slug": "annie-kenney",
@@ -7397,7 +7692,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/suffragettes_kenney_pankhurst.jpg",
+    "fullAudioPath": "/audio/callsigns/annie-kenney_full.mp3"
   },
   "Hannah Mitchell": {
     "slug": "hannah-mitchell",
@@ -7422,7 +7718,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/hannah-mitchell_full.mp3"
   },
   "Constance Lytton": {
     "slug": "constance-lytton",
@@ -7447,7 +7744,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/constance-lytton.jpg",
+    "fullAudioPath": "/audio/callsigns/constance-lytton_full.mp3"
   },
   "Lilian Lenton": {
     "slug": "lilian-lenton",
@@ -7472,7 +7770,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/lilian-lenton.jpg",
+    "fullAudioPath": "/audio/callsigns/lilian-lenton_full.mp3"
   },
   "Ada Lovelace": {
     "slug": "ada-lovelace",
@@ -7497,7 +7796,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": "/units/ks2_victorian_britain/assets/ki_ada_lovelace.jpg"
+    "portrait": "/units/ks2_victorian_britain/assets/ki_ada_lovelace.jpg",
+    "fullAudioPath": "/audio/callsigns/ada-lovelace_full.mp3"
   },
   "Mary Anning": {
     "slug": "mary-anning",
@@ -7522,7 +7822,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mary-anning.jpg",
+    "fullAudioPath": "/audio/callsigns/mary-anning_full.mp3"
   },
   "Mary Somerville": {
     "slug": "mary-somerville",
@@ -7547,7 +7848,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mary-somerville.jpg",
+    "fullAudioPath": "/audio/callsigns/mary-somerville_full.mp3"
   },
   "Isambard Kingdom Brunel": {
     "slug": "isambard-kingdom-brunel",
@@ -7572,7 +7874,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": "/units/ks2_victorian_britain/assets/ki_isambard_kingdom_brunel.jpg"
+    "portrait": "/units/ks2_victorian_britain/assets/ki_isambard_kingdom_brunel.jpg",
+    "fullAudioPath": "/audio/callsigns/isambard-kingdom-brunel_full.mp3"
   },
   "George Stephenson": {
     "slug": "george-stephenson",
@@ -7597,7 +7900,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/george-stephenson.jpg",
+    "fullAudioPath": "/audio/callsigns/george-stephenson_full.mp3"
   },
   "Robert Stephenson": {
     "slug": "robert-stephenson",
@@ -7622,7 +7926,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/robert-stephenson.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-stephenson_full.mp3"
   },
   "Michael Faraday": {
     "slug": "michael-faraday",
@@ -7647,7 +7952,8 @@
     "audioVoice": "female_historian",
     "unitId": "water_and_sanitation",
     "unitLabel": "Water & Sanitation Through Time (1250–Present)",
-    "portrait": "/images/ks3_was/was_l4_cameo_michael_faraday_portrait.jpg"
+    "portrait": "/images/ks3_was/was_l4_cameo_michael_faraday_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/michael-faraday_full.mp3"
   },
   "James Watt": {
     "slug": "james-watt",
@@ -7672,7 +7978,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": "/images/ks3_ind/ind_l1_s1_james_watt_breda_1792.jpg"
+    "portrait": "/images/ks3_ind/ind_l1_s1_james_watt_breda_1792.jpg",
+    "fullAudioPath": "/audio/callsigns/james-watt_full.mp3"
   },
   "Matthew Boulton": {
     "slug": "matthew-boulton",
@@ -7697,7 +8004,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/ks3_ind/ind_l1_cameo_matthew_boulton_beechey.jpg",
+    "fullAudioPath": "/audio/callsigns/matthew-boulton_full.mp3"
   },
   "Josiah Wedgwood": {
     "slug": "josiah-wedgwood",
@@ -7722,7 +8030,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/josiah-wedgwood.jpg",
+    "fullAudioPath": "/audio/callsigns/josiah-wedgwood_full.mp3"
   },
   "Titus Salt": {
     "slug": "titus-salt",
@@ -7747,7 +8056,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/titus-salt.jpg",
+    "fullAudioPath": "/audio/callsigns/titus-salt_full.mp3"
   },
   "Robert Owen": {
     "slug": "robert-owen",
@@ -7772,7 +8082,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/robert-owen.jpg",
+    "fullAudioPath": "/audio/callsigns/robert-owen_full.mp3"
   },
   "Lord Shaftesbury": {
     "slug": "lord-shaftesbury",
@@ -7797,7 +8108,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": "/images/ks3_ind/ind_l2_b4_lord_shaftesbury_watts_npg.jpg"
+    "portrait": "/images/ks3_ind/ind_l2_b4_lord_shaftesbury_watts_npg.jpg",
+    "fullAudioPath": "/audio/callsigns/lord-shaftesbury_full.mp3"
   },
   "Joseph Bazalgette": {
     "slug": "joseph-bazalgette",
@@ -7822,7 +8134,8 @@
     "audioVoice": "male_historian",
     "unitId": "water_and_sanitation",
     "unitLabel": "Water & Sanitation Through Time (1250–Present)",
-    "portrait": "/images/aqa_health_people/ki_bazalgette.jpg"
+    "portrait": "/images/aqa_health_people/ki_bazalgette.jpg",
+    "fullAudioPath": "/audio/callsigns/joseph-bazalgette_full.mp3"
   },
   "Octavia Hill": {
     "slug": "octavia-hill",
@@ -7847,7 +8160,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": "/units/ks2_local_history_detective/assets/ki_octavia_hill_national_trust.jpg"
+    "portrait": "/units/ks2_local_history_detective/assets/ki_octavia_hill_national_trust.jpg",
+    "fullAudioPath": "/audio/callsigns/octavia-hill_full.mp3"
   },
   "Josephine Butler": {
     "slug": "josephine-butler",
@@ -7872,7 +8186,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/callsigns/josephine-butler.jpg",
+    "fullAudioPath": "/audio/callsigns/josephine-butler_full.mp3"
   },
   "Seebohm Rowntree": {
     "slug": "seebohm-rowntree",
@@ -7897,7 +8212,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/seebohm-rowntree_full.mp3"
   },
   "Charles Booth": {
     "slug": "charles-booth",
@@ -7922,7 +8238,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
+    "fullAudioPath": "/audio/callsigns/charles-booth_full.mp3"
   },
   "William Beveridge": {
     "slug": "william-beveridge",
@@ -7947,7 +8264,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": "/images/post_war_britain/william_beveridge_portrait.jpg"
+    "portrait": "/images/post_war_britain/william_beveridge_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/william-beveridge_full.mp3"
   },
   "Ellen Wilkinson": {
     "slug": "ellen-wilkinson",
@@ -7972,7 +8290,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ellen-wilkinson.jpg",
+    "fullAudioPath": "/audio/callsigns/ellen-wilkinson_full.mp3"
   },
   "Barbara Castle": {
     "slug": "barbara-castle",
@@ -7997,7 +8316,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/barbara-castle_full.mp3"
   },
   "Claudia Jones": {
     "slug": "claudia-jones",
@@ -8022,7 +8342,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg"
+    "portrait": "/images/upgraded/ks3-modern/pwb_l3_block4_claudia_jones_1948.jpg",
+    "fullAudioPath": "/audio/callsigns/claudia-jones_full.mp3"
   },
   "Sam King": {
     "slug": "sam-king",
@@ -8047,7 +8368,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/sam-king_full.mp3"
   },
   "Alford Gardner": {
     "slug": "alford-gardner",
@@ -8072,7 +8394,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/alford-gardner_full.mp3"
   },
   "Learie Constantine": {
     "slug": "learie-constantine",
@@ -8097,7 +8420,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/learie-constantine.jpg",
+    "fullAudioPath": "/audio/callsigns/learie-constantine_full.mp3"
   },
   "Paul Stephenson": {
     "slug": "paul-stephenson",
@@ -8122,7 +8446,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/paul-stephenson_full.mp3"
   },
   "Roy Hackett": {
     "slug": "roy-hackett",
@@ -8147,7 +8472,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/roy-hackett_full.mp3"
   },
   "Guy Bailey": {
     "slug": "guy-bailey",
@@ -8172,7 +8498,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/guy-bailey_full.mp3"
   },
   "Jayaben Desai": {
     "slug": "jayaben-desai",
@@ -8197,7 +8524,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/jayaben-desai_full.mp3"
   },
   "Olive Morris": {
     "slug": "olive-morris",
@@ -8222,7 +8550,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/olive-morris_full.mp3"
   },
   "Darcus Howe": {
     "slug": "darcus-howe",
@@ -8247,7 +8576,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/darcus-howe_full.mp3"
   },
   "Altheia Jones-LeCointe": {
     "slug": "altheia-jones-lecointe",
@@ -8272,7 +8602,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/altheia-jones-lecointe_full.mp3"
   },
   "The Jarrow Marcher": {
     "slug": "the-jarrow-marcher",
@@ -8297,7 +8628,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/aqa_health_people/l15_s3_jarrow_marchers_1936.jpg",
+    "fullAudioPath": "/audio/callsigns/the-jarrow-marcher_full.mp3"
   },
   "The Bryant and May Striker": {
     "slug": "the-bryant-and-may-striker",
@@ -8322,7 +8654,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-bryant-and-may-striker_full.mp3"
   },
   "The Clydeside Rent Striker": {
     "slug": "the-clydeside-rent-striker",
@@ -8347,7 +8680,8 @@
     "audioVoice": "female_historian",
     "unitId": "great_war_part2",
     "unitLabel": "The Great War (1914–1919)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-clydeside-rent-striker_full.mp3"
   },
   "The Empire Windrush Pioneer": {
     "slug": "the-empire-windrush-pioneer",
@@ -8372,7 +8706,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-empire-windrush-pioneer_full.mp3"
   },
   "The Huguenot Master Silk-Weaver": {
     "slug": "the-huguenot-master-silk-weaver",
@@ -8397,7 +8732,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-huguenot-master-silk-weaver_full.mp3"
   },
   "The Flemish Clothier": {
     "slug": "the-flemish-clothier",
@@ -8422,7 +8758,8 @@
     "audioVoice": "male_historian",
     "unitId": "medieval_england",
     "unitLabel": "Medieval England (1066–1485)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-flemish-clothier_full.mp3"
   },
   "The Lascars Maritime Steward": {
     "slug": "the-lascars-maritime-steward",
@@ -8447,7 +8784,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-lascars-maritime-steward_full.mp3"
   },
   "Harriet Tubman": {
     "slug": "harriet-tubman",
@@ -8472,7 +8810,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/harriet_tubman.jpg",
+    "fullAudioPath": "/audio/callsigns/harriet-tubman_full.mp3"
   },
   "Frederick Douglass": {
     "slug": "frederick-douglass",
@@ -8497,7 +8836,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/frederick-douglass.jpg",
+    "fullAudioPath": "/audio/callsigns/frederick-douglass_full.mp3"
   },
   "Sojourner Truth": {
     "slug": "sojourner-truth",
@@ -8522,7 +8862,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sojourner-truth.jpg",
+    "fullAudioPath": "/audio/callsigns/sojourner-truth_full.mp3"
   },
   "Ida B. Wells": {
     "slug": "ida-b-wells",
@@ -8547,7 +8888,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ida-b-wells.jpg",
+    "fullAudioPath": "/audio/callsigns/ida-b-wells_full.mp3"
   },
   "W.E.B. Du Bois": {
     "slug": "w-e-b-du-bois",
@@ -8572,7 +8914,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/w-e-b-du-bois.jpg",
+    "fullAudioPath": "/audio/callsigns/w-e-b-du-bois_full.mp3"
   },
   "Booker T. Washington": {
     "slug": "booker-t-washington",
@@ -8597,7 +8940,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/booker-t-washington.jpg",
+    "fullAudioPath": "/audio/callsigns/booker-t-washington_full.mp3"
   },
   "A. Philip Randolph": {
     "slug": "a-philip-randolph",
@@ -8622,7 +8966,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/a-philip-randolph.jpg",
+    "fullAudioPath": "/audio/callsigns/a-philip-randolph_full.mp3"
   },
   "Thurgood Marshall": {
     "slug": "thurgood-marshall",
@@ -8647,7 +8992,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg"
+    "portrait": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+    "fullAudioPath": "/audio/callsigns/thurgood-marshall_full.mp3"
   },
   "Constance Baker Motley": {
     "slug": "constance-baker-motley",
@@ -8672,7 +9018,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/constance-baker-motley.jpg",
+    "fullAudioPath": "/audio/callsigns/constance-baker-motley_full.mp3"
   },
   "Ella Baker": {
     "slug": "ella-baker",
@@ -8697,7 +9044,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ella-baker.jpg",
+    "fullAudioPath": "/audio/callsigns/ella-baker_full.mp3"
   },
   "Fannie Lou Hamer": {
     "slug": "fannie-lou-hamer",
@@ -8722,7 +9070,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/fannie-lou-hamer.jpg",
+    "fullAudioPath": "/audio/callsigns/fannie-lou-hamer_full.mp3"
   },
   "Diane Nash": {
     "slug": "diane-nash",
@@ -8747,7 +9096,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/diane-nash_full.mp3"
   },
   "John Lewis": {
     "slug": "john-lewis",
@@ -8772,7 +9122,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/john-lewis.jpg",
+    "fullAudioPath": "/audio/callsigns/john-lewis_full.mp3"
   },
   "Ruby Bridges": {
     "slug": "ruby-bridges",
@@ -8797,7 +9148,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ruby-bridges.jpg",
+    "fullAudioPath": "/audio/callsigns/ruby-bridges_full.mp3"
   },
   "Elizabeth Eckford": {
     "slug": "elizabeth-eckford",
@@ -8822,7 +9174,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg"
+    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
+    "fullAudioPath": "/audio/callsigns/elizabeth-eckford_full.mp3"
   },
   "Minnijean Brown": {
     "slug": "minnijean-brown",
@@ -8847,7 +9200,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": ""
+    "portrait": "/images/callsigns/minnijean-brown.jpg",
+    "fullAudioPath": "/audio/callsigns/minnijean-brown_full.mp3"
   },
   "Septima Clark": {
     "slug": "septima-clark",
@@ -8872,7 +9226,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/septima-clark_full.mp3"
   },
   "Jo Ann Robinson": {
     "slug": "jo-ann-robinson",
@@ -8897,7 +9252,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/jo-ann-robinson_full.mp3"
   },
   "Claudette Colvin": {
     "slug": "claudette-colvin",
@@ -8922,7 +9278,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/claudette-colvin.jpg",
+    "fullAudioPath": "/audio/callsigns/claudette-colvin_full.mp3"
   },
   "Bayard Rustin": {
     "slug": "bayard-rustin",
@@ -8947,7 +9304,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/bayard-rustin.jpg",
+    "fullAudioPath": "/audio/callsigns/bayard-rustin_full.mp3"
   },
   "Coretta Scott King": {
     "slug": "coretta-scott-king",
@@ -8972,7 +9330,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/coretta-scott-king.jpg",
+    "fullAudioPath": "/audio/callsigns/coretta-scott-king_full.mp3"
   },
   "Dorothy Height": {
     "slug": "dorothy-height",
@@ -8997,7 +9356,8 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dorothy-height.jpg",
+    "fullAudioPath": "/audio/callsigns/dorothy-height_full.mp3"
   },
   "Shirley Chisholm": {
     "slug": "shirley-chisholm",
@@ -9022,7 +9382,8 @@
     "audioVoice": "male_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": ""
+    "portrait": "/images/callsigns/shirley-chisholm.jpg",
+    "fullAudioPath": "/audio/callsigns/shirley-chisholm_full.mp3"
   },
   "Cesar Chavez": {
     "slug": "cesar-chavez",
@@ -9047,7 +9408,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/cesar-chavez.jpg",
+    "fullAudioPath": "/audio/callsigns/cesar-chavez_full.mp3"
   },
   "Dolores Huerta": {
     "slug": "dolores-huerta",
@@ -9072,7 +9434,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dolores-huerta.jpg",
+    "fullAudioPath": "/audio/callsigns/dolores-huerta_full.mp3"
   },
   "Chief Joseph": {
     "slug": "chief-joseph",
@@ -9097,7 +9460,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/chief-joseph.jpg",
+    "fullAudioPath": "/audio/callsigns/chief-joseph_full.mp3"
   },
   "Red Cloud": {
     "slug": "red-cloud",
@@ -9122,7 +9486,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_red_cloud.jpg"
+    "portrait": "/images/american_west/portrait_red_cloud.jpg",
+    "fullAudioPath": "/audio/callsigns/red-cloud_full.mp3"
   },
   "Sitting Bull": {
     "slug": "sitting-bull",
@@ -9147,7 +9512,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_sitting_bull.jpg"
+    "portrait": "/images/american_west/portrait_sitting_bull.jpg",
+    "fullAudioPath": "/audio/callsigns/sitting-bull_full.mp3"
   },
   "Crazy Horse": {
     "slug": "crazy-horse",
@@ -9172,7 +9538,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/crazy-horse_full.mp3"
   },
   "Black Kettle": {
     "slug": "black-kettle",
@@ -9197,7 +9564,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_black_kettle.png"
+    "portrait": "/images/american_west/portrait_black_kettle.png",
+    "fullAudioPath": "/audio/callsigns/black-kettle_full.mp3"
   },
   "Little Crow": {
     "slug": "little-crow",
@@ -9222,7 +9590,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_little_crow.png"
+    "portrait": "/images/american_west/portrait_little_crow.png",
+    "fullAudioPath": "/audio/callsigns/little-crow_full.mp3"
   },
   "Sacagawea": {
     "slug": "sacagawea",
@@ -9247,7 +9616,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sacagawea.jpg",
+    "fullAudioPath": "/audio/callsigns/sacagawea_full.mp3"
   },
   "Sarah Winnemucca": {
     "slug": "sarah-winnemucca",
@@ -9272,7 +9642,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_sarah_winnemucca.jpg"
+    "portrait": "/images/american_west/portrait_sarah_winnemucca.jpg",
+    "fullAudioPath": "/audio/callsigns/sarah-winnemucca_full.mp3"
   },
   "Suzette La Flesche": {
     "slug": "suzette-la-flesche",
@@ -9297,7 +9668,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/suzette-la-flesche_full.mp3"
   },
   "Susan La Flesche Picotte": {
     "slug": "susan-la-flesche-picotte",
@@ -9322,7 +9694,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/susan-la-flesche-picotte.jpg",
+    "fullAudioPath": "/audio/callsigns/susan-la-flesche-picotte_full.mp3"
   },
   "Bass Reeves": {
     "slug": "bass-reeves",
@@ -9347,7 +9720,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/bass-reeves.jpg",
+    "fullAudioPath": "/audio/callsigns/bass-reeves_full.mp3"
   },
   "Mary Fields": {
     "slug": "mary-fields",
@@ -9372,7 +9746,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mary-fields.jpg",
+    "fullAudioPath": "/audio/callsigns/mary-fields_full.mp3"
   },
   "Nat Love": {
     "slug": "nat-love",
@@ -9397,7 +9772,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": "/images/american_west/portrait_nat_love.jpg"
+    "portrait": "/images/american_west/portrait_nat_love.jpg",
+    "fullAudioPath": "/audio/callsigns/nat-love_full.mp3"
   },
   "Exoduster Pioneer": {
     "slug": "exoduster-pioneer",
@@ -9422,7 +9798,8 @@
     "audioVoice": "male_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/exoduster-pioneer_full.mp3"
   },
   "Homestead Sodbuster": {
     "slug": "homestead-sodbuster",
@@ -9447,7 +9824,8 @@
     "audioVoice": "female_historian",
     "unitId": "american_west",
     "unitLabel": "The American West (c. 1835–1895)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/homestead-sodbuster_full.mp3"
   },
   "Ignatius Sancho": {
     "slug": "ignatius-sancho",
@@ -9472,7 +9850,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg"
+    "portrait": "/images/migrants_britain/ki_ignatius_sancho_gainsborough.jpg",
+    "fullAudioPath": "/audio/callsigns/ignatius-sancho_full.mp3"
   },
   "Mary Prince": {
     "slug": "mary-prince",
@@ -9497,7 +9876,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/mary-prince_full.mp3"
   },
   "Ottobah Cugoano": {
     "slug": "ottobah-cugoano",
@@ -9522,7 +9902,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ottobah-cugoano.jpg",
+    "fullAudioPath": "/audio/callsigns/ottobah-cugoano_full.mp3"
   },
   "Phillis Wheatley": {
     "slug": "phillis-wheatley",
@@ -9547,7 +9928,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/phillis-wheatley.jpg",
+    "fullAudioPath": "/audio/callsigns/phillis-wheatley_full.mp3"
   },
   "William Wilberforce": {
     "slug": "william-wilberforce",
@@ -9572,7 +9954,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": "/images/ks3_fbe/fbe_l6_b5_william_wilberforce_hickel_1794.jpg"
+    "portrait": "/images/ks3_fbe/fbe_l6_b5_william_wilberforce_hickel_1794.jpg",
+    "fullAudioPath": "/audio/callsigns/william-wilberforce_full.mp3"
   },
   "Thomas Clarkson": {
     "slug": "thomas-clarkson",
@@ -9597,7 +9980,8 @@
     "audioVoice": "female_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/ks3_fbe/fbe_l2_b4_thomas_clarkson_abolition_breda.jpg",
+    "fullAudioPath": "/audio/callsigns/thomas-clarkson_full.mp3"
   },
   "Elizabeth Heyrick": {
     "slug": "elizabeth-heyrick",
@@ -9622,7 +10006,8 @@
     "audioVoice": "male_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/elizabeth-heyrick_full.mp3"
   },
   "Hannah More": {
     "slug": "hannah-more",
@@ -9647,7 +10032,8 @@
     "audioVoice": "female_historian",
     "unitId": "industrialisation_and_empire",
     "unitLabel": "The Industrial Revolution (1750–1872)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hannah-more.jpg",
+    "fullAudioPath": "/audio/callsigns/hannah-more_full.mp3"
   },
   "Josiah Henson": {
     "slug": "josiah-henson",
@@ -9672,7 +10058,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/josiah-henson.jpg",
+    "fullAudioPath": "/audio/callsigns/josiah-henson_full.mp3"
   },
   "Raja Ram Mohan Roy": {
     "slug": "raja-ram-mohan-roy",
@@ -9697,7 +10084,8 @@
     "audioVoice": "female_historian",
     "unitId": "second_british_empire",
     "unitLabel": "The Second British Empire (1783–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/raja-ram-mohan-roy.jpg",
+    "fullAudioPath": "/audio/callsigns/raja-ram-mohan-roy_full.mp3"
   },
   "Dadabhai Naoroji": {
     "slug": "dadabhai-naoroji",
@@ -9722,7 +10110,8 @@
     "audioVoice": "male_historian",
     "unitId": "second_british_empire",
     "unitLabel": "The Second British Empire (1783–1914)",
-    "portrait": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg"
+    "portrait": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
+    "fullAudioPath": "/audio/callsigns/dadabhai-naoroji_full.mp3"
   },
   "Cornelia Sorabji": {
     "slug": "cornelia-sorabji",
@@ -9747,7 +10136,8 @@
     "audioVoice": "female_historian",
     "unitId": "second_british_empire",
     "unitLabel": "The Second British Empire (1783–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/cornelia-sorabji.jpg",
+    "fullAudioPath": "/audio/callsigns/cornelia-sorabji_full.mp3"
   },
   "Sarojini Naidu": {
     "slug": "sarojini-naidu",
@@ -9772,7 +10162,8 @@
     "audioVoice": "male_historian",
     "unitId": "second_british_empire",
     "unitLabel": "The Second British Empire (1783–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sarojini-naidu.jpg",
+    "fullAudioPath": "/audio/callsigns/sarojini-naidu_full.mp3"
   },
   "B.R. Ambedkar": {
     "slug": "b-r-ambedkar",
@@ -9797,7 +10188,8 @@
     "audioVoice": "female_historian",
     "unitId": "second_british_empire",
     "unitLabel": "The Second British Empire (1783–1914)",
-    "portrait": ""
+    "portrait": "/images/callsigns/b-r-ambedkar.jpg",
+    "fullAudioPath": "/audio/callsigns/b-r-ambedkar_full.mp3"
   },
   "Yaa Asantewaa": {
     "slug": "yaa-asantewaa",
@@ -9822,7 +10214,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_kingdom_of_benin",
     "unitLabel": "The Kingdom of Benin (c. AD 900–1897)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/yaa-asantewaa_full.mp3"
   },
   "Mansa Musa": {
     "slug": "mansa-musa",
@@ -9847,7 +10240,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mansa-musa.jpg",
+    "fullAudioPath": "/audio/callsigns/mansa-musa_full.mp3"
   },
   "Sundiata Keita": {
     "slug": "sundiata-keita",
@@ -9872,7 +10266,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/sundiata-keita_full.mp3"
   },
   "Ibn Battuta": {
     "slug": "ibn-battuta",
@@ -9897,7 +10292,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ibn-battuta.jpg",
+    "fullAudioPath": "/audio/callsigns/ibn-battuta_full.mp3"
   },
   "Zheng He": {
     "slug": "zheng-he",
@@ -9922,7 +10318,8 @@
     "audioVoice": "male_historian",
     "unitId": "first_british_empire",
     "unitLabel": "The First British Empire (1600–1838)",
-    "portrait": ""
+    "portrait": "/images/callsigns/zheng-he.jpg",
+    "fullAudioPath": "/audio/callsigns/zheng-he_full.mp3"
   },
   "Wangari Maathai": {
     "slug": "wangari-maathai",
@@ -9947,7 +10344,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/wangari-maathai.jpg",
+    "fullAudioPath": "/audio/callsigns/wangari-maathai_full.mp3"
   },
   "Funmilayo Ransome-Kuti": {
     "slug": "funmilayo-ransome-kuti",
@@ -9972,7 +10370,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/funmilayo-ransome-kuti.jpg",
+    "fullAudioPath": "/audio/callsigns/funmilayo-ransome-kuti_full.mp3"
   },
   "Eleanor Roosevelt": {
     "slug": "eleanor-roosevelt",
@@ -9997,7 +10396,8 @@
     "audioVoice": "female_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/eleanor-roosevelt.jpg",
+    "fullAudioPath": "/audio/callsigns/eleanor-roosevelt_full.mp3"
   },
   "Ralph Bunche": {
     "slug": "ralph-bunche",
@@ -10022,7 +10422,8 @@
     "audioVoice": "male_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "/images/callsigns/ralph-bunche.jpg",
+    "fullAudioPath": "/audio/callsigns/ralph-bunche_full.mp3"
   },
   "Dag Hammarskjold": {
     "slug": "dag-hammarskjold",
@@ -10047,7 +10448,8 @@
     "audioVoice": "female_historian",
     "unitId": "cme_new",
     "unitLabel": "Conflict in the Middle East (1945–1995)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dag-hammarskjold.jpg",
+    "fullAudioPath": "/audio/callsigns/dag-hammarskjold_full.mp3"
   },
   "U Thant": {
     "slug": "u-thant",
@@ -10072,7 +10474,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/u-thant.jpg",
+    "fullAudioPath": "/audio/callsigns/u-thant_full.mp3"
   },
   "Vijaya Lakshmi Pandit": {
     "slug": "vijaya-lakshmi-pandit",
@@ -10097,7 +10500,8 @@
     "audioVoice": "female_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/vijaya-lakshmi-pandit.jpg",
+    "fullAudioPath": "/audio/callsigns/vijaya-lakshmi-pandit_full.mp3"
   },
   "Willy Brandt": {
     "slug": "willy-brandt",
@@ -10122,7 +10526,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/willy-brandt.jpg",
+    "fullAudioPath": "/audio/callsigns/willy-brandt_full.mp3"
   },
   "Alexander Dubcek": {
     "slug": "alexander-dubcek",
@@ -10147,7 +10552,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/gcse_cold_war/alexander_dubcek_portrait.png",
+    "fullAudioPath": "/audio/callsigns/alexander-dubcek_full.mp3"
   },
   "Vaclav Havel": {
     "slug": "vaclav-havel",
@@ -10172,7 +10578,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/vaclav-havel.jpg",
+    "fullAudioPath": "/audio/callsigns/vaclav-havel_full.mp3"
   },
   "Lech Walesa": {
     "slug": "lech-walesa",
@@ -10197,7 +10604,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/lech-walesa.jpg",
+    "fullAudioPath": "/audio/callsigns/lech-walesa_full.mp3"
   },
   "Anna Walentynowicz": {
     "slug": "anna-walentynowicz",
@@ -10222,7 +10630,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/anna-walentynowicz.jpg",
+    "fullAudioPath": "/audio/callsigns/anna-walentynowicz_full.mp3"
   },
   "Andrei Sakharov": {
     "slug": "andrei-sakharov",
@@ -10247,7 +10656,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/andrei-sakharov.jpg",
+    "fullAudioPath": "/audio/callsigns/andrei-sakharov_full.mp3"
   },
   "Yelena Bonner": {
     "slug": "yelena-bonner",
@@ -10272,7 +10682,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/yelena-bonner.jpg",
+    "fullAudioPath": "/audio/callsigns/yelena-bonner_full.mp3"
   },
   "Katherine Johnson": {
     "slug": "katherine-johnson",
@@ -10297,7 +10708,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/katherine-johnson.jpg",
+    "fullAudioPath": "/audio/callsigns/katherine-johnson_full.mp3"
   },
   "Dorothy Vaughan": {
     "slug": "dorothy-vaughan",
@@ -10322,7 +10734,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/dorothy-vaughan.jpg",
+    "fullAudioPath": "/audio/callsigns/dorothy-vaughan_full.mp3"
   },
   "Mary Jackson": {
     "slug": "mary-jackson",
@@ -10347,7 +10760,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/mary-jackson.jpg",
+    "fullAudioPath": "/audio/callsigns/mary-jackson_full.mp3"
   },
   "Margaret Hamilton": {
     "slug": "margaret-hamilton",
@@ -10372,7 +10786,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/margaret-hamilton.jpg",
+    "fullAudioPath": "/audio/callsigns/margaret-hamilton_full.mp3"
   },
   "Yuri Gagarin": {
     "slug": "yuri-gagarin",
@@ -10397,7 +10812,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/ks3_cold_war/cw_l7_cameo_yuri_gagarin_1961.jpg",
+    "fullAudioPath": "/audio/callsigns/yuri-gagarin_full.mp3"
   },
   "Valentina Tereshkova": {
     "slug": "valentina-tereshkova",
@@ -10422,7 +10838,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/valentina-tereshkova.jpg",
+    "fullAudioPath": "/audio/callsigns/valentina-tereshkova_full.mp3"
   },
   "Alexei Leonov": {
     "slug": "alexei-leonov",
@@ -10447,7 +10864,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/alexei-leonov.jpg",
+    "fullAudioPath": "/audio/callsigns/alexei-leonov_full.mp3"
   },
   "Neil Armstrong": {
     "slug": "neil-armstrong",
@@ -10472,7 +10890,8 @@
     "audioVoice": "male_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/neil-armstrong.jpg",
+    "fullAudioPath": "/audio/callsigns/neil-armstrong_full.mp3"
   },
   "Buzz Aldrin": {
     "slug": "buzz-aldrin",
@@ -10497,7 +10916,8 @@
     "audioVoice": "female_historian",
     "unitId": "gcse_cold_war",
     "unitLabel": "Superpower Relations & the Cold War (1941–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/buzz-aldrin.jpg",
+    "fullAudioPath": "/audio/callsigns/buzz-aldrin_full.mp3"
   },
   "Michael Collins": {
     "slug": "michael-collins",
@@ -10522,7 +10942,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/michael-collins.jpg",
+    "fullAudioPath": "/audio/callsigns/michael-collins_full.mp3"
   },
   "Sally Ride": {
     "slug": "sally-ride",
@@ -10547,7 +10968,8 @@
     "audioVoice": "female_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/sally-ride.jpg",
+    "fullAudioPath": "/audio/callsigns/sally-ride_full.mp3"
   },
   "Helen Sharman": {
     "slug": "helen-sharman",
@@ -10572,7 +10994,8 @@
     "audioVoice": "male_historian",
     "unitId": "post_war_britain",
     "unitLabel": "Rights, Protest & Post-War Britain (1900–Present)",
-    "portrait": ""
+    "portrait": "/images/callsigns/helen-sharman.jpg",
+    "fullAudioPath": "/audio/callsigns/helen-sharman_full.mp3"
   },
   "Cyrus the Great": {
     "slug": "cyrus-the-great",
@@ -10597,7 +11020,8 @@
     "audioVoice": "female_historian",
     "unitId": "ocr_persian_empire",
     "unitLabel": "The Persian Empire (559–465 BC)",
-    "portrait": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg"
+    "portrait": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+    "fullAudioPath": "/audio/callsigns/cyrus-the-great_full.mp3"
   },
   "Darius the Great": {
     "slug": "darius-the-great",
@@ -10622,7 +11046,8 @@
     "audioVoice": "male_historian",
     "unitId": "ocr_persian_empire",
     "unitLabel": "The Persian Empire (559–465 BC)",
-    "portrait": "/images/ocr_ancient/persia_gold_daric_coin.jpg"
+    "portrait": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+    "fullAudioPath": "/audio/callsigns/darius-the-great_full.mp3"
   },
   "Queen Atossa": {
     "slug": "queen-atossa",
@@ -10647,7 +11072,8 @@
     "audioVoice": "female_historian",
     "unitId": "ocr_persian_empire",
     "unitLabel": "The Persian Empire (559–465 BC)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/queen-atossa_full.mp3"
   },
   "Herodotus of Halicarnassus": {
     "slug": "herodotus-of-halicarnassus",
@@ -10672,7 +11098,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/herodotus-of-halicarnassus.jpg",
+    "fullAudioPath": "/audio/callsigns/herodotus-of-halicarnassus_full.mp3"
   },
   "Thucydides of Athens": {
     "slug": "thucydides-of-athens",
@@ -10697,7 +11124,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/thucydides-of-athens.jpg",
+    "fullAudioPath": "/audio/callsigns/thucydides-of-athens_full.mp3"
   },
   "Xenophon of Athens": {
     "slug": "xenophon-of-athens",
@@ -10722,7 +11150,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/xenophon-of-athens.jpg",
+    "fullAudioPath": "/audio/callsigns/xenophon-of-athens_full.mp3"
   },
   "Solon of Athens": {
     "slug": "solon-of-athens",
@@ -10747,7 +11176,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/solon-of-athens.jpg",
+    "fullAudioPath": "/audio/callsigns/solon-of-athens_full.mp3"
   },
   "Cleisthenes of Athens": {
     "slug": "cleisthenes-of-athens",
@@ -10772,7 +11202,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/cleisthenes-of-athens.jpg",
+    "fullAudioPath": "/audio/callsigns/cleisthenes-of-athens_full.mp3"
   },
   "Pericles of Athens": {
     "slug": "pericles-of-athens",
@@ -10797,7 +11228,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg"
+    "portrait": "/units/ks2_ancient_greece/assets/pericles_helmeted_marble_bust.jpg",
+    "fullAudioPath": "/audio/callsigns/pericles-of-athens_full.mp3"
   },
   "Themistocles of Athens": {
     "slug": "themistocles-of-athens",
@@ -10822,7 +11254,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/themistocles-of-athens.jpg",
+    "fullAudioPath": "/audio/callsigns/themistocles-of-athens_full.mp3"
   },
   "Leonidas of Sparta": {
     "slug": "leonidas-of-sparta",
@@ -10847,7 +11280,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": "/images/ocr_ancient/persia_leonidas_spartan_statue.jpg"
+    "portrait": "/images/ocr_ancient/persia_leonidas_spartan_statue.jpg",
+    "fullAudioPath": "/audio/callsigns/leonidas-of-sparta_full.mp3"
   },
   "Gorgo of Sparta": {
     "slug": "gorgo-of-sparta",
@@ -10872,7 +11306,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/gorgo-of-sparta_full.mp3"
   },
   "Socrates of Athens": {
     "slug": "socrates-of-athens",
@@ -10897,7 +11332,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": "/units/ks2_ancient_greece/assets/socrates_marble_portrait_louvre.jpg"
+    "portrait": "/units/ks2_ancient_greece/assets/socrates_marble_portrait_louvre.jpg",
+    "fullAudioPath": "/audio/callsigns/socrates-of-athens_full.mp3"
   },
   "Aphrodite": {
     "slug": "aphrodite",
@@ -10922,7 +11358,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/aphrodite.jpg",
+    "fullAudioPath": "/audio/callsigns/aphrodite_full.mp3"
   },
   "Aristotle of Stagira": {
     "slug": "aristotle-of-stagira",
@@ -10947,7 +11384,8 @@
     "audioVoice": "female_historian",
     "unitId": "ocr_alexander",
     "unitLabel": "Alexander the Great (356–323 BC)",
-    "portrait": "/images/ocr_ancient/alexander_aristotle_bust.jpg"
+    "portrait": "/images/ocr_ancient/alexander_aristotle_bust.jpg",
+    "fullAudioPath": "/audio/callsigns/aristotle-of-stagira_full.mp3"
   },
   "Archimedes of Syracuse": {
     "slug": "archimedes-of-syracuse",
@@ -10972,7 +11410,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/archimedes-of-syracuse.jpg",
+    "fullAudioPath": "/audio/callsigns/archimedes-of-syracuse_full.mp3"
   },
   "Eratosthenes of Cyrene": {
     "slug": "eratosthenes-of-cyrene",
@@ -10997,7 +11436,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/eratosthenes-of-cyrene.jpg",
+    "fullAudioPath": "/audio/callsigns/eratosthenes-of-cyrene_full.mp3"
   },
   "Hypatia of Alexandria": {
     "slug": "hypatia-of-alexandria",
@@ -11022,7 +11462,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hypatia-of-alexandria.jpg",
+    "fullAudioPath": "/audio/callsigns/hypatia-of-alexandria_full.mp3"
   },
   "Alexander of Macedon": {
     "slug": "alexander-of-macedon",
@@ -11047,7 +11488,8 @@
     "audioVoice": "female_historian",
     "unitId": "ocr_alexander",
     "unitLabel": "Alexander the Great (356–323 BC)",
-    "portrait": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg"
+    "portrait": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+    "fullAudioPath": "/audio/callsigns/alexander-of-macedon_full.mp3"
   },
   "Cleopatra Philopator": {
     "slug": "cleopatra-philopator",
@@ -11072,7 +11514,8 @@
     "audioVoice": "male_historian",
     "unitId": "ocr_cleopatra",
     "unitLabel": "Cleopatra: Rome & Egypt (69–30 BC)",
-    "portrait": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg"
+    "portrait": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+    "fullAudioPath": "/audio/callsigns/cleopatra-philopator_full.mp3"
   },
   "Lucius Quinctius Cincinnatus": {
     "slug": "lucius-quinctius-cincinnatus",
@@ -11097,7 +11540,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/lucius-quinctius-cincinnatus_full.mp3"
   },
   "Scipio Africanus": {
     "slug": "scipio-africanus",
@@ -11122,7 +11566,8 @@
     "audioVoice": "male_historian",
     "unitId": "ocr_foundations_of_rome",
     "unitLabel": "The Foundations of Rome (753–440 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/scipio-africanus.jpg",
+    "fullAudioPath": "/audio/callsigns/scipio-africanus_full.mp3"
   },
   "Cornelia Africana": {
     "slug": "cornelia-africana",
@@ -11147,7 +11592,8 @@
     "audioVoice": "female_historian",
     "unitId": "ocr_foundations_of_rome",
     "unitLabel": "The Foundations of Rome (753–440 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/cornelia-africana.jpg",
+    "fullAudioPath": "/audio/callsigns/cornelia-africana_full.mp3"
   },
   "Marcus Tullius Cicero": {
     "slug": "marcus-tullius-cicero",
@@ -11172,7 +11618,8 @@
     "audioVoice": "male_historian",
     "unitId": "ocr_cleopatra",
     "unitLabel": "Cleopatra: Rome & Egypt (69–30 BC)",
-    "portrait": "/images/ocr_ancient/cleo_cicero_bust.jpg"
+    "portrait": "/images/ocr_ancient/cleo_cicero_bust.jpg",
+    "fullAudioPath": "/audio/callsigns/marcus-tullius-cicero_full.mp3"
   },
   "Boudicca of the Iceni": {
     "slug": "boudicca-of-the-iceni",
@@ -11197,7 +11644,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "/units/ks2_romans/assets/boudicca_chariot_westminster.jpg",
+    "fullAudioPath": "/audio/callsigns/boudicca-of-the-iceni_full.mp3"
   },
   "Cartimandua of the Brigantes": {
     "slug": "cartimandua-of-the-brigantes",
@@ -11222,7 +11670,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "/images/callsigns/cartimandua-of-the-brigantes.jpg",
+    "fullAudioPath": "/audio/callsigns/cartimandua-of-the-brigantes_full.mp3"
   },
   "Septimius Severus": {
     "slug": "septimius-severus",
@@ -11247,7 +11696,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "/images/callsigns/septimius-severus.jpg",
+    "fullAudioPath": "/audio/callsigns/septimius-severus_full.mp3"
   },
   "Ivory Bangle Lady": {
     "slug": "ivory-bangle-lady",
@@ -11272,7 +11722,8 @@
     "audioVoice": "male_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "/images/assembly/ivory_bangle_lady_reconstruction.jpg",
+    "fullAudioPath": "/audio/callsigns/ivory-bangle-lady_full.mp3"
   },
   "Beachy Head Lady": {
     "slug": "beachy-head-lady",
@@ -11297,7 +11748,8 @@
     "audioVoice": "female_historian",
     "unitId": "migrants_britain",
     "unitLabel": "Migrants in Britain & Notting Hill (c. 800–Present)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/beachy-head-lady_full.mp3"
   },
   "Hatshepsut of Thebes": {
     "slug": "hatshepsut-of-thebes",
@@ -11322,7 +11774,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_egypt",
     "unitLabel": "Ancient Egypt (c. 3100–30 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/hatshepsut-of-thebes.jpg",
+    "fullAudioPath": "/audio/callsigns/hatshepsut-of-thebes_full.mp3"
   },
   "Imhotep of Memphis": {
     "slug": "imhotep-of-memphis",
@@ -11347,7 +11800,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_egypt",
     "unitLabel": "Ancient Egypt (c. 3100–30 BC)",
-    "portrait": ""
+    "portrait": "/images/callsigns/imhotep-of-memphis.jpg",
+    "fullAudioPath": "/audio/callsigns/imhotep-of-memphis_full.mp3"
   },
   "Al-Khwarizmi": {
     "slug": "al-khwarizmi",
@@ -11372,7 +11826,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg"
+    "portrait": "/units/ks2_early_islamic_baghdad/assets/al_khwarizmi_algebra_manuscript.jpg",
+    "fullAudioPath": "/audio/callsigns/al-khwarizmi_full.mp3"
   },
   "Fatima al-Fihri": {
     "slug": "fatima-al-fihri",
@@ -11397,7 +11852,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/fatima-al-fihri_full.mp3"
   },
   "Mariam al-Asturlabi": {
     "slug": "mariam-al-asturlabi",
@@ -11422,7 +11878,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": "/units/ks2_early_islamic_baghdad/assets/islamic_brass_planispheric_astrolabe.jpg"
+    "portrait": "/units/ks2_early_islamic_baghdad/assets/islamic_brass_planispheric_astrolabe.jpg",
+    "fullAudioPath": "/audio/callsigns/mariam-al-asturlabi_full.mp3"
   },
   "Al-Jazari": {
     "slug": "al-jazari",
@@ -11447,7 +11904,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_early_islamic_baghdad",
     "unitLabel": "Early Islamic Baghdad (c. AD 750–1258)",
-    "portrait": ""
+    "portrait": "/images/callsigns/al-jazari.jpg",
+    "fullAudioPath": "/audio/callsigns/al-jazari_full.mp3"
   },
   "Oba Ewuare of Benin": {
     "slug": "oba-ewuare-of-benin",
@@ -11472,7 +11930,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_kingdom_of_benin",
     "unitLabel": "The Kingdom of Benin (c. AD 900–1897)",
-    "portrait": "/units/ks2_kingdom_of_benin/assets/ki_oba_ewuare_the_great.jpg"
+    "portrait": "/units/ks2_kingdom_of_benin/assets/ki_oba_ewuare_the_great.jpg",
+    "fullAudioPath": "/audio/callsigns/oba-ewuare-of-benin_full.mp3"
   },
   "Queen Idia of Benin": {
     "slug": "queen-idia-of-benin",
@@ -11497,7 +11956,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_kingdom_of_benin",
     "unitLabel": "The Kingdom of Benin (c. AD 900–1897)",
-    "portrait": "/units/ks2_kingdom_of_benin/assets/ki_queen_mother_idia.jpg"
+    "portrait": "/units/ks2_kingdom_of_benin/assets/ki_queen_mother_idia.jpg",
+    "fullAudioPath": "/audio/callsigns/queen-idia-of-benin_full.mp3"
   },
   "Pakal the Great": {
     "slug": "pakal-the-great",
@@ -11522,7 +11982,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_maya_civilisation",
     "unitLabel": "The Ancient Maya (c. 2000 BC–AD 1500)",
-    "portrait": "/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg"
+    "portrait": "/units/ks2_maya_civilisation/assets/king_pakal_jade_funerary_mask.jpg",
+    "fullAudioPath": "/audio/callsigns/pakal-the-great_full.mp3"
   },
   "Lady Six Sky": {
     "slug": "lady-six-sky",
@@ -11547,7 +12008,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_maya_civilisation",
     "unitLabel": "The Ancient Maya (c. 2000 BC–AD 1500)",
-    "portrait": "/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg"
+    "portrait": "/units/ks2_maya_civilisation/assets/maya_enthroned_ruler_painted_relief.jpg",
+    "fullAudioPath": "/audio/callsigns/lady-six-sky_full.mp3"
   },
   "The Vindolanda Scribe": {
     "slug": "the-vindolanda-scribe",
@@ -11572,7 +12034,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-vindolanda-scribe_full.mp3"
   },
   "The Hadrians Wall Centurion": {
     "slug": "the-hadrians-wall-centurion",
@@ -11597,7 +12060,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_romans",
     "unitLabel": "The Romans in Britain (55 BC–AD 410)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-hadrians-wall-centurion_full.mp3"
   },
   "The Athenian Trireme Trierarch": {
     "slug": "the-athenian-trireme-trierarch",
@@ -11622,7 +12086,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-athenian-trireme-trierarch_full.mp3"
   },
   "The Persepolis Royal Envoy": {
     "slug": "the-persepolis-royal-envoy",
@@ -11647,7 +12112,8 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ancient_greece",
     "unitLabel": "Ancient Greece (c. 800–146 BC)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-persepolis-royal-envoy_full.mp3"
   },
   "The Rosetta Hieroglyphist": {
     "slug": "the-rosetta-hieroglyphist",
@@ -11672,7 +12138,8 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_ancient_egypt",
     "unitLabel": "Ancient Egypt (c. 3100–30 BC)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-rosetta-hieroglyphist_full.mp3"
   },
   "The Apollo Flight Director": {
     "slug": "the-apollo-flight-director",
@@ -11697,7 +12164,8 @@
     "audioVoice": "female_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "/images/callsigns/the-apollo-flight-director.jpg",
+    "fullAudioPath": "/audio/callsigns/the-apollo-flight-director_full.mp3"
   },
   "The Geneva Summit Envoy": {
     "slug": "the-geneva-summit-envoy",
@@ -11722,7 +12190,8 @@
     "audioVoice": "male_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-geneva-summit-envoy_full.mp3"
   },
   "The Ostpolitik Diplomat": {
     "slug": "the-ostpolitik-diplomat",
@@ -11747,7 +12216,8 @@
     "audioVoice": "female_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-ostpolitik-diplomat_full.mp3"
   },
   "The Gdansk Shipyard Delegate": {
     "slug": "the-gdansk-shipyard-delegate",
@@ -11772,7 +12242,8 @@
     "audioVoice": "male_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-gdansk-shipyard-delegate_full.mp3"
   },
   "The Velvet Revolution Chronicler": {
     "slug": "the-velvet-revolution-chronicler",
@@ -11797,6 +12268,7 @@
     "audioVoice": "female_historian",
     "unitId": "cold_war",
     "unitLabel": "The Cold War (1945–1991)",
-    "portrait": ""
+    "portrait": "",
+    "fullAudioPath": "/audio/callsigns/the-velvet-revolution-chronicler_full.mp3"
   }
 }

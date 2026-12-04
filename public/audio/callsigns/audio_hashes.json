@@ -2358,5 +2358,2365 @@
     "callsign": "Queen Idia of Benin",
     "voice": "female_historian",
     "hash": "15301f731096f5e3"
+  },
+  "the-ramc-field-medic_full": {
+    "callsign": "The RAMC Field Medic",
+    "voice": "male_historian",
+    "hash": "47912c800ac7ed6b"
+  },
+  "the-shuttle-diplomat_full": {
+    "callsign": "The Shuttle Diplomat",
+    "voice": "male_historian",
+    "hash": "938817d62f70b389"
+  },
+  "the-tudor-spymaster_full": {
+    "callsign": "The Tudor Spymaster",
+    "voice": "male_historian",
+    "hash": "966e31181462f172"
+  },
+  "sir-francis-drake_full": {
+    "callsign": "Sir Francis Drake",
+    "voice": "male_historian",
+    "hash": "00e739b9204ccf53"
+  },
+  "the-thomas-splint_full": {
+    "callsign": "The Thomas Splint",
+    "voice": "male_historian",
+    "hash": "4b661b25ae5faf53"
+  },
+  "joseph-lister_full": {
+    "callsign": "Joseph Lister",
+    "voice": "male_historian",
+    "hash": "60aa262fc2cd1430"
+  },
+  "the-bar-lev-defender_full": {
+    "callsign": "The Bar Lev Defender",
+    "voice": "male_historian",
+    "hash": "541a5208e6cfb614"
+  },
+  "john-snow_full": {
+    "callsign": "John Snow",
+    "voice": "male_historian",
+    "hash": "cac164bd2f15f244"
+  },
+  "louis-pasteur_full": {
+    "callsign": "Louis Pasteur",
+    "voice": "male_historian",
+    "hash": "bcf9193c2e32c919"
+  },
+  "mary-seacole_full": {
+    "callsign": "Mary Seacole",
+    "voice": "male_historian",
+    "hash": "33d57089f753a9fa"
+  },
+  "aneurin-bevan_full": {
+    "callsign": "Aneurin Bevan",
+    "voice": "male_historian",
+    "hash": "38c02cdf601c87d1"
+  },
+  "sir-walter-raleigh_full": {
+    "callsign": "Sir Walter Raleigh",
+    "voice": "male_historian",
+    "hash": "348397d33f5c6514"
+  },
+  "robert-dudley_full": {
+    "callsign": "Robert Dudley",
+    "voice": "male_historian",
+    "hash": "0f0986db672a50f3"
+  },
+  "the-berlin-airlift_full": {
+    "callsign": "The Berlin Airlift",
+    "voice": "male_historian",
+    "hash": "6d898d0eef7ce74b"
+  },
+  "the-marshall-planner_full": {
+    "callsign": "The Marshall Planner",
+    "voice": "male_historian",
+    "hash": "689393a8d06419d6"
+  },
+  "rosa-parks_full": {
+    "callsign": "Rosa Parks",
+    "voice": "male_historian",
+    "hash": "5736bd4bbf731c2b"
+  },
+  "the-freedom-rider_full": {
+    "callsign": "The Freedom Rider",
+    "voice": "male_historian",
+    "hash": "9cee689c2eb43c3d"
+  },
+  "the-duke-of-wellington_full": {
+    "callsign": "The Duke of Wellington",
+    "voice": "male_historian",
+    "hash": "18dd5eb43d5fc567"
+  },
+  "eleanor-of-aquitaine_full": {
+    "callsign": "Eleanor of Aquitaine",
+    "voice": "male_historian",
+    "hash": "b9fba299d047788b"
+  },
+  "the-silk-road-envoy_full": {
+    "callsign": "The Silk Road Envoy",
+    "voice": "male_historian",
+    "hash": "3d5b1ee82b72d370"
+  },
+  "the-bletchley-park-analyst_full": {
+    "callsign": "The Bletchley Park Analyst",
+    "voice": "male_historian",
+    "hash": "6134f6f73481aadd"
+  },
+  "the-archival-detective_full": {
+    "callsign": "The Archival Detective",
+    "voice": "male_historian",
+    "hash": "29bde4ccd0016558"
+  },
+  "the-courtroom-chronicler_full": {
+    "callsign": "The Courtroom Chronicler",
+    "voice": "male_historian",
+    "hash": "185d3a4f206f25a0"
+  },
+  "the-mughal-envoy_full": {
+    "callsign": "The Mughal Envoy",
+    "voice": "male_historian",
+    "hash": "82687c5a1b751049"
+  },
+  "the-boston-printer_full": {
+    "callsign": "The Boston Printer",
+    "voice": "male_historian",
+    "hash": "bc41c8a8dceb6bd9"
+  },
+  "the-treaty-negotiator_full": {
+    "callsign": "The Treaty Negotiator",
+    "voice": "male_historian",
+    "hash": "82d707b311a0e705"
+  },
+  "the-hansard-reporter_full": {
+    "callsign": "The Hansard Reporter",
+    "voice": "male_historian",
+    "hash": "cb2ca71e1147c6c2"
+  },
+  "the-blue-mountain-scout_full": {
+    "callsign": "The Blue Mountain Scout",
+    "voice": "male_historian",
+    "hash": "34af15b03e8ae9f2"
+  },
+  "the-admiralty-surveyor_full": {
+    "callsign": "The Admiralty Surveyor",
+    "voice": "male_historian",
+    "hash": "702470754397c518"
+  },
+  "olaudah-equiano_full": {
+    "callsign": "Olaudah Equiano",
+    "voice": "male_historian",
+    "hash": "c833ec2889ce15f6"
+  },
+  "toussaint-louverture_full": {
+    "callsign": "Toussaint Louverture",
+    "voice": "male_historian",
+    "hash": "d705a20a374de631"
+  },
+  "the-royal-castellan_full": {
+    "callsign": "The Royal Castellan",
+    "voice": "male_historian",
+    "hash": "d923d0436347d003"
+  },
+  "the-saxon-housecarl_full": {
+    "callsign": "The Saxon Housecarl",
+    "voice": "male_historian",
+    "hash": "51c188f6d8d387c7"
+  },
+  "the-domesday-scribe_full": {
+    "callsign": "The Domesday Scribe",
+    "voice": "male_historian",
+    "hash": "961d1348de29fe7c"
+  },
+  "the-papal-envoy_full": {
+    "callsign": "The Papal Envoy",
+    "voice": "male_historian",
+    "hash": "3ecba7c11a14fc31"
+  },
+  "the-fyrd-watchman_full": {
+    "callsign": "The Fyrd Watchman",
+    "voice": "male_historian",
+    "hash": "742f362fa88d27be"
+  },
+  "the-shire-reeve_full": {
+    "callsign": "The Shire Reeve",
+    "voice": "male_historian",
+    "hash": "764040ef06e700fb"
+  },
+  "the-abbey-illuminator_full": {
+    "callsign": "The Abbey Illuminator",
+    "voice": "male_historian",
+    "hash": "37969abcef2190e2"
+  },
+  "the-stamford-scout_full": {
+    "callsign": "The Stamford Scout",
+    "voice": "male_historian",
+    "hash": "e38a002e54baa10c"
+  },
+  "the-manor-reeve_full": {
+    "callsign": "The Manor Reeve",
+    "voice": "male_historian",
+    "hash": "5bd5df5f5d24013d"
+  },
+  "the-pevensey-pilot_full": {
+    "callsign": "The Pevensey Pilot",
+    "voice": "male_historian",
+    "hash": "5f47ee0f32b75fca"
+  },
+  "the-reliquary-keeper_full": {
+    "callsign": "The Reliquary Keeper",
+    "voice": "male_historian",
+    "hash": "442e7c5af2f98789"
+  },
+  "the-border-warden_full": {
+    "callsign": "The Border Warden",
+    "voice": "male_historian",
+    "hash": "2eb3dfc43cfc9d56"
+  },
+  "rosalind-franklin_full": {
+    "callsign": "Rosalind Franklin",
+    "voice": "male_historian",
+    "hash": "65253d9512d1b98a"
+  },
+  "howard-florey_full": {
+    "callsign": "Howard Florey",
+    "voice": "male_historian",
+    "hash": "76166d2aed16a080"
+  },
+  "the-broad-street-mapper_full": {
+    "callsign": "The Broad Street Mapper",
+    "voice": "male_historian",
+    "hash": "862a5cf65df673d4"
+  },
+  "the-tilbury-standard-bearer_full": {
+    "callsign": "The Tilbury Standard-Bearer",
+    "voice": "male_historian",
+    "hash": "d9a93f7ef71dd471"
+  },
+  "the-helsinki-accord-envoy_full": {
+    "callsign": "The Helsinki Accord Envoy",
+    "voice": "male_historian",
+    "hash": "40b54d0382f0d628"
+  },
+  "the-sinai-peacekeeper_full": {
+    "callsign": "The Sinai Peacekeeper",
+    "voice": "male_historian",
+    "hash": "930d199454634b27"
+  },
+  "the-oregon-trail-scout_full": {
+    "callsign": "The Oregon Trail Scout",
+    "voice": "male_historian",
+    "hash": "e6b37312bb74742e"
+  },
+  "the-weimar-envoy_full": {
+    "callsign": "The Weimar Envoy",
+    "voice": "male_historian",
+    "hash": "b1d71d612a7ea9ed"
+  },
+  "the-bow-street-runner_full": {
+    "callsign": "The Bow Street Runner",
+    "voice": "male_historian",
+    "hash": "bae476b5b6419bca"
+  },
+  "the-h-division-detective_full": {
+    "callsign": "The H Division Detective",
+    "voice": "male_historian",
+    "hash": "48d9253a51186b94"
+  },
+  "noel-chavasse_full": {
+    "callsign": "Noel Chavasse",
+    "voice": "male_historian",
+    "hash": "a761f501f7caf61b"
+  },
+  "harold-gillies_full": {
+    "callsign": "Harold Gillies",
+    "voice": "male_historian",
+    "hash": "4ccddb76731b85e2"
+  },
+  "wilfred-owen_full": {
+    "callsign": "Wilfred Owen",
+    "voice": "male_historian",
+    "hash": "9f5387593c7b79aa"
+  },
+  "flora-sandes_full": {
+    "callsign": "Flora Sandes",
+    "voice": "male_historian",
+    "hash": "8f053ff6dc7972c9"
+  },
+  "mairi-chisholm_full": {
+    "callsign": "Mairi Chisholm",
+    "voice": "male_historian",
+    "hash": "92e43c25199a5108"
+  },
+  "mir-dast_full": {
+    "callsign": "Mir Dast",
+    "voice": "male_historian",
+    "hash": "8a7ea91380a1cfc2"
+  },
+  "henry-johnson_full": {
+    "callsign": "Henry Johnson",
+    "voice": "male_historian",
+    "hash": "ae48c842cbe5011b"
+  },
+  "the-mulberry-harbour-engineer_full": {
+    "callsign": "The Mulberry Harbour Engineer",
+    "voice": "male_historian",
+    "hash": "14b08a25139fa9df"
+  },
+  "the-dowding-system-plotter_full": {
+    "callsign": "The Dowding System Plotter",
+    "voice": "male_historian",
+    "hash": "ffd2fe1b2ad9e147"
+  },
+  "the-normandy-pathfinder_full": {
+    "callsign": "The Normandy Pathfinder",
+    "voice": "male_historian",
+    "hash": "2e05b7d9da1229c9"
+  },
+  "hippocrates-of-cos_full": {
+    "callsign": "Hippocrates of Cos",
+    "voice": "male_historian",
+    "hash": "830d54c61f6a40e2"
+  },
+  "ibn-sina_full": {
+    "callsign": "Ibn Sina",
+    "voice": "male_historian",
+    "hash": "0008a785c8ac500b"
+  },
+  "ibn-al-nafis_full": {
+    "callsign": "Ibn al-Nafis",
+    "voice": "male_historian",
+    "hash": "58499a347554a5dc"
+  },
+  "thomas-sydenham_full": {
+    "callsign": "Thomas Sydenham",
+    "voice": "male_historian",
+    "hash": "872d49ee595fc02b"
+  },
+  "ambroise-pare_full": {
+    "callsign": "Ambroise Pare",
+    "voice": "male_historian",
+    "hash": "8bc53ace18e1fb32"
+  },
+  "elizabeth-garrett-anderson_full": {
+    "callsign": "Elizabeth Garrett Anderson",
+    "voice": "male_historian",
+    "hash": "72b387d5c5ab08a2"
+  },
+  "ignaz-semmelweis_full": {
+    "callsign": "Ignaz Semmelweis",
+    "voice": "male_historian",
+    "hash": "64c4c26920fbde2b"
+  },
+  "sahachiro-hata_full": {
+    "callsign": "Sahachiro Hata",
+    "voice": "male_historian",
+    "hash": "7ee69f2baabfa59b"
+  },
+  "archibald-mcindoe_full": {
+    "callsign": "Archibald McIndoe",
+    "voice": "male_historian",
+    "hash": "e217849d70aac0a6"
+  },
+  "the-ypres-tunneller_full": {
+    "callsign": "The Ypres Tunneller",
+    "voice": "male_historian",
+    "hash": "761210c217e17b15"
+  },
+  "the-vimy-ridge-mapper_full": {
+    "callsign": "The Vimy Ridge Mapper",
+    "voice": "male_historian",
+    "hash": "a01434ccd6a4e47d"
+  },
+  "the-jutland-signaller_full": {
+    "callsign": "The Jutland Signaller",
+    "voice": "male_historian",
+    "hash": "3360a5b2bd840ac7"
+  },
+  "the-munitionette-inspector_full": {
+    "callsign": "The Munitionette Inspector",
+    "voice": "male_historian",
+    "hash": "296fc2de48322de7"
+  },
+  "the-sopwith-camel-pilot_full": {
+    "callsign": "The Sopwith Camel Pilot",
+    "voice": "male_historian",
+    "hash": "a9f82e9cce54e25c"
+  },
+  "the-casualty-clearing-nurse_full": {
+    "callsign": "The Casualty Clearing Nurse",
+    "voice": "male_historian",
+    "hash": "59282c540db07ee0"
+  },
+  "joan-clarke_full": {
+    "callsign": "Joan Clarke",
+    "voice": "male_historian",
+    "hash": "ac328921f7667495"
+  },
+  "bill-tutte_full": {
+    "callsign": "Bill Tutte",
+    "voice": "male_historian",
+    "hash": "6d0398fa80a6aaf5"
+  },
+  "odette-hallowes_full": {
+    "callsign": "Odette Hallowes",
+    "voice": "male_historian",
+    "hash": "96ab6e7044d5f8f2"
+  },
+  "irena-sendler_full": {
+    "callsign": "Irena Sendler",
+    "voice": "male_historian",
+    "hash": "bbfcd67d060df172"
+  },
+  "chiune-sugihara_full": {
+    "callsign": "Chiune Sugihara",
+    "voice": "male_historian",
+    "hash": "fa44f4e39b5a1926"
+  },
+  "the-spitfire-ferry-pilot_full": {
+    "callsign": "The Spitfire Ferry Pilot",
+    "voice": "male_historian",
+    "hash": "d26b76b6d07e35fe"
+  },
+  "irene-joliot-curie_full": {
+    "callsign": "Irene Joliot-Curie",
+    "voice": "male_historian",
+    "hash": "a6c1f1ef90ca05a4"
+  },
+  "maurice-wilkins_full": {
+    "callsign": "Maurice Wilkins",
+    "voice": "male_historian",
+    "hash": "31a6b2b1a79aded9"
+  },
+  "tu-youyou_full": {
+    "callsign": "Tu Youyou",
+    "voice": "male_historian",
+    "hash": "963d05d54d449d03"
+  },
+  "dame-cicely-saunders_full": {
+    "callsign": "Dame Cicely Saunders",
+    "voice": "male_historian",
+    "hash": "d89699191086ae27"
+  },
+  "christiaan-barnard_full": {
+    "callsign": "Christiaan Barnard",
+    "voice": "male_historian",
+    "hash": "1224b9d41c7cb27f"
+  },
+  "jean-purdy_full": {
+    "callsign": "Jean Purdy",
+    "voice": "male_historian",
+    "hash": "bb34aecc8b0d6ee3"
+  },
+  "the-guild-barber-surgeon_full": {
+    "callsign": "The Guild Barber-Surgeon",
+    "voice": "male_historian",
+    "hash": "d8c352abb27fe199"
+  },
+  "the-royal-society-fellow_full": {
+    "callsign": "The Royal Society Fellow",
+    "voice": "male_historian",
+    "hash": "336880dbfd78f0b6"
+  },
+  "the-fany-ambulance-driver_full": {
+    "callsign": "The FANY Ambulance Driver",
+    "voice": "male_historian",
+    "hash": "ee9ea2831d766ef5"
+  },
+  "the-nhs-district-midwife_full": {
+    "callsign": "The NHS District Midwife",
+    "voice": "male_historian",
+    "hash": "e58f2bcfd6f65156"
+  },
+  "the-genome-researcher_full": {
+    "callsign": "The Genome Researcher",
+    "voice": "male_historian",
+    "hash": "4376aa5a8502ef05"
+  },
+  "aethelflaed-lady-of-mercia_full": {
+    "callsign": "Aethelflaed Lady of Mercia",
+    "voice": "male_historian",
+    "hash": "fc25494f71bf6c0f"
+  },
+  "dick-whittington_full": {
+    "callsign": "Dick Whittington",
+    "voice": "male_historian",
+    "hash": "785aaebd45a93b9d"
+  },
+  "robert-the-bruce_full": {
+    "callsign": "Robert the Bruce",
+    "voice": "male_historian",
+    "hash": "e5000d444ad1cb9f"
+  },
+  "the-sutton-hoo-master_full": {
+    "callsign": "The Sutton Hoo Master",
+    "voice": "male_historian",
+    "hash": "89187da59927d246"
+  },
+  "the-motte-and-bailey-builder_full": {
+    "callsign": "The Motte-and-Bailey Builder",
+    "voice": "male_historian",
+    "hash": "ae3344c6e9ed58c7"
+  },
+  "the-model-parliament-burgess_full": {
+    "callsign": "The Model Parliament Burgess",
+    "voice": "male_historian",
+    "hash": "8c21829d73e84615"
+  },
+  "the-master-guild-weaver_full": {
+    "callsign": "The Master Guild Weaver",
+    "voice": "male_historian",
+    "hash": "8f6f3ba165235054"
+  },
+  "the-cinque-ports-pilot_full": {
+    "callsign": "The Cinque Ports Pilot",
+    "voice": "male_historian",
+    "hash": "12179b9581292388"
+  },
+  "the-guildhall-alderman_full": {
+    "callsign": "The Guildhall Alderman",
+    "voice": "male_historian",
+    "hash": "d3c350184b77fcdc"
+  },
+  "the-canterbury-pilgrim_full": {
+    "callsign": "The Canterbury Pilgrim",
+    "voice": "male_historian",
+    "hash": "54735429d993e7be"
+  },
+  "catherine-of-aragon_full": {
+    "callsign": "Catherine of Aragon",
+    "voice": "male_historian",
+    "hash": "e981b374d1ada919"
+  },
+  "jane-seymour_full": {
+    "callsign": "Jane Seymour",
+    "voice": "male_historian",
+    "hash": "802e7acee30fcdaa"
+  },
+  "lady-margaret-beaufort_full": {
+    "callsign": "Lady Margaret Beaufort",
+    "voice": "male_historian",
+    "hash": "b8f5d1923e58119d"
+  },
+  "william-tyndale_full": {
+    "callsign": "William Tyndale",
+    "voice": "male_historian",
+    "hash": "4ce5f2994f8319b5"
+  },
+  "john-blanke_full": {
+    "callsign": "John Blanke",
+    "voice": "male_historian",
+    "hash": "772d41861c305799"
+  },
+  "diego-the-circumnavigator_full": {
+    "callsign": "Diego the Circumnavigator",
+    "voice": "male_historian",
+    "hash": "10a4959cc0f852cd"
+  },
+  "bess-of-hardwick_full": {
+    "callsign": "Bess of Hardwick",
+    "voice": "male_historian",
+    "hash": "308a57ec1cca964c"
+  },
+  "christopher-marlowe_full": {
+    "callsign": "Christopher Marlowe",
+    "voice": "male_historian",
+    "hash": "92218e11853037bd"
+  },
+  "nicholas-hilliard_full": {
+    "callsign": "Nicholas Hilliard",
+    "voice": "male_historian",
+    "hash": "386dee30122d0107"
+  },
+  "martin-frobisher_full": {
+    "callsign": "Martin Frobisher",
+    "voice": "male_historian",
+    "hash": "97c46a68f23cf75e"
+  },
+  "ralph-lane_full": {
+    "callsign": "Ralph Lane",
+    "voice": "male_historian",
+    "hash": "41d5812bfd9e293a"
+  },
+  "manteo-of-croatoan_full": {
+    "callsign": "Manteo of Croatoan",
+    "voice": "male_historian",
+    "hash": "42f469b62f8ff292"
+  },
+  "john-pym_full": {
+    "callsign": "John Pym",
+    "voice": "male_historian",
+    "hash": "d503f59fc52abcdb"
+  },
+  "lucy-hutchinson_full": {
+    "callsign": "Lucy Hutchinson",
+    "voice": "male_historian",
+    "hash": "a739c34f15a2765c"
+  },
+  "aphra-behn_full": {
+    "callsign": "Aphra Behn",
+    "voice": "male_historian",
+    "hash": "7211a9c0e5da91ac"
+  },
+  "richard-overton_full": {
+    "callsign": "Richard Overton",
+    "voice": "male_historian",
+    "hash": "b9c57f5c87598178"
+  },
+  "samuel-pepys_full": {
+    "callsign": "Samuel Pepys",
+    "voice": "male_historian",
+    "hash": "7601bd1ba36e78d5"
+  },
+  "sir-christopher-wren_full": {
+    "callsign": "Sir Christopher Wren",
+    "voice": "male_historian",
+    "hash": "b52786caec705a2f"
+  },
+  "robert-boyle_full": {
+    "callsign": "Robert Boyle",
+    "voice": "male_historian",
+    "hash": "b7a5185c0d57e74d"
+  },
+  "edmond-halley_full": {
+    "callsign": "Edmond Halley",
+    "voice": "male_historian",
+    "hash": "661abf2f9cafbb68"
+  },
+  "the-globe-stage-manager_full": {
+    "callsign": "The Globe Stage Manager",
+    "voice": "male_historian",
+    "hash": "058806beea48f5f6"
+  },
+  "the-golden-hind-navigator_full": {
+    "callsign": "The Golden Hind Navigator",
+    "voice": "male_historian",
+    "hash": "b3e4cf2f0779f4d7"
+  },
+  "the-new-model-ironside_full": {
+    "callsign": "The New Model Ironside",
+    "voice": "male_historian",
+    "hash": "995f74914aa54a5a"
+  },
+  "the-greenwich-astronomer_full": {
+    "callsign": "The Greenwich Astronomer",
+    "voice": "male_historian",
+    "hash": "7894396876ed00ca"
+  },
+  "john-howard_full": {
+    "callsign": "John Howard",
+    "voice": "male_historian",
+    "hash": "880ff7c9cbb303a2"
+  },
+  "henry-fielding_full": {
+    "callsign": "Henry Fielding",
+    "voice": "male_historian",
+    "hash": "48af2f3379978d79"
+  },
+  "george-loveless_full": {
+    "callsign": "George Loveless",
+    "voice": "male_historian",
+    "hash": "1d6ed44c4de1cb77"
+  },
+  "the-venerable-bede_full": {
+    "callsign": "The Venerable Bede",
+    "voice": "male_historian",
+    "hash": "56e139cf920c9ea7"
+  },
+  "hild-of-whitby_full": {
+    "callsign": "Hild of Whitby",
+    "voice": "male_historian",
+    "hash": "c50f1974f72b3213"
+  },
+  "earl-harold-godwinson_full": {
+    "callsign": "Earl Harold Godwinson",
+    "voice": "male_historian",
+    "hash": "255627131f7f0cbf"
+  },
+  "hereward-the-wake_full": {
+    "callsign": "Hereward the Wake",
+    "voice": "male_historian",
+    "hash": "dad3e8a0d079acce"
+  },
+  "saint-anselm_full": {
+    "callsign": "Saint Anselm",
+    "voice": "male_historian",
+    "hash": "b78c3dde4c432d6c"
+  },
+  "william-of-malmesbury_full": {
+    "callsign": "William of Malmesbury",
+    "voice": "male_historian",
+    "hash": "af1067608dea286f"
+  },
+  "henry-fitzempress_full": {
+    "callsign": "Henry FitzEmpress",
+    "voice": "male_historian",
+    "hash": "d9195bb37ed9f5b3"
+  },
+  "stephen-langton_full": {
+    "callsign": "Stephen Langton",
+    "voice": "male_historian",
+    "hash": "d51ad0955afd9a3a"
+  },
+  "simon-de-montfort_full": {
+    "callsign": "Simon de Montfort",
+    "voice": "male_historian",
+    "hash": "d27ff0865576cf59"
+  },
+  "robert-grosseteste_full": {
+    "callsign": "Robert Grosseteste",
+    "voice": "male_historian",
+    "hash": "15055364be9ff879"
+  },
+  "julian-of-norwich_full": {
+    "callsign": "Julian of Norwich",
+    "voice": "male_historian",
+    "hash": "4aa1d6f1fc0c4a2b"
+  },
+  "christine-de-pizan_full": {
+    "callsign": "Christine de Pizan",
+    "voice": "male_historian",
+    "hash": "e9eddc77e07abce3"
+  },
+  "the-flemish-clothier_full": {
+    "callsign": "The Flemish Clothier",
+    "voice": "male_historian",
+    "hash": "a07cc0a06c64efe7"
+  },
+  "harriet-tubman_full": {
+    "callsign": "Harriet Tubman",
+    "voice": "male_historian",
+    "hash": "4961453786cca26d"
+  },
+  "sojourner-truth_full": {
+    "callsign": "Sojourner Truth",
+    "voice": "male_historian",
+    "hash": "f371f76365793526"
+  },
+  "w-e-b-du-bois_full": {
+    "callsign": "W.E.B. Du Bois",
+    "voice": "male_historian",
+    "hash": "6555f5be2ba012b7"
+  },
+  "a-philip-randolph_full": {
+    "callsign": "A. Philip Randolph",
+    "voice": "male_historian",
+    "hash": "983e9eaccdb498c0"
+  },
+  "constance-baker-motley_full": {
+    "callsign": "Constance Baker Motley",
+    "voice": "male_historian",
+    "hash": "fca9fb95199c035a"
+  },
+  "fannie-lou-hamer_full": {
+    "callsign": "Fannie Lou Hamer",
+    "voice": "male_historian",
+    "hash": "25d25509cc782fc0"
+  },
+  "john-lewis_full": {
+    "callsign": "John Lewis",
+    "voice": "male_historian",
+    "hash": "f116fd750c78316f"
+  },
+  "elizabeth-eckford_full": {
+    "callsign": "Elizabeth Eckford",
+    "voice": "male_historian",
+    "hash": "012e0632ba2a2150"
+  },
+  "septima-clark_full": {
+    "callsign": "Septima Clark",
+    "voice": "male_historian",
+    "hash": "318afe66608b9929"
+  },
+  "claudette-colvin_full": {
+    "callsign": "Claudette Colvin",
+    "voice": "male_historian",
+    "hash": "64818a9d575889ac"
+  },
+  "coretta-scott-king_full": {
+    "callsign": "Coretta Scott King",
+    "voice": "male_historian",
+    "hash": "ecd580bd51a53cd7"
+  },
+  "shirley-chisholm_full": {
+    "callsign": "Shirley Chisholm",
+    "voice": "male_historian",
+    "hash": "aacbaf02b8b79e80"
+  },
+  "dolores-huerta_full": {
+    "callsign": "Dolores Huerta",
+    "voice": "male_historian",
+    "hash": "3547ef5bcd186d2d"
+  },
+  "red-cloud_full": {
+    "callsign": "Red Cloud",
+    "voice": "male_historian",
+    "hash": "ceee80151a205a28"
+  },
+  "crazy-horse_full": {
+    "callsign": "Crazy Horse",
+    "voice": "male_historian",
+    "hash": "1ab1bd61dc732448"
+  },
+  "little-crow_full": {
+    "callsign": "Little Crow",
+    "voice": "male_historian",
+    "hash": "99f157b626357569"
+  },
+  "sarah-winnemucca_full": {
+    "callsign": "Sarah Winnemucca",
+    "voice": "male_historian",
+    "hash": "677d731f696b35c9"
+  },
+  "susan-la-flesche-picotte_full": {
+    "callsign": "Susan La Flesche Picotte",
+    "voice": "male_historian",
+    "hash": "5a7b138cc192f907"
+  },
+  "mary-fields_full": {
+    "callsign": "Mary Fields",
+    "voice": "male_historian",
+    "hash": "26f304c03e981d36"
+  },
+  "exoduster-pioneer_full": {
+    "callsign": "Exoduster Pioneer",
+    "voice": "male_historian",
+    "hash": "05c81e1b8f65fc3c"
+  },
+  "ignatius-sancho_full": {
+    "callsign": "Ignatius Sancho",
+    "voice": "male_historian",
+    "hash": "0b93634f6041f330"
+  },
+  "ottobah-cugoano_full": {
+    "callsign": "Ottobah Cugoano",
+    "voice": "male_historian",
+    "hash": "4170f5ee82a92da9"
+  },
+  "william-wilberforce_full": {
+    "callsign": "William Wilberforce",
+    "voice": "male_historian",
+    "hash": "28e8a6071581f178"
+  },
+  "joseph-bazalgette_full": {
+    "callsign": "Joseph Bazalgette",
+    "voice": "male_historian",
+    "hash": "edb251ffb7a937c1"
+  },
+  "josephine-butler_full": {
+    "callsign": "Josephine Butler",
+    "voice": "male_historian",
+    "hash": "801676e2a9efdad4"
+  },
+  "charles-booth_full": {
+    "callsign": "Charles Booth",
+    "voice": "male_historian",
+    "hash": "d551faa2ce768f02"
+  },
+  "ellen-wilkinson_full": {
+    "callsign": "Ellen Wilkinson",
+    "voice": "male_historian",
+    "hash": "8735be995daf27e8"
+  },
+  "claudia-jones_full": {
+    "callsign": "Claudia Jones",
+    "voice": "male_historian",
+    "hash": "56f24e0b08027089"
+  },
+  "alford-gardner_full": {
+    "callsign": "Alford Gardner",
+    "voice": "male_historian",
+    "hash": "ea363b44ae7afcd4"
+  },
+  "paul-stephenson_full": {
+    "callsign": "Paul Stephenson",
+    "voice": "male_historian",
+    "hash": "9a7676159f5c1094"
+  },
+  "guy-bailey_full": {
+    "callsign": "Guy Bailey",
+    "voice": "male_historian",
+    "hash": "1d25f8a2b62bdf8f"
+  },
+  "olive-morris_full": {
+    "callsign": "Olive Morris",
+    "voice": "male_historian",
+    "hash": "4ef9a0084f8f967e"
+  },
+  "altheia-jones-lecointe_full": {
+    "callsign": "Altheia Jones-LeCointe",
+    "voice": "male_historian",
+    "hash": "8a8dac90d372feb8"
+  },
+  "the-bryant-and-may-striker_full": {
+    "callsign": "The Bryant and May Striker",
+    "voice": "male_historian",
+    "hash": "d6b3552298d6e69f"
+  },
+  "the-empire-windrush-pioneer_full": {
+    "callsign": "The Empire Windrush Pioneer",
+    "voice": "male_historian",
+    "hash": "07f067bf914ead9f"
+  },
+  "william-cuffay_full": {
+    "callsign": "William Cuffay",
+    "voice": "male_historian",
+    "hash": "d6b7597b1725094b"
+  },
+  "millicent-fawcett_full": {
+    "callsign": "Millicent Fawcett",
+    "voice": "male_historian",
+    "hash": "ace5a208c07d75a9"
+  },
+  "sylvia-pankhurst_full": {
+    "callsign": "Sylvia Pankhurst",
+    "voice": "male_historian",
+    "hash": "d9bb747bf645a67b"
+  },
+  "sophia-duleep-singh_full": {
+    "callsign": "Sophia Duleep Singh",
+    "voice": "male_historian",
+    "hash": "51c74fa65fc91d53"
+  },
+  "hannah-mitchell_full": {
+    "callsign": "Hannah Mitchell",
+    "voice": "male_historian",
+    "hash": "7e1b61b04da4b336"
+  },
+  "lilian-lenton_full": {
+    "callsign": "Lilian Lenton",
+    "voice": "male_historian",
+    "hash": "cde3878d7fa273cc"
+  },
+  "mary-anning_full": {
+    "callsign": "Mary Anning",
+    "voice": "male_historian",
+    "hash": "11310a32c832d5b1"
+  },
+  "isambard-kingdom-brunel_full": {
+    "callsign": "Isambard Kingdom Brunel",
+    "voice": "male_historian",
+    "hash": "b53f2f2cc74a135f"
+  },
+  "robert-stephenson_full": {
+    "callsign": "Robert Stephenson",
+    "voice": "male_historian",
+    "hash": "62ceffb0bca280d5"
+  },
+  "james-watt_full": {
+    "callsign": "James Watt",
+    "voice": "male_historian",
+    "hash": "aa610ab0dacc6b0b"
+  },
+  "josiah-wedgwood_full": {
+    "callsign": "Josiah Wedgwood",
+    "voice": "male_historian",
+    "hash": "6fd83dab5f50f7f0"
+  },
+  "robert-owen_full": {
+    "callsign": "Robert Owen",
+    "voice": "male_historian",
+    "hash": "f9f263549039bb38"
+  },
+  "elizabeth-heyrick_full": {
+    "callsign": "Elizabeth Heyrick",
+    "voice": "male_historian",
+    "hash": "8a031861e5833369"
+  },
+  "josiah-henson_full": {
+    "callsign": "Josiah Henson",
+    "voice": "male_historian",
+    "hash": "79dab0b02d749a8f"
+  },
+  "dadabhai-naoroji_full": {
+    "callsign": "Dadabhai Naoroji",
+    "voice": "male_historian",
+    "hash": "04cc0de59d520cc9"
+  },
+  "sarojini-naidu_full": {
+    "callsign": "Sarojini Naidu",
+    "voice": "male_historian",
+    "hash": "9c94944494d8569b"
+  },
+  "yaa-asantewaa_full": {
+    "callsign": "Yaa Asantewaa",
+    "voice": "male_historian",
+    "hash": "0bdf489a52401c66"
+  },
+  "sundiata-keita_full": {
+    "callsign": "Sundiata Keita",
+    "voice": "male_historian",
+    "hash": "219df397372c8633"
+  },
+  "zheng-he_full": {
+    "callsign": "Zheng He",
+    "voice": "male_historian",
+    "hash": "8c03141f262ce411"
+  },
+  "funmilayo-ransome-kuti_full": {
+    "callsign": "Funmilayo Ransome-Kuti",
+    "voice": "male_historian",
+    "hash": "aa421365b05d4817"
+  },
+  "ralph-bunche_full": {
+    "callsign": "Ralph Bunche",
+    "voice": "male_historian",
+    "hash": "7000307a31d63189"
+  },
+  "u-thant_full": {
+    "callsign": "U Thant",
+    "voice": "male_historian",
+    "hash": "57f6dfd254688b68"
+  },
+  "willy-brandt_full": {
+    "callsign": "Willy Brandt",
+    "voice": "male_historian",
+    "hash": "89839bdc8458b44c"
+  },
+  "vaclav-havel_full": {
+    "callsign": "Vaclav Havel",
+    "voice": "male_historian",
+    "hash": "a01acab67d872636"
+  },
+  "anna-walentynowicz_full": {
+    "callsign": "Anna Walentynowicz",
+    "voice": "male_historian",
+    "hash": "3359d214122d7a3a"
+  },
+  "yelena-bonner_full": {
+    "callsign": "Yelena Bonner",
+    "voice": "male_historian",
+    "hash": "c5881e59efc4d415"
+  },
+  "dorothy-vaughan_full": {
+    "callsign": "Dorothy Vaughan",
+    "voice": "male_historian",
+    "hash": "90ec2ca456fa0ee1"
+  },
+  "margaret-hamilton_full": {
+    "callsign": "Margaret Hamilton",
+    "voice": "male_historian",
+    "hash": "1a79fce6e0bd5dcf"
+  },
+  "valentina-tereshkova_full": {
+    "callsign": "Valentina Tereshkova",
+    "voice": "male_historian",
+    "hash": "c9ed9a2e62cd18a6"
+  },
+  "neil-armstrong_full": {
+    "callsign": "Neil Armstrong",
+    "voice": "male_historian",
+    "hash": "b430558a01312db6"
+  },
+  "michael-collins_full": {
+    "callsign": "Michael Collins",
+    "voice": "male_historian",
+    "hash": "72d6d868fef4f5ff"
+  },
+  "helen-sharman_full": {
+    "callsign": "Helen Sharman",
+    "voice": "male_historian",
+    "hash": "f5dc894f81dc5a46"
+  },
+  "darius-the-great_full": {
+    "callsign": "Darius the Great",
+    "voice": "male_historian",
+    "hash": "922e7156ce62b87a"
+  },
+  "herodotus-of-halicarnassus_full": {
+    "callsign": "Herodotus of Halicarnassus",
+    "voice": "male_historian",
+    "hash": "34c5030ea8df3cd7"
+  },
+  "xenophon-of-athens_full": {
+    "callsign": "Xenophon of Athens",
+    "voice": "male_historian",
+    "hash": "1be27f54ae0bf273"
+  },
+  "cleisthenes-of-athens_full": {
+    "callsign": "Cleisthenes of Athens",
+    "voice": "male_historian",
+    "hash": "48f56a4bf50ca7d1"
+  },
+  "mariam-al-asturlabi_full": {
+    "callsign": "Mariam al-Asturlabi",
+    "voice": "male_historian",
+    "hash": "5ca5016f210a8586"
+  },
+  "oba-ewuare-of-benin_full": {
+    "callsign": "Oba Ewuare of Benin",
+    "voice": "male_historian",
+    "hash": "4a8e72b68d837509"
+  },
+  "pakal-the-great_full": {
+    "callsign": "Pakal the Great",
+    "voice": "male_historian",
+    "hash": "55fcb5901a6c684e"
+  },
+  "the-vindolanda-scribe_full": {
+    "callsign": "The Vindolanda Scribe",
+    "voice": "male_historian",
+    "hash": "9cf71879855656c7"
+  },
+  "the-athenian-trireme-trierarch_full": {
+    "callsign": "The Athenian Trireme Trierarch",
+    "voice": "male_historian",
+    "hash": "5e4756785a518d26"
+  },
+  "the-rosetta-hieroglyphist_full": {
+    "callsign": "The Rosetta Hieroglyphist",
+    "voice": "male_historian",
+    "hash": "93109a178483a9fe"
+  },
+  "the-geneva-summit-envoy_full": {
+    "callsign": "The Geneva Summit Envoy",
+    "voice": "male_historian",
+    "hash": "3c4ca05c0884e195"
+  },
+  "the-gdansk-shipyard-delegate_full": {
+    "callsign": "The Gdansk Shipyard Delegate",
+    "voice": "male_historian",
+    "hash": "f341b5b68c0cb8b4"
+  },
+  "themistocles-of-athens_full": {
+    "callsign": "Themistocles of Athens",
+    "voice": "male_historian",
+    "hash": "a2ee45bb79e690b6"
+  },
+  "gorgo-of-sparta_full": {
+    "callsign": "Gorgo of Sparta",
+    "voice": "male_historian",
+    "hash": "328a659cdd386282"
+  },
+  "aphrodite_full": {
+    "callsign": "Aphrodite",
+    "voice": "male_historian",
+    "hash": "a9eefa0e197e8821"
+  },
+  "archimedes-of-syracuse_full": {
+    "callsign": "Archimedes of Syracuse",
+    "voice": "male_historian",
+    "hash": "d856dbb6e61a8489"
+  },
+  "hypatia-of-alexandria_full": {
+    "callsign": "Hypatia of Alexandria",
+    "voice": "male_historian",
+    "hash": "d21fd29eff46cfb3"
+  },
+  "cleopatra-philopator_full": {
+    "callsign": "Cleopatra Philopator",
+    "voice": "male_historian",
+    "hash": "7b272b1bb070da54"
+  },
+  "scipio-africanus_full": {
+    "callsign": "Scipio Africanus",
+    "voice": "male_historian",
+    "hash": "bebd6734ef6748d0"
+  },
+  "marcus-tullius-cicero_full": {
+    "callsign": "Marcus Tullius Cicero",
+    "voice": "male_historian",
+    "hash": "515a1859a02c3a74"
+  },
+  "cartimandua-of-the-brigantes_full": {
+    "callsign": "Cartimandua of the Brigantes",
+    "voice": "male_historian",
+    "hash": "965bd94238316f64"
+  },
+  "ivory-bangle-lady_full": {
+    "callsign": "Ivory Bangle Lady",
+    "voice": "male_historian",
+    "hash": "26bafee1b147c33a"
+  },
+  "hatshepsut-of-thebes_full": {
+    "callsign": "Hatshepsut of Thebes",
+    "voice": "male_historian",
+    "hash": "1389fd742ddc9e0b"
+  },
+  "al-khwarizmi_full": {
+    "callsign": "Al-Khwarizmi",
+    "voice": "male_historian",
+    "hash": "da816c247dfebcdf"
+  },
+  "the-tower-mason_full": {
+    "callsign": "The Tower Mason",
+    "voice": "female_historian",
+    "hash": "40a9a8f7a6615d16"
+  },
+  "the-senlac-standard-bearer_full": {
+    "callsign": "The Senlac Standard-Bearer",
+    "voice": "female_historian",
+    "hash": "6af79c1e84460e80"
+  },
+  "the-feudal-baron_full": {
+    "callsign": "The Feudal Baron",
+    "voice": "female_historian",
+    "hash": "9071a60a87facc70"
+  },
+  "the-portchester-garrison_full": {
+    "callsign": "The Portchester Garrison",
+    "voice": "female_historian",
+    "hash": "372b01a28c1337ae"
+  },
+  "the-westminster-monk_full": {
+    "callsign": "The Westminster Monk",
+    "voice": "female_historian",
+    "hash": "c47956bc5aa19da9"
+  },
+  "the-royal-marshal_full": {
+    "callsign": "The Royal Marshal",
+    "voice": "female_historian",
+    "hash": "e867d1c1432dead5"
+  },
+  "the-longboat-navigator_full": {
+    "callsign": "The Longboat Navigator",
+    "voice": "female_historian",
+    "hash": "b978148078297279"
+  },
+  "edwin-chadwick_full": {
+    "callsign": "Edwin Chadwick",
+    "voice": "female_historian",
+    "hash": "f612a667cab22a76"
+  },
+  "ernst-chain_full": {
+    "callsign": "Ernst Chain",
+    "voice": "female_historian",
+    "hash": "b38b37c765f798e7"
+  },
+  "the-scutari-matron_full": {
+    "callsign": "The Scutari Matron",
+    "voice": "female_historian",
+    "hash": "3c8dd1fc7eb253eb"
+  },
+  "the-checkpoint-charlie-scout_full": {
+    "callsign": "The Checkpoint Charlie Scout",
+    "voice": "female_historian",
+    "hash": "7edd40bbacbde6e3"
+  },
+  "the-camp-david-mediator_full": {
+    "callsign": "The Camp David Mediator",
+    "voice": "female_historian",
+    "hash": "b86775d0a0175bf1"
+  },
+  "the-enigma-codebreaker_full": {
+    "callsign": "The Enigma Codebreaker",
+    "voice": "female_historian",
+    "hash": "39979a6747e97e4d"
+  },
+  "the-iron-curtain_full": {
+    "callsign": "The Iron Curtain",
+    "voice": "female_historian",
+    "hash": "1e1d04766df76a4e"
+  },
+  "the-prague-spring_full": {
+    "callsign": "The Prague Spring",
+    "voice": "female_historian",
+    "hash": "f940b7fc909c3e32"
+  },
+  "the-little-rock-nine_full": {
+    "callsign": "The Little Rock Nine",
+    "voice": "female_historian",
+    "hash": "6fa17e5243752ba1"
+  },
+  "admiral-nelson_full": {
+    "callsign": "Admiral Nelson",
+    "voice": "female_historian",
+    "hash": "f48f4905efd0cc72"
+  },
+  "william-marshal_full": {
+    "callsign": "William Marshal",
+    "voice": "female_historian",
+    "hash": "b7f12603a5444ac8"
+  },
+  "the-domesday-commissioner_full": {
+    "callsign": "The Domesday Commissioner",
+    "voice": "female_historian",
+    "hash": "a59d1e0291cfc95c"
+  },
+  "the-house-of-wisdom_full": {
+    "callsign": "The House of Wisdom",
+    "voice": "female_historian",
+    "hash": "da790d23a03828a0"
+  },
+  "the-western-front-sapper_full": {
+    "callsign": "The Western Front Sapper",
+    "voice": "female_historian",
+    "hash": "c795ff4348367043"
+  },
+  "the-maritime-cartographer_full": {
+    "callsign": "The Maritime Cartographer",
+    "voice": "female_historian",
+    "hash": "422c286d9fb322ce"
+  },
+  "the-abolitionist-envoy_full": {
+    "callsign": "The Abolitionist Envoy",
+    "voice": "female_historian",
+    "hash": "268bb67addc1043e"
+  },
+  "the-maroon-strategist_full": {
+    "callsign": "The Maroon Strategist",
+    "voice": "female_historian",
+    "hash": "d58fbdae72f086a8"
+  },
+  "the-parliamentary-clerk_full": {
+    "callsign": "The Parliamentary Clerk",
+    "voice": "female_historian",
+    "hash": "211d20289bb90098"
+  },
+  "the-pamphlet-publisher_full": {
+    "callsign": "The Pamphlet Publisher",
+    "voice": "female_historian",
+    "hash": "a55dec111e6f9627"
+  },
+  "the-port-ledger-clerk_full": {
+    "callsign": "The Port Ledger Clerk",
+    "voice": "female_historian",
+    "hash": "58e7eeaa5197e1db"
+  },
+  "the-petition-organiser_full": {
+    "callsign": "The Petition Organiser",
+    "voice": "female_historian",
+    "hash": "5607abae0b5b3611"
+  },
+  "the-chancery-scribe_full": {
+    "callsign": "The Chancery Scribe",
+    "voice": "female_historian",
+    "hash": "f4c9bbfb2e6c7de8"
+  },
+  "queen-nanny_full": {
+    "callsign": "Queen Nanny",
+    "voice": "female_historian",
+    "hash": "2885afb2ed3d02c2"
+  },
+  "granville-sharp_full": {
+    "callsign": "Granville Sharp",
+    "voice": "female_historian",
+    "hash": "3e28522b80dd24a3"
+  },
+  "the-witan-elder_full": {
+    "callsign": "The Witan Elder",
+    "voice": "female_historian",
+    "hash": "fd88cd7b19269bf4"
+  },
+  "the-bayeux-chronicler_full": {
+    "callsign": "The Bayeux Chronicler",
+    "voice": "female_historian",
+    "hash": "9cbc92bd23191bd9"
+  },
+  "the-shield-wall-captain_full": {
+    "callsign": "The Shield-Wall Captain",
+    "voice": "female_historian",
+    "hash": "0ed2420d25edbe80"
+  },
+  "the-norman-archer_full": {
+    "callsign": "The Norman Archer",
+    "voice": "female_historian",
+    "hash": "df26ad4b314d0007"
+  },
+  "the-exchequer-clerk_full": {
+    "callsign": "The Exchequer Clerk",
+    "voice": "female_historian",
+    "hash": "132e153508fa6451"
+  },
+  "the-golden-stresemann_full": {
+    "callsign": "The Golden Stresemann",
+    "voice": "female_historian",
+    "hash": "461e6076b20549b1"
+  },
+  "andreas-vesalius_full": {
+    "callsign": "Andreas Vesalius",
+    "voice": "female_historian",
+    "hash": "b8783cb6749f3cbf"
+  },
+  "alexander-fleming_full": {
+    "callsign": "Alexander Fleming",
+    "voice": "female_historian",
+    "hash": "ffcc5c952174f0ea"
+  },
+  "the-white-rose_full": {
+    "callsign": "The White Rose",
+    "voice": "female_historian",
+    "hash": "2c000cb6c3c8216a"
+  },
+  "william-harvey_full": {
+    "callsign": "William Harvey",
+    "voice": "female_historian",
+    "hash": "87bc319c5a876d62"
+  },
+  "the-armada-fireship_full": {
+    "callsign": "The Armada Fireship",
+    "voice": "female_historian",
+    "hash": "11fcbb962a50036e"
+  },
+  "florence-nightingale_full": {
+    "callsign": "Florence Nightingale",
+    "voice": "female_historian",
+    "hash": "eee258506816788d"
+  },
+  "robert-koch_full": {
+    "callsign": "Robert Koch",
+    "voice": "female_historian",
+    "hash": "cc6deaaeed933815"
+  },
+  "edward-jenner_full": {
+    "callsign": "Edward Jenner",
+    "voice": "female_historian",
+    "hash": "330c1a5a03f4f4a0"
+  },
+  "james-simpson_full": {
+    "callsign": "James Simpson",
+    "voice": "female_historian",
+    "hash": "3bc574b63abbc69d"
+  },
+  "francis-walsingham_full": {
+    "callsign": "Francis Walsingham",
+    "voice": "female_historian",
+    "hash": "7e99b7ca4b1f61db"
+  },
+  "lord-burghley_full": {
+    "callsign": "Lord Burghley",
+    "voice": "female_historian",
+    "hash": "1a6e97ef3f3ad128"
+  },
+  "francis-crick_full": {
+    "callsign": "Francis Crick",
+    "voice": "female_historian",
+    "hash": "5266f1f05bdc136e"
+  },
+  "dorothy-hodgkin_full": {
+    "callsign": "Dorothy Hodgkin",
+    "voice": "female_historian",
+    "hash": "fd571a52113a2755"
+  },
+  "charles-drew_full": {
+    "callsign": "Charles Drew",
+    "voice": "female_historian",
+    "hash": "540e36e80615225a"
+  },
+  "willem-kolff_full": {
+    "callsign": "Willem Kolff",
+    "voice": "female_historian",
+    "hash": "0bef053efe45c50b"
+  },
+  "patrick-steptoe_full": {
+    "callsign": "Patrick Steptoe",
+    "voice": "female_historian",
+    "hash": "8647c7dec7f747a8"
+  },
+  "the-monastery-herbalist_full": {
+    "callsign": "The Monastery Herbalist",
+    "voice": "female_historian",
+    "hash": "d18c6ed06216aac9"
+  },
+  "the-tudor-apothecary_full": {
+    "callsign": "The Tudor Apothecary",
+    "voice": "female_historian",
+    "hash": "0356325aa20f8e09"
+  },
+  "the-public-health-inspector_full": {
+    "callsign": "The Public Health Inspector",
+    "voice": "female_historian",
+    "hash": "baf70626855420e9"
+  },
+  "the-penicillin-lab-chemist_full": {
+    "callsign": "The Penicillin Lab Chemist",
+    "voice": "female_historian",
+    "hash": "62ab2f3242b780d5"
+  },
+  "the-clean-air-campaigner_full": {
+    "callsign": "The Clean Air Campaigner",
+    "voice": "female_historian",
+    "hash": "86d2d117cab99699"
+  },
+  "king-alfred-the-great_full": {
+    "callsign": "King Alfred the Great",
+    "voice": "female_historian",
+    "hash": "b3d5b9ab01c1e283"
+  },
+  "king-aethelstan_full": {
+    "callsign": "King Aethelstan",
+    "voice": "female_historian",
+    "hash": "29bfe1edddf89ea6"
+  },
+  "the-pony-express-rider_full": {
+    "callsign": "The Pony Express Rider",
+    "voice": "female_historian",
+    "hash": "09327d6ad7404956"
+  },
+  "the-transcontinental-surveyor_full": {
+    "callsign": "The Transcontinental Surveyor",
+    "voice": "female_historian",
+    "hash": "10686f900215fbc4"
+  },
+  "the-suffragette-printer_full": {
+    "callsign": "The Suffragette Printer",
+    "voice": "female_historian",
+    "hash": "9ade3e4aaa0d7489"
+  },
+  "the-newgate-reformer_full": {
+    "callsign": "The Newgate Reformer",
+    "voice": "female_historian",
+    "hash": "f1db57ed07824e48"
+  },
+  "edith-cavell_full": {
+    "callsign": "Edith Cavell",
+    "voice": "female_historian",
+    "hash": "8a18bccccc34b117"
+  },
+  "walter-tull_full": {
+    "callsign": "Walter Tull",
+    "voice": "female_historian",
+    "hash": "e4e0de29f4914043"
+  },
+  "vera-brittain_full": {
+    "callsign": "Vera Brittain",
+    "voice": "female_historian",
+    "hash": "c7c80d66946c3dbc"
+  },
+  "siegfried-sassoon_full": {
+    "callsign": "Siegfried Sassoon",
+    "voice": "female_historian",
+    "hash": "1ee4d3f4a265436d"
+  },
+  "elsie-inglis_full": {
+    "callsign": "Elsie Inglis",
+    "voice": "female_historian",
+    "hash": "6361ad582e840793"
+  },
+  "khudadad-khan_full": {
+    "callsign": "Khudadad Khan",
+    "voice": "female_historian",
+    "hash": "4221d4ccafcfd9ab"
+  },
+  "hardit-singh-malik_full": {
+    "callsign": "Hardit Singh Malik",
+    "voice": "female_historian",
+    "hash": "b1cb4e5d34547e2f"
+  },
+  "the-somme-stretcher-bearer_full": {
+    "callsign": "The Somme Stretcher-Bearer",
+    "voice": "female_historian",
+    "hash": "42cfb556619745f5"
+  },
+  "the-passchendaele-runner_full": {
+    "callsign": "The Passchendaele Runner",
+    "voice": "female_historian",
+    "hash": "13f59730e3f5748f"
+  },
+  "the-arras-quarry-sapper_full": {
+    "callsign": "The Arras Quarry Sapper",
+    "voice": "female_historian",
+    "hash": "8ebb82e1005a083e"
+  },
+  "the-atlantic-convoy-escort_full": {
+    "callsign": "The Atlantic Convoy Escort",
+    "voice": "female_historian",
+    "hash": "9a8de43717fe28ae"
+  },
+  "the-land-army-ploughwoman_full": {
+    "callsign": "The Land Army Ploughwoman",
+    "voice": "female_historian",
+    "hash": "75bfb06734f609dc"
+  },
+  "the-cambrai-tank-pioneer_full": {
+    "callsign": "The Cambrai Tank Pioneer",
+    "voice": "female_historian",
+    "hash": "bad128c2089833cf"
+  },
+  "alan-turing_full": {
+    "callsign": "Alan Turing",
+    "voice": "female_historian",
+    "hash": "f7fcd2cf79b1aad9"
+  },
+  "mavis-batey_full": {
+    "callsign": "Mavis Batey",
+    "voice": "female_historian",
+    "hash": "7cc6039fbbbad61f"
+  },
+  "tommy-flowers_full": {
+    "callsign": "Tommy Flowers",
+    "voice": "female_historian",
+    "hash": "81692c883a734e8b"
+  },
+  "nancy-wake_full": {
+    "callsign": "Nancy Wake",
+    "voice": "female_historian",
+    "hash": "966442136b56af4a"
+  },
+  "sir-nicholas-winton_full": {
+    "callsign": "Sir Nicholas Winton",
+    "voice": "female_historian",
+    "hash": "18388eed01ef5e16"
+  },
+  "raoul-wallenberg_full": {
+    "callsign": "Raoul Wallenberg",
+    "voice": "female_historian",
+    "hash": "0e596e56462e9d07"
+  },
+  "the-blitz-air-raid-warden_full": {
+    "callsign": "The Blitz Air-Raid Warden",
+    "voice": "female_historian",
+    "hash": "3e76a8a3cb3c49c3"
+  },
+  "the-dunkirk-little-ship_full": {
+    "callsign": "The Dunkirk Little Ship",
+    "voice": "female_historian",
+    "hash": "67b66c724c0b5340"
+  },
+  "the-navajo-code-talker_full": {
+    "callsign": "The Navajo Code Talker",
+    "voice": "female_historian",
+    "hash": "09a069e5bcda2d2d"
+  },
+  "the-billeting-officer_full": {
+    "callsign": "The Billeting Officer",
+    "voice": "female_historian",
+    "hash": "05f168ba11ab34cf"
+  },
+  "claudius-galen_full": {
+    "callsign": "Claudius Galen",
+    "voice": "female_historian",
+    "hash": "405a874826dc7185"
+  },
+  "al-razi_full": {
+    "callsign": "Al-Razi",
+    "voice": "female_historian",
+    "hash": "a42765d86eb9f28b"
+  },
+  "lady-grace-mildmay_full": {
+    "callsign": "Lady Grace Mildmay",
+    "voice": "female_historian",
+    "hash": "1580bf480ca40597"
+  },
+  "nicholas-culpeper_full": {
+    "callsign": "Nicholas Culpeper",
+    "voice": "female_historian",
+    "hash": "55b56611fbd2b391"
+  },
+  "john-hunter_full": {
+    "callsign": "John Hunter",
+    "voice": "female_historian",
+    "hash": "4adf67334d4eedad"
+  },
+  "sophia-jex-blake_full": {
+    "callsign": "Sophia Jex-Blake",
+    "voice": "female_historian",
+    "hash": "2a67c281df49f22f"
+  },
+  "paul-ehrlich_full": {
+    "callsign": "Paul Ehrlich",
+    "voice": "female_historian",
+    "hash": "8f54d1f236086a99"
+  },
+  "gerhard-domagk_full": {
+    "callsign": "Gerhard Domagk",
+    "voice": "female_historian",
+    "hash": "09ce2564acd06234"
+  },
+  "marie-curie_full": {
+    "callsign": "Marie Curie",
+    "voice": "female_historian",
+    "hash": "98a1938ae6fe8b70"
+  },
+  "gerrard-winstanley_full": {
+    "callsign": "Gerrard Winstanley",
+    "voice": "female_historian",
+    "hash": "e07558158b1a55e6"
+  },
+  "john-evelyn_full": {
+    "callsign": "John Evelyn",
+    "voice": "female_historian",
+    "hash": "b8404f9e6e7492dd"
+  },
+  "robert-hooke_full": {
+    "callsign": "Robert Hooke",
+    "voice": "female_historian",
+    "hash": "ef334545b32f94bd"
+  },
+  "sir-isaac-newton_full": {
+    "callsign": "Sir Isaac Newton",
+    "voice": "female_historian",
+    "hash": "89aed9be271c3619"
+  },
+  "the-hampton-court-steward_full": {
+    "callsign": "The Hampton Court Steward",
+    "voice": "female_historian",
+    "hash": "98f9ea9fd29dfc6d"
+  },
+  "the-cipher-secretary_full": {
+    "callsign": "The Cipher Secretary",
+    "voice": "female_historian",
+    "hash": "14613c743d5270c7"
+  },
+  "the-roanoke-naturalist_full": {
+    "callsign": "The Roanoke Naturalist",
+    "voice": "female_historian",
+    "hash": "b7deec31f511f543"
+  },
+  "the-putney-debater_full": {
+    "callsign": "The Putney Debater",
+    "voice": "female_historian",
+    "hash": "b2beed9dc43dd4fe"
+  },
+  "elizabeth-fry_full": {
+    "callsign": "Elizabeth Fry",
+    "voice": "female_historian",
+    "hash": "cab45557ba95920d"
+  },
+  "sir-robert-peel_full": {
+    "callsign": "Sir Robert Peel",
+    "voice": "female_historian",
+    "hash": "3ab37de70f6ce374"
+  },
+  "john-fielding_full": {
+    "callsign": "John Fielding",
+    "voice": "female_historian",
+    "hash": "3177284a451c3ece"
+  },
+  "the-tolpuddle-martyr_full": {
+    "callsign": "The Tolpuddle Martyr",
+    "voice": "female_historian",
+    "hash": "7608dac7382931ad"
+  },
+  "owain-glyndwr_full": {
+    "callsign": "Owain Glyndwr",
+    "voice": "female_historian",
+    "hash": "3e8fd2989c40d793"
+  },
+  "the-lindisfarne-illuminator_full": {
+    "callsign": "The Lindisfarne Illuminator",
+    "voice": "female_historian",
+    "hash": "2e1ce9e33e59feab"
+  },
+  "the-wessex-burh-captain_full": {
+    "callsign": "The Wessex Burh Captain",
+    "voice": "female_historian",
+    "hash": "08260c91e51ad8fe"
+  },
+  "the-runnymede-witness_full": {
+    "callsign": "The Runnymede Witness",
+    "voice": "female_historian",
+    "hash": "c7c5527eb37e3fc4"
+  },
+  "the-calais-wool-stapler_full": {
+    "callsign": "The Calais Wool Stapler",
+    "voice": "female_historian",
+    "hash": "e26193ff35534c60"
+  },
+  "the-agincourt-longbowman_full": {
+    "callsign": "The Agincourt Longbowman",
+    "voice": "female_historian",
+    "hash": "d4ba628ebf9b929a"
+  },
+  "the-cistercian-chronicler_full": {
+    "callsign": "The Cistercian Chronicler",
+    "voice": "female_historian",
+    "hash": "343420df011b54d4"
+  },
+  "the-exchequer-tally-clerk_full": {
+    "callsign": "The Exchequer Tally-Clerk",
+    "voice": "female_historian",
+    "hash": "2c8f79479ed3df84"
+  },
+  "queen-elizabeth-i_full": {
+    "callsign": "Queen Elizabeth I",
+    "voice": "female_historian",
+    "hash": "4bfe30290c0206b4"
+  },
+  "anne-boleyn_full": {
+    "callsign": "Anne Boleyn",
+    "voice": "female_historian",
+    "hash": "d9f9a10a4a63314b"
+  },
+  "catherine-parr_full": {
+    "callsign": "Catherine Parr",
+    "voice": "female_historian",
+    "hash": "be6281d8e4e8177b"
+  },
+  "thomas-more_full": {
+    "callsign": "Thomas More",
+    "voice": "female_historian",
+    "hash": "378abb9367e8d0eb"
+  },
+  "alcuin-of-york_full": {
+    "callsign": "Alcuin of York",
+    "voice": "female_historian",
+    "hash": "c03612c38f960e1a"
+  },
+  "queen-emma-of-normandy_full": {
+    "callsign": "Queen Emma of Normandy",
+    "voice": "female_historian",
+    "hash": "4ea6501ef595007f"
+  },
+  "edgar-the-aetheling_full": {
+    "callsign": "Edgar the Aetheling",
+    "voice": "female_historian",
+    "hash": "e30316a445da1307"
+  },
+  "archbishop-lanfranc_full": {
+    "callsign": "Archbishop Lanfranc",
+    "voice": "female_historian",
+    "hash": "0447a3749a1f1aa6"
+  },
+  "orderic-vitalis_full": {
+    "callsign": "Orderic Vitalis",
+    "voice": "female_historian",
+    "hash": "9af894ae1510eed9"
+  },
+  "empress-matilda_full": {
+    "callsign": "Empress Matilda",
+    "voice": "female_historian",
+    "hash": "359e6923c337c023"
+  },
+  "archbishop-thomas-becket_full": {
+    "callsign": "Archbishop Thomas Becket",
+    "voice": "female_historian",
+    "hash": "c3d9811aaadbd034"
+  },
+  "hubert-walter_full": {
+    "callsign": "Hubert Walter",
+    "voice": "female_historian",
+    "hash": "25f5373cde973f56"
+  },
+  "roger-bacon_full": {
+    "callsign": "Roger Bacon",
+    "voice": "female_historian",
+    "hash": "b8ec4c8d37203cd3"
+  },
+  "geoffrey-chaucer_full": {
+    "callsign": "Geoffrey Chaucer",
+    "voice": "female_historian",
+    "hash": "e97a4b380058a0c0"
+  },
+  "margery-kempe_full": {
+    "callsign": "Margery Kempe",
+    "voice": "female_historian",
+    "hash": "a69a5e3f92bc5181"
+  },
+  "william-caxton_full": {
+    "callsign": "William Caxton",
+    "voice": "female_historian",
+    "hash": "c6aa33338272621f"
+  },
+  "thomas-cranmer_full": {
+    "callsign": "Thomas Cranmer",
+    "voice": "female_historian",
+    "hash": "7a34d16eba007d8b"
+  },
+  "jacques-francis_full": {
+    "callsign": "Jacques Francis",
+    "voice": "female_historian",
+    "hash": "2c8aa5de00b9f328"
+  },
+  "catalina-of-motril_full": {
+    "callsign": "Catalina of Motril",
+    "voice": "female_historian",
+    "hash": "a4a7b88bbcc3d8d5"
+  },
+  "william-shakespeare_full": {
+    "callsign": "William Shakespeare",
+    "voice": "female_historian",
+    "hash": "a367550c2eaf380e"
+  },
+  "ben-jonson_full": {
+    "callsign": "Ben Jonson",
+    "voice": "female_historian",
+    "hash": "061df51fc22a47b0"
+  },
+  "john-dee_full": {
+    "callsign": "John Dee",
+    "voice": "female_historian",
+    "hash": "72ae294c423d337c"
+  },
+  "richard-hakluyt_full": {
+    "callsign": "Richard Hakluyt",
+    "voice": "female_historian",
+    "hash": "ac44cd335f4bb52c"
+  },
+  "thomas-harriot_full": {
+    "callsign": "Thomas Harriot",
+    "voice": "female_historian",
+    "hash": "ac599ec117e39f7e"
+  },
+  "john-hampden_full": {
+    "callsign": "John Hampden",
+    "voice": "female_historian",
+    "hash": "8d1bf76663e0ac53"
+  },
+  "sir-thomas-fairfax_full": {
+    "callsign": "Sir Thomas Fairfax",
+    "voice": "female_historian",
+    "hash": "d1e8229233f307cb"
+  },
+  "brilliana-harley_full": {
+    "callsign": "Brilliana Harley",
+    "voice": "female_historian",
+    "hash": "1912f9340a856821"
+  },
+  "john-lilburne_full": {
+    "callsign": "John Lilburne",
+    "voice": "female_historian",
+    "hash": "7f83db3f315d2514"
+  },
+  "octavia-hill_full": {
+    "callsign": "Octavia Hill",
+    "voice": "female_historian",
+    "hash": "4aef4fe29f4e30e1"
+  },
+  "seebohm-rowntree_full": {
+    "callsign": "Seebohm Rowntree",
+    "voice": "female_historian",
+    "hash": "9d2779ddca0d42c7"
+  },
+  "william-beveridge_full": {
+    "callsign": "William Beveridge",
+    "voice": "female_historian",
+    "hash": "5329d318dc67a734"
+  },
+  "barbara-castle_full": {
+    "callsign": "Barbara Castle",
+    "voice": "female_historian",
+    "hash": "2b9bd271cb8e1ae5"
+  },
+  "sam-king_full": {
+    "callsign": "Sam King",
+    "voice": "female_historian",
+    "hash": "e6051b61d4cf94d0"
+  },
+  "learie-constantine_full": {
+    "callsign": "Learie Constantine",
+    "voice": "female_historian",
+    "hash": "6158983df2229740"
+  },
+  "roy-hackett_full": {
+    "callsign": "Roy Hackett",
+    "voice": "female_historian",
+    "hash": "280028499c25fc39"
+  },
+  "jayaben-desai_full": {
+    "callsign": "Jayaben Desai",
+    "voice": "female_historian",
+    "hash": "5022a87978b1d7a7"
+  },
+  "darcus-howe_full": {
+    "callsign": "Darcus Howe",
+    "voice": "female_historian",
+    "hash": "6f4984018c4c830e"
+  },
+  "the-jarrow-marcher_full": {
+    "callsign": "The Jarrow Marcher",
+    "voice": "female_historian",
+    "hash": "5d6958efab5d1c0b"
+  },
+  "the-clydeside-rent-striker_full": {
+    "callsign": "The Clydeside Rent Striker",
+    "voice": "female_historian",
+    "hash": "6caf47f180fcd43b"
+  },
+  "the-huguenot-master-silk-weaver_full": {
+    "callsign": "The Huguenot Master Silk-Weaver",
+    "voice": "female_historian",
+    "hash": "fd6dfbd9ec78e804"
+  },
+  "feargus-o-connor_full": {
+    "callsign": "Feargus O Connor",
+    "voice": "female_historian",
+    "hash": "c04c0892402d8a2d"
+  },
+  "emmeline-pankhurst_full": {
+    "callsign": "Emmeline Pankhurst",
+    "voice": "female_historian",
+    "hash": "6d2e48b2ab15e5e0"
+  },
+  "emily-wilding-davison_full": {
+    "callsign": "Emily Wilding Davison",
+    "voice": "female_historian",
+    "hash": "305cd5f7f688efb2"
+  },
+  "annie-kenney_full": {
+    "callsign": "Annie Kenney",
+    "voice": "female_historian",
+    "hash": "bee6c42ce965ce4c"
+  },
+  "constance-lytton_full": {
+    "callsign": "Constance Lytton",
+    "voice": "female_historian",
+    "hash": "66c3c847a484d7ff"
+  },
+  "ada-lovelace_full": {
+    "callsign": "Ada Lovelace",
+    "voice": "female_historian",
+    "hash": "898f0564e9bef296"
+  },
+  "mary-somerville_full": {
+    "callsign": "Mary Somerville",
+    "voice": "female_historian",
+    "hash": "89f6be4d98fec897"
+  },
+  "george-stephenson_full": {
+    "callsign": "George Stephenson",
+    "voice": "female_historian",
+    "hash": "bd19f432b64a2984"
+  },
+  "michael-faraday_full": {
+    "callsign": "Michael Faraday",
+    "voice": "female_historian",
+    "hash": "3cb8b7e96d732105"
+  },
+  "matthew-boulton_full": {
+    "callsign": "Matthew Boulton",
+    "voice": "female_historian",
+    "hash": "1bdaf7caa775e4c4"
+  },
+  "titus-salt_full": {
+    "callsign": "Titus Salt",
+    "voice": "female_historian",
+    "hash": "c5fe5dfba02c49cd"
+  },
+  "lord-shaftesbury_full": {
+    "callsign": "Lord Shaftesbury",
+    "voice": "female_historian",
+    "hash": "7ba4dd4f68745443"
+  },
+  "the-lascars-maritime-steward_full": {
+    "callsign": "The Lascars Maritime Steward",
+    "voice": "female_historian",
+    "hash": "eb54b9afde94ffdb"
+  },
+  "frederick-douglass_full": {
+    "callsign": "Frederick Douglass",
+    "voice": "female_historian",
+    "hash": "df56326cd4313626"
+  },
+  "ida-b-wells_full": {
+    "callsign": "Ida B. Wells",
+    "voice": "female_historian",
+    "hash": "4995fae3159a2cf3"
+  },
+  "booker-t-washington_full": {
+    "callsign": "Booker T. Washington",
+    "voice": "female_historian",
+    "hash": "f8b19c3bf81b5a45"
+  },
+  "thurgood-marshall_full": {
+    "callsign": "Thurgood Marshall",
+    "voice": "female_historian",
+    "hash": "abf68123d6861e95"
+  },
+  "ella-baker_full": {
+    "callsign": "Ella Baker",
+    "voice": "female_historian",
+    "hash": "bf4599bc02231d21"
+  },
+  "diane-nash_full": {
+    "callsign": "Diane Nash",
+    "voice": "female_historian",
+    "hash": "fc2a0ec99e81898a"
+  },
+  "ruby-bridges_full": {
+    "callsign": "Ruby Bridges",
+    "voice": "female_historian",
+    "hash": "3634eb54a10ee1d3"
+  },
+  "minnijean-brown_full": {
+    "callsign": "Minnijean Brown",
+    "voice": "female_historian",
+    "hash": "bd3b04f03c2c1b22"
+  },
+  "jo-ann-robinson_full": {
+    "callsign": "Jo Ann Robinson",
+    "voice": "female_historian",
+    "hash": "def7cff244146225"
+  },
+  "bayard-rustin_full": {
+    "callsign": "Bayard Rustin",
+    "voice": "female_historian",
+    "hash": "21e6a3ea944a8c4d"
+  },
+  "dorothy-height_full": {
+    "callsign": "Dorothy Height",
+    "voice": "female_historian",
+    "hash": "606cd326094f0bd6"
+  },
+  "cesar-chavez_full": {
+    "callsign": "Cesar Chavez",
+    "voice": "female_historian",
+    "hash": "05cccea194574795"
+  },
+  "chief-joseph_full": {
+    "callsign": "Chief Joseph",
+    "voice": "female_historian",
+    "hash": "6992e6e72b09d785"
+  },
+  "sitting-bull_full": {
+    "callsign": "Sitting Bull",
+    "voice": "female_historian",
+    "hash": "627597b84e463cf8"
+  },
+  "black-kettle_full": {
+    "callsign": "Black Kettle",
+    "voice": "female_historian",
+    "hash": "518acdaa763f8f43"
+  },
+  "sacagawea_full": {
+    "callsign": "Sacagawea",
+    "voice": "female_historian",
+    "hash": "905c710db7b13019"
+  },
+  "suzette-la-flesche_full": {
+    "callsign": "Suzette La Flesche",
+    "voice": "female_historian",
+    "hash": "e985ad53c277be3c"
+  },
+  "bass-reeves_full": {
+    "callsign": "Bass Reeves",
+    "voice": "female_historian",
+    "hash": "9738514b567c3508"
+  },
+  "nat-love_full": {
+    "callsign": "Nat Love",
+    "voice": "female_historian",
+    "hash": "34b381756e14361a"
+  },
+  "homestead-sodbuster_full": {
+    "callsign": "Homestead Sodbuster",
+    "voice": "female_historian",
+    "hash": "df4f842836862828"
+  },
+  "mary-prince_full": {
+    "callsign": "Mary Prince",
+    "voice": "female_historian",
+    "hash": "a814ddfc7c1065ae"
+  },
+  "phillis-wheatley_full": {
+    "callsign": "Phillis Wheatley",
+    "voice": "female_historian",
+    "hash": "2455683adfea6b19"
+  },
+  "thomas-clarkson_full": {
+    "callsign": "Thomas Clarkson",
+    "voice": "female_historian",
+    "hash": "29e23fc64e16ba75"
+  },
+  "hannah-more_full": {
+    "callsign": "Hannah More",
+    "voice": "female_historian",
+    "hash": "14eaa32e804d6ee5"
+  },
+  "raja-ram-mohan-roy_full": {
+    "callsign": "Raja Ram Mohan Roy",
+    "voice": "female_historian",
+    "hash": "fd3c558100623fb6"
+  },
+  "cornelia-sorabji_full": {
+    "callsign": "Cornelia Sorabji",
+    "voice": "female_historian",
+    "hash": "ff8c7539e846af44"
+  },
+  "b-r-ambedkar_full": {
+    "callsign": "B.R. Ambedkar",
+    "voice": "female_historian",
+    "hash": "8c7daf7cffcc6de2"
+  },
+  "mansa-musa_full": {
+    "callsign": "Mansa Musa",
+    "voice": "female_historian",
+    "hash": "1f08e5ebcdc028f4"
+  },
+  "ibn-battuta_full": {
+    "callsign": "Ibn Battuta",
+    "voice": "female_historian",
+    "hash": "9ef05026ed6c88aa"
+  },
+  "wangari-maathai_full": {
+    "callsign": "Wangari Maathai",
+    "voice": "female_historian",
+    "hash": "f59541e6f3e06f46"
+  },
+  "eleanor-roosevelt_full": {
+    "callsign": "Eleanor Roosevelt",
+    "voice": "female_historian",
+    "hash": "2f9ee3852522e85c"
+  },
+  "dag-hammarskjold_full": {
+    "callsign": "Dag Hammarskjold",
+    "voice": "female_historian",
+    "hash": "2ca9e17d188aaa2a"
+  },
+  "vijaya-lakshmi-pandit_full": {
+    "callsign": "Vijaya Lakshmi Pandit",
+    "voice": "female_historian",
+    "hash": "c9113b3cd2b13e95"
+  },
+  "alexander-dubcek_full": {
+    "callsign": "Alexander Dubcek",
+    "voice": "female_historian",
+    "hash": "4efce503b0dae5fb"
+  },
+  "lech-walesa_full": {
+    "callsign": "Lech Walesa",
+    "voice": "female_historian",
+    "hash": "5d719f373e1f90ed"
+  },
+  "andrei-sakharov_full": {
+    "callsign": "Andrei Sakharov",
+    "voice": "female_historian",
+    "hash": "837d30f16010a60f"
+  },
+  "katherine-johnson_full": {
+    "callsign": "Katherine Johnson",
+    "voice": "female_historian",
+    "hash": "cfeabfd29b7f9e82"
+  },
+  "mary-jackson_full": {
+    "callsign": "Mary Jackson",
+    "voice": "female_historian",
+    "hash": "bd0729e65a0c82af"
+  },
+  "yuri-gagarin_full": {
+    "callsign": "Yuri Gagarin",
+    "voice": "female_historian",
+    "hash": "81e4189f525154e3"
+  },
+  "alexei-leonov_full": {
+    "callsign": "Alexei Leonov",
+    "voice": "female_historian",
+    "hash": "23ed31d5d215c04b"
+  },
+  "buzz-aldrin_full": {
+    "callsign": "Buzz Aldrin",
+    "voice": "female_historian",
+    "hash": "e1855e3310e87873"
+  },
+  "sally-ride_full": {
+    "callsign": "Sally Ride",
+    "voice": "female_historian",
+    "hash": "dc0412e6b995bfcd"
+  },
+  "cyrus-the-great_full": {
+    "callsign": "Cyrus the Great",
+    "voice": "female_historian",
+    "hash": "98291071aba259ed"
+  },
+  "queen-atossa_full": {
+    "callsign": "Queen Atossa",
+    "voice": "female_historian",
+    "hash": "53fd528ef9346444"
+  },
+  "thucydides-of-athens_full": {
+    "callsign": "Thucydides of Athens",
+    "voice": "female_historian",
+    "hash": "ec102f83192bd29f"
+  },
+  "solon-of-athens_full": {
+    "callsign": "Solon of Athens",
+    "voice": "female_historian",
+    "hash": "fa4b0f50af67194f"
+  },
+  "pericles-of-athens_full": {
+    "callsign": "Pericles of Athens",
+    "voice": "female_historian",
+    "hash": "a2392ccdb875a77d"
+  },
+  "leonidas-of-sparta_full": {
+    "callsign": "Leonidas of Sparta",
+    "voice": "female_historian",
+    "hash": "88050e8c98205dde"
+  },
+  "socrates-of-athens_full": {
+    "callsign": "Socrates of Athens",
+    "voice": "female_historian",
+    "hash": "c2652d6551a7b69d"
+  },
+  "aristotle-of-stagira_full": {
+    "callsign": "Aristotle of Stagira",
+    "voice": "female_historian",
+    "hash": "adf9066f8d9922eb"
+  },
+  "eratosthenes-of-cyrene_full": {
+    "callsign": "Eratosthenes of Cyrene",
+    "voice": "female_historian",
+    "hash": "a2d6bc3cd1f76f9f"
+  },
+  "alexander-of-macedon_full": {
+    "callsign": "Alexander of Macedon",
+    "voice": "female_historian",
+    "hash": "843675bc01343856"
+  },
+  "lucius-quinctius-cincinnatus_full": {
+    "callsign": "Lucius Quinctius Cincinnatus",
+    "voice": "female_historian",
+    "hash": "a2959ff74e7d330e"
+  },
+  "cornelia-africana_full": {
+    "callsign": "Cornelia Africana",
+    "voice": "female_historian",
+    "hash": "35966330d456b248"
+  },
+  "boudicca-of-the-iceni_full": {
+    "callsign": "Boudicca of the Iceni",
+    "voice": "female_historian",
+    "hash": "d44af548febd55d4"
+  },
+  "septimius-severus_full": {
+    "callsign": "Septimius Severus",
+    "voice": "female_historian",
+    "hash": "cb80bb6c9053e86b"
+  },
+  "beachy-head-lady_full": {
+    "callsign": "Beachy Head Lady",
+    "voice": "female_historian",
+    "hash": "08e40a566b759a28"
+  },
+  "imhotep-of-memphis_full": {
+    "callsign": "Imhotep of Memphis",
+    "voice": "female_historian",
+    "hash": "ae8420e0a3bf91ef"
+  },
+  "fatima-al-fihri_full": {
+    "callsign": "Fatima al-Fihri",
+    "voice": "female_historian",
+    "hash": "218f465a9d303897"
+  },
+  "al-jazari_full": {
+    "callsign": "Al-Jazari",
+    "voice": "female_historian",
+    "hash": "0c741740dc0af141"
+  },
+  "queen-idia-of-benin_full": {
+    "callsign": "Queen Idia of Benin",
+    "voice": "female_historian",
+    "hash": "4094a05ece8132a6"
+  },
+  "lady-six-sky_full": {
+    "callsign": "Lady Six Sky",
+    "voice": "female_historian",
+    "hash": "72152f7d67dad8e5"
+  },
+  "the-hadrians-wall-centurion_full": {
+    "callsign": "The Hadrians Wall Centurion",
+    "voice": "female_historian",
+    "hash": "7061acb0d5b4218b"
+  },
+  "the-persepolis-royal-envoy_full": {
+    "callsign": "The Persepolis Royal Envoy",
+    "voice": "female_historian",
+    "hash": "4ac812c6c3f827c8"
+  },
+  "the-apollo-flight-director_full": {
+    "callsign": "The Apollo Flight Director",
+    "voice": "female_historian",
+    "hash": "39dfc51c1cede6ca"
+  },
+  "the-ostpolitik-diplomat_full": {
+    "callsign": "The Ostpolitik Diplomat",
+    "voice": "female_historian",
+    "hash": "93ad758a840afa50"
+  },
+  "the-velvet-revolution-chronicler_full": {
+    "callsign": "The Velvet Revolution Chronicler",
+    "voice": "female_historian",
+    "hash": "47f2bad37f18dace"
   }
 }

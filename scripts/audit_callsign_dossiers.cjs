@@ -67,7 +67,7 @@ let portraitCount = 0;
 for (const cs of MASTER_CALLSIGNS) {
   const d = dossiers[cs];
   if (!d) continue;
-  for (const field of ['slug', 'kind', 'kindLabel', 'monogram', 'era', 'dates', 'tagline', 'teaser', 'microIntro', 'p1', 'p2', 'legacy', 'audioPath', 'audioVoice']) {
+  for (const field of ['slug', 'kind', 'kindLabel', 'monogram', 'era', 'dates', 'tagline', 'teaser', 'microIntro', 'p1', 'p2', 'legacy', 'audioPath', 'fullAudioPath', 'audioVoice']) {
     if (!d[field] || !String(d[field]).trim()) {
       errors.push(`${cs}: empty ${field}`);
     }
@@ -92,6 +92,9 @@ for (const cs of MASTER_CALLSIGNS) {
 
   if (d.audioPath !== `/audio/callsigns/${expectedSlug}.mp3`) {
     errors.push(`${cs}: unexpected audioPath "${d.audioPath}"`);
+  }
+  if (d.fullAudioPath !== `/audio/callsigns/${expectedSlug}_full.mp3`) {
+    errors.push(`${cs}: unexpected fullAudioPath "${d.fullAudioPath}"`);
   }
   if (d.audioVoice === 'male_historian') maleCount++;
   else if (d.audioVoice === 'female_historian') femaleCount++;

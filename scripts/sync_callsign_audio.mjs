@@ -140,10 +140,10 @@ async function synthesizeRealtimeMp3(apiKey, voiceId, stylePrompt, spokenText, o
   return encodeAudioBufferToMp3(Buffer.from(candidate.data, 'base64'), outMp3Path);
 }
 
-async function runBatchTtsJobs(apiKey, voiceId, persona, jobs, onChunkComplete) {
+async function runBatchTtsJobs(apiKey, voiceId, persona, jobs, onChunkComplete, chunkSize = 12) {
   if (jobs.length === 0) return;
 
-  const CHUNK_SIZE = 16;
+  const CHUNK_SIZE = chunkSize;
   const BATCH_CONCURRENCY = 4;
   const chunks = [];
   for (let offset = 0; offset < jobs.length; offset += CHUNK_SIZE) {
@@ -279,8 +279,21 @@ async function runBatchTtsJobs(apiKey, voiceId, persona, jobs, onChunkComplete) 
   await Promise.all(Array.from({ length: workerCount }, (_, i) => batchWorker(i)));
 }
 
+function buildFullStorySpokenText(d) {
+  const legacyLead = d.kind === 'person' || !d.kind ? 'Why they matter.' : 'Why it matters.';
+  const p1 = prepareSpokenText(d.p1);
+  const p2 = prepareSpokenText(d.p2);
+  const leg = prepareSpokenText(d.legacy);
+  return `${p1} <short pause> ${p2} <short pause> ${legacyLead} <short pause> ${leg}`;
+}
+
 async function main() {
   const force = process.argv.includes('--force');
+  const modeArg = process.argv.find((a) => a.startsWith('--mode='));
+  const mode = modeArg ? modeArg.slice('--mode='.length).trim().toLowerCase() : 'all';
+  if (!['all', 'intro', 'full'].includes(mode)) {
+    throw new Error(`Invalid --mode=${mode}. Expected all | intro | full.`);
+  }
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) throw new Error('Missing GEMINI_API_KEY');
 
@@ -310,39 +323,51 @@ async function main() {
   };
   let reused = 0;
 
+  const targets = [];
+  if (mode === 'all' || mode === 'intro') targets.push('intro');
+  if (mode === 'all' || mode === 'full') targets.push('full');
+
   for (const [callsign, d] of entries) {
     const voiceKey = d.audioVoice === 'female_historian' ? 'female_historian' : 'male_historian';
     const slug = d.slug;
-    const outMp3 = path.join(OUT_DIR, `${slug}.mp3`);
-    const spokenText = prepareSpokenText(d.microIntro);
-    const hash = sha256(`${voiceKey}|${HASH_MODEL_TAG}|${spokenText}`);
 
-    const existsValid = fs.existsSync(outMp3) && fs.statSync(outMp3).size > 4000;
-    if (!force && existsValid && hashes[slug]?.hash === hash) {
-      reused++;
-      continue;
+    for (const kindMode of targets) {
+      const isFull = kindMode === 'full';
+      const hashKey = isFull ? `${slug}_full` : slug;
+      const outMp3 = path.join(OUT_DIR, isFull ? `${slug}_full.mp3` : `${slug}.mp3`);
+      const minBytes = isFull ? 8000 : 4000;
+      const spokenText = isFull ? buildFullStorySpokenText(d) : prepareSpokenText(d.microIntro);
+      const hash = sha256(`${voiceKey}|${HASH_MODEL_TAG}|${spokenText}`);
+
+      const existsValid = fs.existsSync(outMp3) && fs.statSync(outMp3).size > minBytes;
+      if (!force && existsValid && hashes[hashKey]?.hash === hash) {
+        reused++;
+        continue;
+      }
+
+      jobsByVoice[voiceKey].push({
+        callsign,
+        slug,
+        hashKey,
+        minBytes,
+        voiceKey,
+        spokenText,
+        hash,
+        outMp3,
+      });
     }
-
-    jobsByVoice[voiceKey].push({
-      callsign,
-      slug,
-      voiceKey,
-      spokenText,
-      hash,
-      outMp3,
-    });
   }
 
   const totalTodo = jobsByVoice.male_historian.length + jobsByVoice.female_historian.length;
   console.log(
-    `Callsign Studio Audio Sync: ${entries.length} total, ${reused} up-to-date, ${totalTodo} to synthesize (${jobsByVoice.male_historian.length}M / ${jobsByVoice.female_historian.length}F).`,
+    `Callsign Studio Audio Sync (mode=${mode}): ${entries.length * targets.length} target(s), ${reused} up-to-date, ${totalTodo} to synthesize (${jobsByVoice.male_historian.length}M / ${jobsByVoice.female_historian.length}F).`,
   );
 
   let saveQueue = Promise.resolve();
   const saveCompletedChunk = (completedJobs) => {
     saveQueue = saveQueue.then(() => {
       for (const item of completedJobs) {
-        hashes[item.slug] = {
+        hashes[item.hashKey] = {
           callsign: item.callsign,
           voice: item.voiceKey,
           hash: item.hash,
@@ -364,7 +389,7 @@ async function main() {
         try {
           await synthesizeRealtimeMp3(apiKey, voiceIds[voiceKey], HOUSE_VOICES[voiceKey].style, j.spokenText, j.outMp3);
           await saveCompletedChunk([j]);
-          console.log(`   [${voiceKey}] ✓ ${j.slug}.mp3 (realtime)`);
+          console.log(`   [${voiceKey}] ✓ ${path.basename(j.outMp3)} (realtime)`);
         } catch (err) {
           console.warn(`   Real-time quota full (${err.message.slice(0, 80)}); routing remainder to Batch API...`);
           remainingBatch.push(...jobs.slice(i));
@@ -372,25 +397,29 @@ async function main() {
         }
       }
       if (remainingBatch.length > 0) {
-        await runBatchTtsJobs(apiKey, voiceIds[voiceKey], HOUSE_VOICES[voiceKey], remainingBatch, saveCompletedChunk);
+        await runBatchTtsJobs(apiKey, voiceIds[voiceKey], HOUSE_VOICES[voiceKey], remainingBatch, saveCompletedChunk, mode === 'intro' ? 16 : 12);
       }
     } else {
-      await runBatchTtsJobs(apiKey, voiceIds[voiceKey], HOUSE_VOICES[voiceKey], jobs, saveCompletedChunk);
+      await runBatchTtsJobs(apiKey, voiceIds[voiceKey], HOUSE_VOICES[voiceKey], jobs, saveCompletedChunk, mode === 'intro' ? 16 : 12);
     }
   }
 
   let missingOrTiny = 0;
   for (const [cs, d] of entries) {
-    const p = path.join(OUT_DIR, `${d.slug}.mp3`);
-    if (!fs.existsSync(p) || fs.statSync(p).size <= 4000) {
-      missingOrTiny++;
-      console.error(`Missing/tiny MP3 for ${cs}: ${p}`);
+    for (const kindMode of targets) {
+      const isFull = kindMode === 'full';
+      const p = path.join(OUT_DIR, isFull ? `${d.slug}_full.mp3` : `${d.slug}.mp3`);
+      const minBytes = isFull ? 8000 : 4000;
+      if (!fs.existsSync(p) || fs.statSync(p).size <= minBytes) {
+        missingOrTiny++;
+        console.error(`Missing/tiny MP3 for ${cs} (${kindMode}): ${p}`);
+      }
     }
   }
   if (missingOrTiny > 0) {
     throw new Error(`${missingOrTiny} callsign MP3 files failed verification.`);
   }
-  console.log(`DONE: All ${entries.length} Callsign Studio Historian MP3 clips verified in public/audio/callsigns/.`);
+  console.log(`DONE: All ${entries.length * targets.length} Callsign Studio Historian MP3 clips (mode=${mode}) verified in public/audio/callsigns/.`);
 }
 
 main().catch((err) => {
