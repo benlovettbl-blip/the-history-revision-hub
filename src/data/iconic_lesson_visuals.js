@@ -154,8 +154,8 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: 'Sir Nicholas Winton (1909–2015)',
     },
     lesson_6: {
-      cardImage: '/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg',
-      heroCameo: '/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg',
+      cardImage: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
+      heroCameo: '/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg',
       cameoAlt: "St Paul's Cathedral standing amidst Blitz smoke (December 1940)",
     },
     lesson_8: {
@@ -970,7 +970,7 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "A. Philip Randolph (1889–1979), trade unionist and civil rights strategist whose pressure helped secure Executive Order 9981 desegregating the U.S. Armed Forces (photographed by Gordon Parks, 1942, Library of Congress)",
     },
     lesson_1_2: {
-      cardImage: "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
+      cardImage: "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       heroCameo: "/images/usa/kt1/usa_l02_cameo_linda_brown_loc.jpg",
       cameoAlt: "Linda Brown (later Linda Brown Smith), whose exclusion from Topeka’s Sumner Elementary School anchored the landmark Brown v. Board of Education class-action lawsuit (Library of Congress)",
     },
@@ -1249,7 +1249,7 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "IDF Chief of Staff Yitzhak Rabin delivering his landmark address at the Hebrew University amphitheatre on Mount Scopus, Jerusalem (June 1967)",
     },
     lesson_7: {
-      cardImage: "/images/cme_munich_1972_balcony.jpg",
+      cardImage: "/images/cme_munich_1972_memorial_plaque.jpg",
       heroCameo: "/images/cme_new/kt2/cme_l7_cameo_king_hussein_amman.jpg",
       cameoAlt: "King Hussein bin Talal of Jordan in military uniform addressing international journalists at a palace press conference in Amman",
     },

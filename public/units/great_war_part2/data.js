@@ -596,21 +596,18 @@ export default {
               "Therefore..."
             ],
             "word_bank": [
-              "Pals Battalions",
+              "British Expeditionary Force (BEF)",
               "Lord Kitchener",
-              "Treaty of London",
+              "500,000 volunteers",
+              "1839 Treaty of London",
+              "Belgian atrocities",
+              "Pals Battalions",
               "Pompey Pals",
               "King’s Shilling",
-              "White Feather",
-              "voluntary enlistment",
-              "civic patriotism",
-              "750,000 recruits",
-              "Catriona Pennell",
-              "Gary Sheffield",
-              "Rape of Belgium"
+              "White Feather Movement"
             ]
           },
-          "model_answer": "A primary reason British men volunteered in huge numbers in autumn 1914 was powerful patriotic enthusiasm and anti-German propaganda. Lord Kitchener’s famous recruitment poster and newspaper reports of German atrocities in neutral Belgium convinced men it was their moral duty to defend King and country.<br><br>Furthermore, social pressure and 'Pals Battalions' drove mass enlistment. The War Office encouraged friends, sports teams, and factory workmates to join up together with the promise of serving side by side. Fearing public shame or being handed a white feather for cowardice, over 750,000 men enlisted by the end of September.",
+          "model_answer": "A primary reason British men volunteered in huge numbers in autumn 1914 was powerful patriotic enthusiasm and outrage over neutral Belgium. War Secretary Lord Kitchener’s urgent appeal for 500,000 volunteers and horrifying newspaper reports of German atrocities against Belgian civilians after Germany broke the 1839 Treaty of London convinced thousands of young men it was their moral duty to defend international law and King and country.<br><br>Furthermore, comradeship, economic hardship, and intense social pressure drove mass enlistment. Local Pals Battalions—such as Portsmouth’s Pompey Pals—let workmates and neighbours serve side by side, taking the King’s shilling promised working-class youths hot meals and regular pay, and the civilian White Feather Movement publicly shamed men out of uniform for cowardice.",
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
@@ -644,16 +641,6 @@ export default {
         },
         {
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=IrabKK9Bhds",
-          "title": "They Shall Not Grow Old (2018, Peter Jackson) | Colorised Archival Documentary",
-          "duration": "2 mins 24 secs",
-          "pathway": "Documentary",
-          "teacher_guidance": "Peter Jackson’s landmark restoration of Imperial War Museums archival film. Shows teenage recruits undergoing basic training, laughing on troopships, and confronting the horrors of the Western Front. Recommended Watch Window: 00:00–02:24 • Lesson Phase: In-Depth Documentary Investigation & Volunteer Psychology. Tone Alert: Deeply moving primary archival restoration.",
-          "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> What lies about age did underage British teenagers routinely tell recruiting sergeants to enlist in 1914?</li><li><strong>[01:15] Explain:</strong> Explain how peer pressure, white feathers, and the desire to \"not miss the big adventure\" before Christmas compelled over 750,000 men to volunteer in the war's first two months.</li><li><strong>[02:00] Challenge:</strong> Evaluate why the destruction of the Pals Battalions on the first day of the Somme (1 July 1916) permanently traumatised communities across northern England.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Underage boys claimed to be 19 years old (the legal minimum for overseas service), often encouraged by recruiters earning bonuses.</li><li><strong>Explain:</strong> The intense moral pressure of posters (\"What did YOU do in the Great War, Daddy?\"), women handing white feathers to men in civilian clothes, and the universal belief that the war would be short and victorious convinced young men that enlisting was the ultimate mark of manhood and civic duty.</li><li><strong>Challenge:</strong> Because men from the same factory, cricket club, or church enrolled together in Pals Battalions, when units charged machine guns at Serre and Thiepval on 1 July 1916, hundreds of neighbours and brothers died side by side in minutes. Entire towns were plunged into immediate communal mourning, destroying local civic identity and ending voluntary recruitment forever.</li></ol>"
-        },
-        {
-          "type": "youtube",
           "id": "jIW8DxwNmZ0",
           "url": "https://www.youtube.com/watch?v=jIW8DxwNmZ0",
           "title": "War Game (2002, Dir. Dave Unwin) | Full Animated Film (Michael Foreman)",
@@ -662,16 +649,6 @@ export default {
           "teacher_guidance": "Poignant animated adaptation of Michael Foreman’s classic book following four Suffolk village football teammates (Will, Lacey, Billy, and Freddie) who enlist together as Pals in 1914 believing war will be a brief adventure, experience the Christmas Truce in No Man’s Land, and go over the top together. Recommended Watch Window: 02:30–08:30 (Enlistment Fair) & 15:30–27:00 (Christmas Truce to Dawn Assault) • Tone Alert: Deeply moving conclusion depicting Pals Battalion losses.",
           "viewing_task": "<ol><li><strong>[03:30] Recall:</strong> Why do Will and his village football teammates decide to enlist together at the local recruiting fair in 1914?</li><li><strong>[16:00] Explain:</strong> What happens in No Man’s Land on Christmas Day 1914, and why did senior officers try to prevent fraternisation afterwards?</li><li><strong>[24:30] Class Discussion:</strong> How does <em>War Game</em> illustrate both the powerful recruitment appeal of Pals Battalions in 1914 and the devastating community tragedy when a single Pals unit attacked together?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Swept up by patriotic speeches, brass bands, peer camaraderie, and the widespread belief that the war would be an exciting adventure \"over by Christmas\".</li><li><strong>Explain:</strong> British and German soldiers climbed out of their trenches during an unofficial Christmas Truce to exchange greetings and play football; commanders feared fraternisation would undermine soldiers’ willingness to fight and kill the enemy.</li><li><strong>Class Discussion:</strong> Serving alongside childhood friends, teammates, and neighbours boosted enlistment and morale during training, but meant that a single morning’s machine-gun fire could wipe out an entire village or town’s generation of young men at once.</li></ol>"
-        },
-        {
-          "type": "era",
-          "url": "https://era.org.uk/streaming-service-resource/they-shall-not-grow-old-2018/",
-          "title": "BBC Two / ERA: They Shall Not Grow Old (2018, Dir. Peter Jackson) – Full Film",
-          "duration": "1 hour 35 mins 5 secs",
-          "pathway": "Archival Documentary",
-          "teacher_guidance": "Peter Jackson’s landmark BBC/IWM documentary restoring century-old Imperial War Museums film footage alongside authentic BBC oral-history interviews with British veterans. Recommended Watch Window: 00:00–16:30 (1914 Rush to Enlist, underage volunteers, and army training) & 24:00–31:00 (Arrival in the trenches) • Tone Alert: Contains graphic restored battlefield imagery in later reels (55:00+); preview clips before showing.",
-          "viewing_task": "<ol><li><strong>[03:00] Recall:</strong> How did recruiting sergeants react when underage 15- and 16-year-old boys lied about their age to join the army in 1914?</li><li><strong>[09:30] Explain:</strong> According to the veterans’ own voices, how did army drill, regular hot meals, and comradeship transform civilian recruits during training?</li><li><strong>[25:00] Class Discussion:</strong> Why does hearing unscripted oral testimonies from ordinary soldiers challenge simplistic myths that all 1914 volunteers were merely gullible victims of propaganda?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Recruiting officers frequently turned a blind eye, telling underage boys to \"walk outside, have another birthday, and come back in as 19\".</li><li><strong>Explain:</strong> Basic training forged intense mutual loyalty among pals from similar towns and trades while building physical fitness before deployment overseas.</li><li><strong>Class Discussion:</strong> Veterans recall a complex mix of civic duty, adventure, steady pay, and pride alongside the later shock of industrial warfare—showing soldiers as active human beings rather than passive stereotypes.</li></ol>"
         }
       ],
       "narrative_blocks": [
@@ -1955,20 +1932,20 @@ export default {
           "type": "extended_writing",
           "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
-          "question": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties.",
+          "question": "Explain why attacking trenches on the Western Front was so deadly, using 1 July 1916 as a key example.",
           "stimulus": [
-            "The failure of the 7-day artillery bombardment to cut German barbed wire",
-            "German soldiers sheltering in deep underground concrete dugouts"
+            "Three-tier zig-zag trenches, barbed wire belts, and Maxim machine guns",
+            "The failed 7-day bombardment and deep German dugouts on 1 July 1916"
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Failed Bombardment & Uncut Wire",
-                "prompt": "Explain why the 7-day British artillery barrage (1.5 million shells) failed—many shells were duds and shrapnel could not cut thick German barbed wire [4.1, 4.2]."
+                "col": "PEEL Paragraph 1: Defensive Firepower & Trench Architecture",
+                "prompt": "Explain how rapid-firing Maxim machine guns, bursting artillery shrapnel, three-tier zig-zag trenches, dense barbed wire, and deep 30-foot concrete dugouts gave defenders an overwhelming advantage over attackers [2.1, 2.2]."
               },
               {
-                "col": "PEEL Paragraph 2: Deep German Dugouts & Machine Guns",
-                "prompt": "Explain how German soldiers survived underground in deep concrete dugouts (Stollen) and emerged with Maxim machine guns as heavily laden British lines walked across No Man’s Land [2.2, 4.2]."
+                "col": "PEEL Paragraph 2: The Somme Example (1 July 1916)",
+                "prompt": "Use 1 July 1916 to prove why attacks failed: a seven-day bombardment of 1.5 million shells left German barbed wire uncut and defenders safe in deep underground shelters, leading to 57,470 British casualties (19,240 dead) in one day [2.4]."
               }
             ],
             "sentence_starters": [
@@ -1985,18 +1962,20 @@ export default {
               "Therefore..."
             ],
             "word_bank": [
+              "Maxim machine guns",
+              "three-tier trenches",
+              "zig-zag traverses",
+              "barbed wire",
+              "concrete dugouts",
               "General Sir Douglas Haig",
               "7-day bombardment",
               "1.5 million shells",
-              "uncut barbed wire",
-              "concrete dugouts",
-              "Spandau Maxim machine guns",
               "No Man’s Land",
               "57,470 casualties",
               "19,240 dead"
             ]
           },
-          "model_answer": "A primary reason the First Day of the Somme resulted in catastrophic casualties (57,470 British casualties, with 19,240 killed) was the complete failure of the preliminary artillery bombardment. The seven-day artillery barrage failed to cut the German barbed wire or destroy deep underground German concrete dugouts.<br><br>Furthermore, rigid British tactical orders proved disastrous. British soldiers were ordered to walk slowly in straight lines across No Man's Land burdened with 30kg of equipment. When the bombardment lifted, German machine gunners emerged from their deep shelters and mowed down advancing infantry in open daylight.",
+          "model_answer": "One key reason attacking trenches on the Western Front was so deadly was the overwhelming strength of industrial defences. Rapid-firing Maxim machine guns and bursting artillery shrapnel made crossing open No Man’s Land almost suicidal, while three-tier zig-zag trenches, dense barbed wire belts, and concrete dugouts thirty feet underground protected defenders from enemy fire.<br><br>The First Day of the Somme on 1 July 1916 proves how deadly these defences were in practice. General Sir Douglas Haig launched a seven-day bombardment firing 1.5 million shells, yet shrapnel failed to cut the thick barbed wire and German troops waited safely in deep underground shelters. When British battalions climbed into No Man’s Land, German machine gunners emerged to inflict 57,470 casualties, including 19,240 dead, in a single day.",
           "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
@@ -4166,12 +4145,12 @@ export default {
               "In contrast, Interpretation 2 focuses on..."
             ],
             "word_bank": [
-              "War Cabinet propaganda (1917)",
+              "Lord Curzon (1917)",
+              "War Cabinet propaganda",
               "imperial recruitment",
-              "centenary scholarship (2014)",
-              "declassified archives",
-              "censored letters",
-              "Unremembered Report"
+              "David Olusoga (2014)",
+              "Imperial War Graves Commission",
+              "systemic racism"
             ],
             "connective_bank": [
               "Interpretation 1 argues...",
@@ -5553,15 +5532,15 @@ export default {
             "structure_strip": [
               {
                 "col": "Step 1 (Beginning — May 1915): The Shell Crisis",
-                "prompt": "Describe how high-explosive shell shortages at Aubers Ridge sparked the Daily Mail scandal and led Lloyd George to head the new Ministry of Munitions."
+                "prompt": "Describe how frontline shell famine (four shells per gun) sparked sensational Daily Mail headlines and led David Lloyd George to head the new Ministry of Munitions [4.2]."
               },
               {
-                "col": "Step 2 (Turning Point — Late 1915): Volunteering Slows Down",
-                "prompt": "Explain how heavy Western Front and Gallipoli casualties outstripped volunteers, and why the 1915 National Registration Act and Derby Scheme fell short."
+                "col": "Step 2 (Turning Point — Late 1915): Volunteers Run Dry",
+                "prompt": "Explain how relentless Western Front slaughter drained Britain’s pool of willing volunteers and sparked fierce parliamentary debates over personal liberty [4.3]."
               },
               {
                 "col": "Step 3 (Outcome — Jan 1916): Compulsory Conscription",
-                "prompt": "Show how Parliament passed the January 1916 Military Service Act, conscripting single men aged 18–41 and ending Britain’s volunteer-only army."
+                "prompt": "Show how Parliament passed the January 1916 Military Service Act, imposing compulsory conscription on unmarried men aged 18–41 while 16,000 conscientious objectors appealed [4.3]."
               }
             ],
             "sentence_starters": [
@@ -5577,17 +5556,17 @@ export default {
               "Finally..."
             ],
             "word_bank": [
-              "Shell Crisis",
-              "Daily Mail",
+              "Shell famine (May 1915)",
+              "Daily Mail headlines",
+              "Lord Kitchener",
               "David Lloyd George",
               "Ministry of Munitions",
-              "industrial dilution",
-              "Military Service Act (1916)",
+              "Military Service Act (Jan 1916)",
               "Conscription",
-              "Lord Derby Scheme"
+              "Conscientious objectors"
             ]
           },
-          "model_answer": "Initially, the May 1915 Battle of Aubers Ridge exposed a disastrous lack of high-explosive artillery ammunition, known as the 'Shell Crisis'. This scandal forced Prime Minister Asquith to form a wartime coalition and create the Ministry of Munitions under David Lloyd George.<br><br>As voluntary recruitment plunged while casualties soared on the Western Front, the government passed the National Registration Act (1915) and Derby Scheme, which failed to produce enough men.<br><br>Finally, the Military Service Act of January 1916 introduced compulsory conscription for single men aged 18 to 41, ending Britain's tradition of a volunteer army.",
+          "model_answer": "First, in May 1915, rationed frontline gun pits holding just four shells per gun sparked sensational Daily Mail headlines exposing a crippling shell famine. The political storm forced Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George to take state control of shell factories.<br><br>This industrial mobilisation highlighted the sheer scale of total war as relentless Western Front slaughter drained Britain’s pool of willing volunteers, sparking fierce parliamentary debates over compulsory service versus traditional personal liberty.<br><br>As a result, in January 1916 Parliament broke with centuries of volunteer tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one while around 16,000 conscientious objectors appealed to tribunals.",
           "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "hints": [
             "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
@@ -5608,12 +5587,12 @@ export default {
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1: Solving the Shell Crisis",
-                "prompt": "Explain how nearly one million \"Munitionettes\" produced 80% of British shells despite deadly TNT poisoning (\"Canary Girls\") and factory explosions."
+                "col": "PEEL Paragraph 1: Overcoming the Shell Famine",
+                "prompt": "Explain how nearly one million female munitions workers replaced men overseas and produced 80% of all British shells for the Ministry of Munitions [4.2, 4.4]."
               },
               {
-                "col": "PEEL Paragraph 2: Changing Attitudes & Winning the Vote (1918)",
-                "prompt": "Explain how women’s skilled industrial war work disproved claims they were unfit for public life, helping secure votes for women over 30 in 1918."
+                "col": "PEEL Paragraph 2: Enduring Lethal Industrial Hazards",
+                "prompt": "Explain how \"Canary Girls\" kept artillery supplied despite poisonous TNT and cordite causing toxic jaundice and deadly blasts like the 1917 Silvertown explosion (73 killed) [4.4]."
               }
             ],
             "sentence_starters": [
@@ -5630,16 +5609,16 @@ export default {
               "Therefore..."
             ],
             "word_bank": [
-              "Canary Girls",
-              "TNT poisoning",
-              "Silvertown explosion",
+              "1 million women",
               "Ministry of Munitions",
-              "Representation of the People Act 1918",
-              "Munitionettes",
-              "David Lloyd George"
+              "80% of British shells",
+              "Canary Girls",
+              "poisonous TNT & cordite",
+              "toxic jaundice",
+              "1917 Silvertown explosion"
             ]
           },
-          "model_answer": "Female munitions workers ('munitionettes') were of decisive importance because they sustained the essential flow of weapons and shells to the frontline after millions of men were conscripted. By 1918, nearly one million women worked in munitions factories, producing 80% of Britain’s shells and risking their lives handling toxic TNT powder, which turned their skin yellow ('canary girls').<br><br>Furthermore, their vital contribution transformed public attitudes toward female capability. Demonstrating industrial stamina shattered anti-suffrage arguments, leading directly to the Representation of the People Act 1918 granting voting rights to women over 30.",
+          "model_answer": "One key reason female munitions workers were vital to the British war effort was that their labour overcame the 1915 shell famine while millions of men fought overseas. Nearly one million British women entered heavy munitions factories under David Lloyd George’s Ministry of Munitions, ultimately producing 80% of all British shells needed by frontline artillery.<br><br>Furthermore, their endurance under lethal industrial hazards kept British guns supplied throughout 1915–1918. Dubbed \"Canary Girls\", workers packed poisonous TNT and cordite that caused yellow skin and painful toxic jaundice, and worked despite catastrophic risks like the 1917 Silvertown explosion, which killed seventy-three people.",
           "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
@@ -7039,21 +7018,21 @@ export default {
           "question": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
           "stimulus": [
             "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
-            "The Modern View: Germany stayed industrially strong, and Britain and France failed to enforce the treaty in the 1930s"
+            "Compromise between the Big Three and Allied divisions (Marshal Foch & US Senate rejection)"
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "PEEL Paragraph 1 (Agree — The Traditional View)",
-                "prompt": "Explain how Article 231 (War Guilt), £6.6bn reparations, losing 13% of land, and the 100,000-man army limit humiliated Germany (\"Diktat\") and fuelled anger [3.1, 4.1]."
+                "col": "PEEL Paragraph 1 (Agree — Harshness Bred German Fury)",
+                "prompt": "Explain how Article 231 (War Guilt), £6.6bn reparations, 13% lost land, and the 100,000-man army cap humiliated the Weimar Republic (\"Diktat\"), as Keynes and Dyson warned [5.3, 5.4, 5.5]."
               },
               {
-                "col": "PEEL Paragraph 2 (Disagree — The Modern View)",
-                "prompt": "Challenge the statement: historians like Margaret MacMillan show Germany kept its Ruhr factories, recovered in the 1920s, and war only followed when Allies failed to stop Hitler in the 1930s."
+                "col": "PEEL Paragraph 2 (Disagree — Compromise & Divided Allies)",
+                "prompt": "Challenge the statement: Wilson and Lloyd George moderated Clemenceau’s demands so Germany survived intact as a trading partner, while Marshal Foch and US Senate rejection left the Allies divided [5.2, 5.5]."
               },
               {
                 "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why bitter terms alone did not make war automatic without 1930s Depression and Appeasement."
+                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why Versailles was harsh enough to infuriate Germany yet left the Allies too divided to preserve peace."
               }
             ],
             "sentence_starters": [
@@ -7070,22 +7049,20 @@ export default {
               "Overall, I mostly..."
             ],
             "word_bank": [
-              "Article 231",
-              "War Guilt Clause",
-              "Reparations (£6.6 billion)",
+              "Article 231 (War Guilt)",
+              "£6.6bn reparations",
+              "100,000-man army",
               "Diktat",
+              "Weimar Republic",
               "John Maynard Keynes",
-              "Will Dyson",
-              "1940 Class",
-              "Carthaginian Peace",
-              "Margaret MacMillan",
-              "Brest-Litovsk",
-              "Dolchstoßlegende",
-              "Allied enforcement",
-              "Appeasement"
+              "Carthaginian peace",
+              "Will Dyson (\"1940 Class\")",
+              "Woodrow Wilson & Lloyd George",
+              "Marshal Ferdinand Foch",
+              "US Senate rejection"
             ]
           },
-          "model_answer": "On the one hand, the Treaty of Versailles was deeply humiliating and created bitter resentment across Germany. Article 231 (the War Guilt Clause) forced Germany to accept full blame for the war, justifying £6.6 billion in reparations, the loss of 13% of its territory including Alsace-Lorraine and the Polish Corridor, and an army capped at 100,000 men with no tanks or air force. Many Germans hated this \"Diktat\" (dictated peace), giving extremists like Adolf Hitler powerful grievances to exploit.<br><br>On the other hand, modern historians such as Margaret MacMillan argue that the treaty itself did not make a second war inevitable in 1919. Unlike Austria-Hungary, Germany kept its rich Ruhr factories undamaged, recovered economically during the mid-1920s, and had imposed harsher terms on Russia at Brest-Litovsk in 1918.<br><br>Overall, I mostly disagree that Versailles alone made war inevitable. While its harsh terms created dangerous anger, another European war only became unavoidable after the 1929 Great Depression and Britain and France’s failure to enforce the treaty when Hitler rearmed in the 1930s.",
+          "model_answer": "On the one hand, the Treaty of Versailles was deeply humiliating and bred dangerous nationalist fury inside Germany. Imposed without negotiation as a \"Diktat\" on the fledgling Weimar Republic, Article 231 (the War Guilt clause) blamed Germany solely to justify £6.6 billion in reparations, the loss of 13% of its European territory and all colonies, a demilitarised Rhineland, and an army capped at 100,000 men. Contemporary critics immediately foresaw disaster: economist John Maynard Keynes warned this \"Carthaginian peace\" would breed extremism, while Will Dyson’s \"1940 Class\" cartoon predicted another war within twenty years.<br><br>On the other hand, harshness alone did not make war inevitable—the treaty was an uneasy compromise that left the victorious Allies divided. Woodrow Wilson and David Lloyd George moderated Georges Clemenceau’s demands so Germany survived intact as an essential European trading partner, prompting Marshal Ferdinand Foch to warn Versailles was merely \"an armistice for twenty years,\" while the US Senate rejected both the treaty and Wilson’s League of Nations in November 1919.<br><br>Overall, I mostly agree that Versailles laid explosive foundations for future conflict, because it fell into the worst possible middle ground: harsh enough to poison German democracy with bitter resentment, yet leaving Germany intact and the Allies too divided to keep the peace.",
           "topic": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs + Verdict • 15 mins)",
           "hints": [
             "PEEL Paragraph 1 (Agree): Build the strongest case FOR the statement using specific evidence from the lesson.",

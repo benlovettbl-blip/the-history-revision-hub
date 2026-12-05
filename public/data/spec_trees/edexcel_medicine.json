@@ -5,7 +5,7 @@
   "courseTitle": "Medicine in Britain, c1250–present & The British Sector of the Western Front, 1914–18",
   "examDateBoundary": "c1250–present (Western Front: 1914–1918)",
   "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
-  "nonExaminedContextNote": "Ancient Greek and Roman medicine (Hippocrates and Galen) predates c1250 and is examined only through its enduring authority in medieval England and gradual overturning from c1500 onwards.",
+  "nonExaminedContextNote": "Ancient Greek and Roman medicine (classical Greek theory and Galen) predates c1250 and is examined only through its enduring authority in medieval England and gradual overturning from c1500 onwards.",
   "rescueTop10": [
     {
       "year": "1348–49",
@@ -114,7 +114,7 @@
               "lessonIndex": 1,
               "recallPrompt": "How did the Four Humours, Galen's Theory of Opposites, uroscopy, and miasma explain disease rationally in medieval England?",
               "facts": [
-                "Medieval physicians followed Hippocrates and Galen's Theory of the Four Humours—blood, phlegm, yellow bile, and black bile—believing seasonal or dietary imbalance caused physical illness.",
+                "Medieval physicians followed the classical Theory of the Four Humours—blood, phlegm, yellow bile, and black bile—believing seasonal or dietary imbalance caused physical illness.",
                 "The Church endorsed Galen's Theory of Opposites ('contraries cure contraries') because his writings praised a single creator, preserving his animal-dissection errors for fourteen centuries.",
                 "Physicians inspected patient urine using a glass matula and twenty-shade urine wheel while blaming epidemic outbreaks on poisonous miasma ('bad air') from rotting waste and swamps."
               ],
@@ -309,7 +309,7 @@
               "title": "Thomas Sydenham & Improving Clinical Diagnosis (1676)",
               "dateTag": "1676",
               "lessonIndex": 6,
-              "recallPrompt": "Why was Dr Thomas Sydenham nicknamed 'the English Hippocrates', and how did he improve diagnosis?",
+              "recallPrompt": "How did Dr Thomas Sydenham champion bedside observation, and how did he improve diagnosis?",
               "facts": [
                 "Rejecting pure library book-learning, London physician Thomas Sydenham championed close bedside observation and detailed symptom logging across hundreds of clinical cases.",
                 "In Observationes Medicae (1676), Sydenham classified diseases into distinct uniform species like botanical plants rather than personal humoral imbalances, distinguishing scarlet fever from measles.",
@@ -871,7 +871,7 @@
               "lessonIndex": 17,
               "recallPrompt": "How did the 1948 NHS widen access to care, and how has modern government tackled epidemic and lifestyle prevention?",
               "facts": [
-                "Before 1948 the 1911 National Insurance Act excluded most women, children, and elderly citizens until William Beveridge's 1942 report inspired Minister of Health Aneurin Bevan to launch the tax-funded NHS on 5 July 1948.",
+                "Before 1948 the 1911 National Insurance Act excluded most women, children, and elderly citizens until the wartime Emergency Medical Service demonstrated tax-funded hospitals worked, inspiring Minister of Health Aneurin Bevan to launch the tax-funded NHS on 5 July 1948.",
                 "Overcoming British Medical Association opposition by granting GP capitation fees and private hospital pay beds, the NHS delivered universal free GP, hospital, maternity, and ambulance care.",
                 "State prevention expanded from compulsory national vaccination campaigns (diphtheria from 1942, polio, MMR) to statutory laws and education including 1983 seatbelts, Change4Life, the sugar levy, and the 2007 indoor smoking ban."
               ],
@@ -884,7 +884,7 @@
                   },
                   {
                     "label": "Q4 Explain Why (12m)",
-                    "text": "Explain how wartime solidarity, the 1942 Beveridge Report, and Bevan's compromise with BMA consultants enabled universal healthcare in 1948."
+                    "text": "Explain how wartime solidarity, the wartime Emergency Medical Service, and Bevan's compromise with BMA consultants enabled universal healthcare in 1948."
                   },
                   {
                     "label": "Q5/Q6 Verdict (16m + 4 SPaG)",
@@ -995,7 +995,7 @@
               "lessonIndex": 20,
               "recallPrompt": "What distinct medical and terrain challenges arose at Ypres, the Somme, Arras, and Cambrai between 1914 and 1918?",
               "facts": [
-                "In western Belgium, the exposed Ypres Salient left British trenches overlooked on three sides by German ridges, featuring Hill 60 mine warfare and deep Passchendaele liquid clay mud in 1917.",
+                "In western Belgium, the exposed Ypres Salient left British trenches overlooked on three sides by German ridges, where shellfire shattered drainage and turned Passchendaele clay into deep liquid mud in 1917.",
                 "On 1 July 1916 the opening day of the Battle of the Somme inflicted 57,470 British casualties, completely overwhelming stretcher bearers, dressing stations, and ambulance trains.",
                 "At Arras (April 1917) tunnellers built a 700-bed underground hospital in Thompson's Cave with electric lighting and piped water, while Cambrai (November 1917) deployed over 400 tanks alongside the first stored blood depot."
               ],
@@ -1038,11 +1038,11 @@
                   },
                   {
                     "label": "Q2a Source Utility (8m)",
-                    "text": "Evaluate aerial reconnaissance photographs or Field Ambulance diaries showing obliterated trenches and duckboard tracks slowing rescue into the 24-hour infection window."
+                    "text": "Evaluate aerial reconnaissance photographs or Field Ambulance diaries showing obliterated trenches and flooded muddy craters slowing rescue into the 24-hour infection window."
                   },
                   {
                     "label": "Q2b Follow-Up Archive (4m)",
-                    "text": "Select an RAMC Field Ambulance War Diary to investigate average stretcher transit times from frontline firebays to Regimental Aid Posts."
+                    "text": "Select an RAMC Field Ambulance War Diary to investigate average stretcher transit times from frontline trenches along crowded communication trenches to Regimental Aid Posts."
                   }
                 ]
               },
@@ -1135,13 +1135,13 @@
           "anchors": [
             {
               "id": "kt5_3_a1",
-              "title": "Work of the RAMC, Nurses (QAIMNS, FANY, VAD) & Evacuation Transport",
+              "title": "Work of the RAMC & Nurses (QAIMNS, VAD) & Evacuation Transport",
               "dateTag": "1914–1918",
               "lessonIndex": 23,
               "recallPrompt": "What roles did RAMC personnel, volunteer nurses, motor ambulances, trains, and canal barges perform across the Western Front?",
               "facts": [
                 "Sixteen battalion stretcher bearers worked in four-man squads retrieving casualties under fire, passing patients to Royal Army Medical Corps (RAMC) doctors, orderlies, and trained QAIMNS military nurses.",
-                "Volunteer women of the First Aid Nursing Yeomanry (FANY) and Voluntary Aid Detachments (VAD) drove frontline motor ambulances, scrubbed wards, ran mobile bath convoys, and staffed base hospitals.",
+                "Volunteer women of the QAIMNS and VAD nurses and Voluntary Aid Detachments (VAD) drove frontline motor ambulances, scrubbed wards, ran mobile bath convoys, and staffed base hospitals.",
                 "Motor ambulances supplemented jolting horse-drawn wagons from 1915, linking to heated ambulance trains, smooth canal barges for severe head or abdominal wounds, and 'Blighty' hospital ships."
               ],
               "examLens": {
@@ -1149,11 +1149,11 @@
                 "points": [
                   {
                     "label": "Q1 Feature (2m)",
-                    "text": "Describe FANY volunteers driving motor ambulance convoys between railheads and coastal Base Hospitals and disinfecting casualty stations."
+                    "text": "Describe trained QAIMNS military sisters and VAD nurses dressing wounds and caring for shocked casualties inside CCS wards and ambulance trains."
                   },
                   {
                     "label": "Q2a Source Utility (8m)",
-                    "text": "Weigh personal memoirs of FANY ambulance drivers or VAD nurses for frontline detail while noting localised sector perspective."
+                    "text": "Weigh diaries or letters of QAIMNS sisters or VAD nurses for frontline detail while noting localised sector perspective."
                   },
                   {
                     "label": "Q2b Follow-Up Archive (4m)",
@@ -1275,7 +1275,7 @@
               "recallPrompt": "How do historians distinguish national and local Western Front sources and construct top-band Q2a and Q2b enquiry answers?",
               "facts": [
                 "National sources include War Office medical statistics, government committee reports, surgical articles in The Lancet or British Medical Journal, and censored national newspapers.",
-                "Local frontline sources include RAMC Field Ambulance war diaries, Casualty Clearing Station admission and operating books, personal diaries of doctors and FANY drivers, and official photographs.",
+                "Local frontline sources include RAMC Field Ambulance war diaries, Casualty Clearing Station admission and operating books, personal diaries of RAMC doctors and QAIMNS/VAD nurses, and official photographs.",
                 "Strong enquiries cross-reference source content against provenance, wartime censorship or clinical purpose, and sector typicality, then nominate a specific archive record to answer a targeted medical question."
               ],
               "examLens": {

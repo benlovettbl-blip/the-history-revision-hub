@@ -27,7 +27,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     },
     feature2: {
       heading: 'Vulnerable Topography Surrounded on Three Sides',
-      text: 'British forces were surrounded on three sides by German forces on higher ground such as Hill 60, with the British holding onto the town of Ypres.',
+      text: 'British forces were surrounded on three sides by German forces on higher ground such as Passchendaele Ridge, with the British holding onto the town of Ypres.',
     },
     keywords: [
       'ypres',
@@ -35,7 +35,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       'channel ports',
       'calais',
       'dunkirk',
-      'hill 60',
+      'passchendaele ridge',
       'higher ground',
       'surrounded',
     ],
@@ -61,30 +61,6 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       'casualties',
       'encircling',
       'flanders',
-    ],
-  },
-  {
-    id: 'wf_mines_hill_60_1915',
-    topic: 'Mines at Hill 60 - 1915',
-    category: 'Battles & Topography',
-    question: 'Describe one feature of the mines at Hill 60 (1915).',
-    feature1: {
-      heading: 'Underground Tunnelling Warfare',
-      text: "Welsh and Australian specialist tunnelling companies dug deep tunnels beneath No Man's Land, with German troops counter-tunnelling to detect and destroy them.",
-    },
-    feature2: {
-      heading: 'Detonation of Massive Ammonite Mines',
-      text: 'Five ammonite mines were detonated under the German positions, blowing the entire top off the hill and allowing Allied infantry to briefly capture the strategic high ground.',
-    },
-    keywords: [
-      'hill 60',
-      '1915',
-      'mines',
-      'welsh',
-      'australian',
-      'ammonite',
-      'counter-tunnelling',
-      'tunnels',
     ],
   },
   {
@@ -141,8 +117,8 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     category: 'Battles & Topography',
     question: 'Describe one feature of the Battle of Arras (1917).',
     feature1: {
-      heading: 'Expansion of Chalk Quarries and Roman Tunnels',
-      text: 'The soft chalky soil of Arras made tunnelling relatively easy, allowing British and New Zealand miners to expand ancient Roman quarries into a vast underground subterranean transit network.',
+      heading: 'April 1917 Offensive & Chalk Terrain',
+      text: 'Fought in April 1917 across northern France, the Battle of Arras took place on firm dry chalk soil that allowed British engineers to build sheltered subterranean medical rooms out of artillery reach.',
     },
     feature2: {
       heading: "Underground Hospital Complex (Thompson's Cave)",
@@ -152,11 +128,11 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       'arras',
       '1917',
       'chalk',
-      'roman',
+      'offensive',
       "thompson's cave",
       '700 beds',
       'underground hospital',
-      'quarries',
+      'operating theatres',
     ],
   },
   {
@@ -209,82 +185,57 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
   },
 
   // --------------------------------------------------------------------------
-  // Category 2: Trench Architecture & Underground Systems
+  // Category 2: Trench Organisation & Terrain
   // --------------------------------------------------------------------------
   {
     id: 'wf_trench_system',
-    topic: 'Trench System',
-    category: 'Trench Architecture',
-    question: 'Describe one feature of the trench system on the Western Front.',
+    topic: 'Trench System Organisation',
+    category: 'Trench Organisation',
+    question: 'Describe one feature of the organisation of the trench system on the Western Front.',
     feature1: {
-      heading: 'Zig-Zag Traverse Pattern',
-      text: 'Trenches were constructed in a zig-zag or traverse pattern rather than straight lines, preventing enemies from firing down the entire length if they breached the trench.',
+      heading: 'Parallel Three-Line Depth Organisation',
+      text: 'The British trench system was organised into parallel frontline, support, and reserve lines linked backward by narrow communication trenches rather than a single exposed ditch.',
     },
     feature2: {
-      heading: 'Defensive Infrastructure and Communication Links',
-      text: 'Trenches provided defensive cover from machine guns and shrapnel, featuring underground dugouts for shelter and communication trenches linking to lines behind.',
+      heading: 'Slow Evacuation Along Narrow Communication Corridors',
+      text: 'Crowded communication trenches with tight corners and broken drainage slowed stretcher-bearers carrying casualties rearward from frontline dugouts to aid posts.',
     },
     keywords: [
       'trench system',
-      'zig-zag',
-      'traverse',
-      'straight',
-      'machine gun',
-      'dugouts',
-      'communication',
-    ],
-  },
-  {
-    id: 'wf_structure_of_trenches',
-    topic: 'Structure of Trenches',
-    category: 'Trench Architecture',
-    question: 'Describe one feature of the structure of trenches.',
-    feature1: {
-      heading: 'Tiered Defensive Lines',
-      text: 'Consisted of multiple parallel lines of trenches: the frontline firing trench, support trench, and reserve trench, all interconnected by perpendicular communication trenches.',
-    },
-    feature2: {
-      heading: 'Standardised Dimensions and Firing Features',
-      text: 'Typically dug 2 to 2.5 metres deep, featuring a raised fire step for shooting, a sandbagged parapet at the front, and a parados at the rear to protect from explosive blasts.',
-    },
-    keywords: [
-      'structure',
+      'organisation',
       'frontline',
       'support',
       'reserve',
-      'parapet',
-      'fire step',
-      'parados',
-      '2.5 metres',
+      'stretcher',
+      'communication',
     ],
   },
   {
     id: 'wf_frontline_trench',
     topic: 'Frontline Trench',
-    category: 'Trench Architecture',
+    category: 'Trench Organisation',
     question: 'Describe one feature of a frontline trench.',
     feature1: {
       heading: 'Nearest Line of Combat Engagement',
-      text: "Located closest to enemy lines across No Man's Land, equipped with a firing step for sentries and deep underground dugouts for cover during shellfire.",
+      text: "Located closest to enemy lines across No Man's Land, where infantry held forward positions and wounded soldiers awaited initial retrieval by battalion stretcher squads.",
     },
     feature2: {
-      heading: 'Traverse Construction to Contain Blast Damage',
-      text: 'Dug roughly 2 to 2.5 metres deep in a zig-zag traverse pattern to restrict bomb blast radii and prevent invading infantry from sweeping the line.',
+      heading: 'Proximity Hazards & Sheltered Dugouts',
+      text: 'Constant enemy shellfire and mud-choked approaches forced casualty treatment into damp underground dugouts or small Regimental Aid Posts immediately behind the line.',
     },
     keywords: [
       'frontline',
       "no man's land",
-      'fire step',
-      'sentries',
+      'stretcher squads',
       'dugouts',
       'shellfire',
-      'traverse',
+      'rap',
     ],
   },
   {
     id: 'wf_support_trenches',
     topic: 'Support Trenches',
-    category: 'Trench Architecture',
+    category: 'Trench Organisation',
     question: 'Describe one feature of support trenches.',
     feature1: {
       heading: 'Immediate Reinforcement and Retreat Position',
@@ -295,30 +246,6 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       text: 'Reserve trenches were positioned hundreds of metres further back to assemble reserve battalions capable of launching organised counter-offensives.',
     },
     keywords: ['support trench', 'reserve', '100m', 'reinforcement', 'counter-attack', 'retreat'],
-  },
-  {
-    id: 'wf_caves_tunnels_arras',
-    topic: 'Caves and Tunnels at Arras',
-    category: 'Trench Architecture',
-    question: 'Describe one feature of the caves and tunnels at Arras.',
-    feature1: {
-      heading: 'Comprehensive Domestic Utilities Underground',
-      text: 'Equipped with running water, electric lighting, kitchens, and sleeping accommodation for up to 25,000 soldiers hidden directly beneath the town of Arras.',
-    },
-    feature2: {
-      heading: "Subterranean Thompson's Cave Hospital",
-      text: "Contained a complete underground hospital (Thompson's Cave) with 700 beds and operating theatres, though abandoned in 1917 after its water supply was destroyed.",
-    },
-    keywords: [
-      'arras',
-      'caves',
-      'tunnels',
-      'running water',
-      'electricity',
-      '25000',
-      "thompson's cave",
-      '700 beds',
-    ],
   },
 
   // --------------------------------------------------------------------------
@@ -424,8 +351,8 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     category: 'Conditions & Battlefield Trauma',
     question: 'Describe one feature of amputation on the Western Front.',
     feature1: {
-      heading: 'Emergency Measure to Prevent Fatal Sepsis',
-      text: 'Used as an extreme last resort when wound debridement or antiseptic irrigation failed to halt the rapid spread of gas gangrene or fatal bloodstream infection.',
+      heading: 'Last-Resort Wartime Necessity (Not a New Innovation)',
+      text: 'Already well established before 1914, amputation was used as a desperate wartime necessity when wound debridement or antiseptic flushing failed to halt fatal gas gangrene.',
     },
     feature2: {
       heading: 'Mass Scale Driving Prosthetic Innovations',
@@ -448,7 +375,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     question: 'Describe one feature of battle wounds on the Western Front.',
     feature1: {
       heading: 'High-Explosive Shells and Shrapnel Dominance',
-      text: 'High-explosive artillery shells and metal shrapnel caused approximately 60% of all battlefield wounds, lacerating flesh and shattering bones.',
+      text: 'High-explosive artillery shells and metal shrapnel caused approximately 58% of all battlefield wounds, lacerating flesh and shattering bones.',
     },
     feature2: {
       heading: 'Disproportionate Psychological Impact of Gas',
@@ -457,7 +384,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     keywords: [
       'wounds',
       'shrapnel',
-      '60%',
+      '58%',
       'artillery',
       'gas',
       '6000',
@@ -588,26 +515,26 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     ],
   },
   {
-    id: 'wf_fany',
-    topic: 'FANY (First Aid Nursing Yeomanry)',
+    id: 'wf_nurses',
+    topic: 'Work of Nurses (QAIMNS & VADs)',
     category: 'Evacuation Chain & Transport',
-    question: 'Describe one feature of the FANY (First Aid Nursing Yeomanry).',
+    question: 'Describe one feature of the work of nurses on the Western Front.',
     feature1: {
-      heading: 'Initial Service with Belgian and French Armies',
-      text: 'Founded in 1907 as a voluntary corps, female FANY members were initially barred from the British sector and served with the Belgian and French armies until officially accepted by Britain in 1916.',
+      heading: 'Trained Military Nursing at CCS and Base Hospitals',
+      text: "Trained military sisters in Queen Alexandra's Imperial Military Nursing Service (QAIMNS) staffed Casualty Clearing Stations and Base Hospitals, caring for critically wounded and post-operative men.",
     },
     feature2: {
-      heading: 'Frontline Ambulance Drivers and Mobile Canteen Staff',
-      text: 'Operated motor ambulance convoys under dangerous fire, driving wounded troops between Dressing Stations, Casualty Clearing Stations, and Base Hospitals.',
+      heading: 'VAD Assistance on Wards and Ambulance Trains',
+      text: 'Voluntary Aid Detachment (VAD) nurses assisted doctors by dressing wounds, monitoring surgical shock, maintaining clean wards, and tending tiered bunks aboard ambulance trains.',
     },
     keywords: [
-      'fany',
-      'first aid nursing yeomanry',
-      '1916',
-      'ambulance drivers',
-      'belgian',
-      'french',
-      'women',
+      'nurses',
+      'qaimns',
+      'vad',
+      'ccs',
+      'base hospitals',
+      'ambulance trains',
+      'ward care',
     ],
   },
   {
@@ -707,19 +634,19 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     category: 'Evacuation Chain & Transport',
     question: 'Describe one feature of Casualty Clearing Stations (CCS).',
     feature1: {
-      heading: 'Primary Surgical Center of the Evacuation Chain',
-      text: 'Located 7 to 12 miles back from the frontline out of artillery range, equipped with operating theatres, mobile X-ray units, and surgical teams to treat life-threatening wounds.',
+      heading: 'Triage, Minor Wounds & Emergency Stabilisation',
+      text: 'Located 7 to 12 miles back near railway junctions, CCS teams ran three-way triage, treated minor wounds for return to duty, and stabilised critical life-threatening emergencies.',
     },
     feature2: {
-      heading: 'Strategic Rail and Water Transport Links',
-      text: 'Positioned adjacent to railway sidings or canals so large numbers of post-operative patients could be swiftly loaded onto ambulance trains or barges bound for Base Hospitals.',
+      heading: 'Rail Evacuation of Severe Cases to Base Hospitals',
+      text: 'Positioned beside railway sidings or canals so patients needing major reconstructive surgery or extended infection care could be transferred by train or barge to coastal Base Hospitals.',
     },
     keywords: [
       'ccs',
       'casualty clearing station',
       '7 to 12 miles',
-      'surgery',
-      'amputation',
+      'triage',
+      'stabilisation',
       'railway',
       'x-ray',
     ],
@@ -730,12 +657,12 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     category: 'Evacuation Chain & Transport',
     question: 'Describe one feature of Base Hospitals.',
     feature1: {
-      heading: 'Large Facilities Located near French Channel Ports',
-      text: 'Situated in large requisitioned civilian hospitals, hotels, and barracks near ports like Boulogne and Rouen, with easy access to hospital ships returning to Britain.',
+      heading: 'Major Operations & Port Specialist Hospitals',
+      text: 'Situated in large requisitioned hospitals, hotels, and barracks near French ports like Boulogne and Rouen, performing major operations and treating complex severe infections.',
     },
     feature2: {
-      heading: 'Specialised Treatment Units and Rehabilitation',
-      text: 'Divided into dedicated specialist wards for gas poisoning, amputees, and head injuries, providing longer-term convalescent care or organising transport to England.',
+      heading: 'Specialised Wards and Recovery Convalescence',
+      text: 'Divided into specialist orthopaedic, head trauma, and gas-poisoning wards staffed by RAMC surgeons and nurses, with direct hospital-ship evacuation back to Britain.',
     },
     keywords: [
       'base hospitals',
@@ -778,7 +705,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
     question: 'Describe one feature of the Underground Hospital at Arras.',
     feature1: {
       heading: 'Massive Subterranean Hospital Capacity (700 Beds)',
-      text: "Known as Thompson's Cave, it was constructed in expanded Roman quarries 800 metres from the line, housing 700 beds, operating theatres, and a mortuary completely bomb-proof.",
+      text: "Known as Thompson's Cave, it was built inside dry underground chalk chambers 800 metres from the line, housing 700 beds, operating theatres, and a mortuary sheltered from shellfire.",
     },
     feature2: {
       heading: 'Integrated Domestic Infrastructure Abandoned in 1917',
@@ -800,12 +727,12 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
   // --------------------------------------------------------------------------
   {
     id: 'wf_aseptic_surgery',
-    topic: 'Aseptic Surgery',
-    category: 'Surgery & Medical Innovations',
-    question: 'Describe one feature of aseptic surgery on the Western Front.',
+    topic: 'Aseptic Surgery (Pre-War Context)',
+    category: 'Early 20th-Century Pre-War Context',
+    question: 'Describe one feature of pre-1914 aseptic surgery and its limits on the Western Front.',
     feature1: {
-      heading: 'Steam Sterilisation of Operating Equipment',
-      text: 'All surgical instruments were sterilised in autoclaves using high-pressure steam, proving far more effective at killing resilient soil bacteria than chemical carbolic acid.',
+      heading: 'Pre-War Steam Sterilisation Beyond Battlefield Dirt',
+      text: 'Developed before 1914 using autoclaves to steam-sterilise metal instruments, aseptic surgery struggled when soil-contaminated uniform cloth drove gas gangrene bacteria deep into ragged shell wounds.',
     },
     feature2: {
       heading: 'Sterile Operating Attire and Environment',
@@ -831,8 +758,8 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       text: 'Allowed military surgeons to pinpoint the precise location of buried shrapnel balls and shattered bone fragments inside wound cavities before cutting into tissue.',
     },
     feature2: {
-      heading: 'Fleet of Mobile Diagnostic X-Ray Units',
-      text: 'The British Army deployed six static and 14 mobile X-ray vans equipped with generators, allowing diagnostic imaging to be rushed to CCSs during heavy offensives.',
+      heading: 'Fleet of Six Mobile Diagnostic X-Ray Vans',
+      text: 'The British Army operated six mobile X-ray vans equipped with generators, allowing diagnostic imaging to be brought close to Casualty Clearing Stations during heavy fighting.',
     },
     keywords: [
       'x-rays',
@@ -840,7 +767,7 @@ export const WESTERN_FRONT_FEATURES_DATABASE = [
       'shrapnel',
       'fractures',
       'mobile x-ray',
-      '14 mobile',
+      '6 mobile',
       'diagnostic',
       'vans',
     ],

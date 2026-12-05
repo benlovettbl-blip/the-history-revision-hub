@@ -964,7 +964,7 @@ export const TEXTBOOK_CATALOG = {
         spreads: [
           { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Medieval Spine', isCover: true },
           { index: 1, pages: [2, 3], label: 'KT 1.1', subtitle: 'Supernatural & Religious Explanations' },
-          { index: 2, pages: [4, 5], label: 'KT 1.2', subtitle: 'Hippocrates, Galen & Four Humours' },
+          { index: 2, pages: [4, 5], label: 'KT 1.2', subtitle: 'Galen, Four Humours & Miasma' },
           { index: 3, pages: [6, 7], label: 'KT 1.3', subtitle: 'Prevention & Treatment: Bleeding & Purging' },
           { index: 4, pages: [8, 9], label: 'KT 1.4', subtitle: 'Care Providers & Monastic Hospitals' },
           { index: 5, pages: [10, 11], label: 'KT 1.5', subtitle: 'Case Study: The Black Death (1348–49)' },
@@ -1001,7 +1001,7 @@ export const TEXTBOOK_CATALOG = {
           { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Industrial Medicine Spine', isCover: true },
           { index: 1, pages: [2, 3], label: 'KT 3.1', subtitle: 'Pasteur\'s Germ Theory & Koch\'s Microbes' },
           { index: 2, pages: [4, 5], label: 'KT 3.2', subtitle: 'Edward Jenner & Smallpox Vaccination' },
-          { index: 3, pages: [6, 7], label: 'KT 3.3', subtitle: 'Nightingale, Seacole & Hospital Reform' },
+          { index: 3, pages: [6, 7], label: 'KT 3.3', subtitle: 'Nightingale & British Hospital Reform' },
           { index: 4, pages: [8, 9], label: 'KT 3.4', subtitle: 'Simpson, Lister & Surgical Revolution' },
           { index: 5, pages: [10, 11], label: 'KT 3.5', subtitle: 'John Snow, Cholera & 1875 Public Health Act' },
           { index: 6, pages: [12], label: 'Back Cover', subtitle: 'Master Knowledge Retrieval Quiz', isBackCover: true },

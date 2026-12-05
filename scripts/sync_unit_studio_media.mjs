@@ -1135,7 +1135,20 @@ function loadHashManifest(manifestPath) {
 
 function saveHashManifest(manifestPath, data) {
   fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
-  fs.writeFileSync(manifestPath, JSON.stringify(data, null, 2) + '\n', 'utf8');
+  const payload = JSON.stringify(data, null, 2) + '\n';
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const tmpPath = `${manifestPath}.${process.pid}.${Date.now()}.${Math.random().toString(36).slice(2)}.tmp`;
+    try {
+      fs.writeFileSync(tmpPath, payload, 'utf8');
+      fs.renameSync(tmpPath, manifestPath);
+      return;
+    } catch (err) {
+      try { if (fs.existsSync(tmpPath)) fs.unlinkSync(tmpPath); } catch (_) {}
+      if (attempt === 5) throw err;
+      const waitUntil = Date.now() + 40 * (attempt + 1);
+      while (Date.now() < waitUntil) { /* brief spin for transient Windows lock */ }
+    }
+  }
 }
 
 async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, skipTts = false } = {}) {

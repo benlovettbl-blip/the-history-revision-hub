@@ -677,25 +677,26 @@
             "id": "cw_l1_src_c",
             "letter": "C",
             "type": "visual",
-            "title": "Source C (Political Satire & Archival Metaphor): David Low, 'Someone is Watching' (Evening Standard, March 1946)",
-            "text": "[Visual Description & Cartoon Analysis]: The famous political cartoon by David Low depicts an enormous, impenetrable iron wall bolted down onto the European landscape. Above the wall, giant barbed wire barriers stretch across the border. A small, anxious figure representing the British public peeks under the edge of the curtain, holding a torch labeled 'Understanding,' while on the Soviet side, armed guards with bayonets and padlocks patrol in total darkness. The caption reads: 'Now, Comrades, All Together: NO ADMITTANCE EXCEPT ON DICTATOR'S BUSINESS!'",
-            "caption": "David Low’s celebrated editorial cartoon published in the London Evening Standard in March 1946, visualising Churchill’s 'Iron Curtain' speech as an impenetrable steel wall sealing off Eastern Europe under Red Army guard while John Bull peeks underneath.",
-            "citation": "British Cartoon Archive, University of Kent (Ref: DL2416) / Evening Standard.",
-            "provenance": "Drawn by New Zealand-born political cartoonist David Low and published in the London Evening Standard in March 1946, immediately following Churchill's Fulton address.",
-            "context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility.",
-            "question": "What does the metaphor of an iron wall with an armed sentry reveal about Western fears regarding Soviet secrecy and post-war expansion?",
-            "disciplinary_focus": "Decoding Satire & Visual Allegory",
-            "image": "/images/cold_war/david_low_iron_curtain_1946.jpg",
-            "src": "/images/cold_war/david_low_iron_curtain_1946.jpg",
-            "question_badge": "POLITICAL SATIRE",
-            "model_answer": "It illustrates Western alarm that Stalin was violently severing Eastern Europe from the democratic world, sealing millions behind an impenetrable barrier guarded by the Red Army.",
-            "source_context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility.",
+            "title": "Source C (Archival Photograph): President Truman and Winston Churchill En Route to Fulton, Missouri (4 March 1946)",
+            "text": "Official US government photograph taken from the platform of the Baltimore & Ohio presidential special train carrying President Harry S. Truman and former British Prime Minister Winston Churchill to Westminster College, Fulton, Missouri, where Churchill delivered his “Iron Curtain” speech on 5 March 1946.",
+            "caption": "President Harry S. Truman waves his hat while Winston Churchill flashes his wartime “V for Victory” sign aboard the presidential train bound for Fulton, Missouri, March 1946 (Abbie Rowe / National Park Service / NARA 199350).",
+            "citation": "U.S. National Archives and Records Administration (NARA 199350) / Harry S. Truman Library (Public Domain).",
+            "provenance": "Official US Federal Government photograph taken by Abbie Rowe (National Park Service), March 1946, as President Truman personally escorted Winston Churchill to Fulton, Missouri.",
+            "context": "Although Churchill was out of office as Leader of the Opposition, President Truman travelled beside him on the presidential train and sat applauding behind him at Fulton—convincing Stalin that the “Iron Curtain” speech had official American backing.",
+            "question": "Even though Churchill was no longer Prime Minister in March 1946, what does this photograph suggest about how closely the United States and Britain stood behind his warning?",
+            "disciplinary_focus": "Provenance, Staging & Diplomatic Signalling",
+            "image": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
+            "src": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
+            "image_alt": "President Harry S. Truman waving his hat beside Winston Churchill giving the V-for-Victory sign on the rear platform of the B&O Special presidential train in March 1946",
+            "question_badge": "ARCHIVAL PHOTOGRAPH",
+            "model_answer": "By travelling beside Churchill on an official presidential train while both smile and wave to reporters, Truman signalled public Anglo-American solidarity, leading Stalin to treat the “Iron Curtain” speech as endorsed Western policy rather than one private citizen’s view.",
+            "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow.",
             "teacher_notes": {
-              "source_context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility. **Hinge Question:** What visual symbols does the cartoonist use to show that the Soviet government was deliberately shutting itself off from the rest of the world?",
-              "hinge_question": "What visual symbols does the cartoonist use to show that the Soviet government was deliberately shutting itself off from the rest of the world?"
+              "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow. **Hinge Question:** Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?",
+              "hinge_question": "Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?"
             },
             "studio_audio": "/audio/sources/cold_war/lesson_1_sC.mp3",
-            "studio_voice_label": "David Low"
+            "studio_voice_label": "President Truman and Winston Chu…"
           },
           "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
           "image_alt": "Archival Kremlin photograph from 23 August 1939 showing smiling Soviet leader Joseph Stalin in a light tunic shaking hands with Nazi German Foreign Minister Joachim von Ribbentrop in a dark suit",
@@ -768,9 +769,9 @@
             "studio_audio": "/audio/sources/cold_war/lesson_1_sE.mp3",
             "studio_voice_label": "Supreme Soviet Election Appeal t…"
           },
-          "image": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
-          "image_alt": "Yevgeny Khaldei’s May 1945 photograph of a Red Army soldier planting the Soviet hammer-and-sickle banner atop the parapet of the bombed-out Reichstag overlooking ruined Berlin streets",
-          "caption": "Power Vacuum in a Shattered Continent — Raising the Soviet Flag Over the Ruined Reichstag in Berlin (May 1945): With Germany crushed and Europe in ruins, Red Army and Western Allied forces stood face to face across a new bipolar divide.",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "image_alt": "Official British Army photograph (3 June 1945) of the shell-scarred, bombed-out facade and shattered dome of the German Reichstag building in Berlin, rubble strewn across the square below",
+          "caption": "Power Vacuum in a Shattered Continent — Ruins of the German Reichstag, Berlin (3 June 1945): With Germany crushed and its parliament a hollowed-out shell, Soviet and Western Allied forces stood face to face across a new bipolar divide (IWM BU 8573).",
           "act_title": "Stage 5: The European Power Vacuum — Why did Europe’s 1945 power vacuum turn wartime allies into rivals?",
           "date_badge": "1945–1946",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By late 1945, bombed-out cities and exhausted European empires left a huge political power vacuum across Central Europe. Meeting along the River Elbe in Germany, American and Soviet soldiers shook hands, yet their commanders already eyed one another warily. Each side read the other’s security moves as plans for attack.</p><p class=\"prose-p\">With old European empires exhausted, world politics split into a tense two-sided—or bipolar—superpower rivalry between East and West. Because total nuclear destruction risked wiping out both sides, neither capital dared start an all-out war. As French thinker Raymond Aron observed of this strange new age, \"Peace is impossible; war is improbable.\"</p>",
@@ -872,25 +873,26 @@
           "id": "cw_l1_src_c",
           "letter": "C",
           "type": "visual",
-          "title": "Source C (Political Satire & Archival Metaphor): David Low, 'Someone is Watching' (Evening Standard, March 1946)",
-          "text": "[Visual Description & Cartoon Analysis]: The famous political cartoon by David Low depicts an enormous, impenetrable iron wall bolted down onto the European landscape. Above the wall, giant barbed wire barriers stretch across the border. A small, anxious figure representing the British public peeks under the edge of the curtain, holding a torch labeled 'Understanding,' while on the Soviet side, armed guards with bayonets and padlocks patrol in total darkness. The caption reads: 'Now, Comrades, All Together: NO ADMITTANCE EXCEPT ON DICTATOR'S BUSINESS!'",
-          "caption": "David Low’s celebrated editorial cartoon published in the London Evening Standard in March 1946, visualising Churchill’s 'Iron Curtain' speech as an impenetrable steel wall sealing off Eastern Europe under Red Army guard while John Bull peeks underneath.",
-          "citation": "British Cartoon Archive, University of Kent (Ref: DL2416) / Evening Standard.",
-          "provenance": "Drawn by New Zealand-born political cartoonist David Low and published in the London Evening Standard in March 1946, immediately following Churchill's Fulton address.",
-          "context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility.",
-          "question": "What does the metaphor of an iron wall with an armed sentry reveal about Western fears regarding Soviet secrecy and post-war expansion?",
-          "disciplinary_focus": "Decoding Satire & Visual Allegory",
-          "image": "/images/cold_war/david_low_iron_curtain_1946.jpg",
-          "src": "/images/cold_war/david_low_iron_curtain_1946.jpg",
-          "question_badge": "POLITICAL SATIRE",
-          "model_answer": "It illustrates Western alarm that Stalin was violently severing Eastern Europe from the democratic world, sealing millions behind an impenetrable barrier guarded by the Red Army.",
-          "source_context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility.",
+          "title": "Source C (Archival Photograph): President Truman and Winston Churchill En Route to Fulton, Missouri (4 March 1946)",
+          "text": "Official US government photograph taken from the platform of the Baltimore & Ohio presidential special train carrying President Harry S. Truman and former British Prime Minister Winston Churchill to Westminster College, Fulton, Missouri, where Churchill delivered his “Iron Curtain” speech on 5 March 1946.",
+          "caption": "President Harry S. Truman waves his hat while Winston Churchill flashes his wartime “V for Victory” sign aboard the presidential train bound for Fulton, Missouri, March 1946 (Abbie Rowe / National Park Service / NARA 199350).",
+          "citation": "U.S. National Archives and Records Administration (NARA 199350) / Harry S. Truman Library (Public Domain).",
+          "provenance": "Official US Federal Government photograph taken by Abbie Rowe (National Park Service), March 1946, as President Truman personally escorted Winston Churchill to Fulton, Missouri.",
+          "context": "Although Churchill was out of office as Leader of the Opposition, President Truman travelled beside him on the presidential train and sat applauding behind him at Fulton—convincing Stalin that the “Iron Curtain” speech had official American backing.",
+          "question": "Even though Churchill was no longer Prime Minister in March 1946, what does this photograph suggest about how closely the United States and Britain stood behind his warning?",
+          "disciplinary_focus": "Provenance, Staging & Diplomatic Signalling",
+          "image": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
+          "src": "/images/cold_war/fulton_truman_churchill_train_1946.jpg",
+          "image_alt": "President Harry S. Truman waving his hat beside Winston Churchill giving the V-for-Victory sign on the rear platform of the B&O Special presidential train in March 1946",
+          "question_badge": "ARCHIVAL PHOTOGRAPH",
+          "model_answer": "By travelling beside Churchill on an official presidential train while both smile and wave to reporters, Truman signalled public Anglo-American solidarity, leading Stalin to treat the “Iron Curtain” speech as endorsed Western policy rather than one private citizen’s view.",
+          "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow.",
           "teacher_notes": {
-            "source_context": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility. **Hinge Question:** What visual symbols does the cartoonist use to show that the Soviet government was deliberately shutting itself off from the rest of the world?",
-            "hinge_question": "What visual symbols does the cartoonist use to show that the Soviet government was deliberately shutting itself off from the rest of the world?"
+            "source_context": "Although Churchill was out of office in March 1946, President Truman personally travelled with him and introduced him at Fulton—giving the “Iron Curtain” warning immense diplomatic weight in Moscow. **Hinge Question:** Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?",
+            "hinge_question": "Why did Stalin react as if the American government had spoken, even though Churchill was merely Leader of the Opposition?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_1_sC.mp3",
-          "studio_voice_label": "David Low"
+          "studio_voice_label": "President Truman and Winston Chu…"
         },
         {
           "id": "cw_l1_src_d",
@@ -1755,7 +1757,7 @@
         "topicLabel": "Enquiry 01: Ideological Clash — Capitalism vs Communism (1917–1946)",
         "title": "Why Could Capitalism and Communism Never Peacefully Coexist?",
         "spokenTitle": "Why could Capitalism and Communism never peacefully coexist?",
-        "thumbUrl": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
+        "thumbUrl": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
         "provenanceNote": "US National Archives, JFK/Reagan Libraries, IWM & CIA Cartographic Archive (Zero AI Imagery)",
         "bridges": [
           "Rival Politics",
@@ -1888,7 +1890,7 @@
             "badge": "Stage 5",
             "heading": "Power Vacuum in Ruined Europe",
             "date": "1945–1946",
-            "img": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
+            "img": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
             "mode": "landscape",
             "pos": "center 45%",
             "stat": "Red Army & Western Allies Meet Along the Elbe",
@@ -1902,7 +1904,7 @@
             "isOutcome": true,
             "heading": "Peace Impossible, War Unlikely",
             "date": "By Early 1946",
-            "img": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+            "img": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
             "mode": "caviglioli_svg",
             "stat": "Two Armed Superpowers Lock Europe in Deadlock",
             "html": "With Hitler gone, clashing <strong>ideologies</strong>, bitter memories, and <strong>atomic fear</strong> split Europe into rival East and West spheres—where open peace proved impossible yet <strong>total war</strong> risked ruin.",
@@ -2041,7 +2043,7 @@
         "source_context": {
           "Source A": "Stalin’s Bolshoi speech shattered Western hopes that wartime cooperation would continue into peacetime. In Washington, Supreme Court Justice William O. Douglas described the address as 'The Declaration of World War Three,' prompting the US State Department to urgently demand diplomatic analysis. **Hinge Question:** Why did Western leaders interpret Stalin’s ideological speech as a direct military warning to the capitalist world?",
           "Source B": "Lenin’s core text established the bedrock doctrine taught in every Soviet school and university. To Western observers, this text proved that communist states were ideologically committed to the violent destruction of capitalist democracies. **Hinge Question:** If Soviet leaders were educated on Lenin's doctrine of violent revolution, why was it difficult for Western democracies to trust Soviet promises of peace?",
-          "Source C": "David Low was widely regarded as the greatest political cartoonist of the 20th century. Here he visualises Churchill's metaphor of the Iron Curtain, capturing the British public's growing dismay that wartime alliance with Russia had transformed into secretive hostility. **Hinge Question:** What visual symbols does the cartoonist use to show that the Soviet government was deliberately shutting itself off from the rest of the world?",
+          "Source C": "Although Churchill was out of office in March 1946, President Truman personally escorted him aboard the presidential train to Fulton—giving the Iron Curtain warning immense diplomatic weight in Moscow. **Hinge Question:** Why did Stalin react as if the American government had spoken, even though Churchill was out of office?",
           "Source D": "Kennan’s telegram circulated through the highest levels of the Truman administration. Kennan argued that traditional diplomacy would fail with Moscow because Soviet leaders needed external enemies to justify their own tyrannical rule at home. **Hinge Question:** How did Kennan's claim that Soviet power is 'highly sensitive to logic of force' persuade President Truman to adopt a policy of military containment?",
           "Source E": "While Western observers saw Soviet elections as rubber-stamp shams, Soviet domestic propaganda relentlessly hammered home economic comparisons: emphasising full employment and social welfare to contrast with memories of the 1930s Western Great Depression. **Hinge Question:** Why did Soviet propaganda focus so heavily on full employment and healthcare while completely ignoring the absence of political opposition?"
         },
@@ -2093,10 +2095,10 @@
               },
               {
                 "phase": "Phase 2: Narrative Completion & Source Investigation (17 mins)",
-                "activity": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), David Low’s Evening Standard cartoon, and Kennan’s Long Telegram (22 Feb 1946).",
+                "activity": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), the March 1946 Truman–Churchill Fulton train photograph, and Kennan’s Long Telegram (22 Feb 1946).",
                 "time": "17m",
                 "label": "Narrative Completion & Source Investigation",
-                "instruction": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), David Low’s Evening Standard cartoon, and Kennan’s Long Telegram (22 Feb 1946)."
+                "instruction": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), the March 1946 Truman–Churchill Fulton train photograph, and Kennan’s Long Telegram (22 Feb 1946)."
               },
               {
                 "phase": "Phase 3: Guided Modelling & Extended Writing (20 mins)",
@@ -3016,7 +3018,7 @@
           "question": "How much in German reparations did Joseph Stalin demand at Potsdam?",
           "q": "How much in German reparations did Joseph Stalin demand at Potsdam?",
           "options": [
-            "$100 billion in gold bullion reserves from Berlin",
+            "$100 billion in gold bars reserves from Berlin",
             "$5 billion in Ruhr coal and steel shipments only",
             "Zero German reparations so European heavy industries could recover rapidly",
             "$20 billion in German reparations (with $10 billion directly to the USSR)"
@@ -5968,25 +5970,26 @@
             "id": "cw_l4_src_b",
             "letter": "B",
             "type": "visual",
-            "title": "Source B (Political Satire & Metaphor): Leslie Illingworth, 'The Arm-Wrestle' (Daily Mail, 29 October 1962)",
-            "text": "[Visual Description & Cartoon Analysis]: The famous editorial cartoon by Leslie Illingworth depicts President John F. Kennedy and Soviet Premier Nikita Khrushchev locked in an agonized, muscle-straining arm-wrestle across a wooden table. Both leaders are seated on giant hydrogen bombs. Each leader has the index finger of his free hand hovering just millimeters above a small electrical push-button on the detonator of his opponent’s bomb. Sweating profusely, neither leader can let go without the other pressing the button to destroy both of them. The caption reads: 'OK, Mr. President, let's talk.'",
-            "caption": "Leslie Gilbert Illingworth’s celebrated editorial cartoon published on 29 October 1962, depicting Kennedy and Khrushchev locked in an agonising arm-wrestle atop hydrogen bombs with their fingers on the detonator buttons.",
-            "citation": "British Cartoon Archive, University of Kent (Ref: ILW3584) / Daily Mail.",
-            "provenance": "Drawn by British satirical artist Leslie Illingworth and published in Punch magazine on 29 October 1962, the very day the crisis was resolved.",
-            "context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both.",
-            "question": "Look at Kennedy and Khrushchev arm-wrestling on top of hydrogen bombs. What warning is the cartoonist giving about what happens if either leader pushes too hard?",
-            "disciplinary_focus": "Decoding Metaphor, Satire & Mutual Brinkmanship",
-            "image": "/images/cold_war/illingworth_arm_wrestle_1962.jpg",
-            "src": "/images/cold_war/illingworth_arm_wrestle_1962.jpg",
-            "question_badge": "POLITICAL SATIRE",
-            "model_answer": "The cartoonist warns that pushing for total military victory in the arm-wrestle would instantly trigger nuclear annihilation for both leaders, illustrating the terrifying reality of Mutually Assured Destruction (MAD).",
-            "source_context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both.",
+            "title": "Source B (Naval Reconnaissance Photograph): USS Barry Inspecting the Soviet Freighter Metallurg Anosov (10 November 1962)",
+            "text": "Official US Navy aerial photograph showing a P-3A Orion patrol aircraft flying over the American destroyer USS Barry (DD-933) as it steams alongside the Soviet cargo ship Metallurg Anosov, verifying canvas-covered Soviet missiles leaving Cuba after the October 1962 settlement.",
+            "caption": "US Navy P-3A Orion aircraft (VP-44) flying low above the departing Soviet freighter Metallurg Anosov—carrying canvas-covered missiles on deck—monitored closely by the destroyer USS Barry (DD-933), 10 November 1962 (US Navy Official Photograph).",
+            "citation": "U.S. Navy Official Photograph / Naval History and Heritage Command (Public Domain, 17 U.S.C. § 105).",
+            "provenance": "Official photograph taken by the U.S. Navy (Patrol Squadron VP-44), 10 November 1962, during open-sea verification of the Soviet missile withdrawal from Cuba.",
+            "context": "Under the 28 October agreement ending the Cuban Missile Crisis, Khrushchev agreed to remove Soviet offensive missiles under US visual inspection at sea; meanwhile, Washington’s secret promise to dismantle US Jupiter missiles in Turkey stayed hidden from the public for decades.",
+            "question": "Look closely at the American warship, patrol plane, and Soviet freighter moving side by side without firing. What does this photograph reveal about how the Cuban Missile Crisis ended?",
+            "disciplinary_focus": "Military Verification & Diplomatic Compromise",
+            "image": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+            "src": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+            "image_alt": "Official US Navy photograph of a P-3A Orion patrol aircraft flying above the Soviet freighter Metallurg Anosov carrying covered missiles on deck while US destroyer USS Barry tracks alongside, 10 November 1962",
+            "question_badge": "NAVAL RECONNAISSANCE",
+            "model_answer": "It shows that both superpowers pulled back from nuclear war through carefully verified diplomacy: Moscow publicly withdrew its missiles on open decks under close US naval and air surveillance, yet both sides held fire to preserve peace.",
+            "source_context": "Taken on 10 November 1962, this US Navy photograph publicly proved Soviet missiles were leaving Cuba—helping President Kennedy appear the victor while keeping America’s secret removal of Jupiter missiles in Turkey out of view.",
             "teacher_notes": {
-              "source_context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both. **Hinge Question:** Why does the cartoonist show both leaders sweating with their fingers hovering over the detonator buttons?",
-              "hinge_question": "Why does the cartoonist show both leaders sweating with their fingers hovering over the detonator buttons?"
+              "source_context": "Taken on 10 November 1962, this US Navy photograph publicly proved Soviet missiles were leaving Cuba—helping President Kennedy appear the victor while keeping America’s secret removal of Jupiter missiles in Turkey out of view. **Hinge Question:** Why did public photographs of departing Soviet ships make Khrushchev look weak in Moscow even though he had gained major concessions?",
+              "hinge_question": "Why did public photographs of departing Soviet ships make Khrushchev look weak in Moscow even though he had gained major concessions?"
             },
             "studio_audio": "/audio/sources/cold_war/lesson_4_sB.mp3",
-            "studio_voice_label": "Leslie Illingworth"
+            "studio_voice_label": "USS Barry Inspecting the Soviet…"
           },
           "image": "/images/cold_war/jfk_excomm_cabinet_room_1962.jpg",
           "image_alt": "White House photograph showing President John F. Kennedy standing with bowed head beside Secretary of State Dean Rusk and Defence Secretary Robert McNamara in the Cabinet Room during the October 1962 missile crisis",
@@ -6265,25 +6268,26 @@
           "id": "cw_l4_src_b",
           "letter": "B",
           "type": "visual",
-          "title": "Source B (Political Satire & Metaphor): Leslie Illingworth, 'The Arm-Wrestle' (Daily Mail, 29 October 1962)",
-          "text": "[Visual Description & Cartoon Analysis]: The famous editorial cartoon by Leslie Illingworth depicts President John F. Kennedy and Soviet Premier Nikita Khrushchev locked in an agonized, muscle-straining arm-wrestle across a wooden table. Both leaders are seated on giant hydrogen bombs. Each leader has the index finger of his free hand hovering just millimeters above a small electrical push-button on the detonator of his opponent’s bomb. Sweating profusely, neither leader can let go without the other pressing the button to destroy both of them. The caption reads: 'OK, Mr. President, let's talk.'",
-          "caption": "Leslie Gilbert Illingworth’s celebrated editorial cartoon published on 29 October 1962, depicting Kennedy and Khrushchev locked in an agonising arm-wrestle atop hydrogen bombs with their fingers on the detonator buttons.",
-          "citation": "British Cartoon Archive, University of Kent (Ref: ILW3584) / Daily Mail.",
-          "provenance": "Drawn by British satirical artist Leslie Illingworth and published in Punch magazine on 29 October 1962, the very day the crisis was resolved.",
-          "context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both.",
-          "question": "Look at Kennedy and Khrushchev arm-wrestling on top of hydrogen bombs. What warning is the cartoonist giving about what happens if either leader pushes too hard?",
-          "disciplinary_focus": "Decoding Metaphor, Satire & Mutual Brinkmanship",
-          "image": "/images/cold_war/illingworth_arm_wrestle_1962.jpg",
-          "src": "/images/cold_war/illingworth_arm_wrestle_1962.jpg",
-          "question_badge": "POLITICAL SATIRE",
-          "model_answer": "The cartoonist warns that pushing for total military victory in the arm-wrestle would instantly trigger nuclear annihilation for both leaders, illustrating the terrifying reality of Mutually Assured Destruction (MAD).",
-          "source_context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both.",
+          "title": "Source B (Naval Reconnaissance Photograph): USS Barry Inspecting the Soviet Freighter Metallurg Anosov (10 November 1962)",
+          "text": "Official US Navy aerial photograph showing a P-3A Orion patrol aircraft flying over the American destroyer USS Barry (DD-933) as it steams alongside the Soviet cargo ship Metallurg Anosov, verifying canvas-covered Soviet missiles leaving Cuba after the October 1962 settlement.",
+          "caption": "US Navy P-3A Orion aircraft (VP-44) flying low above the departing Soviet freighter Metallurg Anosov—carrying canvas-covered missiles on deck—monitored closely by the destroyer USS Barry (DD-933), 10 November 1962 (US Navy Official Photograph).",
+          "citation": "U.S. Navy Official Photograph / Naval History and Heritage Command (Public Domain, 17 U.S.C. § 105).",
+          "provenance": "Official photograph taken by the U.S. Navy (Patrol Squadron VP-44), 10 November 1962, during open-sea verification of the Soviet missile withdrawal from Cuba.",
+          "context": "Under the 28 October agreement ending the Cuban Missile Crisis, Khrushchev agreed to remove Soviet offensive missiles under US visual inspection at sea; meanwhile, Washington’s secret promise to dismantle US Jupiter missiles in Turkey stayed hidden from the public for decades.",
+          "question": "Look closely at the American warship, patrol plane, and Soviet freighter moving side by side without firing. What does this photograph reveal about how the Cuban Missile Crisis ended?",
+          "disciplinary_focus": "Military Verification & Diplomatic Compromise",
+          "image": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+          "src": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+          "image_alt": "Official US Navy photograph of a P-3A Orion patrol aircraft flying above the Soviet freighter Metallurg Anosov carrying covered missiles on deck while US destroyer USS Barry tracks alongside, 10 November 1962",
+          "question_badge": "NAVAL RECONNAISSANCE",
+          "model_answer": "It shows that both superpowers pulled back from nuclear war through carefully verified diplomacy: Moscow publicly withdrew its missiles on open decks under close US naval and air surveillance, yet both sides held fire to preserve peace.",
+          "source_context": "Taken on 10 November 1962, this US Navy photograph publicly proved Soviet missiles were leaving Cuba—helping President Kennedy appear the victor while keeping America’s secret removal of Jupiter missiles in Turkey out of view.",
           "teacher_notes": {
-            "source_context": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both. **Hinge Question:** Why does the cartoonist show both leaders sweating with their fingers hovering over the detonator buttons?",
-            "hinge_question": "Why does the cartoonist show both leaders sweating with their fingers hovering over the detonator buttons?"
+            "source_context": "Taken on 10 November 1962, this US Navy photograph publicly proved Soviet missiles were leaving Cuba—helping President Kennedy appear the victor while keeping America’s secret removal of Jupiter missiles in Turkey out of view. **Hinge Question:** Why did public photographs of departing Soviet ships make Khrushchev look weak in Moscow even though he had gained major concessions?",
+            "hinge_question": "Why did public photographs of departing Soviet ships make Khrushchev look weak in Moscow even though he had gained major concessions?"
           },
           "studio_audio": "/audio/sources/cold_war/lesson_4_sB.mp3",
-          "studio_voice_label": "Leslie Illingworth"
+          "studio_voice_label": "USS Barry Inspecting the Soviet…"
         },
         {
           "id": "cw_l4_src_c",
@@ -6450,7 +6454,7 @@
             "American naval harbours, shipyards, and military airfields",
             "Sugar plantations, oil refineries, and telephone monopolies",
             "Automobile assembly plants and deep coal mines",
-            "Gold bullion mines and transcontinental railways"
+            "gold bars mines and transcontinental railways"
           ],
           "answer": "Sugar plantations, oil refineries, and telephone monopolies",
           "a": "Sugar plantations, oil refineries, and telephone monopolies",
@@ -7317,8 +7321,8 @@
             "isOutcome": true,
             "heading": "Saved From the Nuclear Brink",
             "date": "1962–1963",
-            "img": "/images/cold_war/illingworth_arm_wrestle_1962.jpg",
-            "mode": "contain-light",
+            "img": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+            "mode": "landscape",
             "stat": "Mutually Assured Destruction Forces Restraint",
             "html": "Thirteen days of <strong>brinkmanship</strong> brought humanity within a hair’s breadth of nuclear war—proving that <strong>Mutually Assured Destruction</strong> required direct talks and <strong>arms control</strong>.",
             "spoken": "Fear of mutual annihilation forced both superpowers to step back. <short pause> Thirteen days of brinkmanship brought humanity within a hair’s breadth of nuclear war, proving that Mutually Assured Destruction required direct talks and arms control .",
@@ -7426,7 +7430,7 @@
         ],
         "source_context": {
           "Source A": "This photograph triggered the Cuban Missile Crisis. NPIC analysts proved that Soviet technicians were constructing launch pads capable of targeting Washington, D.C., New York, and major US cities within minutes. **Hinge Question:** Why did Soviet missiles placed in Cuba pose a far greater psychological and military threat to America than missiles based inside Russia?",
-          "Source B": "Illingworth perfectly captured the concept of Mutually Assured Destruction (MAD). Both Kennedy and Khrushchev were trapped by their own military arsenals; pushing for victory meant total annihilation for both. **Hinge Question:** Why does the cartoonist show both leaders sweating with their fingers hovering over the detonator buttons?",
+          "Source B": "Taken on 10 November 1962, this US Navy photograph publicly proved Soviet missiles were leaving Cuba while America’s secret removal of Jupiter missiles in Turkey remained hidden. **Hinge Question:** Why did public photographs of departing Soviet ships make Khrushchev look weak in Moscow even though he gained major concessions?",
           "Source C": "Kennedy had concealed the crisis for six days while debating secretly with his Executive Committee (ExComm). This address informed an astonished world that nuclear armageddon was suddenly imminent. **Hinge Question:** General Curtis LeMay urged Kennedy to immediately bomb the missile sites. Why did Kennedy resist military pressure and choose a naval quarantine instead?",
           "Source D": "This remarkable letter revealed to Kennedy that Khrushchev was terrified of the crisis spiraling out of control. It opened the diplomatic path that allowed both sides to reach a face-saving compromise. **Hinge Question:** Does Khrushchev’s emotional, unedited letter show a dangerous dictator backing down, or a terrified human being desperate to prevent a nuclear apocalypse?",
           "Source E": "Submarine B-59 was armed with a 10-kiloton nuclear torpedo. Cut off from Moscow and suffering from blistering 50°C cabin heat and battery failure, Captain Savitsky and Political Officer Maslennikov both voted to launch the nuclear weapon, believing World War III had already begun. Brigade Chief of Staff **Vasili Arkhipov** used his veto power to refuse authorisation, single-handedly preventing a nuclear exchange. **Hinge Question:** How does Arkhipov's story prove that the world was saved from nuclear war not just by presidents in Washington and Moscow, but by the courage of one individual officer?"
@@ -7452,10 +7456,10 @@
               },
               {
                 "phase": "Phase 3: Narrative Stages 1–3 & Sources A–C (17 mins)",
-                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), Illingworth’s arm-wrestle cartoon (Source B), and JFK’s 22 October broadcast (Source C).",
+                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source B), and JFK’s 22 October broadcast (Source C).",
                 "time": "17m",
                 "label": "Narrative Stages 1–3 & Sources A–C",
-                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), Illingworth’s arm-wrestle cartoon (Source B), and JFK’s 22 October broadcast (Source C)."
+                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source B), and JFK’s 22 October broadcast (Source C)."
               },
               {
                 "phase": "Phase 4: Hinge Check (10 mins)",
@@ -7519,7 +7523,7 @@
             "correction": "On 'Black Saturday' (27 October 1962), a U-2 spy plane was shot down without Kremlin orders and nuclear war was averted underwater only because Soviet submarine officer Vasili Arkhipov vetoed launching a nuclear torpedo aboard B-59 (Source E)."
           }
         ],
-        "send_adaptation": "Pair the Block 1 strike-range map and Leslie Illingworth's H-bomb arm-wrestle cartoon (Source B) with the Block 5 profile deck before completing the scaffolded one-paragraph consequence task on the April 1961 Bay of Pigs.",
+        "send_adaptation": "Pair the Block 1 strike-range map and the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source B) with the Block 5 profile deck before completing the scaffolded one-paragraph consequence task on the April 1961 Bay of Pigs.",
         "stretch_challenge": "Using Vasili Arkhipov's standoff on 27 October (Source E) and the delayed telegrams of October 1962 (Source D), explain why frighteningly close near-misses during the crisis produced the 1963 Moscow–Washington Hotline and Partial Test Ban Treaty."
       },
       "vocab_cloze_text": "In October 1962, Soviet nuclear [ICBM] sites discovered in Cuba pushed superpower [Brinkmanship] to its closest point to World War Three, raising US military readiness to [DEFCON] 2. Knowing war meant [Mutually Assured Destruction] under nuclear [Deterrence], President Kennedy ordered a careful [Naval Quarantine] and secret talks removing US missiles from Turkey to end the crisis peacefully.",
@@ -12773,7 +12777,7 @@
       "author": "George F. Kennan (Moscow, 22 Feb 1946) & Winston Churchill (Fulton, 5 March 1946)",
       "provenance_note": "Calibrated for oral reading from US diplomat George Kennan’s February 1946 Moscow 'Long Telegram' memoirs and Winston Churchill’s March 1946 Fulton speech.",
       "author_context": "Once Nazi Germany surrendered in May 1945, the wartime alliance between capitalist, democratic America and communist, one-party Soviet Russia swiftly froze. Inside the snowbound US Embassy in Moscow in February 1946, sick in bed with fever and sinus pain, diplomat George Kennan dictated an urgent 8,000-word warning—just eleven days before Winston Churchill stood in Fulton, Missouri, and gave the dividing line its immortal name.",
-      "cover_image": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
+      "cover_image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
       "cover_caption": "Yevgeny Khaldei’s iconic photograph of Red Army soldiers raising the Soviet hammer-and-sickle flag above the ruined Reichstag in Berlin in May 1945.",
       "vocabVault": [
         {

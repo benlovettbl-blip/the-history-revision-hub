@@ -352,18 +352,18 @@
                     "label": "Respect for Classical Tradition",
                     "lessonIndex": 1,
                     "stageIndex": 4,
-                    "searchTerm": "Hippocrates",
-                    "gloss": "Hippocrates and Galen blamed air; Kept miasma orthodoxy for centuries.",
+                    "searchTerm": "Galen",
+                    "gloss": "Ancient Greek theory & Galen blamed bad air; Kept miasma orthodoxy for centuries.",
                     "forTheme": "Attitudes",
                     "children": [
                       {
                         "id": "kt1_1_s3_f1_t1",
                         "tier": 5,
-                        "label": "Hippocrates and Galen blamed air",
+                        "label": "Ancient Greek theory & Galen blamed bad air",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Hippocrates",
-                        "gloss": "Hippocrates and Galen blamed air"
+                        "searchTerm": "Galen",
+                        "gloss": "Ancient Greek theory & Galen blamed bad air"
                       },
                       {
                         "id": "kt1_1_s3_f1_t2",
@@ -371,7 +371,7 @@
                         "label": "Kept miasma orthodoxy for centuries",
                         "lessonIndex": 1,
                         "stageIndex": 4,
-                        "searchTerm": "Hippocrates",
+                        "searchTerm": "Galen",
                         "gloss": "Kept miasma orthodoxy for centuries"
                       }
                     ]
@@ -1431,7 +1431,7 @@
                 "lessonIndex": 6,
                 "stageIndex": 0,
                 "searchTerm": "Thomas Sydenham",
-                "gloss": "Known as the English Hippocrates, Thomas Sydenham championed a scientific approach to bedside observation, improving diagnosis of distinct diseases.",
+                "gloss": "Practical London physician Thomas Sydenham championed a scientific approach to bedside observation, improving diagnosis of distinct diseases.",
                 "children": [
                   {
                     "id": "kt2_1_s2_c1",
@@ -1470,18 +1470,18 @@
                     "label": "Empiricist Bedside Case Recording",
                     "lessonIndex": 6,
                     "stageIndex": 0,
-                    "searchTerm": "English Hippocrates",
-                    "gloss": "Nicknamed the English Hippocrates; Logged detailed bedside pulse, fevers.",
+                    "searchTerm": "Bedside Case Notes",
+                    "gloss": "Pioneered bedside observation; Logged detailed bedside pulse, fevers.",
                     "forTheme": "Individual",
                     "children": [
                       {
                         "id": "kt2_1_s2_f1_t1",
                         "tier": 5,
-                        "label": "Nicknamed the English Hippocrates",
+                        "label": "Pioneered bedside observation",
                         "lessonIndex": 6,
                         "stageIndex": 0,
-                        "searchTerm": "English Hippocrates",
-                        "gloss": "Nicknamed the English Hippocrates"
+                        "searchTerm": "Bedside Case Notes",
+                        "gloss": "Pioneered bedside observation"
                       },
                       {
                         "id": "kt2_1_s2_f1_t2",
@@ -1489,7 +1489,7 @@
                         "label": "Logged detailed bedside pulse, fevers",
                         "lessonIndex": 6,
                         "stageIndex": 0,
-                        "searchTerm": "English Hippocrates",
+                        "searchTerm": "Bedside Case Notes",
                         "gloss": "Logged detailed bedside pulse, fevers"
                       }
                     ]
@@ -4115,21 +4115,21 @@
                     "id": "kt4_2_s1_f1",
                     "tier": 4,
                     "tag": "Factor",
-                    "label": "1942 Beveridge Report → 1948 Free NHS",
+                    "label": "1911 Act & WWII EMS → 1948 Free NHS",
                     "lessonIndex": 17,
                     "stageIndex": 2,
-                    "searchTerm": "Beveridge",
-                    "gloss": "Beveridge targeted Five Giant Evils; Bevan won 1948 BMA compromise.",
+                    "searchTerm": "NHS 1948",
+                    "gloss": "1911 excluded women/children; WWII EMS ran hospitals free; Bevan won 1948 BMA compromise.",
                     "forTheme": "Govt",
                     "children": [
                       {
                         "id": "kt4_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "Beveridge targeted Five Giant Evils",
+                        "label": "1911 excluded women/children; WWII EMS ran hospitals free",
                         "lessonIndex": 17,
                         "stageIndex": 2,
-                        "searchTerm": "Beveridge",
-                        "gloss": "Beveridge targeted Five Giant Evils"
+                        "searchTerm": "NHS 1948",
+                        "gloss": "1911 excluded women/children; WWII EMS ran hospitals free"
                       },
                       {
                         "id": "kt4_2_s1_f1_t2",
@@ -4137,7 +4137,7 @@
                         "label": "Bevan won 1948 BMA compromise",
                         "lessonIndex": 17,
                         "stageIndex": 2,
-                        "searchTerm": "Beveridge",
+                        "searchTerm": "NHS 1948",
                         "gloss": "Bevan won 1948 BMA compromise"
                       }
                     ]
@@ -5057,11 +5057,11 @@
                     "id": "kt5_1_s1_f1",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Ypres Salient & Hill 60 Mines",
+                    "label": "Ypres Salient & Passchendaele Mud",
                     "lessonIndex": 20,
                     "stageIndex": 0,
-                    "searchTerm": "Hill 60",
-                    "gloss": "Germans shelled salient three sides; 1915 tunnellers mined Hill 60.",
+                    "searchTerm": "Passchendaele",
+                    "gloss": "Germans shelled salient three sides; Rain turned Flanders clay into deep liquid mud.",
                     "children": [
                       {
                         "id": "kt5_1_s1_f1_t1",
@@ -5069,17 +5069,17 @@
                         "label": "Germans shelled salient three sides",
                         "lessonIndex": 20,
                         "stageIndex": 0,
-                        "searchTerm": "Hill 60",
+                        "searchTerm": "Passchendaele",
                         "gloss": "Germans shelled salient three sides"
                       },
                       {
                         "id": "kt5_1_s1_f1_t2",
                         "tier": 5,
-                        "label": "1915 tunnellers mined Hill 60",
+                        "label": "Rain turned Flanders clay into deep liquid mud",
                         "lessonIndex": 20,
                         "stageIndex": 0,
-                        "searchTerm": "Hill 60",
-                        "gloss": "1915 tunnellers mined Hill 60"
+                        "searchTerm": "Passchendaele",
+                        "gloss": "Rain turned Flanders clay into deep liquid mud"
                       }
                     ]
                   },
@@ -5338,16 +5338,16 @@
                     "lessonIndex": 20,
                     "stageIndex": 2,
                     "searchTerm": "support",
-                    "gloss": "Frontline firebays repelled infantry attacks; Support and reserve held reliefs.",
+                    "gloss": "Frontline, support & reserve trench organisation; Support and reserve held reliefs.",
                     "children": [
                       {
                         "id": "kt5_2_s1_f1_t1",
                         "tier": 5,
-                        "label": "Frontline firebays repelled infantry attacks",
+                        "label": "Frontline, support & reserve trench organisation",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "support",
-                        "gloss": "Frontline firebays repelled infantry attacks"
+                        "gloss": "Frontline, support & reserve trench organisation"
                       },
                       {
                         "id": "kt5_2_s1_f1_t2",
@@ -5367,26 +5367,26 @@
                     "label": "Zigzag Fire-Bays & Deep Dugouts",
                     "lessonIndex": 20,
                     "stageIndex": 1,
-                    "searchTerm": "duckboards",
-                    "gloss": "Right-angled traverses blocked shell blasts; Sandbagged parapets and floor duckboards.",
+                    "searchTerm": "trench system",
+                    "gloss": "Parallel three-line organisation structured defences; Narrow communication trenches linked lines rearward.",
                     "children": [
                       {
                         "id": "kt5_2_s1_f2_t1",
                         "tier": 5,
-                        "label": "Right-angled traverses blocked shell blasts",
+                        "label": "Parallel three-line organisation structured defences",
                         "lessonIndex": 20,
                         "stageIndex": 1,
-                        "searchTerm": "duckboards",
-                        "gloss": "Right-angled traverses blocked shell blasts"
+                        "searchTerm": "trench system",
+                        "gloss": "Parallel three-line organisation structured defences"
                       },
                       {
                         "id": "kt5_2_s1_f2_t2",
                         "tier": 5,
-                        "label": "Sandbagged parapets and floor duckboards",
+                        "label": "Narrow communication trenches linked lines rearward",
                         "lessonIndex": 20,
                         "stageIndex": 1,
-                        "searchTerm": "duckboards",
-                        "gloss": "Sandbagged parapets and floor duckboards"
+                        "searchTerm": "trench system",
+                        "gloss": "Narrow communication trenches linked lines rearward"
                       }
                     ]
                   },
@@ -5398,16 +5398,16 @@
                     "lessonIndex": 20,
                     "stageIndex": 2,
                     "searchTerm": "communication",
-                    "gloss": "Traverses jammed six-foot canvas stretchers; 4–6 hours hauling single casualties.",
+                    "gloss": "Tight muddy corners stalled six-foot canvas stretchers; 4–6 hours hauling single casualties.",
                     "children": [
                       {
                         "id": "kt5_2_s1_p1_t1",
                         "tier": 5,
-                        "label": "Traverses jammed six-foot canvas stretchers",
+                        "label": "Tight muddy corners stalled six-foot canvas stretchers",
                         "lessonIndex": 20,
                         "stageIndex": 2,
                         "searchTerm": "communication",
-                        "gloss": "Traverses jammed six-foot canvas stretchers"
+                        "gloss": "Tight muddy corners stalled six-foot canvas stretchers"
                       },
                       {
                         "id": "kt5_2_s1_p1_t2",
@@ -5807,7 +5807,7 @@
                     "lessonIndex": 22,
                     "stageIndex": 3,
                     "searchTerm": "Brodie",
-                    "gloss": "Soft cloth caps lacked protection; Parapet observation caused skull fractures.",
+                    "gloss": "Soft cloth caps lacked protection; Frontline exposure caused severe skull fractures.",
                     "children": [
                       {
                         "id": "kt5_3_s2_p1_t1",
@@ -5821,11 +5821,11 @@
                       {
                         "id": "kt5_3_s2_p1_t2",
                         "tier": 5,
-                        "label": "Parapet observation caused skull fractures",
+                        "label": "Frontline exposure caused severe skull fractures",
                         "lessonIndex": 22,
                         "stageIndex": 3,
                         "searchTerm": "Brodie",
-                        "gloss": "Parapet observation caused skull fractures"
+                        "gloss": "Frontline exposure caused severe skull fractures"
                       }
                     ]
                   },
@@ -6004,7 +6004,7 @@
             "lessonIndex": 23,
             "stageIndex": 1,
             "searchTerm": "Casualty Clearing Station",
-            "gloss": "Key Overview: RAMC medics, FANY drivers, and Qaimns/VAD nurses moved wounded men rapidly from frontline Aid Posts through Dressing Stations and CCS theatres to Base Hospitals.",
+            "gloss": "Key Overview: RAMC medics, QAIMNS sisters, and VAD nurses moved wounded men rapidly from frontline Aid Posts through Dressing Stations and CCS theatres to Base Hospitals.",
             "children": [
               {
                 "id": "kt5_4_s1",
@@ -6182,11 +6182,11 @@
                     "id": "kt5_4_s2_f2",
                     "tier": 4,
                     "tag": "Feature",
-                    "label": "Base Hospitals, RAMC, FANY & VADs",
+                    "label": "Base Hospitals, RAMC & Nurses (QAIMNS/VAD)",
                     "lessonIndex": 23,
                     "stageIndex": 4,
-                    "searchTerm": "FANY",
-                    "gloss": "RAMC doctors & QAIMNS nurses; VAD volunteers & FANY drivers.",
+                    "searchTerm": "QAIMNS & VADs",
+                    "gloss": "RAMC doctors alongside QAIMNS sisters and VAD nurses.",
                     "children": [
                       {
                         "id": "kt5_4_s2_f2_t1",
@@ -6194,17 +6194,17 @@
                         "label": "RAMC doctors & QAIMNS nurses",
                         "lessonIndex": 23,
                         "stageIndex": 4,
-                        "searchTerm": "FANY",
+                        "searchTerm": "QAIMNS & VADs",
                         "gloss": "RAMC doctors & QAIMNS nurses"
                       },
                       {
                         "id": "kt5_4_s2_f2_t2",
                         "tier": 5,
-                        "label": "VAD volunteers & FANY drivers",
+                        "label": "QAIMNS military sisters & VAD nurses",
                         "lessonIndex": 23,
                         "stageIndex": 4,
-                        "searchTerm": "FANY",
-                        "gloss": "VAD volunteers & FANY drivers"
+                        "searchTerm": "QAIMNS & VADs",
+                        "gloss": "QAIMNS military sisters & VAD nurses"
                       }
                     ]
                   },

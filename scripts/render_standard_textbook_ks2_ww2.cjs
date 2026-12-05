@@ -1615,7 +1615,7 @@ function buildHtml() {
 
     <div class="atlas-grid-2x2">
       <div class="map-plate-card">
-        <img class="gallery-plate-img" style="object-position: center 32%;" src="assets/st_pauls_survives_blitz_1940.jpg" alt="St Paul's Cathedral standing amidst Blitz smoke in December 1940" />
+        <img class="gallery-plate-img" style="object-position: center 32%;" src="assets/st_pauls_blitz_damage_iwm_tr1693.jpg" alt="St Paul's Cathedral standing amidst Blitz smoke in December 1940" />
         <div class="map-plate-cap"><strong>Courage in the Blitz (Dec 1940):</strong> Volunteer fire watchers saved St Paul’s Cathedral through ferocious night raids on London.</div>
       </div>
       <div class="map-plate-card">

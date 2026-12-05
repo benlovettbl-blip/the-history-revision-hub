@@ -13,7 +13,7 @@ const SCENE_FX_PRESETS = {
   'jerusalem_mandate_panorama_1920.jpg': { motes: 12 },
   'jewish_immigrants_haifa_1949.jpg': { motes: 10 },
   'cme_l1_b4_unscop_jerusalem_1947.jpg': { motes: 10 },
-  'exodus_ship.jpg': { motes: 10 },
+  'exodus_1947_haifa_gpo.jpg': { motes: 10 },
   'nakba_unrwa_khan_younis_1948.jpg': { motes: 10 },
   'cme_plate_beit_lid_maabara_1950.jpg': { motes: 10 },
   'cme_l3_banner_suez_canal_transit.jpg': { motes: 10 },

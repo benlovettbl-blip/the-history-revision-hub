@@ -226,41 +226,41 @@
         "cme_l2_source_e"
       ],
       "matchImageSubstrings": [
-        "exodus_ship"
+        "exodus_1947_haifa_gpo"
       ],
-      "title": "The Refugee Ship SS Exodus 1947 in Haifa Harbour (18 July 1947)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HAIFA HARBOUR, JULY 1947",
-      "image": "/units/cme_new/assets/exodus_ship.jpg",
+      "title": "The Damaged Refugee Ship SS Exodus 1947 in Haifa Harbour",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • HAIFA HARBOUR, 1947",
+      "image": "/units/cme_new/assets/exodus_1947_haifa_gpo.jpg",
       "audio": "/audio/source_tours/cme_l1_src.mp3",
-      "credit": "Associated Press Photographer, The Damaged Ship Exodus 1947 in Haifa Harbour (18 July 1947) • United States Holocaust Memorial Museum, USHMM 24195 (CDPA s.30(1ZA) Fair Dealing)",
-      "durationSec": 38.5,
+      "credit": "Fritz Cohen, SS Exodus 1947 in Haifa Harbour (catalogued 1952) • Israel Government Press Office, D392-106 (Public Domain, PD-Israel)",
+      "durationSec": 42,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Packed Wooden Decks",
+          "label": "1. Smashed Wooden Decks",
           "startSec": 0,
-          "scale": 2.05,
-          "originX": 62,
-          "originY": 42,
-          "subtitle": "July 1947, inside Haifa harbour. Over four thousand five hundred Holocaust survivors crowd every rail and roof of the battered river steamer Exodus 1947."
+          "scale": 2.15,
+          "originX": 40,
+          "originY": 48,
+          "subtitle": "Moored in Haifa harbour lies the battered river steamer Exodus 1947. Look closely at those splintered white midships decks torn open during its capture at sea."
         },
         {
           "id": "b2",
-          "label": "2. Guarded on the Quayside",
-          "startSec": 12.4,
+          "label": "2. Tall Black Funnel",
+          "startSec": 15.1,
           "scale": 2.05,
-          "originX": 15,
-          "originY": 74,
-          "subtitle": "In the left foreground stands a British soldier in an airborne beret, guarding the concrete dock after Royal Navy warships rammed and boarded the vessel."
+          "originX": 37,
+          "originY": 26,
+          "subtitle": "Beneath that tall black funnel, over four thousand five hundred Holocaust survivors had sailed from France seeking sanctuary in British-ruled Palestine in July 1947."
         },
         {
           "id": "b3",
-          "label": "3. Shipped Back to Germany",
-          "startSec": 25.4,
-          "scale": 1.95,
-          "originX": 42,
-          "originY": 32,
-          "subtitle": "Beneath that tall black funnel, Britain transferred the passengers onto deportation ships bound for British-occupied Germany, devastating London’s moral case before United Nations investigators."
+          "label": "3. Steel Hull and Bow",
+          "startSec": 29.1,
+          "scale": 2,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "Royal Navy warships rammed this iron hull, then deported the passengers back to Germany—shattering Britain’s moral case before United Nations investigators."
         }
       ]
     },
@@ -1014,41 +1014,41 @@
         "cme_l8_source_b"
       ],
       "matchImageSubstrings": [
-        "cme_dawsons_field_1970"
+        "cme_nixon_hussein_dec1970_nara"
       ],
-      "title": "Hijacked Airliners Detonated at Dawson’s Field, Jordan (12 September 1970)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DAWSON’S FIELD, JORDAN, SEPTEMBER 1970",
-      "image": "/images/cme_dawsons_field_1970.jpg",
+      "title": "King Hussein of Jordan Meets President Nixon (8 December 1970)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WHITE HOUSE, DECEMBER 1970",
+      "image": "/images/cme_nixon_hussein_dec1970_nara.jpg",
       "audio": "/audio/source_tours/cme_l7_src.mp3",
-      "credit": "Associated Press Photographer, PFLP Guerrillas Detonating Hijacked Airliners at Dawson’s Field, Jordan (12 September 1970) • AP Photo Archive, 700912089 (CDPA s.30(1ZA) / Archive Record)",
-      "durationSec": 43.4,
+      "credit": "Robert LeRoy Knudsen, White House Photo Office, Meeting in the Oval Office (8 December 1970) • U.S. National Archives, NARA 194338 (Public Domain, PD-USGov)",
+      "durationSec": 42.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Desert Fireball",
+          "label": "1. King Hussein of Jordan",
           "startSec": 0,
           "scale": 2.05,
-          "originX": 39,
-          "originY": 54,
-          "subtitle": "12 September 1970, on a remote desert airstrip in Jordan called Dawson’s Field. Black smoke and shattered fuselage fragments blast skyward from a hijacked airliner."
+          "originX": 20,
+          "originY": 48,
+          "subtitle": "December 1970, inside the White House. On the left sits King Hussein of Jordan, three months after PFLP guerrillas destroyed hijacked jets at Dawson’s Field."
         },
         {
           "id": "b2",
-          "label": "2. Three Western Jets Lined Up",
-          "startSec": 13.7,
-          "scale": 2.15,
-          "originX": 86,
-          "originY": 61,
-          "subtitle": "Look right at the Swissair tail cross beside a second parked jetliner. Radical PFLP fighters evacuated the passengers, then blew up three planes before invited film crews."
+          "label": "2. President Richard Nixon",
+          "startSec": 13.3,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 48,
+          "subtitle": "Opposite him sits US President Richard Nixon, listening closely. During September’s crisis, Washington rushed support to protect Jordan’s pro-Western monarchy against armed defiance and Syrian tank intervention."
         },
         {
           "id": "b3",
-          "label": "3. Trigger for Black September",
-          "startSec": 28.5,
-          "scale": 2.05,
-          "originX": 16,
-          "originY": 62,
-          "subtitle": "While the stunt grabbed headlines worldwide, defying Jordanian authority on its own desert soil convinced King Hussein to unleash tanks against fedayeen camps four days later."
+          "label": "3. Cold War Stakes",
+          "startSec": 27.7,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 28,
+          "subtitle": "This warm welcome reveals the Cold War cost of Dawson’s Field: defying Jordanian rule provoked the bloody Black September crackdown and pushed Amman closer to America."
         }
       ]
     },
@@ -1703,41 +1703,41 @@
         "cme_l12_source_c"
       ],
       "matchImageSubstrings": [
-        "cme_rabin_gaza_1987"
+        "cme_intifada_gaza_dec1987_sharir"
       ],
-      "title": "Defence Minister Yitzhak Rabin Inspecting Patrols in Gaza During the First Intifada (December 1987)",
+      "title": "Israeli Troops and Palestinian Demonstrators in Gaza (21 December 1987)",
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GAZA STRIP, DECEMBER 1987",
-      "image": "/units/cme_new/assets/cme_rabin_gaza_1987.jpg",
+      "image": "/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg",
       "audio": "/audio/source_tours/cme_l11_src_c.mp3",
-      "credit": "Nati Harnik, Defence Minister Yitzhak Rabin in the Gaza Strip During the Outbreak of the First Intifada (December 1987) • Israel Government Press Office, GPO-D11-098 (CDPA s.30(1ZA) Fair Dealing)",
-      "durationSec": 38,
+      "credit": "Efi Sharir, Intifada in Gaza Strip (21 December 1987) • Dan Hadani Collection, National Library of Israel (CC BY 4.0)",
+      "durationSec": 43.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Parka on a Gaza Street",
+          "label": "1. Armed Soldiers Ahead",
           "startSec": 0,
-          "scale": 1.95,
-          "originX": 48,
-          "originY": 44,
-          "subtitle": "December 1987, inside the occupied Gaza Strip. Israeli Defence Minister Yitzhak Rabin strides through town zipped into a heavy winter parka, jaw clenched tightly."
+          "scale": 2,
+          "originX": 76,
+          "originY": 60,
+          "subtitle": "21 December 1987, inside the Gaza Strip. Helmeted Israeli soldiers carrying batons and a plastic riot shield advance down the road during the First Intifada’s opening month."
         },
         {
           "id": "b2",
-          "label": "2. Shuttered Shopfronts",
-          "startSec": 12.2,
-          "scale": 2.05,
-          "originX": 18,
-          "originY": 48,
-          "subtitle": "Look left at the bolted metal shop shutters. During the First Intifada, grassroots Palestinian committees organised commercial strikes, tax boycotts, and daily street demonstrations."
+          "label": "2. Coiled Barbed Wire",
+          "startSec": 14.9,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 54,
+          "subtitle": "Across the tarmac runs a line of coiled barbed wire separating uniformed troops from unarmed young demonstrators, revealing how harshly military rule met civilian protest."
         },
         {
           "id": "b3",
-          "label": "3. Silent Onlookers Behind Barriers",
-          "startSec": 24.5,
+          "label": "3. Flag and Raised Hands",
+          "startSec": 28.7,
           "scale": 2.05,
-          "originX": 85,
-          "originY": 48,
-          "subtitle": "Behind the striped barrier on the right, Palestinian men and a young boy stare back. Tough military policing against unarmed youths damaged Israel’s image abroad."
+          "originX": 54,
+          "originY": 26,
+          "subtitle": "Above the crowd flies a banned Palestinian flag beside raised fingers making victory signs. Televised images like this shifted global opinion and sharpened debate inside Israel."
         }
       ]
     },

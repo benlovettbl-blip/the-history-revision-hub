@@ -21,9 +21,19 @@
           "type": "pair",
           "badge": "Terrace Scene",
           "date": "July 1945",
-          "top": { "kicker": "ON CAMERA", "title": "Three Smiling Victors", "sub": "**Attlee, Truman** & **Stalin** side by side", "tone": "gold" },
+          "top": {
+            "kicker": "ON CAMERA",
+            "title": "Three Smiling Victors",
+            "sub": "**Attlee, Truman** & **Stalin** side by side",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "BEHIND CLOSED DOORS", "title": "Rival Blue-Prints", "sub": "**Capitalist democracy** vs **Communist control**", "tone": "red" }
+          "bottom": {
+            "kicker": "BEHIND CLOSED DOORS",
+            "title": "Rival Blue-Prints",
+            "sub": "**Capitalist democracy** vs **Communist control**",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -33,25 +43,55 @@
           "num": "Two Replaced Three",
           "sub": "Roosevelt died in April and Attlee replaced **Churchill** mid-conference",
           "actions": [
-            { "label": "1 · TRUMAN’S STANCE", "title": "Hardline Anti-Communist", "sub": "Distrusted **Stalin** over Eastern Europe", "tone": "blue" },
-            { "label": "2 · ATOMIC SECRET", "title": "Trinity Test News", "sub": "Tested in **New Mexico** on 16 July 1945", "tone": "red" }
+            {
+              "label": "1 · TRUMAN’S STANCE",
+              "title": "Hardline Anti-Communist",
+              "sub": "Distrusted **Stalin** over Eastern Europe",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · ATOMIC SECRET",
+              "title": "Trinity Test News",
+              "sub": "Tested in **New Mexico** on 16 July 1945",
+              "tone": "red"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "First Rupture",
           "date": "25 April 1945",
-          "top": { "kicker": "TORGAU ON THE ELBE", "title": "Soldiers Embracing", "sub": "One **shared Nazi enemy** almost crushed", "tone": "green" },
+          "top": {
+            "kicker": "TORGAU ON THE ELBE",
+            "title": "Soldiers Embracing",
+            "sub": "One **shared Nazi enemy** almost crushed",
+            "tone": "green"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "ALLIANCE GLUE GONE", "title": "Ideology Returned", "sub": "Free elections clashed with **Soviet security**", "tone": "gold" }
+          "bottom": {
+            "kicker": "ALLIANCE GLUE GONE",
+            "title": "Ideology Returned",
+            "sub": "Free elections clashed with **Soviet security**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Yalta Paper",
           "date": "11 February 1945",
-          "top": { "kicker": "CRIMEA PLEDGES", "title": "Signed Yalta Promises", "sub": "Four zones in **Germany** & a **United Nations**", "tone": "blue" },
+          "top": {
+            "kicker": "CRIMEA PLEDGES",
+            "title": "Signed Yalta Promises",
+            "sub": "Four zones in **Germany** & a **United Nations**",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "BROKEN PROMISE", "title": "Poland Argument", "sub": "Stalin backed **Communist Lublin** rulers", "tone": "red" }
+          "bottom": {
+            "kicker": "BROKEN PROMISE",
+            "title": "Poland Argument",
+            "sub": "Stalin backed **Communist Lublin** rulers",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -61,34 +101,79 @@
           "num": "Bitter Deadlock",
           "sub": "Germany’s four zones agreed—but **reparations** divided them",
           "actions": [
-            { "label": "1 · WESTERN ZONES", "title": "Keep Industry Alive", "sub": "Avoid **1920s German** economic ruin", "tone": "blue" },
-            { "label": "2 · SOVIET ZONE", "title": "Strip Heavy Factories", "sub": "Compensate **27 million** Soviet war dead", "tone": "red" }
+            {
+              "label": "1 · WESTERN ZONES",
+              "title": "Keep Industry Alive",
+              "sub": "Avoid **1920s German** economic ruin",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · SOVIET ZONE",
+              "title": "Strip Heavy Factories",
+              "sub": "Compensate **27 million** Soviet war dead",
+              "tone": "red"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Divided Capital",
           "date": "Summer 1945",
-          "top": { "kicker": "INSIDE SOVIET ZONE", "title": "Four Sectors of Berlin", "sub": "**US, British, French** & **Soviet** sectors", "tone": "gold" },
+          "top": {
+            "kicker": "INSIDE SOVIET ZONE",
+            "title": "Four Sectors of Berlin",
+            "sub": "**US, British, French** & **Soviet** sectors",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "FLASHPOINT READY", "title": "Trapped Western Outpost", "sub": "Sat **100 miles** inside Red Army territory", "tone": "red" }
+          "bottom": {
+            "kicker": "FLASHPOINT READY",
+            "title": "Trapped Western Outpost",
+            "sub": "Sat **100 miles** inside Red Army territory",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Atomic Shock",
           "date": "6 & 9 August 1945",
-          "top": { "kicker": "HIROSHIMA & NAGASAKI", "title": "Nuclear Age Begins", "sub": "**Truman** kept the bomb secret until July", "tone": "red" },
+          "top": {
+            "kicker": "HIROSHIMA & NAGASAKI",
+            "title": "Nuclear Age Begins",
+            "sub": "**Truman** kept the bomb secret until July",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "STALIN’S VERDICT", "title": "Atomic Blackmail", "sub": "Ordered Moscow to build a **Soviet bomb** fast", "tone": "gold" }
+          "bottom": {
+            "kicker": "STALIN’S VERDICT",
+            "title": "Atomic Blackmail",
+            "sub": "Ordered Moscow to build a **Soviet bomb** fast",
+            "tone": "gold"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Forces Splitting Allies",
           "date": "Feb–Aug 1945",
           "rows": [
-            { "kicker": "YALTA PROMISES", "title": "Poland & Free Elections", "sub": "Stalin kept **Red Army** control over Warsaw", "tone": "blue" },
-            { "kicker": "POTSDAM QUARREL", "title": "Germany & Reparations", "sub": "Truman & Stalin clashed on **rebuilding industry**", "tone": "gold" },
-            { "kicker": "ATOM BOMB", "title": "Hiroshima & Secrecy", "sub": "Triggered a secret **nuclear arms race**", "tone": "red" }
+            {
+              "kicker": "YALTA PROMISES",
+              "title": "Poland & Free Elections",
+              "sub": "Stalin kept **Red Army** control over Warsaw",
+              "tone": "blue"
+            },
+            {
+              "kicker": "POTSDAM QUARREL",
+              "title": "Germany & Reparations",
+              "sub": "Truman & Stalin clashed on **rebuilding industry**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ATOM BOMB",
+              "title": "Hiroshima & Secrecy",
+              "sub": "Triggered a secret **nuclear arms race**",
+              "tone": "red"
+            }
           ]
         },
         {
@@ -97,9 +182,30 @@
           "badge": "Historical Verdict",
           "date": "End of 1945",
           "cards": [
-            { "kicker": "IDEOLOGY", "title": "Clash of Systems", "sub": "**Capitalist freedoms** vs **one-party Communism**", "stat": "DEEP ROOT", "tone": "blue" },
-            { "kicker": "DIPLOMACY", "title": "Yalta Turned Cold", "sub": "By Potsdam, allies argued over **borders & coal**", "stat": "TRUST BROKEN", "tone": "gold" },
-            { "kicker": "DETERRENCE", "title": "Atomic Monopoly", "sub": "Hiroshima convinced Stalin the West sought **dominance**", "stat": "RACE STARTED", "tone": "red", "bullets": ["USSR tested its own **A-bomb in 1949**"] }
+            {
+              "kicker": "IDEOLOGY",
+              "title": "Clash of Systems",
+              "sub": "**Capitalist freedoms** vs **one-party Communism**",
+              "stat": "DEEP ROOT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "DIPLOMACY",
+              "title": "Yalta Turned Cold",
+              "sub": "By Potsdam, allies argued over **borders & coal**",
+              "stat": "TRUST BROKEN",
+              "tone": "gold"
+            },
+            {
+              "kicker": "DETERRENCE",
+              "title": "Atomic Monopoly",
+              "sub": "Hiroshima convinced Stalin the West sought **dominance**",
+              "stat": "RACE STARTED",
+              "tone": "red",
+              "bullets": [
+                "USSR tested its own **A-bomb in 1949**"
+              ]
+            }
           ]
         }
       ],
@@ -253,9 +359,24 @@
           "sourceTag": "COMPARISON · FEB–AUG 1945",
           "sourceMeta": "Yalta, Potsdam & Nagasaki compared",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg", "label": "YALTA (FEB)", "sub": "Vague pledges on Poland", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg", "label": "POTSDAM (JUL)", "sub": "Reparations deadlock", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l01_s5_nagasaki_cloud_1945.jpg", "label": "ATOMIC SHOCK", "sub": "Stalin fears nuclear threat", "tone": "red" }
+            {
+              "src": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg",
+              "label": "YALTA (FEB)",
+              "sub": "Vague pledges on Poland",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
+              "label": "POTSDAM (JUL)",
+              "sub": "Reparations deadlock",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l01_s5_nagasaki_cloud_1945.jpg",
+              "label": "ATOMIC SHOCK",
+              "sub": "Stalin fears nuclear threat",
+              "tone": "red"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -347,43 +468,83 @@
         "title": "How Did Stalin Seal an Iron Curtain—and Why Did Tito Break Free?",
         "hookLabel": "Enquiry Hook",
         "hookQuestion": "How did Stalin turn liberated states into obedient satellites—and why couldn’t Moscow control Yugoslavia?",
-        "hookSub": "Press Play to examine Leslie Illingworth’s famous 1946 Daily Mail cartoon as two historians uncover how Moscow sealed Eastern Europe.",
+        "hookSub": "Press Play to inspect a poignant 1949 border photograph of Mödlareuth as two historians uncover how Moscow sealed Eastern Europe.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Daily Mail political cartoon by Leslie Illingworth, 6 March 1946, depicting Winston Churchill peering beneath a heavy steel curtain marked 'No Admittance By Order Joe' (British Newspaper Archive / Public Domain educational mirror).",
-        "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg"
+        "provenance": "Documentary photograph by Otto Donath, July 1949, showing the German village of Mödlareuth (“Little Berlin”) divided across a brook between the Soviet and US occupation zones (Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+        "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg"
       },
       "graphics": [
         {
           "type": "pair",
-          "badge": "Cartoon Wall",
-          "date": "6 March 1946",
-          "top": { "kicker": "LEFT OF THE WALL", "title": "Churchill Peering Under", "sub": "**Daily Mail** drawing within **1 day** of Fulton", "tone": "blue" },
+          "badge": "Divided Village",
+          "date": "July 1949",
+          "top": {
+            "kicker": "LEFT BANK",
+            "title": "Children & Border Guard",
+            "sub": "Watched by **Soviet-zone police** across a narrow brook",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "RIGHT OF THE WALL", "title": "Smoke & Red Hammer", "sub": "Secret Soviet **buffer zone** building fast", "tone": "red" }
+          "bottom": {
+            "kicker": "RIGHT BANK",
+            "title": "‘Border US Zone’ Sign",
+            "sub": "One **German hamlet** sliced between rival blocs",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
-          "badge": "Stalin’s Notice",
-          "date": "March 1946",
-          "top": { "kicker": "NO ADMITTANCE", "title": "‘By Order Joe’", "sub": "Warning sign welded straight onto **iron plate**", "tone": "red" },
+          "badge": "Hardening Line",
+          "date": "1945–1949",
+          "top": {
+            "kicker": "WOODEN SIGNPOST",
+            "title": "‘Grenze Amerikanische Zone’",
+            "sub": "Painted in **English & German** across the stream",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "MOSCOW’S AIM", "title": "Buffer Against Invasion", "sub": "Friendly **Communist states** blocking the West", "tone": "gold" }
+          "bottom": {
+            "kicker": "MOSCOW’S AIM",
+            "title": "Buffer Against Invasion",
+            "sub": "Friendly **Communist states** blocking the West",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Broken Pledge",
           "date": "1945–1947",
-          "top": { "kicker": "YALTA PROMISE", "title": "‘Free Elections’", "sub": "Coalition cabinets promised across **liberated states**", "tone": "green" },
+          "top": {
+            "kicker": "YALTA PROMISE",
+            "title": "‘Free Elections’",
+            "sub": "Coalition cabinets promised across **liberated states**",
+            "tone": "green"
+          },
           "connector": "→",
-          "bottom": { "kicker": "SALAMI TACTICS", "title": "Slice Rival Parties", "sub": "Communists seized **police, radio & courts** first", "tone": "red" }
+          "bottom": {
+            "kicker": "SALAMI TACTICS",
+            "title": "Slice Rival Parties",
+            "sub": "Communists seized **police, radio & courts** first",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Fulton Warning",
           "date": "5 March 1946",
-          "top": { "kicker": "WESTMINSTER COLLEGE", "title": "‘Iron Curtain’ Speech", "sub": "Truman sat behind **Churchill** in Missouri", "tone": "blue" },
+          "top": {
+            "kicker": "WESTMINSTER COLLEGE",
+            "title": "‘Iron Curtain’ Speech",
+            "sub": "Truman sat behind **Churchill** in Missouri",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "SOVIET BACKLASH", "title": "Stalin Called Him Warmonger", "sub": "Accused Churchill of copying **Hitler’s speech**", "tone": "gold" }
+          "bottom": {
+            "kicker": "SOVIET BACKLASH",
+            "title": "Stalin Called Him Warmonger",
+            "sub": "Accused Churchill of copying **Hitler’s speech**",
+            "tone": "gold"
+          }
         },
         {
           "type": "hero_actions",
@@ -393,34 +554,79 @@
           "num": "Prague Coup (1948)",
           "sub": "Klement Gottwald’s **armed militias** forced non-Communists out",
           "actions": [
-            { "label": "1 · RIGGED CRISIS", "title": "Police & Street Marches", "sub": "Twelve democratic ministers resigned; **Stalin** pressured Beneš", "tone": "red" },
-            { "label": "2 · MASARYK DEATH", "title": "Western Alarm Bell", "sub": "Pro-Western minister **Jan Masaryk** fell to his death", "tone": "gold" }
+            {
+              "label": "1 · RIGGED CRISIS",
+              "title": "Police & Street Marches",
+              "sub": "Twelve democratic ministers resigned; **Stalin** pressured Beneš",
+              "tone": "red"
+            },
+            {
+              "label": "2 · MASARYK DEATH",
+              "title": "Western Alarm Bell",
+              "sub": "Pro-Western minister **Jan Masaryk** fell to his death",
+              "tone": "gold"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Single-Party Press",
           "date": "1946–1948",
-          "top": { "kicker": "SATELLITE CONTROL", "title": "Propaganda & Secret Police", "sub": "Stalin posters & single-slate **rigged ballots**", "tone": "red" },
+          "top": {
+            "kicker": "SATELLITE CONTROL",
+            "title": "Propaganda & Secret Police",
+            "sub": "Stalin posters & single-slate **rigged ballots**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "EIGHT COUNTRIES LOCKED", "title": "Soviet Buffer Complete", "sub": "Poland, Hungary, Romania, Bulgaria & **Czechoslovakia**", "tone": "gold" }
+          "bottom": {
+            "kicker": "EIGHT COUNTRIES LOCKED",
+            "title": "Soviet Buffer Complete",
+            "sub": "Poland, Hungary, Romania, Bulgaria & **Czechoslovakia**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "One Rebel",
           "date": "June 1948",
-          "top": { "kicker": "PARTISAN INDEPENDENCE", "title": "Tito Freed Yugoslavia", "sub": "Beat **Nazi occupiers** without Soviet tank armies", "tone": "green" },
+          "top": {
+            "kicker": "PARTISAN INDEPENDENCE",
+            "title": "Tito Freed Yugoslavia",
+            "sub": "Beat **Nazi occupiers** without Soviet tank armies",
+            "tone": "green"
+          },
           "connector": "→",
-          "bottom": { "kicker": "TITO–STALIN SPLIT", "title": "Expelled From Cominform", "sub": "Yugoslavia stayed **Communist**—but took US aid", "tone": "blue" }
+          "bottom": {
+            "kicker": "TITO–STALIN SPLIT",
+            "title": "Expelled From Cominform",
+            "sub": "Yugoslavia stayed **Communist**—but took US aid",
+            "tone": "blue"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Steps Behind the Curtain",
           "date": "1945–1948",
           "rows": [
-            { "kicker": "STEP 1 · RIGGING", "title": "Poland & Salami Tactics", "sub": "Banned **peasant parties** & stuffed ballot boxes", "tone": "blue" },
-            { "kicker": "STEP 2 · FORCE", "title": "1948 Prague Coup", "sub": "Crushed **democratic bridge** in Czechoslovakia", "tone": "red" },
-            { "kicker": "EXCEPTION · 1948", "title": "Tito’s Yugoslavia Split", "sub": "Armed **partisans** defied Soviet rule", "tone": "green" }
+            {
+              "kicker": "STEP 1 · RIGGING",
+              "title": "Poland & Salami Tactics",
+              "sub": "Banned **peasant parties** & stuffed ballot boxes",
+              "tone": "blue"
+            },
+            {
+              "kicker": "STEP 2 · FORCE",
+              "title": "1948 Prague Coup",
+              "sub": "Crushed **democratic bridge** in Czechoslovakia",
+              "tone": "red"
+            },
+            {
+              "kicker": "EXCEPTION · 1948",
+              "title": "Tito’s Yugoslavia Split",
+              "sub": "Armed **partisans** defied Soviet rule",
+              "tone": "green"
+            }
           ]
         },
         {
@@ -429,23 +635,41 @@
           "badge": "Historical Verdict",
           "date": "Summer 1948",
           "cards": [
-            { "kicker": "STALIN’S BUFFER", "title": "Fear of Future Invasion", "sub": "Turned Eastern Europe into an **obedient shield**", "stat": "IRON CURTAIN", "tone": "red" },
-            { "kicker": "WESTERN PANIC", "title": "Prague Changed Minds", "sub": "US Congress rushed to pass **Marshall Plan** bills", "stat": "CONTAINMENT", "tone": "blue" },
-            { "kicker": "YUGOSLAV CRACK", "title": "Limits of Soviet Reach", "sub": "**Tito** proved Moscow could not hold nations it did not liberate", "stat": "1948 SPLIT", "tone": "green" }
+            {
+              "kicker": "STALIN’S BUFFER",
+              "title": "Fear of Future Invasion",
+              "sub": "Turned Eastern Europe into an **obedient shield**",
+              "stat": "IRON CURTAIN",
+              "tone": "red"
+            },
+            {
+              "kicker": "WESTERN PANIC",
+              "title": "Prague Changed Minds",
+              "sub": "US Congress rushed to pass **Marshall Plan** bills",
+              "stat": "CONTAINMENT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "YUGOSLAV CRACK",
+              "title": "Limits of Soviet Reach",
+              "sub": "**Tito** proved Moscow could not hold nations it did not liberate",
+              "stat": "1948 SPLIT",
+              "tone": "green"
+            }
           ]
         }
       ],
       "beats": [
         {
           "id": "b0",
-          "label": "0. Peering Beneath Iron",
+          "label": "0. A Village Split in Two",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-          "caption": "Leslie Illingworth’s Daily Mail cartoon, 6 March 1946: Winston Churchill lifts an iron barrier across Europe.",
-          "sourceTag": "DAILY MAIL CARTOON · 1946",
-          "sourceMeta": "Leslie Illingworth · 6 March 1946",
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "caption": "Mödlareuth (“Little Berlin”), July 1949: a wooden US-zone border sign cuts across one rural German village.",
+          "sourceTag": "ZONAL BORDER · JULY 1949",
+          "sourceMeta": "Otto Donath / Bundesarchiv",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
@@ -453,26 +677,26 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.65,
-          "text": "Look closely at this 1946 British cartoon. Churchill crouches to peer beneath an iron wall—while factories belch smoke behind it. How did Stalin build that barrier?"
+          "text": "Germany, July 1949: one tiny village stream separates neighbours into two rival worlds. How did Stalin seal Eastern Europe behind an Iron Curtain?"
         },
         {
           "id": "b1",
-          "label": "1. By Order Joe",
+          "label": "1. The Wooden Border Sign",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-          "caption": "Close detail on the welded sign reading 'No Admittance By Order Joe' over eastern Europe.",
-          "sourceTag": "CLOSE EYE · WARNING SIGN",
-          "sourceMeta": "Iron Curtain steel barrier detail",
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "caption": "Close detail on the wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” in Mödlareuth.",
+          "sourceTag": "CLOSE EYE · BORDER SIGN",
+          "sourceMeta": "Inner-German border detail",
           "graphicIdx": 1,
           "scale": 1.62,
-          "originX": 56,
-          "originY": 52,
+          "originX": 76,
+          "originY": 38,
           "isPullBack": false,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto that steel plate: ‘No Admittance, By Order Joe’. <short pause> After two German invasions in thirty years, Stalin wanted a belt of obedient Communist buffer states stretching across Eastern Europe—regardless of Yalta promises."
+          "text": "Zoom onto that hand-painted wooden sign: Border US Zone. <short pause> After two German invasions in thirty years, Stalin demanded a belt of obedient Communist buffer states across Eastern Europe—regardless of Yalta promises."
         },
         {
           "id": "b2",
@@ -586,9 +810,24 @@
           "sourceTag": "COMPARISON · 1946–1948",
           "sourceMeta": "Iron Curtain mechanisms compared",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg", "label": "FULTON 1946", "sub": "Churchill sounds the alarm", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l02_b3_gottwald_prague_1948.jpg", "label": "PRAGUE 1948", "sub": "Armed Communist coup", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l02_s2_soviet_election_poster_1946.jpg", "label": "SATELLITES", "sub": "Police & rigged ballots", "tone": "gold" }
+            {
+              "src": "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg",
+              "label": "FULTON 1946",
+              "sub": "Churchill sounds the alarm",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l02_b3_gottwald_prague_1948.jpg",
+              "label": "PRAGUE 1948",
+              "sub": "Armed Communist coup",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l02_s2_soviet_election_poster_1946.jpg",
+              "label": "SATELLITES",
+              "sub": "Police & rigged ballots",
+              "tone": "gold"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -606,8 +845,8 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-          "caption": "Full view of Illingworth's Daily Mail cartoon showing Europe divided behind the Iron Curtain.",
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "caption": "Full frame of Mödlareuth in July 1949: children and a border guard facing a lone neighbour metres away.",
           "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
           "sourceMeta": "Europe split East and West · 1948",
           "graphicIdx": 8,
@@ -617,7 +856,7 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back across Illingworth’s entire drawing. Notice the contrast between open farmland on the left and grey chimneys behind the iron barrier. <short pause> Stalin secured his western buffer, yet frightened Washington into permanent European involvement."
+          "text": "Pull back across the entire village scene. Barefoot children and a uniformed guard face one lone neighbour across a brook. <short pause> Stalin secured his western buffer, yet frightened Washington into permanent European involvement."
         },
         {
           "id": "b9",
@@ -625,7 +864,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
           "caption": "The 1948 Prague coup pushed the US Congress into passing huge economic aid for Western Europe.",
           "sourceTag": "1948 TURNING POINT",
           "sourceMeta": "Buffer zone vs US Marshall Aid",
@@ -691,41 +930,91 @@
           "type": "pair",
           "badge": "Senate Battle",
           "date": "April 1947",
-          "top": { "kicker": "$400 MILLION BILL", "title": "Truman & Vandenberg", "sub": "Replacing exhausted **Britain** in Greece & Turkey", "tone": "blue" },
+          "top": {
+            "kicker": "$400 MILLION BILL",
+            "title": "Truman & Vandenberg",
+            "sub": "Replacing exhausted **Britain** in Greece & Turkey",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "NEW US POLICY", "title": "End of Isolationism", "sub": "Free peoples promised **money & arms**", "tone": "gold" }
+          "bottom": {
+            "kicker": "NEW US POLICY",
+            "title": "End of Isolationism",
+            "sub": "Free peoples promised **money & arms**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Stamp of Approval",
           "date": "Spring 1947",
-          "top": { "kicker": "‘O.K. U.S. SENATE’", "title": "Bipartisan Containment", "sub": "Both US parties backed **anti-Communist aid**", "tone": "green" },
+          "top": {
+            "kicker": "‘O.K. U.S. SENATE’",
+            "title": "Bipartisan Containment",
+            "sub": "Both US parties backed **anti-Communist aid**",
+            "tone": "green"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "CRITIC IGNORED", "title": "Wallace Left Behind", "sub": "Cooperation gave way to **Truman’s Doctrine**", "tone": "red" }
+          "bottom": {
+            "kicker": "CRITIC IGNORED",
+            "title": "Wallace Left Behind",
+            "sub": "Cooperation gave way to **Truman’s Doctrine**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Warning Telegram",
           "date": "12 March 1947",
-          "top": { "kicker": "KENNAN’S TELEGRAM", "title": "Contain Soviet Spread", "sub": "Address to **Joint Congress** inside House Document 171", "tone": "blue" },
+          "top": {
+            "kicker": "KENNAN’S TELEGRAM",
+            "title": "Contain Soviet Spread",
+            "sub": "Address to **Joint Congress** inside House Document 171",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "GREEK CIVIL WAR", "title": "Hold the Mediterranean", "sub": "Prevent Communist victory in **Athens & Ankara**", "tone": "gold" }
+          "bottom": {
+            "kicker": "GREEK CIVIL WAR",
+            "title": "Hold the Mediterranean",
+            "sub": "Prevent Communist victory in **Athens & Ankara**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Congress Chamber",
           "date": "March 1947",
-          "top": { "kicker": "TWO WAYS OF LIFE", "title": "Truman’s Stark Choice", "sub": "Democratic liberty vs **totalitarian coercion**", "tone": "gold" },
+          "top": {
+            "kicker": "TWO WAYS OF LIFE",
+            "title": "Truman’s Stark Choice",
+            "sub": "Democratic liberty vs **totalitarian coercion**",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "CONTAINMENT BORN", "title": "Global Commitment", "sub": "Check Soviet growth **without direct war**", "tone": "blue" }
+          "bottom": {
+            "kicker": "CONTAINMENT BORN",
+            "title": "Global Commitment",
+            "sub": "Check Soviet growth **without direct war**",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Economic Crisis",
           "date": "Winter 1946–47",
-          "top": { "kicker": "SHATTERED CITIES", "title": "Hunger & Fuel Shortages", "sub": "Bombed **German & French** streets near collapse", "tone": "red" },
+          "top": {
+            "kicker": "SHATTERED CITIES",
+            "title": "Hunger & Fuel Shortages",
+            "sub": "Bombed **German & French** streets near collapse",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "FEAR OF COMMUNISM", "title": "Poverty Bred Radicals", "sub": "George Marshall feared **voters turning Red**", "tone": "gold" }
+          "bottom": {
+            "kicker": "FEAR OF COMMUNISM",
+            "title": "Poverty Bred Radicals",
+            "sub": "George Marshall feared **voters turning Red**",
+            "tone": "gold"
+          }
         },
         {
           "type": "hero_actions",
@@ -735,26 +1024,61 @@
           "num": "$13.3 Billion",
           "sub": "Machinery, grain, tractors & **trade exports** poured west",
           "actions": [
-            { "label": "1 · WESTERN RECOVERY", "title": "Factories Rebuilt Fast", "sub": "Cut **Communist party votes** in France & Italy", "tone": "green" },
-            { "label": "2 · MOSCOW’S ANGER", "title": "‘Dollar Imperialism’", "sub": "Stalin banned **Poland & Czechs** from joining", "tone": "red" }
+            {
+              "label": "1 · WESTERN RECOVERY",
+              "title": "Factories Rebuilt Fast",
+              "sub": "Cut **Communist party votes** in France & Italy",
+              "tone": "green"
+            },
+            {
+              "label": "2 · MOSCOW’S ANGER",
+              "title": "‘Dollar Imperialism’",
+              "sub": "Stalin banned **Poland & Czechs** from joining",
+              "tone": "red"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Building With Aid",
           "date": "1948–1949",
-          "top": { "kicker": "WEST BERLIN SIGN", "title": "Marshall-Plan-Hilfe", "sub": "Paid for **electricity, steel & rubble clearance**", "tone": "blue" },
+          "top": {
+            "kicker": "WEST BERLIN SIGN",
+            "title": "Marshall-Plan-Hilfe",
+            "sub": "Paid for **electricity, steel & rubble clearance**",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "STALIN’S COUNTERS", "title": "Cominform & Comecon", "sub": "Political control (1947) & **Eastern trade bloc** (1949)", "tone": "red" }
+          "bottom": {
+            "kicker": "STALIN’S COUNTERS",
+            "title": "Cominform & Comecon",
+            "sub": "Political control (1947) & **Eastern trade bloc** (1949)",
+            "tone": "red"
+          }
         },
         {
           "type": "strip3",
           "badge": "Dollars vs Counter-Blocs",
           "date": "1947–1949",
           "rows": [
-            { "kicker": "TRUMAN DOCTRINE", "title": "$400m to Greece & Turkey", "sub": "1947 military & economic pledge of **containment**", "tone": "blue" },
-            { "kicker": "MARSHALL PLAN", "title": "$13.3bn Western Aid", "sub": "Revived **16 European economies** & US exports", "tone": "green" },
-            { "kicker": "STALIN’S BLOCS", "title": "Cominform & Comecon", "sub": "Banned Marshall Aid & tied **Eastern trade** to Moscow", "tone": "red" }
+            {
+              "kicker": "TRUMAN DOCTRINE",
+              "title": "$400m to Greece & Turkey",
+              "sub": "1947 military & economic pledge of **containment**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "MARSHALL PLAN",
+              "title": "$13.3bn Western Aid",
+              "sub": "Revived **16 European economies** & US exports",
+              "tone": "green"
+            },
+            {
+              "kicker": "STALIN’S BLOCS",
+              "title": "Cominform & Comecon",
+              "sub": "Banned Marshall Aid & tied **Eastern trade** to Moscow",
+              "tone": "red"
+            }
           ]
         },
         {
@@ -763,9 +1087,27 @@
           "badge": "Historical Verdict",
           "date": "1949",
           "cards": [
-            { "kicker": "CONTAINMENT", "title": "America Stayed in Europe", "sub": "Truman broke with **1920s isolationism** for good", "stat": "PERMANENT SHIFT", "tone": "blue" },
-            { "kicker": "ECONOMICS", "title": "Two Rival Markets", "sub": "West grew booming **capitalist trade**; East stayed controlled", "stat": "$13.3BN IMPACT", "tone": "green" },
-            { "kicker": "BLOC DIVISION", "title": "Hardened Suspicion", "sub": "**Cominform (1947)** & **Comecon (1949)** sealed East–West splits", "stat": "TWO CAMPS", "tone": "red" }
+            {
+              "kicker": "CONTAINMENT",
+              "title": "America Stayed in Europe",
+              "sub": "Truman broke with **1920s isolationism** for good",
+              "stat": "PERMANENT SHIFT",
+              "tone": "blue"
+            },
+            {
+              "kicker": "ECONOMICS",
+              "title": "Two Rival Markets",
+              "sub": "West grew booming **capitalist trade**; East stayed controlled",
+              "stat": "$13.3BN IMPACT",
+              "tone": "green"
+            },
+            {
+              "kicker": "BLOC DIVISION",
+              "title": "Hardened Suspicion",
+              "sub": "**Cominform (1947)** & **Comecon (1949)** sealed East–West splits",
+              "stat": "TWO CAMPS",
+              "tone": "red"
+            }
           ]
         }
       ],
@@ -919,9 +1261,24 @@
           "sourceTag": "COMPARISON · 1947–1949",
           "sourceMeta": "Containment & Stalin’s counter-blocs",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l03_banner_truman_congress_1947.jpg", "label": "CONGRESS 1947", "sub": "Truman vows containment", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg", "label": "MARSHALL AID", "sub": "$13.3bn rebuilds West", "tone": "green" },
-            { "src": "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg", "label": "BERLIN WORK", "sub": "Stalin launches Cominform", "tone": "red" }
+            {
+              "src": "/images/aqa_cold_war/l03_banner_truman_congress_1947.jpg",
+              "label": "CONGRESS 1947",
+              "sub": "Truman vows containment",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
+              "label": "MARSHALL AID",
+              "sub": "$13.3bn rebuilds West",
+              "tone": "green"
+            },
+            {
+              "src": "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
+              "label": "BERLIN WORK",
+              "sub": "Stalin launches Cominform",
+              "tone": "red"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -1023,25 +1380,55 @@
           "type": "pair",
           "badge": "Tempelhof Sky",
           "date": "June 1948–May 1949",
-          "top": { "kicker": "EVERY 90 SECONDS", "title": "Roaring Skymasters", "sub": "**US, British & French** aircrews flew through fog", "tone": "blue" },
+          "top": {
+            "kicker": "EVERY 90 SECONDS",
+            "title": "Roaring Skymasters",
+            "sub": "**US, British & French** aircrews flew through fog",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "LEGAL AIR CORRIDORS", "title": "Stalin’s Trap Backfired", "sub": "To stop flights meant firing the **first war shot**", "tone": "gold" }
+          "bottom": {
+            "kicker": "LEGAL AIR CORRIDORS",
+            "title": "Stalin’s Trap Backfired",
+            "sub": "To stop flights meant firing the **first war shot**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Watching From Rubble",
           "date": "Summer 1948",
-          "top": { "kicker": "WEST BERLINERS", "title": "Refused Soviet Rations", "sub": "**2.1 million** civilians endured cold & rationing", "tone": "green" },
+          "top": {
+            "kicker": "WEST BERLINERS",
+            "title": "Refused Soviet Rations",
+            "sub": "**2.1 million** civilians endured cold & rationing",
+            "tone": "green"
+          },
           "connector": "→",
-          "bottom": { "kicker": "HEARTS WON", "title": "Allies Became Protectors", "sub": "Former German enemies stood beside **Truman & Britain**", "tone": "blue" }
+          "bottom": {
+            "kicker": "HEARTS WON",
+            "title": "Allies Became Protectors",
+            "sub": "Former German enemies stood beside **Truman & Britain**",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Currency Trigger",
           "date": "June 1948",
-          "top": { "kicker": "BIZONIA & TRIZONIA", "title": "New Deutschmark Launched", "sub": "Ended worthless **Reichsmark** hoarding overnight", "tone": "gold" },
+          "top": {
+            "kicker": "BIZONIA & TRIZONIA",
+            "title": "New Deutschmark Launched",
+            "sub": "Ended worthless **Reichsmark** hoarding overnight",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "24 JUNE 1948", "title": "Stalin Shut Every Link", "sub": "Cut **roads, rails, canals** & Soviet electricity", "tone": "red" }
+          "bottom": {
+            "kicker": "24 JUNE 1948",
+            "title": "Stalin Shut Every Link",
+            "sub": "Cut **roads, rails, canals** & Soviet electricity",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -1051,42 +1438,97 @@
           "num": "277,569 Flights",
           "sub": "Delivered **2.3 million tons** of coal, flour & power parts",
           "actions": [
-            { "label": "1 · COAL PRIORITY", "title": "Heaters & Power Stations", "sub": "Coal took **two-thirds** of every cargo hold", "tone": "gold" },
-            { "label": "2 · B-29 DETERRENCE", "title": "Bombers Sent to Britain", "sub": "Truman signalled atomic readiness **without war**", "tone": "red" }
+            {
+              "label": "1 · COAL PRIORITY",
+              "title": "Heaters & Power Stations",
+              "sub": "Coal took **two-thirds** of every cargo hold",
+              "tone": "gold"
+            },
+            {
+              "label": "2 · B-29 DETERRENCE",
+              "title": "Bombers Sent to Britain",
+              "sub": "Truman signalled atomic readiness **without war**",
+              "tone": "red"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Candy Bomber",
           "date": "1948–1949",
-          "top": { "kicker": "GAIL HALVORSEN", "title": "Handkerchief Parachutes", "sub": "Dropped **chocolate & gum** to children by fences", "tone": "blue" },
+          "top": {
+            "kicker": "GAIL HALVORSEN",
+            "title": "Handkerchief Parachutes",
+            "sub": "Dropped **chocolate & gum** to children by fences",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "PROPAGANDA TRIUMPH", "title": "West Exposed Moscow", "sub": "Soviet bullying lost **global sympathy**", "tone": "green" }
+          "bottom": {
+            "kicker": "PROPAGANDA TRIUMPH",
+            "title": "West Exposed Moscow",
+            "sub": "Soviet bullying lost **global sympathy**",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Two Germanys",
           "date": "May & Oct 1949",
-          "top": { "kicker": "MAY 1949 (WEST)", "title": "Federal Republic (FRG)", "sub": "Democratic capital at **Bonn** under Adenauer", "tone": "blue" },
+          "top": {
+            "kicker": "MAY 1949 (WEST)",
+            "title": "Federal Republic (FRG)",
+            "sub": "Democratic capital at **Bonn** under Adenauer",
+            "tone": "blue"
+          },
           "connector": "+",
-          "bottom": { "kicker": "OCT 1949 (EAST)", "title": "German Democratic Republic", "sub": "Stalin backed **GDR** Communist state in East Berlin", "tone": "red" }
+          "bottom": {
+            "kicker": "OCT 1949 (EAST)",
+            "title": "German Democratic Republic",
+            "sub": "Stalin backed **GDR** Communist state in East Berlin",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Military Shield",
           "date": "4 April 1949",
-          "top": { "kicker": "12 FOUNDING STATES", "title": "NATO Signed in Washington", "sub": "US, Canada, Britain, France & **eight allies**", "tone": "blue" },
+          "top": {
+            "kicker": "12 FOUNDING STATES",
+            "title": "NATO Signed in Washington",
+            "sub": "US, Canada, Britain, France & **eight allies**",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "ARTICLE 5", "title": "Collective Defence", "sub": "Attack on **one** treated as attack on **all**", "tone": "gold" }
+          "bottom": {
+            "kicker": "ARTICLE 5",
+            "title": "Collective Defence",
+            "sub": "Attack on **one** treated as attack on **all**",
+            "tone": "gold"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Outcomes of the Siege",
           "date": "1948–1949",
           "rows": [
-            { "kicker": "MILITARY", "title": "Air Corridors Beat Siege", "sub": "**277,569 flights** forced Stalin to lift blockade May 1949", "tone": "blue" },
-            { "kicker": "POLITICAL", "title": "Two German States Born", "sub": "Capitalist **FRG** & Communist **GDR** locked Europe", "tone": "gold" },
-            { "kicker": "ALLIANCE", "title": "NATO Pact Formed (1949)", "sub": "Permanent **peacetime US military shield** in Europe", "tone": "red" }
+            {
+              "kicker": "MILITARY",
+              "title": "Air Corridors Beat Siege",
+              "sub": "**277,569 flights** forced Stalin to lift blockade May 1949",
+              "tone": "blue"
+            },
+            {
+              "kicker": "POLITICAL",
+              "title": "Two German States Born",
+              "sub": "Capitalist **FRG** & Communist **GDR** locked Europe",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ALLIANCE",
+              "title": "NATO Pact Formed (1949)",
+              "sub": "Permanent **peacetime US military shield** in Europe",
+              "tone": "red"
+            }
           ]
         },
         {
@@ -1095,9 +1537,27 @@
           "badge": "Historical Verdict",
           "date": "1949",
           "cards": [
-            { "kicker": "CONTAINMENT TEST", "title": "Faced Down Without Shots", "sub": "**B-29s** & cargo planes beat Moscow peacefully", "stat": "FIRST SHOWDOWN", "tone": "blue" },
-            { "kicker": "GERMANY SPLIT", "title": "Permanent Partition", "sub": "No peace treaty; two **rival Germanys** till 1990", "stat": "FRG vs GDR", "tone": "gold" },
-            { "kicker": "ARMED PEACE", "title": "NATO Escalation", "sub": "Economic Cold War turned into a **military alliance**", "stat": "APRIL 1949", "tone": "red" }
+            {
+              "kicker": "CONTAINMENT TEST",
+              "title": "Faced Down Without Shots",
+              "sub": "**B-29s** & cargo planes beat Moscow peacefully",
+              "stat": "FIRST SHOWDOWN",
+              "tone": "blue"
+            },
+            {
+              "kicker": "GERMANY SPLIT",
+              "title": "Permanent Partition",
+              "sub": "No peace treaty; two **rival Germanys** till 1990",
+              "stat": "FRG vs GDR",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ARMED PEACE",
+              "title": "NATO Escalation",
+              "sub": "Economic Cold War turned into a **military alliance**",
+              "stat": "APRIL 1949",
+              "tone": "red"
+            }
           ]
         }
       ],
@@ -1252,9 +1712,24 @@
           "sourceTag": "COMPARISON · 1948–1949",
           "sourceMeta": "Airlift, East Germany & NATO compared",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg", "label": "AIRLIFT", "sub": "277k flights feed city", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg", "label": "TWO STATES", "sub": "FRG & GDR partition", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg", "label": "NATO PACT", "sub": "Article 5 defence shield", "tone": "red" }
+            {
+              "src": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+              "label": "AIRLIFT",
+              "sub": "277k flights feed city",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
+              "label": "TWO STATES",
+              "sub": "FRG & GDR partition",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
+              "label": "NATO PACT",
+              "sub": "Article 5 defence shield",
+              "tone": "red"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -1356,33 +1831,73 @@
           "type": "pair",
           "badge": "Tiananmen 1949",
           "date": "1 October 1949",
-          "top": { "kicker": "CHINESE CIVIL WAR", "title": "People’s Republic Founded", "sub": "**Mao Zedong** swept Nationalist forces to Taiwan", "tone": "red" },
+          "top": {
+            "kicker": "CHINESE CIVIL WAR",
+            "title": "People’s Republic Founded",
+            "sub": "**Mao Zedong** swept Nationalist forces to Taiwan",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "SHOCK IN WASHINGTON", "title": "Quarter of Humanity", "sub": "**540 million** more people inside Communist rule", "tone": "gold" }
+          "bottom": {
+            "kicker": "SHOCK IN WASHINGTON",
+            "title": "Quarter of Humanity",
+            "sub": "**540 million** more people inside Communist rule",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Beijing Shock",
           "date": "Oct 1949",
-          "top": { "kicker": "CONTAINMENT TESTED", "title": "US Allies Alarmed", "sub": "Weeks after Moscow tested its **first A-bomb**", "tone": "red" },
+          "top": {
+            "kicker": "CONTAINMENT TESTED",
+            "title": "US Allies Alarmed",
+            "sub": "Weeks after Moscow tested its **first A-bomb**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "CONTAINMENT EXPANDS", "title": "Asia Added to Europe", "sub": "Washington feared a global **Communist sweep**", "tone": "blue" }
+          "bottom": {
+            "kicker": "CONTAINMENT EXPANDS",
+            "title": "Asia Added to Europe",
+            "sub": "Washington feared a global **Communist sweep**",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Moscow Pact",
           "date": "14 February 1950",
-          "top": { "kicker": "MAO MEETS STALIN", "title": "Sino-Soviet Treaty", "sub": "$300m Soviet loan & **mutual defence** pledge", "tone": "red" },
+          "top": {
+            "kicker": "MAO MEETS STALIN",
+            "title": "Sino-Soviet Treaty",
+            "sub": "$300m Soviet loan & **mutual defence** pledge",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "EAST–WEST PANIC", "title": "Monolith Myth", "sub": "West feared **Moscow & Beijing** acted as one", "tone": "gold" }
+          "bottom": {
+            "kicker": "EAST–WEST PANIC",
+            "title": "Monolith Myth",
+            "sub": "West feared **Moscow & Beijing** acted as one",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "NSC-68",
           "date": "April 1950",
-          "top": { "kicker": "TOP SECRET REPORT", "title": "NSC-68 Strategy", "sub": "Urged **triple defence spending** & global containment", "tone": "blue" },
+          "top": {
+            "kicker": "TOP SECRET REPORT",
+            "title": "NSC-68 Strategy",
+            "sub": "Urged **triple defence spending** & global containment",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "KOREA TRIGGERED IT", "title": "Budgets Skyrocketed", "sub": "June 1950 attack turned **blueprint into action**", "tone": "red" }
+          "bottom": {
+            "kicker": "KOREA TRIGGERED IT",
+            "title": "Budgets Skyrocketed",
+            "sub": "June 1950 attack turned **blueprint into action**",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -1392,34 +1907,79 @@
           "num": "Inchon Turning Tide",
           "sub": "Kim Il Sung’s armies overran Seoul before **UN troops** struck back",
           "actions": [
-            { "label": "1 · UN COALITION", "title": "Soviet Boycott Backfired", "sub": "USSR boycotted Security Council, letting **UN act**", "tone": "blue" },
-            { "label": "2 · INCHON GAMBLE", "title": "MacArthur Rolled North", "sub": "Crossed the **38th Parallel** toward China’s border", "tone": "gold" }
+            {
+              "label": "1 · UN COALITION",
+              "title": "Soviet Boycott Backfired",
+              "sub": "USSR boycotted Security Council, letting **UN act**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · INCHON GAMBLE",
+              "title": "MacArthur Rolled North",
+              "sub": "Crossed the **38th Parallel** toward China’s border",
+              "tone": "gold"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Human Cost",
           "date": "Nov 1950–1951",
-          "top": { "kicker": "300,000 CHINESE TROOPS", "title": "China Entered Across Yalu", "sub": "Drove **UN & US columns** south through freezing snow", "tone": "red" },
+          "top": {
+            "kicker": "300,000 CHINESE TROOPS",
+            "title": "China Entered Across Yalu",
+            "sub": "Drove **UN & US columns** south through freezing snow",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "MILLIONS DISPLACED", "title": "Civilian Suffering", "sub": "**2–3 million Koreans** killed; cities flattened", "tone": "gold" }
+          "bottom": {
+            "kicker": "MILLIONS DISPLACED",
+            "title": "Civilian Suffering",
+            "sub": "**2–3 million Koreans** killed; cities flattened",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Stalemate Signed",
           "date": "27 July 1953",
-          "top": { "kicker": "TRUMAN SACKED MACARTHUR", "title": "Limited War Held", "sub": "Rejected **atomic bombing** inside China", "tone": "blue" },
+          "top": {
+            "kicker": "TRUMAN SACKED MACARTHUR",
+            "title": "Limited War Held",
+            "sub": "Rejected **atomic bombing** inside China",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "PANMUNJOM TRUCE", "title": "Frozen Border Restored", "sub": "DMZ drawn near the **38th Parallel**", "tone": "green" }
+          "bottom": {
+            "kicker": "PANMUNJOM TRUCE",
+            "title": "Frozen Border Restored",
+            "sub": "DMZ drawn near the **38th Parallel**",
+            "tone": "green"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Asian Turning Points",
           "date": "1949–1953",
           "rows": [
-            { "kicker": "BEIJING 1949–50", "title": "Mao & Sino-Soviet Pact", "sub": "Extended Communism across **China’s landmass**", "tone": "red" },
-            { "kicker": "KOREA 1950–51", "title": "UN Intervention & China", "sub": "Hot proxy war fought along the **38th Parallel**", "tone": "blue" },
-            { "kicker": "IMPACT TO 1953", "title": "Triple US Defence Budget", "sub": "**NSC-68** locked global containment in place", "tone": "gold" }
+            {
+              "kicker": "BEIJING 1949–50",
+              "title": "Mao & Sino-Soviet Pact",
+              "sub": "Extended Communism across **China’s landmass**",
+              "tone": "red"
+            },
+            {
+              "kicker": "KOREA 1950–51",
+              "title": "UN Intervention & China",
+              "sub": "Hot proxy war fought along the **38th Parallel**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "IMPACT TO 1953",
+              "title": "Triple US Defence Budget",
+              "sub": "**NSC-68** locked global containment in place",
+              "tone": "gold"
+            }
           ]
         },
         {
@@ -1428,9 +1988,27 @@
           "badge": "Historical Verdict",
           "date": "1953",
           "cards": [
-            { "kicker": "GLOBAL SCOPE", "title": "Cold War Left Europe", "sub": "Containment now bound **East Asia & Taiwan**", "stat": "ASIA ESCALATION", "tone": "blue" },
-            { "kicker": "LIMITED WAR", "title": "Truman Halted Escalation", "sub": "Firing MacArthur kept **atomic weapons** holstered", "stat": "NO WW3", "tone": "green" },
-            { "kicker": "COSTLY STALEMATE", "title": "Border Back Where It Began", "sub": "Two **armed Koreas** remained deeply hostile", "stat": "JULY 1953", "tone": "red" }
+            {
+              "kicker": "GLOBAL SCOPE",
+              "title": "Cold War Left Europe",
+              "sub": "Containment now bound **East Asia & Taiwan**",
+              "stat": "ASIA ESCALATION",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LIMITED WAR",
+              "title": "Truman Halted Escalation",
+              "sub": "Firing MacArthur kept **atomic weapons** holstered",
+              "stat": "NO WW3",
+              "tone": "green"
+            },
+            {
+              "kicker": "COSTLY STALEMATE",
+              "title": "Border Back Where It Began",
+              "sub": "Two **armed Koreas** remained deeply hostile",
+              "stat": "JULY 1953",
+              "tone": "red"
+            }
           ]
         }
       ],
@@ -1584,9 +2162,24 @@
           "sourceTag": "COMPARISON · 1950–1953",
           "sourceMeta": "Sino-Soviet Pact, Inchon & Armistice",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l05_b2_sino_soviet_mao_stalin.jpg", "label": "MOSCOW 1950", "sub": "Sino-Soviet Treaty signed", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l05_s1_macarthur_inchon_1950.jpg", "label": "INCHON 1950", "sub": "UN forces push north", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l05_b5_panmunjom_armistice_1953.jpg", "label": "1953 TRUCE", "sub": "Border back at 38th Parallel", "tone": "gold" }
+            {
+              "src": "/images/aqa_cold_war/l05_b2_sino_soviet_mao_stalin.jpg",
+              "label": "MOSCOW 1950",
+              "sub": "Sino-Soviet Treaty signed",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l05_s1_macarthur_inchon_1950.jpg",
+              "label": "INCHON 1950",
+              "sub": "UN forces push north",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l05_b5_panmunjom_armistice_1953.jpg",
+              "label": "1953 TRUCE",
+              "sub": "Border back at 38th Parallel",
+              "tone": "gold"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -1688,25 +2281,55 @@
           "type": "pair",
           "badge": "Bunker Fall",
           "date": "7 May 1954",
-          "top": { "kicker": "GENERAL GIÁP’S SIEGE", "title": "Dien Bien Phu Fell", "sub": "Artillery dragged up **steep jungle ridges**", "tone": "red" },
+          "top": {
+            "kicker": "GENERAL GIÁP’S SIEGE",
+            "title": "Dien Bien Phu Fell",
+            "sub": "Artillery dragged up **steep jungle ridges**",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "EMPIRE ENDED", "title": "France Left Indochina", "sub": "Despite **80% of war costs** paid by America", "tone": "gold" }
+          "bottom": {
+            "kicker": "EMPIRE ENDED",
+            "title": "France Left Indochina",
+            "sub": "Despite **80% of war costs** paid by America",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Domino Theory",
           "date": "April 1954",
-          "top": { "kicker": "EISENHOWER’S WARNING", "title": "‘Falling Dominoes’", "sub": "If Vietnam fell, **Laos, Cambodia & Malaya** would follow", "tone": "blue" },
+          "top": {
+            "kicker": "EISENHOWER’S WARNING",
+            "title": "‘Falling Dominoes’",
+            "sub": "If Vietnam fell, **Laos, Cambodia & Malaya** would follow",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "US TAKEOVER", "title": "America Replaced France", "sub": "Feared **Ho Chi Minh** even though he fought colonialism", "tone": "red" }
+          "bottom": {
+            "kicker": "US TAKEOVER",
+            "title": "America Replaced France",
+            "sub": "Feared **Ho Chi Minh** even though he fought colonialism",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Geneva Split",
           "date": "July 1954",
-          "top": { "kicker": "17TH PARALLEL", "title": "Temporary Partition", "sub": "Communist **North (Ho Chi Minh)** & South under **Diem**", "tone": "gold" },
+          "top": {
+            "kicker": "17TH PARALLEL",
+            "title": "Temporary Partition",
+            "sub": "Communist **North (Ho Chi Minh)** & South under **Diem**",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "1956 VOTE CANCELLED", "title": "Diem Refused Elections", "sub": "US feared **Ho Chi Minh** would win easily", "tone": "red" }
+          "bottom": {
+            "kicker": "1956 VOTE CANCELLED",
+            "title": "Diem Refused Elections",
+            "sub": "US feared **Ho Chi Minh** would win easily",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -1716,42 +2339,97 @@
           "num": "16,300 US Advisers",
           "sub": "Sent helicopters & funds—yet **Diem’s cruelty** backfired",
           "actions": [
-            { "label": "1 · STRATEGIC HAMLETS", "title": "Peasants Forced Behind Wire", "sub": "Drove villagers straight toward **Vietcong**", "tone": "red" },
-            { "label": "2 · BUDDHIST PROTESTS", "title": "US Backed Nov 1963 Coup", "sub": "Generals overthrew & killed **Diem** days before JFK died", "tone": "gold" }
+            {
+              "label": "1 · STRATEGIC HAMLETS",
+              "title": "Peasants Forced Behind Wire",
+              "sub": "Drove villagers straight toward **Vietcong**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · BUDDHIST PROTESTS",
+              "title": "US Backed Nov 1963 Coup",
+              "sub": "Generals overthrew & killed **Diem** days before JFK died",
+              "tone": "gold"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Guerrilla War",
           "date": "1960–1965",
-          "top": { "kicker": "HO CHI MINH TRAIL", "title": "Vietcong Tunnel Fighters", "sub": "Supplied through **Laos & Cambodia** trails", "tone": "green" },
+          "top": {
+            "kicker": "HO CHI MINH TRAIL",
+            "title": "Vietcong Tunnel Fighters",
+            "sub": "Supplied through **Laos & Cambodia** trails",
+            "tone": "green"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "ASYMMETRIC EDGE", "title": "Avoided Open Battles", "sub": "Booby traps & ambushes bled **conventional armies**", "tone": "red" }
+          "bottom": {
+            "kicker": "ASYMMETRIC EDGE",
+            "title": "Avoided Open Battles",
+            "sub": "Booby traps & ambushes bled **conventional armies**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Air Mobility",
           "date": "1964–1968",
-          "top": { "kicker": "GULF OF TONKIN (1964)", "title": "Johnson Sent Ground Troops", "sub": "Escalated past **16,300** into full-scale war", "tone": "blue" },
+          "top": {
+            "kicker": "GULF OF TONKIN (1964)",
+            "title": "Johnson Sent Ground Troops",
+            "sub": "Escalated past **16,300** into full-scale war",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "QUAGMIRE BEGAN", "title": "Heavy Firepower Failed", "sub": "Helicopters & bombing alienated **ordinary farmers**", "tone": "red" }
+          "bottom": {
+            "kicker": "QUAGMIRE BEGAN",
+            "title": "Heavy Firepower Failed",
+            "sub": "Helicopters & bombing alienated **ordinary farmers**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Mounting Cost",
           "date": "Late 1960s",
-          "top": { "kicker": "TELEVISION WAR", "title": "US Casualties Shocked Home", "sub": "Medics & wounded nightly on **living-room screens**", "tone": "gold" },
+          "top": {
+            "kicker": "TELEVISION WAR",
+            "title": "US Casualties Shocked Home",
+            "sub": "Medics & wounded nightly on **living-room screens**",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "DÉTENTE PRESSURE", "title": "Drained Superpower Cash", "sub": "Pushed **Nixon** later toward China & Moscow talks", "tone": "blue" }
+          "bottom": {
+            "kicker": "DÉTENTE PRESSURE",
+            "title": "Drained Superpower Cash",
+            "sub": "Pushed **Nixon** later toward China & Moscow talks",
+            "tone": "blue"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Rungs of Escalation",
           "date": "1954–1968",
           "rows": [
-            { "kicker": "1954 · GENEVA", "title": "France Out, US Funds Diem", "sub": "Cancelled **1956 nationwide elections** over Ho fear", "tone": "gold" },
-            { "kicker": "1960–63 · NLF", "title": "Vietcong & 16,300 Advisers", "sub": "Tunnels, booby traps & **Strategic Hamlets** failure", "tone": "red" },
-            { "kicker": "1964+ · ESCALATION", "title": "Combat Troops & Backlash", "sub": "Helicopter war bred **anti-war opposition** at home", "tone": "blue" }
+            {
+              "kicker": "1954 · GENEVA",
+              "title": "France Out, US Funds Diem",
+              "sub": "Cancelled **1956 nationwide elections** over Ho fear",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1960–63 · NLF",
+              "title": "Vietcong & 16,300 Advisers",
+              "sub": "Tunnels, booby traps & **Strategic Hamlets** failure",
+              "tone": "red"
+            },
+            {
+              "kicker": "1964+ · ESCALATION",
+              "title": "Combat Troops & Backlash",
+              "sub": "Helicopter war bred **anti-war opposition** at home",
+              "tone": "blue"
+            }
           ]
         },
         {
@@ -1760,9 +2438,27 @@
           "badge": "Historical Verdict",
           "date": "1954–1968",
           "cards": [
-            { "kicker": "MISREADING ASIA", "title": "Nationalism Seen as Moscow Plot", "sub": "Missed **Ho Chi Minh’s** anti-colonial drive", "stat": "DOMINO FEAR", "tone": "gold" },
-            { "kicker": "WEAK ALLY", "title": "Saigon Never Won Hearts", "sub": "Corrupt rulers drove recruits to **Vietcong**", "stat": "BROKEN BASE", "tone": "red" },
-            { "kicker": "GLOBAL LESSON", "title": "Limits of Superpower Force", "sub": "Failure in jungles helped trigger **1972 Détente**", "stat": "QUAGMIRE", "tone": "blue" }
+            {
+              "kicker": "MISREADING ASIA",
+              "title": "Nationalism Seen as Moscow Plot",
+              "sub": "Missed **Ho Chi Minh’s** anti-colonial drive",
+              "stat": "DOMINO FEAR",
+              "tone": "gold"
+            },
+            {
+              "kicker": "WEAK ALLY",
+              "title": "Saigon Never Won Hearts",
+              "sub": "Corrupt rulers drove recruits to **Vietcong**",
+              "stat": "BROKEN BASE",
+              "tone": "red"
+            },
+            {
+              "kicker": "GLOBAL LESSON",
+              "title": "Limits of Superpower Force",
+              "sub": "Failure in jungles helped trigger **1972 Détente**",
+              "stat": "QUAGMIRE",
+              "tone": "blue"
+            }
           ]
         }
       ],
@@ -1919,9 +2615,24 @@
           "sourceTag": "COMPARISON · 1954–1968",
           "sourceMeta": "Geneva, tunnels & helicopter war",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l06_b2_geneva_conference_1954.jpg", "label": "GENEVA 1954", "sub": "Elections cancelled in 1956", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg", "label": "VIETCONG", "sub": "Tunnels beat open battle", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg", "label": "ESCALATION", "sub": "Advisers turn to troops", "tone": "blue" }
+            {
+              "src": "/images/aqa_cold_war/l06_b2_geneva_conference_1954.jpg",
+              "label": "GENEVA 1954",
+              "sub": "Elections cancelled in 1956",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
+              "label": "VIETCONG",
+              "sub": "Tunnels beat open battle",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg",
+              "label": "ESCALATION",
+              "sub": "Advisers turn to troops",
+              "tone": "blue"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -2023,41 +2734,91 @@
           "type": "pair",
           "badge": "Saturn V Roar",
           "date": "16 July 1969",
-          "top": { "kicker": "RACE TO THE MOON", "title": "363-Foot Saturn V", "sub": "Built with **intercontinental rocket** science", "tone": "blue" },
+          "top": {
+            "kicker": "RACE TO THE MOON",
+            "title": "363-Foot Saturn V",
+            "sub": "Built with **intercontinental rocket** science",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "DUAL PURPOSE", "title": "Space Was Cold War Power", "sub": "Every launch proved **missile accuracy** too", "tone": "red" }
+          "bottom": {
+            "kicker": "DUAL PURPOSE",
+            "title": "Space Was Cold War Power",
+            "sub": "Every launch proved **missile accuracy** too",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Thruster Exhaust",
           "date": "1957–1969",
-          "top": { "kicker": "SAME ENGINE PHYSICS", "title": "Payload: Capsule or Warhead", "sub": "Rockets lifting satellites could carry **H-bombs**", "tone": "gold" },
+          "top": {
+            "kicker": "SAME ENGINE PHYSICS",
+            "title": "Payload: Capsule or Warhead",
+            "sub": "Rockets lifting satellites could carry **H-bombs**",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "GLOBAL PRESTIGE", "title": "Win Minds Worldwide", "sub": "Proved **Capitalist** vs **Communist** system strength", "tone": "blue" }
+          "bottom": {
+            "kicker": "GLOBAL PRESTIGE",
+            "title": "Win Minds Worldwide",
+            "sub": "Proved **Capitalist** vs **Communist** system strength",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Thermonuclear Leap",
           "date": "1949–1954",
-          "top": { "kicker": "1949 SOVIET A-BOMB", "title": "Monopoly Broken Fast", "sub": "Followed by **US (1952)** & **USSR (1953) H-bombs**", "tone": "red" },
+          "top": {
+            "kicker": "1949 SOVIET A-BOMB",
+            "title": "Monopoly Broken Fast",
+            "sub": "Followed by **US (1952)** & **USSR (1953) H-bombs**",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "CASTLE BRAVO (1954)", "title": "1,000× Hiroshima Force", "sub": "Spread fallout across **Pacific islands & ships**", "tone": "gold" }
+          "bottom": {
+            "kicker": "CASTLE BRAVO (1954)",
+            "title": "1,000× Hiroshima Force",
+            "sub": "Spread fallout across **Pacific islands & ships**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Two Armed Camps",
           "date": "14 May 1955",
-          "top": { "kicker": "WEST GERMANY IN NATO", "title": "Bonn Rearmed in 1955", "sub": "Alarmed **Moscow** ten years after 1945", "tone": "blue" },
+          "top": {
+            "kicker": "WEST GERMANY IN NATO",
+            "title": "Bonn Rearmed in 1955",
+            "sub": "Alarmed **Moscow** ten years after 1945",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "WARSAW PACT SIGNED", "title": "Soviet Military Alliance", "sub": "Eight states united under **Red Army command**", "tone": "red" }
+          "bottom": {
+            "kicker": "WARSAW PACT SIGNED",
+            "title": "Soviet Military Alliance",
+            "sub": "Eight states united under **Red Army command**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "ICBM Silos",
           "date": "1957–1962",
-          "top": { "kicker": "30-MINUTE FLIGHT", "title": "Underground ICBMs", "sub": "Crossed continents in **half an hour**", "tone": "red" },
+          "top": {
+            "kicker": "30-MINUTE FLIGHT",
+            "title": "Underground ICBMs",
+            "sub": "Crossed continents in **half an hour**",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "ZERO WARNING TIME", "title": "Bombers Outclassed", "sub": "Cities held **hostage** across hemispheres", "tone": "gold" }
+          "bottom": {
+            "kicker": "ZERO WARNING TIME",
+            "title": "Bombers Outclassed",
+            "sub": "Cities held **hostage** across hemispheres",
+            "tone": "gold"
+          }
         },
         {
           "type": "hero_actions",
@@ -2067,26 +2828,61 @@
           "num": "Sputnik & Gagarin",
           "sub": "First satellite (**Oct 1957**) & first human (**April 1961**) in space",
           "actions": [
-            { "label": "1 · SPUTNIK PANIC", "title": "Missile Gap Fear", "sub": "US created **NASA** & billions for science", "tone": "red" },
-            { "label": "2 · VOSTOK 1", "title": "Yuri Gagarin Orbited Earth", "sub": "Later **Valentina Tereshkova** (1963) first woman", "tone": "blue" }
+            {
+              "label": "1 · SPUTNIK PANIC",
+              "title": "Missile Gap Fear",
+              "sub": "US created **NASA** & billions for science",
+              "tone": "red"
+            },
+            {
+              "label": "2 · VOSTOK 1",
+              "title": "Yuri Gagarin Orbited Earth",
+              "sub": "Later **Valentina Tereshkova** (1963) first woman",
+              "tone": "blue"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Submerged MAD",
           "date": "1960–1969",
-          "top": { "kicker": "POLARIS SUBMARINES", "title": "Hidden Under Oceans", "sub": "Impossible to destroy in a **surprise strike**", "tone": "blue" },
+          "top": {
+            "kicker": "POLARIS SUBMARINES",
+            "title": "Hidden Under Oceans",
+            "sub": "Impossible to destroy in a **surprise strike**",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "MUTUAL ASSURED DESTRUCTION", "title": "MAD Deterrence", "sub": "Neither side could attack **without suicide**", "tone": "gold" }
+          "bottom": {
+            "kicker": "MUTUAL ASSURED DESTRUCTION",
+            "title": "MAD Deterrence",
+            "sub": "Neither side could attack **without suicide**",
+            "tone": "gold"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Eras of Escalation",
           "date": "1949–1969",
           "rows": [
-            { "kicker": "FIREPOWER", "title": "A-Bomb to H-Bomb (1952–54)", "sub": "Blast yield jumped **a thousandfold**", "tone": "red" },
-            { "kicker": "DELIVERY", "title": "Sputnik, ICBMs & Polaris", "sub": "**30-min missiles** & hidden subs locked **MAD**", "tone": "gold" },
-            { "kicker": "PRESTIGE", "title": "Gagarin (1961) to Apollo (1969)", "sub": "**US lunar landing** answered early Soviet leads", "tone": "blue" }
+            {
+              "kicker": "FIREPOWER",
+              "title": "A-Bomb to H-Bomb (1952–54)",
+              "sub": "Blast yield jumped **a thousandfold**",
+              "tone": "red"
+            },
+            {
+              "kicker": "DELIVERY",
+              "title": "Sputnik, ICBMs & Polaris",
+              "sub": "**30-min missiles** & hidden subs locked **MAD**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PRESTIGE",
+              "title": "Gagarin (1961) to Apollo (1969)",
+              "sub": "**US lunar landing** answered early Soviet leads",
+              "tone": "blue"
+            }
           ]
         },
         {
@@ -2095,9 +2891,27 @@
           "badge": "Historical Verdict",
           "date": "1969",
           "cards": [
-            { "kicker": "PARADOX OF MAD", "title": "Terror Kept Direct Peace", "sub": "Guaranteed **annihilation** deterred World War Three", "stat": "DETERRENCE", "tone": "gold" },
-            { "kicker": "MILITARY PACTS", "title": "NATO vs Warsaw Pact", "sub": "Two **permanent armed alliances** faced off across Europe", "stat": "1955 LOCK-IN", "tone": "red" },
-            { "kicker": "SCIENCE WAR", "title": "From Silos to Tranquillity Base", "sub": "**Katherine Johnson’s** maths guided **Apollo 11** home", "stat": "JULY 1969", "tone": "blue" }
+            {
+              "kicker": "PARADOX OF MAD",
+              "title": "Terror Kept Direct Peace",
+              "sub": "Guaranteed **annihilation** deterred World War Three",
+              "stat": "DETERRENCE",
+              "tone": "gold"
+            },
+            {
+              "kicker": "MILITARY PACTS",
+              "title": "NATO vs Warsaw Pact",
+              "sub": "Two **permanent armed alliances** faced off across Europe",
+              "stat": "1955 LOCK-IN",
+              "tone": "red"
+            },
+            {
+              "kicker": "SCIENCE WAR",
+              "title": "From Silos to Tranquillity Base",
+              "sub": "**Katherine Johnson’s** maths guided **Apollo 11** home",
+              "stat": "JULY 1969",
+              "tone": "blue"
+            }
           ]
         }
       ],
@@ -2252,9 +3066,24 @@
           "sourceTag": "COMPARISON · 1954–1969",
           "sourceMeta": "Arms race & space race milestones",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg", "label": "H-BOMB (1954)", "sub": "1,000x Hiroshima blast", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg", "label": "SPUTNIK (1957)", "sub": "Soviet early space lead", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg", "label": "APOLLO (1969)", "sub": "US lands first on Moon", "tone": "blue" }
+            {
+              "src": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+              "label": "H-BOMB (1954)",
+              "sub": "1,000x Hiroshima blast",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
+              "label": "SPUTNIK (1957)",
+              "sub": "Soviet early space lead",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l07_b5_apollo_11_moon_1969.jpg",
+              "label": "APOLLO (1969)",
+              "sub": "US lands first on Moon",
+              "tone": "blue"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -2356,33 +3185,73 @@
           "type": "pair",
           "badge": "Budapest Revolt",
           "date": "23 October 1956",
-          "top": { "kicker": "KOSSUTH SQUARE", "title": "200,000 Hungarians Marched", "sub": "Demanded **freedom** & exit of **Soviet forces**", "tone": "gold" },
+          "top": {
+            "kicker": "KOSSUTH SQUARE",
+            "title": "200,000 Hungarians Marched",
+            "sub": "Demanded **freedom** & exit of **Soviet forces**",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "SECRET SPEECH SPARK", "title": "Misread Khrushchev’s ‘Thaw’", "sub": "Believed Moscow would tolerate **reforms**", "tone": "red" }
+          "bottom": {
+            "kicker": "SECRET SPEECH SPARK",
+            "title": "Misread Khrushchev’s ‘Thaw’",
+            "sub": "Believed Moscow would tolerate **reforms**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "De-Stalinisation",
           "date": "February 1956",
-          "top": { "kicker": "‘PEACEFUL COEXISTENCE’", "title": "Attacked Stalin’s Terror", "sub": "Closed **gulags** & signed **Austrian State Treaty**", "tone": "blue" },
+          "top": {
+            "kicker": "‘PEACEFUL COEXISTENCE’",
+            "title": "Attacked Stalin’s Terror",
+            "sub": "Closed **gulags** & signed **Austrian State Treaty**",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "HARD RED LINE", "title": "One-Party Pact Untouchable", "sub": "Khrushchev never meant **satellites to break free**", "tone": "red" }
+          "bottom": {
+            "kicker": "HARD RED LINE",
+            "title": "One-Party Pact Untouchable",
+            "sub": "Khrushchev never meant **satellites to break free**",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Fallen Tyrant",
           "date": "23 Oct 1956",
-          "top": { "kicker": "ICONIC GESTURE", "title": "Stalin Statue Pulled Down", "sub": "Only **eight-foot bronze boots** stayed on plinth", "tone": "gold" },
+          "top": {
+            "kicker": "ICONIC GESTURE",
+            "title": "Stalin Statue Pulled Down",
+            "sub": "Only **eight-foot bronze boots** stayed on plinth",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "IMRE NAGY RETURNS", "title": "Reformist Prime Minister", "sub": "Promised **free elections** & political parties", "tone": "green" }
+          "bottom": {
+            "kicker": "IMRE NAGY RETURNS",
+            "title": "Reformist Prime Minister",
+            "sub": "Promised **free elections** & political parties",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Flag of Revolt",
           "date": "Oct–Nov 1956",
-          "top": { "kicker": "CENTRE CUT OUT", "title": "Holed Tricolour Flag", "sub": "Tore Soviet **hammer-and-wheat crest** from fabric", "tone": "red" },
+          "top": {
+            "kicker": "CENTRE CUT OUT",
+            "title": "Holed Tricolour Flag",
+            "sub": "Tore Soviet **hammer-and-wheat crest** from fabric",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "FATAL CROSSING", "title": "1 Nov: Left Warsaw Pact", "sub": "Nagy appealed to **West & UN**—but **Suez** distracted them", "tone": "gold" }
+          "bottom": {
+            "kicker": "FATAL CROSSING",
+            "title": "1 Nov: Left Warsaw Pact",
+            "sub": "Nagy appealed to **West & UN**—but **Suez** distracted them",
+            "tone": "gold"
+          }
         },
         {
           "type": "hero_actions",
@@ -2392,34 +3261,79 @@
           "num": "1,000 Soviet Tanks",
           "sub": "Crushed street fighters; **2,500+ Hungarians** killed, **200,000 fled**",
           "actions": [
-            { "label": "1 · WEST STAYED OUT", "title": "Zero Military Rescue", "sub": "US feared **nuclear war** & Suez split allies", "tone": "blue" },
-            { "label": "2 · IMRE NAGY HANGED", "title": "Executed in 1958", "sub": "Chilling warning to every **Warsaw Pact leader**", "tone": "red" }
+            {
+              "label": "1 · WEST STAYED OUT",
+              "title": "Zero Military Rescue",
+              "sub": "US feared **nuclear war** & Suez split allies",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · IMRE NAGY HANGED",
+              "title": "Executed in 1958",
+              "sub": "Chilling warning to every **Warsaw Pact leader**",
+              "tone": "red"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Brief Summits",
           "date": "1959–1960",
-          "top": { "kicker": "CAMP DAVID TALKS", "title": "Khrushchev Visited America", "sub": "Smiled with **Eisenhower** on **arms & Berlin**", "tone": "green" },
+          "top": {
+            "kicker": "CAMP DAVID TALKS",
+            "title": "Khrushchev Visited America",
+            "sub": "Smiled with **Eisenhower** on **arms & Berlin**",
+            "tone": "green"
+          },
           "connector": "→",
-          "bottom": { "kicker": "HIGH ABOVE USSR", "title": "Secret U-2 Spy Flights", "sub": "Americans risked **espionage** right before Paris", "tone": "gold" }
+          "bottom": {
+            "kicker": "HIGH ABOVE USSR",
+            "title": "Secret U-2 Spy Flights",
+            "sub": "Americans risked **espionage** right before Paris",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "1 May 1960",
           "date": "Paris Collapse",
-          "top": { "kicker": "SVERDLOVSK HIT", "title": "Gary Powers Shot Down", "sub": "Soviet **SA-2 missile** brought down spy plane", "tone": "red" },
+          "top": {
+            "kicker": "SVERDLOVSK HIT",
+            "title": "Gary Powers Shot Down",
+            "sub": "Soviet **SA-2 missile** brought down spy plane",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "TALKS EXPLODED", "title": "Eisenhower Refused Apology", "sub": "Khrushchev stormed out; **summit collapsed**", "tone": "gold" }
+          "bottom": {
+            "kicker": "TALKS EXPLODED",
+            "title": "Eisenhower Refused Apology",
+            "sub": "Khrushchev stormed out; **summit collapsed**",
+            "tone": "gold"
+          }
         },
         {
           "type": "strip3",
           "badge": "Thaw to Freeze",
           "date": "1956–1960",
           "rows": [
-            { "kicker": "FEB 1956 · THAW", "title": "Secret Speech & Coexistence", "sub": "Denounced Stalin, sparking **hope across Eastern Europe**", "tone": "blue" },
-            { "kicker": "NOV 1956 · BUDAPEST", "title": "Tanks Crushed Nagy’s Revolt", "sub": "**Leaving Warsaw Pact** crossed Moscow’s red line", "tone": "red" },
-            { "kicker": "MAY 1960 · PARIS", "title": "U-2 Spy Scandal", "sub": "Downed pilot **Gary Powers** ended summit diplomacy", "tone": "gold" }
+            {
+              "kicker": "FEB 1956 · THAW",
+              "title": "Secret Speech & Coexistence",
+              "sub": "Denounced Stalin, sparking **hope across Eastern Europe**",
+              "tone": "blue"
+            },
+            {
+              "kicker": "NOV 1956 · BUDAPEST",
+              "title": "Tanks Crushed Nagy’s Revolt",
+              "sub": "**Leaving Warsaw Pact** crossed Moscow’s red line",
+              "tone": "red"
+            },
+            {
+              "kicker": "MAY 1960 · PARIS",
+              "title": "U-2 Spy Scandal",
+              "sub": "Downed pilot **Gary Powers** ended summit diplomacy",
+              "tone": "gold"
+            }
           ]
         },
         {
@@ -2428,9 +3342,27 @@
           "badge": "Historical Verdict",
           "date": "Summer 1960",
           "cards": [
-            { "kicker": "CONTROLLED THAW", "title": "Reform Stopped at Borders", "sub": "Moscow banned **multi-party votes** or Pact exit", "stat": "BUDAPEST CRUSHED", "tone": "red" },
-            { "kicker": "WESTERN LIMIT", "title": "Containment, Not Liberation", "sub": "**200,000 refugees** learnt US wouldn’t risk H-bombs", "stat": "WEST HELPLESS", "tone": "blue" },
-            { "kicker": "LOST TRUST", "title": "Paris Died Over Lies", "sub": "Eisenhower’s U-2 denial set up **Berlin 1961** crisis", "stat": "FREEZE RETURNED", "tone": "gold" }
+            {
+              "kicker": "CONTROLLED THAW",
+              "title": "Reform Stopped at Borders",
+              "sub": "Moscow banned **multi-party votes** or Pact exit",
+              "stat": "BUDAPEST CRUSHED",
+              "tone": "red"
+            },
+            {
+              "kicker": "WESTERN LIMIT",
+              "title": "Containment, Not Liberation",
+              "sub": "**200,000 refugees** learnt US wouldn’t risk H-bombs",
+              "stat": "WEST HELPLESS",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LOST TRUST",
+              "title": "Paris Died Over Lies",
+              "sub": "Eisenhower’s U-2 denial set up **Berlin 1961** crisis",
+              "stat": "FREEZE RETURNED",
+              "tone": "gold"
+            }
           ]
         }
       ],
@@ -2590,9 +3522,24 @@
           "sourceTag": "COMPARISON · 1956–1960",
           "sourceMeta": "Budapest uprising & U-2 exhibition",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg", "label": "HOLED FLAG", "sub": "Hungary seeks independence", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l08_b3_soviet_tank_budapest_1956.jpg", "label": "SOVIET TANKS", "sub": "Red Army seals Warsaw Pact", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l08_s4_u2_wreckage_moscow_1960.jpg", "label": "U-2 WRECKAGE", "sub": "Paris Summit explodes 1960", "tone": "blue" }
+            {
+              "src": "/images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
+              "label": "HOLED FLAG",
+              "sub": "Hungary seeks independence",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l08_b3_soviet_tank_budapest_1956.jpg",
+              "label": "SOVIET TANKS",
+              "sub": "Red Army seals Warsaw Pact",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l08_s4_u2_wreckage_moscow_1960.jpg",
+              "label": "U-2 WRECKAGE",
+              "sub": "Paris Summit explodes 1960",
+              "tone": "blue"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -2696,33 +3643,73 @@
           "type": "pair",
           "badge": "Stone & Arch",
           "date": "August–Nov 1961",
-          "top": { "kicker": "OPERATION ROSE", "title": "Concrete Sealed Brandenburg Gate", "sub": "Replaced **13 August barbed wire** with watchtowers", "tone": "red" },
+          "top": {
+            "kicker": "OPERATION ROSE",
+            "title": "Concrete Sealed Brandenburg Gate",
+            "sub": "Replaced **13 August barbed wire** with watchtowers",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "TRAPPED CITIZENS", "title": "Families Cut Overnight", "sub": "Border guards patrolled with **shoot-to-kill** orders", "tone": "gold" }
+          "bottom": {
+            "kicker": "TRAPPED CITIZENS",
+            "title": "Families Cut Overnight",
+            "sub": "Border guards patrolled with **shoot-to-kill** orders",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Close Detail",
           "date": "1961",
-          "top": { "kicker": "DEATH STRIP", "title": "Floodlights, Mines & Dogs", "sub": "Built to keep citizens **in**, not invaders **out**", "tone": "red" },
+          "top": {
+            "kicker": "DEATH STRIP",
+            "title": "Floodlights, Mines & Dogs",
+            "sub": "Built to keep citizens **in**, not invaders **out**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "PROPAGANDA BLOW", "title": "Confession of Failure", "sub": "Freedom looked West while **Communism needed walls**", "tone": "blue" }
+          "bottom": {
+            "kicker": "PROPAGANDA BLOW",
+            "title": "Confession of Failure",
+            "sub": "Freedom looked West while **Communism needed walls**",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Brain Drain",
           "date": "1949–1961",
-          "top": { "kicker": "EAST GERMAN EXODUS", "title": "2.7 Million Fled West", "sub": "**Doctors, engineers & teachers** crossed via Berlin", "tone": "red" },
+          "top": {
+            "kicker": "EAST GERMAN EXODUS",
+            "title": "2.7 Million Fled West",
+            "sub": "**Doctors, engineers & teachers** crossed via Berlin",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "GDR COLLAPSE FEAR", "title": "Ulbricht Begged Moscow", "sub": "Warned East Germany would **bleed dry** without closure", "tone": "gold" }
+          "bottom": {
+            "kicker": "GDR COLLAPSE FEAR",
+            "title": "Ulbricht Begged Moscow",
+            "sub": "Warned East Germany would **bleed dry** without closure",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Vienna Clash",
           "date": "June 1961",
-          "top": { "kicker": "KHRUSHCHEV’S ULTIMATUM", "title": "Leave West Berlin in 6 Months", "sub": "Saw young **Kennedy** as weak after Bay of Pigs", "tone": "red" },
+          "top": {
+            "kicker": "KHRUSHCHEV’S ULTIMATUM",
+            "title": "Leave West Berlin in 6 Months",
+            "sub": "Saw young **Kennedy** as weak after Bay of Pigs",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "US REPLY", "title": "Kennedy Raised Defence Cash", "sub": "Pledged West Berlin’s freedom—**not East Berlin**", "tone": "blue" }
+          "bottom": {
+            "kicker": "US REPLY",
+            "title": "Kennedy Raised Defence Cash",
+            "sub": "Pledged West Berlin’s freedom—**not East Berlin**",
+            "tone": "blue"
+          }
         },
         {
           "type": "hero_actions",
@@ -2732,34 +3719,79 @@
           "num": "Zero Shots Fired",
           "sub": "**Khrushchev & Ulbricht** cut East Berlin without touching Western rights",
           "actions": [
-            { "label": "1 · BARBED WIRE", "title": "Metro & Roads Cut at 1am", "sub": "Some trapped residents leaped **from windows**", "tone": "red" },
-            { "label": "2 · KENNEDY’S RELIEF", "title": "‘A Wall Beats a War’", "sub": "Ugly as it was, Berlin wouldn’t spark **nuclear conflict**", "tone": "blue" }
+            {
+              "label": "1 · BARBED WIRE",
+              "title": "Metro & Roads Cut at 1am",
+              "sub": "Some trapped residents leaped **from windows**",
+              "tone": "red"
+            },
+            {
+              "label": "2 · KENNEDY’S RELIEF",
+              "title": "‘A Wall Beats a War’",
+              "sub": "Ugly as it was, Berlin wouldn’t spark **nuclear conflict**",
+              "tone": "blue"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Tank Stand-Off",
           "date": "27 October 1961",
-          "top": { "kicker": "CHECKPOINT CHARLIE", "title": "Tanks Barrel-to-Barrel", "sub": "Row over **Allied access** across East Berlin", "tone": "red" },
+          "top": {
+            "kicker": "CHECKPOINT CHARLIE",
+            "title": "Tanks Barrel-to-Barrel",
+            "sub": "Row over **Allied access** across East Berlin",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "QUIET BACK-CHANNEL", "title": "Reversed One by One", "sub": "Both sides stepped back **16 hours later**", "tone": "green" }
+          "bottom": {
+            "kicker": "QUIET BACK-CHANNEL",
+            "title": "Reversed One by One",
+            "sub": "Both sides stepped back **16 hours later**",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Berlin Speech",
           "date": "26 June 1963",
-          "top": { "kicker": "400,000 CHEERING", "title": "‘Ich bin ein Berliner’", "sub": "Kennedy visited wall & praised **West’s freedom**", "tone": "blue" },
+          "top": {
+            "kicker": "400,000 CHEERING",
+            "title": "‘Ich bin ein Berliner’",
+            "sub": "Kennedy visited wall & praised **West’s freedom**",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "EUROPE SETTLED", "title": "Wall Defused Berlin Crisis", "sub": "Superpower focus shifted fast to **Cuba (1962)**", "tone": "gold" }
+          "bottom": {
+            "kicker": "EUROPE SETTLED",
+            "title": "Wall Defused Berlin Crisis",
+            "sub": "Superpower focus shifted fast to **Cuba (1962)**",
+            "tone": "gold"
+          }
         },
         {
           "type": "strip3",
           "badge": "Three Scenes From the Crisis",
           "date": "June–Oct 1961",
           "rows": [
-            { "kicker": "VIENNA · JUNE", "title": "Khrushchev’s 6-Month Threat", "sub": "Bullied **Kennedy** over Western presence in Berlin", "tone": "gold" },
-            { "kicker": "BRANDENBURG · AUG", "title": "Armed Militia Sealed Border", "sub": "Stopped **2.7m East German** skilled workers escaping", "tone": "red" },
-            { "kicker": "CHARLIE · OCT", "title": "16-Hour Tank Face-Off", "sub": "Proved **caution** kept Europe short of war", "tone": "blue" }
+            {
+              "kicker": "VIENNA · JUNE",
+              "title": "Khrushchev’s 6-Month Threat",
+              "sub": "Bullied **Kennedy** over Western presence in Berlin",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BRANDENBURG · AUG",
+              "title": "Armed Militia Sealed Border",
+              "sub": "Stopped **2.7m East German** skilled workers escaping",
+              "tone": "red"
+            },
+            {
+              "kicker": "CHARLIE · OCT",
+              "title": "16-Hour Tank Face-Off",
+              "sub": "Proved **caution** kept Europe short of war",
+              "tone": "blue"
+            }
           ]
         },
         {
@@ -2768,9 +3800,27 @@
           "badge": "Historical Verdict",
           "date": "1961–1963",
           "cards": [
-            { "kicker": "SHORT-TERM FIX", "title": "Saved East Germany", "sub": "Stopped skilled **brain drain** overnight", "stat": "ECONOMIC HALT", "tone": "gold" },
-            { "kicker": "COLD WAR CALM", "title": "Removed Berlin Flashpoint", "sub": "Khrushchev dropped his threat to seize **West Berlin**", "stat": "BETTER THAN WAR", "tone": "green" },
-            { "kicker": "MORAL DEFEAT", "title": "Concrete Symbol of Tyranny", "sub": "Gave West **decades of moral contrast**", "stat": "1963 SPEECH", "tone": "blue" }
+            {
+              "kicker": "SHORT-TERM FIX",
+              "title": "Saved East Germany",
+              "sub": "Stopped skilled **brain drain** overnight",
+              "stat": "ECONOMIC HALT",
+              "tone": "gold"
+            },
+            {
+              "kicker": "COLD WAR CALM",
+              "title": "Removed Berlin Flashpoint",
+              "sub": "Khrushchev dropped his threat to seize **West Berlin**",
+              "stat": "BETTER THAN WAR",
+              "tone": "green"
+            },
+            {
+              "kicker": "MORAL DEFEAT",
+              "title": "Concrete Symbol of Tyranny",
+              "sub": "Gave West **decades of moral contrast**",
+              "stat": "1963 SPEECH",
+              "tone": "blue"
+            }
           ]
         }
       ],
@@ -2926,9 +3976,24 @@
           "sourceTag": "COMPARISON · JUNE–OCT 1961",
           "sourceMeta": "Vienna, Brandenburg militia & Checkpoint Charlie",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l09_b2_vienna_summit_1961.jpg", "label": "VIENNA (JUNE)", "sub": "Six-month ultimatum issued", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg", "label": "MILITIA (AUG)", "sub": "Armed guards seal streets", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg", "label": "TANKS (OCT)", "sub": "16-hour stand-off defused", "tone": "blue" }
+            {
+              "src": "/images/aqa_cold_war/l09_b2_vienna_summit_1961.jpg",
+              "label": "VIENNA (JUNE)",
+              "sub": "Six-month ultimatum issued",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
+              "label": "MILITIA (AUG)",
+              "sub": "Armed guards seal streets",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg",
+              "label": "TANKS (OCT)",
+              "sub": "16-hour stand-off defused",
+              "tone": "blue"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -3020,43 +4085,83 @@
         "title": "How Close Did Cuba Push the World to Nuclear War—and Why Did Peace Hold?",
         "hookLabel": "Enquiry Hook",
         "hookQuestion": "How did Castro’s revolution lead to Soviet nuclear missiles in Cuba—and how did Kennedy and Khrushchev pull back from catastrophe?",
-        "hookSub": "Press Play to study Leslie Illingworth’s famous October 1962 cartoon as two historians trace thirteen terrifying days on the brink.",
+        "hookSub": "Press Play to inspect an official November 1962 US Navy photograph as two historians trace thirteen terrifying days on the nuclear brink.",
         "sourceLabel": "Key Evidence",
-        "provenance": "Daily Mail cartoon by Leslie Illingworth, 29 October 1962, depicting Nikita Khrushchev and John F. Kennedy arm-wrestling atop hydrogen bombs (British Newspaper Archive / Public Domain educational mirror).",
-        "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg"
+        "provenance": "Official U.S. Navy photograph (Patrol Squadron VP-44), 10 November 1962: a P-3A Orion aircraft and destroyer USS Barry (DD-933) monitoring the Soviet freighter Metallurg Anosov carrying missiles away from Cuba (Public Domain, 17 U.S.C. § 105).",
+        "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg"
       },
       "graphics": [
         {
           "type": "pair",
-          "badge": "Arm Wrestle",
-          "date": "29 October 1962",
-          "top": { "kicker": "SEATED ON H-BOMBS", "title": "Khrushchev & Kennedy", "sub": "**Sweating brows** locked across nuclear warheads", "tone": "red" },
+          "badge": "Sea Verification",
+          "date": "10 November 1962",
+          "top": {
+            "kicker": "OPEN-SEA INSPECTION",
+            "title": "USS Barry & Soviet Ship",
+            "sub": "Canvas-covered **missiles** hauled out of Cuba",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "NUCLEAR BRINK", "title": "Thirteen Days on Edge", "sub": "One slip meant **global thermonuclear war**", "tone": "gold" }
+          "bottom": {
+            "kicker": "PEACEFUL CLIMBDOWN",
+            "title": "Not One Shot Fired",
+            "sub": "Thirteen days on edge ended in **diplomacy**",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
-          "badge": "Two Buttons",
-          "date": "Oct 1962",
-          "top": { "kicker": "FINGERS HOVERING", "title": "Press or Pull Back?", "sub": "**Kennedy** & **Khrushchev** feared rogue orders", "tone": "red" },
+          "badge": "Close Watch",
+          "date": "Nov 1962",
+          "top": {
+            "kicker": "PATROL OVERHEAD",
+            "title": "Counting Deck Cargo",
+            "sub": "**U.S. Navy** verified every departing weapon",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "SUDDEN RELIEF", "title": "Why Both Wanted Out", "sub": "Staring into abyss forced **secret compromise**", "tone": "green" }
+          "bottom": {
+            "kicker": "SECRET BARGAIN",
+            "title": "Why Both Stepped Back",
+            "sub": "Staring into abyss forced **quiet compromise**",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Havana Revolution",
           "date": "January 1959",
-          "top": { "kicker": "FIDEL CASTRO", "title": "Toppled Batista’s Regime", "sub": "Nationalised **US sugar & oil** inside Cuba", "tone": "green" },
+          "top": {
+            "kicker": "FIDEL CASTRO",
+            "title": "Toppled Batista’s Regime",
+            "sub": "Nationalised **US sugar & oil** inside Cuba",
+            "tone": "green"
+          },
           "connector": "→",
-          "bottom": { "kicker": "US TRADE EMBARGO", "title": "Pushed Toward Moscow", "sub": "Khrushchev bought Cuban **sugar** & sent arms", "tone": "red" }
+          "bottom": {
+            "kicker": "US TRADE EMBARGO",
+            "title": "Pushed Toward Moscow",
+            "sub": "Khrushchev bought Cuban **sugar** & sent arms",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Bay of Pigs",
           "date": "April 1961",
-          "top": { "kicker": "1,400 CIA EXILES", "title": "Humiliating US Failure", "sub": "Castro’s army crushed landing in **three days**", "tone": "red" },
+          "top": {
+            "kicker": "1,400 CIA EXILES",
+            "title": "Humiliating US Failure",
+            "sub": "Castro’s army crushed landing in **three days**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "MISSILE INVITATION", "title": "Deter Another US Invasion", "sub": "Castro turned **Communist**; Khrushchev saw **US Jupiter** parity", "tone": "gold" }
+          "bottom": {
+            "kicker": "MISSILE INVITATION",
+            "title": "Deter Another US Invasion",
+            "sub": "Castro turned **Communist**; Khrushchev saw **US Jupiter** parity",
+            "tone": "gold"
+          }
         },
         {
           "type": "hero_actions",
@@ -3066,34 +4171,79 @@
           "num": "San Cristóbal Sites",
           "sub": "U-2 cameras exposed **Soviet MRBM launchers** under construction",
           "actions": [
-            { "label": "1 · REJECTED AIRSTRIKES", "title": "No Surprise Invasion", "sub": "ExComm hawks overruled; avoided **instant war**", "tone": "blue" },
-            { "label": "2 · NAVAL QUARANTINE", "title": "TV Broadcast (22 Oct)", "sub": "US ships ringed Cuba to halt **Soviet vessels**", "tone": "gold" }
+            {
+              "label": "1 · REJECTED AIRSTRIKES",
+              "title": "No Surprise Invasion",
+              "sub": "ExComm hawks overruled; avoided **instant war**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · NAVAL QUARANTINE",
+              "title": "TV Broadcast (22 Oct)",
+              "sub": "US ships ringed Cuba to halt **Soviet vessels**",
+              "tone": "gold"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "B-59 Flashpoint",
           "date": "27 October 1962",
-          "top": { "kicker": "BLACK SATURDAY", "title": "Soviet B-59 Depth-Charged", "sub": "Cut off underwater; captain yelled **‘Fire nuclear torpedo!’**", "tone": "red" },
+          "top": {
+            "kicker": "BLACK SATURDAY",
+            "title": "Soviet B-59 Depth-Charged",
+            "sub": "Cut off underwater; captain yelled **‘Fire nuclear torpedo!’**",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "ARKHIPOV’S VETO", "title": "One Officer Refused", "sub": "**Vasili Arkhipov’s** single ‘no’ spared the world", "tone": "green" }
+          "bottom": {
+            "kicker": "ARKHIPOV’S VETO",
+            "title": "One Officer Refused",
+            "sub": "**Vasili Arkhipov’s** single ‘no’ spared the world",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Lasting Treaties",
           "date": "1962–1963",
-          "top": { "kicker": "SECRET MISSILE DEAL", "title": "Cuba Out, Turkey Out", "sub": "Public Soviet withdrawal + **secret US Jupiter** removal", "tone": "blue" },
+          "top": {
+            "kicker": "SECRET MISSILE DEAL",
+            "title": "Cuba Out, Turkey Out",
+            "sub": "Public Soviet withdrawal + **secret US Jupiter** removal",
+            "tone": "blue"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "SAFER GUARDRAILS", "title": "Hotline & 1963 Test Ban", "sub": "Direct **White House–Kremlin teletype** & atmospheric ban", "tone": "green" }
+          "bottom": {
+            "kicker": "SAFER GUARDRAILS",
+            "title": "Hotline & 1963 Test Ban",
+            "sub": "Direct **White House–Kremlin teletype** & atmospheric ban",
+            "tone": "green"
+          }
         },
         {
           "type": "strip3",
           "badge": "Diplomacy From the Brink",
           "date": "Oct 1962–Aug 1963",
           "rows": [
-            { "kicker": "24 OCT LETTER", "title": "Quarantine vs Air Strikes", "sub": "Kennedy gave **Khrushchev** space to halt ships", "tone": "blue" },
-            { "kicker": "25 OCT UN DEBATE", "title": "Stevenson’s Aerial Photos", "sub": "Exposed Soviet missiles before **world television**", "tone": "gold" },
-            { "kicker": "1963 SAFEGUARDS", "title": "Hotline & Test Ban Treaty", "sub": "Slow telegrams gave way to **instant links** & partial bans", "tone": "green" }
+            {
+              "kicker": "24 OCT LETTER",
+              "title": "Quarantine vs Air Strikes",
+              "sub": "Kennedy gave **Khrushchev** space to halt ships",
+              "tone": "blue"
+            },
+            {
+              "kicker": "25 OCT UN DEBATE",
+              "title": "Stevenson’s Aerial Photos",
+              "sub": "Exposed Soviet missiles before **world television**",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1963 SAFEGUARDS",
+              "title": "Hotline & Test Ban Treaty",
+              "sub": "Slow telegrams gave way to **instant links** & partial bans",
+              "tone": "green"
+            }
           ]
         },
         {
@@ -3102,50 +4252,68 @@
           "badge": "Historical Verdict",
           "date": "1963",
           "cards": [
-            { "kicker": "CLOSEST BRINK", "title": "Accidents Nearly Sparked War", "sub": "U-2 shootdown & **B-59 submarine** proved terror’s fragility", "stat": "BLACK SATURDAY", "tone": "red" },
-            { "kicker": "PEACE WINNER", "title": "Kennedy’s Public Crown", "sub": "Khrushchev’s **secret Jupiter concession** looked weak in Moscow", "stat": "KHRUSHCHEV OUSTED 64", "tone": "gold" },
-            { "kicker": "FIRST DÉTENTE STEP", "title": "Fear Forged Rules", "sub": "**Hotline & 1963 Test Ban** launched arms-control diplomacy", "stat": "SAFER SYSTEM", "tone": "green" }
+            {
+              "kicker": "CLOSEST BRINK",
+              "title": "Accidents Nearly Sparked War",
+              "sub": "U-2 shootdown & **B-59 submarine** proved terror’s fragility",
+              "stat": "BLACK SATURDAY",
+              "tone": "red"
+            },
+            {
+              "kicker": "PEACE WINNER",
+              "title": "Kennedy’s Public Crown",
+              "sub": "Khrushchev’s **secret Jupiter concession** looked weak in Moscow",
+              "stat": "KHRUSHCHEV OUSTED 64",
+              "tone": "gold"
+            },
+            {
+              "kicker": "FIRST DÉTENTE STEP",
+              "title": "Fear Forged Rules",
+              "sub": "**Hotline & 1963 Test Ban** launched arms-control diplomacy",
+              "stat": "SAFER SYSTEM",
+              "tone": "green"
+            }
           ]
         }
       ],
       "beats": [
         {
           "id": "b0",
-          "label": "0. Wrestling on H-Bombs",
+          "label": "0. Missiles Leaving Cuba",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "caption": "Leslie Illingworth’s Daily Mail cartoon, 29 October 1962: Khrushchev and Kennedy arm-wrestling atop hydrogen bombs.",
-          "sourceTag": "DAILY MAIL CARTOON · OCT 1962",
-          "sourceMeta": "Leslie Illingworth arm-wrestle cartoon",
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "caption": "Official US Navy photo, 10 November 1962: P-3A Orion and USS Barry track Soviet freighter Metallurg Anosov leaving Cuba.",
+          "sourceTag": "US NAVY PHOTO · NOV 1962",
+          "sourceMeta": "Patrol Squadron VP-44",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
-          "originY": 46,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.65,
-          "text": "Look at this October 1962 British cartoon. Kennedy and Khrushchev strain arm-to-arm atop twin hydrogen bombs. How did Cuba push both leaders to the nuclear brink?"
+          "text": "November 1962, off Cuba: an American destroyer and patrol plane shadow a departing Soviet missile ship. How did both superpowers pull back from nuclear war?"
         },
         {
           "id": "b1",
-          "label": "1. Fingers Over Launch Buttons",
+          "label": "1. Covered Cargo on Deck",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "caption": "Close detail on both leaders’ free hands hovering inches above nuclear launch buttons.",
-          "sourceTag": "CLOSE EYE · LAUNCH BUTTONS",
-          "sourceMeta": "Mutual nuclear terror detail",
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "caption": "Close detail on the Soviet freighter Metallurg Anosov carrying long canvas-covered missiles on its open decks.",
+          "sourceTag": "CLOSE EYE · SOVIET CARGO",
+          "sourceMeta": "Open-sea inspection detail",
           "graphicIdx": 1,
-          "scale": 1.6,
-          "originX": 50,
-          "originY": 62,
+          "scale": 1.62,
+          "originX": 46,
+          "originY": 32,
           "isPullBack": false,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 0.75,
-          "text": "Zoom down to those trembling hands hovering beside nuclear buttons. <short pause> Neither Kennedy nor Khrushchev wanted to destroy civilisation—yet events in Havana, ninety miles off Florida, spun rapidly close to catastrophe."
+          "text": "Zoom onto those long, canvas-covered shapes lashed across the Soviet freighter’s deck. <short pause> Neither Kennedy nor Khrushchev wanted to destroy civilisation—yet events in Havana, ninety miles off Florida, had spun dangerously close to catastrophe."
         },
         {
           "id": "b2",
@@ -3259,9 +4427,24 @@
           "sourceTag": "COMPARISON · 1962–1963",
           "sourceMeta": "Crisis diplomacy & 1963 treaties",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l10_s1_jfk_letter_draft_1962.jpg", "label": "LETTERS", "sub": "Bought time on Black Saturday", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l10_s3_adlai_stevenson_un_1962.jpg", "label": "UN PHOTOS", "sub": "Public proof shamed Moscow", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg", "label": "TEST BAN 63", "sub": "Hotline & nuclear limits", "tone": "green" }
+            {
+              "src": "/images/aqa_cold_war/l10_s1_jfk_letter_draft_1962.jpg",
+              "label": "LETTERS",
+              "sub": "Bought time on Black Saturday",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l10_s3_adlai_stevenson_un_1962.jpg",
+              "label": "UN PHOTOS",
+              "sub": "Public proof shamed Moscow",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg",
+              "label": "TEST BAN 63",
+              "sub": "Hotline & nuclear limits",
+              "tone": "green"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -3278,18 +4461,18 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "caption": "Full view of Illingworth’s cartoon: neither leader pressed the nuclear button.",
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "caption": "Full frame: US Navy aircraft and USS Barry verify Soviet withdrawal with guns silent.",
           "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
           "sourceMeta": "Cuban Missile Crisis settlement · 1962",
           "graphicIdx": 8,
           "scale": 1,
           "originX": 50,
-          "originY": 46,
+          "originY": 48,
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back across Illingworth’s entire drawing. Because the US pledge on Turkey stayed secret, Kennedy looked the clear victor in public—<short pause> helping trigger Khrushchev’s eventual overthrow in 1964, while sobering both capitals toward dialogue."
+          "text": "Pull back across this entire ocean encounter. Because the US pledge on Turkey stayed secret, public photos of departing Soviet ships made Kennedy look victorious—<short pause> weakening Khrushchev at home while sobering both capitals toward dialogue."
         },
         {
           "id": "b9",
@@ -3297,7 +4480,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
           "caption": "After Cuba 1962, superpowers avoided direct nuclear confrontation—yet Soviet tanks would still crush Prague in 1968.",
           "sourceTag": "1968 CONTRAST AHEAD",
           "sourceMeta": "Nuclear guardrails vs Eastern Europe control",
@@ -3363,17 +4546,37 @@
           "type": "pair",
           "badge": "August Invasion",
           "date": "20–21 August 1968",
-          "top": { "kicker": "500,000 PACT TROOPS", "title": "Rolled Into Prague", "sub": "Soviet, Polish, Hungarian & **Bulgarian** armies", "tone": "red" },
+          "top": {
+            "kicker": "500,000 PACT TROOPS",
+            "title": "Rolled Into Prague",
+            "sub": "Soviet, Polish, Hungarian & **Bulgarian** armies",
+            "tone": "red"
+          },
           "connector": "→",
-          "bottom": { "kicker": "DUBČEK’S ORDER", "title": "Non-Violent Resistance", "sub": "Turned **street signs** & argued with crews", "tone": "blue" }
+          "bottom": {
+            "kicker": "DUBČEK’S ORDER",
+            "title": "Non-Violent Resistance",
+            "sub": "Turned **street signs** & argued with crews",
+            "tone": "blue"
+          }
         },
         {
           "type": "pair",
           "badge": "Steel vs Citizens",
           "date": "August 1968",
-          "top": { "kicker": "LOYAL ALLY CRUSHED", "title": "Dubček Never Left Pact", "sub": "Kept **Warsaw Pact** membership intact", "tone": "gold" },
+          "top": {
+            "kicker": "LOYAL ALLY CRUSHED",
+            "title": "Dubček Never Left Pact",
+            "sub": "Kept **Warsaw Pact** membership intact",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "FREE PRESS PANIC", "title": "Reform Ideas Were Contagious", "sub": "Neighbours feared **censorship collapse** at home", "tone": "red" }
+          "bottom": {
+            "kicker": "FREE PRESS PANIC",
+            "title": "Reform Ideas Were Contagious",
+            "sub": "Neighbours feared **censorship collapse** at home",
+            "tone": "red"
+          }
         },
         {
           "type": "hero_actions",
@@ -3383,50 +4586,115 @@
           "num": "Dubček’s Reforms",
           "sub": "Replaced hardliner Novotný and eased **state fear**",
           "actions": [
-            { "label": "1 · PRESS & TRAVEL", "title": "Ended Media Censorship", "sub": "Allowed **criticism, small firms** & Western visas", "tone": "green" },
-            { "label": "2 · PACKED FORUMS", "title": "Public Political Debate", "sub": "Workers & students questioned **Communist rule**", "tone": "blue" }
+            {
+              "label": "1 · PRESS & TRAVEL",
+              "title": "Ended Media Censorship",
+              "sub": "Allowed **criticism, small firms** & Western visas",
+              "tone": "green"
+            },
+            {
+              "label": "2 · PACKED FORUMS",
+              "title": "Public Political Debate",
+              "sub": "Workers & students questioned **Communist rule**",
+              "tone": "blue"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Moscow’s Fear",
           "date": "Summer 1968",
-          "top": { "kicker": "ULBRICHT & GOMUŁKA", "title": "Hardliners Pressured Brezhnev", "sub": "Feared reform fever spreading to **Poland & GDR**", "tone": "gold" },
+          "top": {
+            "kicker": "ULBRICHT & GOMUŁKA",
+            "title": "Hardliners Pressured Brezhnev",
+            "sub": "Feared reform fever spreading to **Poland & GDR**",
+            "tone": "gold"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "TWO THOUSAND WORDS", "title": "Manifesto Alarmed Kremlin", "sub": "Talk of ending **one-party monopoly** sealed invasion", "tone": "red" }
+          "bottom": {
+            "kicker": "TWO THOUSAND WORDS",
+            "title": "Manifesto Alarmed Kremlin",
+            "sub": "Talk of ending **one-party monopoly** sealed invasion",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Civil Defiance",
           "date": "21–27 Aug 1968",
-          "top": { "kicker": "JAN PALACH & PROTESTS", "title": "Students Faced Tanks", "sub": "Underground **radio** broadcast across rooftops", "tone": "blue" },
+          "top": {
+            "kicker": "JAN PALACH & PROTESTS",
+            "title": "Students Faced Tanks",
+            "sub": "Underground **radio** broadcast across rooftops",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "MOSCOW PROTOCOL", "title": "‘Normalisation’ Under Husák", "sub": "Dubček arrested; **censorship restored** by 1969", "tone": "red" }
+          "bottom": {
+            "kicker": "MOSCOW PROTOCOL",
+            "title": "‘Normalisation’ Under Husák",
+            "sub": "Dubček arrested; **censorship restored** by 1969",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "Global Backlash",
           "date": "August 1968",
-          "top": { "kicker": "CEAUȘESCU’S CONDEMNATION", "title": "Romania Refused to Join", "sub": "Yugoslavia & **Western Communist parties** rebelled too", "tone": "gold" },
+          "top": {
+            "kicker": "CEAUȘESCU’S CONDEMNATION",
+            "title": "Romania Refused to Join",
+            "sub": "Yugoslavia & **Western Communist parties** rebelled too",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "BEIJING OUTRAGE", "title": "Mao Condemned Moscow", "sub": "Deepened **Sino-Soviet border clashes** of 1969", "tone": "red" }
+          "bottom": {
+            "kicker": "BEIJING OUTRAGE",
+            "title": "Mao Condemned Moscow",
+            "sub": "Deepened **Sino-Soviet border clashes** of 1969",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "New Soviet Law",
           "date": "November 1968",
-          "top": { "kicker": "BREZHNEV DOCTRINE", "title": "Sovereignty Strictly Limited", "sub": "Moscow claimed right to invade **any reform state**", "tone": "red" },
+          "top": {
+            "kicker": "BREZHNEV DOCTRINE",
+            "title": "Sovereignty Strictly Limited",
+            "sub": "Moscow claimed right to invade **any reform state**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "US REACTION", "title": "Condemned—No Action", "sub": "Bogged in **Vietnam**, Washington stayed out", "tone": "blue" }
+          "bottom": {
+            "kicker": "US REACTION",
+            "title": "Condemned—No Action",
+            "sub": "Bogged in **Vietnam**, Washington stayed out",
+            "tone": "blue"
+          }
         },
         {
           "type": "strip3",
           "badge": "Why Moscow Intervened",
           "date": "Jan–Nov 1968",
           "rows": [
-            { "kicker": "APR 1968 · REFORM", "title": "Free Press & Open Debate", "sub": "Threatened **one-party Communist control** across bloc", "tone": "green" },
-            { "kicker": "AUG 1968 · INVASION", "title": "500,000 Warsaw Pact Troops", "sub": "Crushed **Dubček**; installed hardliner **Husák**", "tone": "red" },
-            { "kicker": "NOV 1968 · IMPACT", "title": "Brezhnev Doctrine & Splits", "sub": "Alienated **Romania & China**; left US quiet over Vietnam", "tone": "gold" }
+            {
+              "kicker": "APR 1968 · REFORM",
+              "title": "Free Press & Open Debate",
+              "sub": "Threatened **one-party Communist control** across bloc",
+              "tone": "green"
+            },
+            {
+              "kicker": "AUG 1968 · INVASION",
+              "title": "500,000 Warsaw Pact Troops",
+              "sub": "Crushed **Dubček**; installed hardliner **Husák**",
+              "tone": "red"
+            },
+            {
+              "kicker": "NOV 1968 · IMPACT",
+              "title": "Brezhnev Doctrine & Splits",
+              "sub": "Alienated **Romania & China**; left US quiet over Vietnam",
+              "tone": "gold"
+            }
           ]
         },
         {
@@ -3435,9 +4703,27 @@
           "badge": "Historical Verdict",
           "date": "1968–1969",
           "cards": [
-            { "kicker": "HARDER LINE THAN 1956", "title": "Free Press Alone Provoked Force", "sub": "Dubček stayed in Pact—yet **censorship loss** doomed him", "stat": "ONE-PARTY RULE", "tone": "red" },
-            { "kicker": "FRACTURED BLOC", "title": "Moscow Lost Moral Authority", "sub": "**Romania, Yugoslavia & Mao’s China** broke open", "stat": "COMMUNIST SPLIT", "tone": "gold" },
-            { "kicker": "SPHERES ACCEPTED", "title": "America Stood Aside Again", "sub": "Vietnam ties kept Washington focused on **negotiation**", "stat": "DÉTENTE NEXT", "tone": "blue" }
+            {
+              "kicker": "HARDER LINE THAN 1956",
+              "title": "Free Press Alone Provoked Force",
+              "sub": "Dubček stayed in Pact—yet **censorship loss** doomed him",
+              "stat": "ONE-PARTY RULE",
+              "tone": "red"
+            },
+            {
+              "kicker": "FRACTURED BLOC",
+              "title": "Moscow Lost Moral Authority",
+              "sub": "**Romania, Yugoslavia & Mao’s China** broke open",
+              "stat": "COMMUNIST SPLIT",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SPHERES ACCEPTED",
+              "title": "America Stood Aside Again",
+              "sub": "Vietnam ties kept Washington focused on **negotiation**",
+              "stat": "DÉTENTE NEXT",
+              "tone": "blue"
+            }
           ]
         }
       ],
@@ -3596,9 +4882,24 @@
           "sourceTag": "COMPARISON · 1968 CRACKDOWN",
           "sourceMeta": "Prague assembly, tanks & Romania protest",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l11_b2_prague_spring_assembly_1968.jpg", "label": "PRAGUE SPRING", "sub": "Free speech worried Kremlin", "tone": "green" },
-            { "src": "/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg", "label": "DOCTRINE", "sub": "500k troops enforced rule", "tone": "red" },
-            { "src": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg", "label": "BLOC SPLIT", "sub": "Romania & China broke away", "tone": "gold" }
+            {
+              "src": "/images/aqa_cold_war/l11_b2_prague_spring_assembly_1968.jpg",
+              "label": "PRAGUE SPRING",
+              "sub": "Free speech worried Kremlin",
+              "tone": "green"
+            },
+            {
+              "src": "/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg",
+              "label": "DOCTRINE",
+              "sub": "500k troops enforced rule",
+              "tone": "red"
+            },
+            {
+              "src": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
+              "label": "BLOC SPLIT",
+              "sub": "Romania & China broke away",
+              "tone": "gold"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,
@@ -3701,33 +5002,73 @@
           "type": "pair",
           "badge": "Kremlin Handshake",
           "date": "May 1972",
-          "top": { "kicker": "STALEMATE RECOGNITION", "title": "Nixon Met Brezhnev in Moscow", "sub": "First sitting **US President** to visit Moscow", "tone": "blue" },
+          "top": {
+            "kicker": "STALEMATE RECOGNITION",
+            "title": "Nixon Met Brezhnev in Moscow",
+            "sub": "First sitting **US President** to visit Moscow",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "REALISTIC TRUCE", "title": "Détente, Not Friendship", "sub": "Managed nuclear **rivalry** without ending ideology", "tone": "gold" }
+          "bottom": {
+            "kicker": "REALISTIC TRUCE",
+            "title": "Détente, Not Friendship",
+            "sub": "Managed nuclear **rivalry** without ending ideology",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Two Realities",
           "date": "1968–1972",
-          "top": { "kicker": "INSIDE MOSCOW’S BLOC", "title": "Dissidents & Censorship", "sub": "**KGB** crushed human-rights critics at home", "tone": "red" },
+          "top": {
+            "kicker": "INSIDE MOSCOW’S BLOC",
+            "title": "Dissidents & Censorship",
+            "sub": "**KGB** crushed human-rights critics at home",
+            "tone": "red"
+          },
           "connector": "+",
-          "bottom": { "kicker": "AT THE SUMMIT TABLE", "title": "Mutual Nuclear Parity", "sub": "Both needed **cheaper defence** & lower risk", "tone": "green" }
+          "bottom": {
+            "kicker": "AT THE SUMMIT TABLE",
+            "title": "Mutual Nuclear Parity",
+            "sub": "Both needed **cheaper defence** & lower risk",
+            "tone": "green"
+          }
         },
         {
           "type": "pair",
           "badge": "Still Tense",
           "date": "1968–1972",
-          "top": { "kicker": "REPRESSION & PROXIES", "title": "Prague, Vietnam & Middle East", "sub": "Moscow & Washington still backed **opposing sides**", "tone": "red" },
+          "top": {
+            "kicker": "REPRESSION & PROXIES",
+            "title": "Prague, Vietnam & Middle East",
+            "sub": "Moscow & Washington still backed **opposing sides**",
+            "tone": "red"
+          },
           "connector": "↓",
-          "bottom": { "kicker": "DISSIDENT BRAVERY", "title": "Sakharov & Solzhenitsyn", "sub": "Samizdat exposed **camps, trials & psychiatric wards**", "tone": "gold" }
+          "bottom": {
+            "kicker": "DISSIDENT BRAVERY",
+            "title": "Sakharov & Solzhenitsyn",
+            "sub": "Samizdat exposed **camps, trials & psychiatric wards**",
+            "tone": "gold"
+          }
         },
         {
           "type": "pair",
           "badge": "Fragile Planet",
           "date": "1968–1970",
-          "top": { "kicker": "NUCLEAR OVERKILL", "title": "MAD Parity Reached", "sub": "Both built enough warheads to **destroy Earth**", "tone": "blue" },
+          "top": {
+            "kicker": "NUCLEAR OVERKILL",
+            "title": "MAD Parity Reached",
+            "sub": "Both built enough warheads to **destroy Earth**",
+            "tone": "blue"
+          },
           "connector": "→",
-          "bottom": { "kicker": "SOVIET GRAIN NEEDS", "title": "Brezhnev Needed US Trade", "sub": "Failing farms & falling growth strained **USSR**", "tone": "green" }
+          "bottom": {
+            "kicker": "SOVIET GRAIN NEEDS",
+            "title": "Brezhnev Needed US Trade",
+            "sub": "Failing farms & falling growth strained **USSR**",
+            "tone": "green"
+          }
         },
         {
           "type": "hero_actions",
@@ -3737,34 +5078,79 @@
           "num": "Three Motives for Peace",
           "sub": "Vietnam exit, European **Ostpolitik** & splitting Moscow from Beijing",
           "actions": [
-            { "label": "1 · VIETNAM EXHAUSTION", "title": "Cut US Overseas Burden", "sub": "Sought Soviet help pressuring **North Vietnam**", "tone": "blue" },
-            { "label": "2 · BRANDT’S OSTPOLITIK", "title": "West Germany Talked East", "sub": "Recognised **East German borders** & cooled Europe", "tone": "green" }
+            {
+              "label": "1 · VIETNAM EXHAUSTION",
+              "title": "Cut US Overseas Burden",
+              "sub": "Sought Soviet help pressuring **North Vietnam**",
+              "tone": "blue"
+            },
+            {
+              "label": "2 · BRANDT’S OSTPOLITIK",
+              "title": "West Germany Talked East",
+              "sub": "Recognised **East German borders** & cooled Europe",
+              "tone": "green"
+            }
           ]
         },
         {
           "type": "pair",
           "badge": "Triangular Card",
           "date": "February 1972",
-          "top": { "kicker": "PING-PONG DIPLOMACY", "title": "Nixon Visited Mao in Beijing", "sub": "Ended **23 years** of US–China silence", "tone": "gold" },
+          "top": {
+            "kicker": "PING-PONG DIPLOMACY",
+            "title": "Nixon Visited Mao in Beijing",
+            "sub": "Ended **23 years** of US–China silence",
+            "tone": "gold"
+          },
           "connector": "→",
-          "bottom": { "kicker": "MOSCOW OUTFLANKED", "title": "Brezhnev Chased US Summit", "sub": "Feared a **US–Chinese** alignment against USSR", "tone": "red" }
+          "bottom": {
+            "kicker": "MOSCOW OUTFLANKED",
+            "title": "Brezhnev Chased US Summit",
+            "sub": "Feared a **US–Chinese** alignment against USSR",
+            "tone": "red"
+          }
         },
         {
           "type": "pair",
           "badge": "SALT I Signed",
           "date": "26 May 1972",
-          "top": { "kicker": "ABM TREATY", "title": "Limited Missile Shields", "sub": "Only **2 anti-ballistic** sites per country", "tone": "blue" },
+          "top": {
+            "kicker": "ABM TREATY",
+            "title": "Limited Missile Shields",
+            "sub": "Only **2 anti-ballistic** sites per country",
+            "tone": "blue"
+          },
           "connector": "+",
-          "bottom": { "kicker": "INTERIM AGREEMENT", "title": "5-Year Launcher Freeze", "sub": "Capped **ICBMs & sub missiles**—first nuclear cap", "tone": "green" }
+          "bottom": {
+            "kicker": "INTERIM AGREEMENT",
+            "title": "5-Year Launcher Freeze",
+            "sub": "Capped **ICBMs & sub missiles**—first nuclear cap",
+            "tone": "green"
+          }
         },
         {
           "type": "strip3",
           "badge": "Forging Détente (1969–72)",
           "date": "May 1972",
           "rows": [
-            { "kicker": "STRAIN AT HOME", "title": "Vietnam Costs & Soviet Grain", "sub": "Both **exhausted treasuries** craved economic relief", "tone": "gold" },
-            { "kicker": "CHINA CARD (FEB 72)", "title": "Nixon Met Mao in Beijing", "sub": "Pressured **Brezhnev** to agree quick Moscow talks", "tone": "red" },
-            { "kicker": "SALT I (MAY 72)", "title": "ABM & 5-Year Missile Freeze", "sub": "Kept **MAD deterrent** stable without endless silos", "tone": "green" }
+            {
+              "kicker": "STRAIN AT HOME",
+              "title": "Vietnam Costs & Soviet Grain",
+              "sub": "Both **exhausted treasuries** craved economic relief",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CHINA CARD (FEB 72)",
+              "title": "Nixon Met Mao in Beijing",
+              "sub": "Pressured **Brezhnev** to agree quick Moscow talks",
+              "tone": "red"
+            },
+            {
+              "kicker": "SALT I (MAY 72)",
+              "title": "ABM & 5-Year Missile Freeze",
+              "sub": "Kept **MAD deterrent** stable without endless silos",
+              "tone": "green"
+            }
           ]
         },
         {
@@ -3773,9 +5159,27 @@
           "badge": "Historical Verdict",
           "date": "May 1972",
           "cards": [
-            { "kicker": "REAL ARMS CAP", "title": "SALT I Historic First", "sub": "Limited **ABM shields** & missile launchers for five years", "stat": "26 MAY 1972", "tone": "green" },
-            { "kicker": "CLEAR LIMITS", "title": "Left MIRVs & Rights Open", "sub": "Didn’t ban **multi-warheads** or free **Soviet dissidents**", "stat": "PARTIAL THAW", "tone": "gold" },
-            { "kicker": "1945–1972 ARC", "title": "From Chaos to Rules", "sub": "Moved from Potsdam fear to **managed nuclear coexistence**", "stat": "DÉTENTE ERA", "tone": "blue" }
+            {
+              "kicker": "REAL ARMS CAP",
+              "title": "SALT I Historic First",
+              "sub": "Limited **ABM shields** & missile launchers for five years",
+              "stat": "26 MAY 1972",
+              "tone": "green"
+            },
+            {
+              "kicker": "CLEAR LIMITS",
+              "title": "Left MIRVs & Rights Open",
+              "sub": "Didn’t ban **multi-warheads** or free **Soviet dissidents**",
+              "stat": "PARTIAL THAW",
+              "tone": "gold"
+            },
+            {
+              "kicker": "1945–1972 ARC",
+              "title": "From Chaos to Rules",
+              "sub": "Moved from Potsdam fear to **managed nuclear coexistence**",
+              "stat": "DÉTENTE ERA",
+              "tone": "blue"
+            }
           ]
         }
       ],
@@ -3933,9 +5337,24 @@
           "sourceTag": "COMPARISON · FEB–MAY 1972",
           "sourceMeta": "Triangular diplomacy & SALT I signing",
           "compareImages": [
-            { "src": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg", "label": "STRATEGY", "sub": "Vietnam exit & wheat trade", "tone": "blue" },
-            { "src": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg", "label": "CHINA (FEB)", "sub": "Split Moscow & Beijing", "tone": "gold" },
-            { "src": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg", "label": "SALT I (MAY)", "sub": "First superpower missile cap", "tone": "green" }
+            {
+              "src": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+              "label": "STRATEGY",
+              "sub": "Vietnam exit & wheat trade",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
+              "label": "CHINA (FEB)",
+              "sub": "Split Moscow & Beijing",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
+              "label": "SALT I (MAY)",
+              "sub": "First superpower missile cap",
+              "tone": "green"
+            }
           ],
           "graphicIdx": 7,
           "scale": 1.12,

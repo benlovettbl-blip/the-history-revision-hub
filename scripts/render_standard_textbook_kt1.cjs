@@ -179,7 +179,7 @@ async function buildPublisherTextbookHtmlKT1() {
   const sergeantsPhoto = getBase64Image('images/cme_sergeants_affair_1947.jpg');
   const kingDavidRuins = getBase64Image('units/cme_new/assets/king_david_ruins.png');
   const exodusPhoto =
-    getBase64Image('units/cme_new/assets/exodus_ship.jpg') ||
+    getBase64Image('units/cme_new/assets/exodus_1947_haifa_gpo.jpg') ||
     getBase64Image('images/cme_exodus.jpeg');
   const cardAttlee = getBase64Image('units/cme_new/assets/card_attlee.png');
 

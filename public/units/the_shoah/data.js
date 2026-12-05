@@ -2521,14 +2521,14 @@ export default {
             "type": "visual",
             "title": "Source E (Archival Photograph & Diplomatic Record): Delegates at the Évian Conference on Jewish Refugees (July 1938)",
             "text": "Under the circumstances, Australia cannot do more... As we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration... The United Kingdom and the British Dominions have already accepted considerable numbers, and our own financial and economic obligations to our own citizens must remain our primary duty.",
-            "caption": "International delegates convened at the Hôtel Royal in Évian-les-Bains, France, where 31 nations refused to open their immigration quotas to escaping German and Austrian Jews.",
+            "caption": "Chief US delegate Myron C. Taylor addressing international representatives at the Hôtel Royal in Évian-les-Bains, France (July 1938), where 31 of 32 nations refused to expand immigration quotas for escaping German and Austrian Jews (Public Domain, USHMM pa17789).",
             "citation": "Proceedings of the Intergovernmental Committee on Refugees, Évian-les-Bains, France (July 1938) / National Archives of Australia (A981).",
             "context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
             "question_badge": "International Bystanders",
             "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
             "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-            "image": "/images/evian_conference_refugees_1938.png",
-            "src": "/images/evian_conference_refugees_1938.png",
+            "image": "/images/evian_myron_taylor_1938.jpg",
+            "src": "/images/evian_myron_taylor_1938.jpg",
             "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
             "teacher_notes": {
               "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?",
@@ -2536,7 +2536,7 @@ export default {
             },
             "studio_audio": "/audio/sources/the_shoah/lesson_2_sE.mp3",
             "studio_voice_label": "Évian Conference Record (1938)",
-            "image_alt": "Diplomatic delegates in dark suits seated around a conference table as a speaker reads from papers at the July 1938 Évian Conference on Jewish refugees in Évian-les-Bains, France"
+            "image_alt": "Chief US delegate Myron C. Taylor standing in a dark suit reading from papers before seated international delegates at the July 1938 Évian Conference in Évian-les-Bains, France"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the refugee crisis. Governments offered polite sympathy, yet kept closed global borders to Jewish immigration.</p><p class=\"prose-p\">One rare rescue effort came between December 1938 and August 1939 through Britain’s Kindertransport programme. Trains and ferries carried nearly 10,000 unaccompanied refugee children to foster homes in Britain, though British rules barred their parents from coming. Quiet waves through steamed-up train windows became the last time thousands of children ever saw their mothers and fathers.</p>",
           "image": "/images/the_shoah/shoah_l2_b4_kindertransport_arrival_harwich_1938.jpg",
@@ -2695,14 +2695,14 @@ export default {
           "type": "visual",
           "title": "Source E (Archival Photograph & Diplomatic Record): Delegates at the Évian Conference on Jewish Refugees (July 1938)",
           "text": "Under the circumstances, Australia cannot do more... As we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration... The United Kingdom and the British Dominions have already accepted considerable numbers, and our own financial and economic obligations to our own citizens must remain our primary duty.",
-          "caption": "International delegates convened at the Hôtel Royal in Évian-les-Bains, France, where 31 nations refused to open their immigration quotas to escaping German and Austrian Jews.",
+          "caption": "Chief US delegate Myron C. Taylor addressing international representatives at the Hôtel Royal in Évian-les-Bains, France (July 1938), where 31 of 32 nations refused to expand immigration quotas for escaping German and Austrian Jews (Public Domain, USHMM pa17789).",
           "citation": "Proceedings of the Intergovernmental Committee on Refugees, Évian-les-Bains, France (July 1938) / National Archives of Australia (A981).",
           "context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
           "question_badge": "International Bystanders",
           "question": "How did delegate T.W. White's speech at Évian explain Australia’s refusal to accept large numbers of Jewish refugees?",
           "model_answer": "White claimed Australia had no racial problems and did not wish to import them, showing how international countries shut their doors to desperate refugees.",
-          "image": "/images/evian_conference_refugees_1938.png",
-          "src": "/images/evian_conference_refugees_1938.png",
+          "image": "/images/evian_myron_taylor_1938.jpg",
+          "src": "/images/evian_myron_taylor_1938.jpg",
           "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children.",
           "teacher_notes": {
             "source_context": "In July 1938, delegates from 32 nations convened at Évian to address the Jewish refugee crisis, yet virtually all countries refused to raise their immigration quotas, leaving German and Austrian Jews trapped. Following Kristallnacht, Britain approved the Kindertransport, which rescued nearly 10,000 unaccompanied refugee children. **Hinge Question:** How did the international community’s refusal to open borders at the Évian Conference signal to Hitler that the world would not intervene to protect European Jews?",
@@ -2710,7 +2710,7 @@ export default {
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_2_sE.mp3",
           "studio_voice_label": "Évian Conference Record (1938)",
-          "image_alt": "Diplomatic delegates in dark suits seated around a conference table as a speaker reads from papers at the July 1938 Évian Conference on Jewish refugees in Évian-les-Bains, France"
+          "image_alt": "Chief US delegate Myron C. Taylor standing in a dark suit reading from papers before seated international delegates at the July 1938 Évian Conference in Évian-les-Bains, France"
         }
       ],
       "tasks": [
@@ -4000,24 +4000,24 @@ export default {
           "source": {
             "letter": "D",
             "type": "visual",
-            "title": "Source D (Primary Archival Photograph): Polish Jewish Child Smuggler Squeezing Through Ghetto Wall Opening (Warsaw, c. 1941)",
+            "title": "Source D (Archival Photograph & Diary Extract): Forced Labour and Survival Inside the Warsaw Ghetto (1941)",
             "text": "The official German food ration is 180 calories a day—a slice of sawdust bread and grey water. Starvation stalks every doorway; corpses wrapped in newspaper lie on the pavements each morning awaiting collection. The only reason anyone survives is the child smugglers. Tiny boys and girls of seven, eight, and ten slip through drainpipes and cracks in the wall under heavy German fire to buy potatoes from the Polish side. Many are shot dead on the wire, but an hour later, other children take their place. Their little sacks of flour keep entire tenements alive.",
-            "caption": "A young Jewish boy squeezes through a breach at the base of the brick Warsaw Ghetto wall to smuggle contraband food back to his starving family.",
+            "caption": "A young Jewish tailor wearing the mandatory armband works at a sewing machine inside the Warsaw Ghetto, May 1941 (photographed by Wehrmacht propaganda cameraman Ludwig Knobloch; Bundesarchiv, Bild 101I-134-0770-05A, CC BY-SA 3.0 DE). Paired with Mary Berg's eyewitness diary record of starvation and child smuggling.",
             "citation": "Mary Berg, Warsaw Ghetto: A Diary, ed. S. L. Shneiderman (L. B. Fischer, New York, 1945) — short critical extract under CDPA 1988 s.30(1) & s.30(1ZA).",
-            "context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
+            "context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk.",
             "question_badge": "Eyewitness Suffering",
             "question": "What does Mary Berg’s diary tell us about why young children risked their lives smuggling food into the Warsaw Ghetto?",
             "model_answer": "Children squeezed through tiny drainage holes in the ghetto wall to smuggle bread because Nazi rations were so small that families faced total starvation.",
-            "image": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
-            "src": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
-            "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
+            "image": "/images/warsaw_ghetto_workshop_1941_ba.jpg",
+            "src": "/images/warsaw_ghetto_workshop_1941_ba.jpg",
+            "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk.",
             "teacher_notes": {
-              "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began. **Hinge Question:** Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?",
+              "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk. **Hinge Question:** Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?",
               "hinge_question": "Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?"
             },
             "studio_audio": "/audio/sources/the_shoah/lesson_3_sD.mp3",
             "studio_voice_label": "Warsaw Ghetto Eyewitness Record",
-            "image_alt": "Archival Warsaw Ghetto photograph showing young Jewish child smugglers scaling over the top of the high brick ghetto wall while adults assist from the pavement below"
+            "image_alt": "A young Jewish man wearing the mandatory white armband seated at a sewing machine inside a Warsaw Ghetto tailoring workshop, May 1941"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Behind the ghetto walls, Nazi officials used deliberate hunger and overcrowding to destroy trapped families. Official Warsaw rations gave Jews just 180 to 220 calories a day, about eight percent of daily adult needs. Between 1940 and 1942, starvation and typhus fever killed more than 80,000 people inside Warsaw alone.</p><p class=\"prose-p\">Thousands stayed alive longer only through secret food runs made by brave child smugglers, some barely six years old. After dark, small children squeezed through drainpipes and wall gaps with flour and potatoes under their coats. German sentries shot children on sight whenever they caught them at the wall.</p>",
           "image": "/images/the_shoah/shoah_l3_b3_krochmalna_street_warsaw_ghetto.jpg",
@@ -4286,24 +4286,24 @@ export default {
         {
           "letter": "D",
           "type": "visual",
-          "title": "Source D (Primary Archival Photograph): Polish Jewish Child Smuggler Squeezing Through Ghetto Wall Opening (Warsaw, c. 1941)",
+          "title": "Source D (Archival Photograph & Diary Extract): Forced Labour and Survival Inside the Warsaw Ghetto (1941)",
           "text": "The official German food ration is 180 calories a day—a slice of sawdust bread and grey water. Starvation stalks every doorway; corpses wrapped in newspaper lie on the pavements each morning awaiting collection. The only reason anyone survives is the child smugglers. Tiny boys and girls of seven, eight, and ten slip through drainpipes and cracks in the wall under heavy German fire to buy potatoes from the Polish side. Many are shot dead on the wire, but an hour later, other children take their place. Their little sacks of flour keep entire tenements alive.",
-          "caption": "A young Jewish boy squeezes through a breach at the base of the brick Warsaw Ghetto wall to smuggle contraband food back to his starving family.",
+          "caption": "A young Jewish tailor wearing the mandatory armband works at a sewing machine inside the Warsaw Ghetto, May 1941 (photographed by Wehrmacht propaganda cameraman Ludwig Knobloch; Bundesarchiv, Bild 101I-134-0770-05A, CC BY-SA 3.0 DE). Paired with Mary Berg's eyewitness diary record of starvation and child smuggling.",
           "citation": "Mary Berg, Warsaw Ghetto: A Diary, ed. S. L. Shneiderman (L. B. Fischer, New York, 1945) — short critical extract under CDPA 1988 s.30(1) & s.30(1ZA).",
-          "context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
+          "context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk.",
           "question_badge": "Eyewitness Suffering",
           "question": "What does Mary Berg’s diary tell us about why young children risked their lives smuggling food into the Warsaw Ghetto?",
           "model_answer": "Children squeezed through tiny drainage holes in the ghetto wall to smuggle bread because Nazi rations were so small that families faced total starvation.",
-          "image": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
-          "src": "/images/warsaw_ghetto_child_smuggler_1941.jpg",
-          "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began.",
+          "image": "/images/warsaw_ghetto_workshop_1941_ba.jpg",
+          "src": "/images/warsaw_ghetto_workshop_1941_ba.jpg",
+          "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk.",
           "teacher_notes": {
-            "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka even began. **Hinge Question:** Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?",
+            "source_context": "Deliberate starvation and rampant typhus epidemics claimed the lives of over 83,000 people in the Warsaw Ghetto between 1940 and mid-1942 before deportations to Treblinka began. Note that the accompanying photograph was shot by a German Wehrmacht propaganda unit depicting orderly workshop labour, contrasting sharply with Mary Berg's eyewitness diary of hunger and risk. **Hinge Question:** Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?",
             "hinge_question": "Why did ghetto inhabitants regard child food smuggling as an act of courageous resistance rather than illegal conduct?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_3_sD.mp3",
           "studio_voice_label": "Warsaw Ghetto Eyewitness Record",
-          "image_alt": "Archival Warsaw Ghetto photograph showing young Jewish child smugglers scaling over the top of the high brick ghetto wall while adults assist from the pavement below"
+          "image_alt": "A young Jewish man wearing the mandatory white armband seated at a sewing machine inside a Warsaw Ghetto tailoring workshop, May 1941"
         },
         {
           "letter": "E",
@@ -11640,7 +11640,7 @@ export default {
         "topicLabel": "Enquiry 7: Liberation, Justice & Legacy of Memory (1944–1948)",
         "title": "What Was Lost in the Shoah, and What Does Survivor Testimony Teach Us Today?",
         "spokenTitle": "What was lost in the Shoah, and what does survivor testimony teach us today?",
-        "thumbUrl": "/units/ks2_ww2/assets/windermere_children_english_lesson_1945.jpg",
+        "thumbUrl": "/units/ks2_ww2/assets/dp_family_registration_hamburg_1945_bu6634.jpg",
         "provenanceNote": "IWM London, Dachau Memorial, USHMM, NARA & Centro Primo Levi Turin (Zero AI Imagery)",
         "bridges": [
           "Camps Liberated",

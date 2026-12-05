@@ -571,8 +571,8 @@
             <h2 class="step-heading">Power Vacuum in Ruined Europe</h2>
           </div>
           <div class="card-visual">
-            <img class="bg-blur" src="/images/cold_war/reichstag_soviet_flag_1945.jpg" alt="" aria-hidden="true" />
-            <img class="archival-contain" src="/images/cold_war/reichstag_soviet_flag_1945.jpg" alt="Power Vacuum in Ruined Europe" />
+            <img class="bg-blur" src="/images/cold_war/reichstag_ruins_june_1945_iwm.jpg" alt="" aria-hidden="true" />
+            <img class="archival-contain" src="/images/cold_war/reichstag_ruins_june_1945_iwm.jpg" alt="Power Vacuum in Ruined Europe" />
           </div>
           <div class="stat-strip">
             <span class="stat-dot"></span>
@@ -792,7 +792,13 @@
         }
       };
       player.onerror = () => speakFallbackStep(idx);
-      player.src = step.src;
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historyrevisionhub.co.uk' + step.src
+          : step.src;
       player.play().catch(() => speakFallbackStep(idx));
     }
 

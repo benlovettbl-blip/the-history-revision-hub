@@ -76,7 +76,7 @@
         {
           "id": "b3",
           "label": "3. Carried Everywhere",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 68,
           "text": "The tin canister screwed tightly onto the rubber nosepiece. Thirty-eight million Britons carried masks to school, shops, and work."
@@ -428,7 +428,7 @@
         {
           "id": "b1",
           "label": "1. Waiting on the Platform",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 34,
           "text": "Look at the bronze girl standing straight in her buttoned cardigan. Beside her sits a young boy in buckled shoes."
@@ -499,36 +499,39 @@
       "matchSourceIds": [
         "ks2_ww2_lesson_6_cameo"
       ],
-      "title": "St Paul’s Cathedral Shining Through Blitz Smoke (December 1940)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON ROOFTOPS, 1940",
-      "image": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
-      "credit": "Herbert Mason, St Paul’s Survives (29 December 1940) • Imperial War Museum / Wikimedia Commons (Public Domain)",
+      "title": "St Paul’s Cathedral Above London’s Blitz Rubble (1944)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, SECOND WORLD WAR",
+      "image": "/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg",
+      "credit": "Ministry of Information Official Colour Photographer, View of St Paul’s Cathedral and Bomb-Damaged London (1944) • Imperial War Museum TR 1693 (Expired Crown Copyright, PD-UKGov)",
       "styleSuffix": "speaking warmly and clearly like an enthusiastic British museum storyteller for curious nine-year-olds",
       "beats": [
         {
           "id": "b1",
           "label": "1. The Great Stone Dome",
           "scale": 2.05,
-          "originX": 47,
-          "originY": 40,
-          "text": "Above thick black smoke rises the stone dome of St Paul’s Cathedral. Herbert Mason photographed it from a roof."
+          "originX": 42,
+          "originY": 32,
+          "text": "Above bombed streets rises the stone dome of St Paul’s Cathedral. Volunteer fire-watchers guarded that roof every night."
         },
         {
           "id": "b2",
-          "label": "2. Sparks in the Night",
-          "scale": 2.2,
-          "originX": 75,
-          "originY": 58,
-          "text": "Spot the bright white flare of fire burning behind the buildings. Volunteer fire-watchers stayed on the cathedral roof all night."
+          "label": "2. Flattened Brick Rubble",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 78,
+          "text": "Look along the foreground at heaps of grey brick rubble and empty cellar arches. Bombs flattened whole city blocks."
         },
         {
           "id": "b3",
-          "label": "3. A Symbol of Courage",
-          "scale": 2.05,
-          "originX": 48,
-          "originY": 86,
-          "text": "Darkened London rooftops stand silhouetted along the bottom edge. Seeing St Paul’s unharmed next morning gave Britons fresh hope."
+          "label": "3. Hollowed-Out Walls",
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 50,
+          "text": "On the right stand hollow ruined walls open to the sky. Seeing St Paul’s still standing gave Londoners hope."
         }
+      ],
+      "matchImageSubstrings": [
+        "st_pauls_blitz_damage_iwm_tr1693"
       ]
     },
     {
@@ -558,7 +561,7 @@
         {
           "id": "b2",
           "label": "2. Three-Tier Platform Bunks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 54,
           "text": "Look at the three-tier metal bunk beds bolted along the platform. Families brought their own blankets, pillows, and suitcases."
@@ -648,7 +651,7 @@
         {
           "id": "b3",
           "label": "3. Marching Over Victory",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 84,
           "text": "Bold red letters spell Victory right beneath those sturdy brown shoes. Growing food at home saved room on cargo ships."
@@ -730,7 +733,7 @@
         {
           "id": "b3",
           "label": "3. Flying Without Radios",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 80,
           "text": "Above those yellow landing wheels, pilots flew without radios, navigating across misty British skies using only paper maps!"
@@ -754,7 +757,7 @@
         {
           "id": "b1",
           "label": "1. Disguised as a Wooden Shed",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 35,
           "originY": 48,
           "text": "At first glance, this green wooden building looks like an ordinary garden shed. Enemy spy planes flew past without guessing!"
@@ -794,7 +797,7 @@
         {
           "id": "b1",
           "label": "1. A Quiet Puzzle Genius",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 38,
           "text": "Look into the thoughtful eyes of young mathematician Alan Turing. From childhood, he loved number puzzles, science, and codes."

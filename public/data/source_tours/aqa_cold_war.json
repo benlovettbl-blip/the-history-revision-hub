@@ -2,246 +2,6 @@
   "unitId": "aqa_cold_war",
   "version": 1,
   "tours": {
-    "aqacw_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:29)",
-      "matchSourceIds": [
-        "aqa_cold_war_unit_cover"
-      ],
-      "title": "Conflict and Tension between East and West, 1945–1972",
-      "eyebrow": "AQA GCSE HISTORY 8145/1B/C • UNIT TRAILER",
-      "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
-      "audio": "/audio/source_tours/aqacw_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/aqacw_unit_cover_score.mp3",
-      "credit": "Imperial War Museum / US Signal Corps (Public Domain)",
-      "durationSec": 149.2,
-      "openingTitle": {
-        "eyebrow": "AQA GCSE 8145/1B/C · 1945–1972",
-        "title": "East Against West",
-        "subtitle": "From Potsdam and Hiroshima to Berlin, Cuba, Prague, and SALT I"
-      },
-      "closingTitle": {
-        "eyebrow": "Unit Trailer Complete",
-        "title": "How Did East–West Rivalry Transform?",
-        "tagline": "Twelve Enquiries • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "Three Parts • Twelve Enquiries",
-        "question": "Why did East and West move from wartime allies to nuclear brinkmanship—and cautious Détente by May 1972?",
-        "tip": "Trace ideology, atomic firepower, Asian proxy wars, and popular revolt inside Eastern Europe across all twelve enquiries.",
-        "bookendNote": "Look again at that Potsdam terrace in July 1945: Attlee, Truman, and Stalin sitting beside one another—days before Hiroshima shattered wartime trust.",
-        "enquiries": [
-          {
-            "index": 0,
-            "num": "1",
-            "title": "Ideology, Yalta, Potsdam & Atom Bomb"
-          },
-          {
-            "index": 1,
-            "num": "2",
-            "title": "Iron Curtain, Satellites & Tito’s Split"
-          },
-          {
-            "index": 2,
-            "num": "3",
-            "title": "Truman Doctrine, Marshall Plan & Cominform"
-          },
-          {
-            "index": 3,
-            "num": "4",
-            "title": "Berlin Blockade, Airlift & NATO"
-          },
-          {
-            "index": 4,
-            "num": "5",
-            "title": "China 1949 & the Korean War (1950–53)"
-          },
-          {
-            "index": 5,
-            "num": "6",
-            "title": "Dien Bien Phu & Early Vietnam"
-          },
-          {
-            "index": 6,
-            "num": "7",
-            "title": "Arms Race, Warsaw Pact & Space Race"
-          },
-          {
-            "index": 7,
-            "num": "8",
-            "title": "Khrushchev’s Thaw, Hungary & U-2 Crisis"
-          },
-          {
-            "index": 8,
-            "num": "9",
-            "title": "The Berlin Wall Crisis (1961)"
-          },
-          {
-            "index": 9,
-            "num": "10",
-            "title": "Cuba & the Missile Crisis (1962)"
-          },
-          {
-            "index": 10,
-            "num": "11",
-            "title": "Prague Spring & Brezhnev Doctrine (1968)"
-          },
-          {
-            "index": 11,
-            "num": "12",
-            "title": "Human Rights, Détente & SALT I (1972)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "The Shattered Alliance",
-          "eraBadge": "JULY–AUGUST 1945",
-          "voiceKey": "female_historian",
-          "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 20.97,
-          "durSec": 20.97,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 40,
-          "subtitle": "On a sunny terrace at Potsdam in July 1945, Attlee, Truman, and Stalin posed side by side as victors. Yet within days, atomic fire over Hiroshima and bitter quarrels over Poland shattered wartime trust."
-        },
-        {
-          "id": "b2",
-          "label": "Divided Europe",
-          "eraBadge": "1946–1949",
-          "voiceKey": "male_historian",
-          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.04,
-          "startSec": 21.52,
-          "speechStartSec": 22.07,
-          "speechEndSec": 39.41,
-          "durSec": 17.89,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 48,
-          "originY": 48,
-          "subtitle": "Soon an Iron Curtain sealed Eastern Europe—apart from Tito’s defiant Yugoslavia. Truman answered with Marshall Aid dollars, and when Stalin blockaded Berlin in 1948, roaring Allied cargo planes fed two million citizens from the sky."
-        },
-        {
-          "id": "b3",
-          "label": "Cold War in Asia",
-          "eraBadge": "1949–1953",
-          "voiceKey": "female_historian",
-          "image": "/images/aqa_cold_war/l05_b3_korean_war_inchon_1950.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.05,
-          "startSec": 39.96,
-          "speechStartSec": 40.51,
-          "speechEndSec": 56.98,
-          "durSec": 17.02,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 52,
-          "originY": 45,
-          "subtitle": "Then containment burst out of Europe. Mao’s 1949 Communist victory in China stunned Washington, and by June 1950 United Nations forces and Chinese volunteers fought a brutal, freezing war across the Korean peninsula."
-        },
-        {
-          "id": "b4",
-          "label": "The Vietnam Quagmire",
-          "eraBadge": "1954–1965",
-          "voiceKey": "male_historian",
-          "image": "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.04,
-          "startSec": 57.53,
-          "speechStartSec": 58.08,
-          "speechEndSec": 73.1,
-          "durSec": 15.57,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "After Viet Minh artillery defeated France at Dien Bien Phu in 1954, American presidents feared falling dominoes across South-East Asia—sending advisers, money, and helicopters against Vietcong guerrillas in the jungle."
-        },
-        {
-          "id": "b5",
-          "label": "Missiles & Orbit",
-          "eraBadge": "1955–1969",
-          "voiceKey": "female_historian",
-          "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 73.65,
-          "speechStartSec": 74.2,
-          "speechEndSec": 90.37,
-          "durSec": 16.72,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Meanwhile NATO and the Warsaw Pact stockpiled hydrogen bombs and Polaris missiles. When Sputnik beeped through dark space in October 1957, every citizen realised rockets could cross oceans in thirty minutes."
-        },
-        {
-          "id": "b6",
-          "label": "Budapest & Barbed Wire",
-          "eraBadge": "1956–1961",
-          "voiceKey": "male_historian",
-          "image": "/images/aqa_cold_war/l09_b3_berlin_barbed_wire_1961.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.04,
-          "startSec": 90.92,
-          "speechStartSec": 91.47,
-          "speechEndSec": 108.94,
-          "durSec": 18.02,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 55,
-          "originY": 45,
-          "subtitle": "Khrushchev promised a Thaw, yet Soviet tanks crushed Budapest in 1956 and Gary Powers’ downed U-2 wrecked the 1960 Paris summit. By August 1961, East German troops unrolled barbed wire straight through Berlin."
-        },
-        {
-          "id": "b7",
-          "label": "Cuba & Prague",
-          "eraBadge": "1962–1968",
-          "voiceKey": "female_historian",
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.02,
-          "startSec": 109.49,
-          "speechStartSec": 110.04,
-          "speechEndSec": 126.66,
-          "durSec": 17.17,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "In October 1962, Kennedy and Khrushchev wrestled over missiles in Cuba, fingers hovering beside nuclear launch buttons. Six years later, half a million Warsaw Pact troops rolled into Prague to crush Dubček’s reforms."
-        },
-        {
-          "id": "b8",
-          "label": "Détente & SALT I",
-          "eraBadge": "1968–MAY 1972",
-          "voiceKey": "male_historian",
-          "image": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.02,
-          "startSec": 127.21,
-          "speechStartSec": 127.76,
-          "speechEndSec": 145.64,
-          "durSec": 18.43,
-          "isPullBack": false,
-          "scale": 1.18,
-          "originX": 50,
-          "originY": 55,
-          "subtitle": "Even as dissidents exposed Soviet repression, staggering military costs and near-catastrophe pushed both sides to talk. In May 1972, Nixon and Brezhnev sat in Moscow and signed SALT I—opening twelve fierce enquiries for you to judge."
-        }
-      ]
-    },
     "aqacw_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
@@ -495,41 +255,41 @@
         "aqa_cold_war_l2_source_a"
       ],
       "matchImageSubstrings": [
-        "l02_s1_illingworth_iron_curtain_1946.jpg"
+        "l02_s1_moedlareuth_border_1949.jpg"
       ],
-      "title": "Leslie Illingworth, “A Peep Under the Iron Curtain” (Daily Mail, 6 March 1946)",
-      "eyebrow": "GUIDED CARTOON TOUR • LONDON, 6 MARCH 1946",
-      "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
+      "title": "Mödlareuth Divided Village on the Soviet–US Border (July 1949)",
+      "eyebrow": "GUIDED PHOTOGRAPH TOUR • MÖDLAREUTH, JULY 1949",
+      "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
       "audio": "/audio/source_tours/aqacw_l02_src_a.mp3",
-      "credit": "Leslie Illingworth, Daily Mail (6 March 1946) • British Cartoon Archive IL0235 (Public Domain)",
-      "durationSec": 31.5,
+      "credit": "Otto Donath, Mödlareuth (July 1949) • Bundesarchiv, Bild 183-N0415-363 (CC BY-SA 3.0 DE)",
+      "durationSec": 40.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Stamped Warning",
+          "label": "1. Warning in Two Languages",
           "startSec": 0,
           "scale": 2,
-          "originX": 62,
+          "originX": 76,
           "originY": 38,
-          "subtitle": "Published in the London Daily Mail the very morning after Fulton. An enormous riveted steel wall slices straight across Europe, stamped: No Admittance, By Order, Joe."
+          "subtitle": "Plant your eyes on the rough wooden board in the foreground: Border US Zone, painted beneath four years of postwar tension in both English and German."
         },
         {
           "id": "b2",
-          "label": "2. Behind the Barrier",
-          "startSec": 11.3,
-          "scale": 2.1,
-          "originX": 82,
-          "originY": 16,
-          "subtitle": "Over the top edge, smoking factory chimneys cluster beneath the Soviet red flag while an armed sentinel patrols the barrier."
+          "label": "2. Children and a Guard",
+          "startSec": 13,
+          "scale": 2.15,
+          "originX": 33,
+          "originY": 50,
+          "subtitle": "Follow the narrow brook left. Alongside barefoot children in summer dresses stands a uniformed East German policeman, reminding villagers that crossing the water is now state business."
         },
         {
           "id": "b3",
-          "label": "3. Lifting the Edge",
-          "startSec": 19.9,
-          "scale": 2.05,
-          "originX": 62,
-          "originY": 76,
-          "subtitle": "In the foreground, Winston Churchill drops to his knees with a cigar, tugging up the metal edge to reveal what Soviet censorship tries to conceal."
+          "label": "3. Little Berlin",
+          "startSec": 26.5,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Pull back across this quiet valley. One lone figure stands on the western bank while families wait opposite—proving how swiftly rival superpowers split Germany in half."
         }
       ]
     },
@@ -1105,41 +865,41 @@
         "aqa_cold_war_l7_source_a"
       ],
       "matchImageSubstrings": [
-        "l07_s1_cartoon_herblock_1951.jpg"
+        "l07_s1_upshot_knothole_1953.jpg"
       ],
-      "title": "Herblock Cartoon: “White Is Black. Black Is White.” (1951)",
-      "eyebrow": "GUIDED CARTOON TOUR • WASHINGTON, 1951",
-      "image": "/images/aqa_cold_war/l07_s1_cartoon_herblock_1951.jpg",
+      "title": "Operation Upshot-Knothole, Shot Badger (18 April 1953)",
+      "eyebrow": "GUIDED PHOTOGRAPH TOUR • NEVADA, 18 APRIL 1953",
+      "image": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
       "audio": "/audio/source_tours/aqacw_l07_src_a.mp3",
-      "credit": "Herbert Block (Herblock), 'White Is Black' (U.S. State Dept. Publication 4107, 1951) • Public Domain",
-      "durationSec": 39.6,
+      "credit": "U.S. Department of Energy / National Nuclear Security Administration (18 April 1953) • Public Domain (17 U.S.C. § 105)",
+      "durationSec": 40.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Kremlin Megaphones",
+          "label": "1. The Blinding Core",
           "startSec": 0,
           "scale": 2,
-          "originX": 48,
-          "originY": 32,
-          "subtitle": "Nine blaring loudspeakers sprout from Moscow’s Kremlin walls beneath a waving hammer-and-sickle banner, blasting jagged waves across the dark globe below."
+          "originX": 49,
+          "originY": 40,
+          "subtitle": "Eighteenth of April 1953, dawn across Nevada. Shot Badger detonates with twenty-three kilotons of force—brighter than the rising sun, turning the desert sky blood red."
         },
         {
           "id": "b2",
-          "label": "2. Inverting Reality",
-          "startSec": 11.3,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 10,
-          "subtitle": "Look up at Herblock’s headline: White is black. Black is white. Night is day. Washington feared Soviet broadcasts convinced nations that Moscow sought peace while blaming the West."
+          "label": "2. The Steel Tower",
+          "startSec": 12.5,
+          "scale": 2.1,
+          "originX": 60,
+          "originY": 58,
+          "subtitle": "Look against the right side of the fireball. A three-hundred-foot steel test tower stands silhouetted against molten heat, built to measure shockwaves on surrounding troops and equipment."
         },
         {
           "id": "b3",
-          "label": "3. Battle for Minds",
-          "startSec": 26.5,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 52,
-          "subtitle": "In 1951 the US State Department printed this cartoon inside its own handbook—proving words, art, and technology formed Cold War weapons alongside bombs."
+          "label": "3. Dawn Silhouettes",
+          "startSec": 25.9,
+          "scale": 1.18,
+          "originX": 45,
+          "originY": 75,
+          "subtitle": "At the bottom edge, ordinary desert Joshua trees frame the inferno. Releasing photographs like this advertised American atomic reach while Moscow raced to explode its own hydrogen bomb."
         }
       ]
     },
@@ -1564,41 +1324,41 @@
         "aqa_cold_war_l10_source_a"
       ],
       "matchImageSubstrings": [
-        "l10_s4_illingworth_arm_wrestle_1962.jpg"
+        "l10_s4_cuba_uss_barry_anosov_1962.jpg"
       ],
-      "title": "Leslie Illingworth, “OK Mr President, Let’s Talk” (29 October 1962)",
-      "eyebrow": "GUIDED CARTOON TOUR • LONDON, 29 OCTOBER 1962",
-      "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
+      "title": "USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)",
+      "eyebrow": "GUIDED PHOTOGRAPH TOUR • ATLANTIC OCEAN, 10 NOVEMBER 1962",
+      "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
       "audio": "/audio/source_tours/aqacw_l10_src_a.mp3",
-      "credit": "Leslie Illingworth, Daily Mail (29 October 1962) • British Cartoon Archive ILW3584 (Public Domain)",
-      "durationSec": 37.8,
+      "credit": "U.S. Navy Official Photograph, Patrol Squadron VP-44 (10 November 1962) • Public Domain (17 U.S.C. § 105)",
+      "durationSec": 41.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Sweating Leaders",
+          "label": "1. Eyes Overhead",
           "startSec": 0,
-          "scale": 2,
-          "originX": 45,
-          "originY": 28,
-          "subtitle": "Daily Mail, twenty-ninth of October 1962—one day after the crisis ended. Locked knuckles-to-knuckles in an arm wrestle, Khrushchev and Kennedy drip sweat under unbearable tension."
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 18,
+          "subtitle": "Tenth of November 1962, open ocean off Cuba. A four-engine American Navy patrol aircraft skims directly overhead, photographing every inch of the departing cargo below."
         },
         {
           "id": "b2",
-          "label": "2. Hovering Fingers",
-          "startSec": 13.6,
+          "label": "2. Missiles on Deck",
+          "startSec": 13.3,
           "scale": 2.15,
-          "originX": 56,
-          "originY": 48,
-          "subtitle": "Look straight onto the wooden table. Kennedy’s left index finger hovers millimetres above a detonation button wired straight beneath Khrushchev’s chair."
+          "originX": 46,
+          "originY": 32,
+          "subtitle": "Drop down to the Soviet freighter Metallurg Anosov. Strapped visibly along its forward and rear decks sit long, canvas-covered missiles heading back to Moscow under open-sea inspection."
         },
         {
           "id": "b3",
-          "label": "3. Sitting on H-Bombs",
-          "startSec": 25.1,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 72,
-          "subtitle": "Both men straddle gigantic hydrogen bombs marked H—Illingworth’s unforgettable verdict that victory meant mutual suicide, driving both capitals toward the 1963 Hotline."
+          "label": "3. Restraint at Sea",
+          "startSec": 27.7,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 84,
+          "subtitle": "Across the white wake, American destroyer USS Barry tracks parallel with silent guns. Public photos showed Soviet withdrawal—while America’s secret Turkish missile pledge stayed hidden."
         }
       ]
     },
@@ -1846,6 +1606,246 @@
           "originX": 50,
           "originY": 50,
           "subtitle": "With zero visible borders across Earth’s atmosphere, images like Earthrise reinforced public pressure on Washington and Moscow to limit nuclear arms under SALT I."
+        }
+      ]
+    },
+    "aqacw_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:29)",
+      "matchSourceIds": [
+        "aqa_cold_war_unit_cover"
+      ],
+      "title": "Conflict and Tension between East and West, 1945–1972",
+      "eyebrow": "AQA GCSE HISTORY 8145/1B/C • UNIT TRAILER",
+      "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+      "audio": "/audio/source_tours/aqacw_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqacw_unit_cover_score.mp3",
+      "credit": "Imperial War Museum / US Signal Corps (Public Domain)",
+      "durationSec": 149.2,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE 8145/1B/C · 1945–1972",
+        "title": "East Against West",
+        "subtitle": "From Potsdam and Hiroshima to Berlin, Cuba, Prague, and SALT I"
+      },
+      "closingTitle": {
+        "eyebrow": "Unit Trailer Complete",
+        "title": "How Did East–West Rivalry Transform?",
+        "tagline": "Twelve Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "Three Parts • Twelve Enquiries",
+        "question": "Why did East and West move from wartime allies to nuclear brinkmanship—and cautious Détente by May 1972?",
+        "tip": "Trace ideology, atomic firepower, Asian proxy wars, and popular revolt inside Eastern Europe across all twelve enquiries.",
+        "bookendNote": "Look again at that Potsdam terrace in July 1945: Attlee, Truman, and Stalin sitting beside one another—days before Hiroshima shattered wartime trust.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Ideology, Yalta, Potsdam & Atom Bomb"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Iron Curtain, Satellites & Tito’s Split"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Truman Doctrine, Marshall Plan & Cominform"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Berlin Blockade, Airlift & NATO"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "China 1949 & the Korean War (1950–53)"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Dien Bien Phu & Early Vietnam"
+          },
+          {
+            "index": 6,
+            "num": "7",
+            "title": "Arms Race, Warsaw Pact & Space Race"
+          },
+          {
+            "index": 7,
+            "num": "8",
+            "title": "Khrushchev’s Thaw, Hungary & U-2 Crisis"
+          },
+          {
+            "index": 8,
+            "num": "9",
+            "title": "The Berlin Wall Crisis (1961)"
+          },
+          {
+            "index": 9,
+            "num": "10",
+            "title": "Cuba & the Missile Crisis (1962)"
+          },
+          {
+            "index": 10,
+            "num": "11",
+            "title": "Prague Spring & Brezhnev Doctrine (1968)"
+          },
+          {
+            "index": 11,
+            "num": "12",
+            "title": "Human Rights, Détente & SALT I (1972)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "The Shattered Alliance",
+          "eraBadge": "JULY–AUGUST 1945",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 20.97,
+          "durSec": 20.97,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "On a sunny terrace at Potsdam in July 1945, Attlee, Truman, and Stalin posed side by side as victors. Yet within days, atomic fire over Hiroshima and bitter quarrels over Poland shattered wartime trust."
+        },
+        {
+          "id": "b2",
+          "label": "Divided Europe",
+          "eraBadge": "1946–1949",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.04,
+          "startSec": 21.52,
+          "speechStartSec": 22.07,
+          "speechEndSec": 39.41,
+          "durSec": 17.89,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Soon an Iron Curtain sealed Eastern Europe—apart from Tito’s defiant Yugoslavia. Truman answered with Marshall Aid dollars, and when Stalin blockaded Berlin in 1948, roaring Allied cargo planes fed two million citizens from the sky."
+        },
+        {
+          "id": "b3",
+          "label": "Cold War in Asia",
+          "eraBadge": "1949–1953",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l05_b3_korean_war_inchon_1950.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.05,
+          "startSec": 39.96,
+          "speechStartSec": 40.51,
+          "speechEndSec": 56.98,
+          "durSec": 17.02,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 45,
+          "subtitle": "Then containment burst out of Europe. Mao’s 1949 Communist victory in China stunned Washington, and by June 1950 United Nations forces and Chinese volunteers fought a brutal, freezing war across the Korean peninsula."
+        },
+        {
+          "id": "b4",
+          "label": "The Vietnam Quagmire",
+          "eraBadge": "1954–1965",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l06_b4_vietnam_huey_landing.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.04,
+          "startSec": 57.53,
+          "speechStartSec": 58.08,
+          "speechEndSec": 73.1,
+          "durSec": 15.57,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After Viet Minh artillery defeated France at Dien Bien Phu in 1954, American presidents feared falling dominoes across South-East Asia—sending advisers, money, and helicopters against Vietcong guerrillas in the jungle."
+        },
+        {
+          "id": "b5",
+          "label": "Missiles & Orbit",
+          "eraBadge": "1955–1969",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 73.65,
+          "speechStartSec": 74.2,
+          "speechEndSec": 90.37,
+          "durSec": 16.72,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Meanwhile NATO and the Warsaw Pact stockpiled hydrogen bombs and Polaris missiles. When Sputnik beeped through dark space in October 1957, every citizen realised rockets could cross oceans in thirty minutes."
+        },
+        {
+          "id": "b6",
+          "label": "Budapest & Barbed Wire",
+          "eraBadge": "1956–1961",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l09_b3_berlin_barbed_wire_1961.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.04,
+          "startSec": 90.92,
+          "speechStartSec": 91.47,
+          "speechEndSec": 108.94,
+          "durSec": 18.02,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 55,
+          "originY": 45,
+          "subtitle": "Khrushchev promised a Thaw, yet Soviet tanks crushed Budapest in 1956 and Gary Powers’ downed U-2 wrecked the 1960 Paris summit. By August 1961, East German troops unrolled barbed wire straight through Berlin."
+        },
+        {
+          "id": "b7",
+          "label": "Cuba & Prague",
+          "eraBadge": "1962–1968",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.02,
+          "startSec": 109.49,
+          "speechStartSec": 110.04,
+          "speechEndSec": 126.66,
+          "durSec": 17.17,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "In October 1962, Kennedy and Khrushchev wrestled over missiles in Cuba, fingers hovering beside nuclear launch buttons. Six years later, half a million Warsaw Pact troops rolled into Prague to crush Dubček’s reforms."
+        },
+        {
+          "id": "b8",
+          "label": "Détente & SALT I",
+          "eraBadge": "1968–MAY 1972",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.02,
+          "startSec": 127.21,
+          "speechStartSec": 127.76,
+          "speechEndSec": 145.64,
+          "durSec": 18.43,
+          "isPullBack": false,
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "Even as dissidents exposed Soviet repression, staggering military costs and near-catastrophe pushed both sides to talk. In May 1972, Nixon and Brezhnev sat in Moscow and signed SALT I—opening twelve fierce enquiries for you to judge."
         }
       ]
     }

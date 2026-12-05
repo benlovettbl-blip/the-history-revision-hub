@@ -909,7 +909,7 @@ const KT2_LESSONS = [
         letter: 'A',
         title: 'Herblock Cold War Political Cartoon: "White Is Black. Black Is White." (1951)',
         type: 'image',
-        image: '/images/aqa_cold_war/l07_s1_cartoon_herblock_1951.jpg',
+        image: '/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg',
         image_alt: '1951 Herblock cartoon showing the Moscow Kremlin crowned with giant loudspeakers blasting propaganda across the globe',
         caption: 'Herblock political cartoon depicting Soviet global propaganda (U.S. Department of State Publication 4107, 1951) (Public Domain).',
         provenance: 'Political cartoon by Herbert Block ("Herblock") reproduced in U.S. Department of State Publication 4107, 1951.',

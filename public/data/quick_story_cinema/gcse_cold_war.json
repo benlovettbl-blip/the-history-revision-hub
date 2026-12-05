@@ -235,11 +235,11 @@
           "originX": 52,
           "originY": 36,
           "subtitle": "Soldiers smiled at the Elbe in April 1945, yet the Grand Alliance was always a marriage of convenience. Western capitalism and Stalin’s dictatorship had distrusted each other since 1918, and delayed French landings had angered Moscow.",
-          "midImage": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
+          "midImage": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Red Army soldiers raising the Soviet banner over the ruined Reichstag in Berlin, May 1945.",
-          "midSourceTag": "Berlin Victory · May 1945",
-          "midSourceMeta": "Archival Soviet Record"
+          "midCaption": "Shell-scarred ruins of the German Reichstag in Berlin, 3 June 1945 (IWM BU 8573).",
+          "midSourceTag": "Berlin Ruins · June 1945",
+          "midSourceMeta": "No. 5 Army Film Unit / IWM"
         },
         {
           "id": "b3",
@@ -711,11 +711,11 @@
           "originX": 46,
           "originY": 42,
           "subtitle": "Churchill’s Fulton speech reflected stark reality across Eastern Europe. Backed by Red Army garrisons, local Communists used salami tactics—joining coalitions, seizing police ministries, and rigging elections—to turn Poland, Romania, Bulgaria, and Hungary into Soviet satellite states.",
-          "midImage": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+          "midImage": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Leslie Illingworth’s Daily Mail cartoon, 6 March 1946, showing Churchill peering under an iron barrier.",
-          "midSourceTag": "Daily Mail Cartoon · 6 Mar 1946",
-          "midSourceMeta": "National Library of Wales"
+          "midCaption": "Mödlareuth (“Little Berlin”), divided between the Soviet and US occupation zones, July 1949 (Otto Donath, Bundesarchiv).",
+          "midSourceTag": "Zonal Border · July 1949",
+          "midSourceMeta": "Otto Donath / Bundesarchiv · CC BY-SA 3.0"
         },
         {
           "id": "b4",
@@ -804,18 +804,18 @@
           "graphicIdx": 6,
           "graphicPart": null,
           "startSec": 135.15,
-          "durSec": 18.08,
+          "durSec": 19.33,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Set Illingworth’s Iron Curtain cartoon beside Marshall Plan billboards and the 1948 satellite map. Together they reveal how ideological warnings turned into rival political and economic blocs spanning the entire continent.",
+          "subtitle": "Set the Mödlareuth divided-village border photo beside Marshall Plan billboards and the 1948 satellite map. Together they reveal how ideological warnings turned into rival political and economic blocs spanning the entire continent.",
           "compareImages": [
             {
-              "src": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-              "label": "Iron Curtain · 1946",
-              "sub": "Eastern border sealed",
+              "src": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+              "label": "Divided Border · 1949",
+              "sub": "Mödlareuth split in two",
               "tone": "gold"
             },
             {
@@ -843,7 +843,7 @@
           "sourceMeta": "Fulton 1946",
           "graphicIdx": 7,
           "graphicPart": null,
-          "startSec": 153.23,
+          "startSec": 154.48,
           "durSec": 17.28,
           "isPullBack": true,
           "scale": 1,
@@ -863,7 +863,7 @@
           "sourceMeta": "Two rival European camps",
           "graphicIdx": 7,
           "graphicPart": null,
-          "startSec": 170.51,
+          "startSec": 171.76,
           "durSec": 19.75,
           "isPullBack": true,
           "scale": 1,
@@ -905,8 +905,8 @@
           "fb": "Cominform policed Communist parties (expelling Yugoslavia in 1948), while Comecon integrated bloc economies around Soviet priorities."
         }
       ],
-      "audio": "/audio/visual_sheets/gcse_cold_war/l02_cinema.mp3?v=0bca09fe",
-      "durationSec": 190.3
+      "audio": "/audio/visual_sheets/gcse_cold_war/l02_cinema.mp3?v=b0b4bdf3",
+      "durationSec": 191.5
     },
     {
       "lessonId": "lesson_3",

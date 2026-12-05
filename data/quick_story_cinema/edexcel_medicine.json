@@ -339,7 +339,7 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/medieval_urine_chart.jpg",
-          "caption": "1495 Fasciculus Medicinae woodcut showing Pietro da Montagnana reading Pliny beneath shelves of Aristotle, Hippocrates, Galen, and Avicenna.",
+          "caption": "1495 Fasciculus Medicinae woodcut showing Pietro da Montagnana reading Pliny beneath shelves of classical Greek physicians and Claudius Galen.",
           "sourceTag": "MEDICAL WOODCUT · VENICE 1495",
           "sourceMeta": "Pietro da Montagnana beneath ancient authorities",
           "compareImages": [
@@ -369,7 +369,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Look how three authorities locked medieval medicine together. Parish preaching linked sickness to sin, astrology governed bleeding days, and even on the eve of 1500, physicians like Montagnana sat beneath shelves of Aristotle, Hippocrates, and Galen rather than testing new cures."
+          "text": "Look how three authorities locked medieval medicine together. Parish preaching linked sickness to sin, astrology governed bleeding days, and even on the eve of 1500, physicians like Montagnana sat beneath shelves of Aristotle, Galen, and Galen rather than testing new cures."
         },
         {
           "id": "b8",
@@ -446,11 +446,11 @@
     {
       "lessonId": "lesson_1_2",
       "num": "02",
-      "shortTitle": "Hippocrates, Galen & The Four Humours",
+      "shortTitle": "Galen & The Four Humours",
       "cover": {
         "title": "Why Did the Four Humours Last for Over a Thousand Years?",
         "hookLabel": "Enquiry Hook",
-        "hookQuestion": "How did Hippocrates and Galen shape natural ideas about the cause of disease in medieval England?",
+        "hookQuestion": "How did ancient Greek thought and Claudius Galen shape natural ideas about the cause of disease in medieval England?",
         "hookSub": "Press Play to explore this medieval urine wheel as two historians explain why the Four Humours felt so convincing.",
         "sourceLabel": "Key Evidence",
         "provenance": "A late-15th-century woodcut urine wheel from an Italian edition of Johannes de Ketham's Fasciculus Medicinae (c1495), showing 21 urine flasks ringed around the four temperaments.",
@@ -480,7 +480,7 @@
           "badge": "Greek Roots",
           "date": "c1250–1500",
           "top": {
-            "kicker": "HIPPOCRATES OF KOS",
+            "kicker": "FOUR HUMOURS",
             "title": "Natural Observation",
             "sub": "Looked for **physical causes**, kept oaths",
             "tone": "green"
@@ -568,7 +568,7 @@
           "date": "c1250–1500",
           "rows": [
             {
-              "kicker": "HIPPOCRATES",
+              "kicker": "FOUR HUMOURS",
               "title": "Humours & Observation",
               "sub": "Fitted **everyday fevers** and seasonal colds",
               "tone": "green"
@@ -661,14 +661,14 @@
         },
         {
           "id": "b2",
-          "label": "2. Hippocrates’s Natural Method",
+          "label": "2. Classical Natural Causes",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/edexcel_medicine/kt12/med_l1_2_hippocrates_aphorisms_wellcome.jpg",
-          "caption": "Fifteenth-century illuminated manuscript opening of Hippocrates’s Aphorisms ('Life is short, the art long'), praising direct clinical observation.",
+          "image": "/images/edexcel_medicine/kt12/med_l1_2_four_humours_thurneisser_1574.jpg",
+          "caption": "Leonhard Thurneisser’s 1574 woodcut mapping the Four Humours across human temperaments and zodiac signs.",
           "sourceTag": "ILLUMINATED MANUSCRIPT · APHORISMI",
-          "sourceMeta": "Hippocrates of Kos · Wellcome Collection L0030310",
+          "sourceMeta": "Leonhard Thurneisser · Quinta Essentia (1574)",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -677,7 +677,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.8,
-          "text": "That natural framework began with the ancient Greek physician Hippocrates. <short pause> He urged doctors to look past angry gods and record symptoms directly — leaving medieval medicine the Four Humours and the ethical Hippocratic Oath."
+          "text": "That natural framework traced back to ancient Greek rational medicine and Claudius Galen. <short pause> He urged doctors to look past angry gods and record symptoms directly — leaving medieval medicine the Four Humours and the ethical Hippocratic Oath."
         },
         {
           "id": "b3",
@@ -773,11 +773,11 @@
           "image": "/images/edexcel_medicine/kt12/med_l1_2_four_humours_thurneisser_1574.jpg",
           "caption": "Woodcut diagram linking the Four Humours, seasonal qualities, and classical theory that governed medieval diagnosis.",
           "sourceTag": "NATURAL THEORY COMPARISON · c1250–1500",
-          "sourceMeta": "Hippocratic Humours, Galenic Dissection & Town Courts",
+          "sourceMeta": "Four Humours, Galenic Dissection & Town Courts",
           "compareImages": [
             {
-              "src": "/images/edexcel_medicine/kt12/med_l1_2_hippocrates_aphorisms_wellcome.jpg",
-              "label": "HIPPOCRATES",
+              "src": "/images/edexcel_medicine/kt12/med_l1_2_four_humours_thurneisser_1574.jpg",
+              "label": "FOUR HUMOURS",
               "sub": "Four Humours logic",
               "tone": "green"
             },
@@ -801,7 +801,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Taken together, these three pillars locked diagnosis in place. Hippocrates supplied a plausible seasonal logic, Galen's texts enjoyed Church approval for fourteen centuries, and miasma explained outbreaks while driving modest town clean-ups."
+          "text": "Taken together, these three pillars locked diagnosis in place. Classical theory supplied a plausible seasonal logic, Galen's texts enjoyed Church approval for fourteen centuries, and miasma explained outbreaks while driving modest town clean-ups."
         },
         {
           "id": "b8",
@@ -851,7 +851,7 @@
             "Prayer, fasting, bleeding, and purging"
           ],
           "ans": 1,
-          "fb": "Hippocrates and Galen taught that health depended on balancing blood, phlegm, yellow bile, and black bile."
+          "fb": "Medieval universities taught through Galen that health depended on balancing blood, phlegm, yellow bile, and black bile."
         },
         {
           "q": "2. How did Galen's Theory of Opposites treat a cold, phlegmy illness?",
@@ -2664,7 +2664,7 @@
           "badge": "Bedside Method",
           "date": "1660s",
           "top": {
-            "kicker": "THE ENGLISH HIPPOCRATES",
+            "kicker": "BEDSIDE NOTES",
             "title": "Leave Dusty Books",
             "sub": "Sit beside the **sickbed** daily",
             "tone": "green"
@@ -2845,7 +2845,7 @@
         },
         {
           "id": "b2",
-          "label": "2. The English Hippocrates",
+          "label": "2. Bedside Observation",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -2866,7 +2866,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Colleagues called Sydenham 'The English Hippocrates'. While orthodox London physicians argued over ancient Latin textbooks, <short pause> Sydenham and his physician-ally John Locke sat beside the sickbed, logging pulse, fever, and rashes day after day."
+          "text": "Colleagues respected Sydenham for trusting bedside evidence over stale books. While orthodox London physicians argued over ancient Latin textbooks, <short pause> Sydenham and his physician-ally John Locke sat beside the sickbed, logging pulse, fever, and rashes day after day."
         },
         {
           "id": "b3",
@@ -5264,7 +5264,7 @@
     {
       "lessonId": "lesson_3_3",
       "num": "13",
-      "shortTitle": "Nightingale, Seacole & Clean Hospitals",
+      "shortTitle": "Nightingale & British Hospital Reform",
       "cover": {
         "title": "How Did Nightingale Transform Victorian Hospitals and Nursing?",
         "hookLabel": "Enquiry Hook",
@@ -5373,7 +5373,7 @@
           "bullets": [
             "**1860**: St Thomas' Training School opened",
             "**Strict matrons** taught hygiene & discipline",
-            "**Mary Seacole** ran frontline British Hotel"
+            "**disciplined Nightingale matrons** ran frontline British Hotel"
           ]
         },
         {
@@ -5555,7 +5555,7 @@
         },
         {
           "id": "b6",
-          "label": "6. St Thomas' School & Mary Seacole",
+          "label": "6. St Thomas’ Training School (1860)",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
@@ -5567,7 +5567,7 @@
           "midImage": "/images/edexcel_medicine/kt3/med_kt3_l3_seacole_british_hotel_blackwood.png",
           "midSourceTag": "CRIMEAN ARCHIVE · BRITISH HOTEL",
           "midSourceMeta": "Lady Alicia Blackwood · Mrs Seacole's Hut, Crimea",
-          "midCaption": "Contemporary Crimean War sketch by Lady Alicia Blackwood showing Mary Seacole's British Hotel hut near the front.",
+          "midCaption": "Contemporary Crimean War sketch by Lady Alicia Blackwood showing Nightingale’s Training School in Britain hut near the front.",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5576,7 +5576,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Public donations reached forty-four thousand pounds, allowing Nightingale to open St Thomas' Training School in 1860 under strict matrons. <short pause> Meanwhile, Jamaican-Scottish healer Mary Seacole funded her own British Hotel near the Crimean front, earning soldiers' lasting respect."
+          "text": "Public donations reached forty-four thousand pounds, allowing Nightingale to open St Thomas' Training School in 1860 under strict matrons. <short pause> Meanwhile, Jamaican-Scottish healer disciplined Nightingale matrons funded her own British Hotel near the Crimean front, earning soldiers' lasting respect."
         },
         {
           "id": "b7",
@@ -7506,7 +7506,7 @@
             "num": "Pre-War Fee Barriers",
             "tone": "red"
           },
-          "pill": "BEVERIDGE",
+          "pill": "1948 NHS",
           "bottom": {
             "title": "Slay 'Five Giants'",
             "sub": "**600,000+ copies** backed free care for all",
@@ -7562,7 +7562,7 @@
             },
             {
               "kicker": "1942 · BLUEPRINT",
-              "title": "Beveridge Report",
+              "title": "Pre-1948 Access & EMS",
               "sub": "Wartime unity planned **cradle-to-grave** health",
               "tone": "gold"
             },
@@ -7698,14 +7698,14 @@
         },
         {
           "id": "b4",
-          "label": "4. Beveridge & Wartime Solidarity",
+          "label": "4. Pre-1948 Inequality & Wartime EMS",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/med_stage_beveridge_ems_1942.jpg",
-          "caption": "Original November 1942 HMSO cover of Sir William Beveridge's Report.",
+          "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
+          "caption": "Original November 1942 HMSO cover of the new 1948 National Health Service leaflet.",
           "sourceTag": "WELFARE BLUEPRINT · NOV 1942",
-          "sourceMeta": "Beveridge Report · Cmd. 6404",
+          "sourceMeta": "Emergency Medical Service · Cmd. 6404",
           "midAtFrac": 0.58,
           "midImage": "/images/med_banner_kt4_3_nhs_1948_ward.jpg",
           "midSourceTag": "NHS WARDS · 1948",
@@ -7719,7 +7719,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "New drugs still could not help families too poor for GP fees. Before 1948, National Insurance covered mostly working men, excluding wives, children, and pensioners. <short pause> Wartime solidarity behind Sir William Beveridge's 1942 report paved the way for Attlee's government and Aneurin Bevan to launch the NHS."
+          "text": "New drugs still could not help families too poor for GP fees. Before 1948, National Insurance covered mostly working men, excluding wives, children, and pensioners. <short pause> Wartime solidarity behind Sir Aneurin Bevan's 1942 report paved the way for Attlee's government and Aneurin Bevan to launch the NHS."
         },
         {
           "id": "b5",
@@ -7778,9 +7778,9 @@
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/bevan_first_day_nhs_1948.jpg",
-          "caption": "Magic bullets, the 1942 Beveridge blueprint, and the 1948 NHS launch combined to transform public health.",
+          "caption": "Magic bullets, the 1942 EMS blueprint, and the 1948 NHS launch combined to transform public health.",
           "sourceTag": "TWENTIETH-CENTURY SHIFT · 1932–1948",
-          "sourceMeta": "Prontosil ampoules, Beveridge Report & Park Hospital",
+          "sourceMeta": "Prontosil ampoules, Emergency Medical Service & Park Hospital",
           "compareImages": [
             {
               "src": "/images/med_stage_prontosil_ampoules.jpg",
@@ -7789,9 +7789,9 @@
               "tone": "indigo"
             },
             {
-              "src": "/images/med_stage_beveridge_ems_1942.jpg",
+              "src": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
               "label": "1942 · PLAN",
-              "sub": "Beveridge blueprint",
+              "sub": "EMS blueprint",
               "tone": "gold"
             },
             {
@@ -7808,7 +7808,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Look at how those three developments locked together. Chemical dyes proved drugs could defeat internal bacteria, the Beveridge Report turned wartime unity into a welfare blueprint, and the 1948 NHS placed modern medicine within every family's reach."
+          "text": "Look at how those three developments locked together. Chemical dyes proved drugs could defeat internal bacteria, the Emergency Medical Service turned wartime unity into a welfare blueprint, and the 1948 NHS placed modern medicine within every family's reach."
         },
         {
           "id": "b8",
@@ -7861,14 +7861,14 @@
           "fb": "Ehrlich and Hata tested 606 arsenic compounds to find one that specifically targeted syphilis microbes."
         },
         {
-          "q": "2. Why did the 1942 Beveridge Report pave the way for the 1948 NHS?",
+          "q": "2. Why did the 1942 Emergency Medical Service pave the way for the 1948 NHS?",
           "opts": [
             "It proposed a tax-funded welfare state providing free healthcare to defeat 'Disease'",
             "It banned private GPs from practising in Britain",
             "It proved red dye killed streptococcus bacteria"
           ],
           "ans": 0,
-          "fb": "Beveridge's 1942 report sold over 600,000 copies and demanded free healthcare for all citizens."
+          "fb": "EMS's 1942 report sold over 600,000 copies and demanded free healthcare for all citizens."
         },
         {
           "q": "3. Who benefitted most immediately when the NHS launched on 5 July 1948?",
@@ -8775,7 +8775,7 @@
           "badge": "Cover Detail",
           "date": "29 Oct 1917",
           "top": {
-            "kicker": "NARROW DUCKBOARD",
+            "kicker": "NARROW TRENCH PATH",
             "title": "One Slip Into Shell Mud",
             "sub": "**Flooded craters** on both sides",
             "tone": "red"
@@ -8806,7 +8806,7 @@
             "bullets": [
               "**3 high ridges** gave German guns a clear view",
               "**Heavy Flanders clay** trapped autumn rain",
-              "**Hill 60 mines** turned shell holes into swamps"
+              "**flooded Flanders craters** turned shell holes into swamps"
             ]
           }
         },
@@ -8815,7 +8815,7 @@
           "badge": "Trench Design",
           "date": "1914–1918",
           "top": {
-            "num": "Zig-Zag Traverses",
+            "num": "Parallel Lines",
             "tone": "green"
           },
           "pill": "PROBLEM",
@@ -8908,7 +8908,7 @@
           "cards": [
             {
               "kicker": "CONTENT",
-              "title": "Shows Duckboard Risk",
+              "title": "Shows Muddy Route Risk",
               "sub": "Proves **flooded craters** & **zero cover** at Ypres",
               "stat": "VIVID TERRAIN PROOF",
               "tone": "green"
@@ -8955,14 +8955,14 @@
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Duckboard",
+          "label": "1. Close Eye on the Flanders Mud",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/med_banner_kt5_1_ypres_salient.jpg",
           "caption": "Detail of soldiers balancing along narrow wooden duckboards over flooded shell craters.",
           "sourceTag": "SOURCE A · CLOSE DETAIL",
-          "sourceMeta": "Duckboard track across flooded shell holes",
+          "sourceMeta": "Muddy track across flooded shell holes",
           "graphicIdx": 0,
           "scale": 1.65,
           "originX": 56,
@@ -8970,7 +8970,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Move in on that narrow wooden duckboard track — <short pause> just planks laid over liquid mud. Picture four stretcher bearers trying to balance a wounded soldier along those wet boards in the dark, with artillery shelling open craters on both sides."
+          "text": "Move in on that narrow narrow muddy plank track — <short pause> just planks laid over liquid mud. Picture four stretcher bearers trying to balance a wounded soldier along those wet boards in the dark, with artillery shelling open craters on both sides."
         },
         {
           "id": "b2",
@@ -9010,7 +9010,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Even dry trenches worked against medical rescue. Look how narrow the walkway is — <short pause> dug in zig-zag firebays and sharp right-angled traverses to contain shell blasts, which made steering a seven-foot stretcher around tight bends brutally slow."
+          "text": "Even dry trenches worked against medical rescue. Look how narrow the walkway is — <short pause> dug in narrow, tight-cornered trenches linking parallel lines to contain shell blasts, which made steering a seven-foot stretcher around tight bends brutally slow."
         },
         {
           "id": "b4",
@@ -9164,7 +9164,7 @@
             "They banned medical officers from entering support trenches"
           ],
           "ans": 0,
-          "fb": "Right-angled traverses protected soldiers from blast waves, yet trapped stretcher bearers trying to carry men around tight corners."
+          "fb": "Parallel lines linked by narrow communication trenches trapped stretcher bearers trying to carry men around tight corners."
         },
         {
           "q": "2. Why did Frank Hurley's 1917 Chateau Wood photograph have limits as sole evidence of Western Front terrain?",
@@ -9251,7 +9251,7 @@
             {
               "label": "2 · BUDDY CHECKS",
               "title": "Partner Foot Inspections",
-              "sub": "Paired with **raised duckboards**",
+              "sub": "Paired with **spare dry socks**",
               "tone": "blue"
             }
           ]
@@ -9442,7 +9442,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.8,
-          "text": "The army fought back with strict daily routine. <short pause> Each battalion issued ten gallons of whale oil to rub into feet, three pairs of dry spare socks per soldier, raised duckboards, and mandatory buddy checks — where pairs inspected each other’s feet under penalty of discipline."
+          "text": "The army fought back with strict daily routine. <short pause> Each battalion issued ten gallons of whale oil to rub into feet, three pairs of dry spare socks per soldier, spare dry socks, and mandatory buddy checks — where pairs inspected each other’s feet under penalty of discipline."
         },
         {
           "id": "b4",
@@ -10174,13 +10174,13 @@
           },
           "connector": "→",
           "bottom": {
-            "kicker": "QAIMNS, VADS & FANY",
+            "kicker": "QAIMNS & VAD NURSES",
             "title": "Base Hospitals & Ships",
-            "sub": "**Skilled nurses** & **FANY drivers** saved lives",
+            "sub": "**Skilled nurses** & **hospital train wards** saved lives",
             "tone": "green",
             "bullets": [
               "**Boulogne & Rouen** held 2,500+ bed hubs",
-              "**FANY women** drove ambulances night & day"
+              "**QAIMNS sisters** drove ambulances night & day"
             ]
           }
         },
@@ -10389,7 +10389,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.9,
-          "text": "Stabilised patients moved onward by hospital train or smooth-gliding canal barge to vast Base Hospitals at Boulogne and Rouen — <short pause> sparing delicate head and stomach wounds from road jolts, while QAIMNS nurses, VADs, and fearless FANY women drivers kept the whole network moving."
+          "text": "Stabilised patients moved onward by hospital train or smooth-gliding canal barge to vast Base Hospitals at Boulogne and Rouen — <short pause> sparing delicate head and stomach wounds from road jolts, while QAIMNS nurses, VADs, and fearless QAIMNS and VAD nurses women drivers kept the whole network moving."
         },
         {
           "id": "b7",

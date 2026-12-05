@@ -132,11 +132,11 @@ const WORKOUT_DATA = {
   ],
   q1Drill1: {
     sourceLabel: 'Source A (Workout)',
-    sourceTitle: '“...A Peep Under the Iron Curtain” — Daily Mail Cartoon (6 March 1946)',
-    provenance: 'Political cartoon by Leslie Illingworth published in the Daily Mail on 6 March 1946, one day after Churchill’s Fulton speech (Public Domain).',
-    image: '/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg',
-    question: 'Source A supports Winston Churchill’s warning about Soviet secrecy in Eastern Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
-    wagoll: '<p>Source A strongly backs Churchill’s warning by drawing a massive riveted iron barrier stamped “NO ADMITTANCE BY ORDER JOE” cutting Europe in half beneath armed guards and a Soviet hammer-and-sickle flag, while Winston Churchill kneels to peek underneath. From contextual knowledge, Churchill delivered his Fulton Iron Curtain speech on 5 March 1946 alongside Truman after Soviet forces backed rigged coalitions and police control across Poland, Romania, and Bulgaria.</p>',
+    sourceTitle: 'Divided Village on the Inner-German Border, Mödlareuth (July 1949)',
+    provenance: 'Documentary photograph by Otto Donath in Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).',
+    image: '/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg',
+    question: 'Source A supports Winston Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
+    wagoll: '<p>Source A backs Churchill’s warning by showing a stark wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” beside a narrow village stream in Mödlareuth, separating barefoot children and a uniformed border policeman from a lone neighbour metres away on the opposite bank. From contextual knowledge, Churchill delivered his Fulton Iron Curtain speech on 5 March 1946 alongside Truman after Soviet forces backed rigged coalitions and police control across Poland, Romania, and Bulgaria, splitting Europe into rival blocs.</p>',
   },
   q1Drill2: {
     sourceLabel: 'Source B (Workout)',
@@ -156,13 +156,13 @@ const MINI_MOCK_DATA = {
   title: 'End-of-Course Closed-Book Mini-Mock • AQA Paper 1B (8145/1B/C)',
   sourceA: {
     label: 'Source A',
-    title: 'Illingworth Cartoon: Superpower Arm-Wrestle on H-Bombs (29 October 1962)',
-    provenance: 'Political cartoon by Leslie Illingworth published in Britain’s Daily Mail on 29 October 1962 as the Cuban Missile Crisis ended (Public Domain).',
-    image: '/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg',
+    title: 'US Navy Verification Photo: USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)',
+    provenance: 'Official U.S. Navy aerial photograph (Patrol Squadron VP-44), showing USS Barry inspecting the Soviet cargo ship Metallurg Anosov leaving Cuba, 10 November 1962 (Public Domain).',
+    image: '/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg',
   },
   q1: {
-    stem: 'Source A suggests both superpowers were terrified of triggering nuclear war over Cuba in October 1962. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
-    wagoll: '<p>Source A visually conveys mutual nuclear terror by showing President Kennedy and Chairman Khrushchev sweating heavily as they arm-wrestle across a table while sitting directly atop giant hydrogen bombs, each holding a finger inches above the firing button rather than pressing it. From contextual knowledge, during the thirteen days of October 1962 US bombers reached DEFCON 2, a U-2 was downed on Black Saturday, and Soviet officer Vasili Arkhipov narrowly vetoed firing a nuclear torpedo—pushing both leaders toward compromise, the 1963 Hotline, and the Limited Test Ban Treaty.</p>',
+    stem: 'Source A suggests the Cuban Missile Crisis ended through closely monitored superpower restraint rather than war. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]',
+    wagoll: '<p>Source A clearly proves cautious restraint at sea: an American P-3A Orion patrol plane and destroyer USS <em>Barry</em> track directly alongside the departing Soviet freighter <em>Metallurg Anosov</em>—whose canvas-covered missiles are lashed across its open decks—without firing a single shot. From contextual knowledge, during the thirteen days of October 1962 US bombers reached DEFCON 2, a U-2 was downed on Black Saturday, and Vasili Arkhipov narrowly vetoed a nuclear torpedo—pushing Kennedy and Khrushchev to strike a peaceful deal (public Soviet withdrawal plus secret US Jupiter removal from Turkey).</p>',
   },
   q3: {
     stem: 'Write an account of how east German refugee losses led to an international crisis and the construction of the Berlin Wall in 1961. [8 marks]',

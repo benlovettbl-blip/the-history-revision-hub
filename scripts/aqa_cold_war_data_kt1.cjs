@@ -586,7 +586,7 @@ const KT1_LESSONS = [
         letter: 'A',
         title: 'Leslie Illingworth Cartoon: "...A Peep Under the Iron Curtain" (6 March 1946)',
         type: 'image',
-        image: '/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg',
+        image: '/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg',
         image_alt: '1946 Daily Mail cartoon showing Winston Churchill crouching on a map of Europe to lift the edge of a huge iron wall labelled No Admittance By Order Joe',
         caption: 'Leslie Illingworth, "...A peep under the Iron Curtain" (Daily Mail, 6 March 1946) (Public Domain).',
         provenance: 'Political cartoon by Leslie Illingworth published in the British Daily Mail newspaper on 6 March 1946, one day after Churchill’s Fulton speech.',

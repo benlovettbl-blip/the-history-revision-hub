@@ -453,7 +453,7 @@
         "hookSub": "Press Play to examine Elizabeth Eckford’s walk past screaming mobs alongside the Warren Court, Massive Resistance, and the 101st Airborne.",
         "sourceLabel": "Key Evidence",
         "provenance": "Press photograph of fifteen-year-old Elizabeth Eckford walking calmly past a screaming white crowd outside Little Rock Central High School, Arkansas, 4 September 1957.",
-        "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg"
+        "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg"
       },
       "graphics": [
         {
@@ -626,8 +626,8 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
-          "caption": "Fifteen-year-old Elizabeth Eckford walking outside Little Rock Central High School, 4 September 1957.",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "caption": "101st Airborne paratroopers escorting the Little Rock Nine to Central High School, September 1957.",
           "sourceTag": "Little Rock · 4 Sept 1957",
           "sourceMeta": "Archival Press Photograph",
           "graphicIdx": 0,
@@ -637,7 +637,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Watch Little Rock on 4 September 1957, where one teenager walked into a wall of fury."
+          "text": "Watch Little Rock in September 1957, where federal paratroopers escorted nine Black teenagers to class.",
+          "credit": "U.S. Army Official Photograph, Operation Arkansas (Sept 1957, PD-USGov / CC BY 2.0)"
         },
         {
           "id": "b1",
@@ -645,8 +646,8 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
-          "caption": "Close view of Elizabeth Eckford clutching her notebooks as Hazel Bryan shouts inches behind her.",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "caption": "Close view of a Little Rock Nine student stepping from an army station wagon under 101st Airborne protection.",
           "sourceTag": "Mob Confrontation · 1957",
           "sourceMeta": "Elizabeth Eckford",
           "graphicIdx": 0,
@@ -656,7 +657,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Move in on the stark contrast between two teenagers. <short pause> Wearing dark glasses and clutching her schoolbooks, fifteen-year-old Elizabeth Eckford keeps walking straight ahead, while Hazel Bryan screams hatred directly behind her shoulder after Eckford arrived alone."
+          "text": "Move in on this stark clash over American law. <short pause> Stepping from an official army station wagon beside a 101st Airborne jeep, a Black student clutches her schoolbooks while helmeted paratroopers guard the kerb.",
+          "credit": "U.S. Army Official Photograph, Operation Arkansas (Sept 1957, PD-USGov / CC BY 2.0)"
         },
         {
           "id": "b2",
@@ -817,8 +819,8 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
-          "caption": "Full view of Elizabeth Eckford walking past hostility outside Central High School, 4 September 1957.",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+          "caption": "Full view of 101st Airborne paratroopers guarding Little Rock Central High School, September 1957.",
           "sourceTag": "Verdict · Impact & Limits",
           "sourceMeta": "Little Rock 1957",
           "graphicIdx": 7,
@@ -828,7 +830,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back to Elizabeth Eckford’s walk. Broadcast worldwide, that photograph turned a local Arkansas dispute into a Cold War embarrassment, proving federal law would be defended with troops for the first time since Reconstruction."
+          "text": "Pull back to federal troops ringing Central High. Broadcast worldwide, those images turned a local Arkansas dispute into a Cold War embarrassment that forced Washington to enforce Brown v. Board.",
+          "credit": "U.S. Army Official Photograph, Operation Arkansas (Sept 1957, PD-USGov / CC BY 2.0)"
         },
         {
           "id": "b9",
@@ -836,7 +839,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
+          "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
           "caption": "Brown and Little Rock broke segregation’s legal shield, yet mass school integration remained years away.",
           "sourceTag": "Final Synthesis · 1954–59",
           "sourceMeta": "Education turning point",
@@ -847,7 +850,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Yet Little Rock also exposed the limits of courtroom rulings alone. Across the Deep South, classroom doors stayed shut for another decade unless ordinary citizens organised mass pressure on the streets."
+          "text": "Yet Little Rock also exposed the limits of courtroom rulings alone. Across the Deep South, classroom doors stayed shut for another decade unless ordinary citizens organised mass pressure on the streets.",
+          "credit": "U.S. Army Official Photograph, Operation Arkansas (Sept 1957, PD-USGov / CC BY 2.0)"
         }
       ],
       "quickCheck": [
@@ -1130,8 +1134,8 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/mlk_boycott_mass_meeting_1956.jpg",
-          "caption": "Dr Martin Luther King Jr. addressing a packed boycott mass meeting inside a Montgomery church.",
+          "image": "/units/usa/assets/sources/mlk_press_conf_loc_usnwr.jpg",
+          "caption": "Dr Martin Luther King Jr. speaking at a press conference (Library of Congress, U.S. News & World Report Collection, PD-USNWR).",
           "sourceTag": "Mass Meeting · 1955–56",
           "sourceMeta": "MIA leadership",
           "graphicIdx": 2,
@@ -1142,7 +1146,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "On 5 December, Parks was fined ten dollars plus costs while nearly 40,000 Black commuters left buses empty. <short pause> Local leaders formed the Montgomery Improvement Association under newcomer pastor Martin Luther King Jr., whose speech at Holt Street Baptist Church thrilled 5,000 listeners."
+          "text": "On 5 December, Parks was fined ten dollars plus costs while nearly 40,000 Black commuters left buses empty. <short pause> Local leaders formed the Montgomery Improvement Association under newcomer pastor Martin Luther King Jr., whose speech at Holt Street Baptist Church thrilled 5,000 listeners.",
+          "credit": "Marion S. Trikosko / Library of Congress (PD-USNWR)"
         },
         {
           "id": "b4",
@@ -1228,7 +1233,7 @@
               "tone": "gold"
             },
             {
-              "src": "/units/usa/assets/sources/mlk_boycott_mass_meeting_1956.jpg",
+              "src": "/units/usa/assets/sources/mlk_press_conf_loc_usnwr.jpg",
               "label": "381-Day Unity",
               "sub": "Churches, carpools & 65% fare drop",
               "tone": "blue"
@@ -1774,7 +1779,7 @@
         "hookSub": "Press Play to inspect the firebombed Anniston Greyhound bus alongside Greensboro sit-ins, SNCC, ICC orders, and Ole Miss.",
         "sourceLabel": "Key Evidence",
         "provenance": "Press photograph of Freedom Riders collapsing onto the roadside grass as thick smoke pours from their firebombed Greyhound bus outside Anniston, Alabama, 14 May 1961.",
-        "image": "/units/usa/assets/sources/freedom-riders-bus-wreckage.jpg"
+        "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg"
       },
       "graphics": [
         {
@@ -1940,7 +1945,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/freedom-riders-bus-wreckage.jpg",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
           "caption": "Smoke pouring from the firebombed Greyhound Freedom Rider bus outside Anniston, Alabama, 14 May 1961.",
           "sourceTag": "Anniston · 14 May 1961",
           "sourceMeta": "Freedom Riders ambush",
@@ -1951,7 +1956,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.25,
           "pauseAfterSec": 0.7,
-          "text": "Witness an Alabama roadside in May 1961, as a firebombed Greyhound bus erupts in smoke."
+          "text": "Witness an Alabama roadside in May 1961, as a firebombed Greyhound bus erupts in smoke.",
+          "credit": "U.S. National Park Service / Archival Photograph (14 May 1961, CC0 1.0)"
         },
         {
           "id": "b1",
@@ -1959,7 +1965,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/freedom-riders-bus-wreckage.jpg",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
           "caption": "Close view of billowing smoke over the Greyhound slogan as choking passengers collapse onto the grass.",
           "sourceTag": "Greyhound Bus · May 1961",
           "sourceMeta": "Klansmen hurled firebomb",
@@ -1970,7 +1976,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Zoom onto the shattered windows above that famous slogan: 'Leave the driving to us'. <short pause> Outside Anniston on Mother’s Day 1961, a Klan mob slashed the tyres, hurled a firebomb inside, and tried to pin peaceful Black and white passengers in the choking flames."
+          "text": "Zoom onto the shattered windows above that famous slogan: 'Leave the driving to us'. <short pause> Outside Anniston on Mother’s Day 1961, a Klan mob slashed the tyres, hurled a firebomb inside, and tried to pin peaceful Black and white passengers in the choking flames.",
+          "credit": "U.S. National Park Service / Archival Photograph (14 May 1961, CC0 1.0)"
         },
         {
           "id": "b2",
@@ -2129,7 +2136,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/freedom-riders-bus-wreckage.jpg",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
           "caption": "Full view of the smoking Greyhound Freedom Rider bus outside Anniston, 14 May 1961.",
           "sourceTag": "Verdict · Crisis & Payoff",
           "sourceMeta": "Anniston May 1961",
@@ -2140,7 +2147,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Pull back to that burning bus outside Anniston. It proved the brutal truth of early 1960s strategy: Kennedy preferred quiet negotiation to keep Southern Democrats loyal, and intervened only when televised chaos left Washington no way to look away."
+          "text": "Pull back to that burning bus outside Anniston. It proved the brutal truth of early 1960s strategy: Kennedy preferred quiet negotiation to keep Southern Democrats loyal, and intervened only when televised chaos left Washington no way to look away.",
+          "credit": "U.S. National Park Service / Archival Photograph (14 May 1961, CC0 1.0)"
         },
         {
           "id": "b9",
@@ -2148,7 +2156,7 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/freedom-riders-bus-wreckage.jpg",
+          "image": "/units/usa/assets/sources/freedom_riders_anniston_nps_1961.jpg",
           "caption": "By late 1962, activists knew sustained confrontation could force Washington to act.",
           "sourceTag": "Final Synthesis · 1960–62",
           "sourceMeta": "Toward federal laws",
@@ -2159,7 +2167,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Between 1960 and 1962, students integrated lunch counters, buses, and Mississippi’s flagship university without a single new Act of Congress. The lesson was unmistakable—and in spring 1963, Dr King took that confrontation straight to Birmingham."
+          "text": "Between 1960 and 1962, students integrated lunch counters, buses, and Mississippi’s flagship university without a single new Act of Congress. The lesson was unmistakable—and in spring 1963, Dr King took that confrontation straight to Birmingham.",
+          "credit": "U.S. National Park Service / Archival Photograph (14 May 1961, CC0 1.0)"
         }
       ],
       "quickCheck": [
@@ -2873,7 +2882,7 @@
           "caption": "James Meredith wounded on a Mississippi highway after being shot from ambush during his March Against Fear, June 1966.",
           "sourceTag": "Mississippi · June 1966",
           "sourceMeta": "March Against Fear",
-          "midImage": "/units/usa/assets/sources/stokely_carmichael_mississippi_1966.jpg",
+          "midImage": "/units/usa/assets/sources/sncc_hrap_brown_1967_usnwr.jpg",
           "midAtFrac": 0.56,
           "midCaption": "SNCC Chairman Stokely Carmichael speaking in denim overalls during the 1966 Mississippi campaign.",
           "midSourceTag": "Stokely Carmichael · 1966",
@@ -2895,8 +2904,8 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/usa/assets/sources/black-panthers-marching.jpg",
-          "caption": "Black Panther Party demonstrators marching with raised arms and 'FREE HUEY' banners in Oakland.",
+          "image": "/units/usa/assets/sources/black_panthers_capitol_1969_ccby2.jpg",
+          "caption": "Black Panther Party members demonstrating in black berets on the Washington State Capitol steps, February 1969.",
           "sourceTag": "Oakland · Black Panthers",
           "sourceMeta": "Ten-Point Program",
           "graphicIdx": 3,
@@ -2907,7 +2916,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Four months later in Oakland, California, Huey Newton and Bobby Seale founded the Black Panther Party for Self-Defense. <short pause> Carrying law books and legal firearms to monitor police brutality, their Ten-Point Program demanded decent housing, jobs, education, and fair trials before all-Black juries."
+          "text": "Four months later in Oakland, California, Huey Newton and Bobby Seale founded the Black Panther Party for Self-Defense. <short pause> Carrying law books and legal firearms to monitor police brutality, their Ten-Point Program demanded decent housing, jobs, education, and fair trials before all-Black juries.",
+          "credit": "CIRonline / Wikimedia Commons (CC BY 2.0)"
         },
         {
           "id": "b5",
@@ -2915,11 +2925,11 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
-          "caption": "Sprinters Tommie Smith and John Carlos raising black-gloved fists on the Mexico City Olympic podium, 16 October 1968.",
+          "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
+          "caption": "San José State University bronze plaque commemorating Tommie Smith and John Carlos’s 1968 Olympic protest.",
           "sourceTag": "Mexico Olympics · Oct 1968",
           "sourceMeta": "400 million TV viewers",
-          "midImage": "/images/usa/kt2/usa_l2_3_b4_olympics_podium_shoe_1968.jpg",
+          "midImage": "/images/usa/kt2/usa_l2_3_black_panther_convention_1970_pd.jpg",
           "midAtFrac": 0.56,
           "midCaption": "Tommie Smith standing shoeless in black socks on the top podium step holding his running shoe aloft.",
           "midSourceTag": "Olympic Podium · 1968",
@@ -2932,7 +2942,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "text": "Black Power reached 400 million television viewers at the 1968 Mexico City Olympics. <short pause> Stepping shoeless onto the 200-metre medal podium in black socks to symbolise Black poverty, Tommie Smith and John Carlos bowed their heads and raised black-gloved fists during the anthem—earning immediate suspension."
+          "text": "Black Power reached 400 million television viewers at the 1968 Mexico City Olympics. <short pause> Stepping shoeless onto the 200-metre medal podium in black socks to symbolise Black poverty, Tommie Smith and John Carlos bowed their heads and raised black-gloved fists during the anthem—earning immediate suspension.",
+          "credit": "San José State University Victory Salute Plaque (CC0 1.0 Public Domain)"
         },
         {
           "id": "b6",
@@ -2961,8 +2972,8 @@
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
-          "caption": "From the Capitol meeting to Oakland marches and the Olympic podium, Black Power reshaped civil rights.",
+          "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
+          "caption": "San José State University bronze plaque commemorating Tommie Smith and John Carlos’s 1968 Olympic protest.",
           "sourceTag": "Triad · 1964–1968",
           "sourceMeta": "Ideology, Panthers & podium",
           "compareImages": [
@@ -2973,13 +2984,13 @@
               "tone": "gold"
             },
             {
-              "src": "/units/usa/assets/sources/black-panthers-marching.jpg",
+              "src": "/units/usa/assets/sources/black_panthers_capitol_1969_ccby2.jpg",
               "label": "Black Panthers",
               "sub": "Self-defence & survival clinics",
               "tone": "blue"
             },
             {
-              "src": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
+              "src": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
               "label": "Mexico 1968",
               "sub": "Global broadcast of Black pride",
               "tone": "red"
@@ -2992,7 +3003,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.7,
-          "text": "Compare the Capitol corridor meeting beside Oakland’s Panther banners and the Mexico City podium. <short pause> Together they capture Black Power’s dual legacy: inspiring fierce cultural pride and practical neighbourhood aid, while startling white moderates who had backed Dr King."
+          "text": "Compare the Capitol corridor meeting beside Oakland’s Panther banners and the Mexico City podium. <short pause> Together they capture Black Power’s dual legacy: inspiring fierce cultural pride and practical neighbourhood aid, while startling white moderates who had backed Dr King.",
+          "credit": "San José State University Victory Salute Plaque (CC0 1.0 Public Domain)"
         },
         {
           "id": "b8",
@@ -3760,7 +3772,7 @@
           "caption": "Ngo Dinh Diem addressing a joint session of the US Congress in Washington, May 1957.",
           "sourceTag": "US Congress · May 1957",
           "sourceMeta": "American backing",
-          "midImage": "/units/usa/assets/sources/ngo-dinh-diem-parade.jpg",
+          "midImage": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
           "midAtFrac": 0.56,
           "midCaption": "Diem walking down a Saigon boulevard lined with saluting South Vietnamese troops.",
           "midSourceTag": "Saigon Parade · 1950s",
@@ -5548,7 +5560,7 @@
           "caption": "Drawing birthdate capsules from the glass urn during the first Selective Service draft lottery, 1 December 1969.",
           "sourceTag": "Draft Lottery · Dec 1969",
           "sourceMeta": "2 million+ conscripted",
-          "midImage": "/units/usa/assets/sources/draft-card-burning-nyc-1967.jpg",
+          "midImage": "/units/usa/assets/sources/pentagon_protest_flower_1967_nara.jpg",
           "midAtFrac": 0.56,
           "midCaption": "Young protesters holding flaming draft cards beneath a hand-painted 'DRAFT CARD BURNING HERE' placard.",
           "midSourceTag": "Draft Burning · 1967",

@@ -253,7 +253,7 @@ const rightsUpdates = [
     rights_status: 'Educational Fair Dealing (CDPA 1988 s.30 / Historical Disciplinary Enquiry)',
     commercial_use_permitted: true,
     source_url: 'https://www.apimages.com/metadata/Index/AP-1969-Arafat-Jordan/',
-    asset_path: '/units/cme_new/assets/arafat_fatigues_1969.jpg',
+    asset_path: '/units/cme_new/assets/cairo_ceasefire_nasser_arafat_hussein_1970.jpg',
     caption:
       'Yasser Arafat, Chairman of the Palestine Liberation Organization and leader of Fatah, wearing his trademark checkered kaffiyeh and olive-green military battle fatigues in a Jordanian base, 1969.',
     hinge_question:
@@ -365,7 +365,7 @@ const rightsUpdates = [
       'Educational Fair Dealing (CDPA 1988 s.30) / CC BY-NC-SA 4.0 (Dan Hadani Archive via National Library of Israel)',
     commercial_use_permitted: true,
     source_url: 'https://www.nli.org.il/en/items/NNL_EPD997009403848705171',
-    asset_path: '/units/cme_new/assets/rabin_knesset_oslo2_1995.jpg',
+    asset_path: '/units/cme_new/assets/cme_rabin_oslo2_sep1995_hadani.jpg',
     caption:
       'Prime Minister Yitzhak Rabin defending the ratification of the Oslo II Agreement before a stormy Knesset plenum in Jerusalem on 5 October 1995, one month before his assassination.',
     hinge_question:

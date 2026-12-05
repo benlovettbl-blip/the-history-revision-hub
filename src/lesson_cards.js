@@ -94,7 +94,7 @@ export function resolveLessonCardImage(lesson, unitIdOverride = '') {
     lesson.title &&
     (lesson.title.includes('Black September') || lesson.title.includes('Munich'))
   ) {
-    return '/images/cme_munich_1972_balcony.jpg';
+    return '/images/cme_munich_1972_memorial_plaque.jpg';
   }
 
   // 2. Explicitly configured card image or banner

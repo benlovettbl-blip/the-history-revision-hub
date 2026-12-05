@@ -96,10 +96,10 @@ const MOCK_PAPERS = [
     subtitle: 'Part 1 Origins Focus: Iron Curtain (1946), Containment & Cominform (1947), Berlin Blockade & Grand Alliance Breakdown',
     sourceA: {
       label: 'Source A',
-      title: '“A Peep Under the Iron Curtain” — Daily Mail Cartoon (6 March 1946)',
-      provenance: 'A British political cartoon by Leslie Illingworth published in the London Daily Mail on 6 March 1946, one day after Winston Churchill’s Fulton speech (British Cartoon Archive IL0235 / Public Domain).',
-      image: '/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg',
-      caption: 'Winston Churchill lifts the edge of a riveted wall stamped “NO ADMITTANCE — BY ORDER — JOE” bisecting “EUROPE”, with Soviet factories and a red flag behind.',
+      title: 'Divided Village on the Inner-German Border, Mödlareuth (July 1949)',
+      provenance: 'Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal boundary, July 1949 (Bundesarchiv Bild 183-N0415-363 / CC BY-SA 3.0 DE).',
+      image: '/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg',
+      caption: 'A bold wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” stands beside a narrow village stream separating barefoot children and a uniformed border policeman from a neighbour on the opposite bank.',
     },
     sourceB: {
       label: 'Source B',
@@ -116,9 +116,9 @@ const MOCK_PAPERS = [
         'The end of the Second World War has divided political forces into two opposite camps. The United States has abandoned cooperation and seeks world domination through what Washington calls the Truman Doctrine and the Marshall Plan. American dollars are not charitable relief; they are instruments of economic enslavement meant to buy European sovereignty and forge a hostile bloc against the Soviet Union and the new People’s Democracies.',
     },
     q1: {
-      stem: 'Study Source A. Source A opposes Soviet secrecy and control in Eastern Europe. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows that Cold War rivalry divided ordinary European communities by 1949. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
-        '<p>Source A opposes Soviet secrecy in Eastern Europe by drawing a massive riveted iron barrier cut across a map labelled “EUROPE”, stamped “NO ADMITTANCE — BY ORDER — JOE”, while a Red Army guard stands watch beneath smokestacks and a hammer-and-sickle flag. By showing Winston Churchill kneeling with a cigar to peer beneath the wall, Leslie Illingworth suggests Moscow was sealing Eastern nations from Western eyes. From contextual knowledge, Churchill warned on 5 March 1946 at Fulton, Missouri that an Iron Curtain had fallen from Stettin to Trieste as Stalin used Red Army presence and rigged elections to impose Communist governments across Poland, Bulgaria, and Romania.</p>',
+        '<p>Source A proves Cold War rivalry split everyday life by capturing a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” planted beside a narrow village brook in Mödlareuth (“Little Berlin”). Barefoot children and a uniformed East German border policeman stand staring across two metres of water at a lone resident on the American-zone bank. From contextual knowledge, Churchill had warned on 5 March 1946 at Fulton, Missouri that an Iron Curtain had fallen from Stettin to Trieste as Stalin used Red Army presence and rigged elections to impose Communist governments across Poland, Bulgaria, and Romania, culminating in the 1949 split of Germany into FRG and GDR.</p>',
     },
     q2: {
       stem: 'Study Sources B and C. How useful are Sources B and C to a historian studying American containment and the Soviet response in 1947? Explain your answer using Sources B and C and your contextual knowledge.',
@@ -146,10 +146,10 @@ const MOCK_PAPERS = [
     subtitle: 'Part 2 Development Focus: Propaganda & Arms Race, Hungarian Uprising (1956), Korean War (1950–53) & U-2 Crisis (1960)',
     sourceA: {
       label: 'Source A',
-      title: '“White Is Black. Black Is White. Night Is Day—” — Herblock Cartoon (1951)',
-      provenance: 'An American political cartoon by Herbert Block (Herblock) originally published in the Washington Post and reprinted in US Department of State Publication 4107 in 1951 (U.S. Federal Public Domain).',
-      image: '/images/aqa_cold_war/l07_s1_cartoon_herblock_1951.jpg',
-      caption: 'The Kremlin tower flies the Soviet hammer-and-sickle flag while giant loudspeakers broadcast propaganda beams across the grid of the globe.',
+      title: 'Operation Upshot-Knothole, Shot Badger Nuclear Test (18 April 1953)',
+      provenance: 'An official U.S. Federal Government photograph taken by the Atomic Energy Commission / National Nuclear Security Administration at the Nevada Proving Ground, 18 April 1953 (Public Domain, 17 U.S.C. § 105).',
+      image: '/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg',
+      caption: 'A blinding 23-kiloton crimson and white atomic fireball erupts at dawn behind a 300-foot steel shot tower and silhouetted desert Joshua trees.',
     },
     sourceB: {
       label: 'Source B',
@@ -166,9 +166,9 @@ const MOCK_PAPERS = [
         'This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at dawn Soviet troops started an attack against our capital city with the obvious intention of overthrowing the lawful democratic Hungarian government. Our troops are in combat! The government is at its post. This is my notification to the Hungarian people and the entire world.',
     },
     q1: {
-      stem: 'Study Source A. Source A criticises Soviet global propaganda during the early Cold War. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A reveals the terrifying scale of the 1950s nuclear arms race. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
-        '<p>Source A attacks Soviet propaganda as dishonest and menacing by towering a dark, fortress-like Kremlin crowned with the hammer-and-sickle flag over the grid lines of the world, shooting loud rays from nine megaphones beneath the caption “White Is Black. Black Is White. Night Is Day—”. By portraying Moscow inverting obvious truth, Herblock suggests Soviet broadcasts spread global disinformation. From contextual knowledge, by 1951 Washington and Moscow waged intense ideological warfare over the Korean War, Cominform campaigns, and atomic testing, with the US State Department distributing cartoons to rally public backing against Communist propaganda.</p>',
+        '<p>Source A captures the sheer destructive scale of Cold War weaponry by photographing a blinding 23-kiloton atomic fireball turning the dawn sky blood red, dwarfing a 300-foot steel blast tower and surrounding desert Joshua trees. Released publicly by the US Atomic Energy Commission on 18 April 1953, the dramatic colour image also demonstrated military strength to rivals. From contextual knowledge, after the USSR ended America’s nuclear monopoly in August 1949, both superpowers escalated sharply—testing thermonuclear hydrogen bombs in November 1952 (USA) and August 1953 (USSR) and racing to build intercontinental ballistic missiles.</p>',
     },
     q2: {
       stem: 'Study Sources B and C. How useful are Sources B and C to a historian studying the Hungarian Uprising of 1956? Explain your answer using Sources B and C and your contextual knowledge.',
@@ -196,10 +196,10 @@ const MOCK_PAPERS = [
     subtitle: 'Part 3 Transformation Focus: Cuba (1962), Prague Spring & Brezhnev Doctrine (1968), Berlin Wall (1961) & Détente / SALT I (1972)',
     sourceA: {
       label: 'Source A',
-      title: '“OK Mr President, let’s talk” — Daily Mail Cartoon on Cuba (29 October 1962)',
-      provenance: 'A British political cartoon by Leslie Illingworth published in the Daily Mail on 29 October 1962, the day after Khrushchev agreed to withdraw Soviet missiles from Cuba (British Cartoon Archive ILW3584 / Public Domain).',
-      image: '/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg',
-      caption: 'Nikita Khrushchev (left) and John F. Kennedy (right) sweat while arm-wrestling across a table, sitting on giant H-bombs with fingers poised over detonation buttons.',
+      title: 'US Navy Verification Photo: USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)',
+      provenance: 'An official U.S. Navy photograph taken by Patrol Squadron VP-44 on 10 November 1962 as Soviet missiles departed Cuba (Naval History and Heritage Command / Public Domain, 17 U.S.C. § 105).',
+      image: '/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg',
+      caption: 'A U.S. Navy P-3A Orion aircraft flies above the Soviet cargo ship Metallurg Anosov—carrying canvas-covered missiles on deck—monitored closely by the destroyer USS Barry (DD-933).',
     },
     sourceB: {
       label: 'Source B',
@@ -216,9 +216,9 @@ const MOCK_PAPERS = [
         'When internal and external forces hostile to socialism seek to reverse the development of any socialist state and push it back toward the restoration of capitalism, this is no longer merely a problem for that single country. It becomes a common concern and shared duty of all socialist states. Our community cannot remain indifferent if a vital link in the socialist alliance is threatened with being torn away.',
     },
     q1: {
-      stem: 'Study Source A. Source A suggests the Cuban Missile Crisis pushed both superpowers to the brink of mutual nuclear destruction. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows that the Cuban Missile Crisis ended through closely verified superpower restraint. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
-        '<p>Source A conveys extreme danger by picturing Soviet leader Khrushchev and US President Kennedy dripping with sweat as they arm-wrestle across a table while sitting squarely atop opposing hydrogen bombs marked “H”, each holding a finger inches from a wired firing button. Pressing either button would annihilate both men. From contextual knowledge, during the thirteen days of October 1962 US bombers stood on DEFCON 2 alert, a U-2 plane was shot down over Cuba on Black Saturday, and Soviet officer Vasili Arkhipov narrowly vetoed firing a nuclear torpedo before Khrushchev’s 28 October withdrawal saved peace.</p>',
+        '<p>Source A shows careful peaceful verification at sea: a U.S. Navy P-3A Orion patrol aircraft flies right above the Soviet freighter <em>Metallurg Anosov</em> while the destroyer USS <em>Barry</em> (DD-933) steams close alongside with silent guns, observing long canvas-covered missiles strapped visibly on deck heading back to the USSR. From contextual knowledge, after Castro barred UN inspectors from Cuba, open-sea inspection proved Khrushchev honoured his 28 October 1962 withdrawal pledge following Black Saturday—sparing the world nuclear war in exchange for America’s non-invasion promise and secret removal of US Jupiter missiles from Turkey.</p>',
     },
     q2: {
       stem: 'Study Sources B and C. How useful are Sources B and C to a historian studying the Prague Spring crisis of 1968? Explain your answer using Sources B and C and your contextual knowledge.',

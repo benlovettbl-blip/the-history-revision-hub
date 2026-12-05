@@ -4669,7 +4669,7 @@ export const UNIT_RESOURCES_CATALOG = {
         slug: 'usa_l02_visual_story_sheet',
         label: 'KT 1.2: Brown v. Board & Little Rock Nine (1954–59)',
         desc: '1-page visual story with studio audio: Unanimous 1954 verdict, Massive Resistance & 101st Airborne.',
-        thumbUrl: '/units/usa/assets/sources/little-rock-nine-1957.jpg',
+        thumbUrl: '/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg',
       },
       {
         slug: 'usa_l06_visual_story_sheet',

@@ -174,7 +174,7 @@ export const unitSynopses = {
   edexcel_medicine: {
     period: 'c.1250 – Present',
     synopsis:
-      'From medieval barber-surgeons bleeding feverish patients by candlelight to body-snatching Renaissance anatomists, septic Victorian operating theatres, and the miraculous discovery of penicillin and DNA. A thousand-year odyssey of human struggle through agonising superstition and brilliant scientific rebellion—culminating in the frontline mud of the Western Front, where surgeons, stretcher-bearers, and radiologists pioneered modern trauma surgery beneath German shellfire.',
+      'From medieval barber-surgeons bleeding feverish patients by candlelight to body-snatching Renaissance anatomists, septic Victorian operating theatres, and the miraculous discovery of penicillin and DNA. Nearly eight centuries of human struggle (c1250–present) through superstition and scientific rebellion—culminating in the frontline mud of the Western Front, where surgeons, nurses, stretcher-bearers, and radiologists pioneered modern trauma surgery beneath German shellfire.',
     tags: [
       'Humoral Theory & Galen',
       'Vesalius & Harvey',
@@ -647,7 +647,7 @@ export const UNIT_HOME_HOOKS = {
   crime_punishment:
     'Trace a thousand years of British justice from Anglo-Saxon wergild and trial by ordeal to Robert Peel’s police, Pentonville, and DNA profiling. Includes a street-level Historic Environment study of Victorian Whitechapel (c1870–c1900).',
   edexcel_medicine:
-    'Follow a thousand-year struggle from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
+    'Follow nearly eight centuries (c1250–present) from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
   russia_soviet_union:
     'Follow Russia from the 1917 overthrow of Tsar Nicholas II and the Bolshevik Revolution through Civil War, War Communism, and Lenin’s NEP to Stalin’s Five-Year Plans, forced collectivisation, Great Terror, and everyday Soviet life through 1941.',
   weimar_nazi_germany:

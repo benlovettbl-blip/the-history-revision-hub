@@ -35,7 +35,7 @@
           "tariff": 8,
           "type": "how-useful",
           "topic": "Western Front: Treatment of Battle Injuries",
-          "spec_topic": "The work of RAMC and FANY; medical care along chain of evacuation",
+          "spec_topic": "The work of RAMC and FANY [Pre-2026 Legacy Spec — replaced by RAMC and nurses]; medical care along chain of evacuation",
           "question_text": "Assess the value of Sources A and B for an investigation into how frontline medical personnel treated combat wounds on the Western Front.",
           "stimulus": "Source A: Testimony of volunteer nurse Shirley Millard working at a frontline Field Hospital (1918). Source B: Archival photograph showing a Casualty Clearing Station operating theatre (1917).",
           "indicative_content": [
@@ -43,7 +43,7 @@
             "Source B provides visual evidence of clean operating facilities, aseptic precautions (gowns, sterilised equipment), and artificial lighting in a CCS.",
             "Provenance: Source A is an eye-witness diary from an American volunteer giving honest reflections; Source B is an official photograph taken by the Department of Information, possibly staged to reassure the home front."
           ],
-          "examiner_tips": "Do not evaluate sources in isolation. Provide a sustained comparative judgement linking utility directly to the enquiry topic. Scrutinise origin and purpose, not just date."
+          "examiner_tips": "Evaluate each source independently on its content, linked contextual knowledge, and how provenance affects usefulness—zero marks are awarded for comparing Sources A and B or for dismissing a source for what it omits."
         },
         {
           "q_id": "med_2018_q2b",
@@ -52,7 +52,7 @@
           "tariff": 4,
           "type": "follow-up",
           "topic": "Western Front: Treatment of Battle Injuries",
-          "spec_topic": "The work of RAMC and FANY; medical care along chain of evacuation",
+          "spec_topic": "The work of RAMC and FANY [Pre-2026 Legacy Spec — replaced by RAMC and nurses]; medical care along chain of evacuation",
           "question_text": "Design a historical follow-up enquiry using Source A to investigate further how Western Front medical staff treated combat wounds.",
           "stimulus": null,
           "indicative_content": [
@@ -90,7 +90,7 @@
           "question_text": "Analyse the reasons why methods of preventing disease advanced between c1700 and the present day.",
           "stimulus": "• Optional focus: Jenner’s 1796 smallpox vaccination\n• Optional focus: compulsory measures in the 1875 Public Health Act\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
-            "Jenner’s cowpox vaccine proved immunity could be generated artificially, leading to government-mandated vaccination in 1853 and eradication of smallpox.",
+            "Jenner’s cowpox vaccine proved immunity could be generated artificially, leading to government-mandated vaccination in 1853 (Pearson indicative dates: 1852 compulsory / 1872 enforced) and eradication of smallpox.",
             "The 1875 Public Health Act marked the end of laissez-faire government attitude, compelling local councils to provide clean water, sewers, and refuse collection.",
             "Own knowledge factor: Modern government health legislation and campaigns (e.g. clean air acts, compulsory childhood vaccinations, anti-smoking legislation, lifestyle advertising) targeting non-infectious conditions."
           ],
@@ -125,7 +125,7 @@
           "stimulus": "• Optional focus: Lister’s antiseptic carbolic spray (1865)\n• Optional focus: twentieth-century blood storage and transfusions\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
             "Significance of c1700-c1900: Overcame pain (Simpson and chloroform 1847) and infection (Lister and carbolic acid 1865, leading to aseptic surgery), transforming surgery from a deadly last resort into a safe medical specialty.",
-            "Significance of c1900-present: Solved blood loss (Landsteiner blood groups 1901, sodium citrate storage 1914); enabled organ transplants (Barnard 1967); modern high-tech surgery (keyhole, microsurgery, robotic and laser surgery).",
+            "Significance of c1900-present: Solved blood loss (Landsteiner blood groups 1901, sodium citrate storage 1915 (Lewisohn/Weil) and citrate-glucose 1916 (Rous/Turner)); enabled organ transplants (Barnard 1967); modern high-tech surgery (keyhole, microsurgery, robotic and laser surgery).",
             "Sustained judgement: 19th century developments were foundational because without solving pain and infection, modern complex high-tech procedures would be impossible."
           ],
           "examiner_tips": "Avoid simply describing surgical techniques. Compare the relative significance and long-term consequences of breakthroughs across both eras."
@@ -248,12 +248,12 @@
           "tariff": 16,
           "type": "judgement-essay",
           "topic": "Role of Government in Medicine c1800-present",
-          "spec_topic": "Role of government: Public Health Acts, liberal welfare reforms, NHS 1948",
+          "spec_topic": "Role of government: Public Health Acts, NHS (1948), government prevention & lifestyle campaigns",
           "question_text": "‘Expanding public access to healthcare has been the single greatest change in state medical intervention since c1800.’ To what extent do you agree with this judgement?",
           "stimulus": "• Optional focus: launching the National Health Service in 1948\n• Optional focus: sanitary reform under the 1875 Public Health Act\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
             "Significance of access to care/treatment: The NHS (1948, Aneurin Bevan) made healthcare free at the point of delivery for the first time, establishing universal access to doctors, hospitals, dentists, and ambulances.",
-            "Counter-arguments (Role in prevention/public health): The 1875 Public Health Act forced local authorities to provide clean water, sewers, and building regulations, defeating cholera and typhoid; clean air acts; compulsory vaccination acts (1853).",
+            "Counter-arguments (Role in prevention/public health): The 1875 Public Health Act forced local authorities to provide clean water, sewers, and building regulations, defeating cholera and typhoid; clean air acts; compulsory vaccination acts (1853; Pearson indicative dates: 1852 compulsory / 1872 enforced).",
             "Modern lifestyle intervention: Anti-smoking legislation (banning smoking in public places 2007, plain packaging 2016), sugar taxes, and pandemic response.",
             "Judgement: While public health prevention saved the greatest raw number of lives, the NHS fundamentally transformed everyday health and equality in Britain."
           ],
@@ -391,7 +391,7 @@
       "year": 2022,
       "season": "June",
       "series": "Summer 2022",
-      "paper_code": "1HIA/11",
+      "paper_code": "1HI0/11",
       "questions": [
         {
           "q_id": "med_2022_q1",
@@ -400,7 +400,7 @@
           "tariff": 4,
           "type": "feature",
           "topic": "Western Front: Underground Hospital at Arras",
-          "spec_topic": "The context of the British sector: Arras, chalk tunnels, hospital system",
+          "spec_topic": "The context of the British sector: Underground hospital at Arras [Pre-2026 Legacy Spec for tunnel/quarry expansion]",
           "question_text": "Outline two key characteristics of the Thompson Cave underground hospital at Arras (1917).",
           "stimulus": null,
           "indicative_content": [
@@ -484,7 +484,7 @@
           "tariff": 16,
           "type": "judgement-essay",
           "topic": "Medieval Care & Treatment: Role of Physician c1250-c1500",
-          "spec_topic": "Medieval healers: physicians, barber surgeons, apothecaries, women in the home",
+          "spec_topic": "Medieval healers & training: physicians, barber surgeons, apothecaries, care in the home [Pre-2026 Legacy Spec where Hippocrates cited]",
           "question_text": "‘University-educated physicians played the central role in treating the sick in medieval England (c1250–c1500).’ To what extent do you agree with this view?",
           "stimulus": "• Optional focus: scholastic university training based on ancient texts\n• Optional focus: domestic and apothecary herbal remedies\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
@@ -595,7 +595,7 @@
           "tariff": 12,
           "type": "causation",
           "topic": "Access to Medical Care & Treatment in Modern Period",
-          "spec_topic": "Role of government: Welfare reforms, creation of the NHS, development of GP practices",
+          "spec_topic": "Role of government: Pre-1948 access & wartime EMS, creation of the NHS (1948), GP and hospital care",
           "question_text": "Analyse why ordinary people gained far wider access to medical care and treatment in Britain from c1900 onwards.",
           "stimulus": "• Optional focus: specialist NHS hospitals after 1948\n• Optional focus: free family doctor (GP) consultations and Liberal reforms\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
@@ -612,7 +612,7 @@
           "tariff": 16,
           "type": "judgement-essay",
           "topic": "Thomas Sydenham as Key Turning Point c1500-c1700",
-          "spec_topic": "The Renaissance: Thomas Sydenham, Vesalius, Harvey, Royal Society",
+          "spec_topic": "The Renaissance: Thomas Sydenham, Vesalius, Harvey, Royal Society [Pre-2026 Legacy Spec where Hippocrates cited]",
           "question_text": "‘Thomas Sydenham’s clinical methods marked the most important medical turning point of c1500–c1700.’ To what extent do you agree with this judgement?",
           "stimulus": "• Optional focus: bedside observation in Observationes Medicae (1676)\n• Optional focus: continued reliance on the Four Humours\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
@@ -760,7 +760,7 @@
           "stimulus": "• Optional focus: Edward Jenner’s smallpox vaccine\n• Optional focus: modern state public-health and anti-smoking campaigns\n• Incorporate additional historical knowledge of your own.",
           "indicative_content": [
             "Role of individuals: Edward Jenner developed the first vaccine (smallpox 1796); John Snow discovered cholera was waterborne (1854); Louis Pasteur discovered Germ Theory (1861).",
-            "Role of government: Passed compulsory vaccination laws (1853); Public Health Acts (1848, 1875) funding sewers and clean water; public health education and anti-smoking legislation (banning tobacco advertising, smoking in public places 2007).",
+            "Role of government: Passed compulsory vaccination laws (1853; Pearson indicative dates: 1852 compulsory / 1872 enforced); Public Health Acts (1848, 1875) funding sewers and clean water; public health education and anti-smoking legislation (banning tobacco advertising, smoking in public places 2007).",
             "Role of science & technology: Electron microscopes, chemical synthesis of vaccines, genetic mapping.",
             "Judgement: Individuals made key discoveries, but government legislation and funding were essential to turn those discoveries into nationwide disease prevention."
           ],

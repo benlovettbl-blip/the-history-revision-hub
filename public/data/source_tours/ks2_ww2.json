@@ -531,43 +531,46 @@
     "ww2_l6_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "St Paul’s Clue (0:29)",
+      "ctaLabel": "St Paul’s Clue (0:26)",
       "matchSourceIds": [
         "ks2_ww2_lesson_6_cameo"
       ],
-      "title": "St Paul’s Cathedral Shining Through Blitz Smoke (December 1940)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON ROOFTOPS, 1940",
-      "image": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
+      "matchImageSubstrings": [
+        "st_pauls_blitz_damage_iwm_tr1693"
+      ],
+      "title": "St Paul’s Cathedral Above London’s Blitz Rubble (1944)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, SECOND WORLD WAR",
+      "image": "/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg",
       "audio": "/audio/source_tours/ww2_l6_cameo.mp3",
-      "credit": "Herbert Mason, St Paul’s Survives (29 December 1940) • Imperial War Museum / Wikimedia Commons (Public Domain)",
-      "durationSec": 28.9,
+      "credit": "Ministry of Information Official Colour Photographer, View of St Paul’s Cathedral and Bomb-Damaged London (1944) • Imperial War Museum TR 1693 (Expired Crown Copyright, PD-UKGov)",
+      "durationSec": 26.4,
       "beats": [
         {
           "id": "b1",
           "label": "1. The Great Stone Dome",
           "startSec": 0,
           "scale": 2.05,
-          "originX": 47,
-          "originY": 40,
-          "subtitle": "Above thick black smoke rises the stone dome of St Paul’s Cathedral. Herbert Mason photographed it from a roof."
+          "originX": 42,
+          "originY": 32,
+          "subtitle": "Above bombed streets rises the stone dome of St Paul’s Cathedral. Volunteer fire-watchers guarded that roof every night."
         },
         {
           "id": "b2",
-          "label": "2. Sparks in the Night",
-          "startSec": 9.2,
-          "scale": 2.2,
-          "originX": 75,
-          "originY": 58,
-          "subtitle": "Spot the bright white flare of fire burning behind the buildings. Volunteer fire-watchers stayed on the cathedral roof all night."
+          "label": "2. Flattened Brick Rubble",
+          "startSec": 8.2,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 78,
+          "subtitle": "Look along the foreground at heaps of grey brick rubble and empty cellar arches. Bombs flattened whole city blocks."
         },
         {
           "id": "b3",
-          "label": "3. A Symbol of Courage",
-          "startSec": 19,
-          "scale": 2.05,
-          "originX": 48,
-          "originY": 86,
-          "subtitle": "Darkened London rooftops stand silhouetted along the bottom edge. Seeing St Paul’s unharmed next morning gave Britons fresh hope."
+          "label": "3. Hollowed-Out Walls",
+          "startSec": 17,
+          "scale": 2.15,
+          "originX": 88,
+          "originY": 50,
+          "subtitle": "On the right stand hollow ruined walls open to the sky. Seeing St Paul’s still standing gave Londoners hope."
         }
       ]
     },

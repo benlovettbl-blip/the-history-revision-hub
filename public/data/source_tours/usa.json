@@ -226,41 +226,41 @@
         "usa_lesson_1_2_a"
       ],
       "matchImageSubstrings": [
-        "usa_l02_s3_elizabeth_eckford_central_high_1957"
+        "usa_l02_101st_airborne_little_rock_1957"
       ],
-      "title": "Elizabeth Eckford Walking Past Hostile Crowd Outside Central High School (4 September 1957)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, 4 SEPTEMBER 1957",
-      "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
+      "title": "101st Airborne Paratroopers Escorting the Little Rock Nine (September 1957)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, SEPTEMBER 1957",
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       "audio": "/audio/source_tours/usa_l02_src.mp3",
-      "credit": "Will Counts, Arkansas Democrat, Elizabeth Eckford Approaching Little Rock Central High School (4 September 1957) • Indiana University Archives / Wikimedia Commons",
-      "durationSec": 35.9,
+      "credit": "U.S. Army Official Photograph, Operation Arkansas — 101st Airborne Escorting the Little Rock Nine (September 1957) • U.S. Army / Wikimedia Commons (PD-USGov / CC BY 2.0)",
+      "durationSec": 39.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Walking Alone",
+          "label": "1. Paratrooper Jeep",
           "startSec": 0,
-          "scale": 1.95,
-          "originX": 78,
+          "scale": 2.05,
+          "originX": 24,
           "originY": 44,
-          "subtitle": "Fifteen-year-old Elizabeth Eckford walks upright in a crisp white dress she sewed the night before, dark sunglasses shielding her eyes because her family had no telephone."
+          "subtitle": "September 1957, outside Little Rock Central High School. Look left at the military jeep stencilled 101AB-327-1, carrying helmeted paratroopers of the 101st Airborne Division."
         },
         {
           "id": "b2",
-          "label": "2. A Classmate’s Snarl",
-          "startSec": 13.5,
-          "scale": 2.1,
-          "originX": 33,
-          "originY": 38,
-          "subtitle": "Steps behind her, white student Hazel Bryan screams abuse while clutching her own schoolbooks, revealing how fiercely ordinary teenagers absorbed Southern resistance."
+          "label": "2. Students Entering Safely",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "In the centre, a Black teenager steps from an official army station wagon marked For Official Use Only, clutching her books to attend integrated classes."
         },
         {
           "id": "b3",
-          "label": "3. Seen Around the World",
-          "startSec": 24.8,
+          "label": "3. Federal Force Required",
+          "startSec": 25.4,
           "scale": 2,
-          "originX": 88,
-          "originY": 66,
-          "subtitle": "Spot Eckford’s tight grip on her notebook. Flashed across global newspapers, Will Counts’s photograph shamed Washington during the Cold War."
+          "originX": 76,
+          "originY": 54,
+          "subtitle": "On the right, an armed paratrooper marches guard beside the car. President Eisenhower sent federal troops because Governor Faubus and white mobs defied Brown v. Board."
         }
       ]
     },
@@ -530,7 +530,7 @@
     "usa_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:34)",
+      "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "usa_lesson_2_1_banner"
       ],
@@ -539,7 +539,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l05_banner_woolworth_greensboro_facade.jpg",
       "audio": "/audio/source_tours/usa_l05_banner.mp3",
       "credit": "Historic Storefront of the F. W. Woolworth Building on South Elm Street, Greensboro, North Carolina • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 33.7,
+      "durationSec": 31.8,
       "beats": [
         {
           "id": "b1",
@@ -553,7 +553,7 @@
         {
           "id": "b2",
           "label": "2. Four College Freshmen",
-          "startSec": 10.9,
+          "startSec": 10.2,
           "scale": 2.15,
           "originX": 12,
           "originY": 69,
@@ -562,7 +562,7 @@
         {
           "id": "b3",
           "label": "3. Welcome to Spend, Forbidden to Sit",
-          "startSec": 22.6,
+          "startSec": 21.3,
           "scale": 1.85,
           "originX": 52,
           "originY": 66,
@@ -673,7 +673,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l06_banner_edmund_pettus_bridge_selma.jpg",
       "audio": "/audio/source_tours/usa_l06_banner.mp3",
       "credit": "Carol M. Highsmith, The Edmund Pettus Bridge Spanning the Alabama River in Selma, Alabama • Library of Congress, LC-DIG-highsm-05298 (Public Domain)",
-      "durationSec": 38,
+      "durationSec": 38.4,
       "beats": [
         {
           "id": "b1",
@@ -687,7 +687,7 @@
         {
           "id": "b2",
           "label": "2. A Blind Upward Crest",
-          "startSec": 14.5,
+          "startSec": 14.6,
           "scale": 2,
           "originX": 78,
           "originY": 56,
@@ -696,7 +696,7 @@
         {
           "id": "b3",
           "label": "3. Bloody Sunday’s Turning Point",
-          "startSec": 25.9,
+          "startSec": 26.2,
           "scale": 1.9,
           "originX": 22,
           "originY": 55,
@@ -716,7 +716,7 @@
       "image": "/images/usa/kt2/usa_l2_2_cameo_lbj_mlk_capitol_1965.jpg",
       "audio": "/audio/source_tours/usa_l06_cameo.mp3",
       "credit": "Yoichi Okamoto, President Lyndon B. Johnson Shaking Hands with Dr Martin Luther King Jr. in the President’s Room of the U.S. Capitol (6 August 1965) • LBJ Presidential Library, Serial A1065-17A (Public Domain)",
-      "durationSec": 36.6,
+      "durationSec": 37.2,
       "beats": [
         {
           "id": "b1",
@@ -730,7 +730,7 @@
         {
           "id": "b2",
           "label": "2. Witnesses of Montgomery",
-          "startSec": 13.1,
+          "startSec": 13.3,
           "scale": 2.05,
           "originX": 80,
           "originY": 56,
@@ -739,7 +739,7 @@
         {
           "id": "b3",
           "label": "3. Lincoln’s Unfinished Room",
-          "startSec": 25.3,
+          "startSec": 25.6,
           "scale": 2.1,
           "originX": 48,
           "originY": 16,
@@ -761,7 +761,7 @@
       "image": "/units/usa/assets/sources/mlk-waving-washington-1963.jpg",
       "audio": "/audio/source_tours/usa_l06_src.mp3",
       "credit": "U.S. Information Agency, Dr Martin Luther King Jr. Waving to Demonstrators at the March on Washington for Jobs and Freedom (28 August 1963) • U.S. National Archives, NARA 306-SSM-4D-107-8 (Public Domain)",
-      "durationSec": 34.2,
+      "durationSec": 36.1,
       "beats": [
         {
           "id": "b1",
@@ -775,7 +775,7 @@
         {
           "id": "b2",
           "label": "2. The Set-Aside Script",
-          "startSec": 10.1,
+          "startSec": 10.7,
           "scale": 2.15,
           "originX": 42,
           "originY": 66,
@@ -784,7 +784,7 @@
         {
           "id": "b3",
           "label": "3. Quarter-Million Disciplined Marchers",
-          "startSec": 22,
+          "startSec": 23.3,
           "scale": 2,
           "originX": 26,
           "originY": 54,
@@ -795,7 +795,7 @@
     "usa_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "usa_lesson_2_3_banner"
       ],
@@ -804,7 +804,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l07_banner_mlk_malcolm_x_capitol_1964.jpg",
       "audio": "/audio/source_tours/usa_l07_banner.mp3",
       "credit": "Marion S. Trikosko, Martin Luther King Jr. and Malcolm X Waiting for Press Conference at the U.S. Capitol (26 March 1964) • Library of Congress, LC-U9-11526-24A (Public Domain)",
-      "durationSec": 33.5,
+      "durationSec": 35.3,
       "beats": [
         {
           "id": "b1",
@@ -818,7 +818,7 @@
         {
           "id": "b2",
           "label": "2. Guarded Capitol Watch",
-          "startSec": 13.2,
+          "startSec": 13.9,
           "scale": 2.05,
           "originX": 14,
           "originY": 38,
@@ -827,7 +827,7 @@
         {
           "id": "b3",
           "label": "3. Two Rival Visions",
-          "startSec": 21.8,
+          "startSec": 23,
           "scale": 2,
           "originX": 68,
           "originY": 34,
@@ -885,41 +885,41 @@
         "usa_lesson_2_3_a"
       ],
       "matchImageSubstrings": [
-        "usa_l2_3_s4_olympics_salute_1968_full"
+        "usa_l2_3_olympics_victory_salute_plaque_cc0"
       ],
-      "title": "Tommie Smith and John Carlos on the 200m Podium at the Mexico City Olympics (16 October 1968)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MEXICO CITY, 16 OCTOBER 1968",
-      "image": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
+      "title": "San José State University Victory Salute Memorial Plaque (1968 Olympic Protest)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1968 OLYMPIC PROTEST MEMORIAL",
+      "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
       "audio": "/audio/source_tours/usa_l07_src.mp3",
-      "credit": "Angelo Cozzi, Olympic 200m Medal Podium Featuring Tommie Smith, John Carlos, and Peter Norman, Mexico City (16 October 1968) • Mondadori Portfolio / Wikimedia Commons (Public Domain in Italy)",
-      "durationSec": 36.3,
+      "credit": "San José State University Victory Salute Commemorative Plaque (2005; photograph CC0 1.0 Public Domain) • Wikimedia Commons",
+      "durationSec": 41,
       "beats": [
         {
           "id": "b1",
-          "label": "1. One Shared Pair of Gloves",
+          "label": "1. Mexico City 1968",
           "startSec": 0,
-          "scale": 2.15,
-          "originX": 58,
-          "originY": 48,
-          "subtitle": "Notice why gold medallist Tommie Smith raises his right black-gloved fist while John Carlos raises his left: Carlos forgot his gloves, so they split Smith’s pair."
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 27,
+          "subtitle": "Cast in bronze, this university memorial recalls the 1968 Mexico City Olympics, where sprinters Tommie Smith and John Carlos turned a medal ceremony into global protest."
         },
         {
           "id": "b2",
-          "label": "2. Badges and Shoeless Socks",
-          "startSec": 12.5,
-          "scale": 2.2,
-          "originX": 42,
-          "originY": 64,
-          "subtitle": "On step two, Australian sprinter Peter Norman wears the same round Human Rights badge, while both Americans stood in black socks to symbolise Black poverty."
+          "label": "2. Four Defining Words",
+          "startSec": 13.6,
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Read the central inscription: Justice, Dignity, Equality and Peace. Raising black-gloved fists and standing shoeless in black socks during the anthem highlighted Black poverty worldwide."
         },
         {
           "id": "b3",
-          "label": "3. Live Global Broadcast",
-          "startSec": 24.5,
+          "label": "3. Lasting Historical Legacy",
+          "startSec": 26.7,
           "scale": 2.05,
-          "originX": 62,
-          "originY": 82,
-          "subtitle": "Down on the turf, a television camera beams their silent bowed-head protest around the world; within forty-eight hours, Olympic officials expelled both Americans."
+          "originX": 50,
+          "originY": 66,
+          "subtitle": "Olympic officials expelled both athletes within forty-eight hours and critics condemned them at home. Decades later, this commemorative laurel plaque honours their stand for human rights."
         }
       ]
     },
@@ -927,7 +927,7 @@
       "mode": "banner_intro",
       "voice": "British Female Historian",
       "tone": "solemn",
-      "ctaLabel": "Archival Context (0:38)",
+      "ctaLabel": "Archival Context (0:39)",
       "matchSourceIds": [
         "usa_lesson_2_4_banner"
       ],
@@ -936,7 +936,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
       "audio": "/audio/source_tours/usa_l08_banner.mp3",
       "credit": "Warren K. Leffler, Federal Troops at 7th and N Streets NW After the Assassination of Martin Luther King Jr., Washington, D.C. (8 April 1968) • Library of Congress, LC-U9-19036-30 (Public Domain)",
-      "durationSec": 38.3,
+      "durationSec": 38.7,
       "beats": [
         {
           "id": "b1",
@@ -950,7 +950,7 @@
         {
           "id": "b2",
           "label": "2. Smouldering Brick Rubble",
-          "startSec": 13.3,
+          "startSec": 13.5,
           "scale": 2.05,
           "originX": 74,
           "originY": 42,
@@ -959,7 +959,7 @@
         {
           "id": "b3",
           "label": "3. Over One Hundred Cities",
-          "startSec": 25.7,
+          "startSec": 25.9,
           "scale": 1.85,
           "originX": 22,
           "originY": 44,
@@ -1058,7 +1058,7 @@
     "usa_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:44)",
+      "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "usa_lesson_3_1_banner"
       ],
@@ -1067,7 +1067,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l09_banner_ngo_dinh_diem_us_congress_1957.jpg",
       "audio": "/audio/source_tours/usa_l09_banner.mp3",
       "credit": "President Ngo Dinh Diem Addressing a Joint Session of the United States Congress (9 May 1957) • U.S. National Archives / Wikimedia Commons (Public Domain)",
-      "durationSec": 43.8,
+      "durationSec": 40.4,
       "beats": [
         {
           "id": "b1",
@@ -1081,7 +1081,7 @@
         {
           "id": "b2",
           "label": "2. Eisenhower’s 'Miracle Man'",
-          "startSec": 15.1,
+          "startSec": 14,
           "scale": 1.9,
           "originX": 48,
           "originY": 52,
@@ -1090,7 +1090,7 @@
         {
           "id": "b3",
           "label": "3. A Fatal Blind Spot",
-          "startSec": 28,
+          "startSec": 25.8,
           "scale": 1.85,
           "originX": 25,
           "originY": 72,
@@ -1232,7 +1232,7 @@
     "usa_l10_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Johnson’s Clue (0:40)",
+      "ctaLabel": "Johnson’s Clue (0:39)",
       "matchSourceIds": [
         "usa_lesson_3_2_cameo"
       ],
@@ -1241,7 +1241,7 @@
       "image": "/images/usa/kt3/usa_l10_cameo_lbj_tonkin_midnight_address_1964.jpg",
       "audio": "/audio/source_tours/usa_l10_cameo.mp3",
       "credit": "Cecil Stoughton, President Lyndon B. Johnson Delivering Televised Address on the Gulf of Tonkin Incident (4 August 1964) • LBJ Presidential Library, Serial C576-8 (Public Domain)",
-      "durationSec": 40.1,
+      "durationSec": 38.7,
       "beats": [
         {
           "id": "b1",
@@ -1255,7 +1255,7 @@
         {
           "id": "b2",
           "label": "2. Seal of Commander-in-Chief",
-          "startSec": 12.2,
+          "startSec": 11.8,
           "scale": 2.05,
           "originX": 8,
           "originY": 72,
@@ -1264,7 +1264,7 @@
         {
           "id": "b3",
           "label": "3. 'Grandma’s Nightshirt'",
-          "startSec": 25,
+          "startSec": 24.1,
           "scale": 1.9,
           "originX": 46,
           "originY": 52,
@@ -1451,7 +1451,7 @@
     "usa_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:38)",
+      "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "usa_lesson_3_4_banner"
       ],
@@ -1460,7 +1460,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l12_banner_nixon_cambodia_incursion_map_1970.jpg",
       "audio": "/audio/source_tours/usa_l12_banner.mp3",
       "credit": "Jack Kightlinger, White House Photo Office, President Richard Nixon Explaining the Cambodian Incursion on National Television (30 April 1970) • Richard Nixon Presidential Library / NARA (Public Domain)",
-      "durationSec": 38.1,
+      "durationSec": 36.6,
       "beats": [
         {
           "id": "b1",
@@ -1474,7 +1474,7 @@
         {
           "id": "b2",
           "label": "2. Finger on the Border",
-          "startSec": 14.1,
+          "startSec": 13.5,
           "scale": 2.15,
           "originX": 43,
           "originY": 67,
@@ -1483,7 +1483,7 @@
         {
           "id": "b3",
           "label": "3. Widening the War",
-          "startSec": 25.5,
+          "startSec": 24.5,
           "scale": 1.9,
           "originX": 30,
           "originY": 42,
@@ -1548,7 +1548,7 @@
       "image": "/units/usa/assets/sources/walter_cronkite_vietnam_hue_1968.jpg",
       "audio": "/audio/source_tours/usa_l12_src.mp3",
       "credit": "CBS News Archive Still, Walter Cronkite Interviewing in Hue During the Tet Offensive (February 1968) • Wikimedia Commons (Public Domain pre-1978 U.S. publicity still without copyright notice)",
-      "durationSec": 35.1,
+      "durationSec": 37.2,
       "beats": [
         {
           "id": "b1",
@@ -1562,7 +1562,7 @@
         {
           "id": "b2",
           "label": "2. Heavy 16mm Sound Camera",
-          "startSec": 11.5,
+          "startSec": 12.2,
           "scale": 2.1,
           "originX": 16,
           "originY": 52,
@@ -1571,7 +1571,7 @@
         {
           "id": "b3",
           "label": "3. Verdict of Stalemate",
-          "startSec": 22.5,
+          "startSec": 23.8,
           "scale": 2,
           "originX": 64,
           "originY": 44,
@@ -1669,7 +1669,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "tone": "solemn",
-      "ctaLabel": "Archival Context (0:41)",
+      "ctaLabel": "Archival Context (0:40)",
       "matchSourceIds": [
         "usa_lesson_4_1_c"
       ],
@@ -1681,7 +1681,7 @@
       "image": "/units/usa/assets/sources/my_lai_soldier_hut_fire_1968.jpg",
       "audio": "/audio/source_tours/usa_l13_src.mp3",
       "credit": "SP4 Ronald L. Haeberle, U.S. Army Combat Photographer, Infantryman Burning Dwelling in My Lai (16 March 1968) • Report of the Department of the Army Review of the Preliminary Investigations into the My Lai Incident / U.S. National Archives (Public Domain)",
-      "durationSec": 40.7,
+      "durationSec": 39.6,
       "beats": [
         {
           "id": "b1",
@@ -1695,7 +1695,7 @@
         {
           "id": "b2",
           "label": "2. Everyday Village Basket",
-          "startSec": 14.2,
+          "startSec": 13.8,
           "scale": 2.05,
           "originX": 74,
           "originY": 72,
@@ -1704,7 +1704,7 @@
         {
           "id": "b3",
           "label": "3. Inquiry Evidence Stamp",
-          "startSec": 27.8,
+          "startSec": 27.1,
           "scale": 2.2,
           "originX": 76,
           "originY": 96,
@@ -1715,7 +1715,7 @@
     "usa_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:39)",
+      "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "usa_lesson_4_2_banner"
       ],
@@ -1724,7 +1724,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l14_banner_nixon_rally_silent_majority_1972.jpg",
       "audio": "/audio/source_tours/usa_l14_banner.mp3",
       "credit": "Ollie Atkins, White House Photo Office, President Richard Nixon Greeting Supporters at Ontario Airport, California (4 November 1972) • Richard Nixon Presidential Library / NARA (Public Domain)",
-      "durationSec": 38.9,
+      "durationSec": 40.1,
       "beats": [
         {
           "id": "b1",
@@ -1738,7 +1738,7 @@
         {
           "id": "b2",
           "label": "2. Waving Stars and Stripes",
-          "startSec": 14.3,
+          "startSec": 14.8,
           "scale": 2.05,
           "originX": 78,
           "originY": 58,
@@ -1747,7 +1747,7 @@
         {
           "id": "b3",
           "label": "3. Who Were the 'Silent Majority'?",
-          "startSec": 27,
+          "startSec": 27.9,
           "scale": 1.9,
           "originX": 22,
           "originY": 24,
@@ -1855,7 +1855,7 @@
       "image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
       "audio": "/audio/source_tours/usa_l15_banner.mp3",
       "credit": "PHCull, U.S. Navy, Sailors Pushing a South Vietnamese UH-1 Helicopter Overboard from USS Blue Ridge During Operation Frequent Wind (29 April 1975) • U.S. National Archives, NARA 428-K-108995 (Public Domain)",
-      "durationSec": 37.8,
+      "durationSec": 38.3,
       "beats": [
         {
           "id": "b1",
@@ -1869,7 +1869,7 @@
         {
           "id": "b2",
           "label": "2. Flight-Deck Crew Heaving",
-          "startSec": 13.2,
+          "startSec": 13.4,
           "scale": 2.1,
           "originX": 68,
           "originY": 66,
@@ -1878,7 +1878,7 @@
         {
           "id": "b3",
           "label": "3. Clearing Room for Refugees",
-          "startSec": 24.9,
+          "startSec": 25.2,
           "scale": 1.85,
           "originX": 48,
           "originY": 68,
@@ -1943,7 +1943,7 @@
       "image": "/images/usa/kt4/usa_kt4_l15_s0_paris_peace_accords_rogers_1973.jpg",
       "audio": "/audio/source_tours/usa_l15_src.mp3",
       "credit": "White House Photo Office, U.S. Secretary of State William P. Rogers Signing the Agreement on Ending the War and Restoring Peace in Viet-Nam, Paris (27 January 1973) • Richard Nixon Presidential Library / NARA (Public Domain)",
-      "durationSec": 36,
+      "durationSec": 37.7,
       "beats": [
         {
           "id": "b1",
@@ -1957,7 +1957,7 @@
         {
           "id": "b2",
           "label": "2. Silent Protocol, Bitter Rivals",
-          "startSec": 11.8,
+          "startSec": 12.3,
           "scale": 2.05,
           "originX": 86,
           "originY": 38,
@@ -1966,7 +1966,7 @@
         {
           "id": "b3",
           "label": "3. Northern Troops Left in Place",
-          "startSec": 23.5,
+          "startSec": 24.7,
           "scale": 2,
           "originX": 52,
           "originY": 72,

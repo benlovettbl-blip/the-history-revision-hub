@@ -31,7 +31,7 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
       name: "University-Trained Physicians",
       title: "Rational Humoral Theory & Galen's Theory of Opposites",
       objective: "Argue that health depends on balancing the four humours (blood, phlegm, black bile, yellow bile) using rational diagnosis such as the urine matula chart and opposites (e.g. cooling remedies for fevers).",
-      starter: "&ldquo;Our humoral science provides a rational, logical explanation of disease based on bodily balance and the proven medical authority of Hippocrates and Galen because...&rdquo;",
+      starter: "&ldquo;Our humoral science provides a rational, logical explanation of disease based on bodily balance and the proven medical authority of Claudius Galen because...&rdquo;",
       keyTerms: ["Four Humours", "Theory of Opposites", "Uroscopy (Matula)", "Galenic Orthodoxy"]
     },
     roleB: {
@@ -119,10 +119,10 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
     }
   },
   lesson_2_2: {
-    title: "Thomas Sydenham ('The English Hippocrates') vs. Theoretical Book Doctors",
+    title: "Thomas Sydenham (Observationes Medicae) vs. Theoretical Book Doctors",
     subtitle: "Bedside Clinical Observation vs. Speculative Humoral Philosophy (1676)",
     roleA: {
-      name: "Dr Thomas Sydenham ('The English Hippocrates')",
+      name: "Dr Thomas Sydenham (Observationes Medicae)",
       title: "Direct Bedside Observation & Disease Classification",
       objective: "Argue that doctors must sit at the patient's bedside, record every symptom, classify diseases into distinct species (like plants), and prescribe practical treatments like cool air for smallpox and cinchona bark.",
       starter: "&ldquo;A true physician learns by the bedside, carefully observing symptoms to classify diseases as specific species, rather than debating dead Greek theories because...&rdquo;",
@@ -332,7 +332,7 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
       title: "Free Healthcare at the Point of Need: The NHS",
       objective: "Argue that healthcare is a fundamental human right; nationalising hospitals and funding the NHS through taxation ensures nobody is turned away because they are too poor to pay.",
       starter: "&ldquo;No society can legitimately call itself civilised if a sick person is denied medical aid through lack of means; healthcare must be free to all at the point of delivery because...&rdquo;",
-      keyTerms: ["Aneurin Bevan", "National Health Service (1948)", "Free at Point of Need", "Beveridge Report (1942)"]
+      keyTerms: ["Aneurin Bevan", "National Health Service (1948)", "Free at Point of Need", "Wartime Emergency Medical Service"]
     },
     roleB: {
       name: "Dr Charles Hill & The British Medical Association (BMA)",
@@ -387,10 +387,10 @@ export const EDEXCEL_MEDICINE_STANDOFFS = {
     subtitle: "The Western Front: Trench Architecture & The Ypres Salient (1914–1918)",
     roleA: {
       name: "Royal Engineers & Trench Construction Officers",
-      title: "Three-Tier Trench System & Under-Salient Mining (Hill 60)",
+      title: "Three-Tier Trench Organisation & Flanders Mud",
       objective: "Defend British trench engineering (front-line, support, reserve trenches linked by communication traverses and duckboards) and underground offensive mines at Messines Ridge.",
-      starter: "&ldquo;Our zigzag trenches with sandbags, duckboards, and deep traverses localise blast damage and protect infantry from lethal enfilade fire because...&rdquo;",
-      keyTerms: ["Front Line, Support & Reserve", "Traverses & Duckboards", "Ypres Salient", "Tunnelling & Hill 60"]
+      starter: "&ldquo;Our three-tier system of frontline, support, and reserve trenches linked by communication trenches organised manpower in depth while challenging stretcher squads round tight corners because...&rdquo;",
+      keyTerms: ["Front Line, Support & Reserve", "Communication Trenches", "Ypres Salient", "Flanders Liquid Mud"]
     },
     roleB: {
       name: "German Strategic Defences (General Staff)",

@@ -232,11 +232,11 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "midImage": "/images/cold_war/reichstag_soviet_flag_1945.jpg",
+          "midImage": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Red Army soldiers raising the Soviet banner over the ruined Reichstag in Berlin, May 1945.",
-          "midSourceTag": "Berlin Victory · May 1945",
-          "midSourceMeta": "Archival Soviet Record",
+          "midCaption": "Shell-scarred ruins of the German Reichstag in Berlin, 3 June 1945 (IWM BU 8573).",
+          "midSourceTag": "Berlin Ruins · June 1945",
+          "midSourceMeta": "No. 5 Army Film Unit / IWM",
           "text": "Soldiers smiled at the Elbe in April 1945, yet the Grand Alliance was always a marriage of convenience. <short pause> Western capitalism and Stalin’s dictatorship had distrusted each other since 1918, and delayed French landings had angered Moscow."
         },
         {
@@ -703,11 +703,11 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
-          "midImage": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+          "midImage": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
           "midAtFrac": 0.56,
-          "midCaption": "Leslie Illingworth’s Daily Mail cartoon, 6 March 1946, showing Churchill peering under an iron barrier.",
-          "midSourceTag": "Daily Mail Cartoon · 6 Mar 1946",
-          "midSourceMeta": "National Library of Wales",
+          "midCaption": "Mödlareuth (“Little Berlin”), divided between the Soviet and US occupation zones, July 1949 (Otto Donath, Bundesarchiv).",
+          "midSourceTag": "Zonal Border · July 1949",
+          "midSourceMeta": "Otto Donath / Bundesarchiv",
           "text": "Churchill’s Fulton speech reflected stark reality across Eastern Europe. <short pause> Backed by Red Army garrisons, local Communists used salami tactics—joining coalitions, seizing police ministries, and rigging elections—to turn Poland, Romania, Bulgaria, and Hungary into Soviet satellite states."
         },
         {
@@ -806,9 +806,9 @@
           "pauseAfterSec": 0.7,
           "compareImages": [
             {
-              "src": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-              "label": "Iron Curtain · 1946",
-              "sub": "Eastern border sealed",
+              "src": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+              "label": "Divided Border · 1949",
+              "sub": "Mödlareuth split in two",
               "tone": "gold"
             },
             {
@@ -824,7 +824,7 @@
               "tone": "red"
             }
           ],
-          "text": "Set Illingworth’s Iron Curtain cartoon beside Marshall Plan billboards and the 1948 satellite map. <short pause> Together they reveal how ideological warnings turned into rival political and economic blocs spanning the entire continent."
+          "text": "Set the Mödlareuth divided-village border photo beside Marshall Plan billboards and the 1948 satellite map. <short pause> Together they reveal how ideological warnings turned into rival political and economic blocs spanning the entire continent."
         },
         {
           "id": "b8",

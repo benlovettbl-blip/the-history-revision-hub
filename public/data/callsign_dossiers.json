@@ -829,7 +829,7 @@
     "audioVoice": "female_historian",
     "unitId": "usa",
     "unitLabel": "The USA: Conflict at Home & Abroad (1954–1975)",
-    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
+    "portrait": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
     "fullAudioPath": "/audio/callsigns/the-little-rock-nine_full.mp3",
     "portraitPosition": "80% 15%"
   },
@@ -3747,7 +3747,7 @@
     "audioVoice": "female_historian",
     "unitId": "ks2_ww2",
     "unitLabel": "World War II & The Home Front (1933–1945)",
-    "portrait": "/units/ks2_ww2/assets/st_pauls_survives_blitz_1940.jpg",
+    "portrait": "/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg",
     "fullAudioPath": "/audio/callsigns/the-blitz-air-raid-warden_full.mp3"
   },
   "The Mulberry Harbour Engineer": {
@@ -9196,7 +9196,7 @@
     "audioVoice": "male_historian",
     "unitId": "ks2_victorian_britain",
     "unitLabel": "Victorian Britain (1837–1901)",
-    "portrait": "/images/portraits/elizabeth_eckford_1957.jpg",
+    "portrait": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
     "fullAudioPath": "/audio/callsigns/elizabeth-eckford_full.mp3",
     "portraitPosition": "80% 15%"
   },

@@ -510,7 +510,7 @@ const KT3_LESSONS = [
         letter: 'A',
         title: 'Leslie Illingworth Cartoon: Superpower Arm-Wrestle on H-Bombs (29 October 1962)',
         type: 'image',
-        image: '/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg',
+        image: '/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg',
         image_alt: 'British cartoon by Leslie Illingworth showing Kennedy and Khrushchev sweating while arm-wrestling atop nuclear hydrogen bombs with fingers near firing buttons',
         caption: 'Leslie Illingworth’s famous Daily Mail cartoon published on 29 October 1962 as the Cuban Missile Crisis ended (Public Domain).',
         provenance: 'Cartoon by British artist Leslie Illingworth published in the Daily Mail, London, 29 October 1962.',

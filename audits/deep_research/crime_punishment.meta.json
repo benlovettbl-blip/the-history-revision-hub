@@ -1,0 +1,74 @@
+{
+  "unitId": "crime_punishment",
+  "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+  "code": "10",
+  "subtitle": "Option 10: Crime and punishment in Britain, c1000–present and Whitechapel, c1870–c1900: crime, policing and the inner city",
+  "agent": "deep-research-preview-04-2026",
+  "interactionId": "v1_ChcxNUlVYTg3ZkRvcUgyOG9Qb1lmMWtRVRIXMTVJVWE4N2ZEb3FIMjhvUG9ZZjFrUVU",
+  "completedAt": "2026-12-05T22:48:49.453Z",
+  "durationSeconds": 507,
+  "reportChars": 54629,
+  "reportWords": 5213,
+  "usage": {
+    "total_tokens": 495577,
+    "total_input_tokens": 361983,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 360881
+      },
+      {
+        "modality": "image",
+        "tokens": 1102
+      }
+    ],
+    "total_cached_tokens": 25656,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 25656
+      }
+    ],
+    "total_output_tokens": 26751,
+    "output_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1120
+      },
+      {
+        "modality": "text",
+        "tokens": 25631
+      }
+    ],
+    "total_tool_use_tokens": 81614,
+    "total_thought_tokens": 25229,
+    "grounding_tool_count": [
+      {
+        "type": "google_search",
+        "count": 35
+      }
+    ],
+    "initial_input_tokens": 361983
+  },
+  "stepSummary": {
+    "totalSteps": 4,
+    "stepTypes": {
+      "user_input": 1,
+      "thought": 1,
+      "model_output": 2
+    },
+    "googleSearchCalls": 0,
+    "searchQueries": 0
+  },
+  "prompt": "Act as a senior Pearson Edexcel GCSE History (9–1, specification 1HI0) examiner and curriculum auditor.\n\nProduce a detailed, specification-aligned audit brief for Pearson Edexcel 1HI0 (Paper 1, Option 10: Crime and punishment in Britain, c1000–present and Whitechapel, c1870–c1900: crime, policing and the inner city) (based on the latest official specification and recent 2024–2026 examiner reports).\n\nProvide:\n1. Mandatory specification checklist: Every key topic, sub-bullet, named individual, event, case study, and date explicitly required by the exam board for the entire option—flagging any minor wording or content updates from the latest specification issue.\n2. Examiner report red flags: the most common factual misconceptions, chronology errors, and exam-technique mistakes students make on Option 10 (specifically Section A two features, source utility, and following up a source, and Section B similarity/difference, explain why, and judgement essays).\n3. Exact question stems and mark schemes: Confirm the current Paper 1 Option 10 question types, mark allocations, and SPaG requirements so I can check my practice questions match.\n4. High-risk AI hallucination traps: Specific areas where generic revision notes often drift outside this exact specification (mixing up details with OCR Crime and Punishment or AQA, wrong dates, non-Edexcel case studies, or inaccurate Whitechapel H Division, Peabody Estate, Charles Booth, or policing/investigation details).\n\nFormat the output cleanly with clear headings per time period and section so I can use it directly as an audit checklist against an existing revision website.",
+  "topLevelKeys": [
+    "id",
+    "status",
+    "usage",
+    "created",
+    "updated",
+    "steps",
+    "object",
+    "agent"
+  ]
+}

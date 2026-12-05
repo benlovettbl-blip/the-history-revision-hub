@@ -362,7 +362,7 @@ export const KT1_EPISODES = [
       aloni: {
         tabLabel: '✡️ Haifa Port Room (Aloni, 1946–47)',
         placeCaption: 'Haifa Dockside Shelter Overlooking Refugee Ship (1946–Nov 1947)',
-        sceneImg: '/units/cme_new/assets/exodus_ship.jpg',
+        sceneImg: '/units/cme_new/assets/exodus_1947_haifa_gpo.jpg',
         introVoiceId: 'ep1_intro_aloni',
         introVoiceRole: 'miriam',
         introSpeaker: 'Miriam Aloni (reunited after surviving Holocaust DP camps)',

@@ -68,7 +68,7 @@
         {
           "id": "b2",
           "label": "2. Dignity in Tweed",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 76,
           "text": "Notice his tailored tweed three-piece suit, crisp white pocket square, and silver tie-pin, projecting boardroom authority against Southern racial stereotypes."
@@ -160,7 +160,7 @@
         {
           "id": "b3",
           "label": "3. The Constitutional Steps",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 84,
           "text": "Down at this wide brick portico in September 1957, an Arkansas governor posted armed guardsmen to bar nine Black teenagers—forcing a showdown with the White House."
@@ -193,7 +193,7 @@
         {
           "id": "b2",
           "label": "2. Sunday-Best Poise",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 76,
           "text": "Dressed in a crisp white bow-collar blouse and button earring, she was only a Topeka primary pupil when her father Oliver joined an NAACP lawsuit."
@@ -217,37 +217,37 @@
         "usa_lesson_1_2_a"
       ],
       "matchImageSubstrings": [
-        "usa_l02_s3_elizabeth_eckford_central_high_1957"
+        "usa_l02_101st_airborne_little_rock_1957"
       ],
-      "title": "Elizabeth Eckford Walking Past Hostile Crowd Outside Central High School (4 September 1957)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, 4 SEPTEMBER 1957",
-      "image": "/images/usa/kt1/usa_l02_s3_elizabeth_eckford_central_high_1957.jpg",
-      "credit": "Will Counts, Arkansas Democrat, Elizabeth Eckford Approaching Little Rock Central High School (4 September 1957) • Indiana University Archives / Wikimedia Commons",
+      "title": "101st Airborne Paratroopers Escorting the Little Rock Nine (September 1957)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LITTLE ROCK, SEPTEMBER 1957",
+      "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
+      "credit": "U.S. Army Official Photograph, Operation Arkansas — 101st Airborne Escorting the Little Rock Nine (September 1957) • U.S. Army / Wikimedia Commons (PD-USGov / CC BY 2.0)",
       "styleSuffix": "speaking with quiet narrative precision and dignified historical gravity",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Walking Alone",
-          "scale": 1.95,
-          "originX": 78,
+          "label": "1. Paratrooper Jeep",
+          "scale": 2.05,
+          "originX": 24,
           "originY": 44,
-          "text": "Fifteen-year-old Elizabeth Eckford walks upright in a crisp white dress she sewed the night before, dark sunglasses shielding her eyes because her family had no telephone."
+          "text": "September 1957, outside Little Rock Central High School. Look left at the military jeep stencilled 101AB-327-1, carrying helmeted paratroopers of the 101st Airborne Division."
         },
         {
           "id": "b2",
-          "label": "2. A Classmate’s Snarl",
-          "scale": 2.1,
-          "originX": 33,
-          "originY": 38,
-          "text": "Steps behind her, white student Hazel Bryan screams abuse while clutching her own schoolbooks, revealing how fiercely ordinary teenagers absorbed Southern resistance."
+          "label": "2. Students Entering Safely",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 44,
+          "text": "In the centre, a Black teenager steps from an official army station wagon marked For Official Use Only, clutching her books to attend integrated classes."
         },
         {
           "id": "b3",
-          "label": "3. Seen Around the World",
-          "scale": 2.0,
-          "originX": 88,
-          "originY": 66,
-          "text": "Spot Eckford’s tight grip on her notebook. Flashed across global newspapers, Will Counts’s photograph shamed Washington during the Cold War."
+          "label": "3. Federal Force Required",
+          "scale": 2,
+          "originX": 76,
+          "originY": 54,
+          "text": "On the right, an armed paratrooper marches guard beside the car. President Eisenhower sent federal troops because Governor Faubus and white mobs defied Brown v. Board."
         }
       ]
     },
@@ -285,7 +285,7 @@
         {
           "id": "b3",
           "label": "3. A Twenty-Six-Year-Old Pastor",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 46,
           "text": "Beneath that glowing cross stood a new twenty-six-year-old minister, Martin Luther King Jr. How did this congregation sustain a boycott for three hundred and eighty-one days?"
@@ -353,7 +353,7 @@
         {
           "id": "b1",
           "label": "1. Bold Victory Headline",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 18,
           "text": "Read the bold ink across cheap brown card: 'Negroes Can Now Sit Anywhere on Buses!'—printed in December 1956 after the boycott won in court."
@@ -443,7 +443,7 @@
         {
           "id": "b2",
           "label": "2. Architect of the Manifesto",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 76,
           "text": "In 1956, Thurmond drafted the first fierce version of the Southern Manifesto, rallying a hundred and one Southern congressmen to denounce Brown as unconstitutional."
@@ -519,7 +519,7 @@
         {
           "id": "b1",
           "label": "1. Red-and-Gold Five-and-Dime",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 48,
           "text": "Look up at the crimson fascia and gilt lettering of F. W. Woolworth on South Elm Street in Greensboro, a national department-store chain across America."
@@ -653,7 +653,7 @@
         {
           "id": "b2",
           "label": "2. A Blind Upward Crest",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 78,
           "originY": 56,
           "text": "Notice how the roadway climbs steeply from the red-brick riverfront on the right, hiding whatever waited on the highway beyond the summit."
@@ -686,7 +686,7 @@
         {
           "id": "b1",
           "label": "1. Alliance in the Capitol",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 60,
           "text": "Beneath gilded Capitol frescoes on 6 August 1965, Texan President Lyndon Johnson clasps hands with Dr Martin Luther King Jr. moments after signing the Voting Rights Act."
@@ -745,7 +745,7 @@
         {
           "id": "b3",
           "label": "3. Quarter-Million Disciplined Marchers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 54,
           "text": "Spot the volunteer marshals in white hats below a peaceful multiracial crowd of two hundred and fifty thousand, pressuring Congress over Kennedy’s civil rights bill."
@@ -786,7 +786,7 @@
         {
           "id": "b3",
           "label": "3. Two Rival Visions",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 34,
           "text": "Smiling wryly beneath horn-rimmed spectacles, Malcolm had just left the Nation of Islam. Why did growing numbers of young Black Americans reject King’s non-violence?"
@@ -811,7 +811,7 @@
         {
           "id": "b1",
           "label": "1. Beyond the Leather Beret",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 54,
           "text": "Look closely at Black Panther co-founder Bobby Seale: instead of a black leather jacket and beret, he wears a smart dark suit and wide patterned tie."
@@ -843,37 +843,37 @@
         "usa_lesson_2_3_a"
       ],
       "matchImageSubstrings": [
-        "usa_l2_3_s4_olympics_salute_1968_full"
+        "usa_l2_3_olympics_victory_salute_plaque_cc0"
       ],
-      "title": "Tommie Smith and John Carlos on the 200m Podium at the Mexico City Olympics (16 October 1968)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MEXICO CITY, 16 OCTOBER 1968",
-      "image": "/images/usa/kt2/usa_l2_3_s4_olympics_salute_1968_full.jpg",
-      "credit": "Angelo Cozzi, Olympic 200m Medal Podium Featuring Tommie Smith, John Carlos, and Peter Norman, Mexico City (16 October 1968) • Mondadori Portfolio / Wikimedia Commons (Public Domain in Italy)",
+      "title": "San José State University Victory Salute Memorial Plaque (1968 Olympic Protest)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • 1968 OLYMPIC PROTEST MEMORIAL",
+      "image": "/images/usa/kt2/usa_l2_3_olympics_victory_salute_plaque_cc0.jpg",
+      "credit": "San José State University Victory Salute Commemorative Plaque (2005; photograph CC0 1.0 Public Domain) • Wikimedia Commons",
       "styleSuffix": "speaking with forensic clarity, unpacking every visual symbol",
       "beats": [
         {
           "id": "b1",
-          "label": "1. One Shared Pair of Gloves",
-          "scale": 2.15,
-          "originX": 58,
-          "originY": 48,
-          "text": "Notice why gold medallist Tommie Smith raises his right black-gloved fist while John Carlos raises his left: Carlos forgot his gloves, so they split Smith’s pair."
+          "label": "1. Mexico City 1968",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 27,
+          "text": "Cast in bronze, this university memorial recalls the 1968 Mexico City Olympics, where sprinters Tommie Smith and John Carlos turned a medal ceremony into global protest."
         },
         {
           "id": "b2",
-          "label": "2. Badges and Shoeless Socks",
-          "scale": 2.2,
-          "originX": 42,
-          "originY": 64,
-          "text": "On step two, Australian sprinter Peter Norman wears the same round Human Rights badge, while both Americans stood in black socks to symbolise Black poverty."
+          "label": "2. Four Defining Words",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 42,
+          "text": "Read the central inscription: Justice, Dignity, Equality and Peace. Raising black-gloved fists and standing shoeless in black socks during the anthem highlighted Black poverty worldwide."
         },
         {
           "id": "b3",
-          "label": "3. Live Global Broadcast",
+          "label": "3. Lasting Historical Legacy",
           "scale": 2.05,
-          "originX": 62,
-          "originY": 82,
-          "text": "Down on the turf, a television camera beams their silent bowed-head protest around the world; within forty-eight hours, Olympic officials expelled both Americans."
+          "originX": 50,
+          "originY": 66,
+          "text": "Olympic officials expelled both athletes within forty-eight hours and critics condemned them at home. Decades later, this commemorative laurel plaque honours their stand for human rights."
         }
       ]
     },
@@ -944,7 +944,7 @@
         {
           "id": "b2",
           "label": "2. Preaching Economic Justice",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 20,
           "originY": 28,
           "text": "With his right hand raised in mid-appeal, King demanded fair wages, decent slum repairs, and an end to the costly Vietnam War."
@@ -979,7 +979,7 @@
         {
           "id": "b1",
           "label": "1. Plywood A-Frames",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 54,
           "text": "Weeks after Dr King’s assassination, three thousand Poor People’s Campaign demonstrators hammered together plywood and tarpaulin A-frame huts across sixteen acres of Washington parkland."
@@ -1112,7 +1112,7 @@
         {
           "id": "b2",
           "label": "2. Neutral Laos and Cambodia",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 42,
           "text": "Follow the thick branching arrows down through officially neutral Laos and Cambodia, feeding shaded communist sanctuaries labelled Base Areas 609 and 702."
@@ -1237,7 +1237,7 @@
         {
           "id": "b2",
           "label": "2. Twenty-Four Falling Bombs",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 65,
           "originY": 62,
           "text": "Beneath its open belly and underwing pylons tumble strings of seven-hundred-and-fifty-pound iron bombs, dropped from thirty thousand feet beyond the sight or hearing of crews below."
@@ -1311,7 +1311,7 @@
         {
           "id": "b1",
           "label": "1. Four Stars in Jungle Fatigues",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 66,
           "originY": 20,
           "text": "Towering above his troops in pressed jungle fatigues and four-star collar insignia stands General William Westmoreland, commander of all American forces in Vietnam from 1964 to 1968."
@@ -1444,7 +1444,7 @@
         {
           "id": "b2",
           "label": "2. The Nixon Doctrine",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 74,
           "text": "Entering office after the 1968 Tet shock had broken Johnson’s presidency, Nixon unveiled 'Vietnamisation': bringing American conscripts home while arming South Vietnamese troops."
@@ -1495,7 +1495,7 @@
         {
           "id": "b3",
           "label": "3. Verdict of Stalemate",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 44,
           "text": "Returning from Tet, Cronkite told millions on 27 February 1968 the war was mired in stalemate—prompting Lyndon Johnson to sigh that he had lost Middle America."
@@ -1746,7 +1746,7 @@
         {
           "id": "b3",
           "label": "3. Blue-Collar Realignment",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 28,
           "text": "Weeks earlier, two hundred New York hard-hats had attacked anti-war students on Wall Street; welcoming union bosses here helped Nixon win working-class Democrats."
@@ -1820,7 +1820,7 @@
         {
           "id": "b2",
           "label": "2. Three Years of Secret Talks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 76,
           "text": "Flying secretly to Paris suburbs from 1969, Kissinger bargained opposite North Vietnamese diplomat Le Duc Tho while Nixon courted Beijing and Moscow."
@@ -1871,7 +1871,7 @@
         {
           "id": "b3",
           "label": "3. Northern Troops Left in Place",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 72,
           "text": "Crucially, the treaty brought American troops and prisoners home, yet allowed over a hundred and fifty thousand North Vietnamese soldiers to remain inside South Vietnam."
@@ -1896,7 +1896,7 @@
         {
           "id": "b1",
           "label": "1. Radio Pack and Raised Rifle",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 18,
           "originY": 58,
           "text": "October 1966, in coastal Binh Dinh province. On the left, an American signaller weighed down by a field radio levels his rifle beside woven rice baskets."

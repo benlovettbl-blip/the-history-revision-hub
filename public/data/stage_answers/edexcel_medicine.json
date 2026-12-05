@@ -247,18 +247,20 @@
     "lesson_1_2": [
       {
         "stage": 1,
+        "prose_hash": "f7c9e558f7",
+        "question_hash": "ad53172c7c",
         "passage": [
           {
-            "hint": "Bedside symptom tracking",
-            "bullet": "Hippocratic clinical method recorded symptoms, pulse, and fevers systematically → replaced supernatural guesswork with bedside observation"
-          },
-          {
             "hint": "Natural bodily causes",
-            "bullet": "Rejected gods and demonic possession → explained sickness as a physical imbalance inside the human body"
+            "bullet": "Natural bodily causes → physical fluid imbalances rather than evil spirits"
           },
           {
-            "hint": "Professional ethical code",
-            "bullet": "Hippocratic Oath bound physicians to patient confidentiality and doing no harm → created secular professional trust"
+            "hint": "Galen’s Latin texts",
+            "bullet": "Galen’s Latin texts → preserved Roman medical books studied at Oxford and Cambridge"
+          },
+          {
+            "hint": "Fixed university dogma",
+            "bullet": "Fixed university dogma → taught as unchallengeable truth without fresh dissection"
           }
         ],
         "context": [
@@ -273,22 +275,20 @@
         ],
         "stems": [
           {
-            "badge": "SECULAR SHIFT",
-            "stem": "Rejecting supernatural blame on ____________, Hippocrates pioneered the ____________ by systematically tracking fevers and pulse."
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "ETHICAL STANDARDS",
-            "stem": "Bound by the ____________, physicians promised patient confidentiality and treated disease as a natural ____________."
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "MEDIEVAL PARADOX",
-            "stem": "Preserved via ____________ and taught across European universities, Hippocratic manuals still became ____________ rather than prompts for new research."
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "Medieval physicians studied Hippocrates as unchangeable book authority rather than copying his questioning spirit—so rational theory still coexisted with stagnation.",
-        "prose_hash": "d79a3b977c",
-        "prose_fp": "dff14448",
-        "question_hash": "4e8083684c"
+        "watch_out": "Link facts directly to the question: Students debated Galen’s pages at Oxford and Cambridge without testing his claims through fresh human dissection.",
+        "prose_fp": "87f9a047"
       },
       {
         "stage": 2,
@@ -331,8 +331,8 @@
           }
         ],
         "watch_out": "Medieval belief in the Four Humours was rational, not foolish—sufferers genuinely observed blood, phlegm, and vomit changing during fevers and winter chills.",
-        "prose_hash": "b03141ee02",
-        "prose_fp": "a67f6a75",
+        "prose_hash": "c2c23eaf2f",
+        "prose_fp": "b27c19e9",
         "question_hash": "5732bbec5e"
       },
       {
@@ -376,8 +376,8 @@
           }
         ],
         "watch_out": "Hippocrates developed the Four Humours, whereas Galen added the Theory of Opposites—do not credit Hippocrates with the contraries-cure-contraries rule.",
-        "prose_hash": "e7e37f56db",
-        "prose_fp": "b42d0357",
+        "prose_hash": "7f6ce5e2b7",
+        "prose_fp": "0abaf1cd",
         "question_hash": "92457b7eec"
       },
       {
@@ -1421,8 +1421,8 @@
           }
         ],
         "watch_out": "Sydenham was nicknamed the English Hippocrates because he revived Hippocrates's bedside observation method—not because he slavishly obeyed ancient Greek books.",
-        "prose_hash": "0f2adf04b0",
-        "prose_fp": "c7073f06",
+        "prose_hash": "8bf51a2dbc",
+        "prose_fp": "2d887eea",
         "question_hash": "c8eab115ae"
       },
       {
@@ -2760,8 +2760,8 @@
           }
         ],
         "watch_out": "Distinguish the 1853 Act from the 1871 Act: 1853 introduced compulsion on paper, whereas 1871 appointed paid vaccination officers to enforce it strictly.",
-        "prose_hash": "f17fe268cf",
-        "prose_fp": "fe3ca26c",
+        "prose_hash": "e683d1755a",
+        "prose_fp": "916ea5d5",
         "question_hash": "097aa5c670"
       }
     ],
@@ -2813,18 +2813,20 @@
       },
       {
         "stage": 2,
+        "prose_hash": "bceb87ff80",
+        "question_hash": "571e9993a2",
         "passage": [
           {
-            "hint": "Scrubbing & boiled linen",
-            "bullet": "Nightingale’s nurses scrubbed filthy floors and boiled fouled bedsheets → removed lice and septic dirt"
+            "hint": "Crimean War",
+            "bullet": "Crimean War → official specification focus term: Crimean War"
           },
           {
-            "hint": "Flushed sewers & water",
-            "bullet": "Clearing blocked drains and dead animals from water pipes → halted waterborne cholera, dysentery, and typhoid"
+            "hint": "Scutari hospital sanitation",
+            "bullet": "Scutari hospital sanitation → official specification focus term: Scutari hospital sanitation"
           },
           {
-            "hint": "Nutrition & fresh air",
-            "bullet": "Ventilating wards and serving clean, nutritious meals → cut Scutari mortality from forty-two to two percent"
+            "hint": "Death rate plummeted",
+            "bullet": "Death rate plummeted → official specification focus term: Death rate plummeted"
           }
         ],
         "context": [
@@ -2839,22 +2841,20 @@
         ],
         "stems": [
           {
-            "badge": "RIGOROUS CLEANLINESS",
-            "stem": "Arriving at ____________ in November 1854, Nightingale organised scrubbing teams to boil ____________ and sanitise filthy wards."
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "INFRASTRUCTURE REPAIR",
-            "stem": "Alongside clean kitchens and ventilation, the government ____________ flushed blocked sewers and removed ____________ from water pipes."
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "MEASURABLE IMPACT",
-            "stem": "Within six months of these sanitary measures, military hospital mortality plummeted from ____________ down to ____________."
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "Do not credit Nightingale alone for the drop from 42 percent to 2 percent—the 1855 government Sanitary Commission flushing Scutari’s sewers was equally decisive.",
-        "prose_hash": "17e3b6f697",
-        "prose_fp": "4c4342e6",
-        "question_hash": "b52115599a"
+        "watch_out": "Link facts directly to the question. Scrubbing wards, flushing drains, boiling linen, and clean food cut hospital mortality from 42% to 2% in six months.",
+        "prose_fp": "60d15253"
       },
       {
         "stage": 3,
@@ -2948,18 +2948,20 @@
       },
       {
         "stage": 5,
+        "prose_hash": "580b933a64",
+        "question_hash": "5c08916d4c",
         "passage": [
           {
-            "hint": "St Thomas’ curriculum",
-            "bullet": "£44,000 Nightingale Fund opened St Thomas’ School in 1860 → established rigorous year-long clinical nurse training"
+            "hint": "St Thomas' Training School",
+            "bullet": "St Thomas' Training School → official specification focus term: St Thomas' Training School"
           },
           {
-            "hint": "Disciplined ward matrons",
-            "bullet": "Professional matrons enforced strict hygiene, observation charts, and moral conduct → ended drunken Betsy Prig neglect"
+            "hint": "Nightingale Fund",
+            "bullet": "Nightingale Fund → official specification focus term: Nightingale Fund"
           },
           {
-            "hint": "Global graduate network",
-            "bullet": "Trained Nightingale nurses became matrons across Britain and the Empire → standardised clean care permanently"
+            "hint": "Professional disciplined matrons",
+            "bullet": "Professional disciplined matrons → official specification focus term: Professional disciplined matrons"
           }
         ],
         "context": [
@@ -2974,39 +2976,39 @@
         ],
         "stems": [
           {
-            "badge": "FORMAL EDUCATION",
-            "stem": "Financed by the £44,000 ____________, Nightingale opened a dedicated training school at ____________ in 1860."
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "PROFESSIONAL AUTHORITY",
-            "stem": "Strict ward ____________ supervised middle-class trainees in sanitation and observation, dismantling the old ____________ stereotype."
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "CONTRASTING LEGACIES",
-            "stem": "While ____________ bravely treated troops using herbal remedies near Balaclava, Nightingale’s graduates institutionalised ____________ across Britain."
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "Edexcel examiners emphasise institutional permanence: Mary Seacole delivered vital wartime care in Crimea, whereas Nightingale’s training school permanently transformed British hospitals.",
-        "prose_hash": "521296fb24",
-        "prose_fp": "6f138ce3",
-        "question_hash": "cf2d06fb0b"
+        "watch_out": "Link facts directly to the question: Trained Nightingale matrons spread strict hygiene, clean linen, and scientific nursing across hospitals in Britain.",
+        "prose_fp": "083fe9e9"
       }
     ],
     "lesson_3_4": [
       {
         "stage": 1,
+        "prose_hash": "afba540dfc",
+        "question_hash": "483862eac9",
         "passage": [
           {
-            "hint": "Conscious patient agony",
-            "bullet": "Unanaesthetised patients writhed in excruciating pain while pinned down → surgeons raced to finish amputations in seconds"
+            "hint": "Speed-focused surgery pain",
+            "bullet": "Speed-focused surgery pain → official specification focus term: Speed-focused surgery pain"
           },
           {
-            "hint": "Fatal surgical shock",
-            "bullet": "Prolonged agony and blood loss triggered blood-pressure collapse and heart failure → slow operations killed patients"
+            "hint": "Surgical shock mortality",
+            "bullet": "Surgical shock mortality → official specification focus term: Surgical shock mortality"
           },
           {
-            "hint": "Flawed early gases",
-            "bullet": "Nitrous oxide proved too weak while flammable ether irritated lungs and caused vomiting → left pain unsolved"
+            "hint": "Ether & nitrous oxide",
+            "bullet": "Ether & nitrous oxide → official specification focus term: Ether & nitrous oxide"
           }
         ],
         "context": [
@@ -3021,22 +3023,20 @@
         ],
         "stems": [
           {
-            "badge": "LETHAL SHOCK",
-            "stem": "Before effective anaesthetics, prolonged pain triggered fatal ____________ and heart failure, forcing surgeons like ____________ to amputate inside thirty seconds."
+            "badge": "REGIONAL OR SOCIAL DIVIDE",
+            "stem": "While ____________ favoured ____________, rival groups demanded..."
           },
           {
-            "badge": "LIMITED OPERATIONS",
-            "stem": "Restraining conscious, screaming patients meant surgery was restricted to rapid ____________ rather than complex internal procedures."
+            "badge": "AVOIDING CRISIS",
+            "stem": "Without careful action over ____________, the threat of ____________ would have..."
           },
           {
-            "badge": "EARLY GAS FLAWS",
-            "stem": "Early painkillers disappointed surgeons because ____________ was too mild, whereas ____________ triggered violent coughing and caught fire near gas lamps."
+            "badge": "WIDER CONTEXT",
+            "stem": "Combined with earlier challenges over ____________, this meant..."
           }
         ],
-        "watch_out": "Ether was already used in 1846 before Simpson discovered chloroform—its drawbacks were lung irritation, vomiting, and flammability near open gaslights.",
-        "prose_hash": "3d54694c89",
-        "prose_fp": "a588c3b5",
-        "question_hash": "483862eac9"
+        "watch_out": "Link facts directly to the question: Severe traumatic shock and haemorrhage killed over 40% of operative patients, preventing surgeons from attempting delicate internal thoracic or abdominal procedures.",
+        "prose_fp": "7d34fb4a"
       },
       {
         "stage": 2,
@@ -3676,18 +3676,20 @@
     "lesson_4_2": [
       {
         "stage": 1,
+        "prose_hash": "cccc4b3270",
+        "question_hash": "cdba42dcb9",
         "passage": [
           {
-            "hint": "Non-invasive bone imaging",
-            "bullet": "Wilhelm Röntgen’s 1895 X-rays passed through flesh but stopped at bone and metal → ended blind probing"
+            "hint": "Wilhelm Röntgen & Glasgow",
+            "bullet": "Wilhelm Röntgen & Glasgow → 1895 physics breakthrough opened in Glasgow hospitals by 1896"
           },
           {
-            "hint": "Curie’s frontline vans",
-            "bullet": "Marie Curie equipped twenty mobile X-ray vans → brought rapid radiography directly to Casualty Clearing Stations"
+            "hint": "Six British mobile X-ray vans",
+            "bullet": "Six British mobile X-ray vans → army radiological vehicles scanning casualties behind the trenches"
           },
           {
-            "hint": "Pinpointing jagged shrapnel",
-            "bullet": "Surgeons located hidden bullets and shrapnel before cutting → prevented unnecessary tissue damage and deadly gas gangrene"
+            "hint": "Pre-surgery shrapnel detection",
+            "bullet": "Pre-surgery shrapnel detection → spotted bullets and metal fragments cleanly without blind probing"
           }
         ],
         "context": [
@@ -3702,22 +3704,20 @@
         ],
         "stems": [
           {
-            "badge": "END OF PROBING",
-            "stem": "Discovered by ____________ in 1895, X-rays penetrated soft flesh so surgeons could spot fractures without agonising ____________."
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "FRONTLINE MOBILITY",
-            "stem": "During the First World War, ____________ outfitted twenty mobile radiology vans to serve front-line ____________."
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "INFECTION PREVENTION",
-            "stem": "Locating deeply lodged ____________ before operating reduced surgical trauma and prevented lethal ____________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "Remember X-ray limits on the Western Front: radiographs revealed metal shrapnel and broken bones clearly, yet they could NOT detect infected uniform cloth inside wounds.",
-        "prose_hash": "ad97137189",
-        "prose_fp": "e09ea8e4",
-        "question_hash": "cff295da48"
+        "watch_out": "Link facts directly to the question. Clinical X-rays from 1896 and six British mobile vans in WWI spotted bullets and shrapnel without blind probing.",
+        "prose_fp": "ddd55bed"
       },
       {
         "stage": 2,
@@ -3895,8 +3895,8 @@
           }
         ],
         "watch_out": "Distinguish government education from statutory law: Change4Life persuades citizens voluntarily, whereas the 2007 smoking ban and sugar tax enforce change by law.",
-        "prose_hash": "73b8aa3868",
-        "prose_fp": "57aa8e46",
+        "prose_hash": "5bd436660a",
+        "prose_fp": "b5e6f1fd",
         "question_hash": "31a189d55f"
       }
     ],
@@ -3993,18 +3993,20 @@
       },
       {
         "stage": 3,
+        "prose_hash": "b259719468",
+        "question_hash": "896360fa12",
         "passage": [
           {
-            "hint": "Pre-war coverage gap",
-            "bullet": "1911 National Insurance covered only employed men → left women, children, and pensioners struggling to pay doctors"
+            "hint": "1911 National Insurance gaps",
+            "bullet": "1911 National Insurance gaps → panel GP care covered working men only, excluding women and children"
           },
           {
-            "hint": "Blitz & evacuation solidarity",
-            "bullet": "Shared Blitz bombings, rationing, and evacuee poverty → exposed child squalor and united classes behind fair reform"
+            "hint": "Wartime Emergency Medical Service",
+            "bullet": "Wartime Emergency Medical Service → state-directed WWII hospitals treating casualties free of fees"
           },
           {
-            "hint": "1942 Beveridge blueprint",
-            "bullet": "William Beveridge’s bestselling 1942 report targeted Five Giant Evils including Disease → demanded cradle-to-grave universal healthcare"
+            "hint": "Public demand for NHS",
+            "bullet": "Public demand for NHS → wartime solidarity built overwhelming support for free universal care"
           }
         ],
         "context": [
@@ -4019,22 +4021,20 @@
         ],
         "stems": [
           {
-            "badge": "PRE-WAR INEQUALITY",
-            "stem": "Under the 1911 ____________, millions of wives, children, and elderly citizens still lacked free access to GP care."
+            "badge": "KEY MECHANISM",
+            "stem": "By introducing ____________ alongside ____________, this ensured that..."
           },
           {
-            "badge": "WARTIME SOLIDARITY",
-            "stem": "Surviving the ____________, rationing, and mass evacuation forged cross-class demand for egalitarian post-war reconstruction."
+            "badge": "CHANGE & CONTINUITY",
+            "stem": "Although ____________ banned ____________, retaining ____________ reassured..."
           },
           {
-            "badge": "WELFARE BLUEPRINT",
-            "stem": "Published in December 1942, the ____________ sold hundreds of thousands of copies by promising to slay Five Giant Evils including ____________."
+            "badge": "WIDER CONTEXT",
+            "stem": "Against the wider backdrop of ____________, these steps strengthened..."
           }
         ],
-        "watch_out": "William Beveridge wrote the 1942 welfare report as a civil servant and economist—he did NOT launch the NHS himself; Aneurin Bevan created it in 1948.",
-        "prose_hash": "140e7c371c",
-        "prose_fp": "c2b1791f",
-        "question_hash": "f0363e9205"
+        "watch_out": "Link facts directly to the question: WWII’s state-run Emergency Medical Service proved unified tax-funded hospitals worked, building irresistible public support for the 1948 NHS.",
+        "prose_fp": "ad4ee2d6"
       },
       {
         "stage": 4,
@@ -4592,22 +4592,20 @@
     "lesson_5_1": [
       {
         "stage": 1,
+        "prose_hash": "901cb51165",
+        "question_hash": "5018ad2e98",
         "passage": [
           {
-            "hint": "Three-sided salient bulge",
-            "bullet": "Ypres Salient jutted outward into German territory → exposed British troops to shellfire from three directions"
+            "hint": "German-held Passchendaele Ridge",
+            "bullet": "German-held Passchendaele Ridge → enemy high ground directed artillery into low-lying British lines"
           },
           {
-            "hint": "German ridge observation",
-            "bullet": "Germans held higher ground including Passchendaele Ridge → directed accurate observed artillery down into British lines"
+            "hint": "Flooded Flanders clay craters",
+            "bullet": "Flooded Flanders clay craters → shattered drainage and autumn rain filled shell holes with liquid mud"
           },
           {
-            "hint": "Subterranean mine warfare",
-            "bullet": "Tunnelling companies detonated giant underground charges at Hill 60 → inflicted concussive blasts and cratered terrain"
-          },
-          {
-            "hint": "Waterlogged Flanders clay",
-            "bullet": "Heavy autumn rain turned low-lying clay into waist-deep Passchendaele mud → drowned casualties and bogged stretchers"
+            "hint": "Exhausting muddy carries",
+            "bullet": "Exhausting muddy carries → stretcher-bearer squads sank waist-deep in heavy mire"
           }
         ],
         "context": [
@@ -4622,37 +4620,37 @@
         ],
         "stems": [
           {
-            "badge": "TACTICAL EXPOSURE",
-            "stem": "Surrounded on three sides inside the ____________ while German observers held ____________, British battalions suffered..."
+            "badge": "PRACTICAL ENFORCEMENT",
+            "stem": "Enforcing ____________ across ____________ allowed authorities to..."
           },
           {
-            "badge": "WATERLOGGED TERRAIN",
-            "stem": "Artillery fire shattered drainage across low-lying ____________, turning shell craters into ____________ that swallowed..."
+            "badge": "SCALE OF IMPACT",
+            "stem": "As a result of ____________, ____________ shifted while limiting opposition."
           },
           {
-            "badge": "EVACUATION ORDEAL",
-            "stem": "Combined with underground ____________ blasts, flooded ground turned frontline stretcher recovery into..."
+            "badge": "WIDER CONTEXT",
+            "stem": "Drawing on wider conditions such as ____________, this worked because..."
           }
         ],
-        "watch_out": "Do not confuse Ypres in low-lying Belgian Flanders with chalky Arras in France—Ypres sat on waterlogged clay with a high water table, making trenches flood immediately.",
-        "prose_hash": "69d4facdb9",
-        "prose_fp": "6cb5a662",
-        "question_hash": "9bb6cc70dd"
+        "watch_out": "Link facts directly to the question: Shellfire shattered drainage and rain turned craters into liquid mud, drowning wounded men and bogging stretcher teams down.",
+        "prose_fp": "ce9641e4"
       },
       {
         "stage": 2,
+        "prose_hash": "950028d89d",
+        "question_hash": "eca6539554",
         "passage": [
           {
-            "hint": "Right-angled traverse bends",
-            "bullet": "Trenches zig-zagged into alternating firebays and right-angled traverses → stopped shrapnel sweeping down long straight lines"
+            "hint": "Frontline, support & reserve lines",
+            "bullet": "Frontline, support & reserve lines → three parallel defensive trench lines holding troops in depth"
           },
           {
-            "hint": "Containing blast & raids",
-            "bullet": "Solid earth traverses absorbed direct shell hits inside single bays → prevented raiders firing unchecked along ditches"
+            "hint": "Narrow communication trenches",
+            "bullet": "Narrow communication trenches → covered links carrying troops, supplies, and stretchers rearward"
           },
           {
-            "hint": "Protective earthworks & duckboards",
-            "bullet": "Sandbagged front parapets and rear parados blocked snipers and back-blast → duckboards raised boots above flooded sumps"
+            "hint": "Sharp bends delaying stretchers",
+            "bullet": "Sharp bends delaying stretchers → tight corners made moving six-foot canvas stretchers slow"
           }
         ],
         "context": [
@@ -4667,22 +4665,20 @@
         ],
         "stems": [
           {
-            "badge": "BLAST CONTAINMENT",
-            "stem": "Digging trenches in a ____________ divided by right-angled ____________ ensured an exploding shell could not..."
+            "badge": "STRATEGIC BALANCE",
+            "stem": "Combining ____________ with ____________ made it possible to..."
           },
           {
-            "badge": "OVERHEAD & REAR SHIELDING",
-            "stem": "Sandbagged ____________ in front and higher ____________ behind protected riflemen on firesteps from..."
+            "badge": "OVERCOMING OBSTACLES",
+            "stem": "Despite resistance from ____________, ____________ succeeded in..."
           },
           {
-            "badge": "UNINTENDED TRADE-OFF",
-            "stem": "While wooden ____________ reduced wet-foot exposure, sharp traverse corners simultaneously complicated..."
+            "badge": "WIDER CONTEXT",
+            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
           }
         ],
-        "watch_out": "Never mix up parapet and parados—the sandbagged parapet shielded the front facing No Man's Land, whereas the higher rear parados blocked rear shell back-blast and stopped heads silhouetting.",
-        "prose_hash": "f6d4f3b85d",
-        "prose_fp": "221b40c9",
-        "question_hash": "493866ca6e"
+        "watch_out": "Link facts directly to the question: Carrying long canvas stretchers round tight muddy corners in crowded communication trenches slowed casualty evacuation drastically.",
+        "prose_fp": "8e91280c"
       },
       {
         "stage": 3,
@@ -4731,18 +4727,20 @@
       },
       {
         "stage": 4,
+        "prose_hash": "920b7941c9",
+        "question_hash": "cbf8a19dd7",
         "passage": [
           {
-            "hint": "Linked medieval quarries",
-            "bullet": "British and New Zealand tunnellers linked eight miles of Arras chalk caves in late 1916 → sheltered 25,000 assault troops"
+            "hint": "Arras underground chalk tunnels",
+            "bullet": "Arras underground chalk tunnels → eight miles of connected ancient chalk quarries beneath Arras"
           },
           {
-            "hint": "Forward subterranean hospital",
-            "bullet": "RAMC built a 700-bed underground hospital in Thompson's Cave → operated safely just 800 yards behind the frontline"
+            "hint": "Thompson's Cave 700-bed hospital",
+            "bullet": "Thompson's Cave 700-bed hospital → underground medical facility with operating theatres and 700 beds"
           },
           {
-            "hint": "Electricity & piped water",
-            "bullet": "Generator electric lighting and piped water supplied underground operating theatres → enabled clean continuous surgery under bombardment"
+            "hint": "Electric lighting & water",
+            "bullet": "Electric lighting & water → modern utilities that allowed safe surgical operations beneath artillery fire"
           }
         ],
         "context": [
@@ -4757,22 +4755,20 @@
         ],
         "stems": [
           {
-            "badge": "GEOLOGICAL ADVANTAGE",
-            "stem": "Beneath Arras, stable ____________ allowed Allied tunnellers to carve bombproof caverns impossible in waterlogged..."
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
           },
           {
-            "badge": "FORWARD HOSPITAL FACILITIES",
-            "stem": "Equipped with ____________ and ____________ just 800 yards from the trenches, Thompson's Cave functioned like..."
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
           },
           {
-            "badge": "CLINICAL SIGNIFICANCE",
-            "stem": "Operating safely underground meant wounded men received urgent ____________ hours earlier before..."
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
           }
         ],
-        "watch_out": "Thompson's Cave at Arras was an exceptional 700-bed underground hospital with electric operating theatres—do not confuse it with an ordinary cramped Regimental Aid Post dugout.",
-        "prose_hash": "5440b0930a",
-        "prose_fp": "fc7926dc",
-        "question_hash": "a07d0047ce"
+        "watch_out": "Link facts directly to the question. Sheltered inside Thompson’s Cave beneath Arras, 700 hospital beds ran with electric lights and piped water below German shellfire.",
+        "prose_fp": "f2397041"
       },
       {
         "stage": 5,
@@ -5406,24 +5402,26 @@
           }
         ],
         "watch_out": "Motor ambulances never completely replaced horse-drawn ambulance wagons—motors sped smoothly along paved rear roads, whereas horse teams still hauled wagons through deep frontline mud.",
-        "prose_hash": "8c6f6c183c",
-        "prose_fp": "1d8985c5",
+        "prose_hash": "82c539a71e",
+        "prose_fp": "18bb7006",
         "question_hash": "0e1b29ba8b"
       },
       {
         "stage": 4,
+        "prose_hash": "914fe574ba",
+        "question_hash": "eb98d646ac",
         "passage": [
           {
-            "hint": "Railhead surgical hubs",
-            "bullet": "Sited seven to twelve miles back near railway lines → housed specialist operating huts, anaesthetists, and trained nurses"
+            "hint": "Casualty Clearing Stations",
+            "bullet": "Casualty Clearing Stations → large hospital stations located 7 to 12 miles behind frontline"
           },
           {
-            "hint": "24-hour gangrene deadline",
-            "bullet": "Radical debridement excised contaminated flesh within 24 hours → stopped anaerobic gas gangrene turning fatal"
+            "hint": "Specialist surgical operating huts",
+            "bullet": "Specialist surgical operating huts → equipped huts with anaesthetists, nurses, and operating tables"
           },
           {
-            "hint": "Three-category surgical triage",
-            "bullet": "Strict triage separated walking wounded, urgent savable surgical cases, and dying men given palliative morphine"
+            "hint": "Crucial 24-hour infection window",
+            "bullet": "Crucial 24-hour infection window → performing surgery within 24 hours to prevent fatal gas gangrene"
           }
         ],
         "context": [
@@ -5438,37 +5436,37 @@
         ],
         "stems": [
           {
-            "badge": "CRITICAL TIME WINDOW",
-            "stem": "Positioned beside railway junctions, ____________ became the main surgical hub because operating within ____________ prevented..."
+            "badge": "TURNING POINT",
+            "stem": "Through ____________, control over ____________ transformed daily life by..."
           },
           {
-            "badge": "RUTHLESS TRIAGE",
-            "stem": "During mass offensives, triage doctors prioritised ____________ over hopelessly mortally wounded men comforted with..."
+            "badge": "LIMITS & REACH",
+            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
           },
           {
-            "badge": "SPECIALIST STAFFING",
-            "stem": "Combining surgeons, X-ray vans, and the most forward ____________ enabled life-saving limb and abdominal operations."
+            "badge": "WIDER CONTEXT",
+            "stem": "Linking this to earlier developments in ____________ shows how..."
           }
         ],
-        "watch_out": "From 1915 onward, Casualty Clearing Stations—not coastal Base Hospitals—performed most urgent life-and-limb trauma surgery, and marked the closest point to the front where female nurses served.",
-        "prose_hash": "a31b4f5832",
-        "prose_fp": "c35eaa69",
-        "question_hash": "63b23b0e61"
+        "watch_out": "",
+        "prose_fp": "f6bd9bf9"
       },
       {
         "stage": 5,
+        "prose_hash": "5b719be351",
+        "question_hash": "f9f27130cc",
         "passage": [
           {
-            "hint": "Trains & canal barges",
-            "bullet": "Heated ambulance trains and converted canal barges → carried head and abdominal patients smoothly without road vibration"
+            "hint": "Base hospitals near French ports",
+            "bullet": "Base hospitals near French ports → massive hospitals at Boulogne and Rouen offering specialist care"
           },
           {
-            "hint": "Specialist coastal wards",
-            "bullet": "Giant Base Hospitals at Boulogne, Le Havre, and Rouen → grouped chest, head, and orthopaedic cases into expert units"
+            "hint": "Ambulance trains & canal barges",
+            "bullet": "Ambulance trains & canal barges → smooth transport along French waterways and railways avoiding shock"
           },
           {
-            "hint": "Hospital-ship home return",
-            "bullet": "Permanently disabled or long-recovery soldiers sailed home on hospital ships → freed French beds while returning fit men to units"
+            "hint": "'Blighty' ship evacuations",
+            "bullet": "'Blighty' ship evacuations → repatriating permanently disabled soldiers to hospital ships for Britain"
           }
         ],
         "context": [
@@ -5483,22 +5481,20 @@
         ],
         "stems": [
           {
-            "badge": "VIBRATION-FREE TRANSPORT",
-            "stem": "Once stabilised at clearing stations, fragile head and abdominal casualties travelled smoothly aboard ____________ or heated..."
+            "badge": "COMPETING PRESSURES",
+            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
           },
           {
-            "badge": "SPECIALIST CONCENTRATION",
-            "stem": "Coastal Base Hospitals near ports such as ____________ divided thousands of beds into dedicated ____________ to refine..."
+            "badge": "DECISIVE FACTOR",
+            "stem": "The crucial reason was ____________, which meant that ____________."
           },
           {
-            "badge": "FINAL DESTINATION",
-            "stem": "While recovered soldiers rejoined battalions, amputees and severe cases crossed the Channel on ____________ to Britain."
+            "badge": "WIDER CONTEXT",
+            "stem": "Alongside wider pressures such as ____________, this forced..."
           }
         ],
-        "watch_out": "Base Hospitals were far more than quiet convalescent homes—clustering thousands of matching injuries in specialist wards at Boulogne and Rouen drove major orthopaedic and wound-care breakthroughs.",
-        "prose_hash": "958c51169c",
-        "prose_fp": "1c28ee17",
-        "question_hash": "f57a895b65"
+        "watch_out": "Link facts directly to the question: Separating emergency CCS stabilisation from Base Hospital specialist wards raised recovery rates across severe trauma cases.",
+        "prose_fp": "8dbc267b"
       }
     ],
     "lesson_5_5": [
@@ -5770,8 +5766,8 @@
           }
         ],
         "watch_out": "Do not confuse Landsteiner with Lewisohn—Karl Landsteiner discovered ABO blood groups in 1901, whereas Richard Lewisohn's 1915 sodium citrate stopped blood clotting outside the body.",
-        "prose_hash": "a8bb56bb21",
-        "prose_fp": "74a57132",
+        "prose_hash": "72bafcf3ca",
+        "prose_fp": "aec5f9d9",
         "question_hash": "84d6e2e4ef"
       },
       {
@@ -5815,8 +5811,8 @@
           }
         ],
         "watch_out": "Sodium citrate and glucose performed two separate jobs—citrate stopped blood clotting immediately, while Rous and Turner's 1916 glucose fed red blood cells so chilled bottles lasted four weeks.",
-        "prose_hash": "488382be4d",
-        "prose_fp": "f46788db",
+        "prose_hash": "66a754cef5",
+        "prose_fp": "62134086",
         "question_hash": "5e2e2437a1"
       },
       {

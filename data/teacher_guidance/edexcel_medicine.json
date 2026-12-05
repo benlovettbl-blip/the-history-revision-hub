@@ -34,8 +34,8 @@
       "hinge_guidance": "Strong GCSE answers explain that humoral theory matched everyday visible symptoms—winter colds produced real phlegm, fevers flushed skin red with blood, and vomiting expelled bile—giving doctors a logical, all-encompassing explanation tailored to every patient. Catch pupils who conflate 'rational' with 'scientifically accurate' in Paper 1 essays; humoralism and miasma were rational because they sought physical, observable causes rather than supernatural wrath.",
       "misconceptions": [
         {
-          "misconception": "Confusing Hippocrates and Claudius Galen as medieval Englishmen or contemporaries.",
-          "correction": "Hippocrates practised in fifth-century BC Greece (clinical observation and Four Humours), while Galen worked in second-century AD Rome (Theory of Opposites and animal dissection). Medieval English universities inherited their translated texts centuries later."
+          "misconception": "Assuming Claudius Galen practised in Medieval England or dissected humans.",
+          "correction": "Galen lived in second-century AD Rome and dissected apes and pigs rather than humans, yet his Latin books formed the core curriculum of English universities until 1500. Medieval English universities inherited their translated texts centuries later."
         },
         {
           "misconception": "Thinking miasma theory was the early version of Pasteur's Germ Theory because both involved the air.",
@@ -152,8 +152,8 @@
           "correction": "Conservative Fellows of the Royal College of Physicians resisted Sydenham's rejection of Latin authorities, while ordinary patients continued receiving humoral bleeding, purges, or street quack remedies well into the eighteenth century."
         },
         {
-          "misconception": "Thinking the nickname 'English Hippocrates' meant Sydenham merely copied ancient Greek humoral books.",
-          "correction": "He earned that title because he revived Hippocrates' original habit of patient bedside observation and symptom logging rather than relying on library theories."
+          "misconception": "Thinking Thomas Sydenham immediately abolished humoral treatments.",
+          "correction": "He focused on careful bedside observation and symptom logging and symptom logging rather than relying on library theories."
         }
       ],
       "send_adaptation": "Use the Visual Story Sheet and Studio Audio read-aloud to anchor Sydenham around three memorable contrasts: 'Bedside vs Books', 'Cool Air vs Hot Sweating Blankets' (smallpox), and 'Tree Bark vs Bleeding' (cinchona for malaria). Learners then map these onto the Workbook Verso 5-Stage Chronological Spine to scaffold their 4-mark difference and 12-mark causation answers.",
@@ -284,11 +284,11 @@
           "correction": "Edexcel Paper 1 Demand focuses on her long-term UK institutional impact after 1856: statistical Coxcomb charts persuading Parliament, Pavilion Plan hospital architecture (Notes on Hospitals, 1859), and professionalising nurses via the £44,000 Nightingale School at St Thomas' (1860)."
         },
         {
-          "misconception": "Treating Florence Nightingale and Mary Seacole's roles as interchangeable.",
-          "correction": "Seacole self-funded the frontline 'British Hotel' near Balaclava to nurse sick and wounded troops directly with herbal remedies, whereas Nightingale reformed military hospital administration at Scutari and institutionalised British hospital nursing."
+          "misconception": "Focusing GCSE essays too heavily on the Crimea rather than Nightingale’s reforms to hospitals in Britain.",
+          "correction": "Pearson Issue 6 restricts Florence Nightingale’s examined contribution specifically to nursing and hospital reform in Britain (Notes on Nursing 1859, pavilion plan design, and St Thomas’ Training School 1860)."
         }
       ],
-      "send_adaptation": "Use Block 5's Concept Diagram ('Transforming Nursing & Wards: Nightingale, Seacole & Pavilion Design') with the Visual Story Sheet and Studio Audio read-aloud so learners contrast pre-1850 'Betsy Prig' squalor against clean Pavilion wards visually. Scaffold 12-mark 'Explain why' paragraphs directly from the Workbook Verso 5-Stage Chronological Spine (Crimean sanitation, statistical publications, Pavilion design, St Thomas' nurse training).",
+      "send_adaptation": "Use Block 5's Concept Diagram ('Transforming Nursing & Wards: Nightingale & Pavilion Design') with the Visual Story Sheet and Studio Audio read-aloud so learners contrast pre-1850 'Betsy Prig' squalor against clean Pavilion wards visually. Scaffold 12-mark 'Explain why' paragraphs directly from the Workbook Verso 5-Stage Chronological Spine (Crimean sanitation, statistical publications, Pavilion design, St Thomas' nurse training).",
       "stretch_challenge": "Assess how War (Crimean War media reporting in The Times), Individual Leadership (Nightingale's statistical lobbying), and Public Philanthropy (the £44,000 Nightingale Fund) interacted to transform Victorian hospitals before bacteriology was accepted.",
       "safeguarding_impartiality": null
     },
@@ -381,7 +381,7 @@
       "safeguarding_impartiality": null
     },
     "lesson_4_3": {
-      "curriculum_link": "KT4 Medicine in Modern Britain (c1900–present): Chemical 'magic bullets' (Salvarsan 606, Prontosil/sulphonamides), the Beveridge Report (1942), Aneurin Bevan and the launch of the NHS (1948), and high-tech hospital treatments. Targets Paper 1 Section B Question 3 Difference (4m) and Question 5/6 Evaluative Essay (16m + 4 SPaG).",
+      "curriculum_link": "KT4 Medicine in Modern Britain (c1900–present): Chemical 'magic bullets' (Salvarsan 606, Prontosil/sulphonamides), pre-1948 unequal access and wartime EMS solidarity, Aneurin Bevan and the launch of the NHS (1948), and high-tech hospital treatments. Targets Paper 1 Section B Question 3 Difference (4m) and Question 5/6 Evaluative Essay (16m + 4 SPaG).",
       "hinge_question": "Why did over 90 percent of British doctors in the BMA initially oppose Aneurin Bevan's National Health Service before July 1948—and why did free access alone still rely on breakthroughs like magic bullets and antibiotics to save lives?",
       "hinge_guidance": "Strong GCSE answers explain both politics and clinical science: doctors feared becoming salaried civil servants losing private income until Bevan 'stuffed their mouths with gold' via GP capitation payments and private consultant pay-beds in NHS hospitals; meanwhile, free universal access dismantled pre-1948 financial inequality (where the 1911 National Insurance Act covered insured male workers but left many women, children, and older people out), yet hospitals only cured patients because chemical magic bullets (Salvarsan 606 in 1909; Prontosil/sulphonamides in 1932–35), penicillin, and later high-tech surgery (dialysis, Charnley's 1962 hip replacements) existed to deliver inside them.",
       "misconceptions": [
@@ -453,11 +453,11 @@
       "misconceptions": [
         {
           "misconception": "Writing general First World War combat history in Section A without connecting terrain or battles to wound care and casualty evacuation.",
-          "correction": "Edexcel Paper 1 Demand in Section A is strictly medical: zig-zag firebays and narrow muddy communication trenches matter because stretcher bearers could not walk straight and jammed against incoming reinforcement troops."
+          "correction": "Edexcel Paper 1 Demand in Section A is strictly medical: parallel trench lines linked by narrow, sharp-angled muddy communication trenches matter because stretcher bearers could not walk straight and jammed against incoming reinforcement troops."
         },
         {
           "misconception": "Assuming the entire British Western Front looked identical from Belgium down to the Somme.",
-          "correction": "Geography varied sharply by sector and season: Flanders around Ypres had a high water table and glutinous clay mud (plus Hill 60 mines), whereas Arras sat on dry porous chalk ideal for subterranean hospital caves, and Cambrai (Nov 1917) had firmer ground suited to tanks and stored blood."
+          "correction": "Geography varied sharply by sector and season: Flanders around Ypres had a high water table and glutinous clay mud (with German ridges overlooking flat Flanders clay), whereas Arras sat on dry porous chalk ideal for subterranean hospital caves, and Cambrai (Nov 1917) had firmer ground suited to tanks and stored blood."
         },
         {
           "misconception": "Dismissing an RAMC War Diary or official aerial photograph in Question 2(a) as 'not useful because it only shows one place or date'.",
@@ -475,7 +475,7 @@
       "misconceptions": [
         {
           "misconception": "Confusing trench foot (caused by standing in freezing waterlogged mud with tight boots/puttees) and trench fever (caused by body lice faeces scratched into skin).",
-          "correction": "Trench foot was a circulatory cold/wet injury leading to numbness, swelling, and gangrene amputation (prevented by whale oil, dry socks, and duckboards); trench fever (PUO) was a bacterial flu-like shin-pain illness transmitted by body lice (tackled from 1918 once lice were proven culpable via mobile steam delousing)."
+          "correction": "Trench foot was a circulatory cold/wet injury leading to numbness, swelling, and gangrene amputation (prevented by daily whale-oil foot rubs, dry spare socks, and buddy inspections); trench fever (PUO) was a bacterial flu-like shin-pain illness transmitted by body lice (tackled from 1918 once lice were proven culpable via mobile steam delousing)."
         },
         {
           "misconception": "Assuming the British Army understood and sympathetically treated shell shock throughout 1914–18.",
@@ -513,7 +513,7 @@
       "safeguarding_impartiality": "Approach descriptions of chlorine/phosgene asphyxiation, mustard gas burns, and catastrophic shrapnel trauma in a matter-of-fact historical and medical register rather than sensationalising battlefield horror. Emphasise how swiftly RAMC researchers and protective innovations (the Brodie steel helmet and Small Box Respirator) saved tens of thousands of soldiers' lives."
     },
     "lesson_5_4": {
-      "curriculum_link": "KT5 The British Sector of the Western Front, 1914–18 (Historic Environment): Work of the RAMC and FANY; transport (stretcher bearers, motor ambulances, trains, canal barges) and the Chain of Evacuation (RAP, ADS/MDS, CCS, Base Hospitals). Targets Paper 1 Section A Question 1 Two Features (4m) and Question 2(b) Follow-Up Enquiry (4m).",
+      "curriculum_link": "KT5 The British Sector of the Western Front, 1914–18 (Historic Environment): Work of the RAMC and nurses; transport (stretcher bearers, motor ambulances, trains, canal barges) and the Chain of Evacuation (RAP, ADS/MDS, CCS, Base Hospitals). Targets Paper 1 Section A Question 1 Two Features (4m) and Question 2(b) Follow-Up Enquiry (4m).",
       "hinge_question": "Why did Casualty Clearing Stations (CCS) situated 7 to 12 miles behind the trenches overtake coastal Base Hospitals to become the most decisive surgical link in the Chain of Evacuation?",
       "hinge_guidance": "Strong GCSE answers explain the 24-hour bacterial race against gas gangrene: Regimental Aid Posts (200m behind the front) and Dressing Stations could only staunch bleeding, splint limbs, and inject morphine/anti-tetanus under fire, while waiting until a wounded man reached a coastal Base Hospital (Boulogne or Rouen) meant anaerobic infection had already turned fatal—so moving full operating theatres forward to railhead CCS hubs saved thousands of limbs and lives. Catch pupils jumbling the exact sequence: Stretcher Bearers -> RAP -> ADS/MDS -> CCS -> Base Hospital.",
       "misconceptions": [
@@ -522,8 +522,8 @@
           "correction": "RAPs sat in dugouts ~200 yards behind the frontline with one battalion Medical Officer giving emergency tourniquets, dressings, and morphine—never internal surgery; life-saving operations occurred miles back at Casualty Clearing Stations (CCS) and Base Hospitals."
         },
         {
-          "misconception": "Thinking female volunteer FANY drivers were part of the regular RAMC or only served cups of tea at Base Hospitals.",
-          "correction": "First Aid Nursing Yeomanry (FANY) volunteers were unpaid women who drove and repaired motor ambulances under bombardment from January 1916, scrubbed wards, drove supply lorries, and freed male RAMC orderlies for frontline stretcher work."
+          "misconception": "Overlooking the distinct clinical roles of trained military sisters (QAIMNS) and Volunteer Aid Detachment (VAD) nurses along the Chain of Evacuation.",
+          "correction": "In Pearson Issue 6, female nursing staff (QAIMNS sisters and VAD nurses) staffed Casualty Clearing Stations, Base Hospitals, and hospital trains—triaging wounds, managing pre- and post-operative shock, and keeping sterile wards running."
         },
         {
           "misconception": "Assuming motor ambulances completely replaced horse-drawn wagons and canal barges across every sector.",

@@ -251,7 +251,7 @@ const VERIFIED_ASSETS = {
     rights_status: 'Educational Fair Dealing / Yad Vashem Educational Archive',
     source_url: 'https://www.yadvashem.org/yv/en/exhibitions/winton/index.asp',
   },
-  'nicky_scrapbook_foster_cards.jpg': {
+  'kindertransport_girls_england_1938_ba.jpg': {
     date: '1939',
     creator: 'Sir Nicholas Winton Scrapbook (Stoke-on-Trent Press Clipping)',
     repository: 'Yad Vashem Archives / Nicholas Winton Memorial Trust',
@@ -267,7 +267,7 @@ const VERIFIED_ASSETS = {
     rights_status: 'Educational Fair Dealing / Archival Document Extract (CDPA 1988)',
     source_url: 'https://www.yadvashem.org/yv/en/exhibitions/winton/index.asp',
   },
-  'st_pauls_survives_blitz_1940.jpg': {
+  'st_pauls_blitz_damage_iwm_tr1693.jpg': {
     date: '29 December 1940',
     creator: 'Herbert Mason (Daily Mail Chief Photographer)',
     repository: 'Imperial War Museum / Wikimedia Commons',
@@ -571,7 +571,7 @@ const VERIFIED_ASSETS = {
     rights_status: 'Crown Copyright Expired / Educational Archive Release (Section 163 CDPA 1988)',
     source_url: 'https://45aid.org',
   },
-  'windermere_children_english_lesson_1945.jpg': {
+  'dp_family_registration_hamburg_1945_bu6634.jpg': {
     date: 'August–Autumn 1945',
     creator: 'Calgarth Estate Staff / Central British Fund Photographer',
     repository: 'Lake District Holocaust Project & The ’45 Aid Society',

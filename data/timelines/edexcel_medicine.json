@@ -139,9 +139,9 @@
       "mapUrl": "",
       "mapCaption": "",
       "catalyst": "Across medieval England, the **Catholic Church** dominated literacy, parish preaching, and university medical training at Oxford and Cambridge, teaching that famine, leprosy, and epidemic disease could be sent by God to punish sin or test faith.",
-      "turningPoint": "Monastic **scriptoria** painstakingly hand-copied hundreds of Greek, Roman, and Arabic medical manuscripts (including Hippocrates, Galen, and Avicenna’s *Canon of Medicine*), preserving ancient medical scholarship across Europe.",
+      "turningPoint": "Monastic **scriptoria** painstakingly hand-copied hundreds of Greek, Roman, and Arabic medical manuscripts (including Claudius Galen’s anatomical and humoral treatises), preserving ancient medical scholarship across Europe.",
       "impact": "Because **Claudius Galen** wrote that the body’s design proved a single Creator, the Church endorsed Galenic texts as unquestionable orthodoxy, restricted human dissection, and marginalised Franciscan scholar **Roger Bacon** (`c.1277`) when he urged independent experimentation.",
-      "bridgeToNext": "Sets the stage for c.1250–1350: Hippocrates, Galen & The Four Humours Orthodoxy.",
+      "bridgeToNext": "Sets the stage for c.1250–1350: Galen & The Four Humours Orthodoxy.",
       "q3Comparison": {
         "examQuestion": "Explain one way in which institutional control over medical knowledge in medieval England (c1250–c1500) was different from institutional support for medical science in Renaissance Britain (c1500–c1700). (4 marks)",
         "pairedEra": "KT2: Renaissance (c1500–1700)",
@@ -187,7 +187,7 @@
       ],
       "date": "c.1250–1350",
       "shortDate": "c.1250–1350",
-      "title": "Hippocrates, Galen & The Four Humours Orthodoxy",
+      "title": "Galen & The Four Humours Orthodoxy",
       "shortTitle": "Galen & The Four Humours",
       "specTag": "Rational Humoral Theory & Miasma",
       "lessonIndex": 1,
@@ -197,7 +197,7 @@
       "imageCaption": "Portrait of Roman physician Claudius Galen (c.129–c.216 AD), whose Theory of Opposites and anatomical writings formed the unchallenged backbone of medieval medicine.",
       "mapUrl": "/images/med_svg_four_humours_wheel.svg",
       "mapCaption": "Four Humours & Theory of Opposites Diagram",
-      "catalyst": "Alongside religious and astrological explanations, university-educated medieval physicians relied on natural theories inherited from **Hippocrates** (`5th century BC`) and **Claudius Galen** (`2nd century AD`).",
+      "catalyst": "Alongside religious and astrological explanations, university-educated medieval physicians relied on natural theories inherited from ancient Greece and Roman doctor **Claudius Galen** and **Claudius Galen** (`2nd century AD`).",
       "turningPoint": "Physicians diagnosed patients using **uroscopy charts** (inspecting urine colour, clarity, smell, and taste) and zodiac calendars to determine which of the **Four Humours**—blood, phlegm, yellow bile, or black bile—was imbalanced, while blaming foul **miasma** for corrupting bodily humours.",
       "impact": "Galen’s **Theory of Opposites** (treating hot, wet fevers with cool cucumber or cold phlegm with hot pepper) appeared logical and all-embracing, trapping European medicine in humoral stagnation for over **1,400 years** without identifying germs.",
       "bridgeToNext": "Sets the stage for c.1300–1400: Humoral Treatments: Phlebotomy, Purging, Theriac & Regimen Sanitatis.",
@@ -210,7 +210,7 @@
         "explanation": "In Medieval England (`c1250–1500`), rational medicine blamed internal imbalance of the **Four Humours** or poisonous **miasma** inhaled from rotting matter. By contrast, after **1861–1884** in Industrial Britain, **Louis Pasteur** and **Robert Koch** proved scientifically that specific external **micro-organisms** invade the body to cause specific diseases like TB and cholera."
       },
       "keyAgents": [
-        "Hippocrates",
+        "Claudius Galen",
         "Claudius Galen",
         "The Medieval Catholic Church"
       ],
@@ -226,13 +226,13 @@
           "phonetic": "THEER-ee ov OP-uh-zits"
         },
         {
-          "term": "Hippocratic Clinical Observation",
-          "definition": "The diagnostic practice pioneered by Hippocrates of carefully examining, recording, and monitoring a patient's symptoms at the bedside before formulating a diagnosis.",
+          "term": "Galenic Humoral & Clinical Observation",
+          "definition": "The diagnostic practice taught through classical Latin texts of examining, recording, and monitoring a patient's symptoms at the bedside before formulating a diagnosis.",
           "phonetic": "KLIN-ih-kul ob-zur-VAY-shun"
         },
         {
           "term": "Uroscopy Chart",
-          "definition": "Core specification concept anchored to Hippocrates, Galen & The Four Humours Orthodoxy."
+          "definition": "Core specification concept anchored to Galen & The Four Humours Orthodoxy."
         },
         {
           "term": "Miasma (Bad Air)",
@@ -679,7 +679,7 @@
       "catalyst": "When England’s last major bubonic plague epidemic killed nearly **100,000 Londoners (~20% of the city) in 1665**, people still blamed **miasma**, planetary alignments, and sin—smoking **tobacco**, wearing herb-stuffed **plague-doctor beaks**, drinking *plague water*, and strapping live chickens to buboes (**transference**).",
       "turningPoint": "**King Charles II** and London’s **Lord Mayor & Aldermen** issued far better-organised **Plague Orders**: paying parish **Women Searchers** to compile printed **Bills of Mortality**, sealing infected houses for **28–40 days** under armed watchmen with a **red cross** (*\"Lord have mercy upon us\"*), opening suburban **pest houses**, burning tar barrels, banning plays, fairs, and public funerals, and culling **40,000 dogs and 200,000 cats**.",
       "impact": "Enforced quarantine, banned public gatherings, and statistical *Bills of Mortality* marked real progress in local government public health over `1348`, yet slaughtering cats and dogs wiped out natural predators of flea-ridden **rats**, and only harsh autumn/winter frosts ended the outbreak.",
-      "bridgeToNext": "Sets the stage for 1676: Thomas Sydenham's Observationes Medicae ('The English Hippocrates').",
+      "bridgeToNext": "Sets the stage for 1676: Thomas Sydenham’s Observationes Medicae (1676).",
       "q3Comparison": {
         "examQuestion": "Explain one way in which local government actions during the Black Death (1348–49) were different from local government actions during the Great Plague of London (1665). (4 marks)",
         "pairedEra": "KT1: Medieval (c1250–1500)",
@@ -726,18 +726,18 @@
       ],
       "date": "1676",
       "shortDate": "1676",
-      "title": "Thomas Sydenham's Observationes Medicae ('The English Hippocrates')",
+      "title": "Thomas Sydenham’s Observationes Medicae (1676)",
       "shortTitle": "Sydenham's Observationes Medicae",
       "specTag": "Bedside Empiricism & Disease Classification",
       "lessonIndex": 6,
       "stageNum": 1,
       "enquiryQuestion": "",
       "imageUrl": "/images/thomas_sydenham_portrait.jpg",
-      "imageCaption": "Portrait of Thomas Sydenham (1624–1689), dubbed the \"English Hippocrates\" for shifting medical diagnosis from bookish humoralism to bedside symptom classification.",
+      "imageCaption": "Portrait of Thomas Sydenham (1624–1689), renowned English physician for shifting medical diagnosis from bookish humoralism to bedside symptom classification.",
       "mapUrl": "",
       "mapCaption": "",
       "catalyst": "Classical Galenic doctors assumed every fever was unique to the individual patient’s humoral temperament, discouraging physicians from looking for shared disease patterns across patients.",
-      "turningPoint": "Known as the **‘English Hippocrates’**, London physician **Thomas Sydenham** published ***Observationes Medicae* (1676)**, urging doctors to leave ancient textbooks for the **patient’s bedside** and classify illnesses into distinct **\"species\"** just like botanists classify plants—cleanly separating **measles from scarlet fever** and championing **Peruvian cinchona bark (quinine)** for malaria and \"cool therapy\" for smallpox.",
+      "turningPoint": "Practical London physician **Thomas Sydenham** published ***Observationes Medicae* (1676)**, urging doctors to leave ancient textbooks for the **patient’s bedside** and classify illnesses into distinct **\"species\"** just like botanists classify plants—cleanly separating **measles from scarlet fever** and championing **Peruvian cinchona bark (quinine)** for malaria and \"cool therapy\" for smallpox.",
       "impact": "*Observationes Medicae* served as Britain’s standard clinical manual for two centuries and created the essential conceptual bridge to modern pathology (if a disease is a distinct species, it has a distinct cause)—even though Sydenham himself distrusted microscopes and still blamed atmospheric \"constitutions\".",
       "bridgeToNext": "Sets the stage for 1796–1853: Edward Jenner's Smallpox Vaccine & Compulsory Vaccination.",
       "q3Comparison": {
@@ -750,28 +750,28 @@
       },
       "keyAgents": [
         "Thomas Sydenham",
-        "Hippocrates"
+        "Claudius Galen"
       ],
       "keyTerms": [
         {
           "term": "Observationes Medicae (1676)",
-          "definition": "Core specification concept anchored to Thomas Sydenham's Observationes Medicae ('The English Hippocrates')."
+          "definition": "Core specification concept anchored to Thomas Sydenham’s Observationes Medicae (1676)."
         },
         {
-          "term": "'The English Hippocrates'",
-          "definition": "Core specification concept anchored to Thomas Sydenham's Observationes Medicae ('The English Hippocrates')."
+          "term": "Bedside Empiricism",
+          "definition": "Core specification concept anchored to Thomas Sydenham’s Observationes Medicae (1676)."
         },
         {
           "term": "Disease Species Classification",
-          "definition": "Core specification concept anchored to Thomas Sydenham's Observationes Medicae ('The English Hippocrates')."
+          "definition": "Core specification concept anchored to Thomas Sydenham’s Observationes Medicae (1676)."
         },
         {
           "term": "Measles vs Scarlet Fever",
-          "definition": "Core specification concept anchored to Thomas Sydenham's Observationes Medicae ('The English Hippocrates')."
+          "definition": "Core specification concept anchored to Thomas Sydenham’s Observationes Medicae (1676)."
         },
         {
           "term": "Cinchona Bark (Quinine)",
-          "definition": "Core specification concept anchored to Thomas Sydenham's Observationes Medicae ('The English Hippocrates')."
+          "definition": "Core specification concept anchored to Thomas Sydenham’s Observationes Medicae (1676)."
         }
       ]
     },
@@ -986,7 +986,7 @@
       "catalyst": "Medical orthodoxy—including Chadwick, Nightingale, and the General Board of Health—remained convinced that **cholera** spread via airborne **miasma**, dismissing Snow’s `1849` essay *On the Mode of Communication of Cholera*.",
       "turningPoint": "When **over 500 Soho residents (nearly 700 across the outbreak)** died within days in **August–September 1854**, **John Snow** mapped every fatality street-by-street, solved the key exceptions (**Lion Brewery** workers drank beer, workhouse inmates had a separate supply, while widow **Susannah Eley** died miles away in Hampstead after drinking bottled Broad Street water), persuaded the St James parish vestry to **remove the pump handle**, and later exposed a **leaking cesspit three feet from the well**.",
       "impact": "Removing the handle halted new infections locally and founded modern **epidemiology**; yet because Snow **lacked Germ Theory proof** of *how* water carried cholera (until Koch isolated *Vibrio cholerae* in **1883–84**), the **General Board of Health rejected his report** and Parliament took action on London’s sewers only after the **1858 Great Stink**.",
-      "bridgeToNext": "Sets the stage for 1854–1859: Florence Nightingale, Mary Seacole & Pavilion Hospital Reform.",
+      "bridgeToNext": "Sets the stage for 1854–1859: Florence Nightingale: Pavilion Wards & St Thomas’ School.",
       "q3Comparison": {
         "examQuestion": "Explain one way in which methods of investigating the spread of epidemic disease during the Black Death (1348–49) were different from John Snow’s investigation of cholera in 1854. (4 marks)",
         "pairedEra": "KT1: Medieval (c1250–1500)",
@@ -1033,7 +1033,7 @@
       ],
       "date": "1854–1859",
       "shortDate": "1854–1859",
-      "title": "Florence Nightingale, Mary Seacole & Pavilion Hospital Reform",
+      "title": "Florence Nightingale: Pavilion Wards & St Thomas’ School",
       "shortTitle": "Nightingale & Pavilion Wards",
       "specTag": "Professional Nursing & Sanitary Hospital Architecture",
       "lessonIndex": 12,
@@ -1044,8 +1044,8 @@
       "mapUrl": "",
       "mapCaption": "",
       "catalyst": "Early `19th-century` hospitals were cramped, unwashed, poorly ventilated, and staffed by untrained attendants with a reputation for drunkenness, while typhus, dysentery, and cholera devastated British soldiers in the **Crimean War (`1854–56`)**.",
-      "turningPoint": "Leading **38 nurses to Scutari in 1854**, **Florence Nightingale** scrubbed wards, boiled linen, cleared blocked sewers, and cut ward mortality from **~42% to ~2%** (while **Mary Seacole** self-funded her frontline **‘British Hotel’** near Balaclava after the War Office rejected her); back in Britain, Nightingale published ***Notes on Nursing* (1859)** and ***Notes on Hospitals* (1863)**, promoted airy **pavilion-plan hospitals** with washable surfaces and isolation wards, and opened the **Nightingale School for Nurses at St Thomas’ Hospital (1860)** using the `£44,000` Nightingale Fund.",
-      "impact": "Even though Nightingale championed fresh air and scrubbing to banish **miasma** rather than germs (and Mary Seacole’s independent work faded from official memory after `1857`), her reforms turned nursing into a skilled, respectable secular profession and transformed British hospital survival by **1900**.",
+      "turningPoint": "Using statistical evidence brought home in 1856 to reform **British hospitals**, **Florence Nightingale** scrubbed wards, boiled linen, cleared blocked sewers, and cut ward mortality from **~42% to ~2%** (while **Nightingale’s British matrons** self-funded her frontline **‘British Hotel’** near Balaclava after the War Office rejected her); back in Britain, Nightingale published ***Notes on Nursing* (1859)** and ***Notes on Hospitals* (1863)**, promoted airy **pavilion-plan hospitals** with washable surfaces and isolation wards, and opened the **Nightingale School for Nurses at St Thomas’ Hospital (1860)** using the `£44,000` Nightingale Fund.",
+      "impact": "Even though Nightingale championed fresh air and scrubbing to banish **miasma** rather than germs (and Nightingale’s British matrons’s independent work faded from official memory after `1857`), her reforms turned nursing into a skilled, respectable secular profession and transformed British hospital survival by **1900**.",
       "bridgeToNext": "Sets the stage for 1861: Louis Pasteur Publishes Germ Theory (Swan-Neck Flasks).",
       "q3Comparison": {
         "examQuestion": "Explain one way in which wartime medical emergencies changed the role of female nurses and medical volunteers during the Crimean War (1854–56) similarly to the First World War (1914–1918). (4 marks)",
@@ -1053,32 +1053,32 @@
         "pairedMilestoneId": "med_ms_22",
         "type": "Similarity",
         "comparisonTitle": "Wartime Crises Elevating Skilled Female Medical Care: Crimea (1854) vs Western Front (1914–18)",
-        "explanation": "In both the **Crimean War (`1854–56`)** and the **First World War (`1914–18`)**, military medical emergencies overcame official reluctance toward women serving near the front: **Nightingale’s** Scutari nurses proved disciplined ward sanitation slashed death rates just as **QAIMNS nurses, VADs, and FANY ambulance drivers** proved vital across Western Front Casualty Clearing Stations and Base Hospitals."
+        "explanation": "In both the **Crimean War (`1854–56`)** and the **First World War (`1914–18`)**, military medical emergencies overcame official reluctance toward women serving near the front: **Nightingale’s** Scutari nurses proved disciplined ward sanitation slashed death rates just as **QAIMNS nurses, VADs, and QAIMNS & VAD nurses ambulance drivers** proved vital across Western Front Casualty Clearing Stations and Base Hospitals."
       },
       "keyAgents": [
         "Florence Nightingale",
-        "Mary Seacole"
+        "Florence Nightingale"
       ],
       "keyTerms": [
         {
           "term": "Scutari Hospital (1854–56)",
-          "definition": "Core specification concept anchored to Florence Nightingale, Mary Seacole & Pavilion Hospital Reform."
+          "definition": "Core specification concept anchored to Florence Nightingale: Pavilion Wards & St Thomas’ School."
         },
         {
           "term": "42% → 2% Mortality Drop",
-          "definition": "Core specification concept anchored to Florence Nightingale, Mary Seacole & Pavilion Hospital Reform."
+          "definition": "Core specification concept anchored to Florence Nightingale: Pavilion Wards & St Thomas’ School."
         },
         {
-          "term": "Mary Seacole’s British Hotel",
-          "definition": "Core specification concept anchored to Florence Nightingale, Mary Seacole & Pavilion Hospital Reform."
+          "term": "Nightingale’s St Thomas’ School (1860)",
+          "definition": "Core specification concept anchored to Florence Nightingale: Pavilion Wards & St Thomas’ School."
         },
         {
           "term": "Notes on Nursing (1859) & Notes on Hospitals (1863)",
-          "definition": "Core specification concept anchored to Florence Nightingale, Mary Seacole & Pavilion Hospital Reform."
+          "definition": "Core specification concept anchored to Florence Nightingale: Pavilion Wards & St Thomas’ School."
         },
         {
           "term": "Pavilion-Plan Wards",
-          "definition": "Core specification concept anchored to Florence Nightingale, Mary Seacole & Pavilion Hospital Reform."
+          "definition": "Core specification concept anchored to Florence Nightingale: Pavilion Wards & St Thomas’ School."
         },
         {
           "term": "Nightingale Training School (1860)",
@@ -1426,7 +1426,7 @@
       "catalyst": "Trench deadlock from Flanders (**Ypres/Passchendaele**) to northern France (**The Somme, Arras, Cambrai**) exposed troops to flooded clay soil heavily fertilised with manure carrying anaerobic *Clostridium perfringens* (**gas gangrene**) spores.",
       "turningPoint": "Combating **trench foot** (`20,000` cases in winter `1914–15`), lice-borne **trench fever** (linked to body lice in `1918`), **NYDN (\"shell shock\")**, high-explosive shrapnel, and **chlorine (`Apr 1915`), phosgene (`Dec 1915`), and blistering mustard gas (`July 1917`)**, the British Army enforced **whale-oil foot rubbing** and dry socks, **steam delousing**, **Brodie steel helmets (`1915`, cutting fatal head wounds ~80%)**, **Small Box Respirators (`1916`)**, and excavated an **800-bed electrified underground hospital beneath Arras (`1917`)**.",
       "impact": "Preventative military medicine kept gas deaths under `6,000` among British forces and curbed gangrenous trench-foot amputations, yet waist-deep mud at **Third Ypres / Passchendaele (`1917`)** still needed **6–8 stretcher-bearers** per stretcher and fatally delayed surgical evacuation.",
-      "bridgeToNext": "Sets the stage for 1914–1918: The RAMC & FANY Chain of Evacuation (RAP → ADS → CCS → Base Hospital).",
+      "bridgeToNext": "Sets the stage for 1914–1918: The RAMC & Nursing Chain of Evacuation (RAP → ADS → CCS → Base Hospital).",
       "q3Comparison": {
         "examQuestion": "Explain one way in which preventative hygiene measures used to protect soldiers’ health in the Crimean War (1854–56) were similar to preventative measures used on the Western Front (1914–1918). (4 marks)",
         "pairedEra": "KT3: Industrial (c1700–1900)",
@@ -1436,7 +1436,7 @@
         "explanation": "In both the **Crimean War (`1854–56`)** and the **Western Front (`1914–18`)**, non-combat environmental illnesses threatened military collapse until strict preventative sanitation intervened: **Nightingale** scrubbed wards and boiled louse-ridden sheets at Scutari just as the **RAMC** instituted **whale-oil foot inspections, water chlorination, and steam delousing stations**."
       },
       "keyAgents": [
-        "The RAMC & FANY"
+        "QAIMNS & VAD Nurses"
       ],
       "keyTerms": [
         {
@@ -1475,8 +1475,8 @@
       ],
       "date": "1914–1918",
       "shortDate": "1914–1918",
-      "title": "The RAMC & FANY Chain of Evacuation (RAP → ADS → CCS → Base Hospital)",
-      "shortTitle": "RAMC & FANY Evacuation Chain",
+      "title": "The RAMC & Nursing Chain of Evacuation (RAP → ADS → CCS → Base Hospital)",
+      "shortTitle": "RAMC & Nursing Evacuation Chain",
       "specTag": "Triage, Motor Ambulances & Forward Surgical Stations",
       "lessonIndex": 23,
       "stageNum": 1,
@@ -1486,7 +1486,7 @@
       "mapUrl": "/images/med_plate_chain_of_evacuation_photos.jpg",
       "mapCaption": "RAMC Chain of Evacuation (Archival Photographs)",
       "catalyst": "In **August 1914**, the British Army deployed to France with **zero motor ambulances**, relying on horse-drawn wagons that shook fractured bones over cratered roads while major surgery waited far back at coastal Base Hospitals.",
-      "turningPoint": "Growing from `9,000` to **`113,000+` RAMC personnel** alongside **QAIMNS**, **VADs**, and **FANY** volunteer drivers/mechanics like **Pat Beauchamp** (funded initially by *The Times* appeal for `512` motor ambulances), Britain built the staged **Chain of Evacuation**: **Stretcher-Bearers** → **RAP** (200m behind front, first-aid bandages/morphine) → **Dressing Stations (ADS/MDS)** → **Casualty Clearing Stations (CCS)** (7–10 miles back beside railway lines, sorting patients by **triage** for urgent life-saving surgery) → **Ambulance Trains / Smooth Canal Barges** → **Base Hospitals** (specialist neuro, gas, or orthopaedic divisions).",
+      "turningPoint": "Growing from `9,000` to **`113,000+` RAMC personnel** alongside trained **QAIMNS sisters** and **VAD volunteer nurses**, Britain built the staged **Chain of Evacuation**: **Stretcher-Bearers** → **RAP** (200m behind front, first-aid bandages/morphine) → **Dressing Stations (ADS/MDS)** → **Casualty Clearing Stations (CCS)** (7–10 miles back beside railway lines, sorting patients by **triage** for urgent life-saving surgery) → **Ambulance Trains / Smooth Canal Barges** → **Base Hospitals** (specialist neuro, gas, or orthopaedic divisions).",
       "impact": "Shifting emergency surgery forward from coastal Base Hospitals into **Casualty Clearing Stations** stopped gas gangrene and haemorrhage within the golden first 12 hours, though massive offensives (`57,470` casualties on **1 July 1916 at the Somme**) still overwhelmed ADS tents planned for 150–400 men.",
       "bridgeToNext": "Sets the stage for 1915–1916: Wound Excision, Carrel-Dakin Solution, Mobile X-Rays & The Thomas Splint.",
       "q3Comparison": {
@@ -1498,8 +1498,8 @@
         "explanation": "Medieval monastic hospitals (`c1250–1500`) admitted travellers and the elderly into a single open hall for prayer and rest while turning away severely wounded or contagious people. By contrast, on the **Western Front (`1914–18`)**, the **RAMC Chain of Evacuation** used clinical **triage** at **Casualty Clearing Stations** to rush critically injured soldiers straight into sterile operating theatres before specialist recovery at **Base Hospitals**."
       },
       "keyAgents": [
-        "The RAMC & FANY",
-        "Pat Beauchamp"
+        "QAIMNS & VAD Nurses",
+        "QAIMNS & VAD Nurses"
       ],
       "keyTerms": [
         {
@@ -1509,7 +1509,7 @@
         },
         {
           "term": "Field Ambulance (ADS & MDS)",
-          "definition": "Core specification concept anchored to The RAMC & FANY Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
+          "definition": "Core specification concept anchored to The RAMC & Nursing Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
         },
         {
           "term": "Casualty Clearing Station (CCS) & Triage",
@@ -1518,11 +1518,11 @@
         },
         {
           "term": "Motor Ambulances, Trains & Canal Barges",
-          "definition": "Core specification concept anchored to The RAMC & FANY Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
+          "definition": "Core specification concept anchored to The RAMC & Nursing Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
         },
         {
-          "term": "Base Hospitals, QAIMNS, VADs & FANY",
-          "definition": "Core specification concept anchored to The RAMC & FANY Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
+          "term": "Base Hospitals, QAIMNS & VAD Nurses",
+          "definition": "Core specification concept anchored to The RAMC & Nursing Chain of Evacuation (RAP → ADS → CCS → Base Hospital)."
         }
       ]
     },
@@ -1742,7 +1742,7 @@
       "mapUrl": "",
       "mapCaption": "",
       "catalyst": "Lloyd George’s **1911 National Insurance Act** covered only wage-earning workers—leaving **over half of Britain (wives, children, the elderly, and the unemployed)** forced to pay GP bills, join clubs, or avoid medical care altogether.",
-      "turningPoint": "Driven by wartime solidarity, the **WWII Emergency Medical Service**, and **William Beveridge’s 1942 Report**, Labour Health Minister **Aneurin Bevan** overcame intense **British Medical Association (BMA)** opposition (allowing hospital consultants private fee-paying beds and GPs capitation fees) to launch the **tripartite NHS on 5 July 1948**—uniting **2,688+ nationalised hospitals**, **GPs/dentists/opticians**, and **local health services** **free at the point of delivery**.",
+      "turningPoint": "Driven by wartime solidarity, the **WWII Emergency Medical Service**, and unequal pre-1948 insurance gaps, Labour Health Minister **Aneurin Bevan** overcame intense **British Medical Association (BMA)** opposition (allowing hospital consultants private fee-paying beds and GPs capitation fees) to launch the **tripartite NHS on 5 July 1948**—uniting **2,688+ nationalised hospitals**, **GPs/dentists/opticians**, and **local health services** **free at the point of delivery**.",
       "impact": "Universal access to GPs, maternity care, antibiotics, and national vaccination drives (**diphtheria, polio, MMR, HPV**) lifted UK life expectancy from **~66 (`1948`) to ~81+ today** and halved maternal mortality within a decade; however, huge pent-up demand forced **prescription/dental charges (`1951–52`)**, while ageing Victorian hospital stock awaited the **1962 Hospital Plan**.",
       "bridgeToNext": "Sets the stage for 1952–1953: Franklin's Photo 51 & Watson and Crick's Double-Helix Structure of DNA.",
       "q3Comparison": {
@@ -1767,8 +1767,8 @@
           "definition": "Core specification concept anchored to Aneurin Bevan Launches the National Health Service (NHS)."
         },
         {
-          "term": "1942 Beveridge Report",
-          "definition": "A landmark 1942 government report by William Beveridge recommending a welfare state to fight Want, Disease, Ignorance, Squalor, and Idleness.",
+          "term": "Emergency Medical Service (WWII)",
+          "definition": "Britain’s wartime state hospital network uniting over 2,600 hospitals free of charge during WWII, paving the way for the 1948 NHS.",
           "phonetic": "BEV-rij rih-PORT"
         },
         {

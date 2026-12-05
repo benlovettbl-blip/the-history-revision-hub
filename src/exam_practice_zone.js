@@ -372,13 +372,13 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     <div style="font-size: 0.82rem; color: #475569; line-height: 1.4;">Evaluate the author, origin, date, and purpose of the source to judge its reliability and typicality.</div>
   </div>
   <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-top: 3px solid #1e3a8a; border-radius: 6px; padding: 10px;">
-    <strong style="color: #1e3a8a; font-size: 0.85rem; display: block; margin-bottom: 4px;">3. CONTEXT &amp; LIMITATIONS</strong>
-    <div style="font-size: 0.82rem; color: #475569; line-height: 1.4;">Cross-reference with own contextual knowledge to identify what crucial medical aspects the source omits.</div>
+    <strong style="color: #1e3a8a; font-size: 0.85rem; display: block; margin-bottom: 4px;">3. CONTEXT &amp; PROVENANCE IMPACT</strong>
+    <div style="font-size: 0.82rem; color: #475569; line-height: 1.4;">Use linked contextual knowledge to interpret what the source reveals and explain how provenance affects usefulness (never dismiss a source merely for what it omits).</div>
   </div>
 </div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Source Content &amp; Accuracy [4 Marks]:</strong> Assess what the source says/shows + corroborate with own precise historical knowledge.</li>
-  <li><strong>Provenance &amp; Purpose [4 Marks]:</strong> Evaluate Nature, Origin, and Purpose to explain how they enhance or limit the source's usefulness for this specific enquiry.</li>
+  <li><strong>Source Content &amp; Linked Context [4 Marks]:</strong> Assess what the source says/shows + corroborate with concrete historical facts (never write standalone background dumps).</li>
+  <li><strong>Provenance &amp; Purpose [4 Marks]:</strong> Evaluate Nature, Origin, and Purpose to explain <em>how</em> they affect the usefulness of the source's content for this specific enquiry (do NOT compare Source A and Source B).</li>
 </ul>`;
   }
 
@@ -389,12 +389,12 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     qType.includes('causation') ||
     /explain why/i.test(qText)
   ) {
-    return `<strong>12-Mark 'Explain Why' Structure Strip (PEEL):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2B Q2/Q4(b), and Paper 3 Q2 causation question format. No separate 4th conclusion paragraph is needed.</div>
+    return `<strong>12-Mark 'Explain Why' Structure Strip (PEEL &bull; Causation Only):</strong>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q4, Paper 2B Q2/Q4(b), and Paper 3 Q2 causation question format. Causation only — no evaluation, ranking, or 4th conclusion needed (max 8/12 if fewer than 3 aspects of content; no Level 2 stimulus cap).</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Cause 1 (Stimulus Point 1):</strong> Clear reason identified &bull; Specific dates/names &bull; Explain <em>how/why</em> this led to the outcome &bull; End with a mini-judgement tying your evidence back to the exact question.</li>
-  <li><strong>Cause 2 (Stimulus Point 2):</strong> Second cause &bull; Detailed supporting facts &bull; Explain <em>how/why</em> it caused the outcome &bull; End with a mini-judgement back to the exact question.</li>
-  <li><strong>Cause 3 (Own Knowledge — Mandatory, cap 8/12 without!):</strong> Distinct cause not in stimulus &bull; Precise evidence &bull; End with a mini-judgement showing how/why it answers the exact question asked.</li>
+  <li><strong>Cause 1 (Aspect 1):</strong> Clear reason identified &bull; Specific dates/names &bull; Explain <em>how/why</em> this led to the outcome &bull; Link explicitly back to causation and the exact conceptual focus.</li>
+  <li><strong>Cause 2 (Aspect 2):</strong> Second cause &bull; Detailed supporting facts &bull; Explain <em>how/why</em> it caused the outcome &bull; Link explicitly back to causation and the exact conceptual focus.</li>
+  <li><strong>Cause 3 (Aspect 3 &bull; Own Knowledge &mdash; Max 8/12 if &lt;3 aspects):</strong> Distinct third aspect &bull; Precise evidence &bull; Link explicitly back to causation showing how/why it answers the exact question asked.</li>
 </ul>`;
   }
 
@@ -405,13 +405,13 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
     qType.includes('judgement-essay') ||
     /how far do you agree|statement/i.test(qText)
   ) {
-    return `<strong>16-Mark Essay Structure Strip (PEEL &bull; 4-Paragraph Rule):</strong>
-<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q5/6 and Paper 2B Q3/Q4(c) 16-mark evaluative essay format.</div>
+    return `<strong>16-Mark Essay Structure Strip (PEEL &bull; 3 Distinct Aspects + Verdict):</strong>
+<div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 1 Q5/6 (+4 SPaG) and Paper 2B Q3/Q4(c) 16-mark evaluative essay format. Max 11/16 if fewer than 3 aspects of content (no Level 2 cap); weave justified criteria continuously throughout.</div>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
-  <li><strong>Paragraph 1 (Agreement &bull; Stimulus Point 1):</strong> Argue in support of the statement using the first bullet point &bull; Precise PEEL evidence &bull; Finish with a mini-judgement linking back to the statement.</li>
-  <li><strong>Paragraph 2 (Disagreement &bull; Stimulus Point 2):</strong> Challenge the statement using the second bullet point &bull; Precise PEEL counter-evidence &bull; Finish with a mini-judgement weighing this against the statement.</li>
-  <li><strong>Paragraph 3 (Third Factor &bull; Own Knowledge &bull; Mandatory):</strong> Introduce an independent factor from outside the stimulus &bull; In-depth PEEL evidence &bull; Finish with a mini-judgement linking back to the question.</li>
-  <li><strong>Paragraph 4 (Conclusion &bull; Sustained Historical Verdict):</strong> Directly answer 'How far do you agree?' with a definitive judgement, weighing all three factors against clear historical criteria (e.g. scale of impact, short-term vs long-term).</li>
+  <li><strong>Paragraph 1 (Agreement &bull; Aspect 1):</strong> Argue in support of the statement &bull; Precise PEEL evidence &bull; Apply clear judgement criteria (e.g. longevity, scale affected, catalyst) directly to the statement.</li>
+  <li><strong>Paragraph 2 (Disagreement &bull; Aspect 2):</strong> Challenge the statement with a counter-factor &bull; Precise PEEL evidence &bull; Apply your criteria to weigh this against the statement.</li>
+  <li><strong>Paragraph 3 (Third Aspect &bull; Own Knowledge):</strong> Introduce a third distinct aspect &bull; In-depth PEEL evidence &bull; Apply your criteria continuously back to the question.</li>
+  <li><strong>Paragraph 4 (Conclusion &bull; Substantiated Historical Verdict):</strong> Directly answer 'How far do you agree?' with a definitive judgement applying the criteria sustained throughout all paragraphs.</li>
 </ul>`;
   }
 

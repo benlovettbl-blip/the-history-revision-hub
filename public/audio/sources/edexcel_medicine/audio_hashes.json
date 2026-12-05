@@ -23,11 +23,11 @@
       "updatedAt": "2026-11-23T23:03:12.183Z"
     },
     "lesson_1_2_sA": {
-      "hash": "e1d6e763349b3c28",
-      "bytes": 113228,
-      "voiceKey": "male_historian",
-      "badge": "Hippocratic Corpus",
-      "updatedAt": "2026-11-23T23:03:12.579Z"
+      "hash": "95cde4f205d1b681",
+      "bytes": 131948,
+      "voiceKey": "female_historian",
+      "badge": "Bartholomew the Englishman",
+      "updatedAt": "2026-12-05T23:16:01.224Z"
     },
     "lesson_1_2_sC": {
       "hash": "3103d562898b3d34",
@@ -114,11 +114,11 @@
       "updatedAt": "2026-11-23T23:04:28.155Z"
     },
     "lesson_1_4_sA": {
-      "hash": "ed44307d2940fd23",
-      "bytes": 148268,
+      "hash": "27ca30bd1b15d532",
+      "bytes": 140300,
       "voiceKey": "male_historian",
       "badge": "Geoffrey Chaucer (c.1387)",
-      "updatedAt": "2026-11-23T23:04:28.634Z"
+      "updatedAt": "2026-12-05T23:15:52.747Z"
     },
     "lesson_1_4_sB": {
       "hash": "720432a4e2b8d0c3",
@@ -667,11 +667,11 @@
       "updatedAt": "2026-11-23T23:10:37.069Z"
     },
     "lesson_3_3_sE": {
-      "hash": "5b26ac4b92d6f245",
-      "bytes": 200300,
+      "hash": "00896ac099f5aa82",
+      "bytes": 132524,
       "voiceKey": "female_historian",
-      "badge": "Mary Seacole’s Wonderful Adventu…",
-      "updatedAt": "2026-11-23T23:10:37.713Z"
+      "badge": "Nightingale Fund Training School…",
+      "updatedAt": "2026-12-05T23:16:02.535Z"
     },
     "lesson_3_4_sA": {
       "hash": "916a656ed390b130",
@@ -693,6 +693,13 @@
       "voiceKey": "female_historian",
       "badge": "Early Victorian Medical Textbook…",
       "updatedAt": "2026-11-23T23:10:44.092Z"
+    },
+    "lesson_2_2_sE": {
+      "hash": "36dbb6fc6f3c4d87",
+      "bytes": 135884,
+      "voiceKey": "female_historian",
+      "badge": "Nicholas Culpeper",
+      "updatedAt": "2026-12-05T23:16:01.977Z"
     }
   }
 }

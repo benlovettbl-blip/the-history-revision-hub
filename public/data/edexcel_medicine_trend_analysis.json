@@ -146,7 +146,7 @@
             },
             {
               "point_index": 2,
-              "point_text": "**The Theatre of War in Flanders & Northern France:** The context of the British sector of the Western Front: the vulnerable Ypres salient (surrounded by higher German ridges; First Ypres 1914, Second Ypres 1915 with first poison gas, Third Ypres/Passchendaele 1917 with waterlogged liquid mud; mining at Hill 60), the Somme (July 1916, 57,000 day 1 casualties), Arras (April 1917, chalk quarries & 2.5 miles of tunnels) & Cambrai (November 1917, mass tank deployment)",
+              "point_text": "**The Theatre of War in Flanders & Northern France:** The context of the British sector of the Western Front: the vulnerable Ypres salient (surrounded by higher German ridges; First Ypres 1914, Second Ypres 1915 with first poison gas, Third Ypres/Passchendaele 1917 with waterlogged liquid mud), the Somme (July 1916, 57,470 day 1 casualties), Arras (April 1917) & Cambrai (November 1917, mass tank deployment)",
               "exam_count": 4,
               "years_appeared": [
                 2018,
@@ -216,7 +216,7 @@
             },
             {
               "point_index": 3,
-              "point_text": "**The Trench System — Organisation & Construction:** Frontline firing trenches (firestep, sandbag parapet, parados), support trenches (80m behind), reserve trenches (100m+ behind) & communication trenches linking them for safe movement of troops, supplies & wounded; Zigzag traverse design to localise artillery shell blasts & prevent enfilade rifle fire",
+              "point_text": "**The Trench System — Organisation:** Parallel frontline, support (80m behind), reserve (100m+ behind) & communication trenches linking lines for movement of troops, supplies & wounded; narrow muddy bends slowing stretcher evacuation",
               "exam_count": 0,
               "years_appeared": [],
               "last_examined": "Never",
@@ -772,7 +772,7 @@
           "points": [
             {
               "point_index": 1,
-              "point_text": "**The Work of the RAMC & FANY:** The Royal Army Medical Corps (expanded from 9,000 in 1914 to 113,000 in 1918) responsible for medical care & sanitation; First Aid Nursing Yeomanry (FANY, founded 1907, first women's voluntary organisation to drive frontline motor ambulances, run mobile bath units & operate supply canteens)",
+              "point_text": "**The Work of the RAMC & Nurses:** The Royal Army Medical Corps (expanded from 9,000 in 1914 to 113,000 in 1918) alongside trained military nurses (Queen Alexandra’s Imperial Military Nursing Service — QAIMNS) and Volunteer Aid Detachment (VAD) nurses staffing Casualty Clearing Stations, Base Hospitals & hospital trains",
               "exam_count": 11,
               "years_appeared": [
                 2018,
@@ -1131,7 +1131,7 @@
             },
             {
               "point_index": 3,
-              "point_text": "**The Stages of the Chain of Evacuation:** (1) Regimental Aid Post (RAP, within 200m of frontline, first aid from Regimental Medical Officer); (2) Field Ambulance & Dressing Stations (ADS/MDS, 400m to half a mile back, temporary triage & emergency treatment); (3) Casualty Clearing Station (CCS, 7–12 miles back near railheads, priority triage into walking wounded, hospital cases & moribund; performed urgent forward surgery for gas gangrene & compound fractures); (4) Base Hospitals (coastal ports at Calais, Boulogne, Le Havre; specialist wards for head wounds, burns & gas; evacuation to 'Blighty')",
+              "point_text": "**The Stages of the Chain of Evacuation:** (1) Regimental Aid Post (RAP, within 200m of frontline, first aid from Regimental Medical Officer); (2) Field Ambulance & Dressing Stations (ADS/MDS, 400m to half a mile back, temporary triage & emergency treatment); (3) Casualty Clearing Station (CCS, 7–12 miles back near railheads, three-way triage, minor wounds & stabilisation of emergency life-threatening cases); (4) Base Hospitals (coastal ports at Calais, Boulogne, Le Havre, Rouen; major operations, complex wound infections, specialist wards & evacuation to 'Blighty')",
               "exam_count": 18,
               "years_appeared": [
                 2018,
@@ -1361,7 +1361,7 @@
             },
             {
               "point_index": 4,
-              "point_text": "**Specific Facilities:** The underground hospital at Arras ('Thompson's Cave' inside 800m of chalk tunnels, 700 stretcher beds, operating theatres, mortuary, electricity & piped water, completely protected from artillery)",
+              "point_text": "**Specific Facilities:** The underground hospital at Arras ('Thompson's Cave', 700 stretcher beds, operating theatres, mortuary, electricity & piped water sheltered in dry chalk beneath Arras)",
               "exam_count": 16,
               "years_appeared": [
                 2018,
@@ -1574,7 +1574,7 @@
           "points": [
             {
               "point_index": 1,
-              "point_text": "**New Surgical Techniques for Wounds & Infection:** Debridement (wound excision: surgically cutting away dead, damaged & infected tissue); the Carrel-Dakin method (continuous irrigation of deep wounds with sterilised sodium hypochlorite solution through rubber tubes); amputation as a last resort against spreading gas gangrene (over 240,000 British amputees)",
+              "point_text": "**New Surgical Techniques for Wounds & Infection:** Debridement (wound excision: surgically cutting away dead, damaged & infected tissue) and the Carrel-Dakin method (continuous irrigation of deep wounds with sterilised sodium hypochlorite solution through rubber tubes) — note pre-war techniques (carbolic acid, standard chloroform/ether, routine amputation) are not credited as new WWI surgical innovations",
               "exam_count": 5,
               "years_appeared": [
                 2020,
@@ -1743,7 +1743,7 @@
             },
             {
               "point_index": 4,
-              "point_text": "**Blood Transfusions & the Cambrai Blood Bank:** Indirect syringe-cannula transfusions (Lawrence Bruce Robertson 1915); chemical anticoagulants: sodium citrate (Richard Lewisohn 1915), refrigerated storage for 2 days (Richard Weil 1915), citrate glucose allowing storage for up to 4 weeks (Francis Rous & Joseph Turner 1916); creation of the world's first blood depot by Oswald Hope Robertson at the Battle of Cambrai (1917, 22 units of stored universal group O blood in ice boxes)",
+              "point_text": "**Blood Transfusions & the Cambrai Blood Bank:** Direct syringe-and-tube transfusions (donor present beside patient) replaced by indirect syringe-cannula transfusions and anticoagulants: sodium citrate (Richard Lewisohn 1915), refrigerated citrated storage for 2 days (Richard Weil 1915), citrate-glucose storage up to 4 weeks (Francis Rous & Joseph Turner 1916); first blood depot by Oswald Hope Robertson at Cambrai (1917, 22 units stored on ice)",
               "exam_count": 3,
               "years_appeared": [
                 2018,
@@ -2168,7 +2168,7 @@
             },
             {
               "point_index": 2,
-              "point_text": "**Evaluating Source Utility:** Analysing primary sources by critically evaluating their content, comparing them against verified contextual knowledge & examining their provenance (Nature: type of record; Origin: author & date; Purpose: reason for creation & potential bias)",
+              "point_text": "**Evaluating Source Utility:** Analysing each source independently by evaluating its content alongside linked contextual knowledge and explaining how provenance (Nature, Origin, Purpose) affects its usefulness—with zero comparison marks and zero dismissal for omissions",
               "exam_count": 0,
               "years_appeared": [],
               "last_examined": "Never",
@@ -2215,7 +2215,7 @@
           "points": [
             {
               "point_index": 1,
-              "point_text": "**Ideas about the Cause of Disease & Illness:** Supernatural & religious explanations: disease as divine retribution from God for sin, test of faith, or demonic influence; astrology & planetary alignments (e.g. 1345 alignment of Mars, Jupiter & Saturn blamed for Black Death); Rational explanations: Hippocrates' Theory of the Four Humours (blood, phlegm, yellow bile, black bile; illness caused by internal imbalance); the Miasma theory (bad air & poisonous vapours corrupted by rotting matter); continuing authority of Galen (Theory of Opposites; Church control of universities & monasteries enforcing Galenic dogma; ban on human dissection)",
+              "point_text": "**Ideas about the Cause of Disease & Illness:** Supernatural & religious explanations: disease as divine retribution from God for sin, test of faith, or demonic influence; astrology & planetary alignments (e.g. 1345 alignment blamed for Black Death); Rational explanations: Theory of the Four Humours (blood, phlegm, yellow bile, black bile; internal imbalance); Miasma theory (poisonous bad air); continuing authority of Galen (Theory of Opposites; Church control of universities & monastic libraries enforcing Galenic dogma; ban on human dissection)",
               "exam_count": 5,
               "years_appeared": [
                 2018,
@@ -3145,7 +3145,7 @@
             },
             {
               "point_index": 2,
-              "point_text": "**Approaches to Prevention, Treatment & Hospital Care:** Improvements in hospitals: Florence Nightingale (Crimean War 1854, Notes on Nursing 1859, pavilion hospital design, sanitation, ventilation, professional nurse training school at St Thomas's; mortality dropped from 40% to 2%); Development of anaesthetics: laughing gas (1844), ether (1846), James Simpson & chloroform (1847); opposition to anaesthetics (pain seen as God's will, danger of overdose); Queen Victoria's use of chloroform in childbirth (1853); surgical 'Black Period' as deeper operations caused infection; Development of antiseptics: Joseph Lister & carbolic acid spray (1865/1867, inspired by Pasteur, cut surgical mortality from 46% to 15%); transition by 1890s to aseptic surgery (autoclaves, rubber gloves, sterile gowns); Public Health reform: Edwin Chadwick's report (1842), Public Health Act 1848 (permissive); Great Stink (1858) & Joseph Bazalgette's London sewer network; Public Health Act 1875 (compulsory provision of clean water, sewers, street lighting, food inspection, medical officers)",
+              "point_text": "**Approaches to Prevention, Treatment & Hospital Care:** Improvements in hospital care and nursing in Britain: Florence Nightingale (Notes on Nursing 1859, Notes on Hospitals, pavilion hospital design with ventilation & washable wards, Nightingale Training School at St Thomas’s Hospital 1860); Development of anaesthetics: ether (1846), James Simpson & chloroform (1847), opposition & Queen Victoria (1853), surgical Black Period; Antiseptics & asepsis: Joseph Lister & carbolic acid spray (1865, cut mortality 46% to 15%) to 1890s aseptic surgery; Public health reform: Chadwick (1842), Public Health Act 1848 (permissive), Bazalgette’s London sewers (1858–65), Public Health Act 1875 (compulsory clean water, sewers, medical officers)",
               "exam_count": 23,
               "years_appeared": [
                 2018,
@@ -3430,7 +3430,7 @@
             },
             {
               "point_index": 3,
-              "point_text": "**Case Study: Edward Jenner & Smallpox Vaccination:** Smallpox epidemic devastation & risks of inoculation (Lady Mary Wortley Montagu); Edward Jenner (1796, cowpox giving immunity against smallpox; James Phipps clinical test; published 1798); opposition to vaccination: Anti-Vaccination League, Royal Society skepticism, fear of animal contamination; government support: Parliamentary grants (£30,000 in 1802/1807), compulsory smallpox vaccination in 1853, leading to global eradication",
+              "point_text": "**Case Study: Edward Jenner & Smallpox Vaccination:** Smallpox devastation & risks of inoculation (Lady Mary Wortley Montagu); Edward Jenner (1796 cowpox experiment on James Phipps; published 1798); opposition (Anti-Vaccination League, Royal Society doubts, inoculators); government action: grants (£30,000), ban on inoculation (1840), compulsory vaccination (1853; Pearson indicative dates: 1852 compulsory / 1872 enforced)",
               "exam_count": 10,
               "years_appeared": [
                 2018,
@@ -3927,7 +3927,7 @@
             },
             {
               "point_index": 3,
-              "point_text": "**The National Health Service (NHS) & Government Prevention:** Creation of the NHS (5 July 1948, Health Minister Aneurin Bevan, William Beveridge's 1942 report; universal free healthcare at point of delivery; nationalised 3,000 hospitals; massive surge in GP access for women & children); New approaches to prevention: compulsory/mass vaccination programmes (diphtheria 1940, polio 1956, measles 1968, MMR 1988, HPV 2008); public health education campaigns: AIDS 'Don't Die of Ignorance' (1986), Change4Life, sugar tax, public indoor smoking ban (2007)",
+              "point_text": "**The National Health Service (NHS) & Government Prevention:** Unequal pre-1948 access (1911 National Insurance Act excluding women/children) & wartime Emergency Medical Service; creation of the NHS (5 July 1948, Health Minister Aneurin Bevan; free care at point of delivery); New approaches to prevention: mass vaccinations (diphtheria, polio, measles, MMR, HPV); government lifestyle campaigns ('5 a day', Change4Life, sugar tax, 2007 public indoor smoking ban)",
               "exam_count": 19,
               "years_appeared": [
                 2018,

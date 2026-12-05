@@ -2510,24 +2510,25 @@ export default {
         {
           "id": "gcse_cw_l2_source_c",
           "letter": "C",
-          "title": "Source C: Leslie Illingworth’s \"Iron Curtain\" Cartoon, Daily Mail (6 March 1946)",
-          "image": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-          "src": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-          "source": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-          "image_alt": "British political cartoon showing Winston Churchill with a cigar peeking beneath a giant riveted steel wall across Europe inscribed NO ADMITTANCE BY ORDER JOE with factory smokestacks and Soviet hammer-and-sickle flags behind it",
-          "caption": "Leslie Illingworth’s cartoon (\"...A peep under the Iron Curtain\") published in the British Daily Mail on 6 March 1946, the day after Churchill’s Fulton speech.",
-          "provenance": "Political cartoon by Leslie Illingworth, Daily Mail (London), 6 March 1946 (National Library of Wales Illingworth Archive).",
-          "citation": "National Library of Wales, Aberystwyth (Illingworth Collection).",
+          "type": "image",
+          "title": "Source C: Divided Village on the Inner-German Border, Mödlareuth (July 1949)",
+          "image": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+          "src": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+          "source": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+          "image_alt": "July 1949 photograph of the divided German village of Mödlareuth showing a wooden sign reading BORDER US ZONE beside a narrow stream separating local children and an East German policeman from a resident on the opposite bank",
+          "caption": "The Iron Curtain at village level: Mödlareuth (“Little Berlin”), split across a narrow brook between the Soviet and US occupation zones, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+          "provenance": "Contemporary documentary photograph by Otto Donath, July 1949, Mödlareuth, Germany (German Federal Archives / Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+          "citation": "Bundesarchiv, Bild 183-N0415-363 / Otto Donath (CC BY-SA 3.0 DE).",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "model_answer": "By drawing a riveted steel wall stamped \"NO ADMITTANCE BY ORDER JOE\" concealing frantic Soviet industrial and military build-up while Churchill peers underneath, Illingworth endorses Churchill’s warning that Stalin was sealing Eastern Europe off in secrecy to expand Soviet power.",
-          "context": "Published in London the morning after Churchill’s \"Sinews of Peace\" address at Fulton, Missouri on 5 March 1946.",
-          "source_context": "Because President Harry S. Truman sat on stage applauding Churchill at Fulton, Stalin viewed Churchill’s speech—celebrated here by Illingworth—as an official Anglo-American call to confront the USSR.",
+          "question": "What can a historian infer from Source C about how the “Iron Curtain” affected ordinary communities across Europe by 1949?",
+          "model_answer": "Source C shows that superpower division cut through everyday life, not just distant capitals: a wooden sign reading “BORDER US ZONE” and a uniformed border policeman separate neighbours and children standing just metres apart across a tiny village stream.",
+          "context": "Located on the boundary between Thuringia (Soviet Zone) and Bavaria (US Zone), the rural hamlet of Mödlareuth was sliced down the middle by the postwar occupation line—later fortified with fences and a concrete wall, earning it the nickname “Little Berlin”.",
+          "source_context": "While Churchill used the phrase “Iron Curtain” as a metaphor at Fulton in March 1946, photographs like Mödlareuth in July 1949 show how rapidly the boundary between Soviet- and Western-controlled Europe hardened into a policed physical border dividing neighbours.",
           "teacher_notes": {
-            "source_context": "Because President Harry S. Truman sat on stage applauding Churchill at Fulton, Stalin viewed Churchill’s speech—celebrated here by Illingworth—as an official Anglo-American call to confront the USSR. **Hinge Question:** Why did Stalin react so angrily to Churchill’s Fulton speech even though Churchill was no longer British Prime Minister?",
-            "hinge_question": "Why did Stalin react so angrily to Churchill’s Fulton speech even though Churchill was no longer British Prime Minister?"
-          },
-          "question": "How does the cartoonist in Source C portray Soviet actions behind the \"Iron Curtain\" in March 1946?"
+            "source_context": "While Churchill used the phrase “Iron Curtain” as a metaphor at Fulton in March 1946, photographs like Mödlareuth in July 1949 show how rapidly the boundary between Soviet- and Western-controlled Europe hardened into a policed physical border dividing neighbours. **Hinge Question:** Why does a tiny divided village like Mödlareuth make the Iron Curtain harder to dismiss as mere political rhetoric?",
+            "hinge_question": "Why does a tiny divided village like Mödlareuth make the Iron Curtain harder to dismiss as mere political rhetoric?"
+          }
         },
         {
           "id": "gcse_cw_l2_source_d",
@@ -3199,8 +3200,8 @@ export default {
                 "phase": "Phase 2: Mirror-Image Telegrams & Salami Tactics (15 mins)",
                 "time": "15m",
                 "label": "Teacher Exposition",
-                "activity": "Compare Kennan (Feb 1946) and Novikov (Sept 1946), examine Illingworth’s cartoon (Source C), and trace satellite takeovers to Prague 1948.",
-                "instruction": "Compare Kennan (Feb 1946) and Novikov (Sept 1946), examine Illingworth’s cartoon (Source C), and trace satellite takeovers to Prague 1948."
+                "activity": "Compare Kennan (Feb 1946) and Novikov (Sept 1946), examine the Mödlareuth divided-village border photograph (Source C), and trace satellite takeovers to Prague 1948.",
+                "instruction": "Compare Kennan (Feb 1946) and Novikov (Sept 1946), examine the Mödlareuth divided-village border photograph (Source C), and trace satellite takeovers to Prague 1948."
               },
               {
                 "phase": "Phase 3: Shared Reading & Verso Spine Stages 1–3 (17 mins)",
@@ -3275,7 +3276,7 @@ export default {
         "source_context": {
           "Source A": "Dispatched from the US Embassy in Moscow on 22 February 1946—two weeks after Stalin's Bolshoi speech—George F. Kennan's 8,000-word Long Telegram warned Washington that Soviet leaders were driven by historic Russian insecurity and Marxist hostility to seek expansion, yet remained cautious realists who would back down when met with firm resistance. Circulated widely across Truman's cabinet, Kennan's dispatch provided the intellectual blueprint for America's 1947 policy of containment. Hinge Question: Why did Kennan's claim that the Kremlin was 'sensitive to the logic of force' convince Truman to adopt firm containment without fearing immediate world war?",
           "Source B": "Sent from Washington to Foreign Minister Molotov on 27 September 1946 (heavily guided by Molotov himself), Soviet Ambassador Nikolai Novikov's telegram portrayed the United States as dominated by monopolistic capitalists using overseas military bases and atomic weapons to strive for 'world supremacy' and a future war against the USSR. Read alongside Kennan's telegram, it shows both capitals interpreting every defensive move by the other as aggressive expansionism. Hinge Question: How do the Kennan and Novikov telegrams together prove that mutual fear trapped Washington and Moscow in a classic security dilemma in 1946?",
-          "Source C": "Published in the London Daily Mail on 6 March 1946—the morning after Winston Churchill's famous 'Sinews of Peace' speech beside President Truman at Fulton, Missouri—Leslie Illingworth's cartoon depicts Churchill peering beneath a riveted steel 'Iron Curtain' guarded by armed sentries while factory chimneys smoke across Soviet-dominated Eastern Europe. Stalin denounced Churchill's speech in Pravda as reckless 'warmongering' comparable to Hitler. Hinge Question: Why did Churchill's Fulton speech carry huge international weight in March 1946 even though he was no longer British Prime Minister?",
+          "Source C": "Taken in July 1949 in the tiny hamlet of Mödlareuth, this documentary photograph shows a uniformed border guard and a wooden “BORDER US ZONE” sign dividing neighbours across a narrow village stream—turning Churchill’s 1946 Iron Curtain metaphor into daily reality. **Hinge Question:** Why did Stalin react so angrily to Churchill’s Fulton speech even though Churchill was no longer British Prime Minister?",
           "Source D": "Addressing a Joint Session of Congress on 12 March 1947—three weeks after bankrupt Britain announced it could no longer fund royalist forces in the Greek Civil War—President Truman requested $400 million for Greece and Turkey and declared it US policy to support 'free peoples' resisting subjugation by armed minorities or outside pressures. By framing local Mediterranean aid as a global struggle between two ways of life, Truman won Republican congressional support and buried US isolationism. Hinge Question: How did the March 1947 Truman Doctrine permanently transform America's peacetime role in Europe and the wider world?",
           "Source E": "Addressing Moscow voters at the Bolshoi Theatre on 9 February 1946 ahead of Supreme Soviet elections, Joseph Stalin argued that World War Two had been an inevitable product of modern monopoly capitalism, warning that future capitalist crises made conflict unavoidable and demanding crash five-year plans in Soviet heavy industry and armaments. Although intended largely to rally exhausted Soviet citizens for post-war reconstruction, policy-makers in Washington read it as a virtual declaration of ideological war. Hinge Question: Why did Washington and Moscow so consistently misread speeches aimed at domestic audiences as threats of foreign aggression?"
         }
@@ -3406,7 +3407,7 @@ export default {
             "badge": "Stage 3",
             "heading": "Soviet Satellite States",
             "date": "1945–1948",
-            "img": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+            "img": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
             "mode": "caviglioli_svg",
             "stat": "Poland, Hungary, Romania & Bulgaria",
             "html": "Using rigged votes and intimidation, Stalin turned <strong>Poland, Hungary, Romania, Bulgaria</strong>, and Czechoslovakia into obedient Communist <strong>satellite states</strong>.",

@@ -73,63 +73,62 @@ const buildCard = (title, marks, time, objective, formulaTitle, formulaContent, 
 export const sectionAGuide = `
 <div class="exam-guide-section" style="margin-bottom: 60px;">
   ${buildHeader('Section A: The Historic Environment', 'fa-map-location-dot', '#1e40af')}
-  <p style="font-size: 1.15rem; color: #475569; margin-bottom: 35px; line-height: 1.6; padding: 15px 20px; background: #f8fafc; border-radius: 8px; border-left: 4px solid #cbd5e1;"><em>This section assesses your knowledge of the historic environment of the Western Front and counts for 10% of your total GCSE.</em></p>
+  <p style="font-size: 1.15rem; color: #475569; margin-bottom: 35px; line-height: 1.6; padding: 15px 20px; background: #f8fafc; border-radius: 8px; border-left: 4px solid #cbd5e1;"><em>Aligned to Specification Issue 6 (Summer 2026+) &amp; Issue 5 Assessment Model (1 hour 20 minutes total, 52 marks, 30% of GCSE; no AO4 interpretations on Paper 1). Section A tests the Western Front (16 marks; recommended 25 mins).</em></p>
 
   ${buildCard(
     'Q1(a) & 1(b): Describe One Feature...',
     '4 Marks', '5 mins',
     'AO1 (Demonstrate knowledge and understanding of key features)',
     'The 2-Mark Triage Formula',
-    '<div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Sentence 1: State feature clearly]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Sentence 2: Add specific context]</div></div>',
+    '<div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Sentence 1: State feature clearly]</div><div style="color: #38bdf8;"><i class="fa-solid fa-arrow-right-long"></i></div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Sentence 2: Add specific detail]</div></div>',
     [
-      '<strong>The Single-Sentence List:</strong> Naming a feature without elaboration (e.g., "One feature was gas attacks"). This only secures 1 mark.',
-      '<strong>Vague Generalizations:</strong> Broad statements without precise historical vocabulary.',
-      '<strong>"Too Much Detail":</strong> Writing a whole paragraph. Examiners award the 2 marks as soon as the feature and one detail are met. Excess writing wastes precious time.'
+      '<strong>Illness vs. Fighting Injury Trap:</strong> Writing about environmental illnesses (trench foot or trench fever) on a fighting-injuries question scores <strong>0 marks</strong> (use shrapnel, rifle/machine-gun wounds, or poison gas instead).',
+      '<strong>Pre-War Staple Trap:</strong> Citing carbolic acid, standard anaesthetics, basic amputation, or whale oil as "new WWI wound techniques" scores <strong>0 marks</strong> (use debridement, Carrel-Dakin, Thomas splint, mobile X-rays, or blood storage).',
+      '<strong>Copying Sources or Compressing Sentences:</strong> Copying statements from Sources A/B scores <strong>0 marks</strong>, and squeezing feature + detail into one sentence makes it harder to award both marks — write two distinct sentences.'
     ],
     [
       '<strong>Structural Separation:</strong> Have I written exactly two distinct sentences for 1(a) and two for 1(b)?',
-      '<strong>First-Sentence Punch:</strong> Does my first sentence explicitly state one physical, technological, or administrative feature?',
-      '<strong>Precise Contextual Anchor:</strong> Does my second sentence deploy named, specific historical data?',
-      '<strong>Zero Overlap:</strong> Are my answers for 1(a) and 1(b) completely distinct?'
+      '<strong>First-Sentence Punch:</strong> Does my first sentence explicitly state one valid historical feature?',
+      '<strong>Precise Contextual Anchor:</strong> Does my second sentence deploy named, specific supporting detail?',
+      '<strong>Zero Overlap &amp; Strict Scope:</strong> Are 1(a) and 1(b) distinct, and do they match fighting vs. trench environment / WWI innovation?'
     ]
   )}
 
   ${buildCard(
     'Question 2(a): Source Utility',
-    '8 Marks', '12-15 mins',
+    '8 Marks', '14 mins',
     'AO3 (Analyse, evaluate, and use sources to make substantiated judgements)',
     'The Grade 9 Utility Structure',
-    '<div style="display: flex; flex-direction: column; gap: 12px;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">1</span> Enquiry-Focused Thesis</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">2</span> Source Paragraph (Content, Provenance, Context)</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">3</span> Explicit Utility Verdict (Do NOT compare)</div></div>',
+    '<div style="display: flex; flex-direction: column; gap: 12px;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">1</span> Enquiry-Focused Verdict for Source A (Content + Linked Context + How Provenance Affects Usefulness)</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">2</span> Enquiry-Focused Verdict for Source B (Content + Linked Context + How Provenance Affects Usefulness)</div><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px; display: flex; align-items: center;"><span style="color: #fbbf24; font-weight: bold; margin-right: 15px;">3</span> Evaluate Each Independently (Do NOT Compare Sources A &amp; B)</div></div>',
     [
-      '<strong>Generic Provenance Mnemonics:</strong> Using rote-learned checklists to make sweepingly dismissive statements (e.g., "Source A is a diary so it is biased/unreliable").',
-      '<strong>The Comparison Trap:</strong> Wasting time comparing Source A and Source B. There are zero marks available for comparing.',
-      '<strong>Simple Comprehension:</strong> Simply listing what the source "shows" or "says" without drawing historical inferences.'
+      '<strong>Dismissing Sources for Omissions or Oral Age:</strong> Never reject a source for what it leaves out, or dismiss post-war oral histories (e.g., claiming a nurse "must have forgotten") — partial or subjective sources still hold utility for specific enquiries.',
+      '<strong>Unlinked Context or Empty Assertions:</strong> Writing "this is confirmed by my own knowledge" without concrete facts caps you at Level 2, and standalone background history dumps earn no credit.',
+      '<strong>The Comparison Trap:</strong> Wasting time comparing Source A and Source B — zero marks are available for comparing.'
     ],
     [
-      '<strong>Enquiry Alignment:</strong> Does the first sentence of each paragraph state how useful that specific source is for the precise enquiry?',
-      '<strong>Double-Source Balance:</strong> Have I given equal analytical weight to both sources?',
-      '<strong>Inference from Content:</strong> Have I pulled a specific quote or visual detail and explicitly explained what it reveals?',
-      '<strong>Provenance Deconstruction:</strong> Have I evaluated why the source was created, who created it, and when?',
-      '<strong>Contextual Verification:</strong> Have I integrated independent historical knowledge?'
+      '<strong>Enquiry Alignment:</strong> Does each paragraph judge how useful that specific source is for the exact enquiry?',
+      '<strong>Level 3 Provenance Link:</strong> Have I explicitly explained <em>how</em> provenance (Nature, Origin, Purpose) affects the usefulness of the source content?',
+      '<strong>Linked Contextual Facts:</strong> Have I attached concrete historical facts directly to source details (e.g. linking July 1916 to 60,000 Somme Day 1 casualties)?',
+      '<strong>Double-Source Balance:</strong> Have I given equal analytical weight to both Source A and Source B?'
     ]
   )}
 
   ${buildCard(
     'Question 2(b): Source Follow-Up',
-    '4 Marks', '5 mins',
+    '4 Marks', '6 mins',
     'AO3 (Formulate historical questions and plan a historical enquiry)',
     'The Enquiries Connection Map',
-    '<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;"><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">1. Precise Source Detail</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">2. Broadening Question</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">3. Contemporary Source</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">4. How it Helps</div></div>',
+    '<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;"><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">1. One Specific Source Detail</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">2. Question Linked to Detail &amp; Enquiry</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">3. Matched Primary Source</div><i class="fa-solid fa-arrow-right" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem;">4. How it Helps</div></div>',
     [
-      '<strong>The "Unlinked" Chain:</strong> Proposing a follow-up question that has no logical connection to the physical quote selected in Box 1.',
-      '<strong>Anachronistic Sources:</strong> Suggesting "interviews with soldiers," "the internet," or "textbooks." You must select a primary source.',
-      '<strong>Circular Explanations:</strong> Writing "This would help answer my question because it would tell me what I want to know" in Box 4 receives 0 marks.'
+      '<strong>Rote "RAMC Medical Records" Trap:</strong> Naming generic "diaries/records" or blindly writing "RAMC medical records" where they cannot answer the question (e.g., nurses\' winter living conditions require a nurse\'s 1917 base-hospital diary, not RAMC logs) loses marks.',
+      '<strong>Broken Chain / Multiple Suggestions:</strong> Giving multiple details, questions, or sources breaks the 4-box chain; Row 2 must link explicitly to <em>both</em> Row 1 and the prompt enquiry.',
+      '<strong>Secondary or Impossible Sources:</strong> Suggesting textbooks, websites, documentaries, or post-war interviews about WWI scores <strong>0 marks</strong> — only contemporary primary sources are valid.'
     ],
     [
-      '<strong>Box 1 (Detail):</strong> Have I copied a single, direct, and highly specific quote?',
-      '<strong>Box 2 (Question):</strong> Is my question tightly focused on the detail in Box 1?',
-      '<strong>Box 3 (Source Type):</strong> Have I suggested a highly specific, contemporary primary source? (e.g. RAMC medical diaries)',
-      '<strong>Box 4 (How it Helps):</strong> Have I explained exactly what information my suggested source would contain?'
+      '<strong>Box 1 (Detail):</strong> Have I selected one single, direct quote or specific visual detail from the source?',
+      '<strong>Box 2 (Question):</strong> Does my question link explicitly to <em>both</em> my Row 1 detail and the overarching enquiry?',
+      '<strong>Box 3 (Source Type):</strong> Have I named one specific, contemporary primary source that plausibly contains that answer (e.g. a 1917 nurse\'s base-hospital diary or specific CCS admission register)?',
+      '<strong>Box 4 (How it Helps):</strong> Have I explained concretely what information that source would provide to answer Box 2?'
     ]
   )}
 </div>
@@ -138,60 +137,60 @@ export const sectionAGuide = `
 export const sectionBGuide = `
 <div class="exam-guide-section" style="margin-bottom: 60px;">
   ${buildHeader('Section B: Thematic Study (Medicine in Britain)', 'fa-book-medical', '#047857')}
-  <p style="font-size: 1.15rem; color: #475569; margin-bottom: 35px; line-height: 1.6; padding: 15px 20px; background: #f8fafc; border-radius: 8px; border-left: 4px solid #cbd5e1;"><em>This section tests your understanding of change, continuity, and causation across 800 years of British medicine.</em></p>
+  <p style="font-size: 1.15rem; color: #475569; margin-bottom: 35px; line-height: 1.6; padding: 15px 20px; background: #f8fafc; border-radius: 8px; border-left: 4px solid #cbd5e1;"><em>This section tests thematic change, continuity, and causation across c1250–present in Britain (36 marks including 4 SPaG marks on Q5/Q6 only; recommended 55 mins).</em></p>
 
   ${buildCard(
     'Question 3: Explain One Similarity or Difference...',
-    '4 Marks', '5 mins',
-    'AO2 (Analyse similarity and difference across historical periods)',
+    '4 Marks', '6 mins',
+    'AO1 & AO2 (Knowledge and analysis of similarity/difference across periods)',
     'The Symmetrical Splicing Method',
-    '<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Comparative Thesis]</div><i class="fa-solid fa-link" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Era 1: Context]</div><i class="fa-solid fa-scale-balanced" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Era 2: Matching Context]</div></div>',
+    '<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;"><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Comparative Thesis]</div><i class="fa-solid fa-link" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Era 1: Specific Example]</div><i class="fa-solid fa-scale-balanced" style="color: #38bdf8;"></i><div style="background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 6px;">[Era 2: Matching Specific Example]</div></div>',
     [
-      '<strong>The "Two-Story" Essay:</strong> Writing a block of facts about the first era, followed by a separate block about the second era without linking them is capped at 2 marks.',
-      '<strong>Concept Slippage:</strong> If the question asks about prevention, do not write about treatment.',
-      '<strong>Chronological Blunders:</strong> Placing key developments in the wrong century.'
+      '<strong>Missing Evidence from One Period:</strong> Failing to give a specific historical example from <em>both</em> time periods caps you at Level 1 (1–2 marks).',
+      '<strong>Concept Slippage &amp; Chronological Blunders:</strong> Confusing prevention, treatment, and cause (e.g. writing about penicillin when asked about prevention), or misreading 18th century (1700–1799) vs. 19th century (1800–1899).',
+      '<strong>Over-Writing on Q3:</strong> Spending 10+ minutes on a 4-mark question steals vital time from Q5/Q6.'
     ],
     [
-      '<strong>Immediate Comparison:</strong> Does my very first sentence make a direct comparison using a comparative connective?',
-      '<strong>Symmetrical Alignment:</strong> Do the details I provide for Era 2 directly match the theme of Era 1?',
-      '<strong>Single-Paragraph Splicing:</strong> Is my answer written as a single, cohesive paragraph?'
+      '<strong>Immediate Comparison:</strong> Does my opening sentence state a clear similarity or difference?',
+      '<strong>Specific Evidence from Both Eras:</strong> Have I named concrete historical details from both periods within the exact date boundaries?',
+      '<strong>Concise Single Paragraph:</strong> Have I kept it tight (5–6 mins max) without drifting outside the asked concept (cause vs. prevention vs. treatment)?'
     ]
   )}
 
   ${buildCard(
     'Question 4: Explain Why... (Causation)',
-    '12 Marks', '15-18 mins',
-    'AO2 (Analyse causation) and AO1 (Demonstrate precise knowledge)',
+    '12 Marks', '18 mins',
+    'AO1 (6m) & AO2 (6m) (Knowledge and analysis of causation — always spans >=100 years)',
     'The Three-Causal-Pillars Layout',
-    '<div style="display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px;"><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Separate Introduction</div><div style="display: flex; gap: 10px; margin: 10px 0;"><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 1<br><small>Stimulus A + Mini-Judgement</small></div><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 2<br><small>Stimulus B + Mini-Judgement</small></div><div style="flex: 1; background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(16, 185, 129, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 3<br><small>Own Knowledge + Mini-Judgement</small></div></div><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> No Separate 4th Conclusion — Finish EVERY paragraph with a mini-judgement back to the exact question!</div></div>',
+    '<div style="display: flex; flex-direction: column; gap: 8px; background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px;"><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-ban"></i> Causation Only — No Intro, No Evaluation, No Prioritisation or Weighing of Causes</div><div style="display: flex; gap: 10px; margin: 10px 0;"><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 1<br><small>Aspect 1 + Causal Link</small></div><div style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 2<br><small>Aspect 2 + Causal Link</small></div><div style="flex: 1; background: rgba(16, 185, 129, 0.2); border: 1px solid rgba(16, 185, 129, 0.4); text-align: center; padding: 10px; border-radius: 6px;">Para 3<br><small>Aspect 3 (Own Knowledge) + Causal Link</small></div></div><div style="color: #94a3b8; font-style: italic;"><i class="fa-solid fa-circle-info"></i> Stimulus bullets are optional, and the old Level 2 stimulus cap is abolished — but covering fewer than 3 aspects caps your mark at Max 8/12 (no Level 4).</div></div>',
     [
-      '<strong>The Stimulus Cap:</strong> Failing to introduce an independent third factor from your own knowledge caps your mark at 8/12.',
-      '<strong>The Narrative Biography Trap:</strong> Writing a chronological story instead of explaining <em>why</em> their work led to rapid progress.',
-      '<strong>Ending on a Bare Fact:</strong> Stopping a paragraph after a date or detail without a closing mini-judgement showing how/why it answers the exact question.'
+      '<strong>Fewer Than 3 Aspects Cap (Max 8/12):</strong> Addressing fewer than three distinct aspects of content bars access to Level 4 (capped at 8/12). Note: stimulus points are optional and there is no Level 2 cap.',
+      '<strong>Wasting Time Evaluating or Ranking Causes:</strong> Q4 tests <em>causation only</em> — Pearson awards zero marks for weighing which cause was "most important" or writing an evaluative conclusion.',
+      '<strong>Narrative or Topic Drift:</strong> Describing a discovery without explaining <em>why</em> it caused change/continuity stalls at Level 2; drifting off the exact conceptual focus (e.g. treatment vs. prevention) caps at Level 3.'
     ],
     [
-      '<strong>The Rule of Three:</strong> Have I structured my answer into exactly three separate paragraphs (with no separate 4th conclusion)?',
-      '<strong>Causal Topic Openers:</strong> Does the first sentence of each paragraph state a clear, analytical cause?',
-      '<strong>End-of-Paragraph Mini-Judgement:</strong> Does EVERY paragraph finish with a clincher mini-judgement tying the evidence directly back to the exact question asked?'
+      '<strong>Three Distinct Aspects:</strong> Have I analysed three distinct causal aspects across three focused paragraphs (with no separate evaluative conclusion)?',
+      '<strong>Causal Topic Openers:</strong> Does every paragraph open with a clear reason answering <em>why</em> change or continuity occurred?',
+      '<strong>Explicit Causal Link Back:</strong> Does EVERY paragraph finish with a sharp causal link tying the evidence directly back to the exact conceptual focus and date range?'
     ]
   )}
 
   ${buildCard(
-    'Question 5 & 6: Evaluative Essay',
-    '16+4 Marks', '25-30 mins',
-    'AO2 (Evaluate significance/change) and AO1 (Wide-ranging knowledge)',
-    'The Grade 9 Judgment Arc',
-    '<div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 8px; flex-wrap: wrap; gap: 15px;"><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">1</div><br>Intro<br><small style="color:#94a3b8">(Thesis & Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">2</div><br>FOR<br><small style="color:#94a3b8">(Given Factor)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #10b981; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">3</div><br>AGAINST<br><small style="color:#94a3b8">(Own Knowledge)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #8b5cf6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">4</div><br>Conclusion<br><small style="color:#94a3b8">(Apply Criteria)</small></div></div>',
+    'Question 5 or 6: Evaluative Judgement Essay',
+    '16+4 Marks', '30 mins',
+    'AO1 (6m), AO2 (10m) & +4 SPaG (Spans either a complete period or >=200 years)',
+    'The Grade 9 Criteria-Driven Arc (3 Aspects + Verdict)',
+    '<div style="display: flex; justify-content: space-between; align-items: center; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 8px; flex-wrap: wrap; gap: 15px;"><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">1</div><br>Intro<br><small style="color:#94a3b8">(Line of Argument + Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #3b82f6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">2</div><br>Aspect 1 (FOR)<br><small style="color:#94a3b8">(Apply Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #10b981; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">3</div><br>Aspect 2 (AGAINST)<br><small style="color:#94a3b8">(Apply Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #10b981; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">4</div><br>Aspect 3 (AGAINST/SYNTHESIS)<br><small style="color:#94a3b8">(Apply Criteria)</small></div><i class="fa-solid fa-chevron-right" style="color: #475569;"></i><div style="text-align: center;"><div style="background: #8b5cf6; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; justify-content: center; align-items: center; margin-bottom: 8px; font-weight: bold;">5</div><br>Conclusion<br><small style="color:#94a3b8">(Substantiated Verdict)</small></div></div>',
     [
-      '<strong>The One-Sided Argument:</strong> Failing to analyse alternative factors traps your essay at Level 2 (8 marks).',
-      '<strong>"Fencing" Conclusions:</strong> Reaching a conclusion that simply states both sides were equally important.',
-      '<strong>Concept Slippage:</strong> Treating "care" and "treatment" as identical.'
+      '<strong>Fewer Than 3 Aspects Cap (Max 11/16):</strong> Addressing fewer than three distinct aspects of content bars access to Level 4 (max 11/16). Note: stimulus bullets are optional (skip an unfamiliar bullet and use 3 strong aspects of your own); no Level 2 cap.',
+      '<strong>"Somewhat True" Conclusions Without Criteria:</strong> Asserting a verdict only in the conclusion without explicit criteria stalls at Level 2/3 — criteria must be woven continuously across every paragraph.',
+      '<strong>Concept Slippage &amp; British Scope:</strong> Treating "care" and "treatment" or "prevention" and "treatment" as identical, or using overseas examples not tied to Britain.'
     ],
     [
-      '<strong>Explicit Evaluation Criteria:</strong> Have I defined the historical criteria I will use to measure the statement?',
-      '<strong>The Argument AGAINST:</strong> Have I evaluated alternative factors using my own knowledge?',
-      '<strong>Substantiated Verdict:</strong> Have I explicitly applied the criteria established in my intro to justify which factor was most significant?',
-      '<strong>SPaG:</strong> Have I capitalised proper nouns and correctly spelled specialist terms?'
+      '<strong>Three Distinct Aspects:</strong> Have I analysed three distinct aspects across the full date range (either a complete period or 200+ years)?',
+      '<strong>Continuous Criteria-Based Judgement:</strong> Have I applied explicit criteria (e.g. <em>longer-lasting impact</em>, <em>scale of people affected</em>, <em>catalyst for further change</em>) inside every paragraph, not just intro/conclusion?',
+      '<strong>British Scope &amp; Exact Concept:</strong> Is every example anchored to Britain and the exact strand asked (cause vs. prevention vs. treatment vs. care)?',
+      '<strong>+4 SPaG (Q5/Q6 Only):</strong> Have I used capitals, accurate apostrophes, formal grammar (never "would of"), and precise specialist terminology?'
     ]
   )}
 </div>

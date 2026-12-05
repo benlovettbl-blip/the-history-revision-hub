@@ -19,7 +19,7 @@ export const EDEXCEL_MEDICINE_CORNERS = {
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "GALENIC DOGMA",
-        title: "Unquestioned Reverence for Galen and Hippocrates",
+        title: "Unquestioned Reverence for Claudius Galen",
         detail: "Physicians treated Galen's ancient texts as infallible truth, believing any discrepancy between a dead body and Galen was an error in the body, not the book.",
         starter: "&ldquo;Our corner was decisive because medical education prioritised reciting ancient Greek books over empirical observation of real human bodies...&rdquo;"
       },
@@ -437,9 +437,9 @@ export const EDEXCEL_MEDICINE_CORNERS = {
       {
         corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
         label: "HERBAL COMPASSION",
-        title: "Mary Seacole & British Hotel Frontline Care",
-        detail: "Mary Seacole funded her own voyage to Crimea, opening the British Hotel to nurse wounded soldiers on the battlefield with Creole herbal remedies and warm compassion.",
-        starter: "&ldquo;Our corner was decisive because Seacole provided immediate frontline herbal care and compassionate trauma relief where army doctors failed...&rdquo;"
+        title: "Nightingale’s St Thomas’ School & British Nursing",
+        detail: "Using the £44,000 Nightingale Fund in 1860, Florence Nightingale established the St Thomas’ Training School in London, turning British nursing into a skilled, respected medical profession.",
+        starter: "&ldquo;Our corner was decisive because Nightingale’s 1860 St Thomas’ School replaced untrained carers with disciplined matrons who reformed wards across Britain...&rdquo;"
       }
     ]
   },
@@ -584,10 +584,10 @@ export const EDEXCEL_MEDICINE_CORNERS = {
     corners: [
       {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
-        label: "BEVERIDGE REPORT (1942)",
+        label: "WARTIME EMERGENCY MEDICAL SERVICE",
         title: "Slaying the Five Giants (Want, Disease, Ignorance)",
-        detail: "William Beveridge's bestselling wartime report proposed a comprehensive cradle-to-grave welfare system, capturing the national imagination during WW2.",
-        starter: "&ldquo;Our corner was decisive because the Beveridge Report established universal social consensus that peacetime Britain must conquer disease...&rdquo;"
+        detail: "Britain’s 1911 National Insurance Act left women and children without free care until WWII’s Emergency Medical Service unified 2,600 hospitals free of charge.",
+        starter: "&ldquo;Our corner was decisive because the wartime Emergency Medical Service proved a tax-funded hospital service worked across Britain...&rdquo;"
       },
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
@@ -695,7 +695,7 @@ export const EDEXCEL_MEDICINE_CORNERS = {
       {
         corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
         label: "CHALK TUNNELS & MINES",
-        title: "Underground Warfare at Arras & Hill 60",
+        title: "Ypres Liquid Mud & Arras Chalk Shelters",
         detail: "Massive chalk quarries at Arras housed 25,000 men and underground hospitals, but damp conditions and explosive mine fumes created toxic subterranean hazards.",
         starter: "&ldquo;Our corner was decisive because damp underground tunnels concentrated disease, carbon monoxide fumes, and blast shockwaves...&rdquo;"
       },
@@ -722,7 +722,7 @@ export const EDEXCEL_MEDICINE_CORNERS = {
         corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
         label: "TRENCH FOOT",
         title: "Cold Water Gangrene & Constriction (20,000 in 1914)",
-        detail: "Standing in freezing water for days constricted capillary blood flow, leading to numbness, rot, and amputation before whale oil and duckboard protocols were enforced.",
+        detail: "Standing in freezing water for days constricted capillary blood flow, leading to numbness, rot, and amputation before daily whale-oil rubs and spare dry socks were enforced.",
         starter: "&ldquo;Our corner was decisive because trench foot disabled tens of thousands of frontline troops and caused permanent gangrenous amputations...&rdquo;"
       },
       {

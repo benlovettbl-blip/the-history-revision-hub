@@ -493,18 +493,18 @@ const PAPER_BLUEPRINTS = {
     duration: '1h 20m',
     marks: '52 Marks (incl. +4 SPaG · 30% of GCSE)',
     sittingAlert:
-      'Two Sections in One Booklet: Spend 25 mins on Section A (Western Front Sources, 16m) and 55 mins on Section B (Thematic Medicine, 36m).',
+      'Issue 6 (Summer 2026+) · Two Sections in One Booklet: Spend 25 mins on Section A (Western Front Sources, 16m) and 55 mins on Section B (Thematic Medicine, 36m incl. +4 SPaG on Q5/Q6 only). No AO4 on Paper 1.',
     pairedUnitId: null,
     pairedLabel: '',
     choiceAlert:
-      'Q5 OR Q6 Choice + SPaG: Answer EITHER Q5 OR Q6 (never both!) — worth 16m + 4 SPaG = 20 marks!',
+      'Q5 OR Q6 Choice + SPaG: Answer EITHER Q5 OR Q6 (never both!) — worth 16m + 4 SPaG = 20 marks (4 SPaG marks assessed on Q5/Q6 only)!',
     slots: [
       {
         id: 'med_q1',
         qNum: 'Q1(a)&(b)',
         marksLabel: '4m (2+2m) · 5m',
         stem: 'Describe one feature of… (Western Front)',
-        formula: '2 sentences per feature: identify feature + specific Western Front detail.',
+        formula: '2 distinct sentences per part: identify valid feature [1m] + specific Western Front detail [1m]. Keep fighting injuries vs. trench illnesses & pre-war staples separate; never copy Sources A/B.',
         families: ['features'],
       },
       {
@@ -512,7 +512,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q2(a)',
         marksLabel: '8m · 14m',
         stem: 'How useful are Sources A & B for an enquiry…?',
-        formula: 'Judge BOTH sources on Content + Provenance + Own Western Front knowledge.',
+        formula: 'Judge BOTH sources separately (do NOT compare) on Content + linked Western Front knowledge + how Provenance (NOP) affects usefulness. Never dismiss sources for omissions.',
         families: ['utility'],
       },
       {
@@ -520,7 +520,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q2(b)',
         marksLabel: '4m · 6m',
         stem: 'How could you follow up Source A/B…?',
-        formula: 'Quote detail → focused question → specific WW1 record (e.g. RAMC diary) → how it helps.',
+        formula: '1 quoted detail → 1 question linked to detail & enquiry → 1 specific matched WW1 primary record (avoid rote RAMC records where unsuitable) → how it helps.',
         families: ['followup'],
       },
       {
@@ -528,7 +528,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q3',
         marksLabel: '4m · 6m',
         stem: 'Explain one way X was similar/different…',
-        formula: 'Identify clear similarity/difference + specific detail from BOTH named eras.',
+        formula: 'Identify clear similarity/difference + specific historical detail from BOTH named eras.',
         families: ['comparison'],
       },
       {
@@ -536,7 +536,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q4',
         marksLabel: '12m · 18m',
         stem: 'Explain why…',
-        formula: '3 thematic PEEL paragraphs (2 stimulus + 1 own factor; max 8/12 without). No 4th conclusion — finish EVERY paragraph with a mini-judgement back to the exact question.',
+        formula: 'Causation only (zero evaluation/prioritisation marks; spans >=100 yrs). 3 thematic PEEL paragraphs covering 3 distinct aspects (max 8/12 if <3; no Level 2 cap) — link every paragraph explicitly back to causation.',
         families: ['causation'],
       },
       {
@@ -544,7 +544,7 @@ const PAPER_BLUEPRINTS = {
         qNum: 'Q5 OR Q6',
         marksLabel: '16m + 4 SPaG · 30m',
         stem: '‘Statement.’ How far do you agree?',
-        formula: 'Pick Q5 OR Q6! Weigh named factor vs 2 alternatives (each body paragraph ending with a mini-judgement) + criteria verdict + SPaG.',
+        formula: 'Pick Q5 OR Q6 (complete period or >=200 yrs)! Cover 3 distinct aspects (max 11/16 if <3; no Level 2 cap), weaving justified criteria (longevity, scale, catalyst) throughout + sustained verdict + 4 SPaG.',
         families: ['verdict'],
       },
     ],

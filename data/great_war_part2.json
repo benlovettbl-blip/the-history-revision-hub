@@ -641,16 +641,6 @@
         },
         {
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=IrabKK9Bhds",
-          "title": "They Shall Not Grow Old (2018, Peter Jackson) | Colorised Archival Documentary",
-          "duration": "2 mins 24 secs",
-          "pathway": "Documentary",
-          "teacher_guidance": "Peter Jackson’s landmark restoration of Imperial War Museums archival film. Shows teenage recruits undergoing basic training, laughing on troopships, and confronting the horrors of the Western Front. Recommended Watch Window: 00:00–02:24 • Lesson Phase: In-Depth Documentary Investigation & Volunteer Psychology. Tone Alert: Deeply moving primary archival restoration.",
-          "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> What lies about age did underage British teenagers routinely tell recruiting sergeants to enlist in 1914?</li><li><strong>[01:15] Explain:</strong> Explain how peer pressure, white feathers, and the desire to \"not miss the big adventure\" before Christmas compelled over 750,000 men to volunteer in the war's first two months.</li><li><strong>[02:00] Challenge:</strong> Evaluate why the destruction of the Pals Battalions on the first day of the Somme (1 July 1916) permanently traumatised communities across northern England.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Underage boys claimed to be 19 years old (the legal minimum for overseas service), often encouraged by recruiters earning bonuses.</li><li><strong>Explain:</strong> The intense moral pressure of posters (\"What did YOU do in the Great War, Daddy?\"), women handing white feathers to men in civilian clothes, and the universal belief that the war would be short and victorious convinced young men that enlisting was the ultimate mark of manhood and civic duty.</li><li><strong>Challenge:</strong> Because men from the same factory, cricket club, or church enrolled together in Pals Battalions, when units charged machine guns at Serre and Thiepval on 1 July 1916, hundreds of neighbours and brothers died side by side in minutes. Entire towns were plunged into immediate communal mourning, destroying local civic identity and ending voluntary recruitment forever.</li></ol>"
-        },
-        {
-          "type": "youtube",
           "id": "jIW8DxwNmZ0",
           "url": "https://www.youtube.com/watch?v=jIW8DxwNmZ0",
           "title": "War Game (2002, Dir. Dave Unwin) | Full Animated Film (Michael Foreman)",
@@ -659,16 +649,6 @@
           "teacher_guidance": "Poignant animated adaptation of Michael Foreman’s classic book following four Suffolk village football teammates (Will, Lacey, Billy, and Freddie) who enlist together as Pals in 1914 believing war will be a brief adventure, experience the Christmas Truce in No Man’s Land, and go over the top together. Recommended Watch Window: 02:30–08:30 (Enlistment Fair) & 15:30–27:00 (Christmas Truce to Dawn Assault) • Tone Alert: Deeply moving conclusion depicting Pals Battalion losses.",
           "viewing_task": "<ol><li><strong>[03:30] Recall:</strong> Why do Will and his village football teammates decide to enlist together at the local recruiting fair in 1914?</li><li><strong>[16:00] Explain:</strong> What happens in No Man’s Land on Christmas Day 1914, and why did senior officers try to prevent fraternisation afterwards?</li><li><strong>[24:30] Class Discussion:</strong> How does <em>War Game</em> illustrate both the powerful recruitment appeal of Pals Battalions in 1914 and the devastating community tragedy when a single Pals unit attacked together?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Swept up by patriotic speeches, brass bands, peer camaraderie, and the widespread belief that the war would be an exciting adventure \"over by Christmas\".</li><li><strong>Explain:</strong> British and German soldiers climbed out of their trenches during an unofficial Christmas Truce to exchange greetings and play football; commanders feared fraternisation would undermine soldiers’ willingness to fight and kill the enemy.</li><li><strong>Class Discussion:</strong> Serving alongside childhood friends, teammates, and neighbours boosted enlistment and morale during training, but meant that a single morning’s machine-gun fire could wipe out an entire village or town’s generation of young men at once.</li></ol>"
-        },
-        {
-          "type": "era",
-          "url": "https://era.org.uk/streaming-service-resource/they-shall-not-grow-old-2018/",
-          "title": "BBC Two / ERA: They Shall Not Grow Old (2018, Dir. Peter Jackson) – Full Film",
-          "duration": "1 hour 35 mins 5 secs",
-          "pathway": "Archival Documentary",
-          "teacher_guidance": "Peter Jackson’s landmark BBC/IWM documentary restoring century-old Imperial War Museums film footage alongside authentic BBC oral-history interviews with British veterans. Recommended Watch Window: 00:00–16:30 (1914 Rush to Enlist, underage volunteers, and army training) & 24:00–31:00 (Arrival in the trenches) • Tone Alert: Contains graphic restored battlefield imagery in later reels (55:00+); preview clips before showing.",
-          "viewing_task": "<ol><li><strong>[03:00] Recall:</strong> How did recruiting sergeants react when underage 15- and 16-year-old boys lied about their age to join the army in 1914?</li><li><strong>[09:30] Explain:</strong> According to the veterans’ own voices, how did army drill, regular hot meals, and comradeship transform civilian recruits during training?</li><li><strong>[25:00] Class Discussion:</strong> Why does hearing unscripted oral testimonies from ordinary soldiers challenge simplistic myths that all 1914 volunteers were merely gullible victims of propaganda?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Recruiting officers frequently turned a blind eye, telling underage boys to \"walk outside, have another birthday, and come back in as 19\".</li><li><strong>Explain:</strong> Basic training forged intense mutual loyalty among pals from similar towns and trades while building physical fitness before deployment overseas.</li><li><strong>Class Discussion:</strong> Veterans recall a complex mix of civic duty, adventure, steady pay, and pride alongside the later shock of industrial warfare—showing soldiers as active human beings rather than passive stereotypes.</li></ol>"
         }
       ],
       "narrative_blocks": [

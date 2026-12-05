@@ -58,7 +58,7 @@
         {
           "id": "b1",
           "label": "1. A Dying Peacemaker",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 50,
           "text": "Crimea, February 1945. Seated at the centre in a heavy black cape, President Franklin Roosevelt smiles warmly, hiding fatal heart failure just two months before his death."
@@ -180,7 +180,7 @@
         {
           "id": "b1",
           "label": "1. The Presidential Whistle-Stop",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 76,
           "text": "March 1946. Notice the Baltimore and Ohio presidential seal on the rear railcar carrying Harry Truman and Winston Churchill westward to Fulton, Missouri."
@@ -196,7 +196,7 @@
         {
           "id": "b3",
           "label": "3. Truman’s Quiet Endorsement",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 42,
           "text": "Beside him, President Truman waves his pale fedora. By sharing the platform at Fulton, Truman quietly endorsed Churchill’s stark warning of a Soviet Iron Curtain."
@@ -211,37 +211,37 @@
         "gcse_cw_l2_source_c"
       ],
       "matchImageSubstrings": [
-        "illingworth_iron_curtain_1946.jpg"
+        "moedlareuth_iron_curtain_border_1949.jpg"
       ],
-      "title": "Leslie Illingworth, ‘…A Peep Under the Iron Curtain’, Daily Mail (6 March 1946)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON DAILY MAIL, 6 MARCH 1946",
-      "image": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
-      "credit": "Leslie Gilbert Illingworth, ‘...A peep under the Iron Curtain’, Daily Mail (6 March 1946) • British Cartoon Archive, University of Kent, BCA IL0235 (Public Domain)",
-      "styleSuffix": "speaking with forensic clarity, decoding political cartoon symbolism for students",
+      "title": "Divided Village on the Inner-German Border, Mödlareuth (July 1949)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MÖDLAREUTH, JULY 1949",
+      "image": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+      "credit": "Otto Donath, Mödlareuth Zonal Border (July 1949) • Bundesarchiv, Bild 183-N0415-363 (CC BY-SA 3.0 DE)",
+      "styleSuffix": "speaking with quiet documentary gravity, examining human impact on a divided village",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Peeping Under the Steel",
-          "scale": 2.1,
-          "originX": 62,
-          "originY": 77,
-          "text": "Published in the Daily Mail the day after Fulton, Leslie Illingworth’s cartoon shows cigar-smoking Winston Churchill crouching to lift a riveted steel wall slicing across Europe."
+          "label": "1. The Wooden Border Sign",
+          "scale": 2,
+          "originX": 76,
+          "originY": 38,
+          "text": "July 1949, inside the rural German hamlet of Mödlareuth. A stark white wooden signpost proclaims, Border US Zone, in bold English and German lettering."
         },
         {
           "id": "b2",
-          "label": "2. By Order Joe",
-          "scale": 2.05,
-          "originX": 64,
-          "originY": 40,
-          "text": "Stamped across the iron plates stands a blunt warning: No Admittance, By Order Joe. The British press blamed Stalin personally for sealing Eastern Europe behind censorship."
+          "label": "2. Watching Across the Brook",
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 50,
+          "text": "Pan left to the opposite grassy bank. Barefoot village children cluster beside a uniformed East German border policeman, staring over a stream barely two metres wide."
         },
         {
           "id": "b3",
-          "label": "3. Factories Behind the Barrier",
-          "scale": 2.2,
-          "originX": 78,
-          "originY": 12,
-          "text": "Yet glance along the top edge. Beneath the hammer-and-sickle flag, smokestacks, cranes, and warplanes suggest rapid Soviet industrial build-up hidden from Western eyes."
+          "label": "3. Neighbours Divided",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 52,
+          "text": "Standing alone on the American side is a single neighbour unable to cross. Within three years of Fulton, Churchill’s Iron Curtain sliced straight through ordinary daily life."
         }
       ]
     },
@@ -400,7 +400,7 @@
         {
           "id": "b3",
           "label": "3. Testing Khrushchev’s Thaw",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 24,
           "text": "Eight months earlier, Nikita Khrushchev’s Secret Speech had criticised Stalin’s tyranny. Now Budapest tested just how far Moscow would allow a Warsaw Pact ally to go."
@@ -432,7 +432,7 @@
         {
           "id": "b2",
           "label": "2. Civilian Suit, Reformist Vision",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 68,
           "text": "Wearing an ordinary lounge suit and striped tie, Nagy remained a lifelong Communist yet promised multi-party elections, press freedom, and release for political prisoners."
@@ -596,7 +596,7 @@
         {
           "id": "b2",
           "label": "2. White-Star Patton Tanks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 50,
           "text": "Beside the sandbagged US Army Checkpoint hut, heavy American M48 Patton tanks wait with engines idling and live shells loaded."
@@ -920,7 +920,7 @@
         {
           "id": "b2",
           "label": "2. Heavy Calibre on a City Street",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 56,
           "text": "His hands grip a heavy-calibre machine gun aimed past a pedestrian traffic light, deployed not against NATO armies, but against fellow Warsaw Pact citizens."
@@ -1156,7 +1156,7 @@
         {
           "id": "b1",
           "label": "1. Envoys Beneath Washington’s Portrait",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 42,
           "text": "February 1983. Beneath George Washington’s gilt-framed portrait, President Ronald Reagan listens intently through an interpreter to six Afghan resistance delegates."
@@ -1278,7 +1278,7 @@
         {
           "id": "b1",
           "label": "1. A Generational Soviet Shift",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 19,
           "originY": 50,
           "text": "Seated on the left with his red lapel pin, fifty-five-year-old Mikhail Gorbachev brought Glasnost openness and Perestroika economic restructuring to an overstretched superpower."
@@ -1286,7 +1286,7 @@
         {
           "id": "b2",
           "label": "2. Chemistry Across the Pennant",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 80,
           "originY": 48,
           "text": "Opposite Reykjavik’s blue-and-white civic pennant sits Ronald Reagan, who three years earlier called the USSR an Evil Empire yet now engaged Gorbachev with warmth."
@@ -1360,7 +1360,7 @@
         {
           "id": "b1",
           "label": "1. Lifting Out the Concrete",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 46,
           "text": "Brandenburg Gate, night of 21 December 1989. Under bright floodlights, a heavy crane hoists a solid concrete slab clean out of the Berlin Wall."
@@ -1458,7 +1458,7 @@
         {
           "id": "b3",
           "label": "3. Fifteen Republics Apart",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 65,
           "originY": 19,
           "text": "Finally scan the vast crimson expanse of the Soviet Union itself. After a failed hardline coup in August 1991, Gorbachev resigned on Christmas Day, ending the USSR."

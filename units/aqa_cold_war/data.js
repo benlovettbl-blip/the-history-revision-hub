@@ -2166,24 +2166,24 @@ export default {
         {
           "id": "aqa_cold_war_l2_source_a",
           "letter": "A",
-          "title": "Leslie Illingworth Cartoon: \"...A Peep Under the Iron Curtain\" (6 March 1946)",
+          "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
           "type": "image",
-          "provenance": "Political cartoon by Leslie Illingworth published in the British Daily Mail newspaper on 6 March 1946, one day after Churchill’s Fulton speech.",
-          "citation": "Political cartoon by Leslie Illingworth published in the British Daily Mail newspaper on 6 March 1946, one day after Churchill’s Fulton speech.",
+          "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+          "citation": "Bundesarchiv, Bild 183-N0415-363 / Otto Donath (July 1949, CC BY-SA 3.0 DE).",
           "question_badge": "AQA Visual Source Analysis",
           "question_type": "AQA Visual Source Analysis",
-          "question": "Source A supports Churchill’s warning about Soviet secrecy in Eastern Europe. How do you know?",
-          "model_answer": "Source A depicts Europe cut in two by a massive riveted wall stamped \"NO ADMITTANCE BY ORDER JOE\" with a Red Flag flying over hidden factories behind it, while Churchill kneels to peer underneath, visually backing Churchill’s claim that Stalin sealed Eastern Europe from Western sight.",
-          "context": "Published in Britain’s bestselling Daily Mail the morning after Fulton, the cartoon helped turn Churchill’s phrase \"Iron Curtain\" into everyday Cold War language.",
-          "source_context": "Published in Britain’s bestselling Daily Mail the morning after Fulton, the cartoon helped turn Churchill’s phrase \"Iron Curtain\" into everyday Cold War language.",
+          "question": "Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know?",
+          "model_answer": "Source A shows a stark wooden signpost reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” planted beside a narrow village brook, while local children and a uniformed East German border policeman stand facing a lone resident metres away on the opposite bank—proving rival occupation zones severed ordinary communities.",
+          "context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
+          "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village.",
           "teacher_notes": {
-            "source_context": "Published in Britain’s bestselling Daily Mail the morning after Fulton, the cartoon helped turn Churchill’s phrase \"Iron Curtain\" into everyday Cold War language. **Class Discussion:** Why did Illingworth draw tiny armed sentries along the top of the wall and a puzzled European figure with binoculars on the left?",
-            "class_discussion": "Why did Illingworth draw tiny armed sentries along the top of the wall and a puzzled European figure with binoculars on the left?"
+            "source_context": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village. **Class Discussion:** What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?",
+            "class_discussion": "What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?"
           },
-          "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-          "src": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-          "image_alt": "1946 Daily Mail cartoon showing Winston Churchill crouching on a map of Europe to lift the edge of a huge iron wall labelled No Admittance By Order Joe",
-          "caption": "Leslie Illingworth, \"...A peep under the Iron Curtain\" (Daily Mail, 6 March 1946) (Public Domain)."
+          "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "src": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+          "image_alt": "July 1949 photograph of Mödlareuth showing a wooden sign reading BORDER US ZONE beside a small stream separating barefoot children and a border guard from a neighbour on the opposite bank",
+          "caption": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
         },
         {
           "id": "aqa_cold_war_l2_source_b",
@@ -2730,25 +2730,25 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
             "provenance_pill": "★ High-Yield Forecast",
-            "question": "Q1. Source A supports Winston Churchill’s view of Soviet control in Eastern Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+            "question": "Q1. Source A supports Winston Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
             "prompt": "Pick 1–2 concrete visual or written details from Source A and connect them directly to accurate Cold War knowledge.",
-            "examiner_tip": "Aim for ~85–115 words in 5 minutes—never just describe the cartoon or extract without explaining its historical meaning!",
+            "examiner_tip": "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining its historical meaning!",
             "source_stimuli": [
               {
                 "label": "Source A",
-                "title": "Leslie Illingworth Cartoon: \"...A Peep Under the Iron Curtain\" (6 March 1946)",
-                "provenance": "Political cartoon by Leslie Illingworth published in the British Daily Mail newspaper on 6 March 1946, one day after Churchill’s Fulton speech.",
+                "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+                "provenance": "Documentary photograph taken by Otto Donath in Mödlareuth on the Soviet–US zonal border, July 1949 (Bundesarchiv, Bild 183-N0415-363, CC BY-SA 3.0 DE).",
                 "type": "image",
-                "image": "/images/aqa_cold_war/l02_s1_illingworth_iron_curtain_1946.jpg",
-                "caption": "Leslie Illingworth, \"...A peep under the Iron Curtain\" (Daily Mail, 6 March 1946) (Public Domain).",
+                "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+                "caption": "The divided village of Mödlareuth (“Little Berlin”), July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
                 "quote": null
               }
             ],
             "tips": [
               "Combine 1–2 concrete visual or written details directly from the source with precise contextual knowledge (or provenance).",
-              "Aim for ~85–115 words in 5 minutes—never just describe the cartoon without explaining what it means historically!"
+              "Aim for ~85–115 words in 5 minutes—never just describe the photograph without explaining what it means historically!"
             ],
-            "model": "<p>Source A strongly backs Churchill’s warning by turning his famous metaphor into a stark visual barrier. Cartoonist Leslie Illingworth depicts a towering steel wall stamped \"NO ADMITTANCE BY ORDER JOE\" slicing straight across Europe, with a Soviet hammer-and-sickle flag and hidden smoking factories behind it while Churchill crouches to peer underneath. Published in the <em>Daily Mail</em> on 6 March 1946—one day after Churchill’s Fulton speech—the cartoon reflects British alarm that Soviet armies were rigging elections and silencing non-communist rivals across Poland, Romania, and Bulgaria, sealing Eastern Europe off from Western democracies just as Churchill warned.</p>",
+            "model": "<p>Source A backs Churchill’s warning by showing the Iron Curtain hardening into a physical barrier inside an ordinary German community. The July 1949 photograph shows a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” planted beside a narrow village stream in Mödlareuth, while barefoot children and a uniformed border policeman watch a lone resident standing metres away on the opposite bank. From contextual knowledge, following Churchill’s March 1946 Fulton speech, Stalin rigged elections using salami tactics across Poland, Hungary, Romania, and Bulgaria and backed the 1948 Prague coup—splitting Europe into rival Soviet and Western blocs from the Baltic to the Adriatic.</p>",
             "scaffolding": {
               "acronym": "Detail + Knowledge • 1–2 Source Clues + Contextual Proof • 5 mins",
               "button_label": "Starters & Connectives",
@@ -2779,14 +2779,14 @@ export default {
                 "title": "1–2/4 Basic Detail",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 (Simple Content Observation)",
-                "text": "<p>Source A shows Churchill looking under an iron wall with \"NO ADMITTANCE BY ORDER JOE\" written on it. This shows Russia was hiding things in Europe.</p>",
+                "text": "<p>Source A shows a wooden sign reading “BORDER US ZONE” beside a small stream with a policeman watching people on the other side. This shows Europe was split into different zones.</p>",
                 "verdict": "Level 1 (2/4) — Identifies a simple detail from the source without developed contextual knowledge."
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "score": "3 / 4 Marks",
                 "level": "Level 2 (Developed Analysis)",
-                "text": "<p>Source A supports Churchill’s view because the cartoon draws a giant wall stamped \"NO ADMITTANCE BY ORDER JOE\" across Europe while Churchill peeks underneath. From contextual knowledge, Churchill made his March 1946 Fulton speech warning that Stalin was sealing Eastern Europe behind communist police states.</p>",
+                "text": "<p>Source A supports Churchill’s warning because it shows a border sign (“BORDER US ZONE”) and a uniformed guard separating villagers across a tiny stream in Mödlareuth in July 1949. From contextual knowledge, Churchill warned in March 1946 that an Iron Curtain was falling as Stalin installed communist police states across Eastern Europe.</p>",
                 "verdict": "Level 2 (3/4) — Connects specific source clues cleanly to relevant Cold War knowledge."
               },
               "tier_4m": {
@@ -2794,11 +2794,11 @@ export default {
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (AQA 4/4 Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Source A strongly backs Churchill’s warning by turning his famous metaphor into a stark visual barrier. Cartoonist Leslie Illingworth depicts a towering steel wall stamped \"NO ADMITTANCE BY ORDER JOE\" slicing straight across Europe, with a Soviet hammer-and-sickle flag and hidden smoking factories behind it while Churchill crouches to peer underneath. Published in the <em>Daily Mail</em> on 6 March 1946—one day after Churchill’s Fulton speech—the cartoon reflects British alarm that Soviet armies were rigging elections and silencing non-communist rivals across Poland, Romania, and Bulgaria, sealing Eastern Europe off from Western democracies just as Churchill warned.</p>",
+                "text": "<p>Source A backs Churchill’s warning by showing the Iron Curtain hardening into a physical barrier inside an ordinary German community. The July 1949 photograph shows a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” planted beside a narrow village stream in Mödlareuth, while barefoot children and a uniformed border policeman watch a lone resident standing metres away on the opposite bank. From contextual knowledge, following Churchill’s March 1946 Fulton speech, Stalin rigged elections using salami tactics across Poland, Hungary, Romania, and Bulgaria and backed the 1948 Prague coup—splitting Europe into rival Soviet and Western blocs from the Baltic to the Adriatic.</p>",
                 "verdict": "Level 2 Top (4/4) — Concise, crisp integration of source specifics (85–115w) and precise contextual proof."
               }
             },
-            "model_answer": "<p>Source A strongly backs Churchill’s warning by turning his famous metaphor into a stark visual barrier. Cartoonist Leslie Illingworth depicts a towering steel wall stamped \"NO ADMITTANCE BY ORDER JOE\" slicing straight across Europe, with a Soviet hammer-and-sickle flag and hidden smoking factories behind it while Churchill crouches to peer underneath. Published in the <em>Daily Mail</em> on 6 March 1946—one day after Churchill’s Fulton speech—the cartoon reflects British alarm that Soviet armies were rigging elections and silencing non-communist rivals across Poland, Romania, and Bulgaria, sealing Eastern Europe off from Western democracies just as Churchill warned.</p>"
+            "model_answer": "<p>Source A backs Churchill’s warning by showing the Iron Curtain hardening into a physical barrier inside an ordinary German community. The July 1949 photograph shows a bold wooden sign reading “BORDER US ZONE / GRENZE AMERIKANISCHE ZONE” planted beside a narrow village stream in Mödlareuth, while barefoot children and a uniformed border policeman watch a lone resident standing metres away on the opposite bank. From contextual knowledge, following Churchill’s March 1946 Fulton speech, Stalin rigged elections using salami tactics across Poland, Hungary, Romania, and Bulgaria and backed the 1948 Prague coup—splitting Europe into rival Soviet and Western blocs from the Baltic to the Adriatic.</p>"
           },
           {
             "id": "aqa_cold_war_l2_q2",
@@ -3085,7 +3085,7 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did Stalin seal Eastern Europe behind an Iron Curtain—and why did Tito break free?",
         "source_context": {
-          "Source A": "Published in Britain’s bestselling Daily Mail the morning after Fulton, the cartoon helped turn Churchill’s phrase \"Iron Curtain\" into everyday Cold War language. Class Discussion: Why did Illingworth draw tiny armed sentries along the top of the wall and a puzzled European figure with binoculars on the left?",
+          "Source A": "Located between Thuringia (Soviet zone) and Bavaria (US zone), Mödlareuth was soon nicknamed “Little Berlin” as Soviet-zone authorities policed crossings and later built a concrete wall down the middle of the village. **Class Discussion:** What details in the children’s posture and the wooden border sign show how sudden and unnatural this Cold War division felt to ordinary villagers?",
           "Source B": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. Class Discussion: Why is Source B useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
           "Source C": "Moscow applied this exact \"single-list\" model across Eastern Europe between 1946 and 1948, confusing Western statesmen who had expected multi-party Yalta elections. Class Discussion: Why did \"free elections\" mean completely opposite things to Truman in Washington and Stalin in Moscow?",
           "Source D": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later. Class Discussion: Why might a confidential US embassy telegram be especially reliable on the mechanics of the Prague takeover?",
@@ -9171,24 +9171,24 @@ export default {
         {
           "id": "aqa_cold_war_l7_source_a",
           "letter": "A",
-          "title": "Herblock Cold War Political Cartoon: \"White Is Black. Black Is White.\" (1951)",
+          "title": "Nuclear Test Photograph: Operation Upshot-Knothole, Shot Badger (18 April 1953)",
           "type": "image",
-          "provenance": "Political cartoon by Herbert Block (\"Herblock\") reproduced in U.S. Department of State Publication 4107, 1951.",
-          "citation": "Political cartoon by Herbert Block (\"Herblock\") reproduced in U.S. Department of State Publication 4107, 1951.",
+          "provenance": "Official US Federal Government photograph taken by the Atomic Energy Commission / National Nuclear Security Administration, Nevada Proving Ground, 18 April 1953.",
+          "citation": "U.S. Department of Energy / National Nuclear Security Administration (Public Domain, 17 U.S.C. § 105).",
           "question_badge": "AQA Visual & Purpose",
           "question_type": "AQA Visual & Purpose",
-          "question": "Source A criticises Soviet propaganda during the early Cold War. How do you know?",
-          "model_answer": "Source A depicts the Kremlin walls atop the globe bristling with giant loudspeakers blasting noise under the mocking caption \"White Is Black. Black Is White. Night Is Day—\", implying Moscow flooded the world with blatant falsehoods.",
-          "context": "Reproduced inside a 1951 US State Department booklet during the Korean War and early nuclear race, both superpowers fought fierce propaganda battles to win international opinion.",
-          "source_context": "Reproduced inside a 1951 US State Department booklet during the Korean War and early nuclear race, both superpowers fought fierce propaganda battles to win international opinion.",
+          "question": "What does Source A reveal about the scale and psychological impact of the 1950s nuclear arms race?",
+          "model_answer": "Source A captures a blinding 23-kiloton fireball erupting at dawn beside a 300-foot steel shot tower in Nevada, demonstrating how routinely both superpowers detonated live atomic weapons to signal military strength and terrify rivals under nuclear deterrence.",
+          "context": "Conducted in April 1953—months after America’s first thermonuclear H-bomb test and shortly before the USSR exploded its own in August 1953—Operation Upshot-Knothole included live battlefield drills testing whether infantry could operate after atomic blasts.",
+          "source_context": "Conducted in April 1953—months after America’s first thermonuclear H-bomb test and shortly before the USSR exploded its own in August 1953—Operation Upshot-Knothole included live battlefield drills testing whether infantry could operate after atomic blasts.",
           "teacher_notes": {
-            "source_context": "Reproduced inside a 1951 US State Department booklet during the Korean War and early nuclear race, both superpowers fought fierce propaganda battles to win international opinion. **Class Discussion:** Why does knowing Source A was republished by the US State Department in 1951 sharpen our view of its purpose?",
-            "class_discussion": "Why does knowing Source A was republished by the US State Department in 1951 sharpen our view of its purpose?"
+            "source_context": "Conducted in April 1953—months after America’s first thermonuclear H-bomb test and shortly before the USSR exploded its own in August 1953—Operation Upshot-Knothole included live battlefield drills testing whether infantry could operate after atomic blasts. **Class Discussion:** Why did both Washington and Moscow deliberately release dramatic colour photographs of nuclear tests to the global press during the 1950s?",
+            "class_discussion": "Why did both Washington and Moscow deliberately release dramatic colour photographs of nuclear tests to the global press during the 1950s?"
           },
-          "image": "/images/aqa_cold_war/l07_s1_cartoon_herblock_1951.jpg",
-          "src": "/images/aqa_cold_war/l07_s1_cartoon_herblock_1951.jpg",
-          "image_alt": "1951 Herblock cartoon showing the Moscow Kremlin crowned with giant loudspeakers blasting propaganda across the globe",
-          "caption": "Herblock political cartoon depicting Soviet global propaganda (U.S. Department of State Publication 4107, 1951) (Public Domain)."
+          "image": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
+          "src": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
+          "image_alt": "Official colour photograph of the blinding crimson and white nuclear fireball of Operation Upshot-Knothole Shot Badger rising behind a tall silhouetted steel blast tower and desert Joshua trees in Nevada, 18 April 1953",
+          "caption": "Operation Upshot-Knothole (Shot Badger, 23 kilotons), Nevada Proving Ground, 18 April 1953 (U.S. Department of Energy / NNSA — Public Domain)."
         },
         {
           "id": "aqa_cold_war_l7_source_b",
@@ -10010,7 +10010,7 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did rival military alliances, ICBMs, and the Space Race transform Cold War fear between 1949 and 1969?",
         "source_context": {
-          "Source A": "Reproduced inside a 1951 US State Department booklet during the Korean War and early nuclear race, both superpowers fought fierce propaganda battles to win international opinion. Class Discussion: Why does knowing Source A was republished by the US State Department in 1951 sharpen our view of its purpose?",
+          "Source A": "Conducted in April 1953—months after America’s first thermonuclear H-bomb test and shortly before the USSR exploded its own in August 1953—Operation Upshot-Knothole included live battlefield drills testing whether infantry could operate after atomic blasts. **Class Discussion:** Why did both Washington and Moscow deliberately release dramatic colour photographs of nuclear tests to the global press during the 1950s?",
           "Source B": "While West Germany’s entry into NATO alarmed Moscow genuinely, the Warsaw Pact also gave Soviet generals permanent legal cover to keep Red Army troops inside Hungary and Czechoslovakia. Class Discussion: Was the 1955 Warsaw Pact mainly about defending against West Germany or policing Eastern Europe?",
           "Source C": "Hardened Titan and Minuteman silos—paired with submerged Polaris submarines—made Mutually Assured Destruction inescapable by the mid-1960s. Class Discussion: Why did burying missiles in concrete silos make nuclear deterrence feel both safer and more terrifying?",
           "Source D": "Gagarin’s 108-minute orbit sparked immediate alarm in Washington, directly prompting Kennedy’s Apollo Moon pledge the very next month. Class Discussion: Why did putting a smiling human in orbit win bigger headlines than simply testing military ICBMs?",
@@ -13257,24 +13257,24 @@ export default {
         {
           "id": "aqa_cold_war_l10_source_a",
           "letter": "A",
-          "title": "Leslie Illingworth Cartoon: Superpower Arm-Wrestle on H-Bombs (29 October 1962)",
+          "title": "US Navy Verification Photo: USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)",
           "type": "image",
-          "provenance": "Cartoon by British artist Leslie Illingworth published in the Daily Mail, London, 29 October 1962.",
-          "citation": "Cartoon by British artist Leslie Illingworth published in the Daily Mail, London, 29 October 1962.",
-          "question_badge": "AQA Utility (Cartoon)",
-          "question_type": "AQA Utility (Cartoon)",
-          "question": "How useful is Source A to a historian studying superpower relations during the Cuban Missile Crisis?",
-          "model_answer": "Source A is highly useful because Illingworth—drawing in London just one day after the 28 October settlement—captures the terror of Mutually Assured Destruction: Kennedy and Khrushchev sweat inches from H-bomb buttons, proving neither leader wanted nuclear suicide despite their brinkmanship.",
-          "context": "British newspapers feared NATO airbases in Britain would be immediate targets if the October 1962 blockade erupted into war.",
-          "source_context": "British newspapers feared NATO airbases in Britain would be immediate targets if the October 1962 blockade erupted into war.",
+          "provenance": "Official U.S. Navy aerial photograph (Patrol Squadron VP-44), showing a P-3A Orion patrol aircraft and destroyer USS Barry (DD-933) monitoring the Soviet cargo ship Metallurg Anosov carrying missiles out of Cuba, 10 November 1962.",
+          "citation": "U.S. Navy Official Photograph / Naval History and Heritage Command (Public Domain, 17 U.S.C. § 105).",
+          "question_badge": "AQA Utility (Photograph)",
+          "question_type": "AQA Utility (Photograph)",
+          "question": "How useful is Source A to a historian studying how the Cuban Missile Crisis ended peacefully?",
+          "model_answer": "Source A is highly useful because it captures live military proof on 10 November 1962 that Khrushchev fulfilled his promise to withdraw Soviet missiles on open decks under close US naval and air inspection—though, as a public US Navy photograph, it conceals America’s secret pledge to remove Jupiter missiles from Turkey.",
+          "context": "Because Fidel Castro refused to allow UN inspectors onto Cuban soil, Moscow and Washington agreed to open-sea visual inspection, with Soviet crews peeling back deck tarpaulins as US warships pulled alongside.",
+          "source_context": "Because Fidel Castro refused to allow UN inspectors onto Cuban soil, Moscow and Washington agreed to open-sea visual inspection, with Soviet crews peeling back deck tarpaulins as US warships pulled alongside.",
           "teacher_notes": {
-            "source_context": "British newspapers feared NATO airbases in Britain would be immediate targets if the October 1962 blockade erupted into war. **Class Discussion:** Why is Illingworth’s detail of both men sweating with fingers poised—rather than smiling or pressing—such sharp historical evidence?",
-            "class_discussion": "Why is Illingworth’s detail of both men sweating with fingers poised—rather than smiling or pressing—such sharp historical evidence?"
+            "source_context": "Because Fidel Castro refused to allow UN inspectors onto Cuban soil, Moscow and Washington agreed to open-sea visual inspection, with Soviet crews peeling back deck tarpaulins as US warships pulled alongside. **Class Discussion:** Why did releasing photographs like Source A help President Kennedy claim victory in public while making the compromise politically dangerous for Khrushchev in Moscow?",
+            "class_discussion": "Why did releasing photographs like Source A help President Kennedy claim victory in public while making the compromise politically dangerous for Khrushchev in Moscow?"
           },
-          "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "src": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-          "image_alt": "British cartoon by Leslie Illingworth showing Kennedy and Khrushchev sweating while arm-wrestling atop nuclear hydrogen bombs with fingers near firing buttons",
-          "caption": "Leslie Illingworth’s famous Daily Mail cartoon published on 29 October 1962 as the Cuban Missile Crisis ended (Public Domain)."
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "src": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "image_alt": "Official US Navy photograph showing a P-3A Orion aircraft flying over the Soviet freighter Metallurg Anosov carrying covered missiles out of Cuba while US destroyer USS Barry tracks alongside, 10 November 1962",
+          "caption": "US Navy P-3A Orion (VP-44) and destroyer USS Barry (DD-933) inspecting the departing Soviet freighter Metallurg Anosov carrying missiles out of Cuba, 10 November 1962 (US Navy — Public Domain)."
         },
         {
           "id": "aqa_cold_war_l10_source_b",
@@ -13825,15 +13825,15 @@ export default {
             "provenance_pill": "★ High-Yield Forecast",
             "question": "Q2. Study Sources A and E. How useful are Sources A and E to a historian studying the ending of the Cuban Missile Crisis in October 1962? Explain your answer using Sources A and E and your contextual knowledge. [12 marks]",
             "prompt": "Evaluate BOTH sources across Content + Provenance + Own Knowledge, respecting exact source dates and reaching a comparative verdict.",
-            "examiner_tip": "Never criticise a source for missing events AFTER its exact date, and never dismiss political cartoons as \"just biased\" or \"just funny\"!",
+            "examiner_tip": "Never criticise a source for missing events AFTER its exact date, and weigh what a military photograph publicly proves against what secret diplomacy kept hidden!",
             "source_stimuli": [
               {
                 "label": "Source A",
-                "title": "Leslie Illingworth Cartoon: Superpower Arm-Wrestle on H-Bombs (29 October 1962)",
-                "provenance": "Cartoon by British artist Leslie Illingworth published in the Daily Mail, London, 29 October 1962.",
+                "title": "US Navy Verification Photo: USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)",
+                "provenance": "Official U.S. Navy aerial photograph (Patrol Squadron VP-44), taken at sea on 10 November 1962 as Soviet missiles departed Cuba.",
                 "type": "image",
-                "image": "/images/aqa_cold_war/l10_s4_illingworth_arm_wrestle_1962.jpg",
-                "caption": "Leslie Illingworth’s famous Daily Mail cartoon published on 29 October 1962 as the Cuban Missile Crisis ended (Public Domain).",
+                "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+                "caption": "US Navy P-3A Orion and USS Barry inspecting the Soviet freighter Metallurg Anosov removing missiles from Cuba, 10 November 1962 (US Navy — Public Domain).",
                 "quote": null
               },
               {
@@ -13848,10 +13848,10 @@ export default {
             ],
             "tips": [
               "Evaluate BOTH sources equally across three pillars: Content + Own Contextual Knowledge + Provenance (author, date, purpose).",
-              "NEVER criticise a source anachronistically for events after its date, and never dismiss political cartoons as \"just biased\"!",
+              "NEVER criticise a source anachronistically for events after its date, and evaluate BOTH what official photographs prove and what they omit!",
               "Finish with a complex comparative verdict showing how both sources work together (~300–355 words)."
             ],
-            "model": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October 1962, because they reveal complementary sides of the settlement—public nuclear dread and private diplomatic compromise.</p><p>Source A provides sharp contemporary insight into why neither superpower pushed the confrontation over the brink. Published in Britain’s Daily Mail on 29 October 1962—one day after Khrushchev agreed to pull out the missiles—Leslie Illingworth depicts Kennedy and Khrushchev locked in an exhausting arm-wrestle atop hydrogen bombs, dripping with sweat and poised inches above firing buttons. Far from being trivial, this cartoon captures the psychological reality of Mutually Assured Destruction during the thirteen days, especially after \"Black Saturday\" (27 October) saw a US U-2 downed and Soviet submarine officer Vasili Arkhipov barely avert a nuclear torpedo launch. However, because Illingworth drew from London as an outside observer, Source A portrays the standoff as a two-man duel and cannot show the secret ExComm calculations or Robert Kennedy’s private back-channel talks.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling \"the ends of the rope in which you have tied the knot of war\" proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source A explains the mutual nuclear fear that forced restraint, while Source E preserves the exact negotiating formula that unlocked peace, the 1963 Hotline, and the Limited Test Ban Treaty.</p>",
+            "model": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October–November 1962, because they reveal complementary sides of the settlement—public verified withdrawal and private diplomatic compromise.</p><p>Source A provides direct contemporary evidence of how the agreement worked on the ocean without triggering war. Taken by the U.S. Navy on 10 November 1962—two weeks after Khrushchev’s 28 October pledge—the photograph shows a P-3A Orion patrol plane and the destroyer USS <em>Barry</em> (DD-933) tracking close beside the departing Soviet freighter <em>Metallurg Anosov</em>, whose canvas-covered missiles are clearly lashed along its open decks. Because Fidel Castro barred UN inspectors from Cuba, open-sea visual inspection was essential to build mutual trust after “Black Saturday” (27 October), when a US U-2 was shot down and Soviet submarine officer Vasili Arkhipov barely prevented a nuclear torpedo launch. However, because Source A is an official US military photograph designed to verify Soviet compliance—and reassure the American public—it makes the ending look like a one-sided Soviet retreat and completely conceals Robert Kennedy’s secret pledge to dismantle US Jupiter missiles in Turkey.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling “the ends of the rope in which you have tied the knot of war” proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source E preserves the exact negotiating formula that unlocked peace, while Source A proves the withdrawal was physically enforced—paving the way for the 1963 Hotline and Limited Test Ban Treaty.</p>",
             "scaffolding": {
               "acronym": "Content + Knowledge + Provenance (Both Sources) + Comparative Verdict • 15 mins",
               "button_label": "Starters & Connectives",
@@ -13883,14 +13883,14 @@ export default {
                 "title": "4/12 Basic Utility",
                 "score": "4 / 12 Marks",
                 "level": "Level 1–2 (Simple Description / Assertive Bias)",
-                "text": "<p>Source A shows Kennedy and Khrushchev arm-wrestling on H-bombs, meaning both wanted to avoid nuclear war. Source E is Khrushchev’s letter offering a deal so America would not invade Cuba. Both sources are useful though cartoons are exaggerated.</p>",
+                "text": "<p>Source A shows an American warship and plane watching a Soviet ship carry missiles away from Cuba, proving the crisis ended without war. Source E is Khrushchev’s letter offering a deal so America would not invade Cuba. Both sources are useful though Source A only shows the American Navy’s side.</p>",
                 "verdict": "Level 1–2 (4/12) — Describes surface content with generic comments on bias rather than structured provenance + knowledge."
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "score": "8 / 12 Marks",
                 "level": "Level 3 (Developed Evaluation of Both)",
-                "text": "<p>Source A is useful because Illingworth’s Daily Mail cartoon on 29 October 1962 shows Kennedy and Khrushchev sweating with fingers near H-bomb buttons, reflecting how terrified both leaders were of nuclear war under MAD. However, as a British cartoon, it dramatises the clash visually rather than showing private diplomacy. Source E is very useful because it is Khrushchev’s actual 26 October 1962 personal letter offering to remove Soviet weapons if America pledges not to invade Cuba, though it omits his second 27 October demand for US missiles in Turkey. Together they explain both public fear and diplomatic compromise.</p>",
+                "text": "<p>Source A is useful because this official 10 November 1962 U.S. Navy photograph proves Soviet missiles were genuinely shipped back out of Cuba on the open decks of the <em>Metallurg Anosov</em> under close American inspection. However, as an official US military image focusing on Soviet withdrawal, it omits America’s secret promise to remove Jupiter missiles from Turkey. Source E is very useful because it is Khrushchev’s actual 26 October 1962 personal letter offering to remove Soviet weapons if America pledges not to invade Cuba, though it predates his tougher 27 October demand on Turkey. Together they show both diplomatic compromise and verified withdrawal.</p>",
                 "verdict": "Level 3 (8/12) — Evaluates both sources using context and provenance, needing tighter synthesis across both."
               },
               "tier_12m": {
@@ -13898,11 +13898,11 @@ export default {
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (AQA 12/12 Benchmark)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October 1962, because they reveal complementary sides of the settlement—public nuclear dread and private diplomatic compromise.</p><p>Source A provides sharp contemporary insight into why neither superpower pushed the confrontation over the brink. Published in Britain’s Daily Mail on 29 October 1962—one day after Khrushchev agreed to pull out the missiles—Leslie Illingworth depicts Kennedy and Khrushchev locked in an exhausting arm-wrestle atop hydrogen bombs, dripping with sweat and poised inches above firing buttons. Far from being trivial, this cartoon captures the psychological reality of Mutually Assured Destruction during the thirteen days, especially after \"Black Saturday\" (27 October) saw a US U-2 downed and Soviet submarine officer Vasili Arkhipov barely avert a nuclear torpedo launch. However, because Illingworth drew from London as an outside observer, Source A portrays the standoff as a two-man duel and cannot show the secret ExComm calculations or Robert Kennedy’s private back-channel talks.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling \"the ends of the rope in which you have tied the knot of war\" proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source A explains the mutual nuclear fear that forced restraint, while Source E preserves the exact negotiating formula that unlocked peace, the 1963 Hotline, and the Limited Test Ban Treaty.</p>",
+                "text": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October–November 1962, because they reveal complementary sides of the settlement—public verified withdrawal and private diplomatic compromise.</p><p>Source A provides direct contemporary evidence of how the agreement worked on the ocean without triggering war. Taken by the U.S. Navy on 10 November 1962—two weeks after Khrushchev’s 28 October pledge—the photograph shows a P-3A Orion patrol plane and the destroyer USS <em>Barry</em> (DD-933) tracking close beside the departing Soviet freighter <em>Metallurg Anosov</em>, whose canvas-covered missiles are clearly lashed along its open decks. Because Fidel Castro barred UN inspectors from Cuba, open-sea visual inspection was essential to build mutual trust after “Black Saturday” (27 October), when a US U-2 was shot down and Soviet submarine officer Vasili Arkhipov barely prevented a nuclear torpedo launch. However, because Source A is an official US military photograph designed to verify Soviet compliance—and reassure the American public—it makes the ending look like a one-sided Soviet retreat and completely conceals Robert Kennedy’s secret pledge to dismantle US Jupiter missiles in Turkey.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling “the ends of the rope in which you have tied the knot of war” proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source E preserves the exact negotiating formula that unlocked peace, while Source A proves the withdrawal was physically enforced—paving the way for the 1963 Hotline and Limited Test Ban Treaty.</p>",
                 "verdict": "Level 4 (12/12) — Balanced Content + Provenance + Context on both sources (300–355w) with nuanced comparative judgement."
               }
             },
-            "model_answer": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October 1962, because they reveal complementary sides of the settlement—public nuclear dread and private diplomatic compromise.</p><p>Source A provides sharp contemporary insight into why neither superpower pushed the confrontation over the brink. Published in Britain’s Daily Mail on 29 October 1962—one day after Khrushchev agreed to pull out the missiles—Leslie Illingworth depicts Kennedy and Khrushchev locked in an exhausting arm-wrestle atop hydrogen bombs, dripping with sweat and poised inches above firing buttons. Far from being trivial, this cartoon captures the psychological reality of Mutually Assured Destruction during the thirteen days, especially after \"Black Saturday\" (27 October) saw a US U-2 downed and Soviet submarine officer Vasili Arkhipov barely avert a nuclear torpedo launch. However, because Illingworth drew from London as an outside observer, Source A portrays the standoff as a two-man duel and cannot show the secret ExComm calculations or Robert Kennedy’s private back-channel talks.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling \"the ends of the rope in which you have tied the knot of war\" proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source A explains the mutual nuclear fear that forced restraint, while Source E preserves the exact negotiating formula that unlocked peace, the 1963 Hotline, and the Limited Test Ban Treaty.</p>"
+            "model_answer": "<p>Both Source A and Source E are highly useful to a historian studying how the Cuban Missile Crisis ended peacefully in October–November 1962, because they reveal complementary sides of the settlement—public verified withdrawal and private diplomatic compromise.</p><p>Source A provides direct contemporary evidence of how the agreement worked on the ocean without triggering war. Taken by the U.S. Navy on 10 November 1962—two weeks after Khrushchev’s 28 October pledge—the photograph shows a P-3A Orion patrol plane and the destroyer USS <em>Barry</em> (DD-933) tracking close beside the departing Soviet freighter <em>Metallurg Anosov</em>, whose canvas-covered missiles are clearly lashed along its open decks. Because Fidel Castro barred UN inspectors from Cuba, open-sea visual inspection was essential to build mutual trust after “Black Saturday” (27 October), when a US U-2 was shot down and Soviet submarine officer Vasili Arkhipov barely prevented a nuclear torpedo launch. However, because Source A is an official US military photograph designed to verify Soviet compliance—and reassure the American public—it makes the ending look like a one-sided Soviet retreat and completely conceals Robert Kennedy’s secret pledge to dismantle US Jupiter missiles in Turkey.</p><p>Source E fills that crucial diplomatic gap because it is Chairman Khrushchev’s own personal letter sent on the evening of 26 October 1962. His emotional warning against pulling “the ends of the rope in which you have tied the knot of war” proves Moscow genuinely wanted an exit without humiliating defeat, explicitly proposing withdrawal if America pledged not to invade Cuba. Yet Source E must be placed carefully in its exact day’s context: on 27 October a harder Kremlin letter added a demand to withdraw US Jupiter missiles from Turkey, and Source E naturally conceals Khrushchev’s fear of looking weak before Kremlin hardliners and Mao’s China.</p><p>Taken together, Sources A and E are extraordinarily valuable: Source E preserves the exact negotiating formula that unlocked peace, while Source A proves the withdrawal was physically enforced—paving the way for the 1963 Hotline and Limited Test Ban Treaty.</p>"
           },
           {
             "id": "aqa_cold_war_l10_q3",
@@ -14168,7 +14168,7 @@ export default {
         "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How close did the October 1962 Cuban Missile Crisis push the world to nuclear war?",
         "source_context": {
-          "Source A": "British newspapers feared NATO airbases in Britain would be immediate targets if the October 1962 blockade erupted into war. Class Discussion: Why is Illingworth’s detail of both men sweating with fingers poised—rather than smiling or pressing—such sharp historical evidence?",
+          "Source A": "Because Fidel Castro refused to allow UN inspectors onto Cuban soil, Moscow and Washington agreed to open-sea visual inspection, with Soviet crews peeling back deck tarpaulins as US warships pulled alongside. **Class Discussion:** Why did releasing photographs like Source A help President Kennedy claim victory in public while making the compromise politically dangerous for Khrushchev in Moscow?",
           "Source B": "Wait until 22 October allowed ExComm six days of secret planning before alerting Soviet ships or panicking civilians. Class Discussion: Why did Kennedy call his navy’s ring of warships a \"quarantine\" instead of an act-of-war \"blockade\"?",
           "Source C": "Earlier at the UN, Soviet envoy Valerian Zorin had flatly denied any offensive missiles existed in Cuba—making Stevenson’s photo boards devastating. Class Discussion: Compare Adlai Stevenson’s UN display in 1962 with Khrushchev displaying Gary Powers in 1960: why were spy photographs such powerful diplomatic weapons?",
           "Source D": "Without a direct phone link yet, coded telegrams and letters between Moscow and Washington took up to twelve hours to translate and arrive. Class Discussion: How do the crossed-out words in Source D prove why slow telegrams convinced both leaders to build the 1963 Hotline?",

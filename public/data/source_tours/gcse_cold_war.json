@@ -226,41 +226,41 @@
         "gcse_cw_l2_source_c"
       ],
       "matchImageSubstrings": [
-        "illingworth_iron_curtain_1946.jpg"
+        "moedlareuth_iron_curtain_border_1949.jpg"
       ],
-      "title": "Leslie Illingworth, ‘…A Peep Under the Iron Curtain’, Daily Mail (6 March 1946)",
-      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON DAILY MAIL, 6 MARCH 1946",
-      "image": "/images/cold_war/illingworth_iron_curtain_1946.jpg",
+      "title": "Divided Village on the Inner-German Border, Mödlareuth (July 1949)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • MÖDLAREUTH, JULY 1949",
+      "image": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
       "audio": "/audio/source_tours/gcw_l2_src.mp3",
-      "credit": "Leslie Gilbert Illingworth, ‘...A peep under the Iron Curtain’, Daily Mail (6 March 1946) • British Cartoon Archive, University of Kent, BCA IL0235 (Public Domain)",
-      "durationSec": 43.6,
+      "credit": "Otto Donath, Mödlareuth Zonal Border (July 1949) • Bundesarchiv, Bild 183-N0415-363 (CC BY-SA 3.0 DE)",
+      "durationSec": 43.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Peeping Under the Steel",
+          "label": "1. The Wooden Border Sign",
           "startSec": 0,
-          "scale": 2.1,
-          "originX": 62,
-          "originY": 77,
-          "subtitle": "Published in the Daily Mail the day after Fulton, Leslie Illingworth’s cartoon shows cigar-smoking Winston Churchill crouching to lift a riveted steel wall slicing across Europe."
+          "scale": 2,
+          "originX": 76,
+          "originY": 38,
+          "subtitle": "July 1949, inside the rural German hamlet of Mödlareuth. A stark white wooden signpost proclaims, Border US Zone, in bold English and German lettering."
         },
         {
           "id": "b2",
-          "label": "2. By Order Joe",
-          "startSec": 14.9,
-          "scale": 2.05,
-          "originX": 64,
-          "originY": 40,
-          "subtitle": "Stamped across the iron plates stands a blunt warning: No Admittance, By Order Joe. The British press blamed Stalin personally for sealing Eastern Europe behind censorship."
+          "label": "2. Watching Across the Brook",
+          "startSec": 13.3,
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 50,
+          "subtitle": "Pan left to the opposite grassy bank. Barefoot village children cluster beside a uniformed East German border policeman, staring over a stream barely two metres wide."
         },
         {
           "id": "b3",
-          "label": "3. Factories Behind the Barrier",
-          "startSec": 29.7,
-          "scale": 2.2,
-          "originX": 78,
-          "originY": 12,
-          "subtitle": "Yet glance along the top edge. Beneath the hammer-and-sickle flag, smokestacks, cranes, and warplanes suggest rapid Soviet industrial build-up hidden from Western eyes."
+          "label": "3. Neighbours Divided",
+          "startSec": 27.7,
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 52,
+          "subtitle": "Standing alone on the American side is a single neighbour unable to cross. Within three years of Fulton, Churchill’s Iron Curtain sliced straight through ordinary daily life."
         }
       ]
     },
@@ -364,7 +364,7 @@
       "image": "/images/cold_war/castle_bravo_thermonuclear_test_1954.jpg",
       "audio": "/audio/source_tours/gcw_l3_src.mp3",
       "credit": "US Department of Defense & Atomic Energy Commission, Operation Castle ‘Bravo’ Detonation (1 March 1954) • US National Archives RG 374 (Public Domain)",
-      "durationSec": 44.1,
+      "durationSec": 42.4,
       "beats": [
         {
           "id": "b1",
@@ -378,7 +378,7 @@
         {
           "id": "b2",
           "label": "2. Supersonic Shock Rings",
-          "startSec": 14.1,
+          "startSec": 13.5,
           "scale": 2.15,
           "originX": 52,
           "originY": 32,
@@ -387,7 +387,7 @@
         {
           "id": "b3",
           "label": "3. Runaway Arms Escalation",
-          "startSec": 28.7,
+          "startSec": 27.6,
           "scale": 1.8,
           "originX": 50,
           "originY": 76,
@@ -441,7 +441,7 @@
     "gcw_l4_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Nagy’s Clue (0:40)",
+      "ctaLabel": "Nagy’s Clue (0:38)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_4_cameo"
       ],
@@ -450,7 +450,7 @@
       "image": "/images/gcse_cold_war/imre_nagy_portrait.jpg",
       "audio": "/audio/source_tours/gcw_l4_cameo.mp3",
       "credit": "Nagy Imre Emlékház Archive, Portrait of Hungarian Prime Minister Imre Nagy (1953) • Wikimedia Commons (Public Domain)",
-      "durationSec": 39.5,
+      "durationSec": 37.8,
       "beats": [
         {
           "id": "b1",
@@ -464,7 +464,7 @@
         {
           "id": "b2",
           "label": "2. Civilian Suit, Reformist Vision",
-          "startSec": 12.4,
+          "startSec": 11.8,
           "scale": 2,
           "originX": 46,
           "originY": 68,
@@ -473,7 +473,7 @@
         {
           "id": "b3",
           "label": "3. Crossing Moscow’s Red Line",
-          "startSec": 25.4,
+          "startSec": 24.2,
           "scale": 2.05,
           "originX": 74,
           "originY": 82,
@@ -529,7 +529,7 @@
     "gcw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:37)",
+      "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_5_banner"
       ],
@@ -538,7 +538,7 @@
       "image": "/images/gcse_cold_war/kt2/cw_l5_banner_brandenburg_gate_wall_1961.jpg",
       "audio": "/audio/source_tours/gcw_l5_banner.mp3",
       "credit": "US Information Service / CIA Historical Collections, West Berliners Before the Sealed Brandenburg Gate (13 August 1961) • CIA-Brandenburg-Gate-1961-08-13-3 (Public Domain)",
-      "durationSec": 37,
+      "durationSec": 38.9,
       "beats": [
         {
           "id": "b1",
@@ -552,7 +552,7 @@
         {
           "id": "b2",
           "label": "2. The Closed Brandenburg Gate",
-          "startSec": 12.3,
+          "startSec": 12.9,
           "scale": 2.05,
           "originX": 50,
           "originY": 36,
@@ -561,7 +561,7 @@
         {
           "id": "b3",
           "label": "3. Concrete Replaces Ultimatums",
-          "startSec": 24,
+          "startSec": 25.3,
           "scale": 1.85,
           "originX": 84,
           "originY": 44,
@@ -626,7 +626,7 @@
       "image": "/images/checkpoint_charlie_tanks_1961.jpg",
       "audio": "/audio/source_tours/gcw_l5_src.mp3",
       "credit": "US Army Audio-Visual Agency, US and Soviet Tanks at Checkpoint Charlie (27–28 October 1961) • US National Archives 111-SC-541998 / IWM MH 32801 (Public Domain)",
-      "durationSec": 36.5,
+      "durationSec": 39.7,
       "beats": [
         {
           "id": "b1",
@@ -640,7 +640,7 @@
         {
           "id": "b2",
           "label": "2. White-Star Patton Tanks",
-          "startSec": 12.6,
+          "startSec": 13.7,
           "scale": 2,
           "originX": 56,
           "originY": 50,
@@ -649,7 +649,7 @@
         {
           "id": "b3",
           "label": "3. Gun Barrels Yards Apart",
-          "startSec": 22.7,
+          "startSec": 24.7,
           "scale": 2.3,
           "originX": 44,
           "originY": 31,
@@ -780,7 +780,7 @@
         {
           "id": "b3",
           "label": "3. Red Army Tent Camp",
-          "startSec": 25.3,
+          "startSec": 25.2,
           "scale": 2.2,
           "originX": 77,
           "originY": 58,
@@ -888,7 +888,7 @@
       "image": "/images/gcse_cold_war/kt2/cw_l7_srcd_prague_spring_rip_may_1968.jpg",
       "audio": "/audio/source_tours/gcw_l7_src.mp3",
       "credit": "Marie Čcheidzeová, Prague Spring Civic Assembly at Mount Říp (10 May 1968) • Wikimedia Commons Prague Spring 1968 Collection (CC BY-SA 4.0)",
-      "durationSec": 39,
+      "durationSec": 35.4,
       "beats": [
         {
           "id": "b1",
@@ -902,7 +902,7 @@
         {
           "id": "b2",
           "label": "2. War Hero Beside Reformer",
-          "startSec": 14.1,
+          "startSec": 12.8,
           "scale": 2.15,
           "originX": 26,
           "originY": 52,
@@ -911,7 +911,7 @@
         {
           "id": "b3",
           "label": "3. Why Moscow Grew Alarmed",
-          "startSec": 25.2,
+          "startSec": 22.8,
           "scale": 1.95,
           "originX": 72,
           "originY": 34,
@@ -965,7 +965,7 @@
     "gcw_l8_cameo": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Occupation Clue (0:37)",
+      "ctaLabel": "Occupation Clue (0:36)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_8_cameo"
       ],
@@ -974,7 +974,7 @@
       "image": "/images/upgraded/gcse-cw-cme/cw_l8_prague_warsaw_pact_invasion_aug_1968.jpg",
       "audio": "/audio/source_tours/gcw_l8_cameo.mp3",
       "credit": "František Dostál, Soviet Soldier Manning Machine Gun in Prague (21 August 1968) • František Dostál Prague 1968 Collection via Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 36.6,
+      "durationSec": 35.6,
       "beats": [
         {
           "id": "b1",
@@ -988,7 +988,7 @@
         {
           "id": "b2",
           "label": "2. Heavy Calibre on a City Street",
-          "startSec": 12,
+          "startSec": 11.6,
           "scale": 2,
           "originX": 42,
           "originY": 56,
@@ -997,7 +997,7 @@
         {
           "id": "b3",
           "label": "3. Everyday Life Under Occupation",
-          "startSec": 23.9,
+          "startSec": 23.2,
           "scale": 2.15,
           "originX": 86,
           "originY": 48,
@@ -1019,7 +1019,7 @@
       "image": "/images/gcse_cold_war/soviet_tanks_hradcany_prague_1968.png",
       "audio": "/audio/source_tours/gcw_l8_src.mp3",
       "credit": "Clandestine Eyewitness Photograph Published via the Swiss Embassy in Prague, Soviet Tanks in Hradčany Square (21 August 1968) • Wikimedia Commons (CC BY 4.0)",
-      "durationSec": 41.2,
+      "durationSec": 39.2,
       "beats": [
         {
           "id": "b1",
@@ -1033,7 +1033,7 @@
         {
           "id": "b2",
           "label": "2. Tanks Outside Prague Castle",
-          "startSec": 15.4,
+          "startSec": 14.6,
           "scale": 2.1,
           "originX": 72,
           "originY": 60,
@@ -1042,7 +1042,7 @@
         {
           "id": "b3",
           "label": "3. Splitting World Communism",
-          "startSec": 27.4,
+          "startSec": 26,
           "scale": 2.15,
           "originX": 28,
           "originY": 62,
@@ -1105,7 +1105,7 @@
       "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
       "audio": "/audio/source_tours/gcw_l9_cameo.mp3",
       "credit": "White House Photo Office, Richard Nixon and Leonid Brezhnev Signing the ABM and Interim SALT 1 Agreements (26 May 1972) • US National Archives (Public Domain)",
-      "durationSec": 44,
+      "durationSec": 44.2,
       "beats": [
         {
           "id": "b1",
@@ -1119,7 +1119,7 @@
         {
           "id": "b2",
           "label": "2. Brezhnev’s Red Treaty Folder",
-          "startSec": 14.8,
+          "startSec": 14.9,
           "scale": 2.05,
           "originX": 76,
           "originY": 68,
@@ -1128,7 +1128,7 @@
         {
           "id": "b3",
           "label": "3. Polite Ceremony, Continuing Arms",
-          "startSec": 28.4,
+          "startSec": 28.6,
           "scale": 1.9,
           "originX": 58,
           "originY": 48,
@@ -1412,7 +1412,7 @@
       "image": "/images/gcse_cold_war/reagan_brandenburg_gate_1987.jpg",
       "audio": "/audio/source_tours/gcw_l11_src.mp3",
       "credit": "White House Photographic Office, Ronald Reagan’s Berlin Wall Speech at the Brandenburg Gate (12 June 1987) • Ronald Reagan Library / NARA (Public Domain)",
-      "durationSec": 38.8,
+      "durationSec": 41.7,
       "beats": [
         {
           "id": "b1",
@@ -1426,7 +1426,7 @@
         {
           "id": "b2",
           "label": "2. Tear Down This Wall",
-          "startSec": 12.4,
+          "startSec": 13.3,
           "scale": 2.15,
           "originX": 48,
           "originY": 34,
@@ -1435,7 +1435,7 @@
         {
           "id": "b3",
           "label": "3. Six Months Before Disarmament",
-          "startSec": 25.2,
+          "startSec": 27.1,
           "scale": 2.1,
           "originX": 68,
           "originY": 68,
@@ -1446,7 +1446,7 @@
     "gcw_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:40)",
+      "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_12_banner"
       ],
@@ -1455,7 +1455,7 @@
       "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
       "audio": "/audio/source_tours/gcw_l12_banner.mp3",
       "credit": "SSgt. F. Lee Corkran / United States Air Force, Crane Removing Section of Berlin Wall at Brandenburg Gate (21 December 1989) • US National Archives DF-ST-90-07307 (Public Domain)",
-      "durationSec": 40.5,
+      "durationSec": 43.9,
       "beats": [
         {
           "id": "b1",
@@ -1469,7 +1469,7 @@
         {
           "id": "b2",
           "label": "2. Prophetic Graffiti Fulfilled",
-          "startSec": 13.4,
+          "startSec": 14.6,
           "scale": 2.15,
           "originX": 19,
           "originY": 62,
@@ -1478,7 +1478,7 @@
         {
           "id": "b3",
           "label": "3. Guards Who Never Fired",
-          "startSec": 26.3,
+          "startSec": 28.6,
           "scale": 2.1,
           "originX": 47,
           "originY": 74,

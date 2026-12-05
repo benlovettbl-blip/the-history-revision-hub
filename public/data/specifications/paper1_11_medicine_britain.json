@@ -6,13 +6,23 @@
   "title": "Hub GCSE History Topic Checklist (Aligned to Edexcel 1HI0)",
   "subtitle": "Option 11: Medicine in Britain, c1250–present and The British sector of the Western Front, 1914–18: injuries, treatment and the trenches",
   "shortTitle": "Medicine in Britain",
+  "issue": "Issue 6 (Summer 2026+)",
+  "process_of_change": {
+    "societal_linkage": "How key features in the development of medicine linked with the key features of society in Britain in each period studied.",
+    "nature_and_process": "Patterns of change, trends, turning points, and how factors worked together to inhibit or encourage change within periods and across the theme.",
+    "mandatory_key_factors": [
+      "Individuals and institutions (Church and government)",
+      "Science and technology",
+      "Attitudes in society"
+    ]
+  },
   "exam_structure": {
-    "paper_code": "1HI0/10–13",
+    "paper_code": "1HI0/11",
     "paper_name": "Paper 1: Thematic Study and Historic Environment",
     "total_marks": 52,
     "duration_minutes": 80,
-    "weighting": "30% of total GCSE",
-    "overview": "Section A tests the Historic Environment site (16 marks, 25 mins). Section B tests the Thematic Study across 4 eras (36 marks, 55 mins) plus 4 marks for SPaG.",
+    "weighting": "30% of total GCSE (calculated before SPaG)",
+    "overview": "Aligned to Specification Issue 6 (Summer 2026+) and the Issue 5 assessment model (Summer 2025+). Section A tests the Historic Environment site (16 marks, 25 mins). Section B tests the Thematic Study across 4 eras (36 marks, including 4 marks for SPaG on Question 5 or 6 only, 55 mins). Total: 52 marks in 1 hour 20 minutes. AO4 (historical interpretations) is NOT assessed on Paper 1.",
     "sections": [
       {
         "id": "section_a",
