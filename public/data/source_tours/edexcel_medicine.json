@@ -2,6 +2,192 @@
   "unitId": "edexcel_medicine",
   "version": 1,
   "tours": {
+    "edexcel_medicine_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:36)",
+      "matchSourceIds": [
+        "edexcel_medicine_unit_cover"
+      ],
+      "title": "Medicine in Britain & the Western Front — The Big Story (c1250–present)",
+      "eyebrow": "UNIT OVERTURE • c1250–PRESENT",
+      "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+      "audio": "/audio/source_tours/edexcel_medicine_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/edexcel_medicine_unit_cover_score.mp3",
+      "credit": "Archival plates: Chronicles of Gilles Li Muisis (1349, KBR), Ernest Board / Wellcome Collection (Vesalius & Liston), Oxford Dyson Perrins Lab (1944, Crown Copyright), Bertrancourt CCS (1918, IWM / Crown Copyright) • Public Domain / CC BY 4.0",
+      "durationSec": 95.7,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c1250–PRESENT",
+        "title": "Medicine in Britain & the Western Front",
+        "subtitle": "From humours to DNA: What drove the biggest breakthroughs in medical history?"
+      },
+      "closingTitle": {
+        "eyebrow": "MEDICINE IN BRITAIN • c1250–PRESENT",
+        "title": "What drove the biggest breakthroughs in medical history?",
+        "tagline": "Four Eras & Western Front • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: Looking at the scenes you have just seen, what seems to push medical progress forward fastest—lone scientific pioneers, wartime necessity, or government action?",
+        "tip": "Pick one image you just saw—Padua’s candlelit anatomy table, the 1846 operating theatre, Oxford’s penicillin lab, or the Flanders ambulance—and tell your partner in 60 seconds why it feels like the biggest turning point.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c1250–c1500)"
+          },
+          {
+            "index": 5,
+            "num": "KT2",
+            "title": "Medical Renaissance (c1500–c1700)"
+          },
+          {
+            "index": 10,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 15,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 20,
+            "num": "HE",
+            "title": "Western Front (1914–18)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1348: Plague & Penance",
+          "eraBadge": "MEDIEVAL • 1348",
+          "voiceKey": "male_historian",
+          "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.04,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 14.74,
+          "durSec": 14.74,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 28,
+          "originY": 42,
+          "subtitle": "England, 1348. As the Black Death tore through towns and villages, terrified crowds marched barefoot beneath a crucifix, whipping themselves to beg God’s mercy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Church & Humours",
+          "eraBadge": "CONTINUITY • c1250–1500",
+          "voiceKey": "male_historian",
+          "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+          "objectPosition": "50% 42%",
+          "startSec": 15.09,
+          "speechStartSec": 15.09,
+          "speechEndSec": 26.32,
+          "durSec": 11.23,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 68,
+          "originY": 38,
+          "subtitle": "For centuries, Church authority and ancient Greek ideas held medicine still. Physicians bled patients to balance four humours, rarely questioning Galen’s mistakes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Vesalius’s Scalpel",
+          "eraBadge": "RENAISSANCE • c1500–1700",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/gcse-med-eee/med_banner_kt2_3_vesalius_dissection.jpg",
+          "objectPosition": "50% 46%",
+          "startScale": 1.03,
+          "startSec": 26.87,
+          "speechStartSec": 27.42,
+          "speechEndSec": 39.73,
+          "durSec": 12.86,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "Then Renaissance rebels looked directly at the human body. Andreas Vesalius dissected real corpses by candlelight in Padua, proving ancient anatomy wrong."
+        },
+        {
+          "id": "b4",
+          "label": "4. Breaking Old Barriers",
+          "eraBadge": "INDUSTRIAL • c1700–1900",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 40.28,
+          "speechStartSec": 40.83,
+          "speechEndSec": 52.24,
+          "durSec": 11.96,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 68,
+          "originY": 46,
+          "subtitle": "By the nineteenth century, science finally broke old barriers. Ether ended surgical agony, while germ theory and antiseptics conquered deadly hospital infections."
+        },
+        {
+          "id": "b5",
+          "label": "5. Penicillin & the NHS",
+          "eraBadge": "MODERN • c1900–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 52.79,
+          "speechStartSec": 53.34,
+          "speechEndSec": 65.55,
+          "durSec": 12.76,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 34,
+          "originY": 44,
+          "subtitle": "In the twentieth century, Oxford penicillin laboratories and the 1948 National Health Service transformed survival—turning once-fatal scratches into routine cures."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Western Front",
+          "eraBadge": "WESTERN FRONT • 1914–18",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l54_banner_ccs_ambulance_bertrancourt_1918.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 66.1,
+          "speechStartSec": 66.65,
+          "speechEndSec": 79.05,
+          "durSec": 12.95,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Even total war accelerated medical progress. On the muddy Western Front in Flanders, motor ambulances, blood banks, and mobile X-rays saved wounded soldiers at speed."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "c1250–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
+          "objectPosition": "50% 44%",
+          "startScale": 1.16,
+          "startSec": 79.6,
+          "speechStartSec": 80.15,
+          "speechEndSec": 92.12,
+          "durSec": 12.52,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Did breakthroughs come mainly from brilliant individuals—or from war, technology, and government power? Across five topics, trace how medicine broke ancient barriers."
+        }
+      ]
+    },
     "med_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

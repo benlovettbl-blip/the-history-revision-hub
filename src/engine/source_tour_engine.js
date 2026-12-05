@@ -57,6 +57,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'edexcel_medicine',
   'aqa_conflict_interwar',
   'aqa_cold_war',
+  'aqa_america_opportunity',
   'masterpiece_gallery',
 ]);
 
@@ -73,6 +74,12 @@ export const UNITS_WITH_OVERTURES = new Set([
   'great_war_part2',
   'the_shoah',
   'aqa_cold_war',
+  'aqa_america_opportunity',
+  'edexcel_medicine',
+  'crime_punishment',
+  'migrants_britain',
+  'anglo_saxon_norman',
+  'eee',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

@@ -2,6 +2,192 @@
   "unitId": "migrants_britain",
   "version": 1,
   "tours": {
+    "migrants_britain_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:40)",
+      "matchSourceIds": [
+        "migrants_britain_unit_cover"
+      ],
+      "title": "Migrants in Britain & Notting Hill — The Big Story (c800–present)",
+      "eyebrow": "UNIT OVERTURE • c800–PRESENT",
+      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "audio": "/audio/source_tours/migrants_britain_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/migrants_britain_unit_cover_score.mp3",
+      "credit": "Archival plates: Clifford’s Tower York (Public Domain), Visscher London Bridge (1616), Petticoat Lane Market (Archival), HMT Empire Windrush (1948), 'Hands Off the Mangrove' March (1970, TNA) • Public Domain",
+      "durationSec": 100.1,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c800–PRESENT",
+        "title": "Migrants in Britain & Notting Hill",
+        "subtitle": "Why have people migrated to Britain from c800 to the present day—and how have they shaped society?"
+      },
+      "closingTitle": {
+        "eyebrow": "MIGRANTS IN BRITAIN • c800–PRESENT",
+        "title": "Why did migrants come to Britain—and how did Britain respond?",
+        "tagline": "Four Eras & Notting Hill • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: From the scenes you have just seen, what shaped migrant life in Britain most—government invitations for trade and labour, or grassroots solidarity and resistance?",
+        "tip": "Compare two scenes from the trailer—for example the crowded Petticoat Lane market and the 1970 Notting Hill march—and tell your partner your 60-second first impression of Britain’s changing welcome.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c800–c1500)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Early Modern England (c1500–c1700)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 16,
+            "num": "HE",
+            "title": "Notting Hill (c1948–c1970)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Jorvik & the North Sea",
+          "eraBadge": "MEDIEVAL • c800–1066",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 14.12,
+          "durSec": 14.12,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 54,
+          "subtitle": "York, across more than a thousand years. Viking longships turned this northern river town into Jorvik, a bustling hub of Scandinavian craft and trade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Welcome & Expulsion",
+          "eraBadge": "YORK • 1066–1290",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+          "objectPosition": "50% 48%",
+          "startSec": 14.47,
+          "speechStartSec": 14.47,
+          "speechEndSec": 27.65,
+          "durSec": 13.18,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 49,
+          "originY": 40,
+          "subtitle": "After 1066, Norman kings invited Jewish financiers beneath castle walls like Clifford’s Tower—yet royal greed and hatred ended in the 1190 massacre and 1290 expulsion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Global Port & Strangers",
+          "eraBadge": "EARLY MODERN • c1500–1700",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.04,
+          "startSec": 28.2,
+          "speechStartSec": 28.75,
+          "speechEndSec": 42.38,
+          "durSec": 14.18,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 62,
+          "originY": 46,
+          "subtitle": "In Tudor and Stuart London, Protestant refugees fled persecution in Europe. Skilled Flemish weavers, Huguenot silk-makers, and African mariners reshaped bustling city streets."
+        },
+        {
+          "id": "b4",
+          "label": "4. Docks & Petticoat Lane",
+          "eraBadge": "INDUSTRIAL • c1700–1900",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.03,
+          "startSec": 42.93,
+          "speechStartSec": 43.48,
+          "speechEndSec": 55.26,
+          "durSec": 12.33,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "Industrial Britain drew millions more across oceans. In London’s East End, Jewish tailors crowded Petticoat Lane while Irish dockers and Indian sailors built imperial trade."
+        },
+        {
+          "id": "b5",
+          "label": "5. War, Windrush & the NHS",
+          "eraBadge": "MODERN • c1900–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.03,
+          "startSec": 55.81,
+          "speechStartSec": 56.36,
+          "speechEndSec": 70.53,
+          "durSec": 14.72,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "After 1945, war and empire changed Britain again. Polish airmen and Windrush pioneers aboard troopships rebuilt Britain’s transport, factories, and new NHS."
+        },
+        {
+          "id": "b6",
+          "label": "6. Notting Hill, 1948–70",
+          "eraBadge": "NOTTING HILL • c1948–70",
+          "voiceKey": "male_historian",
+          "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.04,
+          "startSec": 71.08,
+          "speechStartSec": 71.63,
+          "speechEndSec": 84.07,
+          "durSec": 12.99,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "In Notting Hill between 1948 and 1970, hostility clashed with Caribbean resilience—sparking Carnival, community self-help, and the 1970 Mangrove Nine march."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "c800–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.16,
+          "startSec": 84.62,
+          "speechStartSec": 85.17,
+          "speechEndSec": 96.46,
+          "durSec": 11.84,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Why did migrants come to Britain, and how did Britain respond—with welcome, exploitation, or resistance? Investigate five topics across twelve centuries."
+        }
+      ]
+    },
     "mb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

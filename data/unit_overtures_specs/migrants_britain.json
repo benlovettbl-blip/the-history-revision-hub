@@ -1,0 +1,142 @@
+{
+  "unitId": "migrants_britain",
+  "id": "migrants_britain_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "migrants_britain_unit_cover"
+  ],
+  "title": "Migrants in Britain & Notting Hill — The Big Story (c800–present)",
+  "eyebrow": "UNIT OVERTURE • c800–PRESENT",
+  "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+  "credit": "Archival plates: Clifford’s Tower York (Public Domain), Visscher London Bridge (1616), Petticoat Lane Market (Archival), HMT Empire Windrush (1948), 'Hands Off the Mangrove' March (1970, TNA) • Public Domain",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 1 • c800–PRESENT",
+    "title": "Migrants in Britain & Notting Hill",
+    "subtitle": "Why have people migrated to Britain from c800 to the present day—and how have they shaped society?"
+  },
+  "closingTitle": {
+    "eyebrow": "MIGRANTS IN BRITAIN • c800–PRESENT",
+    "title": "Why did migrants come to Britain—and how did Britain respond?",
+    "tagline": "Four Eras & Notting Hill • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for British migration history from c800 to post-war Notting Hill. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud brass fanfares or crashing cymbals. Warm solo cello, weathered acoustic guitar and gentle chamber violin interplay, restrained woodwind harmonics, and a soft steady frame-drum pulse at 70 BPM in E Dorian. Opens windswept over northern rivers, deepens with bustling urban rhythm through industrial docks, and swells warmly with human dignity and resolve. Mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: From the scenes you have just seen, what shaped migrant life in Britain most—government invitations for trade and labour, or grassroots solidarity and resistance?",
+    "tip": "Compare two scenes from the trailer—for example the crowded Petticoat Lane market and the 1970 Notting Hill march—and tell your partner your 60-second first impression of Britain’s changing welcome.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      { "index": 0, "num": "KT1", "title": "Medieval England (c800–c1500)" },
+      { "index": 4, "num": "KT2", "title": "Early Modern England (c1500–c1700)" },
+      { "index": 8, "num": "KT3", "title": "18th & 19th Century (c1700–c1900)" },
+      { "index": 12, "num": "KT4", "title": "Modern Britain (c1900–present)" },
+      { "index": 16, "num": "HE", "title": "Notting Hill (c1948–c1970)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Jorvik & the North Sea",
+      "eraBadge": "MEDIEVAL • c800–1066",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 46,
+      "originY": 54,
+      "text": "York, across more than a thousand years. Viking longships turned this northern river town into Jorvik, a bustling hub of Scandinavian craft and trade."
+    },
+    {
+      "id": "b2",
+      "label": "2. Welcome & Expulsion",
+      "eraBadge": "YORK • 1066–1290",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.28,
+      "originX": 49,
+      "originY": 40,
+      "text": "After 1066, Norman kings invited Jewish financiers beneath castle walls like Clifford’s Tower—yet royal greed and hatred ended in the 1190 massacre and 1290 expulsion."
+    },
+    {
+      "id": "b3",
+      "label": "3. Global Port & Strangers",
+      "eraBadge": "EARLY MODERN • c1500–1700",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.04,
+      "scale": 1.22,
+      "originX": 62,
+      "originY": 46,
+      "text": "In Tudor and Stuart London, Protestant refugees fled persecution in Europe. Skilled Flemish weavers, Huguenot silk-makers, and African mariners reshaped bustling city streets."
+    },
+    {
+      "id": "b4",
+      "label": "4. Docks & Petticoat Lane",
+      "eraBadge": "INDUSTRIAL • c1700–1900",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
+      "objectPosition": "50% 58%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 52,
+      "originY": 64,
+      "text": "Industrial Britain drew millions more across oceans. In London’s East End, Jewish tailors crowded Petticoat Lane while Irish dockers and Indian sailors built imperial trade."
+    },
+    {
+      "id": "b5",
+      "label": "5. War, Windrush & the NHS",
+      "eraBadge": "MODERN • c1900–PRESENT",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg",
+      "objectPosition": "50% 54%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 56,
+      "originY": 52,
+      "text": "After 1945, war and empire changed Britain again. Polish airmen and Windrush pioneers aboard troopships rebuilt Britain’s transport, factories, and new NHS."
+    },
+    {
+      "id": "b6",
+      "label": "6. Notting Hill, 1948–70",
+      "eraBadge": "NOTTING HILL • c1948–70",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.04,
+      "scale": 1.22,
+      "originX": 56,
+      "originY": 58,
+      "text": "In Notting Hill between 1948 and 1970, hostility clashed with Caribbean resilience—sparking Carnival, community self-help, and the 1970 Mangrove Nine march."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "c800–PRESENT",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.16,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "text": "Why did migrants come to Britain, and how did Britain respond—with welcome, exploitation, or resistance? Investigate five topics across twelve centuries."
+    }
+  ]
+}

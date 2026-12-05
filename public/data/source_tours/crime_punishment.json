@@ -2,6 +2,192 @@
   "unitId": "crime_punishment",
   "version": 1,
   "tours": {
+    "crime_punishment_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
+      "matchSourceIds": [
+        "crime_punishment_unit_cover"
+      ],
+      "title": "Crime & Punishment in Britain & Whitechapel — The Big Story (c1000–present)",
+      "eyebrow": "UNIT OVERTURE • c1000–PRESENT",
+      "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+      "audio": "/audio/source_tours/crime_punishment_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/crime_punishment_unit_cover_score.mp3",
+      "credit": "Archival plates: West Stow Village (CC BY 3.0), Claes Jansz Visscher (1606), Royal Mail Stagecoach (Public Domain), Old Bailey Lady Justice (CC BY-SA 3.0), Dorset Street Spitalfields (1902, Public Domain)",
+      "durationSec": 95.3,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 1 • c1000–PRESENT",
+        "title": "Crime & Punishment in Britain",
+        "subtitle": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?"
+      },
+      "closingTitle": {
+        "eyebrow": "CRIME & PUNISHMENT • c1000–PRESENT",
+        "title": "From Saxon tithings to DNA and Whitechapel: How did British justice transform?",
+        "tagline": "Four Eras & Whitechapel • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: Judging from the scenes you have just seen, what changed British justice most—fear of crime on dark streets and lonely roads, or new rulers tightening control?",
+        "tip": "Pick one contrast from the trailer—the quiet Saxon village versus the 1606 crowd, or the galloping mail coach versus Whitechapel’s gaslit alley—and share your 60-second gut instinct.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Medieval England (c1000–c1500)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Early Modern England (c1500–c1700)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "18th & 19th Century (c1700–c1900)"
+          },
+          {
+            "index": 12,
+            "num": "KT4",
+            "title": "Modern Britain (c1900–present)"
+          },
+          {
+            "index": 16,
+            "num": "HE",
+            "title": "Whitechapel (c1870–c1900)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1000: The King’s Peace",
+          "eraBadge": "ANGLO-SAXON • c1000",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 12.93,
+          "durSec": 12.93,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 42,
+          "originY": 58,
+          "subtitle": "England, around the year 1000. In quiet thatched villages, no police force existed—every neighbour had to raise the hue and cry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Norman Royal Justice",
+          "eraBadge": "MEDIEVAL • 1066–1500",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "objectPosition": "50% 58%",
+          "startSec": 13.28,
+          "speechStartSec": 13.28,
+          "speechEndSec": 24.58,
+          "durSec": 11.3,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 74,
+          "originY": 54,
+          "subtitle": "Then Norman conquest turned justice into royal power. Kings outlawed forest hunting, replaced Saxon compensation with harsh penalties, and built Royal Courts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Theatre of Deterrence",
+          "eraBadge": "EARLY MODERN • 1606",
+          "voiceKey": "female_historian",
+          "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.04,
+          "startSec": 25.13,
+          "speechStartSec": 25.68,
+          "speechEndSec": 37.57,
+          "durSec": 12.44,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 36,
+          "originY": 48,
+          "subtitle": "By 1606, punishment became bloody street theatre. Beneath London gables, huge crowds watched traitors dragged on hurdles toward the gallows under the Bloody Code."
+        },
+        {
+          "id": "b4",
+          "label": "4. Coaches, Police & Prisons",
+          "eraBadge": "INDUSTRIAL • c1700–1900",
+          "voiceKey": "male_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 38.12,
+          "speechStartSec": 38.67,
+          "speechEndSec": 50.73,
+          "durSec": 12.61,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 62,
+          "originY": 56,
+          "subtitle": "As mail stagecoaches crossed lonely heaths, highwaymen mocked the gallows. Britain searched for new answers—from Robert Peel’s police to silent separate-system prisons."
+        },
+        {
+          "id": "b5",
+          "label": "5. Science & Conscience",
+          "eraBadge": "MODERN • c1900–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.04,
+          "startSec": 51.28,
+          "speechStartSec": 51.83,
+          "speechEndSec": 65.08,
+          "durSec": 13.8,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 25,
+          "originY": 40,
+          "subtitle": "In the twentieth century, science and conscience reshaped justice. Beneath Lady Justice’s golden scales at the Old Bailey, DNA and fierce trials finally ended hanging."
+        },
+        {
+          "id": "b6",
+          "label": "6. Whitechapel, 1888",
+          "eraBadge": "WHITECHAPEL • c1870–1900",
+          "voiceKey": "male_historian",
+          "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.03,
+          "startSec": 65.63,
+          "speechStartSec": 66.18,
+          "speechEndSec": 78.12,
+          "durSec": 12.49,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 36,
+          "originY": 60,
+          "subtitle": "Yet one Victorian square mile still tests every rule. Inside Whitechapel’s gaslit cobbled alleys, overcrowding and poverty pushed beat policing to breaking point."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "c1000–PRESENT",
+          "voiceKey": "female_historian",
+          "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.16,
+          "startSec": 78.67,
+          "speechStartSec": 79.22,
+          "speechEndSec": 91.73,
+          "durSec": 13.06,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "What drove changes in crime and justice across a thousand years—new rulers, fearful elites, or changing public beliefs? Explore five topics to decide."
+        }
+      ]
+    },
     "cp_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

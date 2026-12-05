@@ -1,0 +1,140 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "id": "anglo_saxon_norman_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "anglo_saxon_norman_unit_cover"
+  ],
+  "title": "Anglo-Saxon & Norman England — The Big Story (c1060–88)",
+  "eyebrow": "UNIT OVERTURE • c1060–88",
+  "image": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+  "credit": "Archival plates: Bayeux Tapestry Scenes 30, 45 & 54–55 (c. 1070s), Durham Cathedral Nave (CC0), Great Domesday Book (1086, TNA / OGL v3.0) • Public Domain / CC0",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 2 • c1060–88",
+    "title": "Anglo-Saxon & Norman England",
+    "subtitle": "How did the Norman Conquest destroy Anglo-Saxon elite power and reshape England?"
+  },
+  "closingTitle": {
+    "eyebrow": "ANGLO-SAXON & NORMAN ENGLAND • c1060–88",
+    "title": "How did a few thousand Normans conquer and remake England?",
+    "tagline": "Three Key Topics • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for eleventh-century Anglo-Saxon and Norman England. Strictly NO vocals, NO singing, NO humming, NO choir, NO brass fanfares or crashing cymbals. Austere medieval chamber score with solo bowed cello, resonant viola da gamba, weathered medieval harp, and a subtle muted low frame-drum heartbeat at 64 BPM in D Dorian. Opens stately at Westminster, tightens with urgent rhythmic tension across Hastings and rebellion, and settles into grave cathedral-stone authority on a sustained open fifth chord. Mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: From the scenes you have just watched, what mattered most to Norman survival in England—winning on the battlefield at Hastings, or castles, churches, and Domesday Book afterwards?",
+    "tip": "Pick either the charging knights at Hastings or the Domesday parchment and stone cathedral you saw in the trailer, and tell your partner in 60 seconds which one looks harder to defeat.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      { "index": 0, "num": "KT1", "title": "Anglo-Saxon England & Conquest (1060–66)" },
+      { "index": 4, "num": "KT2", "title": "Securing the Kingdom (1066–87)" },
+      { "index": 8, "num": "KT3", "title": "Norman England (1066–88)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Westminster, Jan 1066",
+      "eraBadge": "SUCCESSION • JAN 1066",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.03,
+      "scale": 1.24,
+      "originX": 54,
+      "originY": 44,
+      "text": "Westminster, 6 January 1066. Crowned beside Archbishop Stigand while nobles cheered outside, Harold Godwinson seized one of Europe’s richest, best-governed kingdoms."
+    },
+    {
+      "id": "b2",
+      "label": "2. Rival Claimants",
+      "eraBadge": "INVASION • 1066",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      "objectPosition": "50% 46%",
+      "scale": 1.24,
+      "originX": 84,
+      "originY": 46,
+      "text": "Yet danger closed in from every shore. Within months, rival claimants Harald Hardrada in Norway and Duke William of Normandy prepared vast invasion fleets."
+    },
+    {
+      "id": "b3",
+      "label": "3. Battle of Hastings",
+      "eraBadge": "HASTINGS • 14 OCT 1066",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 34,
+      "originY": 42,
+      "text": "On 14 October at Hastings, Norman cavalry and archers battered the English shield wall, killing King Harold in one decisive bloody afternoon."
+    },
+    {
+      "id": "b4",
+      "label": "4. Castles & Harrying",
+      "eraBadge": "RESISTANCE • 1066–75",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 72,
+      "originY": 56,
+      "text": "Victory in Sussex was only the start. William crushed bitter English rebellions with forced earthwork castles and devastated northern villages in the Harrying of the North."
+    },
+    {
+      "id": "b5",
+      "label": "5. Stone & Feudalism",
+      "eraBadge": "NORMANISATION • 1066–86",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l10_banner_durham_cathedral_nave.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 52,
+      "originY": 42,
+      "text": "Within twenty years, an entire Anglo-Saxon ruling class vanished. Norman barons held England’s land, while soaring Romanesque cathedrals in carved stone remade the Church."
+    },
+    {
+      "id": "b6",
+      "label": "6. Domesday Book, 1086",
+      "eraBadge": "DOMESDAY • 1086",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg",
+      "objectPosition": "50% 44%",
+      "startScale": 1.04,
+      "scale": 1.22,
+      "originX": 48,
+      "originY": 34,
+      "text": "In 1086, royal clerks compiled Domesday Book—recording every manor, plough, and peasant down to the last pig to lock in Norman control."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "c1060–88",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/anglo_saxon_norman/l02_banner_bayeux_harold_coronation.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.16,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 46,
+      "isPullBack": true,
+      "text": "How did a few thousand Normans conquer and remake a nation of two million? Across three Key Topics, weigh military force against Norman rule."
+    }
+  ]
+}

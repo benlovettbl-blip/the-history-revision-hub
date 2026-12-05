@@ -2,6 +2,182 @@
   "unitId": "eee",
   "version": 1,
   "tours": {
+    "eee_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:37)",
+      "matchSourceIds": [
+        "eee_unit_cover"
+      ],
+      "title": "Early Elizabethan England — The Big Story (1558–88)",
+      "eyebrow": "UNIT OVERTURE • 1558–88",
+      "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+      "audio": "/audio/source_tours/eee_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/eee_unit_cover_score.mp3",
+      "credit": "Archival plates: Hampton Court Palace (CC BY-SA 4.0), Frans Hogenberg (1566), Pieter Bruegel the Elder (1565, Met CC0), John White 'La Virginea Pars' (1585, BM), Cornelis van Wieringen (c. 1620–25, Rijksmuseum CC0)",
+      "durationSec": 96.6,
+      "openingTitle": {
+        "eyebrow": "EDEXCEL GCSE PAPER 2 • 1558–88",
+        "title": "Early Elizabethan England",
+        "subtitle": "From religious division to the Armada: How did Elizabeth secure her throne?"
+      },
+      "closingTitle": {
+        "eyebrow": "EARLY ELIZABETHAN ENGLAND • 1558–88",
+        "title": "From religious division to the Armada: How did Elizabeth secure her throne?",
+        "tagline": "Three Key Topics • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Key Topic 1: Based on the crises shown in this trailer, what looked like the greatest threat to Elizabeth’s crown—religious plots at home, poverty in the countryside, or Spanish invasion from abroad?",
+        "tip": "Choose one scene you just saw—the ruined church statues, the hungry countryside harvest, or the Spanish Armada galleons—and give your partner a 60-second prediction of which crisis would be hardest to survive.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1",
+            "title": "Queen, Government & Religion (1558–69)"
+          },
+          {
+            "index": 4,
+            "num": "KT2",
+            "title": "Challenges at Home & Abroad (1569–88)"
+          },
+          {
+            "index": 8,
+            "num": "KT3",
+            "title": "Society & Exploration (1558–88)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hampton Court, 1558",
+          "eraBadge": "ACCESSION • NOV 1558",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+          "objectPosition": "50% 46%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 16.28,
+          "durSec": 16.28,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 72,
+          "originY": 44,
+          "subtitle": "Hampton Court, November 1558. At twenty-five, Elizabeth inherited a bankrupt treasury, bitter religious hatred, and rival Catholic kings expecting a young queen to fail."
+        },
+        {
+          "id": "b2",
+          "label": "2. Fragile Settlement",
+          "eraBadge": "SETTLEMENT • 1559–69",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+          "objectPosition": "50% 46%",
+          "startSec": 16.63,
+          "speechStartSec": 16.63,
+          "speechEndSec": 27.96,
+          "durSec": 11.33,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "First she forged a fragile Religious Settlement—yet secret Catholic plots and her cousin Mary, Queen of Scots, soon shadowed her Protestant throne from within."
+        },
+        {
+          "id": "b3",
+          "label": "3. Plots & Espionage",
+          "eraBadge": "PLOTS • 1569–87",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/kt1/banner_l3_hogenberg_reformation_1566.jpg",
+          "objectPosition": "50% 46%",
+          "startScale": 1.05,
+          "startSec": 28.51,
+          "speechStartSec": 29.06,
+          "speechEndSec": 42.3,
+          "durSec": 13.79,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Across Europe, religious fury tore churches apart. Papal excommunication turned quiet English loyalty into open rebellion, coded plots, and ruthless state espionage."
+        },
+        {
+          "id": "b4",
+          "label": "4. Harvests & the Poor",
+          "eraBadge": "SOCIETY • 1558–88",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt3/eee_l10_banner_bruegel_harvesters_1565.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 42.85,
+          "speechStartSec": 43.4,
+          "speechEndSec": 54.65,
+          "durSec": 11.8,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 66,
+          "originY": 74,
+          "subtitle": "Meanwhile across English fields, bad harvests and rising rents drove hungry vagabonds onto the roads—forcing Parliament to invent England’s first national Poor Laws."
+        },
+        {
+          "id": "b5",
+          "label": "5. Drake & Roanoke",
+          "eraBadge": "EXPLORATION • 1577–87",
+          "voiceKey": "female_historian",
+          "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.1,
+          "startSec": 55.2,
+          "speechStartSec": 55.75,
+          "speechEndSec": 66.43,
+          "durSec": 11.23,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 58,
+          "originY": 36,
+          "subtitle": "Audacious sailors like Francis Drake raided Spanish treasure ships, while Walter Raleigh mapped Roanoke across the Atlantic in a daring colonial gamble."
+        },
+        {
+          "id": "b6",
+          "label": "6. The Spanish Armada",
+          "eraBadge": "ARMADA • 1588",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.03,
+          "startSec": 66.98,
+          "speechStartSec": 67.53,
+          "speechEndSec": 79.15,
+          "durSec": 12.17,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 54,
+          "originY": 56,
+          "subtitle": "In 1588, King Philip launched the Spanish Armada up the Channel—testing English galleons, fireships, and Protestant survival against Europe’s greatest superpower."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1558–88",
+          "voiceKey": "female_historian",
+          "image": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg",
+          "objectPosition": "50% 46%",
+          "startScale": 1.16,
+          "startSec": 79.7,
+          "speechStartSec": 80.25,
+          "speechEndSec": 92.99,
+          "durSec": 13.29,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Did Elizabeth survive through brilliant statecraft, Walsingham’s spies, or sheer good fortune? Across three Key Topics, test the legend of Gloriana against evidence."
+        }
+      ]
+    },
     "eee_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
