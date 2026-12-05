@@ -1382,6 +1382,11 @@ export default defineConfig({
               priority: 67,
             },
             {
+              name: 'arena-standoffs-aqa',
+              test: /src[\\/]engine[\\/]arena_standoffs[\\/]aqa_/,
+              priority: 66,
+            },
+            {
               name: 'arena-standoffs',
               test: /src[\\/]engine[\\/](arena_standoffs|workbook_timeline_data)/,
               priority: 65,

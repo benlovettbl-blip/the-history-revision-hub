@@ -892,7 +892,7 @@ function buildSpecTreeSidecar() {
     },
     3: {
       fence: '1961–May 1972',
-      warn: 'Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!',
+      warn: 'Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!',
     },
   };
 
@@ -980,7 +980,7 @@ function buildSpecTreeSidecar() {
     examDateBoundary: '1945–1972',
     disclaimer: 'Aligned to AQA GCSE (9–1) History (8145/1B/C). Independent educational resource — not endorsed by AQA.',
     nonExaminedContextNote:
-      'Post-1972 Cold War events (Helsinki 1975, Afghanistan 1979, Reagan, Gorbachev, and 1989–91) sit strictly outside AQA Option 8145/1B/C.',
+      'Cold War events from later decades after May 1972 sit strictly outside AQA Option 8145/1B/C.',
     rescueTop10,
     keyTopics,
   };

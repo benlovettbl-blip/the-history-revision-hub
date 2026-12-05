@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sB": {
+      "hash": "2832f0891d45cb11",
+      "bytes": 67052,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill’s Private Warn…",
+      "updatedAt": "2026-12-05T12:38:57.316Z"
+    },
+    "lesson_2_sB": {
+      "hash": "bee46b261c95e889",
+      "bytes": 92588,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Interview in Pra…",
+      "updatedAt": "2026-12-05T12:38:57.844Z"
+    },
+    "lesson_2_sE": {
+      "hash": "0752f71b18c3e490",
+      "bytes": 77036,
+      "voiceKey": "male_historian",
+      "badge": "Marshal Tito Rejects Soviet Dema…",
+      "updatedAt": "2026-12-05T12:38:58.286Z"
+    },
+    "lesson_3_sB": {
+      "hash": "fe72c1b9c5bff619",
+      "bytes": 122828,
+      "voiceKey": "male_historian",
+      "badge": "Harry S. Truman’s Address to Con…",
+      "updatedAt": "2026-12-05T12:38:58.788Z"
+    },
+    "lesson_3_sC": {
+      "hash": "1494161e9e7064ab",
+      "bytes": 94988,
+      "voiceKey": "male_historian",
+      "badge": "George Marshall’s Speech at Harv…",
+      "updatedAt": "2026-12-05T12:38:59.292Z"
+    },
+    "lesson_3_sE": {
+      "hash": "68ea7531a03ea4be",
+      "bytes": 80108,
+      "voiceKey": "male_historian",
+      "badge": "Founding Communiqué of Comecon (…",
+      "updatedAt": "2026-12-05T12:38:59.678Z"
+    },
+    "lesson_4_sA": {
+      "hash": "ec3df0789d908c80",
+      "bytes": 82412,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Military Announcement Beg…",
+      "updatedAt": "2026-12-05T12:39:00.093Z"
+    },
+    "lesson_4_sC": {
+      "hash": "13d3614d9bf95552",
+      "bytes": 74828,
+      "voiceKey": "male_historian",
+      "badge": "Mayor Ernst Reuter’s Speech to 3…",
+      "updatedAt": "2026-12-05T12:39:00.579Z"
+    },
+    "lesson_9_sB": {
+      "hash": "d5f4a170ab45bd8b",
+      "bytes": 82028,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Leader Khrushchev’s Vienn…",
+      "updatedAt": "2026-12-05T12:39:02.814Z"
+    },
+    "lesson_9_sC": {
+      "hash": "0fc2a996d1e74abe",
+      "bytes": 70508,
+      "voiceKey": "male_historian",
+      "badge": "President Kennedy’s Televised Ad…",
+      "updatedAt": "2026-12-05T12:39:03.205Z"
+    },
+    "lesson_9_sE": {
+      "hash": "f2f67707d302a9e9",
+      "bytes": 91148,
+      "voiceKey": "male_historian",
+      "badge": "President Kennedy’s \"Ich bin ein…",
+      "updatedAt": "2026-12-05T12:39:03.677Z"
+    },
+    "lesson_10_sE": {
+      "hash": "e52a0cef1e1548d8",
+      "bytes": 106796,
+      "voiceKey": "male_historian",
+      "badge": "Chairman Khrushchev’s First Pers…",
+      "updatedAt": "2026-12-05T12:39:04.189Z"
+    },
+    "lesson_11_sA": {
+      "hash": "c0f7ad77d7bc1032",
+      "bytes": 88268,
+      "voiceKey": "male_historian",
+      "badge": "The Czechoslovak Communist Party…",
+      "updatedAt": "2026-12-05T12:39:04.674Z"
+    },
+    "lesson_11_sE": {
+      "hash": "92bfd69673ce7112",
+      "bytes": 84524,
+      "voiceKey": "male_historian",
+      "badge": "Leonid Brezhnev Explains the \"Br…",
+      "updatedAt": "2026-12-05T12:39:05.119Z"
+    },
+    "lesson_12_sE": {
+      "hash": "d8ec04694f114c86",
+      "bytes": 91244,
+      "voiceKey": "male_historian",
+      "badge": "US",
+      "updatedAt": "2026-12-05T12:39:05.557Z"
+    },
+    "lesson_2_sD": {
+      "hash": "c45a57a2128392ef",
+      "bytes": 94796,
+      "voiceKey": "female_historian",
+      "badge": "US Embassy Telegram Reporting th…",
+      "updatedAt": "2026-12-05T12:39:06.121Z"
+    },
+    "lesson_3_sD": {
+      "hash": "e7e46d355072eab8",
+      "bytes": 101516,
+      "voiceKey": "female_historian",
+      "badge": "Andrei Zhdanov’s \"Two Camps\" Spe…",
+      "updatedAt": "2026-12-05T12:39:06.624Z"
+    },
+    "lesson_5_sB": {
+      "hash": "f98ae682b76055da",
+      "bytes": 91628,
+      "voiceKey": "female_historian",
+      "badge": "Article 1 of the Sino-Soviet Tre…",
+      "updatedAt": "2026-12-05T12:39:07.093Z"
+    },
+    "lesson_7_sB": {
+      "hash": "c3aef1b90a009373",
+      "bytes": 85100,
+      "voiceKey": "female_historian",
+      "badge": "Preamble & Article 4 of the Wars…",
+      "updatedAt": "2026-12-05T12:39:07.583Z"
+    },
+    "lesson_9_sD": {
+      "hash": "e9d4c05e1691f767",
+      "bytes": 70508,
+      "voiceKey": "female_historian",
+      "badge": "East German Government Decree Es…",
+      "updatedAt": "2026-12-05T12:39:08.109Z"
+    },
+    "lesson_11_sB": {
+      "hash": "60dd6d09ee26cf76",
+      "bytes": 87884,
+      "voiceKey": "female_historian",
+      "badge": "Ludvík Vaculík’s \"Two Thousand W…",
+      "updatedAt": "2026-12-05T12:39:08.594Z"
+    },
+    "lesson_12_sB": {
+      "hash": "00d2d0a36abb0b49",
+      "bytes": 103916,
+      "voiceKey": "female_historian",
+      "badge": "Poet Natalya Gorbanevskaya’s Acc…",
+      "updatedAt": "2026-12-05T12:39:09.105Z"
+    },
+    "lesson_4_sE": {
+      "hash": "c22e5d8f24b6afc5",
+      "bytes": 79436,
+      "voiceKey": "male_historian",
+      "badge": "Article 5 of the North Atlantic…",
+      "updatedAt": "2026-12-05T12:39:10.707Z"
+    },
+    "lesson_5_sA": {
+      "hash": "fe2eb8fe496489f0",
+      "bytes": 74828,
+      "voiceKey": "male_historian",
+      "badge": "Mao Zedong Proclaiming the Peopl…",
+      "updatedAt": "2026-12-05T12:39:11.140Z"
+    },
+    "lesson_5_sE": {
+      "hash": "e9fa3ed273b24c44",
+      "bytes": 65132,
+      "voiceKey": "male_historian",
+      "badge": "Korean Civilian Survivor Account…",
+      "updatedAt": "2026-12-05T12:39:11.553Z"
+    },
+    "lesson_6_sA": {
+      "hash": "307f91a1f8f051d1",
+      "bytes": 80204,
+      "voiceKey": "male_historian",
+      "badge": "Ho Chi Minh’s Vietnamese Declara…",
+      "updatedAt": "2026-12-05T12:39:11.928Z"
+    },
+    "lesson_6_sB": {
+      "hash": "0f7e4a2f0f350bde",
+      "bytes": 67916,
+      "voiceKey": "male_historian",
+      "badge": "President Eisenhower Explains th…",
+      "updatedAt": "2026-12-05T12:39:12.320Z"
+    },
+    "lesson_6_sC": {
+      "hash": "5bf34c2cba38fcc9",
+      "bytes": 87980,
+      "voiceKey": "male_historian",
+      "badge": "Final Declaration of the Geneva…",
+      "updatedAt": "2026-12-05T12:39:12.755Z"
+    },
+    "lesson_8_sA": {
+      "hash": "996c85b03d0847d9",
+      "bytes": 88748,
+      "voiceKey": "male_historian",
+      "badge": "Nikita Khrushchev’s \"Secret Spee…",
+      "updatedAt": "2026-12-05T12:39:13.193Z"
+    },
+    "lesson_8_sC": {
+      "hash": "2781d3fddcd9523d",
+      "bytes": 106316,
+      "voiceKey": "male_historian",
+      "badge": "Prime Minister Imre Nagy’s Final…",
+      "updatedAt": "2026-12-05T12:39:13.695Z"
+    }
+  }
+}

@@ -45,7 +45,7 @@
                 "id": "kt1_1_s1",
                 "tier": 3,
                 "label": "Ideological Differences & the Grand",
-                "dateChip": "1941–1945",
+                "dateChip": "Spring 1945",
                 "lessonIndex": 0,
                 "stageIndex": 0,
                 "searchTerm": "Capitalism",
@@ -349,25 +349,25 @@
                     "lessonIndex": 1,
                     "stageIndex": 3,
                     "searchTerm": "satellite states",
-                    "gloss": "By 1948, two armed and ideologically sealed camps faced each other across central Europe. Revealed how completely Europe’s political map had hardened—with one dramatic exception in the Balkans.",
+                    "gloss": "Seven satellite states formed a solid Soviet buffer along Russia’s western border. To Stalin it was defensive insurance, yet one Balkan communist leader refused Kremlin orders.",
                     "children": [
                       {
                         "id": "kt1_2_s2_c2_t1",
                         "tier": 5,
-                        "label": "satellite states: By 1948",
+                        "label": "satellite states: Seven satellite states",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Mapping Europe’s Divided Spheres",
-                        "gloss": "satellite states: By 1948"
+                        "gloss": "satellite states: Seven satellite states"
                       },
                       {
                         "id": "kt1_2_s2_c2_t2",
                         "tier": 5,
-                        "label": "buffer zone: Revealed how completely",
+                        "label": "buffer zone: To Stalin it was defensive",
                         "lessonIndex": 1,
                         "stageIndex": 3,
                         "searchTerm": "Mapping Europe’s Divided Spheres",
-                        "gloss": "buffer zone: Revealed how completely"
+                        "gloss": "buffer zone: To Stalin it was defensive"
                       }
                     ]
                   },
@@ -497,7 +497,7 @@
                 "lessonIndex": 2,
                 "stageIndex": 2,
                 "searchTerm": "Containment",
-                "gloss": "Launched in June 1947 by Secretary of State George Marshall, the Marshall Plan invested over $13 billion in Western European food, machinery, and fuel to end post-war poverty—which Truman saw as communism’s main breeding ground—and secure US trading partners. Denouncing the Marshall Plan as \"dollar imperialism\", Stalin forbade Eastern European states from accepting US dollars and launched Cominform (1947) to police communist loyalty plus Comecon (1949) to bind Eastern economies to Moscow. By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet austerity—pushing Stalin toward the June 1948 Berlin Blockade.",
+                "gloss": "Launched in June 1947 by Secretary of State George Marshall, the Marshall Plan invested over $13 billion in Western European food, machinery, and fuel to end post-war poverty—which Truman saw as communism’s main breeding ground—and secure US trading partners. Denouncing the Marshall Plan as \"dollar imperialism\", Stalin forbade Eastern European states from accepting US dollars and launched Cominform (1947) to police communist loyalty plus Comecon (1949) to bind Eastern economies to Moscow. By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet rationing—pushing Stalin toward the June 1948 Berlin Blockade.",
                 "children": [
                   {
                     "id": "kt1_3_s2_c1",
@@ -1291,7 +1291,7 @@
                         "label": "Polaris: Made any nuclear first strike",
                         "lessonIndex": 6,
                         "stageIndex": 2,
-                        "searchTerm": "Polaris",
+                        "searchTerm": "nuclear Arms Race",
                         "gloss": "Polaris: Made any nuclear first strike"
                       }
                     ]
@@ -1419,7 +1419,7 @@
                     "label": "The Hungarian Uprising Breaks Out",
                     "lessonIndex": 7,
                     "stageIndex": 1,
-                    "searchTerm": "Warsaw Pact",
+                    "searchTerm": "Hungarian Uprising",
                     "gloss": "Hungarians toppled Stalin’s statue in October 1956 and backed reformer Imre Nagy. Turned calls for reform into demands to leave the Warsaw Pact completely.",
                     "children": [
                       {
@@ -1428,7 +1428,7 @@
                         "label": "Hungarian Uprising: Hungarians toppled",
                         "lessonIndex": 7,
                         "stageIndex": 1,
-                        "searchTerm": "Warsaw Pact",
+                        "searchTerm": "Hungarian Uprising",
                         "gloss": "Hungarian Uprising: Hungarians toppled"
                       },
                       {
@@ -1521,7 +1521,7 @@
                     "label": "Collapse of the Paris Peace Summit",
                     "lessonIndex": 7,
                     "stageIndex": 4,
-                    "searchTerm": "collapse of the Paris Peace Summit",
+                    "searchTerm": "Paris Peace Summit",
                     "gloss": "Khrushchev stormed out of the May 1960 Paris Peace Summit when Eisenhower refused to apologise. Ended the 1950s Thaw and set up dangerous Berlin and Cuba showdowns for John F. Kennedy.",
                     "children": [
                       {
@@ -1530,7 +1530,7 @@
                         "label": "collapse of the Paris Peace Summit",
                         "lessonIndex": 7,
                         "stageIndex": 4,
-                        "searchTerm": "collapse of the Paris Peace Summit",
+                        "searchTerm": "Paris Peace Summit",
                         "gloss": "collapse of the Paris Peace Summit"
                       },
                       {
@@ -1539,7 +1539,7 @@
                         "label": "May 1960: Ended the 1950s Thaw and set up",
                         "lessonIndex": 7,
                         "stageIndex": 4,
-                        "searchTerm": "collapse of the Paris Peace Summit",
+                        "searchTerm": "Paris Peace Summit",
                         "gloss": "May 1960: Ended the 1950s Thaw and set up"
                       }
                     ]
@@ -1664,7 +1664,7 @@
                     "label": "construction of the Berlin Wall → Operation",
                     "lessonIndex": 8,
                     "stageIndex": 2,
-                    "searchTerm": "construction of the Berlin Wall",
+                    "searchTerm": "Berlin Wall",
                     "gloss": "Overnight on 13 August 1961, troops unrolled barbed wire across every West Berlin border. Physically trapped East Germans behind concrete, watchtowers, and armed guards.",
                     "children": [
                       {
@@ -1673,7 +1673,7 @@
                         "label": "construction of the Berlin Wall: Overnight",
                         "lessonIndex": 8,
                         "stageIndex": 2,
-                        "searchTerm": "construction of the Berlin Wall",
+                        "searchTerm": "Berlin Wall",
                         "gloss": "construction of the Berlin Wall: Overnight"
                       },
                       {
@@ -1682,7 +1682,7 @@
                         "label": "Operation Rose: Physically trapped East",
                         "lessonIndex": 8,
                         "stageIndex": 2,
-                        "searchTerm": "construction of the Berlin Wall",
+                        "searchTerm": "Berlin Wall",
                         "gloss": "Operation Rose: Physically trapped East"
                       }
                     ]
@@ -1724,7 +1724,7 @@
                     "label": "Impact of the Berlin Wall on East–West",
                     "lessonIndex": 8,
                     "stageIndex": 4,
-                    "searchTerm": "impact of the Berlin Wall on East-West relations",
+                    "searchTerm": "Berlin Wall",
                     "gloss": "The Wall stabilised East Germany while handing the West an unforgettable propaganda symbol. Shifted Cold War confrontation away from Central Europe toward Cuba and global flashpoints.",
                     "children": [
                       {
@@ -1733,7 +1733,7 @@
                         "label": "impact of the Berlin Wall on East-West",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "impact of the Berlin Wall on East-West relations",
+                        "searchTerm": "Berlin Wall",
                         "gloss": "impact of the Berlin Wall on East-West"
                       },
                       {
@@ -1742,7 +1742,7 @@
                         "label": "Ich bin ein Berliner: Shifted Cold War",
                         "lessonIndex": 8,
                         "stageIndex": 4,
-                        "searchTerm": "impact of the Berlin Wall on East-West relations",
+                        "searchTerm": "Berlin Wall",
                         "gloss": "Ich bin ein Berliner: Shifted Cold War"
                       }
                     ]
@@ -1810,7 +1810,7 @@
                     "label": "The Failed Bay of Pigs Invasion",
                     "lessonIndex": 9,
                     "stageIndex": 1,
-                    "searchTerm": "failed Bay of Pigs invasion",
+                    "searchTerm": "Bay of Pigs",
                     "gloss": "In April 1961, CIA-backed Cuban exiles landed at the Bay of Pigs and suffered rapid defeat. Humiliated President Kennedy and convinced Castro he needed Soviet nuclear protection.",
                     "children": [
                       {
@@ -1819,7 +1819,7 @@
                         "label": "failed Bay of Pigs invasion: In April 1961",
                         "lessonIndex": 9,
                         "stageIndex": 1,
-                        "searchTerm": "failed Bay of Pigs invasion",
+                        "searchTerm": "Bay of Pigs",
                         "gloss": "failed Bay of Pigs invasion: In April 1961"
                       },
                       {
@@ -1828,7 +1828,7 @@
                         "label": "CIA: Humiliated President Kennedy and",
                         "lessonIndex": 9,
                         "stageIndex": 1,
-                        "searchTerm": "failed Bay of Pigs invasion",
+                        "searchTerm": "Bay of Pigs",
                         "gloss": "CIA: Humiliated President Kennedy and"
                       }
                     ]
@@ -2156,7 +2156,7 @@
                     "label": "Continuing sources of Cold War tension →",
                     "lessonIndex": 11,
                     "stageIndex": 0,
-                    "searchTerm": "continuing sources of Cold War tension",
+                    "searchTerm": "Cold War tension",
                     "gloss": "Even after Cuba and Prague, proxy wars in Vietnam and the Middle East kept tension alive. Showed that ideological and regional rivalries persisted fiercely beneath summit diplomacy.",
                     "children": [
                       {
@@ -2165,7 +2165,7 @@
                         "label": "Continuing sources of Cold War tension",
                         "lessonIndex": 11,
                         "stageIndex": 0,
-                        "searchTerm": "continuing sources of Cold War tension",
+                        "searchTerm": "Cold War tension",
                         "gloss": "Continuing sources of Cold War tension"
                       },
                       {
@@ -2174,7 +2174,7 @@
                         "label": "Vietnam: Showed that ideological and",
                         "lessonIndex": 11,
                         "stageIndex": 0,
-                        "searchTerm": "continuing sources of Cold War tension",
+                        "searchTerm": "Cold War tension",
                         "gloss": "Vietnam: Showed that ideological and"
                       }
                     ]

@@ -51,6 +51,12 @@
 /aqa-gcse-conflict-interwar-1918-1939*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/aqa-gcse-cold-war-1945-1972*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/aqa-gcse-america-1920-1973*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /aqa-gcse-health-and-the-people-c1000-present*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

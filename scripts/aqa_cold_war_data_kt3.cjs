@@ -37,7 +37,7 @@ const KT3_LESSONS = [
         trigger: 'Millions of skilled citizens walked across Berlin’s open sector line into the booming West.',
         desc: 'Refugee crisis • brain drain • West Berlin showcase • Walter Ulbricht',
         connective: 'Left East Germany’s communist economy close to collapse and embarrassed Soviet propaganda.',
-        question: 'Why did East Germany’s refugee crisis become an existential threat to Moscow by 1961?',
+        question: 'Why did East Germany’s refugee crisis threaten Moscow by 1961?',
         level_4:
           'Between 1949 and 1961, roughly 2.7 million East Germans—mostly young doctors, engineers, and teachers—escaped through West Berlin’s open subway border, creating a catastrophic economic brain drain that humiliated East German leader Walter Ulbricht.',
         concept_widget: {
@@ -101,7 +101,7 @@ const KT3_LESSONS = [
         trigger: 'Khrushchev renewed his six-month Berlin ultimatum to young President Kennedy in Vienna.',
         desc: 'Khrushchev’s ultimatum • Vienna Summit (June 1961) • 1958 ultimatum',
         connective: 'Pushed 30,000 East Germans a month to flee before the border slammed shut.',
-        question: 'Why did Khrushchev’s ultimatum at Vienna fail to force Western troops out of Berlin?',
+        question: 'Why did Khrushchev’s Vienna ultimatum fail to force the West out?',
         level_4:
           'At the June 1961 Vienna Summit, Khrushchev threatened to sign a separate peace treaty with East Germany unless Western troops left West Berlin within six months; Kennedy refused to retreat, increasing US defence spending instead.',
         image: '/images/aqa_cold_war/l09_b2_vienna_summit_1961.jpg',
@@ -114,7 +114,7 @@ const KT3_LESSONS = [
           '<strong>Khrushchev’s ultimatum</strong> at Vienna demanded Western troops quit West Berlin, triggering fears of war.',
         paragraphs: [
           '<span class="para-ref">[2.1]</span> Seeking to seal Berlin cleanly through diplomacy, Soviet leader Nikita Khrushchev had first issued a six-month ultimatum in November 1958. He demanded that Western armies leave West Berlin and turn it into a demilitarised "free city". When Western powers stood firm, Khrushchev paused talks—only to test America’s newly elected president, forty-three-year-old John F. Kennedy, after the Bay of Pigs disaster.',
-          '<span class="para-ref">[2.2]</span> At the June 1961 Vienna Summit, <strong>Khrushchev’s ultimatum</strong> returned with blunt force. He warned Kennedy that unless NATO withdrew from Berlin by December, Moscow would hand East Germany control of Western access routes, risking war. Shaken yet determined, Kennedy rejected any retreat and called up 150,000 American reserve soldiers—terrifying East Germans into fleeing faster than ever.',
+          '<span class="para-ref">[2.2]</span> At the June 1961 Vienna Summit, <strong>Khrushchev’s ultimatum</strong> returned with blunt force. He warned Kennedy that unless NATO withdrew from Berlin by December, Moscow would hand East Germany control of Western access routes. Shaken yet determined, Kennedy rejected any retreat and called up 150,000 reserve soldiers—terrifying over 30,000 East Germans into fleeing in July 1961.',
         ],
       },
       {
@@ -139,7 +139,7 @@ const KT3_LESSONS = [
           'The <strong>construction of the Berlin Wall (August 1961)</strong> overnight sealed West Berlin behind wire, concrete, and watchtowers.',
         paragraphs: [
           '<span class="para-ref">[3.1]</span> Rather than risk nuclear war by blocking Western air or road routes, Khrushchev let East German leader Ulbricht seal his own half of the city. Just after midnight on Sunday 13 August 1961, East German troops and armed factory militia moved silently under Soviet tank cover. They tore up tarmac, cut underground railway tunnels, and unrolled miles of razor-sharp barbed wire.',
-          '<span class="para-ref">[3.2]</span> Within days, bricklayers began the permanent <strong>construction of the Berlin Wall (August 1961)</strong> around all ninety-six miles enclosing West Berlin. Concrete slabs replaced wire fences, backed by bricked-up apartment windows, guard dogs, floodlit sand "death strips", and three hundred watchtowers. Families woke on opposite sides, while desperate citizens leaped from upper windows before guards sealed escape routes forever.',
+          '<span class="para-ref">[3.2]</span> Within days, bricklayers began permanent construction of the <strong>Berlin Wall</strong> (August 1961) around all ninety-six miles enclosing West Berlin. Concrete slabs replaced wire fences, backed by bricked-up apartment windows, guard dogs, floodlit sand "death strips", and three hundred watchtowers. Families woke on opposite sides, while desperate citizens leaped from upper windows before guards sealed escape routes forever.',
         ],
       },
       {
@@ -151,7 +151,7 @@ const KT3_LESSONS = [
         trigger: 'Kennedy accepted Soviet border control while defending Western rights inside West Berlin.',
         desc: 'Kennedy’s response • Checkpoint Charlie • "Wall is better than a war"',
         connective: 'Avoided nuclear combat yet brought US and Soviet tanks nose-to-nose in October 1961.',
-        question: 'Why did President Kennedy accept the Wall while still risking a standoff at Checkpoint Charlie?',
+        question: 'Why did Kennedy accept the Wall yet stand firm at Checkpoint Charlie?',
         level_4:
           'Privately relieved that "a wall is a hell of a lot better than a war", Kennedy refused to tear the barrier down inside East Berlin, yet sent US tanks to Checkpoint Charlie in October 1961 to defend Western officials’ right to enter.',
         image: '/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg',
@@ -176,7 +176,7 @@ const KT3_LESSONS = [
         trigger: 'The Wall stabilised East Germany while handing the West an unforgettable propaganda symbol.',
         desc: 'impact of the Berlin Wall on East-West relations • Ich bin ein Berliner • division fixed',
         connective: 'Shifted Cold War confrontation away from Central Europe toward Cuba and global flashpoints.',
-        question: 'What was the impact of the Berlin Wall on East-West relations between 1961 and 1963?',
+        question: 'What was the Berlin Wall’s impact on East-West relations by 1963?',
         level_4:
           'The Wall ended East Germany’s refugee crisis and stabilised Europe’s border, removing Khrushchev’s immediate excuse to threaten West Berlin, yet it blackened Soviet prestige globally—prompting Kennedy’s iconic 1963 "Ich bin ein Berliner" speech.',
         image: '/images/aqa_cold_war/l09_b5_kennedy_berlin_1963.jpg',
@@ -188,7 +188,7 @@ const KT3_LESSONS = [
         vss_html:
           'The <strong>impact of the Berlin Wall on East-West relations</strong> stabilised European borders while turning Berlin into a global propaganda disaster for communism.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> The <strong>impact of the Berlin Wall on East-West relations</strong> cut two very different ways. On the one hand, sealing the border stopped East Germany’s refugee bleeding overnight, allowing Moscow to drop its threat to seize West Berlin by force. With Germany’s division physically settled in concrete, dangerous confrontations over European access routes slowly cooled after October 1961.',
+          '<span class="para-ref">[5.1]</span> The impact of the <strong>Berlin Wall</strong> on East-West relations cut two very different ways. On the one hand, sealing the border stopped East Germany’s refugee bleeding overnight, allowing Moscow to drop its threat to seize West Berlin by force. With Germany’s division physically settled in concrete, dangerous confrontations over European access routes slowly cooled after October 1961.',
           '<span class="para-ref">[5.2]</span> On the other hand, the Wall proved a catastrophic propaganda defeat for communism. A system that needed armed guards and barbed wire to keep its own citizens inside looked bankrupt before the world. Visiting the city in June 1963, President Kennedy stood beside the concrete barrier before roaring crowds and declared, "Ich bin ein Berliner"—turning Berlin into an enduring Cold War symbol.',
         ],
       },
@@ -307,20 +307,20 @@ const KT3_LESSONS = [
       { stage: 1, q: 'Why could East Germans still escape in 1960 even though countryside borders were fenced?', options: ['Berlin’s city streets and subway trains remained open between sectors', 'West Berlin lay on the Baltic coast', 'US helicopters airlifted every citizen daily', 'Poland allowed free boats to Britain'], a: 'Berlin’s city streets and subway trains remained open between sectors', explanation: 'Berlin was the sole unfenced crossing into Western Europe.' },
       { stage: 2, q: 'What did Khrushchev demand in his Berlin ultimatum first issued in 1958 and renewed at Vienna?', options: ['Western troops must leave West Berlin within six months', 'East Germany must join NATO', 'All nuclear missiles must move to Cuba', 'Stalin must be buried in Berlin'], a: 'Western troops must leave West Berlin within six months', explanation: 'Khrushchev threatened to hand access routes to East Germany unless NATO left.' },
       { stage: 2, q: 'Why did Khrushchev think he could bully President Kennedy at the June 1961 Vienna Summit?', options: ['Kennedy was newly elected and bruised by the Bay of Pigs failure', 'America had disbanded NATO', 'Kennedy promised to give away West Berlin', 'US troops were fighting in Korea'], a: 'Kennedy was newly elected and bruised by the Bay of Pigs failure', explanation: 'Khrushchev misjudged the young president as weak and indecisive.' },
-      { stage: 2, q: 'How did Kennedy react immediately after the Vienna Summit?', options: ['He rejected retreat and asked Congress for billions in extra defence funds', 'He withdrew US troops from West Berlin', 'He invaded Moscow', 'He resigned from NATO'], a: 'He rejected retreat and asked Congress for billions in extra defence funds', explanation: 'Kennedy called up reserves and pledged to fight for West Berlin’s freedom.' },
-      { stage: 2, q: 'What unintended effect did Khrushchev’s Vienna threats have on ordinary East Germans in July 1961?', options: ['Over 30,000 fled in one month before the escape door slammed shut', 'Refugees stopped leaving East Berlin', 'West Berliners moved east', 'Walter Ulbricht resigned immediately'], a: 'Over 30,000 fled in one month before the escape door slammed shut', explanation: 'Panic that the border would close triggered a record stampede in summer 1961.' },
+      { stage: 2, q: 'How did Kennedy react immediately after the Vienna Summit?', options: ['He rejected retreat and called up 150,000 reserve soldiers', 'He withdrew US troops from West Berlin', 'He invaded Moscow', 'He resigned from NATO'], a: 'He rejected retreat and called up 150,000 reserve soldiers', explanation: 'Kennedy called up reserves and pledged to fight for West Berlin’s freedom.' },
+      { stage: 2, q: 'What unintended effect did Khrushchev’s Vienna threats have on ordinary East Germans in July 1961?', options: ['Over 30,000 East Germans fled in July 1961', 'Refugees stopped leaving East Berlin', 'West Berliners moved east', 'Walter Ulbricht resigned immediately'], a: 'Over 30,000 East Germans fled in July 1961', explanation: 'Panic that the border would close triggered a record stampede in summer 1961.' },
       { stage: 3, q: 'On what exact date did East German troops begin sealing off West Berlin with barbed wire?', options: ['13 August 1961', '1 May 1960', '22 October 1962', '21 August 1968'], a: '13 August 1961', explanation: 'Border police strung barbed wire across streets just after midnight on 13 August 1961.' },
       { stage: 3, q: 'Why did Khrushchev agree to build a wall rather than blockade Western air and road links again?', options: ['Closing East Berlin avoided touching Western routes and prevented nuclear war', 'The USSR had run out of lorries', 'The Berlin Airlift never happened', 'Kennedy invited Khrushchev to build the Wall'], a: 'Closing East Berlin avoided touching Western routes and prevented nuclear war', explanation: 'Sealing the eastern half stopped refugees without provoking NATO into war.' },
       { stage: 3, q: 'How did the barrier evolve after the first night of barbed wire in August 1961?', options: ['Into a concrete wall with watchtowers, floodlights, dogs, and a raked sand death strip', 'It was knocked down after one week', 'It became a toll highway', 'It stayed a simple rope fence'], a: 'Into a concrete wall with watchtowers, floodlights, dogs, and a raked sand death strip', explanation: 'Over the next months the Wall became a deadly ninety-six-mile fortress.' },
-      { stage: 3, q: 'What official propaganda name did East Germany’s communist leaders give the Berlin Wall?', options: ['The Anti-Fascist Protective Rampart', 'The Iron Curtain', 'The Marshall Barrier', 'Operation Vittles'], a: 'The Anti-Fascist Protective Rampart', explanation: 'East Berlin claimed the Wall kept Western spies out rather than workers in.' },
+      { stage: 3, q: 'What lethal security features turned the Berlin Wall into a deadly barrier after August 1961?', options: ['Guard dogs, floodlit sand death strips, and three hundred watchtowers', 'Wooden bridges across the Rhine', 'Empty open turnstiles', 'Toll booths collecting Deutschmarks'], a: 'Guard dogs, floodlit sand death strips, and three hundred watchtowers', explanation: 'Concrete blocks, dogs, and watchtowers turned ninety-six miles into a shoot-to-kill barrier.' },
       { stage: 4, q: 'What private comment summed up President Kennedy’s pragmatic reaction to the Berlin Wall?', options: ['"A wall is a hell of a lot better than a war"', '"Send tanks to smash the Brandenburg Gate tonight"', '"East Berlin belongs to Poland"', '"We shall withdraw from Europe tomorrow"'], a: '"A wall is a hell of a lot better than a war"', explanation: 'Kennedy would not risk nuclear Third World War over East Berlin streets.' },
       { stage: 4, q: 'What happened at Checkpoint Charlie for sixteen hours in October 1961?', options: ['US and Soviet tanks stood loaded and aimed 100 yards apart', 'Khrushchev and Kennedy shook hands', 'The Berlin Airlift resumed', 'East Germany joined NATO'], a: 'US and Soviet tanks stood loaded and aimed 100 yards apart', explanation: 'Disputes over diplomatic ID checks sparked an armed tank confrontation.' },
       { stage: 4, q: 'How was the October 1961 Checkpoint Charlie tank standoff peacefully ended?', options: ['Secret diplomacy pulled US and Soviet tanks back step by step', 'UN peacekeepers built another wall', 'NATO bombed East Berlin', 'Tanks ran out of fuel'], a: 'Secret diplomacy pulled US and Soviet tanks back step by step', explanation: 'Quiet back-channel contacts between Washington and Moscow defused the clash.' },
-      { stage: 4, q: 'Why did Kennedy send Vice-President Lyndon Johnson and 1,500 US soldiers down the autobahn to Berlin?', options: ['To prove Western troops could still move freely and reassure West Berliners', 'To invade East Germany immediately', 'To knock down the Brandenburg Gate', 'To protect East German border guards'], a: 'To prove Western troops could still move freely and reassure West Berliners', explanation: 'Visibly reinforcing the Western garrison boosted civilian morale in West Berlin.' },
+      { stage: 4, q: 'Why did Kennedy send 1,500 US soldiers down the autobahn to West Berlin?', options: ['To reassure anxious West Berliners along the autobahn', 'To invade East Germany immediately', 'To knock down the Brandenburg Gate', 'To protect East German border guards'], a: 'To reassure anxious West Berliners along the autobahn', explanation: 'Visibly reinforcing the Western garrison boosted civilian morale in West Berlin.' },
       { stage: 5, q: 'How did the Berlin Wall actually reduce the risk of war over Germany after 1961?', options: ['Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline', 'Germany reunited peacefully in 1962', 'NATO disbanded its army in Europe', 'Khrushchev resigned in 1961'], a: 'Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline', explanation: 'With the escape hatch shut, neither superpower felt forced to fight over Berlin.' },
       { stage: 5, q: 'Why was the Berlin Wall a huge propaganda defeat for the Soviet Union worldwide?', options: ['Communism looked like a system that had to trap its own citizens behind barbed wire', 'East Germany became richer than West Germany in 1962', 'The United Nations praised the death strip', 'Western tourists stopped visiting Europe'], a: 'Communism looked like a system that had to trap its own citizens behind barbed wire', explanation: 'Shootings at the Wall, like Peter Fechter in 1962, shocked global opinion.' },
       { stage: 5, q: 'What did President Kennedy declare outside West Berlin City Hall in June 1963?', options: ['"Ich bin ein Berliner" — praising West Berlin’s freedom against communism’s wall', '"America will abandon West Berlin next year"', '"Tito must join NATO"', '"The Cold War is officially over"'], a: '"Ich bin ein Berliner" — praising West Berlin’s freedom against communism’s wall', explanation: 'Hundreds of thousands cheered Kennedy’s defence of Western democracy.' },
-      { stage: 5, q: 'With Europe’s Berlin border frozen by late 1961, where did Khrushchev soon seek a bold nuclear gamble instead?', options: ['Cuba, ninety miles off the American coast', 'Northern Norway', 'South Africa', 'Australia'], a: 'Cuba, ninety miles off the American coast', explanation: 'Frustrated by Berlin and US missiles in Turkey, Khrushchev turned toward Cuba in 1962.' },
+      { stage: 5, q: 'How did Kennedy turn the concrete Berlin Wall into a dramatic symbol of division in 1963?', options: ['He declared "Ich bin ein Berliner" before roaring crowds', 'He ordered West Berliners to tear it down with tanks', 'He signed a pact joining Warsaw', 'He moved West Berlin to Bonn'], a: 'He declared "Ich bin ein Berliner" before roaring crowds', explanation: 'Kennedy’s June 1963 speech turned the Wall into a lasting symbol of Cold War division.' },
     ],
     exam_practice: {
       q1: {
@@ -367,7 +367,7 @@ const KT3_LESSONS = [
     prefix: 'KT 3.2',
     thematic_strand: 'Nuclear Brinkmanship',
     title: 'KT 3.2: Tensions Over Cuba: Castro’s Revolution, Bay of Pigs (1961) & the Cuban Missile Crisis (October 1962)',
-    enquiry: 'How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why did peace prevail?',
+    enquiry: 'How close did the October 1962 Cuban Missile Crisis push the world to nuclear war?',
     datesBadge: '1959–1963',
     topicLabel: 'Part 3 (KT3): Transformation of the Cold War, 1961–1972',
     specification_anchor:
@@ -388,7 +388,7 @@ const KT3_LESSONS = [
         trigger: 'Castro overthrew America’s Batista ally in 1959, seized US property, and turned to Moscow.',
         desc: 'Fidel Castro’s 1959 Cuban Revolution • nationalisation • Soviet trade',
         connective: 'Put a socialist revolutionary ally of Moscow just ninety miles from Florida.',
-        question: 'Why did Fidel Castro’s 1959 Cuban Revolution alarm Washington and push Cuba toward Moscow?',
+        question: 'Why did Castro’s 1959 Cuban Revolution push Cuba toward Moscow?',
         level_4:
           'When Fidel Castro’s 1959 Cuban Revolution toppled US-backed dictator Batista and nationalised American sugar plantations and oil refineries, Washington cut Cuban sugar imports—pushing Castro to sign massive Soviet oil, trade, and arms deals.',
         image: '/images/aqa_cold_war/l10_b1_castro_havana_1959.jpg',
@@ -401,7 +401,7 @@ const KT3_LESSONS = [
           '<strong>Fidel Castro’s 1959 Cuban Revolution</strong> ended US influence ninety miles off Florida and forged close ties with Moscow.',
         paragraphs: [
           '<span class="para-ref">[1.1]</span> For decades, the Caribbean island of Cuba—just ninety miles off Florida—had acted like an American economic backyard. US companies controlled Cuba’s sugar mills, telephones, and railways under corrupt dictator Fulgencio Batista. In January 1959, <strong>Fidel Castro’s 1959 Cuban Revolution</strong> swept Batista from power after a guerrilla campaign, promising land reform and Cuban independence.',
-          '<span class="para-ref">[1.2]</span> Soon relations with Washington collapsed. Castro seized American-owned ranches and oil refineries without full compensation. President Eisenhower banned Cuban sugar imports and severed diplomatic ties by January 1961. Desperate for markets and protection, Castro turned to Nikita Khrushchev, who eagerly bought Cuban sugar and shipped Soviet oil, tractors, and weapons right into America’s hemisphere.',
+          '<span class="para-ref">[1.2]</span> Soon relations with Washington collapsed. Castro seized American-owned ranches and oil refineries without full compensation. President Eisenhower banned Cuban sugar imports and severed diplomatic ties by January 1961. Desperate for markets and protection, Castro turned to Moscow and Nikita Khrushchev, who eagerly bought Cuban sugar and shipped Soviet oil, tractors, and weapons right into America’s hemisphere.',
         ],
       },
       {
@@ -413,7 +413,7 @@ const KT3_LESSONS = [
         trigger: 'In April 1961, CIA-backed Cuban exiles landed at the Bay of Pigs and suffered rapid defeat.',
         desc: 'failed Bay of Pigs invasion (1961) • CIA • humiliation for JFK',
         connective: 'Humiliated President Kennedy and convinced Castro he needed Soviet nuclear protection.',
-        question: 'Why did the failed Bay of Pigs invasion (1961) worsen Cold War danger over Cuba?',
+        question: 'Why did the failed 1961 Bay of Pigs invasion endanger Cuba?',
         level_4:
           'In April 1961, 1,400 CIA-armed Cuban exiles landed at the Bay of Pigs without US air cover, surrendering within days; the fiasco humiliated Kennedy internationally and drove Castro openly into communism and Soviet nuclear protection.',
         image: '/images/aqa_cold_war/l10_b2_bay_of_pigs_1961.jpg',
@@ -426,7 +426,7 @@ const KT3_LESSONS = [
           'The <strong>failed Bay of Pigs invasion (1961)</strong> humiliated Kennedy and drove Castro to seek Soviet nuclear protection.',
         paragraphs: [
           '<span class="para-ref">[2.1]</span> Inheriting a secret Eisenhower CIA plot, President Kennedy approved a covert attack designed to hide US fingerprints. On 17 April 1961, roughly 1,400 CIA-trained Cuban exiles landed on swampy coral beaches at the Bay of Pigs, expecting ordinary Cubans to rise up against Castro. Instead, local villagers stayed loyal, and Kennedy cancelled follow-up US airstrikes to preserve deniability.',
-          '<span class="para-ref">[2.2]</span> Within seventy-two hours, 20,000 Cuban troops killed over a hundred invaders and captured the rest. The <strong>failed Bay of Pigs invasion (1961)</strong> left Kennedy deeply humiliated, looking reckless yet indecisive before Khrushchev. Worse still, fearing another American invasion, Castro openly declared himself a Marxist-Leninist and pleaded with Moscow for serious military protection.',
+          '<span class="para-ref">[2.2]</span> Within seventy-two hours, 20,000 Cuban troops killed over a hundred invaders and captured the rest. The failed <strong>Bay of Pigs</strong> invasion (1961) left Kennedy deeply humiliated, looking reckless yet indecisive before Khrushchev. Worse still, fearing another American invasion, Castro openly declared himself a Marxist-Leninist and pleaded with Moscow for serious military protection.',
         ],
       },
       {
@@ -438,7 +438,7 @@ const KT3_LESSONS = [
         trigger: 'A US U-2 spy plane photographed Soviet nuclear missile sites under construction in Cuba.',
         desc: 'Cuban Missile Crisis (October 1962) • U-2 reconnaissance • US missiles in Turkey',
         connective: 'Cut warning time against US cities to minutes and triggered ExComm’s urgent crisis talks.',
-        question: 'Why did Khrushchev secretly place nuclear missiles in Cuba—and why did their discovery stun Washington?',
+        question: 'Why did Khrushchev place nuclear missiles in Cuba in 1962?',
         level_4:
           'Khrushchev shipped medium-range missiles to Cuba to defend Castro, counter US Jupiter missiles in Turkey, and close America’s ICBM lead; spotted by a U-2 on 14 October 1962, they threatened major US cities with almost zero warning.',
         image: '/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg',
@@ -450,8 +450,8 @@ const KT3_LESSONS = [
         vss_html:
           'Opening the <strong>Cuban Missile Crisis (October 1962)</strong>, U-2 photos exposed secret Soviet nuclear pads threatening US cities.',
         paragraphs: [
-          '<span class="para-ref">[3.1]</span> In spring 1962, Khrushchev saw a bold solution to three problems at once. Secretly placing medium-range nuclear missiles in Cuba would shield Castro from US invasion, offset American Jupiter nuclear missiles parked in Turkey along Russia’s border, and instantly double Soviet strike reach without building costly new ICBMs. Over summer, Soviet freighters smuggled 42,000 troops and nuclear warheads into Cuban forests.',
-          '<span class="para-ref">[3.2]</span> On 14 October 1962, an American U-2 spy plane photographed telltale launch pads at San Cristóbal, unleashing the <strong>Cuban Missile Crisis (October 1962)</strong>. Medium-range missiles from Cuba could annihilate Washington, New York, or Miami in under five minutes. Shocked, Kennedy formed a top-secret crisis committee called ExComm to weigh an airstrike, invasion, or blockade.',
+          '<span class="para-ref">[3.1]</span> In spring 1962, Khrushchev saw a bold solution to three problems at once. Secretly placing medium-range nuclear missiles in Cuba would shield Castro from US invasion. They also offset American Jupiter nuclear missiles in Turkey and doubled Soviet strike reach without costly new ICBMs.',
+          '<span class="para-ref">[3.2]</span> Over summer, Soviet freighters smuggled 42,000 troops and nuclear warheads into Cuban forests. On 14 October 1962, an American U-2 spy plane photographed launch pads at San Cristóbal, unleashing the <strong>Cuban Missile Crisis (October 1962)</strong>. Medium-range missiles from Cuba could hit New York or Miami in five minutes, prompting Kennedy’s secret ExComm crisis committee.',
         ],
       },
       {
@@ -463,7 +463,7 @@ const KT3_LESSONS = [
         trigger: 'Kennedy imposed a naval blockade, bringing Soviet ships, U-2 flights, and B-59 within minutes of war.',
         desc: 'thirteen days • naval blockade • quarantine • Vasili Arkhipov (B-59)',
         connective: 'Forced both leaders to stare directly into nuclear annihilation and search for a deal.',
-        question: 'How close did the thirteen days and naval blockade bring the superpowers to nuclear war?',
+        question: 'How close did the thirteen days and naval blockade come to nuclear war?',
         level_4:
           'Rejecting immediate airstrikes, Kennedy announced a US naval blockade ("quarantine") on 22 October while Soviet ships neared Cuba; during those thirteen days, US forces hit DEFCON 2, a U-2 was downed, and officer Vasili Arkhipov vetoed a nuclear torpedo launch.',
         image: '/images/aqa_cold_war/l10_b4_soviet_b59_sub_1962.jpg',
@@ -476,7 +476,7 @@ const KT3_LESSONS = [
           'Across the <strong>thirteen days</strong>, Kennedy’s <strong>naval blockade</strong> and submarine encounters pushed humanity closer to nuclear war than ever.',
         paragraphs: [
           '<span class="para-ref">[4.1]</span> Across agonising <strong>thirteen days</strong>, ExComm hawks pressed for immediate bombing raids, yet Kennedy chose a calculated middle path: a US <strong>naval blockade</strong>—called a "quarantine"—around Cuba. Speaking on television on 22 October, he warned any Soviet nuclear missile launched from Cuba would bring full US retaliation on Moscow. US nuclear bombers went airborne at DEFCON 2 while millions feared World War Three.',
-          '<span class="para-ref">[4.2]</span> Tension peaked between 24 and 27 October. Soviet cargo ships halted inches before the blockade line ("the other fellow just blinked"), yet a US U-2 pilot was shot down over Cuba on "Black Saturday". Unbeknown to Washington, inside Soviet submarine B-59 battered by US warning depth charges, deputy captain Vasili Arkhipov alone refused to authorise firing a nuclear torpedo—saving the world from accidental catastrophe.',
+          '<span class="para-ref">[4.2]</span> Tension peaked between 24 and 27 October. Soviet cargo ships halted inches before the blockade line ("the other fellow just blinked"), yet a US U-2 pilot was shot down over Cuba on "Black Saturday". Unbeknown to Washington, Soviet submarine B-59 came under US warning depth charges. Inside it, deputy captain Vasili Arkhipov alone refused to fire a nuclear torpedo, saving the world from catastrophe.',
         ],
       },
       {
@@ -488,7 +488,7 @@ const KT3_LESSONS = [
         trigger: 'Khrushchev withdrew the missiles in exchange for US pledges over Cuba and secret Turkey removals.',
         desc: 'Hotline • Test Ban Treaty • secret Turkey deal • consequences',
         connective: 'Replaced nuclear brinkmanship with safer communication links and the first nuclear arms limits.',
-        question: 'What were the major consequences of the Cuban Missile Crisis, including the Hotline and Test Ban Treaty?',
+        question: 'What were the consequences of the Cuban Missile Crisis by 1963?',
         level_4:
           'Khrushchev removed Soviet missiles after Kennedy pledged not to invade Cuba and secretly agreed to withdraw US missiles from Turkey; shaken by near-annihilation, both powers created the Moscow–Washington Hotline (1963) and signed the Limited Test Ban Treaty (August 1963).',
         image: '/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg',
@@ -617,25 +617,25 @@ const KT3_LESSONS = [
     ],
     quiz: [
       { stage: 1, q: 'Which US-backed Cuban dictator did Fidel Castro overthrow in January 1959?', options: ['Fulgencio Batista', 'Ngo Dinh Diem', 'Syngman Rhee', 'Imre Nagy'], a: 'Fulgencio Batista', explanation: 'Batista fled Havana as Castro’s revolutionaries entered the capital in January 1959.' },
-      { stage: 1, q: 'Why did relations between Castro’s new Cuban government and Washington quickly sour in 1959–60?', options: ['Castro nationalised American farms and oil companies, prompting US trade bans', 'Cuba invaded Florida', 'America offered free Marshall Aid to Havana', 'Castro abolished all sugar farms'], a: 'Castro nationalised American farms and oil companies, prompting US trade bans', explanation: 'When Eisenhower cut Cuban sugar imports, Castro turned to Soviet buyers.' },
+      { stage: 1, q: 'Why did relations between Castro’s new Cuban government and Washington quickly sour in 1959–60?', options: ['Castro seized American ranches and oil refineries, triggering sugar bans', 'Cuba invaded Florida', 'America offered free Marshall Aid to Havana', 'Castro abolished all sugar farms'], a: 'Castro seized American ranches and oil refineries, triggering sugar bans', explanation: 'When Eisenhower cut Cuban sugar imports, Castro turned to Soviet buyers.' },
       { stage: 1, q: 'How far does the island of Cuba lie from the United States mainland in Florida?', options: ['Just 90 miles', 'Over 3,000 miles', 'Around 1,500 miles', 'Across the Pacific Ocean'], a: 'Just 90 miles', explanation: 'Cuba’s closeness placed a Soviet ally right inside America’s traditional backyard.' },
       { stage: 1, q: 'How did Nikita Khrushchev respond when America cut off Cuba’s sugar trade in 1960?', options: ['Moscow bought Cuban sugar and shipped Soviet oil and weapons', 'Moscow ordered Castro to surrender to Batista', 'Moscow banned trade with Havana', 'Moscow invited Cuba into NATO'], a: 'Moscow bought Cuban sugar and shipped Soviet oil and weapons', explanation: 'Soviet economic aid saved Cuba and turned Havana toward the Soviet bloc.' },
       { stage: 2, q: 'What happened during the April 1961 Bay of Pigs invasion?', options: ['1,400 CIA-trained Cuban exiles landed without US air cover and were quickly crushed', '200,000 US Marines conquered Havana', 'Soviet missiles hit Miami', 'Cuban workers overthrew Castro'], a: '1,400 CIA-trained Cuban exiles landed without US air cover and were quickly crushed', explanation: 'Castro’s forces killed or captured the Brigade 2506 exiles inside three days.' },
-      { stage: 2, q: 'Why did President Kennedy cancel follow-up US airstrikes during the Bay of Pigs attack?', options: ['He wanted to hide direct American military involvement', 'The US Navy had no aircraft carriers', 'Khrushchev threatened to nuke Paris', 'Rain flooded Miami'], a: 'He wanted to hide direct American military involvement', explanation: 'Trying to keep CIA involvement secret doomed the small exile force on the beach.' },
+      { stage: 2, q: 'Why did President Kennedy cancel follow-up US airstrikes during the Bay of Pigs attack?', options: ['He wanted to hide US fingerprints and preserve deniability', 'The US Navy had no aircraft carriers', 'Khrushchev threatened to nuke Paris', 'Rain flooded Miami'], a: 'He wanted to hide US fingerprints and preserve deniability', explanation: 'Trying to keep CIA involvement secret doomed the small exile force on the beach.' },
       { stage: 2, q: 'How did the Bay of Pigs disaster affect Fidel Castro’s policies afterward?', options: ['He declared Cuba Marxist-Leninist and asked Moscow for weapons to stop another invasion', 'He surrendered to the CIA', 'He cut ties with Khrushchev', 'He gave US sugar companies their land back'], a: 'He declared Cuba Marxist-Leninist and asked Moscow for weapons to stop another invasion', explanation: 'Bay of Pigs convinced Castro only Soviet power could deter Washington.' },
-      { stage: 2, q: 'How did the Bay of Pigs affect Khrushchev’s view of young President Kennedy?', options: ['Khrushchev saw Kennedy as inexperienced and easier to pressure', 'Khrushchev admired Kennedy’s victory', 'Moscow abandoned East Berlin immediately', 'Kennedy resigned as president'], a: 'Khrushchev saw Kennedy as inexperienced and easier to pressure', explanation: 'The fiasco emboldened Khrushchev at Vienna and later in sending missiles to Cuba.' },
+      { stage: 2, q: 'How did the Bay of Pigs affect Khrushchev’s view of young President Kennedy?', options: ['Kennedy looked reckless yet indecisive before Khrushchev', 'Khrushchev admired Kennedy’s victory', 'Moscow abandoned East Berlin immediately', 'Kennedy resigned as president'], a: 'Kennedy looked reckless yet indecisive before Khrushchev', explanation: 'The fiasco emboldened Khrushchev at Vienna and later in sending missiles to Cuba.' },
       { stage: 3, q: 'On what date did an American U-2 spy plane photograph Soviet missile sites in Cuba?', options: ['14 October 1962', '13 August 1961', '4 November 1956', '22 May 1972'], a: '14 October 1962', explanation: 'Major Richard Heyser’s U-2 flight exposed missile bases near San Cristóbal.' },
-      { stage: 3, q: 'Which nearby US missile deployment helped motivate Khrushchev to put missiles in Cuba?', options: ['US Jupiter nuclear missiles stationed in Turkey along the Soviet border', 'British tanks in Austria', 'French ships in Vietnam', 'South Korean rifles in Seoul'], a: 'US Jupiter nuclear missiles stationed in Turkey along the Soviet border', explanation: 'Putting missiles in Cuba balanced America’s short-range threat from Turkey.' },
+      { stage: 3, q: 'Which nearby US missile deployment helped motivate Khrushchev to put missiles in Cuba?', options: ['American Jupiter nuclear missiles in Turkey', 'British tanks in Austria', 'French ships in Vietnam', 'South Korean rifles in Seoul'], a: 'American Jupiter nuclear missiles in Turkey', explanation: 'Putting missiles in Cuba balanced America’s short-range threat from Turkey.' },
       { stage: 3, q: 'Why were Soviet medium-range missiles in Cuba so terrifying to Washington?', options: ['They could strike major American cities in minutes and doubled Soviet nuclear reach', 'They were invisible under ice', 'Only Cuba knew how to launch them', 'They could reach the Moon'], a: 'They could strike major American cities in minutes and doubled Soviet nuclear reach', explanation: 'Cities across the eastern USA faced minimal radar warning.' },
-      { stage: 3, q: 'What was "ExComm" formed by President Kennedy on 16 October 1962?', options: ['His secret crisis committee of military and diplomatic advisers', 'A United Nations peace army', 'A Cuban rebel group', 'The Moscow–Washington telegraph office'], a: 'His secret crisis committee of military and diplomatic advisers', explanation: 'ExComm debated secretly for days before Kennedy addressed the public.' },
+      { stage: 3, q: 'What was "ExComm" formed by President Kennedy on 16 October 1962?', options: ['Kennedy’s secret crisis committee weighing airstrikes, invasion, or blockade', 'A United Nations peace army', 'A Cuban rebel group', 'The Moscow–Washington telegraph office'], a: 'Kennedy’s secret crisis committee weighing airstrikes, invasion, or blockade', explanation: 'ExComm debated secretly for days before Kennedy addressed the public.' },
       { stage: 4, q: 'What military action did President Kennedy announce on television on 22 October 1962?', options: ['A US naval "quarantine" blockade stopping Soviet weapon ships entering Cuba', 'An immediate nuclear strike on Moscow', 'Full US withdrawal from Berlin', 'An invasion of North Vietnam'], a: 'A US naval "quarantine" blockade stopping Soviet weapon ships entering Cuba', explanation: 'A naval blockade bought time for diplomacy without immediately bombing Cuba.' },
       { stage: 4, q: 'Who averted accidental nuclear war aboard Soviet submarine B-59 by refusing to fire a nuclear torpedo?', options: ['Vasili Arkhipov', 'Yuri Gagarin', 'Gary Powers', 'Adlai Stevenson'], a: 'Vasili Arkhipov', explanation: 'Unlike the sub’s captain, Arkhipov kept his cool under US warning depth charges.' },
-      { stage: 4, q: 'What happened at the UN Security Council on 25 October 1962?', options: ['Adlai Stevenson displayed enlarged U-2 missile photos before world diplomats', 'The USSR vetoed the Marshall Plan', 'Castro signed NATO membership', 'Kennedy resigned before the UN'], a: 'Adlai Stevenson displayed enlarged U-2 missile photos before world diplomats', explanation: 'Stevenson’s photo boards shattered Soviet Ambassador Zorin’s denials.' },
-      { stage: 4, q: 'Which tragic event on "Black Saturday" (27 October 1962) pushed the crisis to its tightest edge?', options: ['A Soviet missile crew in Cuba shot down a US U-2 spy plane, killing Rudolf Anderson', 'Soviet tanks rolled into West Berlin', 'Havana was bombed by Britain', 'Kennedy cut off the Hotline'], a: 'A Soviet missile crew in Cuba shot down a US U-2 spy plane, killing Rudolf Anderson', explanation: 'Kennedy resisted hawks calling for immediate retaliatory airstrikes.' },
+      { stage: 4, q: 'What happened when Soviet cargo ships approached Kennedy’s blockade line in October 1962?', options: ['Soviet cargo ships halted inches before the blockade line', 'Soviet destroyers sank the US Navy', 'Castro launched ICBMs at Florida', 'US Marines conquered Moscow'], a: 'Soviet cargo ships halted inches before the blockade line', explanation: 'Stopping short of the US quarantine line bought critical hours for diplomacy.' },
+      { stage: 4, q: 'Which tragic event on "Black Saturday" (27 October 1962) pushed the crisis to its tightest edge?', options: ['A US U-2 pilot was shot down over Cuba', 'Soviet tanks rolled into West Berlin', 'Havana was bombed by Britain', 'Kennedy cut off the Hotline'], a: 'A US U-2 pilot was shot down over Cuba', explanation: 'Kennedy resisted hawks calling for immediate retaliatory airstrikes.' },
       { stage: 5, q: 'What public deal finally ended the Cuban Missile Crisis on 28 October 1962?', options: ['Moscow removed Cuban missiles; America pledged never to invade Cuba', 'Cuba joined the United States', 'America bombed Havana and left NATO', 'East Germany pulled down the Berlin Wall'], a: 'Moscow removed Cuban missiles; America pledged never to invade Cuba', explanation: 'Khrushchev ordered work crews to pack up missiles under UN inspection intent.' },
       { stage: 5, q: 'What secret part of Robert Kennedy’s 27 October compromise remained hidden from the public at the time?', options: ['America quietly agreed to remove US Jupiter missiles from Turkey months later', 'America sold Alaska to Moscow', 'NATO disbanded in 1963', 'Castro fled to Mexico'], a: 'America quietly agreed to remove US Jupiter missiles from Turkey months later', explanation: 'Keeping the Turkey swap quiet spared Kennedy domestic humiliation and calmed NATO.' },
-      { stage: 5, q: 'Why did the superpowers install the Moscow–Washington Hotline in 1963?', options: ['Slow 12-hour telegram delays in October 1962 nearly caused fatal misunderstandings', 'To share Apollo Moon television feeds', 'To coordinate NATO tank drills', 'To broadcast Radio Free Europe'], a: 'Slow 12-hour telegram delays in October 1962 nearly caused fatal misunderstandings', explanation: 'Leaders needed direct instant text communication in future crises.' },
-      { stage: 5, q: 'What did the August 1963 Limited Test Ban Treaty achieve?', options: ['Banned nuclear weapon tests in the atmosphere, outer space, and underwater', 'Eliminated all ICBMs on both sides', 'Created SALT I with Nixon', 'Reunited Korea peacefully'], a: 'Banned nuclear weapon tests in the atmosphere, outer space, and underwater', explanation: 'Only underground tests remained legal, slowing fallout and cooling nuclear fear.' },
+      { stage: 5, q: 'Why did the superpowers install the Moscow–Washington Hotline in 1963?', options: ['Slow telegrams during crisis hours risked misunderstandings', 'To share Apollo Moon television feeds', 'To coordinate NATO tank drills', 'To broadcast Radio Free Europe'], a: 'Slow telegrams during crisis hours risked misunderstandings', explanation: 'Leaders needed direct instant text communication in future crises.' },
+      { stage: 5, q: 'What did the August 1963 Limited Test Ban Treaty achieve?', options: ['It banned nuclear explosions in air, space, or underwater', 'Eliminated all ICBMs on both sides', 'Created SALT I with Nixon', 'Reunited Korea peacefully'], a: 'It banned nuclear explosions in air, space, or underwater', explanation: 'Only underground tests remained legal, slowing fallout and cooling nuclear fear.' },
     ],
     exam_practice: {
       q2: {
@@ -728,7 +728,7 @@ const KT3_LESSONS = [
         trigger: 'Dubček abolished press censorship and promised open debate while staying inside the Warsaw Pact.',
         desc: 'Alexander Dubček’s Prague Spring reforms • socialism with a human face • Action Programme',
         connective: 'Thrilled ordinary Czechs and Slovaks yet terrified hardline neighbours in Poland and East Germany.',
-        question: 'What were Alexander Dubček’s Prague Spring reforms (‘socialism with a human face’)?',
+        question: 'What were Dubček’s 1968 reforms (‘socialism with a human face’)?',
         level_4:
           'In April 1968 Dubček’s Action Programme abolished censorship, curbed secret-police powers, permitted market enterprise and rival political clubs, and allowed foreign travel—promising "socialism with a human face" while insisting Czechoslovakia stay in the Warsaw Pact.',
         image: '/images/aqa_cold_war/l11_b2_prague_spring_assembly_1968.jpg',
@@ -753,7 +753,7 @@ const KT3_LESSONS = [
         trigger: 'Brezhnev sent half a million Warsaw Pact troops across the border overnight on 20 August 1968.',
         desc: 'Warsaw Pact invasion (August 1968) • non-violent resistance • arrests',
         connective: 'Crushed Prague’s reform movement despite heroic peaceful resistance in the streets.',
-        question: 'Why and how did the Warsaw Pact invasion (August 1968) crush the Prague Spring?',
+        question: 'How did the Warsaw Pact invasion (August 1968) crush Czechoslovakia?',
         level_4:
           'Fearing democratic ideas would spread across Eastern Europe and split the Warsaw Pact, Brezhnev ordered 500,000 Soviet, Polish, Hungarian, and Bulgarian troops into Czechoslovakia on 20 August 1968; Dubček ordered citizens not to fight with guns, inspiring fierce peaceful defiance before he was flown to Moscow.',
         image: '/images/aqa_cold_war/l11_b3_soviet_tanks_prague_1968.jpg',
@@ -778,7 +778,7 @@ const KT3_LESSONS = [
         trigger: 'Brezhnev declared Moscow’s right to invade any communist country threatening socialist rule.',
         desc: 'Brezhnev Doctrine • Gustáv Husák • normalisation • Jan Palach',
         connective: 'Locked Eastern Europe under rigid Kremlin oversight and replaced Dubček with compliant Husák.',
-        question: 'What was the Brezhnev Doctrine announced after the 1968 invasion of Czechoslovakia?',
+        question: 'What was the Brezhnev Doctrine announced in November 1968?',
         level_4:
           'In November 1968, Brezhnev declared the Brezhnev Doctrine: no satellite state could abandon one-party communism, because threats to socialism in one country endangered every communist state—justifying armed Warsaw Pact intervention and Gustáv Husák’s harsh "normalisation" purge.',
         image: '/images/aqa_cold_war/l11_b4_brezhnev_ulbricht_1971.jpg',
@@ -790,7 +790,7 @@ const KT3_LESSONS = [
         vss_html:
           'The <strong>Brezhnev Doctrine</strong> proclaimed Moscow’s right to invade any Eastern bloc country departing from one-party communism.',
         paragraphs: [
-          '<span class="para-ref">[4.1]</span> To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping new rule in November 1968: the <strong>Brezhnev Doctrine</strong>. Speaking in Warsaw, he declared that when internal or external forces tried turning a socialist country back toward capitalism, that crisis concerned every communist state—giving Moscow the permanent right to intervene by military force.',
+          '<span class="para-ref">[4.1]</span> To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the <strong>Brezhnev Doctrine</strong>. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation. Moscow therefore claimed the right to intervene by military force.',
           '<span class="para-ref">[4.2]</span> Inside Czechoslovakia, pro-Soviet hardliner Gustáv Husák replaced Dubček in April 1969, enforcing a bleak crackdown called "normalisation". Censorship returned, half a million citizens lost Communist Party jobs, and student Jan Palach set himself on fire in Wenceslas Square to shake public conscience. Under the Brezhnev Doctrine, East Germany’s Erich Honecker and neighbouring regimes knew Soviet tanks guaranteed one-party survival.',
         ],
       },
@@ -803,7 +803,7 @@ const KT3_LESSONS = [
         trigger: 'The West condemned Moscow verbally yet took zero military action—splitting communist unity globally.',
         desc: 'Cold War impact • US restraint • China condemns USSR • Romania defiance',
         connective: 'Exposed deep splits inside world communism while pushing Washington and Moscow toward realistic détente.',
-        question: 'How did the 1968 invasion of Czechoslovakia affect East–West relations and the communist world?',
+        question: 'How did the August 1968 invasion affect global Cold War relations?',
         level_4:
           'Although President Johnson cancelled summit talks briefly, America accepted Moscow’s European sphere because of Vietnam and MAD; meanwhile Romania, Yugoslavia, China, and Western European communist parties fiercely condemned Brezhnev, shattering communist unity.',
         concept_widget: {
@@ -854,7 +854,7 @@ const KT3_LESSONS = [
         vss_html:
           'While Washington offered no military help, the 1968 invasion split world communism—driving China, Romania, and Yugoslavia away from Moscow.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> Western reaction followed the grim 1956 Hungarian pattern. Bogged down in the costly Vietnam War and unwilling to trigger nuclear combat inside Moscow’s sphere, US President Lyndon Johnson denounced the attack in the United Nations yet took zero military action. After pausing briefly, even NATO governments signalled willingness to resume arms talks once immediate outrage cooled.',
+          '<span class="para-ref">[5.1]</span> Western reaction followed the grim 1956 Hungarian pattern. Bogged down in the Vietnam War, US President Lyndon Johnson refused to risk nuclear combat inside Moscow’s sphere. He denounced the August 1968 attack at the United Nations yet took zero action, and NATO later signalled willingness to resume arms talks.',
           '<span class="para-ref">[5.2]</span> Inside the communist world, however, Brezhnev paid a steep price. Romania’s Nicolae Ceaușescu and Yugoslavia’s Tito publicly condemned the tanks before huge crowds, while Italian and French communist parties broke openly with Kremlin control. Most dramatically, Mao’s China—fearing Brezhnev might apply his invasion doctrine against Beijing—drew closer to Washington, reshaping global Cold War diplomacy by 1972.',
         ],
       },
@@ -968,26 +968,26 @@ const KT3_LESSONS = [
       { stage: 5, question: 'What policy committed America to supporting Greece and Turkey in March 1947?', answer: 'The Truman Doctrine', explanation: 'Truman pledged $400m in aid to contain communist expansion.' },
     ],
     quiz: [
-      { stage: 1, q: 'Why did protests spread inside Czechoslovakia by late 1967?', options: ['Wages stagnated, goods were scarce, and hardliner Novotný used brutal censorship', 'Czechoslovakia had joined NATO', 'Dubček invaded Poland', 'America cut off Marshall Aid in 1967'], a: 'Wages stagnated, goods were scarce, and hardliner Novotný used brutal censorship', explanation: 'Twenty years of central planning had damaged a once-thriving economy.' },
+      { stage: 1, q: 'Why did protests spread inside Czechoslovakia by late 1967?', options: ['Wages stagnated, shops ran short, and police beat protesting students', 'Czechoslovakia had joined NATO', 'Dubček invaded Poland', 'America cut off Marshall Aid in 1967'], a: 'Wages stagnated, shops ran short, and police beat protesting students', explanation: 'Twenty years of central planning had damaged a once-thriving economy.' },
       { stage: 1, q: 'Who replaced hardliner Antonín Novotný as Communist Party leader in January 1968?', options: ['Alexander Dubček', 'Imre Nagy', 'Josip Broz Tito', 'Gustáv Husák'], a: 'Alexander Dubček', explanation: 'Slovak reformer Alexander Dubček promised honest governance within communism.' },
       { stage: 1, q: 'Why did Leonid Brezhnev initially approve Dubček’s promotion in January 1968?', options: ['Dubček was a trusted lifelong communist who had grown up partly in the USSR', 'Dubček promised to introduce capitalism overnight', 'Romania threatened to invade Moscow', 'Novotný asked to join the West'], a: 'Dubček was a trusted lifelong communist who had grown up partly in the USSR', explanation: 'Kremlin leaders assumed Dubček would steady Czechoslovakia safely.' },
       { stage: 1, q: 'What name did journalists give Czechoslovakia’s vibrant early-1968 reform era?', options: ['The Prague Spring', 'Khrushchev’s Thaw', 'Détente', 'Operation Vittles'], a: 'The Prague Spring', explanation: 'Free debate, satire, and public optimism blossomed across spring 1968.' },
       { stage: 2, q: 'What famous phrase described Alexander Dubček’s Prague Spring reforms?', options: ['"Socialism with a human face"', '"Peaceful coexistence"', '"Containment"', '"Domino Theory"'], a: '"Socialism with a human face"', explanation: 'Dubček sought freedom and honesty while keeping socialist ownership.' },
       { stage: 2, q: 'Which key step in Dubček’s April 1968 Action Programme frightened neighbouring dictators most?', options: ['Abolishing press, radio, and television censorship', 'Doubling tank factories', 'Closing Prague’s borders forever', 'Banning all trade unions'], a: 'Abolishing press, radio, and television censorship', explanation: 'Ending censorship let critics question Communist Party rule openly.' },
       { stage: 2, q: 'How did Dubček’s foreign policy differ crucially from Hungary’s Imre Nagy in 1956?', options: ['Dubček promised Czechoslovakia would stay loyal inside the Warsaw Pact', 'Dubček announced immediate withdrawal from the Warsaw Pact', 'Dubček invited US bases into Prague', 'Dubček declared war on East Germany'], a: 'Dubček promised Czechoslovakia would stay loyal inside the Warsaw Pact', explanation: 'Dubček carefully avoided Nagy’s fatal 1956 pledge of neutrality.' },
-      { stage: 2, q: 'Why did East German leader Ulbricht and Poland’s Gomułka urge Brezhnev to crush Prague?', options: ['They feared Prague’s democratic ideas would infect their own citizens', 'They wanted Czech coal mines', 'Prague had stopped selling cars to Warsaw', 'Kennedy asked Ulbricht to attack'], a: 'They feared Prague’s democratic ideas would infect their own citizens', explanation: 'Uncensored Czech broadcasts and papers crossed borders effortlessly.' },
+      { stage: 2, q: 'Why did East German leader Ulbricht and Poland’s Gomułka urge Brezhnev to crush Prague?', options: ['They feared freedom would spread across Berlin and Warsaw', 'They wanted Czech coal mines', 'Prague had stopped selling cars to Warsaw', 'Kennedy asked Ulbricht to attack'], a: 'They feared freedom would spread across Berlin and Warsaw', explanation: 'Uncensored Czech broadcasts and papers crossed borders effortlessly.' },
       { stage: 3, q: 'When did half a million Warsaw Pact troops invade Czechoslovakia?', options: ['Night of 20–21 August 1968', '4 November 1956', '13 August 1961', '26 May 1972'], a: 'Night of 20–21 August 1968', explanation: 'Soviet, Polish, Hungarian, and Bulgarian troops occupied the country overnight.' },
       { stage: 3, q: 'Which Warsaw Pact country famously refused to take part in the August 1968 invasion?', options: ['Romania (under Nicolae Ceaușescu)', 'East Germany', 'Poland', 'Bulgaria'], a: 'Romania (under Nicolae Ceaușescu)', explanation: 'Ceaușescu denounced the invasion publicly before cheering crowds in Bucharest.' },
       { stage: 3, q: 'Why was bloodshed far lower in Prague in 1968 than in Budapest in 1956?', options: ['Dubček ordered the Czechoslovak army not to fight back with weapons', 'The USSR sent only ten observers', 'NATO troops protected Prague airport', 'Rain stopped all Soviet tanks'], a: 'Dubček ordered the Czechoslovak army not to fight back with weapons', explanation: 'Civilians used peaceful disruption—painting street signs and debating crews—instead of gun battles.' },
       { stage: 3, q: 'What happened to Alexander Dubček in the days immediately after the August 1968 invasion?', options: ['He was arrested, flown to Moscow, and forced to sign away his reforms', 'He escaped to Washington', 'He became leader of East Germany', 'He was elected UN Secretary-General'], a: 'He was arrested, flown to Moscow, and forced to sign away his reforms', explanation: 'Moscow kept him briefly as a figurehead before replacing him in 1969.' },
       { stage: 4, q: 'What did the November 1968 Brezhnev Doctrine state?', options: ['Moscow had the right to invade any communist state threatening one-party socialism', 'All Soviet forces would leave Eastern Europe', 'Every Eastern nation could choose capitalism freely', 'Nuclear submarines were banned from Europe'], a: 'Moscow had the right to invade any communist state threatening one-party socialism', explanation: 'Brezhnev subordinated national sovereignty to collective bloc survival.' },
       { stage: 4, q: 'Who replaced Dubček in April 1969 to impose strict pro-Soviet "normalisation"?', options: ['Gustáv Husák', 'Imre Nagy', 'Walter Ulbricht', 'Todor Zhivkov'], a: 'Gustáv Husák', explanation: 'Husák restored censorship and purged roughly 500,000 party members.' },
-      { stage: 4, q: 'How did student Jan Palach protest Soviet occupation in January 1969?', options: ['He tragically burned himself to death in Wenceslas Square to rouse public conscience', 'He drove a tank into Moscow', 'He hijacked a plane to London', 'He won a Nobel Prize in Berlin'], a: 'He tragically burned himself to death in Wenceslas Square to rouse public conscience', explanation: 'Palach’s sacrifice horrified the world and symbolised crushed Czech freedom.' },
-      { stage: 4, q: 'Why was Czechoslovakia strategically vital inside the Warsaw Pact military shield?', options: ['It bordered democratic West Germany and formed Central Europe’s defensive core', 'It sat on the Atlantic coast', 'It bordered North Korea', 'It owned the Suez Canal'], a: 'It bordered democratic West Germany and formed Central Europe’s defensive core', explanation: 'Losing Prague would expose the USSR’s western border along Germany.' },
-      { stage: 5, q: 'How did US President Lyndon Johnson respond to the August 1968 Warsaw Pact invasion?', options: ['He condemned it in speeches yet ruled out military action, focused on Vietnam', 'He launched NATO airstrikes on Prague', 'He imposed a naval blockade on Odessa', 'He broke off all future diplomatic links forever'], a: 'He condemned it in speeches yet ruled out military action, focused on Vietnam', explanation: 'Washington accepted Moscow’s sphere of influence rather than risk nuclear war.' },
-      { stage: 5, q: 'How did Mao’s China react to the 1968 Soviet invasion and Brezhnev Doctrine?', options: ['Fiercely condemned "Soviet social imperialism" and feared Moscow might target China next', 'Joined the invasion with Chinese troops', 'Praised Brezhnev’s wisdom', 'Handed Taiwan to Moscow'], a: 'Fiercely condemned "Soviet social imperialism" and feared Moscow might target China next', explanation: 'Border clashes in 1969 pushed frightened Beijing to talk with Washington by 1972.' },
+      { stage: 4, q: 'How did student Jan Palach protest Soviet occupation in January 1969?', options: ['He set himself on fire in Wenceslas Square to shake public conscience', 'He drove a tank into Moscow', 'He hijacked a plane to London', 'He won a Nobel Prize in Berlin'], a: 'He set himself on fire in Wenceslas Square to shake public conscience', explanation: 'Palach’s sacrifice horrified the world and symbolised crushed Czech freedom.' },
+      { stage: 4, q: 'How many reformers lost Communist Party jobs during Gustáv Husák’s "normalisation"?', options: ['Half a million citizens', 'Around 5,000 citizens', 'Just fifty officials', 'Over 10 million workers'], a: 'Half a million citizens', explanation: 'Husák purged half a million reformers from jobs and party membership.' },
+      { stage: 5, q: 'How did US President Lyndon Johnson respond to the August 1968 Warsaw Pact invasion?', options: ['He denounced the attack at the United Nations yet took zero action', 'He launched NATO airstrikes on Prague', 'He imposed a naval blockade on Odessa', 'He broke off all future diplomatic links forever'], a: 'He denounced the attack at the United Nations yet took zero action', explanation: 'Washington accepted Moscow’s sphere of influence rather than risk nuclear war.' },
+      { stage: 5, q: 'How did Mao’s China react to the 1968 Soviet invasion and Brezhnev Doctrine?', options: ['China feared Brezhnev’s invasion doctrine and drew closer to Washington', 'Joined the invasion with Chinese troops', 'Praised Brezhnev’s wisdom', 'Handed Taiwan to Moscow'], a: 'China feared Brezhnev’s invasion doctrine and drew closer to Washington', explanation: 'Border clashes in 1969 pushed frightened Beijing to talk with Washington by 1972.' },
       { stage: 5, q: 'How did Western European communist parties in Italy and France respond to Prague 1968?', options: ['Many openly condemned Moscow and broke from Kremlin obedience', 'They celebrated the Soviet tanks', 'They formed a new Cominform', 'They marched into West Berlin'], a: 'Many openly condemned Moscow and broke from Kremlin obedience', explanation: 'Crushing democratic socialism alienated Western left-wing supporters permanently.' },
-      { stage: 5, q: 'Why did the Brezhnev Doctrine paradoxically help pave the way for 1972 Détente?', options: ['Having secured Eastern Europe by force, Brezhnev could negotiate with Nixon from confidence while facing China', 'Czechoslovakia joined NATO in 1970', 'The USSR collapsed in 1971', 'America pulled out of NATO'], a: 'Having secured Eastern Europe by force, Brezhnev could negotiate with Nixon from confidence while facing China', explanation: 'Eastern control plus fear of US-Chinese friendship pushed Brezhnev to talk with Nixon.' },
+      { stage: 5, q: 'What happened to East–West arms talks soon after the 1968 Czechoslovakia crisis?', options: ['NATO later signalled willingness to resume arms talks', 'Czechoslovakia joined NATO in 1970', 'The USSR collapsed in 1971', 'America pulled out of NATO'], a: 'NATO later signalled willingness to resume arms talks', explanation: 'Once initial shock passed, mutual nuclear risks kept arms negotiations alive.' },
     ],
     exam_practice: {
       q1: {
@@ -1034,7 +1034,7 @@ const KT3_LESSONS = [
     prefix: 'KT 3.4',
     thematic_strand: 'Détente & SALT I',
     title: 'KT 3.4: Sources of Tension, Soviet Human Rights & the Road to Détente and SALT I (1968–1972)',
-    enquiry: 'Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I by May 1972?',
+    enquiry: 'Why did superpowers shift from human-rights tension toward Détente and SALT I by May 1972?',
     datesBadge: '1968–1972',
     topicLabel: 'Part 3 (KT3): Transformation of the Cold War, 1961–1972',
     specification_anchor:
@@ -1055,7 +1055,7 @@ const KT3_LESSONS = [
         trigger: 'Even after Cuba and Prague, proxy wars in Vietnam and the Middle East kept tension alive.',
         desc: 'Continuing sources of Cold War tension • Vietnam • Middle East • arms parity',
         connective: 'Showed that ideological and regional rivalries persisted fiercely beneath summit diplomacy.',
-        question: 'What continuing sources of Cold War tension divided East and West between 1968 and 1972?',
+        question: 'What continuing sources of Cold War tension persisted after 1968?',
         level_4:
           'Despite hopes for calmer relations after Cuba, intense Cold War friction persisted over US bombing and Soviet weapons in the Vietnam War, rival superpower backing during Arab–Israeli clashes in the Middle East, espionage, and Soviet repression in Eastern Europe.',
         image: '/images/aqa_cold_war/atlas/aqa_cold_war_era_3_cuba_prague_detente_1961_1972.svg',
@@ -1067,8 +1067,8 @@ const KT3_LESSONS = [
         vss_html:
           '<strong>Continuing sources of Cold War tension</strong> in Vietnam, the Middle East, and Eastern Europe persisted even as leaders sought talks.',
         paragraphs: [
-          '<span class="para-ref">[1.1]</span> By 1969, both superpowers possessed enough ICBMs and submarines to wipe each other out several times over—a tense stalemate known as nuclear parity. Yet <strong>continuing sources of Cold War tension</strong> kept hostility simmering across the globe. In Southeast Asia, American B-52 bombers pounded North Vietnam while Moscow shipped surface-to-air missiles and artillery to Hanoi.',
-          '<span class="para-ref">[1.2]</span> Elsewhere, superpower rivalry burned in the Middle East, where Washington armed Israel while Moscow re-equipped Egypt and Syria after the 1967 Six-Day War. Along the Ussuri River in 1969, Soviet and Chinese border troops even fought bloody skirmishes. Behind every embassy door, CIA and KGB spies hunted secrets while the Brezhnev Doctrine kept half a million Soviet troops stationed across Eastern Europe.',
+          '<span class="para-ref">[1.1]</span> Since 1968, both superpowers possessed enough ICBMs and submarines to destroy each other repeatedly—a stalemate called nuclear parity. Yet continuing sources of <strong>Cold War tension</strong> kept hostility sharp. In Vietnam, US B-52 bombers struck Hanoi targets while Moscow shipped surface-to-air missiles north.',
+          '<span class="para-ref">[1.2]</span> Elsewhere, superpower rivalry burned in the Middle East, where Washington armed Israel while Moscow re-equipped Egypt and Syria after the 1967 war. Along the Ussuri River in 1969, Soviet and Chinese troops even fought bloody skirmishes. Behind closed doors, CIA and KGB spies hunted secrets while half a million Soviet troops held Eastern Europe.',
         ],
       },
       {
@@ -1080,7 +1080,7 @@ const KT3_LESSONS = [
         trigger: 'Courageous Soviet dissidents exposed censorship, Gulag camps, and political arrests.',
         desc: 'Soviet human rights abuses • dissidents • Andrei Sakharov • Solzhenitsyn • samizdat',
         connective: 'Exposed cruelty inside Brezhnev’s USSR and stirred fierce criticism among Western citizens.',
-        question: 'How did Soviet human rights abuses and dissidents challenge Brezhnev’s government between 1968 and 1972?',
+        question: 'How did Soviet dissidents expose human rights abuses after 1968?',
         level_4:
           'Under Brezhnev, the KGB suppressed religious groups, blocked Jewish emigration, and locked critics in psychiatric prisons; brave dissidents like Andrei Sakharov, Aleksandr Solzhenitsyn, and Natalya Gorbanevskaya circulated forbidden samizdat reports exposing Soviet human rights abuses.',
         image: '/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg',
@@ -1092,8 +1092,8 @@ const KT3_LESSONS = [
         vss_html:
           'Brave <strong>dissidents</strong> including Andrei Sakharov risked arrest to expose <strong>Soviet human rights abuses</strong>.',
         paragraphs: [
-          '<span class="para-ref">[2.1]</span> Inside the USSR, Brezhnev reversed Khrushchev’s partial cultural openness, sharpening <strong>Soviet human rights abuses</strong> that troubled Western observers. KGB officers jammed Western radio broadcasts, blocked Jewish families from emigrating, and punished critics in Arctic labour camps or forced psychiatric hospitals. On 25 August 1968, poet Natalya Gorbanevskaya and six protesters sat silently in Moscow’s Red Square opposing the Prague invasion before KGB agents dragged them away.',
-          '<span class="para-ref">[2.2]</span> Despite intimidation, courageous <strong>dissidents</strong> risked prison to bear witness. Nuclear scientist <strong>Andrei Sakharov</strong> co-founded the Moscow Human Rights Committee in 1970, urging nuclear disarmament alongside free speech. Underground writers hand-typed forbidden newsletters called <em>samizdat</em>, while novelist Aleksandr Solzhenitsyn—awarded the 1970 Nobel Prize—smuggled out accounts of Stalin’s prison camps, keeping moral mistrust alive even as statesmen talked peace.',
+          '<span class="para-ref">[2.1]</span> Inside the USSR, Brezhnev reversed Khrushchev’s cultural openness, sharpening <strong>Soviet human rights abuses</strong>. KGB officers jammed Western radio, blocked Jewish emigration, and locked critics in Arctic camps or psychiatric hospitals. On 25 August 1968, poet Natalya Gorbanevskaya and six protesters sat silently in Red Square opposing the Prague invasion before KGB arrests.',
+          '<span class="para-ref">[2.2]</span> Despite intimidation, courageous <strong>dissidents</strong> risked prison to bear witness. Nuclear scientist <strong>Andrei Sakharov</strong> co-founded the Moscow Human Rights Committee in 1970, urging disarmament and free speech. Underground writers hand-typed forbidden newsletters called <em>samizdat</em>. Meanwhile, 1970 Nobel Prize novelist Aleksandr Solzhenitsyn smuggled out prison camp stories, keeping moral mistrust alive.',
         ],
       },
       {
@@ -1105,7 +1105,7 @@ const KT3_LESSONS = [
         trigger: 'Rising costs, Vietnam exhaustion, and Nixon’s 1972 visit to China forced both sides toward talks.',
         desc: 'Reasons for Détente • economic burden • Vietnam War • Nixon in China (1972)',
         connective: 'Gave both Washington and Moscow urgent practical incentives to lower superpower tension.',
-        question: 'What were the main reasons for Détente between the USA and USSR by 1972?',
+        question: 'What were the main reasons for Détente by 1972?',
         level_4:
           'America sought Détente because Vietnam drained cash, triggered anti-war protests, and threatened US leadership; the USSR needed Western grain, consumer technology, and arms limits to ease economic stagnation—especially after Nixon’s shock February 1972 visit to Mao’s China.',
         image: '/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg',
@@ -1117,8 +1117,8 @@ const KT3_LESSONS = [
         vss_html:
           'Economic strain, Vietnam protests, and Nixon’s 1972 Beijing trip drove clear <strong>Reasons for Détente</strong> between Washington and Moscow.',
         paragraphs: [
-          '<span class="para-ref">[3.1]</span> By 1969, powerful practical pressures pushed both superpowers toward <strong>Détente</strong>—a deliberate easing of Cold War tension. The United States was bleeding money and public unity in the Vietnam War, facing inflation, urban unrest, and anti-war marches across campuses. Newly elected President <strong>Richard Nixon</strong> and adviser Henry Kissinger hoped Soviet pressure on Hanoi could help America exit Vietnam with dignity.',
-          '<span class="para-ref">[3.2]</span> Meanwhile, Brezhnev faced deep Soviet economic trouble: massive military spending starved farms and consumer shops of basic goods, forcing Moscow to import American grain and Western technology. Worst of all, Nixon played "triangular diplomacy" brilliantly, flying to Beijing in February 1972 to shake hands with Moscow’s bitter rival Mao Zedong. Alarmed that China and America might team up, Brezhnev eagerly invited Nixon to Moscow.',
+          '<span class="para-ref">[3.1]</span> By 1969, practical pressures pushed both superpowers toward <strong>Détente</strong>—a deliberate easing of Cold War tension. The United States was bleeding money and unity in Vietnam, facing rising prices and campus protests. President <strong>Richard Nixon</strong> and adviser Henry Kissinger hoped Soviet pressure on Hanoi would help America exit Vietnam.',
+          '<span class="para-ref">[3.2]</span> Meanwhile, Brezhnev faced deep Soviet economic trouble. Massive military spending starved farms and shops, forcing Moscow to import American grain and Western technology. In February 1972, Nixon stunned the world by flying to Beijing to shake hands with rival Mao Zedong. Fearing a China–US tie, Brezhnev eagerly invited Nixon to Moscow.',
         ],
       },
       {
@@ -1130,7 +1130,7 @@ const KT3_LESSONS = [
         trigger: 'West Germany’s Ostpolitik and nuclear equality cleared diplomatic roadblocks across Europe.',
         desc: 'Ostpolitik • Willy Brandt • 1971 Four-Power Berlin Agreement • nuclear parity',
         connective: 'Settled Central European border disputes before superpower nuclear negotiations opened.',
-        question: 'How did Willy Brandt’s Ostpolitik and nuclear parity help unlock superpower Détente by 1972?',
+        question: 'How did Ostpolitik and nuclear parity unlock Détente by 1972?',
         level_4:
           'West German Chancellor Willy Brandt’s Ostpolitik accepted post-war borders with Poland and East Germany—leading to the 1971 Berlin access agreement—while USSR-US nuclear parity convinced both leaders that endless missile spending bought zero extra security.',
         concept_widget: {
@@ -1181,8 +1181,8 @@ const KT3_LESSONS = [
         vss_html:
           'Willy Brandt’s <strong>Ostpolitik</strong> and superpower nuclear parity cleared historic obstacles on the road to Moscow in 1972.',
         paragraphs: [
-          '<span class="para-ref">[4.1]</span> Before Washington and Moscow could shake hands in 1972, tensions in Germany itself had to ease. From 1969, West German Chancellor Willy Brandt launched <strong>Ostpolitik</strong> ("Eastern Policy"), signing historic treaties with Moscow and Poland accepting post-1945 borders. In return, the September 1971 Four-Power Berlin Agreement formally guaranteed Western access into West Berlin and allowed East–West family visits.',
-          '<span class="para-ref">[4.2]</span> Meanwhile, space cooperation and nuclear arithmetic also pointed toward peace. Apollo 8’s 1968 photograph of a fragile blue Earth rising above the lifeless Moon stirred public awareness of shared human vulnerability, while Soviet–US <strong>nuclear parity</strong> meant building costly anti-ballistic missile (ABM) shields threatened to spark a ruinous new spending race—making mutual caps in 1972 attractive to both budgets.',
+          '<span class="para-ref">[4.1]</span> Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente. From 1969, West German Chancellor Willy Brandt launched <strong>Ostpolitik</strong> ("Eastern Policy"), signing treaties with Moscow and Poland accepting post-1945 borders. In September 1971, the Four-Power Berlin Agreement secured Western access into West Berlin.',
+          '<span class="para-ref">[4.2]</span> Space and nuclear arithmetic also pointed toward peace. Apollo 8’s 1968 photograph of a fragile blue Earth reminded people of shared vulnerability. Meanwhile, Soviet–US <strong>nuclear parity</strong> meant costly anti-ballistic missile (ABM) shields threatened a ruinous new spending race, making mutual caps attractive by 1972.',
         ],
       },
       {
@@ -1194,7 +1194,7 @@ const KT3_LESSONS = [
         trigger: 'Nixon and Brezhnev signed SALT I in Moscow, capping ICBMs and missile defences.',
         desc: 'Strategic Arms Limitation Talks (SALT I, May 1972) • Nixon and Brezhnev • ABM Treaty',
         connective: 'Marked the historic high point of 1945–1972 Cold War cooperation despite remaining flaws.',
-        question: 'What did the Strategic Arms Limitation Talks (SALT I, May 1972) achieve—and what were its limits?',
+        question: 'What did SALT I achieve in May 1972—and what were its limits?',
         level_4:
           'Signed by Nixon and Brezhnev in Moscow in May 1972, SALT I froze land-based ICBMs for five years, restricted submarine launchers, and signed the ABM Treaty limiting defensive shields—improving trust while leaving multi-warhead MIRVs and bombers uncapped.',
         image: '/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg',
@@ -1206,8 +1206,8 @@ const KT3_LESSONS = [
         vss_html:
           'The <strong>Strategic Arms Limitation Talks (SALT I, May 1972)</strong> under <strong>Nixon and Brezhnev</strong> capped offensive missiles and ABM shields.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> In May 1972, Richard Nixon became the first serving American president ever to visit Moscow. Amid grand Kremlin banquets, <strong>Nixon and Brezhnev</strong> signed the historic <strong>Strategic Arms Limitation Talks (SALT I, May 1972)</strong> agreements. The Interim Offensive Arms Agreement froze numbers of land-based ICBMs and submarine launchers for five years, while the Anti-Ballistic Missile (ABM) Treaty restricted each side to just two defensive missile sites.',
-          '<span class="para-ref">[5.2]</span> Symbolically, SALT I transformed East–West politics: neither superpower would seek total shield protection, accepting mutual deterrence while trading wheat and planning joint space flights. Yet real limits remained: bombers, cruise missiles, and multiple-warhead MIRV rockets were left uncapped, and Soviet human rights abuses continued unchecked. Even so, May 1972 closed twenty-seven years of Berlin blockades, walls, and brinkmanship on an unprecedented note of calm.',
+          '<span class="para-ref">[5.1]</span> In May 1972, Richard Nixon became the first serving American president ever to visit Moscow. Amid grand Kremlin banquets, <strong>Nixon and Brezhnev</strong> signed the historic <strong>Strategic Arms Limitation Talks (SALT I, May 1972)</strong> agreements. The Interim Agreement froze land-based ICBMs and submarine launchers for five years, while the ABM Treaty limited each side to two defensive missile sites.',
+          '<span class="para-ref">[5.2]</span> Symbolically, SALT I transformed East–West politics as both sides accepted deterrence and traded grain. Yet sharp limits remained: bombers, cruise missiles, and multiple-warhead MIRV rockets stayed uncapped, while Soviet human rights abuses persisted. Even so, May 1972 closed twenty-seven years of crisis on an unprecedented note of calm.',
         ],
       },
     ],
@@ -1322,20 +1322,20 @@ const KT3_LESSONS = [
     ],
     quiz: [
       { stage: 1, q: 'Which ongoing Asian conflict continued to strain US–Soviet relations into 1969–72?', options: ['The Vietnam War (US bombing vs Soviet aid to Hanoi)', 'The Korean War (already halted in 1953)', 'The Berlin Airlift', 'The Greek Civil War'], a: 'The Vietnam War (US bombing vs Soviet aid to Hanoi)', explanation: 'Moscow armed North Vietnam even while discussing arms control with Nixon.' },
-      { stage: 1, q: 'Which regional tension also involved rival US and Soviet arms supplies after 1967?', options: ['The Middle East Arab–Israeli conflict', 'The Falklands', 'Scandinavia', 'Canada and Mexico'], a: 'The Middle East Arab–Israeli conflict', explanation: 'Washington backed Israel while Moscow supplied Egypt and Syria.' },
-      { stage: 1, q: 'What did "nuclear parity" mean by 1969–70?', options: ['The USSR had caught up to roughly match American nuclear missile totals', 'America banned all atomic bombs', 'Britain held more ICBMs than Moscow', 'Only China owned submarines'], a: 'The USSR had caught up to roughly match American nuclear missile totals', explanation: 'Brezhnev’s post-Cuba missile build-up ended clear American numerical superiority.' },
-      { stage: 1, q: 'Which border dispute broke into armed fighting in 1969, frightening Moscow?', options: ['Ussuri River border clashes between the USSR and Mao’s China', 'The Berlin Wall crossing', 'Korea’s 38th Parallel', 'Austria’s border with Italy'], a: 'Ussuri River border clashes between the USSR and Mao’s China', explanation: 'Communist giants USSR and China nearly fought war along their frontier.' },
+      { stage: 1, q: 'Which regional tension also involved rival US and Soviet arms supplies after 1967?', options: ['Middle East rivalry over Israel, Egypt, and Syria', 'The Falklands', 'Scandinavia', 'Canada and Mexico'], a: 'Middle East rivalry over Israel, Egypt, and Syria', explanation: 'Washington backed Israel while Moscow supplied Egypt and Syria.' },
+      { stage: 1, q: 'What did "nuclear parity" mean since 1968–70?', options: ['Both superpowers possessed enough ICBMs and submarines to destroy each other', 'America banned all atomic bombs', 'Britain held more ICBMs than Moscow', 'Only China owned submarines'], a: 'Both superpowers possessed enough ICBMs and submarines to destroy each other', explanation: 'Brezhnev’s post-Cuba missile build-up ended clear American numerical superiority.' },
+      { stage: 1, q: 'Which border dispute broke into armed fighting in 1969, frightening Moscow?', options: ['Soviet and Chinese troops fought Ussuri River skirmishes', 'The Berlin Wall crossing', 'Korea’s 38th Parallel', 'Austria’s border with Italy'], a: 'Soviet and Chinese troops fought Ussuri River skirmishes', explanation: 'Communist giants USSR and China nearly fought war along their frontier.' },
       { stage: 2, q: 'What were forbidden hand-typed underground Soviet dissident writings called?', options: ['Samizdat', 'Cominform', 'Ostpolitik', 'ExComm'], a: 'Samizdat', explanation: 'Citizens retyped censored essays and poems secretly on carbon paper.' },
       { stage: 2, q: 'Which Soviet nuclear physicist co-founded Moscow’s Human Rights Committee in 1970?', options: ['Andrei Sakharov', 'Yuri Gagarin', 'Leonid Brezhnev', 'Gustáv Husák'], a: 'Andrei Sakharov', explanation: 'Sakharov bravely pivoted from weapons science to defending human rights.' },
       { stage: 2, q: 'Which dissident novelist exposed Soviet Gulag prison camps and won the 1970 Nobel Prize?', options: ['Aleksandr Solzhenitsyn', 'Alexander Dubček', 'Ludvík Vaculík', 'Maxim Gorky'], a: 'Aleksandr Solzhenitsyn', explanation: 'Banned at home, his works circulated via samizdat and abroad.' },
       { stage: 2, q: 'How did Brezhnev’s KGB often silence sane political critics like Natalya Gorbanevskaya after 1968?', options: ['Arrests, labour camps, and forced confinement in psychiatric hospitals', 'Promoting them to Kremlin ministers', 'Paying them US dollars', 'Letting them run on Moscow TV'], a: 'Arrests, labour camps, and forced confinement in psychiatric hospitals', explanation: 'Abusing psychiatry branded political dissent as mental illness.' },
       { stage: 3, q: 'What does the French Cold War word "Détente" mean?', options: ['A deliberate relaxation or easing of superpower tension', 'Total military surrender', 'Building nuclear shields in space', 'Cutting diplomatic ties forever'], a: 'A deliberate relaxation or easing of superpower tension', explanation: 'Nixon and Brezhnev replaced dangerous brinkmanship with structured talks.' },
       { stage: 3, q: 'Why did President Richard Nixon strongly want Détente after taking office in 1969?', options: ['Vietnam War costs and protests weakened America, and he hoped Moscow would press Hanoi', 'The US economy had no factories left', 'NATO collapsed in 1969', 'America wanted to join Comecon'], a: 'Vietnam War costs and protests weakened America, and he hoped Moscow would press Hanoi', explanation: 'High inflation and war fatigue made slowing the arms race vital for Washington.' },
-      { stage: 3, q: 'Why did Soviet leader Leonid Brezhnev strongly want Détente by 1972?', options: ['Soviet industry stagnated under military costs and Moscow needed US grain and Western technology', 'The USSR had run out of nuclear warheads', 'Czechoslovakia forced Brezhnev to resign', 'Poland had joined West Germany'], a: 'Soviet industry stagnated under military costs and Moscow needed US grain and Western technology', explanation: 'Living standards lagged behind the West while farms suffered poor harvests.' },
+      { stage: 3, q: 'Why did Soviet leader Leonid Brezhnev strongly want Détente by 1972?', options: ['Military spending starved farms, needing American grain and Western technology', 'The USSR had run out of nuclear warheads', 'Czechoslovakia forced Brezhnev to resign', 'Poland had joined West Germany'], a: 'Military spending starved farms, needing American grain and Western technology', explanation: 'Living standards lagged behind the West while farms suffered poor harvests.' },
       { stage: 3, q: 'What bold diplomatic trip did Nixon make in February 1972 to pressure Moscow toward agreements?', options: ['Visiting Chairman Mao Zedong in Beijing, China', 'Flying to Havana to see Castro', 'Visiting Budapest', 'Inspecting Checkpoint Charlie'], a: 'Visiting Chairman Mao Zedong in Beijing, China', explanation: 'Fear of a US–Chinese alignment pushed Brezhnev swiftly toward talks with Nixon.' },
       { stage: 4, q: 'Who launched West Germany’s "Ostpolitik" from 1969 to improve ties with Eastern Europe?', options: ['Willy Brandt', 'Konrad Adenauer', 'Walter Ulbricht', 'Charles de Gaulle'], a: 'Willy Brandt', explanation: 'Chancellor Brandt signed treaties recognising post-1945 borders with Poland and the USSR.' },
-      { stage: 4, q: 'What did the September 1971 Four-Power Berlin Agreement guarantee?', options: ['Secured Western transit routes into West Berlin and easier East–West family visits', 'Pulled down the Berlin Wall in 1971', 'Gave West Berlin to East Germany', 'Created NATO bases in Prague'], a: 'Secured Western transit routes into West Berlin and easier East–West family visits', explanation: 'It formally removed West Berlin as an active flashpoint before Moscow 1972.' },
-      { stage: 4, q: 'Why did Nixon’s National Security Adviser Henry Kissinger rely heavily on quiet back-channel talks?', options: ['To bypass stiff public rhetoric and prepare real compromises before summits', 'Because the Hotline had broken permanently', 'To overthrow the UN', 'To invade North Korea'], a: 'To bypass stiff public rhetoric and prepare real compromises before summits', explanation: 'Secret talks with Anatoly Dobrynin unlocked both Berlin and SALT I breakthroughs.' },
+      { stage: 4, q: 'What did the September 1971 Four-Power Berlin Agreement guarantee?', options: ['It secured Western access into West Berlin', 'Pulled down the Berlin Wall in 1971', 'Gave West Berlin to East Germany', 'Created NATO bases in Prague'], a: 'It secured Western access into West Berlin', explanation: 'It formally removed West Berlin as an active flashpoint before Moscow 1972.' },
+      { stage: 4, q: 'Why did Soviet–US nuclear parity make limits on anti-ballistic missile shields attractive?', options: ['Building costly ABM shields threatened a ruinous new spending race', 'Because the Hotline had broken permanently', 'To overthrow the UN', 'To invade North Korea'], a: 'Building costly ABM shields threatened a ruinous new spending race', explanation: 'Both budgets favoured capping expensive defensive systems in 1972.' },
       { stage: 4, q: 'Which December 1968 space photograph inspired ordinary citizens across the world to think of Earth’s shared survival?', options: ['Apollo 8’s "Earthrise"', 'Sputnik 1’s antenna', 'Vostok 1’s hatch', 'U-2 photos of Cuba'], a: 'Apollo 8’s "Earthrise"', explanation: 'Seeing a fragile blue planet above the Moon reinforced peace demands.' },
       { stage: 5, q: 'On what exact date did Nixon and Brezhnev sign the SALT I agreements in Moscow?', options: ['26 May 1972', '13 August 1961', '28 October 1962', '20 August 1968'], a: '26 May 1972', explanation: 'It marked the first serving US president’s visit to Moscow.' },
       { stage: 5, q: 'What did SALT I’s Interim Offensive Arms Agreement freeze for five years?', options: ['Total numbers of land-based ICBMs and submarine missile launchers', 'All conventional army rifles', 'Space satellites and Moon rockets', 'East German border guards'], a: 'Total numbers of land-based ICBMs and submarine missile launchers', explanation: 'It capped total missile launchers, accepting roughly equal deterrence.' },

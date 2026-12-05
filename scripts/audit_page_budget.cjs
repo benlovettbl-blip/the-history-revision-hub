@@ -477,7 +477,7 @@ async function auditPageBudget(page, options = {}) {
 
           // 8. Front & Back Cover Legibility, Blurb-Void & Checklist Truncation Gate
           const isFrontCover = pageNum === 1 && pageNodes.length >= 4;
-          const isBackCover = pageNum === pageNodes.length && pageNodes.length >= 4;
+          const isBackCover = pageNum === pageNodes.length && pageNodes.length >= 4 && !p.classList.contains('marking-bank-page');
           const smallCoverFonts = [];
           const truncatedChecklistItems = [];
           let coverBlurbVoidPx = 0;

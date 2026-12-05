@@ -42,6 +42,7 @@ export const HERO_POSITION_FALLBACKS = {
   australia: 'center 70%',
   weimar_nazi_germany: 'center 20%',
   usa: 'center 25%',
+  aqa_cold_war: 'center 28%',
 };
 
 function sanitizeCoverCaption(rawCap) {

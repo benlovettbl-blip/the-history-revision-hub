@@ -1,0 +1,41 @@
+{
+  "unitId": "aqa_cold_war",
+  "voiceKey": "male_historian",
+  "clips": {
+    "lundefined_s4": {
+      "hash": "c22bee87f8306322",
+      "bytes": 53996,
+      "updatedAt": "2026-12-05T12:34:18.892Z"
+    },
+    "lundefined_s5": {
+      "hash": "282655d07164f541",
+      "bytes": 66572,
+      "updatedAt": "2026-12-05T12:34:19.298Z"
+    },
+    "lundefined_s6": {
+      "hash": "c3c0e6ad74eb01a7",
+      "bytes": 54668,
+      "updatedAt": "2026-12-05T12:34:19.781Z"
+    },
+    "lundefined_takeaway": {
+      "hash": "b5b2d02a8962e2b5",
+      "bytes": 102476,
+      "updatedAt": "2026-12-05T12:34:20.480Z"
+    },
+    "lundefined_s1": {
+      "hash": "4a205c56733b23c2",
+      "bytes": 131084,
+      "updatedAt": "2026-12-05T12:34:17.728Z"
+    },
+    "lundefined_s2": {
+      "hash": "9d9ff4ac26e291df",
+      "bytes": 47948,
+      "updatedAt": "2026-12-05T12:34:18.058Z"
+    },
+    "lundefined_s3": {
+      "hash": "f5e43975a9037bdc",
+      "bytes": 68588,
+      "updatedAt": "2026-12-05T12:34:18.506Z"
+    }
+  }
+}

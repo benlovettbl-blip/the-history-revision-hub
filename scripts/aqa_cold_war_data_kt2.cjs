@@ -15,7 +15,7 @@ const KT2_LESSONS = [
     prefix: 'KT 2.1',
     thematic_strand: 'The Cold War Globalises in Asia',
     title: 'KT 2.1: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations & the Korean War (1950–53)',
-    enquiry: 'How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot Cold War battlefield?',
+    enquiry: 'How did Mao’s 1949 victory and the Korean War turn East Asia into a Cold War battlefield?',
     datesBadge: '1949–1953',
     topicLabel: 'Part 2 (KT2): The development of the Cold War, 1949–1960',
     specification_anchor:
@@ -61,7 +61,7 @@ const KT2_LESSONS = [
         trigger: 'Post-war Korea was split at the 38th Parallel between rival Soviet and US zones.',
         desc: '38th Parallel • Kim Il-sung • Syngman Rhee • Asian Cold War map',
         connective: 'Created two armed Korean states determined to reunite the peninsula by force.',
-        question: 'Why did the division of Korea at the 38th Parallel create an explosive flashpoint by 1950?',
+        question: 'Why did Korea’s split along the 38th Parallel spark tension by 1950?',
         level_4:
           'Temporary 1945 occupation lines left Kim Il-sung’s Soviet-backed communist North facing Syngman Rhee’s US-backed South across the 38th Parallel; when US Secretary Acheson omitted Korea from America’s defensive perimeter, Kim persuaded Stalin to back invasion.',
         image: '/images/aqa_cold_war/atlas/aqa_cold_war_era_2_asia_korea_vietnam_1949_1960.svg',
@@ -81,7 +81,7 @@ const KT2_LESSONS = [
           'Divided at the 38th Parallel, communist North Korea and US-backed South Korea stood primed for war by June 1950.',
         paragraphs: [
           '<span class="para-ref">[2.1]</span> Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat. In the North, Moscow backed hardline communist ruler Kim Il-sung; in the South, Washington backed authoritarian anti-communist Syngman Rhee. Both leaders openly vowed to reunite Korea under their own rule.',
-          '<span class="para-ref">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to attack. Confident America would stay out after Secretary of State Dean Acheson left Korea off Washington’s Pacific defence map—and boosted by Mao’s victory in China—Stalin reluctantly supplied North Korean tanks and aircraft, warning Kim not to expect Soviet troops if trouble struck.',
+          '<span class="para-ref">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to attack. Secretary of State Dean Acheson had left Korea off America’s Pacific defence perimeter. Boosted by that signal and Mao’s victory in China, Stalin supplied North Korean tanks while warning Kim not to expect Soviet troops.',
         ],
       },
       {
@@ -93,7 +93,7 @@ const KT2_LESSONS = [
         trigger: 'North Korea invaded the South in June 1950, triggering swift UN intervention.',
         desc: 'Korean War • 1950–1953 • North Korean invasion • UN intervention • Inchon',
         connective: 'Reversed North Korea’s initial sweep within three months and pushed UN troops north.',
-        question: 'How was the United Nations able to intervene after North Korea invaded in June 1950?',
+        question: 'How did the United Nations intervene after North Korea invaded in 1950?',
         level_4:
           'When the June 1950 North Korean invasion nearly overran South Korea, the USSR was boycotting the UN Security Council over China’s seat—allowing Truman to win UN intervention and launch General MacArthur’s daring Inchon landings.',
         image: '/images/aqa_cold_war/l05_b3_korean_war_inchon_1950.jpg',
@@ -289,15 +289,15 @@ const KT2_LESSONS = [
       { stage: 3, q: 'Why could the Soviet Union not veto UN military intervention in June 1950?', options: ['Moscow was boycotting the UN Security Council over China’s seat', 'The USSR was not a member of the UN', 'Stalin supported UN troops attacking North Korea', 'The veto did not exist in 1950'], a: 'Moscow was boycotting the UN Security Council over China’s seat', explanation: 'Because the USSR walked out in protest over Taiwan holding China’s UN seat, it missed the vote.' },
       { stage: 3, q: 'Who commanded the UN coalition forces during the Korean War until April 1951?', options: ['General Douglas MacArthur', 'General Dwight Eisenhower', 'Admiral Vasili Arkhipov', 'General George Marshall'], a: 'General Douglas MacArthur', explanation: 'MacArthur led the September 1950 Inchon landings before clashing with Truman.' },
       { stage: 3, q: 'How did the September 1950 Inchon landings change the Korean War?', options: ['UN forces cut behind North Korean lines and recaptured Seoul', 'North Korea captured Tokyo', 'China immediately surrendered to Taiwan', 'Soviet submarines sank the US Pacific fleet'], a: 'UN forces cut behind North Korean lines and recaptured Seoul', explanation: 'MacArthur’s surprise amphibious landing turned near-defeat into a swift UN advance.' },
-      { stage: 3, q: 'Which superpower supplied the vast majority of UN troops, aircraft, and money in Korea?', options: ['The United States', 'France', 'Poland', 'Yugoslavia'], a: 'The United States', explanation: 'Sixteen nations sent troops, though American forces made up the bulk of UN combat power.' },
-      { stage: 4, q: 'Why did China enter the Korean War in October 1950?', options: ['UN forces neared China’s Yalu River border, threatening invasion', 'Truman invited Mao to occupy Seoul', 'North Korea attacked Beijing', 'Japan invaded Hong Kong'], a: 'UN forces neared China’s Yalu River border, threatening invasion', explanation: 'Mao feared US-backed forces on China’s border would threaten Manchuria and China’s revolution.' },
+      { stage: 3, q: 'Which country supplied the vast majority of UN troops, aircraft, and money in Korea?', options: ['American troops and supplies', 'France', 'Poland', 'Yugoslavia'], a: 'American troops and supplies', explanation: 'Sixteen nations sent troops, though American forces made up the bulk of UN combat power.' },
+      { stage: 4, q: 'Why did China enter the Korean War in October 1950?', options: ['UN armies approached the Yalu River border, threatening Manchuria', 'Truman invited Mao to occupy Seoul', 'North Korea attacked Beijing', 'Japan invaded Hong Kong'], a: 'UN armies approached the Yalu River border, threatening Manchuria', explanation: 'Mao feared US-backed forces on China’s border would threaten Manchuria and China’s revolution.' },
       { stage: 4, q: 'Roughly how many Chinese "Volunteers" surged across the Yalu River in autumn 1950?', options: ['Over 300,000 troops', 'Around 5,000 troops', 'Twenty million sailors', 'Just 2,000 advisers'], a: 'Over 300,000 troops', explanation: 'Massive Chinese attacks drove UN armies back south across the 38th Parallel.' },
       { stage: 4, q: 'Why did President Truman sack General MacArthur in April 1951?', options: ['MacArthur publicly demanded bombing China and risking nuclear World War III', 'MacArthur lost the Inchon landing', 'MacArthur secretly supported Mao', 'MacArthur retired peacefully'], a: 'MacArthur publicly demanded bombing China and risking nuclear World War III', explanation: 'Truman insisted on limited containment rather than an all-out nuclear war with China and the USSR.' },
-      { stage: 4, q: 'What kind of fighting characterised Korea from mid-1951 to July 1953?', options: ['Bloody trench stalemate near the 38th Parallel', 'Swift nuclear conquest of Beijing', 'Peaceful open borders', 'Naval battles in the Atlantic'], a: 'Bloody trench stalemate near the 38th Parallel', explanation: 'Armies dug into freezing hills around the 38th Parallel for two years of attrition.' },
+      { stage: 4, q: 'What kind of fighting characterised Korea from mid-1951 to July 1953?', options: ['Trenches locked along the 38th Parallel', 'Swift nuclear conquest of Beijing', 'Peaceful open borders', 'Naval battles in the Atlantic'], a: 'Trenches locked along the 38th Parallel', explanation: 'Armies dug into freezing hills around the 38th Parallel for two years of attrition.' },
       { stage: 5, q: 'Where and when was the Korean War armistice signed?', options: ['Panmunjom on 27 July 1953', 'Geneva on 21 July 1954', 'Yalta on 11 February 1945', 'Moscow on 26 May 1972'], a: 'Panmunjom on 27 July 1953', explanation: 'The July 1953 Panmunjom armistice halted fighting without signing a permanent peace treaty.' },
-      { stage: 5, q: 'Which two 1953 leadership changes helped break the Panmunjom peace deadlock?', options: ['Stalin’s death and Dwight Eisenhower becoming US President', 'Churchill’s resignation and Kennedy’s election', 'Tito’s split and Dubček’s reforms', 'Nixon’s visit to Beijing'], a: 'Stalin’s death and Dwight Eisenhower becoming US President', explanation: 'Post-Stalin Soviet leaders wanted tension eased while Eisenhower warned of nuclear escalation.' },
+      { stage: 5, q: 'Which two 1953 leadership changes helped break the Panmunjom peace deadlock?', options: ['Stalin died and new US President Eisenhower took office', 'Churchill’s resignation and Kennedy’s election', 'Tito’s split and Dubček’s reforms', 'Nixon’s visit to Beijing'], a: 'Stalin died and new US President Eisenhower took office', explanation: 'Post-Stalin Soviet leaders wanted tension eased while Eisenhower warned of nuclear escalation.' },
       { stage: 5, q: 'Roughly how many people died across Korea during the 1950–1953 war?', options: ['Over 3 million people (mostly Korean civilians)', 'Around 50,000 people', 'Fewer than 10,000 soldiers', 'Over 50 million people'], a: 'Over 3 million people (mostly Korean civilians)', explanation: 'Devastating bombing and crossfire killed millions of Korean civilians alongside soldiers.' },
-      { stage: 5, q: 'How did the Korean War transform wider US Cold War strategy?', options: ['It triggered massive global rearmament under NSC-68 and Asian alliances', 'It ended US involvement in Asia forever', 'It dissolved NATO', 'It caused America to cut its military budget'], a: 'It triggered massive global rearmament under NSC-68 and Asian alliances', explanation: 'Korea proved containment now meant fighting limited hot wars and tripling defence budgets.' },
+      { stage: 5, q: 'How did the Korean War transform wider US Cold War strategy?', options: ['It tripled military budgets under NSC-68 and built Pacific alliances', 'It ended US involvement in Asia forever', 'It dissolved NATO', 'It caused America to cut its military budget'], a: 'It tripled military budgets under NSC-68 and built Pacific alliances', explanation: 'Korea proved containment now meant fighting limited hot wars and tripling defence budgets.' },
     ],
     exam_practice: {
       q3: {
@@ -411,7 +411,7 @@ const KT2_LESSONS = [
           'Fearing the <strong>Domino Theory</strong> after China fell, President <strong>Eisenhower</strong> funded 80% of France’s war against Ho Chi Minh.',
         paragraphs: [
           '<span class="para-ref">[1.1]</span> Before 1945, France ruled Vietnam, Laos, and Cambodia as French Indochina. When Japan surrendered in 1945, charismatic communist and nationalist leader Ho Chi Minh declared Vietnam’s independence. Refusing to surrender empire, France sent troops back, sparking an exhausting guerrilla war against Ho’s Viet Minh movement.',
-          '<span class="para-ref">[1.2]</span> Initially reluctant to back colonialism, Washington reversed course after Mao’s 1949 revolution and Korea. Because Communist China now armed the Viet Minh, President Dwight D. <strong>Eisenhower</strong> warned of the "Domino Theory"—arguing that if Vietnam fell, neighbouring nations would topple like dominoes. By 1954, America was paying nearly eighty per cent of France’s war bill.',
+          '<span class="para-ref">[1.2]</span> Initially reluctant to back colonialism, the United States reversed course after Mao’s 1949 revolution and Korea. Because Communist China now armed the Viet Minh, President Dwight D. <strong>Eisenhower</strong> warned of the "Domino Theory"—arguing that if Vietnam fell, neighbouring nations would topple like dominoes. By 1954, the United States was paying nearly eighty per cent of France’s war bill.',
         ],
       },
       {
@@ -448,7 +448,7 @@ const KT2_LESSONS = [
         trigger: 'South Vietnamese leader Diem cancelled 1956 elections, sparking the Vietcong.',
         desc: 'Ngo Dinh Diem • cancelled elections • Vietcong • Ho Chi Minh Trail',
         connective: 'Backed an unpopular Southern ruler while driving ordinary villagers toward communist guerrillas.',
-        question: 'Why did the Vietcong insurgency grow inside South Vietnam after 1955?',
+        question: 'Why did the Vietcong insurgency grow inside South Vietnam after 1956?',
         level_4:
           'Backed by Eisenhower, South Vietnam’s corrupt Catholic ruler Ngo Dinh Diem cancelled the 1956 reunification elections and persecuted Buddhist peasants—driving southern opponents and northern fighters to form the Vietcong guerrilla army.',
         image: '/images/aqa_cold_war/l06_b3_us_advisers_vietnam_1962.jpg',
@@ -555,8 +555,8 @@ const KT2_LESSONS = [
         vss_html:
           'Guerrilla tunnels and rural hostility toward US-backed Saigon locked America into an escalating war against the <strong>Vietcong</strong>.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> By late 1963, Washington had discovered a bitter lesson first learned by France at Dien Bien Phu: wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.',
-          '<span class="para-ref">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission escalated after Kennedy’s 1963 death into full-scale American combat deployment by 1965—showing how Domino Theory fears pulled the USA into a quagmire.',
+          '<span class="para-ref">[5.1]</span> By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu. Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil. Unlike Korea’s open battlefronts, the <strong>Vietcong</strong> avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into deep underground tunnel complexes.',
+          '<span class="para-ref">[5.2]</span> Worse still, heavy-handed raids and Saigon’s corruption convinced many peasants that Americans were simply replacing French colonialists. What began as Eisenhower’s small advisory mission escalated after Kennedy’s 1963 death into full-scale American combat deployment by 1965, showing how Domino Theory fears pulled the USA into a quagmire.',
         ],
       },
     ],
@@ -672,7 +672,7 @@ const KT2_LESSONS = [
       { stage: 1, q: 'Which European country tried to re-establish colonial control over Vietnam after 1945?', options: ['France', 'Britain', 'Germany', 'Spain'], a: 'France', explanation: 'France fought an eight-year war to hold French Indochina.' },
       { stage: 1, q: 'Who led the Vietnamese nationalist and communist Viet Minh movement against France?', options: ['Ho Chi Minh', 'Kim Il-sung', 'Mao Zedong', 'Syngman Rhee'], a: 'Ho Chi Minh', explanation: 'Ho Chi Minh declared independence in 1945 and led the Viet Minh.' },
       { stage: 1, q: 'Roughly what share of France’s Indochina war costs was America paying by 1954?', options: ['Nearly 80 per cent', 'Under 5 per cent', 'Zero dollars', 'Exactly 10 per cent'], a: 'Nearly 80 per cent', explanation: 'Fear of communism led Washington to bankroll nearly 80% of France’s war.' },
-      { stage: 1, q: 'What did President Eisenhower warn would happen under his April 1954 "Domino Theory"?', options: ['If Vietnam fell to communism, neighbouring Asian nations would fall next', 'France would invade China', 'The USSR would collapse immediately', 'Korea would unite peacefully'], a: 'If Vietnam fell to communism, neighbouring Asian nations would fall next', explanation: 'Eisenhower feared communism cascading through Laos, Cambodia, Thailand, and beyond.' },
+      { stage: 1, q: 'What did President Eisenhower warn would happen under his April 1954 "Domino Theory"?', options: ['If Vietnam fell, neighbouring nations would topple like dominoes', 'France would invade China', 'The USSR would collapse immediately', 'Korea would unite peacefully'], a: 'If Vietnam fell, neighbouring nations would topple like dominoes', explanation: 'Eisenhower feared communism cascading through Laos, Cambodia, Thailand, and beyond.' },
       { stage: 2, q: 'Which decisive battle in May 1954 ended French colonial rule in Indochina?', options: ['Dien Bien Phu', 'Inchon', 'Panmunjom', 'Saigon'], a: 'Dien Bien Phu', explanation: 'General Giáp’s Viet Minh artillery crushed the trapped French garrison at Dien Bien Phu.' },
       { stage: 2, q: 'Which Vietnamese military commander engineered the victory at Dien Bien Phu?', options: ['General Võ Nguyên Giáp', 'Ngo Dinh Diem', 'Chiang Kai-shek', 'Marshal Tito'], a: 'General Võ Nguyên Giáp', explanation: 'Giáp hauled heavy artillery up steep jungle hills to pound French bunkers.' },
       { stage: 2, q: 'What did the July 1954 Geneva Accords agree about Vietnam’s territory?', options: ['Temporary division at the 17th Parallel pending 1956 elections', 'Permanent annexation by China', 'Division at the 38th Parallel', 'Immediate US statehood'], a: 'Temporary division at the 17th Parallel pending 1956 elections', explanation: 'Vietnam split temporarily at the 17th Parallel with reunification polls scheduled for 1956.' },
@@ -683,12 +683,12 @@ const KT2_LESSONS = [
       { stage: 3, q: 'What was the name of the jungle supply network carrying weapons from North to South Vietnam?', options: ['The Ho Chi Minh Trail', 'The Berlin Air Corridor', 'The Trans-Siberian Railway', 'The 38th Parallel'], a: 'The Ho Chi Minh Trail', explanation: 'Supplies moved covertly through Laos and Cambodia along the Ho Chi Minh Trail.' },
       { stage: 4, q: 'Roughly how many US military advisers were in South Vietnam when Eisenhower left office in 1960?', options: ['Around 900 advisers', 'Over 500,000 advisers', 'Zero personnel', 'About 100,000 advisers'], a: 'Around 900 advisers', explanation: 'Eisenhower sent money, weapons, and roughly 900 advisers without regular combat units.' },
       { stage: 4, q: 'How many US military advisers had President Kennedy deployed to Vietnam by 1963?', options: ['Over 16,300 advisers', 'Roughly 200 advisers', 'Zero advisers', 'Two million soldiers'], a: 'Over 16,300 advisers', explanation: 'Kennedy sharply expanded US involvement with helicopters, Green Berets, and 16,300 advisers.' },
-      { stage: 4, q: 'What dramatic protest shook world opinion against Diem’s South Vietnamese regime in 1963?', options: ['Buddhist monks set themselves alight in Saigon streets', 'Soviet tanks entered Hanoi', 'France invaded Saigon again', 'Diem held free democratic elections'], a: 'Buddhist monks set themselves alight in Saigon streets', explanation: 'Public self-immolations exposed Diem’s brutality, leading Kennedy to back a coup against Diem.' },
-      { stage: 4, q: 'Why was President Kennedy determined not to lose South Vietnam in 1961–63?', options: ['He feared looking weak on containment after Berlin and the Bay of Pigs', 'Vietnam supplied most of America’s oil', 'Diem was a popular democrat', 'Mao asked Kennedy to stay in Saigon'], a: 'He feared looking weak on containment after Berlin and the Bay of Pigs', explanation: 'Kennedy viewed South Vietnam as a vital test of American Cold War credibility.' },
-      { stage: 5, q: 'What tactical advantage helped the Vietcong survive superior American firepower?', options: ['Hidden guerrilla tunnels, ambushes, and local rural support', 'Giant aircraft carriers in Hanoi', 'Larger nuclear bombs than the USA', 'Fighting open tank battles like Europe'], a: 'Hidden guerrilla tunnels, ambushes, and local rural support', explanation: 'Guerrilla stealth and underground tunnels frustrated high-tech US forces.' },
-      { stage: 5, q: 'Why did many Vietnamese peasants resent growing US involvement in the South?', options: ['Foreign troops looked like new colonialists propping up corrupt Saigon rulers', 'US soldiers spoke fluent Vietnamese', 'Americans handed all land to peasants', 'The Vietcong charged high taxes to build US bases'], a: 'Foreign troops looked like new colonialists propping up corrupt Saigon rulers', explanation: 'Nationalist pride made foreign intervention deeply unpopular in rural villages.' },
-      { stage: 5, q: 'What flawed policy forced South Vietnamese peasants out of ancestral villages into guarded camps?', options: ['Strategic Hamlets', 'The Marshall Plan', 'Comecon', 'The Brezhnev Doctrine'], a: 'Strategic Hamlets', explanation: 'Diem’s Strategic Hamlets angered villagers and pushed recruits toward the Vietcong.' },
-      { stage: 5, q: 'How did US involvement under Eisenhower and Kennedy set the stage for wider war after 1963?', options: ['Washington tied its prestige to Saigon’s survival, trapping later leaders in deeper escalation', 'America withdrew cleanly from Asia in 1963', 'Vietnam reunited peacefully under UN troops', 'France returned to rule Saigon in 1964'], a: 'Washington tied its prestige to Saigon’s survival, trapping later leaders in deeper escalation', explanation: 'Each US commitment raised the political cost of retreat, leading to mass troop escalation from 1965.' },
+      { stage: 4, q: 'What dramatic protest shook world opinion against Diem’s South Vietnamese regime in 1963?', options: ['Buddhist monks burned themselves alive protesting Diem’s repression', 'Soviet tanks entered Hanoi', 'France invaded Saigon again', 'Diem held free democratic elections'], a: 'Buddhist monks burned themselves alive protesting Diem’s repression', explanation: 'Public self-immolations exposed Diem’s brutality, leading Kennedy to back a coup against Diem.' },
+      { stage: 4, q: 'Why was President Kennedy determined not to lose South Vietnam in 1961–63?', options: ['He wanted to look tough after Cuba and Berlin', 'Vietnam supplied most of America’s oil', 'Diem was a popular democrat', 'Mao asked Kennedy to stay in Saigon'], a: 'He wanted to look tough after Cuba and Berlin', explanation: 'Kennedy viewed South Vietnam as a vital test of American Cold War credibility.' },
+      { stage: 5, q: 'What tactical advantage helped the Vietcong survive superior American firepower?', options: ['Ambushes, punji traps, and underground tunnel complexes', 'Giant aircraft carriers in Hanoi', 'Larger nuclear bombs than the USA', 'Fighting open tank battles like Europe'], a: 'Ambushes, punji traps, and underground tunnel complexes', explanation: 'Guerrilla stealth and underground tunnels frustrated high-tech US forces.' },
+      { stage: 5, q: 'Why did many Vietnamese peasants resent growing US involvement in the South?', options: ['Many peasants thought Americans were replacing French colonialists', 'US soldiers spoke fluent Vietnamese', 'Americans handed all land to peasants', 'The Vietcong charged high taxes to build US bases'], a: 'Many peasants thought Americans were replacing French colonialists', explanation: 'Nationalist pride made foreign intervention deeply unpopular in rural villages.' },
+      { stage: 5, q: 'How did Vietcong guerrilla tactics differ from Korea’s open battlefronts?', options: ['The Vietcong avoided large battles using ambushes and tunnels', 'The Vietcong fought tank battles across northern cities', 'They relied solely on naval battleships', 'They surrendered at Dien Bien Phu'], a: 'The Vietcong avoided large battles using ambushes and tunnels', explanation: 'Guerrilla tactics neutralised conventional American helicopters and artillery.' },
+      { stage: 5, q: 'How did US involvement under Eisenhower and Kennedy set the stage for wider war after 1963?', options: ['It escalated into full-scale American combat deployment by 1965', 'America withdrew cleanly from Asia in 1963', 'Vietnam reunited peacefully under UN troops', 'France returned to rule Saigon in 1964'], a: 'It escalated into full-scale American combat deployment by 1965', explanation: 'Each US commitment raised the political cost of retreat, leading to mass troop escalation from 1965.' },
     ],
     exam_practice: {
       q3: {
@@ -760,8 +760,8 @@ const KT2_LESSONS = [
         vss_html:
           'The <strong>nuclear Arms Race</strong> escalated from the 1949 Soviet atomic bomb to devastating hydrogen bombs by 1953–54.',
         paragraphs: [
-          '<span class="para-ref">[1.1]</span> For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR exploded its first atomic bomb years ahead of Western predictions. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.',
-          '<span class="para-ref">[1.2]</span> Soon both nations raced to build thermonuclear hydrogen bombs ("H-bombs"), unleashing explosive yields hundreds of times stronger than Hiroshima. America tested its first H-bomb in November 1952; Soviet scientists exploded theirs nine months later in August 1953. In March 1954, America’s Castle Bravo test shattered expectations at fifteen megatons, poisoning Pacific islanders with radioactive fallout.',
+          '<span class="para-ref">[1.1]</span> For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington, triggering an unstoppable <strong>nuclear Arms Race</strong> where neither superpower dared fall behind.',
+          '<span class="para-ref">[1.2]</span> Soon both nations built thermonuclear hydrogen bombs ("H-bombs"), unleashing blasts hundreds of times stronger than Hiroshima. America tested its first H-bomb in 1952; the USSR followed in 1953. In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.',
         ],
       },
       {
@@ -785,8 +785,8 @@ const KT2_LESSONS = [
         vss_html:
           'The <strong>Formation of the Warsaw Pact (1955)</strong> answered West Germany’s NATO entry by uniting eight communist armies under Soviet command.',
         paragraphs: [
-          '<span class="para-ref">[2.1]</span> By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet conventional tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 5 May 1955. To Russians who had lost 27 million people fighting Germany only ten years earlier, a rearmed West Germany inside NATO looked terrifying.',
-          '<span class="para-ref">[2.2]</span> Nine days later, on 14 May 1955, Moscow answered with the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by the USSR, East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania, the pact placed Eastern armies under a single Soviet commander—guaranteeing Soviet troops stayed legal inside satellite borders.',
+          '<span class="para-ref">[2.1]</span> By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 5 May 1955. Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm.',
+          '<span class="para-ref">[2.2]</span> Nine days later, on 14 May 1955, Moscow announced the <strong>Formation of the Warsaw Pact (1955)</strong>. Signed in Poland by eight communist countries—with Tito’s Yugoslavia staying outside—it placed Eastern armies under a Soviet commander. This gave Soviet forces legal authority to remain stationed inside satellite states.',
         ],
       },
       {
@@ -849,8 +849,8 @@ const KT2_LESSONS = [
         vss_html:
           'Long-range <strong>ICBMs</strong> and submarine-launched <strong>Polaris</strong> missiles created Mutually Assured Destruction across both armed camps.',
         paragraphs: [
-          '<span class="para-ref">[3.1]</span> Until the mid-1950s, nuclear weapons depended on slow propeller or jet bombers that took hours to cross oceans and could be shot down. Everything changed in August 1957 when Soviet engineers tested the world’s first Intercontinental Ballistic Missile—<strong>ICBMs</strong> capable of crossing the globe in thirty minutes.',
-          '<span class="para-ref">[3.2]</span> Washington scrambled to close the feared "missile gap", fielding Minuteman land rockets alongside <strong>Polaris</strong> missiles fired from submerged nuclear submarines from 1960. Because <strong>Polaris</strong> submarines hid silently beneath oceans, neither superpower could wipe out the other’s weapons first—producing Mutually Assured Destruction (MAD), a tense balance of terror.',
+          '<span class="para-ref">[3.1]</span> Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile—<strong>ICBMs</strong> crossing the globe in thirty minutes. Warning times shrank overnight inside the <strong>nuclear Arms Race</strong>.',
+          '<span class="para-ref">[3.2]</span> Washington fielded Minuteman land rockets alongside <strong>Polaris</strong> missiles launched from submerged nuclear submarines in 1960. Because submarines hid underwater, second-strike nuclear retaliation was guaranteed. Neither superpower could strike first without Mutually Assured Destruction (MAD), guaranteeing total destruction on both sides.',
         ],
       },
       {
@@ -874,8 +874,8 @@ const KT2_LESSONS = [
         vss_html:
           'The <strong>Space Race</strong> saw Soviet triumphs with <strong>Sputnik (1957)</strong> and cosmonaut <strong>Yuri Gagarin (1961)</strong> orbiting Earth first.',
         paragraphs: [
-          '<span class="para-ref">[4.1]</span> Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet chief designer Sergei Korolev launched <strong>Sputnik</strong>, a gleaming basketball-sized metal sphere broadcasting eerie radio beeps as it orbited Earth every ninety-six minutes. Americans gazed up in panic—knowing the exact R-7 rocket lifting Sputnik could carry hydrogen warheads to New York.',
-          '<span class="para-ref">[4.2]</span> Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1, followed in 1963 by Valentina Tereshkova becoming the first woman in orbit. Khrushchev boasted openly that space triumphs proved communism’s superior science and future victory.',
+          '<span class="para-ref">[4.1]</span> Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.',
+          '<span class="para-ref">[4.2]</span> Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.',
         ],
       },
       {
@@ -899,8 +899,8 @@ const KT2_LESSONS = [
         vss_html:
           'Launched to surpass Gagarin, America’s <strong>Apollo programme</strong> landed astronauts on the Moon in July 1969, reclaiming Western prestige.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> Humiliated by Gagarin’s flight just weeks after the Bay of Pigs disaster, President John F. Kennedy announced a bold Cold War race in May 1961: landing a human safely on the Moon before the decade ended. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, mobilising 400,000 engineers and brilliant trajectory mathematicians such as Katherine Johnson.',
-          '<span class="para-ref">[5.2]</span> After tragic setbacks on both sides—including the 1966 death of Soviet genius Korolev—Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million television viewers worldwide. Both the Arms and Space Races proved superpowers could achieve breathtaking science, yet drained fortunes urgently needed at home.',
+          '<span class="para-ref">[5.1]</span> Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster. In May 1961, President John F. Kennedy announced a bold Cold War race: landing a human on the Moon before 1970. Congress poured twenty-five billion dollars into NASA’s <strong>Apollo programme</strong>, aided by mathematicians like Katherine Johnson.',
+          '<span class="para-ref">[5.2]</span> Both sides suffered tragic setbacks, including the 1966 death of Soviet designer Korolev. Even so, Apollo 11 landed Neil Armstrong and Buzz Aldrin on the Moon on 20 July 1969 before 600 million viewers. Both the Arms Race and Space Race cost tens of billions of dollars, straining superpower budgets.',
         ],
       },
     ],
@@ -1107,7 +1107,7 @@ const KT2_LESSONS = [
         vss_html:
           '<strong>Khrushchev’s ‘Thaw’</strong> promised <strong>peaceful coexistence</strong> with the West and criticised Stalin’s crimes—raising dangerous hopes in Eastern Europe.',
         paragraphs: [
-          '<span class="para-ref">[1.1]</span> Stalin’s death in March 1953 opened a brief breath of spring across the Cold War. Emerging as Soviet leader, Nikita Khrushchev launched <strong>Khrushchev’s ‘Thaw’</strong>: pulling Soviet troops out of neutral Austria in 1955, meeting Eisenhower at Geneva, and championing <strong>peaceful coexistence</strong>—arguing capitalism and communism could compete economically without destroying Earth in nuclear war.',
+          '<span class="para-ref">[1.1]</span> Stalin’s death in March 1953 opened a brief breath of spring across the Cold War. Emerging as Soviet leader, Nikita Khrushchev launched <strong>Khrushchev’s ‘Thaw’</strong>. He pulled troops out of neutral Austria in 1955, met Eisenhower at Geneva, and preached <strong>peaceful coexistence</strong>—arguing rival systems could compete without nuclear war.',
           '<span class="para-ref">[1.2]</span> Then in February 1956, Khrushchev stunned Soviet delegates with a "Secret Speech" denouncing Stalin’s purges, torture, and cult of personality. News leaked immediately across Eastern Europe. Reformers in Poland and Hungary cheered—believing Moscow would now let them govern themselves peacefully. Yet Khrushchev soon proved his Thaw had strict steel limits.',
         ],
       },
@@ -1132,7 +1132,7 @@ const KT2_LESSONS = [
         vss_html:
           'Encouraged by Khrushchev’s Thaw, the <strong>Hungarian Uprising (1956)</strong> saw crowds topple Stalin’s statue and rally behind Imre Nagy.',
         paragraphs: [
-          '<span class="para-ref">[2.1]</span> Nowhere did the Thaw explode faster than Hungary, where hardline Stalinist Mátyás Rákosi had crushed wages, religious freedom, and critics through the brutal AVH secret police. On 23 October 1956, students and workers marched through Budapest demanding free elections and Soviet troop withdrawal, sawing down Stalin’s massive twenty-five-foot bronze statue until only his boots remained.',
+          '<span class="para-ref">[2.1]</span> Nowhere did the Thaw ignite faster than during the 1956 <strong>Hungarian Uprising</strong>, where Rákosi had crushed wages and churches via the brutal AVH secret police. On 23 October 1956, Budapest students and workers demanded free elections and Soviet withdrawal. Crowds sawed down Stalin’s bronze statue until only his boots remained.',
           '<span class="para-ref">[2.2]</span> Fighting erupted as AVH police fired on crowds. Hoping to calm Budapest, Moscow allowed moderate communist Imre Nagy to become Prime Minister. Initially, Khrushchev hesitated—until Nagy announced multi-party free elections and, on 1 November 1956, declared Hungary would withdraw from the <strong>Warsaw Pact</strong> and become neutral.',
         ],
       },
@@ -1177,7 +1177,7 @@ const KT2_LESSONS = [
         trigger: 'A Soviet missile shot down Gary Powers’ CIA U-2 spy plane on 1 May 1960.',
         desc: 'U-2 Crisis • May 1960 • Gary Powers • CIA espionage',
         connective: 'Caught President Eisenhower lying publicly just two weeks before crucial summit talks.',
-        question: 'How did the shooting down of Gary Powers’ U-2 spy plane humiliate President Eisenhower?',
+        question: 'How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?',
         level_4:
           'When a Soviet missile downed CIA pilot Gary Powers’ U-2 spy plane over Sverdlovsk on 1 May 1960, Washington claimed it was a lost weather aircraft—only for Khrushchev to produce captured Powers and intact spy film.',
         image: '/images/aqa_cold_war/l08_b4_lockheed_u2_aircraft.jpg',
@@ -1214,8 +1214,8 @@ const KT2_LESSONS = [
         vss_html:
           'Eisenhower’s refusal to apologise for <strong>Gary Powers</strong> triggered Khrushchev’s walkout and the <strong>collapse of the Paris Peace Summit</strong>.',
         paragraphs: [
-          '<span class="para-ref">[5.1]</span> When leaders assembled in Paris on 16 May 1960, the mood was electric with anger. Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full presidential apology and punishment of American officials. Furious—and under fierce pressure from Soviet generals and Mao Zedong to look tough—Khrushchev denounced America and stormed out after a single session.',
-          '<span class="para-ref">[5.2]</span> The <strong>collapse of the Paris Peace Summit</strong> killed Khrushchev’s 1950s ‘Thaw’ overnight. Eisenhower cancelled his planned trip to Moscow, Gary Powers received ten years in a Soviet prison (later swapped for a Soviet spy in 1962), and unresolved quarrels over Berlin and nuclear weapons passed straight into the hands of incoming US President John F. Kennedy.',
+          '<span class="para-ref">[5.1]</span> When leaders assembled in Paris on 16 May 1960, the mood was electric with anger. Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full apology and punishment of officials. Facing pressure from Soviet military hardliners and criticism from Mao’s China, Khrushchev stormed out after one session.',
+          '<span class="para-ref">[5.2]</span> The collapse of the <strong>Paris Peace Summit</strong> killed Khrushchev’s 1950s ‘Thaw’ overnight. Eisenhower cancelled his planned trip to Moscow, and Gary Powers received ten years in prison before a 1962 spy swap. Unresolved quarrels over Berlin and nuclear weapons passed straight to incoming US President John F. Kennedy.',
         ],
       },
     ],

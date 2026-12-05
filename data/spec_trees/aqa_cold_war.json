@@ -5,7 +5,7 @@
   "courseTitle": "Conflict and Tension between East and West, 1945–1972",
   "examDateBoundary": "1945–1972",
   "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/C). Independent educational resource — not endorsed by AQA.",
-  "nonExaminedContextNote": "Post-1972 Cold War events (Helsinki 1975, Afghanistan 1979, Reagan, Gorbachev, and 1989–91) sit strictly outside AQA Option 8145/1B/C.",
+  "nonExaminedContextNote": "Cold War events from later decades after May 1972 sit strictly outside AQA Option 8145/1B/C.",
   "rescueTop10": [
     {
       "year": "Feb–Aug 1945",
@@ -79,7 +79,7 @@
             {
               "id": "kt1_1_a1",
               "title": "Ideological Differences & the Grand Alliance & The Yalta Conference & Allied Agreements",
-              "dateTag": "1941–1945",
+              "dateTag": "Spring 1945",
               "lessonIndex": 0,
               "recallPrompt": "Why was the wartime Grand Alliance built on fragile foundations?",
               "facts": [
@@ -259,7 +259,7 @@
               "facts": [
                 "Launched in June 1947 by Secretary of State George Marshall, the Marshall Plan invested over $13 billion in Western European food, machinery, and fuel to end post-war poverty—which Truman saw as communism’s main breeding ground—and secure US trading partners.",
                 "Denouncing the Marshall Plan as \"dollar imperialism\", Stalin forbade Eastern European states from accepting US dollars and launched Cominform (1947) to police communist loyalty plus Comecon (1949) to bind Eastern economies to Moscow.",
-                "By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet austerity—pushing Stalin toward the June 1948 Berlin Blockade. (The Marshall Plan 1947 and Soviet retaliation through Cominform 1947 and Comecon 1949)."
+                "By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet rationing—pushing Stalin toward the June 1948 Berlin Blockade. (The Marshall Plan 1947 and Soviet retaliation through Cominform 1947 and Comecon 1949)."
               ],
               "examLens": {
                 "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
@@ -624,7 +624,7 @@
               "title": "Soviet Tanks Crush Hungary & Western Silence, The U-2 Crisis & Capture of Gary Powers & Collapse of the Paris Peace Summit",
               "dateTag": "1 May 1960",
               "lessonIndex": 7,
-              "recallPrompt": "How did the shooting down of Gary Powers’ U-2 spy plane humiliate President Eisenhower?",
+              "recallPrompt": "How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?",
               "facts": [
                 "Refusing to let Hungary quit the Warsaw Pact, Khrushchev sent 200,000 troops and 4,000 tanks into Budapest on 4 November 1956, killing thousands and executing Nagy, while Britain and France were distracted by the Suez Crisis and Eisenhower feared nuclear war.",
                 "When a Soviet missile downed CIA pilot Gary Powers’ U-2 spy plane over Sverdlovsk on 1 May 1960, Washington claimed it was a lost weather aircraft—only for Khrushchev to produce captured Powers and intact spy film.",
@@ -658,14 +658,14 @@
       "number": 3,
       "title": "Part three: Transformation of the Cold War, 1961–1972",
       "dateFence": "1961–May 1972",
-      "outsideFenceWarning": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+      "outsideFenceWarning": "Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!",
       "subTopics": [
         {
           "id": "kt3_1",
           "code": "3.1",
           "title": "The Berlin Wall (1961)",
           "dateFence": "1958–1963",
-          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "outsideFenceTrap": "Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!",
           "linkedLessonIndices": [
             8
           ],
@@ -675,7 +675,7 @@
               "title": "East Germany’s Refugee Crisis & Brain Drain & Khrushchev’s Ultimatum & the Vienna Summit",
               "dateTag": "1949–1961",
               "lessonIndex": 8,
-              "recallPrompt": "Why did East Germany’s refugee crisis become an existential threat to Moscow by 1961?",
+              "recallPrompt": "Why did East Germany’s refugee crisis threaten Moscow by 1961?",
               "facts": [
                 "Between 1949 and 1961, roughly 2.7 million East Germans—mostly young doctors, engineers, and teachers—escaped through West Berlin’s open subway border, creating a catastrophic economic brain drain that humiliated East German leader Walter Ulbricht.",
                 "At the June 1961 Vienna Summit, Khrushchev threatened to sign a separate peace treaty with East Germany unless Western troops left West Berlin within six months; Kennedy refused to retreat, increasing US defence spending instead.",
@@ -705,7 +705,7 @@
               "title": "Construction of the Berlin Wall (August 1961), Kennedy’s Response & Checkpoint Charlie Standoff & Impact of the Berlin Wall on East–West Relations",
               "dateTag": "Aug–Oct 1961",
               "lessonIndex": 8,
-              "recallPrompt": "Why did President Kennedy accept the Wall while still risking a standoff at Checkpoint Charlie?",
+              "recallPrompt": "Why did Kennedy accept the Wall yet stand firm at Checkpoint Charlie?",
               "facts": [
                 "Before dawn on 13 August 1961, East German soldiers tore up streets, severed railway lines, and strung barbed wire around West Berlin—soon replacing wire with concrete blocks, floodlights, and armed guards ordered to shoot escapees.",
                 "Privately relieved that \"a wall is a hell of a lot better than a war\", Kennedy refused to tear the barrier down inside East Berlin, yet sent US tanks to Checkpoint Charlie in October 1961 to defend Western officials’ right to enter.",
@@ -737,7 +737,7 @@
           "code": "3.2",
           "title": "Tensions over Cuba and the Cuban Missile Crisis (1962)",
           "dateFence": "1959–1963",
-          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "outsideFenceTrap": "Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!",
           "linkedLessonIndices": [
             9
           ],
@@ -747,7 +747,7 @@
               "title": "Fidel Castro’s 1959 Cuban Revolution & The Failed Bay of Pigs Invasion (1961)",
               "dateTag": "1959–1960",
               "lessonIndex": 9,
-              "recallPrompt": "Why did Fidel Castro’s 1959 Cuban Revolution alarm Washington and push Cuba toward Moscow?",
+              "recallPrompt": "Why did Castro’s 1959 Cuban Revolution push Cuba toward Moscow?",
               "facts": [
                 "When Fidel Castro’s 1959 Cuban Revolution toppled US-backed dictator Batista and nationalised American sugar plantations and oil refineries, Washington cut Cuban sugar imports—pushing Castro to sign massive Soviet oil, trade, and arms deals.",
                 "In April 1961, 1,400 CIA-armed Cuban exiles landed at the Bay of Pigs without US air cover, surrendering within days; the fiasco humiliated Kennedy internationally and drove Castro openly into communism and Soviet nuclear protection.",
@@ -777,7 +777,7 @@
               "title": "Secret Soviet Missiles Spotted by U-2 Spy Planes, Thirteen Days, the Naval Blockade & the Brink & Consequences: Public Deal, Hotline & Test Ban Treaty",
               "dateTag": "16–28 Oct 1962",
               "lessonIndex": 9,
-              "recallPrompt": "How close did the thirteen days and naval blockade bring the superpowers to nuclear war?",
+              "recallPrompt": "How close did the thirteen days and naval blockade come to nuclear war?",
               "facts": [
                 "Khrushchev shipped medium-range missiles to Cuba to defend Castro, counter US Jupiter missiles in Turkey, and close America’s ICBM lead; spotted by a U-2 on 14 October 1962, they threatened major US cities with almost zero warning.",
                 "Rejecting immediate airstrikes, Kennedy announced a US naval blockade (\"quarantine\") on 22 October while Soviet ships neared Cuba; during those thirteen days, US forces hit DEFCON 2, a U-2 was downed, and officer Vasili Arkhipov vetoed a nuclear torpedo launch.",
@@ -809,7 +809,7 @@
           "code": "3.3",
           "title": "Czechoslovakia and the Prague Spring (1968)",
           "dateFence": "1968",
-          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "outsideFenceTrap": "Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!",
           "linkedLessonIndices": [
             10
           ],
@@ -849,7 +849,7 @@
               "title": "The Warsaw Pact Invasion (August 1968), The Brezhnev Doctrine & \"Normalisation\" & Impact of the Invasion on Global Cold War Relations",
               "dateTag": "Nov 1968–1971",
               "lessonIndex": 10,
-              "recallPrompt": "What was the Brezhnev Doctrine announced after the 1968 invasion of Czechoslovakia?",
+              "recallPrompt": "What was the Brezhnev Doctrine announced in November 1968?",
               "facts": [
                 "Fearing democratic ideas would spread across Eastern Europe and split the Warsaw Pact, Brezhnev ordered 500,000 Soviet, Polish, Hungarian, and Bulgarian troops into Czechoslovakia on 20 August 1968; Dubček ordered citizens not to fight with guns, inspiring fierce peaceful defiance before he was flown to Moscow.",
                 "In November 1968, Brezhnev declared the Brezhnev Doctrine: no satellite state could abandon one-party communism, because threats to socialism in one country endangered every communist state—justifying armed Warsaw Pact intervention and Gustáv Husák’s harsh \"normalisation\" purge.",
@@ -881,7 +881,7 @@
           "code": "3.4",
           "title": "Sources of tension, Soviet human rights and Détente (1968–1972)",
           "dateFence": "1968–1972",
-          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "outsideFenceTrap": "Part 3 ends strictly with Détente and SALT I in May 1972 — stop at 1972 and avoid events from later Cold War decades!",
           "linkedLessonIndices": [
             11
           ],
@@ -891,7 +891,7 @@
               "title": "Continuing Sources of Cold War Tension & Soviet Human Rights Abuses & Dissidents",
               "dateTag": "1968–1971",
               "lessonIndex": 11,
-              "recallPrompt": "What continuing sources of Cold War tension divided East and West between 1968 and 1972?",
+              "recallPrompt": "What continuing sources of Cold War tension persisted after 1968?",
               "facts": [
                 "Despite hopes for calmer relations after Cuba, intense Cold War friction persisted over US bombing and Soviet weapons in the Vietnam War, rival superpower backing during Arab–Israeli clashes in the Middle East, espionage, and Soviet repression in Eastern Europe.",
                 "Under Brezhnev, the KGB suppressed religious groups, blocked Jewish emigration, and locked critics in psychiatric prisons; brave dissidents like Andrei Sakharov, Aleksandr Solzhenitsyn, and Natalya Gorbanevskaya circulated forbidden samizdat reports exposing Soviet human rights abuses.",
@@ -921,7 +921,7 @@
               "title": "Reasons for Détente: Economic Strain, Vietnam & China, Ostpolitik & the Logic of Superpower Parity & SALT I & the May 1972 Moscow Summit",
               "dateTag": "1969–1972",
               "lessonIndex": 11,
-              "recallPrompt": "How did Willy Brandt’s Ostpolitik and nuclear parity help unlock superpower Détente by 1972?",
+              "recallPrompt": "How did Ostpolitik and nuclear parity unlock Détente by 1972?",
               "facts": [
                 "America sought Détente because Vietnam drained cash, triggered anti-war protests, and threatened US leadership; the USSR needed Western grain, consumer technology, and arms limits to ease economic stagnation—especially after Nixon’s shock February 1972 visit to Mao’s China.",
                 "West German Chancellor Willy Brandt’s Ostpolitik accepted post-war borders with Poland and East Germany—leading to the 1971 Berlin access agreement—while USSR-US nuclear parity convinced both leaders that endless missile spending bought zero extra security.",

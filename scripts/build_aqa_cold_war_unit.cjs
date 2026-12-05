@@ -24,15 +24,13 @@ const PROVENANCE_BY_ASSET = require('./aqa_cold_war_provenance.json');
 
 function stripHtmlForHash(html) {
   return String(html || '')
-    .replace(/<span\s+class=["']para-ref["']>.*?<\/span>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
 function computeProseHash(html) {
-  return crypto.createHash('sha1').update(stripHtmlForHash(html)).digest('hex').slice(0, 12);
+  return crypto.createHash('sha1').update(stripHtmlForHash(html), 'utf8').digest('hex').slice(0, 10);
 }
 
 const PHONETIC_BANK = {
@@ -454,7 +452,7 @@ function buildExamPracticeBlock(rawLesson, idx) {
   });
 
   const vocabBank = (rawLesson.vocab || []).map((v) => v.term);
-  const pageRecto = 5 + idx * 2;
+  const pageRecto = 3 + idx * 2;
   const ktNum = rawLesson.ktNum;
   const questions = [];
 
@@ -1015,7 +1013,7 @@ function buildLessonObject(rawLesson, idx) {
         correction: 'Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence.',
       },
       {
-        misconception: 'Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.',
+        misconception: 'Bringing post-1972 events from later Cold War decades into AQA 8145/1B/C essays.',
         correction: 'Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972.',
       },
     ],

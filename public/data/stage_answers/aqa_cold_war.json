@@ -29,7 +29,7 @@
           },
           {
             "hint": "AQA Paper 1B KT 1.1",
-            "bullet": "Anchor specific names and dates from 1941–1945 for top AO1 and AO2 marks"
+            "bullet": "Anchor specific names and dates from Spring 1945 for top AO1 and AO2 marks"
           }
         ],
         "stems": [
@@ -46,7 +46,7 @@
             "stem": "Consequently, ____________ reshaped superpower relations by"
           }
         ],
-        "watch_out": "Stay strictly inside 1941–1945 and link Grand Alliance directly to superpower tension",
+        "watch_out": "Stay strictly inside Spring 1945 and link Grand Alliance directly to superpower tension",
         "prose_hash": "2d1b24a9ff",
         "prose_fp": "7f5e6089",
         "question_hash": "dadd88f856"
@@ -158,7 +158,7 @@
           },
           {
             "hint": "Poland",
-            "bullet": "Poland → Meeting inside Cecilienhof Palace in shattered Berlin, the leaders finalised four occupation zones in Germany —run by Britain"
+            "bullet": "Poland → Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by"
           },
           {
             "hint": "Potsdam Conference",
@@ -194,8 +194,8 @@
           }
         ],
         "watch_out": "Stay strictly inside Jul 1945 and link occupation zones in Germany directly to superpower tension",
-        "prose_hash": "c2f5e9a510",
-        "prose_fp": "0779f220",
+        "prose_hash": "8f82fed540",
+        "prose_fp": "2de9cfdd",
         "question_hash": "3683fdddfd"
       },
       {
@@ -262,7 +262,7 @@
           },
           {
             "hint": "Fulton, Missouri",
-            "bullet": "Fulton, Missouri → Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech declared that an \"iron curtain\""
+            "bullet": "Fulton, Missouri → Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech sounded an urgent warning"
           },
           {
             "hint": "Stalin reaction",
@@ -294,8 +294,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 5 Mar 1946 and link March 1946 directly to superpower tension",
-        "prose_hash": "7195343f7a",
-        "prose_fp": "4c68c9ae",
+        "prose_hash": "f15957960a",
+        "prose_fp": "4bdfe795",
         "question_hash": "dae15d3f6a"
       },
       {
@@ -401,7 +401,7 @@
         "passage": [
           {
             "hint": "satellite states",
-            "bullet": "satellite states → By 1948, two armed and ideologically sealed camps faced each other across central Europe"
+            "bullet": "satellite states → Seven satellite states formed a solid Soviet buffer along Russia’s western border"
           },
           {
             "hint": "buffer zone",
@@ -409,11 +409,11 @@
           },
           {
             "hint": "Stettin to Trieste",
-            "bullet": "Stettin to Trieste → Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer along Russia’s western border"
+            "bullet": "Stettin to Trieste → Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along"
           },
           {
             "hint": "Tito exception",
-            "bullet": "Tito exception → Revealed how completely Europe’s political map had hardened—with one dramatic exception in the Balkans"
+            "bullet": "Tito exception → To Stalin it was defensive insurance, yet one Balkan communist leader refused Kremlin orders"
           }
         ],
         "context": [
@@ -441,8 +441,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1945–1948 and link satellite states directly to superpower tension",
-        "prose_hash": "273f4ce611",
-        "prose_fp": "335a71ad",
+        "prose_hash": "f3dc64ba09",
+        "prose_fp": "246bbf91",
         "question_hash": "cab7e0bed0"
       },
       {
@@ -558,7 +558,7 @@
           },
           {
             "hint": "US containment of communism",
-            "bullet": "US containment of communism → Framing the world as a stark choice between \"free peoples\" and \"totalitarian regimes\", Truman declared it must be"
+            "bullet": "US containment of communism → He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\""
           },
           {
             "hint": "Truman Doctrine",
@@ -590,8 +590,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 12 Mar 1947 and link 1947 directly to superpower tension",
-        "prose_hash": "568e3b5766",
-        "prose_fp": "a8a257cb",
+        "prose_hash": "7e8834a62a",
+        "prose_fp": "1ad70022",
         "question_hash": "5f13e06aed"
       },
       {
@@ -639,8 +639,8 @@
           }
         ],
         "watch_out": "Stay strictly inside Jun 1947–1951 and link 1947 directly to superpower tension",
-        "prose_hash": "fc5e98e201",
-        "prose_fp": "5e2747ae",
+        "prose_hash": "08ce02ccdc",
+        "prose_fp": "962d408a",
         "question_hash": "9f8c18080a"
       },
       {
@@ -652,7 +652,7 @@
           },
           {
             "hint": "Cominform",
-            "bullet": "Cominform → Although Washington technically offered Marshall Aid to the USSR and Eastern Europe, Stalin saw a deadly trap: American"
+            "bullet": "Cominform → Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would"
           },
           {
             "hint": "Comecon",
@@ -688,8 +688,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1947–1949 and link Soviet retaliation directly to superpower tension",
-        "prose_hash": "010d5180a7",
-        "prose_fp": "70731fb5",
+        "prose_hash": "106b9ea0c8",
+        "prose_fp": "49ff5d8a",
         "question_hash": "ae9b3afd7f"
       },
       {
@@ -701,7 +701,7 @@
           },
           {
             "hint": "divided Europe",
-            "bullet": "divided Europe → Nowhere did the clash between Marshall Aid and Soviet control cut sharper than inside divided Germany"
+            "bullet": "divided Europe → Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany"
           },
           {
             "hint": "dollar diplomacy",
@@ -737,8 +737,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1948–1949 and link West German recovery directly to superpower tension",
-        "prose_hash": "e114da6d5e",
-        "prose_fp": "fd15da64",
+        "prose_hash": "730a92c791",
+        "prose_fp": "8d8d9e30",
         "question_hash": "170d9de3d0"
       }
     ],
@@ -854,7 +854,7 @@
           },
           {
             "hint": "West Berlin morale",
-            "bullet": "West Berlin morale → Written 1945 agreements guaranteed three twenty-mile air corridors into Berlin"
+            "bullet": "West Berlin morale → Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift"
           },
           {
             "hint": "nuclear deterrence",
@@ -886,8 +886,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1948–1949 and link air corridors directly to superpower tension",
-        "prose_hash": "c2576c2d2a",
-        "prose_fp": "c9537a80",
+        "prose_hash": "70ddff4f48",
+        "prose_fp": "f604e5c8",
         "question_hash": "81ab55f114"
       },
       {
@@ -962,7 +962,7 @@
         "context": [
           {
             "hint": "Bridges to KT 2.1",
-            "bullet": "KT 2.1 → How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot"
+            "bullet": "KT 2.1 → How did Mao’s 1949 victory and the Korean War turn East Asia into a Cold War"
           },
           {
             "hint": "Builds on Stage 4",
@@ -1013,7 +1013,7 @@
         "context": [
           {
             "hint": "Leads to Stage 2",
-            "bullet": "Divided Korea & the 38th Parallel → Why did the division of Korea at the 38th Parallel create an explosive flashpoint by 1950?"
+            "bullet": "Divided Korea & the 38th Parallel → Why did Korea’s split along the 38th Parallel spark tension by 1950?"
           },
           {
             "hint": "AQA Paper 1B KT 2.1",
@@ -1062,7 +1062,7 @@
         "context": [
           {
             "hint": "Leads to Stage 3",
-            "bullet": "North Korean Invasion & UN Intervention → How was the United Nations able to intervene after North Korea invaded in June 1950?"
+            "bullet": "North Korean Invasion & UN Intervention → How did the United Nations intervene after North Korea invaded in 1950?"
           },
           {
             "hint": "Builds on Stage 1",
@@ -1084,9 +1084,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 1945–1950 and link 38th Parallel directly to superpower tension",
-        "prose_hash": "5331680b5e",
-        "prose_fp": "a8ec3378",
-        "question_hash": "058ec8310b"
+        "prose_hash": "b01da2cdce",
+        "prose_fp": "27055c32",
+        "question_hash": "76f7d8ffac"
       },
       {
         "stage": 3,
@@ -1135,7 +1135,7 @@
         "watch_out": "Stay strictly inside Jun–Sep 1950 and link North Korean invasion directly to superpower tension",
         "prose_hash": "f8b8dc0341",
         "prose_fp": "42a676ff",
-        "question_hash": "9ebb0eb761"
+        "question_hash": "c7df2b10a4"
       },
       {
         "stage": 4,
@@ -1282,8 +1282,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1945–1954 and link Eisenhower directly to superpower tension",
-        "prose_hash": "f620cd9a91",
-        "prose_fp": "3ab4ca23",
+        "prose_hash": "180b395ab5",
+        "prose_fp": "8687730b",
         "question_hash": "d4fd06b5a0"
       },
       {
@@ -1309,7 +1309,7 @@
         "context": [
           {
             "hint": "Leads to Stage 3",
-            "bullet": "Diem’s Dictatorship & Rise of the → Why did the Vietcong insurgency grow inside South Vietnam after 1955?"
+            "bullet": "Diem’s Dictatorship & Rise of the → Why did the Vietcong insurgency grow inside South Vietnam after 1956?"
           },
           {
             "hint": "Builds on Stage 1",
@@ -1382,7 +1382,7 @@
         "watch_out": "Stay strictly inside 1955–1960 and link Eisenhower directly to superpower tension",
         "prose_hash": "b5c7d3e854",
         "prose_fp": "7a710b67",
-        "question_hash": "81efefd296"
+        "question_hash": "60fe875fbc"
       },
       {
         "stage": 4,
@@ -1442,11 +1442,11 @@
           },
           {
             "hint": "Vietcong guerrilla warfare",
-            "bullet": "Vietcong guerrilla warfare → By late 1963, Washington had discovered a bitter lesson first learned by France at Dien Bien Phu: wealth"
+            "bullet": "Vietcong guerrilla warfare → By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu"
           },
           {
             "hint": "tunnels",
-            "bullet": "tunnels → Unlike Korea’s open battlefronts, the Vietcong avoided large battles, striking ambushes, laying bamboo punji traps, and vanishing into"
+            "bullet": "tunnels → Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil"
           },
           {
             "hint": "nationalism",
@@ -1478,8 +1478,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1961–1968 and link Vietcong directly to superpower tension",
-        "prose_hash": "2f7211a654",
-        "prose_fp": "6203e8de",
+        "prose_hash": "5899b41bab",
+        "prose_fp": "aac2390f",
         "question_hash": "d28eb1fb78"
       }
     ],
@@ -1497,7 +1497,7 @@
           },
           {
             "hint": "hydrogen bomb",
-            "bullet": "hydrogen bomb → That shield vanished in August 1949 when the USSR exploded its first atomic bomb years ahead of Western"
+            "bullet": "hydrogen bomb → That shield vanished in August 1949 when the USSR tested its first atomic bomb"
           },
           {
             "hint": "Castle Bravo",
@@ -1529,8 +1529,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1949–1954 and link nuclear Arms Race directly to superpower tension",
-        "prose_hash": "9928bb6576",
-        "prose_fp": "7d09a3da",
+        "prose_hash": "8acd193e5f",
+        "prose_fp": "204b8497",
         "question_hash": "88931c3ac1"
       },
       {
@@ -1546,7 +1546,7 @@
           },
           {
             "hint": "West Germany joins NATO",
-            "bullet": "West Germany joins NATO → Fearing Soviet conventional tank superiority, Western leaders invited democratic West Germany to rearm and join NATO on 5"
+            "bullet": "West Germany joins NATO → Fearing Soviet tank superiority, Western leaders invited democratic West Germany to rearm and join NATO on 5 May"
           },
           {
             "hint": "armed blocs",
@@ -1578,8 +1578,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 14 May 1955 and link Formation of the Warsaw directly to superpower tension",
-        "prose_hash": "0189e4f0da",
-        "prose_fp": "cfe97fb8",
+        "prose_hash": "66a47e257e",
+        "prose_fp": "e5617ecf",
         "question_hash": "2ece7744d0"
       },
       {
@@ -1590,12 +1590,12 @@
             "bullet": "ICBMs → ICBMs and Polaris nuclear submarines cut warning times from hours to minutes"
           },
           {
-            "hint": "Polaris",
-            "bullet": "Polaris → Until the mid-1950s, nuclear weapons depended on slow propeller or jet bombers that took hours to cross oceans"
+            "hint": "nuclear Arms Race",
+            "bullet": "nuclear Arms Race → Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans"
           },
           {
-            "hint": "nuclear Arms Race",
-            "bullet": "nuclear Arms Race → Everything changed in August 1957 when Soviet engineers tested the world’s first Intercontinental Ballistic Missile— ICBMs capable of"
+            "hint": "Polaris",
+            "bullet": "Polaris → Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile— ICBMs crossing the globe"
           },
           {
             "hint": "Mutually Assured Destruction",
@@ -1627,8 +1627,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1957–1960s and link ICBMs directly to superpower tension",
-        "prose_hash": "c487fd148c",
-        "prose_fp": "67501f61",
+        "prose_hash": "995d5ff8eb",
+        "prose_fp": "9fe75f5a",
         "question_hash": "e98180ecf5"
       },
       {
@@ -1644,7 +1644,7 @@
           },
           {
             "hint": "Sputnik",
-            "bullet": "Sputnik → On 4 October 1957, Soviet chief designer Sergei Korolev launched Sputnik, a gleaming basketball-sized metal sphere broadcasting eerie"
+            "bullet": "Sputnik → On 4 October 1957, Soviet designer Sergei Korolev launched Sputnik, a metal sphere broadcasting radio beeps every ninety-six"
           },
           {
             "hint": "1961",
@@ -1676,8 +1676,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1957–1963 and link Space Race directly to superpower tension",
-        "prose_hash": "c7cf12a89c",
-        "prose_fp": "edf585f8",
+        "prose_hash": "3a838650f9",
+        "prose_fp": "776a6384",
         "question_hash": "fe9862b47c"
       },
       {
@@ -1689,11 +1689,11 @@
           },
           {
             "hint": "1969 Moon landing",
-            "bullet": "1969 Moon landing → Humiliated by Gagarin’s flight just weeks after the Bay of Pigs disaster, President John F"
+            "bullet": "1969 Moon landing → Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster"
           },
           {
             "hint": "Katherine Johnson",
-            "bullet": "Katherine Johnson → Kennedy announced a bold Cold War race in May 1961: landing a human safely on the Moon before"
+            "bullet": "Katherine Johnson → In May 1961, President John F"
           },
           {
             "hint": "technological prestige",
@@ -1725,8 +1725,8 @@
           }
         ],
         "watch_out": "Stay strictly inside 1961–1969 and link Apollo programme directly to superpower tension",
-        "prose_hash": "03ddf038dc",
-        "prose_fp": "f3be3320",
+        "prose_hash": "fb77005ca4",
+        "prose_fp": "e35dd87f",
         "question_hash": "0af83befce"
       }
     ],
@@ -1744,7 +1744,7 @@
           },
           {
             "hint": "Secret Speech",
-            "bullet": "Secret Speech → Emerging as Soviet leader, Nikita Khrushchev launched Khrushchev’s ‘Thaw’: pulling Soviet troops out of neutral Austria in 1955"
+            "bullet": "Secret Speech → Emerging as Soviet leader, Nikita Khrushchev launched Khrushchev’s ‘Thaw’"
           },
           {
             "hint": "1956",
@@ -1776,24 +1776,24 @@
           }
         ],
         "watch_out": "Stay strictly inside 1953–Feb 1956 and link Khrushchevs Thaw directly to superpower tension",
-        "prose_hash": "2de3adf2dd",
-        "prose_fp": "b0f15c3a",
+        "prose_hash": "ab0014f561",
+        "prose_fp": "65607fea",
         "question_hash": "e93d7c81ba"
       },
       {
         "stage": 2,
         "passage": [
           {
-            "hint": "Warsaw Pact",
-            "bullet": "Warsaw Pact → Hungarians toppled Stalin’s statue in October 1956 and backed reformer Imre Nagy"
+            "hint": "Hungarian Uprising",
+            "bullet": "Hungarian Uprising → Hungarians toppled Stalin’s statue in October 1956 and backed reformer Imre Nagy"
           },
           {
-            "hint": "Hungarian Uprising",
-            "bullet": "Hungarian Uprising → Nowhere did the Thaw explode faster than Hungary, where hardline Stalinist Mátyás Rákosi had crushed wages, religious freedom"
+            "hint": "Warsaw Pact",
+            "bullet": "Warsaw Pact → Nowhere did the Thaw ignite faster than during the 1956 Hungarian Uprising, where Rákosi had crushed wages and"
           },
           {
             "hint": "1956",
-            "bullet": "1956 → On 23 October 1956, students and workers marched through Budapest demanding free elections and Soviet troop withdrawal, sawing"
+            "bullet": "1956 → On 23 October 1956, Budapest students and workers demanded free elections and Soviet withdrawal"
           },
           {
             "hint": "Imre Nagy",
@@ -1824,9 +1824,9 @@
             "stem": "Consequently, ____________ reshaped superpower relations by"
           }
         ],
-        "watch_out": "Stay strictly inside Oct 1956 and link Warsaw Pact directly to superpower tension",
-        "prose_hash": "dea8ad1992",
-        "prose_fp": "9244fe17",
+        "watch_out": "Stay strictly inside Oct 1956 and link Hungarian Uprising directly to superpower tension",
+        "prose_hash": "beb47bafd9",
+        "prose_fp": "ca5c9b9c",
         "question_hash": "c043e95afd"
       },
       {
@@ -1852,7 +1852,7 @@
         "context": [
           {
             "hint": "Leads to Stage 4",
-            "bullet": "The U-2 Crisis & Capture of → How did the shooting down of Gary Powers’ U-2 spy plane humiliate President Eisenhower?"
+            "bullet": "The U-2 Crisis & Capture of → How did downing Gary Powers’ U-2 spy plane humiliate President Eisenhower?"
           },
           {
             "hint": "Builds on Stage 2",
@@ -1925,26 +1925,26 @@
         "watch_out": "Stay strictly inside 1 May 1960 and link May 1960 directly to superpower tension",
         "prose_hash": "e3b7ec257e",
         "prose_fp": "c3a8a5ec",
-        "question_hash": "f31b39ffb2"
+        "question_hash": "4ecd2747d7"
       },
       {
         "stage": 5,
         "passage": [
           {
+            "hint": "Paris Peace Summit",
+            "bullet": "Paris Peace Summit → Khrushchev stormed out of the May 1960 Paris Peace Summit when Eisenhower refused to apologise"
+          },
+          {
             "hint": "collapse of the Paris",
-            "bullet": "collapse of the Paris → Khrushchev stormed out of the May 1960 Paris Peace Summit when Eisenhower refused to apologise"
+            "bullet": "collapse of the Paris → When leaders assembled in Paris on 16 May 1960, the mood was electric with anger"
           },
           {
             "hint": "May 1960",
-            "bullet": "May 1960 → When leaders assembled in Paris on 16 May 1960, the mood was electric with anger"
+            "bullet": "May 1960 → Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full apology and punishment"
           },
           {
             "hint": "Khrushchev walkout",
-            "bullet": "Khrushchev walkout → Eisenhower agreed to suspend further U-2 flights, yet refused Khrushchev’s public demand for a full presidential apology and"
-          },
-          {
-            "hint": "Berlin fallout",
-            "bullet": "Berlin fallout → Ended the 1950s Thaw and set up dangerous Berlin and Cuba showdowns for John F. Kennedy"
+            "bullet": "Khrushchev walkout → Ended the 1950s Thaw and set up dangerous Berlin and Cuba showdowns for John F. Kennedy"
           }
         ],
         "context": [
@@ -1971,9 +1971,9 @@
             "stem": "For ordinary citizens in ____________, this meant"
           }
         ],
-        "watch_out": "Stay strictly inside May 1960 and link collapse of the Paris directly to superpower tension",
-        "prose_hash": "3d446d316c",
-        "prose_fp": "bf7a3b36",
+        "watch_out": "Stay strictly inside May 1960 and link Paris Peace Summit directly to superpower tension",
+        "prose_hash": "684cef0874",
+        "prose_fp": "78dcf6e6",
         "question_hash": "f204f770ab"
       }
     ],
@@ -2001,7 +2001,7 @@
         "context": [
           {
             "hint": "Leads to Stage 2",
-            "bullet": "Khrushchev’s Ultimatum & the Vienna Summit → Why did Khrushchev’s ultimatum at Vienna fail to force Western troops out of Berlin?"
+            "bullet": "Khrushchev’s Ultimatum & the Vienna Summit → Why did Khrushchev’s Vienna ultimatum fail to force the West out?"
           },
           {
             "hint": "AQA Paper 1B KT 3.1",
@@ -2025,7 +2025,7 @@
         "watch_out": "Stay strictly inside 1949–1961 and link Refugee crisis directly to superpower tension",
         "prose_hash": "92939dee82",
         "prose_fp": "c55603f3",
-        "question_hash": "4fada027b2"
+        "question_hash": "619ca67e28"
       },
       {
         "stage": 2,
@@ -2072,34 +2072,34 @@
           }
         ],
         "watch_out": "Stay strictly inside 1958–Jun 1961 and link Khrushchevs ultimatum directly to superpower tension",
-        "prose_hash": "8244f55e1b",
-        "prose_fp": "58d65e00",
-        "question_hash": "81ca52726b"
+        "prose_hash": "f204ae5c13",
+        "prose_fp": "bb788c38",
+        "question_hash": "9d1b01899a"
       },
       {
         "stage": 3,
         "passage": [
           {
+            "hint": "Berlin Wall",
+            "bullet": "Berlin Wall → Overnight on 13 August 1961, troops unrolled barbed wire across every West Berlin border"
+          },
+          {
             "hint": "construction of the Berlin",
-            "bullet": "construction of the Berlin → Overnight on 13 August 1961, troops unrolled barbed wire across every West Berlin border"
+            "bullet": "construction of the Berlin → Rather than risk nuclear war by blocking Western air or road routes, Khrushchev let East German leader Ulbricht"
           },
           {
             "hint": "Operation Rose",
-            "bullet": "Operation Rose → Rather than risk nuclear war by blocking Western air or road routes, Khrushchev let East German leader Ulbricht"
+            "bullet": "Operation Rose → Just after midnight on Sunday 13 August 1961, East German troops and armed factory militia moved silently under"
           },
           {
             "hint": "death strip",
-            "bullet": "death strip → Just after midnight on Sunday 13 August 1961, East German troops and armed factory militia moved silently under"
-          },
-          {
-            "hint": "Key point 4",
-            "bullet": "Key point 4 → Physically trapped East Germans behind concrete, watchtowers, and armed guards"
+            "bullet": "death strip → Physically trapped East Germans behind concrete, watchtowers, and armed guards"
           }
         ],
         "context": [
           {
             "hint": "Leads to Stage 4",
-            "bullet": "Kennedy’s Response & Checkpoint Charlie Standoff → Why did President Kennedy accept the Wall while still risking a standoff at Checkpoint Charlie?"
+            "bullet": "Kennedy’s Response & Checkpoint Charlie Standoff → Why did Kennedy accept the Wall yet stand firm at Checkpoint Charlie?"
           },
           {
             "hint": "Builds on Stage 2",
@@ -2120,9 +2120,9 @@
             "stem": "For ordinary citizens in ____________, this meant"
           }
         ],
-        "watch_out": "Stay strictly inside 13 Aug 1961 and link construction of the Berlin directly to superpower tension",
-        "prose_hash": "aa501baa9a",
-        "prose_fp": "a08f81d5",
+        "watch_out": "Stay strictly inside 13 Aug 1961 and link Berlin Wall directly to superpower tension",
+        "prose_hash": "39a8c723ba",
+        "prose_fp": "50b5c654",
         "question_hash": "2ef6018eac"
       },
       {
@@ -2148,7 +2148,7 @@
         "context": [
           {
             "hint": "Leads to Stage 5",
-            "bullet": "Impact of the Berlin Wall on → What was the impact of the Berlin Wall on East-West relations between 1961 and 1963?"
+            "bullet": "Impact of the Berlin Wall on → What was the Berlin Wall’s impact on East-West relations by 1963?"
           },
           {
             "hint": "Builds on Stage 3",
@@ -2172,32 +2172,32 @@
         "watch_out": "Stay strictly inside Aug–Oct 1961 and link Kennedys response directly to superpower tension",
         "prose_hash": "db96f43929",
         "prose_fp": "c3053887",
-        "question_hash": "e4ba631844"
+        "question_hash": "fa824dc5ad"
       },
       {
         "stage": 5,
         "passage": [
           {
+            "hint": "Berlin Wall",
+            "bullet": "Berlin Wall → The Wall stabilised East Germany while handing the West an unforgettable propaganda symbol"
+          },
+          {
             "hint": "impact of the Berlin",
-            "bullet": "impact of the Berlin → The Wall stabilised East Germany while handing the West an unforgettable propaganda symbol"
+            "bullet": "impact of the Berlin → The impact of the Berlin Wall on East-West relations cut two very different ways"
           },
           {
             "hint": "Ich bin ein Berliner",
-            "bullet": "Ich bin ein Berliner → The impact of the Berlin Wall on East-West relations cut two very different ways"
+            "bullet": "Ich bin ein Berliner → On the one hand, sealing the border stopped East Germany’s refugee bleeding overnight, allowing Moscow to drop its"
           },
           {
             "hint": "division fixed",
-            "bullet": "division fixed → On the one hand, sealing the border stopped East Germany’s refugee bleeding overnight, allowing Moscow to drop its"
-          },
-          {
-            "hint": "Key point 4",
-            "bullet": "Key point 4 → Shifted Cold War confrontation away from Central Europe toward Cuba and global flashpoints"
+            "bullet": "division fixed → Shifted Cold War confrontation away from Central Europe toward Cuba and global flashpoints"
           }
         ],
         "context": [
           {
             "hint": "Bridges to KT 3.2",
-            "bullet": "KT 3.2 → How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why"
+            "bullet": "KT 3.2 → How close did the October 1962 Cuban Missile Crisis push the world to nuclear war?"
           },
           {
             "hint": "Builds on Stage 4",
@@ -2218,10 +2218,10 @@
             "stem": "Consequently, ____________ reshaped superpower relations by"
           }
         ],
-        "watch_out": "Stay strictly inside 1961–1963 and link impact of the Berlin directly to superpower tension",
+        "watch_out": "Stay strictly inside 1961–1963 and link Berlin Wall directly to superpower tension",
         "prose_hash": "b33075f486",
         "prose_fp": "92dcc992",
-        "question_hash": "277381a598"
+        "question_hash": "caebbbf820"
       }
     ],
     "lesson_10": [
@@ -2248,7 +2248,7 @@
         "context": [
           {
             "hint": "Leads to Stage 2",
-            "bullet": "The Failed Bay of Pigs Invasion → Why did the failed Bay of Pigs invasion worsen Cold War danger over Cuba?"
+            "bullet": "The Failed Bay of Pigs Invasion → Why did the failed 1961 Bay of Pigs invasion endanger Cuba?"
           },
           {
             "hint": "AQA Paper 1B KT 3.2",
@@ -2270,34 +2270,34 @@
           }
         ],
         "watch_out": "Stay strictly inside 1959–1960 and link Fidel Castros 1959 Cuban directly to superpower tension",
-        "prose_hash": "dc28ea76cd",
-        "prose_fp": "f5107ac0",
-        "question_hash": "854744fd94"
+        "prose_hash": "ea4f28c4ae",
+        "prose_fp": "d68e0a8b",
+        "question_hash": "fc52cc431c"
       },
       {
         "stage": 2,
         "passage": [
           {
+            "hint": "Bay of Pigs",
+            "bullet": "Bay of Pigs → In April 1961, CIA-backed Cuban exiles landed at the Bay of Pigs and suffered rapid defeat"
+          },
+          {
             "hint": "failed Bay of Pigs",
-            "bullet": "failed Bay of Pigs → In April 1961, CIA-backed Cuban exiles landed at the Bay of Pigs and suffered rapid defeat"
+            "bullet": "failed Bay of Pigs → Inheriting a secret Eisenhower CIA plot, President Kennedy approved a covert attack designed to hide US fingerprints"
           },
           {
             "hint": "CIA",
-            "bullet": "CIA → Inheriting a secret Eisenhower CIA plot, President Kennedy approved a covert attack designed to hide US fingerprints"
+            "bullet": "CIA → On 17 April 1961, roughly 1,400 CIA-trained Cuban exiles landed on swampy coral beaches at the Bay of"
           },
           {
             "hint": "humiliation for JFK",
-            "bullet": "humiliation for JFK → On 17 April 1961, roughly 1,400 CIA-trained Cuban exiles landed on swampy coral beaches at the Bay of"
-          },
-          {
-            "hint": "Key point 4",
-            "bullet": "Key point 4 → Humiliated President Kennedy and convinced Castro he needed Soviet nuclear protection"
+            "bullet": "humiliation for JFK → Humiliated President Kennedy and convinced Castro he needed Soviet nuclear protection"
           }
         ],
         "context": [
           {
             "hint": "Leads to Stage 3",
-            "bullet": "Secret Soviet Missiles Spotted by U-2 → Why did Khrushchev secretly place nuclear missiles in Cuba—and why did their discovery stun Washington?"
+            "bullet": "Secret Soviet Missiles Spotted by U-2 → Why did Khrushchev place nuclear missiles in Cuba in 1962?"
           },
           {
             "hint": "Builds on Stage 1",
@@ -2318,10 +2318,10 @@
             "stem": "Ultimately, ____________ mattered most when explaining"
           }
         ],
-        "watch_out": "Stay strictly inside Apr 1961 and link failed Bay of Pigs directly to superpower tension",
+        "watch_out": "Stay strictly inside Apr 1961 and link Bay of Pigs directly to superpower tension",
         "prose_hash": "f9be280bcc",
         "prose_fp": "92d3c631",
-        "question_hash": "b95871ce0a"
+        "question_hash": "10e6aaeef9"
       },
       {
         "stage": 3,
@@ -2336,7 +2336,7 @@
           },
           {
             "hint": "US missiles in Turkey",
-            "bullet": "US missiles in Turkey → Secretly placing medium-range nuclear missiles in Cuba would shield Castro from US invasion, offset American Jupiter nuclear missiles"
+            "bullet": "US missiles in Turkey → Secretly placing medium-range nuclear missiles in Cuba would shield Castro from US invasion"
           },
           {
             "hint": "Key point 4",
@@ -2346,7 +2346,7 @@
         "context": [
           {
             "hint": "Leads to Stage 4",
-            "bullet": "Thirteen Days, the Naval Blockade & → How close did the thirteen days and naval blockade bring the superpowers to nuclear war?"
+            "bullet": "Thirteen Days, the Naval Blockade & → How close did the thirteen days and naval blockade come to nuclear war?"
           },
           {
             "hint": "Builds on Stage 2",
@@ -2368,9 +2368,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 14 Oct 1962 and link Cuban Missile Crisis directly to superpower tension",
-        "prose_hash": "3470f9cead",
-        "prose_fp": "bf772286",
-        "question_hash": "2b674cc383"
+        "prose_hash": "cdc5c81cfa",
+        "prose_fp": "8a9bc716",
+        "question_hash": "2e07f57b42"
       },
       {
         "stage": 4,
@@ -2395,7 +2395,7 @@
         "context": [
           {
             "hint": "Leads to Stage 5",
-            "bullet": "Consequences: Public Deal, Hotline & Test → What were the major consequences of the Cuban Missile Crisis, including the Hotline and Test Ban"
+            "bullet": "Consequences: Public Deal, Hotline & Test → What were the consequences of the Cuban Missile Crisis by 1963?"
           },
           {
             "hint": "Builds on Stage 3",
@@ -2417,9 +2417,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 16–28 Oct 1962 and link thirteen days directly to superpower tension",
-        "prose_hash": "d373116300",
-        "prose_fp": "9b1ddf06",
-        "question_hash": "8ecd9285a3"
+        "prose_hash": "e021261249",
+        "prose_fp": "d17826e2",
+        "question_hash": "3d26bd353f"
       },
       {
         "stage": 5,
@@ -2468,7 +2468,7 @@
         "watch_out": "Stay strictly inside Oct 1962–Aug 1963 and link Hotline directly to superpower tension",
         "prose_hash": "eb04bbfad2",
         "prose_fp": "05ec24dc",
-        "question_hash": "5d2a342ace"
+        "question_hash": "7041bf0537"
       }
     ],
     "lesson_11": [
@@ -2495,7 +2495,7 @@
         "context": [
           {
             "hint": "Leads to Stage 2",
-            "bullet": "‘Socialism with a Human Face’ & → What were Alexander Dubček’s Prague Spring reforms?"
+            "bullet": "‘Socialism with a Human Face’ & → What were Dubček’s 1968 reforms?"
           },
           {
             "hint": "AQA Paper 1B KT 3.3",
@@ -2544,7 +2544,7 @@
         "context": [
           {
             "hint": "Leads to Stage 3",
-            "bullet": "The Warsaw Pact Invasion → Why and how did the Warsaw Pact invasion crush the Prague Spring?"
+            "bullet": "The Warsaw Pact Invasion → How did the Warsaw Pact invasion crush Czechoslovakia?"
           },
           {
             "hint": "Builds on Stage 1",
@@ -2568,7 +2568,7 @@
         "watch_out": "Stay strictly inside Apr–Jul 1968 and link Prague Spring reforms directly to superpower tension",
         "prose_hash": "c6fdd88b98",
         "prose_fp": "dc0b767c",
-        "question_hash": "27f9752b47"
+        "question_hash": "f363629e3a"
       },
       {
         "stage": 3,
@@ -2593,7 +2593,7 @@
         "context": [
           {
             "hint": "Leads to Stage 4",
-            "bullet": "The Brezhnev Doctrine & \"Normalisation\" → What was the Brezhnev Doctrine announced after the 1968 invasion of Czechoslovakia?"
+            "bullet": "The Brezhnev Doctrine & \"Normalisation\" → What was the Brezhnev Doctrine announced in November 1968?"
           },
           {
             "hint": "Builds on Stage 2",
@@ -2617,7 +2617,7 @@
         "watch_out": "Stay strictly inside 20–21 Aug 1968 and link Warsaw Pact invasion directly to superpower tension",
         "prose_hash": "948f85c805",
         "prose_fp": "72917919",
-        "question_hash": "ff095b5aa7"
+        "question_hash": "521e089d1d"
       },
       {
         "stage": 4,
@@ -2628,11 +2628,11 @@
           },
           {
             "hint": "Gustáv Husák",
-            "bullet": "Gustáv Husák → To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping new rule"
+            "bullet": "Gustáv Husák → To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in"
           },
           {
             "hint": "normalisation",
-            "bullet": "normalisation → Speaking in Warsaw, he declared that when internal or external forces tried turning a socialist country back toward"
+            "bullet": "normalisation → Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation"
           },
           {
             "hint": "Jan Palach",
@@ -2642,7 +2642,7 @@
         "context": [
           {
             "hint": "Leads to Stage 5",
-            "bullet": "Impact of the Invasion on Global → How did the 1968 invasion of Czechoslovakia affect East–West relations and the communist world?"
+            "bullet": "Impact of the Invasion on Global → How did the August 1968 invasion affect global Cold War relations?"
           },
           {
             "hint": "Builds on Stage 3",
@@ -2664,9 +2664,9 @@
           }
         ],
         "watch_out": "Stay strictly inside Nov 1968–1971 and link Brezhnev Doctrine directly to superpower tension",
-        "prose_hash": "d10dc27a16",
-        "prose_fp": "be167f7b",
-        "question_hash": "5e466a0f5b"
+        "prose_hash": "82342f71ce",
+        "prose_fp": "0147b344",
+        "question_hash": "09991fc544"
       },
       {
         "stage": 5,
@@ -2681,7 +2681,7 @@
           },
           {
             "hint": "China condemns USSR",
-            "bullet": "China condemns USSR → Bogged down in the costly Vietnam War and unwilling to trigger nuclear combat inside Moscow’s sphere, US President"
+            "bullet": "China condemns USSR → Bogged down in the Vietnam War, US President Lyndon Johnson refused to risk nuclear combat inside Moscow’s sphere"
           },
           {
             "hint": "Romania defiance",
@@ -2691,7 +2691,7 @@
         "context": [
           {
             "hint": "Bridges to KT 3.4",
-            "bullet": "KT 3.4 → Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I"
+            "bullet": "KT 3.4 → Why did superpowers shift from human-rights tension toward Détente and SALT I by May 1972?"
           },
           {
             "hint": "Builds on Stage 4",
@@ -2713,9 +2713,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 1968–1972 and link Cold War impact directly to superpower tension",
-        "prose_hash": "1420bb982b",
-        "prose_fp": "41cb5f04",
-        "question_hash": "9bf05f90c2"
+        "prose_hash": "5eb692b57a",
+        "prose_fp": "dc2bcb6c",
+        "question_hash": "8f7aba9cdc"
       }
     ],
     "lesson_12": [
@@ -2723,26 +2723,26 @@
         "stage": 1,
         "passage": [
           {
-            "hint": "continuing sources of Cold",
-            "bullet": "continuing sources of Cold → Even after Cuba and Prague, proxy wars in Vietnam and the Middle East kept tension alive"
+            "hint": "Cold War tension",
+            "bullet": "Cold War tension → Even after Cuba and Prague, proxy wars in Vietnam and the Middle East kept tension alive"
+          },
+          {
+            "hint": "Continuing sources of Cold",
+            "bullet": "Continuing sources of Cold → Since 1968, both superpowers possessed enough ICBMs and submarines to destroy each other repeatedly—a stalemate called nuclear parity"
           },
           {
             "hint": "Vietnam",
-            "bullet": "Vietnam → By 1969, both superpowers possessed enough ICBMs and submarines to wipe each other out several times over—a tense"
+            "bullet": "Vietnam → Yet continuing sources of Cold War tension kept hostility sharp"
           },
           {
             "hint": "Middle East",
-            "bullet": "Middle East → Yet continuing sources of Cold War tension kept hostility simmering across the globe"
-          },
-          {
-            "hint": "arms parity",
-            "bullet": "arms parity → Showed that ideological and regional rivalries persisted fiercely beneath summit diplomacy"
+            "bullet": "Middle East → Showed that ideological and regional rivalries persisted fiercely beneath summit diplomacy"
           }
         ],
         "context": [
           {
             "hint": "Leads to Stage 2",
-            "bullet": "Soviet Human Rights Abuses & Dissidents → How did Soviet human rights abuses and dissidents challenge Brezhnev’s government between 1968 and 1972?"
+            "bullet": "Soviet Human Rights Abuses & Dissidents → How did Soviet dissidents expose human rights abuses after 1968?"
           },
           {
             "hint": "AQA Paper 1B KT 3.4",
@@ -2763,10 +2763,10 @@
             "stem": "Over time, ____________ hardened division by"
           }
         ],
-        "watch_out": "Stay strictly inside 1968–1971 and link continuing sources of Cold directly to superpower tension",
-        "prose_hash": "844937846c",
-        "prose_fp": "97f4f9c2",
-        "question_hash": "1e03723618"
+        "watch_out": "Stay strictly inside 1968–1971 and link Cold War tension directly to superpower tension",
+        "prose_hash": "03dcafa0d8",
+        "prose_fp": "dfb50661",
+        "question_hash": "4ca3595d39"
       },
       {
         "stage": 2,
@@ -2777,11 +2777,11 @@
           },
           {
             "hint": "dissidents",
-            "bullet": "dissidents → Inside the USSR, Brezhnev reversed Khrushchev’s partial cultural openness, sharpening Soviet human rights abuses that troubled Western observers"
+            "bullet": "dissidents → Inside the USSR, Brezhnev reversed Khrushchev’s cultural openness, sharpening Soviet human rights abuses"
           },
           {
             "hint": "Andrei Sakharov",
-            "bullet": "Andrei Sakharov → KGB officers jammed Western radio broadcasts, blocked Jewish families from emigrating, and punished critics in Arctic labour camps"
+            "bullet": "Andrei Sakharov → KGB officers jammed Western radio, blocked Jewish emigration, and locked critics in Arctic camps or psychiatric hospitals"
           },
           {
             "hint": "Solzhenitsyn",
@@ -2791,7 +2791,7 @@
         "context": [
           {
             "hint": "Leads to Stage 3",
-            "bullet": "Reasons for Détente: Economic Strain, Vietnam → What were the main reasons for Détente between the USA and USSR by 1972?"
+            "bullet": "Reasons for Détente: Economic Strain, Vietnam → What were the main reasons for Détente by 1972?"
           },
           {
             "hint": "Builds on Stage 1",
@@ -2813,9 +2813,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 1968–1972 and link Soviet human rights abuses directly to superpower tension",
-        "prose_hash": "01385513ce",
-        "prose_fp": "78a41c6a",
-        "question_hash": "3d7de2913f"
+        "prose_hash": "70e6eba720",
+        "prose_fp": "7b2ae1d8",
+        "question_hash": "ebdf84a7f9"
       },
       {
         "stage": 3,
@@ -2826,11 +2826,11 @@
           },
           {
             "hint": "Richard Nixon",
-            "bullet": "Richard Nixon → By 1969, powerful practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension"
+            "bullet": "Richard Nixon → By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension"
           },
           {
             "hint": "Reasons for Détente",
-            "bullet": "Reasons for Détente → The United States was bleeding money and public unity in the Vietnam War, facing inflation, urban unrest, and"
+            "bullet": "Reasons for Détente → The United States was bleeding money and unity in Vietnam, facing rising prices and campus protests"
           },
           {
             "hint": "economic burden",
@@ -2840,7 +2840,7 @@
         "context": [
           {
             "hint": "Leads to Stage 4",
-            "bullet": "Ostpolitik & the Logic of Superpower → How did Willy Brandt’s Ostpolitik and nuclear parity help unlock superpower Détente by 1972?"
+            "bullet": "Ostpolitik & the Logic of Superpower → How did Ostpolitik and nuclear parity unlock Détente by 1972?"
           },
           {
             "hint": "Builds on Stage 2",
@@ -2862,9 +2862,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 1969–Feb 1972 and link Détente directly to superpower tension",
-        "prose_hash": "02a87e56ae",
-        "prose_fp": "1b1d125b",
-        "question_hash": "7e26e21027"
+        "prose_hash": "06af58f730",
+        "prose_fp": "92954aa8",
+        "question_hash": "b42e9694b7"
       },
       {
         "stage": 4,
@@ -2875,11 +2875,11 @@
           },
           {
             "hint": "nuclear parity",
-            "bullet": "nuclear parity → Before Washington and Moscow could shake hands in 1972, tensions in Germany itself had to ease"
+            "bullet": "nuclear parity → Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente"
           },
           {
             "hint": "Willy Brandt",
-            "bullet": "Willy Brandt → From 1969, West German Chancellor Willy Brandt launched Ostpolitik, signing historic treaties with Moscow and Poland accepting post-1945"
+            "bullet": "Willy Brandt → From 1969, West German Chancellor Willy Brandt launched Ostpolitik, signing treaties with Moscow and Poland accepting post-1945 borders"
           },
           {
             "hint": "1971 Four-Power Berlin Agreement",
@@ -2889,7 +2889,7 @@
         "context": [
           {
             "hint": "Leads to Stage 5",
-            "bullet": "SALT I & the May 1972 → What did the Strategic Arms Limitation Talks achieve—and what were its limits?"
+            "bullet": "SALT I & the May 1972 → What did SALT I achieve in May 1972—and what were its limits?"
           },
           {
             "hint": "Builds on Stage 3",
@@ -2911,9 +2911,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 1969–1972 and link Ostpolitik directly to superpower tension",
-        "prose_hash": "d7067dd81c",
-        "prose_fp": "21be257d",
-        "question_hash": "b919ed4992"
+        "prose_hash": "0086e17393",
+        "prose_fp": "c642aef8",
+        "question_hash": "92f4f2e98e"
       },
       {
         "stage": 5,
@@ -2960,9 +2960,9 @@
           }
         ],
         "watch_out": "Stay strictly inside 26 May 1972 and link Nixon and Brezhnev directly to superpower tension",
-        "prose_hash": "b089b595ff",
-        "prose_fp": "bd32a537",
-        "question_hash": "679df8ded5"
+        "prose_hash": "caae04e1e9",
+        "prose_fp": "a17df0f7",
+        "question_hash": "b068387292"
       }
     ]
   }
