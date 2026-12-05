@@ -1318,9 +1318,10 @@ function renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
 }
 
 function renderLondonExamPages(cfg, page2Num, page3Num, page4Num, booklet, imgMap, totalPages = 28) {
+  const stripDot = (s) => String(s || '').replace(/\.+$/, '');
   const b64A = cfg.sourceA.image ? imgMap[cfg.sourceA.image] : '';
-  const srcAProv = cfg.sourceA.caption || cfg.sourceA.provenance || cfg.sourceA.title;
-  const srcBProv = cfg.sourceB.provenance || cfg.sourceB.title;
+  const srcAProv = stripDot(cfg.sourceA.caption || cfg.sourceA.provenance || cfg.sourceA.title);
+  const srcBProv = stripDot(cfg.sourceB.provenance || cfg.sourceB.title);
 
   const sourceACardHtml = b64A
     ? `
@@ -1392,7 +1393,7 @@ function renderLondonExamPages(cfg, page2Num, page3Num, page4Num, booklet, imgMa
   const renderFollowUpSourceCard = (src) => `
       <div style="border: 1.3px solid #000000; padding: 4.5px 8px; background: #ffffff; margin-bottom: 4px; flex-shrink: 0;">
         <div style="font-family: 'Inter', sans-serif; font-size: 7.3pt; line-height: 1.22; color: #000000; margin-bottom: 2px;">
-          <strong>${esc(src.badge)}:</strong> ${esc(src.subtitle)} (${esc(src.date)}).
+          <strong>${esc(src.badge)}:</strong> ${esc(src.subtitle)} (${esc(stripDot(src.date))}).
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; line-height: 1.28; color: #000000;">
           &ldquo;${esc(src.extract.replace(/^[“"]|[”"]$/g, ''))}&rdquo;

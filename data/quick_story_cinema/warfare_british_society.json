@@ -821,21 +821,21 @@
         {
           "q": "1. Why did Edward III and Henry V replace 40-day feudal summonses with written indentures?",
           "opts": [
-            "Feudal knights owed only 40 unpaid days before leaving campaign",
+            "Feudal barons no longer owned stone castles after 1327",
             "Indentures banned longbowmen from overseas battlefields",
-            "Feudal barons no longer owned stone castles after 1327"
+            "Feudal knights owed only 40 unpaid days before leaving campaign"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Forty-day limits collapsed during long foreign sieges; written indentures secured paid troops for sustained campaigns."
         },
         {
           "q": "2. How did medieval kings train English archers without permanent barracks?",
           "opts": [
-            "Recruiting foreign French archery guilds every spring",
             "Enforcing Sunday archery practice and banning rival games like football",
+            "Recruiting foreign French archery guilds every spring",
             "Sending every farmer to three years of castle garrison duty"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Laws from the 1285 Statute of Winchester onward ordered weekly Sunday archery drill at parish butts."
         },
         {
@@ -1245,31 +1245,31 @@
         {
           "q": "1. Why were William Wallace’s four spear schiltrons initially able to resist English cavalry?",
           "opts": [
-            "Dense circles of 12-foot spears protected behind marshland stopped horses",
             "Scottish cannon destroyed English siege carts before noon",
+            "Dense circles of 12-foot spears protected behind marshland stopped horses",
             "King Edward’s knights refused to wear steel helmets"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Horses would not gallop onto unbroken walls of twelve-foot ash pikes arranged tightly uphill behind boggy ground."
         },
         {
           "q": "2. What crucial turning point did Edward I order once cavalry bogged down?",
           "opts": [
             "Retreated back south toward Berwick",
-            "Pulled cavalry clear and brought Welsh longbowmen forward",
-            "Negotiated a truce giving Stirling Castle to Wallace"
+            "Negotiated a truce giving Stirling Castle to Wallace",
+            "Pulled cavalry clear and brought Welsh longbowmen forward"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Edward I reasserted command, withdrew mounted lords, and ordered Welsh longbowmen to shatter the motionless spear rings."
         },
         {
           "q": "3. Which Scottish failure left Wallace’s spearmen dangerously exposed to Welsh arrows?",
           "opts": [
-            "Scottish shortbows had run out of iron shields",
             "Scottish cavalry fled early without driving off English archers",
+            "Scottish shortbows had run out of iron shields",
             "Wallace ordered his men to charge downhill blindly"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Once Scottish cavalry fled the field, nobody survived to scatter Edward’s unarmoured Welsh longbowmen."
         }
       ]
@@ -1669,31 +1669,31 @@
         {
           "q": "1. Why did Henry V order his 6,000 archers to hammer six-foot pointed wooden stakes into the mud?",
           "opts": [
-            "To hold up banners so French dukes saw his royal family coat of arms",
             "To create an angled anti-cavalry fence shielding archers from mounted charges",
+            "To hold up banners so French dukes saw his royal family coat of arms",
             "To measure distance accurately for English siege bombards"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Angled oak/ash stakes pointed toward enemy horsemen halted cavalry charges before reaching lightly armed archers."
         },
         {
           "q": "2. Why did heavy French plate armour turn into a fatal handicap during the battle?",
           "opts": [
-            "Wet churned ploughland and cramped ranks exhausted men carrying 60–80 lb of steel",
             "Steel armour melted rapidly in autumn sunlight",
+            "Wet churned ploughland and cramped ranks exhausted men carrying 60–80 lb of steel",
             "Archers used iron magnets to strip breastplates off"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Weighty steel plates exhausted men-at-arms wading through churned mud beside panicked wounded horses."
         },
         {
           "q": "3. Why did Henry V give the shocking afternoon order to kill French prisoners?",
           "opts": [
-            "He feared another French attack during a baggage raid might free captives inside English lines",
+            "French captains refused to surrender their swords politely",
             "Parliament banned taking ransoms from knights after 1415",
-            "French captains refused to surrender their swords politely"
+            "He feared another French attack during a baggage raid might free captives inside English lines"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "A raid on his rear baggage carts made Henry fear freed captives would overwhelm his small exhausted army."
         }
       ]
@@ -2094,10 +2094,10 @@
           "q": "1. Why did 17th-century musketeers have to fight tightly flanked by 16-foot pikemen?",
           "opts": [
             "Pikemen carried extra bags of bullets for cavalry saddles",
-            "Matchlocks took up to a minute to load, leaving shooters helpless against horse",
-            "King James I banned musketeers from standing in front lines"
+            "King James I banned musketeers from standing in front lines",
+            "Matchlocks took up to a minute to load, leaving shooters helpless against horse"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Slow 40-step reloading left matchlock gunners defenceless unless bristling pikes shielded them from charging horsemen."
         },
         {
@@ -2113,11 +2113,11 @@
         {
           "q": "3. What constitutional rule did the 1689 Bill of Rights impose on Britain’s permanent standing army?",
           "opts": [
-            "Monarchs must ask Parliament’s consent to keep armies in peacetime",
             "Only Scottish earls could command naval ports",
+            "Monarchs must ask Parliament’s consent to keep armies in peacetime",
             "Every male citizen over 18 had to buy a flintlock pistol"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "The 1689 Bill of Rights barred monarchs from raising taxes or keeping a peacetime standing army without parliamentary approval."
         }
       ]
@@ -2517,31 +2517,31 @@
         {
           "q": "1. Why did Parliament pass the Self-Denying Ordinance in February 1645?",
           "opts": [
-            "To remove hesitant aristocratic MPs from army command in favour of proven ability",
             "To ban common soldiers from carrying pocket bibles inside coats",
+            "To remove hesitant aristocratic MPs from army command in favour of proven ability",
             "To send all county militias home without any pay"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "The Self-Denying Ordinance cleared out half-hearted noble MPs so professional merit leaders like Fairfax and Cromwell commanded."
         },
         {
           "q": "2. Why were New Model Army troops less likely to desert than early county pressed men?",
           "opts": [
-            "They earned reliable daily pay funded by regular Westminster Monthly Assessments",
+            "Every trooper received a free horse and aristocratic knighthood",
             "They never marched more than five miles away from home parishes",
-            "Every trooper received a free horse and aristocratic knighthood"
+            "They earned reliable daily pay funded by regular Westminster Monthly Assessments"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Regular central Westminster pay and strict discipline curbed desertion and loot-hunting far better than local ad-hoc arrays."
         },
         {
           "q": "3. What did the 1647 Putney Debates reveal about the New Model Army?",
           "opts": [
-            "Soldiers stayed completely uninterested in politics or law",
             "Politically aware troopers pressed generals for wider male voting rights",
+            "Soldiers stayed completely uninterested in politics or law",
             "Royalist generals secretly financed the printed tracts"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Regimental Agitators debated generals at Putney, demanding fairer Parliamentary voting rights in return for wartime service."
         }
       ]
@@ -2941,31 +2941,31 @@
         {
           "q": "1. What was \"free quarter\" during the 1642–51 English Civil Wars?",
           "opts": [
-            "A tax rebate given to loyal villages near castles",
             "Forcing civilian households to feed and house unpaid soldiers in return for IOU notes",
+            "A tax rebate given to loyal villages near castles",
             "A free weekly newspaper printed by the New Model Army"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Armies billeted troops inside cottages and inns, taking food and stabling against slow-paid or worthless IOU slips."
         },
         {
           "q": "2. Who were the Clubmen during 1645?",
           "opts": [
             "London apprentices paid to guard Parliamentary beer Excise warehouses",
-            "Scottish horsemen serving inside Prince Rupert’s cavalry wings",
-            "Armed local farmers uniting to defend villages against both Royalist and Parliamentarian plunder"
+            "Armed local farmers uniting to defend villages against both Royalist and Parliamentarian plunder",
+            "Scottish horsemen serving inside Prince Rupert’s cavalry wings"
           ],
-          "ans": 2,
+          "ans": 1,
           "fb": "Clubmen organised local rural self-defence across southern and western counties against requisitioning by both armies."
         },
         {
           "q": "3. Why did the English Civil Wars claim a higher share of British lives than WWI?",
           "opts": [
-            "Heavy battles and deadly typhus epidemics struck home towns directly over nine years",
+            "Kings exported every grain harvest abroad to pay French troops",
             "Machine guns killed millions on Day One in 1643",
-            "Kings exported every grain harvest abroad to pay French troops"
+            "Heavy battles and deadly typhus epidemics struck home towns directly over nine years"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Fighting across domestic towns, sieges, and camp typhus spread directly through civilian and soldier populations (~180k–200k dead)."
         }
       ]
@@ -3365,11 +3365,11 @@
         {
           "q": "1. Why did Sir Thomas Fairfax station his second-line reserves behind a reverse ridge before Naseby opened?",
           "opts": [
-            "So Royalists remained blinded to his full strength and protected from cannon",
+            "Because Parliamentary muskets could not fire uphill",
             "To hide cavalry horses inside village church barns",
-            "Because Parliamentary muskets could not fire uphill"
+            "So Royalists remained blinded to his full strength and protected from cannon"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Reverse-slope positioning shielded second-line troops from cannon and hid Parliament’s true reserve strength."
         },
         {
@@ -3385,11 +3385,11 @@
         {
           "q": "3. What political damage came straight from looting King Charles’s personal coach after Naseby?",
           "opts": [
-            "Parliament seized secret royal correspondence and published it as The King’s Cabinet Opened",
             "France declared immediate war to defend English baggage drivers",
+            "Parliament seized secret royal correspondence and published it as The King’s Cabinet Opened",
             "Charles I signed the Bill of Rights inside Naseby church"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Publishing Charles’s captured letters exposing plots for foreign Catholic aid destroyed public trust in royal promises."
         }
       ]
@@ -3782,28 +3782,28 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Industrial factories, telegraph news, and Khaki trenches in South Africa sounded clear warnings before 1914. <short pause> Armies entering twentieth-century Europe carried mechanized killing tools on an unimaginable scale."
+          "text": "Industrial factories, telegraph news, and Khaki trenches in South Africa sounded clear warnings before 1914. <short pause> Armies entering twentieth-century Europe carried mechanised killing tools on an unimaginable scale."
         }
       ],
       "quickCheck": [
         {
           "q": "1. Why did brass-cartridge breech-loading rifles after 1866 transform infantry tactics?",
           "opts": [
-            "Soldiers could fire far faster while lying flat in cover rather than standing upright",
             "Rifles grew too heavy to aim without wooden tripods",
+            "Soldiers could fire far faster while lying flat in cover rather than standing upright",
             "Soldiers no longer needed any training on shooting ranges"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Breech-loaders let infantry reload safely lying prone in trenches instead of standing upright to ram powder down muzzles."
         },
         {
           "q": "2. Why was the seven-mile railway laid out of Balaclava in 1855 historically significant?",
           "opts": [
             "It carried Victorian tourists back to London weekends",
-            "It proved steam tracks could continuously haul heavy siege shells and timber up mud hills",
-            "It ended British reliance on overseas steamship transport"
+            "It ended British reliance on overseas steamship transport",
+            "It proved steam tracks could continuously haul heavy siege shells and timber up mud hills"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Balaclava’s military railway transformed supply from starving horses to industrial steam haulage in wartime."
         },
         {
@@ -4089,7 +4089,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.78,
-          "text": "Waiters beside muddy Crimean docks like this paid dearly for Britain’s pre-1870 system. <short pause> Wealthy noblemen purchased officer ranks with cash over clever veterans, while poor privates endured bleak twenty-one-year life contracts, branding, and cruel cat-o’-nine-tails floggings."
+          "text": "Soldiers beside muddy Crimean docks like this paid dearly for Britain’s pre-1870 system. <short pause> Wealthy noblemen purchased officer ranks with cash over clever veterans, while poor privates endured bleak twenty-one-year life contracts, branding, and cruel cat-o’-nine-tails floggings."
         },
         {
           "id": "b5",
@@ -4223,21 +4223,21 @@
         {
           "q": "2. Why was W.H. Russell’s Times reporting in 1854–56 more critical than earlier news of Waterloo?",
           "opts": [
-            "Electric telegraphs sent independent eyewitness criticism of officer incompetence rapidly back to London",
             "Waterloo had banned printing newspapers anywhere in southern England",
+            "Electric telegraphs sent independent eyewitness criticism of officer incompetence rapidly back to London",
             "Russell served secretly as head of the French artillery brigade"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Independent telegraph journalism exposed Scutari filth and Light Brigade bungling directly to voters within days."
         },
         {
           "q": "3. How did Edward Cardwell and Hugh Childers attract more respectable recruits between 1868 and 1881?",
           "opts": [
             "Raising officer commission fees three times higher",
-            "Replacing 21-year life terms with 6-year short service, banning peacetime flogging, and linking local county regiments",
-            "Paying soldiers entirely with free agricultural land plots"
+            "Paying soldiers entirely with free agricultural land plots",
+            "Replacing 21-year life terms with 6-year short service, banning peacetime flogging, and linking local county regiments"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Short service, abolishing flogging in 1881, and territorial county links removed brutal stigma from army service."
         }
       ]
@@ -4637,11 +4637,11 @@
         {
           "q": "1. Why did the Duke of Wellington deploy his infantry behind Mont Saint Jean’s reverse slope?",
           "opts": [
-            "To conceal troop strength and shield soldiers from direct French artillery roundshot",
+            "Because Brown Bess muskets jammed on flat hilltop mud",
             "To keep cavalry horses shaded from hot afternoon sunshine",
-            "Because Brown Bess muskets jammed on flat hilltop mud"
+            "To conceal troop strength and shield soldiers from direct French artillery roundshot"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Lying just behind the ridge crest shielded redcoats from Napoleon’s massed cannon barrage until French columns climbed uphill."
         },
         {
@@ -5061,21 +5061,21 @@
         {
           "q": "1. Why could Colin Campbell’s 93rd Highlanders defeat Russian cavalry in a \"Thin Red Line\" only two ranks deep?",
           "opts": [
-            "Long-range conical Minié rifles cut down charging riders hundreds of yards out",
             "Highlanders stood inside three-metre stone castle ditches",
+            "Long-range conical Minié rifles cut down charging riders hundreds of yards out",
             "Russian horses slipped on wet frozen snow drifts"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Rifled Minié muskets doubled/trebled lethal firing range, stopping cavalry without forming hollow squares."
         },
         {
           "q": "2. What caused the Light Brigade to charge straight down the gun-lined North Valley instead of Causeway Heights?",
           "opts": [
             "French allies deliberately cut the British map in half",
-            "Raglan’s vague cliff-top ink note combined with Nolan’s angry pointing and Lucan’s misunderstanding on invisible ground",
-            "Cardigan wanted to seize Sevastopol docks before lunch"
+            "Cardigan wanted to seize Sevastopol docks before lunch",
+            "Raglan’s vague cliff-top ink note combined with Nolan’s angry pointing and Lucan’s misunderstanding on invisible ground"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Topographical blindness between Raglan’s high ridge and Lucan’s valley mixed with fierce personal animosity caused the fatal misdirection."
         },
         {
@@ -5423,7 +5423,7 @@
             {
               "src": "/images/warfare_british_society/l13_src_a_nuclear_test.jpg",
               "label": "NUCLEAR ERA",
-              "sub": "Deterrred major European war",
+              "sub": "Deterred major European war",
               "tone": "red"
             },
             {
@@ -5495,21 +5495,21 @@
         {
           "q": "2. How did nuclear submarines (Polaris and Trident) reshape British army structure after 1960?",
           "opts": [
-            "Prevented mass superpower invasion wars, helping Britain move from National Service to smaller professional forces",
             "Replaced every infantry tank and helicopter inside London barracks",
+            "Prevented mass superpower invasion wars, helping Britain move from National Service to smaller professional forces",
             "Required drafting three million soldiers annually for nuclear test bases"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Nuclear deterrence lowered fears of giant massed ground invasions, supporting a compact professional all-volunteer army."
         },
         {
           "q": "3. Why did 21st-century guerrilla warfare expose limits in high-tech weaponry?",
           "opts": [
             "Laptop cyber viruses destroyed all Coalition tanks automatically",
-            "Insurgents blended into crowded cities using roadside IEDs that remote satellites and drones could not eliminate alone",
-            "Reaper drones could only operate during bright summer sunlight"
+            "Reaper drones could only operate during bright summer sunlight",
+            "Insurgents blended into crowded cities using roadside IEDs that remote satellites and drones could not eliminate alone"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Against hidden irregular insurgents using roadside IEDs amidst civilians, precision airpower still required vulnerable street patrols."
         }
       ]
@@ -5909,11 +5909,11 @@
         {
           "q": "1. Why did Parliament introduce compulsory male conscription under the Military Service Act in January 1916?",
           "opts": [
-            "Enormous 1915 Western Front casualties left voluntary recruitment far short of replacements",
+            "Britain ran out of recruiting posters in autumn 1914",
             "Women demanded men return straight home from agricultural farms",
-            "Britain ran out of recruiting posters in autumn 1914"
+            "Enormous 1915 Western Front casualties left voluntary recruitment far short of replacements"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Massive casualties on the Western Front exhausted Kitchener volunteer Pals armies, forcing compulsory conscription in 1916."
         },
         {
@@ -5929,11 +5929,11 @@
         {
           "q": "3. Why did the 1941 National Service (No. 2) Act make British military history?",
           "opts": [
-            "It became the first law conscripting unmarried British women into uniformed war support and factory service",
             "It abolished food rationing across London suburbs immediately",
+            "It became the first law conscripting unmarried British women into uniformed war support and factory service",
             "It lowered army recruitment age down to 14 years old"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "December 1941 made Britain the first democratic nation to conscript women for vital war work and ATS service."
         }
       ]
@@ -6333,31 +6333,31 @@
         {
           "q": "1. Why did the seven-day preliminary British artillery barrage fail to clear German defences on 1 July 1916?",
           "opts": [
-            "Almost 30% of rushed shells failed to explode, shrapnel could not cut thick wire, and deep chalk dugouts protected machine-gun teams",
             "British shells were fired exclusively across southern Belgian coastal forts",
+            "Almost 30% of rushed shells failed to explode, shrapnel could not cut thick wire, and deep chalk dugouts protected machine-gun teams",
             "Heavy summer snow dampened all artillery propellant sacks"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Faulty shell fuzes and incorrect shrapnel ammunition failed to cut barbed wire or collapse forty-foot deep German chalk dugouts."
         },
         {
           "q": "2. Why is General Douglas Haig sometimes defended despite 420,000 British Somme casualties?",
           "opts": [
-            "He saved France at Verdun, bled irreplaceable veteran German units, and embraced tanks and creeping barrages for 1918",
+            "He won the entire First World War single-handedly before November 1916",
             "He ordered every British battalion never to advance past No Man’s Land",
-            "He won the entire First World War single-handedly before November 1916"
+            "He saved France at Verdun, bled irreplaceable veteran German units, and embraced tanks and creeping barrages for 1918"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Defenders note Haig faced relentless pressure to aid France at Verdun and innovated with creeping barrages and early Mark I tanks."
         },
         {
           "q": "3. Which major technological weapon made its world battlefield debut under Haig at Flers-Courcelette in September 1916?",
           "opts": [
-            "Chain Home radar units",
             "Mark I armoured caterpillar tanks",
+            "Chain Home radar units",
             "Supersonic pulse-jet rockets"
           ],
-          "ans": 1,
+          "ans": 0,
           "fb": "Heavy British Mark I tanks debuted on the Somme in September 1916, foreshadowing 1918 combined-arms breakthroughs."
         }
       ]
@@ -6750,7 +6750,7 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Compare medieval Agincourt mud with 2003 Baghdad skies: steel armor and six-foot bows became stealth bombers and GPS drones. <short pause> Yet command judgement, logistics, and winning citizen support remain decisive in every century."
+          "text": "Compare medieval Agincourt mud with 2003 Baghdad skies: steel armour and six-foot bows became stealth bombers and GPS drones. <short pause> Yet command judgement, logistics, and winning citizen support remain decisive in every century."
         }
       ],
       "quickCheck": [
@@ -6767,21 +6767,21 @@
         {
           "q": "2. What caused British troop fatalities and political trouble to mount AFTER Baghdad fell in April 2003?",
           "opts": [
-            "Insurgents fought an asymmetric guerrilla war using hidden roadside IEDs alongside no WMD being found",
             "Russian heavy cavalry invaded southern Kuwait docks",
+            "Insurgents fought an asymmetric guerrilla war using hidden roadside IEDs alongside no WMD being found",
             "British Challenger tanks lacked spare fuel in London"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Disbanding the Iraqi army fuelled prolonged urban IED insurgency, while absent WMDs eroded home political support."
         },
         {
           "q": "3. How did British home-front scrutiny of the 2003 Iraq War differ sharply from Waterloo (1815)?",
           "opts": [
-            "Live 24-hour TV news fuelled instant public debate and Britain’s largest anti-war march of over 1 million people",
-            "Waiters banned newspapers from discussing foreign armies altogether",
-            "Whitehall forced citizens onto strict bread ration cards immediately"
+            "Whitehall forced citizens onto strict bread ration cards immediately",
+            "Ministers banned newspapers from discussing foreign armies altogether",
+            "Live 24-hour TV news fuelled instant public debate and Britain’s largest anti-war march of over 1 million people"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Real-time satellite broadcasts and deep public scepticism sparked massive civic protest even before invasion opened."
         }
       ]
@@ -7181,11 +7181,11 @@
         {
           "q": "1. Why did East End neighbourhoods face far higher air-raid exposure than suburban West London in 1940?",
           "opts": [
-            "London docks handled over 40% of UK imports and winding Thames bends guided German bombers straight onto docks",
+            "Parliament ordered all barrage balloons stationed purely beside Windsor",
             "West London stood too far from occupied Belgium for fighter planes",
-            "Parliament ordered all barrage balloons stationed purely beside Windsor"
+            "London docks handled over 40% of UK imports and winding Thames bends guided German bombers straight onto docks"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Docks, factories, gasworks, and unmistakable Thames loops guided German raiders straight across Bermondsey, Stepney, and Poplar."
         },
         {
@@ -7201,11 +7201,11 @@
         {
           "q": "3. How can historians check whether optimistic 1939 government evacuation photos tell the full story?",
           "opts": [
-            "Cross-reference official prints with Tower Hamlets ARP minutes and private IWM evacuee oral accounts",
             "Look only at national newspaper headlines from January 1940",
+            "Cross-reference official prints with Tower Hamlets ARP minutes and private IWM evacuee oral accounts",
             "Read textbook timelines listing military aircraft specifications"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Pairing state photography with local council ARP logs and oral histories balances official uplift against real housing and billeting gaps."
         }
       ]
@@ -7605,21 +7605,21 @@
         {
           "q": "1. Why did East End neighbourhoods suffer devastating firestorms on Black Saturday (7 September 1940)?",
           "opts": [
-            "German raiders mixed high explosives bursting water mains with thousands of 1 kg magnesium incendiaries over packed timber/sugar docks",
             "British firemen struck for higher peacetime pay on 6 September",
+            "German raiders mixed high explosives bursting water mains with thousands of 1 kg magnesium incendiaries over packed timber/sugar docks",
             "Whitehall banned using sand buckets inside East London warehouses"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "High explosives ruptured water pipes before thousands of light magnesium incendiaries set timber, rum, and paint docks ablaze."
         },
         {
           "q": "2. Why was the supersonic V2 rocket (September 1944–March 1945) uniquely terrifying compared with 1940 raids?",
           "opts": [
-            "Travelling at 3,500 mph faster than sound meant air-raid sirens never rang and fighters could not shoot it down",
+            "V2 warheads hit exclusively empty Hyde Park flowerbeds",
             "V2 rockets floated down slowly on glowing blue silk parachutes",
-            "V2 warheads hit exclusively empty Hyde Park flowerbeds"
+            "Travelling at 3,500 mph faster than sound meant air-raid sirens never rang and fighters could not shoot it down"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Supersonic V2 impacts happened in total silence before the sound boom arrived—killing 168 at Deptford Woolworths with zero warning."
         },
         {
@@ -7771,7 +7771,7 @@
               "tone": "red"
             },
             {
-              "kicker": "MORRISION & HORDER",
+              "kicker": "MORRISON & HORDER",
               "title": "WVS Tea, Clinics & Handrails",
               "sub": "Upgraded safety after **public inquiry**",
               "tone": "blue"
@@ -8049,11 +8049,11 @@
         {
           "q": "3. Which 1940 official investigation forced Whitehall to fit bunks, medical bays, and clean closets across East End shelters?",
           "opts": [
-            "Lord Horder’s Ministerial Committee Report (Cmd. 6234)",
+            "General Haig’s Somme artillery inquiry",
             "The 1647 Putney Debates tract",
-            "General Haig’s Somme artillery inquiry"
+            "Lord Horder’s Ministerial Committee Report (Cmd. 6234)"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Lord Horder inspected crowded East End shelters including Mickey’s Shelter, warning winter disease demanded immediate bunks and nurses."
         }
       ]
@@ -8453,17 +8453,17 @@
         {
           "q": "1. Why did UK road accident fatalities leap to over 9,000 in 1940?",
           "opts": [
-            "Total wartime Blackout extinguished streetlamps and car headlamps across pitch-dark city streets",
+            "London Tube workers drove double-decker buses on pavement kerbs",
             "Whitehall banned rubber tyres across London buses in 1939",
-            "London Tube workers drove double-decker buses on pavement kerbs"
+            "Total wartime Blackout extinguished streetlamps and car headlamps across pitch-dark city streets"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Unlit blackout nights plunged busy streets into total darkness, prompting white-painted kerbs and bumper stripes."
         },
         {
           "q": "2. What proved London’s leisure continued strongly alongside genuine danger between 1940 and 1944?",
           "opts": [
-            "Waiters reopened cinemas and theatres in September 1939, Dame Myra Hess played daily shelter recitals, even as Café de Paris took a deadly hit in 1941",
+            "Officials reopened cinemas and theatres in September 1939, Dame Myra Hess played daily shelter recitals, even as Café de Paris took a deadly hit in 1941",
             "All West End cinemas stayed shuttered underground until June 1945",
             "Citizens were legally barred from attending dancehalls after 1940"
           ],
@@ -8877,21 +8877,21 @@
         {
           "q": "1. Why did King George VI, Queen Elizabeth, and Prime Minister Churchill stay in London during the Blitz?",
           "opts": [
-            "Pre-war tests showed evacuating ministries broke government communication, and visible shared risk boosted public morale",
             "German airships bombed rural Oxford estates worse than East London docks",
+            "Pre-war tests showed evacuating ministries broke government communication, and visible shared risk boosted public morale",
             "Parliament forbade royal family cars from leaving Westminster Bridge"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Disrupted 1938 drills proved central coordination required staying in Whitehall, and sharing danger at Buckingham Palace strengthened unity."
         },
         {
           "q": "2. How did Churchill’s government ministers operate safely during heavy 1940–45 raids?",
           "opts": [
-            "From reinforced underground Cabinet War Rooms below Whitehall beneath a five-foot concrete slab",
+            "Aboard ocean cruisers patrolling Plymouth harbour nightly",
             "Inside deep coalmine galleries near Dover sea cliffs",
-            "Aboard ocean cruisers patrolling Plymouth harbour nightly"
+            "From reinforced underground Cabinet War Rooms below Whitehall beneath a five-foot concrete slab"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "The bunker beneath Whitehall’s New Public Offices protected the Cabinet Room and Atlantic Map Room behind five-foot concrete."
         },
         {
@@ -9311,21 +9311,21 @@
         {
           "q": "2. Why did British editors withhold complete casualty figures for South Hallsville School and Bethnal Green?",
           "opts": [
-            "Voluntary self-censorship and official D-Notices suppressed details that might shatter civilian morale or aid enemy targeting",
             "No Stepney council clerks knew how to count casualties safely",
+            "Voluntary self-censorship and official D-Notices suppressed details that might shatter civilian morale or aid enemy targeting",
             "All British newspapers stopped printing between 1940 and 1944"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "D-Notices and press self-censorship withheld shocking disaster death tolls and V2 landing spots to protect morale and deny intelligence."
         },
         {
           "q": "3. Which archival collection lets historians check whether ordinary Londoners believed upbeat BBC news in 1940?",
           "opts": [
-            "Confidential Mass Observation field diaries paired with Home Intelligence morale files",
+            "Medieval statute laws from Rochester Castle",
             "Unused Victorian royal heraldry parchment scrolls",
-            "Medieval statute laws from Rochester Castle"
+            "Confidential Mass Observation field diaries paired with Home Intelligence morale files"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "Secret Mass Observation eavesdropping notes captured private grumbling, panic, and scepticism hidden from public newsreels."
         }
       ]

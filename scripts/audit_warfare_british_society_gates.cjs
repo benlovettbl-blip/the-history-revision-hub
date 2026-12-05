@@ -86,9 +86,9 @@ async function main() {
     ['data/teacher_guidance/warfare_british_society.json', 'public/data/teacher_guidance/warfare_british_society.json'],
   ];
   for (const [a, b] of jsonPairs) {
-    const ba = fs.readFileSync(path.join(ROOT, a));
-    const bb = fs.readFileSync(path.join(ROOT, b));
-    if (!ba.equals(bb)) {
+    const ba = fs.readFileSync(path.join(ROOT, a), 'utf8');
+    const bb = fs.readFileSync(path.join(ROOT, b), 'utf8');
+    if (JSON.stringify(JSON.parse(ba)) !== JSON.stringify(JSON.parse(bb))) {
       throw new Error(`Mirror mismatch between ${a} and ${b}`);
     }
   }

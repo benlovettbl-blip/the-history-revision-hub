@@ -880,6 +880,40 @@ const KT1_LESSONS = [
         question: 'Which factor mattered most in deciding the outcome of Falkirk (1298)?',
         level_4:
           'Victory resulted from Edward’s three-to-one size advantage, Scottish cavalry desertion, and his combined use of Welsh longbowmen with cavalry to smash Wallace’s static schiltrons.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Weighing the Falkirk Verdict',
+          title: 'Why Did Edward I Triumph at Falkirk?',
+          default_index: 0,
+          caption: 'Step through the three decisive causes behind Scotland’s defeat and Wallace’s narrow escape.',
+          so_what: 'Falkirk proved combined longbows and cavalry broke static spear walls once rival Scottish nobles fled.',
+          steps: [
+            {
+              tab_label: '1. Numbers & Betrayal',
+              date: 'Morning 1298',
+              badge: 'Army Disadvantage',
+              color: '#b91c1c',
+              title: 'Three-to-One Odds & Flight of Scottish Horse',
+              prose: 'Two thousand Scots fell after outnumbered schiltrons faced 15,000 English soldiers and Scottish noble horsemen fled the field, yet Wallace still handled terrain with great skill before his 1305 capture.',
+            },
+            {
+              tab_label: '2. Combined Arms',
+              date: 'Midday Breakthrough',
+              badge: 'Tactical Formula',
+              color: '#047857',
+              title: 'Welsh Longbows Soften Rings for Knights',
+              prose: 'Edward I proved that bringing up Welsh longbowmen to thin static spear rings before releasing armoured cavalry beat stationary schiltrons cleanly.',
+            },
+            {
+              tab_label: '3. Scorched Earth',
+              date: '1298–1304',
+              badge: 'Supply Limit',
+              color: '#1d4ed8',
+              title: 'Victory Alone Did Not Conquer Scotland',
+              prose: 'Even as Wallace resigned as Guardian of Scotland, his scorched-earth crop burning starved English supply trains and prevented immediate conquest.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: '~2,000+ Scots Killed • Wallace Resigned as Guardian',
         vss_html:
@@ -1209,6 +1243,40 @@ const KT1_LESSONS = [
         question: 'What were the main reasons for England’s victory and outcome at Agincourt?',
         level_4:
           'Over 6,000 French died against barely 400 English because Henry combined muddy funnel terrain, wooden stakes, rapid longbows, and strict unity against divided French arrogance.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Agincourt Audit',
+          title: 'Prisoner Order, Lopsided Toll & Conquest of Normandy',
+          default_index: 0,
+          caption: 'Examine how fear behind English lines, battlefield geography, and diplomacy sealed Agincourt’s verdict.',
+          so_what: 'Stakes, ploughed mud, rapid bowmen, and royal command multiplied an exhausted minority force into Normandy’s conquest.',
+          steps: [
+            {
+              tab_label: '1. Prisoner Order',
+              date: 'Afternoon 25 Oct',
+              badge: 'Ruthless Security',
+              color: '#b91c1c',
+              title: 'Baggage Raid Sparks Prisoner Executions',
+              prose: 'When a French raid hit his baggage train late in the afternoon, Henry V feared captives might rearm inside English lines and ruthlessly ordered most prisoners killed until danger passed.',
+            },
+            {
+              tab_label: '2. Lopsided Losses',
+              date: 'Final Count',
+              badge: 'Reasons for Outcome',
+              color: '#1d4ed8',
+              title: 'Terrain, Stakes, Longbows & French Disunity',
+              prose: 'Up to 6,000 French troops died against barely five hundred English because narrow woods, muddy soil, wooden stakes, and disciplined longbows shattered disunited French knights.',
+            },
+            {
+              tab_label: '3. Political Prize',
+              date: '1415–1420',
+              badge: 'Treaty of Troyes',
+              color: '#047857',
+              title: 'Conquest of Normandy & French Heirship',
+              prose: 'Tactical triumph across Picardy mud unlocked England’s rapid conquest of Normandy and secured Henry V’s formal recognition as heir to the French throne by the Treaty of Troyes.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: '~6,000 French Killed vs ~400–600 English • Prisoner Order',
         vss_html:

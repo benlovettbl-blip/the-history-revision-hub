@@ -169,6 +169,40 @@ const KT3_LESSONS = [
         question: 'Why did the cavalry steadily decline between 1700 and 1900?',
         level_4:
           'Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: '1700–1900 Force Balance',
+          title: 'Why Did Cavalry Decline as Infantry Remained Dominant?',
+          default_index: 0,
+          caption: 'Compare the steady 75% infantry backbone against lethal industrial inventions that sidelined horse charges.',
+          so_what: 'By 1900, riders traded scarlet splendour for khaki uniforms and fought primarily as mobile dismounted scouts.',
+          steps: [
+            {
+              tab_label: '1. Infantry Continuity',
+              date: '1700–1900',
+              badge: '~75%+ Majority',
+              color: '#1d4ed8',
+              title: 'Foot Soldiers Still Anchor Three-Quarters of Ranks',
+              prose: 'Across two full centuries of change in army composition, foot soldiers continued supplying roughly three-quarters of British manpower, backed at Waterloo in 1815 by heavy horse against shaky lines.',
+            },
+            {
+              tab_label: '2. Lethal Firepower Wall',
+              date: 'By 1899',
+              badge: '500 Rounds/Min',
+              color: '#b91c1c',
+              title: 'Rifles, Artillery & Maxim Guns Shatter Charges',
+              prose: 'By 1900, tall horses and riders became helpless open targets, cut down from over 1,000 yards by long-range rifles, heavy shells, and Maxim guns firing 500 bullets a minute.',
+            },
+            {
+              tab_label: '3. Boer War Reality',
+              date: '1899–1902',
+              badge: 'Khaki Adaptations',
+              color: '#047857',
+              title: 'Scarlet Swapped for Mounted Infantry Scouts',
+              prose: 'Facing smokeless Mauser fire in South Africa, British cavalrymen shed bright scarlet tunics for khaki camouflage and increasingly dismounted to scout and shoot on foot.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg',
         vss_stat: 'Cavalry Cut Below ~10% by 1900 • Infantry Still ~75%+',
         vss_html:
@@ -830,6 +864,40 @@ const KT3_LESSONS = [
         question: 'Which factors weighed heaviest in explaining the outcome of Waterloo (1815)?',
         level_4:
           'Wellington’s reverse-slope tactics and calm stamina held Napoleon off long enough for Blücher’s 48,000 Prussians to trap the French—ending Napoleon’s rule at the price of ~50,000 casualties.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Waterloo Balance Sheet',
+          title: 'How Did Allied Endurance End Napoleon’s Empire?',
+          default_index: 0,
+          caption: 'Examine the staggering toll, Prussian arrival, and Wellington’s calm defensive mastery at Mont-Saint-Jean.',
+          so_what: 'Though Wellington called it "the nearest-run thing", reverse slopes, steady squares, and Prussian cooperation sealed European peace.',
+          steps: [
+            {
+              tab_label: '1. Costly Slaughter',
+              date: '19 June Dawn',
+              badge: '~50,000 Fallen',
+              color: '#b91c1c',
+              title: 'Fifty Thousand Dead or Wounded & Permanent Exile',
+              prose: 'First light on 19 June revealed roughly 50,000 dead and wounded crammed across two square miles; defeated Napoleon abdicated permanently and Britain exiled him to remote St Helena.',
+            },
+            {
+              tab_label: '2. Nearest-Run Crisis',
+              date: '6:00pm Attack',
+              badge: 'Prussian Rescue',
+              color: '#b45309',
+              title: 'Blücher’s Prussians Arrive Against Fractured Lines',
+              prose: 'Wellington himself confessed Waterloo was "the nearest-run thing you ever saw": without Blücher’s Prussians hitting France’s right flank, Imperial Guard assaults nearly cracked Britain’s battered ridge at 6pm.',
+            },
+            {
+              tab_label: '3. Decisive Command',
+              date: 'Tactical Verdict',
+              badge: 'Reverse Slope',
+              color: '#047857',
+              title: 'Calm Ridge Shelter, Infantry Squares & Coordination',
+              prose: 'Sheltering infantry behind Mont-Saint-Jean ridge, drilling stoic hollow squares, and keeping tight strategic unity with Blücher made Wellington’s cool generalship decisive.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg',
         vss_stat: '~50,000 Dead/Wounded • Napoleon Exiled to St Helena',
         vss_html:
@@ -1159,6 +1227,40 @@ const KT3_LESSONS = [
         question: 'What was Balaclava’s outcome, and why did it shake old leadership?',
         level_4:
           'Tactically Balaclava was a bloody stalemate—Allies saved Balaclava docks, yet Russia kept Causeway Heights and guns—exposing how purchased commissions and poor orders caused tragic loss.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Balaclava Aftermath',
+          title: 'Tactical Stalemate, Tennyson’s Verse & Aristocratic Shame',
+          default_index: 0,
+          caption: 'See why saving the port left an indecisive result that finally undermined officer rank-buying at home.',
+          so_what: 'Scandal over Raglan and Lucan’s blundered orders discredited aristocratic commissions and fuelled Cardwell’s 1871 reforms.',
+          steps: [
+            {
+              tab_label: '1. Tactical Draw',
+              date: 'Evening 25 Oct',
+              badge: 'Harbour Held',
+              color: '#1d4ed8',
+              title: 'Britain Keeps Docks While Russia Holds Heights',
+              prose: 'Balaclava ended in stalemate: British troops protected vital supply ships inside Balaclava port, yet Russian armies clung onto captured Causeway Heights and Britain’s main paved road.',
+            },
+            {
+              tab_label: '2. Tennyson’s Poem',
+              date: 'Public Legend',
+              badge: '600 Obeyed',
+              color: '#b45309',
+              title: 'Poet Laureate Celebrates Blind Soldier Courage',
+              prose: 'Alfred, Lord Tennyson turned troopers’ fatal ride into national myth with "The Charge of the Light Brigade", praising brave obedience even while admitting "someone had blundered."',
+            },
+            {
+              tab_label: '3. Political Backlash',
+              date: 'Path to 1871',
+              badge: 'Purchase Discredited',
+              color: '#047857',
+              title: 'MPs Probe Blame & Fuel Cardwell Merit Reforms',
+              prose: 'Peers escaped court trial despite Raglan’s vague order and Lucan’s clash, yet public outrage permanently stained commission-buying and spurred Edward Cardwell’s 1871 abolition.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_3_industrial_1700_1900.svg',
         vss_stat: 'Harbour Saved • Causeway Heights Lost • Reform Pressure',
         vss_html:

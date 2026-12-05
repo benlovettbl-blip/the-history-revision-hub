@@ -161,6 +161,40 @@ const KT2_LESSONS = [
         question: 'What showed the greatest change—and continuity—between 1500 and 1700?',
         level_4:
           'Longbows and pikes gave way completely to flintlock muskets, bayonets, and a permanent standing army, though noble birth still dominated high officer commissions and cavalry kept vital shock roles.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: '1500 vs 1700 Balance Sheet',
+          title: 'What Changed—and What Stayed Similar—by 1700?',
+          default_index: 0,
+          caption: 'Compare weapons, permanent army finance, and officer rank across two Early Modern centuries.',
+          so_what: 'Redcoat firepower and Treasury credit remade English armies, even while aristocrats kept leading every regiment.',
+          steps: [
+            {
+              tab_label: '1. Sharp Weapon Shift',
+              date: '1500 to 1700',
+              badge: 'Weapons Revolution',
+              color: '#047857',
+              title: 'Bows & Pikes Replaced by Bayonet Redcoats',
+              prose: 'Seasonal feudal levies, longbows, and sixteen-foot pikes vanished as trained infantry loaded pre-measured paper cartridges into flintlock muskets fitted with socket bayonets.',
+            },
+            {
+              tab_label: '2. Permanent State Force',
+              date: '1697 Milestone',
+              badge: '40,000+ Regulars',
+              color: '#1d4ed8',
+              title: 'Parliamentary Tax & Bank of England Credit',
+              prose: 'William III kept over 40,000 uniformed regular soldiers year-round by 1697, backed permanently by steady Parliamentary taxation and Bank of England credit.',
+            },
+            {
+              tab_label: '3. Stubborn Continuity',
+              date: 'Tactical & Social',
+              badge: 'Noble Command',
+              color: '#b45309',
+              title: 'Shock Cavalry, Smoothbores & Aristocratic Rank',
+              prose: 'Despite modern finance, smoothbore barrels still wobbled round shot unpredictably, shock cavalry stayed vital, and wealthy nobles dominated virtually every senior officer rank.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: 'Longbows/Pikes Gone • Aristocrats Still Commanding',
         vss_html:
@@ -482,6 +516,40 @@ const KT2_LESSONS = [
         question: 'What was the wider legacy of the New Model Army for British history?',
         level_4:
           'Even after Cromwell’s death and 1660 disbandment, the New Model Army set the template for national funding, red uniforms, formal drill, and disciplined regular regiments.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Beyond the Battlefield',
+          title: 'How Did the New Model Army Change Politics and Army Tradition?',
+          default_index: 0,
+          caption: 'Trace how artisan soldiers briefly entered democracy debates before shaping Britain’s permanent regiments.',
+          so_what: 'Though disbanded in 1660, Fairfax and Cromwell’s regular regiments bequeathed red coats, national pay, and daily drill.',
+          steps: [
+            {
+              tab_label: '1. Putney Radicals',
+              date: 'Autumn 1647',
+              badge: 'Soldier Agitators',
+              color: '#b45309',
+              title: 'Weavers & Cobblers Argue for Votes at Putney',
+              prose: 'When Parliament tried disbanding unpaid veterans in 1647 without arrears, elected soldier Agitators debated Cromwell at Putney over democratic voting rights for ordinary citizens.',
+            },
+            {
+              tab_label: '2. 1660 Disbandment',
+              date: 'Restoration Shift',
+              badge: 'Nobles Return',
+              color: '#b91c1c',
+              title: 'Charles II Restores Aristocratic Commissions',
+              prose: 'Fearing politically active Puritan veterans, MPs and Charles II paid off most New Model regiments in 1660, allowing wealthy nobles to buy senior army commissions again.',
+            },
+            {
+              tab_label: '3. Lasting Blueprint',
+              date: 'Enduring Model',
+              badge: 'Redcoat Legacy',
+              color: '#047857',
+              title: 'Red Coats, National Pay & Daily Collective Drill',
+              prose: 'Fairfax’s 1645 army left three permanent British traditions behind: Venetian red uniforms, central tax-funded wages, and collective daily platoon drill.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: 'Venetian Red Uniforms & Merit Model Born in 1645',
         vss_html:
@@ -803,6 +871,40 @@ const KT2_LESSONS = [
         question: 'How did the civilian burden of war shift between 1650 and 1700?',
         level_4:
           'After the Civil Wars ended, battles moved back overseas to Ireland and Flanders; the 1689 Bill of Rights curbed forced billeting in homes, leaving high national taxes as civilians’ main burden.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Shifting Home Burden',
+          title: 'From Civil War Free Quarter to Tax-Funded Overseas Campaigns',
+          default_index: 0,
+          caption: 'Follow how domestic village suffering gave way after 1689 to constitutional protections and regular taxes.',
+          so_what: 'By 1700, English homes escaped domestic pillage and quartering, carrying war’s cost through Parliament’s purse instead.',
+          steps: [
+            {
+              tab_label: '1. Post-1650 Grief',
+              date: '1650–1660',
+              badge: 'Parish Strain',
+              color: '#b91c1c',
+              title: 'Maimed Soldiers & Widows Strain Parish Relief',
+              prose: 'Once fighting ended in 1651, pitched land battles left English counties and moved overseas, yet injured veterans and war widows strained parish poor relief heavily.',
+            },
+            {
+              tab_label: '2. 1689 Bill of Rights',
+              date: 'Legal Shield',
+              badge: 'Home Protection',
+              color: '#1d4ed8',
+              title: 'Outlawing Unvoted Taxes & Private Billeting',
+              prose: 'Following the 1688 Glorious Revolution, MPs passed the 1689 Bill of Rights banning unvoted taxes and pushing quartered troopers out of private cottages into public inns.',
+            },
+            {
+              tab_label: '3. Tax State Arrival',
+              date: 'By 1700',
+              badge: 'Cash Over Plunder',
+              color: '#047857',
+              title: 'Steady National Taxes Replace Direct Plunder',
+              prose: 'By 1700, regular national taxes paying uniformed redcoats fighting abroad had replaced direct horse requisitioning and free quarter on English soil.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: '1689 Curbed Billeting • Financial Tax State Replaced Plunder',
         vss_html:
@@ -1132,6 +1234,40 @@ const KT2_LESSONS = [
         question: 'What were the long-term military and political consequences of Naseby?',
         level_4:
           'Around 1,000 Royalists died and 5,000 foot veterans were captured alongside Charles I’s private letters ("The King’s Cabinet Opened"), destroying his last strong field army and turning public opinion against him.',
+        concept_widget: {
+          type: 'causal_stepper',
+          eyebrow: 'Naseby Consequences',
+          title: 'How 14 June 1645 Broke King Charles I’s War Effort',
+          default_index: 0,
+          caption: 'See why Naseby destroyed both Royalist military strength and public political trust simultaneously.',
+          so_what: 'Losing 5,000 trained infantry plus secret foreign invasion letters left Charles I unable to recover militarily or politically.',
+          steps: [
+            {
+              tab_label: '1. Veteran Wipeout',
+              date: 'Battlefield Toll',
+              badge: '6,000 Lost',
+              color: '#b91c1c',
+              title: '1,000 Killed & 5,000 Royalist Foot Captured',
+              prose: 'Though Charles I escaped alive, around 1,000 Royalists died and 5,000 infantry veterans surrendered—virtually every trained foot soldier left in Royalist England.',
+            },
+            {
+              tab_label: '2. Captured Letters',
+              date: 'Propaganda Blow',
+              badge: 'Secret Plots',
+              color: '#b45309',
+              title: 'The King’s Cabinet Opened Ruins Royal Image',
+              prose: 'Fairfax’s troopers captured Charles’s private baggage chest; Parliament printed those coded letters revealing plans to import foreign Catholic troops onto English soil.',
+            },
+            {
+              tab_label: '3. Decisive Contrast',
+              date: 'Why Ironsides Won',
+              badge: 'Cromwell Discipline',
+              color: '#047857',
+              title: 'Tight Regrouping Beats Rupert’s Baggage Chase',
+              prose: 'Naseby’s outcome rested squarely on Oliver Cromwell keeping his Ironsides cavalry tightly rallied while Prince Rupert wasted precious minutes plundering wagons.',
+            },
+          ],
+        },
         vss_img: '/images/warfare_british_society/atlas/wb_atlas_era_1_2_medieval_early_modern.svg',
         vss_stat: '5,000 Royalist Veterans Captured • Secret Letters Exposed',
         vss_html:

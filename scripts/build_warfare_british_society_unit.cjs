@@ -44,6 +44,8 @@ function fixKnownTypos(str) {
     .replace(/\bcharacterized\b/g, 'characterised')
     .replace(/\brevolutionized\b/g, 'revolutionised')
     .replace(/\borganized\b/g, 'organised')
+    .replace(/\bmechanized\b/g, 'mechanised')
+    .replace(/\bMECHANIZED\b/g, 'MECHANISED')
     .replace(/\benclave\b/gi, 'quarter')
     .replace(/\bubiquitous\b/gi, 'widespread')
     .replace(/\bDeliberately\b/g, (m, offset, full) => {
@@ -991,14 +993,29 @@ function buildLessonObject(rawLesson, idx) {
     tier: '3',
   }));
 
-  const quiz = rawLesson.quiz.map((q) => {
+  const quiz = rawLesson.quiz.map((q, qIdx) => {
     const qText = cleanPlainText(q.q);
     const ansText = cleanPlainText(q.a);
+    const rawOpts = q.options.map(cleanPlainText);
+    // Deterministic Fisher-Yates shuffle seeded by lesson index & question index so correct option balances across A/B/C/D
+    let seed = ((idx + 1) * 2654435761 + (qIdx + 1) * 1597334677) >>> 0;
+    for (let k = 0; k < qText.length; k += 1) {
+      seed = (seed * 31 + qText.charCodeAt(k)) >>> 0;
+    }
+    const opts = rawOpts.slice();
+    for (let i = opts.length - 1; i > 0; i -= 1) {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      const j = seed % (i + 1);
+      [opts[i], opts[j]] = [opts[j], opts[i]];
+    }
+    if (!opts.includes(ansText)) {
+      throw new Error(`Quiz answer "${ansText}" missing in shuffled options for lesson_${idx + 1} q${qIdx}`);
+    }
     return {
       stage: q.stage,
       question: qText,
       q: qText,
-      options: q.options.map(cleanPlainText),
+      options: opts,
       answer: ansText,
       a: ansText,
       explanation: cleanPlainText(q.explanation),
