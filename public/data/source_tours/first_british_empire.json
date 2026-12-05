@@ -2,6 +2,202 @@
   "unitId": "first_british_empire",
   "version": 1,
   "tours": {
+    "fbe_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:38)",
+      "matchSourceIds": [
+        "first_british_empire_unit_cover"
+      ],
+      "title": "The First British Empire — The Big Story (1600–1838)",
+      "eyebrow": "UNIT OVERTURE • 1600–1838",
+      "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+      "audio": "/audio/source_tours/fbe_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/fbe_unit_cover_score.mp3",
+      "credit": "Archival plates: Jan van Ryne (1754), François-Auguste Biard (c. 1833), William Clark (1823), W. D. Cooper (1789), Adolphe Duperly (1833) • Public Domain",
+      "durationSec": 97.9,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1600–1838",
+        "title": "The First British Empire",
+        "subtitle": "How did trade, slavery, and rebellion shape the First British Empire?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE FIRST BRITISH EMPIRE • 1600–1838",
+        "title": "How did trade, slavery, and rebellion shape the First British Empire?",
+        "tagline": "Seven Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Was the First British Empire driven most by merchant greed, enslaved labour, or the rebellions and resistance that shook it?",
+        "tip": "Partner A traces profits from Bengal forts and Atlantic sugar; Partner B argues resistance from Maroons, Boston, Haiti, and Jamaica forced change. Hold your verdict across all seven enquiries.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "East India Company & Bengal (1600–1757)"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Transatlantic Slave Trade & Zong (1619–83)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Plantations, Queen Nanny & Maroons"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Thirteen Colonies & Tea Party (1763–73)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "American Revolution & Black Loyalists"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Haitian Revolution & 1807 Abolition"
+          },
+          {
+            "index": 6,
+            "num": "7",
+            "title": "Emancipation & The £20m Price Tag (1807–38)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bengal, 1754",
+          "eraBadge": "BENGAL • 1754",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 15.99,
+          "durSec": 15.99,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 48,
+          "originY": 60,
+          "subtitle": "Calcutta, 1754. What began with British spice merchants bowing to Mughal emperors soon turned into walled fortresses, private armies, and Company rule over Bengal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Human Cargo",
+          "eraBadge": "MIDDLE PASSAGE",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-early/fbe_l2_banner_biard_slave_trade_1833.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.03,
+          "startSec": 16.54,
+          "speechStartSec": 17.09,
+          "speechEndSec": 28.89,
+          "durSec": 12.35,
+          "isPullBack": false,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 64,
+          "subtitle": "Across the Atlantic, British ports grew rich on human cargo. On the West African coast, millions of captives faced chains, branding irons, and the Middle Passage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sugar Mills",
+          "eraBadge": "SUGAR PLANTATIONS",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.03,
+          "startSec": 29.44,
+          "speechStartSec": 29.99,
+          "speechEndSec": 41.41,
+          "durSec": 11.97,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 38,
+          "originY": 64,
+          "subtitle": "In the Caribbean, enslaved men and women fed sugarcane into crushing iron mills under fierce heat. Every spoonful of cheap British sugar carried their toll."
+        },
+        {
+          "id": "b4",
+          "label": "4. Boston, 1773",
+          "eraBadge": "BOSTON • 1773",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_fbe/fbe_l4_b4_boston_tea_party_cooper_1789.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 41.96,
+          "speechStartSec": 42.51,
+          "speechEndSec": 55.16,
+          "durSec": 13.2,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 66,
+          "originY": 54,
+          "subtitle": "Yet empire never went unchallenged. In 1773, American colonists hurled Company tea into Boston Harbour—sparking a revolution that tore thirteen colonies away."
+        },
+        {
+          "id": "b5",
+          "label": "5. Resistance Below",
+          "eraBadge": "RESISTANCE FROM BELOW",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 55.71,
+          "speechStartSec": 56.26,
+          "speechEndSec": 68.06,
+          "durSec": 12.35,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Resistance burned deeper still across the sugar islands. From Queen Nanny’s Blue Mountain fighters to Haiti’s victorious revolution, enslaved people shattered chains from within."
+        },
+        {
+          "id": "b6",
+          "label": "6. The £20m Price Tag",
+          "eraBadge": "EMANCIPATION • 1831–38",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+          "objectPosition": "50% 55%",
+          "startSec": 68.41,
+          "speechStartSec": 68.41,
+          "speechEndSec": 81.56,
+          "durSec": 13.15,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 38,
+          "originY": 82,
+          "subtitle": "When Sam Sharpe’s strike set Jamaican estates ablaze in 1831, Westminster ended slavery. Yet Britain still paid twenty million pounds to owners, not the enslaved."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1600–1838",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/fbe_l1_banner_fort_william_calcutta_1754.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.16,
+          "startSec": 82.11,
+          "speechStartSec": 82.66,
+          "speechEndSec": 94.33,
+          "durSec": 12.22,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Was the First British Empire powered by bold trade, brutal exploitation, or resistance from below? Across seven enquiries, weigh every competing world."
+        }
+      ]
+    },
     "fbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

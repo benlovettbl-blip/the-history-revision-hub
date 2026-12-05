@@ -61,6 +61,11 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
 
 export const UNITS_WITH_OVERTURES = new Set([
   'industrialisation_and_empire',
+  'medieval_england',
+  'monarchy_religion_power',
+  'first_british_empire',
+  'second_british_empire',
+  'water_and_sanitation',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

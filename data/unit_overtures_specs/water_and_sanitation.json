@@ -1,0 +1,143 @@
+{
+  "unitId": "water_and_sanitation",
+  "id": "was_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "water_and_sanitation_unit_cover"
+  ],
+  "title": "Water and Sanitation Through Time — The Big Story",
+  "eyebrow": "UNIT OVERTURE • c. AD 43–PRESENT",
+  "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+  "credit": "Archival plates: Great Roman Bath at Aquae Sulis (CC BY-SA), Wenceslaus Hollar (1647), William Heath (1828), Dr John Snow (1854), Illustrated London News (1867) • Public Domain / CC BY-SA",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • c. AD 43–PRESENT",
+    "title": "Water & Sanitation Through Time",
+    "subtitle": "Why did it take so long to clean up Britain?"
+  },
+  "closingTitle": {
+    "eyebrow": "WATER & SANITATION • TWO MILLENNIA",
+    "title": "Why did it take so long to clean up Britain?",
+    "tagline": "Six Enquiries • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore tracing two thousand years of water and public health in Britain. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud drums. Flowing gentle piano and harp water-like arpeggios paired with a warm soaring solo cello and subtle breathy clarinet at 72 BPM, starting serene and ancient in G major, shifting into shadowed urgent E minor during plague and cholera, then lifting cleanly with purposeful momentum and resolving on a warm hopeful sustained chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Why did Britain take nearly two thousand years after Rome to build clean cities—ignorance of germs, cost, or fear of government interference?",
+    "tip": "Partner A argues people simply lacked germ theory until Snow and Pasteur; Partner B argues towns and MPs refused to pay until cholera and the Great Stink hit home. Hold your verdict across all six enquiries.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "Roman Aqueducts, Baths & Sewers" },
+      { "index": 1, "num": "2", "title": "Medieval Towns, Monasteries & Health" },
+      { "index": 2, "num": "3", "title": "Early Modern London & Plague (1500–1665)" },
+      { "index": 3, "num": "4", "title": "Slums, Cholera & The Great Stink (1800–65)" },
+      { "index": 4, "num": "5", "title": "John Snow, Germ Theory & 1875 Act" },
+      { "index": 5, "num": "6", "title": "Masterclass: Rapid Progress (1800–1900)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Roman Bath, AD 70",
+      "eraBadge": "ROMAN BRITAIN • AD 70",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 48,
+      "originY": 62,
+      "text": "Roman Bath, seventy AD. Long before modern plumbing, Roman engineers piped hot spring water through lead channels, heated baths, and flushed stone latrines."
+    },
+    {
+      "id": "b2",
+      "label": "2. Towns & Plague",
+      "eraBadge": "MEDIEVAL TO STUART",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l3_banner_hollar_london_1647.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 46,
+      "originY": 48,
+      "text": "Then Rome collapsed—and for over a thousand years, Britain’s growing towns fought losing battles against overflowing cesspits, filthy gutters, and repeated waves of plague."
+    },
+    {
+      "id": "b3",
+      "label": "3. Monster Soup, 1828",
+      "eraBadge": "MONSTER SOUP • 1828",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 60,
+      "originY": 48,
+      "text": "By 1828, industrial cities boomed, and Londoners drank straight from a sewage-choked Thames. Yet doctors still blamed miasma—poisonous bad air—for killing thousands."
+    },
+    {
+      "id": "b4",
+      "label": "4. Soho, 1854",
+      "eraBadge": "SOHO • 1854",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.28,
+      "originX": 54,
+      "originY": 48,
+      "text": "Cholera changed everything. In 1854, Doctor John Snow mapped black death-bars across Soho—tracing a deadly outbreak straight to one contaminated Broad Street water pump."
+    },
+    {
+      "id": "b5",
+      "label": "5. The Great Stink",
+      "eraBadge": "GREAT STINK • 1858",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
+      "objectPosition": "50% 50%",
+      "startScale": 1.03,
+      "scale": 1.24,
+      "originX": 62,
+      "originY": 62,
+      "text": "Still Parliament stalled—until the unbearable Great Stink of 1858 drove MPs from the chamber, forcing London to fund Joseph Bazalgette’s vast sewer network."
+    },
+    {
+      "id": "b6",
+      "label": "6. Germs & The 1875 Act",
+      "eraBadge": "GERM THEORY & 1875 ACT",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
+      "objectPosition": "50% 50%",
+      "scale": 1.24,
+      "originX": 28,
+      "originY": 58,
+      "text": "Over three hundred million bricks carried filth safely downstream, while Pasteur proved germs caused disease and the 1875 Act made clean towns the law."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "TWO MILLENNIA",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+      "objectPosition": "50% 52%",
+      "startScale": 1.16,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true,
+      "text": "Two millennia from Roman pipes to modern public health. Why did it take so long to clean up Britain—and what finally broke the deadlock?"
+    }
+  ]
+}

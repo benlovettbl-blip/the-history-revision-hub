@@ -2,6 +2,192 @@
   "unitId": "medieval_england",
   "version": 1,
   "tours": {
+    "med_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:30)",
+      "matchSourceIds": [
+        "medieval_england_unit_cover"
+      ],
+      "title": "Medieval England — The Big Story (1066–1485)",
+      "eyebrow": "UNIT OVERTURE • 1066–1485",
+      "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+      "audio": "/audio/source_tours/med_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/med_unit_cover_score.mp3",
+      "credit": "Archival plates: Bayeux Tapestry Scene 52 (c. 1070s), White Tower (CC BY-SA), The Becket Leaves (c. 1220–40), British Library Cotton MS Augustus II.106 (1215), Froissart’s Chroniques (Royal MS 18 E I) • Public Domain / CC BY-SA",
+      "durationSec": 90.3,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1066–1485",
+        "title": "Medieval England",
+        "subtitle": "How was power won, maintained, and contested in Medieval England?"
+      },
+      "closingTitle": {
+        "eyebrow": "MEDIEVAL ENGLAND • 1066–1485",
+        "title": "How was power won, maintained, and contested in Medieval England?",
+        "tagline": "Five Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Who truly held the whip hand in Medieval England—the armoured king on the throne, or the Church, barons, and ordinary people below?",
+        "tip": "Partner A argues for royal supremacy using Hastings, castles, and Domesday; Partner B challenges with Becket, Magna Carta, and the 1381 revolt. Hold your verdict across all five enquiries.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "1066 & The Battle of Hastings"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Castles, Terror & Domesday (1066–86)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Crown vs Church: Henry II & Becket"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "King John & Magna Carta (1199–1225)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Black Death & Peasants’ Revolt (1348–81)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Shield Wall",
+          "eraBadge": "HASTINGS • 1066",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 13.55,
+          "durSec": 13.55,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 18,
+          "originY": 54,
+          "subtitle": "Sussex, October 1066. For eight brutal hours, Anglo-Saxon warriors locked their heavy shields into an unbroken wall along the ridge."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Conquest",
+          "eraBadge": "THE CONQUEST",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+          "objectPosition": "50% 50%",
+          "startSec": 13.9,
+          "speechStartSec": 13.9,
+          "speechEndSec": 23.28,
+          "durSec": 9.38,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 64,
+          "originY": 48,
+          "subtitle": "Then Duke William’s cavalry shattered the line. Within twenty years, fewer than ten thousand Normans controlled two million English people."
+        },
+        {
+          "id": "b3",
+          "label": "3. Castles & Domesday",
+          "eraBadge": "CASTLES & DOMESDAY",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-early/med_l2_banner_white_tower_thames.jpg",
+          "objectPosition": "50% 44%",
+          "startScale": 1.03,
+          "startSec": 23.83,
+          "speechStartSec": 24.38,
+          "speechEndSec": 34.84,
+          "durSec": 11.01,
+          "isPullBack": false,
+          "scale": 1.18,
+          "originX": 52,
+          "originY": 42,
+          "subtitle": "Look past the fairytale battlements. Castles like the White Tower rose through forced labour—backing up the ruthless Domesday Book tax survey."
+        },
+        {
+          "id": "b4",
+          "label": "4. Crown vs Church",
+          "eraBadge": "CROWN VS CHURCH",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 35.39,
+          "speechStartSec": 35.94,
+          "speechEndSec": 47.27,
+          "durSec": 11.88,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 62,
+          "originY": 46,
+          "subtitle": "Yet even crowned kings hit fierce limits. When Henry the Second clashed with Archbishop Thomas Becket over Church courts, four knights murdered Becket inside Canterbury Cathedral."
+        },
+        {
+          "id": "b5",
+          "label": "5. Magna Carta",
+          "eraBadge": "MAGNA CARTA • 1215",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 47.82,
+          "speechStartSec": 48.37,
+          "speechEndSec": 59.68,
+          "durSec": 11.86,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "History books often picture King John signing Magna Carta for everyone’s freedom. Yet this 1215 sheepskin carries zero signatures—it was a truce with rebel barons."
+        },
+        {
+          "id": "b6",
+          "label": "6. Plague & Revolt",
+          "eraBadge": "PLAGUE & REVOLT • 1348–81",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.03,
+          "startSec": 60.23,
+          "speechStartSec": 60.78,
+          "speechEndSec": 72.76,
+          "durSec": 12.53,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 52,
+          "subtitle": "Then in 1348 the Black Death wiped out over a third of England. Surviving peasants demanded higher pay—and marched armed into London in 1381."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1066–1485",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_med7/med7_l1_b3_bayeux_norman_cavalry_shield_wall.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.16,
+          "startSec": 73.31,
+          "speechStartSec": 73.86,
+          "speechEndSec": 86.67,
+          "durSec": 13.36,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From Norman steel to rebel pitchforks, medieval kings never ruled without bitter opposition. Across five enquiries, test every famous myth against the surviving evidence."
+        }
+      ]
+    },
     "bayeux_scene50_intro": {
       "mode": "banner_intro",
       "ctaLabel": "Enter the Scene (0:40)",

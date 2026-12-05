@@ -2,6 +2,197 @@
   "unitId": "water_and_sanitation",
   "version": 1,
   "tours": {
+    "was_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
+      "matchSourceIds": [
+        "water_and_sanitation_unit_cover"
+      ],
+      "title": "Water and Sanitation Through Time — The Big Story",
+      "eyebrow": "UNIT OVERTURE • c. AD 43–PRESENT",
+      "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+      "audio": "/audio/source_tours/was_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/was_unit_cover_score.mp3",
+      "credit": "Archival plates: Great Roman Bath at Aquae Sulis (CC BY-SA), Wenceslaus Hollar (1647), William Heath (1828), Dr John Snow (1854), Illustrated London News (1867) • Public Domain / CC BY-SA",
+      "durationSec": 95,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • c. AD 43–PRESENT",
+        "title": "Water & Sanitation Through Time",
+        "subtitle": "Why did it take so long to clean up Britain?"
+      },
+      "closingTitle": {
+        "eyebrow": "WATER & SANITATION • TWO MILLENNIA",
+        "title": "Why did it take so long to clean up Britain?",
+        "tagline": "Six Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Why did Britain take nearly two thousand years after Rome to build clean cities—ignorance of germs, cost, or fear of government interference?",
+        "tip": "Partner A argues people simply lacked germ theory until Snow and Pasteur; Partner B argues towns and MPs refused to pay until cholera and the Great Stink hit home. Hold your verdict across all six enquiries.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Roman Aqueducts, Baths & Sewers"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Medieval Towns, Monasteries & Health"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Early Modern London & Plague (1500–1665)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Slums, Cholera & The Great Stink (1800–65)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "John Snow, Germ Theory & 1875 Act"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Masterclass: Rapid Progress (1800–1900)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roman Bath, AD 70",
+          "eraBadge": "ROMAN BRITAIN • AD 70",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 14.56,
+          "durSec": 14.56,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Roman Bath, seventy AD. Long before modern plumbing, Roman engineers piped hot spring water through lead channels, heated baths, and flushed stone latrines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towns & Plague",
+          "eraBadge": "MEDIEVAL TO STUART",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-early/was_l3_banner_hollar_london_1647.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 15.11,
+          "speechStartSec": 15.66,
+          "speechEndSec": 27.72,
+          "durSec": 12.61,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Then Rome collapsed—and for over a thousand years, Britain’s growing towns fought losing battles against overflowing cesspits, filthy gutters, and repeated waves of plague."
+        },
+        {
+          "id": "b3",
+          "label": "3. Monster Soup, 1828",
+          "eraBadge": "MONSTER SOUP • 1828",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 28.27,
+          "speechStartSec": 28.82,
+          "speechEndSec": 40.92,
+          "durSec": 12.65,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 60,
+          "originY": 48,
+          "subtitle": "By 1828, industrial cities boomed, and Londoners drank straight from a sewage-choked Thames. Yet doctors still blamed miasma—poisonous bad air—for killing thousands."
+        },
+        {
+          "id": "b4",
+          "label": "4. Soho, 1854",
+          "eraBadge": "SOHO • 1854",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 41.47,
+          "speechStartSec": 42.02,
+          "speechEndSec": 55.66,
+          "durSec": 14.19,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Cholera changed everything. In 1854, Doctor John Snow mapped black death-bars across Soho—tracing a deadly outbreak straight to one contaminated Broad Street water pump."
+        },
+        {
+          "id": "b5",
+          "label": "5. The Great Stink",
+          "eraBadge": "GREAT STINK • 1858",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 56.21,
+          "speechStartSec": 56.76,
+          "speechEndSec": 68.36,
+          "durSec": 12.15,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Still Parliament stalled—until the unbearable Great Stink of 1858 drove MPs from the chamber, forcing London to fund Joseph Bazalgette’s vast sewer network."
+        },
+        {
+          "id": "b6",
+          "label": "6. Germs & The 1875 Act",
+          "eraBadge": "GERM THEORY & 1875 ACT",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
+          "objectPosition": "50% 50%",
+          "startSec": 68.71,
+          "speechStartSec": 68.71,
+          "speechEndSec": 80.68,
+          "durSec": 11.97,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 28,
+          "originY": 58,
+          "subtitle": "Over three hundred million bricks carried filth safely downstream, while Pasteur proved germs caused disease and the 1875 Act made clean towns the law."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "TWO MILLENNIA",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.16,
+          "startSec": 81.23,
+          "speechStartSec": 81.78,
+          "speechEndSec": 91.42,
+          "durSec": 10.19,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Two millennia from Roman pipes to modern public health. Why did it take so long to clean up Britain—and what finally broke the deadlock?"
+        }
+      ]
+    },
     "was_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

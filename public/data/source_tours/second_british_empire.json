@@ -2,6 +2,192 @@
   "unitId": "second_british_empire",
   "version": 1,
   "tours": {
+    "sbe_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
+      "matchSourceIds": [
+        "second_british_empire_unit_cover"
+      ],
+      "title": "The Second British Empire — The Big Story (1783–1914)",
+      "eyebrow": "UNIT OVERTURE • 1783–1914",
+      "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+      "audio": "/audio/source_tours/sbe_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/sbe_unit_cover_score.mp3",
+      "credit": "Archival plates: Royal Collection Trust (Portsmouth Fleet), Read & Co. (Crystal Palace, 1851), Indian Gouache of Rani Lakshmibai (c. 1860), Illustrated London News (Bellary Famine, 1877), Adalbert von Rößler (Berlin Conference, 1884) • Public Domain",
+      "durationSec": 94.9,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1783–1914",
+        "title": "The Second British Empire",
+        "subtitle": "Workshop of the World, or Age of Extraction?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE SECOND BRITISH EMPIRE • 1783–1914",
+        "title": "Workshop of the World, or Age of Extraction?",
+        "tagline": "Five Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Was the Second British Empire an engine of modern global trade—or a system built on conquest, guns, and unequal wealth?",
+        "tip": "Partner A examines Royal Navy sea lanes, railways, and the 1851 Exhibition; Partner B weighs Bengal’s ruined weavers, 1857, famine, and the Berlin Conference. Hold your verdict across all five enquiries.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Naval Supremacy & Portsmouth Dockyard"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "De-industrialisation of India & Handlooms"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "The 1857 Indian Rebellion & The Raj"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Scramble for Africa & Maxim Guns"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Workshop of the World or Age of Extraction?"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Portsmouth, c. 1800",
+          "eraBadge": "PORTSMOUTH • c. 1800",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "objectPosition": "50% 62%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 17.1,
+          "durSec": 17.1,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Portsmouth Harbour, around 1800. Having lost thirteen American colonies, Britain turned eastward—guarding global sea lanes with wooden warships, dockyards, and later steel ironclads."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crystal Palace, 1851",
+          "eraBadge": "CRYSTAL PALACE • 1851",
+          "voiceKey": "female_historian",
+          "image": "/images/great_exhibition_1851.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 17.65,
+          "speechStartSec": 18.2,
+          "speechEndSec": 32.15,
+          "durSec": 14.5,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "By 1851, London celebrated itself inside the glass Crystal Palace as the Workshop of the World. Yet Lancashire’s booming cotton mills ruined India’s skilled handloom weavers."
+        },
+        {
+          "id": "b3",
+          "label": "3. The 1857 Rebellion",
+          "eraBadge": "THE 1857 REBELLION",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 32.7,
+          "speechStartSec": 33.25,
+          "speechEndSec": 45.87,
+          "durSec": 13.17,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 62,
+          "originY": 36,
+          "subtitle": "In 1857, Indian soldiers and rulers rose up. This contemporary Indian painting shows Rani Lakshmibai charging British cavalry—forcing the Crown to replace Company rule."
+        },
+        {
+          "id": "b4",
+          "label": "4. Bellary Famine, 1877",
+          "eraBadge": "BELLARY FAMINE • 1877",
+          "voiceKey": "female_historian",
+          "image": "/images/madras_famine_1877.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 46.42,
+          "speechStartSec": 46.97,
+          "speechEndSec": 57.99,
+          "durSec": 11.57,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 42,
+          "originY": 56,
+          "subtitle": "Supporters praised imperial railways and canals. Yet look at Bellary in 1877, where millions starved as colonial grain ships still sailed for Britain."
+        },
+        {
+          "id": "b5",
+          "label": "5. Berlin, 1884",
+          "eraBadge": "BERLIN • 1884",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.03,
+          "startSec": 58.54,
+          "speechStartSec": 59.09,
+          "speechEndSec": 68.28,
+          "durSec": 9.74,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 34,
+          "originY": 28,
+          "subtitle": "In 1884, European statesmen gathered in Berlin around a giant wall map of Africa. Not a single African leader sat at that table."
+        },
+        {
+          "id": "b6",
+          "label": "6. Scramble for Africa",
+          "eraBadge": "SCRAMBLE FOR AFRICA",
+          "voiceKey": "female_historian",
+          "image": "/images/ks3_sbe/sbe_l4_s0_berlin_conference_roessler_1884.jpg",
+          "objectPosition": "50% 52%",
+          "startSec": 68.63,
+          "speechStartSec": 68.63,
+          "speechEndSec": 80.85,
+          "durSec": 12.22,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 64,
+          "originY": 60,
+          "subtitle": "Armed with Maxim machine guns and quinine, European empires carved up an entire continent in twenty years—claiming a civilising mission while extracting vast wealth."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1783–1914",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/sbe_l1_banner_british_fleet_portsmouth.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.16,
+          "startSec": 81.4,
+          "speechStartSec": 81.95,
+          "speechEndSec": 91.33,
+          "durSec": 9.93,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Workshop of the world, or age of extraction? Across five enquiries, compare the promises of empire with the lived realities across every continent."
+        }
+      ]
+    },
     "sbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",

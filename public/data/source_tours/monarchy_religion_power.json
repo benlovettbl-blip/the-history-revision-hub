@@ -2,6 +2,192 @@
   "unitId": "monarchy_religion_power",
   "version": 1,
   "tours": {
+    "mrp_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:34)",
+      "matchSourceIds": [
+        "monarchy_religion_power_unit_cover"
+      ],
+      "title": "Crown, Church, or Parliament — The Big Story (1517–1689)",
+      "eyebrow": "UNIT OVERTURE • 1517–1689",
+      "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
+      "audio": "/audio/source_tours/mrp_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/mrp_unit_cover_score.mp3",
+      "credit": "Archival plates: Royal Collection (Embarkation at Dover), Robert Peake (c. 1601), Cornelis van Wieringen (c. 1620–25), Parliamentary Archives (1649 Death Warrant), Miller after Turner (1688) • Public Domain",
+      "durationSec": 93.8,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1517–1689",
+        "title": "Crown, Church, or Parliament",
+        "subtitle": "Who had the right to rule Britain: King, Church, or Parliament?"
+      },
+      "closingTitle": {
+        "eyebrow": "CROWN, CHURCH, OR PARLIAMENT • 1517–1689",
+        "title": "Who had the right to rule Britain: King, Church, or Parliament?",
+        "tagline": "Five Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: What really broke absolute monarchy in England—religious conflict, royal blunders, or Parliament seizing the purse and the sword?",
+        "tip": "Partner A argues religion drove every crisis from Henry VIII to James II; Partner B argues money, war, and Parliament broke royal rule. Hold your verdict across all five enquiries.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "The Reformation & Break with Rome (1517–47)"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Elizabeth I & The Middle Way (1558–88)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "The Spanish Armada & Naval War (1588)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Civil War, Regicide & Bill of Rights (1642–89)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Shifting Power: Crown, Church & Parliament"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. England, 1517",
+          "eraBadge": "ENGLAND • 1517",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 12.95,
+          "durSec": 12.95,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 30,
+          "originY": 46,
+          "subtitle": "England, 1517. Every crown, church, and parliament obeyed one unbroken Catholic authority stretching all the way to Rome."
+        },
+        {
+          "id": "b2",
+          "label": "2. Break with Rome",
+          "eraBadge": "BREAK WITH ROME",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
+          "objectPosition": "50% 50%",
+          "startSec": 13.3,
+          "speechStartSec": 13.3,
+          "speechEndSec": 23.13,
+          "durSec": 9.83,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "Then Henry the Eighth wanted a divorce—and broke with the Pope forever. Monasteries crumbled into ruins to pay for Tudor warships like these."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Middle Way",
+          "eraBadge": "THE MIDDLE WAY",
+          "voiceKey": "female_historian",
+          "image": "/images/elizabeth_procession_1601.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.03,
+          "startSec": 23.68,
+          "speechStartSec": 24.23,
+          "speechEndSec": 35.5,
+          "durSec": 11.82,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 58,
+          "originY": 38,
+          "subtitle": "Queen Elizabeth promised a calm religious Middle Way. Yet beneath the pearls and silk canopies, Catholic plots and Mary, Queen of Scots, shadowed her throne."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Armada",
+          "eraBadge": "THE ARMADA • 1588",
+          "voiceKey": "male_historian",
+          "image": "/images/eee/kt2/wieringen_spanish_armada_banner.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 36.05,
+          "speechStartSec": 36.6,
+          "speechEndSec": 49.3,
+          "durSec": 13.25,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 56,
+          "originY": 56,
+          "subtitle": "In 1588, Philip of Spain sent his great Armada. Not sheer luck alone, but midnight fireships, fierce English guns, and North Sea gales broke it."
+        },
+        {
+          "id": "b5",
+          "label": "5. Regicide, 1649",
+          "eraBadge": "REGICIDE • 1649",
+          "voiceKey": "female_historian",
+          "image": "/images/monarchy_religion_power/death_warrant_charles_i_1649.jpg",
+          "objectPosition": "50% 55%",
+          "startScale": 1.03,
+          "startSec": 49.85,
+          "speechStartSec": 50.4,
+          "speechEndSec": 63.36,
+          "durSec": 13.51,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 46,
+          "originY": 66,
+          "subtitle": "Fifty years later, Parliament went further than any Tudor dreamed. After bloody civil war, fifty-nine judges pressed red wax onto King Charles the First’s death warrant."
+        },
+        {
+          "id": "b6",
+          "label": "6. Torbay, 1688",
+          "eraBadge": "GLORIOUS REVOLUTION • 1688",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-early/mrp_l4_banner_william_landing_torbay_1688.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 63.91,
+          "speechStartSec": 64.46,
+          "speechEndSec": 75.75,
+          "durSec": 11.84,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Even after kings returned, the old rule was dead. When James the Second defied Parliament, Protestant leaders invited William of Orange ashore in 1688."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1517–1689",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-early/mrp_l1_banner_henry_viii_dover.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.16,
+          "startSec": 76.3,
+          "speechStartSec": 76.85,
+          "speechEndSec": 90.16,
+          "durSec": 13.86,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Did monarchs lose power through religious faith, military blunder, or parliamentary courage? Across five enquiries, follow the evidence from Henry’s break to the 1689 Bill of Rights."
+        }
+      ]
+    },
     "mrp_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
