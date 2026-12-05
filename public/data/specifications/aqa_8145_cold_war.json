@@ -1,0 +1,143 @@
+{
+  "id": "aqa_8145_cold_war",
+  "code": "8145/1B/C",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section B (Wider World Depth Study)",
+  "paperType": "AQA Wider World Depth Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1B/C: Conflict and tension between East and West, 1945–1972",
+  "shortTitle": "East & West Cold War, 1945–72 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1B/C",
+    "paper_name": "Paper 1 Section B: Wider World Depth Study (1945–1972)",
+    "total_marks": 44,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (40m + 4 SPaG)",
+    "overview": "Q1 Source A supports/opposes statement — how do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X led to international crisis (8m), Q4 Statement evaluation essay (16m + 4 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 31
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: The origins of the Cold War, 1945–1949",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The end of the Second World War, Yalta, Potsdam and the atom bomb",
+          "points": [
+            "Ideological differences between capitalism and communism and the end of the Grand Alliance",
+            "The Yalta Conference (February 1945) and Potsdam Conference (July 1945): occupation zones in Germany and Poland",
+            "Impact of the atomic bombs on Hiroshima and Nagasaki (August 1945) on superpower trust"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Iron Curtain, Soviet expansion and Yugoslavia",
+          "points": [
+            "Churchill’s Iron Curtain speech (March 1946) and Soviet expansion in Eastern Europe",
+            "Tito’s Yugoslavia (1948): independent communism and split with Stalin"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. US containment and Soviet retaliation, 1947–1949",
+          "points": [
+            "The Truman Doctrine (1947) and US containment of communism",
+            "The Marshall Plan (1947) and Soviet retaliation through Cominform (1947) and Comecon (1949)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The Berlin Blockade and Airlift, 1948–1949",
+          "points": [
+            "Stalin’s Berlin Blockade (June 1948) and the Allied Berlin Airlift (1948–1949)",
+            "Division of Germany into East and West (FRG and GDR) and formation of NATO (April 1949)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: The development of the Cold War, 1949–1960",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The significance of events in Asia: China and the Korean War",
+          "points": [
+            "Mao Zedong’s 1949 Communist Revolution in China and the Sino-Soviet Treaty (1950)",
+            "The Korean War (1950–1953): North Korean invasion, UN intervention, Chinese entry, and armistice"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Cold War in Asia: French Indochina and early Vietnam",
+          "points": [
+            "French defeat at Dien Bien Phu (1954) and the Geneva Accords dividing Vietnam",
+            "Rise of the Vietcong and growing US involvement in Vietnam under Eisenhower and Kennedy"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Military rivalries: the Arms Race, Warsaw Pact and Space Race",
+          "points": [
+            "Formation of the Warsaw Pact (1955) and escalation of the nuclear Arms Race (ICBMs and Polaris)",
+            "The Space Race: Sputnik (1957), Yuri Gagarin (1961), and the Apollo programme"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. The ‘Thaw’, Hungary (1956) and the U-2 Crisis (1960)",
+          "points": [
+            "Khrushchev’s ‘Thaw’ and peaceful coexistence, tested by the Hungarian Uprising (1956)",
+            "The U-2 Crisis (May 1960), Gary Powers, and collapse of the Paris Peace Summit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Transformation of the Cold War, 1961–1972",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Berlin Wall (1961)",
+          "points": [
+            "Refugee crisis, Khrushchev’s ultimatum, and construction of the Berlin Wall (August 1961)",
+            "Kennedy’s response and the impact of the Berlin Wall on East-West relations"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Tensions over Cuba and the Cuban Missile Crisis (1962)",
+          "points": [
+            "Fidel Castro’s 1959 Cuban Revolution and the failed Bay of Pigs invasion (1961)",
+            "The Cuban Missile Crisis (October 1962): thirteen days, naval blockade, and consequences including the Hotline and Test Ban Treaty"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Czechoslovakia and the Prague Spring (1968)",
+          "points": [
+            "Alexander Dubček’s Prague Spring reforms (‘socialism with a human face’)",
+            "The Warsaw Pact invasion (August 1968) and the Brezhnev Doctrine"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Sources of tension, Soviet human rights and Détente (1968–1972)",
+          "points": [
+            "Continuing sources of Cold War tension, Soviet human rights abuses, and dissidents",
+            "Reasons for Détente and the Strategic Arms Limitation Talks (SALT I, May 1972) under Nixon and Brezhnev"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "unit_id": "aqa_cold_war",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 1 Section B Option BC: Conflict and Tension between East and West, 1945–1972 (8145/1B/C).",
+    "disciplinary_threads": "Strict AQA Paper 1B Tariffs (40 marks + 4 SPaG = 44 marks, 60 mins): Q1 Source A supports/opposes — How do you know? (4m), Q2 How useful are Sources B and C? (12m), Q3 Write an account of how X became an international crisis (8m), Q4 Statement evaluation essay (16m + 4 SPaG).",
+    "non_specialist_summary": "AQA Option 1B/C traces East–West conflict from 1945 to May 1972: Part 1 Origins (Yalta, Potsdam, Atom Bomb, Iron Curtain & Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift & NATO), Part 2 Development (China 1949, Korea, French Indochina & Vietnam, Arms & Space Race, Hungary 1956, U-2 Crisis 1960), and Part 3 Transformation (Berlin Wall 1961, Cuba 1962, Prague Spring 1968 & Brezhnev Doctrine, Soviet human rights dissidents & SALT I Détente 1972)."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 The end of the Second World War, Yalta, Potsdam and the atom bomb: Ideological differences between capitalism and communism and the end of the Grand Alliance; The Yalta Conference (February 1945) and Potsdam Conference (July 1945): occupation zones in Germany and Poland; Impact of the atomic bombs on Hiroshima and Nagasaki (August 1945) on superpower trust. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the wartime Grand Alliance crack apart between February and August 1945?",
+      "discussion_guidance": "Dropping atomic bombs on Hiroshima and Nagasaki in August 1945 proved America possessed terrifying nuclear supremacy, shattering superpower trust and convincing Stalin he must race to build a Soviet bomb.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did the wartime Grand Alliance crack apart between February and August 1945?",
+      "safeguarding_impartiality": "Present Hiroshima and Nagasaki atomic devastation with solemn dignity, weighing military arguments alongside profound civilian human suffering.",
+      "source_context": {
+        "Source A": "At Yalta, Roosevelt prioritised bringing the Red Army into the Pacific War to save American lives, leading him to tolerate vague language over Eastern Europe. Class Discussion: Why did urgent wartime survival force Roosevelt and Churchill to accept promises from Stalin they could not easily enforce?",
+        "Source B": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly. Class Discussion: How does Source B challenge the view that Cold War suspicion began only after Hiroshima?",
+        "Source C": "Truman later wrote in his diary that dealing with Stalin was like bargaining with a tough machine politician who respected only strength. Class Discussion: What can an official conference photograph reveal—and what must a historian check in diaries to uncover?",
+        "Source D": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive. Class Discussion: Why did placing a four-power capital deep inside the Soviet zone create a built-in crisis point?",
+        "Source E": "Soviet marshals immediately accelerated espionage and uranium mining so the USSR would not remain vulnerable to US nuclear intimidation. Class Discussion: Did Hiroshima and Nagasaki make peace safer in 1945, or did they guarantee a nuclear arms race?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 The Iron Curtain, Soviet expansion and Yugoslavia: Churchill’s Iron Curtain speech (March 1946) and Soviet expansion in Eastern Europe; Tito’s Yugoslavia (1948): independent communism and split with Stalin. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Stalin seal Eastern Europe behind an Iron Curtain—and why did Tito break free?",
+      "discussion_guidance": "Because Marshal Josip Broz Tito’s partisan army had freed Yugoslavia without Red Army help, Tito refused Soviet economic exploitation and espionage, causing his split with Stalin in June 1948 as an example of independent communism.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did Stalin seal Eastern Europe behind an Iron Curtain—and why did Tito break free?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Published in Britain’s bestselling Daily Mail the morning after Fulton, the cartoon helped turn Churchill’s phrase \"Iron Curtain\" into everyday Cold War language. Class Discussion: Why did Illingworth draw tiny armed sentries along the top of the wall and a puzzled European figure with binoculars on the left?",
+        "Source B": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe. Class Discussion: Why is Source B useful for understanding Soviet motives even though it ignores the rigged elections and arrests taking place in Poland and Romania?",
+        "Source C": "Moscow applied this exact \"single-list\" model across Eastern Europe between 1946 and 1948, confusing Western statesmen who had expected multi-party Yalta elections. Class Discussion: Why did \"free elections\" mean completely opposite things to Truman in Washington and Stalin in Moscow?",
+        "Source D": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later. Class Discussion: Why might a confidential US embassy telegram be especially reliable on the mechanics of the Prague takeover?",
+        "Source E": "Tito’s defiance proved that not all communist states were Soviet puppets, encouraging the USA to quietly send economic aid to Yugoslavia after 1948. Class Discussion: Why was Tito able to defy Stalin in 1948 when Czechoslovakia’s democrats could not?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 US containment and Soviet retaliation, 1947–1949: The Truman Doctrine (1947) and US containment of communism; The Marshall Plan (1947) and Soviet retaliation through Cominform (1947) and Comecon (1949). (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did American dollars and Soviet counter-blocs lock Europe into two rival camps?",
+      "discussion_guidance": "By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet austerity—pushing Stalin toward the June 1948 Berlin Blockade.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did American dollars and Soviet counter-blocs lock Europe into two rival camps?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Former Vice-President Henry Wallace campaigned against the Truman Doctrine as overly aggressive, yet Congress backed containment overwhelmingly. Class Discussion: Why did Berryman draw Republican Senator Vandenberg standing side-by-side with Democratic President Truman?",
+        "Source B": "Truman’s advisors told him to \"scare the hell out of the country\" so tax-cutting lawmakers would approve foreign aid. Class Discussion: Why did Truman avoid naming Stalin directly in Source B while still pointing clearly at the USSR?",
+        "Source C": "Notice how Marshall’s speech was pitched carefully to sound open to all European nations—including the USSR—even though Washington expected Stalin to refuse American oversight. Class Discussion: Did George Marshall truly want the Soviet Union to join the Marshall Plan in June 1947?",
+        "Source D": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947. Class Discussion: Why did Zhdanov call US Marshall Aid \"economic enslavement\" while banning Eastern satellites from touching it?",
+        "Source E": "In practice, Comecon forced Eastern European states to buy Soviet machinery and sell coal, grain, and uranium to Moscow at fixed prices. Class Discussion: How did Comecon turn Eastern Europe’s political division into a long-term economic wall?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 The Berlin Blockade and Airlift, 1948–1949: Stalin’s Berlin Blockade (June 1948) and the Allied Berlin Airlift (1948–1949); Division of Germany into East and West (FRG and GDR) and formation of NATO (April 1949). (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did the Berlin Airlift defeat Stalin’s blockade—and turn Cold War tension into permanent division?",
+      "discussion_guidance": "Shocked by the Berlin Blockade and 1948 Prague coup, twelve Western states signed the North Atlantic Treaty in April 1949, creating NATO’s peacetime military alliance pledging that an attack on one member meant an attack on all.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did the Berlin Airlift defeat Stalin’s blockade—and turn Cold War tension into permanent division?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Because rail tracks and bridges were suddenly closed on the exact night West Berlin received new currency, nobody in Washington or London believed the repair story. Class Discussion: How did Stalin’s cautious excuse in Source A betray his fear of triggering open war with the USA?",
+        "Source B": "West Berlin children nicknamed Halvorsen \"Uncle Wiggly Wings\" because he rocked his plane’s wings before dropping chocolate. Class Discussion: Why did winning German hearts and minds matter just as much to Truman as delivering coal?",
+        "Source C": "Only around two per cent of West Berliners crossed over to take Soviet food supplies during the entire eleven-month siege. Class Discussion: Could the Allied Berlin Airlift have succeeded if West Berliners themselves had lost heart?",
+        "Source D": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign. Class Discussion: Why did Stalin later claim NATO proved the West—not the USSR—was preparing aggressive war?",
+        "Source E": "When West Germany later joined NATO in May 1955, Moscow answered immediately by founding the rival Warsaw Pact. Class Discussion: How did NATO change the Cold War from an economic contest into a permanent military standoff?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 The significance of events in Asia: China and the Korean War: Mao Zedong’s 1949 Communist Revolution in China and the Sino-Soviet Treaty (1950); The Korean War (1950–1953): North Korean invasion, UN intervention, Chinese entry, and armistice. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot Cold War battlefield?",
+      "discussion_guidance": "Signed at Panmunjom in July 1953 after Stalin’s death and Eisenhower’s presidency, the armistice left Korea divided near the 38th Parallel after over three million deaths—proving UN containment worked, yet tripling US defence spending.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot Cold War battlefield?",
+      "safeguarding_impartiality": "Present civilian devastation in Korea and Vietnam alongside anti-colonial Vietnamese and Asian perspectives without dehumanising any population.",
+      "source_context": {
+        "Source A": "Many American politicians fiercely attacked Truman for \"losing China\", creating intense pressure on Washington not to lose South Korea eight months later. Class Discussion: Why did Mao frame China’s revolution as throwing off foreign \"insult\" just as much as winning a class war?",
+        "Source B": "In reality, Stalin negotiated coldly with Mao in Moscow, keeping Soviet interests firmly ahead of Chinese pride—planting seeds of future Sino-Soviet rivalry. Class Discussion: Why was \"any state allied with Japan\" a clear diplomatic reference to the United States in 1950?",
+        "Source C": "MacArthur’s gamble at Inchon succeeded brilliantly, yet his overconfidence marching toward China’s border triggered disastrous winter defeat. Class Discussion: Why did Truman sack MacArthur in April 1951 despite his fame as the hero of Inchon?",
+        "Source D": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year. Class Discussion: Would US containment have become heavily militarised worldwide without the Korean War?",
+        "Source E": "Roughly two million Korean civilians died or were wounded between 1950 and 1953, with Seoul changing hands four times in twelve months. Class Discussion: Why is it vital for historians studying Cold War \"containment\" in Asia to read ordinary civilian testimonies alongside diplomat treaties?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 The Cold War in Asia: French Indochina and early Vietnam: French defeat at Dien Bien Phu (1954) and the Geneva Accords dividing Vietnam; Rise of the Vietcong and growing US involvement in Vietnam under Eisenhower and Kennedy. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did France’s 1954 defeat at Dien Bien Phu draw the United States deeper into Vietnam?",
+      "discussion_guidance": "Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did France’s 1954 defeat at Dien Bien Phu draw the United States deeper into Vietnam?",
+      "safeguarding_impartiality": "Present civilian devastation in Korea and Vietnam alongside anti-colonial Vietnamese and Asian perspectives without dehumanising any population.",
+      "source_context": {
+        "Source A": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead. Class Discussion: How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?",
+        "Source B": "Eisenhower refused direct US airstrikes to save Dien Bien Phu without British support, yet his Domino Theory locked America into defending South Vietnam afterwards. Class Discussion: Why did the Domino Theory persuade Americans after 1949 China and 1950 Korea even though Vietnam had little strategic industry?",
+        "Source C": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. Class Discussion: Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
+        "Source D": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. Class Discussion: Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source D?",
+        "Source E": "Escalating American casualties and television coverage later eroded support inside the United States, encouraging President Nixon to seek détente. Class Discussion: How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Military rivalries: the Arms Race, Warsaw Pact and Space Race: Formation of the Warsaw Pact (1955) and escalation of the nuclear Arms Race (ICBMs and Polaris); The Space Race: Sputnik (1957), Yuri Gagarin (1961), and the Apollo programme. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How did rival military alliances, ICBMs, and the Space Race transform Cold War fear between 1949 and 1969?",
+      "discussion_guidance": "Stung by Gagarin, Kennedy committed NASA’s Apollo programme to landing Americans on the Moon before 1970; aided by mathematicians like Katherine Johnson, Apollo 11 landed Neil Armstrong and Buzz Aldrin in July 1969.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How did rival military alliances, ICBMs, and the Space Race transform Cold War fear between 1949 and 1969?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Reproduced inside a 1951 US State Department booklet during the Korean War and early nuclear race, both superpowers fought fierce propaganda battles to win international opinion. Class Discussion: Why does knowing Source A was republished by the US State Department in 1951 sharpen our view of its purpose?",
+        "Source B": "While West Germany’s entry into NATO alarmed Moscow genuinely, the Warsaw Pact also gave Soviet generals permanent legal cover to keep Red Army troops inside Hungary and Czechoslovakia. Class Discussion: Was the 1955 Warsaw Pact mainly about defending against West Germany or policing Eastern Europe?",
+        "Source C": "Hardened Titan and Minuteman silos—paired with submerged Polaris submarines—made Mutually Assured Destruction inescapable by the mid-1960s. Class Discussion: Why did burying missiles in concrete silos make nuclear deterrence feel both safer and more terrifying?",
+        "Source D": "Gagarin’s 108-minute orbit sparked immediate alarm in Washington, directly prompting Kennedy’s Apollo Moon pledge the very next month. Class Discussion: Why did putting a smiling human in orbit win bigger headlines than simply testing military ICBMs?",
+        "Source E": "From \"Duck and Cover\" school drills in America to underground observer bunkers in Britain, nuclear anxiety shaped daily life throughout the 1950s and 1960s. Class Discussion: How did civil defence bunkers and fallout drills shape ordinary teenagers’ view of the Cold War?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 The ‘Thaw’, Hungary (1956) and the U-2 Crisis (1960): Khrushchev’s ‘Thaw’ and peaceful coexistence, tested by the Hungarian Uprising (1956); The U-2 Crisis (May 1960), Gary Powers, and collapse of the Paris Peace Summit. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Khrushchev’s ‘Thaw’ end in Budapest bloodshed in 1956 and wreckage in Moscow in 1960?",
+      "discussion_guidance": "Enraged by Eisenhower’s refusal to apologise for the U-2 spy flight—and facing Chinese and Kremlin hardliners—Khrushchev walked out of the Paris Peace Summit in May 1960, killing détente hopes until after the 1962 Cuba crisis.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did Khrushchev’s ‘Thaw’ end in Budapest bloodshed in 1956 and wreckage in Moscow in 1960?",
+      "safeguarding_impartiality": "Teach Hungarian (1956) and Czechoslovak (1968) crackdowns plus Soviet dissidents’ persecution with solemn respect for human dignity and freedom of conscience.",
+      "source_context": {
+        "Source A": "Although delivered behind closed doors, copies leaked rapidly to Western newspapers and Eastern European capitals within weeks. Class Discussion: Did Khrushchev intend for Eastern Europeans to rise up when he attacked Stalin in February 1956?",
+        "Source B": "The \"flag with a hole\" became the iconic badge of the 1956 revolution across Budapest streets and barricades. Class Discussion: Why did cutting out the emblem rather than burning the Hungarian flag send such a clear nationalist message?",
+        "Source C": "Hours later Nagy fled to the Yugoslav embassy; promised safe passage by János Kádár, he was seized, secretly tried, and executed in 1958. Class Discussion: Why did the USA and United Nations do nothing to answer Imre Nagy’s broadcast in Source C?",
+        "Source D": "Notice the exact AQA date rule: Source D reveals late-1959 optimism truthfully rather than \"hiding\" 1960 events that had not happened yet. Class Discussion: Why did Khrushchev’s friendly smile in September 1959 turn into fury in Paris eight months later?",
+        "Source E": "Soviet exhibitions displayed every piece of Powers’ kit—from silent pistols to foreign gold coins—to prove Washington had sent deliberate spies during peace talks. Class Discussion: Why was physical evidence like Source E far more damaging to Eisenhower’s credibility than angry Soviet speeches alone?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 The Berlin Wall (1961): Refugee crisis, Khrushchev’s ultimatum, and construction of the Berlin Wall (August 1961); Kennedy’s response and the impact of the Berlin Wall on East-West relations. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did the Berlin Wall go up in August 1961, and how did it transform East–West relations?",
+      "discussion_guidance": "The Wall ended East Germany’s refugee crisis and stabilised Europe’s border, removing Khrushchev’s immediate excuse to threaten West Berlin, yet it blackened Soviet prestige globally—prompting Kennedy’s iconic 1963 \"Ich bin ein Berliner\" speech.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did the Berlin Wall go up in August 1961, and how did it transform East–West relations?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Communist media labelled the Wall an \"Anti-Fascist Protective Rampart\", though virtually all lethal force pointed inward against escaping East Germans. Class Discussion: Why did East German authorities line factory workers in uniform across the Brandenburg Gate instead of calling it a prison wall?",
+        "Source B": "Instead of backing down, Kennedy increased the US defence budget by $3.2 billion and prepared reserves for a Berlin crisis. Class Discussion: Did Khrushchev’s hard ultimatum in June 1961 succeed or backfire by forcing even more East Germans to flee immediately?",
+        "Source C": "Notice how Kennedy spoke three weeks before the Wall went up, carefully drawing America’s red line around West Berlin only. Class Discussion: Why did drawing a strict boundary around West Berlin in July 1961 signal to Khrushchev that closing East Berlin would not spark war?",
+        "Source D": "Over 130 East Germans were later shot dead attempting to cross the Berlin Wall, including eighteen-year-old Peter Fechter in August 1962. Class Discussion: How can an exaggerated propaganda decree like Source D still be valuable evidence for a historian?",
+        "Source E": "Notice Kennedy’s speech came eight months after the Cuban Missile Crisis had pushed both superpowers toward calmer nuclear talks. Class Discussion: Who gained more overall from the Berlin Wall between 1961 and 1963: Khrushchev’s East Germany or Kennedy’s Western alliance?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 Tensions over Cuba and the Cuban Missile Crisis (1962): Fidel Castro’s 1959 Cuban Revolution and the failed Bay of Pigs invasion (1961); The Cuban Missile Crisis (October 1962): thirteen days, naval blockade, and consequences including the Hotline and Test Ban Treaty. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why did peace prevail?",
+      "discussion_guidance": "Khrushchev removed Soviet missiles after Kennedy pledged not to invade Cuba and secretly agreed to withdraw US missiles from Turkey; shaken by near-annihilation, both powers created the Moscow–Washington Hotline (1963) and signed the Limited Test Ban Treaty (August 1963).",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why did peace prevail?",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "British newspapers feared NATO airbases in Britain would be immediate targets if the October 1962 blockade erupted into war. Class Discussion: Why is Illingworth’s detail of both men sweating with fingers poised—rather than smiling or pressing—such sharp historical evidence?",
+        "Source B": "Wait until 22 October allowed ExComm six days of secret planning before alerting Soviet ships or panicking civilians. Class Discussion: Why did Kennedy call his navy’s ring of warships a \"quarantine\" instead of an act-of-war \"blockade\"?",
+        "Source C": "Earlier at the UN, Soviet envoy Valerian Zorin had flatly denied any offensive missiles existed in Cuba—making Stevenson’s photo boards devastating. Class Discussion: Compare Adlai Stevenson’s UN display in 1962 with Khrushchev displaying Gary Powers in 1960: why were spy photographs such powerful diplomatic weapons?",
+        "Source D": "Without a direct phone link yet, coded telegrams and letters between Moscow and Washington took up to twelve hours to translate and arrive. Class Discussion: How do the crossed-out words in Source D prove why slow telegrams convinced both leaders to build the 1963 Hotline?",
+        "Source E": "Even though a tougher second Moscow cable arrived next morning demanding Turkey missiles too, Kennedy cleverly answered this 26 October letter publicly while conceding Turkey privately. Class Discussion: Did Kennedy or Khrushchev emerge stronger from the settlement hinted at in Source E?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Czechoslovakia and the Prague Spring (1968): Alexander Dubček’s Prague Spring reforms (‘socialism with a human face’); The Warsaw Pact invasion (August 1968) and the Brezhnev Doctrine. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Leonid Brezhnev crush Czechoslovakia’s Prague Spring in August 1968, and what was the Brezhnev Doctrine?",
+      "discussion_guidance": "Although President Johnson cancelled summit talks briefly, America accepted Moscow’s European sphere because of Vietnam and MAD; meanwhile Romania, Yugoslavia, China, and Western European communist parties fiercely condemned Brezhnev, shattering communist unity.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did Leonid Brezhnev crush Czechoslovakia’s Prague Spring in August 1968, and what was the Brezhnev Doctrine?",
+      "safeguarding_impartiality": "Teach Hungarian (1956) and Czechoslovak (1968) crackdowns plus Soviet dissidents’ persecution with solemn respect for human dignity and freedom of conscience.",
+      "source_context": {
+        "Source A": "Notice that unlike Hungary in 1956, Dubček never questioned Warsaw Pact membership, proving Moscow invaded over political reform itself. Class Discussion: Why did Dubček’s pledge of Warsaw Pact loyalty in Source A still fail to stop Soviet tanks?",
+        "Source B": "Soviet hardliners used the Two Thousand Words manifesto as proof of \"counter-revolution\" during summer negotiations with Dubček. Class Discussion: Did bold manifestos like Source B protect the Prague Spring or hand Kremlin generals their excuse to invade?",
+        "Source C": "Over 100 Czechoslovaks were killed during August 1968 protests before Gustáv Husák’s regime imposed strict \"normalisation\". Class Discussion: Why did non-violent resistance and moral courage in images like Source C embarrass Moscow worldwide even though Soviet tanks won militarily?",
+        "Source D": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow. Class Discussion: Why might it surprise students to see a communist dictator in Source D denouncing Soviet tanks?",
+        "Source E": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades. Class Discussion: How did the Brezhnev Doctrine in Source E differ from Yugoslavia’s independent path under Tito since 1948?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 Sources of tension, Soviet human rights and Détente (1968–1972): Continuing sources of Cold War tension, Soviet human rights abuses, and dissidents; Reasons for Détente and the Strategic Arms Limitation Talks (SALT I, May 1972) under Nixon and Brezhnev. (AQA Paper 1 Sec B 8145/1B/C: Q1 Source Inference 4m, Q2 Utility of Sources B & C 12m, Q3 Write an Account 8m, Q4 Statement Essay 16m + 4 SPaG).",
+      "discussion_question": "Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I by May 1972?",
+      "discussion_guidance": "Signed by Nixon and Brezhnev in Moscow in May 1972, SALT I froze land-based ICBMs for five years, restricted submarine launchers, and signed the ABM Treaty limiting defensive shields—improving trust while leaving multi-warhead MIRVs and bombers uncapped.",
+      "misconceptions": [
+        {
+          "misconception": "Criticising a contemporary 1945–1972 source on AQA Q2 (12m) for omitting events that happened *after* its publication date, or dismissing cartoons as \"just biased\".",
+          "correction": "Remind pupils to judge every source strictly at its exact date and recognise Cold War newspaper cartoons as sharp contemporary evidence."
+        },
+        {
+          "misconception": "Bringing post-1972 events (1979 Afghanistan, Reagan, Gorbachev, or 1989–91) into AQA 8145/1B/C essays.",
+          "correction": "Anchor every essay strictly inside 1945–1972, closing with SALT I and Détente in May 1972."
+        }
+      ],
+      "send_adaptation": "Project the 6-card Quick Story Sheet (Caviglioli SVGs + zero-crop photos) alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
+      "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I by May 1972?",
+      "safeguarding_impartiality": "Teach Hungarian (1956) and Czechoslovak (1968) crackdowns plus Soviet dissidents’ persecution with solemn respect for human dignity and freedom of conscience.",
+      "source_context": {
+        "Source A": "Fearing arrest if he flew to Stockholm to collect his 1970 Nobel Prize, Solzhenitsyn stayed inside the USSR where KGB surveillance dogged every step. Class Discussion: Why could Western statesmen like Nixon pursue Détente with Brezhnev in 1972 even while dissidents like Solzhenitsyn and Sakharov remained silenced inside Russia?",
+        "Source B": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses. Class Discussion: Why did Brezhnev’s regime lock sane critics like Gorbanevskaya into psychiatric hospitals instead of holding public trials?",
+        "Source C": "Four years after Apollo 8, Nixon and Brezhnev’s 1972 Moscow Summit included plans for joint US–Soviet Apollo–Soyuz cooperation in space. Class Discussion: How did space exploration shift from pure missile fear under Sputnik (1957) toward a symbol of shared survival by 1968–72?",
+        "Source D": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks. Class Discussion: What were the strengths and moral compromises of Nixon and Kissinger’s \"realist\" approach to Cold War diplomacy?",
+        "Source E": "Notice how America’s first serving president in Moscow now endorsed the exact phrase \"peaceful coexistence\" Khrushchev had used in 1956. Class Discussion: Did Source E truly end East–West ideological rivalry in 1972, or merely set safer rules around it?"
+      }
+    }
+  }
+}

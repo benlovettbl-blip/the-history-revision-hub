@@ -15,8 +15,8 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **6 / 43 units** (**102 / 417 lessons**)
-- **Queued (Parked Chats Ready):** **3 units** (**36 lessons** — `eee`, `american_west`, `henry_viii_ministers`)
+- **Completed (v2):** **7 / 43 units** (**114 / 417 lessons**)
+- **Queued (Parked Chats Ready):** **2 units** (**24 lessons** — `american_west`, `henry_viii_ministers`)
 - **Pending:** **34 units** (**279 lessons**)
 
 ---
@@ -27,7 +27,7 @@
 - [x] `usa` — The USA, 1954–75: Conflict at Home and Abroad (16 lessons) — **✅ DONE**
 - [x] `weimar_nazi_germany` — Weimar and Nazi Germany, 1918–39 (16 lessons) — **✅ DONE**
 - [x] `gcse_cold_war` — Superpower Relations and the Cold War, 1941–91 (12 lessons) — **✅ DONE** (`d97816ded`)
-- [ ] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **🟡 QUEUED** ([Open Chat](conversation://cf0ac8ef-069c-47d5-9fa0-7c0c2aeb045b))
+- [x] `eee` — Early Elizabethan England, 1558–88 (12 lessons, `1HI0/B4`) — **✅ DONE** (`6ea19accf`, 2026-12-05)
 - [x] `anglo_saxon_norman` — Anglo-Saxon and Norman England, c.1060–88 (12 lessons, `1HI0/B1`, v1 → v2) — **✅ DONE** (`53401d8f2`, 2026-12-05)
 - [ ] `american_west` — The American West, c.1835–c.1895 (12 lessons, `1HI0/P3`) — **🟡 QUEUED** ([Open Chat](conversation://70fee709-e657-476f-b448-8eb9e5f50aea))
 - [ ] `henry_viii_ministers` — Henry VIII and his Ministers, 1509–40 (12 lessons, `1HI0/B3`) — **🟡 QUEUED** ([Open Chat](conversation://80cf766d-28b7-46e8-9222-90c7d3411054))

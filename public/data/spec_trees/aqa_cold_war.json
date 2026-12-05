@@ -1,0 +1,954 @@
+{
+  "unitId": "aqa_cold_war",
+  "optionCode": "8145/1B/C",
+  "paperLabel": "AQA Paper 1 · Section B (Wider World Depth Study)",
+  "courseTitle": "Conflict and Tension between East and West, 1945–1972",
+  "examDateBoundary": "1945–1972",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1B/C). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "Post-1972 Cold War events (Helsinki 1975, Afghanistan 1979, Reagan, Gorbachev, and 1989–91) sit strictly outside AQA Option 8145/1B/C.",
+  "rescueTop10": [
+    {
+      "year": "Feb–Aug 1945",
+      "event": "Yalta, Potsdam & the Hiroshima/Nagasaki Atomic Bombs",
+      "significance": "Roosevelt, Churchill, and Stalin compromised on German zones and Poland at Yalta; Truman’s Potsdam firmness and atomic bombs ended wartime trust."
+    },
+    {
+      "year": "1945–1948",
+      "event": "Iron Curtain, Satellite Takeover & Tito’s Split in Yugoslavia",
+      "significance": "Stalin enforced loyal Eastern bloc satellites via salami tactics culminating in Prague 1948, yet self-liberated Yugoslavia under Tito defied Moscow."
+    },
+    {
+      "year": "1947–1949",
+      "event": "Truman Doctrine, Marshall Plan, Cominform & Comecon",
+      "significance": "US containment poured $400m military aid and $13bn economic aid into Europe; Stalin banned satellites and formed Cominform (1947) and Comecon (1949)."
+    },
+    {
+      "year": "Jun 1948–May 1949",
+      "event": "Berlin Blockade, Airlift, Two Germanies & NATO",
+      "significance": "Western airlifts flew 2.3m tons to defeat Stalin’s blockade without war, cementing NATO (April 1949), West Germany (FRG), and East Germany (GDR)."
+    },
+    {
+      "year": "1949–1953",
+      "event": "Mao’s 1949 China Revolution, Sino-Soviet Pact & Korean War",
+      "significance": "Mao’s victory and February 1950 Soviet treaty alarmed Washington before North Korea invaded South Korea, drawing UN/Inchon forces, China, and a 1953 armistice."
+    },
+    {
+      "year": "1954–1963",
+      "event": "Dien Bien Phu (1954), Geneva Accords, Vietcong & US Involvement",
+      "significance": "France’s defeat split Vietnam at the 17th Parallel; Diem cancelling 1956 polls triggered Vietcong guerrilla war and US advisers rising from 900 to 16,300."
+    },
+    {
+      "year": "1955–1969",
+      "event": "Warsaw Pact (1955), ICBMs, Polaris & Space Race (Sputnik to Apollo)",
+      "significance": "West Germany in NATO triggered the Warsaw Pact; ICBMs and Polaris built MAD terror while Sputnik (1957) and Yuri Gagarin (1961) pushed Apollo to the Moon (1969)."
+    },
+    {
+      "year": "1956–1960",
+      "event": "Khrushchev’s ‘Thaw’, Hungary (1956) & the U-2 Crisis (1960)",
+      "significance": "Khrushchev crushed Imre Nagy’s Hungary with 4,000 tanks when it left the Warsaw Pact, and walked out of Paris in 1960 over Gary Powers’ CIA U-2 spy plane."
+    },
+    {
+      "year": "1961–1963",
+      "event": "Berlin Wall (Aug 1961) & Cuban Missile Crisis (Oct 1962)",
+      "significance": "Berlin’s 2.7m refugee bleed closed behind concrete; Cuba’s thirteen days nearly sparked nuclear war until a blockade, secret Turkey swap, Hotline, and Test Ban followed."
+    },
+    {
+      "year": "1968–May 1972",
+      "event": "Prague Spring, Brezhnev Doctrine, Human Rights & SALT I Détente",
+      "significance": "500,000 Warsaw Pact troops crushed Dubček’s reforms under the Brezhnev Doctrine; despite Sakharov/dissident abuses, China, Vietnam, and parity led to May 1972 SALT I."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: The origins of the Cold War, 1945–1949",
+      "dateFence": "1945–1949",
+      "outsideFenceWarning": "Part 1 covers 1945–49 strictly: Yalta, Potsdam, atom bombs, Iron Curtain, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift, and NATO.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The end of the Second World War, Yalta, Potsdam and the atom bomb",
+          "dateFence": "Feb–Aug 1945",
+          "outsideFenceTrap": "Part 1 covers 1945–49 strictly: Yalta, Potsdam, atom bombs, Iron Curtain, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift, and NATO.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Ideological Differences & the Grand Alliance & The Yalta Conference & Allied Agreements",
+              "dateTag": "1941–1945",
+              "lessonIndex": 0,
+              "recallPrompt": "Why was the wartime Grand Alliance built on fragile foundations?",
+              "facts": [
+                "Deep ideological differences separated capitalist, democratic America and Britain from Stalin’s one-party communist dictatorship, so once Nazi Germany collapsed in May 1945, the Grand Alliance quickly dissolved.",
+                "At the February 1945 Yalta Conference, Roosevelt, Churchill, and Stalin agreed to split Germany into four occupation zones, launch the United Nations, and hold free elections in Eastern Europe, though Poland’s borders sparked friction.",
+                "Specification focus: Ideological differences between capitalism and communism and the end of the Grand Alliance; The Yalta Conference February 1945 and Potsdam Conference July 1945: occupation zones in Germany and Poland."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on ideological differences & the grand alliance."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "capitalism"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "From Yalta to Potsdam: Changing Faces, Potsdam Disputes Over Germany & Poland & Hiroshima, Nagasaki & Atomic Mistrust",
+              "dateTag": "Jul 1945",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Germany and Poland cause fierce arguments at Potsdam?",
+              "facts": [
+                "Between February and July 1945, Germany surrendered, Roosevelt died and was replaced by tough anti-communist President Harry Truman, while Stalin broke his Yalta promise by imposing a communist government on Poland.",
+                "At the July 1945 Potsdam Conference, Stalin demanded crippling German reparations and expanded Poland’s border, whereas Truman refused to wreck Germany’s economy or accept rigged communist rule in Warsaw.",
+                "Dropping atomic bombs on Hiroshima and Nagasaki in August 1945 proved America possessed terrifying nuclear supremacy, shattering superpower trust and convincing Stalin he must race to build a Soviet bomb. (Impact of the atomic bombs on Hiroshima and Nagasaki August 1945 on superpower trust)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across Feb–Aug 1945 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "grand alliance"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "The Iron Curtain, Soviet expansion and Yugoslavia",
+          "dateFence": "1945–1948",
+          "outsideFenceTrap": "Part 1 covers 1945–49 strictly: Yalta, Potsdam, atom bombs, Iron Curtain, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift, and NATO.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Churchill’s Iron Curtain Speech & Soviet Expansion in Eastern Europe",
+              "dateTag": "5 Mar 1946",
+              "lessonIndex": 1,
+              "recallPrompt": "Why did Churchill’s March 1946 Iron Curtain speech mark a turning point?",
+              "facts": [
+                "Delivered with Truman seated beside him in Fulton in March 1946, Churchill’s Iron Curtain speech warned Americans that Soviet tyranny had split Europe from Stettin to Trieste, prompting Stalin to brand Churchill a warmonger.",
+                "Backed by Red Army garrisons, Stalin achieved Soviet expansion in Eastern Europe through \"salami tactics\"—using coalition governments, secret police arrests, censorship, and rigged elections to crush rivals in Poland, Romania, Bulgaria, and Hungary.",
+                "Specification focus: Churchill’s Iron Curtain speech March 1946 and Soviet expansion in Eastern Europe."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on churchill’s iron curtain speech."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "iron curtain"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "The Czechoslovak Coup Completes the Bloc, Mapping Europe’s Divided Spheres & Tito’s Yugoslavia: Split With Stalin",
+              "dateTag": "1945–1948",
+              "lessonIndex": 1,
+              "recallPrompt": "How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?",
+              "facts": [
+                "Czechoslovakia had been Eastern Europe’s sole surviving democracy, so when Klement Gottwald’s armed militias seized Prague in February 1948 and Foreign Minister Jan Masaryk died mysteriously, Western leaders rushed to build military alliances.",
+                "By 1948, Moscow dominated a continuous eastern satellite bloc from Poland to Bulgaria, yet Yugoslavia stood out in yellow as a defiant communist state outside Stalin’s control.",
+                "Because Marshal Josip Broz Tito’s partisan army had freed Yugoslavia without Red Army help, Tito refused Soviet economic exploitation and espionage, causing his split with Stalin in June 1948 as an example of independent communism. (Tito’s Yugoslavia 1948: independent communism and split with Stalin)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1945–1948 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "salami tactics"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "US containment and Soviet retaliation, 1947–1949",
+          "dateFence": "1947–1949",
+          "outsideFenceTrap": "Part 1 covers 1945–49 strictly: Yalta, Potsdam, atom bombs, Iron Curtain, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift, and NATO.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "Kennan’s Long Telegram & Britain’s Crisis & The Truman Doctrine & Global Containment",
+              "dateTag": "Feb 1946–Feb 1947",
+              "lessonIndex": 2,
+              "recallPrompt": "What triggered America’s dramatic shift toward US containment in early 1947?",
+              "facts": [
+                "Prepared by diplomat George Kennan’s 1946 Long Telegram warning that the USSR respected only strength, Washington adopted US containment when bankrupt Britain warned in February 1947 it could no longer defend Greece and Turkey.",
+                "In the March 1947 Truman Doctrine, President Truman won $400 million for Greece and Turkey while declaring that America would support free peoples anywhere resisting armed minorities or outside communist pressure.",
+                "Specification focus: The Truman Doctrine 1947 and US containment of communism."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on kennan’s long telegram & britain’s crisis."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "containment"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "The Marshall Plan Rebuilds Western Europe, Soviet Retaliation: Cominform & Comecon & Impact on Berlin & Divided Europe",
+              "dateTag": "1947–1949",
+              "lessonIndex": 2,
+              "recallPrompt": "How did Stalin retaliate against the Truman Doctrine and Marshall Plan?",
+              "facts": [
+                "Launched in June 1947 by Secretary of State George Marshall, the Marshall Plan invested over $13 billion in Western European food, machinery, and fuel to end post-war poverty—which Truman saw as communism’s main breeding ground—and secure US trading partners.",
+                "Denouncing the Marshall Plan as \"dollar imperialism\", Stalin forbade Eastern European states from accepting US dollars and launched Cominform (1947) to police communist loyalty plus Comecon (1949) to bind Eastern economies to Moscow.",
+                "By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet austerity—pushing Stalin toward the June 1948 Berlin Blockade. (The Marshall Plan 1947 and Soviet retaliation through Cominform 1947 and Comecon 1949)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1947–1949 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "marshall plan"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "The Berlin Blockade and Airlift, 1948–1949",
+          "dateFence": "1948–1949",
+          "outsideFenceTrap": "Part 1 covers 1945–49 strictly: Yalta, Potsdam, atom bombs, Iron Curtain, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Cominform/Comecon, Berlin Airlift, and NATO.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "Bizonia, the Deutschmark & Stalin’s Blockade & The Allied Berlin Airlift Defies the Siege",
+              "dateTag": "Jan–Jun 1948",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did Stalin launch the Berlin Blockade in June 1948?",
+              "facts": [
+                "When Britain, France, and the USA merged their German zones and launched the new Deutschmark in June 1948, Stalin feared a strong capitalist Germany and launched Stalin’s Berlin Blockade on 24 June 1948 to force Western troops out.",
+                "Instead of sending armed convoys that might trigger war, the Allied Berlin Airlift (1948–1949) flew over 277,000 sorties delivering 2.3 million tons of food and coal, daring Stalin to shoot down unarmed supply planes.",
+                "Specification focus: Stalin’s Berlin Blockade June 1948 and the Allied Berlin Airlift 1948–1949."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on bizonia, the deutschmark & stalin’s blockade."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "deutschmark"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "Why Stalin Could Not Break the Airlift, Division of Germany Into East & West & Formation of NATO & Armed Containment",
+              "dateTag": "May–Oct 1949",
+              "lessonIndex": 3,
+              "recallPrompt": "How did the Berlin crisis cement the division of Germany in 1949?",
+              "facts": [
+                "Because legal air corridors protected Allied flights and Truman stationed nuclear-capable B-29 bombers in Britain, Stalin dared not shoot planes down—leaving the world cheering Allied pilots rescuing West Berliners.",
+                "Weeks after the blockade failed, the Western allies approved the democratic Federal Republic of Germany (FRG, West Germany) in May 1949, and Stalin replied in October 1949 by creating the communist German Democratic Republic (GDR, East Germany).",
+                "Shocked by the Berlin Blockade and 1948 Prague coup, twelve Western states signed the North Atlantic Treaty in April 1949, creating NATO’s peacetime military alliance pledging that an attack on one member meant an attack on all. (Division of Germany into East and West FRG and GDR and formation of NATO April 1949)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1948–1949 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "berlin airlift"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: The development of the Cold War, 1949–1960",
+      "dateFence": "1949–1960",
+      "outsideFenceWarning": "Part 2 tracks 1949–60 Cold War globalisation: China 1949, Korea (1950–53), Dien Bien Phu & early Vietnam, Warsaw Pact, Arms/Space Race, Hungary (1956), and U-2/Paris (1960).",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The significance of events in Asia: China and the Korean War",
+          "dateFence": "1949–1953",
+          "outsideFenceTrap": "Part 2 tracks 1949–60 Cold War globalisation: China 1949, Korea (1950–53), Dien Bien Phu & early Vietnam, Warsaw Pact, Arms/Space Race, Hungary (1956), and U-2/Paris (1960).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Mao’s 1949 Revolution & Sino-Soviet Treaty & Divided Korea & the 38th Parallel Flashpoint",
+              "dateTag": "1949–Feb 1950",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did Mao’s 1949 revolution and the 1950 Sino-Soviet Treaty alarm the West?",
+              "facts": [
+                "Mao Zedong’s October 1949 Communist Revolution brought 500 million Chinese people under communist rule, and when Mao and Stalin signed the February 1950 Sino-Soviet Treaty of alliance, Washington feared a unified communist takeover of Asia.",
+                "Temporary 1945 occupation lines left Kim Il-sung’s Soviet-backed communist North facing Syngman Rhee’s US-backed South across the 38th Parallel; when US Secretary Acheson omitted Korea from America’s defensive perimeter, Kim persuaded Stalin to back invasion.",
+                "Specification focus: Mao Zedong’s 1949 Communist Revolution in China and the Sino-Soviet Treaty 1950."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on mao’s 1949 revolution & sino-soviet treaty."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "people’s republic of china"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "North Korean Invasion & UN Intervention, Chinese Entry & War of Attrition & The 1953 Armistice & Global Impact",
+              "dateTag": "Oct 1950–1951",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did China enter the Korean War in October 1950—and with what impact?",
+              "facts": [
+                "When the June 1950 North Korean invasion nearly overran South Korea, the USSR was boycotting the UN Security Council over China’s seat—allowing Truman to win UN intervention and launch General MacArthur’s daring Inchon landings.",
+                "When UN forces crossed the 38th Parallel toward China’s Yalu River border, Mao feared an American invasion and ordered massive Chinese entry in October 1950, driving UN forces south and turning the conflict into a bloody stalemate.",
+                "Signed at Panmunjom in July 1953 after Stalin’s death and Eisenhower’s presidency, the armistice left Korea divided near the 38th Parallel after over three million deaths—proving UN containment worked, yet tripling US defence spending. (The Korean War 1950–1953: North Korean invasion, UN intervention, Chinese entry, and armistice)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1949–1953 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "38th parallel"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The Cold War in Asia: French Indochina and early Vietnam",
+          "dateFence": "1945–1963",
+          "outsideFenceTrap": "Part 2 tracks 1949–60 Cold War globalisation: China 1949, Korea (1950–53), Dien Bien Phu & early Vietnam, Warsaw Pact, Arms/Space Race, Hungary (1956), and U-2/Paris (1960).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "French Indochina & Domino Theory & Dien Bien Phu & the 1954 Geneva Accords",
+              "dateTag": "1945–1954",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did the United States fund France’s war in Indochina by 1954?",
+              "facts": [
+                "Although Ho Chi Minh’s Viet Minh fought French colonial rule for Vietnamese independence, Mao’s 1949 victory and the Korean War convinced Washington of the Domino Theory—leading Eisenhower to pay nearly 80 per cent of France’s war costs by 1954.",
+                "After Viet Minh General Võ Nguyên Giáp hauled heavy artillery onto jungle ridges to crush France at Dien Bien Phu in May 1954, the July 1954 Geneva Accords ended French Indochina by temporarily dividing Vietnam at the 17th Parallel.",
+                "Specification focus: French defeat at Dien Bien Phu 1954 and the Geneva Accords dividing Vietnam."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on french indochina & domino theory."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "french indochina"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Diem’s Dictatorship & Rise of the Vietcong, Growing US Involvement Under Eisenhower & Kennedy & Why Guerrilla War Trapped US Power",
+              "dateTag": "1955–1963",
+              "lessonIndex": 5,
+              "recallPrompt": "How did US involvement in Vietnam grow under Eisenhower and Kennedy?",
+              "facts": [
+                "Backed by Eisenhower, South Vietnam’s corrupt Catholic ruler Ngo Dinh Diem cancelled the 1956 reunification elections and persecuted Buddhist peasants—driving southern opponents and northern fighters to form the Vietcong guerrilla army.",
+                "Growing US involvement in Vietnam rose from Eisenhower sending billions in aid and ~900 military advisers to Kennedy expanding Green Berets, helicopters, and 16,300 advisers by 1963 before backing Diem’s overthrow.",
+                "Fighting a guerrilla war from underground tunnels and blending into villages, the Vietcong treated US troops like France’s earlier colonial occupiers, trapping subsequent presidents in escalating war by 1965–68. (Rise of the Vietcong and growing US involvement in Vietnam under Eisenhower and Kennedy)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1945–1963 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "domino theory"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Military rivalries: the Arms Race, Warsaw Pact and Space Race",
+          "dateFence": "1949–1969",
+          "outsideFenceTrap": "Part 2 tracks 1949–60 Cold War globalisation: China 1949, Korea (1950–53), Dien Bien Phu & early Vietnam, Warsaw Pact, Arms/Space Race, Hungary (1956), and U-2/Paris (1960).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Escalation of the Nuclear Arms Race & Formation of the Warsaw Pact (1955)",
+              "dateTag": "1949–1954",
+              "lessonIndex": 6,
+              "recallPrompt": "How did the nuclear Arms Race escalate dramatically between 1949 and 1954?",
+              "facts": [
+                "After the USSR broke America’s monopoly with an atomic bomb in August 1949, both superpowers raced to build thermonuclear hydrogen bombs—America testing one in 1952 and the USSR following in 1953, culminating in 1954’s 15-megaton Castle Bravo blast.",
+                "Just nine days after West Germany (FRG) was admitted to NATO and allowed to rearm in May 1955, Moscow announced the formation of the Warsaw Pact—binding eight communist states under Soviet military command.",
+                "Specification focus: Formation of the Warsaw Pact 1955 and escalation of the nuclear Arms Race ICBMs and Polaris."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on escalation of the nuclear arms race."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "arms race"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "ICBMs, Polaris & Mutually Assured Destruction, The Space Race: Sputnik & Yuri Gagarin & Kennedy’s Challenge & the Apollo Programme",
+              "dateTag": "1957–1963",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+              "facts": [
+                "Intercontinental ballistic missiles (ICBMs) could strike across continents in thirty minutes, while US Polaris submarines hid nuclear missiles under Arctic ice—creating Mutually Assured Destruction (MAD), where neither side could survive launching first.",
+                "Launching Sputnik (1957) atop an ICBM rocket proved the USSR could reach American skies, while Yuri Gagarin (1961)—followed by Valentina Tereshkova in 1963—celebrated communist science worldwide and humiliated Washington.",
+                "Stung by Gagarin, Kennedy committed NASA’s Apollo programme to landing Americans on the Moon before 1970; aided by mathematicians like Katherine Johnson, Apollo 11 landed Neil Armstrong and Buzz Aldrin in July 1969. (The Space Race: Sputnik 1957, Yuri Gagarin 1961, and the Apollo programme)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1949–1969 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "warsaw pact"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "The ‘Thaw’, Hungary (1956) and the U-2 Crisis (1960)",
+          "dateFence": "1953–1960",
+          "outsideFenceTrap": "Part 2 tracks 1949–60 Cold War globalisation: China 1949, Korea (1950–53), Dien Bien Phu & early Vietnam, Warsaw Pact, Arms/Space Race, Hungary (1956), and U-2/Paris (1960).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "Khrushchev’s ‘Thaw’ & Peaceful Coexistence & The Hungarian Uprising Breaks Out",
+              "dateTag": "1953–Feb 1956",
+              "lessonIndex": 7,
+              "recallPrompt": "What did Khrushchev mean by his ‘Thaw’ and peaceful coexistence in 1956?",
+              "facts": [
+                "After Stalin died in 1953, Nikita Khrushchev attacked Stalin’s terror in his February 1956 Secret Speech, eased censorship in Khrushchev’s ‘Thaw’, signed the 1955 Austrian State Treaty, and preached \"peaceful coexistence\" with the West to avoid nuclear war.",
+                "Encouraged by Khrushchev’s Secret Speech and Polish protests, Hungarian students and workers rose up in October 1956 against hated secret police (AVH), low wages, and Soviet domination—toppling Stalin’s bronze statue and restoring reformist Imre Nagy.",
+                "Specification focus: Khrushchev’s ‘Thaw’ and peaceful coexistence, tested by the Hungarian Uprising 1956."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on khrushchev’s ‘thaw’ & peaceful coexistence."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "khrushchev’s ‘thaw’"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Soviet Tanks Crush Hungary & Western Silence, The U-2 Crisis & Capture of Gary Powers & Collapse of the Paris Peace Summit",
+              "dateTag": "1 May 1960",
+              "lessonIndex": 7,
+              "recallPrompt": "How did the shooting down of Gary Powers’ U-2 spy plane humiliate President Eisenhower?",
+              "facts": [
+                "Refusing to let Hungary quit the Warsaw Pact, Khrushchev sent 200,000 troops and 4,000 tanks into Budapest on 4 November 1956, killing thousands and executing Nagy, while Britain and France were distracted by the Suez Crisis and Eisenhower feared nuclear war.",
+                "When a Soviet missile downed CIA pilot Gary Powers’ U-2 spy plane over Sverdlovsk on 1 May 1960, Washington claimed it was a lost weather aircraft—only for Khrushchev to produce captured Powers and intact spy film.",
+                "Enraged by Eisenhower’s refusal to apologise for the U-2 spy flight—and facing Chinese and Kremlin hardliners—Khrushchev walked out of the Paris Peace Summit in May 1960, killing détente hopes until after the 1962 Cuba crisis. (The U-2 Crisis May 1960, Gary Powers, and collapse of the Paris Peace Summit)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1953–1960 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "secret speech"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: Transformation of the Cold War, 1961–1972",
+      "dateFence": "1961–May 1972",
+      "outsideFenceWarning": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "The Berlin Wall (1961)",
+          "dateFence": "1958–1963",
+          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "East Germany’s Refugee Crisis & Brain Drain & Khrushchev’s Ultimatum & the Vienna Summit",
+              "dateTag": "1949–1961",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did East Germany’s refugee crisis become an existential threat to Moscow by 1961?",
+              "facts": [
+                "Between 1949 and 1961, roughly 2.7 million East Germans—mostly young doctors, engineers, and teachers—escaped through West Berlin’s open subway border, creating a catastrophic economic brain drain that humiliated East German leader Walter Ulbricht.",
+                "At the June 1961 Vienna Summit, Khrushchev threatened to sign a separate peace treaty with East Germany unless Western troops left West Berlin within six months; Kennedy refused to retreat, increasing US defence spending instead.",
+                "Specification focus: Refugee crisis, Khrushchev’s ultimatum, and construction of the Berlin Wall August 1961."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on east germany’s refugee crisis & brain drain."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "refugee crisis"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Construction of the Berlin Wall (August 1961), Kennedy’s Response & Checkpoint Charlie Standoff & Impact of the Berlin Wall on East–West Relations",
+              "dateTag": "Aug–Oct 1961",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did President Kennedy accept the Wall while still risking a standoff at Checkpoint Charlie?",
+              "facts": [
+                "Before dawn on 13 August 1961, East German soldiers tore up streets, severed railway lines, and strung barbed wire around West Berlin—soon replacing wire with concrete blocks, floodlights, and armed guards ordered to shoot escapees.",
+                "Privately relieved that \"a wall is a hell of a lot better than a war\", Kennedy refused to tear the barrier down inside East Berlin, yet sent US tanks to Checkpoint Charlie in October 1961 to defend Western officials’ right to enter.",
+                "The Wall ended East Germany’s refugee crisis and stabilised Europe’s border, removing Khrushchev’s immediate excuse to threaten West Berlin, yet it blackened Soviet prestige globally—prompting Kennedy’s iconic 1963 \"Ich bin ein Berliner\" speech. (Kennedy’s response and the impact of the Berlin Wall on East-West relations)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1958–1963 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "vienna summit"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Tensions over Cuba and the Cuban Missile Crisis (1962)",
+          "dateFence": "1959–1963",
+          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Fidel Castro’s 1959 Cuban Revolution & The Failed Bay of Pigs Invasion (1961)",
+              "dateTag": "1959–1960",
+              "lessonIndex": 9,
+              "recallPrompt": "Why did Fidel Castro’s 1959 Cuban Revolution alarm Washington and push Cuba toward Moscow?",
+              "facts": [
+                "When Fidel Castro’s 1959 Cuban Revolution toppled US-backed dictator Batista and nationalised American sugar plantations and oil refineries, Washington cut Cuban sugar imports—pushing Castro to sign massive Soviet oil, trade, and arms deals.",
+                "In April 1961, 1,400 CIA-armed Cuban exiles landed at the Bay of Pigs without US air cover, surrendering within days; the fiasco humiliated Kennedy internationally and drove Castro openly into communism and Soviet nuclear protection.",
+                "Specification focus: Fidel Castro’s 1959 Cuban Revolution and the failed Bay of Pigs invasion 1961."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on fidel castro’s 1959 cuban revolution."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "cuban revolution"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Secret Soviet Missiles Spotted by U-2 Spy Planes, Thirteen Days, the Naval Blockade & the Brink & Consequences: Public Deal, Hotline & Test Ban Treaty",
+              "dateTag": "16–28 Oct 1962",
+              "lessonIndex": 9,
+              "recallPrompt": "How close did the thirteen days and naval blockade bring the superpowers to nuclear war?",
+              "facts": [
+                "Khrushchev shipped medium-range missiles to Cuba to defend Castro, counter US Jupiter missiles in Turkey, and close America’s ICBM lead; spotted by a U-2 on 14 October 1962, they threatened major US cities with almost zero warning.",
+                "Rejecting immediate airstrikes, Kennedy announced a US naval blockade (\"quarantine\") on 22 October while Soviet ships neared Cuba; during those thirteen days, US forces hit DEFCON 2, a U-2 was downed, and officer Vasili Arkhipov vetoed a nuclear torpedo launch.",
+                "Khrushchev removed Soviet missiles after Kennedy pledged not to invade Cuba and secretly agreed to withdraw US missiles from Turkey; shaken by near-annihilation, both powers created the Moscow–Washington Hotline (1963) and signed the Limited Test Ban Treaty (August 1963). (The Cuban Missile Crisis October 1962: thirteen days, naval blockade, and consequences including the Hotline and Test Ban Treaty)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1959–1963 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "excomm"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Czechoslovakia and the Prague Spring (1968)",
+          "dateFence": "1968",
+          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Economic Failure & Rise of Alexander Dubček & ‘Socialism with a Human Face’ & the Prague Spring",
+              "dateTag": "1967–Jan 1968",
+              "lessonIndex": 10,
+              "recallPrompt": "Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?",
+              "facts": [
+                "By 1967 Czechoslovakia’s once-prosperous industrial economy had stalled under Moscow-style state planning and harsh secret-police censorship, prompting reformists to replace Stalinist Antonín Novotný with Slovak leader Alexander Dubček in January 1968.",
+                "In April 1968 Dubček’s Action Programme abolished censorship, curbed secret-police powers, permitted market enterprise and rival political clubs, and allowed foreign travel—promising \"socialism with a human face\" while insisting Czechoslovakia stay in the Warsaw Pact.",
+                "Specification focus: Alexander Dubček’s Prague Spring reforms ‘socialism with a human face’."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on economic failure & rise of alexander dubček."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "alexander dubček"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "The Warsaw Pact Invasion (August 1968), The Brezhnev Doctrine & \"Normalisation\" & Impact of the Invasion on Global Cold War Relations",
+              "dateTag": "Nov 1968–1971",
+              "lessonIndex": 10,
+              "recallPrompt": "What was the Brezhnev Doctrine announced after the 1968 invasion of Czechoslovakia?",
+              "facts": [
+                "Fearing democratic ideas would spread across Eastern Europe and split the Warsaw Pact, Brezhnev ordered 500,000 Soviet, Polish, Hungarian, and Bulgarian troops into Czechoslovakia on 20 August 1968; Dubček ordered citizens not to fight with guns, inspiring fierce peaceful defiance before he was flown to Moscow.",
+                "In November 1968, Brezhnev declared the Brezhnev Doctrine: no satellite state could abandon one-party communism, because threats to socialism in one country endangered every communist state—justifying armed Warsaw Pact intervention and Gustáv Husák’s harsh \"normalisation\" purge.",
+                "Although President Johnson cancelled summit talks briefly, America accepted Moscow’s European sphere because of Vietnam and MAD; meanwhile Romania, Yugoslavia, China, and Western European communist parties fiercely condemned Brezhnev, shattering communist unity. (The Warsaw Pact invasion August 1968 and the Brezhnev Doctrine)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1968 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "socialism with a human face"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "Sources of tension, Soviet human rights and Détente (1968–1972)",
+          "dateFence": "1968–1972",
+          "outsideFenceTrap": "Part 3 ends cleanly with Détente and SALT I in May 1972—NEVER stray into post-1972 events (no 1979 Afghanistan, Reagan, Gorbachev, or 1989–91)!",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "Continuing Sources of Cold War Tension & Soviet Human Rights Abuses & Dissidents",
+              "dateTag": "1968–1971",
+              "lessonIndex": 11,
+              "recallPrompt": "What continuing sources of Cold War tension divided East and West between 1968 and 1972?",
+              "facts": [
+                "Despite hopes for calmer relations after Cuba, intense Cold War friction persisted over US bombing and Soviet weapons in the Vietnam War, rival superpower backing during Arab–Israeli clashes in the Middle East, espionage, and Soviet repression in Eastern Europe.",
+                "Under Brezhnev, the KGB suppressed religious groups, blocked Jewish emigration, and locked critics in psychiatric prisons; brave dissidents like Andrei Sakharov, Aleksandr Solzhenitsyn, and Natalya Gorbanevskaya circulated forbidden samizdat reports exposing Soviet human rights abuses.",
+                "Specification focus: Continuing sources of Cold War tension, Soviet human rights abuses, and dissidents."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q1 Source Inference (4m)",
+                    "text": "Combine 1–2 concrete details from Source A with contextual knowledge on continuing sources of cold war tension."
+                  },
+                  {
+                    "label": "Q2 Utility of Sources B & C (12m)",
+                    "text": "Evaluate content, provenance (at exact date), and own knowledge on BOTH sources plus a verdict."
+                  },
+                  {
+                    "label": "Q3 Write an Account (8m)",
+                    "text": "Trace 2–3 linked causal phases showing how events increased international Cold War tension."
+                  }
+                ]
+              },
+              "questionSearchTerm": "détente"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Reasons for Détente: Economic Strain, Vietnam & China, Ostpolitik & the Logic of Superpower Parity & SALT I & the May 1972 Moscow Summit",
+              "dateTag": "1969–1972",
+              "lessonIndex": 11,
+              "recallPrompt": "How did Willy Brandt’s Ostpolitik and nuclear parity help unlock superpower Détente by 1972?",
+              "facts": [
+                "America sought Détente because Vietnam drained cash, triggered anti-war protests, and threatened US leadership; the USSR needed Western grain, consumer technology, and arms limits to ease economic stagnation—especially after Nixon’s shock February 1972 visit to Mao’s China.",
+                "West German Chancellor Willy Brandt’s Ostpolitik accepted post-war borders with Poland and East Germany—leading to the 1971 Berlin access agreement—while USSR-US nuclear parity convinced both leaders that endless missile spending bought zero extra security.",
+                "Signed by Nixon and Brezhnev in Moscow in May 1972, SALT I froze land-based ICBMs for five years, restricted submarine launchers, and signed the ABM Treaty limiting defensive shields—improving trust while leaving multi-warhead MIRVs and bombers uncapped. (Reasons for Détente and the Strategic Arms Limitation Talks SALT I, May 1972 under Nixon and Brezhnev)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec B (8145/1B/C)",
+                "points": [
+                  {
+                    "label": "Q2 Utility (12m)",
+                    "text": "Never criticise a source anachronistically for events after its date; explain cartoon message seriously."
+                  },
+                  {
+                    "label": "Q3 Account (8m)",
+                    "text": "Connect turning points across 1968–1972 to wider superpower crisis."
+                  },
+                  {
+                    "label": "Q4 Statement Essay (16m + 4 SPaG)",
+                    "text": "Weigh the named factor against 2+ other factors with causal links and a sustained verdict."
+                  }
+                ]
+              },
+              "questionSearchTerm": "samizdat"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
