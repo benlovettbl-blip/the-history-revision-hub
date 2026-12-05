@@ -2170,7 +2170,7 @@ function createCollapsibleTypingBox(meta, placeholder) {
           <span class="hh-laptop-word-count">0 words</span>
         </div>
         <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="hh-laptop-dictate-btn" aria-pressed="false" title="Speak your answer directly into this box (UK English)">
+          <button type="button" class="hh-laptop-dictate-btn hh-quick-tip" aria-pressed="false" data-hh-tip="Speak your answer straight into this box (UK English, auto-saves to Word).">
             <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
           </button>
           <div class="hh-laptop-coach-actions"></div>
@@ -2216,7 +2216,7 @@ function attachSyncBarToExistingTextarea(ta, meta) {
         <span class="hh-laptop-word-count">0 words</span>
       </div>
       <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="hh-laptop-dictate-btn" aria-pressed="false" title="Speak your answer directly into this box (UK English)">
+        <button type="button" class="hh-laptop-dictate-btn hh-quick-tip" aria-pressed="false" data-hh-tip="Speak your answer straight into this box (UK English, auto-saves to Word).">
           <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
         </button>
         <div class="hh-laptop-coach-actions"></div>

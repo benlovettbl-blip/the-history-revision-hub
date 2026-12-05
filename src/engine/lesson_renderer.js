@@ -7206,7 +7206,7 @@ export function renderLesson(lesson) {
                 ${revealBtn}
                 ${
                   !isKs2 && isVivaEnabledForSchool()
-                    ? `<button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="90-Second Spoken Viva -> Next-Lesson Essay Plan"><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
+                    ? `<button type="button" class="hh-quick-tip" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly)."><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
                     : ''
                 }
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
@@ -8500,7 +8500,7 @@ export function renderLesson(lesson) {
                 <button type="button" class="btn btn-pedagogy btn-pedagogy-sm btn-pedagogy-model" data-action="reveal-all-models" style="padding: 5px 10px; font-size: 0.78rem;"><i class="fa-solid fa-magnifying-glass"></i> Reveal Models</button>
                 ${
                   !isKs2 && isVivaEnabledForSchool()
-                    ? `<button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="90-Second Spoken Viva -> Next-Lesson Essay Plan"><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
+                    ? `<button type="button" class="hh-quick-tip" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly)."><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
                     : ''
                 }
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">

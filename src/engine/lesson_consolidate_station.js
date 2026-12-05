@@ -341,7 +341,7 @@ export function renderConsolidateStationHTML(lesson) {
           ${
             showVivaBtn
               ? `
-            <button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Speak your essay idea for 90s and export a structured Essay Plan">
+            <button type="button" class="hh-quick-tip" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly).">
               <i class="fa-solid fa-microphone" style="color:#a5b4fc;"></i> 90s Viva Essay Prep
             </button>
           `
