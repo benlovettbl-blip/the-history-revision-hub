@@ -1,0 +1,543 @@
+{
+  "unitId": "great_war_part2",
+  "unitTitle": "KS3: The Great War — Apocalypse & Aftermath (1914–1919)",
+  "keyStage": "KS3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_enlistment",
+      "index": 0,
+      "title": "1914 & The Rush to the Colours",
+      "enquiry": "Why were young British men so desperate to volunteer for the slaughter of 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw2_l1_q2_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why young British men volunteered in such massive numbers in the autumn of 1914.",
+          "stimulus": [
+            "The moral outrage surrounding the German invasion of Belgium (1914)",
+            "The creation of civic Pals Battalions (e.g. Pompey Pals)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kitchener’s Warning & The Urgent Call for Volunteers",
+          "question": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
+          "digest": "Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime…"
+        },
+        {
+          "step": 2,
+          "title": "Belgian Neutrality, German Atrocities & The Moral Crusade",
+          "question": "How did German actions in Belgium outrage the British public in 1914?",
+          "digest": "Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German…"
+        },
+        {
+          "step": 3,
+          "title": "The Invention of Pals Battalions: Comrades in Arms",
+          "question": "What were the strengths and dangers of joining a local Pals Battalion?",
+          "digest": "Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions.…"
+        },
+        {
+          "step": 4,
+          "title": "Poverty, Adventure & The Lure of the King’s Shilling",
+          "question": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
+          "digest": "Beyond patriotic slogans, army recruitment offered an enticing escape from grim Edwardian poverty inside damp city tenements. Many working-class labourers endured low wages, cramped rooms, and exhausting twelve-hour…"
+        },
+        {
+          "step": 5,
+          "title": "Coercive Patriotism: White Feathers & Social Pressure",
+          "question": "How did posters and the White Feather Movement pressure men to enlist?",
+          "digest": "Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (State Treaty & Propaganda): Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (1914)",
+          "provenance": "Imperial War Museum, London (IWM Art.IWM PST 0308).",
+          "summary": "Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (late 1914), displaying the 1839 Treaty of London's wax seals and Palmerston’s signature. British propaganda galvanised national outrage against Germany's illegal invasion of neutral…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (State Address): Lord Kitchener's Speech at the Guildhall (4 September 1914)",
+          "provenance": "The Times Archive / Parliamentary Debates, Official Report (Hansard), Sept 1914.",
+          "summary": "A large addition to the present forces is urgently required... We want more men, and still more men, until the enemy is crushed. The terms of enlistment are for three years or the duration of the war... Every man who has the physical power, and is not engaged…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Military Directive): War Office Circular on Local Battalions ('Pals Battalions') (September 1914)",
+          "provenance": "The National Archives (TNA), Kew, WO 32/4831.",
+          "summary": "Sanction is hereby given to the raising of locally recruited infantry battalions, provided that the municipal authorities or local committees undertake the preliminary recruitment, equipment, and housing... Recruits joining together from the same firm,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Propaganda Verse): Jessie Pope, 'Who’s for the Game?' (1915)",
+          "provenance": "Jessie Pope, War Poems (Grant Richards Ltd, London, 1915) / British Library.",
+          "summary": "Who's for the game, the biggest that's played, The red crashing game of a fight? Who'll grip and tackle the job unafraid, And who thinks he'd rather sit tight? Who'll toe the line for the signal to 'Go!'? Who'll give his country a hand? Who would rather look…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Oral Testimony): Private Arthur Savage, 20th King's Royal Rifle Corps (Recollections of August 1914)",
+          "provenance": "Imperial War Museum Sound Archive, London (IWM SR 846/4).",
+          "summary": "I was only seventeen, working twelve hours a day in a bottling plant for a few shillings a week. When Kitchener’s posters went up, everybody said it was a chance to see the world, get three square meals a day, and wear a smart uniform. We thought it would be…"
+        }
+      ],
+      "vocab": [
+        "British Expeditionary Force",
+        "Lord Kitchener",
+        "Pals Battalions",
+        "White Feather",
+        "Pragmatism",
+        "Jingoism",
+        "Field Marshal Lord Kitchener",
+        "Jessie Pope",
+        "Field Marshal Sir Douglas Haig",
+        "Sepoy Khudadad Khan VC",
+        "Second Lieutenant Walter Tull",
+        "David Lloyd George",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "John Maynard Keynes",
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC…",
+        "Home Front Munitionettes (\"Canary Girls\") & DORA"
+      ]
+    },
+    {
+      "id": "lesson_2_trenches_haig",
+      "index": 1,
+      "title": "Trench Warfare, the Somme & Combined Arms (1914–1918)",
+      "enquiry": "Why was the Somme so costly—and does General Haig deserve the blame?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw2_l2_q2_explain_why_somme",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why the First Day of the Somme (1 July 1916) resulted in catastrophic British casualties.",
+          "stimulus": [
+            "The failure of the 7-day artillery bombardment to cut German barbed wire",
+            "German soldiers sheltering in deep underground concrete dugouts"
+          ]
+        },
+        {
+          "id": "gw2_l2_q1_describe_two_features",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
+          "prompt": "Describe two features of the trench defensive systems on the Western Front.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Firepower Superiority & The Western Front Stalemate",
+          "question": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
+          "digest": "Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each…"
+        },
+        {
+          "step": 2,
+          "title": "Trench Architecture & The Three-Tier Defensive System",
+          "question": "How were Western Front trenches built in zig-zags and three defensive lines?",
+          "digest": "Steel spades bit deep into white Picardy chalk while sappers stacked sandbags high before dawn in 1915. Simple ditches grew into elaborate three-tier defensive systems linking front, support, and reserve positions.…"
+        },
+        {
+          "step": 3,
+          "title": "Physical and Psychological Trauma in the Mud",
+          "question": "What physical and mental trauma did soldiers suffer in flooded trenches?",
+          "digest": "Boots squelched endlessly through knee-deep freezing water while bloated rats darted along timber duckboards in winter trenches. Standing for days in flooded clay exposed frontline soldiers to trench foot and freezing…"
+        },
+        {
+          "step": 4,
+          "title": "1 July 1916: The Catastrophe of the Somme",
+          "question": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
+          "digest": "At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A…"
+        },
+        {
+          "step": 5,
+          "title": "Combined-Arms Tactics & 1918 Breakthrough",
+          "question": "How did British tactics evolve from the Somme mud to win in 1918?",
+          "digest": "Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Engineering Manual): British War Office Standard Fire Trench Construction (1914)",
+          "provenance": "British War Office / General Staff, Field Entrenchments (London: John Murray, 1914), Plate 12.",
+          "summary": "Official British General Staff cross-section schematic (\"Fig. 29.—Fire-Trench: Normal ‘Full Section’\") from Field Entrenchments: Spadework for Riflemen (1914/1916, p. 57), detailing exact specifications for parapet height, 4½-foot fire-step cover, 6½-foot…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Medical Field Report): Royal Army Medical Corps (RAMC) Inspection of Trench Foot & Shell Shock (1916)",
+          "provenance": "Wellcome Collection, London / RAMC Historical Archives (RAMC 466/2).",
+          "summary": "Case 14: Private J. Henderson. Feet cold, blackened, and entirely insensate due to continuous standing in freezing waterlogged sludge for 96 hours without relief. Gangrenous infection established; bilateral amputation below the knee required... Case 22:…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (High Command Directive): Fourth Army Operational Plan for the Somme Offensive (June 1916)",
+          "provenance": "The National Archives (TNA), Kew, WO 158/17.",
+          "summary": "General Headquarters Operational Directive (Fourth Army): 'The preliminary bombardment will be so intense, prolonged, and effective that all hostile wire will be cut and enemy trenches completely pulverized... The infantry will advance with fixed bayonets in…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
+          "provenance": "Imperial War Museum, London / Cassell & Co., 1969.",
+          "summary": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Historians' Debate): A. J. P. Taylor vs John Keegan on British Leadership",
+          "provenance": "A. J. P. Taylor, The First World War (1963); John Keegan, The Face of Battle (1976).",
+          "summary": "A. J. P. Taylor (1963): 'The British generals were blind to the conditions of modern war. Haig was a stubborn donkey who sent hundreds of thousands of brave young men to their deaths on the Somme because he could conceive of no other tactic than walking into…"
+        }
+      ],
+      "vocab": [
+        "Stalemate",
+        "No Man's Land",
+        "Artillery",
+        "Attrition",
+        "Trench Foot",
+        "Shell Shock",
+        "Field Marshal Douglas Haig",
+        "Creeping Barrage",
+        "Field Marshal Lord Kitchener",
+        "Jessie Pope",
+        "Field Marshal Sir Douglas Haig",
+        "Sepoy Khudadad Khan VC",
+        "Second Lieutenant Walter Tull",
+        "David Lloyd George",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "John Maynard Keynes",
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC…",
+        "Home Front Munitionettes (\"Canary Girls\") & DORA"
+      ]
+    },
+    {
+      "id": "lesson_3_empire_troops",
+      "index": 2,
+      "title": "Global Empire & The Forgotten Fronts (1914–1918)",
+      "enquiry": "Why were over four million colonial and dominion troops erased from popular memory?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw2_l3_task_a_interp_diff",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph…",
+          "prompt": "Explain how Interpretations 1 and 2 differ about the experiences of colonial troops.",
+          "stimulus": [
+            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal…",
+            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War…"
+          ]
+        },
+        {
+          "id": "gw2_l3_task_b_interp_why",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph •…",
+          "prompt": "Suggest one reason why Interpretations 1 and 2 differ about the role of empire soldiers.",
+          "stimulus": [
+            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal…",
+            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mobilising the Empire: A Truly Global Lifeline",
+          "question": "Why did Britain’s war effort depend heavily on four million colonial troops?",
+          "digest": "Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over…"
+        },
+        {
+          "step": 2,
+          "title": "The Indian Army in Flanders & Khudadad Khan’s Victoria Cross",
+          "question": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
+          "digest": "Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force…"
+        },
+        {
+          "step": 3,
+          "title": "Gallipoli, ANZAC Identity & The British West Indies Regiment",
+          "question": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
+          "digest": "Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a…"
+        },
+        {
+          "step": 4,
+          "title": "Sustaining the Frontlines: The Chinese Labour Corps & African Carriers",
+          "question": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
+          "digest": "Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African…"
+        },
+        {
+          "step": 5,
+          "title": "Post-War Injustice, Denied Pensions & Unmarked Graves",
+          "question": "How were African and Asian war dead treated unfairly after the war?",
+          "digest": "Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters hauled military supplies, and over 100,000…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Imperial Recruitment Appeal): Parliamentary Recruiting Committee Poster No. 58, 'The Empire Needs Men!' (1915)",
+          "provenance": "Imperial War Museum, London (IWM Art.IWM PST 5110).",
+          "summary": "Arthur Wardle, Parliamentary Recruiting Committee Poster No. 58 (March 1915), 'The Empire Needs Men! The Old Lion Defies His Foes', calling on the Dominions and colonies to support Great Britain."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Archival Photograph & VC Context): The 129th Baluchis at Hollebeke, Flanders (October 1914)",
+          "provenance": "Imperial War Museums, London (129th Baluchis near Hollebeke, October 1914).",
+          "summary": "Infantrymen of Sepoy Khudadad Khan’s regiment—the 129th Duke of Connaught’s Own Baluchis—advancing near Hollebeke, Flanders during the First Battle of Ypres (October 1914, Imperial War Museums). On 31 October 1914 at Hollebeke, wounded machine-gunner Sepoy…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Portrait): Second Lieutenant Walter Tull, Middlesex Regiment (c. 1917)",
+          "provenance": "National Portrait Gallery, London / Imperial War Museum.",
+          "summary": "Photographic portrait of Second Lieutenant Walter Tull (1888–1918), former professional footballer for Tottenham Hotspur and Northampton Town, commissioned as one of the first Black infantry officers in the British Army."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Archival Photograph): Chinese Labour Corps Unloading Heavy Artillery Shells, Boulogne (August 1917)",
+          "provenance": "Imperial War Museums, London (IWM Q 3915).",
+          "summary": "Official photograph by Second Lieutenant David McLellan (Imperial War Museums Q 3915) showing Chinese Labour Corps personnel unloading heavy 9.2-inch artillery shells from a railway wagon onto a horse-drawn cart at Boulogne, France, 12 August 1917."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Official Inquiry): War Office Report into the Taranto Mutiny, British West Indies Regiment (December 1918)",
+          "provenance": "The National Archives (TNA), Kew, WO 32/5482.",
+          "summary": "The mutinous conduct of the 8th and 9th Battalions BWIR at Taranto camp was provoked by severe grievances: men were ordered to clean latrines for white South African soldiers, denied the pay rise granted to British troops, and subjected to insulting abuse by…"
+        }
+      ],
+      "vocab": [
+        "British Empire",
+        "Sepoy",
+        "Victoria Cross",
+        "Chinese Labour Corps",
+        "British West Indies Regiment",
+        "Royal Pavilion, Brighton",
+        "Imperial Censorship",
+        "Self-Determination",
+        "Field Marshal Lord Kitchener",
+        "Jessie Pope",
+        "Field Marshal Sir Douglas Haig",
+        "Sepoy Khudadad Khan VC",
+        "Second Lieutenant Walter Tull",
+        "David Lloyd George",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "John Maynard Keynes",
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC…",
+        "Home Front Munitionettes (\"Canary Girls\") & DORA"
+      ]
+    },
+    {
+      "id": "lesson_4_home_front_dora",
+      "index": 3,
+      "title": "The Home Front & Women’s Total War (1914–1918)",
+      "enquiry": "How far did the First World War transform life on Britain’s Home Front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw2_l4_q2_narrative_account",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
+          "prompt": "Write a narrative account analysing the key events leading from the Shell Crisis of 1915 to the introduction of compulsory conscription in 1916.",
+          "stimulus": [
+            "The 1915 Shell Crisis and the Daily Mail headlines",
+            "The passing of the Military Service Act in January 1916"
+          ]
+        },
+        {
+          "id": "gw2_l4_q3_explain_importance",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
+          "prompt": "Explain the importance of female munitions workers to the British war effort in the period 1915–1918.",
+          "stimulus": [
+            "The production of 80% of all British weaponry and shells",
+            "The dangerous working conditions and toxic jaundice (\"Canary Girls\")"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "DORA & The Rise of the Authoritarian State",
+          "question": "How did the 1914 Defence of the Realm Act control British daily life?",
+          "digest": "Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping…"
+        },
+        {
+          "step": 2,
+          "title": "The 1915 Shell Crisis & Industrial Mobilisation",
+          "question": "Why did the 1915 shell famine force Lloyd George to take over factories?",
+          "digest": "Frontline artillery officers stared at rationed gun pits holding just four shells per gun in May 1915. Sensational Daily Mail headlines exposed this crippling frontline shell famine. Furious newspapers accused War…"
+        },
+        {
+          "step": 3,
+          "title": "Conscription, The Military Service Act & Conscientious Objectors",
+          "question": "Why did Parliament introduce compulsory conscription in January 1916?",
+          "digest": "Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought…"
+        },
+        {
+          "step": 4,
+          "title": "Canary Girls & Female Industrial Mobilisation",
+          "question": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
+          "digest": "Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy…"
+        },
+        {
+          "step": 5,
+          "title": "Unrestricted Submarine Warfare, Food Shortages & Rationing",
+          "question": "How did Britain defeat the starvation threat of German U-boats by 1918?",
+          "digest": "Before wintry dawns in 1917, anxious shoppers formed long queues outside empty grocers’ windows across British cities. Germany launched unrestricted submarine warfare in early 1917 as U-boats sank hundreds of Atlantic…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Emergency Statute): The Defence of the Realm Act (DORA), Section 1 (8 August 1914)",
+          "provenance": "UK Parliament Archives (4 & 5 Geo. 5 c. 29).",
+          "summary": "DORA Section 1 (8 August 1914): 'His Majesty in Council has power during the continuance of the present war to issue regulations for securing the public safety and the defence of the realm... Any person who by word of mouth or in writing spreads reports…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Archival Artifact): Ministry of Food Child's Ration Book, Weymouth Rural (October 1918)",
+          "provenance": "The History Revision Hub Archive / Ministry of Food, Form N.1 (Nov 1918).",
+          "summary": "Front cover of an original Ministry of Food Child's Ration Book (A), issued by the Weymouth Rural Food Office on 28 October 1918 to Gwendoline M. E. Bourne."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Personal Diary): Lilian Miles, Munitionette at Chilwell National Shell Factory (1917)",
+          "provenance": "Nottinghamshire Archives / Imperial War Museum Documents Collection.",
+          "summary": "We worked twelve-hour shifts six days a week, standing over vats of molten amatol and powdered cordite. Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us 'Canary…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Tribunal Hearing Minutes): Southwark Military Service Tribunal (April 1916)",
+          "provenance": "London Metropolitan Archives (LMA) / Southwark Local Studies Library.",
+          "summary": "Chairman to Applicant (a 22-year-old clerk claiming moral objection): 'You say taking human life is contrary to Christian teaching. If you saw a German soldier attempting to murder your mother or ravish your sister, would you not strike him down?' Applicant:…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Archival Photograph & Inscription): The Richmond Castle Cells of the 'Richmond Sixteen' (1916)",
+          "provenance": "Richmond Castle, North Yorkshire (Historic England Listed Building 1318398 / Wikimedia Commons CC BY-SA 4.0).",
+          "summary": "Inscription on cell wall by Norman Gaudie: 'You might just as well try to dry a floor by throwing water on it, as try to end war by fighting.' The Richmond Sixteen refused all military orders in Richmond Castle, were transported to France in chains, and…"
+        }
+      ],
+      "vocab": [
+        "Home Front",
+        "DORA",
+        "Conscription",
+        "Conscientious Objector",
+        "Munitionettes",
+        "Canary Girls",
+        "Compulsory Rationing",
+        "Representation of the People Act",
+        "Field Marshal Lord Kitchener",
+        "Jessie Pope",
+        "Field Marshal Sir Douglas Haig",
+        "Sepoy Khudadad Khan VC",
+        "Second Lieutenant Walter Tull",
+        "David Lloyd George",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "John Maynard Keynes",
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC…",
+        "Home Front Munitionettes (\"Canary Girls\") & DORA"
+      ]
+    },
+    {
+      "id": "lesson_5_versailles",
+      "index": 4,
+      "title": "The Treaty of Versailles & The Flawed Peace (1918–1919)",
+      "enquiry": "Did the Treaty of Versailles solve the problems of 1914, or create the nightmares of 1939?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw2_l5_q5_evaluative_essay",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "prompt": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
+          "stimulus": [
+            "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
+            "The Modern View: Germany stayed industrially strong, and Britain and France…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The German Collapse, Mutiny & The 11 November Armistice",
+          "question": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
+          "digest": "At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war…"
+        },
+        {
+          "step": 2,
+          "title": "The Paris Peace Conference & The Big Three Agendas",
+          "question": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
+          "digest": "Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace…"
+        },
+        {
+          "step": 3,
+          "title": "The Terms of Versailles & The German \"Diktat\" Trauma",
+          "question": "Why did Germans across all parties hate Article 231 and the Diktat?",
+          "digest": "Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War…"
+        },
+        {
+          "step": 4,
+          "title": "Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon",
+          "question": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
+          "digest": "Seated at his Paris desk in spring 1919, British economist John Maynard Keynes drafted his angry resignation from the peace delegation. He condemned Versailles as a destructive \"Carthaginian peace\" that would wreck…"
+        },
+        {
+          "step": 5,
+          "title": "German Protests & A Fragile 1919 Peace",
+          "question": "Why did the 1919 peace spark German fury and Allied doubts?",
+          "digest": "Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Military Dispatch): General Erich Ludendorff on the 'Black Day of the German Army' (8 August 1918)",
+          "provenance": "Ludendorff's Own Story, August 1914 – November 1918 (Hutchinson & Co., 1919) / German Military Archives.",
+          "summary": "August 8th was the black day of the German Army in the history of this war... The division was surprised by massed British tanks emerging from dense ground fog, supported by concentrated artillery. Whole units surrendered without a struggle. Our soldiers…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Armistice Convention): The Military Conditions of the 11 November 1918 Armistice",
+          "provenance": "The National Archives, Kew (FO 371/3448).",
+          "summary": "Terms of the Armistice (11 November 1918): 'Cessation of hostilities by land and in the air six hours after signing... Immediate evacuation of invaded countries: Belgium, France, Alsace-Lorraine, Luxembourg... Surrender by the German Army of 5,000 guns,…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Photograph): The 'Big Four' at the Paris Peace Conference (27 May 1919)",
+          "provenance": "U.S. National Archives and Records Administration (U.S. Signal Corps 111-SC-45625).",
+          "summary": "Official U.S. Army Signal Corps photograph of the \"Council of Four\" outside President Wilson’s residence at 11 Place des États-Unis, Paris (27 May 1919, Capt. Edward N. Jackson, NARA 111-SC-45625): David Lloyd George (Britain), Vittorio Emanuele Orlando…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (State Treaty): The Treaty of Versailles Articles 231 (War Guilt) & 232 (Reparations) (1919)",
+          "provenance": "Treaty Series No. 4 (1919, Cmd. 153) / The National Archives, Kew (FO 925/24185).",
+          "summary": "Article 231 (War Guilt): 'The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Political Cartoon): Will Dyson, 'Peace and Future Cannon Fodder' (Daily Herald, 17 May 1919)",
+          "provenance": "Daily Herald Archive / British Cartoon Archive, University of Kent (WD0001).",
+          "summary": "Will Dyson’s prophetic political cartoon \"Peace and Future Cannon Fodder\" in the London Daily Herald (17 May 1919): As the \"Big Four\" exit, Clemenceau (\"The Tiger\") pauses and remarks, \"Curious! I seem to hear a child weeping!\" while a child weeps behind a…"
+        }
+      ],
+      "vocab": [
+        "The Big Three",
+        "Georges Clemenceau",
+        "Woodrow Wilson",
+        "Diktat",
+        "Article 231",
+        "Reparations",
+        "Demilitarised Zone",
+        "League of Nations",
+        "Field Marshal Lord Kitchener",
+        "Jessie Pope",
+        "Field Marshal Sir Douglas Haig",
+        "Sepoy Khudadad Khan VC",
+        "Second Lieutenant Walter Tull",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC…",
+        "Home Front Munitionettes (\"Canary Girls\") & DORA"
+      ]
+    }
+  ]
+}

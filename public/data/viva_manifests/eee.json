@@ -1,0 +1,1496 @@
+{
+  "unitId": "eee",
+  "unitTitle": "Paper 2: Early Elizabethan England, 1558-88",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT 1.1: The Situation on Elizabeth’s Accession, 1558",
+      "enquiry": "Why was Elizabeth’s position so insecure at home and abroad in 1558?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why Elizabeth faced challenges on becoming queen in 1558. [12 marks]",
+          "stimulus": [
+            "Elizabeth’s legitimacy",
+            "Financial weaknesses"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why Elizabeth’s legitimacy was questioned when she became queen in 1558. [12 marks]",
+          "stimulus": [
+            "Her parents' marriage",
+            "Mary, Queen of Scots"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of the French threat in 1558. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Accession of Elizabeth I",
+          "question": "Why did inherited debt and foreign loans create a crisis in 1558?",
+          "digest": "In November 1558, twenty-five-year-old Elizabeth Tudor ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new…"
+        },
+        {
+          "step": 2,
+          "title": "Features of Elizabethan Government",
+          "question": "How did Elizabeth use patronage and factions to control her court?",
+          "digest": "Tudor government rested on belief in the divine right of kings, yet Elizabeth had no standing army or paid police force. Instead, she ruled from the Royal Court through a compact 19-Man Council of senior nobles and…"
+        },
+        {
+          "step": 3,
+          "title": "Challenges of Gender & Legitimacy",
+          "question": "Why did doubts over gender, marriage, and legitimacy threaten rule?",
+          "digest": "From her first week as Queen, Elizabeth faced deep doubts over her gender, marriage, and legitimacy. Sixteenth-century men widely doubted a woman could command armies, and Scottish Protestant preacher John Knox…"
+        },
+        {
+          "step": 4,
+          "title": "Parliament & Local Government",
+          "question": "Why did the Crown rely on Parliament and unpaid local gentry?",
+          "digest": "Beyond London, the Crown relied on wealthy country landowners to govern English society without a paid civil service. From 1559, noble Lords Lieutenant took charge of county defence, mustering and training local…"
+        },
+        {
+          "step": 5,
+          "title": "Foreign Threats: France & Scotland",
+          "question": "Why did losing Calais and the Auld Alliance create encirclement?",
+          "digest": "Urgent challenges at home were matched by a dangerous French threat from abroad in 1558. Fighting alongside Catholic Spain during Mary I’s reign, England had surrendered Calais in January 1558. Losing England’s last…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Queen Elizabeth I Coronation Portrait (1559)",
+          "provenance": "National Portrait Gallery, London (NPG 5175), c. 1559.",
+          "summary": "Queen Elizabeth I in her cloth-of-gold coronation robes holding the orb and sceptre as symbols of divinely ordained monarchical authority (c. 1559, National Portrait Gallery, London)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sir William Cecil, Lord Burghley, Elizabeth’s Chief Minister",
+          "provenance": "National Portrait Gallery, London (NPG 362), c. 1585.",
+          "summary": "Sir William Cecil (1520–1598), created Lord Burghley in 1571, Elizabeth’s Principal Secretary and closest political adviser for four decades."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: John Knox, 'The First Blast of the Trumpet Against the Monstrous Regiment of Women' (1558)",
+          "provenance": "Geneva, Switzerland (Printed Tract widely circulated in England and Scotland), 1558.",
+          "summary": "To promote a woman to bear rule, superiority, dominion, or empire above any realm, nation, or city, is repugnant to nature; an insult to God, a thing most contrary to his revealed will and approved ordinance; and finally, it is the subversion of good order,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Royal Commission of the Peace and Parliamentary Subsidy Instructions (1559)",
+          "provenance": "The National Archives, Kew (SP 12/2), Royal Commission of the Peace, April 1559.",
+          "summary": "The Queen's Majesty strictly commandeth all Justices of the Peace within every shire of this realm diligently to assemble themselves in their quarter sessions, to inquire into all riots, unlawful assemblies, vagabonds, and breaches of the peace, and to levy…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Queen Mary I and the Inheritance of War and Debt (1554)",
+          "provenance": "Museo del Prado, Madrid (P02108), 1554.",
+          "summary": "Queen Mary I, whose reign ended in 1558 leaving England £300,000 in debt to Antwerp bankers and bereft of Calais after military disaster against France."
+        }
+      ],
+      "vocab": [
+        "Great Chain of Being",
+        "Patronage",
+        "Privy Council",
+        "Queen Regnant",
+        "Legitimacy",
+        "Debasement",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT 1.2: The 'Settlement' of Religion, 1559",
+      "enquiry": "How did Elizabeth’s 1559 Religious Settlement try to unite a divided country?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “The Religious Settlement was successful in resolving religious divisions in England in 1559.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "The Act of Supremacy",
+            "The Act of Uniformity"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why Elizabeth’s religious settlement (1559) took the form it did in 1559. [12 marks]",
+          "stimulus": [
+            "Religious divisions in 1558",
+            "The French threat"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of the role of the Church of England in society. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Religious Divisions in 1558",
+          "question": "Why did England’s religious divisions require a cautious compromise?",
+          "digest": "In autumn 1558, Elizabeth inherited a kingdom divided by twenty-five years of religious swings between Rome and Protestantism. Across northern and western shires, conservative earls and northern gentry clung to the…"
+        },
+        {
+          "step": 2,
+          "title": "The Act of Supremacy",
+          "question": "Why did Elizabeth adopt the title ‘Supreme Governor’ under Supremacy?",
+          "digest": "In May 1559, Parliament passed the Act of Supremacy, breaking legal ties with the Pope in Rome and restoring royal control over the Church of England. Hoping to calm moderate Catholics and quieten male critics who…"
+        },
+        {
+          "step": 3,
+          "title": "The Act of Uniformity",
+          "question": "How did the Act of Uniformity balance Protestant and Catholic worship?",
+          "digest": "Alongside royal supremacy, Parliament passed the Act of Uniformity in May 1559 to establish one standard service across every parish. Every church had to use a revised English Book of Common Prayer, and every subject…"
+        },
+        {
+          "step": 4,
+          "title": "The Royal Injunctions",
+          "question": "How did the 57 Royal Injunctions regulate local parish worship?",
+          "digest": "In summer 1559, Sir William Cecil issued fifty-seven Royal Injunctions giving parish clergy clear rules to enforce Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy at least four times a…"
+        },
+        {
+          "step": 5,
+          "title": "Enforcing the Settlement & Church Role",
+          "question": "How did visitations and the Church of England enforce daily order?",
+          "digest": "Between summer and autumn 1559, 125 royal commissioners conducted visitations across England and Wales, giving the settlement immediate local impact. Visitors administered The Oath of Supremacy and checked churchwardens…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The 1559 Act of Supremacy (Parliamentary Roll)",
+          "provenance": "Parliamentary Archives, London (HL/PO/PU/1/1558/1Eliz1n1), 1559.",
+          "summary": "Elizabethan vellum royal instrument bearing the Great Seal of Queen Elizabeth I (inscribed \"Elizabetha Dei Gracia Anglie Francie et Hibernie Regina Fidei Defensor\"), symbolising the royal ecclesiastical and legal supremacy enacted in 1559."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Title Page of the 1559 Book of Common Prayer",
+          "provenance": "British Library, London (C.25.m.7), 1559.",
+          "summary": "Printed title page of the Elizabethan Book of Common Prayer (1559), combining the 1549 and 1552 communion words into a deliberately ambiguous compromise."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sir William Cecil's Confidential Memorandum on Passing the Uniformity Bill (April 1559)",
+          "provenance": "The National Archives, Kew (SP 12/1), Sir William Cecil's private notes for the Privy Council, April 1559.",
+          "summary": "The bill of uniformity for the service and sacraments passeth with extreme difficulty in the Upper House. The bishops oppose it stubbornly as heresy. If two of the chief prelates [the Bishops of Winchester and Lincoln] be not sequestered in the Tower before…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Engraving of the House of Lords Passing the 1559 Settlement",
+          "provenance": "British Museum, Department of Prints and Drawings (1868,0808.3276), 1559.",
+          "summary": "Contemporary woodcut engraving of the Elizabethan Parliament assembled in Westminster, debating the Supremacy and Uniformity Bills in the spring of 1559."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Papal Dispatch of Pope Pius IV Condemning the Elizabethan Settlement (1560)",
+          "provenance": "Vatican Secret Archives, Rome, Epistolae ad Principes (Dispatch to the Catholic Princes of Europe), 1560.",
+          "summary": "We understand with profound grief that Elizabeth, the pretended Queen of England, hath abolished the Holy Sacrifice of the Mass, replaced the sacred Latin liturgy with a heretical vernacular service, and compelled Catholic clergy under severe penalties to…"
+        }
+      ],
+      "vocab": [
+        "Act of Supremacy",
+        "Act of Uniformity",
+        "Royal Injunctions",
+        "Visitations",
+        "Puritan",
+        "Recusant",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT 1.3: Challenge to the Religious Settlement",
+      "enquiry": "Why did opposition from Puritan zealots and Catholic traditionalists test Elizabeth’s middle way during the 1560s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘The Catholic challenge was a greater threat to Elizabeth’s religious settlement than the Puritan challenge in the years 1559–69.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The role of the Catholic nobility",
+            "The Puritan challenge"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why Puritans challenged the Religious Settlement in the 1560s. [12 marks]",
+          "stimulus": [
+            "The vestments controversy",
+            "The crucifix controversy"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of the Puritan challenge to the religious settlement. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Nature of the Puritan Challenge",
+          "question": "Why did Puritan demands over crucifixes challenge royal authority?",
+          "digest": "Zealous Protestants known as Puritans wanted to purify the English Church of every Catholic trace. Returning Protestant exiles shaped by Calvinist Geneva attacked crucifixes, statues, and ornate robes as ungodly idols.…"
+        },
+        {
+          "step": 2,
+          "title": "The Crucifix & Vestments Controversy",
+          "question": "How did Archbishop Parker defeat Puritan defiance over vestments?",
+          "digest": "Having yielded reluctantly during the Crucifix Controversy, Elizabeth refused to budge over clerical vestments in the mid-1560s. Outspoken Puritan ministers in London and Oxford refused to wear the white linen surplice…"
+        },
+        {
+          "step": 3,
+          "title": "The Catholic Challenge at Home",
+          "question": "Why did most English Catholics conform outwardly in the early 1560s?",
+          "digest": "At home, the Catholic challenge stayed largely passive during the early 1560s. Most traditionalists became Church papists, attending parish church on Sundays to escape the shilling fine while hearing Latin Mass…"
+        },
+        {
+          "step": 4,
+          "title": "Foreign Threats: France & The Netherlands",
+          "question": "Why did Alba’s Spanish army in the Netherlands threaten English security?",
+          "digest": "Intervention by foreign powers soon made English Catholicism look far more threatening. When religious civil war broke out in France in 1562, Elizabeth sent money and troops to aid French Protestants in hopes of…"
+        },
+        {
+          "step": 5,
+          "title": "Escalating Tensions: The Genoese Loan",
+          "question": "How did seizing the Genoese Loan trigger an Antwerp trade embargo?",
+          "digest": "Anglo-Spanish suspicion boiled over in November 1568 when five Spanish treasure ships sheltered from Channel gales and French raiders in Plymouth and Southampton. Packed inside their holds lay £85,000 in silver and gold…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Bishop John Jewel on the Crucifix Controversy in the Royal Chapel (February 1560)",
+          "provenance": "Zurich Letters, Letter from John Jewel, Bishop of Salisbury, to Peter Martyr in Zurich, 4 February 1560.",
+          "summary": "That little silver cross of ill-omened origin still maintains its place in the Queen's chapel. Wretched me! This thing will soon be taken for an example and set up in parish churches everywhere. I have already spoken freely against it; would that it were…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Chronicle Account of Archbishop Parker and the Lambeth Vestments Confrontation (March 1566)",
+          "provenance": "John Stow, 'Annales of England', contemporary London chronicle recording the Lambeth clerical suspensions, March 1566.",
+          "summary": "Thirty-seven ministers of London, being called before Archbishop Parker at Lambeth Palace and commanded to wear the square cap, gown, and linen surplice, did stubbornly refuse, crying out: 'We cannot consent to wear the livery of the Antichrist and the rags…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Historical Map of Catholic Resistance, Priest Holes, and Seminary Networks",
+          "provenance": "The History Revision Hub Archival Cartography Series (Cartographic Record ARC-MAP-1570), 2026.",
+          "summary": "Cartographic analysis of Elizabethan England highlighting strongholds of Catholic recusancy in the North and West, and landing points for Douai seminary priests."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Father William Allen on Founding the English College at Douai (1568)",
+          "provenance": "Cardinal William Allen, 'Apology for the English Seminaries', Douai, Flanders, 1568.",
+          "summary": "Our purpose in erecting this seminary at Douai in Flanders is to draw together English Catholic scholars in exile, to preserve the ancient faith in our native language, and to train zealous young priests who shall return to England secretly to administer the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sir William Cecil's Privy Council Warrant Seizing the Genoese Treasure Ships (November 1568)",
+          "provenance": "Privy Council Register, Whitehall (PC 2/9), November 1568.",
+          "summary": "Whereas five Spanish vessels carrying 400,000 florins of silver borrowed from Genoese bankers have taken refuge from Huguenot privateers in the ports of Plymouth and Southampton: let the bullion be brought ashore and safely secured in the Tower of London.…"
+        }
+      ],
+      "vocab": [
+        "Papal Bull",
+        "Excommunication",
+        "Counter-Reformation",
+        "Vestment Controversy",
+        "Crucifix Controversy",
+        "Genoese Loan",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_1_4",
+      "index": 3,
+      "title": "KT 1.4: The Problem of Mary, Queen of Scots, 1568–69",
+      "enquiry": "Why was Mary, Queen of Scots such a dangerous problem for Elizabeth from 1568?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘Mary, Queen of Scots’ claim to the English throne was the main problem in relations between Elizabeth and Mary in the years 1568–69.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Mary’s arrival in England (1568)",
+            "The Catholic nobility"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “The arrival of Mary, Queen of Scots in England in 1568 was the main cause of instability in England in the years 1568–69.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Mary's claim to the throne",
+            "The Catholic nobility"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of relations between Elizabeth and Mary, Queen of Scots, in the years 1568–69. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mary’s Claim to the English Throne",
+          "question": "Why did Mary Stuart’s Tudor bloodline threaten Elizabeth’s throne?",
+          "digest": "In May 1568, a small fishing boat landed in Cumbria carrying an unexpected royal fugitive: twenty-five-year-old Catholic Mary Stuart, Mary, Queen of Scots. As granddaughter of Margaret Tudor, sister of Henry VIII, Mary…"
+        },
+        {
+          "step": 2,
+          "title": "The Murder of Lord Darnley",
+          "question": "How did Lord Darnley’s murder and Bothwell’s marriage destroy Mary’s rule?",
+          "digest": "Mary’s sudden flight followed scandal and violence in Scotland. In 1565 she married her cousin Lord Darnley (Henry Stuart) and soon bore a son, James, strengthening her Tudor succession claim. However, the marriage…"
+        },
+        {
+          "step": 3,
+          "title": "Abdication, Lochleven & Escape",
+          "question": "Why did Mary’s defeat at Langside and flight to England trap Elizabeth?",
+          "digest": "Imprisoned by Protestant rebels, Mary was forced in July 1567 to abdicate her throne in favour of her infant son James. Her Protestant half-brother ruled Scotland as Regent. In May 1568, Mary escaped captivity, raised a…"
+        },
+        {
+          "step": 4,
+          "title": "The Inquiry at York & Casket Letters",
+          "question": "Why did the 1568–69 inquiry over the Casket Letters reach no verdict?",
+          "digest": "To damage Mary’s reputation without putting an anointed queen on criminal trial, Elizabeth opened an official inquiry at York and Westminster in late 1568. Representing young King James VI, Scottish Regent Moray…"
+        },
+        {
+          "step": 5,
+          "title": "Mary’s Imprisonment in England",
+          "question": "How did Mary’s captivity spark the 1569 Norfolk marriage conspiracy?",
+          "digest": "Held in English castles under close guard, Mary quickly became a magnet for secret court plots against Elizabeth. Several Privy Councillors worried that Elizabeth remained unmarried with no named heir. They hoped…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Portrait of Mary Stuart, Queen of Scots (c. 1565)",
+          "provenance": "National Portrait Gallery, London (NPG 429), c. 1565.",
+          "summary": "Mary, Queen of Scots (1542–1587), great-granddaughter of Henry VII, whose arrival in England in May 1568 ignited nineteen years of political crisis for Elizabeth I."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sir Francis Walsingham's Intelligence Dossier on Mary Stuart",
+          "provenance": "The National Archives, Kew (SP 53/12), c. 1580.",
+          "summary": "Sir Francis Walsingham, Principal Secretary and spymaster, who argued consistently that as long as Mary Stuart lived, Elizabeth’s life and the Protestant settlement would never be secure."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The Deed of Abdication Extorted from Mary at Lochleven Castle (24 July 1567)",
+          "provenance": "National Records of Scotland, Edinburgh (SP13/112), July 1567.",
+          "summary": "We, Mary, by the grace of God Queen of Scots, being by long sickness and grievous travail so vexed and weary of government that our frail body and spirit can no longer endure the weight thereof, do freely resign and give over the Crown and royal estate of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Disputed Casket Letters Produced by Regent Moray at the York Inquiry (December 1568)",
+          "provenance": "The National Archives, Kew (SP 53/2), December 1568.",
+          "summary": "Extract from the alleged letter of Mary to Bothwell: 'I must have your love, else let me die... You have made me dissemble so far that I have horror at it. Blame me not if I obey you to bring him [Darnley] to Glasgow. You force me to a deceitful play... He…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sir Ralph Sadler's Confidential Dispatch on Mary's Custody at Bolton Castle (January 1569)",
+          "provenance": "British Library, London (Cotton MS Caligula C.I), January 1569.",
+          "summary": "This Queen of Scots hath a charming and eloquent tongue; she hath also a great wit and courage. The northern papists do greatly reverence and flock to her. If she remain long in this shire, she will stir up a perilous rebellion. Her presence here is a…"
+        }
+      ],
+      "vocab": [
+        "Abdicate",
+        "Divine Right of Kings",
+        "House Arrest",
+        "Casket Letters",
+        "Heir Presumptive",
+        "Lord Darnley",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 4,
+      "title": "KT 2.1: Plots and Revolts at Home, 1569–1587",
+      "enquiry": "Why did Catholic rebellions and plots finally persuade Elizabeth to execute Mary in 1587?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why Mary, Queen of Scots was executed in 1587. [12 marks]",
+          "stimulus": [
+            "The Babington Plot",
+            "Walsingham’s spies"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why Mary, Queen of Scots was executed in 1587. [12 marks]",
+          "stimulus": [
+            "The Babington Plot",
+            "The Treaty of Nonsuch"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of Walsingham and the use of spies. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Revolt of the Northern Earls",
+          "question": "Why did the Revolt of the Northern Earls fail to depose Elizabeth?",
+          "digest": "Norfolk’s arrest panicked the Catholic Earl of Northumberland and Earl of Westmorland, whose traditional northern influence had shrunk under Elizabeth’s Protestant officials. In November 1569, they launched the Revolt…"
+        },
+        {
+          "step": 2,
+          "title": "Papal Bull & The Ridolfi Plot",
+          "question": "How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
+          "digest": "Travelling slowly from Rome, Pope Pius V’s papal bull Regnans in Excelsis arrived in February 1570 after the northern rising had already collapsed. It excommunicated Elizabeth as a heretic and ordered English Catholics…"
+        },
+        {
+          "step": 3,
+          "title": "The Throckmorton Plot & Bond of Association",
+          "question": "Why did the Throckmorton Plot produce the Bond of Association?",
+          "digest": "After 1574, disguised seminary and Jesuit missionaries slipped into England, prompting Parliament to raise recusancy fines to £20 a month in 1581. Meanwhile, Principal Secretary Sir Francis Walsingham built an…"
+        },
+        {
+          "step": 4,
+          "title": "The Babington Plot & Walsingham’s Spies",
+          "question": "How did Walsingham’s beer-barrel cipher trap expose Babington and Mary?",
+          "digest": "Watched closely at Chartley Hall in 1586, Mary lost outside contact until young Catholic gentleman Anthony Babington organised the Babington Plot. Babington planned for six assassins to murder Elizabeth while 60,000…"
+        },
+        {
+          "step": 5,
+          "title": "The Execution of Mary, Queen of Scots",
+          "question": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
+          "digest": "In October 1586, thirty-six royal commissioners tried Mary at Fotheringhay Castle under the Act for the Preservation of the Queen’s Safety. Convicted of treason, Mary faced the axe, yet Elizabeth hesitated for four…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Thomas Percy, 7th Earl of Northumberland, Leader of the 1569 Revolt",
+          "provenance": "National Portrait Gallery, London (NPG 4607), c. 1566.",
+          "summary": "Thomas Percy, Earl of Northumberland, who led the 1569 Northern Rebellion, celebrated Catholic Mass in Durham Cathedral, and was executed at York in 1572."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Thomas Howard, 4th Duke of Norfolk, Executed for the 1571 Ridolfi Plot",
+          "provenance": "National Portrait Gallery, London (NPG 840), 1565.",
+          "summary": "Thomas Howard, 4th Duke of Norfolk, England's only duke and premier peer, executed on Tower Hill in June 1572 for his complicity in the Ridolfi Plot."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Interrogation of Francis Throckmorton in the Tower of London (1583)",
+          "provenance": "Survey of the Tower of London by William Haiward and J. Gascoyne (1597) / The National Archives, Kew (SP 12/163,…",
+          "summary": "The Tower of London (from the 1597 Elizabethan survey by William Haiward and J. Gascoyne): Royal fortress where Catholic courier Francis Throckmorton was imprisoned and racked in November 1583, confessing Franco-Spanish invasion plans."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Anthony Babington and the 1586 Conspiracy",
+          "provenance": "British Museum, Department of Prints and Drawings, 1586.",
+          "summary": "Anthony Babington (1561–1586), a young Derbyshire Catholic gentleman who led the conspiracy to assassinate Elizabeth and rescue Mary Queen of Scots from Chartley Manor."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Walsingham and Phelippes' Intercepted Babington Cipher Postscript (1586)",
+          "provenance": "The National Archives, Kew (SP 53/19), July 1586.",
+          "summary": "The fatal cipher postscript drawn by code-breaker Thomas Phelippes, adding a gallows mark to Mary Stuart's intercepted letter to Babington asking for the names of the six assassins."
+        }
+      ],
+      "vocab": [
+        "Revolt of the Northern Earls",
+        "Ridolfi Plot",
+        "Throckmorton Plot",
+        "Babington Plot",
+        "Walsingham's Spy Network",
+        "Bond of Association",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 5,
+      "title": "KT 2.2: Relations with Spain, 1569–1585",
+      "enquiry": "Why did rivalry with Spain slide toward open war between 1569 and 1585?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘Commercial rivalry was the main reason for rivalry between England and Spain in the years 1569–85.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Privateering and the activities of Drake",
+            "Political and religious rivalry"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “Commercial rivalry was the main cause of conflict between England and Spain in the years 1576–85.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Drake's raid on the West Indies",
+            "Religious differences"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of privateering and the activities of Drake. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Political and Religious Rivalry with Spain",
+          "question": "Why did Spanish rule in the Netherlands threaten English security?",
+          "digest": "Across the 1570s, relations with Spain worsened through interlocking political, religious, and commercial rivalry. At its heart lay the Spanish Netherlands opposite the Thames, where Antwerp handled most English woollen…"
+        },
+        {
+          "step": 2,
+          "title": "Commercial Rivalry in the New World",
+          "question": "How did Francis Drake’s privateering challenge Philip II’s trade monopoly?",
+          "digest": "At sea, commercial rivalry sharpened because Spain barred foreign merchants from its American colonies without a royal licence. After Spanish warships ambushed John Hawkins and Francis Drake at San Juan de Ulúa in…"
+        },
+        {
+          "step": 3,
+          "title": "Drake’s Circumnavigation",
+          "question": "How did Drake’s voyage in the Golden Hind raid Spanish Pacific wealth?",
+          "digest": "In December 1577, while Spanish rule faltered in Flanders, Elizabeth secretly backed Francis Drake on a daring voyage around the world. Sailing into Spain’s unguarded Pacific Ocean aboard his flagship Golden Hind ,…"
+        },
+        {
+          "step": 4,
+          "title": "The Deptford Knighting & Royal Defiance",
+          "question": "Why did publicly knighting Francis Drake in 1581 infuriate King Philip II?",
+          "digest": "By 1580, Philip II had seized Portugal, gaining Lisbon’s deep Atlantic port and powerful warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a…"
+        },
+        {
+          "step": 5,
+          "title": "The Treaties of Joinville & Nonsuch",
+          "question": "Why did William of Orange’s death and Joinville force Nonsuch (1585)?",
+          "digest": "Between 1581 and 1584, Spain’s able governor, the Duke of Parma, steadily retook southern Dutch towns with reinforced Spanish troops. Alençon failed and died, and in July 1584 a Catholic gunman shot dead William of…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Robert Dudley, Earl of Leicester, Advocate of Protestant Intervention",
+          "provenance": "National Portrait Gallery, London (NPG 447), c. 1575.",
+          "summary": "Robert Dudley, Earl of Leicester (1532–1588), leader of the interventionist Protestant faction in the Privy Council who commanded English forces in the Netherlands in 1585."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sir Francis Drake, Privateer and Circumnavigator (c. 1581)",
+          "provenance": "National Portrait Gallery, London (NPG 4037), 1581.",
+          "summary": "Sir Francis Drake (1540–1596), privateer and explorer knighted by Elizabeth in 1581 after capturing hundreds of thousands of pounds in Spanish silver and gold."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sir John Hawkins, Naval Commander and Atlantic Privateer",
+          "provenance": "National Maritime Museum, Greenwich (BHC2755), 1581.",
+          "summary": "Sir John Hawkins (1532–1595), who pioneered transatlantic slave voyages and served as Treasurer of the Navy, revolutionising English galleon design."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Jodocus Hondius's 1595 Map of Drake’s Global Circumnavigation and Raids",
+          "provenance": "British Library, London (Maps G.7208), 1595.",
+          "summary": "Engraved world map by Jodocus Hondius celebrating Francis Drake's 1577–1580 circumnavigation, raiding Spanish ports in Chile, Peru, and California."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Duke of Parma's Dispatch to King Philip II on the Armada Strategy (January 1588)",
+          "provenance": "Archivo General de Simancas, Spain (Estado, legajo 594), January 1588.",
+          "summary": "I must remind Your Majesty that my flat-bottomed invasion barges cannot withstand open sea warfare or the English warships. Unless the Duke of Medina Sidonia's Armada sweeps the English fleet completely from the Channel and anchors off Dunkirk to cover our…"
+        }
+      ],
+      "vocab": [
+        "Privateer",
+        "San Juan de Ulúa",
+        "Spanish Fury",
+        "Circumnavigation",
+        "Golden Hind",
+        "Treaty of Joinville",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 6,
+      "title": "KT 2.3: The Outbreak of War with Spain, 1585–1588",
+      "enquiry": "How did war in the Netherlands and Drake’s raid on Cadiz trigger the Armada?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘The actions of Robert Dudley were the main reason for deteriorating relations with Spain in the years 1585–88.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "English direct involvement in the Netherlands",
+            "Drake and the raid on Cadiz"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why England became involved in the Netherlands in 1585. [12 marks]",
+          "stimulus": [
+            "The assassination of William of Orange",
+            "The Treaty of Joinville"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of Drake and the raid on Cadiz (1587). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Treaty of Nonsuch & Direct Intervention (1585)",
+          "question": "Why did Elizabeth send Robert Dudley to the Netherlands in 1585?",
+          "digest": "Tensions with Spain reached breaking point in August 1585 when England signed the Treaty of Nonsuch with Dutch Protestant rebels. For the first time, Elizabeth committed direct English involvement in the Netherlands…"
+        },
+        {
+          "step": 2,
+          "title": "Dudley’s Campaign & Clashing Aims (1585–86)",
+          "question": "Why did Elizabeth and Robert Dudley clash over aims in the Netherlands?",
+          "digest": "From the outset, the actions of Robert Dudley in the Netherlands went badly wrong. In January 1586, Dudley accepted the supreme Dutch title of Governor-General without Elizabeth’s permission. Elizabeth was furious,…"
+        },
+        {
+          "step": 3,
+          "title": "Setbacks, Defections & Holding Ostend (1586–87)",
+          "question": "Why was holding the port of Ostend Dudley’s key success despite setbacks?",
+          "digest": "Underfunded and outnumbered by the Spanish Duke of Parma, Dudley’s army could only disrupt Spanish forces rather than defeat them. Worse still, two English commanders—William Stanley and Rowland Yorke—defected to Spain,…"
+        },
+        {
+          "step": 4,
+          "title": "Drake’s Raid on Cadiz (April 1587)",
+          "question": "How did Drake’s 1587 raid on Cadiz disrupt Philip II’s fleet?",
+          "digest": "While Dudley struggled in Flanders, Philip II spent 1586–87 assembling a huge invasion fleet—an Armada—across Spanish ports. Determined to strike first, Elizabeth ordered Francis Drake to attack Spain’s navy in spring…"
+        },
+        {
+          "step": 5,
+          "title": "A Vital Year’s Delay & Road to War (1587–88)",
+          "question": "Why was delaying the Armada by a year so important for England?",
+          "digest": "Drake and the raid on Cadiz transformed the strategic balance in 1587. Because Drake destroyed warships, dockyard timber, and provisions, Spain had to halt building its invasion fleet to defend its own coastline.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sir Francis Drake Planning the Pre-emptive Raid on Cadiz (1587)",
+          "provenance": "Contemporary copperplate engraving by Jodocus Hondius I, London, c. 1583 (inscribed Franciscus Draeck Nobilissimus…",
+          "summary": "Sir Francis Drake (contemporary portrait engraving by Jodocus Hondius, c. 1583): Vice-Admiral appointed by Elizabeth I with royal orders to disrupt Spanish naval preparations at Cadiz in April 1587."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Terms of the Anglo-Dutch Treaty of Nonsuch (10 August 1585)",
+          "provenance": "The National Archives, Kew, State Papers Foreign, Treaty Rolls (SP 103/35), 10 August 1585.",
+          "summary": "Her Majesty shall furnish and maintain during the war in the Low Countries four thousand footmen and four hundred horsemen, increased to seven thousand four hundred soldiers under a nobleman of quality and rank; and for assurance of repayment of Her Majesty’s…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Queen Elizabeth I’s Furious Letter to the Earl of Leicester (10 February 1586)",
+          "provenance": "British Library, Cotton MS Galba C IX, fol. 79 (Queen Elizabeth I to the Earl of Leicester, 10 February 1586).",
+          "summary": "How contemptuously we conceive ourselves to have been used by you, you shall by this bearer understand, whom we have expressly sent unto you to charge you withal! We could never have imagined, had we not seen it fall out in experience, that a man raised up by…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Sir Francis Drake’s Dispatch to Sir Francis Walsingham from HMS Elizabeth Bonaventure (27 April 1587)",
+          "provenance": "The National Archives, Kew, State Papers Domestic, Elizabeth I (SP 12/200, f. 114), 27 April 1587.",
+          "summary": "Right Honourable, on the nineteenth of this month we arrived within the road of Cadiz, where we found sundry great ships of tremendous burden laden with provisions, biscuits, wine, and great store of hoops and pipe-staves prepared for the King of Spain’s…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Portrait of Alexander Farnese, Duke of Parma (c. 1588)",
+          "provenance": "Rijksmuseum, Amsterdam (SK-A-1678 / Public Domain), c. 1588.",
+          "summary": "Alexander Farnese, Duke of Parma, commander of Spain's formidable Army of Flanders, whose 27,000 veteran troops were assembled at Dunkirk waiting for Medina Sidonia's fleet to clear the Channel."
+        }
+      ],
+      "vocab": [
+        "Treaty of Nonsuch",
+        "Robert Dudley",
+        "Ostend",
+        "Duke of Parma",
+        "Cadiz",
+        "Singeing the King’s Beard",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_2_4",
+      "index": 7,
+      "title": "KT 2.4: The Spanish Armada: Strategy, Conflict & Defeat, 1588",
+      "enquiry": "Why did Philip II’s Spanish Armada fail to conquer England in 1588?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “The tactics of the English navy were the main reason for the defeat of the Spanish Armada.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Fireships at Calais",
+            "The weather"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why the English achieved victory over the Spanish Armada in 1588. [12 marks]",
+          "stimulus": [
+            "Spanish invasion plans",
+            "English ship design and tactics"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of Spanish invasion plans in 1588. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Spanish Invasion Plans & Channel Battles",
+          "question": "What were Philip II’s Spanish invasion plans and why were they flawed?",
+          "digest": "In May 1588, Philip II launched his Spanish invasion plans with an Armada of 130 ships carrying 30,000 men under the Duke of Medina Sidonia. Medina Sidonia was ordered to sail up the English Channel, join the Duke of…"
+        },
+        {
+          "step": 2,
+          "title": "Calais Roads & The Fireships",
+          "question": "How did eight midnight fireships at Calais shatter the Spanish fleet?",
+          "digest": "Waiting in open water at Calais roads on 6 August, the Duke of Medina Sidonia received grim news from Dunkirk. Parma’s soldiers needed another week to board and could not pass Dutch blockaders without Spanish warships.…"
+        },
+        {
+          "step": 3,
+          "title": "The Battle of Gravelines",
+          "question": "How did race-built galleons and broadsides win at Gravelines?",
+          "digest": "At daybreak on 8 August, English squadrons attacked the scattered Spaniards in the Battle of Gravelines off Flanders. Sailing sleek, low race-built warships designed by John Hawkins, English captains turned fast and…"
+        },
+        {
+          "step": 4,
+          "title": "The Winds & Atlantic Retreat",
+          "question": "Why did gales and cut anchors wreck retreating ships off Ireland?",
+          "digest": "Driven off the coast of Flanders past Calais and Dunkirk, Medina Sidonia missed his rendezvous with Parma’s 27,000 troops. Swept north by the ‘Protestant Wind’, Spain’s battered fleet could not turn back against stiff…"
+        },
+        {
+          "step": 5,
+          "title": "Consequences of the English Victory",
+          "question": "How did Tilbury and the Armada victory secure Elizabeth’s prestige?",
+          "digest": "Even as the ‘Protestant Wind’ swept Spain’s fleet north, England stayed on guard against Parma’s army across the narrow sea. On 18 August 1588, Elizabeth rode in silver armour before 4,000 militiamen camped at Tilbury…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Battle of Gravelines and the Fireships (8 August 1588)",
+          "provenance": "National Maritime Museum, Greenwich (BHC0262), c. 1590.",
+          "summary": "The decisive Battle of Gravelines: English race-built warships engaging the scattered Spanish galleons at close range after fireships disrupted their defensive formation."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Armada Portrait of Queen Elizabeth I (1588)",
+          "provenance": "Woburn Abbey Collection (Bedford Estates), English School (formerly attributed to George Gower), c. 1588.",
+          "summary": "The Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey Collection), with her hand resting upon the globe and the defeat of the Spanish Armada depicted in the background windows."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Cartographic Routes and Shipwrecks of the Spanish Armada (1588)",
+          "provenance": "Department of History, United States Military Academy (West Point). Cartographic Series: European Military History.",
+          "summary": "Modern cartographic reconstruction tracing the voyage and retreat of the Spanish Armada: the running Channel battles (Plymouth, Portland, Isle of Wight, Gravelines), the flight around Scotland, and the concentrated shipwrecks along the Atlantic coast of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Duke of Medina Sidonia's Post-Action Report to King Philip II (1588)",
+          "provenance": "Archivo General de Simancas, Spain (Estado, legajo 438), September 1588.",
+          "summary": "The miseries and hardships we have suffered cannot be described to Your Majesty, for they have been greater than any seen in voyages past. The provisions embarked in Lisbon spoiled rapidly and the water casks, constructed hastily from unseasoned wood, leaked…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Queen Elizabeth in Triumphal Procession to St Paul's Cathedral (1588)",
+          "provenance": "Society of Antiquaries of London, 1588.",
+          "summary": "Queen Elizabeth I riding in an open chariot to St Paul's Cathedral in November 1588 to give public thanks for the deliverance of England from the Spanish Armada."
+        }
+      ],
+      "vocab": [
+        "Armada",
+        "Duke of Medina Sidonia",
+        "Galleon",
+        "Fireships",
+        "Battle of Gravelines",
+        "Protestant Wind",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 8,
+      "title": "KT 3.1: Education and Leisure in Elizabethan England, 1558–1588",
+      "enquiry": "How did educational expansion and popular theatrical culture reflect both social change and strict Tudor hierarchy?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘The growth of the theatre was the most significant feature of sport, pastimes and the theatre in early Elizabethan England.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The theatre",
+            "Pastimes of the nobility and lower classes"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why education expanded in Elizabethan England. [12 marks]",
+          "stimulus": [
+            "Grammar schools",
+            "Humanist ideas"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of sport and pastimes in early Elizabethan England. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Attitudes to Education & Literacy",
+          "question": "How did Tudor hierarchy and gender shape basic literacy and schooling?",
+          "digest": "Renaissance humanism and Protestant Bible reading encouraged education in the home and schools, yet widespread illiteracy persisted across Elizabethan society. By the 1580s, literacy reached roughly 30% of men and 10%…"
+        },
+        {
+          "step": 2,
+          "title": "Grammar Schools",
+          "question": "How did endowed grammar schools educate gentry and merchant sons?",
+          "digest": "Town grammar schools grew rapidly under Elizabeth: over seventy new schools were founded in the 1560s and 1570s by wealthy Protestant benefactors and merchant guilds. Bright boys aged ten to fourteen from gentry,…"
+        },
+        {
+          "step": 3,
+          "title": "Universities & Noble Education",
+          "question": "How did noble home tutors differ from Oxford, Cambridge, and Law Inns?",
+          "digest": "At the top of Tudor society, noble children studied at home by private tutors, just as scholar Roger Ascham had taught young Princess Elizabeth. Noble boys learned Latin, French, history, fencing, riding, and court…"
+        },
+        {
+          "step": 4,
+          "title": "Sports and Pastimes by Social Class",
+          "question": "How did Elizabethan sports and pastimes reflect sharp social class divides?",
+          "digest": "Elizabethan sport and pastimes reflected sharp divides of wealth, land, and gender. Only titled nobles and landed gentry owned walled deer parks for horseback hunting or kept trained falcons for hawking. Wealthy…"
+        },
+        {
+          "step": 5,
+          "title": "Development of the Theatre",
+          "question": "Why did purpose-built London playhouses thrive despite Puritan anger?",
+          "digest": "The theatre grew from touring troupes into Elizabethan England’s liveliest pastime after 1572 laws required actors to hold a nobleman’s licence. In 1576, actor James Burbage built England’s first permanent playhouse,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Contemporary Elizabethan Wooden Hornbook with Alphabet and Lord's Prayer (c. 1570s)",
+          "provenance": "Museum of London (Accession A1248), Elizabethan wooden hornbook, late 16th century.",
+          "summary": "An authentic Elizabethan wooden hornbook: parchment sheet with alphabet and the Lord's Prayer protected by a thin slice of transparent horn with brass trim."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Roger Ascham on Cruelty and the Birch Rod in Tudor Grammar Schools (1570)",
+          "provenance": "British Library, London (General Reference Collection 1031.e.1), 1570.",
+          "summary": "I have known good wits so beaten and battered by cruel schoolmasters that they have clean lost all delight in learning. Young gentlemen are driven from books by the terror of the birch rod; for masters do punish dullness of memory as if it were malice of the…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Register of Oxford University Studies and Navigational Sciences (1577)",
+          "provenance": "Holinshed's Chronicles (1577 edition), British Library, London.",
+          "summary": "At Oxford and Cambridge, gentlemen scholars are instructed in logic, rhetoric, and moral philosophy, but of late years many do apply their minds to geography, geometry, and astronomy. Master Thomas Harriot and other scholars have brought forth new…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Contemporary Woodcut of Bear-Baiting in the Southwark Arena (c. 1570s)",
+          "provenance": "British Library (Department of Prints and Drawings), contemporary Elizabethan woodcut plate, c. 1575.",
+          "summary": "Contemporary woodcut of bear-baiting in London: a bear chained to a stake in the pit being attacked by mastiffs before spectator galleries."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Johannes de Witt's Eyewitness Sketch of the Swan Theatre (c. 1596)",
+          "provenance": "Utrecht University Library (MS 842, fol. 132r), sketch by Arend van Buchell after Johannes de Witt, 1596.",
+          "summary": "Johannes de Witt's eyewitness sketch of the Swan Theatre interior (1596, copied by Arend van Buchell): showing thrust proscenium stage, groundling pit, three-tiered galleries, and tiring house."
+        }
+      ],
+      "vocab": [
+        "Grammar School",
+        "Petty School",
+        "Humanism",
+        "Literacy",
+        "Pastimes",
+        "The Theatre",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 9,
+      "title": "KT 3.2: The Problem of the Poor and Vagabondage, 1558–1588",
+      "enquiry": "Why did poverty rise in Elizabethan England, and how did laws toward the poor change?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘Economic pressures were the main reason for the increase in poverty and vagabondage in the years 1558–88.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Sheep farming and enclosure",
+            "Population growth"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “The main reason for the increase in poverty in Elizabethan England was bad harvests.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Enclosure of land",
+            "Population growth"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of policies towards the poor in early Elizabethan England. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Population Growth & Rising Prices",
+          "question": "How did rapid population growth and bad harvests fuel food inflation?",
+          "digest": "Sharp growth in poverty and vagabondage across Elizabethan England began with a rapid rise in population. Between 1558 and 1588, England’s population rose from roughly 3 million to nearly 4 million people. Fast-growing…"
+        },
+        {
+          "step": 2,
+          "title": "Changes in Farming: Enclosure & Sheep",
+          "question": "Why did enclosure and profitable sheep farming cause rural eviction?",
+          "digest": "Countryside farming changes pushed thousands more poor villagers off the land. Because English woollen cloth made up over 80% of exports sold abroad, gentry landlords increasingly carried out enclosure across Midland…"
+        },
+        {
+          "step": 3,
+          "title": "Changing Attitudes to the Poor",
+          "question": "Why did Tudor authorities divide the impotent poor from the idle poor?",
+          "digest": "Tudor officials divided poor people into two sharp legal categories. Parishes willingly helped the ‘impotent’ poor (or deserving poor)—orphans, widows, the sick, and the elderly unable to work—using a compulsory poor…"
+        },
+        {
+          "step": 4,
+          "title": "The 1572 Vagabonds Act",
+          "question": "How did the 1572 Vagabonds Act combine whipping with compulsory rates?",
+          "digest": "Alarmed by rising poverty after the 1569 northern revolt, Parliament passed the 1572 Vagabonds Act combining harsh deterrence with local poor relief. Justices of the Peace had to keep a register of poor people in every…"
+        },
+        {
+          "step": 5,
+          "title": "The 1576 Act for Relief of the Poor",
+          "question": "How did the 1576 Poor Relief Act help the able-bodied poor find work?",
+          "digest": "Four years later, changing attitudes and policies towards the poor reached a milestone when cloth slumps threw willing weavers out of work. Passing the 1576 Poor Relief Act, Parliament recognised genuine unemployment by…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sir William Cecil's Parliamentary Memoranda on Bad Harvests and Soaring Grain Prices (1570s)",
+          "provenance": "The National Archives, Kew (SP 12/85), Sir William Cecil, memoranda on grain supply and dearth, 1572.",
+          "summary": "The price of wheat and rye hath risen beyond the reach of the poor husbandman. By reason of four unseasonable and wet summers, the corn in the fields is mildewed and rotten. Bread is scarce; the multitude of impoverished people doth multiply in every shire,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Contemporary Complaint on the Evils of Sheep Enclosure and Village Ruin (1560s)",
+          "provenance": "British Library, London (Lansdowne MS 152), contemporary tract on enclosure and the decay of husbandry, c. 1565.",
+          "summary": "Where forty persons had their livings by growing corn, now one shepherd and his dog hath all. The rich gentlemen have enclosed the commons with ditches and quickset hedges, turning tillage into sheep pasture. Whole hamlets are depopulated; ploughs rot in the…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: William Harrison on the Three Categories of the Elizabethan Poor (1577)",
+          "provenance": "William Harrison, The Description of England, Holinshed's Chronicles, London, 1577.",
+          "summary": "With us the poor is commonly divided into three sorts, so that some are poor by the impotency of nature or accident (the fatherless child, the aged, blind, or lame); some by casualty (the wounded soldier, the decayed householder); and the third sort are the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Contemporary Elizabethan Woodcut of an Armed ‘Upright Man’ (Sturdy Beggar) on the Highway (c. 1570s)",
+          "provenance": "Tudor rogue-pamphlet woodcut (after Thomas Harman / Elizabethan ballad tradition, reproduced in C. J. Ribton-Turner, A…",
+          "summary": "Sixteenth-century English woodcut depicting an able-bodied “Upright Man” (sturdy beggar) armed with a heavy staff accosting parish women on the highway—illustrating gentry anxieties that prompted the harsh 1572 Vagabonds Act."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Parliamentary Statute — The Act for Setting the Poor on Work (1576)",
+          "provenance": "Parliamentary Archives, London (Statutes of the Realm, 18 Eliz. I c. 3), 1576.",
+          "summary": "To the intent that youth may be accustomed and brought up in labour and work, and then not likely to grow to be idle rogues, and to the intent also that such as be already grown up in idleness and so rogues at this present, may not have any just excuse in…"
+        }
+      ],
+      "vocab": [
+        "Enclosure",
+        "Impotent Poor",
+        "Able-Bodied Poor",
+        "Vagabondage",
+        "Poor Rate",
+        "1576 Poor Relief Act",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 10,
+      "title": "KT 3.3: Exploration and Voyages of Discovery, 1558–1588",
+      "enquiry": "How did navigational science, galleon engineering, and Drake’s circumnavigation turn England into an oceanic sea power?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why Drake’s circumnavigation of the globe (1577–80) was significant. [12 marks]",
+          "stimulus": [
+            "Spanish treasure",
+            "England’s reputation as a sea power"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q2: Explain Why [12 marks]",
+          "prompt": "Q2. Explain why Drake circumnavigated the globe in 1577–1580. [12 marks]",
+          "stimulus": [
+            "Attacking Spanish colonies",
+            "Exploring new trade routes"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of the impact of new technology on ships and sailing. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "New Navigational Technology",
+          "question": "How did astrolabes, quadrants, and Mercator maps transform navigation?",
+          "digest": "English exploration expanded rapidly under Elizabeth thanks to new technology on ships and ocean sailing. Mariners fixed their north-south latitude far from land using brass astrolabe discs and steadier marine…"
+        },
+        {
+          "step": 2,
+          "title": "Improvements in Ship Design",
+          "question": "How did race-built galleons and lateen sails improve ocean ships?",
+          "digest": "English royal shipyards also transformed ship design from the early 1570s. Navy Treasurer Sir John Hawkins replaced high-sided medieval carracks with lower, sleeker race-built galleons. Longer hulls and lowered…"
+        },
+        {
+          "step": 3,
+          "title": "The Search for New Trade Routes",
+          "question": "Why did Antwerp’s collapse drive English trade and Atlantic voyages?",
+          "digest": "The drive to expand trade grew urgent when conflict with Spain disrupted Antwerp’s vital cloth market. English merchants needed new markets for woollen cloth and direct access to Asian spices, silks, and American goods.…"
+        },
+        {
+          "step": 4,
+          "title": "Drake’s Circumnavigation",
+          "question": "How did Francis Drake complete his 1577–80 circumnavigation?",
+          "digest": "Sir Francis Drake’s circumnavigation of the globe combined revenge for San Juan de Ulúa, plundering Spanish silver, and seeking Pacific trade. Sailing from Plymouth Sound in December 1577 with five ships, Drake battled…"
+        },
+        {
+          "step": 5,
+          "title": "Significance of Drake’s Voyage",
+          "question": "Why was Drake’s circumnavigation so significant for England?",
+          "digest": "Completing the first English circumnavigation in 1580 made Drake a national hero, and the significance of his voyage was huge. Around £400,000 in Spanish treasure yielded backers a 4,700% return and helped pay off…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Authentic Elizabethan Mariner's Astrolabe for Latitude Navigation (c. 1580s)",
+          "provenance": "National Maritime Museum, Greenwich (NAV0024), brass mariner's astrolabe, late 16th century.",
+          "summary": "An authentic heavy cast-brass mariner's astrolabe: cut-out spokes reduce wind resistance on pitching decks, allowing navigators to sight the Sun or Pole Star to determine latitude."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Contemporary Plate of the Race-Built English Galleon Ark Royal (1587)",
+          "provenance": "British Museum (Department of Prints and Drawings), contemporary 16th-century naval engraving.",
+          "summary": "The English race-built flagship Ark Royal: designed by Sir John Hawkins with reduced castles, a sleek hydrodynamic hull, lateen sails, and heavy culverins mounted low along broadsides."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Augustine Ryther's Sea Chart of the English Channel and Atlantic Approaches",
+          "provenance": "National Maritime Museum, Greenwich (PBD7427), 1590.",
+          "summary": "Engraved maritime chart by Augustine Ryther (1590) displaying coastal soundings, compass roses, and latitude lines along the Atlantic seaboard."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Jodocus Hondius World Map Showing the Track of Drake's Circumnavigation (1595)",
+          "provenance": "British Library (Maps C.2.a.7), Jodocus Hondius world map published in The Hague, 1595.",
+          "summary": "Jodocus Hondius world map (1595) showing the confirmed global track of Sir Francis Drake on the Golden Hind (1577–1580), including Cape Horn, Nova Albion (California), and the Moluccas."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Spanish Ambassador Bernardino de Mendoza's Urgent Dispatch to King Philip II (October 1580)",
+          "provenance": "Calendar of State Papers, Spanish (Simancas Archives), Mendoza to Philip II, London, October 1580.",
+          "summary": "The master-thief Drake hath arrived at Plymouth laden with astronomical riches stolen from Your Majesty's peaceful subjects in Peru. He hath brought twenty-six tons of silver bullion, eighty pounds of gold, and chests of pearls and emeralds from the…"
+        }
+      ],
+      "vocab": [
+        "Circumnavigation",
+        "Astrolabe",
+        "Quadrant",
+        "Log and Line",
+        "Mercator Projection",
+        "Golden Hind",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    },
+    {
+      "id": "lesson_3_4",
+      "index": 11,
+      "title": "KT 3.4: Raleigh and the Colonisation of Virginia, 1584–1588",
+      "enquiry": "Why did Sir Walter Raleigh promote Virginia, and why did both the 1585 and 1587 Roanoke settlements fail?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "3. ‘The drive to expand trade was the main reason for the attempted colonisation of Virginia.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The significance of Raleigh",
+            "Rivalry with Spain"
+          ]
+        },
+        {
+          "id": "gcse_3",
+          "tariff": "Q3: Evaluative Essay [16 marks]",
+          "prompt": "Q3. “The lack of supplies was the main reason for the failure of the Roanoke colony in 1585.” How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Relations with Native Americans",
+            "The damage to the Tiger"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "2 marks",
+          "prompt": "1(a). Describe one feature of the significance of Raleigh in the attempted colonisation of Virginia. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Raleigh’s Patent & Planning",
+          "question": "Why did Sir Walter Raleigh plan to colonise Virginia in 1584?",
+          "digest": "English plans for the colonisation of Virginia combined rivalry with Catholic Spain, hopes of gold and raw materials, and new markets for woollen cloth. In 1584, royal favourite Sir Walter Raleigh received a royal…"
+        },
+        {
+          "step": 2,
+          "title": "Recruiting Colonists & Leaders",
+          "question": "Why did recruiting 107 soldiers and gentlemen weaken the 1585 voyage?",
+          "digest": "Two Algonquian men who visited London in 1584—Manteo and Wanchese—taught their language to scientist Thomas Harriot and artist John White. In April 1585, Raleigh sent seven ships carrying 107 colonists (108 men) to…"
+        },
+        {
+          "step": 3,
+          "title": "The First Roanoke Colony & Disaster",
+          "question": "How did the wreck of the Tiger ruin seed corn and force food reliance?",
+          "digest": "Bad luck struck before Ralph Lane’s settlers even landed in summer 1585. Having left England too late in April to plant spring crops, Grenville’s flagship The Tiger hit a shallow sandbar. Seawater flooded the cargo hold…"
+        },
+        {
+          "step": 4,
+          "title": "Conflict & Evacuation",
+          "question": "Why did killing Chief Wingina force Lane’s colonists to flee with Drake?",
+          "digest": "Relations with the local Secotan people had already soured in July 1585 when Grenville burned Aquascogoc village over a missing silver cup. By spring 1586, severe drought gripped the Carolina coast. Secotan ruler Chief…"
+        },
+        {
+          "step": 5,
+          "title": "The ‘Lost Colony’ & Significance",
+          "question": "Why did the 1588 Spanish Armada leave John White’s Roanoke settlers stranded?",
+          "digest": "Sending families rather than soldiers, Raleigh appointed artist John White governor of a second voyage in May 1587 carrying 118 men, women, and children to Virginia. Dropped back on Roanoke Island instead, White’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sir Walter Raleigh, Courtier, Explorer, and Coloniser (c. 1588)",
+          "provenance": "National Portrait Gallery, London (NPG 7), c. 1588.",
+          "summary": "Sir Walter Raleigh (painted 1588 by the “H” monogrammist, National Portrait Gallery NPG 7), royal favourite granted a six-year patent by Queen Elizabeth I in March 1584 to colonise Virginia."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Roanoke Island Colony Map by John White (1585)",
+          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.3), 1585.",
+          "summary": "John White's detailed watercolour map of the coast of Virginia and North Carolina from Cape Lookout to the Chesapeake Bay, surveyed in 1585."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: John White Watercolour of an Algonquin Chief (Herowan) of Roanoke (1585)",
+          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.12), 1585.",
+          "summary": "John White's watercolour of a coastal Algonquin chief (herowan) adorned with copper ornaments, feathers, and body paint, painted from life in 1585."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: John White's Painting of an Algonquin Religious Feast and Dance at Secotan",
+          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.20), 1585.",
+          "summary": "Watercolour by John White depicting a ritual circle dance of Algonquin priests and dancers with carved posts surrounding the sacred ceremonial ground at Secotan."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: John White Watercolour of an Algonquin Man and Woman Eating at Meat (1585)",
+          "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.15), 1585.",
+          "summary": "Watercolour by John White showing an Algonquin couple seated on a reed mat eating a meal of boiled maize, fish, and tobacco."
+        }
+      ],
+      "vocab": [
+        "Royal Charter",
+        "Virginia",
+        "Roanoke",
+        "Algonquian",
+        "Manteo and Wanchese",
+        "Lost Colony",
+        "King Henry VIII",
+        "Queen Mary I (Mary Tudor)",
+        "Queen Elizabeth I",
+        "King Philip II of Spain",
+        "Francis II",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "The Duke of Norfolk (Thomas Howard)",
+        "The Duke of Alba",
+        "The Duke of Parma",
+        "The Duke of Medina Sidonia",
+        "The Duke of Guise",
+        "Robert Dudley (Earl of Leicester)",
+        "The Earl of Northumberland (Thomas Percy)",
+        "The Earl of Westmorland (Charles Neville)",
+        "Lord Darnley (Henry Stuart)",
+        "Lady Jane Grey",
+        "Sir William Cecil (Lord Burghley)",
+        "Sir Francis Walsingham",
+        "Sir Walter Raleigh"
+      ]
+    }
+  ]
+}

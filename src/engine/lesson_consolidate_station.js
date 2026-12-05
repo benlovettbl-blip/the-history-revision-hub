@@ -13,6 +13,9 @@ import { getArenaCornersData } from './arena_corners_registry.js';
 import { generateQuestionId, recordQuestionResult } from '../storage.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.js';
+import { isKs2ActiveContext } from '../utils/ks2_mode.js';
+import { isVivaEnabledForSchool } from './school_config.js';
+import { openHistoriansVivaModal } from './viva_studio.js';
 
 window.consolidateStations = window.consolidateStations || {};
 
@@ -245,6 +248,10 @@ export function renderConsolidateStationHTML(lesson) {
 
   const quickCount = Math.min(5, rawQuiz.length);
   const isTeacherOn = isStaffModeActive();
+  const showVivaBtn =
+    !isKs2ActiveContext(unitId, activeUnit) &&
+    isVivaEnabledForSchool() &&
+    activeUnit?.type !== 'trip';
 
   let savedScoreBadge = '';
   try {
@@ -330,6 +337,16 @@ export function renderConsolidateStationHTML(lesson) {
           <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIdx}, 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
             <i class="fa-solid fa-dice-d6" style="color:#c084fc;"></i> All 7 Games
           </button>
+
+          ${
+            showVivaBtn
+              ? `
+            <button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #818cf8; background: rgba(79, 70, 229, 0.25); color: #e0e7ff; font-size: 0.8rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Speak your essay idea for 90s and export a structured Essay Plan">
+              <i class="fa-solid fa-microphone" style="color:#a5b4fc;"></i> 90s Viva Essay Prep
+            </button>
+          `
+              : ''
+          }
 
           <button type="button" class="teacher-only-plenary-btn" data-lesson-id="${lesson.id}" onclick="window.openTeacherPlenaryProjector('${lesson.id}')" style="display: ${isTeacherOn ? 'inline-flex' : 'none'}; padding: 7px 12px; border-radius: 8px; border: 1.5px solid #f97316; background: #ea580c; color: #ffffff; font-size: 0.8rem; font-weight: 800; cursor: pointer; align-items: center; gap: 6px;">
             <i class="fa-solid fa-tv"></i> Plenary Projector
@@ -1244,6 +1261,22 @@ window.resetArenaTimer = function (lessonId, gameKey, defaultSeconds = 60) {
   a[`${gameKey}TimerSeconds`] = defaultSeconds;
   if (gameKey === 'standoff') a.standoffPhase = 'roleA';
   renderProjectorPortal(lessonId);
+};
+
+window.launchLessonViva = function (lessonId) {
+  const activeUnit = appStore?.state?.activeUnitData;
+  if (!activeUnit) return;
+  const lessonsList = activeUnit.lessons || activeUnit.subtopics || [];
+  const idx = lessonsList.findIndex((l) => l && l.id === lessonId);
+  const lesson = idx >= 0 ? lessonsList[idx] : lessonsList[0];
+  const unitId = activeUnit.id || appStore?.state?.selectedUnitId || window.currentUnitId || '';
+  if (!lesson || !unitId) return;
+  openHistoriansVivaModal({
+    unitId,
+    unitData: activeUnit,
+    lesson,
+    lessonIndex: idx >= 0 ? idx : 0,
+  });
 };
 
 window.refreshConsolidateTeacherMode = function (isActive) {

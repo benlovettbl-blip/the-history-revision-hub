@@ -1,0 +1,1375 @@
+{
+  "unitId": "henry_viii_ministers",
+  "unitTitle": "Henry VIII & his Ministers, 1509–40",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Tudor England in 1509 — Society, Government & the Young Henry VIII",
+      "enquiry": "What kind of kingdom did the eighteen-year-old Henry VIII inherit in April 1509, and how did he choose to rule it?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why Henry VIII’s accession in 1509 was welcomed so enthusiastically by the English nobility and scholars. [12 marks]",
+          "stimulus": [
+            "Reaction against Henry VII’s financial policies",
+            "Henry VIII’s Renaissance qualities"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of English government in 1509. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "English Society in 1509",
+          "question": "How was English society structured across towns and villages in 1509?",
+          "digest": "In April 1509 , roughly two million three hundred thousand people lived in England , and over ninety per cent worked the countryside. Preachers taught that God fixed human society inside a strict Great Chain of Being .…"
+        },
+        {
+          "step": 2,
+          "title": "Tudor Government in 1509",
+          "question": "How did the Royal Council, Parliament, and Justices of the Peace govern?",
+          "digest": "Early Tudor government revolved directly around the monarch’s household and court. For daily decisions, the king consulted his Royal Council of nobles, senior churchmen, and royal lawyers. Inside the palace, high-born…"
+        },
+        {
+          "step": 3,
+          "title": "Young Henry’s Accession to the Throne",
+          "question": "Why did nobles and scholars celebrate young Henry’s accession in 1509?",
+          "digest": "When watchful, frugal Henry VII died in April 1509, England witnessed its first peaceful royal handover for eighty years. The accession of the eighteen-year-old young Henry to the throne sparked wild celebration. Tall,…"
+        },
+        {
+          "step": 4,
+          "title": "Renaissance Character & Personal Style",
+          "question": "How did Henry’s character shape his personal style of government?",
+          "digest": "Educated originally as a spare second son before Prince Arthur’s death in 1502, Henry dazzled observers with his multi-sided character . Scholars hailed him as a model Renaissance Prince who spoke Latin and French,…"
+        },
+        {
+          "step": 5,
+          "title": "Views on Sovereignty & Monarchy",
+          "question": "What were Henry’s core views on sovereignty and monarchy?",
+          "digest": "Beneath the music and feasting lay uncompromising views on sovereignty and monarchy . Henry believed in divine right : God alone placed the closed imperial crown upon his head, and subjects owed absolute obedience. Even…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Woodcut Celebrating the Joint Coronation of Henry VIII & Catherine (1509)",
+          "provenance": "Printed woodcut from court poet Stephen Hawes, A Joyfull Medytacyon to All Englonde of the Coronacyon of Our Moost…",
+          "summary": "Sixteenth-century coronation woodcut of Henry VIII and Catherine of Aragon uniting the Tudor rose and Spanish pomegranate (Stephen Hawes, 1509, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Signed Wage Petition of Black Royal Trumpeter John Blanke (November 1509)",
+          "provenance": "Signed parchment petition from royal court trumpeter John Blanke to King Henry VIII, endorsed with the King’s own…",
+          "summary": "Most humbly beseecheth Your Highness your true and faithful servant John Blanke, one of your trumpeters, that whereas his fellow Dominic deceased had sixteen pence by the day, and your orator hath now but eight pence... it may please Your Grace to grant unto…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Hans Holbein’s Portrait of Humanist Scholar Erasmus of Rotterdam (1523)",
+          "provenance": "Hans Holbein the Younger, Portrait of Desiderius Erasmus of Rotterdam (1523), celebrating the humanist circle welcomed…",
+          "summary": "Hans Holbein the Younger, Portrait of Desiderius Erasmus of Rotterdam (1523), whose friend Lord Mountjoy hailed Henry’s 1509 accession as a golden age (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Venetian Ambassador Piero Pasqualigo on Young Henry VIII (May 1515)",
+          "provenance": "Diplomatic dispatch sent to Venice by ambassador Piero Pasqualigo after observing twenty-three-year-old Henry VIII at…",
+          "summary": "His Majesty is the handsomest potentate I ever set eyes on; above the usual height, with an extremely fine calf to his leg, his complexion very fair and bright, with auburn hair... He speaks French, English, and Latin, plays well on the lute and harpsichord,…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Shire Quarter Sessions Complaint Against Unchecked Gentry Power (c1512)",
+          "provenance": "Adapted from early Tudor shire complaints submitted to Westminster courts concerning unpaid local Justices of the Peace…",
+          "summary": "Poor husbandmen of the hundred dare scarcely complain at the Quarter Sessions, for the same gentlemen who hedge in the village commons sit upon the King’s bench as Justices of the Peace to judge their own neighbours."
+        }
+      ],
+      "vocab": [
+        "Great Chain of Being",
+        "Accession",
+        "Renaissance Prince",
+        "Sovereignty",
+        "Divine right",
+        "Royal Council",
+        "Privy Chamber",
+        "Justices of the Peace",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Cardinal Wolsey’s Rise to Power, Domestic Reforms & the Amicable Grant, 1509–26",
+      "enquiry": "How did an Ipswich butcher’s son become ‘alter rex’, and how successful were Wolsey’s domestic reforms?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘Wolsey’s domestic policies between 1515 and 1526 were largely a failure.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Amicable Grant (1525)",
+            "The Court of Star Chamber"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of the Eltham Ordinances (1526). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wolsey’s Rise, Roles & Wealth",
+          "question": "Why did Thomas Wolsey rise to dominate Church and state by 1518?",
+          "digest": "Born around 1473 to an Ipswich butcher and cattle dealer, Thomas Wolsey won an Oxford degree to enter royal service. Appointed Royal Almoner in 1509, his charming, tireless personality delighted a king who hated desk…"
+        },
+        {
+          "step": 2,
+          "title": "Reforming Royal Finance: The Subsidy",
+          "question": "How did Wolsey reform royal finance through the Tudor subsidy?",
+          "digest": "Funding Henry’s expensive French campaigns forced Wolsey to overhaul royal finance . Medieval taxes known as ‘fifteenths and tenths’ relied on frozen fourteenth-century valuations that ignored shifting wealth. Among…"
+        },
+        {
+          "step": 3,
+          "title": "Star Chamber Justice & Enclosures",
+          "question": "How effective were Wolsey’s reforms in justice and enclosures?",
+          "digest": "As Lord Chancellor, Wolsey championed impartial justice for ordinary subjects against over-mighty landowners. In Westminster’s Court of Star Chamber , annual cases jumped from twelve under Henry VII to one hundred and…"
+        },
+        {
+          "step": 4,
+          "title": "The Eltham Ordinances (1526)",
+          "question": "Why did Wolsey issue the Eltham Ordinances in January 1526?",
+          "digest": "In January 1526, Wolsey issued seventy-nine household regulations from Eltham Palace known as the Eltham Ordinances . Officially, these rules cut chaotic palace spending by dismissing spare servants and banning…"
+        },
+        {
+          "step": 5,
+          "title": "The Amicable Grant Crisis (1525)",
+          "question": "Why did the Amicable Grant of 1525 provoke open resistance and fail?",
+          "digest": "Wolsey’s worst domestic crisis struck in spring 1525. After Emperor Charles V captured the French king at Pavia, Henry demanded an immediate invasion of France, yet the treasury stood empty. Bypassing Parliament, Wolsey…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Cardinal Wolsey’s Terracotta Coat of Arms at Hampton Court Palace",
+          "provenance": "Glazed Renaissance terracotta heraldic roundel commissioned by Cardinal Wolsey for Hampton Court Palace (c1515–25).",
+          "summary": "Cardinal Wolsey’s terracotta coat of arms and scarlet cardinal’s hat mounted at Hampton Court Palace with his motto Dominus Mihi Adiutor (‘The Lord is my helper’, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Poet John Skelton’s Satire Why Come Ye Nat to Courte? (1522)",
+          "provenance": "Verse satire written in 1522 by Henry VIII’s former childhood tutor, poet John Skelton, mocking Wolsey’s dominance in…",
+          "summary": "In the Chamber of Stars / All matters there he mars; / Clapping his rod on the board, / No man dare speak a word... / However the game go, / Whatsoever they say, / He ruleth all the roast / With bragging and with boast, / Born up on every side / With pomp and…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Voices of Lavenham Clothworkers Facing the Duke of Norfolk (May 1525)",
+          "provenance": "Recorded in Edward Hall, The Union of the Two Noble and Illustre Families of Lancastre and Yorke (Hall’s Chronicle,…",
+          "summary": "Then the Duke of Norfolk demanded of the four thousand poor men at Lavenham who was their captain, that he might speak for them all. Then stepped forth an aged weaver named John Grene and answered: ‘My Lord, since you ask who is our captain, forsooth his name…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Village Widow’s Star Chamber Petition Against Illegal Enclosures (c1519)",
+          "provenance": "Adapted from early Tudor equity petitions brought before Lord Chancellor Wolsey following the 1517–18 Enclosure…",
+          "summary": "Humbly complaineth unto your good Grace your poor daily bedewoman Joan Warde, widow, that Sir John hath plucked down three plough-houses in our township and hedged in forty acres of common pasture with quickset thorns, whereby twelve poor folk have lost their…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Reference Map — England, the 1525 Amicable Grant & Wolsey’s Europe",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (Natural Earth 1:10m vectors, 1509–29).",
+          "summary": "Reference Map: England, Suffolk’s 1525 Amicable Grant resistance, and the European battlegrounds that drove Wolsey’s tax demands (Hub Cartographic IP / Natural Earth)."
+        }
+      ],
+      "vocab": [
+        "Alter rex",
+        "Lord Chancellor",
+        "Papal Legate",
+        "Tudor subsidy",
+        "Court of Star Chamber",
+        "Enclosures",
+        "Eltham Ordinances",
+        "Amicable Grant",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Wolsey’s Foreign Policy — Treaty of London, Cloth of Gold & 1520s Difficulties",
+      "enquiry": "Why did Wolsey’s dazzling diplomacy of 1518–20 unravel into costly failure during the 1520s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why Wolsey’s foreign policy faced increasing difficulties in the 1520s. [12 marks]",
+          "stimulus": [
+            "The Battle of Pavia (1525)",
+            "The Treaty of Cambrai (1529)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of the Treaty of London (1518). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Foreign Policy Aims & 1513 Victories",
+          "question": "What were Wolsey’s foreign policy aims after Henry’s 1513 French war?",
+          "digest": "Understanding the aims of Wolsey’s foreign policy starts with hard numbers. England’s population and tax base were dwarfed by Valois France and the vast Holy Roman Empire . In 1513, Wolsey organised Henry’s cavalry…"
+        },
+        {
+          "step": 2,
+          "title": "Success: The Treaty of London (1518)",
+          "question": "Why was the Treaty of London in October 1518 Wolsey’s finest triumph?",
+          "digest": "Wolsey’s greatest diplomatic successes peaked in October 1518. Pope Leo X sent a legate to preach a five-year Christian truce against Ottoman advances. Wolsey insisted on becoming co-legate first, then redesigned the…"
+        },
+        {
+          "step": 3,
+          "title": "The ‘Field of the Cloth of Gold’ (1520)",
+          "question": "What did the 1520 Field of the Cloth of Gold achieve in practice?",
+          "digest": "In 1519, nineteen-year-old Charles of Spain won election over the Holy Roman Empire , encircling France. Both rival monarchs immediately courted English friendship. In June 1520, Wolsey staged an eighteen-day summit…"
+        },
+        {
+          "step": 4,
+          "title": "Habsburg Alliance & Betrayal at Pavia",
+          "question": "Why did allying with Charles V backfire on England by 1525?",
+          "digest": "When Habsburg–Valois war erupted in 1521, England abandoned neutrality. Bound by Antwerp cloth exports and Queen Catherine’s family ties, Wolsey signed the secret Treaty of Bruges with Charles V . Yet English relations…"
+        },
+        {
+          "step": 5,
+          "title": "Increasing Difficulties in the 1520s",
+          "question": "Why did Wolsey face increasing difficulties in the late 1520s?",
+          "digest": "Snubbed by Charles, Wolsey faced mounting difficulties throughout the late 1520s . Reversing course, he signed peace with France at the More in 1525 and backed the anti-Habsburg League of Cognac. Yet England lacked cash…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Reference Map — England Between France & the Holy Roman Empire (1509–29)",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 1 GIS Atlas (1509–29).",
+          "summary": "Reference Map: Tudor England’s strategic dilemma between Valois France and Emperor Charles V’s Habsburg territories (Hub Cartographic IP / Natural Earth)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sixteenth-Century Painting of the Battle of Pavia (24 February 1525)",
+          "provenance": "French/Flemish School oil on panel, The Battle of Pavia, 24 February 1525 (Royal Armouries Museum, Leeds, WYL.I.142).",
+          "summary": "Contemporary painting of The Battle of Pavia, 24 February 1525, where Charles V’s Imperial army captured King Francis I (Royal Armouries, Leeds, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Venetian Ambassador Sebastian Giustinian on the Treaty of London (Oct 1518)",
+          "provenance": "Diplomatic report sent to the Venetian Senate by ambassador Sebastian Giustinian following the signing of the Treaty of…",
+          "summary": "Cardinal Wolsey alone transacted this entire business of the Universal Peace with the French envoys; the King never meddled until all was concluded... Never in our memory hath any Christian monarch gained greater honour than the King of England by this league…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Freezing English Foot-Soldiers Refuse Orders on the Somme (November 1523)",
+          "provenance": "Adapted from campaign dispatches of Charles Brandon, Duke of Suffolk’s November 1523 expedition into northern France…",
+          "summary": "The frost bit so sore that many poor soldiers lost their toes and fingers in the ditches before Montdidier, having neither pay nor dry bread; wherefore the Welsh and English billmen cried openly they would return to Calais rather than perish in barren France."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Cloth-Spinners’ Distress During the 1528 Netherlands Trade Embargo",
+          "provenance": "Adapted from county reports sent by Justices of the Peace to Cardinal Wolsey during the Anglo-Imperial trade suspension…",
+          "summary": "In Wiltshire, Kent, and Essex the poor women spinners and carders of wool weep at the market cross, because the merchants of Blackwell Hall buy no broad-cloths while the Emperor’s ports at Antwerp stand shut against Englishmen."
+        }
+      ],
+      "vocab": [
+        "Battle of the Spurs",
+        "Treaty of London",
+        "Field of the Cloth of Gold",
+        "Holy Roman Empire",
+        "Battle of Pavia",
+        "Treaty of the More",
+        "Sack of Rome",
+        "Treaty of Cambrai",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Catherine of Aragon, the Succession, the Annulment & Wolsey’s Fall, 1527–29",
+      "enquiry": "Why did Henry VIII seek an annulment by 1527, why did it stall, and why did failure destroy Cardinal Wolsey?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘The failure of the divorce proceedings at Blackfriars in 1529 was the main reason for Wolsey’s fall from power.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Blackfriars court (June–July 1529)",
+            "The influence of the Boleyns and noble rivals"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Catherine of Aragon & the Succession",
+          "question": "Why did Catherine of Aragon’s pregnancies create a succession crisis?",
+          "digest": "For over fifteen years, devout, charitable Catherine of Aragon served Henry as a loyal queen. She even acted as victorious Regent when English troops beat the Scots at Flodden in 1513. Yet dynastic tragedy stalked the…"
+        },
+        {
+          "step": 2,
+          "title": "Leviticus, Anne Boleyn & Annulment Bid",
+          "question": "Why did Henry seek a papal annulment to wed Anne Boleyn?",
+          "digest": "Around 1526, Henry’s eye fell upon witty, French-educated maid of honour Anne Boleyn . Unlike her sister Mary, who had previously been Henry’s discarded mistress, shrewd Anne refused to sleep with the King unless…"
+        },
+        {
+          "step": 3,
+          "title": "Opposition: Catherine, Charles V & Clement VII",
+          "question": "Why did Catherine and Pope Clement VII block Wolsey’s annulment attempts?",
+          "digest": "Wolsey’s diplomatic attempts immediately hit immovable opposition from Queen Catherine herself. Refusing to enter a nunnery—which would bastardise Princess Mary—Catherine swore her marriage to Arthur was never…"
+        },
+        {
+          "step": 4,
+          "title": "Failure of the Blackfriars Court (1529)",
+          "question": "Why did the Blackfriars divorce proceedings collapse in July 1529?",
+          "digest": "Wolsey’s last gamble opened at Blackfriars in London in June 1529, where he and Campeggio heard the royal divorce proceedings . On 21 June, Queen Catherine stole the scene. Kneeling publicly before Henry, she reminded…"
+        },
+        {
+          "step": 5,
+          "title": "The Boleyns, Praemunire & Wolsey’s Fall",
+          "question": "How did the Boleyns and noble rivals bring down Wolsey in 1529–30?",
+          "digest": "Blackfriars and the August 1529 Peace of Cambrai left Wolsey defenceless against court faction. Above all, the Boleyns and Anne’s uncle, the Duke of Norfolk , poisoned Henry’s mind against him. They whispered that Papal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529)",
+          "provenance": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey…",
+          "summary": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Moated Tudor Residence of the Boleyns at Hever Castle, Kent",
+          "provenance": "Thirteenth- and fifteenth-century moated manor house of the Boleyn family at Hever, Kent.",
+          "summary": "Hever Castle in Kent, family seat of Sir Thomas Boleyn and Anne Boleyn, where Henry VIII rode to court Anne during the late 1520s (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Ordinary London Women Cheer Queen Catherine & Jeer Anne Boleyn (1529–30)",
+          "provenance": "Adapted from dispatches of Imperial Ambassador Eustace Chapuys to Emperor Charles V reporting popular mood in London…",
+          "summary": "The common people, and above all the women of this city of London, bear marvellous love toward the Queen, crying openly in the streets that they care not for Nan Bullen and would gladly tear the Cardinal’s scarlet coat should any harm befall Queen Catherine…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Anglo-Flemish Portrait of Queen Catherine of Aragon (c1525)",
+          "provenance": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London,…",
+          "summary": "Portrait of Queen Catherine of Aragon (c1525, National Portrait Gallery NPG 163, Public Domain), painted around age forty as Henry began doubting the succession."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Dying Cardinal Wolsey’s Final Words at Leicester Abbey (November 1530)",
+          "provenance": "Eyewitness George Cavendish recording Wolsey’s dying words to Tower Constable Sir William Kingston at Leicester Abbey…",
+          "summary": "Master Kingston, I see the matter against me how it is framed; but if I had served God as diligently as I have done the King, He would not have given me over in my grey hairs. He is a prince of a royal courage, and rather than he will either miss or want any…"
+        }
+      ],
+      "vocab": [
+        "Succession",
+        "Annulment",
+        "King’s Great Matter",
+        "Leviticus 20:21",
+        "Dispensation",
+        "Legatine Court at Blackfriars",
+        "Praemunire",
+        "Boleyn faction",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Thomas Cromwell’s Rise to Power, Handling the Annulment & Chief Minister, 1529–34",
+      "enquiry": "How did a Putney blacksmith’s son solve Henry VIII’s annulment deadlock and become Chief Minister?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why Thomas Cromwell rose to become Henry VIII’s Chief Minister between 1529 and 1534. [12 marks]",
+          "stimulus": [
+            "Handling of the King’s annulment",
+            "Cromwell’s personality and legal/parliamentary skill"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of Thomas Cromwell’s role as Henry VIII’s Chief Minister by 1534–36. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Early Career & Service to Wolsey",
+          "question": "How did Cromwell’s early career and service to Wolsey train him for power?",
+          "digest": "Born around 1485 in Putney to a blacksmith and brewer, Thomas Cromwell forged an extraordinary early career abroad. As a youth in Italy and Flanders, he served as soldier, Florentine bank clerk, and Antwerp cloth…"
+        },
+        {
+          "step": 2,
+          "title": "Election as MP & Royal Council Seat",
+          "question": "How did Cromwell gain election as MP and membership of the Royal Council?",
+          "digest": "When Wolsey fell in October 1529, Cromwell feared ruin alongside his master. Instead, court allies helped him win election as MP for Taunton in November 1529. Speaking bravely in the Commons to defeat a Bill of…"
+        },
+        {
+          "step": 3,
+          "title": "Handling of the King’s Annulment",
+          "question": "How did Cromwell’s handling of the king’s annulment break the deadlock?",
+          "digest": "Cromwell’s visionary handling of the king’s annulment recognised one plain truth. Rome would never defy Charles V, so Parliament itself must settle the marriage inside England. In spring 1532, Cromwell steered the…"
+        },
+        {
+          "step": 4,
+          "title": "‘This Realm Is an Empire’ & Influence",
+          "question": "How did Cromwell build lasting political influence over Henry?",
+          "digest": "Delivering Anne’s crown won Cromwell unmatched influence over Henry . Opening the March 1533 Appeals Act, Cromwell wrote his most famous constitutional line: ‘this realm of England is an empire’. Ancient chronicles, he…"
+        },
+        {
+          "step": 5,
+          "title": "Role as the King’s Chief Minister",
+          "question": "What offices and duties defined Cromwell’s role as Chief Minister?",
+          "digest": "By 1534, nobody doubted Cromwell’s role as the king’s Chief Minister . Unlike Wolsey, lay lawyer Cromwell avoided grand church titles like Lord Chancellor or Cardinal. Instead, he gathered flexible offices: Chancellor…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Preamble to Cromwell’s Act in Restraint of Appeals (March 1533)",
+          "provenance": "Opening preamble drafted by Thomas Cromwell (revised personally by Henry VIII) for the Act in Restraint of Appeals (24…",
+          "summary": "Where by divers sundry old authentic histories and chronicles, it is manifestly declared and expressed that this realm of England is an empire, and so hath been accepted in the world, governed by one supreme head and king having the dignity and royal estate…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Reference Map — Westminster, Dunstable, Canterbury & the Break with Rome",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "summary": "Reference Map: Key power centres of Cromwell’s Reformation Parliament at Westminster, Cranmer’s Canterbury see, and state trials at the Tower (Hub Cartographic IP / Natural Earth)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Portrait of Charles Brandon, 1st Duke of Suffolk (c1530)",
+          "provenance": "Master of the Brandon Portrait, Charles Brandon, 1st Duke of Suffolk, oil on panel, c1530.",
+          "summary": "Portrait of Henry’s jousting companion and brother-in-law Charles Brandon, 1st Duke of Suffolk (c1530, Public Domain), who shared aristocratic disdain for low-born ministers."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Londoners’ Frosty Silence at Queen Anne Boleyn’s Coronation Procession (June 1533)",
+          "provenance": "Synthesised from eyewitness coronation descriptions by chronicler Edward Hall and Imperial envoy Eustace Chapuys (1…",
+          "summary": "Though the conduits ran with claret wine and pageants stood adorned with the letters H and A linked together, scarce ten voices among the thousands lining Cheapside removed their caps or cried ‘God save the Queen!’; nay, women mocked the intertwined H and A…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Imperial Ambassador Eustace Chapuys on Thomas Cromwell’s Character (Nov 1535)",
+          "provenance": "Biographical dispatch from Imperial Ambassador Eustace Chapuys to Charles V’s minister Granvelle (November 1535).",
+          "summary": "Master Cromwell was in his youth an ill-conditioned ruffian in Italy, afterward servant to the late Cardinal... Yet he is a man of fine wit, pleasant face, and fluent speech in several tongues, wonderfully hospitable in his house, and manages more business in…"
+        }
+      ],
+      "vocab": [
+        "Reformation Parliament",
+        "Supplication Against the Ordinaries",
+        "Submission of the Clergy",
+        "Act in Restraint of Appeals",
+        "Empire (Imperial Kingship)",
+        "Principal Secretary",
+        "Master of the Rolls",
+        "Vicegerent in Spirituals",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: The Fall of Anne Boleyn, Marriage to Jane Seymour & Birth of Prince Edward, 1536–37",
+      "enquiry": "Why did Queen Anne Boleyn fall so suddenly in May 1536, and why did Jane Seymour’s brief queenship matter so deeply?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘Anne Boleyn’s failure to produce a living male heir was the main reason for her fall in May 1536.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Anne’s miscarriages and Catherine of Aragon’s death (January 1536)",
+            "The role of Thomas Cromwell"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of Queen Jane Seymour’s importance between May 1536 and October 1537. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Miscarriages & Catherine’s Death",
+          "question": "Why had Henry turned against Anne Boleyn by January 1536?",
+          "digest": "Three years after tearing England from Rome to crown Anne Boleyn , the royal marriage soured. After bearing Princess Elizabeth in September 1533, Anne suffered a painful miscarriage in 1534. Worse still, the sharp wit…"
+        },
+        {
+          "step": 2,
+          "title": "Cromwell’s Role in Anne Boleyn’s Fall",
+          "question": "What was Cromwell’s role in destroying Anne in May 1536?",
+          "digest": "By spring 1536, former allies Anne and Cromwell collided dangerously. Pro-French Anne blocked Cromwell’s talks with Charles V, while her chaplains preached that dissolved abbey funds belonged to charity. Seeing Henry…"
+        },
+        {
+          "step": 3,
+          "title": "Marriage to Jane Seymour & Seymour Rise",
+          "question": "How did Henry’s marriage to Jane Seymour reshape court alliances?",
+          "digest": "Just twenty-four hours after Anne’s execution, Henry became betrothed to twenty-seven-year-old Jane Seymour , marrying her on 30 May 1536. Deliberately contrasting herself with Anne, pale, gentle Jane banned French…"
+        },
+        {
+          "step": 4,
+          "title": "Birth of the Male Heir: Prince Edward",
+          "question": "Why was the birth of Prince Edward in October 1537 so significant?",
+          "digest": "Following nearly thirty exhausting hours of labour at Hampton Court Palace, Queen Jane gave birth on 12 October 1537 to a healthy son: Prince Edward . Across London church bells pealed until midnight, free wine flowed…"
+        },
+        {
+          "step": 5,
+          "title": "Jane Seymour’s Death & Foreign Search",
+          "question": "Why did Queen Jane’s sudden death in October 1537 endanger Cromwell?",
+          "digest": "Joy turned swiftly to grief. Weakened after Prince Edward’s christening, Queen Jane died of postnatal infection at Hampton Court on 24 October 1537. Heartbroken Henry wore black mourning into the New Year and buried…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Tower Constable Sir William Kingston Reports Imprisoned Anne Boleyn’s Words (May 1536)",
+          "provenance": "Confidential letter from Tower Constable Sir William Kingston to Principal Secretary Thomas Cromwell reporting Anne…",
+          "summary": "This morning the Queen sent for me and asked if she should die without justice; and when I told her the poorest subject of the King had justice, she laughed aloud and said she heard say the executioner from Calais was very subtle, ‘and I have a little neck’,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: National Portrait Gallery Panel of Queen Anne Boleyn Wearing the ‘B’ Pearl",
+          "provenance": "Sixteenth-century English panel after a lost c1533–36 lifetime portrait of Queen Anne Boleyn (National Portrait…",
+          "summary": "Portrait of Queen Anne Boleyn wearing her French hood and ‘B’ pearl necklace (National Portrait Gallery, London, NPG 668, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Queen Jane Seymour’s Official Letter Announcing Prince Edward’s Birth (12 Oct 1537)",
+          "provenance": "Official royal circular letter signed ‘Jane the Quene’ at Hampton Court Palace on the afternoon of 12 October 1537…",
+          "summary": "Right trusty and wellbeloved, we greet you well; and forasmuch as by the inestimable goodness and grace of Almighty God, we be delivered and brought in childbed of a Prince, conceived in most lawful matrimony between my Lord the King’s Majesty and us... we…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Lady Mary’s Forced Submission Letter Under Cromwell’s Pressure (June 1536)",
+          "provenance": "Submission document drafted by Thomas Cromwell and signed reluctantly by twenty-year-old Lady Mary at Hunsdon under…",
+          "summary": "I do recognize, accept, take, repute, and knowledge the King’s Highness to be Supreme Head in earth under Christ of the Church of England, and do utterly refuse the Bishop of Rome’s pretended authority... and I do freely knowledge that the marriage heretofore…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Royal Physicians’ Bulletin on Queen Jane Seymour’s Fatal Illness (24 Oct 1537)",
+          "provenance": "Medical report signed by the Duke of Norfolk, Earl of Hertford, and six royal physicians at Hampton Court hours before…",
+          "summary": "Please it Your Lordship to understand that yesterday afternoon the Queen’s Grace had a natural lax, through which she grew exceedingly weak, having scarce slept two hours all night; and her confessor hath been with her this morning preparing to administer the…"
+        }
+      ],
+      "vocab": [
+        "Miscarriage of Jan 1536",
+        "Mark Smeaton",
+        "Privy Chamber purge (1536)",
+        "Jane Seymour",
+        "Second Act of Succession",
+        "Prince Edward",
+        "Edward Seymour",
+        "Whitehall Mural",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Cromwell and Government — Royal Finance, the Privy Council & Parliament, 1534–40",
+      "enquiry": "How far did Thomas Cromwell revolutionise Tudor royal finance, the Privy Council, and Parliament between 1534 and 1540?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why English government and Parliament changed so significantly under Thomas Cromwell between 1534 and 1540. [12 marks]",
+          "stimulus": [
+            "The Dissolution of the Monasteries and royal finance",
+            "The Break with Rome and statute law"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of Thomas Cromwell’s reforms of royal finance between 1534 and 1540. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Taxing the Church & Valor Survey",
+          "question": "How did First Fruits and the 1535 Valor survey boost royal finance?",
+          "digest": "Before 1534, ordinary Crown income hovered around one hundred thousand pounds a year—never enough for palaces and forts. Cromwell’s systematic reform of royal finance tapped England’s richest untouched reservoir: the…"
+        },
+        {
+          "step": 2,
+          "title": "Specialised Bureaucratic Revenue Courts",
+          "question": "Why did Cromwell create specialised revenue courts like Augmentations?",
+          "digest": "Early Tudors had stored cash informally inside the King’s Privy Chamber rather than the slow medieval Exchequer. Once dissolved abbey estates flooded in from 1536, annual royal income more than doubled past two hundred…"
+        },
+        {
+          "step": 3,
+          "title": "Privy Council & Unifying the Realm",
+          "question": "How did Cromwell reform the Privy Council and outlying regions?",
+          "digest": "Equally lasting was Cromwell’s reform of central government . Under Henry VII and Wolsey, the old Royal Council numbered over fifty honorary nobles and churchmen. Between 1536 and 1540, a compact Privy Council of…"
+        },
+        {
+          "step": 4,
+          "title": "Management & Use of Parliament",
+          "question": "How did Cromwell manage and transform the role of Parliament?",
+          "digest": "Nothing separated Cromwell from Wolsey more sharply than his management and use of Parliament . Wolsey distrusted unruly MPs, calling Parliament just twice in fifteen years. Cromwell sat through all seven sessions of…"
+        },
+        {
+          "step": 5,
+          "title": "Debating the ‘Tudor Revolution’",
+          "question": "How completely had Cromwell modernised Tudor government by 1540?",
+          "digest": "Assessing Cromwell’s legacy divides historians between two clear perspectives. Under the Traditional View, Cromwell masterminded a constitutional revolution in Tudor government. Audited state courts, unified borders,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Thomas Cromwell’s Private ‘Remembrances’ Notebook (Spring 1536)",
+          "provenance": "Autograph working checklist (‘Remembrances’) dictated and annotated by Principal Secretary Thomas Cromwell for his…",
+          "summary": "Item, to remember the King for the dissolution of all the monasteries whereof the yearly value is under £200... Item, to send for the Speaker of the Commons touching the Bill for the Franchises and Wales... Item, to examine the goldsmith of Cheapside touching…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Hammered Tudor Silver Groat of King Henry VIII Minted at York",
+          "provenance": "Tudor silver groat of Henry VIII, York Mint (Portable Antiquities Scheme, FindID 590161).",
+          "summary": "Hammered Tudor silver groat of Henry VIII struck at York bearing the royal arms over a long cross (Portable Antiquities Scheme, FindID 590161, CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Opening Clauses of the Laws in Wales Act (1536)",
+          "provenance": "Statute 27 Henry VIII, c. 26 (First Laws in Wales Act, piloted by Thomas Cromwell in early 1536).",
+          "summary": "His Highness’s dominion, principality, and country of Wales justly and righteously is, and ever hath been incorporated, annexed, united, and subject to and under the Imperial Crown of this realm... and all the King’s subjects there shall enjoy and inherit all…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Border Tenants Welcome Royal Courts Over Corrupt Marcher Stewards (c1537)",
+          "provenance": "Adapted from reports sent by Bishop Rowland Lee, President of the Council in the Marches of Wales, to Thomas Cromwell…",
+          "summary": "Before the King’s Grace took the Marcher lordships into his own royal hands, a murderer in one lordship stepped two miles across the brook into the next lord’s liberty and laughed at the dead man’s kin; whereas now the King’s Justices of Assize hang…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Statute Establishing the Court of Augmentations (April 1536)",
+          "provenance": "Statute 27 Henry VIII, c. 27 establishing the Court of Augmentations (April 1536).",
+          "summary": "For the true and sure governance of all honors, castles, manors, lands, and tenements coming to the King’s Highness by the suppression of religious houses, there shall be one continual court of record called the Court of the Augmentations of the Revenues of…"
+        }
+      ],
+      "vocab": [
+        "First Fruits and Tenths",
+        "Valor Ecclesiasticus",
+        "Court of Augmentations",
+        "Court of Wards",
+        "Privy Council",
+        "Act Resuming Liberties to the Crown",
+        "Council of the North",
+        "Statute law (King-in-Parliament)",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: The Cleves Marriage, the Duke of Norfolk & the Fall of Thomas Cromwell, 1538–40",
+      "enquiry": "Why did the Anne of Cleves marriage fail so disastrously, and how did the Duke of Norfolk destroy Thomas Cromwell in 1540?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘The failure of the marriage to Anne of Cleves was the main reason for Thomas Cromwell’s fall from power in 1540.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Henry VIII’s marriage to Anne of Cleves (January–July 1540)",
+            "The influence of the Duke of Norfolk and court conservatives"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of Henry VIII’s marriage to Anne of Cleves in 1540. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1538 Invasion Scare & Cleves Treaty",
+          "question": "Why did Cromwell arrange Henry’s marriage to Anne of Cleves in 1539?",
+          "digest": "For a decade England’s safety had rested on rivalry between France and the Empire. In June 1538 that shield vanished when Francis I and Charles V signed a ten-year truce at Nice . Worse still, in December Pope Paul III…"
+        },
+        {
+          "step": 2,
+          "title": "Religious Backlash: Six Articles (1539)",
+          "question": "How did the 1539 Act of Six Articles weaken Cromwell’s position?",
+          "digest": "Even while negotiating with Cleves, Cromwell lost ground on religion at home. Radical preachers in London and English-held Calais alarmed orthodox Henry by mocking the Catholic Mass. Intervening personally in Parliament…"
+        },
+        {
+          "step": 3,
+          "title": "Rochester Humiliation & Cleves Fiasco",
+          "question": "Why was Henry’s marriage to Anne of Cleves so damaging to Cromwell?",
+          "digest": "On New Year’s Day 1540, impatient forty-eight-year-old Henry rode down to Rochester . Wearing a hooded disguise for a courtly romance game, he burst unannounced into Anne’s chamber. Speaking no English and unfamiliar…"
+        },
+        {
+          "step": 4,
+          "title": "Duke of Norfolk & Catherine Howard",
+          "question": "How did the Duke of Norfolk engineer Cromwell’s arrest in June 1540?",
+          "digest": "Sensing Henry’s resentment, sixty-six-year-old Thomas Howard, Duke of Norfolk replayed the 1529 Boleyn strategy with lethal skill. Placing his lively teenage niece Catherine Howard inside Anne’s household, Norfolk and…"
+        },
+        {
+          "step": 5,
+          "title": "Attainder, Execution & Henry’s Regret",
+          "question": "Why was Cromwell condemned by Attainder and mourned too late by Henry?",
+          "digest": "Irony marked every step of Cromwell’s final fall . Afraid his legal skill would shred thin charges in court, rivals condemned him unheard via an Act of Attainder . Cromwell stayed alive in the Tower only long enough to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Wenceslaus Hollar’s View of the Tower of London & Tower Hill",
+          "provenance": "Wenceslaus Hollar, Castrum Royale Londinense, vulgo the TOWER, etching (Cleveland Museum of Art, 1950.196).",
+          "summary": "Wenceslaus Hollar’s panoramic etching of the Tower of London and adjacent Tower Hill (Cleveland Museum of Art, CC0), public execution site of Thomas Cromwell on 28 July 1540."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Imprisoned Thomas Cromwell’s Desperate Plea to Henry VIII (June 1540)",
+          "provenance": "Closing lines of Thomas Cromwell’s letter from the Tower of London to Henry VIII after furnishing written evidence for…",
+          "summary": "Written at the Tower this Wednesday the last of June, with the heavy heart and trembling hand of your Highness’s most heavy and most miserable prisoner and poor slave, Thomas Cromwell. Most gracious Prince, I cry for mercy, mercy, mercy!"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Anne of Cleves’s Letter to Her Brother Duke William Accepting Annulment (July 1540)",
+          "provenance": "Diplomatic letter drafted under royal supervision and signed by Anne of Cleves (‘Anna, Daughter of Cleves’) to Duke…",
+          "summary": "My dear brother, it hath pleased the King’s Highness to have our marriage tried by the clergy of this realm, who have found it invalid for lack of inward consent; whereunto I have freely given my assent, His Majesty having lovingly adopted me as his dearest…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Reference Map — The Duchy of Cleves, Calais, Rochester & Westminster (1539–40)",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 2 GIS Atlas (1529–40).",
+          "summary": "Reference Map: Following the Break with Rome, Cromwell’s 1539–40 Duchy of Cleves alliance across the North Sea, English Calais, Rochester, and Tower Hill (Hub Cartographic IP / Natural Earth)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: French Ambassador Charles de Marillac on Henry’s Regret Over Executing Cromwell (Late 1540)",
+          "provenance": "Diplomatic dispatch from French Ambassador Charles de Marillac in London to King Francis I reporting Henry VIII’s mood…",
+          "summary": "The King has grown pensive and irritable since the death of the Lord Privy Seal, sometimes reproaching his ministers directly that upon light pretexts, and by false accusations, they made him put to death the most faithful servant he ever had."
+        }
+      ],
+      "vocab": [
+        "Truce of Nice",
+        "Act of Six Articles",
+        "Transubstantiation",
+        "Anne of Cleves",
+        "Duke of Norfolk",
+        "Stephen Gardiner",
+        "Catherine Howard",
+        "Act of Attainder",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Defender of the Faith, the Break with Rome, Oaths & Treason Laws, 1521–34",
+      "enquiry": "Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why Henry VIII broke away from the Roman Catholic Church between 1529 and 1534. [12 marks]",
+          "stimulus": [
+            "The need for an annulment and Anne Boleyn’s pregnancy",
+            "Imperial kingship and Church wealth"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of the Treason Act passed in November 1534. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry as ‘Defender of the Faith’",
+          "question": "How did Henry VIII earn the title ‘Defender of the Faith’ in 1521?",
+          "digest": "Nobody in Europe during the 1520s looked less likely to lead a religious schism than Henry VIII. When German friar Martin Luther attacked papal indulgences in 1517 and denied five of the seven Catholic sacraments,…"
+        },
+        {
+          "step": 2,
+          "title": "Campaign Against Pope & Catholic Church",
+          "question": "Why did Henry campaign against the Pope and the Catholic Church in 1529–33?",
+          "digest": "Four interlocking reasons drove Henry’s escalating campaign against the Pope and the Catholic Church from 1529 to 1533. First came the stalled annulment: after Blackfriars failed, Henry hoped financial threats might…"
+        },
+        {
+          "step": 3,
+          "title": "Acts of Succession & Supremacy (1534)",
+          "question": "Why were the 1534 Acts of Succession and Supremacy so significant?",
+          "digest": "Across 1534 , Cromwell’s statutes sealed England’s permanent break with Rome . Spring Acts halted Peter’s Pence and all papal dispensations. Next, March’s Act of Succession declared Catherine’s marriage void and…"
+        },
+        {
+          "step": 4,
+          "title": "Enforcement: Oaths & Treason Laws",
+          "question": "How did Cromwell use oaths and treason laws for enforcement in 1534?",
+          "digest": "Passing statutes in Westminster meant little without strict enforcement across shires and cloisters. Cromwell policed obedience through the systematic use of oaths and treason laws. Starting in spring 1534, royal…"
+        },
+        {
+          "step": 5,
+          "title": "Schism Without Lutheranism",
+          "question": "How far had England’s actual religious beliefs changed by the end of 1534?",
+          "digest": "What had changed across England’s nine thousand parishes by Christmas 1534? At the political summit, everything had shifted. Sermons officially demoted the Pope to the mere ‘Bishop of Rome’. Every penny of Church tax,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Raphael’s Portrait of Medici Pope Leo X with Two Cardinals (1518)",
+          "provenance": "Raffaello Sanzio (Raphael), Pope Leo X with Two Cardinals, oil on panel, 1518 (Galleria degli Uffizi, Florence).",
+          "summary": "Raphael, Portrait of Pope Leo X with Cardinals Giulio de’ Medici (later Pope Clement VII) and Luigi de’ Rossi (1518, Uffizi Gallery, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Verbatim Text of the Act of Supremacy (November 1534)",
+          "provenance": "Statute 26 Henry VIII, c. 1 (The Act of Supremacy, passed without condition in November 1534).",
+          "summary": "Albeit the King’s Majesty justly and rightfully is and oweth to be the Supreme Head of the Church of England, and so is recognised by the clergy of this realm in their Convocations; yet nevertheless for corroboration and confirmation thereof... be it enacted…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Lucas Cranach’s Portrait of German Reformer Martin Luther (1529)",
+          "provenance": "Lucas Cranach the Elder and Workshop, Martin Luther, oil on panel, 1529 (Galleria degli Uffizi, Florence).",
+          "summary": "Lucas Cranach the Elder Workshop, Portrait of Martin Luther (1529, Uffizi Gallery, Public Domain), whose Protestant theology Henry VIII attacked in 1521 and continued to distrust."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Verbatim Text of Cromwell’s Treason Act (November 1534)",
+          "provenance": "Statute 26 Henry VIII, c. 13 (The Treason Act, drafted by Thomas Cromwell, November 1534).",
+          "summary": "If any person or persons, after the first day of February next coming, do maliciously wish, will, or desire, by words or writing, or by craft imagine, invent, practise, or attempt any bodily harm to be done or committed to the King’s most royal person, the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Tavern Informer’s Deposition Against an Essex Alewife Reported to Cromwell (1535)",
+          "provenance": "Adapted from county Justices’ treason examinations forwarded to Principal Secretary Thomas Cromwell (Letters and Papers…",
+          "summary": "Memorandum that Joan Aylmer, wife of John the brewer of Chelmsford, sitting by the ale-bench upon Sunday after evensong, said before three neighbours that it was never merry in England since the King put away good Queen Catherine and took Nan Bullen to wife;…"
+        }
+      ],
+      "vocab": [
+        "Defender of the Faith",
+        "Anticlericalism",
+        "Collectanea Satis Copiosa",
+        "Annates",
+        "Act of Succession (1534)",
+        "Act of Supremacy (1534)",
+        "Oath of Succession",
+        "Treason Act (1534)",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Opposition & Doctrinal Impact — Barton, Fisher, More & Cranmer, 1533–39",
+      "enquiry": "Why did high-profile Catholics die opposing Supremacy, and how far did Cranmer and Cromwell reform the English Church?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘By 1540, the Reformation had completely transformed the beliefs and worship of the English Church.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Royal Injunctions (1536 and 1538) and the Great Bible (1539)",
+            "The Act of Six Articles (1539)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of opposition to the Reformation from Elizabeth Barton (the Nun of Kent). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Elizabeth Barton & Bishop John Fisher",
+          "question": "Why did Elizabeth Barton and Bishop John Fisher oppose Henry?",
+          "digest": "Open resistance began in Kent with Elizabeth Barton , a twenty-seven-year-old former servant revered as the holy Nun of Kent . Entering trances, Barton warned Henry directly that divorcing Catherine for Anne would cost…"
+        },
+        {
+          "step": 2,
+          "title": "Significance of Sir Thomas More’s Stand",
+          "question": "Why was Sir Thomas More’s quiet opposition so significant in 1535?",
+          "digest": "Even weightier was the significance of opposition from Henry’s former friend and Lord Chancellor, Thomas More . Author of Utopia and renowned across Christendom, More resigned in May 1532 rather than endorse breaking…"
+        },
+        {
+          "step": 3,
+          "title": "Carthusian Martyrs & Muted Wider Dissent",
+          "question": "Why did the Carthusians suffer while wider opposition stayed limited?",
+          "digest": "Alongside Fisher and More stood the austere monks of the London Charterhouse , admired across London for genuine holiness. In spring 1535 Prior John Houghton and fellow Carthusians refused unconditional Royal Supremacy.…"
+        },
+        {
+          "step": 4,
+          "title": "Cranmer, Cromwell & Parish Reform",
+          "question": "How did Cranmer and Cromwell change worship in the English Church?",
+          "digest": "Between 1536 and 1538, Archbishop Thomas Cranmer and Vicegerent Cromwell brought the impact of the Reformation inside the English Church . July 1536’s Ten Articles defended only three sacraments—Baptism, Eucharist, and…"
+        },
+        {
+          "step": 5,
+          "title": "The Great Bible vs Six Articles Brake",
+          "question": "How far had England’s Church changed between the Great Bible and Six Articles?",
+          "digest": "Evangelicals won one irreversible breakthrough: Scripture in plain English. Twelve years after bishops burned William Tyndale’s smuggled New Testaments, Cromwell financed the 1539 Great Bible for every parish lectern.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Prophecy of Elizabeth Barton, the Nun of Kent, Quoted in Her Attainder (1534)",
+          "provenance": "Statute 25 Henry VIII, c. 12 (Act of Attainder condemning Elizabeth Barton and five clerical supporters, March 1534).",
+          "summary": "She revealed openly unto diverse prelates and subjects that God had shown her by revelation that in case the King’s Highness proceeded to the divorce of Queen Catherine and married another wife during her life, His Majesty should no longer be King of this…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Hans Holbein’s Portrait Miniature of Humanist Scholar Margaret Roper (c1535–36)",
+          "provenance": "Hans Holbein the Younger, Margaret Roper (1505–1544), watercolour on vellum laid on card, c1535–36 (The Metropolitan…",
+          "summary": "Hans Holbein the Younger, Margaret Roper (c1535–36, Metropolitan Museum of Art, Public Domain), acclaimed humanist translator and eldest daughter of Sir Thomas More."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sir Thomas More’s Final Charcoal Letter from the Tower to Margaret Roper (5 July 1535)",
+          "provenance": "Final letter written with a piece of charcoal by Sir Thomas More in the Tower of London to his daughter Margaret Roper…",
+          "summary": "Our Lord bless you, good daughter, and your good husband, and your little boy... I never liked your manner toward me better than when you kissed me last, for I love when daughterly love and dear charity hath no leisure to look to worldly courtesy. Farewell,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Portrait Engraving from Martyr William Tyndale’s English New Testament",
+          "provenance": "Engraved frontispiece to The New Testament of Our Lord and Saviour Jesus Christ, published in 1526 by William Tyndale…",
+          "summary": "Portrait frontispiece of English Bible translator William Tyndale (1836 edition of his 1526 New Testament, Public Domain), strangled and burned in Flanders in 1536 yet supplying the prose backbone of Henry’s 1539 Great Bible."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Thomas Cromwell’s Second Royal Injunctions to the Clergy (September 1538)",
+          "provenance": "Vicegerent Thomas Cromwell, Second Royal Injunctions Issued Under the King’s Authority to All Deans, Parsons, Vicars,…",
+          "summary": "Item, that ye shall provide before Easter next one book of the whole Bible of the largest volume in English, and the same set up in some convenient place within the said church that ye have cure of, whereas your parishioners may most commodiously resort to…"
+        }
+      ],
+      "vocab": [
+        "Elizabeth Barton (Nun of Kent)",
+        "Bishop John Fisher",
+        "Sir Thomas More",
+        "Carthusian monks",
+        "Thomas Cranmer",
+        "Act of Ten Articles",
+        "Royal Injunctions (1536 & 1538)",
+        "Great Bible (1539)",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: The Dissolution of the Monasteries — Role, Commissions, Beneficiaries & Losers, 1535–40",
+      "enquiry": "Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4(b). Explain why Henry VIII and Thomas Cromwell dissolved the monasteries between 1536 and 1540. [12 marks]",
+          "stimulus": [
+            "Crown finances and the Valor Ecclesiasticus (1535)",
+            "The findings of Cromwell’s visitation commissions (1535)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of the role of religious houses in local communities before 1536. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Role of Religious Houses Locally",
+          "question": "What roles did religious houses play in local communities in 1535?",
+          "digest": "In 1535, over eight hundred religious houses dotted England and Wales, housing ten thousand monks, nuns, and friars. Together they owned nearly a quarter of England’s cultivated land. Above all, their spiritual role…"
+        },
+        {
+          "step": 2,
+          "title": "Reasons & 1535 Visitation Commissions",
+          "question": "How did financial motives and the 1535 commissions drive dissolution?",
+          "digest": "Three powerful reasons drove the dissolutions . Financially, the 1535 Valor Ecclesiasticus valued monastic income above one hundred and sixty thousand pounds a year. That windfall could fund coastal castles against…"
+        },
+        {
+          "step": 3,
+          "title": "Two Waves: 1536 Lesser & 1539 Greater",
+          "question": "How did closing lesser monasteries in 1536 lead to ending all abbeys?",
+          "digest": "Cleverly splitting opposition, March 1536’s First Dissolution Act closed only lesser monasteries worth under two hundred pounds a year. Its preamble even praised ‘great and solemn’ abbeys! Monks from closed priories…"
+        },
+        {
+          "step": 4,
+          "title": "Who Benefited? Crown, Nobles & Gentry",
+          "question": "Who benefited financially and politically from the dissolutions?",
+          "digest": "Asking who benefited starts with Henry VIII and his courtiers. Between 1536 and 1547, monastic rents, melted plate, and estate sales brought the Crown roughly one million three hundred thousand pounds. That money built…"
+        },
+        {
+          "step": 5,
+          "title": "Who Lost Out? Nuns, Poor & Culture",
+          "question": "Who lost out socially, spiritually, and culturally when abbeys closed?",
+          "digest": "Equally stark is who lost out . Most male monks received five-pound pensions or parish livings, whereas two thousand displaced nuns and eighteen hundred landless friars were grim losers . Barred from becoming priests…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Royal Visitor Dr Richard Layton’s Scandal-Hunting Letter to Cromwell (Jan 1536)",
+          "provenance": "Visitation report letter from royal commissioner Dr Richard Layton in Yorkshire to Vicegerent Thomas Cromwell (January…",
+          "summary": "Please it Your Goodness to understand that this Friday we came to Fountains Abbey, where we found the Abbot a very fool and a miserable idiot, keeping six whores privately and wasting the timber of the house... And from Maiden Bradley I send you herewith…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: County Gentry Commissioners Plead for Respectable Nunneries Like Lacock (Summer 1536)",
+          "provenance": "Adapted from county gentry suppression commission certificates sent to the Court of Augmentations concerning Wiltshire…",
+          "summary": "At the monastery of nuns at Lacock in Wiltshire we found no manner of slander or evil fame, the Abbess Joan Temmes and her seventeen sisters being of clean, virtuous living, keeping good hospitality for the poor of the shire, and bringing up gentlemen’s…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Ruined Cistercian Choir Walls of Roche Abbey, South Yorkshire",
+          "provenance": "Twelfth-century Cistercian monastery of Roche Abbey near Maltby, South Yorkshire (surrendered 23 June 1538).",
+          "summary": "Limestone transept ruins of Cistercian Roche Abbey in South Yorkshire (CC BY-SA 2.0), surrendered in June 1538 and stripped immediately by royal officers and local neighbours."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Eyewitness Account of the Stripping of Roche Abbey (Recalled by Michael Sherbrook)",
+          "provenance": "Yorkshire clergyman Michael Sherbrook, The Fall of Religious Houses (recording his father’s eyewitness memories of June…",
+          "summary": "Every person bent himself to filch and spoil what he could; yea, even such persons were content to spoil them that seemed not two days before to allow their religion and do great worship to their bells. For when my father was asked why he bought timber from…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Mayor and Citizens of London Petition Henry VIII Over Closed Monastic Hospitals (1538)",
+          "provenance": "Adapted from the Mayor, Aldermen, and Commonalty of London’s petition to Henry VIII requesting the refounding of former…",
+          "summary": "Most dread Sovereign Lord, the poor, sick, blind, aged, and impotent persons lying pitifully in the open streets of your City of London increase daily for lack of succour, since the suppression of St Bartholomew’s, St Thomas’s, and St Mary Spital, wherein…"
+        }
+      ],
+      "vocab": [
+        "Purgatory",
+        "Alms and hospitality",
+        "Sanctuary",
+        "Visitations of 1535",
+        "Compendium Compertorum",
+        "First Dissolution Act (1536)",
+        "Second Dissolution Act (1539)",
+        "Vagabondage",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske & Norfolk",
+      "enquiry": "Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "4(c). ‘Religious grievances were the main reason for the outbreak of the Pilgrimage of Grace in 1536.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The dissolution of the lesser monasteries and parish church fears",
+            "Taxation, enclosures, and bad harvests"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "4(a). Describe two features of Robert Aske’s leadership during the Pilgrimage of Grace (October–December 1536). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for the 1536 Uprising",
+          "question": "What religious, economic, and political causes sparked the 1536 rising?",
+          "digest": "Why did northern England erupt in October 1536 ? Above all, faith and community life felt under siege. Closing lesser monasteries robbed northern dales of charity, shelter, and prayers for the dead, while July’s Ten…"
+        },
+        {
+          "step": 2,
+          "title": "Lincolnshire & Robert Aske in Yorkshire",
+          "question": "How did rebellion spread from Lincolnshire to Yorkshire under Robert Aske?",
+          "digest": "Tracing the key events of the two linked rebellions starts in Lincolnshire . On 1 October 1536, cobbler Nicholas Melton (‘Captain Cobbler’) and townsfolk at Louth seized a royal bishop’s registrar to protect St James’s…"
+        },
+        {
+          "step": 3,
+          "title": "Pontefract Articles & Norfolk’s Truce",
+          "question": "How did the Duke of Norfolk stall Aske’s army at Doncaster?",
+          "digest": "On 21 October, veteran fortress commander Lord Darcy yielded mighty Pontefract Castle and joined Aske’s council as rebellion spread across six northern shires. Marching to Doncaster Bridge on the River Don, royal…"
+        },
+        {
+          "step": 4,
+          "title": "Bigod’s Rising & Reasons for Failure",
+          "question": "Why did the Pilgrimage of Grace fail disastrously by summer 1537?",
+          "digest": "Three clear reasons explain the failure of the Pilgrimage of Grace . First, conservative Pilgrims never sought to depose their anointed King—believing naively that ‘evil councillors’ like Cromwell had misled good Henry!…"
+        },
+        {
+          "step": 5,
+          "title": "Significance of the 1536 Uprising",
+          "question": "What was the long-term significance of the Pilgrimage of Grace?",
+          "digest": "Weighing the significance of the 1536 uprising reveals a striking paradox. Mobilising forty thousand people across Lincolnshire and six northern shires, the Pilgrimage of Grace was Tudor England’s largest rebellion. It…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Reference Map — Dissolved Monasteries & the 1536 Lincolnshire & Yorkshire Uprisings",
+          "provenance": "The History Revision Hub Cartographic Studio, Era 3 GIS Atlas (1535–40).",
+          "summary": "Reference Map: Geographic spread of the October–December 1536 Lincolnshire and Yorkshire uprisings, Doncaster parley line, and major dissolved monasteries (Hub Cartographic IP / Natural Earth)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Pilgrims’ Oath Drafted by Robert Aske at York (October 1536)",
+          "provenance": "Sworn Pilgrim Oath composed by Captain Robert Aske and administered across Yorkshire musters (October 1536, State…",
+          "summary": "Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth save only for the maintenance of God’s faith and Church militant preserved, the preservation of the King’s person and his issue, the purifying of the nobility, and to expulse all…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Extracts from the Twenty-Four Pontefract Articles (2–4 December 1536)",
+          "provenance": "Selected clauses from the Twenty-Four Articles agreed by the Pilgrim Council and clergy Convocation at Pontefract…",
+          "summary": "1. Touching our faith, to have the heresies of Luther, Wycliffe, Hus, Tyndale, Barnes, and the Bishops’ late book destroyed... 2. To have the Supreme Head of the Church touching cure of souls reserved unto the See of Rome as before... 3. That the Lady Mary…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King Henry VIII’s Furious Printed Reply to the Lincolnshire Rebels (October 1536)",
+          "provenance": "Royal proclamation drafted under Henry VIII’s supervision in answer to the Lincolnshire articles (19 October 1536).",
+          "summary": "How presumptuous then are ye, the rude commons of one shire, and that one of the most brute and beastly of the whole realm, and of least experience, to find fault with your Prince for the electing of his councillors and prelates, and to take upon you,…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Northern Women Lead Nighttime Restoration of Monks & Cut Down Rebel Bodies (1536–37)",
+          "provenance": "Synthesised from Duke of Norfolk dispatches from Carlisle/York to Cromwell and State Paper examinations (spring 1537).",
+          "summary": "In Westmorland and Craven diverse wives and widows of the parish gathered with staves to keep the King’s bailiffs from shutting the abbey gates; and after the Duke of Norfolk caused seventy-four poor men of Cumberland and Westmorland to be hanged on trees and…"
+        }
+      ],
+      "vocab": [
+        "Lincolnshire Rising",
+        "Pilgrimage of Grace",
+        "Robert Aske",
+        "Five Wounds of Christ",
+        "Gressums (Entry fines)",
+        "Pontefract Articles",
+        "Doncaster Truce",
+        "Sir Francis Bigod",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey",
+        "Queen Catherine of Aragon",
+        "John Grene & the Suffolk Clothworkers of 1525",
+        "Thomas Cromwell, Earl of Essex",
+        "Queen Anne Boleyn",
+        "Queen Jane Seymour",
+        "Queen Anne of Cleves",
+        "Thomas Howard, 3rd Duke of Norfolk",
+        "Elizabeth Barton (‘the Nun of Kent’)",
+        "Bishop John Fisher of Rochester",
+        "Sir Thomas More",
+        "Margaret Roper",
+        "Archbishop Thomas Cranmer",
+        "Robert Aske & the Northern Pilgrims of 1536",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    }
+  ]
+}

@@ -69,6 +69,7 @@ function buildDefaultConfig(slug = 'default') {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
+      vivaEnabled: true,
       requireAccessCode: false,
       hasCustomStaffKey: false,
       hasAccessCode: false,
@@ -84,6 +85,7 @@ function buildDefaultConfig(slug = 'default') {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: true,
+    vivaEnabled: true,
     requireAccessCode: false,
     hasCustomStaffKey: false,
     hasAccessCode: false,
@@ -113,6 +115,7 @@ function sanitizeClientConfig(raw, slug) {
       typeof raw.rankingsBannerEnabled === 'boolean'
         ? raw.rankingsBannerEnabled
         : base.rankingsBannerEnabled,
+    vivaEnabled: raw.vivaEnabled !== false,
     requireAccessCode: Boolean(raw.requireAccessCode),
     hasCustomStaffKey: Boolean(raw.hasCustomStaffKey),
     hasAccessCode: Boolean(raw.hasAccessCode),
@@ -357,6 +360,12 @@ export function isRankingsBannerEnabledForSchool({ ignoreStaffOverride = false }
   if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
   const cfg = getActiveSchoolConfig();
   return cfg ? cfg.rankingsBannerEnabled !== false : true;
+}
+
+export function isVivaEnabledForSchool({ ignoreStaffOverride = false } = {}) {
+  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
+  const cfg = getActiveSchoolConfig();
+  return cfg ? cfg.vivaEnabled !== false : true;
 }
 
 // ============================================================================

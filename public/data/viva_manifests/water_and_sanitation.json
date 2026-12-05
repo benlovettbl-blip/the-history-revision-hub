@@ -1,0 +1,606 @@
+{
+  "unitId": "water_and_sanitation",
+  "unitTitle": "KS3: Water and Sanitation Through Time",
+  "keyStage": "KS3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "Roman Water Engineering: Aqueducts, Baths & Sewers",
+      "enquiry": "Did Roman water engineering protect ordinary Britons or showcase imperial luxury?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l1_q2_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why the Romans built sophisticated water supply and sanitation systems in Britain after AD 43.",
+          "stimulus": [
+            "The need for fresh water and hygiene in densely populated towns like Londinium",
+            "Displaying imperial power, Romanitas, and luxury at sites like Fishbourne Palace"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Celtic Settlement and the Roman Conquest (AD 43)",
+          "question": "Why did the Roman conquest of AD 43 create new town health problems?",
+          "digest": "Before the Romans arrived, Celtic Britons lived in small, dispersed farming settlements made up of thatched timber roundhouses. Because few people lived together, villagers dug shallow cesspits in open fields. Human…"
+        },
+        {
+          "step": 2,
+          "title": "Gravity Hydraulics: Aqueducts and Water Towers",
+          "question": "How did Roman engineers use aqueducts and pipes to bring clean water?",
+          "digest": "Because local rivers became fouled with urban filth, Roman army engineers surveyed pure upland hills and distant mountain springs. Lacking steam pumps, builders at towns like Lindum in Lincoln relied on gravity. They…"
+        },
+        {
+          "step": 3,
+          "title": "The Thermae: Public Baths and Hypocaust Heating",
+          "question": "How did Roman public bathhouses help town citizens stay clean?",
+          "digest": "At Roman towns such as Aquae Sulis in Bath, citizens paid a tiny copper coin to enter public bathhouses called thermae. Beneath raised mosaic floors, an underground hypocaust furnace burned wood to heat the rooms. Hot…"
+        },
+        {
+          "step": 4,
+          "title": "Public Latrines, the Tersorium and the Lead Paradox",
+          "question": "What hidden health dangers still spread disease in Roman towns?",
+          "digest": "At stone forts like Housesteads on Hadrian’s Wall, soldiers sat side by side on multi-seat latrines flushed by bathhouse wastewater. Instead of paper, Romans used a tersorium—a communal sea sponge on a stick for…"
+        },
+        {
+          "step": 5,
+          "title": "Romanitas and the AD 410 Collapse",
+          "question": "Why did Roman water systems decay after the legions left in AD 410?",
+          "digest": "Roman governors built grand aqueducts and marble baths to display imperial power and civilised prestige—an ideal called Romanitas —rather than fight unseen germs. Across Britain, these costly stone networks depended…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
+          "provenance": "",
+          "summary": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Architectural Cutaway Reconstruction of a Roman Public Bathhouse (Thermae)",
+          "provenance": "",
+          "summary": "Source B: Hand-coloured architectural cutaway engraving of a Roman public bathhouse (c. 1804–1811, Wellcome Collection L0047693), illustrating the underground furnace (praefurnium), copper water boilers, hypocaust heating chambers, and sequential hot-to-cool…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Roman Bronze Strigils and Oil Flask (Aryballos)",
+          "provenance": "",
+          "summary": "Pair of curved bronze scraping blades (strigiles) linked by a carrying ring to an oil aryballos flask, excavated from a Roman bathhouse site (British Museum 1856,1226.496)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Seneca the Younger, Letters from a Stoic: Life Above a Bathhouse (c.64 AD)",
+          "provenance": "",
+          "summary": "I live directly above a bathhouse. Picture to yourself every variety of shouting that can make the ears hate sound! When the athletic men exercise, swinging lead weights, I hear their grunts and wheezes... Add to this the noisy brawler, the thief caught in…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Cupid on a Dolphin Mosaic from the Bath Suite at Fishbourne Roman Palace (Sussex, c.75–100 AD)",
+          "provenance": "",
+          "summary": "Source E: Excavated polychrome floor mosaic depicting Cupid astride a dolphin from Fishbourne Roman Palace near Chichester, West Sussex (late 1st–2nd century AD), showcasing elite Roman bathing and villa luxury in southern Britain."
+        }
+      ],
+      "vocab": [
+        "Aqueduct",
+        "Thermae",
+        "Hypocaust",
+        "Strigil",
+        "Latrine",
+        "Tersorium",
+        "Plumbism",
+        "Romanitas",
+        "Sir John Harington",
+        "Sir Hugh Myddelton",
+        "Samuel Pepys",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "Medieval Towns, Monasteries & Public Health",
+      "enquiry": "Why did medieval towns struggle so badly to keep streets and water clean?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l2_q4_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why living conditions and public health in medieval towns were so much worse than in medieval monasteries.",
+          "stimulus": [
+            "The design and funding of monastic water systems such as Canterbury Priory",
+            "The rapid, unregulated growth of commercial towns and lack of central taxation"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Medieval Borough Boom and Polluted Lanes",
+          "question": "Why did growing medieval market towns pollute local streets and rivers?",
+          "digest": "Centuries after Roman stone pipes failed, medieval trade revived walled, self-governing market towns granted royal charters, each called a borough. By 1200, growing populations packed narrow, muddy lanes with tall…"
+        },
+        {
+          "step": 2,
+          "title": "Municipal Waste Battles: Rakers, Gong Farmers and Court Leet Fines",
+          "question": "How did medieval towns try to clear human waste and street rubbish?",
+          "digest": "Behind crowded timber homes in London, York, and Coventry, families built wooden privies above a deep backyard pit called a cesspit. After midnight, hired workers called gong farmers (nightmen) dug out the waste by…"
+        },
+        {
+          "step": 3,
+          "title": "Monastic Hydraulics: Christchurch Priory and Five Settling Tanks (c.1165)",
+          "question": "Why did medieval monasteries have much cleaner water than busy towns?",
+          "digest": "Inside high stone walls at Christchurch Priory in Canterbury, Benedictine monks drank far cleaner water than townsfolk outside. Pure hillside spring water flowed through underground lead conduits into the monastery. It…"
+        },
+        {
+          "step": 4,
+          "title": "The Black Death Catastrophe and Miasma Belief (1348)",
+          "question": "How did councils fight the 1348 Black Death while blaming foul air?",
+          "digest": "In summer 1348, merchant ships carried the terrifying Black Death epidemic into English ports. Caused by the bacterium Yersinia pestis carried on flea-infested black rats, the plague killed up to half of Britain’s…"
+        },
+        {
+          "step": 5,
+          "title": "The 1388 Statute of Cambridge and Civic Effort",
+          "question": "How does the 1388 Statute of Cambridge show leaders fought river filth?",
+          "digest": "Alarmed by rotting waste after repeated plague outbreaks, Parliament met in 1388 and passed England’s first national health law, the Statute of Cambridge. It threatened heavy £20 fines against anyone dumping animal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Winchester Court Leet Presentments for Public Nuisance (1421)",
+          "provenance": "",
+          "summary": "The jurors present that John Baret, butcher, cast the entrails, dung, and blood of slaughtered oxen into the High Street, to the great annoyance of all citizens and the fouling of the King's highway; he is amerced 12 pence. Also, they present that Alice atte…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Waterworks Plan of Christ Church Priory, Canterbury (Eadwine Psalter, c.1165)",
+          "provenance": "",
+          "summary": "Monumental polychrome architectural schematic showing the hydraulic engineering system devised by Prior Wibert to channel spring water through five settling tanks into the cathedral priory (Trinity College Cambridge MS R.17.1)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Monastic Water Management and Fish Ponds at Titchfield Abbey (Hampshire)",
+          "provenance": "",
+          "summary": "Source C: Stone monastic precinct of Titchfield Abbey in the Meon Valley, Hampshire (founded 1232, English Heritage), where Premonstratensian White Canons engineered spring-fed conduits, flushing reredorter drains, and stocked fishponds."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Toggenburg Bible Illumination: Lancing a Plague Bubo (1411)",
+          "provenance": "",
+          "summary": "Medieval miniature painting showing a physician using a metal lancet to cut open an inflamed bubo on a patient's neck, surrounded by attending attendants (Toggenburg Bible, Kupferstichkabinett Berlin)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The 1388 Statute of Cambridge (Parliament of Richard II)",
+          "provenance": "",
+          "summary": "Item, for that so much dung and other filth of the garbage and entrails as well of beasts killed, as of other corruptions, be cast and put in ditches, rivers, and other waters... that the air there is greatly corrupt and infect, and many maladies and other…"
+        }
+      ],
+      "vocab": [
+        "Borough",
+        "Gong Farmer",
+        "Cesspit",
+        "Miasma",
+        "Settling Tank",
+        "Lavatorium",
+        "Black Death",
+        "Statute of Cambridge",
+        "Sir John Harington",
+        "Sir Hugh Myddelton",
+        "Samuel Pepys",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "Early Modern London, Cesspits & Plague (1500–1665)",
+      "enquiry": "Why did rapid growth make Tudor and Stuart London filthier and deadlier?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l3_q3_evaluative_statement",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "prompt": "‘Early Modern towns made substantial progress in water supply and sanitation between 1500 and 1700.’ How far do you agree?",
+          "stimulus": [
+            "Inventions and infrastructure like Harington’s water closet (1596) and…",
+            "Domestic conditions documented by Samuel Pepys and the devastating Great Plague…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Great Metropolis: Tudor and Stuart London's Population Boom",
+          "question": "How did London’s fast population growth overwhelm Tudor waste systems?",
+          "digest": "Between 1500 and 1700, England’s population doubled from 2.5 million to over 5 million. Rural migrants crowded into Tudor and Stuart London, swelling the metropolis to over 500,000 residents packed into overhanging…"
+        },
+        {
+          "step": 2,
+          "title": "Royal Curiosity: Sir John Harington's Flush Toilet (1596)",
+          "question": "Why did John Harington’s 1596 flush toilet fail to change Tudor society?",
+          "digest": "Inside Richmond Palace in 1596, Queen Elizabeth I inspected a clever machine built by her witty godson, courtier Sir John Harington. Harington described the gadget in his satirical book The Metamorphosis of Ajax .…"
+        },
+        {
+          "step": 3,
+          "title": "Private Water for Paying Homes: Hugh Myddelton and the New River (1613)",
+          "question": "How did Sir Hugh Myddelton’s New River bring fresh water to London?",
+          "digest": "Shallow London wells tasted foul by 1609, so King James I backed goldsmith and financier Sir Hugh Myddelton’s clean-water plan. Opened in 1613, the hand-dug New River wound 38 miles from fresh springs in Hertfordshire…"
+        },
+        {
+          "step": 4,
+          "title": "Nightsoil and Leaking Vaults: Samuel Pepys's Cellar (1660)",
+          "question": "What did Samuel Pepys’s 1660 diary reveal about leaking town cellars?",
+          "digest": "Even wealthy seventeenth-century streets suffered disgusting leaks underground. On the morning of 20 October 1660, naval official and diarist Samuel Pepys carried a candle down into his London basement. He stepped…"
+        },
+        {
+          "step": 5,
+          "title": "The 1665 Great Plague and Red Plague Crosses",
+          "question": "Why did London’s actions in the 1665 Great Plague fail to stop fleas?",
+          "digest": "During the Scientific Revolution, royal doctor William Harvey mapped blood flow and Robert Hooke built microscopes, yet epidemic medicine remained trapped in medieval miasma theory. When the Great Plague killed nearly…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: John Stow, 'A Survey of London' on Overcrowded Tenements & Street Filth (1598)",
+          "provenance": "",
+          "summary": "The town ditch without the wall was formerly kept sweet and clean, but is now of late encroached upon, and by daily casting in of dead beasts, offal, and the filth of tenements, so choked up that the air is become corrupt... In many narrow lanes, the upper…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Technical Schematic from 'The Metamorphosis of Ajax' by Sir John Harington (1596)",
+          "provenance": "",
+          "summary": "Original woodcut schematic illustrating the flushing water closet device invented by Sir John Harington, godson of Queen Elizabeth I (British Library C.115.a.37)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Contemporary Etching of the New River Head and Water House at Islington by Wenceslaus Hollar (1665)",
+          "provenance": "",
+          "summary": "Original copper etching depicting the Water House and reservoir basins at New River Head, Islington, engineered between 1609 and 1613 by Sir Hugh Myddelton to supply fresh water to London (British Museum / Yale Centre for British Art)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Diary Entry of Samuel Pepys, London (20 October 1660)",
+          "provenance": "",
+          "summary": "Going down to my cellar this morning, I put my foot into a great heap of turds, by which I find that Sir Luke Crew’s house of office is fallen into my cellar, which do trouble me, but for this day I could do no more, having business elsewhere... In the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: London Bill of Mortality for the Week Ending 19 September 1665",
+          "provenance": "",
+          "summary": "Buried within the 97 Parishes within the Walls: 1,189 (whereof of the Plague: 927). In the 16 Out-Parishes: 4,929 (whereof of the Plague: 4,526). Total buried this week: 8,297 (whereof of the Plague: 7,165). Christened this week: 176."
+        }
+      ],
+      "vocab": [
+        "Metropolis",
+        "Water Closet",
+        "Sir John Harington",
+        "New River",
+        "Samuel Pepys",
+        "Searchers of the Dead",
+        "Nightsoil",
+        "Bills of Mortality",
+        "Sir Hugh Myddelton",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "Industrial Slums, Cholera & The Great Stink (1800–1865)",
+      "enquiry": "How did cholera and the 1858 ‘Great Stink’ force London to build sewers?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l4_q2_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why living conditions and public health in British boomtowns worsened dramatically during the Industrial Revolution.",
+          "stimulus": [
+            "The rapid construction of unventilated back-to-back housing and shared privy…",
+            "The arrival of Asiatic cholera in 1831 and the persistence of miasma theory"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Boomtown Squalor: Back-to-Backs and Overflowing Privies",
+          "question": "Why did Industrial Revolution boomtowns cut working-class life spans?",
+          "digest": "During the Industrial Revolution between 1780 and 1850, steam mills drew millions of country workers into factory boomtowns like Manchester, Birmingham, and Leeds. Builders crammed families into damp cellars and airless…"
+        },
+        {
+          "step": 2,
+          "title": "The Blue Death: Asiatic Cholera and the Miasma Trap (1831)",
+          "question": "Why did burning tar barrels fail to stop the 1831 cholera epidemic?",
+          "digest": "In October 1831, ships from the Baltic brought a deadly waterborne disease into the port of Sunderland: Asiatic cholera. Catastrophic dehydration thickened victims’ blood and turned their skin blue, earning it the…"
+        },
+        {
+          "step": 3,
+          "title": "Edwin Chadwick's 1842 Lifespan Tables and the Permissive 1848 Act",
+          "question": "Why did Edwin Chadwick’s 1848 Public Health Act fail to clean up towns?",
+          "digest": "Determined to prove filth caused poverty, civil servant Edwin Chadwick published his Report on the Sanitary Condition of the Labouring Population in 1842. Using death tables, Chadwick argued clean drains would save…"
+        },
+        {
+          "step": 4,
+          "title": "The Toxic Thames and the Great Stink of June 1858",
+          "question": "Why did the 1858 Great Stink force MPs to fund new London drains?",
+          "digest": "By 1855, Londoners had fitted over 200,000 flushing water closets, and they poured raw sewage through storm drains into the tidal Thames. Scientist Michael Faraday watched white cards vanish into the filthy river that…"
+        },
+        {
+          "step": 5,
+          "title": "Joseph Bazalgette's 318 Million Bricks and Intercepting Sewers",
+          "question": "How did Joseph Bazalgette’s 82 miles of sewers clean up the Thames?",
+          "digest": "Backed by Parliament’s grant, London’s Board of Works chief engineer Joseph Bazalgette rebuilt the capital’s drainage between 1859 and 1875. Beneath new stone embankments, workers used 318 million bricks and Portland…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Dr James Phillips Kay-Shuttleworth on Manchester Slum Courts & Cellar Dwellings (1832)",
+          "provenance": "",
+          "summary": "\"The houses of the working classes are built in narrow, unpaved courts, surrounded by heaps of refuse and stagnant filth. Cellar dwellings, dark, damp, and unventilated, are crowded with entire families sleeping on damp straw laid upon the bare earth. Single…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: 'A Court for King Cholera' by John Leech (Punch Magazine, September 1852)",
+          "provenance": "",
+          "summary": "A Court for King Cholera (Punch, 1852). Satirical political cartoon showing personified pestilence, open cesspools, and poverty in an urban court."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Edwin Chadwick's 'Report on the Sanitary Condition of the Labouring Population' (1842)",
+          "provenance": "",
+          "summary": "The primary and most important condition of health in any large town is the prompt and systematic removal of all decomposing refuse, night-soil, and stagnant matter by a complete system of underground drainage... The pestilential diseases which ravage the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: 'Father Thames Introducing His Offspring to the Fair City of London' (Punch, July 1858)",
+          "provenance": "",
+          "summary": "Source D: John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\" (Punch, 3 July 1858, Vol. XXXV, p. 5). Published at the height of the Great Stink, personifying the sewage-choked River Thames presenting Diphtheria, Scrofula, and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Construction of the Low-Level Intercepting Sewer (The Illustrated London News, 1862)",
+          "provenance": "",
+          "summary": "Source E: \"Main Drainage of the Metropolis — Sectional View of the Tunnels from Wick Lane, Near Old Ford, Bow\" (The Illustrated London News, 1859, Wellcome Collection V0020257), showing navvies and bricklayers constructing Sir Joseph Bazalgette’s brick…"
+        }
+      ],
+      "vocab": [
+        "Industrialisation",
+        "Cesspool",
+        "Laissez-faire",
+        "Cholera",
+        "Miasma",
+        "Privy",
+        "Intercepting Sewer",
+        "Civil Engineering",
+        "Sir John Harington",
+        "Sir Hugh Myddelton",
+        "Samuel Pepys",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "John Snow, Germ Theory & The 1875 Public Health Act",
+      "enquiry": "How did science and government laws finally defeat water-borne cholera?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l5_q2_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why public health in Britain transformed dramatically between 1854 and 1900.",
+          "stimulus": [
+            "Dr John Snow's Soho investigation and spot map (1854)",
+            "Louis Pasteur's Germ Theory and the 1875 Public Health Act"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Panic in Soho and the Miasma Blind Spot (August 1854)",
+          "question": "What did doctors blame when cholera killed over 500 people in Soho?",
+          "digest": "In late August 1854, a sudden cholera outbreak struck the crowded London district of Soho. It caused over 500 deaths within ten days inside 250 yards of Broad Street. Terror gripped the alleys as three-quarters of the…"
+        },
+        {
+          "step": 2,
+          "title": "Detective Epidemiology: Dr John Snow's Soho Spot Map (1854)",
+          "question": "How did Dr John Snow’s spot map link cholera deaths to Broad Street?",
+          "digest": "Local physician and anaesthetist Dr John Snow rejected miasma theory. Because cholera attacked the digestive tract rather than the lungs, Snow deduced victims had swallowed polluted water. Walking Soho’s streets, he…"
+        },
+        {
+          "step": 3,
+          "title": "Baby Frances Lewis, 40 Broad Street and the Pump Handle",
+          "question": "How had dirty water from 40 Broad Street leaked into the public well?",
+          "digest": "Snow showed his map to parish officials, and on 8 September 1854 workmen removed the Broad Street pump handle. Soho’s outbreak quickly faded, yet critics still asked how cholera had reached the deep well. Local…"
+        },
+        {
+          "step": 4,
+          "title": "Pasteur's Swan-Neck Flasks (1861) and Koch's Cholera Microbe (1884)",
+          "question": "How did Louis Pasteur and Robert Koch prove germs caused cholera?",
+          "digest": "Stubborn officials still doubted Snow because no microscope had yet shown the germ causing cholera. In 1861, French chemist Louis Pasteur published his revolutionary Germ Theory of Disease. Using curved glass swan-neck…"
+        },
+        {
+          "step": 5,
+          "title": "Disraeli's Compulsory 1875 Public Health Act",
+          "question": "Why did the 1875 Public Health Act succeed across all of Great Britain?",
+          "digest": "Once working-class town men won the vote in 1867 alongside Pasteur’s germ proof, politicians could no longer ignore filthy slums. In 1875, Prime Minister Benjamin Disraeli steered the Public Health Act of 1875 through…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Dr John Snow's 1854 Cholera Spot Map of Soho (Broad Street Area)",
+          "provenance": "",
+          "summary": "Source A: Dr John Snow’s landmark 1854 Soho cholera spot map (lithographed by C. F. Cheffins for On the Mode of Communication of Cholera, 1855, Wellcome Collection), showing fatal cholera cases (black bars) clustering tightly around the Broad Street water…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr John Snow's Published Case Study: The Lion Brewery Anomaly (1855)",
+          "provenance": "",
+          "summary": "Facsimile of page 42 from Dr John Snow's 1855 treatise detailing the total absence of cholera fatalities among workers at the Lion Brewery."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Reverend Henry Whitehead's Vestry Report on the 40 Broad Street Cesspool (1855)",
+          "provenance": "",
+          "summary": "\"I ascertained that an infant residing at No. 40 Broad Street had been attacked with diarrhoea on 28th August and died on 2nd September. The mother informed me that the soiled cloths and wash-water had been emptied into the cesspool in the cellar at the front…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Louis Pasteur's Swan-Neck Flask Microbiology Experiment (1861)",
+          "provenance": "",
+          "summary": "Diagram illustrating Louis Pasteur's famous swan-neck flask experiments disproving spontaneous generation and demonstrating airborne microbial contamination."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision",
+          "provenance": "",
+          "summary": "\"Every local authority shall within their district appertaining make provision for the proper cleansing of streets, the removal of house refuse, the regular paving and drainage of alleys, and the inspection of all slaughterhouses and common lodging-houses...…"
+        }
+      ],
+      "vocab": [
+        "Epidemiology",
+        "Spot Map",
+        "Bacterium",
+        "Germ Theory",
+        "Spontaneous Generation",
+        "Compulsory",
+        "Ratepayer",
+        "Medical Officer of Health",
+        "Sir John Harington",
+        "Sir Hugh Myddelton",
+        "Samuel Pepys",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "Summative Assessment Masterclass: Rapid Progress in Public Health (1800–1900)",
+      "enquiry": "Why was there rapid progress in Public Health between 1800 and 1900? [12 marks • 30 mins]",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ws_l6_q2_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why there was rapid progress in public health in Britain between 1800 and 1900.",
+          "stimulus": [
+            "Dr John Snow and the Broad Street pump investigation (1854)",
+            "Joseph Bazalgette and the London intercepting sewer network (1858–1865)",
+            "Louis Pasteur and the Germ Theory of disease (1861)",
+            "The 1875 Public Health Act and compulsory government legislation"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "From Cholera Death Traps to Clean Piped Cities (1800–1900)",
+          "question": "How much did British city health improve between 1800 and 1900?",
+          "digest": "In 1800, Britain’s smoky factory boomtowns were filthy death traps where urban infant mortality stood at over 50%. Under hands-off laissez-faire attitudes, private companies pumped brown river water into town streets.…"
+        },
+        {
+          "step": 2,
+          "title": "Detective Epidemiology: Dr John Snow and the Broad Street Pump (1854)",
+          "question": "How did Dr John Snow prove in 1854 that cholera spread through water?",
+          "digest": "Scientific detective work broke the first barrier during Soho’s terrifying 1854 cholera outbreak. While senior officials clung to miasma theory, Dr John Snow plotted 616 deaths on a spot map around the Broad Street…"
+        },
+        {
+          "step": 3,
+          "title": "Monumental Engineering: Joseph Bazalgette and the Great Stink (1858–1865)",
+          "question": "How did Joseph Bazalgette’s brick sewers end cholera in London?",
+          "digest": "Before 1858, 200,000 water closets flushed raw waste into the Thames until a heatwave in June 1858 unleashed The Great Stink outside Parliament. Driven from Westminster’s riverside rooms by the stench, MPs dropped…"
+        },
+        {
+          "step": 4,
+          "title": "Laboratory Proof: Louis Pasteur's Germ Theory and Robert Koch (1861–1884)",
+          "question": "How did Louis Pasteur and Robert Koch prove tiny microbes caused disease?",
+          "digest": "Before 1861, reluctant ratepayers fought sewer taxes because they believed disease arose mysteriously from decaying matter by spontaneous generation. In 1861, French chemist Louis Pasteur published his Germ Theory after…"
+        },
+        {
+          "step": 5,
+          "title": "The Compulsory State: Votes and the 1875 Public Health Act",
+          "question": "Why did the new 1875 health law succeed where the 1848 law failed?",
+          "digest": "Democratic reform sealed the final step in 1867 when working-class urban men won the parliamentary vote. Whereas Edwin Chadwick’s 1848 law had failed because local health boards were permissive, Prime Minister Benjamin…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Portrait and Sanitary Campaign of Edwin Chadwick (1800–1890)",
+          "provenance": "",
+          "summary": "Source A: Portrait photograph of Sir Edwin Chadwick (1800–1890, Wellcome Collection M0010963), utilitarian reformer whose 1842 Sanitary Report forced the British state to confront the link between urban slum filth and mortality."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Microscopic Examination of Broad Street Pump Water by Dr Arthur Hill Hassall (1854)",
+          "provenance": "",
+          "summary": "Contemporary botanical and microscopic drawing showing organic matter, hair, fungal spores, and sewage sediment found in water drawn from the Broad Street pump during the 1854 epidemic (General Board of Health Report)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Construction of the Low-Level Intercepting Sewer (1862)",
+          "provenance": "",
+          "summary": "Source C: Engraving from The Illustrated London News (1859, Wellcome Collection V0020257) showing bricklayers and navvies constructing the arched brick tunnels of Sir Joseph Bazalgette’s London main drainage network near Old Ford."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Louis Pasteur's Original Glass Swan-Neck Flask (Institut Pasteur, Paris)",
+          "provenance": "",
+          "summary": "Photograph of the preserved glass swan-neck flask used by Louis Pasteur in his 1861 experiments, in which broth remains sterile and uncontaminated over 160 years later (Institut Pasteur Museum, Paris)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Public Health Act 1875 (38 & 39 Vict. c. 55): Compulsory Municipal Sanitary Provision",
+          "provenance": "",
+          "summary": "Every urban authority shall provide and keep in their waterworks a supply of pure and wholesome water, and where any house within their district is without a proper supply of water the local authority shall require the owner to obtain such supply... and it…"
+        }
+      ],
+      "vocab": [
+        "Epidemiology",
+        "Laissez-Faire",
+        "Compulsory State",
+        "Germ Theory",
+        "Miasma Theory",
+        "Sanitation",
+        "Sir John Harington",
+        "Sir Hugh Myddelton",
+        "Samuel Pepys",
+        "Edwin Chadwick",
+        "Dr John Snow",
+        "Michael Faraday",
+        "Sir Joseph Bazalgette",
+        "Louis Pasteur"
+      ]
+    }
+  ]
+}

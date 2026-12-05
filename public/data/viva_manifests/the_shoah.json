@@ -1,0 +1,681 @@
+{
+  "unitId": "the_shoah",
+  "unitTitle": "KS3: The Shoah",
+  "keyStage": "KS3",
+  "unitPolicy": "solemn_analytical",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "Pre-War Diversity & Antisemitism",
+      "enquiry": "Who were the Jews of Europe before the Second World War?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l1_consequence_racial_antisemitism",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
+          "prompt": "Explain one consequence of the development of 19th-century racial antisemitism for European Jews.",
+          "stimulus": []
+        },
+        {
+          "id": "shoah_l1_two_features_shtetl",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
+          "prompt": "Describe two features of pre-war Jewish life in Eastern Europe.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The European Mosaic: 9.5 Million Lives (c. 1930s)",
+          "question": "Where did most of Europe’s 9.5 million Jewish people live in the 1930s?",
+          "digest": "From Berlin synagogues and Warsaw printing workshops to quiet village markets, around 9.5 million Jewish people lived across Europe in the early 1930s. Making up under two percent of Europe’s total population, Jewish…"
+        },
+        {
+          "step": 2,
+          "title": "Yiddishland: The Cultural Heartland of Eastern Europe",
+          "question": "What made Jewish culture flourish in Eastern Europe’s cities like Vilna?",
+          "digest": "Across Poland, the Baltic states, and the western Soviet Union lay Eastern Europe’s Jewish cultural heartland, which historians call Yiddishland. Millions of Jews lived in country shtetls , or small market towns, and in…"
+        },
+        {
+          "step": 3,
+          "title": "Integration, Patriotism, and Civic Life in Central Europe",
+          "question": "How had German Jews shown deep loyalty to Germany after 1871?",
+          "digest": "Across Western and Central Europe, Jewish families were deeply woven into national life. After winning full legal emancipation, or equal citizen rights, in 1871, German Jews spoke German at home and studied at leading…"
+        },
+        {
+          "step": 4,
+          "title": "The Sephardic World: Heritage of Southern Europe",
+          "question": "What made the Sephardic Jewish port community of Thessaloniki unique?",
+          "digest": "Across Greece, the Balkans, and Turkey lived Europe’s Sephardic Jewish communities, descended from families driven out of Spain in 1492. For more than four centuries, Sephardic families kept alive Ladino, their…"
+        },
+        {
+          "step": 5,
+          "title": "From Religious Anti-Judaism to Racial Antisemitism",
+          "question": "Why was Nazi racial antisemitism deadlier than older religious hatred?",
+          "digest": "For centuries, medieval Christian anti-Judaism attacked Jews over religious belief, barring families from trades and expelling communities. Under those older religious laws, persecution could in theory end through…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Archival Cartographic Survey): Pre-War Jewish Population Distribution Across Europe (c. 1933)",
+          "provenance": "United States Holocaust Memorial Museum (USHMM) Cartographic & Demographic Research / American Jewish Joint…",
+          "summary": "Demographic distribution and national census data of European Jewry in 1933, prior to Nazi territorial expansion. Of the approximately 9.5 million Jewish people in Europe, over 5.5 million lived in Poland (3,000,000) and the Soviet Union (2,525,000), with…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Archival Photograph & Cultural Record): Esther Gitlin at E. Gitlin’s Bookstore on Nalewki Street, Warsaw (1930s)",
+          "provenance": "E. Gitlin Bookstore Archival Photograph, Nalewki Street, Warsaw (Wikimedia Commons Public Domain) & Emanuel Ringelblum…",
+          "summary": "In Warsaw alone, over 350,000 Jews created an astonishing world of culture. On Nalewki and Zamenhof Streets, newsstands overflowed with more than twenty Yiddish daily newspapers, political weeklies, and literary monthlies. There were five professional Yiddish…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Photograph): German Jewish Soldiers Celebrating Hanukkah on the Western Front (December 1916)",
+          "provenance": "German Federal Archives (Bundesarchiv) / Leo Baeck Institute (New York) / Center for Jewish History (Accession…",
+          "summary": "German Jewish soldiers gathered on the front lines to kindle the Hanukkah menorah, winter 1916. Over 100,000 German Jews served in the Imperial German armed forces during WWI; 12,000 were killed in action and 18,000 received the Iron Cross for valour."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Archival Record & Photograph): Sephardic Jewish Trade Guild Marching in Salonica (c. 1908–1912)",
+          "provenance": "Jewish Museum of Thessaloniki / USHMM Document Collection (RG-68.046M).",
+          "summary": "For centuries, Thessaloniki was celebrated across the Mediterranean as \"La Madre de Israel\" (The Mother of Israel). It was the only major European commercial port where maritime shipping, customs houses, and downtown trade shut down completely every Friday…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Historical Ideological Plate): Cover of Wilhelm Marr’s 'Der Sieg des Judenthums über das Germanenthum' (1879)",
+          "provenance": "Deutsches Historisches Museum (DHM), Berlin / Library of Congress Rare Books Division.",
+          "summary": "We are faced with a social and biological question, not a religious one. Baptism cannot change the blood. A Jew who converts to Christianity remains a Jew in his physical nature, his instincts, and his racial constitution. It is a biological struggle between…"
+        }
+      ],
+      "vocab": [
+        "Shtetl",
+        "Yiddish",
+        "Assimilation",
+        "Sephardic Jews",
+        "Racial Antisemitism",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "Stripping Rights & Kristallnacht (1933–1939)",
+      "enquiry": "How were German Jews progressively stripped of citizenship and rights (1933–1939)?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l2_narrative_account_1933_1939",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
+          "prompt": "Write a narrative account analysing the key stages in the persecution of German Jews between 1933 and 1939.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The April Boycott and the Civil Service Purge (1933)",
+          "question": "How did the Nazis target Jewish shops and state jobs in April 1933?",
+          "digest": "After Adolf Hitler became German Chancellor on 30 January 1933, the Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws. On 1 April 1933, uniformed SA stormtroopers stood…"
+        },
+        {
+          "step": 2,
+          "title": "The 1935 Nuremberg Laws: Redefining Citizenship",
+          "question": "How did the September 1935 Nuremberg Laws strip Jews of citizenship?",
+          "digest": "At the annual Nazi Party rally in September 1935, Adolf Hitler announced the Nuremberg Laws, writing racial hatred into German law. Under the Reich Citizenship Law, German Jews lost full citizenship and the right to…"
+        },
+        {
+          "step": 3,
+          "title": "Daily Exclusion and Social Death (1935–1938)",
+          "question": "How did over 400 Nazi decrees enforce \"social death\" by 1938?",
+          "digest": "Between 1933 and 1938, the Nazi regime and town councils passed over 400 anti-Jewish decrees that crushed everyday livelihoods. Under the forced Aryanisation of businesses, Jewish owners had to sell family shops and…"
+        },
+        {
+          "step": 4,
+          "title": "The November Pogrom: Kristallnacht (9–10 November 1938)",
+          "question": "What happened across Germany during Kristallnacht in November 1938?",
+          "digest": "Across the night of 9–10 November 1938, legal persecution exploded into open terror during Kristallnacht, the Night of Broken Glass. Nazi Propaganda Minister Joseph Goebbels ordered SA stormtroopers, black-uniformed SS…"
+        },
+        {
+          "step": 5,
+          "title": "Closed Borders and the Kindertransport (1938–1939)",
+          "question": "Why did most refugees find borders shut despite the Kindertransport?",
+          "digest": "After Kristallnacht, desperate Jewish families queued outside foreign embassies for exit visas, only to meet strict entry limits. At the July 1938 Évian Conference in France, delegates from 32 nations met to discuss the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Archival Photograph): SA Stormtroopers Enforcing the Anti-Jewish Boycott in Berlin (1 April 1933)",
+          "provenance": "German Federal Archives (Bundesarchiv Bild 102-14516).",
+          "summary": "An armed SA stormtrooper stands guard outside the Hermann Tietz department store in Berlin on 1 April 1933 beside a Star of David painted on the glass and a placard reading \"Deutsche! Wehrt Euch! Kauft nicht bei Juden!\" (\"Germans! Defend yourselves! Do not…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Official State Chart): The Nuremberg Laws Racial Classification Diagram (September 1935)",
+          "provenance": "US National Archives and Records Administration (NARA RG 242, Captured German Records).",
+          "summary": "Official diagram published by the Reich Ministry of the Interior illustrating the complex legal definitions of \"German blood\", \"Mischlinge\" (mixed race of first and second degree), and \"Jews\" based on the religious affiliation of four grandparents."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Primary Archival Portrait & Diary Record): Professor Victor Klemperer in Dresden (1930s)",
+          "provenance": "Victor Klemperer, I Will Bear Witness: A Diary of the Nazi Years, 1933–1941, trans. Martin Chalmers (Aufbau-Verlag,…",
+          "summary": "No one can imagine the number of separate blows that fall upon us. Today it is a decree that Jews may not own radio sets. Tomorrow, Jews are forbidden from using the lending library. Then, Jewish doctors are stripped of their licenses and called \"infirmity…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Archival Photograph): Spectators Watching the Boerneplatz Synagogue Burning in Frankfurt am Main (10 November 1938)",
+          "provenance": "Jewish Museum Frankfurt / German Federal Archives (Bundesarchiv Bild 146-1970-083-42).",
+          "summary": "Spectators and municipal authorities watching the landmark Boerneplatz Synagogue burn in Frankfurt am Main on 10 November 1938 during the state-orchestrated November Pogrom (Kristallnacht). Emergency fire crews were strictly ordered to protect adjacent…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Archival Photograph & Diplomatic Record): Delegates at the Évian Conference on Jewish Refugees (July 1938)",
+          "provenance": "Proceedings of the Intergovernmental Committee on Refugees, Évian-les-Bains, France (July 1938) / National Archives of…",
+          "summary": "Under the circumstances, Australia cannot do more... As we have no real racial problem, we are not desirous of importing one by encouraging any scheme of large-scale foreign migration... The United Kingdom and the British Dominions have already accepted…"
+        }
+      ],
+      "vocab": [
+        "Nuremberg Laws",
+        "Kristallnacht (November Pogrom)",
+        "Social Death",
+        "Evian Conference",
+        "Kindertransport",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "WWII Outbreak & Ghettoisation (1939–1941)",
+      "enquiry": "How did the outbreak of WWII transform Nazi anti-Jewish policy (1939–1941)?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l3_source_utility_warsaw_ghetto",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2…",
+          "prompt": "Study Sources A and B on the digital portal. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Conquest of Poland and Heydrich’s Schnellbrief (1939)",
+          "question": "How did invading Poland in 1939 put two million more Jews under Nazi rule?",
+          "digest": "On 1 September 1939, German tanks and bombers invaded western Poland, starting the Second World War in Europe. Within weeks, conquest placed over two million Polish Jews under Nazi rule, ten times larger than Germany’s…"
+        },
+        {
+          "step": 2,
+          "title": "Armbands, Plunder, and Forced Labour in Occupied Poland",
+          "question": "Why were Polish Jews forced into Star of David armbands and labour gangs?",
+          "digest": "Long before brick ghetto walls went up, German rulers stripped Polish Jews of legal rights and property. From November 1939, every Jewish resident aged ten and older had to wear a white armband bearing a blue Star of…"
+        },
+        {
+          "step": 3,
+          "title": "Sealed Behind Brick Walls: The Łódź and Warsaw Ghettos (1940)",
+          "question": "How were 450,000 Jewish people sealed inside the Warsaw Ghetto in 1940?",
+          "digest": "Throughout 1940, Nazi officials locked Polish Jews inside sealed city districts called ghettos across Łódź, Kraków, and Lublin. In Łódź, teenage schoolboy Dawid Sierakowiak recorded gnawing winter hunger day by day in…"
+        },
+        {
+          "step": 4,
+          "title": "Calculated Starvation, Typhus, and the Child Smugglers",
+          "question": "How did brave child smugglers help families survive ghetto starvation?",
+          "digest": "Behind the ghetto walls, Nazi officials used deliberate hunger and overcrowding to destroy trapped families. Official Warsaw rations gave Jews just 180 to 220 calories a day, about eight percent of daily adult needs.…"
+        },
+        {
+          "step": 5,
+          "title": "Spiritual Resistance: Emanuel Ringelblum and the Milk Cans",
+          "question": "Why did Emanuel Ringelblum’s team bury secret milk cans beneath Warsaw?",
+          "digest": "Refusing to let hunger strip away their humanity, Warsaw families set up soup kitchens, secret schools, religious services, and cultural concerts. Historian Emanuel Ringelblum also gathered a secret team codenamed Oyneg…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Top-Secret Express Directive): Reinhard Heydrich and the Schnellbrief on Concentration of Jews (21 September 1939)",
+          "provenance": "Nuremberg Trial Documents (Document PS-3363) / German Federal Archives (Bundesarchiv R 58).",
+          "summary": "To chiefs of all Einsatzgruppen of the Security Police. Subject: Jewish Question in the Occupied Territory. I refer to the conference held in Berlin today and point out once more that the total measures planned (that is, the final aim [Endziel]) are to be…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Archival Artefact Plate): Star of David Armband Mandated in Occupied Poland (November 1939)",
+          "provenance": "Verordnungsblatt des Generalgouverneurs für die besetzten polnischen Gebiete (Krakau, 1939) / USHMM Archives.",
+          "summary": "Decree concerning the identification badge for Jews in the Government General: All Jews and Jewesses residing in the Government General who are over 10 years of age are required, beginning 1 December 1939, to wear on the right sleeve of their inner and outer…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival German Administrative Map): Official Plan of the Warsaw Ghetto Enclosure (15 October 1940)",
+          "provenance": "Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw / Polish National Digital Archives (Narodowe Archiwum…",
+          "summary": "Official German administrative street map (Plan des jüdischen Wohnbezirks in Warschau) decreed on 15 October 1940 by Warsaw District Governor Ludwig Fischer. The thick black line demarcates the Granica Dzielnicy Żydowskiej (Ghetto Wall Boundary), isolating…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Primary Archival Photograph): Polish Jewish Child Smuggler Squeezing Through Ghetto Wall Opening (Warsaw, c. 1941)",
+          "provenance": "Mary Berg, Warsaw Ghetto: A Diary, ed. S. L. Shneiderman (L. B. Fischer, New York, 1945) — short critical extract under…",
+          "summary": "The official German food ration is 180 calories a day—a slice of sawdust bread and grey water. Starvation stalks every doorway; corpses wrapped in newspaper lie on the pavements each morning awaiting collection. The only reason anyone survives is the child…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Primary Artefact & Testament): Aluminium Milk Can and David Graber’s Testament (Warsaw Ghetto, 1942)",
+          "provenance": "Emanuel Ringelblum Jewish Historical Institute (ŻIH), Warsaw / UNESCO Memory of the World.",
+          "summary": "David Graber (aged 19, Oneg Shabbat Archive, Warsaw Ghetto, 3 August 1942): \"I should like to see the moment in which the great treasure will be dug up and scream the truth at the world, so the world may know all. So the ones who did not live through it may…"
+        }
+      ],
+      "vocab": [
+        "Ghetto",
+        "Schnellbrief",
+        "Judenrat",
+        "Oneg Shabbat",
+        "Spiritual Resistance",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "Barbarossa & The Holocaust by Bullets (1941–1942)",
+      "enquiry": "How and why did persecution turn into systematic mass murder (1941–1942)?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l4_interpretations_perpetrator_motivation",
+          "tariff": "Comparing Interpretations • Contrasting Views (2 Paragraphs…",
+          "prompt": "Study Interpretations 1 and 2 on the digital portal. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Operation Barbarossa: A War of Annihilation (June 1941)",
+          "question": "Why was Operation Barbarossa fought in 1941 as a war of extermination?",
+          "digest": "At dawn on 22 June 1941, Adolf Hitler launched Operation Barbarossa, sending over three million German and allied troops into the Soviet Union. Unlike earlier campaigns in the West, Hitler conceived it as a racial war…"
+        },
+        {
+          "step": 2,
+          "title": "The Einsatzgruppen and Order Police Battalions (1941)",
+          "question": "How did the SS Einsatzgruppen murder 1.5 million Soviet Jews?",
+          "digest": "Close behind the invading German army in June 1941 marched four mobile killing squads called the SS Einsatzgruppen. Numbering around 3,000 men in Groups A to D, they worked alongside militarised Order Police battalions…"
+        },
+        {
+          "step": 3,
+          "title": "The Massacre at Babyn Yar Outside Kyiv (September 1941)",
+          "question": "What happened at the Babyn Yar ravine outside Kyiv in September 1941?",
+          "digest": "On 29 September 1941, posters across Ukraine’s capital, Kyiv, ordered Jewish residents to gather near the rail yards with warm clothes. Families were led to believe they were being resettled. Instead, SS unit…"
+        },
+        {
+          "step": 4,
+          "title": "Ponary Forest and Collaboration Across the Baltics",
+          "question": "How did local Baltic police helpers assist German killing squads?",
+          "digest": "Mass shootings tore through Lithuania, Latvia, Belarus, and Ukraine within months of the German invasion. Operating across the Baltic states, Einsatzgruppe A murdered nearly 250,000 Jewish victims in half a year.…"
+        },
+        {
+          "step": 5,
+          "title": "Minsk, Perpetrator Strain, and Chełmno Gas Vans (Late 1941)",
+          "question": "Why did Heinrich Himmler switch from mass shootings to Chełmno gas vans?",
+          "digest": "By late 1941, German squads had shot over 500,000 people across the east. In August 1941, SS chief Heinrich Himmler grew physically sick while watching a mass shooting near Minsk. Soon officers reported shooter nervous…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Official Military Document): Facsimile of the OKW Guidelines / Commissar Order (Kommissarbefehl, June 1941)",
+          "provenance": "High Command of the Armed Forces (OKW) / German Federal Archives (Bundesarchiv-Militärarchiv Freiburg RW 4/v. 577).",
+          "summary": "The war against Russia is not a normal war between states; it is an ideological struggle of races and world views. The Bolshevik enemy must be destroyed without mercy. Political commissars in the Red Army are the originators of barbarous methods of warfare.…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Top-Secret Primary Archival Map): The Stahlecker Report Execution Map (January 1942)",
+          "provenance": "International Military Tribunal (IMT) at Nuremberg, Exhibit USA-180 (Document 180-L) / US National Archives and Records…",
+          "summary": "Original primary map titled 'Von der Einsatzgruppe A durchgeführte Judenexekutionen' (Executions of Jews carried out by Einsatzgruppe A), stamped Geheime Reichssache! (Top Secret Reich Matter). Prepared by SS-Brigadeführer Franz Walter Stahlecker for Reinhard…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Documentary Plate): The Ravine at Babi Yar Near Kyiv (September–October 1941)",
+          "provenance": "German Federal Archives (Bundesarchiv R 58/217, Ereignismeldungen UdSSR).",
+          "summary": "Sonderkommando 4a in collaboration with the Einsatzgruppe HQ and two kommandos of Police Regiment South executed 33,771 Jews in Kyiv on 29 and 30 September 1941... The money, valuables, and clothing of the executed Jews were secured and put at the disposal of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Forensic Archival Record): Execution Pits in the Ponary (Paneriai) Forest Near Vilna (1941–1944)",
+          "provenance": "Kazimierz Sakowicz, Ponary Diary, 1941–1943: A Bystander’s Account of a Mass Murder, ed. Yitzhak Arad (Jewish…",
+          "summary": "From July 1941 onwards, trucks arrive constantly at the Ponary woods. Groups of fifty to a hundred people are led to the large circular pits previously dug for fuel tanks. The shooters are local Lithuanian volunteers (Ypatingasis būrys) wearing white…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Forensic Archival Photograph): Magirus-Deutz Gas Van Recovered at Chełmno Extermination Camp (1945)",
+          "provenance": "Nuremberg Trial Documents (Document PS-501) / German Federal Archives.",
+          "summary": "SS-Obersturmbannführer Willy Just to Reich Criminal Police Office, Berlin: Subject: Technical modifications to special vehicles (Saurer gas vans). Since December 1941, ninety-seven thousand have been processed through three vehicles in service, without…"
+        }
+      ],
+      "vocab": [
+        "Operation Barbarossa",
+        "Einsatzgruppen",
+        "Holocaust by Bullets",
+        "Babi Yar",
+        "Reserve Police Battalion 101",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "The \"Final Solution\" & Armed Resistance (1942–1944)",
+      "enquiry": "How did the \"Final Solution\" operate, and how did Jews resist?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l5_explain_why_warsaw_uprising",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why Jewish fighters in the Warsaw Ghetto chose to launch an armed uprising in April 1943.",
+          "stimulus": []
+        },
+        {
+          "id": "shoah_l5_two_features_reinhard",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
+          "prompt": "Describe two features of the Operation Reinhard extermination camps.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Wannsee Conference: Coordinating Murder (20 January 1942)",
+          "question": "What logistics did fifteen Nazi officials coordinate at Wannsee in 1942?",
+          "digest": "On 20 January 1942, fifteen senior Nazi leaders, SS officers, and civil servants met at a lakeside villa in Berlin for the ninety-minute Wannsee Conference. Over half the men around the table held university doctorates.…"
+        },
+        {
+          "step": 2,
+          "title": "Operation Reinhard: The Pure Extermination Camps (1942–1943)",
+          "question": "What made Bełżec, Sobibór, and Treblinka pure extermination camps?",
+          "digest": "Soon after Wannsee, the SS began Operation Reinhard to murder all 2.2 million Jews in central occupied Poland. Unlike prison camps, three specialised extermination camps at Bełżec, Sobibór, and Treblinka had zero…"
+        },
+        {
+          "step": 3,
+          "title": "Auschwitz-Birkenau: Ramp Selection and Zyklon B (1942–1944)",
+          "question": "How did Auschwitz-Birkenau combine slave labour with Zyklon B murder?",
+          "digest": "In southern Poland, the vast camp complex of Auschwitz-Birkenau served as both a slave-labour prison and the largest Nazi killing centre. Deportation trains arrived from across Europe carrying families such as Greek…"
+        },
+        {
+          "step": 4,
+          "title": "The Warsaw Ghetto Uprising (April–May 1943)",
+          "question": "How did Mordechai Anielewicz’s fighters resist in Warsaw for 27 days?",
+          "digest": "Even inside sealed ghettos, young people chose armed resistance rather than boarding trains to Treblinka. In April 1943, German troops entered the Warsaw Ghetto to deport its last 60,000 residents. Waiting on rooftops…"
+        },
+        {
+          "step": 5,
+          "title": "Uprisings Inside Treblinka, Sobibór, and Birkenau (1943–1944)",
+          "question": "How did prisoner revolts at Treblinka, Sobibór, and Auschwitz fight back?",
+          "digest": "Courageous prisoners fought back even inside heavily guarded death camps. At Treblinka in August 1943, inmates seized weapons from the camp armoury, burned buildings, and launched a breakout of 300 prisoners. Two months…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Top-Secret Protocol & Cover Letter): Reinhard Heydrich’s Wannsee Conference Protocol & Transmittal to Martin Luther (Jan–Feb 1942)",
+          "provenance": "Political Archive of the German Foreign Office, Berlin (Inland II g 177, K210399 / Nuremberg Trial Document NG-2586,…",
+          "summary": "Under appropriate leadership, the Jews are now to be utilised for work in the East in a suitable manner. In large labour columns, with separation of the sexes, Jews capable of work will be led into these areas constructing roads, in the course of which…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Top-Secret Decrypted Radio Intercept): The Höfle Telegram (11 January 1943, Bletchley Park Intercept)",
+          "provenance": "The National Archives, Kew (HW 16/65, Decrypt No. 12/28) / Wiener Holocaust Library.",
+          "summary": "Top Secret. From: SS-Sturmbannführer Höfle, Lublin. To: SS-Obersturmbannführer Heim, Kraków. Transmitted via Police Radio: State of arrivals and killings up to 31 December 1942: Camp B [Bełżec]: 434,508. Camp S [Sobibór]: 101,370. Camp T [Treblinka]: 713,555.…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Dual Forensic Archival Plates): Continental Rail Logistics & SS Blueprint of Crematorium II, Birkenau (1942–1944)",
+          "provenance": "Plate 1: USHMM Cartographic Archives / Yad Vashem; Plate 2: Auschwitz-Birkenau State Museum / Yad Vashem…",
+          "summary": "Dual forensic archival plates demonstrating the macro-scale logistical transport network (Plate 1) and the micro-scale industrial architecture of mass murder engineered at Auschwitz-Birkenau (Plate 2)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Official German Report Photograph): Captured ŻOB Fighters in the Warsaw Ghetto (May 1943)",
+          "provenance": "Institute of National Remembrance (IPN), Warsaw / USHMM, Washington D.C.",
+          "summary": "SS-Brigadeführer Jürgen Stroop’s official commemorative album The Jewish Quarter of Warsaw is No More! showing armed SS troops holding young female and male Jewish Combat Organisation (ŻOB) fighters at gunpoint after four weeks of street and bunker battles."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Primary Archival Portrait & Testimony): Roza Robota and the Sonderkommando Revolt at Crematorium IV (Auschwitz-Birkenau, October…",
+          "provenance": "Yad Vashem Survivor Testimony Collection (M.11) / Ghetto Fighters' House Archives.",
+          "summary": "Survivor Noah Zabludowicz: \"Four young Jewish women working in the Weichsel-Union munitions factory—Roza Robota, Ala Gertner, Ester Wajcblum, and Regina Safirsztajn—smuggled tiny parcels of gunpowder inside their clothes to the Sonderkommando in Birkenau. On…"
+        }
+      ],
+      "vocab": [
+        "Wannsee Conference",
+        "Operation Reinhard",
+        "Extermination Camp",
+        "ŻOB (Jewish Combat Organisation)",
+        "Sonderkommando",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "Responsibility, Complicity & Rescue across Europe",
+      "enquiry": "Who was responsible, who collaborated, and who tried to save?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l6_source_utility_collaboration_and_rescue",
+          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2…",
+          "prompt": "Study Sources C and D on the digital portal. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Desk Murderers and Reichsbahn Timetables (1941–1945)",
+          "question": "How did \"desk murderers\" and Reichsbahn railway clerks enable genocide?",
+          "digest": "In The Destruction of the European Jews , historian Raul Hilberg proved that genocide relied on office clerks as well as armed guards. Civil servants and lawyers acted as Schreibtischtäter , or \"desk murderers\". Sitting…"
+        },
+        {
+          "step": 2,
+          "title": "European Collaboration: Vichy France and Hungary (1942–1944)",
+          "question": "How did Vichy French police and Hungarian officials aid deportations?",
+          "digest": "Across conquered Europe, Nazi murder depended heavily on non-German officials and police forces who chose to collaborate. In July 1942, under France’s collaborating Vichy regime, French police staged the Vel’ d’Hiv…"
+        },
+        {
+          "step": 3,
+          "title": "Silent Bystanders, Public Auctions, and Indifference",
+          "question": "How did silent bystanders across occupied Europe profit from deportations?",
+          "digest": "Most ordinary people across Nazi-occupied Europe were neither SS killers nor active rescuers, but silent bystanders. Millions watched Jewish neighbours humiliated in the street and marched to railway stations without…"
+        },
+        {
+          "step": 4,
+          "title": "Righteous Among the Nations: Denmark and Le Chambon",
+          "question": "How did ordinary citizens rescue Jews in Denmark and Le Chambon?",
+          "digest": "Brave rescuers, later honoured as Righteous Among the Nations, proved that ordinary people still had choices even under Nazi rule. When Gestapo roundup plans leaked in occupied Denmark in October 1943, neighbours,…"
+        },
+        {
+          "step": 5,
+          "title": "Jan Karski’s Testimony and the Allied Dilemma (1942–1944)",
+          "question": "What did Jan Karski report in 1942, and how did the Allies respond?",
+          "digest": "In 1942, Polish courier Jan Karski entered the Warsaw Ghetto in disguise to witness Nazi terror firsthand. Carrying microfilmed evidence to Britain and America, Karski met British Foreign Secretary Anthony Eden and US…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Archival Photograph Plate): Selection on the Birkenau Railway Ramp (Auschwitz Album, May 1944)",
+          "provenance": "German Federal Archives (Bundesarchiv R 5, Deutsche Reichsbahn Records) / Yad Vashem.",
+          "summary": "Deutsche Reichsbahn Direction Berlin, Operational Order No. 42/57: Concerning special train Da 20 departing Berlin-Moabit on 14 April 1942 to Warsaw Ghetto / Trawniki. Composition: 20 cattle wagons carrying 1,000 evacuees; 1 passenger coach for 15 police…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Archival Photograph Plate): Arrested Jewish Families at Pithiviers Transit Camp Following the Vél d’Hiv Roundup (July 1942)",
+          "provenance": "Archives de la Préfecture de Police de Paris / Mémorial de la Shoah.",
+          "summary": "Prefecture of Police, Paris. Operation Vent Printanier (Spring Wind): In accordance with instructions, 9,000 Parisian municipal police officers executed the arrest of foreign Jews across all 20 arrondissements. Total arrests: 13,152 individuals, including…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Historic Facsimile Plate): The Sixth Leaflet of the White Rose Resistance (Munich, February 1943)",
+          "provenance": "Sixth Leaflet of the White Rose (Die Weiße Rose) / Institute of Contemporary History (Institut für Zeitgeschichte),…",
+          "summary": "Fellow Students! Our people stand shocked at the disaster of Stalingrad. The life of three hundred thousand German men has been senselessly sacrificed for the prestige of a military dilettante... Our present state is the dictatorship of evil. Are we to be…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Archival Diplomatic Document): Japanese Transit Visa Hand-Written by Chiune Sugihara (Kaunas, 1940)",
+          "provenance": "Diplomatic Archives of the Ministry of Foreign Affairs of Japan / Yad Vashem Righteous Among the Nations Archive (File…",
+          "summary": "Chiune Sugihara, Vice-Consul of Japan: \"I had to decide between obeying my government's strict cable orders not to issue visas without financial guarantees, and obeying the dictates of my conscience. I looked at the crowd of hundreds of desperate Jewish…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Historic Photograph & Record): Fishing Boats Used to Rescue Danish Jews to Neutral Sweden (October 1943)",
+          "provenance": "Danish National Museum (Nationalmuseet) / Museum of Danish Resistance (Frihedsmuseet, Copenhagen, Accession…",
+          "summary": "Pastoral Protest of Bishop Hans Fuglsang-Damgaard and the Bishops of Denmark (read aloud in Danish churches, 3 October 1943): \"Wherever Jews are persecuted as Jews on racial or religious grounds, it is the duty of the Christian Church to protest against such…"
+        }
+      ],
+      "vocab": [
+        "Complicity",
+        "Collaboration",
+        "Vel’ d’Hiv Roundup",
+        "Righteous Among the Nations",
+        "Jan Karski",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "Liberation, Aftermath & Legacy of Memory (1944–1948)",
+      "enquiry": "What was lost, and what does survivor testimony teach us?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "shoah_l7_evaluative_essay_liberation",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "prompt": "‘The liberation of the concentration camps in 1945 marked the end of the suffering of Holocaust survivors.’ How far do you agree?",
+          "stimulus": [
+            "Allied soldiers liberating Bergen-Belsen, Dachau, and Auschwitz",
+            "Post-war Displaced Persons (DP) camps, the Kielce Pogrom (1946), and the…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Death Marches: Winter Evacuations (1944–1945)",
+          "question": "Why did Himmler force starving inmates onto freezing death marches?",
+          "digest": "During the winter of 1944–1945, Soviet armies closed in from the east while Western Allied troops advanced toward Germany. Determined to hide crimes and keep slave labourers, SS chief Heinrich Himmler ordered eastern…"
+        },
+        {
+          "step": 2,
+          "title": "Liberation: Auschwitz, Bergen-Belsen, and Bearing Witness (1945)",
+          "question": "What shocking scenes did British troops and Dimbleby find at Bergen-Belsen?",
+          "digest": "Advancing Allied soldiers expected ordinary prisoner-of-war camps, leaving them stunned by the Nazi camp network. On 27 January 1945, now marked as Holocaust Memorial Day, Soviet troops liberated around 7,000 exhausted…"
+        },
+        {
+          "step": 3,
+          "title": "Stateless Survivors, the Windermere Children, and 1948",
+          "question": "What hardships did survivors face in Displaced Persons camps after 1945?",
+          "digest": "For survivors, liberation brought painful grief as they searched in vain for murdered relatives and lost family homes. With foreign borders still tight, over 250,000 homeless survivors lived in Displaced Persons (DP)…"
+        },
+        {
+          "step": 4,
+          "title": "The Nuremberg Trials and Raphael Lemkin’s Genocide Convention",
+          "question": "How did the 1945 Nuremberg court and Raphael Lemkin reshape world law?",
+          "digest": "In November 1945, Britain, America, France, and the Soviet Union opened the International Military Tribunal in the German city of Nuremberg. Judges rejected the excuse of following superior orders and ruled that leaders…"
+        },
+        {
+          "step": 5,
+          "title": "What Was Lost: Survivor Testimony and the Duty of Memory",
+          "question": "What civilisation was lost in the Shoah, and why does memory matter?",
+          "digest": "By May 1945, Nazi Germany and its helpers across Europe had murdered six million Jewish people, including 1.5 million children. Two out of every three European Jews were gone. Alongside individual lives, the Shoah…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Eyewitness Testimony & Archival Plate): Elie Wiesel, Night (1958) & The Dachau Death March (1945)",
+          "provenance": "Elie Wiesel, Night (Les Éditions de Minuit, 1958; English trans. Stella Rodway / Marion Wiesel, Hill & Wang / Penguin)…",
+          "summary": "Elie Wiesel (Night): \"An icy wind blew into our faces, freezing the blood in our veins. The SS yelled: 'Faster, you dogs, run!' Anyone who stopped for a single second was shot on the spot. Beside me, a young boy from Poland named Zalman had stomach cramps; he…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Historic Archival Photograph & Eyewitness Signal): British Army Medical Unit at Bergen-Belsen (15 April 1945)",
+          "provenance": "Imperial War Museum (IWM Collections, Accession No. BU 5481 / BU 6600, Photographs by Lt. Midgley / Sgt. Oakes) /…",
+          "summary": "Richard Dimbleby (BBC War Correspondent, eyewitness radio dispatch from Bergen-Belsen, April 1945): \"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last quiver of a…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Photograph & Record): The Refugee Steamer SS Exodus 1947 and Displaced Persons Crisis (July 1947)",
+          "provenance": "United States Holocaust Memorial Museum (USHMM Photo Archives, Accession 1988.115.1) / Central Zionist Archives…",
+          "summary": "Earl G. Harrison (Official Envoy Report to US President Harry S. Truman on Jewish Displaced Persons, August 1945): \"Generally speaking, three months after V-E Day and even longer after liberation of individual groups, many Jewish displaced persons and other…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Historic Photograph & Indictment): The Defendants in the Dock at Nuremberg and Raphael Lemkin's Concept of 'Genocide' (1945)",
+          "provenance": "United States National Archives and Records Administration (NARA RG 238: Office of the Chief of Counsel for the…",
+          "summary": "Charter of the International Military Tribunal at Nuremberg (8 August 1945), Article 8: \"The fact that the Defendant acted pursuant to order of his Government or of a superior shall not free him from responsibility.\" — Raphael Lemkin, Axis Rule in Occupied…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Primary Archival Portrait & Witness Reflection): Primo Levi on Bearing Witness After Auschwitz (If This Is a Man, 1947 / 1976)",
+          "provenance": "Primo Levi, If This Is a Man (Se questo è un uomo, Francesco De Silva, Turin, 1947; English trans. Stuart Woolf, Orion…",
+          "summary": "Primo Levi (Auschwitz Survivor No. 174517, If This Is a Man): \"The need to tell our story to 'the rest', to make 'the rest' participate in it, had taken on for us, before our liberation and after, the character of an immediate and violent impulse, to the…"
+        }
+      ],
+      "vocab": [
+        "Death Marches",
+        "Displaced Persons (DP) Camps",
+        "Nuremberg Trials",
+        "Genocide",
+        "Windermere Children",
+        "Richard Stern",
+        "Professor Victor Klemperer",
+        "Dawid Sierakowiak",
+        "Emanuel Ringelblum & The Oneg Shabbat Archive",
+        "Reinhard Heydrich",
+        "Roza Robota",
+        "Heinz Salvator Kounio & Primo Levi",
+        "Sophie Scholl & Rescuers of Conscience (Chiune Sugihara)"
+      ]
+    }
+  ]
+}

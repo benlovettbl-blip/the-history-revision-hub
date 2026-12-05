@@ -215,6 +215,7 @@ function buildDefaultConfig(slug) {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
+      vivaEnabled: true,
       requireAccessCode: false,
       accessCodeDigest: '',
       staffKeyDigests: [],
@@ -230,6 +231,7 @@ function buildDefaultConfig(slug) {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: true,
+    vivaEnabled: true,
     requireAccessCode: false,
     accessCodeDigest: '',
     staffKeyDigests: [],
@@ -256,6 +258,7 @@ function normalizeRecord(raw, slug) {
       typeof raw.rankingsBannerEnabled === 'boolean'
         ? raw.rankingsBannerEnabled
         : base.rankingsBannerEnabled,
+    vivaEnabled: raw.vivaEnabled !== false,
     requireAccessCode: Boolean(raw.requireAccessCode && raw.accessCodeDigest),
     accessCodeDigest: typeof raw.accessCodeDigest === 'string' ? raw.accessCodeDigest : '',
     staffKeyDigests: Array.isArray(raw.staffKeyDigests)
@@ -275,6 +278,7 @@ export function toPublicConfig(record) {
     escapeRoomsEnabled: record.escapeRoomsEnabled !== false,
     chessClubEnabled: record.chessClubEnabled !== false,
     rankingsBannerEnabled: record.rankingsBannerEnabled !== false,
+    vivaEnabled: record.vivaEnabled !== false,
     requireAccessCode: Boolean(record.requireAccessCode && record.accessCodeDigest),
     hasCustomStaffKey: Array.isArray(record.staffKeyDigests) && record.staffKeyDigests.length > 0,
     hasAccessCode: Boolean(record.accessCodeDigest),
@@ -390,6 +394,9 @@ async function applyConfigPatch(kv, currentRecord, patch, role) {
   }
   if (typeof patch.rankingsBannerEnabled === 'boolean') {
     next.rankingsBannerEnabled = patch.rankingsBannerEnabled;
+  }
+  if (typeof patch.vivaEnabled === 'boolean') {
+    next.vivaEnabled = patch.vivaEnabled;
   }
 
   if (typeof patch.newStaffKey === 'string' && patch.newStaffKey.trim()) {

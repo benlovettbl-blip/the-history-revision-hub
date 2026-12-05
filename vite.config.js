@@ -12,6 +12,7 @@ import {
   buildCleanReadingPageTitle,
 } from './src/data/seo_routes.js';
 import { getLessonMockQuestions } from './src/engine/mock_exam_bank_data.js';
+import { handleVivaTokenRequest } from './functions/api/viva_token.js';
 
 function stripPlainText(str = '') {
   return String(str)
@@ -1215,6 +1216,60 @@ function syncPublicStylePlugin() {
   };
 }
 
+function localVivaTokenPlugin() {
+  const readLocalEnvKey = () => {
+    if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY;
+    const envPath = path.resolve(process.cwd(), '.env.local');
+    if (fs.existsSync(envPath)) {
+      const m = fs.readFileSync(envPath, 'utf8').match(/^GEMINI_API_KEY\s*=\s*(.+)$/m);
+      if (m) return m[1].trim().replace(/^["']|["']$/g, '');
+    }
+    return '';
+  };
+
+  return {
+    name: 'local-viva-token-middleware',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        if (!req.url || !req.url.split('?')[0].endsWith('/api/viva_token')) {
+          return next();
+        }
+        const chunks = [];
+        req.on('data', (c) => chunks.push(c));
+        req.on('end', async () => {
+          try {
+            const rawBody = Buffer.concat(chunks).toString('utf8');
+            const fullUrl = `http://${req.headers.host || 'localhost'}${req.url}`;
+            const webReq = new Request(fullUrl, {
+              method: req.method,
+              headers: req.headers,
+              body: req.method === 'POST' ? rawBody : undefined,
+            });
+            const webRes = await handleVivaTokenRequest(
+              webReq,
+              { GEMINI_API_KEY: readLocalEnvKey() },
+              {
+                loadManifest: async (unitId) => {
+                  const mPath = path.resolve(process.cwd(), 'public', 'data', 'viva_manifests', `${unitId}.json`);
+                  if (!fs.existsSync(mPath)) return null;
+                  return JSON.parse(fs.readFileSync(mPath, 'utf8'));
+                },
+              },
+            );
+            res.statusCode = webRes.status;
+            webRes.headers.forEach((v, k) => res.setHeader(k, v));
+            res.end(await webRes.text());
+          } catch (err) {
+            res.statusCode = 500;
+            res.setHeader('Content-Type', 'application/json');
+            res.end(JSON.stringify({ ok: false, error: err?.message || 'Local Viva middleware error' }));
+          }
+        });
+      });
+    },
+  };
+}
+
 export default defineConfig({
   root: '.',
   plugins: [
@@ -1224,6 +1279,7 @@ export default defineConfig({
     seoCoursePagesPlugin(),
     cloudflarePagesAssetGuardPlugin(),
     localChessSyncPlugin(),
+    localVivaTokenPlugin(),
     directPdfServePlugin(),
   ],
   build: {

@@ -1,0 +1,1305 @@
+{
+  "unitId": "american_west",
+  "unitTitle": "Paper 2: The American West, c1835–c1895",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Indigenous Peoples of the Plains — Beliefs & Ways of Life",
+      "enquiry": "How did buffalo hunting, social structures, and spiritual beliefs sustain Indigenous nations on the Plains?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the reliance of Indigenous peoples of the Plains on the buffalo. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Nations, Bands & Council Leadership on the Plains",
+          "question": "How were Indigenous nations organised across the Great Plains?",
+          "digest": "Across the vast Great Plains of North America lived diverse Indigenous peoples of the Plains, whom older exam papers called Plains Indians. Nations such as the Lakota Sioux, Cheyenne, Crow, and Arapaho divided their…"
+        },
+        {
+          "step": 2,
+          "title": "The Buffalo Hunt & Means of Survival",
+          "question": "Why was the buffalo central to daily survival on the Plains?",
+          "digest": "On the treeless grasslands, ways of life and means of survival on the Plains depended almost wholly on vast migrating herds of buffalo, known to the Lakota as *Tatanka*. Warrior societies policed communal summer hunts…"
+        },
+        {
+          "step": 3,
+          "title": "Nomadic Mobility: The Tipi & the Travois",
+          "question": "What enabled Plains bands to move rapidly across extreme climates?",
+          "digest": "Because buffalo herds migrated across scorching summers and blizzards, most Plains nations lived a nomadic lifestyle built for speed. Families lived in the conical tipi, framed with tall pine poles and wrapped in sewn…"
+        },
+        {
+          "step": 4,
+          "title": "Wakan Tanka & Sacred Beliefs About Land and Nature",
+          "question": "Why did Indigenous beliefs about land clash with white settlement?",
+          "digest": "Indigenous beliefs about land and nature rested on spiritual kinship rather than private ownership. Lakota families revered Wakan Tanka, the Great Spirit, believing every rock, eagle, river, and plant shared one sacred…"
+        },
+        {
+          "step": 5,
+          "title": "Horses, Counting Coup & Attitudes to War and Property",
+          "question": "What shaped Plains attitudes to warfare and personal property?",
+          "digest": "Plains attitudes to war and property prioritised honour, survival, and preserving warrior lives rather than conquering territory. Personal wealth was measured mainly in horses, vital for buffalo hunting and raiding.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: George Catlin’s Painting Inside a Mandan Medicine Lodge (1832)",
+          "provenance": "Oil painting from life by American artist George Catlin on the Upper Missouri River, 1832 (Smithsonian American Art…",
+          "summary": "George Catlin painting inside a Mandan medicine lodge during the O-kee-pa spiritual ceremony (1832, Smithsonian American Art Museum)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Luther Standing Bear (Oglala Lakota) on Kinship with the Earth",
+          "provenance": "Recorded in Luther Standing Bear (Oglala Lakota), Land of the Spotted Eagle (1933), recalling traditional…",
+          "summary": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
+          "provenance": "Adapted from Francis Parkman, The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life (first published 1849,…",
+          "summary": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
+          "provenance": "Indigenous ledger drawing in coloured pencil on lined account paper by a Southern Plains Kiowa warrior-artist, 1874…",
+          "summary": "1874 Kiowa ledger art drawing depicting mounted Plains warfare, feathered war bonnets, and close-quarter bravery."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
+          "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek,…",
+          "summary": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave…"
+        }
+      ],
+      "vocab": [
+        "Indigenous peoples of the Plains",
+        "Band",
+        "Tipi",
+        "Travois",
+        "Wakan Tanka",
+        "Pahá Sápa",
+        "Counting coup",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Migration & Early Settlement, 1836–50",
+      "enquiry": "Why did pioneers risk the Oregon Trail, and why did Brigham Young’s Mormons succeed?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the California Gold Rush (1849). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of the Mormon migration in the years 1846–47. [8 marks]",
+          "stimulus": [
+            "Winter Quarters (1846–47)",
+            "The Great Salt Lake Valley"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Push-Pull Factors, Manifest Destiny & the Oregon Trail",
+          "question": "What encouraged thousands of migrants to travel west from 1836?",
+          "digest": "Before the late 1830s, white Americans dismissed the Great Plains as the \"Great American Desert\". Yet powerful factors encouraging migration soon pulled settlers toward the Pacific. Following the 1837 financial crash,…"
+        },
+        {
+          "step": 2,
+          "title": "Overland Hazards & the Tragedy of the Donner Party",
+          "question": "Why did the Donner Party expedition end in disaster in 1846–47?",
+          "digest": "Early migration to c1850 demanded strict preparation across a 3,200-kilometre journey lasting five months. Families left Independence, Missouri in April so oxen found spring grass yet crossed the Sierra Nevada mountains…"
+        },
+        {
+          "step": 3,
+          "title": "Brigham Young & the Mormon Migration of 1846–47",
+          "question": "How did Brigham Young organise the Mormon migration of 1846–47?",
+          "digest": "In sharp contrast to the Donner disaster, the Mormon migration, 1846–47 succeeded through disciplined religious organisation. Persecuted in eastern states for communal economics, rapid growth, and polygamy, Mormon…"
+        },
+        {
+          "step": 4,
+          "title": "Salt Lake Settlement & the 1849 California Gold Rush",
+          "question": "How did Salt Lake settlement and the 1849 Gold Rush transform the West?",
+          "digest": "To overcome arid Salt Lake soil, Brigham Young abolished private water rights and dug communal irrigation ditches from mountain streams. He also allocated farm plots by family size and created the Perpetual Emigrating…"
+        },
+        {
+          "step": 5,
+          "title": "Development & Problems of Early Settlement on the Plains",
+          "question": "What problems discouraged early white farmers from settling the Plains?",
+          "digest": "Despite mass migration to coastal Oregon, California, and sheltered Utah valleys. The development and problems of early settlement left the open Great Plains largely unfarmed before 1862. Pioneers crossing Nebraska and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: John L. O’Sullivan Coining \"Manifest Destiny\" (July 1845)",
+          "provenance": "John L. O’Sullivan, editorial in The United States Magazine and Democratic Review (July–August 1845, Public Domain).",
+          "summary": "Away, away with all these cobweb tissues of diplomacy and discovery! Our claim is by the right of our manifest destiny to overspread and to possess the whole of the continent which Providence has given us for the development of the great experiment of liberty…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
+          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public…",
+          "summary": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Thirteen-Year-Old Virginia Reed’s Letter After Surviving Donner Pass (May 1847)",
+          "provenance": "Letter from Donner Party survivor Virginia Elizabeth Backenstoe Reed (aged 13) to her cousin Mary Keyes in Illinois, 16…",
+          "summary": "O Mary I have not wrote you half of the trouble we have had, but I have wrote you enough to let you know what trouble is... We had to live on raw hides and there was so snow-bound a camp that many died of starvation. Never take no cut-offs and hurry along as…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
+          "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa…",
+          "summary": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
+          "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
+          "summary": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city."
+        }
+      ],
+      "vocab": [
+        "Manifest Destiny",
+        "Oregon Trail",
+        "Donner Party",
+        "Brigham Young",
+        "Perpetual Emigrating Fund",
+        "Forty-Niners",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Early Settlement Problems & Frontier Lawlessness",
+      "enquiry": "Why was early Plains farming so hard, and why were mining camps so lawless?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of rapid population growth in early California mining towns. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the setting up of Vigilance Committees in the 1850s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Boomtown Growth, Claim Jumping & Camp Violence",
+          "question": "What caused intense lawlessness in early California mining camps?",
+          "digest": "When the 1849 Gold Rush transformed sleepy valleys into instant tent cities, lawlessness in early towns and settlements erupted almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated…"
+        },
+        {
+          "step": 2,
+          "title": "Weak Federal Justice: Distance, Sheriffs & Corrupt Officials",
+          "question": "Why did official US law enforcement struggle in early western towns?",
+          "digest": "Early western territories lacked the legal infrastructure to police vast distances. When Washington organised a new territory, the President appointed just three federal judges and one US Marshal to cover hundreds of…"
+        },
+        {
+          "step": 3,
+          "title": "Road Agents, Express Gold Shipments & Miners’ Courts",
+          "question": "How did highwaymen and miners’ courts operate in isolated districts?",
+          "digest": "Outside the camps, armed highwaymen known as road agents ambushed lonely mountain trails to rob Wells Fargo Concord stagecoaches carrying wooden boxes of gold dust and mail. Private express companies hired shotgun…"
+        },
+        {
+          "step": 4,
+          "title": "San Francisco’s Vigilance Committees of 1851 and 1856",
+          "question": "Why did San Francisco citizens form Vigilance Committees in the 1850s?",
+          "digest": "In booming San Francisco, the population leapt from 1,000 in 1848 to 36,000 by 1852. Gangs such as the Australian ex-convict Sydney Ducks committed arson, murder, and dockside robbery while corrupt officials let…"
+        },
+        {
+          "step": 5,
+          "title": "Telegraph Links & the Limits of Early Frontier Justice",
+          "question": "How far had law and order improved in early settlements by 1862?",
+          "digest": "Gradually, growing family populations, churches, schools, and expanding business investment strengthened demand for lawful courts across California and Oregon. Completion of the transcontinental telegraph in October…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Gold Miners Working Wooden Sluices in El Dorado, California (1848)",
+          "provenance": "Daguerreotype / photographic print, El Dorado, California, 1848 (Library of Congress, 2012646445).",
+          "summary": "Gold miners working wooden sluices in El Dorado, California (1848, Library of Congress, LCCN 2012646445), where unmarked creek beds invited claim jumping."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Louise Clappe (\"Dame Shirley\") on a Miners’ Court Trial at Rich Bar (1852)",
+          "provenance": "Adapted from Louise Amelia Knapp Smith Clappe (\"Dame Shirley\"), The Shirley Letters from California Mines in 1851–52…",
+          "summary": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Norman Asing’s Open Letter Protesting Anti-Chinese Persecution in California (1852)",
+          "provenance": "Verbatim extract from San Francisco Chinese community leader Norman Asing’s open letter to Governor John Bigler, Daily…",
+          "summary": "Sir: I am a Chinaman, a republican, and a lover of free institutions... When your people needed labourers and tradesmen in this new state, you welcomed us; now that gold grows harder to find, your Governor proposes taxes and laws to drive us from the mines…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Membership Certificate of the San Francisco Committee of Vigilance (June 1851)",
+          "provenance": "Lithograph by Alex Zakreski & Co. for the Committee of Vigilance of San Francisco, organised 9 June 1851 (California…",
+          "summary": "Official June 1851 membership certificate of the San Francisco Committee of Vigilance (vigilante movement), featuring the watchful eye symbol (California Historical Society, Vault B-040)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Constitution of the San Francisco Committee of Vigilance (9 June 1851)",
+          "provenance": "Opening articles of the Constitution of the Committee of Vigilance of San Francisco, signed 9 June 1851 (Public Domain).",
+          "summary": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are…"
+        }
+      ],
+      "vocab": [
+        "Claim jumping",
+        "Road agents",
+        "US Marshal",
+        "Miners’ courts",
+        "Vigilance Committee",
+        "Sydney Ducks",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: US Policy, the Permanent Indian Frontier & the 1851 Treaties",
+      "enquiry": "Why did mass migration break the Permanent Indian Frontier and destabilise the 1851 treaties?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Indian Appropriations Act (1851). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the first Fort Laramie Treaty (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The 1834 Permanent Indian Frontier & Contradictory US Policy",
+          "question": "How did US territorial expansion undermine the 1834 frontier policy?",
+          "digest": "In 1834, US government policy sought to separate white Americans from Native nations permanently under the Indian Trade and Intercourse Act. This law established a Permanent Indian Frontier along the 95th meridian west…"
+        },
+        {
+          "step": 2,
+          "title": "Trail Friction & Ecological Causes of Tension on the Plains",
+          "question": "Why did growing wagon traffic create tension with Plains nations?",
+          "digest": "Contrary to dramatic dime novels, white wagon trains suffered relatively few direct attacks before 1850. Yet deep causes of tension with Indigenous peoples of the Plains mounted steadily as Forty-Niners flooded west.…"
+        },
+        {
+          "step": 3,
+          "title": "The Indian Appropriations Act (February 1851)",
+          "question": "What was the purpose of the 1851 Indian Appropriations Act?",
+          "digest": "In February 1851, Congress passed The Indian Appropriations Act (1851), signalling a decisive shift from one vast Indian Country toward bounded reservations. Congress voted $100,000 to concentrate Indigenous nations…"
+        },
+        {
+          "step": 4,
+          "title": "The First Fort Laramie Treaty (September 1851)",
+          "question": "What terms were agreed in the first Fort Laramie Treaty of 1851?",
+          "digest": "In September 1851, around ten thousand Lakota, Cheyenne, Arapaho, Crow, and Shoshone people gathered at Horse Creek near Fort Laramie to negotiate the first Fort Laramie Treaty (1851). Plains representatives promised to…"
+        },
+        {
+          "step": 5,
+          "title": "Broken Promises & Why the 1851 Settlement Unravelled",
+          "question": "Why did the Fort Laramie treaty settlement fail to preserve peace?",
+          "digest": "From the outset, cultural misunderstandings undermined the 1851 treaty. Written solely in English with poor translation, the Fort Laramie treaty required each nation to name one supreme head chief, such as Conquering…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Indian Trade and Intercourse Act (30 June 1834)",
+          "provenance": "United States Statutes at Large, 23rd Congress, Indian Trade and Intercourse Act, 30 June 1834 (Public Domain).",
+          "summary": "Be it enacted... That all that part of the United States west of the Mississippi, and not within the states of Missouri and Louisiana, or the territory of Arkansas, shall be, and hereby is, taken and deemed to be the Indian country. And no white person shall…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Articles 2, 5, and 7 of the First Fort Laramie Treaty (17 September 1851)",
+          "provenance": "Official text of the Treaty of Fort Laramie with the Sioux, Cheyenne, Arapaho, Crow, Assiniboine, Gros Ventre, Mandan,…",
+          "summary": "Article 2: The aforesaid nations do hereby recognize the right of the United States Government to establish roads, military and other posts, within their respective territories. Article 5: The aforesaid Indian nations do hereby recognize and acknowledge the…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Lakota Council Protest Over Appointing a Single \"Head Chief\" at Horse Creek (September 1851)",
+          "provenance": "Recorded Lakota council statement (attributed to Black Hawk / Conquering Bear’s council discussions) to Commissioner…",
+          "summary": "You have split my land and I don’t like it. These lands once belonged to the Kiowas and the Crows, but we whipped these nations out of them, and in this we did what the white men do when they want the lands of the Indians... You ask us to name one chief for…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Commissioner of Indian Affairs Luke Lea Advocating Reservations (November 1850)",
+          "provenance": "Annual Report of the Commissioner of Indian Affairs Luke Lea to Congress, 27 November 1850, preceding the February 1851…",
+          "summary": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Distribution of Government Agency Annuity Food Rations to Indigenous Families",
+          "provenance": "Archival photograph by Edward A. Bromley, White Earth Indian Agency (Hennepin County Library / DPLA / Public Domain).",
+          "summary": "Distribution of government agency annuity food rations (flour and potatoes) outside Indian agency buildings (Digital Public Library of America / Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Permanent Indian Frontier",
+        "Indian Appropriations Act (1851)",
+        "Reservation",
+        "First Fort Laramie Treaty (1851)",
+        "Annuities",
+        "Assimilation",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Railroads, the 1862 Homestead Act & Farming Solutions",
+      "enquiry": "How far did the 1862 Acts, railroads, and new technology solve homesteaders’ problems?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Timber Culture Act (1873). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the Pacific Railroad Act (1862) and the First Transcontinental Railroad (1869) for the settlement of the West. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Pacific Railroad Act (1862) & Promontory Summit (1869)",
+          "question": "How did federal backing build the First Transcontinental Railroad?",
+          "digest": "Once Southern states seceded in the Civil War, Northern lawmakers unlocked the development of settlement in the West by passing the Pacific Railroad Act (1862). Signed by President Abraham Lincoln, it chartered the…"
+        },
+        {
+          "step": 2,
+          "title": "The Impact & Limits of the Homestead Act (1862)",
+          "question": "What were the aims and limitations of the 1862 Homestead Act?",
+          "digest": "Alongside railroads, Lincoln signed the Homestead Act (1862) to populate the Great Plains with independent family farms rather than slave plantations. Any adult citizen or intended citizen could file a $10 claim for 160…"
+        },
+        {
+          "step": 3,
+          "title": "Living on the Plains & the Timber Culture Act (1873)",
+          "question": "How did homesteaders adapt housing and use the 1873 Timber Culture Act?",
+          "digest": "Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated sod houses, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards,…"
+        },
+        {
+          "step": 4,
+          "title": "New Technology & New Farming Methods on the Prairie",
+          "question": "How did new technology and methods make Plains farming viable?",
+          "digest": "Industrial factories in the East—linked directly to homesteaders by railroads—transformed prairie agriculture through the use of new methods and new technology. Heavy steel sod-buster ploughs refined by John Deere and…"
+        },
+        {
+          "step": 5,
+          "title": "How Railroads & Homesteads Reshaped the Plains by 1876",
+          "question": "Why were railroads even more influential than the Homestead Act?",
+          "digest": "Although the Homestead Act symbolised free democratic land, railroads proved even more decisive in settling the Plains. Railroad land bureaus advertised across Germany, Scandinavia, and Britain as \"gardens of the West\".…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Original Manuscript of the Pacific Railroad Act Signed by Abraham Lincoln (1 July 1862)",
+          "provenance": "Enrolled Acts and Resolutions of Congress, 1 July 1862 (US National Archives / Public Domain).",
+          "summary": "First and final pages of the Pacific Railroad Act of 1 July 1862 signed by President Abraham Lincoln (US National Archives, 12 Stat. 489)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sections 1 and 2 of the Homestead Act (20 May 1862)",
+          "provenance": "United States Statutes at Large, Homestead Act of 20 May 1862 (12 Stat. 392, Public Domain).",
+          "summary": "Be it enacted... That any person who is the head of a family, or who has arrived at the age of twenty-one years, and is a citizen of the United States, or who shall have filed his declaration of intention to become such... shall be entitled to enter one…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Mattie V. Oblinger’s Letter From a Nebraska Sod House (June 1873)",
+          "provenance": "Adapted from letters of Martha (\"Mattie\") Thomas Oblinger to her family in Indiana from Fillmore County, Nebraska,…",
+          "summary": "Giles has our sod house up and we moved in last Tuesday; the walls are two feet thick of prairie sod and remarkably cool today, though when the heavy rain came Thursday night the dirt roof dripped muddy water over the bed and stove until Friday noon. We burn…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Joseph F. Glidden’s US Patent Drawing for Barbed Wire (24 November 1874)",
+          "provenance": "Records of the Patent and Trademark Office, 24 November 1874 (NARA / Public Domain).",
+          "summary": "Official US Patent No. 157,124 granted to Joseph F. Glidden on 24 November 1874 for twisted double-strand barbed wire (US National Archives, NARA 302051)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Union Pacific Railroad Land Department Poster Aimed at European Migrants (1870)",
+          "provenance": "Union Pacific Railroad Land Grant promotional handbill circulated in eastern cities and Northern Europe, c.1870 (Public…",
+          "summary": "MILLIONS OF ACRES! THE FINEST FARMING AND GRAZING LANDS IN AMERICA! Along the line of the Union Pacific Railroad in the Platte Valley of Nebraska. Mild, healthful climate, rich deep soil requiring no clearing of forest, abundant water, schools and churches…"
+        }
+      ],
+      "vocab": [
+        "Pacific Railroad Act (1862)",
+        "Homestead Act (1862)",
+        "Timber Culture Act (1873)",
+        "Sod house",
+        "Barbed wire",
+        "Dry farming",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Growth of Ranching, Cowboys & Cattle Barons",
+      "enquiry": "How did railroads, Abilene, and open-range ranching transform cowboys and the cattle industry?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events in the growth of the cattle industry in the years 1865–76. [8 marks]",
+          "stimulus": [
+            "Abilene (1867)",
+            "Open-range ranching on the Plains"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Joseph McCoy for the development of the cattle industry. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Post-Civil War Texas Longhorns & the Texas Fever Quarantine",
+          "question": "Why could Texas ranchers not drive cattle straight into Missouri in 1865?",
+          "digest": "When Texas soldiers returned home from the Civil War in 1865, they found five million hardy, unbranded Texas Longhorn cattle roaming southern brushlands. Worth barely $4 a head in cash-poor Texas, each steer fetched $40…"
+        },
+        {
+          "step": 2,
+          "title": "Goodnight-Loving (1866), Joseph McCoy & Abilene (1867)",
+          "question": "How did Goodnight, Loving, and McCoy unlock new cattle markets?",
+          "digest": "Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, Charles Goodnight and Oliver Loving bypassed eastern farmers altogether by blazing the…"
+        },
+        {
+          "step": 3,
+          "title": "John Iliff & Open-Range Ranching on the Great Plains",
+          "question": "How did John Iliff pioneer open-range ranching in Colorado?",
+          "digest": "Moving cattle from seasonal trail drives toward changes in ranching, entrepreneur John Iliff proved herds could be bred and fattened year-round directly on the northern open range. Buying exhausted trail cattle cheaply…"
+        },
+        {
+          "step": 4,
+          "title": "The Changing Role of the Cowboy: From Long Drive to Ranch Hand",
+          "question": "How did cowboys’ work change as open-range ranches replaced long drives?",
+          "digest": "During the heyday of the long drive from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were Black cowboys like Nat Love working…"
+        },
+        {
+          "step": 5,
+          "title": "Growing Friction: Relations Between Ranchers and Homesteaders",
+          "question": "Why did bitter disputes erupt between ranchers and homesteaders?",
+          "digest": "As Kansas and Nebraska filled with farms after 1870, relations between ranchers and homesteaders deteriorated sharply over water, grass, and disease. Wealthy cattle barons bought narrow strips of land along streams to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Joseph G. McCoy on Transforming Abilene Into the First Cow Town (1874)",
+          "provenance": "Joseph G. McCoy, Historic Sketches of the Cattle Trade of the West and Southwest (Kansas City, 1874, Public Domain).",
+          "summary": "In 1867 Abilene was a very small, dead place, consisting of about one dozen log huts, low, small, rude affairs, four-fifths of which were covered with dirt for roofing... Yet it lay west of the settled counties, possessed abundant grass and water, and stood…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
+          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
+          "summary": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
+          "provenance": "Adapted from Nat Love, The Life and Adventures of Nat Love, Better Known in the Cattle Country as \"Deadwood Dick\" (Los…",
+          "summary": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
+          "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public…",
+          "summary": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley,…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Iron Cattle Branding Irons From the Grant-Kohrs Open-Range Ranch, Montana",
+          "provenance": "Grant-Kohrs Ranch National Historic Site Museum Collection, Montana (NPS / Public Domain).",
+          "summary": "Historic wrought-iron ranch branding irons (\"Dutch K\", \"c\", and \"k\") used on the open range at Grant-Kohrs Ranch, Montana (US National Park Service / Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Texas Longhorn",
+        "Texas fever",
+        "Goodnight-Loving Trail",
+        "Chisholm Trail",
+        "Chuckwagon",
+        "Open range",
+        "Cattle barons",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Law & Order in Cow Towns & Railroad Settlements",
+      "enquiry": "How effectively did marshals, gun bans, and federal courts tame cow towns by 1876?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of increases in federal government influence on law and order in the West by 1876. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "\"Hell on Wheels\" Railroad Camps & Booming Kansas Cow Towns",
+          "question": "Why did railroads and cattle drives create turbulent new frontier towns?",
+          "digest": "As tracks pushed across Nebraska, Wyoming, and Kansas in the late 1860s, temporary end-of-track camps nicknamed \"Hell on Wheels\" followed construction crews from town to town. Filled with saloons, gambling tents,…"
+        },
+        {
+          "step": 2,
+          "title": "Policing Abilene: Gun Ordinances, Thomas Smith & Wild Bill Hickok",
+          "question": "How did Thomas Smith and Wild Bill Hickok tackle crime in Abilene?",
+          "digest": "Introducing law and order in settlements forced Abilene’s mayor Joseph McCoy to curb cowboy violence after anarchic seasons in 1867–69. Town leaders built a stone jail, passed gun-control ordinances banning firearms…"
+        },
+        {
+          "step": 3,
+          "title": "Train Robbers & the Rise of the Pinkerton Detective Agency",
+          "question": "Why did railroad companies hire private Pinkerton detectives?",
+          "digest": "Expanding railroads also created a lucrative new frontier crime: armed train robbery. Mobile outlaw bands such as the Reno Gang in 1866 and Jesse and Frank James’s James-Younger Gang uncoupled express cars at lonely…"
+        },
+        {
+          "step": 4,
+          "title": "Roles of Law Officers & Increases in Federal Government Influence",
+          "question": "How did town ordinances and federal courts strengthen western law?",
+          "digest": "Across the 1870s, the roles of law officers and increases in federal government influence steadily narrowed lawless spaces. Newer cow towns like Dodge City learned from Abilene’s mistakes. Officials drew a strict \"Dead…"
+        },
+        {
+          "step": 5,
+          "title": "Settled Families, Voter Pressure & Why Violence Still Flared",
+          "question": "Why did permanent settlement reduce cow-town crime more than gunfighters?",
+          "digest": "Ultimately, demographic change did more to tame Kansas cow towns than hired gunfighters. Soon homesteader families, shopkeepers, churches, and women’s temperance groups outnumbered seasonal drovers around Abilene and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Abilene Gun-Control Ordinance Enforced by Marshal Thomas Smith (May 1870)",
+          "provenance": "Adapted from City of Abilene Municipal Firearm Ordinance, posted by Mayor Joseph G. McCoy and enforced by Marshal…",
+          "summary": "NOTICE TO DROVERS AND CITIZENS: By order of the Mayor and Council of the City of Abilene, it is hereby declared unlawful for any person to carry pistol, revolver, Bowie-knife, slung-shot, or other dangerous weapon within the corporate limits of this city. All…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Abilene Chronicle Report on Dismissing Marshal Wild Bill Hickok (December 1871)",
+          "provenance": "Adapted from Abilene Chronicle municipal council report, December 1871 / February 1872 Farmers’ Protective Association…",
+          "summary": "The Council decided on Tuesday that the services of Marshal J. B. Hickok are no longer required, as the cattle season has closed and the citizens have resolved that Abilene shall no longer serve as a shipping depot for Texas drovers. Farmers of Dickinson…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Allan Pinkerton on Pursuing Railroad Train Robbers Across State Lines (1874)",
+          "provenance": "Adapted from Allan Pinkerton, The Expressman and the Detective (Chicago, 1874, Public Domain).",
+          "summary": "Before the iron horse spanned the prairies, the highwayman fled at the speed of horseflesh; today the bandit boards an express car at midnight, blows the Adams Express safe with powder, and by dawn is two hundred miles into a neighbouring state whose sheriff…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Portrait of US Deputy Marshal Bass Reeves, Federal Officer for Indian Territory",
+          "provenance": "Archival studio portrait, Western History Collections, University of Oklahoma Library (Public Domain).",
+          "summary": "US Deputy Marshal Bass Reeves (1838–1910), first African American federal deputy marshal west of the Mississippi, who arrested over 3,000 felons (Western History Collections, University of Oklahoma / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Federal Judge Isaac C. Parker’s Address Opening Court at Fort Smith (May 1875)",
+          "provenance": "Adapted from Federal Judge Isaac C. Parker’s grand jury charge, US District Court for the Western District of Arkansas…",
+          "summary": "Gentlemen of the Jury: For too long the seventy thousand square miles west of Arkansas have been treated by murderers, horse-thieves, and whisky-peddlers as a land without law. Let every fugitive know that the arm of the United States Court reaches to the…"
+        }
+      ],
+      "vocab": [
+        "Hell on Wheels",
+        "Cow towns",
+        "Gun-control ordinances",
+        "Thomas \"Bear River\" Smith",
+        "Wild Bill Hickok",
+        "Pinkerton Detective Agency",
+        "Bass Reeves",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Plains Wars & Changing Indigenous Lives, 1862–75",
+      "enquiry": "Why did broken treaties and gold rushes trigger Plains wars between 1862 and 1875?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of Red Cloud’s War in the years 1866–68. [8 marks]",
+          "stimulus": [
+            "The Bozeman Trail",
+            "Fetterman’s Trap (December 1866)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the Sand Creek Massacre (1864) for relations between the US government and Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
+          "question": "How did railroads, cattle, and gold rushes threaten Plains nations?",
+          "digest": "Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples shattered traditional self-sufficiency. Transcontinental tracks sliced right through buffalo migration…"
+        },
+        {
+          "step": 2,
+          "title": "Reservation Starvation & Little Crow’s War (1862)",
+          "question": "What caused Little Crow’s War in Minnesota in August 1862?",
+          "digest": "Conflict on the Plains erupted first in Minnesota during Little Crow’s War (1862). Concentrated onto two narrow strip reservations since 1851–58, around 7,000 Santee Dakota Sioux faced starvation in summer 1862.…"
+        },
+        {
+          "step": 3,
+          "title": "Colorado Gold & the Sand Creek Massacre (29 November 1864)",
+          "question": "Why did the Sand Creek Massacre destroy trust across the Plains?",
+          "digest": "In Colorado, the 1858–59 Pike’s Peak gold rush flooded Cheyenne and Arapaho treaty lands. That pressure forced chiefs in the 1861 Treaty of Fort Wise to accept a tiny, arid reservation around Big Sandy Creek, called…"
+        },
+        {
+          "step": 4,
+          "title": "Red Cloud’s War (1866–68) & the Second Fort Laramie Treaty (1868)",
+          "question": "How did Red Cloud force Washington to sign the 1868 treaty?",
+          "digest": "In 1866 the US Army began building Forts Phil Kearny, C. F. Smith, and Reno along the Bozeman Trail even while negotiating peace. Oglala Lakota leader Red Cloud stormed out of talks and launched Red Cloud’s War…"
+        },
+        {
+          "step": 5,
+          "title": "Grant’s Peace Policy (1869) & the 1874 Black Hills Gold Breach",
+          "question": "Why had peace broken down again across the Black Hills by 1875?",
+          "digest": "Shocked by Sand Creek, Fetterman, and agency corruption, President Ulysses S. Grant announced his 1869 Peace Policy. Grant appointed Seneca Indigenous general Ely Parker as Commissioner of Indian Affairs and replaced…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Chief Little Crow (*Taoyateduta*)’s Speech on the Eve of the Dakota Uprising (18 August 1862)",
+          "provenance": "Recorded recollection of Chief Little Crow’s midnight speech at Lower Sioux Agency, Minnesota, 18 August 1862,…",
+          "summary": "Taoyateduta is not a coward, and he is not a fool! Braves, you are like little children: you know not what you are doing. You are full of the white man’s devil-water; you see only the blue coats on the prairie and forget that the white men are like the…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Reference Map: The Great Sioux Reservation Established Under the Second Fort Laramie Treaty (1868)",
+          "provenance": "Cartographic treaty boundary map compiled from US National Atlas and 1868 Treaty Articles 2, 11 & 16 (Wikimedia Commons…",
+          "summary": "Reference Map: Boundaries of the Great Sioux Reservation (including sacred Pahá Sápa / Black Hills) and unceded Powder River hunting territory agreed in the 1868 Second Fort Laramie Treaty (CC BY-SA 2.5)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Captain Silas Soule’s Eyewitness Letter Condemning the Sand Creek Massacre (14 December 1864)",
+          "provenance": "Verbatim letter from Captain Silas S. Soule (1st Colorado Cavalry) to Major Edward Wynkoop, Denver, 14 December 1864…",
+          "summary": "I refused to fire, and swore that none but a coward would, for by this time hundreds of women and children were coming towards us, and getting on their knees for mercy. I tell you Ned it was hard to see little children on their knees have their brains beat…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
+          "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July…",
+          "summary": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Custer’s 1874 Military Wagon Column Crossing Dakota Territory Toward the Black Hills",
+          "provenance": "US Army Signal Corps / National Archives photograph by William H. Illingworth, Black Hills Expedition, July–August 1874…",
+          "summary": "Column of cavalry, artillery, and 110 wagons commanded by Lt-Col. George A. Custer crossing Dakota Territory into the Black Hills in summer 1874 (photographed by W. H. Illingworth, NARA 519427)."
+        }
+      ],
+      "vocab": [
+        "Little Crow’s War (1862)",
+        "Sand Creek Massacre (1864)",
+        "Bozeman Trail",
+        "Red Cloud’s War (1866–68)",
+        "Second Fort Laramie Treaty (1868)",
+        "Grant’s Peace Policy (1869)",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Farming Technology, the 1886–87 Winter & Exodusters",
+      "enquiry": "Why did the open range end while dry farming, Exodusters, and Oklahoma closed the frontier?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Exoduster movement (1879). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the winter of 1886–87 for the cattle industry. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mass-Produced Farm Technology & New Methods After 1876",
+          "question": "How did improved machines and methods transform Plains farming after 1876?",
+          "digest": "After 1876, changes in farming: the impact of new technology and new farming methods turned struggling sod plots into vast commercial wheat farms. Factory mass production slashed the price of all-metal wind pumps whose…"
+        },
+        {
+          "step": 2,
+          "title": "Overstocking, the Winter of 1886–87 & the End of the Open Range",
+          "question": "Why did the winter of 1886–87 end open-range cattle ranching?",
+          "digest": "Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors overstocked northern pastures so heavily that grass eroded and beef…"
+        },
+        {
+          "step": 3,
+          "title": "Smaller Fenced Ranches & Changing Ranching Practices",
+          "question": "How did ranching and cowboy work change on fenced ranches?",
+          "digest": "Surviving ranchers survived only through sweeping changes in the nature of ranching. Instead of turning tens of thousands of lean Longhorns loose on unfenced public domain. Cattlemen enclosed smaller, privately owned…"
+        },
+        {
+          "step": 4,
+          "title": "The Exoduster Movement & Black Settlement in Kansas (1879)",
+          "question": "Why did 40,000 Black Exodusters migrate to Kansas in 1879?",
+          "digest": "Continued settlement on the Plains included a courageous Black mass migration: the Exoduster movement and Kansas (1879). After federal troops withdrew from the South in 1877 ending Reconstruction, formerly enslaved…"
+        },
+        {
+          "step": 5,
+          "title": "The Oklahoma Land Rush (1889–93) & Closure of the Frontier",
+          "question": "How did Oklahoma land runs mark the closure of the Indian Frontier?",
+          "digest": "By the late 1880s, land-hungry white lobbyists called Boomers pressured Washington to open unassigned lands inside Indian Territory. Those central tracts had already been stripped from Native nations and prepared for…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
+          "provenance": "Historic American Buildings Survey / Prints and Photographs Division, Library of Congress (Public Domain).",
+          "summary": "Original printed Exoduster handbill (\"Ho for Kansas!\", March–April 1878) organised by Benjamin \"Pap\" Singleton’s Real Estate and Homestead Association (Library of Congress, HABS KS-49-14)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Benjamin \"Pap\" Singleton’s Testimony Before the US Senate (April 1880)",
+          "provenance": "Adapted from Testimony of Benjamin \"Pap\" Singleton before the Select Committee of the US Senate to Investigate the…",
+          "summary": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas. Singleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
+          "provenance": "Adapted from Granville Stuart, Forty Years on the Frontier (recording the Montana winter of 1886–87, Public Domain).",
+          "summary": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
+          "provenance": "Close-up material photograph by Fir0002 (Wikimedia Commons, CC BY-SA 3.0).",
+          "summary": "Close-up of twisted double-strand steel barbed wire (CC BY-SA 3.0); after 1887 even cattle ranchers adopted barbed wire to fence winter hay meadows and pedigree bulls."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: US Superintendent of the Census Declaring the Frontier Closed (1890)",
+          "provenance": "Compendium of the Eleventh Census: 1890, Bulletin of the Superintendent of the Census Robert P. Porter (Washington,…",
+          "summary": "Up to and including 1880 the country had a frontier of settlement, but at present the unsettled area has been so broken into by isolated bodies of settlement that there can hardly be said to be a frontier line. In the discussion of its extent, its westward…"
+        }
+      ],
+      "vocab": [
+        "All-metal wind pump",
+        "Winter of 1886–87 (\"Great Die-Up\")",
+        "End of the open range",
+        "Exoduster movement (1879)",
+        "Benjamin \"Pap\" Singleton",
+        "Oklahoma Land Rush (1893)",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Sheriffs, Billy the Kid, OK Corral & the Johnson County War",
+      "enquiry": "Why did rivalries between cattle barons and small settlers spark Tombstone and Johnson County violence?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the gunfight at the OK Corral (1881). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of the Johnson County War (1892). [8 marks]",
+          "stimulus": [
+            "Ella Watson and Jim Averell (1889)",
+            "The siege at the TA Ranch (April 1892)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Billy the Kid & the Lincoln County War (1878–81)",
+          "question": "Why did Billy the Kid’s career expose corrupt law in New Mexico?",
+          "digest": "In late-frontier territories, responses to law and order often broke down because sheriffs and marshals served powerful economic factions rather than impartial justice. In Lincoln County, New Mexico in 1878, Irish…"
+        },
+        {
+          "step": 2,
+          "title": "Wyatt Earp & the Gunfight at the OK Corral (26 October 1881)",
+          "question": "What caused the 1881 shootout at the OK Corral in Tombstone?",
+          "digest": "Similar factional rivalry erupted in the booming Arizona silver ore town of Tombstone, founded in 1879. Wealthy Republican mine-owners and northern businessmen backed Town Marshal Virgil Earp and his brothers Wyatt Earp…"
+        },
+        {
+          "step": 3,
+          "title": "Causes of the Johnson County War in Wyoming (1889–92)",
+          "question": "Why did cattle barons launch a range war in Wyoming by 1892?",
+          "digest": "The most brazen breakdown of frontier law occurred during range wars (incl. the Johnson County War of 1892). Hurt badly by the 1886–87 Great Die-Up, wealthy cattle barons dominated the Wyoming Stock Growers Association…"
+        },
+        {
+          "step": 4,
+          "title": "The \"Invaders\", Siege at KC Ranch & Cavalry Rescue (April 1892)",
+          "question": "How did Buffalo residents defeat the cattle barons’ invasion?",
+          "digest": "Raising a $100,000 war chest, WSGA barons hired twenty-two Texas gunmen at $5 a day plus a $50 bonus for every person killed on a seventy-name death list. Carried north from Cheyenne aboard a secret Union Pacific train…"
+        },
+        {
+          "step": 5,
+          "title": "Bought Acquittals & Public Turning Against Vigilante Violence",
+          "question": "What did the Johnson County War aftermath reveal about frontier law?",
+          "digest": "In the courtroom aftermath of the Johnson County War, WSGA wealth defeated formal justice one final time. Powerful Wyoming politicians moved the Invaders’ murder trial to friendly Cheyenne and paid Texas witnesses to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
+          "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew…",
+          "summary": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr.…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico",
+          "provenance": "Historic American Buildings Survey photograph, Library of Congress (nm0288 / Public Domain).",
+          "summary": "The Lincoln County Courthouse in Lincoln, New Mexico—originally built as the Murphy-Dolan \"House\" monopoly store, and site of Billy the Kid’s dramatic April 1881 escape (Library of Congress, HABS NM-216-1)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Wyatt Earp’s Sworn Testimony Defending the Shootout Near the OK Corral (November 1881)",
+          "provenance": "Adapted from Sworn Deposition of Wyatt S. Earp before Justice of the Peace Wells Spicer, Tombstone, Cochise County,…",
+          "summary": "I had heard that Ike Clanton and the McLaurys had threatened to kill my brother Virgil, the City Marshal, and all the Earps on sight... Virgil said to them: \"Boys, throw up your hands; I have come to disarm you,\" as they were carrying rifles and six-shooters…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Nate Champion’s Blood-Stained Pocket Diary Written Under Siege at KC Ranch (9 April 1892)",
+          "provenance": "Final entries found in small rancher Nathan D. Champion’s blood-stained pocket notebook beside his body outside KC…",
+          "summary": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Portrait of Virgil Earp, Tombstone City Marshal & Deputy US Marshal (1881)",
+          "provenance": "19th-century studio cabinet portrait (Public Domain).",
+          "summary": "Virgil Walter Earp (1843–1905), who simultaneously held badges as Tombstone City Marshal and Deputy US Marshal at the OK Corral in October 1881 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Billy the Kid",
+        "OK Corral (1881)",
+        "Vendetta ride",
+        "Wyoming Stock Growers Association (WSGA)",
+        "Ella \"Cattle Kate\" Watson",
+        "Johnson County War (1892)",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Little Bighorn (1876), the Ghost Dance & Wounded Knee (1890)",
+      "enquiry": "How did victory at the Little Bighorn in 1876 lead to Wounded Knee by 1890?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Wounded Knee Massacre (1890). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the Battle of the Little Bighorn (1876) for US government policy towards Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The 1876 Campaign & Battle of the Rosebud (17 June 1876)",
+          "question": "Why did the US Army’s three-pronged plan stumble in June 1876?",
+          "digest": "Deep winter snows prevented off-reservation Lakota and Northern Cheyenne bands reporting to agencies by 31 January 1876 to surrender Pahá Sápa (the Black Hills). In response, General Philip Sheridan launched a…"
+        },
+        {
+          "step": 2,
+          "title": "Greasy Grass: The Battle of the Little Bighorn (25 June 1876)",
+          "question": "Why was Custer defeated at the Battle of the Little Bighorn?",
+          "digest": "Along the Greasy Grass, conflict on the Plains reached its climax in the Battle of the Little Bighorn (1876). Approaching the vast Lakota and Cheyenne camp, ambitious Lt-Col. Custer made fatal tactical blunders.…"
+        },
+        {
+          "step": 3,
+          "title": "The Impact of Little Bighorn: Winter War & Seizure of Pahá Sápa",
+          "question": "Why did victory at Little Bighorn prove disastrous for the Lakota?",
+          "digest": "News of Custer’s defeat arrived during America’s July 1876 centenary celebrations, making the Battle of the Little Bighorn (1876) and its impact a catastrophic turning point against Plains nations. White public outrage…"
+        },
+        {
+          "step": 4,
+          "title": "Reservation Despair, the Ghost Dance & Sitting Bull’s Death (1890)",
+          "question": "Why did the Ghost Dance spread and alarm US officials in 1890?",
+          "digest": "By 1889–90, Washington split the Great Sioux Reservation into six smaller reservations and opened nine million acres to white ranchers. Officials then slashed beef rations just as summer drought ruined crops, plunging…"
+        },
+        {
+          "step": 5,
+          "title": "Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)",
+          "question": "What happened at Wounded Knee on 29 December 1890?",
+          "digest": "Fleeing Standing Rock in terror after Sitting Bull’s killing. Survivors joined sick Miniconjou chief Spotted Elk (called Big Foot by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
+          "provenance": "Graphite, coloured pencil, and ink ledger drawing by Chief Red Horse at Cheyenne River Agency, 1881 (Smithsonian…",
+          "summary": "Miniconjou Lakota chief Red Horse’s 1881 ledger drawing recording close-quarter mounted fighting at Greasy Grass / Little Bighorn (Smithsonian National Anthropological Archives, MS 2367A)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Moving Robe Woman (*Tashenamani*, Hunkpapa Lakota) Recalling Greasy Grass (25 June 1876)",
+          "provenance": "Adapted from Hunkpapa Lakota combatant Moving Robe Woman’s (Mary Crawler’s) eyewitness interview recorded in Walter…",
+          "summary": "I was chopping wild turnips with the women when dust rose by Reno’s creek and mothers cried, \"The soldiers are firing into our tipis!\" My brother One Hawk had just been killed; I painted my face crimson, braided my hair, mounted my black horse, and sang a…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Paiute Prophet Wovoka’s \"Messiah Letter\" to Cheyenne & Arapaho Delegates (1890)",
+          "provenance": "Verbatim \"Messiah Letter\" dictated by Paiute prophet Wovoka (Jack Wilson) in Nevada to Cheyenne/Arapaho delegates and…",
+          "summary": "When you get home you must make a dance to continue five days... Grandchildren, when your friends die you must not cry; you must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life... Do not refuse…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
+          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
+          "summary": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Oglala Chief American Horse’s Testimony on the Wounded Knee Massacre (11 February 1891)",
+          "provenance": "Verbatim delegation statement of Chief American Horse to Commissioner of Indian Affairs Thomas J. Morgan in Washington,…",
+          "summary": "The women and children were strewn all along the circular village until they were dispatched. Right near the flag of truce a mother was shot down with her infant; the child not knowing that its mother was dead was still nursing, and that especially was a very…"
+        }
+      ],
+      "vocab": [
+        "Greasy Grass / Battle of the Little Bighorn (1876)",
+        "Battle of the Rosebud (1876)",
+        "Manypenny Agreement (\"Sell or Starve\", 1877)",
+        "Ghost Dance",
+        "Spotted Elk (Big Foot)",
+        "Čhaŋkpé Ópi / Wounded Knee Massacre (1890)",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Extermination of the Buffalo, Reservations & the Dawes Act (1887)",
+      "enquiry": "How did buffalo extermination, reservations, and the 1887 Dawes Act destroy Plains independence?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "3(a). Explain the importance of the extermination of the buffalo for the ways of life of Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3(b). Explain the importance of the Dawes Act (1887) for Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Industrial Hunting & Extermination of the Buffalo (1871–83)",
+          "question": "How and why were the Plains buffalo herds wiped out by 1883?",
+          "digest": "Nothing did more toward Indigenous peoples of the Plains: the destruction of their ways of life than hunting and extermination of the buffalo. In 1871, Pennsylvania tanners discovered how to turn cheap buffalo hides…"
+        },
+        {
+          "step": 2,
+          "title": "Stripping Chiefs’ Authority & Policing Reservation Life",
+          "question": "How did US officials break tribal leadership inside reservations?",
+          "digest": "With the buffalo gone, Indigenous people’s lives on the reservations came under systematic political and economic control designed to erase tribal identity. Government Indian agents bypassed traditional chiefs and…"
+        },
+        {
+          "step": 3,
+          "title": "Banning Spiritual Ceremonies & Off-Reservation Boarding Schools",
+          "question": "How did religious bans and boarding schools assault Plains culture?",
+          "digest": "Federal rules attacked the spiritual culture of Plains nations directly. Under the 1883 Code of Indian Offences, Washington banned the Sun Dance, vision quests, medicine men, and bride-gifts, threatening offenders with…"
+        },
+        {
+          "step": 4,
+          "title": "Changing Government Attitudes & the Dawes Act (8 February 1887)",
+          "question": "What did the 1887 Dawes Act aim to achieve—and what went wrong?",
+          "digest": "By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty…"
+        },
+        {
+          "step": 5,
+          "title": "By 1895: Dispossession, Survival & Cultural Resilience",
+          "question": "What remained of Indigenous Plains life—and how did culture endure by 1895?",
+          "digest": "By 1895, sixty years of expansion had transformed the Great Plains beyond recognition. Sovereign Lakota, Cheyenne, Crow, Arapaho, and Comanche bands had once followed twenty-five million buffalo across unfenced…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Passengers Shooting Buffalo for Sport From a Kansas-Pacific Railroad Train (1871)",
+          "provenance": "Wood engraving in Frank Leslie’s Illustrated Newspaper, 3 June 1871 (Library of Congress / Public Domain).",
+          "summary": "Albert Berghaus’s 1871 engraving \"Shooting Buffalo on the Line of the Kansas-Pacific Railroad\" (Frank Leslie’s Illustrated Newspaper, 3 June 1871, Library of Congress, LCCN 2004669992)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sitting Bull’s Testimony to a US Senate Committee at Standing Rock (August 1883)",
+          "provenance": "Adapted from Testimony of Sitting Bull before the US Senate Select Committee on the Condition of the Sioux and Crow…",
+          "summary": "Whatever you wanted of me I have obeyed, and I have come when you called me. The Great Father sent me word that whatever he had against me in the past had been forgiven and thrown aside... Yet look at my men and our children today: you put us on this small…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
+          "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly,…",
+          "summary": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities...…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Carlisle School \"Before and After\" Propaganda Photographs of Tom Torlino (1882 & 1885)",
+          "provenance": "Richard Henry Pratt Papers, Beinecke Rare Book & Manuscript Library, Yale University (Public Domain).",
+          "summary": "Studio photographer John N. Choate’s side-by-side \"before and after\" portraits of Navajo student Tom Torlino at Carlisle Indian Industrial School in 1882 and 1885 (Beinecke Library, Yale University / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sections 1 and 5 of the Dawes General Allotment Act (8 February 1887)",
+          "provenance": "United States Statutes at Large, An Act to Provide for the Allotment of Lands in Severalty to Indians (Dawes Act), 8…",
+          "summary": "Be it enacted... That in all cases where any tribe or band of Indians has been located upon any reservation, the President of the United States is authorized to cause said reservation to be surveyed, and to allot the lands in said reservation in severalty to…"
+        }
+      ],
+      "vocab": [
+        "Extermination of the buffalo",
+        "Indian Agency Police",
+        "Courts of Indian Offences",
+        "Carlisle Indian Industrial School",
+        "Dawes Act (1887)",
+        "Surplus land",
+        "Red Cloud (Maȟpíya Lúta)",
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Black Kettle (Mo’ôhtávêheto’o)",
+        "Little Crow (Thaóyate Dúta)",
+        "Sarah Winnemucca (Thocmetony)",
+        "Benjamin \"Pap\" Singleton",
+        "Nat Love (\"Deadwood Dick\")",
+        "Brigham Young",
+        "Joseph G. McCoy",
+        "Charles Goodnight",
+        "John Wesley Iliff",
+        "Wyatt Earp",
+        "Lt-Col. George Armstrong Custer"
+      ]
+    }
+  ]
+}

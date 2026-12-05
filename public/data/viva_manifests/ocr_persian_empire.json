@@ -1,0 +1,1231 @@
+{
+  "unitId": "ocr_persian_empire",
+  "unitTitle": "OCR Paper 1: The Persian Empire, 559–465 BC",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT 1.1: The Rise of Cyrus the Great and the Conquest of Lydia, 559–c.546 BC",
+      "enquiry": "How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘The mistakes of his enemies were more important than Cyrus’ own leadership in explaining the rise of Persia up to the conquest of Lydia.’ How far do you agree with this view? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "15 marks",
+          "prompt": "Using details from Passage A and your own knowledge, explain why Cyrus was able to expand Persian power so rapidly between 559 and c. 546 BC. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events of Cyrus’ rise to power and overthrow of the Median Empire between 559 and 550 BC. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Cyrus’ Background and Accession in Anshan (559 BC)",
+          "question": "What was Cyrus’ political position in Persis upon his accession in 559 BC?",
+          "digest": "In 559 BC, Cyrus II inherited a rugged mountain kingdom at Anshan in Persis—along with a humiliating problem. At his accession, Cyrus’ royal background was humble, ruling only as a minor vassal king. Every year he had…"
+        },
+        {
+          "step": 2,
+          "title": "The 550 BC Median Mutiny and Fall of Astyages",
+          "question": "Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?",
+          "digest": "Open war broke out between Cyrus and Astyages between 553 and 550 BC. In Herodotus’ dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a…"
+        },
+        {
+          "step": 3,
+          "title": "Croesus’ Gold and the Irony of the Delphic Oracle",
+          "question": "How did Croesus misread the Delphic Oracle before crossing the Halys River?",
+          "digest": "Astyages’ sudden fall alarmed King Croesus of Lydia, who ruled western Asia Minor from Sardis. Washed by gold-rich mud from the Pactolus river, Lydia minted the ancient world’s purest gold and silver coins and taxed the…"
+        },
+        {
+          "step": 4,
+          "title": "Camels Against Cavalry and the Conquest of Lydia (c. 546 BC)",
+          "question": "Which two military actions enabled Cyrus to achieve the conquest of Lydia?",
+          "digest": "After a bloody, drawn battle at Pteria, Croesus marched back to Sardis as winter snows approached. Assuming no sensible king fought in winter, he disbanded his foreign mercenaries and told his allies to return in…"
+        },
+        {
+          "step": 5,
+          "title": "Croesus on the Pyre and Subjugation of Ionian Greece",
+          "question": "In what ways did absorbing Lydia transform Persian wealth and Aegean power?",
+          "digest": "What happened to Croesus next became a famous Greek moral tale. On a Louvre vase painted around 500 BC, Croesus sits calmly atop a wooden funeral pyre. Herodotus wrote that Cyrus tried to burn him until Apollo sent rain…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Nabonidus Chronicle II.1–4 & Herodotus, Histories 1.127–128 (The Fall of Astyages, 550 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation pairing the contemporary Babylonian Nabonidus Chronicle (clay…",
+          "summary": "Comparing Near Eastern cuneiform tablets with Greek narrative histories is a superpower in OCR Ancient History: Herodotus dresses the coup in palace revenge drama around Harpagus, yet the core mutiny is independently…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Gold Croeseid Stater of King Croesus (Sardis Mint, c. 561–546 BC)",
+          "provenance": "Struck at Sardis in Lydia under King Croesus (Staatliche Münzsammlung München; heavy series pure gold stater, 10.7g).",
+          "summary": "Obverse of a pure gold Croeseid stater from Sardis depicting the confronting foreparts of a roaring lion and a bull."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Attic Red-Figure Amphora by Myson — Croesus on the Pyre (c. 500–490 BC) & Herodotus 1.53",
+          "provenance": "Athenian red-figure amphora attributed to Myson, found at Vulci (Musée du Louvre G 197), painted ~50 years after Sardis…",
+          "summary": "Attic red-figure amphora by Myson (Louvre G 197, c. 500–490 BC): King Croesus crowned with laurel pours a libation atop a wooden pyre as his servant Euthymos kindles the logs."
+        }
+      ],
+      "vocab": [
+        "Anshan",
+        "Vassal",
+        "Astyages",
+        "Harpagus",
+        "Croesus",
+        "Halys River",
+        "Sardis",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT 1.2: The Conquest of Babylon and Cyrus’ Imperial Toleration, 539–538 BC",
+      "enquiry": "Was Cyrus a genuine liberator at Babylon or master of royal propaganda?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Cyrus’ policy of religious toleration was motivated purely by political calculation rather than genuine respect for other cultures.’ How far do you agree with this view? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events of Cyrus’ conquest of Babylon in 539 BC. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how accurate you think the Cyrus Cylinder’s account of Cyrus’ takeover of Babylon is. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ten Empty New Years Inside Marduk’s Temple",
+          "question": "Why had King Nabonidus alienated Marduk’s priesthood in Babylon before 539 BC?",
+          "digest": "Every spring inside Babylon’s great Esagila temple, priests waited beside the golden statue of Marduk for a king’s hand that never came. Sacred custom demanded the king clasp Marduk’s hand to start the New Year Akitu…"
+        },
+        {
+          "step": 2,
+          "title": "Blood on the Tigris, Open Gates at Babylon (539 BC)",
+          "question": "How do Herodotus and Babylonian clay records differ on the conquest of Babylon?",
+          "digest": "Before Persian troops ever reached Babylon’s blue-glazed walls, the conquest of Babylon was decided north on the River Tigris in October 539 BC. At the Battle of Opis, Cyrus smashed Nabonidus’ field army. On 10 October,…"
+        },
+        {
+          "step": 3,
+          "title": "Green Branches and a Nine-Inch Barrel of Clay (539 BC)",
+          "question": "How did Cyrus use the Cyrus Cylinder and Marduk’s cult to legitimise his rule?",
+          "digest": "Seventeen days later, citizens laid green branches on the street as Cyrus rode into Babylon on 29 October 539 BC. Refusing to loot the city, he posted Gutian guards outside Esagila to protect Marduk’s worship. He then…"
+        },
+        {
+          "step": 4,
+          "title": "Sending Kidnapped Gods Home Across the Tigris",
+          "question": "What motivated Cyrus’ attitude towards conquered peoples across his new empire?",
+          "digest": "Soon ox-carts rolled east out of Babylon carrying stolen bronze and wood god-statues home to Ashur, Susa, and Der. This smart move summed up Cyrus’ attitude towards conquered peoples. Where older Assyrian kings smashed…"
+        },
+        {
+          "step": 5,
+          "title": "Looted Gold Cups Returned: Returning to Jerusalem (538 BC)",
+          "question": "Why did Cyrus authorise his liberation of the Jews and the Jerusalem Temple?",
+          "digest": "Along Babylonia’s canals lived elderly Jewish families who still remembered Nebuchadnezzar II burning Jerusalem fifty years earlier and marching them into the Babylonian Captivity. In 538 BC, Cyrus amazed them through…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Nabonidus Chronicle III.12–18 & Herodotus, Histories 1.191 (The Fall of Babylon, October 539 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation pairing the contemporary Babylonian Nabonidus Chronicle with…",
+          "summary": "Notice that \"without battle\" applies specifically to entering the city of Babylon on 12 October—the bloody fighting had already happened days earlier at Opis! Class Discussion: Who inside Babylon stood to gain most by…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Cyrus Cylinder (Babylon Foundation Deposit, 539 BC — British Museum BM 90920)",
+          "provenance": "Baked-clay barrel cylinder inscribed in Babylonian Akkadian cuneiform (22.5 cm long), excavated by Hormuzd Rassam in…",
+          "summary": "The Cyrus Cylinder (British Museum, BM 90920, 539 BC): Akkadian cuneiform royal foundation inscription proclaiming Marduk’s selection of Cyrus, King of Anshan."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Book of Ezra 1:1–4 & Isaiah 45:1 (Hebrew Tradition on the Liberation of the Jews, c. 538 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation of the Hebrew Book of Ezra (recording Cyrus’ 538 BC decree)…",
+          "summary": "Notice the striking parallel: on the Cyrus Cylinder Marduk \"takes Cyrus’ hand\", while in Isaiah 45:1 Yahweh says \"whose right hand I have grasped\"! Class Discussion: How did planting grateful returned exiles in…"
+        }
+      ],
+      "vocab": [
+        "Nabonidus",
+        "Marduk",
+        "Akitu Festival",
+        "Battle of Opis",
+        "Ugbaru",
+        "Cyrus Cylinder",
+        "Edict of Restoration",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT 1.3: The Construction of Pasargadae and the Death of Cyrus, c. 546–530 BC",
+      "enquiry": "What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Cyrus the Great was little more than a brilliant battlefield conqueror.’ How far do you agree with this view of Cyrus’ reign between 559 and 530 BC? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main features of Cyrus’ building programme at Pasargadae. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how accurate you think Herodotus’ account of the circumstances of Cyrus’ death is. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Greek Chisels on Highland Grass: Building Pasargadae",
+          "question": "Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
+          "digest": "High on the grassy Murghab plain in Persis—where Persian riders had defeated Astyages—Greek iron chisels rang out across southern Iran. Around 546 BC, Cyrus ordered the construction of Pasargadae as his homeland royal…"
+        },
+        {
+          "step": 2,
+          "title": "Three Empires on One Doorway and the First \"Paradise\"",
+          "question": "How did Gate R and the pairidaeza gardens express Cyrus’ multicultural rule?",
+          "digest": "Visitors walking through Gate R saw no cruel carvings of chained prisoners. Instead, a three-metre stone four-winged guardian greeted them peacefully. One single figure blended three conquered worlds: an Elamite fringed…"
+        },
+        {
+          "step": 3,
+          "title": "Six White Limestone Steps and a Modest Epitaph",
+          "question": "What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?",
+          "digest": "Half a mile across the grass at Pasargadae stands a lonely monument of white limestone eleven metres tall: the Tomb of Cyrus. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity.…"
+        },
+        {
+          "step": 4,
+          "title": "A Wineskin of Blood—or a Recovered King? (530 BC)",
+          "question": "Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?",
+          "digest": "In 530 BC, after naming his eldest son Cambyses II as heir, the ageing king rode north-east to guard Persia’s steppe border. What happened next sparked fierce ancient debate over the circumstances of Cyrus’ death. In…"
+        },
+        {
+          "step": 5,
+          "title": "\"A Father to His People\"—and Two Rival Sons (530 BC)",
+          "question": "How securely had Cyrus established the Persian Empire by his death in 530 BC?",
+          "digest": "Years later, Herodotus (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered Cyrus warmly as a \"father\". In twenty-nine years since inheriting tiny…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Four-Winged Guardian Relief at Gate R, Pasargadae (c. 540–530 BC)",
+          "provenance": "Carved limestone doorway jamb relief (approx. 2.9 m high) in situ at Gatehouse R, Pasargadae, Fars Province, Iran.",
+          "summary": "The carved limestone four-winged guardian (\"winged genius\") on the jamb of Gate R at Pasargadae, combining Egyptian, Mesopotamian, and Elamite royal symbolism."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Tomb of Cyrus at Pasargadae (c. 530 BC) & Arrian, Anabasis 6.29",
+          "provenance": "White limestone stepped tomb at Pasargadae (~11 m high), paired with Arrian’s eyewitness-based summary (via…",
+          "summary": "The Tomb of Cyrus the Great rising on six white limestone steps on the plain of Pasargadae (Fars, southern Iran)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 1.214 vs Xenophon, Cyropaedia 8.7 (The Death of Cyrus, 530 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation contrasting Herodotus of Halicarnassus (c. 440 BC) with the Athenian…",
+          "summary": "Look closely at Herodotus’ honest admission: \"Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing\"—a gift quote for OCR exams! Class Discussion: Why is Ctesias’ less…"
+        }
+      ],
+      "vocab": [
+        "Pasargadae",
+        "Pairidaeza",
+        "Winged Genius (Gate R)",
+        "Ashlar Masonry",
+        "Massagetae",
+        "Queen Tomyris",
+        "Cambyses II",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 3,
+      "title": "KT 2.1: Cambyses’ Conquest of Egypt — Ships, Camels and Pelusium, 530–525 BC",
+      "enquiry": "How did Cambyses II cross the Sinai desert and conquer Egypt?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Egyptian weaknesses mattered more than Cambyses’ own military and diplomatic skill in explaining the Persian conquest of Egypt in 525 BC.’ How far do you agree? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the preparations Cambyses II made before fighting the Egyptians at Pelusium in 525 BC. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about why Cambyses’ invasion of Egypt in 525 BC succeeded? [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "An Eye Doctor’s Grudge—or the Last Superpower Standing?",
+          "question": "Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?",
+          "digest": "In Herodotus’ court gossip, Cambyses’ conquest of Egypt started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked Cambyses II into asking Pharaoh Amasis II (570–526 BC) for his…"
+        },
+        {
+          "step": 2,
+          "title": "Camels Full of Water Across a Three-Day Desert",
+          "question": "How did Phanes of Halicarnassus and Arabian tribes solve the Sinai barrier?",
+          "digest": "Across the scorching Sinai Desert lay a lethal three-day waterless waste guarding Egypt’s eastern border. Help arrived when Phanes of Halicarnassus, a sharp-eyed Greek mercenary captain in Pharaoh Amasis’ army, fell out…"
+        },
+        {
+          "step": 3,
+          "title": "Building Persia’s First Mediterranean Fleet",
+          "question": "How did Cambyses assemble a Mediterranean navy to outflank Egypt by sea?",
+          "digest": "Mountain-born Persians grew up riding horses, not rowing warships. Yet invading the waterways of the Nile Delta required a Mediterranean navy carrying grain and troops beside the army. Building on Cyrus’ peaceful…"
+        },
+        {
+          "step": 4,
+          "title": "Wine Bowls of Blood at Pelusium and the Fall of Memphis (525 BC)",
+          "question": "How did Cambyses defeat Psammetichus III at Pelusium and capture Memphis?",
+          "digest": "When Persian troops reached Pelusium at the mouth of the Nile in spring 525 BC, veteran Pharaoh Amasis had just died, leaving his untested son Psammetichus III in charge. Before the clash, furious Greek mercenaries in…"
+        },
+        {
+          "step": 5,
+          "title": "Bull’s Blood and Tributary Gifts: Egypt Absorbed",
+          "question": "What were the immediate political results of Cambyses’ conquest of Egypt?",
+          "digest": "News of Cambyses’ conquest of Egypt sent shockwaves west across North Africa. Terrified by Memphis’ fall, Libyan tribes surrendered without fighting, and the Greek cities of Cyrene and Barca sent silver tribute.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 3.1–2 (Princess Nitetis & Rival Invasion Stories)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC), recording competing Persian and Egyptian explanations for Cambyses’ 525 BC war.",
+          "summary": "Spot how shrewd Herodotus actually is here: he spots Egyptian patriotic spin (\"in this they distort the truth\") because Persian law forbade a bastard or non-Persian throne-seizer from succeeding when Cyrus was married…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Herodotus, Histories 3.4, 3.7 & 3.9 (Phanes’ Advice & The Arabian Water Pipeline)",
+          "provenance": "Hub Classroom Classics™ modern-English translation of Herodotus on how Cambyses solved the three-day waterless Sinai…",
+          "summary": "Keep this passage in your back pocket for 20-mark essays on Cambyses! Even Herodotus—who later paints Cambyses going mad inside Egypt—portrays his 526–525 BC invasion planning as textbook strategic brilliance. Class…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 3.11 & 3.13–15 (Pelusium, Memphis & Psammetichus III)",
+          "provenance": "Herodotus describes the pitched clash at Pelusium and the capture of Memphis in spring 525 BC.",
+          "summary": "Herodotus even visited the Pelusium battlefield decades later and remarked that Persian skulls were thin (from wearing felt caps) while Egyptian skulls were rock-hard (from shaving their heads in the sun)! Class…"
+        }
+      ],
+      "vocab": [
+        "Amasis II",
+        "Psammetichus III",
+        "Phanes of Halicarnassus",
+        "Polycrates of Samos",
+        "Pelusium",
+        "Memphis",
+        "Sinai Desert",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 4,
+      "title": "KT 2.2: Cambyses II, Pharaonic Rule and Egyptian Culture, 525–522 BC",
+      "enquiry": "Did Cambyses stab Egypt’s Apis bull, or did priests slander him?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Cambyses’ attitude towards conquered peoples in Egypt broke completely with Cyrus the Great’s policy of toleration.’ How far do you agree with this view? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "15 marks",
+          "prompt": "Using details from Passage A and your own knowledge, explain why ancient Greek and Egyptian evidence gives such conflicting pictures of Cambyses’ rule in Egypt. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline what contemporary Egyptian archaeological evidence reveals about Cambyses’ treatment of Egyptian religion. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Burnt Mummy and a Bleeding God? Herodotus’ Case Against Cambyses",
+          "question": "What outrages did Herodotus accuse Cambyses of committing in Egypt?",
+          "digest": "Read Herodotus alone, and Cambyses’ attitude towards the Egyptians and their culture looks like pure madness. At Sais, Cambyses supposedly dragged Pharaoh Amasis II’s mummy from its tomb, whipped it, and burned it. Even…"
+        },
+        {
+          "step": 2,
+          "title": "Starving on the Upper Nile and Vanishing Towards Siwa",
+          "question": "What happened during Cambyses’ expeditions towards Kush and Siwa Oasis?",
+          "digest": "What setbacks had soured Cambyses’ mood? After taking Memphis, he planned three border pushes to secure Egypt. First, a sea strike against Carthage had to be dropped when Phoenician crews refused to attack their own…"
+        },
+        {
+          "step": 3,
+          "title": "Caught in Stone: The Underground Vaults of Saqqara (524 BC)",
+          "question": "How do the Serapeum Apis finds contradict Herodotus’ bull-slaying story?",
+          "digest": "For two thousand years people believed Herodotus’ bleeding-bull tale—until archaeologists explored the dark underground tunnels of the Serapeum of Saqqara near Memphis. Inside stood a giant granite sarcophagus and a…"
+        },
+        {
+          "step": 4,
+          "title": "Green Basalt Testimony: Udjahorresnet and Pharaoh \"Mesuti-Re\"",
+          "question": "What does Udjahorresnet’s statue reveal about Cambyses and Egyptian culture?",
+          "digest": "A second Egyptian monument proves Cambyses actually copied Cyrus’ shrewd respect for local religion and Egyptian culture. In the Vatican stands the green basalt statue of Udjahorresnet, former admiral of Egypt’s royal…"
+        },
+        {
+          "step": 5,
+          "title": "Follow the Silver: Why Egyptian Priests Hated Cambyses Anyway",
+          "question": "Why did Egyptian priests portray Cambyses so bitterly to Herodotus later?",
+          "digest": "If Cambyses buried the Apis bull in granite and bowed to Neith, why did priests tell Herodotus seventy-five years later that he was a madman? An Egyptian Demotic papyrus gives the answer. Needing money for his army,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 3.27–29 (The Alleged Stabbing of the Apis Bull at Memphis)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC), drawing on Egyptian priestly and Greek informants ~75 years after Cambyses.",
+          "summary": "Remember in Lesson 2.3 that Herodotus claims Cambyses later died from an accidental dagger wound in the EXACT SAME SPOT on his thigh—classic Greek tragic symmetry (hubris → nemesis)! Class Discussion: Why would Egyptian…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sacred Apis Bull & Cambyses’ Year 6 Serapeum Epitaph Stele (Saqqara, 524 BC — Louvre)",
+          "provenance": "Limestone Apis statue (solar disc & uraeus between horns) and Year 6 Apis Epitaph Stele (Louvre IM 4133), excavated by…",
+          "summary": "Limestone statue of the sacred Apis Bull from the Serapeum of Saqqara (Louvre Museum, with rounded funerary stele visible bottom-left), where Cambyses’ Year 6 inscription proves he buried the Apis in pharaonic state."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Green Basalt shrine-holding Statue of Udjahorresnet (Vatican Museum Inv. 22690, c. 519 BC)",
+          "provenance": "Headless green basalt shrine-bearing statue inscribed in Egyptian hieroglyphs by former Saite fleet commander and Chief…",
+          "summary": "Green basalt statue of Udjahorresnet (Museo Gregoriano Egizio, Vatican, Inv. 22690): holding a shrine of Osiris while wearing Achaemenid Persian gold lion-bracelets."
+        }
+      ],
+      "vocab": [
+        "Apis Bull",
+        "Serapeum of Saqqara",
+        "Udjahorresnet",
+        "Mesuti-Re",
+        "Sais",
+        "Siwa Oasis",
+        "Kush (Ethiopia)",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 5,
+      "title": "KT 2.3: Royal Murder Mystery — Cambyses’ Death and Darius’ Overthrow of Bardiya, 522 BC",
+      "enquiry": "Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Cambyses II left the Persian Empire on the verge of collapse by 522 BC.’ How far do you agree with this view of Key Topic 2 (530–522 BC)? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events leading from the revolt of March 522 BC to Darius becoming king in September 522 BC. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how convincing you find Darius’ account of how he came to the Persian throne in 522 BC. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Secret Murder—and a Herald Shouting in Syria (March 522 BC)",
+          "question": "What crisis erupted across the empire in spring 522 BC while Cambyses was away?",
+          "digest": "For over three years (525–522 BC), Cambyses II stayed far away in Egypt, and nobles back in Iran grew restless. In March 522 BC, riders galloped through the provinces shouting that Cambyses was deposed and his younger…"
+        },
+        {
+          "step": 2,
+          "title": "A Loose Scabbard Cap: The Circumstances of Cambyses’ Death",
+          "question": "Why are the circumstances of Cambyses’ death in summer 522 BC so suspicious?",
+          "digest": "Mystery still clouds the circumstances of Cambyses’ death in summer 522 BC. In Herodotus’ moral tale at a Syrian town called Ecbatana, Cambyses leaped onto his horse in haste. The cap slipped off his scabbard, and his…"
+        },
+        {
+          "step": 3,
+          "title": "Feeling for Missing Ears in the Dark: Overthrowing Smerdis/Gaumata",
+          "question": "How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?",
+          "digest": "Whoever ruled Persia from March to September 522 BC won wide popularity among conquered subjects. Herodotus (3.67) noted he granted every province a three-year break from taxes and military service, so all Asia mourned…"
+        },
+        {
+          "step": 4,
+          "title": "Securing the Throne and Nine Rebellions (Autumn 522 BC)",
+          "question": "How did Darius secure power when nine provinces rebelled in 522 BC?",
+          "digest": "Killing the king did not automatically make twenty-eight-year-old Darius rightful ruler, since his own father Hystaspes was still alive. Herodotus told a tall tale that Darius’ groom tricked his horse into neighing…"
+        },
+        {
+          "step": 5,
+          "title": "Proclaiming Victory at Bisitun (c. 520–519 BC)",
+          "question": "How did Darius use the Bisitun Inscription to justify his rule?",
+          "digest": "Over twelve fierce months, Darius and his loyal generals fought nineteen battles to crush all nine rebel kings. Once the provinces were quiet, Darius immortalised his overthrow of Gaumata on a sheer cliff beside the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 3.64 vs Darius’ Bisitun Inscription §11 (The Death of Cambyses, 522 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation contrasting Herodotus’ moralised Syrian accident with Darius I’s…",
+          "summary": "Spot how Herodotus’ Syrian \"Ecbatana\" oracle repeats the exact same Greek narrative trick as Croesus misreading Delphi in Lesson 1.1! Class Discussion: What might Darius’ strange phrase \"Cambyses died his own death\"…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Darius I’s Bisitun (Behistun) Rock Relief & Inscription §12–14 (Kermanshah, Iran, c. 520 BC)",
+          "provenance": "Carved limestone cliff relief (6 m × 3.2 m) set 100 metres above the Babylon–Ecbatana Royal Road, flanked by Old…",
+          "summary": "Darius I’s monumental Bisitun Rock Relief in western Iran: Darius tramples pinned flat \"Gaumata the Magian\" beneath the winged figure of Ahuramazda while nine roped rebel \"liar-kings\" stand captive."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 3.67–69 & 3.78 (Tax Cuts, Missing Ears & The Seven Conspirators)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC), preserving oral traditions of the aristocratic families descended from the…",
+          "summary": "Notice the contradiction between Source B and Source C: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled…"
+        }
+      ],
+      "vocab": [
+        "Bardiya (Smerdis)",
+        "Gaumata the Magian",
+        "Bisitun Inscription",
+        "Seven Persian Conspirators",
+        "Otanes",
+        "Ahuramazda",
+        "Achaemenes",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 6,
+      "title": "KT 3.1: Pacification, Royal Palaces and Imperial Administration, 522–c. 500 BC",
+      "enquiry": "How did Darius crush nine revolts and organise a tax-paying superpower?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Darius I’s greatest achievement as king was his organisation and administration of the empire rather than his military campaigns.’ How far do you agree with this view of Darius up to c. 500 BC? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main features of Darius’ organisation and administration of the Persian Empire. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how accurate an impression this inscription gives of how Darius ruled the Persian Empire. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Nineteen Battles in One Year: Restoring Control Over Babylon",
+          "question": "How did Darius achieve pacification and the restoration of control over Babylon?",
+          "digest": "News of Darius’ palace coup in September 522 BC set the empire ablaze. Within weeks, nine rebel kings rose across Elam, Media, Armenia, Parthia, and Cyrus’ homeland of Persis under Vahyazdata. Darius’ Bisitun…"
+        },
+        {
+          "step": 2,
+          "title": "Glazed Brick Lions and Red Sea Ships: Susa and the Egyptian Canal",
+          "question": "What was the purpose of the construction of Susa and the Egyptian canal?",
+          "digest": "Once rebel blood dried, Darius built on a scale the Near East had never seen. Through the grand construction of Susa, Persepolis, and the Egyptian canal, he bound distant provinces together through work, trade, and…"
+        },
+        {
+          "step": 3,
+          "title": "Carved Bull Columns and Peaceful Gift-Bearers at Persepolis",
+          "question": "How did Persepolis present the relationship between Darius and conquered peoples?",
+          "digest": "High in his Persian homeland around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found Persepolis (*Parsa*). Towering twenty-metre columns topped with double-headed bulls held up the Apadana audience…"
+        },
+        {
+          "step": 4,
+          "title": "Ahuramazda, Royal Truth, and the Cliff Tomb at Naqsh-e Rustam",
+          "question": "How did Persian culture and religion under Darius reinforce royal rule?",
+          "digest": "Behind every palace wall stood Persian culture and religion under Darius. Across his inscriptions, Darius praised one supreme creator god: Ahuramazda, who created earth, sky, and human happiness. He cast himself as…"
+        },
+        {
+          "step": 5,
+          "title": "Twenty Satrapies, Gold Darics, and the Seven-Day Royal Road",
+          "question": "How did Darius’ organisation and administration of the Persian Empire work?",
+          "digest": "Palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus accepted irregular gifts, Darius divided the realm into twenty satrapies under royal governors (satraps) and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Bisitun Inscription §18–20 & §52 vs Herodotus 3.153–158 (Restoring Control Over Babylon, 522–521 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation contrasting Darius I’s contemporary rock text with Herodotus’ siege…",
+          "summary": "Notice that Herodotus’ close informant in Athens may have been Zopyrus’ own grandson (also named Zopyrus!), who naturally glorified his grandfather’s loyalty! Class Discussion: Even if Zopyrus’ sliced-off nose is family…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Persepolis Apadana Tribute Relief & Darius’ Susa Foundation Charter (DSf, c. 515–500 BC)",
+          "provenance": "Carved grey limestone relief on the Eastern Staircase of the Apadana at Persepolis, paired with Darius I’s baked-clay…",
+          "summary": "Apadana Staircase relief at Persepolis: a bearded Arabian delegation leader guides a one-humped dromedary camel peacefully beneath a carved twelve-petalled lotus-rosette border."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Gold Daric of Darius I & Herodotus, Histories 3.89 & 5.52 (Tribute, Coins & the Royal Road)",
+          "provenance": "98%-pure Achaemenid gold Daric stater (c. 8.4 g) paired with Herodotus on Darius’ twenty satrapies and the Royal Road.",
+          "summary": "Achaemenid pure gold Daric showing the crowned Great King in the \"kneeling-running\" pose carrying his royal bow and spear."
+        }
+      ],
+      "vocab": [
+        "Nidintu-Bel",
+        "Susa",
+        "Persepolis",
+        "Egyptian Canal",
+        "Satrapy",
+        "Daric",
+        "Royal Road",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 7,
+      "title": "KT 3.2: Aegean, India, Scythia and the Ionian Revolt, c. 518–493 BC",
+      "enquiry": "Why did Darius’ empire reach the Danube, and why did Ionia revolt?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Darius’ foreign campaigns between c. 518 and 493 BC strengthened rather than weakened the Persian Empire.’ How far do you agree? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "15 marks",
+          "prompt": "Using details from Passage A and your own knowledge, explain why the Ionian Revolt ultimately failed despite initial Greek successes, and what consequences followed by 493 BC. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events of Darius’ war with the Scythians and its results for Persian power in Europe. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Islands and Gold Dust: The Aegean Sea and India",
+          "question": "How did Darius achieve expansion into the Aegean Sea and the campaign in India?",
+          "digest": "Having locked down his twenty satrapies, Darius pushed Persia’s borders outward east and west. Around 518 BC, he launched the campaign in India by hiring Greek navigator Skylax of Caryanda to explore the Indus River and…"
+        },
+        {
+          "step": 2,
+          "title": "Boat-Bridges Into Europe: The War With the Scythians (c. 513 BC)",
+          "question": "What were the mixed results of Darius’ war with the Scythians?",
+          "digest": "Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships together across the Bosporus strait so Darius’ huge army crossed from Asia, while Ionian Greek tyrants…"
+        },
+        {
+          "step": 3,
+          "title": "A Handful of Soil at Sardis: Athens Prior to the Revolt",
+          "question": "Why did Persian relations with Athens prior to the revolt break down?",
+          "digest": "Stepping into Thrace and Macedon brought Persia face to face with mainland Greece, shaping Persian relations with Athens prior to the revolt. In 510 BC, Athenians expelled their tyrant Hippias and established a new…"
+        },
+        {
+          "step": 4,
+          "title": "Failed Naxos, Tattooed Scalp, and Sardis in Flames (499–498 BC)",
+          "question": "What sparked the Ionian Revolt and why did Sardis burn in 498 BC?",
+          "digest": "Across the Aegean, Greek coastal cities resented Persian silver tribute, naval drafts, and puppet tyrants—the deep causes of the Ionian Revolt. In 499 BC, Aristagoras of Miletus led 200 ships against Naxos, quarrelled…"
+        },
+        {
+          "step": 5,
+          "title": "Desertion at Lade, Ruined Miletus, and Smart Reforms (494–493 BC)",
+          "question": "Why did the Ionian Revolt collapse at Lade and what were its consequences?",
+          "digest": "Retreating from burning Sardis, the Greeks were beaten at Ephesus, and Athens quickly pulled its twenty ships home. Yet the revolt spread to Cyprus and Caria for five fierce years until Persian land and Phoenician naval…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 4.44, 4.88 & 4.131–137 (India, Bridging the Bosporus & the Scythian War)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC) on Skylax’s Indus voyage and Darius’ c. 513 BC European campaign.",
+          "summary": "Look closely at Histiaeus’ blunt speech at the Danube bridge: if Darius fell, every Ionian city would instantly choose democracy over its Persian-backed tyrant! Class Discussion: Was Darius’ European campaign a…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Herodotus, Histories 5.97–102 & 5.105 (Athens Votes 20 Ships, Sardis Burns & Darius’ Bow, 499–498 BC)",
+          "provenance": "Herodotus Book 5 on Aristagoras’ speech in Athens, the burning of Sardis, and Darius I’s vow of vengeance.",
+          "summary": "Remember 507 BC too! Darius probably already knew perfectly well \"who the Athenians were\" because Athenian envoys had given earth and water at Sardis nine years earlier—breaking that sacred oath made torching Sardis…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Attic Red-Figure Kylix of a Greek Hoplite & Persian Warrior (c. 480 BC) & Herodotus 6.18–21, 6.42",
+          "provenance": "Painted Athenian drinking-cup tondo by the Triptolemos Painter (National Museum of Scotland, Edinburgh) paired with…",
+          "summary": "Attic red-figure kylix tondo (c. 480 BC, National Museum of Scotland): a bronze-crested Greek hoplite carrying a Pegasus-blazoned round shield strikes down a patterned-trousered Persian archer."
+        }
+      ],
+      "vocab": [
+        "Samos",
+        "Scythians",
+        "Earth and Water",
+        "Hippias",
+        "Aristagoras",
+        "Miletus",
+        "Battle of Lade",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 8,
+      "title": "KT 3.3: Mardonius’ Expedition, the Battle of Marathon and Its Aftermath, 493–486 BC",
+      "enquiry": "Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Darius I left the Persian Empire far stronger at his death in 486 BC than when he seized the throne in 522 BC.’ How far do you agree with this view of Key Topic 3? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "15 marks",
+          "prompt": "Using details from Passage A and your own knowledge, explain the significance of the 490 BC expedition and its aftermath for both Greece and the Persian Empire up to 486 BC. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events and achievements of Mardonius’ expedition of 493–492 BC. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Tyrants Sacked for Democracies: Mardonius’ Expedition (493–492 BC)",
+          "question": "What did Mardonius’ expedition of 493–492 BC achieve despite Mount Athos?",
+          "digest": "In spring 492 BC, Darius sent his young son-in-law—Gobryas’ son—to lead Mardonius’ expedition of 493–492 BC westward. Reaching Ionia, Mardonius astonished the Greek world (Herodotus 6.43) by deposing the remaining…"
+        },
+        {
+          "step": 2,
+          "title": "Earth and Water, Sacred Delos, and Burning Eretria (491–490 BC)",
+          "question": "How did Datis and Artaphernes advance across the Aegean in 490 BC?",
+          "digest": "In 491 BC, Darius tested Greek nerve by sending heralds demanding earth and water. Island Aegina submitted, whereas Athens threw the heralds into a pit and Sparta tossed them down a well! Choosing a safer central Aegean…"
+        },
+        {
+          "step": 3,
+          "title": "Old Hippias’ Cough and a 140-Mile Run to Sparta (September 490 BC)",
+          "question": "Why did Datis land at Marathon and why could Sparta not fight in time?",
+          "digest": "Aged ex-tyrant Hippias guided Datis onto the flat cavalry plain of Marathon, dreaming of regaining Athens until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner…"
+        },
+        {
+          "step": 4,
+          "title": "Charging Eight Furlongs in Bronze: Victory on the Beach (490 BC)",
+          "question": "How did Miltiades’ tactics win the Battle of Marathon and save Athens?",
+          "digest": "General Miltiades warned War Archon Callimachus that delay risked treason inside Athens, winning the vote to fight the Battle of Marathon. Matching the wider Persian line, Miltiades left his Greek centre thin while…"
+        },
+        {
+          "step": 5,
+          "title": "Fury in Susa, Revolt on the Nile, and Death of the King (490–486 BC)",
+          "question": "What was the aftermath of the 490 BC expedition for Greece and Darius?",
+          "digest": "Two thousand Spartans arrived right after the full moon and toured the battlefield in awe to study dead Persian troops. For democratic Athens, the aftermath of the expedition to Greece in 490 BC built lasting citizen…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 6.43–45 & 6.48 (Mardonius’ Democracies, Mount Athos & Heralds, 492–491 BC)",
+          "provenance": "Herodotus Book 6 on Mardonius’ 492 BC campaign across Ionia, Thrace, and Macedon.",
+          "summary": "Spot how Mardonius learned directly from the 499 BC Ionian Revolt: instead of forcing Greek cities back under tyrants, Persia happily allowed local democracies so long as silver tribute arrived on time! Class…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Greek Bronze Corinthian Helmet (British Museum) & Herodotus 6.102, 6.105–106 (Landing at Marathon)",
+          "provenance": "5th-century BC hammered-bronze Greek Corinthian helmet (BM 1873,0820.258 / GR 2838) paired with Herodotus on Hippias…",
+          "summary": "Archaic-Classical Greek hammered bronze Corinthian hoplite helmet (British Museum), covering the cranium, nose, and cheeks to turn slashing blows and light arrows in close combat."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 6.111–113, 6.117 & 7.1 (Miltiades’ Charge at Marathon & Darius’ Fury, 490–486 BC)",
+          "provenance": "Herodotus Books 6–7 on the double envelopment at Marathon and Darius I’s three-year imperial mobilisation.",
+          "summary": "Notice how Herodotus balances both sides fairly here: Persian and Sacae infantry in the centre actually *broke* the Greek centre before Miltiades’ wings closed the trap! Class Discussion: Why was a revolt in wealthy,…"
+        }
+      ],
+      "vocab": [
+        "Mardonius",
+        "Mount Athos",
+        "Datis",
+        "Eretria",
+        "Marathon",
+        "Miltiades",
+        "Soros",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_4_1",
+      "index": 9,
+      "title": "KT 4.1: Accession of Xerxes, Crushing Revolts and the Persian Army, 486–481 BC",
+      "enquiry": "How did Xerxes secure his throne and assemble Persia’s vast invasion army?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Xerxes’ handling of his accession and early revolts (486–481 BC) proves he was a shrewd and capable ruler rather than the reckless tyrant of Greek legend.’ How far do you agree? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main features of Persian military organisation and fighting techniques under Darius and Xerxes. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how accurate an impression this inscription gives of Xerxes’ actions and religious attitude early in his reign (486–484 BC). [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Born in the Purple: Death of Darius and Accession of Xerxes (486 BC)",
+          "question": "How did Xerxes secure the throne ahead of Artobazanes in 486 BC?",
+          "digest": "Before marching against rebellious Egypt or Athens, Persian custom required the ageing king to name his heir ahead of the death of Darius and accession of Xerxes. Two royal sons competed at Susa: Artobazanes was Darius’…"
+        },
+        {
+          "step": 2,
+          "title": "Iron Grip on the Nile and Euphrates: Crushing Egypt and Babylon (486–484 BC)",
+          "question": "How did Xerxes handle the suppression of revolts in Babylonia and Egypt?",
+          "digest": "Ignoring hot-headed courtiers who wanted Greece first, the new king prioritised the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s rebellion, linked to…"
+        },
+        {
+          "step": 3,
+          "title": "Ten Thousand Immortals: Persian Military Organisation",
+          "question": "How was the Persian military organised around the 10,000 Immortals?",
+          "digest": "With Egypt and Babylon quiet, Xerxes turned to Persian military organisation and fighting techniques. At the army’s heart marched a professional Iranian standing core in neat decimal units of 10, 100, 1,000, and 10,000…"
+        },
+        {
+          "step": 4,
+          "title": "Clouds of Arrows and Fast Horsemen: Persian Fighting Techniques",
+          "question": "What were the strengths and limits of Persian fighting techniques?",
+          "digest": "Built for the wide plains of Mesopotamia and Iran, Persian military organisation and fighting techniques relied on speed, missile power, and encirclement. Front-rank foot soldiers planted tall woven wicker spara shields…"
+        },
+        {
+          "step": 5,
+          "title": "Mardonius vs Artabanus: Deciding to Invade Greece (484–481 BC)",
+          "question": "Why did Xerxes side with Mardonius over Artabanus to invade Greece?",
+          "digest": "Back at Susa after pacifying Babylon, Xerxes summoned a royal council (Herodotus 7.8–18) to settle his father’s unfinished war with Athens. Ambitious cousin Mardonius urged immediate conquest so Athens would pay for…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Xerxes’ Harem Inscription (XPf) vs Herodotus, Histories 7.2–3 (The Accession of Xerxes, 486 BC)",
+          "provenance": "Hub Classroom Classics™ modern-English translation pairing Xerxes I’s Persepolis stone tablet (XPf) with Herodotus Book…",
+          "summary": "Notice there was ZERO bloodshed between Artobazanes and Xerxes—in fact, Artobazanes’ family served Xerxes loyally! Class Discussion: Why was being Cyrus the Great’s grandson through Atossa far more valuable politically…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Xerxes’ Daiva Inscription (XPh §4–5, Persepolis) & Herodotus 7.7 (Crushing Egypt & Rebel Cults)",
+          "provenance": "Trilingual limestone tablet excavated at Persepolis (XPh) paired with Herodotus on Egypt in 485 BC.",
+          "summary": "Older historians once assumed XPh meant Xerxes smashed Marduk’s Esagila temple in Babylon, yet modern cuneiform scholars proved Esagila kept operating and XPh uses timeless royal religious language against any…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 7.41, 7.61 & 7.83 (The 10,000 Immortals & Persian Equipment)",
+          "provenance": "Herodotus Book 7 cataloguing Xerxes’ royal guard and infantry equipment during the muster of 480 BC.",
+          "summary": "Notice that Herodotus himself calls the Persians \"the bravest\" troops—never say Herodotus called Persian soldiers cowards! Class Discussion: Why were \"large bows\", wicker shields, and trousers brilliant for conquering…"
+        }
+      ],
+      "vocab": [
+        "Xerxes I",
+        "Artobazanes",
+        "Demaratus",
+        "Daiva Inscription",
+        "Immortals",
+        "Spara",
+        "Megabyzus",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_4_2",
+      "index": 10,
+      "title": "KT 4.2: The 480 BC Invasion — Preparation, Journey, Thermopylae and Sack of Athens",
+      "enquiry": "How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Superior Persian engineering and planning mattered more than battlefield fighting in bringing Xerxes’ forces into Athens by September 480 BC.’ How far do you agree? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the preparations Xerxes made between 484 and 480 BC for the invasion of Greece. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Digging Through Athos and Whipping the Hellespont (483–480 BC)",
+          "question": "How did Persian preparation overcome earlier sea and supply hazards?",
+          "digest": "Four years of giant engineering and methodical Persian preparation laid the groundwork for Xerxes’ invasion of Greece. Determined never to repeat Mardonius’ 492 BC shipwreck off stormy cliffs, Xerxes set thousands of…"
+        },
+        {
+          "step": 2,
+          "title": "Seven Days Crossing Into Europe: The Journey to Greece (Spring–Summer 480 BC)",
+          "question": "How did the journey to Greece lead to the stand at Thermopylae?",
+          "digest": "Mustering at Sardis in spring 480 BC, Xerxes began the long journey to Greece. After sacrificing a thousand oxen at Troy, he watched his army cross the Hellespont from Abydos for seven days and nights. At Doriscus in…"
+        },
+        {
+          "step": 3,
+          "title": "Combing Their Hair Before Death: Battle of Thermopylae Days 1–2 (August 480 BC)",
+          "question": "Why did Leonidas defeat Xerxes’ assaults on the first two days at Thermopylae?",
+          "digest": "Camping before the Battle of Thermopylae, a Persian horse-scout stared in disbelief as Leonidas’ 300 Spartans exercised naked and combed their long hair outside the rebuilt Phocian wall. Exiled Demaratus warned Xerxes…"
+        },
+        {
+          "step": 4,
+          "title": "Ephialtes’ Goat-Track and Fighting in the Shade: Day 3 (August 480 BC)",
+          "question": "How did Ephialtes enable Xerxes to win the Battle of Thermopylae?",
+          "digest": "Deadlock in the Battle of Thermopylae broke on the second night when local Malian Ephialtes betrayed the hidden Anopaea mountain path to Xerxes. Guided through oak woods by night, Hydarnes and his Immortals brushed past…"
+        },
+        {
+          "step": 5,
+          "title": "\"Wooden Walls\" and Burning the Acropolis: The Sack of Athens (September 480 BC)",
+          "question": "How did Athens survive evacuation during Xerxes’ sack of Athens?",
+          "digest": "With Peloponnesians fortifying the Isthmus of Corinth instead of Boeotia, Athens lay exposed. Themistocles persuaded citizens that Delphi’s prophecy trusting a \"wooden wall\" meant Athens’ 200 new trireme warships—not…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Herodotus, Histories 7.22–24 & 7.35–36 (The Mount Athos Canal & Hellespont Bridges, 483–480 BC)",
+          "provenance": "Herodotus Book 7 on Xerxes’ four-year engineering preparations before crossing into Europe.",
+          "summary": "In the 1990s British and Greek geophysicists mapped Xerxes’ buried canal across the Athos peninsula—proving Roman writers who doubted it were wrong and Xerxes’ engineers succeeded! Class Discussion: Could whipping and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Excavated Arrowheads & Spearheads From Thermopylae (480 BC) & Herodotus 7.211–212, 7.226",
+          "provenance": "Bronze and iron Persian and Greek arrowheads and spearheads excavated on Kolonos Hill at Thermopylae (National…",
+          "summary": "Excavated bronze three-bladed (\"Scythian/Persian-type\") arrowheads and heavy iron Greek hoplite spearheads recovered from Kolonos Hill—the site of Leonidas’ final stand at Thermopylae in August 480 BC."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Herodotus, Histories 8.51–54 (Storming the Athenian Acropolis & Xerxes’ Message to Susa, Sept 480 BC)",
+          "provenance": "Herodotus Book 8 on the capture of Athens, burning of the Acropolis temples, and Xerxes’ reaction next day.",
+          "summary": "Look at the sacred olive tree detail Herodotus adds right after this: the exiles reported Athena’s burned olive tree sprouted a fresh green cubit-long shoot overnight! Class Discussion: If Xerxes had already avenged…"
+        }
+      ],
+      "vocab": [
+        "Mount Athos Canal",
+        "Hellespont",
+        "Medising",
+        "Thermopylae",
+        "Leonidas",
+        "Ephialtes",
+        "Artemisium",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    },
+    {
+      "id": "lesson_4_3",
+      "index": 11,
+      "title": "KT 4.3: Salamis, Completing Persepolis and the Battle of Eurymedon, 480–465 BC",
+      "enquiry": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Across the period 559–465 BC, Cyrus the Great and Darius I were great empire-builders, whereas Cambyses II and Xerxes I were failures.’ How far do you agree with this view of all four Persian kings? [20 marks + 5 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events and reasons for the Persian defeat at the Battle of Salamis in September 480 BC. [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A, evaluate how convincing an account Plutarch gives of the impact of the Battle of Eurymedon on Xerxes and the Persian Empire. [10 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Artemisia’s Warning and a Night Trick Before Salamis (September 480 BC)",
+          "question": "How did Themistocles lure Xerxes into the narrow Straits of Salamis?",
+          "digest": "Seeing smoke rise from the burned Acropolis, Peloponnesian captains at Salamis panicked and wanted to sail home to guard the Isthmus of Corinth. Themistocles warned Spartan admiral Eurybiades that open water near the…"
+        },
+        {
+          "step": 2,
+          "title": "Shattered Oars Under Mount Aegaleos: The Battle of Salamis (September 480 BC)",
+          "question": "Why did the larger Persian fleet lose the Battle of Salamis?",
+          "digest": "At dawn, Xerxes sat on a golden throne on Mount Aegaleos with scribes ready to record brave captains during the Battle of Salamis. Eyewitness veteran Aeschylus later remembered the Greek war-paean in *The Persians* (472…"
+        },
+        {
+          "step": 3,
+          "title": "Retreat to Asia, Plataea, and Mycale (480–479 BC)",
+          "question": "How did Plataea and Mycale in 479 BC end the invasion of Greece?",
+          "digest": "Losing command of the sea threatened Xerxes’ Hellespont bridges and grain ships. Queen Artemisia advised him that he had already burned Athens and could leave Mardonius with 300,000 picked troops to finish Greece.…"
+        },
+        {
+          "step": 4,
+          "title": "Winged Bulls and a Hundred Columns: Completing Persepolis (479–465 BC)",
+          "question": "What did Xerxes’ completion of Darius’ building projects demonstrate?",
+          "digest": "Greek writers claimed a broken Xerxes sank into harem intrigue after 479 BC, yet Iranian stone monuments prove the opposite through his grand completion of Darius’ building projects. Ruling nineteen of his twenty…"
+        },
+        {
+          "step": 5,
+          "title": "Double Defeat at Eurymedon, Plutarch’s \"Famous Peace\", and 465 BC",
+          "question": "What followed the Battle of Eurymedon up to Xerxes’ death in 465 BC?",
+          "digest": "Along the Aegean coast, Athens’ new Delian League pushed Persian garrisons out of Thrace. Around 469 or 466 BC, Xerxes gathered a fresh Phoenician fleet and army in southern Asia Minor, only for Miltiades’ son Cimon to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Athenian Lenormant Trireme Relief & Aeschylus, The Persians 402–426 (The Battle of Salamis, 480 BC)",
+          "provenance": "5th-century BC Pentelic marble Lenormant Relief (Acropolis Museum, Athens, ACMA 1339) paired with eyewitness veteran…",
+          "summary": "The Lenormant Marble Relief from the Athenian Acropolis (Acropolis Museum, Inv. 1339), showing the rhythmic upper rowers and three staggered banks of oars that powered Athens’ triremes at Salamis."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Persepolis Hall of a Hundred Columns & Xerxes’ Gate of All Nations Inscription (XPa, c. 479–465 BC)",
+          "provenance": "Throne Hall (Hall of a Hundred Columns) against Mount Rahmat at Persepolis paired with Xerxes I’s trilingual cuneiform…",
+          "summary": "Persepolis’ vast Hall of a Hundred Columns (begun by Xerxes I and completed by Artaxerxes I), with carved bell-shaped column bases and doorway reliefs showing subject nations lifting the Great King’s throne."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Plutarch, Life of Cimon 12–13 (The Battle of Eurymedon & Plutarch’s \"Famous Peace\", c. 469–465 BC)",
+          "provenance": "Greek biographer Plutarch (1st–2nd century AD), drawing on 5th- and 4th-century BC Greek historians including…",
+          "summary": "Top AO2/AO3 nuance for OCR examiners: notice Plutarch lived 550+ years after Eurymedon, yet honestly quotes Callisthenes’ scepticism right inside the same paragraph! Class Discussion: Whether a formal treaty was carved…"
+        }
+      ],
+      "vocab": [
+        "Salamis",
+        "Themistocles",
+        "Artemisia",
+        "Aeschylus",
+        "Gate of All Nations",
+        "Battle of Eurymedon",
+        "Cimon",
+        "Cyrus II (\"Cyrus the Great\")",
+        "King Croesus of Lydia",
+        "King Astyages and General Harpagus",
+        "King Nabonidus of Babylon",
+        "Queen Tomyris of the Massagetae",
+        "Cambyses II",
+        "Admiral & Physician Udjahorresnet",
+        "Bardiya / Smerdis / \"Gaumata the Magian\"",
+        "Darius I (\"Darius the Great\")",
+        "Aristagoras of Miletus",
+        "Miltiades the Younger",
+        "Xerxes I (\"King of Kings\")",
+        "King Leonidas of Sparta and Themistocles of Athens",
+        "Queen Artemisia of Halicarnassus and Cimon of Athens"
+      ]
+    }
+  ]
+}

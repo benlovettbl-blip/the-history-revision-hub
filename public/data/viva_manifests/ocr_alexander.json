@@ -1,0 +1,1165 @@
+{
+  "unitId": "ocr_alexander",
+  "unitTitle": "OCR Paper 1: Alexander the Great, 356–323 BC",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT 1.1: Alexander’s Youth, Olympias, Philip II and Accession, 356–336 BC",
+      "enquiry": "How far did rival parents, divine myths, and court ambition shape young Alexander at Pella?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Olympias had a far greater influence than Philip II on shaping Alexander’s character and ambitions during his youth.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why Alexander’s relationship with Philip II became increasingly strained by 337 BC. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Name the Greek philosopher hired by Philip II to tutor Alexander at Mieza. (b) Name the Macedonian general whose toast at Philip’s 337 BC wedding feast provoked a violent quarrel with Alexander. (c) Identify three omens connected with Alexander’s…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pella 356 BC: Philip II’s Macedon and Molossian Princess Olympias",
+          "question": "Why did Philip II marry Olympias, and how did royal polygamy affect Pella?",
+          "digest": "Alexander’s youth began in July 356 BC inside the tough, hard-drinking royal court of Pella. His one-eyed warrior father, King Philip II, had transformed Macedon with eighteen-foot sarissa pikes and Mount Pangaeum’s…"
+        },
+        {
+          "step": 2,
+          "title": "Thunderbolts, Serpents, and the Influence of Olympias",
+          "question": "How did Olympias’ Dionysian rites and Achilles lineage shape Alexander?",
+          "digest": "Few royal mothers held stronger personal and political influence than Olympias. Through her Epirote family, she taught Alexander that he descended from the Trojan War hero Achilles, while Philip claimed Heracles. Deeply…"
+        },
+        {
+          "step": 3,
+          "title": "Taming Bucephalas and Outgrowing Macedonia",
+          "question": "What did taming Bucephalas reveal about Alexander’s character and ambition?",
+          "digest": "Alexander’s relationship with Philip mixed deep pride with fierce rivalry. Whenever news arrived at Pella that Philip had won another city, young Alexander groaned to his friends that his father would leave nothing…"
+        },
+        {
+          "step": 4,
+          "title": "Aristotle at Mieza, Chaeronea, and the 337 BC Wedding Quarrel",
+          "question": "Which wedding banquet quarrel in 337 BC drove Alexander into self-exile?",
+          "digest": "Knowing stubborn talent needed wise guidance, Philip hired the Greek philosopher Aristotle to teach thirteen-year-old Alexander at Mieza. Aristotle sparked his lifelong love of medicine and Homer’s *Iliad*, which…"
+        },
+        {
+          "step": 5,
+          "title": "Aegae 336 BC: Philip II’s Assassination and Alexander’s Accession",
+          "question": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
+          "digest": "Old family friend Demaratus of Corinth soon persuaded Philip II to recall Alexander from exile in Illyria. Still, royal trust stayed fragile in 336 BC when Alexander secretly offered to marry the daughter of the Carian…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Plutarch, Life of Alexander 2–3 (Lineage, Conception Omens & Dionysian Rites)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115), Moral Biography written ~430 years after Alexander. Hub Classroom Classics™…",
+          "summary": "Notice Plutarch’s own honesty in Chapter 3: he actually records TWO clashing stories—Eratosthenes claiming Olympias whispered his divine birth to him, versus others claiming she joked \"Will Alexander never stop getting…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Plutarch, Life of Alexander 6–9 (Bucephalas, Aristotle & The 337 BC Attalus Quarrel)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115). Hub Classroom Classics™ modern-English Exam-Cut + Complete Chapters 6–9 Scene…",
+          "summary": "Click the 4 Scene Tabs above to read every word of your prescribed Chapters 6–9! Notice how Plutarch pairs Chapter 6 (self-control taming a wild horse) with Chapter 9 (drunken loss of temper at a Macedonian…"
+        },
+        {
+          "letter": "C",
+          "title": "Set Source C: Silver Tetradrachm of King Lysimachus Showing Deified Alexander (c. 305–281 BC)",
+          "provenance": "Prescribed OCR Set Type (BM 1919,0820.1; studio specimen Cleveland Museum of Art 1917.984, CC0), minted c. 305–281 BC…",
+          "summary": "Obverse (Front): Deified Alexander wearing the royal diadem and curved ram’s horn of Zeus Ammon. Reverse (Back): Seated Athena Nikephoros holding winged Nike crowning the Greek inscription ΒΑΣΙΛΕΩΣ ΛΥΣΙΜΑΧΟΥ (\"Of King Lysimachus\")."
+        }
+      ],
+      "vocab": [
+        "Pella",
+        "Olympias",
+        "Zeus Ammon",
+        "Bucephalas",
+        "Mieza",
+        "Attalus",
+        "Lysimachus",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT 1.2: The Murder of Philip II and the Expedition Against Persia, 336–334 BC",
+      "enquiry": "Why was Philip II murdered at Aegae, and why did Alexander launch his expedition against Persia?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Pausanias’ personal desire for revenge is the most convincing explanation for the murder of Philip II in 336 BC.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why Alexander decided to launch the expedition against Persia in 334 BC. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Name the ancient Macedonian capital where Philip II was assassinated in 336 BC. (b) Name the senior general left behind by Alexander as regent of Macedonia and Greece in 334 BC. (c) State three initial reasons why Alexander launched his expedition against…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Blood in the Theatre at Aegae (October 336 BC)",
+          "question": "Why did royal bodyguard Pausanias stab Philip II in Aegae’s theatre?",
+          "digest": "At dawn in October 336 BC, King Philip II walked into the stone theatre at Aegae in a white cloak. Celebrating his daughter’s royal wedding before Greek envoys, Philip paraded his own gilded statue beside the twelve…"
+        },
+        {
+          "step": 2,
+          "title": "Differing Interpretations Surrounding the Murder of Philip",
+          "question": "What differing interpretations surrounded the murder of Philip at Aegae?",
+          "digest": "Because pursuing guards killed Pausanias instantly at Aegae, the murder of Philip sparked differing interpretations of the events surrounding it. Writing later, Diodorus Siculus (16.91–94) argued that Pausanias struck…"
+        },
+        {
+          "step": 3,
+          "title": "Securing the Crown and Razing Rebellious Thebes (336–335 BC)",
+          "question": "How did Alexander secure his throne and punish rebellious Thebes in 335 BC?",
+          "digest": "Within hours of Philip’s death, veteran general Antipater presented twenty-year-old Alexander to the Macedonian army assembly, which hailed him king. Moving ruthlessly, Alexander executed rival princes accused of…"
+        },
+        {
+          "step": 4,
+          "title": "Initial Reasons for the Expedition Against Persia (334 BC)",
+          "question": "What were the initial reasons for Alexander’s expedition against Persia?",
+          "digest": "Several initial reasons drove the expedition against Persia in spring 334 BC. Above all, Alexander inherited a war Philip had already launched, with Parmenio holding a bridgehead in Asia Minor. Publicly, Alexander…"
+        },
+        {
+          "step": 5,
+          "title": "Leaving Antipater in Europe and Crossing the Hellespont (334 BC)",
+          "question": "Why did Alexander leave Antipater behind before crossing the Hellespont?",
+          "digest": "Before marching east, Alexander had to ensure restless Greek cities and northern tribes could not strike Macedonia from behind. He therefore appointed sixty-year-old Antipater, Philip’s most loyal statesman, as regent…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Diodorus Siculus, Library of History 16.91–94 (Aegae Festival, 13th Statue & Pausanias’ Revenge)",
+          "provenance": "Diodorus Siculus (c. 60–30 BC), Universal History written ~270 years after Philip’s death, drawing on Cleitarchus and…",
+          "summary": "Corroboration Tip: Even Alexander’s old tutor Aristotle mentioned Pausanias killing Philip over Attalus’ insult in his Politics (5.1311b), proving Diodorus did NOT invent the personal feud! Class Discussion: Why was it…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Plutarch, Life of Alexander 9–10 (Dynastic Strife & Suspicions Around Olympias and Alexander)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115). Prescribed Chapter 9 rupture paired with Chapter 10 conspiracy rumours.",
+          "summary": "Watch Plutarch’s wording closely: he says \"most of the blame fell upon\" and \"it is said\"—meaning he reports hostile court rumours rather than proven guilt! Class Discussion: Would twenty-year-old Alexander really have…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Arrian 1.11 & Diodorus 17.17 (Leaving Antipater Regent & Crossing the Hellespont, 334 BC)",
+          "provenance": "Arrian, Campaigns of Alexander 1.11.3 (Prescribed Set Text opening) paired with Diodorus 17.17 troop figures.",
+          "summary": "Notice that Alexander left nearly a quarter of Macedon’s total manpower in Europe with Antipater—proving how restless Athens, Sparta, and northern tribes remained even after Thebes was razed. Class Discussion: What does…"
+        }
+      ],
+      "vocab": [
+        "Aegae",
+        "Pausanias",
+        "Diodorus Siculus",
+        "League of Corinth",
+        "Thebes",
+        "Antipater",
+        "Hellespont",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT 1.3: Alexander’s Character, Religious Beliefs and Macedonian Warfare",
+      "enquiry": "How did Homeric piety and Philip’s combined-arms army make Alexander formidable in war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Arrian presents a completely one-sided, uncritical portrait of Alexander’s character and beliefs.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why the structure, weapons, and armour of the Macedonian army made it such an effective fighting force. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) What was the name of the eighteen-foot pike carried by infantrymen in the Macedonian phalanx? (b) Name two types of specialist troops used in Alexander’s army. (c) State two religious actions Alexander performed at the Hellespont or Troy in 334 BC.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Homeric Piety, Troy, and Religious Beliefs",
+          "question": "How did Alexander express his religious beliefs and Achilles rivalry at Troy?",
+          "digest": "Alexander’s character and religious beliefs blended genuine Greek piety with fierce heroic rivalry. Every morning on campaign, he offered sacrifices alongside his trusted seer Aristander of Telmessus, consulting the…"
+        },
+        {
+          "step": 2,
+          "title": "Courage, Generosity, and Temper in Alexander’s Character",
+          "question": "What strengths and flaws defined Alexander’s character in Arrian’s verdict?",
+          "digest": "What made Alexander magnetic to his army was fearless frontline courage. Rather than commanding from the rear like Persian monarchs, he charged first in the front line across rivers and up scaling ladders. After…"
+        },
+        {
+          "step": 3,
+          "title": "The Use of the Phalanx: Macedon’s Iron Anvil",
+          "question": "How did the Macedonian phalanx pin enemy armies using the sarissa?",
+          "digest": "At the heart of the army stood the Macedonian phalanx, perfected by Philip and organised into six regional brigades of Foot Companions (*pezhetairoi*). Drawn up sixteen ranks deep, each soldier gripped an eighteen-foot…"
+        },
+        {
+          "step": 4,
+          "title": "The Use of the Cavalry: Companion Wedge and Thessalian Shield",
+          "question": "How did the Companion and Thessalian cavalry combine in pitched battle?",
+          "digest": "While the phalanx acted as the pinning anvil, Alexander’s cavalry struck as the decisive hammer. On the prestigious right wing rode eighteen hundred noble Companion cavalry (*hetairoi*), led by the Royal Squadron.…"
+        },
+        {
+          "step": 5,
+          "title": "Specialist Troops, Weapons, Armour, and Siegecraft",
+          "question": "Why were specialist troops like the hypaspists and Agrianes vital in battle?",
+          "digest": "Victory depended equally on specialist troops linking horse and pike. Three thousand elite hypaspists guarded the vital gap between the fast cavalry and slower phalanx, and led storming parties at sieges. On rocky…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 1.11–12 (Hellespont Sacrifices, Achilles’ Tomb & Arrian’s \"Second Homer\" Aim)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), Roman senator and military commander using eyewitness accounts of Ptolemy I and…",
+          "summary": "AO3 Goldmine: Memorise Arrian 1.12! Whenever an exam question asks how accurate Arrian is, point out that while Arrian used eyewitnesses Ptolemy and Aristobulus, he openly admitted in 1.12 he wrote to give Alexander the…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Arrian, Campaigns of Alexander 7.28–30 (Character, Military Mastery & Excused Flaws)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), closing character assessment of Alexander. Hub Classroom Classics™ modern-English…",
+          "summary": "Notice how Arrian cites eyewitness Aristobulus to claim Alexander only stayed late at banquets \"out of companionship, not love of wine\"—contrast that excuse with Plutarch’s wine-soaked scenes at Persepolis and…"
+        }
+      ],
+      "vocab": [
+        "Pothos",
+        "Aristander",
+        "Sarissa",
+        "Companion Cavalry",
+        "Xyston",
+        "Hypaspists",
+        "Agrianes",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 3,
+      "title": "KT 2.1: Battle of the Granicus and the Gordian Knot, 334–333 BC",
+      "enquiry": "How did Alexander’s tactics at the Granicus and Gordium establish his mastery over Asia Minor?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Enemy mistakes mattered more than Alexander’s own tactical brilliance in winning the Battle of the Granicus.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why the Battle of the Granicus (334 BC) was so significant for Alexander’s conquest of the Persian Empire. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Name the Greek mercenary general who advised the Persian satraps to burn their crops before the Battle of the Granicus. (b) Name the Macedonian officer who saved Alexander’s life from Spithridates at the Granicus. (c) State three actions Alexander took…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Memnon’s Warning and Parmenio’s Caution at the Granicus (May 334 BC)",
+          "question": "Why did Persian satraps reject Memnon’s plan at the River Granicus?",
+          "digest": "Before the Battles at the Granicus in May 334 BC, Persian governors met near Zeleia. Memnon of Rhodes, a shrewd Greek mercenary general serving Persia, warned that Macedonian infantry outclassed theirs. He urged burning…"
+        },
+        {
+          "step": 2,
+          "title": "Diagonal River Charge and Combined-Arms Tactics",
+          "question": "How did Alexander’s river tactics overcome the steep Granicus bank?",
+          "digest": "The events of the Battles at the Granicus showcased the tactics Alexander used across his main battles. First, he sent an advance cavalry detachment under Amyntas splashing across to draw the fiercest Persian riders…"
+        },
+        {
+          "step": 3,
+          "title": "Broken Lances and Cleitus Saving Alexander’s Life",
+          "question": "How did Cleitus the Black save Alexander’s life in the Granicus melee?",
+          "digest": "Marked out by his gleaming shield and twin white helmet plumes, Alexander charged into Persian nobles in the Granicus melee. When his *xyston* shattered in the crush, he coolly took a fresh lance from his groom…"
+        },
+        {
+          "step": 4,
+          "title": "Slaughter of the Mercenaries and Pan-Hellenic Propaganda",
+          "question": "Why did Alexander punish captured Greek mercenaries yet honour Athens?",
+          "digest": "Once the Persian horsemen broke, the significance of the tactics shone out as Alexander halted a reckless chase. He surrounded the twenty thousand Greek mercenaries stranded on the ridge. Bringing his phalanx head-on…"
+        },
+        {
+          "step": 5,
+          "title": "Liberating Asia Minor and Cutting the Gordian Knot (333 BC)",
+          "question": "Why did solving the Gordian Knot at Gordium boost Alexander’s campaign?",
+          "digest": "Victory at the Granicus threw western Asia Minor open. Sardis surrendered its citadel treasury without a fight, Ionian cities gained democracies, and Halicarnassus fell. Marching inland to Phrygian Gordium in spring 333…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 1.13–16 (Granicus Tactics, Cleitus Saving Alexander & Aftermath)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), drawing on Ptolemy I and Aristobulus. Hub Classroom Classics™ modern-English…",
+          "summary": "Keep Cleitus saving Alexander from Spithridates locked in your memory for KT 3.1: six years later at Maracanda, Cleitus will raise that exact right arm in Alexander’s face right before Alexander murders him! Class…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Arrian, Campaigns of Alexander 2.3 (Midas’ Wagon & Two Versions of the Gordian Knot)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), comparing popular sword-cutting tradition with eyewitness Aristobulus. Hub…",
+          "summary": "Examiner Favourite! Arrian 2.3 is one of the best passages in the entire GCSE to prove Arrian’s critical historical method: instead of picking the flashiest Hollywood story, he cites Aristobulus’ pole-pin version and…"
+        }
+      ],
+      "vocab": [
+        "Memnon of Rhodes",
+        "River Granicus",
+        "Spithridates",
+        "Cleitus the Black",
+        "Panoplies",
+        "Gordium",
+        "Gordian Knot",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 4,
+      "title": "KT 2.2: Siege of Tyre, Issus Artefacts and Foundation Cities, 333–331 BC",
+      "enquiry": "What do Tyre’s siege, the Issus artefacts, and Alexandria reveal about Alexander’s methods of conquest?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Brutal terror, rather than constructive statecraft or military skill, best explains Alexander’s success between Issus and Egypt (333–331 BC).’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) How many months did Alexander’s siege of island Tyre last in 332 BC? (b) For which Phoenician ruler was the marble \"Alexander Sarcophagus\" actually made? (c) State three roles played by Alexander’s foundation cities across his empire.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "5 marks",
+          "prompt": "What can we learn from Passage A about the behaviour of Alexander and his army during the final capture of Tyre? [5 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Routing Darius at Issus and the Prescribed Visual Artefacts (333 BC)",
+          "question": "How do the Pompeii Mosaic and Sidon Sarcophagus depict Alexander at Issus?",
+          "digest": "In November 333 BC, Alexander met King Darius III face-to-face for the first time on the narrow coastal plain of Issus. Cramped between mountains and sea, Persian numbers counted for little against combined-arms…"
+        },
+        {
+          "step": 2,
+          "title": "The Use of Siege Warfare at Island Tyre (January–July 332 BC)",
+          "question": "How did Alexander use siege warfare to overcome Tyre’s island defences?",
+          "digest": "Marching south to strip Darius of every harbour, Alexander reached Tyre in 332 BC. Built on a walled island half a mile offshore, Tyre barred him from sacrificing inside its temple of Melqart, identified with Heracles.…"
+        },
+        {
+          "step": 3,
+          "title": "Final Capture of Tyre: Fury, Massacre, and Pardon (July 332 BC)",
+          "question": "How did Alexander and his army act during the final capture of Tyre?",
+          "digest": "In July 332 BC, the actions of Alexander and his army during the final capture of Tyre mixed heroism with terror (Arrian 2.24). Dropping boarding bridges onto the southern breach, brave commander Admetus mounted the…"
+        },
+        {
+          "step": 4,
+          "title": "Pharaoh of Egypt and Son of Zeus Ammon at Siwah (332–331 BC)",
+          "question": "Why did Egyptians welcome Alexander, and what happened at Siwah Oasis?",
+          "digest": "After storming Gaza in a two-month siege, Alexander entered Egypt in late 332 BC. Resentful of harsh Persian rule, Egyptians welcomed him as liberator and native Pharaoh. Showing careful respect for local religion,…"
+        },
+        {
+          "step": 5,
+          "title": "Alexandria and the Role of His Foundation Cities",
+          "question": "What strategic and cultural roles did Alexander’s foundation cities play?",
+          "digest": "On Egypt’s coast in 331 BC, Alexander traced out the walls and marketplaces of Alexandria. Soldiers used barley meal when chalk ran out, which Aristander read as an omen of future wealth. Alexandria led roughly twenty…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 2.24 (Final Capture of Tyre, Massacre, Enslavement & Heracles’ Pardon)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), narrating the storming of Tyre in July 332 BC. Hub Classroom Classics™…",
+          "summary": "Compare Arrian 2.24 with Roman writer Curtius Rufus (not prescribed, good own knowledge): Curtius adds that Alexander crucified 2,000 surviving Tyrian fighters along the beach—a grim detail Arrian omits while explaining…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Floor Mosaic from the House of the Faun in Pompeii Depicting Darius and Alexander (c. 100 BC)",
+          "provenance": "Prescribed OCR Set Artefact (Museo Archeologico Nazionale di Napoli, ~5.8m × 3.1m, ~1.5 million tesserae, c. 100 BC),…",
+          "summary": "House of the Faun Mosaic (Naples): Bare-headed Alexander on Bucephalas (left) drives a long xyston through a Persian nobleman while Darius III (right) reaches out in anguish as his charioteer turns his horses in flight."
+        },
+        {
+          "letter": "C",
+          "title": "Set Source C: The Alexander Sarcophagus from Sidon Showing Alexander at Issus (Late 4th Century BC)",
+          "provenance": "Prescribed OCR Set Artefact (Istanbul Archaeological Museums, Pentelic marble, c. 325–311 BC), excavated in the Royal…",
+          "summary": "Long battle frieze of the Sidon \"Alexander Sarcophagus\" (Istanbul): Alexander on horseback at far left wearing the Nemean lion-skin helmet of Heracles charges into entangled Macedonian and Persian warriors."
+        }
+      ],
+      "vocab": [
+        "Battle of Issus",
+        "Abdalonymus",
+        "Tyre",
+        "Mole",
+        "Melqart",
+        "Siwah Oasis",
+        "Alexandria",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 5,
+      "title": "KT 2.3: Battle of Gaugamela, Persian Gates and Burning of Persepolis, 331–330 BC",
+      "enquiry": "How did Alexander win Gaugamela and the Persian Gates, and why did Persepolis burn?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘The burning of Persepolis in 330 BC was a drunken loss of self-control rather than a calculated political decision.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Which lethal wheeled weapon did Darius III deploy on the levelled plain at Gaugamela in 331 BC? (b) Name the Persian satrap who defended the Persian Gates against Alexander in early 330 BC. (c) Give three details from Plutarch’s or Arrian’s accounts of…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "5 marks",
+          "prompt": "What can we learn from Source B about Darius III’s defeat at Gaugamela and how Babylonians responded to Alexander? [5 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Night Before the Battles at Gaugamela (September 331 BC)",
+          "question": "Why did Alexander reject Parmenio’s night attack before Gaugamela?",
+          "digest": "Determined never to be trapped in a narrow pass again, Darius III flattened the wide plain of Gaugamela in autumn 331 BC. There he marshalled two hundred scythed chariots, fifteen war elephants, and vast cavalry…"
+        },
+        {
+          "step": 2,
+          "title": "Events of the Battles at Gaugamela and Entering Babylon (October 331 BC)",
+          "question": "How did Alexander win Gaugamela, and how does Babylonian clay differ?",
+          "digest": "During the events of the Battles at Gaugamela on 1 October 331 BC, Alexander rode rightward to stretch Bessus’ cavalry sideways. When Darius launched his scythed chariots, Agrianes javelin-men shot horses and drivers…"
+        },
+        {
+          "step": 3,
+          "title": "Ambush and Night Flanking at the Persian Gates (January 330 BC)",
+          "question": "How did Alexander defeat Ariobarzanes at the snow-bound Persian Gates?",
+          "digest": "After seizing fifty thousand talents of silver at Susa, Alexander raced east in winter 330 BC toward Persepolis. High in the snowy Zagros mountains at the Persian Gates, loyal satrap Ariobarzanes built a stone wall…"
+        },
+        {
+          "step": 4,
+          "title": "Capturing Persepolis and Parmenio’s Warning (Spring 330 BC)",
+          "question": "Why did Parmenio warn Alexander against burning Xerxes’ Persepolis palace?",
+          "digest": "Entering Persepolis, the richest city under the sun, Alexander let his troops plunder private noble mansions. Meanwhile, thousands of mules and camels hauled gold and silver out of Xerxes’ royal treasury. Resting for…"
+        },
+        {
+          "step": 5,
+          "title": "The Burning of Persepolis: Cold Policy or Thais’ Drunken Torch?",
+          "question": "How do Arrian and Plutarch differ on why Persepolis burned in 330 BC?",
+          "digest": "Our prescribed authors preserve two clashing stories of the burning of Persepolis. Sober Arrian (3.18) presents a deliberate act satisfying the League of Corinth before sending allied Greek troops home, though Arrian…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Plutarch, Alexander 31–33 & Arrian, Campaigns 3.9–15 (The Battle of Gaugamela)",
+          "provenance": "Paired Prescribed Set Accounts: Plutarch’s moral character portrait (Chs. 31–33) alongside Arrian’s military tactical…",
+          "summary": "Spot how BOTH authors reflect Callisthenes’ court propaganda against Parmenio: Plutarch portrays Parmenio begging anxiously over baggage, whereas Arrian 3.15 shows Parmenio genuinely outnumbered by Mazaeus while ~60…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Babylonian Astronomical Diary Clay Tablet Mentioning Gaugamela (331–330 BC, BM 36761)",
+          "provenance": "Prescribed OCR Set Artefact (British Museum BM 36761), baked-clay Akkadian cuneiform tablet recorded contemporaneously…",
+          "summary": "Babylonian Astronomical Diary tablet (BM 36761, British Museum): contemporary non-Greek cuneiform record of the 20 September 331 BC lunar eclipse, Darius’ troops deserting him at Gaugamela, and Alexander’s welcomed entry into Babylon."
+        },
+        {
+          "letter": "C",
+          "title": "Set Source C: Arrian, Campaigns 3.18 & Plutarch, Alexander 38 (Persian Gates & Two Stories of Burning Persepolis)",
+          "provenance": "Paired Prescribed Set Accounts: Arrian’s sober political version (3.18) vs Plutarch’s Vulgate drunken-banquet drama…",
+          "summary": "Detective Clue on Ptolemy! Notice in Plutarch 38 that Thais was the mistress of PTOLEMY—Arrian’s main eyewitness source! That explains why Ptolemy (and therefore Arrian 3.18) left Thais and the drunken party completely…"
+        }
+      ],
+      "vocab": [
+        "Gaugamela",
+        "Scythed Chariots",
+        "Astronomical Diary",
+        "Ariobarzanes",
+        "Persian Gates",
+        "Persepolis",
+        "Thais",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 6,
+      "title": "KT 3.1: Pursuits of Darius and Bessus, Parmenio and Murder of Cleitus, 330–328 BC",
+      "enquiry": "Why did pursuing Darius and Bessus end in executing Parmenio and murdering Cleitus the Black?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘The murder of Cleitus in 328 BC was caused purely by drunkenness rather than deep political disagreements.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why Alexander’s relationships with senior Macedonian companions deteriorated between 330 and 328 BC. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Name the Bactrian satrap who murdered Darius III in 330 BC and claimed the Persian throne. (b) Name the Sogdian summer capital where Alexander killed Cleitus the Black in 328 BC. (c) Give three causes of the fatal banquet argument between Alexander and…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pursuing Darius III and Bessus’ Regicide (Summer 330 BC)",
+          "question": "How did Bessus’ murder of Darius III reshape Alexander’s claim to Asia?",
+          "digest": "Leaving Persepolis in summer 330 BC, the pursuits of Darius III and Bessus reshaped the entire campaign. Learning Darius had retreated past Ecbatana, Alexander rode day and night through the Caspian Gates with picked…"
+        },
+        {
+          "step": 2,
+          "title": "Philotas’ Trial and the Assassination of Parmenio (Autumn 330 BC)",
+          "question": "Why did Alexander execute Philotas and assassinate Parmenio in 330 BC?",
+          "digest": "Marching into Drangiana in autumn 330 BC, Alexander’s relationships with companions suffered their first bloody rupture. Proud cavalry commander Philotas, son of Parmenio, was warned twice of a minor plot by Dimnus, yet…"
+        },
+        {
+          "step": 3,
+          "title": "Hunting Down Bessus Across Bactria and Sogdiana (329 BC)",
+          "question": "How did Alexander capture Bessus after crossing the Hindu Kush?",
+          "digest": "Meanwhile, Bessus wore his Persian tiara upright in Bactria, styling himself Great King \"Artaxerxes V\". Undeterred by snow blindness and frostbite, Alexander led his army over the icy Hindu Kush in spring 329 BC. Caught…"
+        },
+        {
+          "step": 4,
+          "title": "Wine, Flattery, and Resentment at Maracanda (Autumn 328 BC)",
+          "question": "What sparked the furious banquet argument with Cleitus at Maracanda?",
+          "digest": "Exhausted by two years of guerrilla fighting in Sogdiana, relationships with companions boiled over at Maracanda in autumn 328 BC. On a festival day sacred to Dionysus, Alexander sacrificed instead to the twin Dioscuri.…"
+        },
+        {
+          "step": 5,
+          "title": "The Murder of Cleitus and Three Days of Remorse (328 BC)",
+          "question": "How did Alexander murder Cleitus, and how did Anaxarchus end his grief?",
+          "digest": "The murder of Cleitus unfolded in seconds after Cleitus sneered that free Macedonians hated bowing to Persian belts. Hurling an apple, Alexander reached for his hidden dagger and shouted in Macedonian dialect for his…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Plutarch, Life of Alexander 50–51 (Mocking Songs, Granicus Taunt & Spear Murder at Maracanda)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115), Moral Biography. Hub Classroom Classics™ modern-English translation.",
+          "summary": "Notice how Plutarch 50–51 ties together EVERY thread of our Depth Study so far: Granicus (Spithridates’ sword), Siwah (son of Ammon), Parmenio’s dead sons, Persian dress, and Macedonian banquet drinking! Class…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Arrian, Campaigns of Alexander 4.8–9.6 (Dioscuri Omen, Aristobulus’ Blame on Cleitus & Anaxarchus)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), drawing on Ptolemy and Aristobulus. Hub Classroom Classics™ modern-English…",
+          "summary": "Spot Ptolemy’s fingerprints in Arrian 4.8! Who gets credited by name for sensibly escorting Cleitus beyond the wall and ditch? \"Ptolemy son of Lagus\"—because Arrian copied King Ptolemy’s own memoirs! Class Discussion:…"
+        }
+      ],
+      "vocab": [
+        "Bessus",
+        "Philotas",
+        "Parmenio",
+        "Hindu Kush",
+        "Spitamenes",
+        "Maracanda",
+        "Dioscuri",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 7,
+      "title": "KT 3.2: Persian Dress, Proskynesis and Callisthenes, 330–327 BC",
+      "enquiry": "Why did Alexander adopt Persian dress and proskynesis, and why did Callisthenes resist him?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Alexander’s adoption of Persian dress and customs was shrewd political statecraft rather than personal arrogance.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) What was the Greek name for the Persian court custom of bowing low or blowing a kiss to the Great King? (b) Name the Bactrian-Sogdian noblewoman whom Alexander married in 327 BC. (c) Identify three ways in which Alexander integrated Persians and Asians…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "5 marks",
+          "prompt": "What can we learn from Passage B about opposition at court to Alexander’s attempt to introduce proskynesis? [5 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Changing Aims and Changing Views of Persians and the Empire",
+          "question": "Why did Alexander’s view of Persians shift after Darius III died?",
+          "digest": "Between 334 and 327 BC, the changing aims of Alexander’s expeditions transformed his views of Persians and the Persian empire. Crossing the Hellespont, he echoed Aristotle’s Greek prejudice against \"barbarians\" and…"
+        },
+        {
+          "step": 2,
+          "title": "The Adoption of Persian Dress, Court Customs, and Roxane",
+          "question": "How did Persian dress and marrying Roxane serve Alexander’s empire?",
+          "digest": "From 330 BC, Alexander’s adoption of Persian dress and customs aimed to present him as a legitimate Great King. Shrewdly avoiding baggy trousers and the tall pointed tiara, he wore a hybrid outfit. It combined the royal…"
+        },
+        {
+          "step": 3,
+          "title": "Proskynesis: Respectful Persian Bow or Blasphemous Worship?",
+          "question": "Why did proskynesis mean polite respect to Persians yet hubris to Greeks?",
+          "digest": "Friction peaked in 327 BC at Bactra when Alexander tried introducing the Persian court custom of *proskynesis* for Greeks and Macedonians alike (Arrian 4.9–12). Inside the Persian empire, bowing low, kneeling, or…"
+        },
+        {
+          "step": 4,
+          "title": "Callisthenes vs Anaxarchus and the Goblet Kiss Test (327 BC)",
+          "question": "How did Callisthenes oppose Anaxarchus and the golden goblet test?",
+          "digest": "Nowhere did Alexander’s relationships with companions clash more sharply over ideas than with Callisthenes, Aristotle’s great-nephew and campaign historian. At a staged Bactra banquet (Arrian 4.10–11), flatterer…"
+        },
+        {
+          "step": 5,
+          "title": "The Royal Pages’ Conspiracy and Callisthenes’ Downfall (327 BC)",
+          "question": "How did Hermolaus’ boar-hunt plot bring down Callisthenes in 327 BC?",
+          "digest": "Weeks later, resentment reached Alexander’s teenage Royal Pages, noble Macedonian youths who guarded his tent. When page Hermolaus speared a wild boar before Alexander could strike, the furious king had him whipped and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns 4.9.7–4.11 (Persian Dress & Anaxarchus vs Callisthenes on Proskynesis)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), narrating the 327 BC Bactra symposium debate. Hub Classroom Classics™…",
+          "summary": "Brilliant AO3 Insight from Bloomsbury: Did Callisthenes literally deliver a polished 500-word speech over wine at Bactra? Almost certainly not word-for-word! Arrian composed a classical Greek set-piece speech reflecting…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Arrian, Campaigns 4.12 (Leonnatus’ Laughter, the Golden Goblet Kiss Test & Pages’ Plot Context)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), citing eyewitness chamberlain Chares of Mytilene on the goblet ritual.",
+          "summary": "Remember Arrian’s Prologue Rule (1.1): Arrian promised that wherever Ptolemy and Aristobulus agreed, he treated it as fact—yet on Callisthenes’ death even Ptolemy (tortured and hanged) and Aristobulus (died of illness…"
+        }
+      ],
+      "vocab": [
+        "Orientalism",
+        "Epigoni",
+        "Roxane",
+        "Proskynesis",
+        "Anaxarchus",
+        "Callisthenes",
+        "Hermolaus",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 8,
+      "title": "KT 3.3: Aornus Rock, Indus Valley Campaign and Mutiny at the Hyphasis, 327–325 BC",
+      "enquiry": "Why did Alexander storm Aornus Rock and invade India before mutiny at the Hyphasis?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Alexander’s campaign in India (327–325 BC) was a reckless personal obsession rather than a strategic success.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Which mythical hero did local legend claim had failed to capture the Aornus Rock before Alexander? (b) Name the Indian king whose war elephants Alexander defeated at the River Hydaspes in 326 BC. (c) State three reasons why Alexander’s soldiers mutinied…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "5 marks",
+          "prompt": "What can we learn from Passage A about why Alexander succeeded in siege warfare at the Aornus Rock? [5 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Outdoing Heracles at the Birdless Aornus Rock (Spring 326 BC)",
+          "question": "Why was Alexander eager to besiege the sheer Aornus Rock in 326 BC?",
+          "digest": "Pushing past the Hindu Kush toward the Indus in 327–326 BC, Alexander combined border security with *pothos* to reach the eastern edge of the world. Fleeing Assacenian tribesmen sheltered atop the Aornus Rock, meaning…"
+        },
+        {
+          "step": 2,
+          "title": "The Use of Siege Warfare at the Aornus Rock (Spring 326 BC)",
+          "question": "How did Alexander’s siege warfare capture the summit of Aornus Rock?",
+          "digest": "Blocked by a deep ravine, Alexander’s use of siege warfare at the Aornus Rock matched his engineering at Tyre (Arrian 4.29–30). Every soldier cut one hundred wooden stakes to build a great mound. Standing beside the…"
+        },
+        {
+          "step": 3,
+          "title": "Final Campaign in the Indus Valley: Porus and the Elephant Coin (May 326 BC)",
+          "question": "How did Alexander defeat King Porus, and how did Ptolemy’s coin show it?",
+          "digest": "Launching his final campaign in the Indus Valley, Alexander allied with Taxiles and faced tall King Porus across the flooded River Hydaspes in May 326 BC. Leaving Craterus opposite Porus’ camp as a decoy, Alexander…"
+        },
+        {
+          "step": 4,
+          "title": "Monsoon Misery and the Mutiny at the Hyphasis (Summer 326 BC)",
+          "question": "Why did Alexander’s veterans mutiny at the River Hyphasis in 326 BC?",
+          "digest": "Marching east through seventy days of monsoon rain that rusted armour and rotted uniforms, the army reached breaking point in the mutiny at the Hyphasis in summer 326 BC. Shaken by Porus’ beasts, veterans heard scouts…"
+        },
+        {
+          "step": 5,
+          "title": "Fighting South to the Ocean and the Near-Fatal Mallian Arrow (326–325 BC)",
+          "question": "What happened when Alexander leaped inside the Mallian citadel wall?",
+          "digest": "Turning back at the Hyphasis did not mean peaceful retreat. Building a thousand ships on the Hydaspes, Alexander fought fiercely south down the Indus Valley against the Indian Malli tribe in early 325 BC. Climbing a…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 4.28–30 (Heracles Legend, Timber Ravine Mound & Elephant Hunt at Aornus)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), relying heavily on eyewitness participant Ptolemy I. Hub Classroom Classics™…",
+          "summary": "AO3 Spotlight on Ptolemy Again! Notice who stars as the hero seizing the secret trail and holding off the Indians in 4.28? \"Ptolemy son of Lagus\"! Because Arrian copied King Ptolemy’s own campaign history, Ptolemy…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Silver Tetradrachm Minted by Ptolemy I Showing Alexander in Elephant-Scalp Headdress (c. 319–305 BC)",
+          "provenance": "Prescribed OCR Set Type (British Museum BM 1987,0649.508, Alexandria mint, silver tetradrachm), struck in Egypt by…",
+          "summary": "Obverse (Front): Deified Alexander wearing Indian elephant-scalp headdress, curved ram’s horn of Zeus Ammon, mitra headband, and scaly snake-tied aegis. Reverse (Back): Fighting Athena Alkidemos brandishing spear and shield with ΑΛΕΞΑΝΔΡΟΥ and Ptolemaic eagle…"
+        }
+      ],
+      "vocab": [
+        "Aornus Rock",
+        "River Hydaspes",
+        "King Porus",
+        "Bucephala",
+        "Ptolemy I",
+        "River Hyphasis",
+        "Coenus",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_4_1",
+      "index": 9,
+      "title": "KT 4.1: Return Journey, Mass Marriages at Susa and Army Relations, 325–324 BC",
+      "enquiry": "How did Gedrosian disasters, the Susa marriages, and Opis reshape Alexander’s relationship with his army?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Throughout his campaigns, Alexander maintained an unshakeably strong and positive relationship with his Macedonian army.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why Alexander encountered such severe difficulties on his return journey to Babylon and when re-establishing control in 325–324 BC. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Which desert did Alexander march through on his return journey from India in 325 BC? (b) Name ONE of the two royal Persian princesses Alexander himself married at Susa in 324 BC. (c) State three ways Alexander rewarded or reconciled Macedonian soldiers at…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Into the Furnace: Crossing the Gedrosian Desert (Autumn 325 BC)",
+          "question": "What difficulties did Alexander’s army suffer in the Gedrosian Desert?",
+          "digest": "Leaving the Indus mouth in autumn 325 BC, severe difficulties were encountered on the return journey to Babylon. While Craterus led heavy units safely north through Arachosia, Alexander marched along the barren…"
+        },
+        {
+          "step": 2,
+          "title": "Helmet of Water, Flash Floods, and Purging Corrupt Satraps (325–324 BC)",
+          "question": "How did Alexander inspire thirsty troops yet punish corrupt satraps?",
+          "digest": "Amid those desert hardships, Alexander’s relationship with his army shone brightest when scouts brought him a helmet of water. In full view of everyone, he poured it onto the sand so all shared equal thirst. Soon after,…"
+        },
+        {
+          "step": 3,
+          "title": "The Mass Marriages at Susa (Spring 324 BC)",
+          "question": "Who married whom during the five-day mass marriages at Susa in 324 BC?",
+          "digest": "Reaching Susa in spring 324 BC, Alexander staged five-day mass marriages at Susa (Arrian 7.4) to unite Macedonian and Iranian ruling houses. Already married to Bactrian Roxane, Alexander wed two royal Persian princesses…"
+        },
+        {
+          "step": 4,
+          "title": "Ten Thousand Gifts, Debt Relief, and the Epigoni Shock (324 BC)",
+          "question": "Why did soldiers resent the arrival of 30,000 epigoni despite debt gifts?",
+          "digest": "Eager to heal his relationship with his army, Alexander registered over ten thousand Macedonians married to Asian women and gave every man wedding gifts. Learning soldiers feared registering heavy camp debts, he stacked…"
+        },
+        {
+          "step": 5,
+          "title": "Mutiny and Tearful Reconciliation at Opis (Summer 324 BC)",
+          "question": "How did Alexander break the Opis mutiny and reconcile his veterans?",
+          "digest": "Tensions inside Alexander’s relationship with his army exploded that summer at Opis on the Tigris. When Alexander offered to send aged and wounded veterans home richly rewarded, soldiers felt discarded for Persians. Men…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 7.4 (Satrap Purge, Susa Mass Marriages & 10,000 Soldier Gifts)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), citing Aristobulus on the Susa wedding ceremony. Hub Classroom Classics™…",
+          "summary": "Critical Reality Check on Susa: Notice that ZERO Macedonian women were brought out to marry Persian noblemen—all 80+ marriages paired Macedonian men with Persian/Median brides, and after Alexander died in 323 BC nearly…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Arrian, Campaigns 7.8–11 (The Mutiny at Opis: \"Campaign With Your Father Ammon!\" & 9,000-Man Feast)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), narrating the climax of Alexander’s relationship with his army in summer 324 BC.",
+          "summary": "Compare the two mutinies side-by-side on 10-mark Q19s or 20-mark Q20* essays! Notice how deeply Macedonian soldiers both resented AND adored Alexander—jeering Ammon one day, then sobbing outside his doors begging to be…"
+        }
+      ],
+      "vocab": [
+        "Gedrosian Desert",
+        "Nearchus",
+        "Abulites",
+        "Susa",
+        "Stateira",
+        "Drypetis",
+        "Opis",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_4_2",
+      "index": 10,
+      "title": "KT 4.2: Hephaestion’s Death and Royal Grief, 324–323 BC",
+      "enquiry": "What do Hephaestion’s career and death at Ecbatana reveal about Alexander’s closest companion?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Alexander’s relationships with his closest companions show him becoming an increasingly paranoid and destructive tyrant.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) In which Median capital city did Hephaestion fall ill and die in autumn 324 BC? (b) Which Homeric pair of heroes did Alexander and Hephaestion model their friendship upon? (c) State three ways in which Alexander mourned or honoured Hephaestion after his…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "5 marks",
+          "prompt": "What can we learn from Passage A about the depth and nature of Alexander’s feelings for Hephaestion? [5 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Twin Souls: From Pella and Troy to \"He Too Is Alexander\" (356–333 BC)",
+          "question": "How did Troy and Issus illustrate Alexander’s bond with Hephaestion?",
+          "digest": "Across the course of Alexander’s life and his relationships with companions, one bond stood unshakeable from childhood at Pella: Hephaestion, son of Amyntor. Almost the same age and educated together at Mieza, the pair…"
+        },
+        {
+          "step": 2,
+          "title": "Rise to Chiliarch and Rivalry With Traditionalist Craterus (331–324 BC)",
+          "question": "Why did Hephaestion rise higher than Parmenio, Cleitus, and Callisthenes?",
+          "digest": "While relationships with companions like Parmenio, Cleitus, and Callisthenes ended in bloodshed over Persian customs, Hephaestion rose ever higher. Wounded in the arm at Gaugamela, he shared Companion cavalry command…"
+        },
+        {
+          "step": 3,
+          "title": "Festival Fever and Sudden Death at Ecbatana (Autumn 324 BC)",
+          "question": "What caused Hephaestion’s fatal relapse on the seventh day at Ecbatana?",
+          "digest": "Marching into cool highland Ecbatana in autumn 324 BC, Alexander hosted grand athletic and musical festivals for three thousand Greek performers alongside heavy banquet drinking. Immediately afterward,…"
+        },
+        {
+          "step": 4,
+          "title": "Achilles-Style Mourning and Rival Rumours in Arrian 7.14",
+          "question": "How did Alexander mourn Hephaestion, and what detail does Arrian doubt?",
+          "digest": "Overwhelmed by grief, Alexander modelled his mourning directly on Achilles weeping for Patroclus (Arrian 7.14). Flinging himself sobbing across the corpse until companions carried him away, he refused food for three…"
+        },
+        {
+          "step": 5,
+          "title": "Cossaean Blood-Offering, Siwah’s Hero Cult, and Final Isolation (324–323 BC)",
+          "question": "Why did Alexander send envoys to Zeus Ammon after Hephaestion died?",
+          "digest": "Only a winter campaign crushing fierce Cossaean hill-tribes roused Alexander from grief, grimly called a \"funeral offering\" by Plutarch. Refusing ever to appoint another Chiliarch, Alexander ordered Hephaestion’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Arrian, Campaigns of Alexander 7.14 (Hephaestion’s Death, Competing Grief Stories, Achilles Parallel & Hero Cult)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), explicitly weighing pro- and anti-Alexander writers on Ecbatana. Hub Classroom…",
+          "summary": "Examiner’s Dream Passage for AO3! Memorise \"according to their goodwill or malice\" from Arrian 7.14: it proves Arrian didn’t blindly copy sources, while his dismissal of the Asclepius temple story (\"not in keeping with…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Plutarch, Alexander 47 & 72 (\"Lover of Alexander\" vs Craterus, Sacred Fire & Cossaean Campaign)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115), adding personal character details on Hephaestion and Ecbatana.",
+          "summary": "Look at that Persian detail in Plutarch 72: extinguishing the sacred royal fire was an Achaemenid rite performed ONLY when a Great King died! Even in grief, Alexander fused Homeric Achilles rituals with Persian royal…"
+        }
+      ],
+      "vocab": [
+        "Hephaestion",
+        "Patroclus",
+        "Chiliarch",
+        "Philalexandros",
+        "Ecbatana",
+        "Glaucias",
+        "Hero Cult",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    },
+    {
+      "id": "lesson_4_3",
+      "index": 11,
+      "title": "KT 4.3: Alexander’s Death in Babylon and Differing Explanations, 323 BC",
+      "enquiry": "Did fever, heavy drinking, or poison kill Alexander in Babylon, and how should we judge him?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "20 marks",
+          "prompt": "‘Natural illness, rather than poison or assassination, is the only credible explanation for Alexander’s death in 323 BC.’ How far do you agree with this view? You must use ancient sources you have studied in your answer. [20 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_4",
+          "tariff": "10 marks",
+          "prompt": "Explain why differing explanations emerged surrounding Alexander’s death in Babylon in 323 BC. [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "5 marks",
+          "prompt": "(a) Which Babylonian priests warned Alexander not to enter Babylon facing west in 323 BC? (b) What were the official court diaries quoted by both Plutarch and Arrian for Alexander’s final illness called? (c) Identify three individuals accused in the later…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Chaldean Warnings and the Stranger on Babylon’s Throne (Spring 323 BC)",
+          "question": "What dark omens met Alexander upon returning to Babylon in 323 BC?",
+          "digest": "Approaching Babylon in spring 323 BC, Alexander was met by Chaldeans, the city’s astronomer-priests. Citing an oracle of Bel-Marduk, they begged him not to enter facing west lest he meet his death (Plutarch 73 and…"
+        },
+        {
+          "step": 2,
+          "title": "Suspicion of Antipater, Cassander’s Laughter, and Arabian Plans (323 BC)",
+          "question": "Why did Alexander slam Cassander’s head against the wall in Babylon?",
+          "digest": "Surrounded by bad omens, Alexander grew deeply distrustful of veteran regent Antipater in Macedonia. Angry letters from Olympias had stirred royal suspicion, and Craterus already held orders to replace him. Fearing…"
+        },
+        {
+          "step": 3,
+          "title": "Medius’ Banquet, Twelve-Day Fever, and the Speechless Farewell (May–June 323 BC)",
+          "question": "What do the Royal Journals record about Alexander’s twelve-day illness?",
+          "digest": "In late May 323 BC, after feasting with Nearchus, Alexander stayed drinking late at a party hosted by Medius of Larissa (Plutarch 75 and Arrian 7.25). Both authors quote the Royal Journals (*Ephemerides*). Struck by…"
+        },
+        {
+          "step": 4,
+          "title": "\"To the Strongest\": Differing Explanations Surrounding Alexander’s Death",
+          "question": "What differing explanations surrounded Alexander’s death in June 323 BC?",
+          "digest": "Companions consulted the healing god Serapis and asked dying Alexander to whom he left his kingdom, hearing him whisper *\"kratisto\"*, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations…"
+        },
+        {
+          "step": 5,
+          "title": "Unborn Heir, Fractured Empire, and Final Historical Assessment",
+          "question": "What happened to Alexander’s empire after his death aged thirty-two?",
+          "digest": "Dead in Babylon aged thirty-two years and eight months after reigning twelve years and eight months (Arrian 7.28), Alexander left Roxane pregnant and no adult heir. His prediction of \"great funeral games\" came true…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Set Source A: Plutarch, Life of Alexander 73–77 (Chaldean Omens, Cassander, Royal Journals & Mule-Hoof Poison Rumour)",
+          "provenance": "Plutarch of Chaeronea (c. AD 100–115), Moral Biography (paired with Julius Caesar). Hub Classroom Classics™…",
+          "summary": "Superb Parallel Lives Connection! Remember from Bloomsbury why Plutarch packed Chapters 73–74 with fighting ravens, liver lobes, and throne portents: in Plutarch’s Parallel Lives, Alexander was paired directly with…"
+        },
+        {
+          "letter": "B",
+          "title": "Set Source B: Arrian, Campaigns of Alexander 7.24–26 (Marsh Diadem, Royal Journals, Soldiers’ Farewell & \"To the Strongest\")",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), cross-checking the Royal Journals with Ptolemy and Aristobulus. Hub Classroom…",
+          "summary": "Spot Arrian’s precision at the end of 7.26! He tells us explicitly that eyewitnesses Ptolemy and Aristobulus did NOT record the famous \"to the strongest\" (kratisto) whisper—\"others have written\" it! Why? Because if…"
+        },
+        {
+          "letter": "C",
+          "title": "Set Source C: Arrian, Campaigns of Alexander 7.28–30 (Final Balance Sheet on Alexander the Great)",
+          "provenance": "Arrian of Nicomedia (c. AD 130–145), closing eulogy and historical defence concluding Book 7.",
+          "summary": "Full-Circle Masterstroke! Notice how Arrian 7.30 closes the exact ring Arrian opened in 1.12 at Achilles’ tomb: Arrian set out to be Alexander’s Homer, criticised mistakes like Persepolis and Cleitus \"out of respect for…"
+        }
+      ],
+      "vocab": [
+        "Chaldeans",
+        "Cassander",
+        "Medius of Larissa",
+        "Royal Journals",
+        "Iolaus",
+        "Serapis",
+        "Kratisto",
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus",
+        "King Philip II of Macedon",
+        "Aristotle of Stagira",
+        "Antipater of Macedon and Pausanias of Orestis",
+        "King Darius III of Persia",
+        "General Parmenio",
+        "Cleitus the Black",
+        "Callisthenes of Olynthus",
+        "Queen Roxane of Bactria and Oxyartes",
+        "King Porus of Paurava",
+        "Hephaestion of Pella"
+      ]
+    }
+  ]
+}

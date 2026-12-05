@@ -1,0 +1,19 @@
+{
+  "name": "viva-token-api",
+  "main": "functions/api/viva_token.js",
+  "compatibility_date": "2026-12-05",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  // Set GEMINI_API_KEY via `wrangler secret put GEMINI_API_KEY` (never commit keys here).
+  // Optional overrides in [vars]: MAX_DAILY_VIVA_TOKENS = "250", MAX_HOURLY_IP_TOKENS = "25"
+  "kv_namespaces": [
+    {
+      "binding": "SCHOOL_CONFIG_KV",
+      "id": "99648d886c0a46eaa39b72cbffd8a106"
+    }
+  ]
+}

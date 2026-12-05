@@ -1,0 +1,2318 @@
+{
+  "unitId": "migrants_britain",
+  "unitTitle": "Migrants in Britain, c800–present & Notting Hill, c1948–c1970",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
+      "enquiry": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why Vikings and Normans migrated to England in the period c800–c1100. [12 marks]",
+          "stimulus": [
+            "fertile farmland and silver wealth",
+            "disputed succession to the English monarchy (1066)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the pattern of Viking settlement (c800–1066) was different from the pattern of Norman settlement after 1066. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Fertile Soil, Silver & the Great Heathen Army",
+          "question": "Why did Vikings move from coastal raids to settling in England after 865?",
+          "digest": "Long before royal charters invited foreign bankers, oak longships slid up England’s tidal rivers for land and silver. Across medieval Europe, economic opportunity and conquest stood among the main causes of migration to…"
+        },
+        {
+          "step": 2,
+          "title": "Patterns of Settlement Across the Danelaw",
+          "question": "What patterns of settlement shaped the Danelaw after the 878 peace?",
+          "digest": "Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest toward Chester. North and east of this line lay the Danelaw ,…"
+        },
+        {
+          "step": 3,
+          "title": "Duke William’s Invasion & Elite Conquest",
+          "question": "How did the 1066 succession crisis bring Normans to conquer England?",
+          "digest": "Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central role of the monarchy sparked a crisis.…"
+        },
+        {
+          "step": 4,
+          "title": "Feudal Landownership, Castles & Urban French Quarters",
+          "question": "How did Norman rule transform landownership across England by 1086?",
+          "digest": "Whereas Scandinavian settlers had farmed beside English villagers, fewer than twenty thousand French newcomers settled among two million English subjects. Yet this tiny minority revolutionised landownership across every…"
+        },
+        {
+          "step": 5,
+          "title": "Two Contrasting Blueprints of Medieval Migration",
+          "question": "How did Norman rule across England differ from earlier Viking settlement?",
+          "digest": "Placed side by side, Viking and Norman arrivals show how conquest produced strikingly different outcomes. Scandinavian migrants settled mainly across northern and eastern shires as farmers, smiths, and market traders.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903)",
+          "provenance": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the…",
+          "summary": "Silver penny of Viking King Cnut of York (c895–903), bearing a Christian cross and Latin inscription (York Museums Trust, CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Anglo-Saxon Chronicle Records Viking Ploughing (876)",
+          "provenance": "Entry for the year 876 in the Anglo-Saxon Chronicle, compiled by West Saxon monastic scribes during the reign of King…",
+          "summary": "And that year Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Conquered English Voices in the Peterborough Chronicle (1087)",
+          "provenance": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle…",
+          "summary": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Great Domesday Book Latin Survey Entry for Surrey (1086)",
+          "provenance": "Latin survey entry from Great Domesday Book (1086) for Wallington Hundred in Surrey, compiled on the orders of King…",
+          "summary": "Great Domesday Book entry (1086) recording Italian-Norman Archbishop Lanfranc’s manor of Croydon in Surrey (The National Archives E 31/2, OGL / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: King William I’s Charter to the Citizens of London (1067)",
+          "provenance": "Royal writ-charter issued in Old English by King William I to the Bishop, Portreeve, and citizens of London shortly…",
+          "summary": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day."
+        }
+      ],
+      "vocab": [
+        "Great Heathen Army",
+        "Danelaw",
+        "Five Boroughs",
+        "Christendom",
+        "Tenants-in-chief",
+        "Landownership",
+        "Domesday Book",
+        "Assimilation",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.1: Royal Finance, Jewish Communities & European Wool Traders, c1070–c1500",
+      "enquiry": "Why did medieval kings invite Jewish financiers, Flemish weavers, Lombard bankers, and Hanseatic merchants to England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why European traders, bankers, and craftsmen migrated to England in the period c1070–c1500. [12 marks]",
+          "stimulus": [
+            "the need for royal finance",
+            "the English wool industry"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed Lombard and Hanseatic merchants (c1270–1500). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Usury Bans & the Need for Royal Finance",
+          "question": "Why did William I invite Jewish families from Rouen after 1070?",
+          "digest": "Building stone keeps and fighting continental wars cost Norman kings far more silver than annual taxes yielded immediately. Yet Catholic Church law strictly forbade Christians from charging interest on loans, a sin…"
+        },
+        {
+          "step": 2,
+          "title": "England’s Wool Industry & Flemish Craftsmen",
+          "question": "How did the wool industry attract Flemish craftsmen under Edward III?",
+          "digest": "By the thirteenth century, England’s sheep pastures made the wool industry the engine of national wealth. Millions of raw English fleeces sailed across the North Sea to Bruges, Ghent, and Ypres. There skilled Flemish…"
+        },
+        {
+          "step": 3,
+          "title": "Lombard Merchant-Bankers & Royal Credit",
+          "question": "How did Italian Lombard bankers replace Jewish lenders in royal finance?",
+          "digest": "By the 1270s heavy royal tallage taxes had drained England’s Jewish communities of cash. King Edward I therefore turned to wealthy Christian merchant-bankers from Lucca, Siena, and Florence. Known collectively in London…"
+        },
+        {
+          "step": 4,
+          "title": "German Hanseatic Merchants at the Steelyard",
+          "question": "What privileges helped Hanseatic merchants thrive at the London Steelyard?",
+          "digest": "Alongside Italian bankers, German European traders of the Hanseatic League linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled, self-governing Thames compound called the…"
+        },
+        {
+          "step": 5,
+          "title": "England Inside Catholic Christendom",
+          "question": "How did England as a part of Christendom attract skilled artisans and monks?",
+          "digest": "Underlying much medieval movement was England as a part of Christendom , united by the Pope and Latin worship. Italian-born archbishops Lanfranc and Anselm led Canterbury after the Conquest. Meanwhile, French Cluniac…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: King Edward III’s Letter of Protection to John Kempe (1331)",
+          "provenance": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National…",
+          "summary": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Clifford’s Tower on the Royal Castle Mound at York",
+          "provenance": "Thirteenth-century quatrefoil stone keep of Clifford’s Tower at York Castle, standing on the site of the timber royal…",
+          "summary": "Clifford’s Tower in York, rebuilt in stone under Henry III on the royal castle mound where York’s Jewish community sought royal refuge in March 1190 (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
+          "provenance": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages…",
+          "summary": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Reference Map — Medieval & Early Modern Migration Routes (c800–c1700)",
+          "provenance": "Cartographic Reference Map compiled from Natural Earth 1:10m vectors mapping medieval and early modern migration…",
+          "summary": "Reference Map: Scandinavian Danelaw, Norman and Rouen links, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: King Edward I’s Carta Mercatoria Protecting Foreign Traders (1303)",
+          "provenance": "Royal Charter of King Edward I (Carta Mercatoria, 1 February 1303, The National Archives), granting legal and trading…",
+          "summary": "The merchants of Germany, France, Spain, Portugal, Lombardy, Tuscany, Flanders, and Brabant may safely and securely come with their merchandise into our cities, boroughs, and market towns... And in all pleas touching such merchants, half of the inquest jury…"
+        }
+      ],
+      "vocab": [
+        "Usury",
+        "Royal finance",
+        "Tallage",
+        "Wool industry",
+        "Flemish weavers",
+        "Lombard bankers",
+        "Hanseatic League",
+        "Carta Mercatoria",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.2: ‘Alien’ Status, the 1290 Expulsion, the Black Death & Medieval Impact, c1190–c1500",
+      "enquiry": "How welcoming was medieval England to migrants, and how deeply did migrants reshape the kingdom?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘The most significant impact of migrants in medieval England (c800–c1500) was on trade and the economy.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Flemish weavers and the cloth trade",
+            "the Danelaw and language"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Hanseatic merchants in the fifteenth century. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Blood Libels, Tallages & the 1290 Edict of Expulsion",
+          "question": "Why did King Edward I expel England’s Jewish community in 1290?",
+          "digest": "Across the twelfth and thirteenth centuries, the experience of migrants grew perilously fragile for England’s Jewish families. False ‘blood libel’ rumours claiming Jews murdered Christian children spread from Norwich in…"
+        },
+        {
+          "step": 2,
+          "title": "Impact of the Black Death & Urban Guild Hostility",
+          "question": "What was the impact of the Black Death on migrant workers after 1348?",
+          "digest": "Between 1348 and 1350, bubonic plague killed well over one-third of England’s population. Unlike several continental cities, England saw no mass scapegoating of foreigners for spreading pestilence. Instead, the economic…"
+        },
+        {
+          "step": 3,
+          "title": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy",
+          "question": "How did the legal status of ‘alien’ affect migrants in late medieval England?",
+          "digest": "By the late fourteenth century, English law drew a sharp line around the legal status of ‘alien’ , meaning anyone born abroad. Aliens could not inherit freehold land, hold office, or open retail shops without guild…"
+        },
+        {
+          "step": 4,
+          "title": "Everyday Integration Recorded in the Alien Rolls",
+          "question": "What do the 1440 tax rolls reveal about everyday migrant life across England?",
+          "digest": "Headlines of London riots can hide how peacefully most newcomers lived outside moments of crisis. Tax collectors compiling the 1440 Alien Subsidy found foreign-born residents living across every single English county.…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Culture, Language, Trade & Stone",
+          "question": "How did medieval migrants reshape England’s language, trade, and buildings?",
+          "digest": "Stepping back across seven centuries reveals the immense impact of migrants on medieval England. In the Danelaw , Scandinavian settlers gave English core words like ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’, plus…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Reference Map — Medieval Settlement Zones & Urban Centres",
+          "provenance": "Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard,…",
+          "summary": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (The History Revision Hub / Natural Earth Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Chronicler Thomas Walsingham on the 1381 Massacre of Flemings",
+          "provenance": "St Albans monk Thomas Walsingham, Historia Anglicana (c1390s), describing events in London on 14 June 1381 during the…",
+          "summary": "They dragged thirty-five Flemings out of the church of St Martin in the Vintry and beheaded them together in the street... Whoever could not pronounce ‘bread and cheese’ with a pure English sound, but spoke it like ‘brot and cawse’, lost his head on the spot."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Painted Westminster Retable Panel (c1270s)",
+          "provenance": "Medieval devotional artwork at Westminster Abbey (thirteenth century), produced in an international court workshop…",
+          "summary": "Thirteenth-century painted ecclesiastical artwork at Westminster Abbey reflecting French and Italian artistic mastery brought to the English royal court (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Petition of Widow Katherine Duchewoman for Fair Treatment (c1440s)",
+          "provenance": "Adapted from fifteenth-century Chancery and Alien Subsidy petitions submitted by Low Countries female brewers in…",
+          "summary": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: King Edward I’s Writ to Sheriffs Ordering the Expulsion of Jews (18 July 1290)",
+          "provenance": "Royal writ issued by King Edward I to English county sheriffs on 18 July 1290 enforcing the Edict of Expulsion (Close…",
+          "summary": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or…"
+        }
+      ],
+      "vocab": [
+        "Blood libel",
+        "Statute of Jewry (1275)",
+        "Edict of Expulsion (1290)",
+        "Black Death",
+        "Peasants’ Revolt (1381)",
+        "Alien",
+        "Letters of Denization",
+        "Alien Subsidy (1440)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.3 Case Study: The City of York Under the Vikings (Jorvik), c866–1066",
+      "enquiry": "How did Viking migration transform York from an Anglian church centre into cosmopolitan Jorvik?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Economic opportunity was the main reason why Viking migrants settled in York and made Jorvik a success between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "rivers, farmland, and Coppergate trade",
+            "Northumbrian civil war and religious cooperation"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which Viking settlement in ninth- and tenth-century York was similar to Flemish weaver settlement in fourteenth-century English towns. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Capture of Eoforwic & Strategic River Crossroads",
+          "question": "Why did Ivar the Boneless and Halfdan capture Eoforwic in November 866?",
+          "digest": "Before 866, Anglian York—known as Eoforwic —stood as northern England’s chief cathedral city and river port. Studying the City of York under the Vikings explains why Scandinavian commanders chose this Roman site as…"
+        },
+        {
+          "step": 2,
+          "title": "Population Surge & Coppergate’s Planned Street Grid",
+          "question": "How did Viking rulers reshape Jorvik’s streets and Coppergate workshops?",
+          "digest": "Once Halfdan shared out surrounding Yorkshire ploughland in 876, farm surpluses fed rapid urban growth. Jorvik swelled to between 10,000 and 15,000 residents, becoming England’s largest city after London. Viking rulers…"
+        },
+        {
+          "step": 3,
+          "title": "Global Trade Links from Dublin to Samarkand",
+          "question": "What Coppergate finds prove Jorvik traded from Norway to Samarkand?",
+          "digest": "Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black Whitby jet jewellery. Returning merchant ships…"
+        },
+        {
+          "step": 4,
+          "title": "Christian Conversion, Coinage & Hybrid Culture",
+          "question": "How did religion and coinage blend Norse and English culture in Jorvik?",
+          "digest": "Instead of destroying Christianity, Jorvik’s kings allied shrewdly with the Archbishop of York to keep English townsfolk peaceful. Around 883 Scandinavian King Guthfrith converted to Christianity and was buried inside…"
+        },
+        {
+          "step": 5,
+          "title": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy",
+          "question": "What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?",
+          "digest": "Political control swung back and forth after King Athelstan took York in 927, as Norse kings from Dublin returned. Tired of warfare hurting trade, Jorvik’s leading citizens drove out the last Viking king, Eric Bloodaxe…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum",
+          "provenance": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum,…",
+          "summary": "Excavated Viking-Age domestic ceramics, Rhineland red-painted Pingsdorf ware, turned wooden bowls, and leatherwork from York in the Yorkshire Museum (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005)",
+          "provenance": "Monk Byrhtferth of Ramsey Abbey, Life of St Oswald (written c995–1005; St Oswald served concurrently as Archbishop of…",
+          "summary": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Simeon of Durham on the 866 Viking Seizure of York",
+          "provenance": "Northern chronicler Simeon of Durham (early twelfth century, drawing on lost ninth-century Northumbrian annals).",
+          "summary": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Medieval Limestone Ruins of St Mary’s Abbey Beside the River Ouse, York",
+          "provenance": "Medieval limestone abbey ruins at Museum Gardens, York, built over Earl Siward’s 1055 church dedicated to Norwegian St…",
+          "summary": "Ruins of St Mary’s Abbey in York, re-founded in 1088 on the site of the Anglo-Danish church of St Olaf built for Earl Siward of Northumbria in 1055 (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Coppergate Coin-Die & Moneyers’ Inscriptions from Tenth-Century Jorvik",
+          "provenance": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust /…",
+          "summary": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf."
+        }
+      ],
+      "vocab": [
+        "Eoforwic",
+        "Jorvik",
+        "Coppergate",
+        "King Guthfrith",
+        "Eric Bloodaxe",
+        "Samarkand dirham",
+        "Hogback tombstones",
+        "Anglo-Scandinavian",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
+      "enquiry": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why there were changes in the origins and reasons for migration to England in the period c1500–c1700. [12 marks]",
+          "stimulus": [
+            "England as a Protestant nation",
+            "global trading companies and privateering"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the reasons for migration to England in c1500–c1700 were different from the reasons for migration in c800–c1500. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Protestant England & Continental Religious Refugees",
+          "question": "How did Protestant England become a haven for persecuted refugees after 1559?",
+          "digest": "Across the sixteenth and seventeenth centuries, change and continuity shaped the reasons for migration to Britain. Economic ambition in towns and textiles continued from the Middle Ages. Yet Henry VIII’s break with Rome…"
+        },
+        {
+          "step": 2,
+          "title": "Changing Social Structures & Free Black Tudors",
+          "question": "How did Black Tudors like John Blanke live within English society?",
+          "digest": "Alongside European refugees, trade with Iberia, North Africa, and West Africa brought new migrants from Europe and Africa . Within the changing context of English society , fading serfdom and rising town wages produced…"
+        },
+        {
+          "step": 3,
+          "title": "Privateering, Global Trading Companies & Asian Sailors",
+          "question": "How did privateering and global trading companies bring new migrants?",
+          "digest": "Rapid economic growth in the cloth industry pushed English merchants to seek direct ocean routes beyond Antwerp. Under Elizabeth I, privateering and trade against Catholic Spain brought West African and Caribbean…"
+        },
+        {
+          "step": 4,
+          "title": "Romani Gypsies & Cromwell’s 1656 Readmission of Jews",
+          "question": "Why did authorities punish Romani Gypsies yet readmit Jews in 1656?",
+          "digest": "Not every newcomer won royal welcome. Around 1505–14 small groups of Romani Gypsies —originally from northern India but mistakenly called ‘Egyptians’—reached Britain. Families travelled rural shires as horse-dealers,…"
+        },
+        {
+          "step": 5,
+          "title": "Settlement Patterns Across Ports & Textile Towns",
+          "question": "Where did early modern migrants settle across England by 1700?",
+          "digest": "Early modern patterns of settlement showed both continuity and widening global reach. Like medieval Flemings, Protestant ‘Strangers’ and Huguenots settled overwhelmingly in south-eastern ports and cloth towns under…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Westminster Tournament Roll Depicting Royal Trumpeter John Blanke (1511)",
+          "provenance": "Illuminated vellum Westminster Tournament Roll (February 1511, College of Arms, London), celebrating the birth of Henry…",
+          "summary": "John Blanke (centre, wearing a green head-wrap) riding among six mounted royal trumpeters on the 1511 Westminster Tournament Roll (College of Arms, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Baptismal Entry for Mary Fillis of Morisco at St Botolph’s Aldgate (1597)",
+          "provenance": "Parish Register Memorandum of Clerk Thomas Harridance at St Botolph without Aldgate, London, 3 June 1597 (London…",
+          "summary": "Mary Fillis of Morisco [Morocco], being a blackamore, daughter of Fillis of Morisco, a basket-maker and shovel-maker, having been in England some thirteen or fourteen years, now servant with Mistress Millicent Porter, seamstress in East Smithfield, aged about…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Royal African Company ‘Elephant and Castle’ Gold Guinea of James II (1686)",
+          "provenance": "Royal Mint gold guinea coin (1686) struck from West African ‘Guinea’ gold imported by the Royal African Company under…",
+          "summary": "Gold guinea of King James II (1686) stamped beneath the royal bust with the elephant-and-castle emblem of the Royal African Company (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Rabbi Menasseh ben Israel’s Humble Addresses to Oliver Cromwell (1655)",
+          "provenance": "Rabbi Menasseh ben Israel of Amsterdam, To His Highnesse the Lord Protector of the Commonwealth of England, Scotland,…",
+          "summary": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth,…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Preamble to Henry VIII’s Egyptians Act Targeting Romani Travellers (1530)",
+          "provenance": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
+          "summary": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty…"
+        }
+      ],
+      "vocab": [
+        "Protestant Reformation",
+        "St Bartholomew’s Day Massacre (1572)",
+        "Black Tudors",
+        "East India Company (1600)",
+        "Royal African Company (1672)",
+        "Ayahs and lascars",
+        "Egyptians Act (1530)",
+        "Whitehall Conference (1655)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
+      "enquiry": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘The most important impact of migrants in early modern England (c1500–c1700) was on the cloth industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "‘new draperies’ and silk weaving",
+            "agriculture and Fenland drainage"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which relations between migrants and the authorities in c1500–c1700 were similar to relations in c800–c1500. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Evil May Day, Guild Jealousy & Closing the Steelyard",
+          "question": "Why did London apprentices riot on Evil May Day in 1517?",
+          "digest": "Across Tudor towns, the experience of migrants in England swung between civic welcome and sudden apprentice anger. When inflation or trade slumps pinched budgets, parts of the existing population blamed foreign artisans…"
+        },
+        {
+          "step": 2,
+          "title": "Stranger Churches & Protective Authorities",
+          "question": "How did Stranger Churches smooth relations with English authorities?",
+          "digest": "For Protestant artisans, relations with the authorities proved remarkably supportive. In July 1550 young King Edward VI granted a royal charter founding London’s Stranger Churches . Refugees worshipped in Dutch at…"
+        },
+        {
+          "step": 3,
+          "title": "Cornelius Vermuyden & Fenland Agriculture",
+          "question": "How did Cornelius Vermuyden and Dutch engineers transform agriculture?",
+          "digest": "Nowhere was the physical impact of migrants in England clearer than in eastern agriculture . Across Yorkshire, Lincolnshire, and Cambridgeshire, hundreds of square miles of marshy Fenland flooded every winter. In 1626…"
+        },
+        {
+          "step": 4,
+          "title": "New Draperies, German Miners, Iron & Glass",
+          "question": "Which English industries were transformed by skilled migrants after 1564?",
+          "digest": "Migrant expertise transformed early modern industry far beyond heavy medieval woollens. Flemish and Walloon weavers introduced ‘new draperies’ —lighter, cheaper, brightly dyed worsted cloths called bays and says for…"
+        },
+        {
+          "step": 5,
+          "title": "Printing, Court Art, Science & the Bank of England",
+          "question": "How did migrants enrich Fleet Street printing, court art, and banking?",
+          "digest": "Early modern culture owed a lasting debt to European newcomers. Alsace-born printer Wynkyn de Worde moved Caxton’s press to Fleet Street in 1500 and published over 800 affordable books. At court, German painter Hans…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Dutch Church at Austin Friars in the City of London",
+          "provenance": "Site of the Dutch Protestant Stranger Church at Austin Friars, City of London, chartered by King Edward VI on 24 July…",
+          "summary": "The Dutch Church at Austin Friars in the City of London, granted by Royal Charter of King Edward VI in July 1550 to Low Countries Protestant refugees (CC BY 2.0; rebuilt after 1940 Blitz on its 1550 site)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Edward Hall’s Chronicle on London’s Evil May Day Riot (1517)",
+          "provenance": "Tudor lawyer and MP Edward Hall, The Union of the Two Noble and Illustre Famelies of Lancastre and Yorke (published…",
+          "summary": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
+          "provenance": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir…",
+          "summary": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Claes Jansz Visscher’s Engraved Panorama of Thames Shipping (1616)",
+          "provenance": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
+          "summary": "Claes Jansz Visscher’s 1616 panorama of London across the River Thames (‘Thamesis Fluvius’), swarming with Dutch, French, and English merchant vessels (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Samuel Pepys Visits the Synagogue at Creechurch Lane (14 October 1663)",
+          "provenance": "Diary of naval administrator Samuel Pepys, entry for 14 October 1663, describing a peaceful public visit to Creechurch…",
+          "summary": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all…"
+        }
+      ],
+      "vocab": [
+        "Evil May Day (1517)",
+        "Stranger Churches",
+        "New draperies",
+        "Cornelius Vermuyden",
+        "Fen Tigers",
+        "Wynkyn de Worde",
+        "Keswick German miners",
+        "Bank of England (1694)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
+      "enquiry": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why Flemish and Walloon migrants were largely successful in settling in Sandwich and Canterbury in the sixteenth century. [12 marks]",
+          "stimulus": [
+            "economic revival through ‘new draperies’ and silk",
+            "support from Queen Elizabeth I and town authorities"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the impact of Flemish and Walloon migrants on sixteenth-century Sandwich and Canterbury was similar to the impact of Vikings on ninth- and tenth-century York. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Silted Harbour & the 1561 Sandwich Invitation",
+          "question": "Why did Sandwich invite Flemish and Walloon migrants in July 1561?",
+          "digest": "Studying Sandwich and Canterbury in the sixteenth century shows how local decline and foreign persecution met to mutual benefit. Sandwich in Kent had prospered as a medieval Cinque Port, yet silt blocking the River…"
+        },
+        {
+          "step": 2,
+          "title": "Bays, Says, Market Gardens & Sandwich Prosperity",
+          "question": "How did Flemish weavers and gardeners revive Sandwich’s local economy?",
+          "digest": "Within ten years, the experiences of Flemish and Walloon migrants in Sandwich became a national model for urban revival. Joined by relatives fleeing the Duke of Alba after 1567, Strangers passed 2,400 people—over a…"
+        },
+        {
+          "step": 3,
+          "title": "Local Guild Friction & Retail Bans in Sandwich",
+          "question": "Why did Sandwich’s council restrict Stranger trades in the 1580s?",
+          "digest": "Rapid population growth soon tested harmony inside a small walled port. As hundreds more refugees arrived in Sandwich, some newcomers opened bakeries, carpentry yards, shoe stalls, and alehouses. Native English…"
+        },
+        {
+          "step": 4,
+          "title": "Walloon Silk Weavers & Canterbury Cathedral’s Crypt",
+          "question": "How did Walloon migrants establish their community in Canterbury from 1575?",
+          "digest": "Twelve miles inland, Canterbury had suffered a sharp Tudor slump after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich’s textile boom, Canterbury’s aldermen signed formal articles in…"
+        },
+        {
+          "step": 5,
+          "title": "Mutual Benefit, Patriotism & Gradual Integration",
+          "question": "How did Walloon and Dutch Strangers benefit Kentish society by 1588?",
+          "digest": "Occasional grumbles arose in Canterbury when local weavers envied Walloon silk profits, yet magistrates firmly defended the newcomers. Walloon masters employed over a thousand poor English women and children to card…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Queen Elizabeth I’s Letters Patent for Sandwich Strangers (6 July 1561)",
+          "provenance": "Royal Letters Patent of Queen Elizabeth I issued at Westminster on 6 July 1561 (Patent Rolls, 3 Elizabeth I, The…",
+          "summary": "Know ye that we, of our special grace, have licensed our Mayor, Jurats, and Commonalty of our town and port of Sandwich to receive and appoint houses unto twenty or twenty-five householders of strangers born out of our allegiance, with their servants and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sixteenth-Century Flemish Brickwork Along King Street, Sandwich",
+          "provenance": "Surviving sixteenth-century Flemish-influenced brick town house on King Street, Sandwich, Kent.",
+          "summary": "The Old Dutch House on King Street in Sandwich, displaying Low Countries moulded brick strapwork and tall weaver-lit windows (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Canterbury’s 1575 Articles Granting Privileges to Walloon Refugees",
+          "provenance": "Articles agreed between the Mayor and Commonalty of Canterbury and the Walloon Elders led by Hector Hamon (1575,…",
+          "summary": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Letter from Flemish Refugee Jan Govertsen in Sandwich to Relatives in Ypres (1567)",
+          "provenance": "Adapted from surviving ‘Stranger letters’ intercepted by Spanish officials in West Flanders (1567–68, published in…",
+          "summary": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Historic Timber-Framed Weavers’ Houses Beside the River Stour, Canterbury",
+          "provenance": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour,…",
+          "summary": "Tall gabled sixteenth-century weavers’ houses directly flanking the River Stour in Canterbury, built with wide upper-floor casement windows to light silk and worsted looms (CC BY 2.0)."
+        }
+      ],
+      "vocab": [
+        "Strangers",
+        "Walloons",
+        "Letters Patent (1561)",
+        "Bays and says",
+        "Teasels",
+        "Canterbury Cathedral crypt",
+        "Bombazine",
+        "Chain migration",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.3 Case Study: The Experience of Huguenots in Seventeenth-Century England",
+      "enquiry": "Why did 40,000–50,000 French Huguenots flee to seventeenth-century England, and why was their reception so positive?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Shared Protestant religion was the main reason why Huguenot migrants were welcomed so positively in seventeenth-century England.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "sympathy after the 1685 Revocation and the Royal Bounty",
+            "silk weaving and luxury craft skills"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of Huguenots in late-seventeenth-century England was similar to the experience of Flemish and Walloon migrants in sixteenth-century Sandwich and Canterbury. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Dragonnades & Revocation of the Edict of Nantes",
+          "question": "Why did 50,000 Huguenots flee France for England in the 1680s?",
+          "digest": "Tracing the experience of Huguenots in seventeenth century England begins with mounting religious terror across the Channel. Since 1598 the Edict of Nantes had protected French Protestants, called Huguenots . Seeking…"
+        },
+        {
+          "step": 2,
+          "title": "Free Denization, Public Sympathy & the Royal Bounty",
+          "question": "How did English kings and the Royal Bounty assist arriving Huguenots?",
+          "digest": "Arriving Huguenots met extraordinary public sympathy across Protestant England. Already in 1681 King Charles II had offered fleeing families free Letters of Denization and duty-free entry for looms and tools.…"
+        },
+        {
+          "step": 3,
+          "title": "Spitalfields Silk, Soho Luxury & Provincial Hubs",
+          "question": "Where did Huguenots settle in London and across provincial England?",
+          "digest": "Roughly half of England’s 50,000 Huguenots settled in London suburbs just outside City guild limits. East of Bishopsgate, 15,000 to 20,000 weavers turned Spitalfields into Europe’s rival to Lyon, fitting looms beneath…"
+        },
+        {
+          "step": 4,
+          "title": "Transforming Silk, Silver, Science & Finance",
+          "question": "How did Huguenot skills transform British industry, science, and finance?",
+          "digest": "Economists call 1685 France’s self-inflicted ‘brain drain’ and Britain’s industrial windfall. Before 1685 Britons imported glossy French silks (‘lustrings’), fine hats, and white paper; within thirty years English silk…"
+        },
+        {
+          "step": 5,
+          "title": "Mild Friction & Rapid Protestant Assimilation",
+          "question": "Why did Huguenots assimilate so smoothly within three generations?",
+          "digest": "Occasional friction still appeared when English ribbon-weavers feared wage competition. In 1712 Tories also repealed the 1709 Naturalisation Act after destitute German ‘Palatines’ arrived and voters feared Dissenters…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Contemporary Dutch Print Depicting the Dragonnades in France (1686)",
+          "provenance": "Illustrated broadsheet engraving published in the Netherlands in 1686 documenting the dragonnades, demolition of…",
+          "summary": "Contemporary 1686 Dutch print (‘Tyrannies Against the Reformed in France’, Rijksmuseum, CC0), widely circulated in England to stir sympathy and Royal Bounty donations for fleeing Huguenots."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Diarist John Evelyn Responds to the Revocation of the Edict of Nantes (3 November 1685)",
+          "provenance": "Diary of English writer and Royal Society fellow John Evelyn, entry for 3 November 1685.",
+          "summary": "The French persecution of the Protestants raging with the utmost barbarity, exceeded what the very heathens used: innumerable persons of quality, artificers, and pious people, leaving all their estates, escaped into England, Holland, and Switzerland...…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Memoir of Huguenot Refugee Jacques Fontaine Escaping to Barnstaple (1685)",
+          "provenance": "Reverend Jacques Fontaine, Memoirs of a Huguenot Family (written 1722 for his children, describing his December 1685…",
+          "summary": "When we landed famished at Appledore and came into Barnstaple in Devon, the townsfolk took us into their own parlours as though we had been their own brothers and sisters, feeding us gratis; and the magistrates helped set up a French congregation and lent me…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Blue Plaque & Georgian Silk-Master’s House at 2 Princelet Street, Spitalfields",
+          "provenance": "Early Georgian brick townhouse at 2 Princelet Street, Spitalfields (London E1), home from c1730 to silk designer Anna…",
+          "summary": "2 Princelet Street in Spitalfields, built in the early 1700s in the heart of Huguenot silk-weaving London, where master weavers collaborated with designer Anna Maria Garthwaite (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Daniel Defoe Praises Migrant Contributions in The True-Born Englishman (1701–09)",
+          "provenance": "Adapted from Protestant writer Daniel Defoe, The True-Born Englishman (1701) and A Brief History of the Poor Palatine…",
+          "summary": "From this amphibious ill-born mob began / That vain ill-natured thing, an Englishman... / The great invading Norman let us know / What conquerors in after-times might do; / And here the suffering Protestant appears, / Who brings us arts, and industry, and…"
+        }
+      ],
+      "vocab": [
+        "Huguenots",
+        "Dragonnades",
+        "Revocation of the Edict of Nantes (1685)",
+        "Refugee",
+        "Royal Bounty",
+        "Spitalfields",
+        "Royal Lustring Company (1692)",
+        "La Providence (1718)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
+      "enquiry": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why migration to Britain increased so dramatically in the period c1700–c1900. [12 marks]",
+          "stimulus": [
+            "the Industrial Revolution and urbanisation",
+            "the growth of the British Empire"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the reasons for migration to Britain in the eighteenth and nineteenth centuries (c1700–c1900) were different from the reasons for migration in early modern England (c1500–c1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Industrial Revolution, Urbanisation & Mass Labour",
+          "question": "How did the Industrial Revolution transform the scale of migration to Britain?",
+          "digest": "Between 1700 and 1900, clear change and continuity shaped the reasons for migration to Britain. Jobs and safety from persecution remained powerful motives, just as in earlier eras. Yet the changing context of British…"
+        },
+        {
+          "step": 2,
+          "title": "Transatlantic Slavery, Somerset (1772) & Black Britons",
+          "question": "How did transatlantic slavery and the 1772 ruling shape Black life in London?",
+          "digest": "Throughout the eighteenth century, Britain dominated transatlantic slavery , shipping over three million captive Africans to colonial plantations. Returning planters and sea captains brought enslaved African children…"
+        },
+        {
+          "step": 3,
+          "title": "Growth of the British Empire — Lascars, Ayahs & Pioneers",
+          "question": "Why did the British Empire bring lascars and ayahs to Britain after 1869?",
+          "digest": "East India conquests from 1757 and Crown rule over India from 1858 drove the growth of the British Empire across four hundred million subjects. Opening the Suez Canal in 1869 halved steamship voyages between Bombay and…"
+        },
+        {
+          "step": 4,
+          "title": "Expanding Civil Liberties & European Political Asylum",
+          "question": "How did expanding civil liberties draw political exiles to London after 1848?",
+          "digest": "Alongside industrial jobs, expanding civil liberties set Victorian Britain apart from autocratic regimes in Russia, Prussia, and Austria. Parliament passed the Catholic Relief Act in 1829, admitted Jewish MPs in 1858,…"
+        },
+        {
+          "step": 5,
+          "title": "Patterns of Settlement Across Ports, Mills & Quarters",
+          "question": "Where did different migrant communities settle across industrial Britain?",
+          "digest": "Industrialisation spread patterns of settlement across northern England, Scotland, and Wales rather than the south-east alone. By 1851 over a fifth of Liverpool and nearly a fifth of Glasgow were Irish-born, alongside…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)",
+          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
+          "summary": "Reference Map: Major migrant entry ports, northern industrial mill cities, and maritime dockland settlements (c1700–c1900)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Olaudah Equiano Recalls Reaching England and Campaigning Against Slavery (1789)",
+          "provenance": "Olaudah Equiano (Gustavus Vassa), The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the…",
+          "summary": "I had a strong desire to see England, and resolved to educate myself in reading and arithmetic. Having purchased my freedom in 1766 for forty pounds sterling, I settled in London and travelled throughout Britain addressing packed halls from Birmingham to…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
+          "provenance": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in…",
+          "summary": "Resident South Asian ayahs photographed at the London City Mission’s Ayahs’ Home in Hackney, where nannies stayed while securing return passages as travelling companions (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Lord Chief Justice Mansfield’s Ruling in Somerset v Stewart (22 June 1772)",
+          "provenance": "Judgment of William Murray, 1st Earl of Mansfield, Court of King’s Bench, Westminster Hall, in Somerset v Stewart (22…",
+          "summary": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Newspaper Report on Destitute Irish Famine Families Landing on the Mersey (1847)",
+          "provenance": "Report in The Liverpool Mercury describing steamer arrivals at Clarence Dock during Black ’47 (February 1847).",
+          "summary": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms…"
+        }
+      ],
+      "vocab": [
+        "Industrial Revolution",
+        "urbanisation",
+        "transatlantic slavery",
+        "Somerset Case (1772)",
+        "lascars",
+        "ayahs",
+        "civil liberties",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
+      "enquiry": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘The main impact of migrants in Britain in the period c1700–c1900 was on trade and industry.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Irish navvies and Jewish garment workshops",
+            "politics, including the Chartists"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the impact of migrants on industry and the economy in c1700–c1900 was similar to their impact in c1500–c1700. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Hostile Press, Anti-Irish Riots & Imperial Orientalism",
+          "question": "How did print media and Orientalism shape Victorian views of migrants?",
+          "digest": "Across Victorian cities, the experience of migrants in Britain mixed open-border laws with sharp street and legal inequality. While relations with the authorities avoided border checks until 1905, the 1823 Merchant…"
+        },
+        {
+          "step": 2,
+          "title": "Political Impact — Cuffay, O’Connor, Marx & Naoroji",
+          "question": "How did migrants shape British politics from 1848 Chartism to 1892?",
+          "digest": "Despite prejudice, the impact of migrants in Britain transformed nineteenth-century politics from street rallies to Westminster. Within working-class Chartism demanding male suffrage, Irish MP Feargus O’Connor edited…"
+        },
+        {
+          "step": 3,
+          "title": "Trade and Industry — Navvies, Chemists, Retail & Finance",
+          "question": "What impact did migrants have on nineteenth-century British trade and industry?",
+          "digest": "Modern British trade and industry relied heavily on migrant muscle and skill. Tens of thousands of Irish navvies —roughly a third of railway gangs—dug cuttings, viaducts, and tunnels with pickaxes and barrows. Irish…"
+        },
+        {
+          "step": 4,
+          "title": "Cultural Impact — Food, Nursing, Music & Literature",
+          "question": "How did Mahomed, Malin, and Mary Seacole enrich British culture?",
+          "digest": "Everyday British culture absorbed lasting migrant innovations in dining and health. In 1810 former Bengal officer Sake Dean Mahomed opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, before…"
+        },
+        {
+          "step": 5,
+          "title": "Reshaping the Urban Environment Across Britain",
+          "question": "How did permanent migrant settlement reshape Britain’s urban environment?",
+          "digest": "Permanent settlement physically reshaped Britain’s urban environment across industrial and port cities. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated Roman-style St Peter’s Italian Church in 1863 and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Mary Seacole Recalls War Office Rejection & Opening the ‘British Hotel’ (1857)",
+          "provenance": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (London: James Blackwood, 1857).",
+          "summary": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Daguerreotype of the Great Chartist Rally on Kennington Common (10 April 1848)",
+          "provenance": "Daguerreotype by William Edward Kilburn showing Chartist demonstrators on Kennington Common, London, 10 April 1848…",
+          "summary": "Crowd gathered on Kennington Common on 10 April 1848—co-organised by Irish leader Feargus O’Connor and Black London tailor William Cuffay (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: William Cuffay’s Speech Before Sentencing at the Old Bailey (September 1848)",
+          "provenance": "Trial of William Cuffay at the Central Criminal Court (Old Bailey), London, 30 September 1848.",
+          "summary": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Friedrich Engels Describes ‘Little Ireland’ in Industrial Manchester (1845)",
+          "provenance": "Friedrich Engels, The Condition of the Working Class in England (1845, based on 1842–44 Manchester fieldwork).",
+          "summary": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest,…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Ornamental Gates of St Peter’s Italian Church on Clerkenwell Road (Founded 1863)",
+          "provenance": "Gilded wrought-iron entrance screen of St Peter’s Italian Catholic Church, Clerkenwell Road, London (CC BY-SA 4.0).",
+          "summary": "Entrance screen of St Peter’s Italian Church in Clerkenwell, designed by Irish architect John Miller Bryson after Rome’s Basilica of San Crisogono and opened in 1863 (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Orientalism",
+        "Irish navvies",
+        "Chartists",
+        "Stockport riots (1852)",
+        "Little Italy (Clerkenwell)",
+        "Little Germany (Bradford)",
+        "Merchant Shipping Act (1823)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
+      "enquiry": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why Irish migrants faced such difficult experiences in Liverpool during the nineteenth century. [12 marks]",
+          "stimulus": [
+            "the 1845–52 Irish Famine (An Gorta Mór)",
+            "casual dock labour and sectarian tension"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in medieval York (Jorvik). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Liverpool’s Global Docks & Dual Role in Migration",
+          "question": "What dual role in migration did Liverpool play during the nineteenth century?",
+          "digest": "After Parliament banned the British slave trade in 1807, Liverpool in the nineteenth century boomed on American cotton, West African palm oil, and grain. Engineer Jesse Hartley built over seven miles of enclosed granite…"
+        },
+        {
+          "step": 2,
+          "title": "An Gorta Mór & 300,000 Irish Arrivals in ‘Black ’47’",
+          "question": "How did An Gorta Mór transform Irish migration to Liverpool by 1851?",
+          "digest": "Seasonal harvesters and Georgian traders had long linked Ireland to the Mersey. Everything changed when potato blight caused An Gorta Mór , the Great Irish Famine of 1845–52. Packed onto open steamer decks from Dublin…"
+        },
+        {
+          "step": 3,
+          "title": "Cellar Slums, Typhus, Casual Dock Stands & Sectarianism",
+          "question": "What hardships and breakthroughs shaped Irish experiences in Victorian Liverpool?",
+          "digest": "Early experiences of migrants in Vauxhall and Scotland Road were gruelling. Up to forty people shared damp, unsewered cellars, sparking an 1847 typhus epidemic—unfairly called ‘Irish fever’—that killed over 6,000…"
+        },
+        {
+          "step": 4,
+          "title": "Kru Seamen, Pitt Street Chinatown, Lascars & the Welsh",
+          "question": "Which maritime and Welsh communities shaped Liverpool alongside Irish families?",
+          "digest": "Irish families were joined by global maritime communities. Liverpool’s Elder Dempster steamers traded West African palm oil and hired skilled Liberian and Sierra Leonean Kru sailors. Settling around Parliament Street…"
+        },
+        {
+          "step": 5,
+          "title": "Evaluating Liverpool’s Transformation by 1900",
+          "question": "How had migration transformed Liverpool’s health, politics, and identity by 1900?",
+          "digest": "By 1900 migration had reshaped Liverpool’s public policy and municipal housing. Londonderry-born migrant Kitty Wilkinson boiled neighbours’ infected bedding during cholera, inspiring Liverpool to open Britain’s first…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Brick Maritime Warehouses & Enclosed Dock Basins at Canning and Albert Docks, Liverpool",
+          "provenance": "Fireproof brick warehouse blocks and enclosed tidal dock basins designed by Jesse Hartley on the Liverpool waterfront,…",
+          "summary": "Multi-storey brick warehouses at Liverpool’s historic south-central docks, where thousands of casual dock porters unloaded cotton, grain, sugar, and West African palm oil (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847)",
+          "provenance": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee…",
+          "summary": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Liverpool Stipendiary Magistrate Edward Rushton Writes to the Home Secretary (April 1847)",
+          "provenance": "Letter from Edward Rushton, Stipendiary Magistrate of Liverpool, to Home Secretary Sir George Grey, 21 April 1847 (The…",
+          "summary": "Between the thirteenth of January and the twentieth of April, more than one hundred and thirty thousand poor persons have landed from Ireland at this port. Our workhouses, fever sheds, and parish ratepayers are exhausted, yet every tide brings thousands more…"
+        },
+        {
+          "letter": "D",
+          "title": "Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)",
+          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+          "summary": "Reference Map: Liverpool’s geographical position facing Dublin and the Atlantic Ocean while linked inland by canal and rail to Manchester and Yorkshire."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Evidence to a Parliamentary Select Committee on Kru & Lascar Boarding Houses in Liverpool (c1880s)",
+          "provenance": "Testimony recorded by the Mercantile Marine inquiry on West African Kru and Chinese seamen in Liverpool’s south-end…",
+          "summary": "Along Pitt Street and Parliament Street, Kru firemen from Sierra Leone and Liberia and Chinese quartermasters from the Blue Funnel steamers lodge in seamen’s houses kept by compatriots who have married Liverpool wives. Ashore they face insults if seeking…"
+        }
+      ],
+      "vocab": [
+        "An Gorta Mór",
+        "transshipment port",
+        "Dr William Henry Duncan",
+        "Kitty Wilkinson",
+        "T.P. O’Connor",
+        "Kru sailors",
+        "Pitt Street Chinatown",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
+      "enquiry": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Jewish migrants in the East End of London had a largely positive experience in the late nineteenth century.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "the Jews’ Free School and Jewish charities",
+            "sweating workshops and the British Brothers’ League"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of Jewish migrants in late-nineteenth-century East London was different from the experience of Jewish communities in thirteenth-century medieval England. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Tsarist Pogroms, the May Laws & Whitechapel Arrival",
+          "question": "Why did over 120,000 Ashkenazi Jews settle in Whitechapel after 1881?",
+          "digest": "Before 1880 Britain’s 60,000 Jews were largely settled and English-speaking. In March 1881 bombers assassinated Tsar Alexander II of Russia, and false rumours scapegoated Jews. Violent mob attacks called pogroms swept…"
+        },
+        {
+          "step": 2,
+          "title": "Self-Help, Charity & Anglicisation at the Jews’ Free School",
+          "question": "How did Jewish charities and the Jews’ Free School support newcomers?",
+          "digest": "Established Anglo-Jewish leaders pitied Russian refugees yet worried visible poverty might stir English antisemitism. Through the Jewish Board of Guardians and Brune Street’s Soup Kitchen , communal charities supplied…"
+        },
+        {
+          "step": 3,
+          "title": "Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes",
+          "question": "Why did so many East End Jewish migrants work in garret ‘sweating’ workshops?",
+          "digest": "Over half of East End Jewish workers entered tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops. Because English factories required Saturday shifts, orthodox newcomers joined small tenement rooms run…"
+        },
+        {
+          "step": 4,
+          "title": "Yiddish Theatre, Brick Lane Shtiebels & Israel Zangwill",
+          "question": "How did Yiddish theatre, prayer rooms, and writers enrich East End culture?",
+          "digest": "Finding formal English synagogues unfamiliar, Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called shtiebels . In 1898 orthodox families consecrated the former 1743 Huguenot chapel at 59 Brick…"
+        },
+        {
+          "step": 5,
+          "title": "Rent Tensions, the British Brothers’ League & Royal Commission",
+          "question": "Why did the British Brothers’ League campaign against aliens in 1901?",
+          "digest": "During the 1890s railway yards and warehouses demolished thousands of East End cottages, driving rents sharply upward. Unscrupulous landlords demanded upfront key-money bribes just to hand over room keys. Although…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888)",
+          "provenance": "Beatrice Potter (later Beatrice Webb), ‘East London Labour: The Jewish Community’, The Nineteenth Century (August…",
+          "summary": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road",
+          "provenance": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road,…",
+          "summary": "Interior of the Pavilion Theatre at 85 Whitechapel Road—celebrated home of London Yiddish drama where garment workers filled the galleries on Saturday nights after Shabbat ended (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
+          "provenance": "Annual Report of the Jews’ Free School, Bell Lane, Spitalfields, London (1895).",
+          "summary": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: 59 Brick Lane — Huguenot Chapel (1743), Machzike Hadath Synagogue (1898) & Mosque (1976)",
+          "provenance": "Exterior view of 59 Brick Lane and Fournier Street, Spitalfields, Tower Hamlets, London (CC BY-SA 3.0).",
+          "summary": "59 Brick Lane, Spitalfields: erected in 1743 as La Neuve Église for Huguenots, converted in 1898 into the Ashkenazi Machzike Hadath Synagogue, and since 1976 the Brick Lane Jamme Masjid serving Bangladeshi Londoners (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: British Brothers’ League Rally Speech at the People’s Palace, Mile End Road (January 1902)",
+          "provenance": "Speech at the British Brothers’ League demonstration at the People’s Palace, Mile End Road, reported in the East London…",
+          "summary": "Every week steamers discharge hundreds of destitute foreigners at London Docks who crowd three families into rooms where one English workman lived before, driving rents out of reach through key-money. Stepney is ceasing to be an English borough; Parliament…"
+        }
+      ],
+      "vocab": [
+        "pogroms",
+        "Pale of Settlement",
+        "Jewish Board of Guardians",
+        "Jews’ Free School (JFS)",
+        "sweating system",
+        "Israel Zangwill",
+        "British Brothers’ League",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 4.1: World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
+      "enquiry": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why patterns of migration to Britain changed so rapidly in the period c1945–present. [12 marks]",
+          "stimulus": [
+            "post-war reconstruction and decolonisation",
+            "European Union (EU) membership"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the role of the government in migration in modern Britain (c1900–present) was different from the role of the government in nineteenth-century Britain (c1826–1900). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ending the Open Door — The Aliens Act (1905)",
+          "question": "How did the Aliens Act (1905) change British government control over migration?",
+          "digest": "Clear change and continuity shaped twentieth-century reasons for migration , as work and refuge endured while state border control began. Inside the changing context of British society, Westminster ended eighty years of…"
+        },
+        {
+          "step": 2,
+          "title": "Two World Wars — Belgians, Kindertransport & Polish Resettlement",
+          "question": "How did the two World Wars bring refugees and allied servicemen to Britain?",
+          "digest": "Global conflict during the World Wars brought millions of allies and refugees across Britain’s shores. In 1914 around 250,000 Belgian refugees received warm wartime shelter before returning home, while Empire troops and…"
+        },
+        {
+          "step": 3,
+          "title": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping",
+          "question": "How did laws between 1948 and 1981 curb free Commonwealth entry?",
+          "digest": "Post-war British Nationality Acts redrew legal belonging across half the globe. Passed in July 1948 to keep the post-imperial Commonwealth united, Attlee’s British Nationality Act (1948) created Citizen of the United…"
+        },
+        {
+          "step": 4,
+          "title": "Decolonisation, the Commonwealth & Post-War Labour Shortages",
+          "question": "Why did decolonisation and labour shortages draw Commonwealth migrants after 1947?",
+          "digest": "Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid decolonisation from 1947 Indian Partition onward, and the…"
+        },
+        {
+          "step": 5,
+          "title": "EU Membership, Brexit & Global Refugees and Asylum Seekers",
+          "question": "How did EU membership, Brexit, and refugees reshape settlement after 1973?",
+          "digest": "Joining the EEC in 1973—later EU membership —introduced European free movement. When eight Eastern European countries joined the EU in May 2004, Britain opened its labour market immediately. Over 800,000 Polish,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Jewish Refugee Children Disembarking at Harwich on the Kindertransport (December 1938)",
+          "provenance": "Press photograph showing first Kindertransport refugee children from Berlin and Vienna arriving by steamer at Parkeston…",
+          "summary": "Jewish children carrying numbered labels and small suitcases down the gangplank at Harwich on 2 December 1938—the first of nearly 10,000 children rescued before war broke out in September 1939 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Definition of an ‘Undesirable Immigrant’ in the Aliens Act (11 August 1905)",
+          "provenance": "Aliens Act 1905 (5 Edw. 7, c. 13), Section 1(3), Statute Law of the United Kingdom (Open Government Licence / Public…",
+          "summary": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Official Board of Trade Passenger List for M.V. Empire Windrush at Tilbury (22 June 1948)",
+          "provenance": "Board of Trade Inwards Passenger List, M.V. Empire Windrush from Kingston, Jamaica to London (Tilbury), June 1948, The…",
+          "summary": "Board of Trade passenger manifest for M.V. Empire Windrush (June 1948, TNA BT 26/1237), recording passengers’ British nationality alongside skilled trades such as mechanic, carpenter, tailor, nurse, and musician (OGL v3.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Polish RAF Veteran Recalls Settling Under the Polish Resettlement Act (1947)",
+          "provenance": "Recorded recollection of a Polish Air Force ground-crew corporal demobilised into the Polish Resettlement Corps in…",
+          "summary": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts;…"
+        },
+        {
+          "letter": "E",
+          "title": "Reference Map: Global Commonwealth, Wartime & European Migration to Modern Britain (c1900–present)",
+          "provenance": "The History Revision Hub Cartographic Studio (WGS84 / Natural Earth vectors).",
+          "summary": "Reference Map: Global Commonwealth links (Caribbean, India/Pakistan/Bangladesh, Kenya/Uganda) alongside wartime and post-2004 European flows into Britain."
+        }
+      ],
+      "vocab": [
+        "Aliens Act (1905)",
+        "Kindertransport",
+        "Polish Resettlement Act (1947)",
+        "British Nationality Act (1948)",
+        "Windrush generation",
+        "Commonwealth Immigrants Acts (1962 & 1968)",
+        "decolonisation",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "index": 13,
+      "title": "KT 4.2: Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
+      "enquiry": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘The passing of the Race Relations Acts (1965, 1968 and 1976) solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "ending the legal colour bar in public places, housing and employment",
+            "policing, institutional racism and the Windrush Scandal"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which migrant campaigns for equal rights in modern Britain (c1945–present) were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Building the NHS, Public Services & the Post-War Economy",
+          "question": "How did migrants sustain Britain’s NHS, public transport, and post-war economy?",
+          "digest": "Nowhere was the impact of migrants in Britain clearer than across public services and the post-war economy . Launched on 5 July 1948, thirteen days after Windrush, the NHS lacked 50,000 nurses. Tens of thousands of…"
+        },
+        {
+          "step": 2,
+          "title": "Anti-Immigration Hostility, Media, Policing & Institutional Racism",
+          "question": "What anti-immigration hostility and policing failures hit migrants after 1919?",
+          "digest": "Across the century, the experience of migrants in Britain brought sharp friction in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman…"
+        },
+        {
+          "step": 3,
+          "title": "Equal Rights Movements & the Race Relations Acts (1965–1976)",
+          "question": "How did equal rights movements win Race Relations laws between 1965 and 1976?",
+          "digest": "Migrants built determined equal rights movements , including the Indian Workers’ Association, West Indian Standing Conference, and CARD (1964). Following Bristol’s 1963 bus boycott, Harold Wilson passed the landmark…"
+        },
+        {
+          "step": 4,
+          "title": "Political Impact — Jayaben Desai, Grunwick & Modern Representation",
+          "question": "How did Jayaben Desai’s Grunwick Strike and post-1987 MPs change British politics?",
+          "digest": "Migrant activism reshaped British labour and parliamentary politics . Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when Ugandan-Indian worker Jayaben Desai led…"
+        },
+        {
+          "step": 5,
+          "title": "Reshaping Culture & the Urban Environment Across Modern Britain",
+          "question": "How have modern migrants reshaped British culture and urban high streets?",
+          "digest": "Post-war newcomers revolutionised British culture , medical science, and sport. Refugee biochemist Ernst Chain co-developed life-saving penicillin, and German-Jewish neurologist Sir Ludwig Guttmann founded the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915)",
+          "provenance": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal…",
+          "summary": "Wounded Indian soldiers recovering at Brighton Pavilion Hospital in 1915: over 12,000 wounded Indian troops were treated in Brighton, with separate Hindu, Muslim, and Sikh kitchens—though strict curfews limited mixing with local women (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s)",
+          "provenance": "Recorded oral history recollection of a Barbadian trainee nurse recruited to a northern English NHS hospital in 1958.",
+          "summary": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
+          "provenance": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
+          "summary": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: European Union & Union Flags Outside Westminster During Post-2016 Brexit Debates",
+          "provenance": "Photograph of European Union and Union flags held outside the Palace of Westminster during parliamentary debates over…",
+          "summary": "EU and Union flags outside Westminster: debates over EU free movement, public-service pressures, and national sovereignty stood at the centre of the June 2016 referendum (CC BY 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Jayaben Desai’s Famous Rebuke to Management at the Grunwick Walkout (August 1976)",
+          "provenance": "Jayaben Desai speaking to Grunwick manager Malcolm Alden upon walking out of the Willesden plant, August 1976 (quoted…",
+          "summary": "What you are running here is not a factory, it is a zoo. In a zoo, there are many types of animals. Some are monkeys who dance on your fingertips; others are lions who can bite your head off. We are those lions, Mr Manager!"
+        }
+      ],
+      "vocab": [
+        "Race Relations Act (1965)",
+        "Race Relations Acts (1968 & 1976)",
+        "colour bar",
+        "Grunwick Strike (1976–78)",
+        "Rock Against Racism",
+        "institutional racism",
+        "Windrush Scandal (2018)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "index": 14,
+      "title": "KT 4.3 Case Study: Bristol in the Mid-Twentieth Century — St Paul’s & the 1963 Bus Boycott",
+      "enquiry": "How did Bristol’s Caribbean community overcome housing discrimination and defeat the 1963 Bristol Omnibus colour bar?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why the Bristol Bus Boycott of 1963 succeeded in ending the colour bar. [12 marks]",
+          "stimulus": [
+            "Paul Stephenson, Guy Bailey and the West Indian Development Council",
+            "support from students, politicians and the media"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of Caribbean migrants in mid-twentieth-century Bristol was similar to the experience of Irish migrants in nineteenth-century Liverpool. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Post-War Recruitment, Housing Bars & St Paul’s Community",
+          "question": "Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?",
+          "digest": "Post-Blitz rebuilding created urgent labour shortages across Bristol’s NHS hospitals, railways, Avonmouth docks, and tobacco factories. Studying Bristol in the mid-twentieth century shows how around 3,000 Caribbean…"
+        },
+        {
+          "step": 2,
+          "title": "The Bristol Omnibus Company & TGWU ‘Colour Bar’",
+          "question": "How did the Bristol Omnibus Company and local union enforce a colour bar?",
+          "digest": "Job discrimination was sharpest on Bristol’s iconic green double-decker buses. Ironically, the Bristol Omnibus Company had been state-owned since 1950 under the Transport Holding Company and suffered severe shortages of…"
+        },
+        {
+          "step": 3,
+          "title": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview",
+          "question": "How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?",
+          "digest": "Jamaican Bristolians Roy Hackett , Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker Paul Stephenson as spokesman, they adapted Rosa…"
+        },
+        {
+          "step": 4,
+          "title": "Victory on 28 August 1963 & Conductor Raghbir Singh",
+          "question": "How was the Bristol bus colour bar defeated in August and September 1963?",
+          "digest": "Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy",
+          "question": "What lasting impact did Bristol’s campaigners have on law and Carnival?",
+          "digest": "Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national impact on society across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Bristol Omnibus General Manager Ian Patey Defends the Colour Bar (30 April 1963)",
+          "provenance": "Statement by Bristol Omnibus Company General Manager Ian Patey reported in the Bristol Evening Post, 30 April 1963…",
+          "summary": "The advent of coloured crews would mean a gradual falling-off of white staff. It is true that London Transport employs a large coloured staff, and they even have recruiting offices in Jamaica, but as a result the amount of white labour dwindles steadily on…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station",
+          "provenance": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott…",
+          "summary": "Historical inscription panel at Bristol Bus Station recording the four-month boycott led by WIDC and its role in inspiring the Race Relations Acts of 1965 and 1968 (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
+          "provenance": "Statement by Anthony Wedgwood Benn (Tony Benn), Labour Campaign for Bristol South East, May 1963 (short critiqued…",
+          "summary": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Masquerade Float & Crowds at St Paul’s African-Caribbean Carnival, Bristol",
+          "provenance": "Street photograph of costumed performers and crowds celebrating along St Paul’s streets during St Paul’s Carnival,…",
+          "summary": "Performers and spectators at St Paul’s Carnival in Bristol—launched in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, Owen Henry, and local community groups to foster neighbourhood unity (CC BY 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Guy Bailey Recalls the Moment His April 1963 Interview Was Cancelled",
+          "provenance": "Guy Bailey OBE recalling his April 1963 appointment at Bristol Omnibus headquarters, Lawrence Hill (short critiqued…",
+          "summary": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon…"
+        }
+      ],
+      "vocab": [
+        "St Paul’s (Bristol)",
+        "Bristol Bus Boycott (1963)",
+        "West Indian Development Council",
+        "Paul Stephenson",
+        "Guy Bailey",
+        "Raghbir Singh",
+        "St Paul’s Carnival",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_16",
+      "index": 15,
+      "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
+      "enquiry": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Asian migrants in Leicester after 1945 overcame hostility primarily through their own economic enterprise.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "East African Asian businesses and the ‘Golden Mile’ on Belgrave Road",
+            "anti-racist campaigns and changes in local politics"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the experience of Ugandan Asian migrants in 1970s Leicester was similar to the experience of Huguenot migrants in late-seventeenth-century Spitalfields. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Post-War Hosiery & Foundry Labour in Highfields",
+          "question": "Why did South Asian migrants first settle in Leicester between 1945 and 1967?",
+          "digest": "Tracing the experience of Asian migrants in Leicester from 1945 requires distinguishing two distinct waves. Immediately after 1945, prosperous East Midlands hosiery, knitwear, boot-and-shoe, and engineering factories…"
+        },
+        {
+          "step": 2,
+          "title": "Idi Amin’s Expulsion & Leicester Council’s Uganda Argus Advert",
+          "question": "Why did Leicester Council’s 1972 Uganda Argus advert famously backfire?",
+          "digest": "Between 1968 and 1972 a second, middle-class wave of ‘twice migrants’ arrived from East Africa. Under earlier British colonial rule, Gujarati and Punjabi clerks, teachers, and traders had settled there. Kenyan…"
+        },
+        {
+          "step": 3,
+          "title": "Imperial Typewriters Strike (1974) & Defeating the National Front",
+          "question": "How did Leicester’s workers fight factory quotas and the National Front?",
+          "digest": "Stripped of savings, former Kampala shopkeepers initially took repetitive assembly-line jobs in Leicester factories. In May 1974 five hundred South Asian women and men walked out for twelve weeks at Imperial Typewriters…"
+        },
+        {
+          "step": 4,
+          "title": "Entrepreneurial Revival — Belgrave Road’s ‘Golden Mile’",
+          "question": "How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?",
+          "digest": "Although Idi Amin had seized their Ugandan bank accounts, East African Asians brought fluent English, higher education, accounting skill, and family retail experience. Shut out of council-flat queues in 1972, extended…"
+        },
+        {
+          "step": 5,
+          "title": "Diwali, Keith Vaz MP & Britain’s Plural City",
+          "question": "How had Asian migration transformed Leicester’s Diwali and politics by 1987?",
+          "digest": "Cultural and civic life in Leicester transformed within one generation of the 1972 crisis. From 1983 the council co-funded Belgrave Road’s official Diwali lights switch-on, now the largest Diwali festival outside India…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Leicester City Council’s Warning Notice Published in the Uganda Argus (15 September 1972)",
+          "provenance": "Public notice placed by Leicester City Council in the Uganda Argus (Kampala), 15 September 1972 (short critiqued…",
+          "summary": "PRESENT CONDITIONS IN THE CITY ARE VERY DIFFERENT FROM THOSE MET BY EARLIER SETTLERS. Housing—several thousands of families are already on the Council’s waiting list. Education—hundreds of children are awaiting places in schools. Social and health services…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Belgrave Neighbourhood Centre Illuminated for Diwali With Hindu Om & Sikh Khanda Symbols",
+          "provenance": "Evening photograph of Belgrave Neighbourhood Centre on Belgrave Road, Leicester illuminated with Hindu Om, Sikh Khanda,…",
+          "summary": "Belgrave Neighbourhood Centre glowing with Hindu and Sikh symbols during Leicester’s official Diwali illuminations—co-funded by the same council that had placed the 1972 Uganda Argus notice (CC BY 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Bulletin of the Imperial Typewriters Strike Committee, Leicester (June 1974)",
+          "provenance": "Strike bulletin issued by the Imperial Typewriters Strike Committee, East Park Road, Leicester, June 1974 (short…",
+          "summary": "White workers on assembling 200 machines earn bonuses above basic pay, while Asian women and men are demanded 260 machines before a penny of bonus is counted. For years we have paid union dues, yet our local branch refuses to recognise our elected Asian…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Street Mural Celebrating East African Asian Trade-Union Leader Jayaben Desai",
+          "provenance": "Outdoor painted brick mural honouring East African Asian women’s labour leadership, inscribed ‘ONE STRUGGLE / STAND…",
+          "summary": "Commemorative mural celebrating East African Asian women’s workplace leadership: women forced out of Kenya, Tanzania, and Uganda spearheaded 1970s factory struggles from Leicester’s Imperial Typewriters (1974) to Willesden’s Grunwick (1976–78) (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Ugandan Asian Entrepreneur Recalls Buying a Boarded-Up Shop on Belgrave Road (c1974)",
+          "provenance": "Recorded oral history of a Kampala-born Gujarati retailer who settled in Belgrave, Leicester in late 1972.",
+          "summary": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the…"
+        }
+      ],
+      "vocab": [
+        "Highfields",
+        "Ugandan Asians (1972)",
+        "Uganda Argus advert (1972)",
+        "Imperial Typewriters Strike (1974)",
+        "Belgrave Road (‘Golden Mile’)",
+        "National Front",
+        "Diwali (Leicester)",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_17",
+      "index": 16,
+      "title": "KT 5.1: Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
+      "enquiry": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Explain your answer, using Sources A and B and your knowledge of the historical…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Post-War Reconstruction, Commonwealth Links & Notting Hill Context",
+          "question": "Why did post-war Caribbean migrants settle heavily in Notting Hill after 1948?",
+          "digest": "Understanding the reasons for Caribbean migration starts with the national and regional context of Britain after the Second World War. Bomb damage and economic reconstruction created urgent demand for labour at…"
+        },
+        {
+          "step": 2,
+          "title": "Houses of Multiple Occupation (HMOs) & Severe Overcrowding",
+          "question": "What severe problems of housing did families face inside W11’s HMOs?",
+          "digest": "Daily life in 1950s W11 revolved around severe problems of housing . Kensington Borough Council required five years’ local residency even to join its waiting list, while building societies refused mortgages on…"
+        },
+        {
+          "step": 3,
+          "title": "The 1957 Rent Act & Slum Landlord Peter Rachman",
+          "question": "How did slum landlord Peter Rachman exploit the 1957 Rent Act?",
+          "digest": "Ruthless slum landlords profited from racial exclusion and the Conservative 1957 Rent Act , which lifted rent caps whenever controlled sitting tenants left. Most notorious was Peter Rachman , who bought over eighty…"
+        },
+        {
+          "step": 4,
+          "title": "Bruce Kenrick, the Notting Hill Housing Trust & 1967 Summer Project",
+          "question": "How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?",
+          "digest": "Practical housing reform began on the ground in W11 before Westminster acted. Moving to Notting Hill in 1962, Church of Scotland minister Bruce Kenrick saw working families paying extortionate rents for rat-infested…"
+        },
+        {
+          "step": 5,
+          "title": "Development of Portobello Road Market & Everyday W11",
+          "question": "How did Caribbean migration and the 1960s transform Portobello Road market?",
+          "digest": "Running a mile north from Chepstow Villas to Golborne Road, the development of Portobello Road market mirrored W11’s changing face. Founded as a Victorian street market, its central fruit-and-vegetable stalls adapted…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Brick Entrance of Ladbroke Grove Underground Station at the Heart of Notting Hill (W11)",
+          "provenance": "Tiled brick facade of Ladbroke Grove Underground Station (Hammersmith & City Line, formerly Notting Hill & Ladbroke…",
+          "summary": "Ladbroke Grove Underground Station on Ladbroke Grove, W11: two stops west of Paddington Station and minutes from Westbourne Park bus garage, making Notting Hill a prime base for Caribbean rail and transport recruits (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Social Researcher Pearl Jephcott Surveys Multi-Occupied Houses in North Kensington (1964)",
+          "provenance": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (London: Faber & Faber / North Kensington Family Study, 1964;…",
+          "summary": "In one four-storey Colville house built for a single Victorian household, nineteen adults and eleven children occupy eleven separately let rooms. There is no bath anywhere in the house, one basement cold tap, and a single lavatory in the backyard whose door…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Multi-Storey Victorian Terraces & Street Market Along Portobello Road, Notting Hill (W11)",
+          "provenance": "Street view of pastel-stuccoed four-storey Victorian shop-and-tenement terraces along Portobello Road Market, Notting…",
+          "summary": "Victorian shopfronts and upper storeys along Portobello Road, W11: ground-floor barrows and grocers sold yams, saltfish, and antiques while upper rooms housed working families (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Trinidadian Tenant Recalls Renting a Room From Peter Rachman in St Stephen’s Gardens (c1958)",
+          "provenance": "Oral history recollection of a Trinidadian railway worker living in St Stephen’s Gardens, W2/W11 in the late 1950s…",
+          "summary": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Reverend Bruce Kenrick’s Founding Appeal for the Notting Hill Housing Trust (December 1963)",
+          "provenance": "Fundraising leaflet issued by Revd Bruce Kenrick for the newly established Notting Hill Housing Trust, Kensington,…",
+          "summary": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage…"
+        }
+      ],
+      "vocab": [
+        "Houses in Multiple Occupation (HMOs)",
+        "Rent Act (1957)",
+        "Peter Rachman",
+        "Bruce Kenrick",
+        "Notting Hill Housing Trust (NHHT)",
+        "Portobello Road market",
+        "Colville & Golborne",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_18",
+      "index": 17,
+      "title": "KT 5.1: Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
+      "enquiry": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the influence of Caribbean culture and self-help on life in Notting Hill, c1948–c1970? Explain your answer, using Sources A and B and your knowledge of the historical context. [8…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask;…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Caribbean Food, Shops, Markets & Early Cafes",
+          "question": "Why did Caribbean shops, grocers, and cafes flourish across W11?",
+          "digest": "Cramped single rooms with one stair gas ring made home entertaining almost impossible, while many local pubs operated colour bars. Out of that exclusion grew the rich influence of Caribbean cultures , in particular the…"
+        },
+        {
+          "step": 2,
+          "title": "The Development of All Saints Road as W11’s Frontline Hub",
+          "question": "How did All Saints Road and the Mangrove anchor community life?",
+          "digest": "Just north of Westbourne Park Road, the development of All Saints Road turned a run-down street into ‘the Village’ or ‘the Frontline’. Black-owned barbershops, island travel agents, tailors, and ska and calypso record…"
+        },
+        {
+          "step": 3,
+          "title": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction",
+          "question": "Why did basement shebeens and clubs emerge, and why did police raid them?",
+          "digest": "West End dancehall colour bars and 11 p.m. pub closing hours shut out late-shift hospital and bus staff. W11 residents therefore created their own vibrant world of shebeens, nightclubs and entertainment which featured…"
+        },
+        {
+          "step": 4,
+          "title": "Calypso, Steel Pan, Ska & Island Records’ Musical Impact",
+          "question": "How did calypso, steel pan, and ska music reshape Notting Hill’s soundscape?",
+          "digest": "Alongside island cooking, Caribbean food and music gave Notting Hill a vibrant soundtrack uniting Trinidadian and Jamaican traditions. Trinidadian calypso star Lord Kitchener had sung London Is the Place for Me on…"
+        },
+        {
+          "step": 5,
+          "title": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes",
+          "question": "How did mutual ‘pardner’ schemes help Black workers buy W11 houses?",
+          "digest": "Escaping slum landlords required financial ingenuity because high-street banks routinely refused loans to Black workers. Residents formed mutual self-help organisations , island leagues, credit unions, and rotating…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Jamaican London Transport Conductor Explains Throwing a Weekly ‘Pardner’ Hand (c1962)",
+          "provenance": "Recorded oral history interview with a Jamaican bus conductor at Westbourne Park Garage living off Ladbroke Grove in…",
+          "summary": "When I walked into Barclays on Ladbroke Grove in 1960 wearing my smart London Transport uniform to ask for a three-hundred-pound house deposit loan, the manager shook his head before I even sat down. So twenty of us at Westbourne Park Garage threw five pounds…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: All Saints Church Viewed From Portobello Road & All Saints Road Junction, W11",
+          "provenance": "Gothic Revival tower of All Saints Notting Hill viewed across the Portobello Road / Talbot Road / All Saints Road…",
+          "summary": "All Saints Church in Notting Hill, standing beside Clydesdale Road, Powis Square, and All Saints Road—where Black-led Pentecostal congregations and community halls flourished alongside established churches (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Notting Hill Police Officer’s Report on Basement ‘Blues Parties’ & Cafes (1961)",
+          "provenance": "Extract from F Division (Hammersmith & Kensington) police observations on unlicensed basement clubs in North…",
+          "summary": "Every Saturday night between forty and eighty West Indians and young white women pack into basement rooms around Powis Terrace and Talbot Road where amplified gramophones play until four in the morning and bottled beer is sold at half-a-crown without a…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Platforms of Westbourne Park Underground Station Serving All Saints Road & Bus Garage",
+          "provenance": "Platforms and canopy of Westbourne Park Station (opened 1866/71) at the northern head of Great Western Road / All…",
+          "summary": "Westbourne Park Station, situated at the top of All Saints Road beside Westbourne Park Bus Garage—explaining why late-shift bus and Tube crews gathered at El Rio and the Mangrove after midnight (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Musician Russ Henderson Recalls Leading the Spontaneous 1966 Portobello Street Parade",
+          "provenance": "Trinidadian jazz pianist and steelband pioneer Russ Henderson MBE recalling Rhaune Laslett’s Notting Hill Fayre,…",
+          "summary": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all…"
+        }
+      ],
+      "vocab": [
+        "All Saints Road",
+        "shebeens",
+        "pardner schemes",
+        "Lord Kitchener (Aldwyn Roberts)",
+        "Russ Henderson",
+        "Count Suckle (Wilbert Campbell)",
+        "El Rio & Mangrove",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_19",
+      "index": 18,
+      "title": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
+      "enquiry": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into racism, policing, and community responses in Notting Hill in 1958–59? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source B that I would follow up; (ii)…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Racism, ‘Sus’ Policing & Far-Right Agitation in W11",
+          "question": "How did ‘sus’ policing and fascist groups raise tension in W11?",
+          "digest": "Late-1950s North Kensington was shadowed by growing racism and policing friction. Shaped by wider habits of policing in London , white officers from Ladbroke Road’s Notting Hill Police Station frequently targeted Black…"
+        },
+        {
+          "step": 2,
+          "title": "The Notting Hill Riots (August–September 1958)",
+          "question": "What sparked the August 1958 Notting Hill Riots, and how did events unfold?",
+          "digest": "Days after racist clashes in Nottingham, the Notting Hill Riots (1958) began on 29 August outside Latimer Road Station. White youths abused Swedish woman Majbritt Morrison and her Jamaican husband Raymond, returning…"
+        },
+        {
+          "step": 3,
+          "title": "Justice Salmon’s Sentences & Official Denial vs Reality",
+          "question": "How did the courts and politicians react to the 1958 Notting Hill Riots?",
+          "digest": "Shockwaves from W11 reached courtrooms and Caribbean capitals alike. Jamaican Chief Minister Norman Manley flew straight to Notting Hill to demand protection for British citizens. On 15 September 1958 at the Old Bailey,…"
+        },
+        {
+          "step": 4,
+          "title": "The Murder of Kelso Cochrane & Reaction of the Local Community",
+          "question": "How did the local community react to the murder of Kelso Cochrane in May 1959?",
+          "digest": "Nine months later, shortly after midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter Kelso Cochrane walked home from hospital with a bandaged thumb. At Southam Street and Golborne Road, six white youths…"
+        },
+        {
+          "step": 5,
+          "title": "Oswald Mosley’s Union Movement & the 1959 Election Defeat",
+          "question": "Why did North Kensington voters reject Oswald Mosley in October 1959?",
+          "digest": "Hoping racial tension would revive his political career, former 1930s fascist leader Sir Oswald Mosley targeted North Kensington in autumn 1959. Leading Oswald Mosley’s Union Movement into the October 1959 election…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Mr Justice Cyril Salmon’s Sentencing Remarks at the Old Bailey (15 September 1958)",
+          "provenance": "Sentencing address of Mr Justice Cyril Salmon at the Central Criminal Court (Old Bailey), London, R versus Nine Youths,…",
+          "summary": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Post-War Council Redevelopment at Trellick Tower & Kensal Town Replacing Southam Street Slums",
+          "provenance": "Entrance of the post-war Kensal Town / Golborne Road council estate (Trellick Tower, designed 1966–72 by Ernő…",
+          "summary": "Golborne Road redevelopment at Trellick Tower (commissioned 1966): built directly beside Southam Street, whose overcrowded slums had been photographed by Roger Mayne and witnessed Kelso Cochrane’s murder on 17 May 1959 (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Internal Police Report vs West Indian Gazette on Kelso Cochrane’s Murder (May–June 1959)",
+          "provenance": "Detective Superintendent’s press briefing (18 May 1959, MEPO 2/9854, OGL v3.0) contrasted with Claudia Jones’s…",
+          "summary": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Local Newspaper Report on Kelso Cochrane’s Funeral Procession to Kensal Green (June 1959)",
+          "provenance": "Report in the Kensington News and West London Times describing Kelso Cochrane’s funeral on Saturday 6 June 1959 (short…",
+          "summary": "Five abreast behind the flower-banked hearse walked over twelve hundred men and women—West Indians in dark Sunday suits alongside white English and Irish neighbours from Portobello and Kensal New Town. As the cortege passed Notting Hill Police Station up…"
+        },
+        {
+          "letter": "E",
+          "title": "Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)",
+          "provenance": "The History Revision Hub Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
+          "summary": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile."
+        }
+      ],
+      "vocab": [
+        "‘sus’ law (1824 Vagrancy Act)",
+        "Teddy Boys",
+        "Notting Hill Riots (1958)",
+        "Mr Justice Cyril Salmon",
+        "Kelso Cochrane",
+        "White Defence League",
+        "Oswald Mosley’s Union Movement",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Claudia Jones",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    },
+    {
+      "id": "lesson_20",
+      "index": 19,
+      "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
+      "enquiry": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notting Hill, 1959–70? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1970). [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’",
+          "question": "How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?",
+          "digest": "Out of the trauma of 1958–59 surged organised Black activism in the Notting Hill area. Its tireless pioneer was Trinidad-born feminist journalist Claudia Jones , deported to London from McCarthy-era America in 1955. In…"
+        },
+        {
+          "step": 2,
+          "title": "From the 1959 Caribbean Carnival to the Notting Hill Carnival",
+          "question": "How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?",
+          "digest": "Claudia Jones famously wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor 1959 Caribbean Carnival at St Pancras Town Hall to heal community morale. Broadcast partly on…"
+        },
+        {
+          "step": 3,
+          "title": "The British Black Panthers & Police Raids on the Mangrove",
+          "question": "Why did Frank Crichlow and the British Black Panthers march on 9 August 1970?",
+          "digest": "By 1968 a younger generation formed the British Black Panthers . Led from 1969 by Trinidadian PhD biochemist Altheia Jones-LeCointe alongside journalist Darcus Howe and Barbara Beese, they ran youth schools, bookshops,…"
+        },
+        {
+          "step": 4,
+          "title": "The Trial of the ‘Mangrove Nine’ at the Old Bailey (1970)",
+          "question": "Why was the 1970 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
+          "digest": "A Marylebone magistrate dismissed the initial riot charge for lack of evidence. Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five…"
+        },
+        {
+          "step": 5,
+          "title": "Investigating Notting Hill Using Local & National Archival Sources",
+          "question": "How do historians combine local and national sources to investigate Notting Hill?",
+          "digest": "Uncovering Notting Hill’s story requires rich local source types such as local newspapers like the Kensington News . Historians also read publications written for the Caribbean community, above all the West Indian…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Evidentiary Photograph From the 9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261)",
+          "provenance": "Evidentiary street photograph preserved in Central Criminal Court trial file R v Boyce and Others (‘Mangrove Nine’), 9…",
+          "summary": "Demonstrators carrying Black Panther Movement banners flanked by uniformed police officers during the 9 August 1970 march defending the Mangrove Restaurant (The National Archives, CRIM 1/5261, OGL v3.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (Autumn 1970)",
+          "provenance": "Printed Black Panther Movement solidarity flyer preserved in The National Archives, Kew (CRIM 1/5261 / HO 325, OGL…",
+          "summary": "Original 1970 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Claudia Jones Explains Why She Organised the 1959 Caribbean Carnival",
+          "provenance": "Claudia Jones, Foreword to the 1959 Caribbean Carnival Souvenir Brochure, St Pancras Town Hall / West Indian Gazette…",
+          "summary": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Confidential Home Office / Metropolitan Police Assessment After Judge Clarke’s Summing-Up (December 1970)",
+          "provenance": "Confidential Home Office / Metropolitan Police memorandum regarding Judge Edward Clarke QC’s summing-up in the Mangrove…",
+          "summary": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Comparing 1961 Census Data With BBC Television & Gallup Polls for Notting Hill Enquiries",
+          "provenance": "Summary extract from General Register Office 1961 Census County Report for London (Kensington Borough Wards) alongside…",
+          "summary": "1961 Census (Kensington): Colville and Golborne wards record 26.4 per cent of households living at over 1.5 persons per room and 58 per cent sharing or lacking a fixed bath, compared with under 4 per cent in Brompton and Queen’s Gate (South Kensington).…"
+        }
+      ],
+      "vocab": [
+        "Claudia Jones",
+        "West Indian Gazette",
+        "Notting Hill Carnival",
+        "British Black Panthers",
+        "Mangrove Nine",
+        "Altheia Jones-LeCointe & Darcus Howe",
+        "local and national source types",
+        "Licoricia of Winchester",
+        "John Blanke",
+        "Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury",
+        "Sir Cornelius Vermuyden",
+        "Huguenot Refugees of Spitalfields & Soho",
+        "Ignatius Sancho",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Cuffay",
+        "Mary Seacole",
+        "South Asian Ayahs & Lascar Seafarers",
+        "Israel Zangwill",
+        "Paul Stephenson OBE",
+        "Reverend Bruce Kenrick",
+        "Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe",
+        "Jayaben Desai",
+        "Notting Hill Housing Trust & ‘Pardner’ Self-Help Network",
+        "British Black Panthers & Mangrove Community Defence"
+      ]
+    }
+  ]
+}

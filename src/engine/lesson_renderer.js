@@ -60,6 +60,8 @@ import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
+import { isVivaEnabledForSchool } from './school_config.js';
+import './viva_studio.js';
 
 function escSpineHtml(v) {
   return String(v ?? '')
@@ -906,7 +908,7 @@ export function renderLesson(lesson) {
         const staffNow = isStaffModeActive();
         return `<button type="button" class="btn btn-thinking-lab-launcher no-print" onclick="${staffNow ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap;" title="${staffNow ? 'Launch Live Collaborative Workbook Thinking Lab' : "In class? Enter your teacher's 4-digit Live Lab code"}"><i class="fa-solid fa-tower-broadcast" style="color: #d97706;"></i> <span>${staffNow ? 'Live Thinking Lab' : 'Live Lab Code'}</span></button>`;
       })()}
-              <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch the 7-Game Revision Arcade for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Arcade</span></button>
+              <button type="button" class="btn btn-lesson-arcade-launcher" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', ${currentIndex}, 'lobby')" style="padding: 6px 12px; font-size: 0.86rem; background: #0f172a; color: #38bdf8; border: 1.5px solid #334155; font-weight: 700; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch Games Hub for this lesson"><i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i> <span>Games Hub</span></button>
               ${(unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) && (currentIndex === 0 || currentIndex === 1)
         ? `<button type="button" class="btn btn-warroom-launcher no-print" onclick="${isStaffModeActive() ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" style="padding: 6px 12px; font-size: 0.86rem; background: #fef3c7; color: #92400e; border: 1.5px solid #f59e0b; font-weight: 800; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;" title="Launch or Join 1066 Live War Room across Classroom Laptops"><i class="fa-solid fa-shield-halved" style="color: #d97706;"></i> <span>${isStaffModeActive() ? '1066 War Room' : 'Join War Room'}</span></button>`
         : ''
@@ -1484,6 +1486,15 @@ export function renderLesson(lesson) {
                   : hingeText
                     ? `<div class="archival-source-fullwidth-enquiry" style="width: 100%; margin-top: 10px;">${renderSourceEnquiryBox({ srcObj: source, promptText: hingeText, contextVal: contextText })}</div>`
                     : ''
+              }
+              ${
+                !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
+                  ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
+                      <button type="button" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}" style="background: #f0f9ff; color: #0369a1; border: 1px solid #7dd3fc; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                        <i class="fa-solid fa-compass"></i> Find Similar Across History
+                      </button>
+                    </div>`
+                  : ''
               }
             </div>
           </details>
@@ -5387,6 +5398,15 @@ export function renderLesson(lesson) {
               </summary>
               <div class="cme-source-content" style="padding: 10px 14px; background: #ffffff; border-top: 1px solid #e2e8f0;">
                 ${sourceBodyHtml}
+                ${
+                  !isKs2 && unitId && !String(unitId).startsWith('ks2_') && sLetter
+                    ? `<div class="no-print" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
+                        <button type="button" data-action="open-cross-archive" data-source-uid="${unitId}::${Number(window.currentLessonIndex) || 0}::${sLetter}" style="background: #f0f9ff; color: #0369a1; border: 1px solid #7dd3fc; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                          <i class="fa-solid fa-compass"></i> Find Similar Across History
+                        </button>
+                      </div>`
+                    : ''
+                }
               </div>
             </details>
           `;
@@ -5515,6 +5535,37 @@ export function renderLesson(lesson) {
           blockSourceHtml += `
             <div class="further-primary-sources-section" style="margin-top: 6px; display: flex; flex-direction: column; gap: 5px;">
               ${extraSourcesHtml}
+            </div>
+          `;
+        }
+      }
+
+      // Pilot "Catch the AI" (Audit the Claim) quick-launch strip on edexcel_medicine & weimar_nazi_germany
+      if (index === lesson.narrative_blocks.length - 1 && !isKs2) {
+        const curLi = Number(window.currentLessonIndex);
+        const catchAiMap = {
+          'edexcel_medicine::4': { id: 'med_black_death_1348', label: 'Catch the AI: Did Medieval People Only Pray During the Black Death?' },
+          'edexcel_medicine::9': { id: 'med_great_plague_1665', label: 'Catch the AI: Did Renaissance Science Transform Plague Treatment in 1665?' },
+          'edexcel_medicine::14': { id: 'med_cholera_snow_1854', label: 'Catch the AI: Did Removing One Pump Handle Instantly End Cholera?' },
+          'edexcel_medicine::18': { id: 'med_penicillin_1928_45', label: 'Catch the AI: Did Alexander Fleming Mass-Produce Penicillin Alone?' },
+          'weimar_nazi_germany::1': { id: 'weimar_early_challenges_1919_23', label: 'Catch the AI: Was Weimar Only Threatened by the Far Left?' },
+          'weimar_nazi_germany::7': { id: 'weimar_hitler_chancellor_1933', label: 'Catch the AI: Did Hitler Win an Outright Majority to Become Chancellor?' },
+          'weimar_nazi_germany::8': { id: 'weimar_dictatorship_resistance_1933_39', label: 'Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?' },
+          'weimar_nazi_germany::11': { id: 'weimar_dictatorship_resistance_1933_39', label: 'Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?' },
+          'weimar_nazi_germany::14': { id: 'weimar_economy_persecution_1933_39', label: "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?" },
+          'weimar_nazi_germany::15': { id: 'weimar_economy_persecution_1933_39', label: "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?" },
+        };
+        const pilotCase = catchAiMap[`${unitId}::${curLi}`];
+        if (pilotCase) {
+          blockSourceHtml += `
+            <div class="no-print" style="margin-top: 10px; padding: 10px 14px; background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%); border: 1.5px solid #c4b5fd; border-radius: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
+              <div style="display: flex; align-items: center; gap: 9px; min-width: 0;">
+                <span style="background: #6d28d9; color: #ffffff; font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; white-space: nowrap;">RESEARCH LAB</span>
+                <span style="font-size: 0.86rem; font-weight: 700; color: #1e1b4b;">${pilotCase.label}</span>
+              </div>
+              <button type="button" data-action="open-catch-ai-case" data-case-id="${pilotCase.id}" data-unit-id="${unitId}" style="background: #4c1d95; color: #ffffff; border: none; border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;">
+                <i class="fa-solid fa-user-secret"></i> Audit the AI Claim &rarr;
+              </button>
             </div>
           `;
         }
@@ -7116,6 +7167,11 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-book-open"></i> ${isKs2 ? `${lesson.tasks.length} Writing Challenges` : stationSpreadBadge ? stationSpreadBadge : `${lesson.tasks.length} in Workbook`}
                 </span>
                 ${revealBtn}
+                ${
+                  !isKs2 && isVivaEnabledForSchool()
+                    ? `<button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="90-Second Spoken Viva -> Next-Lesson Essay Plan"><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
+                    : ''
+                }
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
                   <i class="fa-solid fa-expand"></i> Expand All
                 </button>
@@ -8405,6 +8461,11 @@ export function renderLesson(lesson) {
               <div class="wb-station-actions" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 1; min-width: 0; max-width: 100%;">
                 __WB_COUNT_PILLS_PLACEHOLDER__
                 <button type="button" class="btn btn-pedagogy btn-pedagogy-sm btn-pedagogy-model" data-action="reveal-all-models" style="padding: 5px 10px; font-size: 0.78rem;"><i class="fa-solid fa-magnifying-glass"></i> Reveal Models</button>
+                ${
+                  !isKs2 && isVivaEnabledForSchool()
+                    ? `<button type="button" onclick="window.launchLessonViva && window.launchLessonViva('${lesson.id}')" style="background: #eef2ff; color: #312e81; border: 1.5px solid #a5b4fc; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;" title="90-Second Spoken Viva -> Next-Lesson Essay Plan"><i class="fa-solid fa-microphone" style="color: #4f46e5;"></i> 90s Viva Plan</button>`
+                    : ''
+                }
                 <button type="button" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)" style="background: #ffffff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
                   <i class="fa-solid fa-expand"></i> Expand All
                 </button>

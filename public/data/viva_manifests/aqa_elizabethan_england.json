@@ -1,0 +1,1386 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "unitTitle": "Elizabethan England, c1568–1603",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Elizabeth I’s Background, Royal Court, Patronage & Key Ministers",
+      "enquiry": "How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Elizabeth’s Background & Character",
+          "question": "How did Elizabeth I’s early background shape her character as queen?",
+          "digest": "Before taking the crown in 1558, Elizabeth I endured a perilous background . Her father, King Henry VIII, executed her mother Anne Boleyn when Elizabeth was two, and later declared his daughter illegitimate. Under her…"
+        },
+        {
+          "step": 2,
+          "title": "Court Life, Patronage & Royal Progresses",
+          "question": "How did court life, patronage, and royal progresses strengthen Elizabeth’s rule?",
+          "digest": "Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor— court life formed England’s true political nerve centre. Up to a thousand nobles, gentry, musicians, and servants crowded the presence…"
+        },
+        {
+          "step": 3,
+          "title": "William Cecil (Lord Burghley) & Christopher Hatton",
+          "question": "Why were William Cecil and Sir Christopher Hatton indispensable to Elizabeth I?",
+          "digest": "Elizabeth chose her key ministers for brains and loyalty rather than ancient noble blood. Foremost among them stood William Cecil , created Lord Burghley in 1571. Serving first as Secretary of State and from 1572 as…"
+        },
+        {
+          "step": 4,
+          "title": "Francis Walsingham & Robert Dudley (Earl of Leicester)",
+          "question": "How did Sir Francis Walsingham and Robert Dudley serve contrasting roles at court?",
+          "digest": "Becoming Principal Secretary in 1573, devout Puritan Sir Francis Walsingham built England’s first permanent spy service. Using personal funds, he paid informers, cryptographers, and double agents across Rome, Paris, and…"
+        },
+        {
+          "step": 5,
+          "title": "Controlled Balance Among Ministers",
+          "question": "Why did Elizabeth deliberately balance rival ministers against one another?",
+          "digest": "Historians once asked whether Burghley or Elizabeth truly ruled England. Careful evidence proves the Queen stayed firmly in command. When Burghley, Walsingham, and Leicester disagreed over foreign wars, Catholic plots,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Sir Robert Naunton Recalls Elizabeth’s Rule Over Courtiers",
+          "provenance": "Sir Robert Naunton, Fragmenta Regalia (written c. 1630 by a former Elizabethan courtier looking back on Elizabeth’s…",
+          "summary": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I."
+        },
+        {
+          "letter": "B",
+          "title": "Wenceslaus Hollar’s View of Whitehall Palace from the Thames",
+          "provenance": "17th-century architectural etching by Wenceslaus Hollar depicting Tudor Whitehall Palace.",
+          "summary": "Etching of Whitehall Palace along the River Thames by Wenceslaus Hollar, showing England’s vast sprawling seat of Tudor government (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Lady Margaret Hoby’s Yorkshire Gentry Diary (1599)",
+          "provenance": "Adapted from the daily diary of Lady Margaret Hoby of Hackness, Yorkshire (the earliest surviving English woman’s…",
+          "summary": "Margaret Hoby managed a large northern estate, oversaw medical care for villagers, and tracked court news from London."
+        },
+        {
+          "letter": "D",
+          "title": "Sir Francis Walsingham Warns a Courtier About Royal Caution (1581)",
+          "provenance": "Adapted from correspondence of Sir Francis Walsingham, Principal Secretary, during Anglo-French talks in 1581.",
+          "summary": "Walsingham often clashed respectfully with Elizabeth when she delayed money for intelligence or European Protestants."
+        },
+        {
+          "letter": "E",
+          "title": "A Yeoman Witness Describes a Royal Progress (1578)",
+          "provenance": "Adapted from parish accounts and eyewitness recollections of Queen Elizabeth I’s 1578 East Anglian Royal Progress.",
+          "summary": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires."
+        }
+      ],
+      "vocab": [
+        "Patronage",
+        "Royal progress",
+        "Privy Council",
+        "Courtier",
+        "William Cecil",
+        "Francis Walsingham",
+        "Robert Dudley",
+        "Christopher Hatton",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: The Privy Council, Parliament & Local Government",
+      "enquiry": "How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Privy Council’s Role & Daily Government",
+          "question": "How did the Privy Council help Elizabeth I govern England day to day?",
+          "digest": "While the royal court dazzled visitors, the smaller Privy Council actually ran daily government. Elizabeth cut Mary I’s sprawling council down to between twelve and nineteen trusted nobles and lawyers. Meeting almost…"
+        },
+        {
+          "step": 2,
+          "title": "Elizabeth & Parliament: Taxation & Cooperation",
+          "question": "Why did Elizabeth I summon Parliament only thirteen times across 44 years?",
+          "digest": "Unlike today’s permanent legislature, Tudor Parliament met only when the Queen called it. Across forty-four years Elizabeth summoned just thirteen sessions, lasting barely three years altogether. Parliament joined…"
+        },
+        {
+          "step": 3,
+          "title": "Clashes Over Freedom of Speech & Royal Prerogative",
+          "question": "Why did clashes erupt between Elizabeth I and MPs over freedom of speech?",
+          "digest": "Friction flared whenever MPs tried to stretch traditional freedom of speech . Elizabeth accepted free debate on trade, roads, and poor relief, yet insisted foreign policy, religion, marriage, and the succession belonged…"
+        },
+        {
+          "step": 4,
+          "title": "The Monopolies Crisis & Parliament’s Growing Voice",
+          "question": "Why did royal monopolies spark a major clash with Parliament in 1597 and 1601?",
+          "digest": "By the late 1590s, grinding war in Ireland and rising inflation strained Crown finances, leading to bitter rows over monopolies . Unable to afford cash rewards, Elizabeth handed courtiers exclusive licences to produce…"
+        },
+        {
+          "step": 5,
+          "title": "Local Government: Lords Lieutenant & Justices of the Peace",
+          "question": "How did Lords Lieutenant and JPs keep order in local government?",
+          "digest": "Outside London, local government depended entirely on unpaid county elites rather than salaried police. Each shire was headed by a nobleman named Lord Lieutenant , usually a Privy Councillor. Lords Lieutenant commanded…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Peter Wentworth Challenges the Queen in the Commons (1576)",
+          "provenance": "Adapted from Peter Wentworth’s speech to the House of Commons, 8 February 1576.",
+          "summary": "MPs themselves interrupted Wentworth’s 1576 speech and briefly committed him to the Tower before Elizabeth released him."
+        },
+        {
+          "letter": "B",
+          "title": "MPs Protest Over Monopolies in the House of Commons (1601)",
+          "provenance": "Adapted from Townshend’s Journal recording Commons protests by MPs Robert Wroth and William Hakewill during the…",
+          "summary": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch."
+        },
+        {
+          "letter": "C",
+          "title": "Privy Council Orders to County JPs on Grain & Order (1596)",
+          "provenance": "Adapted from Privy Council circular letters sent to county Justices of the Peace during the 1596 harvest crisis.",
+          "summary": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets."
+        },
+        {
+          "letter": "D",
+          "title": "Christopher Saxton’s Atlas Map of Tudor Counties (1579)",
+          "provenance": "First national county atlas of England and Wales, surveyed by Christopher Saxton (1579).",
+          "summary": "Christopher Saxton’s 1579 county map of England and Wales, commissioned under Thomas Seckford and Lord Burghley to aid Tudor administration (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A Surrey Mustard-Maker Petitions Against a Salt Monopoly (1601)",
+          "provenance": "Adapted from contemporary artisan petitions presented to MPs ahead of the 1601 Monopolies Parliament.",
+          "summary": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter."
+        }
+      ],
+      "vocab": [
+        "Royal prerogative",
+        "Subsidies",
+        "Freedom of speech",
+        "Monopolies",
+        "Peter Wentworth",
+        "Lord Lieutenant",
+        "Justice of the Peace",
+        "Quarter Sessions",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "King Philip II of Spain (with Lord Charles Howard)"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Difficulties of a Female Ruler: Marriage, Suitors & Propaganda",
+      "enquiry": "Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Difficulties of a Female Ruler & Succession Fear",
+          "question": "Why did Tudor society view an unmarried female ruler as a dangerous risk?",
+          "digest": "In sixteenth-century Europe, ruling as an unmarried queen broke every conventional rule. Preachers like John Knox claimed female rule defied nature, while courtiers doubted a woman could command soldiers or outwit…"
+        },
+        {
+          "step": 2,
+          "title": "Early Suitors: Philip II of Spain & Robert Dudley",
+          "question": "Why did Elizabeth reject early marriage offers from Philip II and Robert Dudley?",
+          "digest": "Within months of taking the throne, Elizabeth faced powerful suitors . Her late sister’s husband, King Philip II of Spain, offered marriage in 1559 to keep England Catholic and allied against France. Yet English…"
+        },
+        {
+          "step": 3,
+          "title": "The French Courtship: Francis, Duke of Anjou",
+          "question": "Why did Elizabeth’s courtship with the French Duke of Anjou divide England?",
+          "digest": "By the late 1570s, growing Spanish power in the Netherlands pushed forty-five-year-old Elizabeth into one last dazzling courtship with Francis, Duke of Anjou , younger brother of the French king. Though Anjou was…"
+        },
+        {
+          "step": 4,
+          "title": "The Virgin Queen & Royal Propaganda",
+          "question": "How did Elizabeth I use royal propaganda to project female authority?",
+          "digest": "Having rejected every husband, Elizabeth brilliantly turned singleness into sacred duty. She declared herself already married—to the Kingdom of England—and presented herself as the radiant Virgin Queen , \"Gloriana\", and…"
+        },
+        {
+          "step": 5,
+          "title": "Turning Marriage Diplomacy into Foreign Leverage",
+          "question": "Did Elizabeth’s refusal to marry ultimately strengthen or weaken her reign?",
+          "digest": "Looking across twenty-three years of courtship from 1559 to 1581, Elizabeth’s refusal to marry proved a shrewd defensive shield. She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Elizabeth I Answers Parliament’s Marriage Petition (1559)",
+          "provenance": "Adapted from William Camden’s record of Queen Elizabeth I’s reply to the House of Commons marriage delegation, February…",
+          "summary": "Camden compiled his Annals using Burghley’s state papers, though writing early in James I’s reign."
+        },
+        {
+          "letter": "B",
+          "title": "The Ditchley Portrait of Queen Elizabeth I (c. 1592)",
+          "provenance": "Oil painting by Marcus Gheeraerts the Younger, c. 1592 (National Portrait Gallery).",
+          "summary": "Marcus Gheeraerts the Younger, The Ditchley Portrait (c. 1592), commissioned by Sir Henry Lee to welcome Elizabeth back into royal favour (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "John Stubbs Condemns the French Anjou Marriage (1579)",
+          "provenance": "Adapted from John Stubbs’s printed pamphlet The Discovery of a Gaping Gulf, August 1579.",
+          "summary": "Furious at Stubbs’s public attack on her marriage plans, Elizabeth had his right hand severed by a butcher’s cleaver in Westminster."
+        },
+        {
+          "letter": "D",
+          "title": "Spanish Ambassador De Silva Reports Elizabeth’s Courtship Tactics (1565)",
+          "provenance": "Adapted from diplomatic dispatches by Diego Guzmán de Silva, Spanish Ambassador in London, 1565.",
+          "summary": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals."
+        },
+        {
+          "letter": "E",
+          "title": "Privy Council Order Controlling Royal Portraits (1596)",
+          "provenance": "Adapted from a Privy Council decree issued in 1596 ordering the destruction of unauthorised paintings of Queen…",
+          "summary": "By 1596, sixty-three-year-old Elizabeth adopted Nicholas Hilliard’s youthful \"Mask of Youth\" pattern across all new portraits."
+        }
+      ],
+      "vocab": [
+        "Female ruler",
+        "Succession crisis",
+        "Suitors",
+        "Duke of Anjou",
+        "Virgin Queen",
+        "Royal propaganda",
+        "Accession Day",
+        "John Stubbs",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule",
+      "enquiry": "Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Declining Prestige & Loss of the Old Ministers",
+          "question": "Why did Elizabeth’s prestige decline during the difficult decade of the 1590s?",
+          "digest": "The 1590s tested Queen Elizabeth I as severely as any decade of her reign. Within ten years, death stripped away her trusted inner circle: Robert Dudley in 1588, Sir Francis Walsingham in 1590, Sir Christopher Hatton in…"
+        },
+        {
+          "step": 2,
+          "title": "Factional Rivalry: Robert Cecil vs Earl of Essex",
+          "question": "Why did fierce factional rivalry erupt between Robert Cecil and the Earl of Essex?",
+          "digest": "Unlike Elizabeth’s earlier ministers, the two rivals of the 1590s despised one another. Short, hunchbacked Robert Cecil was Lord Burghley’s brilliantly organised son, mastering paperwork and winning appointment as…"
+        },
+        {
+          "step": 3,
+          "title": "Disaster in Ireland & Loss of Sweet Wines Monopoly",
+          "question": "How did the 1599 Irish campaign and loss of monopolies destroy Essex’s career?",
+          "digest": "In 1599, Essex marched to Ireland commanding sixteen thousand soldiers to crush Tyrone’s Rebellion—yet accomplished nothing. Ignoring direct royal orders, he agreed a private truce with Irish rebel leader Hugh O’Neill,…"
+        },
+        {
+          "step": 4,
+          "title": "Essex’s Rebellion (February 1601)",
+          "question": "Why did Essex’s Rebellion of February 1601 collapse within twelve hours?",
+          "digest": "By January 1601, Essex House on the Strand swarmed with debt-ridden nobles and Puritans. After paying Shakespeare’s company at the Globe to perform Richard II —a play about toppling a weak monarch—Essex acted on 8…"
+        },
+        {
+          "step": 5,
+          "title": "The Golden Speech & Strength of Late Elizabethan Authority",
+          "question": "How strong was Elizabeth I’s royal authority at the end of her reign?",
+          "digest": "Later that same year, Elizabeth answered the monopolies crisis with her unforgettable Golden Speech on 30 November 1601. Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Queen Elizabeth I’s Golden Speech to Parliament (30 November 1601)",
+          "provenance": "Adapted from the printed official text of Queen Elizabeth I’s Golden Speech to 140 MPs at Whitehall, 30 November 1601.",
+          "summary": "Elizabeth ordered copies of the Golden Speech printed immediately so subjects across England could read her words."
+        },
+        {
+          "letter": "B",
+          "title": "The Procession Picture of Late Elizabethan Court Splendour (c. 1601)",
+          "provenance": "Oil painting attributed to Robert Peake the Elder, c. 1601 (Sherborne Castle).",
+          "summary": "The Procession Picture (c. 1601), showing Elizabeth carried under a canopy surrounded by leading noblemen near the end of her reign (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Essex’s Desperate Letter Before His Final Fall (1600)",
+          "provenance": "Adapted from correspondence written by Robert Devereux, Earl of Essex while excluded from court in autumn 1600.",
+          "summary": "By late 1600 Essex owed over £16,000 and lost his sweet wines patent worth around £5,000 a year."
+        },
+        {
+          "letter": "D",
+          "title": "A London Apprentice Witness to Essex’s March (8 February 1601)",
+          "provenance": "Adapted from contemporary London citizen chronicles and trial testimonies following the February 1601 rising.",
+          "summary": "London merchants feared street looting and civil war far more than royal monopolies."
+        },
+        {
+          "letter": "E",
+          "title": "Sir John Harington Notes the Queen’s Mood in Her Final Years (1602)",
+          "provenance": "Adapted from private letters by Elizabeth’s godson Sir John Harington written in 1601–1602.",
+          "summary": "Harington wrote frankly to friends away from court, contrasting private royal frailty with public majesty."
+        }
+      ],
+      "vocab": [
+        "Factional rivalry",
+        "Robert Cecil",
+        "Earl of Essex",
+        "Declining prestige",
+        "Tyrone’s Rebellion",
+        "Essex’s Rebellion",
+        "Golden Speech",
+        "Richard II",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding",
+      "enquiry": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Great Chain of Being & Living Standards",
+          "question": "How did the Great Chain of Being divide Elizabethan living standards?",
+          "digest": "Elizabethan people believed God ordered all creation inside a strict ladder called the Great Chain of Being . At the peak sat the Queen and roughly fifty titled noble families. Beneath this wealthy elite stood country…"
+        },
+        {
+          "step": 2,
+          "title": "Growing Prosperity, Fashions & the Rise of the Gentry",
+          "question": "Why did the gentry grow richer and more powerful under Elizabeth I?",
+          "digest": "Elizabeth’s reign saw unmistakable growing prosperity among landowners and town traders, led by the rise of the gentry . Unlike older titled barons, gentry families held no noble peerages, yet they bought former church…"
+        },
+        {
+          "step": 3,
+          "title": "The Great Rebuilding, Robert Smythson & Hardwick Hall",
+          "question": "What did Hardwick Hall and the Great Rebuilding show about changing society?",
+          "digest": "Across peaceful counties, richer landowners launched what historians call the Great Rebuilding . Medieval barons had built thick defensive castles with narrow arrow slits. Under Elizabeth, gentry builders replaced…"
+        },
+        {
+          "step": 4,
+          "title": "Education, Grammar Schools & Expanding Universities",
+          "question": "Who benefited from the expansion of grammar schools and universities?",
+          "digest": "Alongside finer houses came a sharp expansion in formal schooling for middling and elite boys. Towns and charitable merchants founded over seventy new grammar schools across England, teaching Latin, Greek, debating, and…"
+        },
+        {
+          "step": 5,
+          "title": "The ‘Golden Age’ Debate: Myth vs Reality",
+          "question": "Why do modern historians question calling Elizabeth I’s reign a ‘Golden Age’?",
+          "digest": "Later writers praised Elizabeth’s reign as a romantic ‘Golden Age’ of peace, poetry, and national pride. Court festivals, portrait symbolism, and writers such as Edmund Spenser encouraged subjects to view Elizabeth as…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "William Harrison Describes Diet and Wealth Across Classes (1577)",
+          "provenance": "Adapted from William Harrison’s Description of England, published in Holinshed’s Chronicles (1577).",
+          "summary": "William Harrison was a country parson in Essex who observed everyday Tudor houses, furniture, and meals closely."
+        },
+        {
+          "letter": "B",
+          "title": "Woodcut of an Elizabethan Tudor Schoolroom",
+          "provenance": "Contemporary 16th-century printed woodcut of an English schoolroom.",
+          "summary": "Tudor woodcut showing a grammar schoolmaster instructing male pupils with Latin texts and a birch rod (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Bess of Hardwick Instructs Builders at Hardwick Hall (1590s)",
+          "provenance": "Adapted from building instructions and estate papers of Elizabeth, Countess of Shrewsbury (Bess of Hardwick),…",
+          "summary": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages."
+        },
+        {
+          "letter": "D",
+          "title": "The Ermine Portrait of Queen Elizabeth I (1585)",
+          "provenance": "Attributed to William Segar, painted in 1585 at Hatfield House.",
+          "summary": "The Ermine Portrait (1585), displaying sumptuous velvet, pearl embroidery, and lace ruffs restricted to the highest rank under sumptuary laws (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A Suffolk Parish Inventory of a Farm Labourer’s Cottage (1589)",
+          "provenance": "Adapted from surviving 1589 probate inventories of rural Suffolk cottages.",
+          "summary": "Historians use thousands of parish probate inventories to test whether rising prosperity reached ordinary cottages."
+        }
+      ],
+      "vocab": [
+        "Great Chain of Being",
+        "Gentry",
+        "Sumptuary laws",
+        "Great Rebuilding",
+        "Hardwick Hall",
+        "Bess of Hardwick",
+        "Robert Smythson",
+        "Grammar school",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Culture, Pastimes & the Elizabethan Theatre",
+      "enquiry": "Why did the Elizabethan theatre flourish despite fierce opposition?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did the Elizabethan theatre flourish despite fierce opposition?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Everyday Pastimes, Music & Blood Sports",
+          "question": "How did leisure pastimes differ between rich elites and ordinary workers?",
+          "digest": "Before purpose-built playhouses appeared, leisure in Elizabethan England reflected rank just as sharply as clothes and meals. Nobles and gentry filled private estates with costly deer hunts, falconry, fencing, real…"
+        },
+        {
+          "step": 2,
+          "title": "Birth of Permanent Theatres & the Globe",
+          "question": "Why did acting move into permanent buildings like the Globe?",
+          "digest": "Early Tudor actors had wandered England performing on carts or inside noisy coaching-inn yards. Worried by rowdy crowds and plague spread, the City of London Council banned public inn-yard plays inside city walls in…"
+        },
+        {
+          "step": 3,
+          "title": "Inside the Theatre: Stagecraft & Affordable Audiences",
+          "question": "How were playhouses like the Globe shared by rich and poor?",
+          "digest": "Playhouses like the Rose and the Globe thrilled rich and poor side by side. Dropping one penny into a box let servants, soldiers, and market women enter the pit as groundlings . Exposed to wind and rain, they stood…"
+        },
+        {
+          "step": 4,
+          "title": "William Shakespeare, Acting Companies & Noble Patrons",
+          "question": "Why did actors need noble patrons, and what did Shakespeare achieve?",
+          "digest": "Acting could easily cross the law without high-level protection. Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars. Leading acting companies therefore sought…"
+        },
+        {
+          "step": 5,
+          "title": "Attitudes to the Theatre: Court Support vs Bitter Opposition",
+          "question": "Why were attitudes to the theatre split between court and city?",
+          "digest": "Deeply split attitudes to the theatre ran straight down English society. Playhouses survived only through decisive support from court . Queen Elizabeth watched plays joyfully every Christmas at Whitehall, appointing her…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Swiss Traveller Thomas Platter Visits the Globe (1599)",
+          "provenance": "Adapted from the London travel diary of Swiss physician Thomas Platter, September 1599.",
+          "summary": "Platter also noted the proximity of taverns, bear-baiting pits, and ferry boats carrying thousands daily across the Thames to Bankside."
+        },
+        {
+          "letter": "B",
+          "title": "Puritan Writer Philip Stubbes Denounces Playhouses (1583)",
+          "provenance": "Adapted from Philip Stubbes’s Puritan tract The Anatomie of Abuses (1583).",
+          "summary": "Stubbes wrote repeatedly against dancing, Sunday sports, bear-baiting, and flashy ruffs as signs of national sin."
+        },
+        {
+          "letter": "C",
+          "title": "Lord Mayor and Aldermen Petition the Privy Council Against Plays (1597)",
+          "provenance": "Adapted from the Corporation of London’s letter to the Privy Council, 28 July 1597.",
+          "summary": "Four years later, Essex’s supporters indeed paid the Globe forty shillings to stage Richard II right before their 1601 rebellion."
+        },
+        {
+          "letter": "D",
+          "title": "Royal Privy Council Order Protecting Acting Companies (1598)",
+          "provenance": "Adapted from Privy Council minutes issued at Whitehall Palace, February 1598.",
+          "summary": "By narrowing public licences to two elite companies, ministers satisfied court tastes while calming City fears of uncontrolled troupes."
+        },
+        {
+          "letter": "E",
+          "title": "Testimony of a London Silk-Weaver’s Apprentice on Bankside Playgoing (1596)",
+          "provenance": "Adapted from guild disciplinary records and contemporary London apprentice testimonies, 1590s.",
+          "summary": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting."
+        }
+      ],
+      "vocab": [
+        "Blood sports",
+        "The Globe",
+        "Groundlings",
+        "Acting companies",
+        "Patron",
+        "William Shakespeare",
+        "Puritan opposition",
+        "Master of the Revels",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "King Philip II of Spain (with Lord Charles Howard)"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Poverty, Attitudes to the Poor & the 1601 Poor Law",
+      "enquiry": "Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Population Growth, Inflation & Bad Harvests",
+          "question": "How did population growth, inflation, and bad harvests raise poverty?",
+          "digest": "The sharp increase in poverty across Elizabeth’s reign began with relentless population growth . Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people. Villages could…"
+        },
+        {
+          "step": 2,
+          "title": "Enclosure, Cloth Troubles & the Dissolution Legacy",
+          "question": "How did enclosure, cloth slumps, and closed monasteries worsen poverty?",
+          "digest": "Changing farming practices deepened village distress. Seeking quick wool profits, greedy landowners enclosed shared open fields with hedges—a change called enclosure —and replaced crops with sheep. A single shepherd and…"
+        },
+        {
+          "step": 3,
+          "title": "Attitudes to the Poor: Vagabondage, Pamphlets & Fear",
+          "question": "Why did attitudes to poverty divide ‘deserving’ and ‘idle’ poor?",
+          "digest": "Shifting attitudes to poverty mixed genuine Christian sympathy with intense class fear. Most Elizabethans accepted helping the \"impotent\" or deserving poor —elderly widows, orphans, blind neighbours, and injured folk…"
+        },
+        {
+          "step": 4,
+          "title": "Local Innovation: Norwich, Ipswich & Private Charity",
+          "question": "How did towns like Norwich and York pioneer smarter responses to poverty?",
+          "digest": "Before national law caught up, progressive Tudor towns proved punishment alone never fed hungry streets. In 1570, Norwich magistrates carried out a house-by-house Census of the Poor. Over two thousand townsfolk needed…"
+        },
+        {
+          "step": 5,
+          "title": "Government Action & the 1601 Elizabethan Poor Law",
+          "question": "Why did the government act, and how did the 1601 Elizabethan Poor Law work?",
+          "digest": "By the late 1590s, the sheer seriousness of the problem forced bold national government action . Four bad harvests (1594–97) doubled wheat prices, wounded veterans begged along highways, and food riots broke out in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Thomas Harman Warns Gentlemen Against \"Sturdy Beggars\" (1567)",
+          "provenance": "Adapted from A Caveat or Warning for Common Cursitors by Kent magistrate Thomas Harman (1567).",
+          "summary": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act."
+        },
+        {
+          "letter": "B",
+          "title": "1567 Woodcut from Harman’s Pamphlet Showing Travelling Vagrants",
+          "provenance": "Printed woodcut in Thomas Harman, A Caveat for Common Cursitors (London, 1567).",
+          "summary": "Illustration from Harman’s Caveat (1567) contrasting a \"respectable\" figure with a ragged vagrant, stoking middle-class fear of roaming disguised criminals (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Entries from the Norwich Census of the Poor (1570)",
+          "provenance": "Adapted from the official Norwich Mayor’s Census of the Poor survey (1570).",
+          "summary": "Norwich’s 1570 survey interviewed over 2,300 poor residents individually, reshaping civic policy across Tudor England."
+        },
+        {
+          "letter": "D",
+          "title": "Woodcut from Edmund Spenser’s Shepherd’s Calendar (1579)",
+          "provenance": "Printed woodcut in Edmund Spenser, The Shepheardes Calender (1579).",
+          "summary": "Woodcut from Spenser’s Shepheardes Calender (1579), depicting enclosed sheep-grazing pastures that transformed Tudor countryside employment (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Clause from the Act for the Relief of the Poor (1601)",
+          "provenance": "Adapted from the Elizabethan Poor Law statute (43 Elizabeth I, c. 2), 1601.",
+          "summary": "Parliament acted in 1601 partly out of pity and partly out of real alarm following 1590s famine and unrest."
+        }
+      ],
+      "vocab": [
+        "Inflation",
+        "Enclosure",
+        "Vagabondage",
+        "Deserving poor",
+        "Idle poor",
+        "Norwich Census",
+        "Overseers of the Poor",
+        "1601 Poor Law",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: English Sailors: Hawkins, Drake, Raleigh & Global Trade",
+      "enquiry": "What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Motives, Printing & Improved Ship Technology",
+          "question": "Why could English sailors attempt long-distance ocean voyages?",
+          "digest": "Before Elizabeth’s reign, most English ships hugged European coasts carrying woollen cloth to Antwerp. When disputes with Catholic Spain disrupted Netherlands ports in the 1560s, London merchants urgently backed new…"
+        },
+        {
+          "step": 2,
+          "title": "John Hawkins & England’s Entry into the Transatlantic Slave Trade",
+          "question": "What was John Hawkins’s role in the slave trade and Spanish tension?",
+          "digest": "Plymouth seaman John Hawkins first won royal investors by breaking violently into Spain’s American trade monopoly. Between 1562 and 1568, Hawkins led three armed slaving raids along West Africa’s Guinea coast. He…"
+        },
+        {
+          "step": 3,
+          "title": "Francis Drake’s Circumnavigation (1577–1580) & Privateering",
+          "question": "Why did Drake’s 1577–1580 circumnavigation provoke King Philip II?",
+          "digest": "Seeking both glory and plunder, Plymouth captain Francis Drake sailed in November 1577 on the first English circumnavigation (1577–1580) of the world. Queen Elizabeth and Walsingham secretly backed his anti-Spanish…"
+        },
+        {
+          "step": 4,
+          "title": "Walter Raleigh & the Failed Roanoke Colonies",
+          "question": "What was the role of Walter Raleigh, and why did his Roanoke colonies fail?",
+          "digest": "While Drake chased silver, flamboyant courtier Sir Walter Raleigh championed permanent English settlement in North America. Elizabeth granted him a 1584 patent to plant a royal colony named \"Virginia\". Raleigh raised…"
+        },
+        {
+          "step": 5,
+          "title": "Global Trading Companies & the East India Company (1600)",
+          "question": "How did joint-stock companies and the 1600 East India Co. shift trade?",
+          "digest": "Long-term change came less from risky piracy than from organised voyages and trade . Because single voyages risked ruin, London investors formed joint-stock companies sharing costs. Following the Arctic Muscovy Company…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "An Early Witness Account of Slaving Raids on West Africa (1560s)",
+          "provenance": "Adapted from contemporary West African and Portuguese river-factor testimonies recording John Hawkins’s 1564–68…",
+          "summary": "Hawkins teamed briefly with Portuguese renegades and rival local kings, capturing over 1,200 people across three voyages."
+        },
+        {
+          "letter": "B",
+          "title": "Woodcut of Francis Drake Meeting Coast Miwok People at Nova Albion (1579)",
+          "provenance": "Engraved plate in Theodor de Bry’s America series based on Drake expedition accounts.",
+          "summary": "Engraved plate illustrating Francis Drake’s 1579 stop in \"Nova Albion\" (California), where Coast Miwok residents brought food and gifts to his weary crew (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Algonquian Chief Wingina’s Response Recorded at Roanoke (1586)",
+          "provenance": "Adapted from eyewitness colonial and Secotan encounter accounts collected around Ralph Lane’s 1585–86 Roanoke garrison.",
+          "summary": "Ralph Lane murdered Secotan leader Wingina in 1586, destroying local alliances before Drake rescued the starving 1585 garrison."
+        },
+        {
+          "letter": "D",
+          "title": "Royal Charter Establishing the East India Company (31 December 1600)",
+          "provenance": "Parchment Royal Charter sealed at Westminster, 31 December 1600 (British Library / India Office Records).",
+          "summary": "The original illuminated Royal Charter of 31 December 1600 granting 218 merchants exclusive English trading rights to the East Indies (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Spanish Ambassador Mendoza Demands Drake’s Plunder Back (1580)",
+          "provenance": "Adapted from complaints lodged by Spanish Ambassador Bernardino de Mendoza at Whitehall, November 1580.",
+          "summary": "Elizabeth actually got the French ambassador to tap Drake’s shoulder with the sword—a clever diplomatic wink that still enraged Philip II."
+        }
+      ],
+      "vocab": [
+        "Race-built galleon",
+        "Transatlantic slave trade",
+        "Privateering",
+        "Circumnavigation",
+        "Golden Hind",
+        "Walter Raleigh",
+        "Roanoke",
+        "East India Company",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Religious Matters: The Middle Way, Jesuits & Catholic Threat",
+      "enquiry": "How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Elizabeth’s ‘Middle Way’ Religious Settlement",
+          "question": "How did Elizabeth I’s ‘Middle Way’ seek to settle religious matters in 1559?",
+          "digest": "Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I, Elizabeth searched for compromise over sharp religious matters . Her 1559 Act of Supremacy named her \"Supreme Governor\" of the…"
+        },
+        {
+          "step": 2,
+          "title": "The Northern Rebellion (1569) & Durham Cathedral",
+          "question": "Why did the 1569 Northern Rebellion break out, and why did it fail?",
+          "digest": "Early religious quiet cracked in November 1569 when the Catholic Earls of Northumberland and Westmorland sparked the Northern Rebellion . Angry at losing border influence—and stirred by schemes to wed Mary, Queen of…"
+        },
+        {
+          "step": 3,
+          "title": "Elizabeth’s Excommunication: The 1570 Papal Bull",
+          "question": "How did Pope Pius V’s 1570 Papal Bull change the position of English Catholics?",
+          "digest": "Too late to save the northern earls, Pope Pius V dealt religious peace a harsh blow in February 1570. His Latin decree Regnans in Excelsis pronounced Elizabeth’s excommunication , calling her a pretended queen. The…"
+        },
+        {
+          "step": 4,
+          "title": "Seminary Priests & Jesuit Missionaries: Edmund Campion",
+          "question": "Why did Douai priests and Jesuits like Campion alarm the government?",
+          "digest": "Elizabeth’s council hoped aged Catholic priests would die off, letting English Catholicism fade quietly. Instead, exiled scholar William Allen opened a seminary at Douai in 1568. From 1574, fearless young priests…"
+        },
+        {
+          "step": 5,
+          "title": "Recusancy Fines, Repression & Divided Catholic Loyalties",
+          "question": "How effectively did recusancy laws break open Catholic resistance by 1600?",
+          "digest": "Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter recusancy laws . In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month. The 1585…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "From Elizabeth’s Injunctions on the 1559 Religious Settlement",
+          "provenance": "Adapted from the Royal Injunctions accompanying the 1559 Act of Uniformity.",
+          "summary": "Elizabeth famously refused to \"make windows into men’s souls\" so long as subjects attended parish church outwardly."
+        },
+        {
+          "letter": "B",
+          "title": "Portrait of Pope Pius V, Issuer of Regnans in Excelsis (1570)",
+          "provenance": "Contemporary Renaissance portrait of Pope Pius V (reigned 1566–1572).",
+          "summary": "Portrait of Pope Pius V, whose 1570 excommunication bull Regnans in Excelsis ordered English Catholics not to obey Queen Elizabeth I (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Jesuit Missionary Edmund Campion’s Declaration (\"Campion’s Brag\", 1580)",
+          "provenance": "Adapted from Edmund Campion’s Challenge to the Privy Council, circulated secretly in late 1580.",
+          "summary": "Even after brutal Tower torture, Campion amazed London spectators by praying for Elizabeth on the Tyburn scaffold."
+        },
+        {
+          "letter": "D",
+          "title": "Portrait of Cardinal William Allen, Founder of Douai Seminary",
+          "provenance": "16th-century portrait after a contemporary likeness of Cardinal William Allen (1532–1594).",
+          "summary": "Cardinal William Allen, English Catholic exile who founded Douai seminary in 1568 to train missionary priests and later backed Spain’s Armada enterprise (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "York Butcher’s Wife Margaret Clitherow at Her Trial (March 1586)",
+          "provenance": "Adapted from contemporary trial recollections of Margaret Clitherow, pressed to death at York Ouse Bridge, 25 March…",
+          "summary": "Clitherow ran a secret upstairs Mass room in York’s Shambles while her husband remained outwardly conforming Anglican."
+        }
+      ],
+      "vocab": [
+        "Middle Way",
+        "Northern Rebellion",
+        "Excommunication",
+        "Douai seminary",
+        "Jesuits",
+        "Edmund Campion",
+        "Recusancy",
+        "Priest hole",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)",
+        "King Philip II of Spain (with Lord Charles Howard)"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: The Puritan Challenge: Grindal, Whitgift & Limits of Dissent",
+      "enquiry": "Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Puritan Beliefs & Demands",
+          "question": "What did Puritans dislike inside Elizabeth’s Church?",
+          "digest": "While Catholics wished Elizabeth’s Church were less Protestant, zealous Puritans insisted it had stopped halfway. Many had fled Mary I’s burnings to Geneva under Swiss reformer John Calvin . Returning exiles wanted to…"
+        },
+        {
+          "step": 2,
+          "title": "Early Clashes: Vestments Controversy & Matthew Parker",
+          "question": "Why did Archbishop Matthew Parker clash with Puritans over vestments?",
+          "digest": "Early trouble erupted over clerical dress, or vestments . Elizabeth insisted priests wear clean white surplices and square caps to command parish respect. Convinced surplices smelled of Rome, many Puritan clergy…"
+        },
+        {
+          "step": 3,
+          "title": "Prophesyings & the Suspension of Archbishop Grindal",
+          "question": "Why did Elizabeth suspend Archbishop Edmund Grindal over prophesyings?",
+          "digest": "When Parker died in 1575, Elizabeth chose evangelical Edmund Grindal as Archbishop, hoping to lift parish preaching standards safely. Instead, a bitter clash exploded over prophesyings . These day-long regional meetings…"
+        },
+        {
+          "step": 4,
+          "title": "Archbishop John Whitgift’s Crackdown & Three Articles",
+          "question": "How did Archbishop John Whitgift crush Presbyterians after 1583?",
+          "digest": "Learning from Grindal’s defiance, Elizabeth appointed hardline scholar John Whitgift in 1583, fondly calling him her \"little black husband\". Whitgift banned unauthorised preaching exercises immediately and issued his…"
+        },
+        {
+          "step": 5,
+          "title": "Separatists, Marprelate Tracts & Limits of the Puritan Threat",
+          "question": "Why did Puritans fail to topple Elizabeth’s settlement by 1593?",
+          "digest": "By 1590, clear limits confined the Puritan challenge. Extreme Separatists —first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations. Secret 1588–89 \"Martin…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Woodcut Depicting Hugh Latimer Preaching Before King Edward VI",
+          "provenance": "Printed woodcut in John Foxe’s Actes and Monuments (London, 1563).",
+          "summary": "Woodcut from John Foxe’s Actes and Monuments (1563) celebrating vigorous public Bible preaching—the ideal Elizabethan Puritans valued above robes and ritual (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Archbishop Edmund Grindal Refuses Elizabeth’s Order Against Prophesyings (1576)",
+          "provenance": "Adapted from Archbishop Edmund Grindal’s personal letter to Queen Elizabeth I, 8 December 1576.",
+          "summary": "Only Grindal’s high reputation saved him from full dismissal, though Elizabeth blocked him from governance until 1583."
+        },
+        {
+          "letter": "C",
+          "title": "Archbishop John Whitgift’s Three Articles Imposed on All Clergy (1583)",
+          "provenance": "Adapted from Archbishop John Whitgift’s Three Articles issued to clergy, October 1583.",
+          "summary": "Whitgift followed up with a twenty-four-question High Commission oath forcing clergy to testify against fellow radicals."
+        },
+        {
+          "letter": "D",
+          "title": "Separatist Leader Henry Barrow Defends Independent Congregations (1593)",
+          "provenance": "Adapted from examination records and prison writings of Separatist Henry Barrow before his 1593 execution.",
+          "summary": "Unlike moderate Puritans, Barrow and John Greenwood were hanged at Tyburn in April 1593 under sedition laws."
+        },
+        {
+          "letter": "E",
+          "title": "Petition of Loyal Warwickshire Puritan Ministers (1584)",
+          "provenance": "Adapted from surviving county ministerial petitions sent to Privy Councillors against Whitgift’s 1583 subscription…",
+          "summary": "Backed quietly by Burghley and Leicester, many ministers reached local compromises allowing preaching while keeping order."
+        }
+      ],
+      "vocab": [
+        "Puritans",
+        "Presbyterians",
+        "Vestments",
+        "Matthew Parker",
+        "Prophesyings",
+        "Edmund Grindal",
+        "John Whitgift",
+        "Separatists",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution",
+      "enquiry": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mary’s Arrival in England & Elizabeth’s Terrible Dilemma",
+          "question": "Why did Mary, Queen of Scots’s 1568 arrival worry Parliament?",
+          "digest": "Mary, Queen of Scots carried a dramatic background before crossing into England in May 1568. Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter. This strong dynastic claim made her…"
+        },
+        {
+          "step": 2,
+          "title": "The Ridolfi Plot (1571) & Execution of Norfolk",
+          "question": "What did the 1571 Ridolfi Plot plan for Elizabeth and Mary?",
+          "digest": "Just as MPs feared, captive Mary soon became the centre of deadly plots . In 1571 Florentine banker Roberto Ridolfi carried coded plans approved by Mary, Rome, and Madrid. Six thousand Spanish troops from the…"
+        },
+        {
+          "step": 3,
+          "title": "The Throckmorton Plot (1583) & Bond of Association",
+          "question": "How did the 1583 Throckmorton Plot lead to Parliament’s Bond of Association?",
+          "digest": "Tensions jumped again in 1583 when Walsingham’s spies placed young Catholic gentleman Francis Throckmorton under six months’ secret watch. Under Rack interrogation, Throckmorton confessed acting as courier between Mary…"
+        },
+        {
+          "step": 4,
+          "title": "Walsingham’s Trap & the Babington Plot (1586)",
+          "question": "How did Sir Francis Walsingham use the 1586 Babington Plot to seal Mary’s fate?",
+          "digest": "Determined to catch Mary beyond doubt, spymaster Sir Francis Walsingham put his European spy network to work around Chartley Hall in 1586. Double agent Gilbert Gifford smuggled Mary’s mail inside hollow corks tucked…"
+        },
+        {
+          "step": 5,
+          "title": "Trial, Execution at Fotheringhay (1587) & Impact",
+          "question": "What was the political impact of Mary’s 1587 execution?",
+          "digest": "Put on trial at Fotheringhay Castle in October 1586, Mary denied English courts held power over a foreign queen, yet commissioners found her guilty. Still Elizabeth stalled until signing the warrant on 1 February 1587,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Elizabeth Explains Her Hesitation Over Executing Mary (1586)",
+          "provenance": "Adapted from Queen Elizabeth I’s recorded speeches to parliamentary delegates pleading for Mary’s death, November 1586.",
+          "summary": "Parliament pleaded repeatedly in 1572 and 1586 for \"answer without answer\" while Elizabeth tried to stay clear of direct regicide."
+        },
+        {
+          "letter": "B",
+          "title": "Portrait of Young Catholic Conspirator Anthony Babington",
+          "provenance": "Engraved portrait after an authentic 16th-century miniature of Anthony Babington.",
+          "summary": "Anthony Babington (1561–1586), wealthy Derbyshire Catholic gentleman drawn into Walsingham’s 1586 entrapment web over rescuing Mary Stuart (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Mary, Queen of Scots’s Decoded Postscript to Anthony Babington (17 July 1586)",
+          "provenance": "Adapted from Thomas Phelippes’s official decipher of Mary Stuart’s July 1586 letter intercepted by Walsingham.",
+          "summary": "Mary’s captured secretaries Nau and Curle confirmed under oath in London that she dictated the main letter itself."
+        },
+        {
+          "letter": "D",
+          "title": "Mary, Queen of Scots Defends Herself at Fotheringhay Trial (October 1586)",
+          "provenance": "Adapted from eyewitness trial notes of Mary Stuart’s opening defence before commissioners at Fotheringhay, 14 October…",
+          "summary": "Allowed no defence lawyer or access to her captured private papers, Mary still held thirty-six noble judges off balance for two days."
+        },
+        {
+          "letter": "E",
+          "title": "Portrait of Elizabeth’s Spymaster, Sir Francis Walsingham",
+          "provenance": "Studio of John de Critz portrait of Sir Francis Walsingham, c1587 (National Portrait Gallery).",
+          "summary": "Sir Francis Walsingham (c1532–1590), whose European network of double agents and cryptographers cracked both Throckmorton and Babington plots (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Mary, Queen of Scots",
+        "Ridolfi Plot",
+        "Throckmorton Plot",
+        "Bond of Association",
+        "Babington Plot",
+        "Thomas Phelippes",
+        "Fotheringhay Castle",
+        "William Davison",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Conflict with Spain & the Spanish Armada (1585–1588)",
+      "enquiry": "Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Conflict: Trade, Religion & the Netherlands",
+          "question": "Why did cold hostility between England and Spain turn into open war in 1585?",
+          "digest": "Long-running conflict with Spain grew from three interlocking rivalries over religion, trade, and European politics . English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized…"
+        },
+        {
+          "step": 2,
+          "title": "Philip II’s Invasion Plan & Drake’s Cadiz Raid (1587)",
+          "question": "How did Drake’s 1587 Cadiz raid and ship design aid England?",
+          "digest": "Outraged by Mary Stuart’s execution, Philip II ordered a massive 130-ship Spanish Armada up the Channel to embark Parma’s twenty-seven thousand Antwerp soldiers for Kent. Yet in April 1587 Francis Drake’s raids struck…"
+        },
+        {
+          "step": 3,
+          "title": "Channel Crescent Formation & the Calais Fireships",
+          "question": "Why were the 1588 Calais fireships the turning point against Spain?",
+          "digest": "Sighted off Cornwall on 29 July 1588 while warning beacons flared inland, Medina Sidonia arranged his fleet into an awesome Channel crescent formation . Heavy front-line ships shielded transports cleanly along the…"
+        },
+        {
+          "step": 4,
+          "title": "Battle of Gravelines, Tilbury Speech & Atlantic Storms",
+          "question": "How did Gravelines and Atlantic storms defeat Spain in 1588?",
+          "digest": "At dawn on 8 August 1588 , Howard and Drake attacked scattered Spanish hulls at the Battle of Gravelines . Closing to pistol range without risking boarding, English four-wheeled cannons reloaded three times faster than…"
+        },
+        {
+          "step": 5,
+          "title": "Why England Won & Significance of Victory",
+          "question": "Why did England defeat the Spanish Armada, and what was the significance of 1588?",
+          "digest": "English triumph in 1588 united superior tactics and technology with Spanish errors and fierce weather. Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage, and Calais fireships broke Spain’s crescent before…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "King Philip II’s Secret Instructions to Medina Sidonia (1 April 1588)",
+          "provenance": "Adapted from King Philip II’s royal battle orders issued to the Duke of Medina Sidonia, April 1588.",
+          "summary": "Medina Sidonia warned Philip honestly beforehand that his ships lacked deep-water rendezvous harbours and good provisions."
+        },
+        {
+          "letter": "B",
+          "title": "Queen Elizabeth I Reviewing Land Troops at Tilbury Camp (August 1588)",
+          "provenance": "19th-century historical artwork capturing Elizabeth’s documented 9 August 1588 visit to Tilbury Fort.",
+          "summary": "Painting depicting Queen Elizabeth I reviewing English soldiers at Tilbury in Essex, August 1588, where she delivered her immortal defiance speech (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Eyewitness Account from the Spanish Flagship Off Gravelines & Scotland (August 1588)",
+          "provenance": "Adapted from Medina Sidonia’s logs and Spanish Armada survivors’ accounts recorded by Captain Francisco de Cuéllar,…",
+          "summary": "Shipwrecked Captain Francisco de Cuéllar survived seven months hiding across western Ireland before reaching Spain via Scotland."
+        },
+        {
+          "letter": "D",
+          "title": "John Pine Engraving Showing the Armada’s Tight Crescent Formation",
+          "provenance": "Engraving by John Pine (1739) from Hendrick Vroom’s 1590s Elizabethan tapestry designs.",
+          "summary": "John Pine’s 1739 engraving preserving the destroyed 1590s House of Lords Armada Tapestries, illustrating Spain’s formidable Channel crescent before Calais (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Lord Admiral Charles Howard Writes Urgently from the English Fleet (7 August 1588)",
+          "provenance": "Adapted from Lord Admiral Howard of Effingham’s urgent dispatches to Sir Francis Walsingham, early August 1588.",
+          "summary": "Many hungry English sailors actually died of typhus and food poisoning aboard port ships weeks after the victory parades."
+        }
+      ],
+      "vocab": [
+        "Treaty of Nonsuch",
+        "Cadiz raid",
+        "Medina Sidonia",
+        "Channel crescent",
+        "Calais fireships",
+        "Battle of Gravelines",
+        "Tilbury speech",
+        "Lord Charles Howard",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 4.1: Historic Environment Studio Hub — Armada, Kenilworth & Burghley’s Almshouses",
+      "enquiry": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mastering the Five Historic Environment Lenses",
+          "question": "How do the five historic environment lenses unlock Paper 2B Question 4?",
+          "digest": "Part 4 studies the historic environment of Elizabethan England , carrying sixteen marks on Paper 2B Question 4 with zero extra SPaG marks. Rather than writing a tourist guidebook, students evaluate a named site using…"
+        },
+        {
+          "step": 2,
+          "title": "2027 Specified Site: The Spanish Armada (English Channel & North Sea)",
+          "question": "How did coastal terrain and ship structure shape the 1588 Armada?",
+          "digest": "For pupils sitting exams in 2027 , the specified site is the maritime corridor of The Spanish Armada (1588) . It stretches from Plymouth past Calais and Gravelines to rocky Scottish and Irish coasts. Its coastal…"
+        },
+        {
+          "step": 3,
+          "title": "2028 Specified Site: Kenilworth Castle (Warwickshire)",
+          "question": "What does Kenilworth Castle reveal about patronage and court politics?",
+          "digest": "For 2028 students, Kenilworth Castle in Warwickshire captures Tudor patronage and politics in red sandstone. Elizabeth gifted the royal stronghold to favourite Robert Dudley, Earl of Leicester , in 1563. Master mason…"
+        },
+        {
+          "step": 4,
+          "title": "2029 Specified Site: Lord Burghley’s Almshouses (Stamford)",
+          "question": "How do Burghley’s Almshouses reflect attitudes to the deserving poor?",
+          "digest": "For 2029 candidates, Lord Burghley’s Almshouses in Stamford reveal Tudor responses to poverty and civic duty. Sitting beside the River Welland bridge on London’s Great North Road, this medieval hospice survived Henry…"
+        },
+        {
+          "step": 5,
+          "title": "Answering Paper 2B Question 4 & Launching the Interactive Studio",
+          "question": "How do you structure a Level 4 answer to Paper 2B Question 4?",
+          "digest": "Paper 2B Question 4 always uses one sharp comparative formula: testing whether a named factor drove a site’s importance or outcome. You will never earn top marks by writing a flat tour-guide description. Instead, use…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Robert Laneham’s Letter Describing the 1575 Progress at Kenilworth Castle",
+          "provenance": "Adapted from court official Robert Laneham’s printed eyewitness letter describing Elizabeth’s nineteen-day stay at…",
+          "summary": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall."
+        },
+        {
+          "letter": "B",
+          "title": "17th-Century Engraved Plan of Kenilworth Castle’s Fortress and Mere",
+          "provenance": "Engraved plan in Sir William Dugdale’s Antiquities of Warwickshire (1656).",
+          "summary": "William Dugdale’s 1656 plan of Kenilworth Castle, revealing how medieval water defences and the tiltyard were seamlessly adapted into Dudley’s Elizabethan entertainment palace (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Duke of Medina Sidonia’s Battle Report on the 1588 Spanish Armada",
+          "provenance": "Contemporary Spanish portrait of the 7th Duke of Medina Sidonia (commander of the 1588 Armada).",
+          "summary": "Alonso Pérez de Guzmán, Duke of Medina Sidonia, reluctant commander of Spain’s 1588 Armada whose defensive crescent failed off Calais and Dunkirk (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Lord Burghley’s 1597 Statutes for St Martin’s Hospital (Burghley’s Almshouses)",
+          "provenance": "Adapted from William Cecil, Lord Burghley’s founding ordinances for Lord Burghley’s Almshouses, Stamford, August 1597.",
+          "summary": "Just months later, Burghley’s Parliament incorporated this exact deserving-versus-idle principle into the national 1597–1601 Poor Law."
+        },
+        {
+          "letter": "E",
+          "title": "Anonymous Petition of a Stamford Townsman Seeking Admission (1598)",
+          "provenance": "Adapted from surviving 1590s parish charity petitions and bedesman admission contexts around Stamford.",
+          "summary": "Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect."
+        }
+      ],
+      "vocab": [
+        "Historic environment",
+        "Spanish Armada (2027)",
+        "Kenilworth Castle (2028)",
+        "Leicester’s Building",
+        "William Spicer",
+        "Burghley’s Almshouses (2029)",
+        "Bedesmen",
+        "Paper 2B Question 4",
+        "Queen Elizabeth I",
+        "William Cecil, Lord Burghley",
+        "Sir Francis Walsingham",
+        "Robert Dudley, Earl of Leicester",
+        "Sir Robert Cecil",
+        "Robert Devereux, Earl of Essex",
+        "Bess of Hardwick (Countess of Shrewsbury)",
+        "Lady Margaret Hoby",
+        "Peter Wentworth",
+        "William Shakespeare",
+        "Agnes Hargrave & Norwich Spinners",
+        "Sir Francis Drake (with John Hawkins)",
+        "Sir Walter Raleigh",
+        "Chief Wingina (Pemisapan)",
+        "Edmund Campion",
+        "Margaret Clitherow",
+        "Mary, Queen of Scots (Mary Stuart)"
+      ]
+    }
+  ]
+}

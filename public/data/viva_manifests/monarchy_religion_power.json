@@ -1,0 +1,549 @@
+{
+  "unitId": "monarchy_religion_power",
+  "unitTitle": "Crown, Church, or Parliament (1517–1689)",
+  "keyStage": "KS3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "The Reformation & The Break with Rome (1517–1547)",
+      "enquiry": "Why did Henry VIII break with Rome and destroy the monasteries?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "mrp_l1_q1_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why King Henry VIII broke with the Roman Catholic Church in the period 1527–1534.",
+          "stimulus": [
+            "The succession and Catherine of Aragon",
+            "Crown finances and monastic wealth"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Spark at Wittenberg (1517–1521)",
+          "question": "How did Martin Luther’s 95 arguments spark the Reformation in 1517?",
+          "digest": "In October 1517, a German monk named Martin Luther nailed 95 arguments to the castle church door in Wittenberg . He attacked Catholic friars for selling paper certificates called indulgences . Friars claimed these cash…"
+        },
+        {
+          "step": 2,
+          "title": "The King’s Dynastic Crisis (1525–1527)",
+          "question": "Why did King Henry desperately want a royal annulment by 1527?",
+          "digest": "By 1527, Henry VIII faced an urgent royal succession crisis. His Spanish wife, Queen Catherine of Aragon, was past forty and had only one surviving child, Princess Mary. Henry feared England would slide back into civil…"
+        },
+        {
+          "step": 3,
+          "title": "The Roman Deadlock (1527–1529)",
+          "question": "Why did Pope Clement VII refuse to end Henry’s marriage to Catherine?",
+          "digest": "Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V—Catherine’s powerful nephew—sent troops who attacked and looted Rome. Imperial soldiers held…"
+        },
+        {
+          "step": 4,
+          "title": "Cromwell’s Parliamentary Siege (1529–1533)",
+          "question": "How did Thomas Cromwell use Parliament to break Rome’s power by 1533?",
+          "digest": "A shrewd royal lawyer named Thomas Cromwell showed Henry VIII that England was an \"Empire\" answerable to no foreign Pope. Cromwell used the Reformation Parliament at Westminster to pass bold new statute laws. Henry…"
+        },
+        {
+          "step": 5,
+          "title": "Royal Supremacy & Monastic Meltdown (1534–1540)",
+          "question": "How did the 1534 Act of Supremacy increase King Henry’s power and wealth?",
+          "digest": "In November 1534, Parliament passed the Act of Supremacy , making King Henry VIII Supreme Head of the Church of England. Backed by Archbishop Thomas Cranmer, Henry forced every subject to swear the Oath of Supremacy .…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Theological Schism): Martin Luther in Academic Doctor's Robes (Lucas Cranach the Elder, 1529)",
+          "provenance": "",
+          "summary": "Oil on panel by Lucas Cranach the Elder and workshop (dated 1529, Uffizi Gallery, Florence) depicting Martin Luther in dignified black academic doctor's gown and scholar's beret, gazing steadfastly forward as the intellectual catalyst of the European…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Dynastic Propaganda): The Family of Henry VIII: An Allegory of the Tudor Succession (c. 1545)",
+          "provenance": "",
+          "summary": "Allegorical dynastic painting (Royal Collection Trust) showing Henry VIII flanked by Jane Seymour and Prince Edward, with Mary and Philip (war) on the left and Elizabeth with Peace and Plenty on the right."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Monarchical Supremacy): Portrait of King Henry VIII (Hans Holbein the Younger, c. 1537)",
+          "provenance": "",
+          "summary": "Monumental full-length royal portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall Palace mural (Walker Art Gallery, Liverpool WAG 1350), projecting supreme monarchical majesty, broad-shouldered authority, and defiance of Rome."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Vernacular Scripture & Statecraft): Title Page of the Great Bible (Hans Holbein the Younger, 1539)",
+          "provenance": "",
+          "summary": "Hand-coloured 1539 woodcut title page of the Great Bible ('The Byble in Englyshe', National Library of Wales), showing King Henry VIII receiving the Word of God directly from heaven and handing Scripture downward to Archbishop Cranmer and Thomas Cromwell…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Dissolution & Appropriation): The Ruined Nave and Tower of Fountains Abbey (North Yorkshire)",
+          "provenance": "",
+          "summary": "Remains of Fountains Abbey (UNESCO / National Trust), dissolved in 1539. Its lead roofs, stone fabric, and monastic estates were seized by the Crown to finance Tudor fortifications and royal patronage."
+        }
+      ],
+      "vocab": [
+        "Reformation",
+        "Indulgence",
+        "Purgatory",
+        "Heresy",
+        "Dynastic",
+        "Annulment",
+        "Papacy",
+        "Sovereignty",
+        "Statute",
+        "Supremacy",
+        "Treason",
+        "Dissolution",
+        "Martin Luther",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey & Thomas Cromwell",
+        "Queen Elizabeth I",
+        "Mary, Queen of Scots",
+        "Sir Francis Walsingham",
+        "King Philip II of Spain",
+        "Sir Francis Drake",
+        "King James I & King Charles I",
+        "Archbishop William Laud",
+        "Oliver Cromwell & The New Model Army",
+        "William III & Mary II (1689 Bill of Rights)"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "Elizabeth I & The Middle Way (1558–1588)",
+      "enquiry": "How did Elizabeth I try to settle England’s religious divisions after 1558?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "mrp_l2_q2_importance",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
+          "prompt": "Explain the importance of the Elizabethan Religious Settlement (1559) for religious stability in England.",
+          "stimulus": []
+        },
+        {
+          "id": "mrp_l2_q1_difference",
+          "tariff": "Short Comparison • Key Difference (1 PEEL Paragraph • 5…",
+          "prompt": "Explain one way in which Elizabeth I’s religious policy in 1559 was different from Mary I’s religious policy (1553–1558).",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Fractured Kingdom (1558–1559)",
+          "question": "Why was England bitterly divided by religion when Elizabeth became Queen?",
+          "digest": "In November 1558, twenty-five-year-old Elizabeth Tudor inherited a bitterly divided kingdom. Her Catholic half-sister, Queen Mary I, had restored papal rule and burned almost three hundred Protestants at the stake as…"
+        },
+        {
+          "step": 2,
+          "title": "Restoring Control: Supreme Governor (1559)",
+          "question": "How did the 1559 Act of Supremacy help Elizabeth avoid civil war?",
+          "digest": "Elizabeth I needed a lasting religious compromise to prevent civil war. In early 1559, Parliament passed the 1559 Act of Supremacy to restore royal authority over the English Church. Elizabeth chose the title Supreme…"
+        },
+        {
+          "step": 3,
+          "title": "The Via Media & The Prayer Book (1559)",
+          "question": "How did the 1559 Act of Uniformity create a religious Middle Way?",
+          "digest": "Alongside royal supremacy, the 1559 Act of Uniformity established Elizabeth’s famous Via Media , or Middle Way. It introduced one shared English prayer book for every parish while keeping traditional robes and church…"
+        },
+        {
+          "step": 4,
+          "title": "The Catholic Storm Gathers (1568–1570)",
+          "question": "How did the Northern Earls and Pope Pius V threaten Elizabeth by 1570?",
+          "digest": "Peaceful compromise cracked after Elizabeth’s cousin Mary, Queen of Scots arrived in England in 1568. In 1569, northern Catholic lords launched the Northern Earls Rebellion to depose Elizabeth and crown Mary. Rebels…"
+        },
+        {
+          "step": 5,
+          "title": "Spies, Ciphers & The Scaffold (1571–1588)",
+          "question": "How did Walsingham’s spies prove Mary Stuart was plotting treason?",
+          "digest": "Guarded inside English castles, Mary, Queen of Scots became the figurehead for deadly plots against Elizabeth’s life. In 1586, a young Catholic conspirator named Anthony Babington led the Babington Plot to murder…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Civic Ceremonial): Queen Elizabeth I Carried in Royal Procession (Robert Peake the Elder, c. 1601)",
+          "provenance": "",
+          "summary": "Oil painting (Sherborne Castle) showing Queen Elizabeth I borne on an open litter by her courtiers through the streets, surrounded by loyal subjects and Knights of the Garter."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Statutory Reformation): The Act of Supremacy 1559 (1 Eliz. 1 c. 1) & The Oath of Supremacy",
+          "provenance": "",
+          "summary": "The Queen’s highness is the only supreme governor of this realm, and of all other her highness’s dominions and countries, as well in all spiritual or ecclesiastical things or causes, as temporal... And that no foreign prince, person, prelate, state or…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Liturgy & Via Media): The Book of Common Prayer (1559): The Ornaments Rubric and Communion Formula",
+          "provenance": "",
+          "summary": "The body of our Lord Jesus Christ, which was given for thee, preserve thy body and soul into everlasting life. Take and eat this in remembrance that Christ died for thee, and feed on him in thy heart by faith with thanksgiving."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Papal Excommunication): Pope Pius V, Papal Bull Regnans in Excelsis (25 February 1570)",
+          "provenance": "",
+          "summary": "We do out of the fullness of our Apostolic power declare the aforesaid Elizabeth to be a heretic and an encourager of heretics, and her adherents in the matters aforesaid to have incurred the sentence of excommunication... And we do also declare her to be…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Regicide & Dynastic Threat): Contemporary Dutch Engraving: The Execution of Mary, Queen of Scots (1587)",
+          "provenance": "",
+          "summary": "Historical engraving (National Portrait Gallery, London) showing the scaffold in the Great Hall of Fotheringhay Castle on 8 February 1587, where Mary Queen of Scots was beheaded for treason."
+        }
+      ],
+      "vocab": [
+        "Persecution",
+        "Martyr",
+        "Supreme Governor",
+        "Compromise",
+        "Via Media",
+        "Uniformity",
+        "Recusant",
+        "Excommunication",
+        "Papal Bull",
+        "Espionage",
+        "Cipher",
+        "Martin Luther",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey & Thomas Cromwell",
+        "Queen Elizabeth I",
+        "Mary, Queen of Scots",
+        "Sir Francis Walsingham",
+        "King Philip II of Spain",
+        "Sir Francis Drake",
+        "King James I & King Charles I",
+        "Archbishop William Laud",
+        "Oliver Cromwell & The New Model Army",
+        "William III & Mary II (1689 Bill of Rights)"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "The Spanish Armada & Naval Warfare (1588)",
+      "enquiry": "Why did Philip II’s Spanish Armada fail to invade England in 1588?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "mrp_l3_q2_narrative",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
+          "prompt": "Write a narrative account analysing the key events of the Spanish Armada campaign in the summer of 1588.",
+          "stimulus": [
+            "The crescent formation in the Channel",
+            "The fireships at Calais"
+          ]
+        },
+        {
+          "id": "mrp_l3_q1_feature",
+          "tariff": "Short Historical Focus • Key Feature (1 Short Paragraph • 5…",
+          "prompt": "Describe one key feature of the English race-built warships designed by Sir John Hawkins.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Catholic Crusade (1585–1587)",
+          "question": "Why did King Philip II of Spain send an Armada to conquer England?",
+          "digest": "By 1585, King Philip II of Spain prepared a holy Catholic crusade to overthrow Protestant England. Philip was angered when Elizabeth sent soldiers to help Protestant Dutch rebels fighting Spanish rule in the…"
+        },
+        {
+          "step": 2,
+          "title": "Singeing the King’s Beard (April 1587)",
+          "question": "How did Francis Drake’s 1587 raid on Cadiz weaken the Spanish fleet?",
+          "digest": "Before Spain could launch, Sir Francis Drake led a daring strike into the Spanish naval port of Cadiz in April 1587. In an attack nicknamed \"singeing the King of Spain’s beard\", Drake destroyed thirty Spanish warships…"
+        },
+        {
+          "step": 3,
+          "title": "Channel Standoff & Gun Tactics (July 1588)",
+          "question": "How did faster English ships outfight the Armada in the Channel?",
+          "digest": "On 29 July 1588, 130 ships of the Spanish Armada entered the English Channel under the Duke of Medina Sidonia. The tall Spanish warships sailed in a tight crescent formation to shield slow supply vessels. Spanish…"
+        },
+        {
+          "step": 4,
+          "title": "Midnight Hellburners at Calais (7–8 August 1588)",
+          "question": "How did burning fireships at Calais break the Spanish fleet’s shape?",
+          "digest": "On 7 August 1588, the Armada anchored off the exposed port of Calais to meet the Duke of Parma’s army from the Netherlands. Parma’s troops were delayed inland, leaving Spanish ships waiting in open water. At midnight,…"
+        },
+        {
+          "step": 5,
+          "title": "Gravelines & The Protestant Wind (August–September 1588)",
+          "question": "How did the Battle of Gravelines and fierce storms wreck Spain’s fleet?",
+          "digest": "On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden galleon hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Papal Crusade & Imperial Ambition): Pope Sixtus V Promises 1,000,000 Gold Ducats for the Enterprise of England (1587)",
+          "provenance": "",
+          "summary": "His Holiness promises to give to the Catholic King, as soon as his fleet shall have set foot on English territory, a million ducats of gold... to aid in so holy and pious an undertaking, which is designed for the total extirpation of heresy and the…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Preemptive Strike): Sir Francis Drake Singeing the King of Spain's Beard at Cadiz (April 1587)",
+          "provenance": "",
+          "summary": "Historical naval etching by Matthew White Ridley depicting Sir Francis Drake's preemptive April 1587 raid on Cadiz harbour ('singeing the King of Spain's beard'), where English galleons burned or sank dozens of Spanish supply vessels and seasoned barrel…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Cartographic Forensics): Chart of the Armada Off Gravelines (Robert Adams and Augustine Ryther, 1590)",
+          "provenance": "",
+          "summary": "Detailed maritime cartography engraved by Augustine Ryther showing the crescent formation of the Armada broken up by English long-range artillery in the Narrow Seas."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Psychological Warfare): The Launch of Fireships Against the Spanish Armada at Calais (Midnight 7–8 August 1588)",
+          "provenance": "",
+          "summary": "Dramatic maritime oil painting (National Maritime Museum, Greenwich) showing eight English vessels packed with pitch and gunpowder set ablaze and drifted into the Spanish anchorage."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Providential Propaganda): Naval Reward Medal of Queen Elizabeth I: 'God Blew and They Were Scattered' (1588)",
+          "provenance": "",
+          "summary": "Silver victory medal (British Museum) struck to reward English naval officers, bearing the Latin inscription 'Flavit Jehovah et dissipati sunt' (God blew and they were scattered)."
+        }
+      ],
+      "vocab": [
+        "Crusade",
+        "Privateer",
+        "Galleon",
+        "Logistics",
+        "Culverin",
+        "Broadside",
+        "Fireship",
+        "Anchorage",
+        "Providence",
+        "Martin Luther",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey & Thomas Cromwell",
+        "Queen Elizabeth I",
+        "Mary, Queen of Scots",
+        "Sir Francis Walsingham",
+        "King Philip II of Spain",
+        "Sir Francis Drake",
+        "King James I & King Charles I",
+        "Archbishop William Laud",
+        "Oliver Cromwell & The New Model Army",
+        "William III & Mary II (1689 Bill of Rights)"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "The Civil War, Regicide & The Bill of Rights (1642–1689)",
+      "enquiry": "Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "mrp_l4_q1_explain_why",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why Parliament put King Charles I on trial and executed him in January 1649.",
+          "stimulus": [
+            "Charles I’s refusal to accept constitutional limits",
+            "The outbreak of the Second Civil War (1648)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Eleven Years’ Tyranny (1629–1640)",
+          "question": "Why did Charles I’s eleven years of Personal Rule anger English MPs?",
+          "digest": "Crowned in 1625, Stuart monarch King Charles I believed firmly in the Divine Right of Kings . He insisted that kings were appointed directly by God and could not be questioned by Parliament. In 1629, after MPs…"
+        },
+        {
+          "step": 2,
+          "title": "The Breakdown of Trust (1640–1642)",
+          "question": "How did Charles’s failed raid on the Five MPs start a civil war?",
+          "digest": "In 1640, a Scottish rebellion against royal prayer books forced bankrupt Charles to end Personal Rule and recall Parliament. Furious MPs shut royal courts and put the king’s chief ministers on trial through impeachment…"
+        },
+        {
+          "step": 3,
+          "title": "War & The New Model Army (1642–1648)",
+          "question": "How did the New Model Army defeat Charles I at Naseby in 1645?",
+          "digest": "Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the New Model Army , led by Sir Thomas Fairfax…"
+        },
+        {
+          "step": 4,
+          "title": "The Trial & Execution of Charles I (1648–1649)",
+          "question": "Why was King Charles I put on trial and beheaded in January 1649?",
+          "digest": "Even in defeat, Charles secretly plotted with Scottish allies and sparked a brief Second Civil War in 1648. Army leaders decided this \"man of blood\" had to face justice. In December 1648, Colonel Pride arrested moderate…"
+        },
+        {
+          "step": 5,
+          "title": "The Glorious Revolution & The Bill of Rights (1660–1689)",
+          "question": "How did the Glorious Revolution and 1689 Bill of Rights limit kings?",
+          "digest": "After Cromwell’s death, Parliament restored the monarchy under Charles II in the 1660 Restoration . Yet fear returned after 1685 under his Catholic brother, King James II. In 1688, seven leading nobles invited Dutch…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Divine Monarchy): King Charles I in Three Positions (Sir Anthony van Dyck, 1635–1636)",
+          "provenance": "",
+          "summary": "Triple oil portrait Charles I in Three Positions painted by Sir Anthony van Dyck (1635–1636, Royal Collection Trust RCIN 404420) as a sculptor's model for Gian Lorenzo Bernini in Rome, capturing Charles I's serene conviction in his sacred Divine Right majesty."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Parliamentary Protest): The Grand Remonstrance (1 December 1641), Clauses 10 and 197",
+          "provenance": "",
+          "summary": "The root of all this mischief was a malignant and pernicious design of subverting the fundamental laws and principles of government, upon which the religion and justice of this kingdom are firmly established... That his Majesty may be pleased to employ such…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (New Model Army Tactics): The Battle of Naseby (Edward Radclyffe, 14 June 1645)",
+          "provenance": "",
+          "summary": "Tactical battlefield panorama (National Army Museum) showing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army crushing the Royalist army in Northamptonshire."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Legal Revolution & Regicide): The Death Warrant of King Charles I Signed by 59 Commissioners (29 January 1649)",
+          "provenance": "",
+          "summary": "Original parchment death warrant (Parliamentary Archives HL/PO/JO/10/1/297) bearing the red wax seals and signatures of 59 regicides ordering Charles Stuart to be beheaded."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
+          "provenance": "",
+          "summary": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise…"
+        }
+      ],
+      "vocab": [
+        "Divine Right",
+        "Personal Rule",
+        "Ship Money",
+        "Impeachment",
+        "New Model Army",
+        "Regicide",
+        "High Treason",
+        "Restoration",
+        "Bill of Rights",
+        "Martin Luther",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey & Thomas Cromwell",
+        "Queen Elizabeth I",
+        "Mary, Queen of Scots",
+        "Sir Francis Walsingham",
+        "King Philip II of Spain",
+        "Sir Francis Drake",
+        "King James I & King Charles I",
+        "Archbishop William Laud",
+        "Oliver Cromwell & The New Model Army",
+        "William III & Mary II (1689 Bill of Rights)"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "Shifting Power: Crown, Church & Parliament (1517–1689)",
+      "enquiry": "Which turning point shifted power most decisively from monarchs to Parliament?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "mrp_l5_q2_turning_point",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "prompt": "‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?",
+          "stimulus": []
+        },
+        {
+          "id": "mrp_l5_q1_consequence",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
+          "prompt": "Explain one consequence of the Bill of Rights passed by Parliament in 1689.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry VIII & Sovereign Statehood (1517–1547)",
+          "question": "How did Henry VIII’s Break with Rome strengthen Parliament’s role?",
+          "digest": "In 1517, both the English king and the English Church still answered spiritually to the Pope in Rome. When Henry VIII carried out the Break with Rome in the 1530s, he did not rule by royal command alone. Instead, he…"
+        },
+        {
+          "step": 2,
+          "title": "The Elizabethan Protestant Identity (1558–1603)",
+          "question": "How did Elizabeth’s settlement and the Armada unite Protestant England?",
+          "digest": "Under Elizabeth I, shared lawmaking through the King-in-Parliament —monarch, Lords, and Commons acting together—grew stronger still. Her 1559 Elizabethan Religious Settlement created a moderate Protestant national…"
+        },
+        {
+          "step": 3,
+          "title": "The Stuart Rupture: Divine Right (1603–1640)",
+          "question": "Why did Stuart Divine Right claims cause a clash with MPs by 1640?",
+          "digest": "Tudor harmony broke down after the Stuart accession brought Scottish rulers James I and Charles I to London in 1603. Both kings held rigid theories of royal absolutism and the Divine Right of kings, claiming they…"
+        },
+        {
+          "step": 4,
+          "title": "The Shock of Regicide & Republic (1642–1649)",
+          "question": "Why was the 1649 execution of Charles I a turning point for monarchy?",
+          "digest": "Civil war turned Westminster debates into armed revolution. After Parliament’s citizen army crushed Royalist troops at Naseby in 1645, Pride’s Purge cleared moderate MPs from the Commons. The Rump abolished both the…"
+        },
+        {
+          "step": 5,
+          "title": "The 1689 Bill of Rights: Parliamentary Supremacy (1689)",
+          "question": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
+          "digest": "The 1688 Glorious Revolution permanently ended Stuart ambitions for absolute royal power. Offering the throne to William III and Mary II under the 1689 Bill of Rights established constitutional monarchy in Britain. By…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Sovereignty): The Act of Supremacy 1534 (26 Hen. 8 c. 1)",
+          "provenance": "",
+          "summary": "Albeit the King’s Majesty justly and rightfully is and oweth to be the supreme head of the Church of England... Be it enacted by authority of this present Parliament, that the King our sovereign lord, his heirs and successors kings of this realm, shall be…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Imperial Protestant Identity): The Armada Portrait of Queen Elizabeth I (George Gower, 1588)",
+          "provenance": "",
+          "summary": "Monumental Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich ZBA7769), showing Elizabeth resting her hand upon the terrestrial globe beneath an imperial crown while English fireships scatter the wrecked Spanish Armada…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Stuart Absolutism): King James I, Speech to Parliament on the Divine Right of Kings (21 March 1610)",
+          "provenance": "",
+          "summary": "The state of monarchy is the supremest thing upon earth; for kings are not only God’s lieutenants upon earth, and sit upon God’s throne, but even by God himself they are called gods... As to dispute what God may do is blasphemy... so is it sedition in…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Political Philosophy & Statecraft): Frontispiece of Thomas Hobbes’ Leviathan (Abraham Bosse, 1651)",
+          "provenance": "",
+          "summary": "Etching by Abraham Bosse for Thomas Hobbes (British Library): A giant sovereign composed of hundreds of individual citizens rising above the landscape, holding sword and crosier."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Conditionality): Presentation of the Declaration of Rights to William and Mary (13 February 1689)",
+          "provenance": "",
+          "summary": "Contemporary engraving (British Museum) showing the Speaker of the House of Commons presenting the Declaration of Rights to William III and Mary II in the Banqueting House at Whitehall."
+        }
+      ],
+      "vocab": [
+        "Sovereignty",
+        "Statute Law",
+        "Conformity",
+        "Absolutism",
+        "Commonwealth",
+        "Precedent",
+        "Constitutional Monarchy",
+        "Veto",
+        "Martin Luther",
+        "King Henry VIII",
+        "Cardinal Thomas Wolsey & Thomas Cromwell",
+        "Queen Elizabeth I",
+        "Mary, Queen of Scots",
+        "Sir Francis Walsingham",
+        "King Philip II of Spain",
+        "Sir Francis Drake",
+        "King James I & King Charles I",
+        "Archbishop William Laud",
+        "Oliver Cromwell & The New Model Army",
+        "William III & Mary II (1689 Bill of Rights)"
+      ]
+    }
+  ]
+}

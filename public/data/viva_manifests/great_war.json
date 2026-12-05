@@ -1,0 +1,633 @@
+{
+  "unitId": "great_war",
+  "unitTitle": "KS3: Causes of the Great War",
+  "keyStage": "KS3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "Enquiry 1: German Unification, Franco-Prussian War & Bismarck (1871–1890)",
+      "enquiry": "How did German unification in 1871 unsettle the balance of power in Europe?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "task_1",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Explain why the creation of the German Empire in 1871 created long-term instability in Europe.",
+          "stimulus": [
+            "The annexation of Alsace-Lorraine",
+            "Bismarck’s dread of a two-front war"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Fragmented Chessboard, Zollverein & Prussian Power (1862–1866)",
+          "question": "How did Bismarck’s \"Blood and Iron\" policy make Prussia dominant?",
+          "digest": "Before 1871, Central Europe was divided into 39 separate German states, though Prussia’s 1834 Zollverein customs union linked their trade. In September 1862, Otto von Bismarck became Minister-President of Prussia, the…"
+        },
+        {
+          "step": 2,
+          "title": "The Sedan Debacle & Proclamation at Versailles (1870–1871)",
+          "question": "How did defeat at Sedan lead to the 1871 German Empire at Versailles?",
+          "digest": "Outside a weaver’s cottage near Sedan in September 1870, captured French Emperor Napoleon III sat slumped beside Otto von Bismarck. Provoked into the Franco-Prussian War in July 1870, France had suffered a crushing…"
+        },
+        {
+          "step": 3,
+          "title": "The Treaty of Frankfurt & Annexation of Alsace-Lorraine (May 1871)",
+          "question": "Why did the 1871 Treaty of Frankfurt create bitter hatred in France?",
+          "digest": "Inside Frankfurt’s Swan Hotel in May 1871, Bismarck sealed his victory of blood and iron with the harsh Treaty of Frankfurt. Defeated France had to pay a huge war fine, or indemnity, of 5 billion gold francs. German…"
+        },
+        {
+          "step": 4,
+          "title": "French Revanche & The Cult of the Lost Provinces (1871–1889)",
+          "question": "How did French schools and conscription prepare youth for revanche?",
+          "digest": "Across France’s new democratic government, the Third Republic, primary school children began each morning staring at classroom wall maps. On every map, the lost eastern provinces of Alsace-Lorraine hung veiled in black…"
+        },
+        {
+          "step": 5,
+          "title": "Bismarckian Isolation, The Reinsurance Treaty & Two-Front Dread (1871–1890)",
+          "question": "How did Bismarck’s 1887 treaty with Russia keep France isolated?",
+          "digest": "Having led Prussia since 1862 and built Germany through war, Imperial Chancellor Otto von Bismarck now worked to preserve peace. Above all, he dreaded a war on two fronts against vengeful France in the west and Russia…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Cartographic Record): The German Empire in Central Europe (1871)",
+          "provenance": "Prussian State Library, Map Department / The British Library, London (Maps 28.b.11).",
+          "summary": "Official administrative map showing the newly proclaimed German Empire in 1871, uniting 39 disparate German kingdoms, grand duchies, and free cities under Prussian Hohenzollern rule."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Historical Painting): Anton von Werner, The Proclamation of the German Empire at Versailles (1871)",
+          "provenance": "Bismarck Museum, Friedrichsruh / Staatliche Museen zu Berlin (Inv. Werner-1885-Versailles).",
+          "summary": "Anton von Werner's famous painting depicting Prussian King Wilhelm I being acclaimed German Emperor in the Hall of Mirrors at the Palace of Versailles, with Chancellor Bismarck standing centrally in white uniform."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (State Treaty): The Treaty of Frankfurt, Articles I & VII (10 May 1871)",
+          "provenance": "French Diplomatic Archives, La Courneuve / Reichsgesetzblatt 1871, No. 23.",
+          "summary": "Article I: The French Republic cedes to His Majesty the Emperor of Germany all sovereign rights and titles over the territories situated east of the frontier specified hereafter: the provinces of Upper and Lower Alsace... and the eastern districts of Lorraine…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Visual Record): Albert Bettannier, La Tache Noire (The Black Spot, 1887)",
+          "provenance": "Musée de la Cour d'Or, Metz (Inv. Bettannier-1887-Metz).",
+          "summary": "Albert Bettannier's 1887 painting showing a French schoolmaster pointing out the blacked-out provinces of Alsace-Lorraine to young schoolboys wearing military-style cadet uniforms."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Secret Treaty): The Reinsurance Treaty Between Germany and Russia (18 June 1887)",
+          "provenance": "Political Archive of the German Foreign Office, Berlin (PA AA, Geheimverträge 1887).",
+          "summary": "Article I: In case one of the High Contracting Parties should find itself at war with a third Great Power, the other would maintain a benevolent neutrality toward it, and would devote its efforts to the localization of the conflict. This provision would not…"
+        }
+      ],
+      "vocab": [
+        "Realpolitik",
+        "Revanche",
+        "Zollverein",
+        "Alsace-Lorraine",
+        "Reinsurance Treaty",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "Enquiry 2: Imperial Rivalry, the Scramble for Africa & the Moroccan Crises (1884–1911)",
+      "enquiry": "How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "task_2",
+          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
+          "prompt": "Explain one consequence of the Moroccan Crises for relations between Great Britain and France.",
+          "stimulus": [
+            "The 1906 Algeciras Conference",
+            "The 1911 Mansion House Speech"
+          ]
+        },
+        {
+          "id": "task_1",
+          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
+          "prompt": "Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis).",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Scramble for Africa & The Berlin Conference (1884–1885)",
+          "question": "Why did European empires agree \"effective occupation\" rules in 1884?",
+          "digest": "Beneath a vast wall map of Africa in Berlin in November 1884, European diplomats met without inviting a single African ruler. Industrial powers were racing into the Scramble for Africa to seize rubber, copper, palm oil,…"
+        },
+        {
+          "step": 2,
+          "title": "Kaiser Wilhelm II,\"Weltpolitik\" & \"A Place in the Sun\" (1890–1897)",
+          "question": "Why did Kaiser Wilhelm II sack Bismarck and launch Weltpolitik in 1890?",
+          "digest": "In March 1890, Germany’s impatient twenty-nine-year-old emperor, Kaiser Wilhelm II, forced veteran Chancellor Otto von Bismarck to resign. Tired of cautious European diplomacy, Wilhelm wanted bold overseas prestige…"
+        },
+        {
+          "step": 3,
+          "title": "The First Moroccan Crisis & The Landing at Tangier (March 1905)",
+          "question": "Why did Kaiser Wilhelm II ride into Tangier on a white horse in 1905?",
+          "digest": "In March 1905, Kaiser Wilhelm II landed unannounced at the North African port of Tangier and rode through town on a white horse. Greeting representatives of Morocco’s ruler, the Sultan, Wilhelm sparked the First…"
+        },
+        {
+          "step": 4,
+          "title": "The Algeciras Conference & German Diplomatic Isolation (1906)",
+          "question": "How did the 1906 Algeciras Conference backfire on German diplomacy?",
+          "digest": "At the 1906 Algeciras Conference in southern Spain, Kaiser Wilhelm’s Moroccan gamble ended in humiliating diplomatic isolation. Britain, which already ruled the largest empire in Africa, refused to desert Paris.…"
+        },
+        {
+          "step": 5,
+          "title": "The Second Moroccan Crisis: The Panther at Agadir & Mansion House (July 1911)",
+          "question": "Why did sending the gunboat Panther to Agadir in 1911 alarm Britain?",
+          "digest": "In spring 1911, French troops marched into the Moroccan city of Fez to put down a rebellion. That July, Germany sent the gunboat SMS Panther to the Moroccan port of Agadir, sparking the Second Moroccan Crisis. British…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Political Cartoon): John Tenniel, \"The Greedy Boy\" (Punch, 10 January 1885)",
+          "provenance": "Punch, or the London Charivari, London (Vol. 88, 10 January 1885, p. 19) / British Cartoon Archive.",
+          "summary": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving John Bull with an empty plate following the Berlin Conference."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Parliamentary Speech): Bernhard von Bülow, Speech on Germany's \"Place in the Sun\" (1897)",
+          "provenance": "Stenographische Berichte über die Verhandlungen des Deutschen Reichstages, 1897, Vol. 1, p. 60.",
+          "summary": "The days when Germans abandoned the land to one neighbor and the sea to another, reserving for themselves only the heavens where pure doctrine reigns—those days are over! We do not want to put anyone into the shade, but we too demand our place in the sun…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
+          "provenance": "The Graphic, London (24 July 1886) / Norman B. Leventhal Map Center, Boston Public Library (Call No. G3201.F7 1886 .C7).",
+          "summary": "Walter Crane's iconic 1886 map for The Graphic, illustrating the vast global expanse of the British Empire (shaded in red), Britannia seated on the globe, and imperial statistics compiled by Captain J.C.R. Colomb."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Imperial Telegram): Kaiser Wilhelm II, Telegram from Tangier to Chancellor Bülow (1905)",
+          "provenance": "Die Große Politik der Europäischen Kabinette 1871–1914, Vol. 20, Part 2, Document 6589.",
+          "summary": "Today I visited the Sultan's representative in Tangier and announced in person that I regard the Sultan of Morocco as an absolutely free and independent sovereign, subject to no foreign control. I declared that Germany insists upon equal commercial rights for…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Ministerial Speech): David Lloyd George, The Mansion House Speech (21 July 1911)",
+          "provenance": "The Times (London), 22 July 1911, p. 7; Hansard Parliamentary Debates.",
+          "summary": "I am also bound to say this: that I believe it is essential in the highest interests, not merely of this country, but of the world, that Britain should at all hazards maintain her place and her prestige amongst the Great Powers of the world... If a situation…"
+        }
+      ],
+      "vocab": [
+        "Weltpolitik",
+        "Gunboat Diplomacy",
+        "Entente Cordiale",
+        "Algeciras Conference",
+        "Mansion House Speech",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "Enquiry 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
+      "enquiry": "Why did the Dreadnought battleship race poison relations between Britain and Germany?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw1_l3_q1_interp_diff",
+          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph…",
+          "prompt": "Study Interpretations 1 and 2. How do they differ about the causes of the Anglo-German naval arms race?",
+          "stimulus": [
+            "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism:…",
+            "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians…"
+          ]
+        },
+        {
+          "id": "gw1_l3_q2_interp_why",
+          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph •…",
+          "prompt": "Suggest one reason why Interpretations 1 and 2 differ about the causes of the naval arms race.",
+          "stimulus": [
+            "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism:…",
+            "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Two-Power Standard & British Maritime Survival (1889–1897)",
+          "question": "Why did island Britain pass the Two-Power Standard naval law in 1889?",
+          "digest": "Every loaf of bread on a Victorian London table depended on safe ocean shipping lanes. As an island nation importing over sixty percent of its essential food by ship, Britain relied entirely on its navy for survival and…"
+        },
+        {
+          "step": 2,
+          "title": "Admiral von Tirpitz, German Naval Laws & \"Risk Theory\" (1898–1900)",
+          "question": "How did Admiral von Tirpitz’s 1898 \"Risk Theory\" threaten Britain?",
+          "digest": "Across Germany in the late 1890s, Naval Secretary Admiral Alfred von Tirpitz placed model warships inside classrooms to win public backing for sea power. He steered the Naval Laws of 1898 and 1900 through Germany’s…"
+        },
+        {
+          "step": 3,
+          "title": "The Dreadnought Revolution: All-Big-Gun Technology (February 1906)",
+          "question": "Why did launching HMS Dreadnought in 1906 wipe out Britain’s lead?",
+          "digest": "Working under floodlights at Portsmouth Dockyard for 366 days, shipbuilders launched First Sea Lord Sir John Fisher’s bold new warship, HMS Dreadnought , in February 1906. She was the world’s first all-big-gun…"
+        },
+        {
+          "step": 4,
+          "title": "The 1909 Naval Panic: \"We Want Eight and We Won't Wait!\" (1909)",
+          "question": "Why did British crowds chant \"We want eight and we won’t wait\" in 1909?",
+          "digest": "By spring 1909, invasion stories and alarming newspaper headlines had stirred British voters into a nationwide naval panic. Intelligence reports showed German shipyards gathering steel plates faster than expected.…"
+        },
+        {
+          "step": 5,
+          "title": "The Haldane Mission Failure & Strategic Redeployment (1912–1914)",
+          "question": "Why did Lord Haldane’s 1912 naval talks in Berlin end in failure?",
+          "digest": "In February 1912, British War Secretary Lord Haldane travelled to Berlin hoping to negotiate a peaceful pause in the battleship race. He offered Germany colonial gains in Africa if Berlin slowed dreadnought building.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Statute Law): The Naval Defence Act 1889 (The Two-Power Standard, 52 & 53 Vict. c. 8)",
+          "provenance": "",
+          "summary": "“For the safety of the United Kingdom, the protection of commerce, and the security of the colonies, it is expedient to make provisions for building and equipping seventy ships of war... The standard of naval strength which this nation must invariably…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (German Imperial Legislation): The Second German Naval Law (Flottengesetz), Preamble (1900)",
+          "provenance": "Reichsgesetzblatt 1900, No. 21, pp. 255–259 (Imperial German Law Gazette).",
+          "summary": "To protect Germany's sea trade and colonies, there is only one means: Germany must have a battle fleet so strong that even for the adversary with the greatest sea power [Great Britain], a war against it would involve such perils as to imperil the position of…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Confidential Memorandum): Admiral Sir John Fisher, Memorandum to the Admiralty Board (1904)",
+          "provenance": "The National Archives, Kew (ADM 1/7734 / Fisher Papers, Vol. 1).",
+          "summary": "The sole purpose of the British Navy is to strike the enemy instantly and decisively. Our only probable enemy is Germany. Germany keeps her whole fleet concentrated within a few hours of England. We must keep a fleet twice as powerful concentrated within a…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Political Cartoon): L. M. Glackens, \"No Limit: A 1909 Cartoon on the Naval Race\" (Puck, 1909)",
+          "provenance": "Puck Magazine, New York (Vol. LXVI, No. 1699, 22 September 1909) / Library of Congress Prints and Photographs Division…",
+          "summary": "Cover of American satirical magazine Puck (22 September 1909) drawn by L. M. Glackens, satirising the global naval arms race as an uncapped poker game where Japan, Britain, Germany, and the United States gamble battleships and dreadnoughts."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Official Admiralty Statistics): British vs German Dreadnought Capital Ship Deliveries (1906–1914)",
+          "provenance": "Admiralty Naval Intelligence Division, London / Parliamentary Command Paper (Cd. 7310, Naval Estimates Return, March…",
+          "summary": "Official Admiralty Return to the House of Commons (March 1914): Comparative Capital Ship Strength in Commission: • Great Britain (Royal Navy): - Dreadnought Battleships completed (1906–1914): 29 - Battlecruisers completed (1908–1914): 9 - Total Modern Capital…"
+        }
+      ],
+      "vocab": [
+        "Two-Power Standard",
+        "Risk Theory (Risikotheorie)",
+        "Dreadnought",
+        "Naval Laws",
+        "Haldane Mission",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "Enquiry 4: The Alliance Systems & the Balkan Powder Keg (1879–1913)",
+      "enquiry": "Did rival European alliances protect peace or make a wider war more likely?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "task_1",
+          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
+          "prompt": "Write a narrative account analysing how crises in the Balkans between 1908 and 1913 increased European tension.",
+          "stimulus": [
+            "The Bosnian Annexation Crisis (1908)",
+            "The Balkan Wars (1912–1913)"
+          ]
+        },
+        {
+          "id": "task_2",
+          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
+          "prompt": "Explain the importance of the alliance systems for relations between European great powers before 1914.",
+          "stimulus": [
+            "The Triple Alliance (1882)",
+            "The Triple Entente (1907)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Central European Bloc: Dual Alliance & Triple Alliance (1879–1882)",
+          "question": "Why did Germany, Austria-Hungary, and Italy form the Triple Alliance?",
+          "digest": "In October 1879, Otto von Bismarck signed the secret Dual Alliance with Austria-Hungary in Vienna. Both empires promised mutual defence if Russia attacked either state. Three years later, in May 1882, ambitious Italy…"
+        },
+        {
+          "step": 2,
+          "title": "The Counter-Alliance: Franco-Russian Alliance & Triple Entente (1894–1907)",
+          "question": "How did France break its isolation between 1894 and 1907?",
+          "digest": "At Russia’s Kronstadt harbour, French officers listened as a Tsarist band played the French national anthem, sealing the exact partnership Bismarck had feared. After Kaiser Wilhelm II dropped Germany’s Russian treaty,…"
+        },
+        {
+          "step": 3,
+          "title": "The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism (1900–1908)",
+          "question": "Why did Ottoman decline turn the Balkans into Europe’s \"powder keg\"?",
+          "digest": "South-eastern Europe’s mountainous Balkan peninsula grew so unstable before 1914 that diplomats called it the \"powder keg of Europe\". For centuries, the Turkish Ottoman Empire had ruled the region, but Ottoman power was…"
+        },
+        {
+          "step": 4,
+          "title": "The 1908 Bosnian Annexation Crisis & Russian Humiliation (October 1908)",
+          "question": "Why did Austria’s 1908 seizure of Bosnia anger Serbia and Russia?",
+          "digest": "Angry crowds burned Austrian flags across Serbia’s capital, Belgrade, in October 1908. Without international agreement, neighbouring Austria-Hungary had suddenly announced the formal annexation, or takeover, of Bosnia…"
+        },
+        {
+          "step": 5,
+          "title": "The 1912–1913 Balkan Wars & The Pre-emptive War Urge (1912–1913)",
+          "question": "How did Serbia’s victories in the 1912–1913 Balkan Wars alarm Vienna?",
+          "digest": "Mud-stained Serbian regiments marched home in triumph after the Balkan Wars of 1912 and 1913 pushed Ottoman rule almost completely out of Europe. Those two swift victories left Serbia with double the land and army…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (State Treaty): The Dual Alliance Between Germany and Austria-Hungary (1879)",
+          "provenance": "Austrian State Archives (HHStA), Vienna / Reichsgesetzblatt 1879.",
+          "summary": "Article I: Should, contrary to their hope, and against the sincere wish of the two High Contracting Parties, one of the two Empires be attacked by Russia, the High Contracting Parties are bound to come to the assistance one of the other with the whole war…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Secret Military Convention): The Franco-Russian Military Convention (1892/1894)",
+          "provenance": "French Ministry of Foreign Affairs (Archives Diplomatiques), Paris (Documents Diplomatiques Français, Ser. 1, Vol. 9).",
+          "summary": "1. If France is attacked by Germany, or by Italy supported by Germany, Russia shall employ all her available forces to attack Germany. If Russia is attacked by Germany, or by Austria supported by Germany, France shall employ all her available forces to attack…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Imperial Proclamation): Emperor Franz Joseph, Proclamation on the Annexation of Bosnia and Herzegovina (5 October 1908)",
+          "provenance": "",
+          "summary": "“We, Franz Joseph, by the grace of God Emperor of Austria... have resolved to extend our sovereign rights over Bosnia and Herzegovina. The European powers must recognize that our military occupation has brought civilization and order to these territories. We…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
+          "provenance": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
+          "summary": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Operational Military Map): The German Schlieffen Plan (1905–1914)",
+          "provenance": "German Imperial General Staff (Großer Generalstab), Berlin / Militärgeschichtliches Forschungsamt (MGFA).",
+          "summary": "Strategic military map of the Schlieffen Plan (1905) and French Plan XVII (1914) from the United States Military Academy West Point WWI Atlas, showing the massive wheeling sweep of the German Right Wing (1st–5th Armies) through neutral Belgium to encircle…"
+        }
+      ],
+      "vocab": [
+        "Triple Alliance",
+        "Triple Entente",
+        "Balkan Powder Keg",
+        "Pan-Slavism",
+        "Annexation",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "Enquiry 5: The July Crisis: Sarajevo to the Outbreak of War (June–August 1914)",
+      "enquiry": "Why did one assassination in Sarajevo trigger a world war within five weeks?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "task_1",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "prompt": "“The main cause of the First World War was alliance rivalries.” How far do you agree? Explain your answer.",
+          "stimulus": [
+            "The Triple Alliance and Triple Entente rivalries",
+            "The assassination of Archduke Franz Ferdinand"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Assassination of Franz Ferdinand in Sarajevo (28 June 1914)",
+          "question": "How did Gavrilo Princip assassinate Archduke Franz Ferdinand in Sarajevo?",
+          "digest": "On 28 June 1914, Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, rode through Sarajevo in an open-top car beside his wife Sophie. Waiting along the route were young Bosnian Serb assassins armed with…"
+        },
+        {
+          "step": 2,
+          "title": "The \"Blank Cheque\" & The Escalation of the Crisis (5 July 1914)",
+          "question": "How did the Kaiser’s 5 July \"blank cheque\" embolden Austria-Hungary?",
+          "digest": "Austria-Hungary, which had annexed Bosnia in 1908, blamed Belgrade for the Sarajevo murders and wanted to crush Serbia by force. Yet ministers in Vienna hesitated at first. They feared an invasion of Serbia would…"
+        },
+        {
+          "step": 3,
+          "title": "The Ten-Point Ultimatum & Declaration of War on Serbia (23–28 July 1914)",
+          "question": "Why did Austria-Hungary’s ten-point ultimatum to Serbia lead to war?",
+          "digest": "On 23 July 1914, Austria-Hungary sent an impossibly harsh ultimatum of ten demands to Serbia. Belgrade was given just forty-eight hours to accept every word. Ministers in Vienna wrote those terms deliberately to ensure…"
+        },
+        {
+          "step": 4,
+          "title": "Railway Mobilisation Schedules & The Domino Effect (29–31 July 1914)",
+          "question": "Why did Russian mobilisation and railway timetables make war hard to stop?",
+          "digest": "Urgent midnight telegrams flashed between European capitals, yet diplomats were fast losing control to generals and pocket watches. Russia’s emperor, Tsar Nicholas II, felt bound by sacred honour to protect Slavic…"
+        },
+        {
+          "step": 5,
+          "title": "The Schlieffen Plan, Belgian Neutrality & British Entry (1–4 August 1914)",
+          "question": "Why did Germany’s invasion of Belgium bring Britain into the war?",
+          "digest": "Facing war against both France and Russia, Berlin activated its pre-war strategy, the Schlieffen Plan. German generals aimed to knock France out swiftly before slow-moving Russian armies could fully mobilise in the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Official Cartographic Investigation): Motorcade Route and Assassination Site at the Latin Bridge, Sarajevo (28 June 1914)",
+          "provenance": "Bosnian State Archives, Sarajevo / Austro-Hungarian District Court of Sarajevo (Inv. Akt-Pr-1914-Sarajevo).",
+          "summary": "Austro-Hungarian police investigation map showing the Appel Quay motorcade route along the Miljacka River and the fatal wrong turn into Franz Josef Street outside Schiller's Delicatessen."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Imperial Diplomatic Dispatch): The German \"Blank Cheque\" to Austria-Hungary (6 July 1914)",
+          "provenance": "Austrian State Archives (HHStA), Vienna / Politisches Archiv, Karton 521 (Österreich-Ungarns Aussenpolitik, Vol. 8,…",
+          "summary": "His Imperial Majesty [Kaiser Wilhelm II] authorized me to inform your Excellency that Austria-Hungary may rely upon Germany's full support... Even if matters should develop into a serious European war between Austria-Hungary and Russia, Vienna may feel…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (State Ultimatum): The Austro-Hungarian Ultimatum to Serbia (23 July 1914)",
+          "provenance": "Austrian State Archives (HHStA), Vienna / Ministerium des Äußern (Diplomatische Aktenstücke zur Vorgeschichte des…",
+          "summary": "The Royal Serbian Government shall pledge itself: 5. To accept the collaboration in Serbia of representatives of the Imperial and Royal Government [Austria-Hungary] for the suppression of the subversive movement directed against the territorial integrity of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Imperial Mobilisation Decree): Tsar Nicholas II, Imperial Ukase on Russian General Mobilisation (30 July 1914)",
+          "provenance": "",
+          "summary": "“In view of the opening of hostilities between Austria-Hungary and Serbia, We decree that the Army and Navy of the Russian Empire shall be brought to a complete war footing, and that general mobilisation shall begin immediately on 31 July. Let our brave…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Police Record): Austro-Hungarian Police Mugshot of Gavrilo Princip (July 1914)",
+          "provenance": "Austrian State Archives (HHStA), Vienna / Austrian Police Photographic Archive (Inv. Pol-1914-Princip).",
+          "summary": "Austro-Hungarian prison identification photograph of nineteen-year-old Young Bosnia conspirator Gavrilo Princip, taken in Sarajevo following the assassination of Archduke Franz Ferdinand and Duchess Sophie on 28 June 1914."
+        }
+      ],
+      "vocab": [
+        "Black Hand (Crna Ruka)",
+        "Blank Cheque (Blankovollmacht)",
+        "Ultimatum",
+        "Mobilisation",
+        "Schlieffen Plan",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "Summative Assessment Masterclass: Outbreak of War in 1914",
+      "enquiry": "Why did war break out in 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "gw_l6_assessment_masterclass",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "prompt": "Why did war break out in 1914? Explain two key reasons using PEEL.",
+          "stimulus": [
+            "1. German unification and Bismarck (1871)",
+            "2. Imperial rivalry and the Scramble for Africa (1884–1911)",
+            "3. Naval Arms race and HMS Dreadnought (1898–1914)",
+            "4. Alliances and the Sarajevo assassination (1879–1914)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Deconstructing the Question: \"Why Did War Break Out in 1914?\"",
+          "question": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
+          "digest": "Two pistol shots in Sarajevo in June 1914 set off forty years of European rivalry. Across thirty minutes in your summative assessment, you will explain why war broke out in 1914. To reach top marks, write three…"
+        },
+        {
+          "step": 2,
+          "title": "Reason 1: German Unification, Bismarck & French Revanche (1871)",
+          "question": "Why did German unification and seizing Alsace-Lorraine divide Europe?",
+          "digest": "Crowning a German emperor inside France’s royal Palace of Versailles in January 1871 transformed Europe’s balance of power overnight. After defeating France in the 1870 Franco-Prussian War, Prussian Chancellor Otto von…"
+        },
+        {
+          "step": 3,
+          "title": "Reason 2: Imperial Rivalry & The Scramble for Africa (1884–1911)",
+          "question": "How did Weltpolitik and clashes in Morocco unite Britain and France?",
+          "digest": "Between 1884 and 1911, fierce colonial competition repeatedly damaged trust among Europe’s great powers. Beginning with the 1884 Berlin Conference, industrial empires raced into the Scramble for Africa to claim mineral…"
+        },
+        {
+          "step": 4,
+          "title": "Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
+          "question": "Why did HMS Dreadnought and North Sea rivalry fuel public tension?",
+          "digest": "Island Britain relied on sea trade and upheld the Two-Power Standard so the Royal Navy matched its next two rivals combined. When Portsmouth shipbuilders launched HMS Dreadnought in 1906, her revolutionary all-big-gun…"
+        },
+        {
+          "step": 5,
+          "title": "Reason 4: Rival Alliances & The Sarajevo Assassination (1879–1914)",
+          "question": "How did rival alliances turn the 1914 Sarajevo shooting into world war?",
+          "digest": "By 1914, mainland Europe stood divided into two armed camps: the Triple Alliance of Germany, Austria, and Italy, and the 1907 Triple Entente of Great Britain, France, and Russia. On 28 June 1914, Bosnian Serb gunman…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Primary Diary Record): Admiral Georg Alexander von Müller, The Imperial War Council (8 December 1912)",
+          "provenance": "Federal Archives-Military Archives (Bundesarchiv-Militärarchiv), Freiburg (N 159 / Nachlass Georg Alexander von Müller).",
+          "summary": "Sunday: Kaiser Wilhelm summoned a meeting of the military leaders... General von Moltke [Chief of the General Staff] said: 'War is inevitable, and the sooner the better. But we ought to do more through the press to prepare the nation for a war against…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Historical Interpretation): Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (2012)",
+          "provenance": "Christopher Clark, The Sleepwalkers: How Europe Went to War in 1914 (Penguin Books, 2012, Introduction, p. xxvii).",
+          "summary": "The outbreak of war in 1914 was not an Agatha Christie drama at the end of which we will discover the culprit standing over a corpse in the conservatory with a smoking pistol. There is no smoking gun in this story; or, rather, there is one in the hands of…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+          "provenance": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag,…",
+          "summary": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Personal Letter): Prime Minister H. H. Asquith, Letter to Venetia Stanley on the Cabinet Crisis (2 August 1914)",
+          "provenance": "Bodleian Library, Oxford (Asquith Papers / Letters to Venetia Stanley, ed. Brock, Oxford University Press, 1982, p.…",
+          "summary": "We had a long Cabinet this morning. Happily, we have avoided an immediate split, though John Morley and John Burns are both talking of resignation... There are two points on which we are all agreed: (1) We have no binding obligation to France or Russia to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Chronological Diagram): The Causal Chain of the July Crisis (28 June – 4 August 1914)",
+          "provenance": "Department of Curriculum Development, The History Revision Hub / Archival Reconstruction (2026).",
+          "summary": "Analytical flowchart tracing the rapid domino collapse of European peace: from the Sarajevo assassination through the Blank Cheque, Austrian ultimatum, Russian mobilisation, and Schlieffen Plan to general European war."
+        }
+      ],
+      "vocab": [
+        "PEEL Technique",
+        "M-A-I-N Causes",
+        "Alsace-Lorraine",
+        "Revanche",
+        "Weltpolitik",
+        "Two-Power Standard",
+        "HMS Dreadnought",
+        "Triple Alliance",
+        "Triple Entente",
+        "Blank Cheque",
+        "Otto von Bismarck",
+        "Kaiser Wilhelm II",
+        "Admiral Alfred von Tirpitz",
+        "Admiral Sir John \"Jackie\" Fisher",
+        "Count Alfred von Schlieffen",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Tsar Nicholas II",
+        "The Triple Alliance (Central Powers)",
+        "The Triple Entente"
+      ]
+    }
+  ]
+}

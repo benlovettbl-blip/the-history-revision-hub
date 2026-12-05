@@ -1,0 +1,1460 @@
+{
+  "unitId": "aqa_germany",
+  "unitTitle": "Germany, 1890–1945: Democracy and Dictatorship",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Kaiser Wilhelm II, Industrialisation, Socialism & the Navy Laws (1890–1914)",
+      "enquiry": "Why was Imperial Germany so difficult for Kaiser Wilhelm II to govern between 1890 and 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why Kaiser Wilhelm II struggled to govern Germany peacefully between 1890 and 1914: • the growth of socialism and the SPD • the impact of the Navy Laws and Weltpolitik? Explain your answer with…",
+          "stimulus": [
+            "the growth of socialism and the SPD",
+            "the impact of the Navy Laws and Weltpolitik"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of people in Germany affected by rapid industrialisation between 1890 and 1914? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two problems faced by Kaiser Wilhelm II’s governments in ruling Germany between 1890 and 1914. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kaiser Wilhelm II & the Imperial Constitution",
+          "question": "How did the imperial constitution support Kaiser Wilhelm II’s personal rule?",
+          "digest": "When twenty-nine-year-old Kaiser Wilhelm II became German Emperor in 1888, he brought a restless, impulsive character to the throne. Born with a withered left arm, he overcompensated by wearing glittering military…"
+        },
+        {
+          "step": 2,
+          "title": "Rapid Industrialisation & Social Tensions",
+          "question": "How did rapid industrialisation transform German society between 1890 and 1914?",
+          "digest": "Between 1890 and 1914, Germany underwent rapid industrialisation on a breathtaking scale. Huge firms such as Krupp in Essen and Siemens in Berlin led Europe in steel, electrical engineering, and chemicals. By 1914,…"
+        },
+        {
+          "step": 3,
+          "title": "Growth of Parliamentary Government & the SPD",
+          "question": "Why did the growth of the SPD alarm Kaiser Wilhelm II by 1912?",
+          "digest": "Industrial growth swelled the ranks of the Social Democratic Party , known as the SPD . Led by former woodturner August Bebel, the SPD campaigned for higher wages, shorter working hours, and genuine parliamentary…"
+        },
+        {
+          "step": 4,
+          "title": "Prussian Militarism & Weltpolitik",
+          "question": "Why did Wilhelm II embrace Prussian militarism and Weltpolitik?",
+          "digest": "To counter socialist demands, Wilhelm leaned heavily on Prussian militarism . Across Germany, army officers outranked civilian politicians at court, schoolchildren paraded in patriotic festivals, and military spending…"
+        },
+        {
+          "step": 5,
+          "title": "Tirpitz & the Navy Laws",
+          "question": "What were the domestic and foreign consequences of the Navy Laws?",
+          "digest": "The centrepiece of Weltpolitik was naval expansion driven by Grand Admiral Alfred von Tirpitz. Between 1898 and 1912, Tirpitz persuaded the Reichstag to pass five Navy Laws authorising dozens of battleships, cruisers,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Kaiser Wilhelm II on His \"Place in the Sun\" (1901)",
+          "provenance": "Adapted from speeches delivered by Kaiser Wilhelm II to German naval officers and Hamburg merchants (1898–1901).",
+          "summary": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe."
+        },
+        {
+          "letter": "B",
+          "title": "Krupp Cast-Steel Siege Gun & Heavy Industry",
+          "provenance": "Illustrated technical plate from Scientific American depicting Krupp armaments engineering (1870).",
+          "summary": "Engraving of a massive Krupp breech-loading cast-steel cannon in Scientific American, illustrating the tight bond between Ruhr heavy industry and Prussian militarism (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "August Bebel Addresses the Reichstag for the SPD (1911)",
+          "provenance": "Adapted from speeches by Social Democratic Party (SPD) leader August Bebel opposing military and naval budgets in the…",
+          "summary": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices."
+        },
+        {
+          "letter": "D",
+          "title": "Satirical Cartoon: \"No Limit\" Naval Arms Race (1909)",
+          "provenance": "Political cartoon published in the American satirical weekly Puck, 1909.",
+          "summary": "Louis M. Glackens, \"No Limit\" (Puck magazine, 1909), depicting Kaiser Wilhelm II and rival powers staking dreadnought battleships in a reckless high-stakes poker game (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A Berliner Recalls the 1913 Zabern Affair",
+          "provenance": "Adapted from contemporary liberal German newspaper commentary following the Zabern Affair (December 1913).",
+          "summary": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed."
+        }
+      ],
+      "vocab": [
+        "Kaiser",
+        "Reichstag",
+        "Bundesrat",
+        "Industrialisation",
+        "Social Democratic Party",
+        "Prussian militarism",
+        "Weltpolitik",
+        "Navy Laws",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Impact of the First World War, Abdication & Birth of the Weimar Republic (1914–1919)",
+      "enquiry": "How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why Kaiser Wilhelm II was forced to abdicate in November 1918: • the British naval blockade and war weariness • the Kiel Mutiny and revolution? Explain your answer with reference to both bullet points.…",
+          "stimulus": [
+            "the British naval blockade and war weariness",
+            "the Kiel Mutiny and revolution"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about why Imperial Germany collapsed in 1918? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about why Imperial Germany collapsed in 1918? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "War Weariness, Blockade & Economic Collapse",
+          "question": "How did the First World War and British naval blockade devastate Germany?",
+          "digest": "Patriotic cheers in August 1914 soon faded as the First World War bogged down into bloody trench slaughter. Over two million German soldiers were killed and four million wounded. At home, deep war weariness spread as…"
+        },
+        {
+          "step": 2,
+          "title": "The 1918 Kiel Mutiny & German Revolution",
+          "question": "How did the October 1918 Kiel Mutiny spark a nationwide revolution?",
+          "digest": "By autumn 1918, Allied tanks and fresh American armies were pushing German troops steadily backward on the Western Front. General Erich Ludendorff admitted defeat privately, urging the Kaiser to appoint civilian…"
+        },
+        {
+          "step": 3,
+          "title": "Abdication of Kaiser Wilhelm II & End of Monarchy",
+          "question": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
+          "digest": "On 9 November 1918, hundreds of thousands of striking workers poured into central Berlin, joined by mutinous army regiments. At army headquarters in Spa, generals warned Wilhelm bluntly that soldiers would no longer…"
+        },
+        {
+          "step": 4,
+          "title": "The Armistice & the \"Stab in the Back\" Myth",
+          "question": "Why did the November 1918 armistice fuel the \"stab in the back\" myth?",
+          "digest": "Two days after the Kaiser fled, civilian politician Matthias Erzberger signed the November 1918 armistice in a French railway carriage at Compiègne. Germany had no military choice: its allies Austria-Hungary and Turkey…"
+        },
+        {
+          "step": 5,
+          "title": "Creation of the Weimar Republic",
+          "question": "How was the Weimar Republic created amidst the chaos of early 1919?",
+          "digest": "Faced with street riots and food shortages, interim leader Friedrich Ebert made urgent deals to keep Germany running. In the secret Ebert-Groener Pact, army general Wilhelm Groener promised military support against…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
+          "provenance": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
+          "summary": "Official Berlin proclamation of 9 November 1918 issued by Chancellor Prince Max von Baden announcing Kaiser Wilhelm II’s abdication (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "A Berlin Mother’s Diary During the Turnip Winter (1917)",
+          "provenance": "Adapted from wartime home-front accounts recorded by working-class mothers in Berlin during the 1916–17 Turnip Winter.",
+          "summary": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve."
+        },
+        {
+          "letter": "C",
+          "title": "Signing the Armistice at Compiègne (11 November 1918)",
+          "provenance": "Contemporary French illustration of the Compiègne Armistice signing, November 1918.",
+          "summary": "Contemporary depiction of German civilian and military delegates signing the Armistice inside Marshal Foch’s railway carriage at Compiègne on 11 November 1918 (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Marie Juchacz’s Historic Speech to the Weimar National Assembly (Feb 1919)",
+          "provenance": "Adapted from SPD deputy Marie Juchacz’s opening address to the Weimar National Assembly, 19 February 1919.",
+          "summary": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice."
+        },
+        {
+          "letter": "E",
+          "title": "Nationalist \"Stab in the Back\" Postcard (1919)",
+          "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
+          "summary": "1919 nationalist propaganda postcard illustrating the false \"stab in the back\" (Dolchstoss) myth used to blame socialists and Jews for Germany’s 1918 defeat (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "British naval blockade",
+        "War weariness",
+        "Kiel Mutiny",
+        "Abdication",
+        "Armistice",
+        "Dolchstoss",
+        "November Criminals",
+        "Weimar Republic",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Weimar Democracy, Treaty of Versailles, Uprisings & Hyperinflation (1919–1923)",
+      "enquiry": "Why did the Weimar Republic almost collapse during the crisis years of 1919 to 1923?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why the Weimar Republic faced severe crisis between 1919 and 1923: • the Treaty of Versailles • political uprisings from left and right? Explain your answer with reference to both bullet points. [12…",
+          "stimulus": [
+            "the Treaty of Versailles",
+            "political uprisings from left and right"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of German people affected by the hyperinflation crisis of 1923? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two weaknesses of the Weimar Constitution of 1919. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Weimar Constitution: Strengths & Weaknesses",
+          "question": "What were the main strengths and weaknesses of the Weimar Constitution?",
+          "digest": "Signed in August 1919, the Weimar Constitution was among the most democratic charters in the world. All men and women aged twenty and over could vote, enjoying free speech, religious freedom, and equal legal rights.…"
+        },
+        {
+          "step": 2,
+          "title": "Impact of the Treaty of Versailles (1919)",
+          "question": "Why did the terms of the Treaty of Versailles outrage Germans in 1919?",
+          "digest": "On 28 June 1919, German ministers signed the Treaty of Versailles without negotiation, calling it a \"Diktat\" or dictated peace. Its territorial terms stripped thirteen per cent of German land and all overseas colonies.…"
+        },
+        {
+          "step": 3,
+          "title": "Spartacist Uprising (1919) & Kapp Putsch (1920)",
+          "question": "How did the Spartacist Uprising and Kapp Putsch threaten the republic?",
+          "digest": "Bitter political uprisings immediately battered the young republic from both extremes. In January 1919, revolutionary communists led by Rosa Luxemburg and Karl Liebknecht launched the Spartacist Uprising , seizing…"
+        },
+        {
+          "step": 4,
+          "title": "Occupation of the Ruhr & Hyperinflation Crisis",
+          "question": "How did the 1923 Occupation of the Ruhr cause the hyperinflation crisis?",
+          "digest": "In January 1923, Germany fell behind on timber and coal reparations. Sixty thousand French and Belgian troops marched into Germany’s industrial heartland in the Occupation of the Ruhr . Unable to fight back militarily,…"
+        },
+        {
+          "step": 5,
+          "title": "Adolf Hitler & the Munich Putsch (1923)",
+          "question": "Why did the 1923 Munich Putsch fail, yet still benefit Adolf Hitler?",
+          "digest": "Sensing Weimar’s collapse during peak hyperinflation, Adolf Hitler and his small Nazi Party struck on 8 November 1923. Hitler stormed a Munich beer hall with armed SA followers and war hero General Ludendorff. At…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Berlin Crowd Protesting the Treaty of Versailles (May 1919)",
+          "provenance": "Archival press photograph taken outside the Reichstag, Berlin, May 1919.",
+          "summary": "Vast crowd gathered outside the Reichstag in Berlin in May 1919 protesting the dictated terms of the Treaty of Versailles (Bundesarchiv CC BY-SA 3.0 DE)."
+        },
+        {
+          "letter": "B",
+          "title": "Article 48 of the Weimar Constitution (11 August 1919)",
+          "provenance": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
+          "summary": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights."
+        },
+        {
+          "letter": "C",
+          "title": "Freikorps Troops Entering Berlin During the Kapp Putsch (March 1920)",
+          "provenance": "Contemporary Berlin press photograph taken during the Kapp Putsch, March 1920.",
+          "summary": "Armed Freikorps troops of Marinebrigade Ehrhardt riding into Berlin flying the Imperial flag during the March 1920 Kapp Putsch (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "One-Billion-Mark Reichsbank Banknote (Autumn 1923)",
+          "provenance": "Official Reichsbank emergency overprinted currency, Germany, autumn 1923.",
+          "summary": "A 1923 Reichsbank 1,000-mark note hastily overprinted in red ink as \"Eine Milliarde Mark\" (one billion marks) during peak hyperinflation (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Hitler Addresses the Munich Treason Trial (March 1924)",
+          "provenance": "Adapted from Adolf Hitler’s closing speech at his Munich treason trial, March 1924.",
+          "summary": "You may pronounce us guilty a thousand times over, yet the goddess of the eternal court of history will smile and tear to tatters the prosecutor’s brief and this court’s verdict, for she acquits us."
+        }
+      ],
+      "vocab": [
+        "Proportional representation",
+        "Article 48",
+        "Treaty of Versailles",
+        "Reparations",
+        "Spartacist Uprising",
+        "Freikorps",
+        "Occupation of the Ruhr",
+        "Hyperinflation",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Stresemann’s Recovery, Dawes & Young Plans, Diplomacy & Weimar Culture (1924–1929)",
+      "enquiry": "How far were the years 1924 to 1929 a genuine \"Golden Age\" for the Weimar Republic?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important achievement of the Stresemann era (1924–1929): • economic recovery • international rehabilitation? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": [
+            "economic recovery",
+            "international rehabilitation"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about the Weimar Republic between 1924 and 1929? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about the Weimar Republic between 1924 and 1929? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Gustav Stresemann & the Rentenmark",
+          "question": "How did Gustav Stresemann end hyperinflation in late 1923?",
+          "digest": "In August 1923, pragmatic politician Gustav Stresemann became Chancellor during Germany’s darkest economic hour. He held the Chancellorship for just one hundred days, then served as Foreign Minister until his death in…"
+        },
+        {
+          "step": 2,
+          "title": "The Dawes Plan (1924) & Young Plan (1929)",
+          "question": "Why were the Dawes and Young Plans both a triumph and a risk?",
+          "digest": "To restart German industry, Stresemann negotiated the Dawes Plan in 1924 with American banker Charles Dawes. Annual reparations payments were lowered to affordable levels, French troops agreed to leave the Ruhr, and US…"
+        },
+        {
+          "step": 3,
+          "title": "International Rehabilitation: Locarno, League & Kellogg-Briand",
+          "question": "How did Stresemann achieve international rehabilitation from 1925 to 1928?",
+          "digest": "Alongside economic stabilisation, Stresemann achieved Germany’s international rehabilitation through patient diplomacy rather than defiance. In the Locarno Pact of 1925, Germany voluntarily accepted its western…"
+        },
+        {
+          "step": 4,
+          "title": "Weimar Culture: Bauhaus, Cinema & Cabaret",
+          "question": "How did Weimar culture transform architecture, cinema, and nightlife?",
+          "digest": "Freed from the Kaiser’s strict censorship, Weimar culture exploded into a burst of bold experimentation. Architect Walter Gropius founded the Bauhaus architecture movement in Weimar and Dessau. Rejecting heavy imperial…"
+        },
+        {
+          "step": 5,
+          "title": "Traditionalist Opposition & Hidden Cracks",
+          "question": "Why did traditionalist opposition and economic cracks threaten Weimar by 1929?",
+          "digest": "Beneath the glitter of Berlin’s \"Golden Twenties\", fierce traditionalist opposition simmered across small towns and rural villages. Conservative churches, nationalist veterans, and right-wing parties such as the DNVP…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Gustav Stresemann Warns of \"Dancing on a Volcano\" (1929)",
+          "provenance": "Adapted from a speech by Foreign Minister Gustav Stresemann shortly before his death in October 1929.",
+          "summary": "The German economy is doing well only on the surface. Germany is in fact dancing on a volcano. If the short-term American credits are called in, a large section of our economy would collapse."
+        },
+        {
+          "letter": "B",
+          "title": "Stresemann Arriving in Paris for the Kellogg-Briand Pact (Aug 1928)",
+          "provenance": "Agence Rol press photograph taken in Paris, August 1928.",
+          "summary": "Gustav Stresemann arriving at the Quai d’Orsay in Paris in August 1928 to sign the Kellogg-Briand Pact alongside sixty-one other nations (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
+          "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
+          "summary": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside."
+        },
+        {
+          "letter": "D",
+          "title": "Poster for Fritz Lang’s Film Metropolis (UFA, 1927)",
+          "provenance": "Original UFA Studios theatrical release poster, Berlin, 1927.",
+          "summary": "Original 1927 poster for Fritz Lang’s groundbreaking UFA film Metropolis, symbolising Weimar cinema’s worldwide creative influence (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Nationalist Anti-Young Plan Campaign Poster (1929)",
+          "provenance": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
+          "summary": "Right-wing nationalist campaign poster opposing the 1929 Young Plan, portraying continuing reparations as permanent bondage for German families (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Rentenmark",
+        "Dawes Plan",
+        "Young Plan",
+        "Locarno Pact",
+        "League of Nations",
+        "Kellogg-Briand Pact",
+        "Bauhaus",
+        "Cabaret",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Wall Street Crash, Mass Unemployment & Collapse of Weimar Governments (1929–1932)",
+      "enquiry": "How did the Wall Street Crash and Great Depression destroy faith in Weimar democracy?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why Weimar democracy lost public support between 1929 and 1932: • economic hardship and mass unemployment • the failure of Weimar governments and reliance on Article 48? Explain your answer with…",
+          "stimulus": [
+            "economic hardship and mass unemployment",
+            "the failure of Weimar governments and reliance on Article 48"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways was German politics affected by the Great Depression between 1929 and 1932? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which the Great Depression affected German people between 1929 and 1932. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Wall Street Crash & US Loan Recalls",
+          "question": "Why did the October 1929 Wall Street Crash hit Germany harder than most nations?",
+          "digest": "Three weeks after Gustav Stresemann died, his warning about \"dancing on a volcano\" came brutally true. In October 1929, share prices collapsed in New York during the Wall Street Crash , launching the worldwide Great…"
+        },
+        {
+          "step": 2,
+          "title": "Bank Failures, 6 Million Unemployed & Homelessness",
+          "question": "How did bank failures and mass unemployment affect German families by 1932?",
+          "digest": "Economic panic escalated into major bank failures in July 1931 when the giant Danat Bank collapsed. Terrified savers queued down Berlin streets to pull out their money, forcing thousands of small workshops and shops…"
+        },
+        {
+          "step": 3,
+          "title": "Collapse of Müller & Brüning’s \"Hunger\" Rule",
+          "question": "Why did the governments of Müller and Brüning fail to solve the Depression?",
+          "digest": "Germany’s Weimar governments proved tragically unable to deal with the Depression. In March 1930, SPD Chancellor Hermann Müller led the last cabinet backed by a Reichstag majority. When soaring unemployment emptied the…"
+        },
+        {
+          "step": 4,
+          "title": "Growing Reliance on Article 48 Decrees",
+          "question": "How did reliance on Article 48 weaken democracy from 1930 to 1932?",
+          "digest": "When the Reichstag rejected Brüning’s harsh budget in July 1930, he turned directly to President Hindenburg’s emergency powers. Between 1930 and 1932, Germany slipped from democracy into presidential rule through heavy…"
+        },
+        {
+          "step": 5,
+          "title": "Political Polarisation & Rise of Extremists",
+          "question": "Why did the failure of Weimar governments push voters toward extreme parties?",
+          "digest": "As four successive Weimar cabinets failed to reopen factories or restore lost savings, public trust in moderate democratic parties disintegrated. Middle-class shopkeepers, indebted farmers, and starving city workers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "A British Journalist Describes Berlin’s Homeless in Winter 1931",
+          "provenance": "Adapted from eyewitness dispatches by foreign correspondents in Berlin during the winter of 1931–32.",
+          "summary": "Along the canals and railway arches of Berlin, whole families huddle inside cardboard shacks built from packing crates. Respectable clerks in frayed collars queue silently beside factory hands for a single ladle of watery pea soup."
+        },
+        {
+          "letter": "B",
+          "title": "Unemployed SA Men at a Berlin Nazi Soup Kitchen (1932)",
+          "provenance": "Archival Berlin photograph showing an NSDAP SA welfare kitchen, 1932.",
+          "summary": "Unemployed young men eating inside a Nazi SA soup kitchen and hostel in Berlin in 1932, showing how extremists exploited Depression poverty (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Reichstag Laws vs Article 48 Presidential Decrees (1930–1932)",
+          "provenance": "Compiled from official Reichstag parliamentary sessional records (1930–1932).",
+          "summary": "1930: 98 Reichstag laws passed, 5 Presidential decrees (Reichstag sat 94 days). 1931: 34 Reichstag laws passed, 44 Presidential decrees (42 days). 1932: 5 Reichstag laws passed, 66 Presidential decrees (13 days)."
+        },
+        {
+          "letter": "D",
+          "title": "General Kurt von Schleicher Leaving the Dissolved Reichstag (Sept 1932)",
+          "provenance": "BnF Gallica press photograph taken outside the Reichstag, Berlin, September 1932.",
+          "summary": "General Kurt von Schleicher leaving the Reichstag in September 1932 after yet another parliamentary deadlock forced fresh elections (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "An Unemployed Ruhr Miner Criticises Chancellor Brüning (1931)",
+          "provenance": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
+          "summary": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread."
+        }
+      ],
+      "vocab": [
+        "Wall Street Crash",
+        "Great Depression",
+        "US loan recalls",
+        "Bank failures",
+        "Mass unemployment",
+        "Hunger Chancellor",
+        "Presidential decree",
+        "Political polarisation",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Appeal of Hitler, Nazi Propaganda, SA Violence & Fear of Communism (1929–1932)",
+      "enquiry": "Why did millions of Germans from different social groups vote for Adolf Hitler by 1932?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why support for the Nazi Party grew between 1929 and 1932: • Nazi propaganda under Goebbels • fear of Communism and the KPD? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": [
+            "Nazi propaganda under Goebbels",
+            "fear of Communism and the KPD"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about why Nazi support grew between 1929 and 1932? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about why Nazi support grew between 1929 and 1932? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Appeal of Adolf Hitler & the 25-Point Programme",
+          "question": "What made Adolf Hitler and the 25-Point Programme appealing to angry voters?",
+          "digest": "Amidst the misery of the Great Depression, the personal appeal of Adolf Hitler became the Nazi Party ’s sharpest weapon. Unlike stiff Berlin ministers, Hitler spoke with fierce emotion as an ordinary First World War…"
+        },
+        {
+          "step": 2,
+          "title": "Modern Propaganda Under Joseph Goebbels",
+          "question": "How did Joseph Goebbels modernise Nazi propaganda after 1929?",
+          "digest": "Turning Hitler’s message into millions of ballots was the work of propaganda under Goebbels . Appointed Nazi propaganda chief in 1929, Joseph Goebbels knew desperate voters ignored dense manifestos and followed bold…"
+        },
+        {
+          "step": 3,
+          "title": "The Role of the SA (Stormtroopers)",
+          "question": "How did the SA help the Nazis win support and silence rivals?",
+          "digest": "Equally vital to the Nazi surge was the double-edged role of the SA , or Stormtroopers, led by Ernst Röhm. By 1932, four hundred thousand brownshirts filled its ranks. Recruiting unemployed youths and veterans, the SA…"
+        },
+        {
+          "step": 4,
+          "title": "Why Different Social Groups Backed the Nazis",
+          "question": "Why did different social groups back the Nazis by 1932?",
+          "digest": "Unlike rivals tied to one class or church, different social groups backed the Nazis by 1932. Their core support came from Protestant middle classes —shopkeepers, teachers, and clerks fearing poverty and hating Berlin…"
+        },
+        {
+          "step": 5,
+          "title": "Growth of the KPD & Fear of Communism",
+          "question": "How did the growth of the KPD and fear of Communism help the Nazis?",
+          "digest": "The Nazis were not the only extremist party growing during the Depression. Led by Ernst Thälmann, the German Communist Party ( KPD ) drew millions of bitter jobless factory workers and miners. KPD seats climbed from…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nazi Election Poster: \"Our Last Hope: Hitler\" (1932)",
+          "provenance": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
+          "summary": "1932 Nazi election poster \"Unsere letzte Hoffnung: Hitler\" (\"Our Last Hope: Hitler\"), targeting exhausted unemployed families with an emotional rescue appeal (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "A North German Farmer Explains His Vote for Hitler (1932)",
+          "provenance": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
+          "summary": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts."
+        },
+        {
+          "letter": "C",
+          "title": "Nazi Election Poster: \"Work, Freedom and Bread!\" (1932)",
+          "provenance": "NSDAP campaign poster issued during the 1932 Prussian and Reichstag elections.",
+          "summary": "1932 Nazi election poster in Prussia promising \"Work, Freedom and Bread\" while attacking Marxist parties (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "A Communist Worker’s Leaflet Attacking the SPD (1932)",
+          "provenance": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
+          "summary": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together."
+        },
+        {
+          "letter": "E",
+          "title": "A Berlin Shopkeeper Recalls Seeing an SA Parade (1932)",
+          "provenance": "Adapted from middle-class Berlin diary observations recorded during the street clashes of summer 1932.",
+          "summary": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order."
+        }
+      ],
+      "vocab": [
+        "25-Point Programme",
+        "Joseph Goebbels",
+        "SA (Sturmabteilung)",
+        "Mittelstand",
+        "Industrialists",
+        "German Communist Party",
+        "Fear of Communism",
+        "Hitler Over Germany",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer",
+        "Colonel Claus von Stauffenberg"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Backstairs Intrigue: Von Papen, Hindenburg & Hitler’s Appointment as Chancellor (Jan 1933)",
+      "enquiry": "Why was Adolf Hitler appointed Chancellor in January 1933 when Nazi votes were actually falling?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: • the electoral breakthroughs of 1930 and 1932 • backstairs intrigue by Hindenburg, Papen, and Schleicher? Explain your answer with reference to both…",
+          "stimulus": [
+            "the electoral breakthroughs of 1930 and 1932",
+            "backstairs intrigue by Hindenburg, Papen, and Schleicher"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways did political events in 1932 weaken Weimar democracy and open the door for Adolf Hitler? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which Franz von Papen helped Adolf Hitler become Chancellor in January 1933. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Electoral Breakthroughs of 1930 & 1932",
+          "question": "What did the electoral breakthroughs of 1930 and 1932 achieve for Hitler?",
+          "digest": "Germany’s political earthquake began with dramatic electoral breakthroughs in 1930 and 1932. Nazi seats leapt from twelve in 1928 to one hundred and seven in September 1930. In spring 1932, Hitler challenged…"
+        },
+        {
+          "step": 2,
+          "title": "Political Deadlock in the Reichstag & Nazi Setback",
+          "question": "Why did political deadlock grip the Reichstag despite November 1932 losses?",
+          "digest": "Keeping Franz von Papen in office deepened total political deadlock in the Reichstag. Papen’s aristocratic \"Cabinet of Barons\" held almost zero parliamentary backing. In September 1932, deputies passed a humiliating…"
+        },
+        {
+          "step": 3,
+          "title": "Kurt von Schleicher’s Failed Chancellorship",
+          "question": "Why did Kurt von Schleicher’s government collapse in January 1933?",
+          "digest": "In late November 1932, army general Kurt von Schleicher issued a stark warning to President Hindenburg . Keeping unpopular Papen risked civil war between the SA and Communists—and the small army could not fight both.…"
+        },
+        {
+          "step": 4,
+          "title": "Backstairs Intrigue: Papen’s Fatal Deal to \"Box Hitler In\"",
+          "question": "Why did Franz von Papen and conservative elites agree to make Hitler Chancellor?",
+          "digest": "What handed Hitler power was not an election landslide, but ruthless backstairs intrigue among conservative insiders. Humiliated by Schleicher’s betrayal, Franz von Papen met Hitler secretly at banker Kurt von…"
+        },
+        {
+          "step": 5,
+          "title": "Hitler Appointed Chancellor (30 January 1933)",
+          "question": "Why did the terms of Hitler’s January 1933 appointment fail to contain him?",
+          "digest": "Shortly before midday on 30 January 1933 , Hindenburg swore Adolf Hitler in as Chancellor strictly under the Weimar Constitution. That evening, tens of thousands of triumphant SA and SS men marched beneath blazing…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Reichstag Election Results: The 1930–1932 Deadlock",
+          "provenance": "Official German Reichstag electoral returns, 1928–1932.",
+          "summary": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608)."
+        },
+        {
+          "letter": "B",
+          "title": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
+          "provenance": "British political cartoon published in Punch magazine, 8 February 1933.",
+          "summary": "Bernard Partridge, \"The Temporary Triangle\" (Punch, 8 February 1933), depicting President Hindenburg and Franz von Papen hoisting Adolf Hitler into power on their shoulders (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Franz von Papen’s Infamous Boast About Controlling Hitler (Jan 1933)",
+          "provenance": "Adapted from Vice-Chancellor Franz von Papen’s reply to a worried conservative acquaintance shortly after 30 January…",
+          "summary": "You are completely mistaken! We have hired him for our purposes. Within two months we will have pushed Hitler so far into a corner that he will squeak."
+        },
+        {
+          "letter": "D",
+          "title": "Day of Potsdam: Hitler Bowing Before President Hindenburg (March 1933)",
+          "provenance": "Staged official press photograph taken during the \"Day of Potsdam\", 21 March 1933.",
+          "summary": "Chancellor Adolf Hitler wearing a modest formal suit bowing humbly to Field Marshal Hindenburg at the Garrison Church in Potsdam on 21 March 1933 (Bundesarchiv CC BY-SA 3.0 DE)."
+        },
+        {
+          "letter": "E",
+          "title": "Industrialists’ Petition Urging Hindenburg to Appoint Hitler (Nov 1932)",
+          "provenance": "Adapted from the Industrielleneingabe petition signed by nineteen leading German bankers, industrialists, and…",
+          "summary": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group…"
+        }
+      ],
+      "vocab": [
+        "Electoral breakthrough",
+        "Political deadlock",
+        "Backstairs intrigue",
+        "Franz von Papen",
+        "Kurt von Schleicher",
+        "Paul von Hindenburg",
+        "November 1932 setback",
+        "Prussian police",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Establishing Dictatorship: Reichstag Fire, Enabling Act, Night of the Long Knives & Führer (1933–1934)",
+      "enquiry": "How did Adolf Hitler transform a fragile coalition into an absolute dictatorship in just eighteen months?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important step in establishing Hitler’s dictatorship between 1933 and 1934: • the Enabling Act (March 1933) • the Night of the Long Knives (June 1934)? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": [
+            "the Enabling Act (March 1933)",
+            "the Night of the Long Knives (June 1934)"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about how Hitler established his dictatorship in 1933–1934? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about how Hitler established his dictatorship in 1933–1934? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Reichstag Fire & Reichstag Fire Decree",
+          "question": "How did the February 1933 Reichstag Fire help Hitler attack his opponents?",
+          "digest": "Six days before the crucial March 1933 elections, flames engulfed Germany’s parliament building in the Reichstag Fire on 27 February 1933. Police arrested a lone Dutch council communist, Marinus van der Lubbe, inside…"
+        },
+        {
+          "step": 2,
+          "title": "The Enabling Act (March 1933)",
+          "question": "How did Hitler secure the passing of the Enabling Act in March 1933?",
+          "digest": "Determined to govern without Hindenburg’s decrees or Reichstag votes, Hitler introduced the Enabling Act on 23 March 1933 inside Berlin’s Kroll Opera House. Because changing the constitution required a two-thirds…"
+        },
+        {
+          "step": 3,
+          "title": "Gleichschaltung: Banning Trade Unions & Political Parties",
+          "question": "How did Gleichschaltung turn Germany into a one-party state by July 1933?",
+          "digest": "Armed with the Enabling Act, Hitler launched Gleichschaltung —\"bringing into line\" every German institution. In spring 1933, Nazi Reich Governors took over regional state parliaments and purged Jewish and democratic…"
+        },
+        {
+          "step": 4,
+          "title": "The Night of the Long Knives (June 1934)",
+          "question": "Why did Hitler order the Night of the Long Knives in June 1934?",
+          "digest": "By spring 1934, Hitler faced one remaining obstacle: his own stormtroopers. SA chief Ernst Röhm commanded over three million impatient men demanding a \"second revolution\" to absorb the regular German Army. Conservative…"
+        },
+        {
+          "step": 5,
+          "title": "Death of Hindenburg & the Army Oath to the Führer",
+          "question": "How did the death of Hindenburg complete Hitler’s dictatorship in August 1934?",
+          "digest": "One month after the Night of the Long Knives, the final constitutional barrier fell with the death of Hindenburg on 2 August 1934. Within hours, Hitler merged President and Chancellor into one supreme title: Führer and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Reichstag Fire Decree (Reichsgesetzblatt, 28 February 1933)",
+          "provenance": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
+          "summary": "Front page of the Reichsgesetzblatt publishing the Reichstag Fire Decree of 28 February 1933, suspending Weimar civil freedoms indefinitely (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "SPD Leader Otto Wels Defies the Enabling Act (23 March 1933)",
+          "provenance": "Adapted from SPD Chairman Otto Wels’s speech inside the Kroll Opera House, 23 March 1933.",
+          "summary": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas…"
+        },
+        {
+          "letter": "C",
+          "title": "Marinus van der Lubbe at the Leipzig Reichstag Fire Trial (1933)",
+          "provenance": "Archival press photograph from the Leipzig Supreme Court trial, autumn 1933.",
+          "summary": "Marinus van der Lubbe standing under police guard at the 1933 Leipzig trial; judges acquitted four accused senior Communists, angering Hitler into creating Nazi People’s Courts (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Hitler Justifies the Night of the Long Knives to the Reichstag (July 1934)",
+          "provenance": "Adapted from Adolf Hitler’s speech to the Nazi Reichstag on 13 July 1934 justifying the June 1934 purge.",
+          "summary": "If anyone reproaches me and asks why I did not resort to the regular courts of justice, then all I can say is this: in this hour I was responsible for the fate of the German people, and thereby I became the Supreme Judge of the German people."
+        },
+        {
+          "letter": "E",
+          "title": "The German Armed Forces Personal Oath to the Führer (2 August 1934)",
+          "provenance": "Official wording of the Wehrmacht military oath sworn across Germany from 2 August 1934.",
+          "summary": "I swear by God this sacred oath, that I will render unconditional obedience to Adolf Hitler, the Führer of the German Reich and people, Supreme Commander of the Armed Forces, and will be ready as a brave soldier to risk my life at any time for this oath."
+        }
+      ],
+      "vocab": [
+        "Reichstag Fire Decree",
+        "Enabling Act",
+        "Gleichschaltung",
+        "German Labour Front",
+        "One-party state",
+        "Night of the Long Knives",
+        "Führer",
+        "Army Oath",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Economic Changes & the Impact of the Second World War (1933–1945)",
+      "enquiry": "Did Nazi economic policies genuinely improve German living standards between 1933 and 1945?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following had the greater impact on the lives of German workers between 1933 and 1939: • Nazi job creation and rearmament • the German Labour Front (DAF), Strength Through Joy (KdF), and Beauty of Labour? Explain your answer with reference to…",
+          "stimulus": [
+            "Nazi job creation and rearmament",
+            "the German Labour Front (DAF), Strength Through Joy (KdF), and Beauty of Labour"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of German civilians affected by the Second World War between 1939 and 1945? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Public Works, RAD & Schacht’s New Plan",
+          "question": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
+          "digest": "Promising \"Work and Bread\" to six million jobless Germans, early Nazi economic policies funded huge public works . Workers built schools, stadiums, and seven thousand kilometres of modern autobahns (motorways). From…"
+        },
+        {
+          "step": 2,
+          "title": "Rearmament & Göring’s Four-Year Plan (1936)",
+          "question": "Why did Göring’s Four-Year Plan (1936) focus on rearmament and \"autarky\"?",
+          "digest": "The biggest engine cutting German unemployment was massive rearmament . Defying the Treaty of Versailles in 1935, Hitler reintroduced military conscription. Armed forces expanded from one hundred thousand men to over…"
+        },
+        {
+          "step": 3,
+          "title": "Workers Under the DAF, Strength Through Joy & Beauty of Labour",
+          "question": "How did the DAF, Strength Through Joy, and Beauty of Labour change workers’ lives?",
+          "digest": "With independent trade unions outlawed in 1933, German workers belonged to the German Labour Front , or DAF , run by Robert Ley. Strikes were illegal, wages stayed tightly frozen near Depression levels, and workers…"
+        },
+        {
+          "step": 4,
+          "title": "Impact of the Second World War: Rationing & Total War",
+          "question": "How did the Second World War bring rationing and total war to Germany?",
+          "digest": "When Germany invaded Poland in September 1939, launching the Second World War (1939–1945) , civilians felt the shock immediately through strict rationing . Families needed paper coupons for meat, butter, bread, soap,…"
+        },
+        {
+          "step": 5,
+          "title": "Allied Bombing, Refugees & Total Collapse",
+          "question": "How did Allied bombing and refugee crises shatter life in Germany by 1945?",
+          "digest": "From 1942 onward, relentless Allied bombing brought the full horror of war directly into German towns. British RAF night raids and American daytime fleets targeted factories, railways, and urban centres to break German…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Hermann Göring’s \"Guns Before Butter\" Speech (1936)",
+          "provenance": "Adapted from Hermann Göring’s speech launching the Four-Year Plan in Hamburg, autumn 1936.",
+          "summary": "Iron has always made a nation strong; butter and lard have at most made people fat. We have no butter, my friends, because we need foreign exchange to buy ores for our weapons. Either we buy butter or we buy freedom—and we choose weapons."
+        },
+        {
+          "letter": "B",
+          "title": "KdF-Wagen (\"People’s Car\") Weekly Savings Stamp Card (1939)",
+          "provenance": "Official DAF / Strength Through Joy weekly savings card, Germany, 1939.",
+          "summary": "Original 1939 German Labour Front (DAF) savings card (Sparkarte) for a KdF-Wagen \"People’s Car\"; 336,000 Germans paid weekly stamps yet received zero cars (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Sopade Exiled SPD Report on Factory Workers’ Mood (1938)",
+          "provenance": "Adapted from underground reports gathered inside German factories by the exiled Social Democratic Party (Sopade), 1938.",
+          "summary": "People have work again and are terrified of returning to the misery of 1932, so they keep quiet. Yet inside the machine shops, men mutter bitterly about ten-hour shifts, higher sausage prices, and DAF deductions taken straight from their pay packets."
+        },
+        {
+          "letter": "D",
+          "title": "German Wartime Meat Ration Card (Reichsfleischkarte, Autumn 1942)",
+          "provenance": "Official wartime German ration card issued by Ernährungsamt Heilbronn, September 1942.",
+          "summary": "Original Reichsfleischkarte (meat ration card) issued in Heilbronn for September–October 1942, dividing weekly allowances into tiny 50-gram tear-off coupons (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A Hamburg Survivor Recalls the July 1943 Firestorm",
+          "provenance": "Adapted from postwar survivor accounts of Operation Gomorrah, the Allied bombing of Hamburg (July 1943).",
+          "summary": "Night after night the sirens wailed until the whole sky burned orange. Asphalt melted beneath our shoes as hurricane winds sucked trees and people toward the flames. By morning, streets of apartment blocks had vanished into grey ash."
+        }
+      ],
+      "vocab": [
+        "Reich Labour Service",
+        "New Plan",
+        "Four-Year Plan",
+        "Autarky",
+        "German Labour Front",
+        "Strength Through Joy",
+        "Beauty of Labour",
+        "Total war",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Social Policy: Women, Youth, Education & Religion (1933–1945)",
+      "enquiry": "How successfully did the Nazis reshape family life, young minds, and Christian churches?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • Christian churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": [
+            "German youth and education",
+            "Christian churches and religion"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about German young people’s attitudes to the Hitler Youth? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about German young people’s attitudes to the Hitler Youth? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Women & the Family: Kinder, Küche, Kirche",
+          "question": "How did the Nazis try to reshape women and family life from 1933?",
+          "digest": "Rejecting Weimar’s independent \"New Woman\", Nazi leaders insisted a woman’s supreme family duty lay in Kinder, Küche, Kirche —children, kitchen, and church. Female doctors, judges, and senior civil servants were…"
+        },
+        {
+          "step": 2,
+          "title": "Limits & Wartime Reversal of Policies on Women",
+          "question": "Why did Nazi policies toward women undergo a major wartime reversal?",
+          "digest": "Although German births rose from 970,000 in 1933 to 1.41 million by 1939, Nazi policies on women faced a dramatic wartime reversal . Ironically, the shift started even before war began. Rapid rearmament drained male…"
+        },
+        {
+          "step": 3,
+          "title": "Education: Teachers & the Nazi Curriculum",
+          "question": "How did the Nazis control teachers and rewrite the school curriculum?",
+          "digest": "Hitler boasted that whoever controlled German youth owned the future. Education Minister Bernhard Rust swiftly purged Jewish and politically unreliable teachers , sending remaining staff on training camps. By 1937,…"
+        },
+        {
+          "step": 4,
+          "title": "Hitler Youth & the League of German Maidens (BDM)",
+          "question": "How did the Hitler Youth and League of German Maidens prepare boys and girls?",
+          "digest": "Outside school, the Nazis banned rival Scout, church, and sports clubs, funnelling children into Baldur von Schirach’s youth movements. Membership reached eight million after laws in 1936 and 1939 made joining…"
+        },
+        {
+          "step": 5,
+          "title": "Control of Religion: Concordat, Reich Church & Confessional Church",
+          "question": "How did the Nazis try to control Catholic and Protestant churches?",
+          "digest": "Because over ninety per cent of Germans were Christian, Nazi control of religion began cautiously. In July 1933, Hitler signed the Concordat with the Catholic Church . The Vatican agreed to avoid politics if Hitler…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nazi Welfare Poster: \"Mother and Child\" (1934)",
+          "provenance": "National Socialist People’s Welfare (NSV) propaganda poster, Germany, 1934.",
+          "summary": "1934 Nazi welfare poster urging donations for \"Mother and Child\" so \"Germany must grow stronger\", idealising large rural \"Aryan\" families (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "A Nazi School Maths Problem (c. 1936)",
+          "provenance": "Adapted from a German secondary school mathematics textbook published under the Nazi Ministry of Education (1936).",
+          "summary": "A mentally ill patient costs the state 4 Reichsmarks per day, a physically disabled patient 5.50 Reichsmarks, and a criminal 3.50 Reichsmarks. According to conservative estimates, there are 300,000 such people in institutions. How many 1,000-Reichsmark…"
+        },
+        {
+          "letter": "C",
+          "title": "Hitler Youth Ideological Exhibition & Training Hall (1930s)",
+          "provenance": "Unrestricted captured German archival photograph, U.S. National Archives (NARA), 1930s.",
+          "summary": "Uniformed Hitler Youth boys gathered inside a Nazi youth hall decorated with banners and model displays (NARA Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "A Former BDM Girl Recalls Her Mixed Feelings (Postwar Interview)",
+          "provenance": "Adapted from postwar oral-history recollections by former members of the League of German Maidens (BDM).",
+          "summary": "At fourteen I loved wearing the white BDM blouse, singing on summer hikes, and escaping my father’s strict household for the first time. Only much later did I realise how cleverly those campfires had trained us never to ask awkward questions about our Jewish…"
+        },
+        {
+          "letter": "E",
+          "title": "Berlin-Dahlem Confessional Church \"Red Card\" (1934)",
+          "provenance": "Original Berlin-Dahlem Confessional Church membership card, 1934.",
+          "summary": "Original 1934 red membership card of Pastor Martin Niemöller’s Confessional Church parish in Berlin-Dahlem, rejecting Nazi control of Protestant scripture (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Kinder, Küche, Kirche",
+        "Marriage loans",
+        "Mother’s Cross",
+        "Nazi curriculum",
+        "Hitler Youth",
+        "League of German Maidens",
+        "Concordat",
+        "Confessional Church",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Racial Policy & Persecution: Eugenics, Nuremberg Laws, Kristallnacht & the Final Solution (1933–1945)",
+      "enquiry": "How did Nazi racial persecution escalate from discrimination in 1933 to mass murder in the Final Solution?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important turning point in Nazi persecution of Jewish people between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to…",
+          "stimulus": [
+            "Kristallnacht (November 1938)",
+            "the outbreak and expansion of the Second World War (1939–1942)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways did the lives of Jewish people under Nazi rule change between 1933 and 1945? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which Nazi racial persecution affected non-Jewish minority groups between 1933 and 1945. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Nazi Racial Ideology, Eugenics & Persecuted Minorities",
+          "question": "How did Nazi racial ideology target disabled people, Roma and Sinti, and gay men?",
+          "digest": "At the heart of Nazi racial ideology lay the false myth that Germanic people formed a superior \"Aryan\" master race . Embracing brutal eugenics , the regime targeted disabled people first. A July 1933 law forcibly…"
+        },
+        {
+          "step": 2,
+          "title": "Escalating Persecution of Jews: 1933 Boycotts & Nuremberg Laws (1935)",
+          "question": "How did the 1933 boycotts and Nuremberg Laws strip German Jews of rights?",
+          "digest": "Around five hundred thousand German Jews made up less than one per cent of Germany’s population. Thousands had fought bravely for Germany in the First World War, yet Hitler placed antisemitism at the core of Nazi rule.…"
+        },
+        {
+          "step": 3,
+          "title": "Kristallnacht (Night of Broken Glass, November 1938)",
+          "question": "Why was Kristallnacht in November 1938 a devastating turning point?",
+          "digest": "Persecution exploded into open terror during Kristallnacht (\"Night of Broken Glass\") on 9–10 November 1938 . Using a Jewish refugee’s shooting of a German diplomat in Paris as a pretext, Joseph Goebbels unleashed SA and…"
+        },
+        {
+          "step": 4,
+          "title": "Wartime Escalation: Ghettos & Einsatzgruppen",
+          "question": "How did war escalate Nazi persecution in 1939–1941?",
+          "digest": "War in September 1939 triggered catastrophic wartime escalation . Conquering western Poland placed three million Polish Jews under Nazi control while emigration routes closed. SS authorities trapped families inside…"
+        },
+        {
+          "step": 5,
+          "title": "The Wannsee Conference (1942) & the \"Final Solution\"",
+          "question": "What was coordinated at the January 1942 Wannsee Conference?",
+          "digest": "Seeking a faster, more secretive method of murder than shootings, Nazi leaders turned to industrial poison gas. On 20 January 1942, SS deputy Reinhard Heydrich gathered fifteen senior officials at a Berlin lakeside…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Law for the Prevention of Hereditarily Diseased Offspring (1933)",
+          "provenance": "Official German statutory publication, 14 July 1933.",
+          "summary": "Official 1933 publication of the Nazi Sterilisation Law targeting German citizens with hereditary illnesses or disabilities under eugenic policy (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Official Racial Chart Explaining the Nuremberg Laws (1935)",
+          "provenance": "Official Reich Interior Ministry educational wallchart explaining the September 1935 Nuremberg Laws.",
+          "summary": "Official 1935 wall chart explaining the Nuremberg Laws by mapping grandparents’ ancestry to determine who lost German citizenship and marriage rights (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Shattered Jewish Storefront in Berlin After Kristallnacht (10 Nov 1938)",
+          "provenance": "Archival Berlin street photograph taken on 10 November 1938.",
+          "summary": "Passers-by inspecting a wrecked Jewish-owned shopfront in Berlin on 10 November 1938 after Kristallnacht (NARA / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Victor Klemperer’s Dresden Diary on Wearing the Yellow Star (Sept 1941)",
+          "provenance": "Adapted from the secret wartime diaries of Jewish-German professor Victor Klemperer in Dresden, September 1941.",
+          "summary": "19 September 1941: Yesterday the Jewish star came into force. Every walk down the street is now torture. Yet twice today quiet strangers slipped past me in the fog and whispered, \"Do not lose heart—these gangsters will fall.\""
+        },
+        {
+          "letter": "E",
+          "title": "Göring’s Written Directive to Heydrich on the \"Final Solution\" (July 1941)",
+          "provenance": "Captured official German Reich Marshal directive (Nuremberg Tribunal document PS-710), 31 July 1941.",
+          "summary": "Hermann Göring’s 31 July 1941 signed directive instructing SS chief Reinhard Heydrich to prepare the \"overall solution of the Jewish question\" in Europe (Nuremberg Exhibit PS-710, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Aryan",
+        "Eugenics",
+        "T4 programme",
+        "Nuremberg Laws",
+        "Kristallnacht",
+        "Ghettos",
+        "Einsatzgruppen",
+        "Wannsee Conference",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Control, Propaganda, Terror & Opposition (1933–1945)",
+      "enquiry": "How did the Nazis keep control of Germany—and why was organised opposition so difficult?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state (SS, Gestapo, camps, and courts) • the weaknesses and divisions within German opposition groups? Explain your…",
+          "stimulus": [
+            "the Nazi police state (SS, Gestapo, camps, and courts)",
+            "the weaknesses and divisions within German opposition groups"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Police State: SS, Gestapo, Camps & Nazi Courts",
+          "question": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
+          "digest": "Maintaining dictatorship depended first on a ruthless police state led by Heinrich Himmler . At its core stood the black-uniformed SS , growing from Hitler’s bodyguard to over two hundred and forty thousand fanatical…"
+        },
+        {
+          "step": 2,
+          "title": "Propaganda & Censorship: Goebbels, Rallies, Radio, Press & Cinema",
+          "question": "How did Goebbels use rallies, radio, press, and cinema to control public opinion?",
+          "digest": "Terror alone could not run a modern nation, so propaganda and censorship under Goebbels sought genuine consent. Every morning, Goebbels told Germany’s press what stories to print, shutting over sixteen hundred…"
+        },
+        {
+          "step": 3,
+          "title": "1936 Berlin Olympics & Nazi Culture",
+          "question": "How did the 1936 Berlin Olympics and Nazi cultural policies serve the regime?",
+          "digest": "Goebbels’s greatest international showcase was the 1936 Berlin Olympics . To impress foreign visitors and hide persecution, Nazis temporarily removed anti-Jewish signs, built a 110,000-seat stadium, and used early…"
+        },
+        {
+          "step": 4,
+          "title": "Youth & Church Opposition: Edelweiss Pirates, Swing Youth & Bonhoeffer",
+          "question": "How did Edelweiss Pirates, Swing Youth, and Bonhoeffer show resistance?",
+          "digest": "Despite terror and propaganda, brave opposition and resistance never vanished completely. Working-class Edelweiss Pirates in Cologne wore checked shirts, hiked freely, sang mocking songs, and fought Hitler Youth…"
+        },
+        {
+          "step": 5,
+          "title": "The White Rose Group & the July Bomb Plot (1944)",
+          "question": "Why did the White Rose and July Bomb Plot (1944) fail to stop Hitler?",
+          "digest": "As wartime horrors mounted, two famous resistance groups risked everything to awaken Germany. In Munich in 1942–43, students Sophie and Hans Scholl led the White Rose group . Secretly printing six leaflets exposing the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Gestapo Headquarters on Prinz-Albrecht-Straße, Berlin (1933)",
+          "provenance": "Bundesarchiv archival photograph of Gestapo HQ, Berlin, 1933.",
+          "summary": "Headquarters of the Geheimes Staatspolizeiamt (Gestapo) at Prinz-Albrecht-Straße 8 in Berlin—the dreaded centre of secret police interrogation and arrests (Bundesarchiv CC BY-SA 3.0 DE)."
+        },
+        {
+          "letter": "B",
+          "title": "The Volksempfänger VE301 \"People’s Receiver\" Radio (1933)",
+          "provenance": "Original German Bakelite VE301 Volksempfänger radio receiver, introduced August 1933.",
+          "summary": "A Bakelite Volksempfänger VE301 (\"People’s Receiver\") radio named after 30 January 1933, designed cheaply so Hitler’s voice reached 70% of German homes (CC0 Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Prisoners’ Graffiti Inside Cologne Gestapo Cells (EL-DE Haus)",
+          "provenance": "Preserved Gestapo basement cell walls at the NS-Dokumentationszentrum (EL-DE Haus), Cologne (1938–1945).",
+          "summary": "Defiant inscriptions scratched onto the basement walls of Cologne’s Gestapo prison (EL-DE Haus), where Edelweiss Pirates and foreign workers were held (CC BY-SA)."
+        },
+        {
+          "letter": "D",
+          "title": "The Sixth Leaflet of the White Rose Group (Munich, Feb 1943)",
+          "provenance": "Original White Rose resistance leaflet printed in Munich, February 1943.",
+          "summary": "Original Sixth Leaflet of the White Rose (\"Fellow Students!\"), distributed at Munich University by Sophie and Hans Scholl in February 1943 right after Stalingrad (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Colonel Claus von Stauffenberg’s Motive Before the July Bomb Plot (1944)",
+          "provenance": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July…",
+          "summary": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the…"
+        }
+      ],
+      "vocab": [
+        "Police state",
+        "SS (Schutzstaffel)",
+        "Gestapo",
+        "Volksempfänger",
+        "1936 Berlin Olympics",
+        "Edelweiss Pirates",
+        "White Rose group",
+        "July Bomb Plot",
+        "Kaiser Wilhelm II",
+        "Grand Admiral Alfred von Tirpitz",
+        "August Bebel",
+        "Friedrich Ebert",
+        "Rosa Luxemburg",
+        "Marie Juchacz",
+        "Gustav Stresemann",
+        "Marlene Dietrich",
+        "Heinrich Brüning",
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler",
+        "Joseph Goebbels",
+        "Dr Hjalmar Schacht",
+        "Pastor Martin Niemöller",
+        "Professor Victor Klemperer",
+        "Sophie Scholl (with Hans Scholl)",
+        "Dietrich Bonhoeffer"
+      ]
+    }
+  ]
+}

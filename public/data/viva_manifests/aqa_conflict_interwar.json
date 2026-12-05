@@ -1,0 +1,1421 @@
+{
+  "unitId": "aqa_conflict_interwar",
+  "unitTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The Armistice & Aims of the Big Three: Clemenceau, Lloyd George & Wilson (1918–1919)",
+      "enquiry": "Why did the Big Three clash so sharply when peacemaking began in Paris in 1919?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The main reason the Big Three disagreed at the Paris Peace Conference was Georges Clemenceau’s desire for revenge against Germany.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the contrasting aims of the Big Three created clashes and compromises at the Paris Peace Conference in 1919. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source C criticises Woodrow Wilson’s plans for the League of Nations. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Armistice & Devastated Europe",
+          "question": "Why did Europe’s condition in November 1918 make peacemaking so urgent?",
+          "digest": "At eleven in the morning on 11 November 1918, the guns along the Western Front finally fell silent. Inside a quiet railway carriage in Compiègne Forest, German civilian delegates signed the November 1918 Armistice ,…"
+        },
+        {
+          "step": 2,
+          "title": "Woodrow Wilson & the Fourteen Points",
+          "question": "What did Woodrow Wilson hope to achieve through his Fourteen Points?",
+          "digest": "When the victorious leaders gathered in Paris in January 1919, three statesmen dominated decisions: the Big Three . American President Woodrow Wilson arrived as a passionate idealist determined to build a lasting peace.…"
+        },
+        {
+          "step": 3,
+          "title": "Georges Clemenceau & French Security",
+          "question": "Why did Georges Clemenceau demand a harsh peace against Germany?",
+          "digest": "French Prime Minister Georges Clemenceau , nicknamed \"The Tiger\", viewed Wilson’s idealism with fierce suspicion. Germany had invaded France twice within living memory, in 1870 and 1914. Nearly 1.4 million French…"
+        },
+        {
+          "step": 4,
+          "title": "David Lloyd George & British Realism",
+          "question": "Why did David Lloyd George seek a middle ground between Wilson and Clemenceau?",
+          "digest": "British Prime Minister David Lloyd George stood awkwardly between Wilson and Clemenceau. Britain had lost over 750,000 servicemen across the empire, and British newspapers roared \"Make Germany Pay\" and \"Hang the…"
+        },
+        {
+          "step": 5,
+          "title": "Clashes & Compromises in Paris",
+          "question": "How did clashes between the Big Three force painful compromises at Paris?",
+          "digest": "Throughout spring 1919, heated clashes repeatedly threatened to break up the Paris Peace Conference. Clemenceau mocked Wilson’s Fourteen Points, joking that God Almighty had only needed ten commandments. Lloyd George…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Woodrow Wilson’s Fourteen Points Address to Congress (January 1918)",
+          "provenance": "Adapted from President Woodrow Wilson’s speech to the US Congress, 8 January 1918.",
+          "summary": "What we demand in this war is that the world be made fit and safe to live in. Open covenants of peace, openly arrived at; national armaments reduced to the lowest point; and a general association of nations formed to guarantee political independence for great…"
+        },
+        {
+          "letter": "B",
+          "title": "Georges Clemenceau Opens the Paris Peace Conference (January 1919)",
+          "provenance": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
+          "summary": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine."
+        },
+        {
+          "letter": "C",
+          "title": "Punch Cartoon: \"Overweighted\" (26 March 1919)",
+          "provenance": "Political cartoon by Leonard Raven-Hill published in the British satirical magazine Punch, 26 March 1919.",
+          "summary": "Leonard Raven-Hill, \"Overweighted\" (Punch, 26 March 1919), showing President Woodrow Wilson handing a huge \"League of Nations\" branch to a small dove of peace (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "David Lloyd George’s Fontainebleau Memorandum (March 1919)",
+          "provenance": "Adapted from Prime Minister David Lloyd George’s confidential Fontainebleau Memorandum circulated to the Big Three, 25…",
+          "summary": "You may strip Germany of her colonies and reduce her armaments, yet if she feels she has been unjustly treated in the peace of 1919 she will find means of exacting retribution from her conquerors. Injustice and arrogance displayed in the hour of triumph will…"
+        },
+        {
+          "letter": "E",
+          "title": "An American Delegate Describes the Atmosphere in Paris (April 1919)",
+          "provenance": "Adapted from the private diary of a junior American adviser attending the Paris Peace Conference, April 1919.",
+          "summary": "Every afternoon the three men bend over huge floor maps with red and blue pencils, arguing over coal mines, ports, and frontiers. Outside the palace gates, hungry delegations from Poland, Czechoslovakia, and Arabia wait endlessly for a hearing."
+        }
+      ],
+      "vocab": [
+        "Armistice",
+        "Big Three",
+        "Fourteen Points",
+        "Self-determination",
+        "Reparations",
+        "Mandate",
+        "Demilitarisation",
+        "Compromise",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: The Treaty of Versailles: Territorial Losses, War Guilt, Reparations & Disarmament (1919)",
+      "enquiry": "Why did the terms of the Treaty of Versailles shock Germany so profoundly in June 1919?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"Territorial losses were the main reason Germans hated the Treaty of Versailles.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources B and C to a historian studying reactions to the Treaty of Versailles in 1919? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B opposes the terms of the Treaty of Versailles. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Diktat in the Hall of Mirrors",
+          "question": "Why did Germans brand the Treaty of Versailles a \"Diktat\"?",
+          "digest": "On 28 June 1919—exactly five years after the assassination that triggered war—two nervous German ministers stepped inside the glittering Hall of Mirrors at Versailles. Allied leaders had chosen the room deliberately,…"
+        },
+        {
+          "step": 2,
+          "title": "Article 231 War Guilt & £6.6bn Reparations",
+          "question": "How did Article 231 War Guilt link directly to £6.6 billion in reparations?",
+          "digest": "No single clause enraged Germans more fiercely than Article 231 , known as the War Guilt clause. It forced Germany and its allies to accept full legal responsibility for causing all the loss and damage of the First…"
+        },
+        {
+          "step": 3,
+          "title": "European Territorial Losses & Ban on Anschluss",
+          "question": "Which key European territories and union rights did Germany lose at Versailles?",
+          "digest": "Under Versailles, Germany’s territorial losses stripped away 13 per cent of its European land, 10 per cent of its population, and nearly half its iron production. In the west, Alsace-Lorraine returned to France, while…"
+        },
+        {
+          "step": 4,
+          "title": "Severe Military Restrictions & Demilitarisation",
+          "question": "How did Versailles’s military restrictions leave Germany feeling defenceless?",
+          "digest": "To calm French terror of another invasion, Versailles imposed sweeping military restrictions . Germany was limited to a small volunteer 100,000 army with conscription completely banned. Tanks and armoured cars were…"
+        },
+        {
+          "step": 5,
+          "title": "The League Covenant & Double Standards",
+          "question": "Why did Germans see the League clause inside Versailles as hypocritical?",
+          "digest": "Woodrow Wilson insisted that the Covenant of the League of Nations form the very first twenty-six articles of the Treaty of Versailles. He hoped the new organisation would gradually smooth out any unfair borders once…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Article 231 of the Treaty of Versailles (28 June 1919)",
+          "provenance": "Official English text of Article 231, Part VIII (Reparations), Treaty of Versailles, 28 June 1919.",
+          "summary": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the…"
+        },
+        {
+          "letter": "B",
+          "title": "German Foreign Minister Ulrich von Brockdorff-Rantzau Protests at Versailles (May 1919)",
+          "provenance": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
+          "summary": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11…"
+        },
+        {
+          "letter": "C",
+          "title": "British Newspaper Headline on the Signing of Peace (June 1919)",
+          "provenance": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
+          "summary": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression."
+        },
+        {
+          "letter": "D",
+          "title": "Treaty of Versailles Military Clauses (Articles 159–198, June 1919)",
+          "provenance": "Official summary of Part V (Military, Naval and Air Clauses), Treaty of Versailles, 28 June 1919.",
+          "summary": "The German military forces shall be demobilised and reduced to a total not exceeding one hundred thousand men. Universal compulsory military service shall be abolished. The armed forces of Germany must not include any military or naval air forces, nor any…"
+        },
+        {
+          "letter": "E",
+          "title": "A Resident of Danzig Writes About the Polish Corridor (1920)",
+          "provenance": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
+          "summary": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future."
+        }
+      ],
+      "vocab": [
+        "Diktat",
+        "Article 231",
+        "Alsace-Lorraine",
+        "Polish Corridor",
+        "Saar Basin",
+        "Anschluss",
+        "Rhineland",
+        "Conscription",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Reactions to Versailles: German Outrage, Allied Disagreements & Wider Treaties (1919–1923)",
+      "enquiry": "Why did the Treaty of Versailles and the wider peace settlements leave Europe bitterly divided?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The main weakness of the 1919–1920 Paris peace settlement was that it failed to satisfy the victorious Allies.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how reactions to the Treaty of Versailles created political and economic crisis in Europe between 1919 and 1923. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source A opposes the Treaty of Versailles. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "German Outrage & Blow to the Weimar Republic",
+          "question": "How did German outrage over Versailles damage the young Weimar Republic?",
+          "digest": "News of the signed treaty sparked an explosion of German outrage from left to right. Crowds packed streets outside the Berlin Reichstag waving black-bordered protest banners, while newspapers swore never to forget the…"
+        },
+        {
+          "step": 2,
+          "title": "Reparations Default, Ruhr Crisis & Hyperinflation",
+          "question": "How did unpaid reparations trigger Germany’s 1923 Ruhr and hyperinflation crisis?",
+          "digest": "Tensions over reparations erupted dramatically in January 1923. Struggling with post-war debts, Germany fell behind on coal and timber deliveries owed to France. Determined to enforce Versailles strictly, sixty thousand…"
+        },
+        {
+          "step": 3,
+          "title": "Mixed Allied Reactions Among the Big Three",
+          "question": "Why were Clemenceau, Lloyd George, and Wilson each only partly satisfied?",
+          "digest": "Surprisingly, the treaty also produced mixed Allied reactions : Clemenceau, Lloyd George, and Wilson were each partly satisfied and partly dissatisfied . Georges Clemenceau celebrated regaining Alsace-Lorraine, Saar…"
+        },
+        {
+          "step": 4,
+          "title": "The Other Peace Treaties: Saint-Germain, Trianon, Neuilly & Sèvres",
+          "question": "How did the other peace treaties punish Germany’s defeated wartime allies?",
+          "digest": "Versailles was only the first of five other peace treaties drafted in Paris suburbs to settle the wider war. The Treaty of Saint-Germain (September 1919) formally broke up the Austro-Hungarian Empire, shrinking Austria…"
+        },
+        {
+          "step": 5,
+          "title": "New European States & Unresolved Minority Flashpoints",
+          "question": "Why did the creation of new European states still leave dangerous tensions?",
+          "digest": "Out of the wreckage of four fallen empires, the Paris peacemakers confirmed the birth of new European states . Poland returned to the map after more than a century of partition, while Czechoslovakia and Yugoslavia…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Newspaper \"Deutsche Zeitung\" on the Signing of Versailles (28 June 1919)",
+          "provenance": "Front-page editorial in the German nationalist newspaper Deutsche Zeitung, 28 June 1919.",
+          "summary": "Today in the Hall of Mirrors the disgraceful treaty is being signed. Do not forget it! The German people will, with unceasing labour, press forward to reconquer the place among the nations to which it is entitled. Then will come vengeance for the shame of…"
+        },
+        {
+          "letter": "B",
+          "title": "French Marshal Ferdinand Foch’s Famous Warning (June 1919)",
+          "provenance": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles,…",
+          "summary": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength."
+        },
+        {
+          "letter": "C",
+          "title": "US Senator Henry Cabot Lodge Opposes the Treaty of Versailles (August 1919)",
+          "provenance": "Adapted from a speech by Republican Senator Henry Cabot Lodge in the US Senate, 12 August 1919.",
+          "summary": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva."
+        },
+        {
+          "letter": "D",
+          "title": "A Hungarian Protest Poster Against the Treaty of Trianon (1920)",
+          "provenance": "Adapted from Hungarian civic protest leaflets circulated in Budapest following the Treaty of Trianon, June 1920.",
+          "summary": "No! No! Never! Two-thirds of our historic homeland and three million Hungarian brothers and sisters have been torn away and handed to neighbouring states without their consent. Hungary cannot live dismembered."
+        },
+        {
+          "letter": "E",
+          "title": "President Tomáš Masaryk Welcomes Czechoslovak Independence (1919)",
+          "provenance": "Adapted from an address by President Tomáš Garrigue Masaryk to the new Czechoslovak National Assembly in Prague, 1919.",
+          "summary": "After three centuries under Habsburg imperial rule, our people stand free as a democratic republic. We pledge to build a prosperous state where Czechs, Slovaks, and German-speaking citizens alike enjoy parliamentary rights."
+        }
+      ],
+      "vocab": [
+        "Weimar Republic",
+        "Kapp Putsch",
+        "Hyperinflation",
+        "Isolationism",
+        "Treaty of Saint-Germain",
+        "Treaty of Trianon",
+        "Treaty of Neuilly",
+        "Treaty of Sèvres",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919)",
+      "enquiry": "Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"In the context of 1919, the Treaty of Versailles was the fairest and most workable peace the Big Three could achieve.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources B and C to a historian studying debates over whether the Treaty of Versailles was fair? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B criticises the peacemakers at Versailles. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Case Against Versailles: Keynes & Economic Ruin",
+          "question": "Why did economist John Maynard Keynes argue Versailles was unfair and unworkable?",
+          "digest": "Historians and politicians began debating whether the Treaty of Versailles was fair or workable almost before the ink dried. Its most influential early critic was British Treasury adviser John Maynard Keynes, who…"
+        },
+        {
+          "step": 2,
+          "title": "The Brest-Litovsk Comparison (1918)",
+          "question": "How does Brest-Litovsk challenge claims that Versailles was uniquely harsh?",
+          "digest": "Defenders of the peacemakers point to a stark comparison: the Treaty of Brest-Litovsk, imposed by Germany on Russia in March 1918. Under Brest-Litovsk, Germany stripped away 34 per cent of Russia’s population and 32 per…"
+        },
+        {
+          "step": 3,
+          "title": "The Context of 1919: Impossible Pressures on the Peacemakers",
+          "question": "Why does the context of 1919 make the peacemakers’ choices easier to understand?",
+          "digest": "Modern historians stress that Versailles must be judged strictly in the context of 1919 , not with hindsight from 1939. Unlike nineteenth-century kings who bargained calmly in private, Wilson, Clemenceau, and Lloyd…"
+        },
+        {
+          "step": 4,
+          "title": "Was Versailles Workable? The 1920s Recovery Test",
+          "question": "What evidence from 1924–1929 suggests Versailles was actually workable?",
+          "digest": "Was the Treaty of Versailles genuinely unworkable? Events between 1924 and 1929 strongly challenge Keynes’s bleak prediction. Once the 1924 Dawes Plan brought American loans and lowered yearly payments, German industry…"
+        },
+        {
+          "step": 5,
+          "title": "The Fatal Flaw: Too Harsh to Reconcile, Too Mild to Restrain",
+          "question": "Why do historians judge Versailles flawed yet not the only cause of war?",
+          "digest": "Modern historians such as Margaret MacMillan argue the Big Three made reasonable compromises under impossible 1919 pressures. Yet Versailles suffered one dangerous structural flaw. It was too harsh to win German…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "John Maynard Keynes, \"The Economic Consequences of the Peace\" (1919)",
+          "provenance": "Extract from John Maynard Keynes, The Economic Consequences of the Peace, published in London, December 1919.",
+          "summary": "The Treaty includes no provisions for the economic rehabilitation of Europe—nothing to make the defeated Central Empires into good neighbours. If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp."
+        },
+        {
+          "letter": "B",
+          "title": "Will Dyson Cartoon: \"Peace and Future Cannon Fodder\" (17 May 1919)",
+          "provenance": "Political cartoon by Australian-born artist Will Dyson published in the British socialist newspaper Daily Herald, 17…",
+          "summary": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "French Prime Minister Georges Clemenceau Defends Versailles (1920)",
+          "provenance": "Adapted from memoirs and speeches by Georges Clemenceau defending the Paris settlement against British critics, 1920.",
+          "summary": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty."
+        },
+        {
+          "letter": "D",
+          "title": "Terms of Germany’s Treaty of Brest-Litovsk Against Russia (March 1918)",
+          "provenance": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
+          "summary": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold."
+        },
+        {
+          "letter": "E",
+          "title": "Historian Margaret MacMillan on the Peacemakers of 1919 (2001)",
+          "provenance": "Adapted from historian Margaret MacMillan’s modern reassessment of the 1919 Paris Peace Conference (2001).",
+          "summary": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly."
+        }
+      ],
+      "vocab": [
+        "Carthaginian peace",
+        "Treaty of Brest-Litovsk",
+        "John Maynard Keynes",
+        "Dawes Plan",
+        "Young Plan",
+        "Context of 1919",
+        "Hindsight",
+        "Workable peace",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone",
+        "Joseph Stalin"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Formation, Covenant, Structure & Weaknesses of the League of Nations (1920)",
+      "enquiry": "Was the League of Nations fatally flawed in its membership and structure from the day it opened?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The absence of the USA was the main weakness of the League of Nations when it was set up in 1920.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the League of Nations’ membership and structure created weaknesses in international peacekeeping from 1920. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B suggests the League of Nations was dangerously weak without the USA. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Birth of the League & the Covenant Aims",
+          "question": "What four core aims did the League of Nations Covenant set out in 1920?",
+          "digest": "In January 1920, diplomats from forty-two founding nations gathered beside Lake Geneva in neutral Switzerland to open the League of Nations. Written into the Treaty of Versailles as its founding charter, the League…"
+        },
+        {
+          "step": 2,
+          "title": "Assembly, Council, Court & Secretariat",
+          "question": "How did the main bodies inside the League of Nations share responsibilities?",
+          "digest": "The League was organised around four central institutions. The Assembly functioned as the world parliament, where every member state held one equal vote on budgets and new members—though it met only once a year in…"
+        },
+        {
+          "step": 3,
+          "title": "Powers of Enforcement: Moral Pressure & Sanctions",
+          "question": "What powers could the League use to stop an aggressor, and what was missing?",
+          "digest": "To deter aggression, Article 16 of the Covenant gave the League a staged ladder of powers. First, the Council could bring warring nations to Geneva for mediation or issue public moral condemnation , warning an aggressor…"
+        },
+        {
+          "step": 4,
+          "title": "Missing Great Powers: USA, USSR & Germany",
+          "question": "Why did the absence of the USA, USSR, and Germany weaken the League from birth?",
+          "digest": "The League’s deepest birth defect was who sat outside its doors. Most devastating was the absence of the USA . Even though President Wilson had designed the League, the Republican US Senate voted against joining in…"
+        },
+        {
+          "step": 5,
+          "title": "The Unanimity Rule & Paralysing Structural Weaknesses",
+          "question": "How did the unanimity rule and voting structure paralyse the League?",
+          "digest": "Beyond missing members, built-in structural weaknesses slowed the League to a crawl. Both the Assembly and the Council operated under the unanimity rule , meaning major decisions required every single voting member to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Articles 10 & 16 of the Covenant of the League of Nations (1920)",
+          "provenance": "Official text of Articles 10 and 16 of the Covenant of the League of Nations, effective 10 January 1920.",
+          "summary": "Article 10: The Members of the League undertake to respect and preserve against external aggression the territorial integrity of all Members. Article 16: Should any Member resort to war, it shall be deemed to have committed an act of war against all other…"
+        },
+        {
+          "letter": "B",
+          "title": "Punch Cartoon: \"The Gap in the Bridge\" (10 December 1919)",
+          "provenance": "Political cartoon by Leonard Raven-Hill published in the British satirical magazine Punch, 10 December 1919.",
+          "summary": "Leonard Raven-Hill, \"The Gap in the Bridge\" (Punch, 10 December 1919): Uncle Sam smokes casually beside the \"KEYSTONE USA\" while the League bridge lacks its central arch stone (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "British Foreign Secretary Lord Balfour Opens the League (1920)",
+          "provenance": "Adapted from a speech by British statesman Arthur Balfour defending the League of Nations, 1920.",
+          "summary": "Cynics say we have no divisions of infantry and no battleships under a Geneva flag. They forget that the League’s true weapon is the united conscience of civilised nations. No government dare defy the moral judgement of the whole world."
+        },
+        {
+          "letter": "D",
+          "title": "Punch Cartoon: \"The Child Who Wanted to Play by Himself\" (1919)",
+          "provenance": "Political cartoon published in the British satirical magazine Punch, 1919.",
+          "summary": "\"The Child Who Wanted to Play by Himself\" (Punch, London, 1919): President Wilson urges a reluctant child wearing a \"U.S.A.\" hat to enter the Temple of Peace (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A French Diplomat Explains France’s Doubts About Geneva (1920)",
+          "provenance": "Adapted from private correspondence by a senior French Foreign Ministry official in Paris, spring 1920.",
+          "summary": "With America gone across the Atlantic and Britain cutting her army to save pounds, who will actually stop Germany if she rearms? Fine speeches in Geneva will not stop German divisions crossing the Rhine."
+        }
+      ],
+      "vocab": [
+        "Covenant",
+        "Collective security",
+        "Assembly",
+        "Council",
+        "Secretariat",
+        "Moral condemnation",
+        "Economic sanctions",
+        "Unanimity rule",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Early 1920s Successes & Failures: Aaland Islands, Upper Silesia, Corfu, Bulgaria & Commissions (1920–1925)",
+      "enquiry": "How successful was the League of Nations in keeping peace and improving lives during the early 1920s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The League of Nations was a success in the early 1920s (1920–1925).\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources C and E to a historian studying the peacekeeping record of the League of Nations in the early 1920s? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B suggests the United States preferred domestic distractions over joining the League of Nations. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Border Successes: Aaland Islands & Upper Silesia",
+          "question": "How did the League resolve Aaland Islands and Upper Silesia in 1921?",
+          "digest": "During its opening years, the League scored genuine peacekeeping triumphs when rival nations agreed to respect arbitration. In 1921, Sweden and Finland came close to fighting over the strategic Aaland Islands in the…"
+        },
+        {
+          "step": 2,
+          "title": "First Failure: The Polish Seizure of Vilna",
+          "question": "Why did the League fail to reverse Poland’s seizure of Vilna in 1920?",
+          "digest": "Yet whenever major Allied interests clashed with justice, the League stumbled badly. In October 1920, a Polish army marched into Vilna —the historic capital of newly independent Lithuania, though home to a large Polish…"
+        },
+        {
+          "step": 3,
+          "title": "The Corfu Incident: Mussolini Bullies Geneva",
+          "question": "Why was the 1923 Corfu Crisis such a damaging failure for the League?",
+          "digest": "An even sharper humiliation struck at Corfu in August 1923. When an Italian general mapping the Greek-Albanian border was murdered on Greek soil, Italy’s new Fascist dictator Benito Mussolini blamed Greece without…"
+        },
+        {
+          "step": 4,
+          "title": "The Bulgarian Crisis: Swift Success—With Double Standards",
+          "question": "Why did the League succeed in Bulgaria in 1925, yet still face criticism?",
+          "digest": "Two years later, Geneva won back prestige during the border clash with Bulgaria in October 1925. After Greek sentries were killed on the frontier, Greek forces invaded Bulgarian territory. Bulgaria instantly wired the…"
+        },
+        {
+          "step": 5,
+          "title": "Unsung Triumphs: Humanitarian Commissions & the ILO",
+          "question": "What did the League’s humanitarian commissions and ILO achieve?",
+          "digest": "Even critics agreed that the League’s humanitarian commissions achieved extraordinary everyday good. Led by Norwegian explorer Fridtjof Nansen, the refugees committee returned over 400,000 stranded prisoners of war…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Fridtjof Nansen Appeals to the League Assembly for Refugees (1922)",
+          "provenance": "Adapted from a speech by League High Commissioner for Refugees Fridtjof Nansen to the Assembly in Geneva, 1922.",
+          "summary": "More than a million men, women, and children stand without homeland, papers, or bread across Europe and Asia Minor. Give them an international certificate of identity bearing the League’s seal so they may find work and dignity again."
+        },
+        {
+          "letter": "B",
+          "title": "Elmer Bushnell Cartoon: Uncle Sam Sitting on His \"Bag of Troubles\" (October 1919)",
+          "provenance": "American syndicated political cartoon by Elmer Andrews Bushnell (1872–1939), published October 1919.",
+          "summary": "Elmer Andrews Bushnell (October 1919): Uncle Sam happily reads a World’s Series baseball scorecard while ignoring his bursting \"U.S. Bag of Troubles\" labelled \"League of Nations\", \"Peace Treaty\", and \"Strikes\" (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Greek Foreign Ministry Statement After the Bulgarian Crisis (November 1925)",
+          "provenance": "Adapted from Greek diplomatic commentary published in Athens after the settlement of the Bulgarian border dispute,…",
+          "summary": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to…"
+        },
+        {
+          "letter": "D",
+          "title": "Dame Rachel Crowdy Reports on the League’s Social Work (1928)",
+          "provenance": "Adapted from a report by Dame Rachel Crowdy, Chief of the League’s Social Questions and Opium Traffic Section…",
+          "summary": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames…"
+        },
+        {
+          "letter": "E",
+          "title": "Benito Mussolini Defies Geneva Over Corfu (September 1923)",
+          "provenance": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
+          "summary": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris."
+        }
+      ],
+      "vocab": [
+        "Aaland Islands",
+        "Upper Silesia",
+        "Vilna",
+        "Corfu Incident",
+        "Bulgarian Crisis",
+        "Nansen Passport",
+        "ILO",
+        "Conference of Ambassadors",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Diplomacy Outside the League: Locarno, Kellogg-Briand & the Great Depression (1925–1933)",
+      "enquiry": "Why did the hopeful diplomacy of the late 1920s collapse so quickly after the 1929 Great Depression?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The Great Depression was the main reason international cooperation collapsed by 1933.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Great Depression damaged international cooperation and peacekeeping between 1929 and 1933. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source E opposes the League of Nations’ handling of disarmament. How do you know? Explain your answer using Source E and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Locarno Treaties & the \"Spirit of Locarno\"",
+          "question": "What did the 1925 Locarno Treaties achieve, and what dangerous gap remained?",
+          "digest": "By 1925, European tension appeared to melt away—yet the biggest breakthroughs came from diplomacy outside the League rather than inside Geneva. In October 1925, Germany’s Gustav Stresemann, France’s Aristide Briand, and…"
+        },
+        {
+          "step": 2,
+          "title": "The Kellogg-Briand Pact: Noble Promise, Zero Teeth",
+          "question": "Why did the 1928 Kellogg-Briand Pact prove symbolic rather than effective?",
+          "digest": "Optimism climbed even higher in August 1928 with the Kellogg-Briand Pact 1928 , proposed by French Foreign Minister Aristide Briand and US Secretary of State Frank Kellogg. Sixty-five countries—including Germany, Japan,…"
+        },
+        {
+          "step": 3,
+          "title": "The Wall Street Crash & Impact of the Great Depression",
+          "question": "How did the 1929 Great Depression shatter international cooperation?",
+          "digest": "Weeks after Gustav Stresemann died in October 1929, the New York stock market collapsed in the Wall Street Crash, triggering the global Great Depression . Panicked American banks instantly demanded repayment of the…"
+        },
+        {
+          "step": 4,
+          "title": "Depression Drives Extremism & Military Aggression",
+          "question": "Why did the Great Depression fuel aggression in Japan, Italy, and Germany?",
+          "digest": "Across Europe and Asia, economic despair directly fuelled military aggression . In Japan, American tariffs destroyed vital silk exports, leaving factory workers hungry; ambitious Japanese army commanders argued that…"
+        },
+        {
+          "step": 5,
+          "title": "Failure of the World Disarmament Conference",
+          "question": "Why did the League’s 1932–1933 World Disarmament Conference end in total failure?",
+          "digest": "The League’s Covenant had promised global disarmament in 1920, yet it took twelve years of bickering before the World Disarmament Conference finally opened in Geneva in February 1932. By then, Depression fear and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Gustav Stresemann Addresses the League Assembly in Geneva (September 1926)",
+          "provenance": "Adapted from German Foreign Minister Gustav Stresemann’s speech in Geneva upon Germany’s admission to the League, 10…",
+          "summary": "Today Germany enters the League of Nations not as a reluctant outcast, but as a willing partner in European peace. Through Locarno we have proved that old enemies can choose cooperation over force."
+        },
+        {
+          "letter": "B",
+          "title": "Text of the Kellogg-Briand Pact (27 August 1928)",
+          "provenance": "Official text of Article I of the General Treaty for Renunciation of War (Kellogg-Briand Pact), signed in Paris, 27…",
+          "summary": "Article I: The High Contracting Parties solemnly declare in the names of their respective peoples that they condemn recourse to war for the solution of international controversies, and renounce it as an instrument of national policy in their relations with…"
+        },
+        {
+          "letter": "C",
+          "title": "A British Trade Unionist on the Great Depression (1931)",
+          "provenance": "Adapted from a speech at a British labour meeting in northern England during the peak of the Great Depression, 1931.",
+          "summary": "Three million British families are on the dole and our shipyards stand silent. Ministers tell us to worry about faraway borders, yet hungry men in Glasgow and Jarrow will not support trade bans that shut our last factories."
+        },
+        {
+          "letter": "D",
+          "title": "Photograph of the World Disarmament Conference in Geneva (February 1932)",
+          "provenance": "Official archival photograph of the opening session of the World Disarmament Conference, Geneva, February 1932.",
+          "summary": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "German Foreign Ministry Statement Leaving the League (October 1933)",
+          "provenance": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of…",
+          "summary": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation."
+        }
+      ],
+      "vocab": [
+        "Locarno Treaties",
+        "Kellogg-Briand Pact",
+        "Great Depression",
+        "Economic nationalism",
+        "Wall Street Crash",
+        "World Disarmament Conference",
+        "Tariffs",
+        "Spirit of Locarno",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Collapse of Collective Security: Manchurian Crisis (1931–33) & Abyssinian Crisis (1935–36)",
+      "enquiry": "Why did the Manchurian and Abyssinian Crises destroy the League of Nations as a peacekeeping body?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The Abyssinian Crisis (1935–1936) was more damaging to the League of Nations than the Manchurian Crisis (1931–1933).\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources C and E to a historian studying why the League of Nations failed during the Abyssinian Crisis (1935–1936)? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source C criticises the League of Nations for failing to protect Ethiopia. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Mukden Incident & Japanese Invasion of Manchuria",
+          "question": "How did the 1931 Mukden Incident spark the Manchurian Crisis?",
+          "digest": "In September 1931, collective security faced its first great-power test in north-east China. Struggling with Depression tariffs and eager for coal, iron, and farmland, officers of Japan’s Kwantung Army secretly blew up…"
+        },
+        {
+          "step": 2,
+          "title": "The Lytton Report & Japan Leaving the League",
+          "question": "Why did the 1932 Lytton Report fail to stop Japanese aggression in Manchuria?",
+          "digest": "Instead of imposing immediate sanctions, the League sent British nobleman Lord Victor Lytton to travel by ship to Manchuria to investigate. Taking a whole year, the Lytton Report (1932) finally concluded in October 1932…"
+        },
+        {
+          "step": 3,
+          "title": "Mussolini’s Invasion of Abyssinia & Haile Selassie’s Appeal",
+          "question": "Why did refusing to close Suez or ban oil doom Abyssinia?",
+          "digest": "Encouraged by Geneva’s weakness over Manchuria, Mussolini used a December 1934 border clash at Walwal to launch the invasion of Abyssinia (1935) . Abyssinia (modern Ethiopia) was Africa’s oldest independent League…"
+        },
+        {
+          "step": 4,
+          "title": "The Hoare-Laval Pact & Birth of the Rome-Berlin Axis",
+          "question": "How did the Hoare-Laval Pact destroy the League and backfire?",
+          "digest": "Worse than half-hearted sanctions was outright betrayal. Britain and France dreaded losing Italy as an anti-Hitler partner from the April 1935 Stresa Front. British Foreign Secretary Samuel Hoare and French Prime…"
+        },
+        {
+          "step": 5,
+          "title": "Why the League Failed as a Peacekeeping Body",
+          "question": "Why did the League of Nations ultimately fail as a peacekeeping body by 1936?",
+          "digest": "By summer 1936, the League of Nations was finished as a credible peacekeeping body . In July 1936, Geneva quietly lifted its toothless sanctions against Italy, and smaller countries like Belgium and Switzerland…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Summary of the Lytton Report on Manchuria (October 1932)",
+          "provenance": "Adapted from the official findings of the League of Nations Lytton Commission published in Geneva, October 1932.",
+          "summary": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw."
+        },
+        {
+          "letter": "B",
+          "title": "Photograph of Emperor Haile Selassie Addressing the League Assembly (30 June 1936)",
+          "provenance": "Archival press photograph of Emperor Haile Selassie I speaking to the League Assembly, Geneva, 30 June 1936.",
+          "summary": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Emperor Haile Selassie’s Speech to the League Assembly (30 June 1936)",
+          "provenance": "Extract from Emperor Haile Selassie I’s address to the League of Nations Assembly in Geneva, 30 June 1936.",
+          "summary": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us…"
+        },
+        {
+          "letter": "D",
+          "title": "Mounted Ethiopian Defenders During the Italo-Ethiopian War (1936)",
+          "provenance": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
+          "summary": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "British Foreign Secretary Sir Samuel Hoare Defends the Hoare-Laval Pact (December 1935)",
+          "provenance": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre…",
+          "summary": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine."
+        }
+      ],
+      "vocab": [
+        "Mukden Incident",
+        "Manchukuo",
+        "Lytton Report",
+        "Abyssinia",
+        "Haile Selassie",
+        "Suez Canal",
+        "Hoare-Laval Pact",
+        "Rome-Berlin Axis",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Hitler’s Foreign Policy Aims, Rearmament, Saar Plebiscite & Rhineland (1933–1936)",
+      "enquiry": "How did Adolf Hitler dismantle the military limits of Versailles between 1933 and March 1936 without triggering war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"Allied inaction was the main reason Hitler succeeded in breaking the Treaty of Versailles between 1933 and 1936.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how Hitler’s actions between 1933 and March 1936 undermined the Treaty of Versailles and increased international tension. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B supports British inaction over the Remilitarisation of the Rhineland. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Hitler’s Foreign Policy Aims in Mein Kampf",
+          "question": "What four core foreign policy aims drove Adolf Hitler from 1933?",
+          "digest": "When Adolf Hitler became Chancellor in January 1933, his foreign policy blueprint was no secret—he had already published it in Mein Kampf in 1925. First, he vowed to achieve popularity at home by overturning Versailles…"
+        },
+        {
+          "step": 2,
+          "title": "Leaving Disarmament Talks & the Dollfuss Affair",
+          "question": "What happened in Hitler’s 1933 exit and the 1934 Dollfuss Affair?",
+          "digest": "In 1933, Germany’s army was still tiny, so Hitler moved cautiously while posing as a man of peace. In October 1933, he walked out of the Disarmament Conference (1933) and the League of Nations, claiming France had…"
+        },
+        {
+          "step": 3,
+          "title": "The Saar Plebiscite & Open German Rearmament",
+          "question": "How did the 1935 Saar Plebiscite and open rearmament boost Hitler’s confidence?",
+          "digest": "January 1935 brought Hitler a perfectly legal propaganda triumph. As promised by Versailles’s fifteen-year rule, the League held the Saar Plebiscite (1935) so residents of the coal-rich Saar Basin could choose between…"
+        },
+        {
+          "step": 4,
+          "title": "The Anglo-German Naval Agreement: Splitting the Allies",
+          "question": "Why did the June 1935 Anglo-German Naval Agreement shock France and help Hitler?",
+          "digest": "Just two months after protesting conscription at Stresa, London signed the Anglo-German Naval Agreement (1935) in June. Negotiated privately without consulting France or Italy, it let Germany build warships up to 35 per…"
+        },
+        {
+          "step": 5,
+          "title": "Remilitarisation of the Rhineland & Allied Inaction",
+          "question": "Why was the March 1936 Remilitarisation of the Rhineland a turning point?",
+          "digest": "On 7 March 1936, Adolf Hitler took the biggest gamble of his career: the Remilitarisation of the Rhineland (March 1936) . Using a new Franco-Soviet defence pact as his excuse—and knowing Britain and France were…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Adolf Hitler’s \"Mein Kampf\" on German Foreign Policy (1925)",
+          "provenance": "Extract from Adolf Hitler’s political manifesto Mein Kampf, published in Germany in 1925.",
+          "summary": "The demand for restoration of the frontiers of 1914 is political nonsense. We must secure for the German people the land and soil to which they are entitled on this earth. When we speak of new territory in Europe today, we must think principally of Russia and…"
+        },
+        {
+          "letter": "B",
+          "title": "British Politician Lord Lothian on the Rhineland (March 1936)",
+          "provenance": "Adapted from remarks by British statesman Lord Lothian following Hitler’s remilitarisation of the Rhineland, March 1936.",
+          "summary": "After all, the Germans are only going into their own backyard. The British public will never support dragging our country into a European war simply to stop German soldiers marching into German towns."
+        },
+        {
+          "letter": "C",
+          "title": "Archival Photograph: Hitler Greeting Foreign Diplomats During 1935 Rearmament",
+          "provenance": "Archival diplomatic press photograph taken in Berlin during Hitler’s 1935 peace-speech campaign (1935).",
+          "summary": "Adolf Hitler hosting foreign diplomats in Berlin in 1935, projecting respectable peaceful diplomacy even while secretly and openly expanding the Wehrmacht (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Adolf Hitler Reflects Privately on the Rhineland Gamble (1936)",
+          "provenance": "Adapted from Adolf Hitler’s private remarks later recorded by his chief interpreter Paul Schmidt about March 1936.",
+          "summary": "The forty-eight hours after the march into the Rhineland were the most nerve-racking in my life. If the French had then marched into the Rhineland we would have had to withdraw with our tails between our legs, for the military resources at our disposal would…"
+        },
+        {
+          "letter": "E",
+          "title": "French Foreign Minister Pierre-Étienne Flandin Pleads in London (March 1936)",
+          "provenance": "Adapted from urgent warnings delivered by French Foreign Minister Pierre-Étienne Flandin to British leaders in London,…",
+          "summary": "If you do not stop Germany today while she is still weak, tomorrow she will fortify the Rhine, lock France behind concrete, and swallow Austria, Czechoslovakia, and Poland one by one."
+        }
+      ],
+      "vocab": [
+        "Lebensraum",
+        "Grossdeutschland",
+        "Dollfuss Affair",
+        "Saar Plebiscite",
+        "Luftwaffe",
+        "Anglo-German Naval Agreement",
+        "Remilitarisation",
+        "Stresa Front",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938)",
+      "enquiry": "How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the brink of war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The main reason Hitler achieved the Anschluss with Austria in March 1938 was the weakness of Britain and France.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources B and D to a historian studying the March 1938 Anschluss with Austria? Explain your answer using Sources B and D and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source C suggests the April 1938 Anschluss plebiscite was rigged to favour Adolf Hitler. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Spanish Civil War & the Bombing of Guernica",
+          "question": "Why was Hitler’s intervention in Spain and Guernica so significant?",
+          "digest": "In July 1936, civil war erupted in Spain between the elected Republic and right-wing nationalist rebels led by General Francisco Franco. Britain and France stayed neutral under a Non-Intervention Agreement. Hitler and…"
+        },
+        {
+          "step": 2,
+          "title": "The Rome-Berlin Axis & Anti-Comintern Pact",
+          "question": "How did the Axis and Anti-Comintern Pact shift power in 1936–37?",
+          "digest": "Fighting side by side in Spain cemented an ominous bond between Hitler and Mussolini. In autumn 1936, the two dictators announced the Rome-Berlin Axis , pledging diplomatic cooperation across Europe. Weeks later,…"
+        },
+        {
+          "step": 3,
+          "title": "Pressure on Schuschnigg & the Rigged Plebiscite",
+          "question": "How did Hitler corner Austrian Chancellor Kurt Schuschnigg in early 1938?",
+          "digest": "With Mussolini now his Axis partner, Hitler turned directly to his birthplace, Austria, aiming to smash Versailles’s ban on union. In February 1938, Hitler summoned Austrian Chancellor Kurt Schuschnigg to his mountain…"
+        },
+        {
+          "step": 4,
+          "title": "Anschluss with Austria & British/French Reactions",
+          "question": "How did Hitler achieve Anschluss, and how did Britain and France react?",
+          "digest": "On 12 March 1938, German forces rolled across the frontier to complete the Anschluss with Austria (March 1938) —despite many tanks breaking down along the road to Vienna. Cheering crowds welcomed Hitler in Vienna’s…"
+        },
+        {
+          "step": 5,
+          "title": "Czechoslovakia Surrounded: Rise of the Sudetenland Crisis",
+          "question": "Why was Czechoslovakia’s Sudetenland Hitler’s immediate next target after Austria?",
+          "digest": "Studying the map after Anschluss, Czech President Edvard Beneš knew his country stood in mortal peril. Czechoslovakia was central Europe’s sole surviving parliamentary democracy, armed with a well-trained army, modern…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "British Journalist George Steer Reports From Ruined Guernica (April 1937)",
+          "provenance": "Extract from eyewitness dispatch by Times correspondent George Steer, published in The Times (London), 28 April 1937.",
+          "summary": "Guernica, the most ancient town of the Basques, was completely destroyed yesterday afternoon by insurgent air raiders. For three hours and a quarter, waves of German-built bombers dropped high explosive and incendiary bombs upon ordinary market-day crowds,…"
+        },
+        {
+          "letter": "B",
+          "title": "Austrian Chancellor Kurt Schuschnigg’s Farewell Radio Broadcast (11 March 1938)",
+          "provenance": "Adapted from Austrian Chancellor Kurt Schuschnigg’s final radio broadcast from Vienna, 11 March 1938.",
+          "summary": "The German government has handed us an ultimatum demanding my resignation or German troops will march across the frontier tonight. We yield to force because we are not prepared to shed German blood even in this grave hour. God protect Austria!"
+        },
+        {
+          "letter": "C",
+          "title": "Official Ballot Paper for the Rigged Anschluss Plebiscite (10 April 1938)",
+          "provenance": "Official Reichstag & Anschluss plebiscite ballot paper distributed across Germany and Austria, 10 April 1938.",
+          "summary": "Official ballot paper (Stimmzettel) from the 10 April 1938 Anschluss plebiscite: a giant central circle is printed for \"Ja\" (Yes) beside a tiny circle for \"Nein\" (No) (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "British Prime Minister Neville Chamberlain on Austria (March 1938)",
+          "provenance": "Adapted from Neville Chamberlain’s statement to the House of Commons following Anschluss, 14 March 1938.",
+          "summary": "The hard fact is that nothing could have arrested this action by Germany unless we and others with us had been prepared to use force to prevent it. Britain is not yet ready to fight a major European war over union between two German-speaking states."
+        },
+        {
+          "letter": "E",
+          "title": "Nazi Secret Instructions to Sudeten German Leader Konrad Henlein (March 1938)",
+          "provenance": "Adapted from a summary of Adolf Hitler’s private meeting with Sudeten Nazi leader Konrad Henlein in Berlin, 28 March…",
+          "summary": "We must always demand so much from the Czech government that we can never be satisfied. Whenever Prague grants one concession, raise a fresh complaint until Czechoslovakia breaks apart from within."
+        }
+      ],
+      "vocab": [
+        "Spanish Civil War",
+        "Guernica",
+        "Anti-Comintern Pact",
+        "Kurt Schuschnigg",
+        "Plebiscite",
+        "Condor Legion",
+        "Sudetenland",
+        "Edvard Beneš",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone",
+        "Joseph Stalin"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Appeasement & the Munich Agreement (1938): Arguments, Critics & Prague (1938–1939)",
+      "enquiry": "Was Neville Chamberlain’s policy of Appeasement at Munich a cowardly betrayal or a vital buy-time gamble?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"Neville Chamberlain’s policy of Appeasement was a complete mistake.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Sudetenland Crisis and the Munich Agreement (1938–1939) led to the end of Appeasement. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B opposes the Munich Agreement. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Neville Chamberlain & Arguments For Appeasement",
+          "question": "What were the main arguments for Neville Chamberlain’s policy of Appeasement?",
+          "digest": "Becoming British Prime Minister in May 1937, Neville Chamberlain actively pursued Appeasement —granting Hitler limited concessions to preserve European peace. Understanding the arguments for and against Appeasement…"
+        },
+        {
+          "step": 2,
+          "title": "Critics of Appeasement: Churchill, Rathbone & Moral Danger",
+          "question": "Why did Churchill and Eleanor Rathbone fiercely oppose Appeasement?",
+          "digest": "Yet outspoken critics—including Conservative rebel Winston Churchill, Foreign Secretary Anthony Eden (who resigned in February 1938), and Independent MP Eleanor Rathbone—condemned Appeasement fiercely. They pointed…"
+        },
+        {
+          "step": 3,
+          "title": "The Sudetenland Crisis & the Munich Conference",
+          "question": "What happened during the September 1938 Sudetenland Crisis and Munich Conference?",
+          "digest": "By September 1938, the Sudetenland Crisis pushed Europe to the edge of war. Londoners dug air-raid trenches in Hyde Park and fitted children with gas masks as Hitler threatened to invade Czechoslovakia. Desperate to…"
+        },
+        {
+          "step": 4,
+          "title": "Exclusion of Czechoslovakia & the USSR: Fateful Consequences",
+          "question": "Why was the exclusion of Czechoslovakia and the USSR at Munich so disastrous?",
+          "digest": "The darkest scandal of Munich was the deliberate exclusion of Czechoslovakia and the USSR from the conference room. Czechoslovak diplomats waited helplessly in a Munich hotel while Britain and France gave away their…"
+        },
+        {
+          "step": 5,
+          "title": "Occupation of Prague & the End of Appeasement",
+          "question": "Why did the March 1939 occupation of Czechoslovakia mark the end of Appeasement?",
+          "digest": "Chamberlain’s \"peace for our time\" lasted less than six months. On 15 March 1939, German Panzer tanks rolled through falling snow into Prague during the occupation of the rest of Czechoslovakia (March 1939). Without…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Neville Chamberlain’s Radio Broadcast During the Sudeten Crisis (27 September 1938)",
+          "provenance": "Extract from Prime Minister Neville Chamberlain’s BBC radio broadcast to the British public, 27 September 1938.",
+          "summary": "How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing. I am myself a man of peace to the depths of my soul."
+        },
+        {
+          "letter": "B",
+          "title": "Winston Churchill Condemns the Munich Agreement in Parliament (5 October 1938)",
+          "provenance": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October…",
+          "summary": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning."
+        },
+        {
+          "letter": "C",
+          "title": "Archival Photograph: Chamberlain Greeting Hitler at the Munich Conference (September 1938)",
+          "provenance": "Official German Federal Archives (Bundesarchiv) photograph taken at the Munich Conference, September 1938.",
+          "summary": "Neville Chamberlain shaking hands with Adolf Hitler during the September 1938 Munich Conference while Czech and Soviet representatives were shut outside (CC BY-SA 3.0 DE)."
+        },
+        {
+          "letter": "D",
+          "title": "Independent MP Eleanor Rathbone Speaks for Czechoslovakia (October 1938)",
+          "provenance": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement,…",
+          "summary": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?"
+        },
+        {
+          "letter": "E",
+          "title": "Soviet Foreign Minister Maxim Litvinov Reacts to Munich (Autumn 1938)",
+          "provenance": "Adapted from remarks by Soviet Foreign Commissar Maxim Litvinov following the September 1938 Munich Conference.",
+          "summary": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever."
+        }
+      ],
+      "vocab": [
+        "Appeasement",
+        "Neville Chamberlain",
+        "Munich Conference",
+        "Winston Churchill",
+        "Eleanor Rathbone",
+        "Radar",
+        "Škoda works",
+        "Peace for our time",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Joseph Stalin"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939)",
+      "enquiry": "Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore the main responsibility?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "\"The Nazi-Soviet Pact (August 1939) was the main reason the Second World War broke out in September 1939.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "How useful are Sources A and B to a historian studying the Nazi-Soviet Pact of August 1939? Explain your answer using Sources A and B and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source A suggests the Nazi-Soviet Pact will not last long. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Polish Guarantee & Breakdown of Anglo-French-Soviet Talks",
+          "question": "Why did the Anglo-French-Soviet talks break down in summer 1939?",
+          "digest": "Shocked by Prague’s fall, Chamberlain drew a firm red line. On 31 March 1939, London and Paris issued the British and French guarantee to Poland , pledging to fight if Hitler attacked Danzig or the Polish Corridor.…"
+        },
+        {
+          "step": 2,
+          "title": "The Nazi-Soviet Pact: Motives & Secret Polish Partition",
+          "question": "Why did Stalin and Hitler sign the August 1939 Nazi-Soviet Pact?",
+          "digest": "On 23 August 1939, Europe gasped in shock as sworn enemies Nazi Germany and the Communist USSR signed the Nazi-Soviet Pact (August 1939) (Molotov-Ribbentrop Pact). Publicly, both dictators promised ten years of…"
+        },
+        {
+          "step": 3,
+          "title": "The Invasion of Poland Begins",
+          "question": "How did Hitler launch the Invasion of Poland on 1 September 1939?",
+          "digest": "Free from Soviet danger, Hitler staged a fake attack on a German radio station at Gleiwitz and demanded Danzig and the Polish Corridor. At dawn on 1 September 1939, the German battleship Schleswig-Holstein opened fire…"
+        },
+        {
+          "step": 4,
+          "title": "British & French Declarations of War",
+          "question": "Why did Britain and France finally declare war on Germany on 3 September 1939?",
+          "digest": "This time, Adolf Hitler had badly miscalculated. After angry MPs in Parliament demanded immediate action, Britain handed Berlin a final ultimatum at nine o’clock on Sunday morning demanding German forces pull out of…"
+        },
+        {
+          "step": 5,
+          "title": "Historical Responsibility for the Outbreak of War",
+          "question": "How do historians weigh responsibility for war breaking out in 1939?",
+          "digest": "Looking back across twenty-one years from 1918 to 1939, historians weigh five interconnected causes of the Second World War. Long-term roots lay in the flawed Treaty of Versailles, which left Germany resentful yet…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Clifford Berryman Cartoon: \"Wonder How Long the Honeymoon Will Last?\" (October 1939)",
+          "provenance": "Political cartoon by Pulitzer Prize-winning artist Clifford K. Berryman (1869–1949) published in the Washington Evening…",
+          "summary": "Clifford K. Berryman, \"Wonder How Long the Honeymoon Will Last?\" (Washington Evening Star, October 1939): Hitler as groom and Stalin as bride celebrate their cynical Nazi-Soviet wedding (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Secret Additional Protocol of the Nazi-Soviet Pact (23 August 1939)",
+          "provenance": "Official translated text of Article 2 of the Secret Additional Protocol to the German-Soviet Non-Aggression Pact,…",
+          "summary": "In the event of a territorial and political rearrangement of the areas belonging to the Polish state, the spheres of influence of Germany and the USSR shall be bounded approximately by the line of the rivers Narew, Vistula, and San."
+        },
+        {
+          "letter": "C",
+          "title": "Joseph Stalin Justifies the Nazi-Soviet Pact (1941 Retrospect / 1939 Rationale)",
+          "provenance": "Adapted from Soviet diplomatic justifications and Joseph Stalin’s defence of the August 1939 Nazi-Soviet Pact.",
+          "summary": "Could any peace-loving state refuse a non-aggression treaty with a neighbour when Britain and France had locked us out at Munich, sent powerless clerks to Moscow by slow boat, and refused to let our troops defend Poland? We secured peace for our country for…"
+        },
+        {
+          "letter": "D",
+          "title": "Neville Chamberlain’s Radio Broadcast Declaring War (3 September 1939)",
+          "provenance": "Official BBC radio broadcast by Prime Minister Neville Chamberlain from 10 Downing Street, 11:15 a.m., 3 September 1939.",
+          "summary": "This morning the British Ambassador in Berlin handed the German government a final note stating that unless we heard from them by eleven o’clock that they were prepared at once to withdraw their troops from Poland, a state of war would exist between us. I…"
+        },
+        {
+          "letter": "E",
+          "title": "Historian A. J. P. Taylor vs Orthodox Views on Outbreak of War (1961 Debate)",
+          "provenance": "Summary of the major historiographical debate over Adolf Hitler’s responsibility for the outbreak of the Second World…",
+          "summary": "Some historians argue Hitler followed a strict timetable of conquest written in Mein Kampf from day one. Others argue Hitler was a reckless opportunist who grabbed openings handed to him by Versailles guilt, League weakness, and Appeasement—until he…"
+        }
+      ],
+      "vocab": [
+        "Polish Guarantee",
+        "Nazi-Soviet Pact",
+        "Secret protocol",
+        "Two-front war",
+        "Blitzkrieg",
+        "Westerplatte",
+        "Ultimatum",
+        "Red Army",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Gustav Stresemann",
+        "Aristide Briand",
+        "Lord Victor Lytton",
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler",
+        "Kurt Schuschnigg",
+        "Edvard Beneš",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone"
+      ]
+    }
+  ]
+}

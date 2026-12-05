@@ -1,0 +1,2326 @@
+{
+  "unitId": "crime_punishment",
+  "unitTitle": "Paper 1: Crime and Punishment in Britain, c1000–present & Whitechapel",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild, c1000–1066",
+      "enquiry": "How did Anglo-Saxon kings rely on local communities, religion, and the Saxon Wergild to keep the peace?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why local communities and religion played such a central role in Anglo-Saxon law enforcement and trials, c1000–1066. You may use the following in your answer: • tithings and the hue and cry • trial by ordeal You must also use information of your…",
+          "stimulus": [
+            "tithings and the hue and cry",
+            "trial by ordeal"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which community involvement in law enforcement in Anglo-Saxon England (c1000–1066) was similar to community involvement in late twentieth-century Britain. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Village Life & Three Categories of Anglo-Saxon Crime",
+          "question": "How did Anglo-Saxon law group crimes in rural England?",
+          "digest": "Around the year 1000, roughly nine in ten people in Anglo-Saxon England farmed small wooden villages surrounded by open fields. Without salaried police officers, monarchs issued written law codes to protect the King’s…"
+        },
+        {
+          "step": 2,
+          "title": "Collective Responsibility: Tithings & the Hue and Cry",
+          "question": "How did tithings and the hue and cry catch suspects?",
+          "digest": "For law enforcement across scattered shires, authorities relied on local communities through tithings. Every free male aged twelve or over had to join a group of ten neighbours led by a tithingman. If one member broke…"
+        },
+        {
+          "step": 3,
+          "title": "Hundred Courts, Oath-Helpers & Trial by Ordeal",
+          "question": "Why did Anglo-Saxon courts turn to God in hard cases?",
+          "digest": "Captured Anglo-Saxon suspects stood before the monthly hundred court, where respected villagers acted as oath-helpers in compurgation. By swearing before God on holy relics that the accused was trustworthy, neighbours…"
+        },
+        {
+          "step": 4,
+          "title": "Ending Blood Feuds: Use of the Saxon Wergild",
+          "question": "Why did Saxon kings replace blood feuds with Wergild fines?",
+          "digest": "Early Germanic custom allowed a murdered person’s relatives to take violent revenge through the blood feud. Because endless revenge killings destabilised farming communities, Christian monarchs replaced feuds with the…"
+        },
+        {
+          "step": 5,
+          "title": "Deterrence & Retribution: Corporal and Capital Punishment",
+          "question": "When did Anglo-Saxon courts use mutilation or hanging?",
+          "digest": "Compensation never meant leniency for traitors or hardened thieves. Because Anglo-Saxon England lacked long-term prisons, gaols held suspects only briefly before trial. Courts placed fierce emphasis on deterrence and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Old English Law Code Folio in the Textus Roffensis",
+          "provenance": "Copied at Rochester Cathedral Priory c1123 from earlier Anglo-Saxon royal law codes (Rochester Cathedral Library,…",
+          "summary": "Opening folio of King Æthelberht’s Old English law code preserved in the Textus Roffensis at Rochester Cathedral (\"GODES FEOH...\"), setting exact compensation multiples for church, royal, and village offences."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: King Alfred’s Law Code on Wergild & Bodily Injuries (c890)",
+          "provenance": "Translated extract from the Doom Book (Law Code) of King Alfred of Wessex, late ninth century, still enforced across…",
+          "summary": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Laws of King Cnut on Tithings & Repeat Theft (c1020)",
+          "provenance": "Translated extract from the Secular Laws of King Cnut (II Cnut, clauses 20 & 30), issued at Winchester c1020.",
+          "summary": "And it is our will that every free man who is over twelve years of age shall be brought into a hundred and into a tithing, if he wishes to be worthy of the law... And if a man be found guilty of theft a first time, let him make twofold compensation to the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Anglo-Saxon Silver Penny Coinage Used in Fines",
+          "provenance": "Archaeological find from East Anglia, Portable Antiquities Scheme (Suffolk County Council / CC BY-SA 2.0).",
+          "summary": "Hammered Anglo-Saxon silver penny recorded by the Portable Antiquities Scheme (FindID 571134); silver pennies and livestock measured Wergild and tithing fines."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Village Ploughman’s Voice in Ælfric’s Colloquy (c1005)",
+          "provenance": "Translated extract from Abbot Ælfric of Eynsham’s Colloquy (c1005), a teaching dialogue giving voice to Anglo-Saxon…",
+          "summary": "Master: What do you say, ploughman? How do you carry out your work? Ploughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for…"
+        }
+      ],
+      "vocab": [
+        "Tithing",
+        "Hue and cry",
+        "Shire reeve",
+        "Saxon Wergild",
+        "Blood feud",
+        "Oath-helpers",
+        "Trial by ordeal",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT 1.2: The Norman Conquest — Forest Laws, Murdrum & Ending Wergild",
+      "enquiry": "How far did the Norman Conquest transform crime, law enforcement, and punishment after 1066?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q5. \"The Norman Conquest brought almost total change to crime, law enforcement, and punishment in England.\" How far do you agree? Explain your answer. You may use the following in your answer: • William I’s Forest Laws • tithings and the hue and cry You must…",
+          "stimulus": [
+            "William I’s Forest Laws",
+            "tithings and the hue and cry"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which the use of fines in Norman England differed from the use of fines in Anglo-Saxon England. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Conquest, Rebellions & the Collective Murdrum Fine",
+          "question": "Why did William I introduce the collective Murdrum fine?",
+          "digest": "After defeating King Harold in October 1066, William I and roughly ten thousand Norman followers had to govern two million resentful English subjects. Fierce Anglo-Saxon rebellions in York and Ely between 1068 and 1071…"
+        },
+        {
+          "step": 2,
+          "title": "William I’s Forest Laws & Poaching as a ‘Social’ Crime",
+          "question": "Why did villagers view poaching under Forest Laws as a social crime?",
+          "digest": "Nothing angered ordinary villagers more than William I’s Forest Laws, which turned nearly thirty percent of England—including Hampshire’s New Forest—into protected royal hunting grounds. Strictly speaking, a \"forest\"…"
+        },
+        {
+          "step": 3,
+          "title": "Continuity & Change in Enforcement: Tithings & Trial by Combat",
+          "question": "Which Saxon policing methods stayed and what changed under the Normans?",
+          "digest": "At village level, Norman kings saw no reason to dismantle cheap, effective Anglo-Saxon policing. Ten-man tithings—renamed *frankpledge* by Norman clerks—and compulsory pursuits under the hue and cry continued unchanged…"
+        },
+        {
+          "step": 4,
+          "title": "End of the Saxon Wergild & Fines to the Crown",
+          "question": "Why did ending the Saxon Wergild strengthen royal power?",
+          "digest": "One of the sharpest Norman breaks with the past was the end of the Saxon Wergild. Under Anglo-Saxon law, a killer paid silver compensation directly to the dead person’s grieving relatives. William I abolished family…"
+        },
+        {
+          "step": 5,
+          "title": "Harsher Deterrence, Capital Punishment & Outlawry",
+          "question": "How did Norman punishments reinforce royal deterrence?",
+          "digest": "Norman punishment intensified deterrence and retribution whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Royal Deer in Hampshire’s New Forest Reserve",
+          "provenance": "Documentary photograph of fallow deer in oak woodland (Wikimedia Commons / CC BY 2.0), illustrating the game protected…",
+          "summary": "Fallow deer in woodland—introduced and fiercely protected across Royal Forests such as Hampshire’s New Forest from c1079 under William I’s Forest Laws."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Peterborough (Anglo-Saxon) Chronicle on William I’s Forest Laws (1087)",
+          "provenance": "Written in Old English by an Anglo-Saxon monk at Peterborough Abbey upon the death of King William I in 1087…",
+          "summary": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Laws of William the Conqueror on Murdrum & Mutilation (c1075)",
+          "provenance": "Translated extract from the Ten Articles of William I (Willelmi Articuli Decem), c1075.",
+          "summary": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Tower of London Traitors’ Gate — Norman & Royal Deterrence",
+          "provenance": "Architectural photograph of Traitors’ Gate, Tower of London (Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0).",
+          "summary": "The fortified river entrance at the Tower of London (founded by William the Conqueror c1078 to overawe London and hold high-status traitors against royal authority)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Orderic Vitalis on the Harrying of the North (1069–70)",
+          "provenance": "Written c1125 by Anglo-Norman monk Orderic Vitalis (born in Shropshire in 1075 to a Norman father and English mother)…",
+          "summary": "The King stopped at nothing to hunt his enemies. He cut down many people and destroyed homes and land. Nowhere else had he shown such cruelty... In his anger he commanded that all crops and herds, chattels and food of every kind should be burned to ashes, so…"
+        }
+      ],
+      "vocab": [
+        "Forest Laws",
+        "Social crime",
+        "Murdrum fine",
+        "Trial by combat",
+        "Frankpledge",
+        "Outlaw",
+        "Poaching",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT 1.3: Later Medieval Justice — Henry II, Parish Constables & JPs, 1154–1500",
+      "enquiry": "How did royal government centralise courts and policing across later medieval England between 1154 and 1500?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why royal authority over law enforcement and courts increased in later medieval England, c1154–c1500. You may use the following in your answer: • King Henry II and the Assize of Clarendon (1166) • the parish constable You must also use information…",
+          "stimulus": [
+            "King Henry II and the Assize of Clarendon (1166)",
+            "the parish constable"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which the role of the parish constable in later medieval England (c1285–1500) was similar to the role of town watchmen in early modern England (c1500–1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry II, the Assize of Clarendon & Royal Circuit Judges",
+          "question": "How did Henry II’s 1166 Assize unify royal justice?",
+          "digest": "Crowned in 1154 after civil war, King Henry II curbed baronial power and unified royal justice across later medieval England. At the Assize of Clarendon in 1166, Henry reorganised royal courts across every shire.…"
+        },
+        {
+          "step": 2,
+          "title": "Coroners, Night Watchmen & the Parish Constable",
+          "question": "What duties did coroners and the parish constable perform?",
+          "digest": "As towns expanded during the thirteenth century, monarchs strengthened the bridge between central authorities and local communities. In 1194 King Richard I created coroners in every county to investigate unnatural or…"
+        },
+        {
+          "step": 3,
+          "title": "Centralising Local Courts: The Justices of the Peace Act (1361)",
+          "question": "Why did the 1361 Justices of the Peace Act weaken manor courts?",
+          "digest": "Starting as \"keepers of the peace\" under Edward III in 1327, local magistrates gained sweeping judicial power through the Justices of the Peace Act in 1361. In every county, the monarch appointed three or four wealthy…"
+        },
+        {
+          "step": 4,
+          "title": "Protecting Elite Authority: Labour Laws & Early Heresy Laws",
+          "question": "How did post-1348 laws create new crimes against authority?",
+          "digest": "When the Black Death killed over one-third of England’s population in 1348–49, surviving farmworkers demanded higher pay and left harsh lords. Alarmed gentry MPs passed the Statute of Labourers in 1351. Demanding wages…"
+        },
+        {
+          "step": 5,
+          "title": "The 1351 Treason Act & Hanged, Drawn and Quartered",
+          "question": "Why was being hanged, drawn, and quartered introduced for treason?",
+          "digest": "In 1351, Edward III also passed the Treason Act to codify high treason in statute law. High treason meant plotting the monarch’s death, waging war against the realm, or counterfeiting royal coins. Meanwhile, petty…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Magna Carta (1215) on Lawful Judgement by Peers",
+          "provenance": "Sealed at Runnymede in June 1215 between King John and the English barons (British Library Cotton MS Augustus II.106,…",
+          "summary": "One of the four surviving 1215 exemplars of Magna Carta (British Library Cotton MS Augustus II.106), establishing that royal justice could not imprison or ruin free men arbitrarily."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Statute of Winchester (1285) on Gate Watches & Hue and Cry",
+          "provenance": "Translated extract from the Statute of Winchester issued by King Edward I in October 1285.",
+          "summary": "And further it is commanded that in great walled towns the gates shall be closed from sunset until sunrise; and no man shall lodge in the suburbs unless his host will answer for him. Watch shall be kept nightly from Ascension Day until Michaelmas by six men…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The Statute of Labourers (1351) on Post-Plague Workers",
+          "provenance": "Translated extract from the Statute of Labourers passed by King Edward III and Parliament in 1351.",
+          "summary": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Leominster Ducking Stool — Shaming Community Offenders",
+          "provenance": "Photographed inside Leominster Priory, Herefordshire (Michael Garlick / Geograph, CC BY-SA 2.0).",
+          "summary": "Surviving wooden wheeled ducking/cucking stool preserved in Leominster Priory, Herefordshire—used across later medieval and early modern towns to shame \"scolds\" and dishonest ale-wives or bakers."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Rebel Priest John Ball’s Speech in the 1381 Peasants’ Revolt",
+          "provenance": "Recorded in Jean Froissart’s Chronicles describing radical preacher John Ball’s sermons to Kentish and Essex rebels in…",
+          "summary": "When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, He…"
+        }
+      ],
+      "vocab": [
+        "Assize of Clarendon",
+        "Common Law",
+        "Parish constable",
+        "Coroner",
+        "Justices of the Peace",
+        "Statute of Labourers",
+        "High treason",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_1_4",
+      "index": 3,
+      "title": "KT 1.4: Case Study — The Church: Sanctuary, Benefit of Clergy & Ending Ordeal (1215)",
+      "enquiry": "Why did the Catholic Church wield such powerful—and controversial—influence over medieval justice in the early thirteenth century?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why the Catholic Church had such a major influence on crime and punishment in the early thirteenth century. You may use the following in your answer: • Sanctuary and Benefit of Clergy • the ending of trial by ordeal (1215) You must also use…",
+          "stimulus": [
+            "Sanctuary and Benefit of Clergy",
+            "the ending of trial by ordeal (1215)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which the Church’s attitude towards the purpose of punishment in the early thirteenth century was similar to twentieth-century attitudes towards young offenders. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Church Courts, Moral Offences & Henry II vs Becket",
+          "question": "Why did King Henry II clash with Becket over Church courts?",
+          "digest": "In the early thirteenth century, the Catholic Church owned one-fifth of England’s wealth and ran separate Church courts. These courts judged moral sins such as adultery, drunkenness, slander, and missing Sunday Mass.…"
+        },
+        {
+          "step": 2,
+          "title": "Claiming Sanctuary & Oath to Abjure the Realm",
+          "question": "What choices faced a fugitive who claimed Church Sanctuary?",
+          "digest": "Any felony fugitive except high traitors could claim Sanctuary by reaching a consecrated church like Durham and striking its sanctuary knocker. Inside sacred precincts, neither the sheriff nor the hue and cry could…"
+        },
+        {
+          "step": 3,
+          "title": "Benefit of Clergy & the Psalm 51 ‘Neck Verse’",
+          "question": "How did Benefit of Clergy become an unequal legal loophole?",
+          "digest": "Accused men in royal felony courts could claim Benefit of Clergy to transfer into a merciful Church court and escape hanging. Although meant only for priests and monks, judges tested clerical status through Latin…"
+        },
+        {
+          "step": 4,
+          "title": "Use of Trial by Ordeal & Why Pope Innocent III Ended It",
+          "question": "Why did Pope Innocent III end trial by ordeal in 1215?",
+          "digest": "Into the early thirteenth century, English royal courts still relied on the use of trial by ordeal when local juries felt unsure. Suspects faced hot iron, boiling water, cold water, or consecrated bread (*corsned*)…"
+        },
+        {
+          "step": 5,
+          "title": "Rise of Trial by Jury & Persistence of Church Privilege",
+          "question": "How did ending trial by ordeal transform English court trials?",
+          "digest": "When circuit judges rode out in 1219, King Henry III’s council issued royal orders replacing ordeals with trial by jury. Unlike modern jurors, medieval petty juries of twelve local freemen already knew the defendant’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Textus Roffensis (c1123) — Rochester Priory Manuscript Preserving Early English Law Codes",
+          "provenance": "Compiled by monks at Rochester Cathedral Priory (c1123), preserving Anglo-Saxon royal law codes including Æthelberht’s…",
+          "summary": "Textus Roffensis (c1123), copied by Rochester Cathedral scribes—preserving early English compensation law while Church courts guarded separate clerical privileges."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Canon 18 of the Fourth Lateran Council Ending Ordeal (November 1215)",
+          "provenance": "Translated decree of Pope Innocent III and the Fourth Lateran Council, Rome, November 1215.",
+          "summary": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Durham Cathedral Sanctuary Register Entry (1477)",
+          "provenance": "Translated extract from the Sanctuarium Dunelmense (Durham Cathedral Sanctuary Register), recording real sanctuary…",
+          "summary": "Be it remembered that on the sixth day of October came Christopher Brown of York to the Cathedral Church of Durham, and rang the bell outside the north door, praying the immunity of the Church and Saint Cuthbert because in a fray at York he struck one William…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Daniel Defoe in the Wooden Pillory — Public Shame vs Mercy",
+          "provenance": "Line engraving by J. C. Armytage after Eyre Crowe (Wellcome Collection L0002774 / CC BY 4.0).",
+          "summary": "Engraving after Eyre Crowe of the raised wooden pillory (depicting Daniel Defoe’s 1703 pillorying); introduced across medieval markets alongside Church penances to expose offenders’ heads and hands."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Bedfordshire Assize Roll on Benefit of Clergy & Women (13th Century)",
+          "provenance": "Adapted from thirteenth-century English Eyre / Assize Rolls recording joint felony trials of male and female…",
+          "summary": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to…"
+        }
+      ],
+      "vocab": [
+        "Church courts",
+        "Sanctuary",
+        "Abjure the realm",
+        "Benefit of Clergy",
+        "Neck verse",
+        "Fourth Lateran Council",
+        "Petty jury",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 4,
+      "title": "KT 2.1: Heresy, Treason & the Tudor Religious Rollercoaster, c1500–1623",
+      "enquiry": "Why did Tudor and Stuart religious changes turn personal faith into heresy and treason?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why heresy and treason became such prominent crimes against authority in sixteenth- and early seventeenth-century England. You may use the following in your answer: • Henry VIII’s Break with Rome (1534) • Queen Mary I and Queen Elizabeth I You…",
+          "stimulus": [
+            "Henry VIII’s Break with Rome (1534)",
+            "Queen Mary I and Queen Elizabeth I"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which attitudes towards the Church’s role in shielding criminals in early modern England (c1500–c1700) differed from attitudes in medieval England (c1000–c1500). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Royal Supremacy: Fusing Heresy and Treason",
+          "question": "Why did Henry VIII’s Break with Rome fuse heresy and treason?",
+          "digest": "Across early modern England, everyday crimes against the person and property such as petty theft changed little from medieval villages. By contrast, crimes against authority expanded dramatically after 1534. Breaking…"
+        },
+        {
+          "step": 2,
+          "title": "The Tudor Religious Rollercoaster: Edward VI to Mary I",
+          "question": "How did Edward VI and Mary I reverse heresy laws?",
+          "digest": "Between 1547 and 1558, ordinary families endured a dizzying religious rollercoaster as successive Tudor monarchs reversed official doctrine. Under boy-king Edward VI (1547–53), England became strictly Protestant: Latin…"
+        },
+        {
+          "step": 3,
+          "title": "Elizabeth I: Recusancy Fines & Redefining Priests as Traitors",
+          "question": "Why did Elizabeth I prosecute Catholic priests for treason rather than heresy?",
+          "digest": "Crowned in 1558, Queen Elizabeth I established a moderate Protestant Religious Settlement in 1559 to calm sectarian division. Catholics who missed Sunday Anglican services, known as recusants, initially paid…"
+        },
+        {
+          "step": 4,
+          "title": "Shrinking Church Privileges: Ending Sanctuary (1623)",
+          "question": "How did Tudor and Stuart rulers curb Benefit of Clergy and Sanctuary?",
+          "digest": "Breaking with Rome allowed Tudor and Stuart monarchs to dismantle the medieval Church loopholes that had long frustrated royal judges. Dissolving England’s monasteries between 1536 and 1540 closed dozens of great abbey…"
+        },
+        {
+          "step": 5,
+          "title": "Continuity in Property Crime: Poaching & Early Smuggling",
+          "question": "Why did poaching and coastal smuggling grow across early modern England?",
+          "digest": "Away from royal altars, early modern crimes against property blended medieval continuity with sharp new land tensions. Wealthy gentry fenced off open village commons into private estates through enclosure. Parliament…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Anne Askew’s Smuggled Account of Her Tower Interrogation (1546)",
+          "provenance": "Written secretly by Protestant gentlewoman Anne Askew in Newgate after being racked in the Tower of London in June…",
+          "summary": "Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Elizabethan Act Against Jesuits and Seminary Priests (1585)",
+          "provenance": "Extract from the Act against Jesuits, Seminary Priests, and Such Other Like Disobedient Persons (27 Elizabeth I, c. 2),…",
+          "summary": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose,…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Venetian Ambassador’s Report on Mary I’s Heresy Burnings (1555)",
+          "provenance": "Adapted from dispatches of Venetian Ambassador Giovanni Michiel from London during Queen Mary I’s Marian burnings,…",
+          "summary": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King Edward VI Presenting the Royal Charter of Bridewell Hospital (1553)",
+          "provenance": "Sixteenth-century oil painting depicting teenage Protestant monarch Edward VI enthroned, handing the royal charter of…",
+          "summary": "Sixteenth-century painting of King Edward VI granting Bridewell Palace to the City of London (1553), uniting Tudor royal supremacy with civic policing."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Game Act (1671) Restricting Hunting to Wealthy Landowners",
+          "provenance": "Extract from the Game Act passed by the Cavalier Parliament under King Charles II, 1671.",
+          "summary": "All and every person and persons, not having lands and tenements of the clear yearly value of one hundred pounds per annum... are hereby declared to be persons by the laws of this realm not allowed to have or keep for themselves any guns, bows, greyhounds,…"
+        }
+      ],
+      "vocab": [
+        "Heresy",
+        "Treason",
+        "Royal Supremacy",
+        "Recusancy",
+        "Book of Martyrs",
+        "Enclosure",
+        "Smuggling",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 5,
+      "title": "KT 2.2: Vagabondage, Tudor Poor Laws, Town Watchmen & Bridewells",
+      "enquiry": "Why did sixteenth-century England fear wandering poor families as criminals—and how did towns police them?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why vagabondage became such a major crime concern for authorities and communities in sixteenth-century England. You may use the following in your answer: • population growth and enclosures • the printing press You must also use information of your…",
+          "stimulus": [
+            "population growth and enclosures",
+            "the printing press"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nineteenth-century Victorian prisons. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Causes of Rising Vagabondage in the Sixteenth Century",
+          "question": "Why did vagabondage surge across sixteenth-century England?",
+          "digest": "Among the sharpest new definitions of crime in the sixteenth century was vagabondage: wandering without a master, land, or job. Between 1500 and 1600 England’s population nearly doubled from 2.4 million to 4.1 million.…"
+        },
+        {
+          "step": 2,
+          "title": "Print Panic & Corporal Deterrence Against Vagabonds",
+          "question": "How did cheap print and Tudor statutes punish vagabondage?",
+          "digest": "Newly established London printing presses inflamed gentry anxiety about vagrants. In 1567, Kent magistrate Thomas Harman published a sensational pamphlet claiming beggars formed a criminal underworld speaking secret…"
+        },
+        {
+          "step": 3,
+          "title": "1601 Poor Law & Bridewell Houses of Correction",
+          "question": "How did the 1601 Poor Law distinguish two types of poor?",
+          "digest": "Devastating harvest failures in the 1590s forced Elizabeth I’s government to separate genuine misfortune from wilful idleness in the 1597 and 1601 Poor Laws. Every parish collected a compulsory Poor Rate tax to give…"
+        },
+        {
+          "step": 4,
+          "title": "Law Enforcement in Towns: Watchmen, Constables & Citizens",
+          "question": "How did town watchmen and constables police growing towns?",
+          "digest": "As London swelled tenfold past half a million inhabitants by 1700, authorities and local communities adapted medieval enforcement rather than creating a paid police force. Unpaid parish constables—tradesmen serving for…"
+        },
+        {
+          "step": 5,
+          "title": "Decline of the Rural Hue and Cry & Rise of Thief-Takers",
+          "question": "Why did urban growth expose weaknesses in community policing?",
+          "digest": "In small country parishes, unpaid constables and the hue and cry still caught local sheep-stealers effectively. Inside sprawling seventeenth-century London, however, traditional tithings broke down completely. Packed…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Thomas Harman on the \"Counterfeit Crank\" Vagabond (1567)",
+          "provenance": "Extract from Kent JP Thomas Harman’s printed pamphlet A Caveat or Warening, for Commen Cursetors Vulgarely Called…",
+          "summary": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Norwich Census of the Poor — Real Lives Behind Vagabondage (1570)",
+          "provenance": "Adapted from the official Municipal Census of the Poor conducted by the Mayor and Aldermen of Norwich in 1570,…",
+          "summary": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Thomas Dekker’s The Bellman of London on Town Watchmen (1608)",
+          "provenance": "Extract from London playwright and pamphleteer Thomas Dekker’s The Belman of London (1608).",
+          "summary": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Bridewell Hospital & House of Correction Courtyard",
+          "provenance": "Surviving parish stocks at Belstone, Devon (Ethan Doyle White / Wikimedia Commons, CC BY-SA 4.0).",
+          "summary": "Wooden parish ankle stocks—mandated for three days on bread and water under the 1495 Vagabonds Act before counties built Bridewell Houses of Correction."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Elizabethan Act for the Relief of the Poor (1601)",
+          "provenance": "Extract from the Act for the Relief of the Poor (43 Elizabeth I, c. 2), 1601.",
+          "summary": "The churchwardens and four substantial householders of every parish shall be nominated yearly as Overseers of the Poor... to raise weekly by taxation of every inhabitant competent sums of money: first, for setting to work all such persons having no means to…"
+        }
+      ],
+      "vocab": [
+        "Vagabondage",
+        "Sturdy beggars",
+        "Deserving poor",
+        "Houses of Correction",
+        "1601 Poor Law",
+        "Town watchmen",
+        "Thief-takers",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 6,
+      "title": "KT 2.3: Case Study — The Gunpowder Plotters (1605), Transportation & Start of the Bloody Code",
+      "enquiry": "Why did early modern rulers combine treason spectacles, North American transportation, and the Bloody Code?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why the Gunpowder Plotters of 1605 were punished so harshly and why new punishments like transportation were introduced in the seventeenth century. You may use the following in your answer: • the execution of the Gunpowder Plotters (January 1606)…",
+          "stimulus": [
+            "the execution of the Gunpowder Plotters (January 1606)",
+            "transportation to North America"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which transportation to North America in the seventeenth century was similar to medieval Sanctuary and abjuring the realm. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Catholic Disillusionment & Robert Catesby’s Conspiracy",
+          "question": "Why did Robert Catesby’s Catholic circle plot in 1604–05?",
+          "digest": "When King James I succeeded Elizabeth I in 1603, English Catholics hoped he would end recusancy fines. Instead, anxious to please Protestant MPs in 1604, James banished Catholic priests and renewed fines. Furious…"
+        },
+        {
+          "step": 2,
+          "title": "The Monteagle Letter, Arrest & Rack Torture in the Tower",
+          "question": "How did the Monteagle letter and rack torture expose the plot?",
+          "digest": "On 26 October 1605, Catholic peer Lord Monteagle received an anonymous letter warning that Parliament would suffer \"a terrible blow\". Monteagle handed the warning immediately to King James’s chief minister Robert Cecil.…"
+        },
+        {
+          "step": 3,
+          "title": "Execution Spectacle & the 1606 Anti-Catholic Laws",
+          "question": "Why was the Plotters’ 1606 punishment designed as public theatre?",
+          "digest": "After a Westminster Hall trial, eight surviving plotters were executed on 30 and 31 January 1606. Tied to wooden hurdles, each traitor was hanged, drawn, and quartered, with entrails burned and heads spiked on poles.…"
+        },
+        {
+          "step": 4,
+          "title": "Introducing Transportation to North America",
+          "question": "Why did England introduce convict transportation from c1615?",
+          "digest": "Alongside continued corporal stocks and whipping, King James I pioneered a major innovation from c1615 by introducing transportation to North America. Because England lacked long-term convict prisons, judges needed a…"
+        },
+        {
+          "step": 5,
+          "title": "Protecting Property: Start of the Bloody Code (1688)",
+          "question": "Why did wealthy MPs launch the Bloody Code after 1688?",
+          "digest": "In 1688, around fifty crimes carried death in England, marking the start of the Bloody Code. Over the next century, wealthy MPs rapidly multiplied capital punishment statutes to protect property. Stealing shop goods…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Anonymous Monteagle Warning Letter (26 October 1605)",
+          "provenance": "Preserved in the State Papers Domestic of King James I at The National Archives, Kew (SP 14/216/2, Public Domain).",
+          "summary": "The original anonymous letter delivered to Catholic peer Lord Monteagle on 26 October 1605 (The National Archives, SP 14/216/2): \"they shall receyve a terrible blowe this parleament and yet they shall not see who hurts them.\""
+        },
+        {
+          "letter": "B",
+          "title": "Source B: King James I’s Torture Warrant Against Guy Fawkes (6 November 1605)",
+          "provenance": "Handwritten instruction signed personally by King James I to the Commissioners at the Tower of London, 6 November 1605…",
+          "summary": "If he will not otherwise confess, the gentler tortures are to be first used unto him, et sic per gradus ad ima tenditur [and so by degrees proceeding to the worst], and so God speed your good work. — James R."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Guy Fawkes’s Dark Lantern Seized in the Westminster Vault",
+          "provenance": "Ashmolean Museum, University of Oxford, inscribed on brass plate in Latin by Robert Heywood, 1641 (Public Domain).",
+          "summary": "The iron \"dark lantern\" (with sliding inner shutter to hide candlelight) seized from Guy Fawkes in the Westminster undercroft at midnight on 4–5 November 1605; donated to Oxford’s Ashmolean Museum in 1641."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King James I’s Commission Introducing Virginia Transportation (January 1615)",
+          "provenance": "Extract from King James I’s Privy Council Commission Authorising Convict Transportation to Virginia, 24 January 1615.",
+          "summary": "Whereas many of our subjects by the severity of our laws are adjudged to die for sundry offences not of the highest nature, yet of able bodies fit to be employed in foreign discoveries and plantations... We do give power unto six of our Privy Council to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Transported Servant’s Letter from Virginia on Plantation Hardship (1623)",
+          "provenance": "Adapted from letters of indentured and transported youths in Virginia, c1623 (Virginia Company / Ferrar Papers).",
+          "summary": "Loving father, since I came ashore in Virginia we work from daybreak under cruel overseers with scarce a handful of meal and water; half our ship’s company are already dead of the bloody flux, and men here are bought and sold at the wharf for seven years like…"
+        }
+      ],
+      "vocab": [
+        "Gunpowder Plotters",
+        "Monteagle letter",
+        "Popish Recusants Act",
+        "Transportation",
+        "Bloody Code",
+        "Hanged, drawn, and quartered",
+        "Indentured labour",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_2_4",
+      "index": 7,
+      "title": "KT 2.4: Case Study — Matthew Hopkins & the East Anglian Witch-Hunts, 1645–47",
+      "enquiry": "Why did witchcraft prosecutions peak under Matthew Hopkins in 1645–47, and how were convicts punished?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q6. \"The actions of Matthew Hopkins were the main reason for the intensity of the witch-hunts of 1645–47.\" How far do you agree? Explain your answer. You may use the following in your answer: • Matthew Hopkins’s interrogation methods • the English Civil War…",
+          "stimulus": [
+            "Matthew Hopkins’s interrogation methods",
+            "the English Civil War"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England (before 1215). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Secular Witchcraft Statutes & James I’s Daemonologie",
+          "question": "How did sixteenth-century statutes and James I make witchcraft a felony?",
+          "digest": "During the Middle Ages, minor magic was handled calmly by Church courts. However, witchcraft became a deadly new secular crime in the sixteenth century when royal statutes moved trials to assize courts. After Henry…"
+        },
+        {
+          "step": 2,
+          "title": "Reasons for Intensity: Civil War, Puritan Fear & Poor Widows",
+          "question": "Why did East Anglia become a tinderbox for witch-hunts by 1645?",
+          "digest": "Several converging crises explain the reasons for their intensity during the witch-hunts of 1645–47. Fighting in the English Civil War suspended regular royal circuit judges across East Anglia, leaving anxious local…"
+        },
+        {
+          "step": 3,
+          "title": "Matthew Hopkins’s Methods: Pricking, Sleep Deprivation & Swimming",
+          "question": "How did Matthew Hopkins manufacture witchcraft confessions?",
+          "digest": "In March 1645 at Manningtree in Essex, Matthew Hopkins and John Stearne interrogated eighty-year-old widow Elizabeth Clarke. Styling himself \"Witchfinder General\" without parliamentary warrant, Hopkins toured East…"
+        },
+        {
+          "step": 4,
+          "title": "The Punishment of Those Convicted: Hanging on the Gallows",
+          "question": "How were convicted witches punished in England in 1645–47?",
+          "digest": "Contrary to popular myth, the punishment of those convicted under English witchcraft statutes was capital punishment by hanging on the gallows. English law tried witchcraft as a secular felony rather than heresy.…"
+        },
+        {
+          "step": 5,
+          "title": "Backlash Against Hopkins & the Rise of Scientific Scepticism",
+          "question": "Why did witchcraft convictions fall sharply after 1660?",
+          "digest": "Before Matthew Hopkins died of tuberculosis in August 1647, critics exposed his abuses. In 1646, vicar John Gaule condemned Hopkins’s town fees and sleep torture, while returning assize judges banned the swimming test.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: King James I’s Daemonologie Defending the Swimming Test (1597)",
+          "provenance": "Extract from Book III, Chapter 6 of King James VI/I’s treatise Daemonologie (first published Edinburgh 1597; reprinted…",
+          "summary": "So it appears that God hath appointed, for a supernatural sign of the monstrous impiety of witches, that the water shall refuse to receive them in her bosom that have shaken off them the sacred water of Baptism and wilfully refused the benefit thereof."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Matthew Hopkins’s The Discovery of Witches on Manningtree (1647)",
+          "provenance": "Extract from Matthew Hopkins’s defensive question-and-answer pamphlet The Discovery of Witches (London, May 1647).",
+          "summary": "In the month of March 1644 , he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Vicar John Gaule Condemns Witchfinders’ Abuses (1646)",
+          "provenance": "Extract from Rev. John Gaule (Vicar of Great Staughton, Huntingdonshire), Select Cases of Conscience Touching Witches…",
+          "summary": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Surviving Early Modern Ducking Stool Preserved in Leominster Priory",
+          "provenance": "Preserved wheeled oak seesaw ducking stool (used up to 1809) inside Leominster Priory, Herefordshire, illustrating…",
+          "summary": "Surviving wooden wheeled ducking stool in Leominster Priory—highlighting how traditional water shaming differed from Hopkins’s illegal 1645 witch-swimming ordeal."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Suffolk Assize Record — Hanging of Eighteen Convicted Witches (August 1645)",
+          "provenance": "Summarised from contemporary accounts and parliamentary tracts recording the Bury St Edmunds Special Assize, 27 August…",
+          "summary": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and…"
+        }
+      ],
+      "vocab": [
+        "Daemonologie",
+        "1604 Witchcraft Act",
+        "Matthew Hopkins",
+        "Familiars",
+        "Sleep deprivation",
+        "Devil’s mark",
+        "Royal Society",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys",
+        "Sir Charles Warren & Inspector Frederick Abberline"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 8,
+      "title": "KT 3.1: Highway Robbery, Poaching & Smuggling in 18th-Century Britain",
+      "enquiry": "Why did highway robbery, poaching, and smuggling boom after 1700 before highwaymen vanished?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why highway robbery increased in the eighteenth century and then declined rapidly in the early nineteenth century. You may use the following in your answer: • turnpike roads and stagecoaches • mounted patrols and banks You must also use…",
+          "stimulus": [
+            "turnpike roads and stagecoaches",
+            "mounted patrols and banks"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which poaching in eighteenth-century Britain was similar to poaching in Norman England. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Rise of Highway Robbery: Turnpikes, Pistols & Dick Turpin",
+          "question": "Why did highway robbery boom across eighteenth-century roads?",
+          "digest": "Across eighteenth- and nineteenth-century Britain, crimes against the person, property, and authority evolved as highway robbery exploded along turnpike toll roads. More stagecoaches crossed dark, unenclosed heaths like…"
+        },
+        {
+          "step": 2,
+          "title": "Why Highway Robbery Collapsed After 1800",
+          "question": "What four practical changes ended highway robbery by 1831?",
+          "digest": "By the 1830s, mounted highwaymen vanished completely thanks to four practical changes. First, open commons around London were built over or fenced with hedges under Enclosure Acts. Forced onto narrow lit roads, robbers…"
+        },
+        {
+          "step": 3,
+          "title": "18th-Century Smuggling Gangs & Prime Minister Pitt’s Tariff Cuts",
+          "question": "How did high import taxes turn coastal smuggling into a social crime?",
+          "digest": "To fund eighteenth-century wars, governments raised import duties above 100% on tea alongside brandy, wine, and silk. Huge profits transformed smuggling from lone boatmen into fifty-strong armed gangs. Kent and Sussex’s…"
+        },
+        {
+          "step": 4,
+          "title": "Poaching & the 1723 Waltham Black Act",
+          "question": "Why did the 1723 Waltham Black Act shock rural communities?",
+          "digest": "Rural poaching escalated in the 1720s as Hampshire and Berkshire gangs hunted deer across Bishop’s Waltham Chase. Because raiders smeared soot across their faces at night, newspapers called them \"Waltham Blacks\".…"
+        },
+        {
+          "step": 5,
+          "title": "Why Bloody Code Deterrence Failed Against Social Crimes",
+          "question": "Why did Bloody Code hangings fail to stop smuggling and poaching?",
+          "digest": "Across all three eighteenth-century crimes, the Bloody Code exposed a fatal flaw. Savage capital punishment on paper failed when detection was weak and neighbours sheltered offenders. Along Sussex beaches and Hampshire…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Coastal Smugglers’ Cove at Polperro, Cornwall",
+          "provenance": "Coastal photograph of Polperro, Cornwall (Partonez / Wikimedia Commons, CC BY-SA 4.0).",
+          "summary": "Polperro Harbour tucked between steep Cornish cliffs—one of hundreds of secluded southern coves where eighteenth-century smugglers landed untaxed French brandy and tea by moonless night."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Parson James Woodforde’s Diary on Buying Smuggled Gin (1777)",
+          "provenance": "Verbatim diary entry of Norfolk Church of England clergyman Rev. James Woodforde, 29 March 1777.",
+          "summary": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The Waltham Black Act (1723) Against Disguised Poachers",
+          "provenance": "Extract from the Criminal Law Act 1723 (9 George I c. 22, universally known as the Waltham Black Act).",
+          "summary": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Dick Turpin in His Epping Forest Cave Hideout",
+          "provenance": "Historical collector print depicting Turpin’s Cave, Epping Forest (Wikimedia Commons / Public Domain).",
+          "summary": "Illustrated print titled \"DICK TURPIN. 1.\" depicting Turpin in his Epping Forest hideout; nineteenth-century novels turned a brutal Essex gang robber hanged in 1739 into a dashing folk hero."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Horace Walpole on Being Shot at by a Hyde Park Highwayman (1750)",
+          "provenance": "Adapted from politician and writer Horace Walpole’s letters describing his hold-up in Hyde Park by \"Gentleman…",
+          "summary": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and…"
+        }
+      ],
+      "vocab": [
+        "Highway robbery",
+        "Turnpikes",
+        "Dick Turpin",
+        "Bow Street Horse Patrol",
+        "Hawkhurst Gang",
+        "Waltham Black Act",
+        "Import duties",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 9,
+      "title": "KT 3.2: Ending Witchcraft Prosecutions (1736) & The Tolpuddle Martyrs (1834–36)",
+      "enquiry": "What do the 1736 Witchcraft Act and the 1834 Tolpuddle Martyrs reveal about how authorities redefined crime?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why definitions of crime and official responses changed between c1700 and c1850, as shown by the ending of witchcraft prosecutions and the case of the Tolpuddle Martyrs. You may use the following in your answer: • the Witchcraft Act (1736) • the…",
+          "stimulus": [
+            "the Witchcraft Act (1736)",
+            "the Tolpuddle Martyrs (1834–36)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which government attitudes towards the Tolpuddle Martyrs in 1834 were similar to government attitudes towards workers under the Statute of Labourers in 1351. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Enlightenment Science & Ending Witchcraft Prosecutions (1736)",
+          "question": "Why did Parliament end witchcraft prosecutions in 1736?",
+          "digest": "Changing definitions of crime were exemplified in the ending of witchcraft prosecutions under the 1736 Witchcraft Act. Since the Royal Society opened in 1660, Enlightenment thinkers championed rational science over…"
+        },
+        {
+          "step": 2,
+          "title": "Starvation Wages & the Friendly Society at Tolpuddle",
+          "question": "Why did George Loveless form a union in Tolpuddle in 1833–34?",
+          "digest": "By the 1830s, wealthy elites feared working-class protest after the French Revolution and the 1830 \"Swing Riots\". Parliament had repealed the Combination Acts in 1824–25, making trade unions lawful. Even so, landowners…"
+        },
+        {
+          "step": 3,
+          "title": "The 1797 Secret Oath Trap & Seven Years’ Transportation",
+          "question": "How did the government convict the Tolpuddle men in 1834?",
+          "digest": "Alarmed Dorset landowner and magistrate James Frampton wrote urgently to Whig Home Secretary Lord Melbourne asking how to crush the Tolpuddle union before farmworkers across southern England demanded ten shillings.…"
+        },
+        {
+          "step": 4,
+          "title": "Mass Protest, Press Campaigns & the 1836 Free Pardon",
+          "question": "Why did the government pardon the Tolpuddle Martyrs in 1836?",
+          "digest": "Dorchester’s harsh sentence turned six quiet Dorset farmhands into national heroes hailed by newspapers as the Tolpuddle Martyrs. On 21 April 1834, around 100,000 peaceful marchers gathered at Copenhagen Fields in…"
+        },
+        {
+          "step": 5,
+          "title": "Aftermath: Convict Life in Australia & Long-Term Union Rights",
+          "question": "What happened to the Tolpuddle Martyrs after their 1836 pardon?",
+          "digest": "Before news of the 1836 pardon arrived, the six men endured two hard years as Australian convicts. Scattered across New South Wales and Van Diemen’s Land, they laboured on road gangs and colonial farms. George Loveless…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Witchcraft Act (1736) Repealing Capital Witchcraft Laws",
+          "provenance": "Extract from the Witchcraft Act 1735 (9 George II c. 5, coming into force June 1736).",
+          "summary": "No prosecution, suit, or proceeding shall be commenced or carried on against any person or persons for witchcraft, sorcery, enchantment, or conjuration... And for the more effectual preventing and punishing of any pretences to such arts or powers: if any…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Squire James Frampton’s Warning Poster in Tolpuddle (22 February 1834)",
+          "provenance": "Public handbill posted around Tolpuddle on Saturday 22 February 1834 on the orders of Dorset magistrate James…",
+          "summary": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: George Loveless’s Courtroom Statement & Scaffold Verse (March 1834)",
+          "provenance": "Verbatim courtroom defence and dock poem written by Methodist farm labourer George Loveless at Dorchester Assizes,…",
+          "summary": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: British Prison Hulks Moored on the River Thames",
+          "provenance": "Historical painting of Thames prison hulks, c1814 (National Library of Australia / Wikimedia Commons, CC BY-SA 3.0 AU).",
+          "summary": "Dismasted wooden naval \"prison hulks\" moored on rivers and at Portsmouth (c1814); the six Tolpuddle Martyrs were held in fetters aboard Portsmouth and Woolwich hulks before sailing for Australia."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Times Reports on the Copenhagen Fields Demonstration (22 April 1834)",
+          "provenance": "Adapted from London newspaper accounts (including The Times and The Poor Man’s Guardian) of the 21 April 1834 London…",
+          "summary": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the…"
+        }
+      ],
+      "vocab": [
+        "1736 Witchcraft Act",
+        "Enlightenment",
+        "Tolpuddle Martyrs",
+        "George Loveless",
+        "1797 Unlawful Oaths Act",
+        "Copenhagen Fields",
+        "Prison hulks",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 10,
+      "title": "KT 3.3: Case Study — The Fielding Brothers, Robert Peel’s Met (1829) & Rise of CID",
+      "enquiry": "How did Britain move from parish constables to Bow Street, Peel’s police, and the CID?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q5. \"The work of the Fielding brothers was more important than the work of Sir Robert Peel in the development of policing in the period c1700–c1900.\" How far do you agree? Explain your answer. You may use the following in your answer: • the Bow Street Runners…",
+          "stimulus": [
+            "the Bow Street Runners (1749)",
+            "the Metropolitan Police Act (1829)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which law enforcement in Britain by 1880 differed from law enforcement in early modern England (c1500–c1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Fielding Brothers & the Bow Street Runners",
+          "question": "How did the Fielding brothers pioneer paid policing at Bow Street?",
+          "digest": "In 1749, Bow Street magistrate Henry Fielding reshaped authorities and local communities in law enforcement by replacing corrupt thief-takers from No. 4 Bow Street. Recruiting six honest parish constables—soon nicknamed…"
+        },
+        {
+          "step": 2,
+          "title": "Case Study: Robert Peel’s Contribution to Penal Reform",
+          "question": "How did Robert Peel reform the Bloody Code and gaols in the 1820s?",
+          "digest": "Appointed Home Secretary in 1822, Robert Peel paired proportionate criminal laws with regulated prisons. Making his contribution to penal reform between 1823 and 1827, Peel abolished death penalties for over 100 Bloody…"
+        },
+        {
+          "step": 3,
+          "title": "Case Study: The 1829 Metropolitan Police Force (\"Peelers\")",
+          "question": "How did Peel design the 1829 Met to win public consent?",
+          "digest": "By 1829, London neared 1.5 million residents, post-1826 unemployment pushed theft upward, and MPs feared using soldiers after Peterloo. Using statistical reports, Peel passed the Metropolitan Police Act in 1829. It…"
+        },
+        {
+          "step": 4,
+          "title": "Development of National Police Forces (1835–1856)",
+          "question": "Why was policing uneven across Britain until the 1856 Police Act?",
+          "digest": "Outside London, the development of police forces moved slowly because local ratepayers resented extra taxes. Both the 1835 Municipal Corporations Act for towns and the 1839 Rural Constabulary Act for counties were…"
+        },
+        {
+          "step": 5,
+          "title": "Detective Investigation: Rise of CID (1878) & Early Technology",
+          "question": "Why did Scotland Yard establish the plain-clothes CID in 1878?",
+          "digest": "Uniformed constables deterred street theft, yet blue coats warned cunning fraudsters from afar. In 1842, Scotland Yard formed a tiny eight-man plain-clothes Detective Branch amid public distrust of undercover spies.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Etched Portrait of Bow Street Magistrate Henry Fielding",
+          "provenance": "Etching after William Hogarth, Metropolitan Museum of Art DP825191 (CC0).",
+          "summary": "Etched portrait of Bow Street Chief Magistrate Henry Fielding (1707–54) after his friend William Hogarth (Metropolitan Museum of Art, CC0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Metropolitan Police General Instructions on Prevention (September 1829)",
+          "provenance": "Opening instructions written by Metropolitan Police Commissioners Charles Rowan and Richard Mayne under Home Secretary…",
+          "summary": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Mounted Late-Victorian Metropolitan Policeman (1898)",
+          "provenance": "Hand-coloured woodcut by William Nicholson, 1898 (Cleveland Museum of Art 2010.675, Public Domain).",
+          "summary": "William Nicholson’s 1898 woodcut \"London Types: Policeman (Constitution Hill)\" (Cleveland Museum of Art, Public Domain), showing the calm authority of the late-Victorian \"Bobby\" in his custodian helmet (adopted 1863)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Royal Commission Report Recommending National Rural Police (1839)",
+          "provenance": "Adapted from the First Report of the Royal Commission on Establishing an Efficient Constabulary Force in the Counties…",
+          "summary": "We find that the unpaid parish constables across the counties are wholly inadequate to the prevention or pursuit of crime; for thieves driven out of the Metropolis and large policed boroughs by the new Constabulary now migrate along the turnpikes and railways…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Charles Dickens Praises Scotland Yard’s New Detectives (1850)",
+          "provenance": "Adapted from Charles Dickens’s admiring journalism \"A Detective Police Party\" in Household Words (July 1850).",
+          "summary": "Sitting quietly in the parlour with Inspector Field and Sergeant Witchem of the Detective Force, one sees neither red coats nor clanking sabres, but keen, patient men of business who read a burglar’s jemmy mark upon a window-latch or trace a forged banknote…"
+        }
+      ],
+      "vocab": [
+        "Bow Street Runners",
+        "The Hue and Cry",
+        "1823 Gaols Act",
+        "Metropolitan Police Act",
+        "Policing by consent",
+        "1856 Police Act",
+        "CID",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_3_4",
+      "index": 11,
+      "title": "KT 3.4: Case Study — Ending the Bloody Code & Transportation, Howard, Fry & Pentonville (1842)",
+      "enquiry": "Why did prisons replace transportation and public hangings—and how did Pentonville’s Separate System work in practice?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q6. \"Humanitarian reformers such as John Howard and Elizabeth Fry were the main reason why prisons became the main form of punishment in nineteenth-century Britain.\" How far do you agree? Explain your answer. You may use the following in your answer: •…",
+          "stimulus": [
+            "Elizabeth Fry and Newgate Prison",
+            "the ending of transportation and the Bloody Code"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which transportation to Australia (1787–1868) differed from transportation to North America (c1615–1776). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ending the Bloody Code & Public Execution (1868)",
+          "question": "Why did Britain end the Bloody Code and public executions?",
+          "digest": "By 1810, the Bloody Code peaked at 222 capital offences, yet changing views on the purpose of punishment exposed its failure. Sympathetic juries acquitted petty thieves while crime kept rising. Meanwhile, rowdy crowds…"
+        },
+        {
+          "step": 2,
+          "title": "Use & End of Transportation to Australia (1787–1868)",
+          "question": "Why did Britain start and then end transportation to Australia?",
+          "digest": "When American Independence closed North America in 1776, rotting river prison hulks overflowed with typhus. Britain turned to Australia in May 1787 when eleven First Fleet ships sailed for Botany Bay. Over eighty years,…"
+        },
+        {
+          "step": 3,
+          "title": "Prison Reform Pioneers: John Howard & Elizabeth Fry",
+          "question": "How did John Howard and Elizabeth Fry pioneer prison reform?",
+          "digest": "Eighteenth-century unpaid gaolers extorted prisoner fees for food and bedding, keeping acquitted inmates locked in typhus-ridden filth. Appointed Bedfordshire High Sheriff in 1773, John Howard inspected gaols nationwide…"
+        },
+        {
+          "step": 4,
+          "title": "Case Study: Pentonville Prison (1842) & The Separate System",
+          "question": "What were the strengths and weaknesses of Pentonville’s Separate System?",
+          "digest": "As hangings and transportation declined, the government opened Pentonville Prison in 1842 as a national Model Prison copied by ninety gaols. Engineer Joshua Jebb designed four radiating wings around a central hub to…"
+        },
+        {
+          "step": 5,
+          "title": "Hardening Deterrence: The 1865 Prisons Act & Silent System",
+          "question": "Why did the 1865 Prisons Act shift prisons to the Silent System?",
+          "digest": "By the 1860s, street-robbery panics and theories of a born \"criminal class\" soured faith in Christian rehabilitation. Under Sir Edmund Du Cane and the 1865 Prisons Act, Britain shifted toward the harsh Silent System. In…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Isometric Radial Plan of Pentonville Model Prison (1842)",
+          "provenance": "Official 1842 Report of the Surveyor-General of Prisons (Joshua Jebb, Public Domain).",
+          "summary": "Joshua Jebb’s 1842 isometric architectural plan of Pentonville Prison, showing four wings radiating from a central inspection hall and circular \"pie-slice\" solitary exercise yards."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: John Howard’s The State of the Prisons on Gaol Fees & Typhus (1777)",
+          "provenance": "Extract from John Howard’s landmark inspection report The State of the Prisons in England and Wales (1777).",
+          "summary": "Some who by the verdict of the jury are declared not guilty—some on whom the grand jury did not find such an appearance of guilt as to subject them to a trial—after having been confined for months, are dragged back to gaol, and locked up again till they…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Broadside on the Brixton Prison Tread-Mill (\"Terror to Evil-Doers\")",
+          "provenance": "Printed broadside by James Catnach, Seven Dials, London, c1822 (British Library / Public Domain).",
+          "summary": "London penny broadside \"THE TREAD-MILL\" printed by J. Catnach (c1822, British Library), showing prisoners climbing William Cubitt’s revolving wooden step-wheel (\"that terror to evil-doers\")."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Henry Mayhew Visiting Masked Prisoners at Pentonville (1862)",
+          "provenance": "Adapted from journalist Henry Mayhew and John Binny, The Criminal Prisons of London and Scenes of Prison Life (1862).",
+          "summary": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Charles Dickens’s Letter to The Times Against Public Hangings (1849)",
+          "provenance": "Extract from novelist Charles Dickens’s famous letter to The Times (13 November 1849) after watching the public hanging…",
+          "summary": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes,…"
+        }
+      ],
+      "vocab": [
+        "Bloody Code",
+        "John Howard",
+        "Elizabeth Fry",
+        "Pentonville Prison",
+        "Separate System",
+        "Silent System",
+        "1868 Capital Punishment Act",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys",
+        "Sir Charles Warren & Inspector Frederick Abberline",
+        "Irish & Eastern European Jewish Whitechapel Residents"
+      ]
+    },
+    {
+      "id": "lesson_4_1",
+      "index": 12,
+      "title": "KT 4.1: Modern Theft, Smuggling, Terrorism and Changing Crime Definitions",
+      "enquiry": "To what extent has crime in Britain since 1900 been genuinely new rather than adapted?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why definitions of crime changed in Britain in the period c1900–present. You may use the following in your answer: • driving offences • race crimes You must also use information of your own. [12 marks]",
+          "stimulus": [
+            "driving offences",
+            "race crimes"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which smuggling in modern Britain (c1900–present) is similar to smuggling in eighteenth-century Britain. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "New Forms of Theft: Car Crime, Shoplifting, Fraud and Cybercrime",
+          "question": "How has modern technology created new forms of theft since 1900?",
+          "digest": "Studying crime and punishment in modern Britain since 1900 shows clear continuity in crimes against the person, property and authority. Everyday stealing remained Britain’s commonest offence, yet modern machines created…"
+        },
+        {
+          "step": 2,
+          "title": "New Forms of Smuggling: Contraband, Drugs and People-Trafficking",
+          "question": "Why have new forms of smuggling expanded across modern borders?",
+          "digest": "Centuries after eighteenth-century brandy runners, high customs duties still drive new forms of smuggling into British ports and airports. Criminal gangs pack millions of untaxed tobacco cigarettes and alcohol bottles…"
+        },
+        {
+          "step": 3,
+          "title": "Modern Terrorism: From the IRA to the 7 July 2005 Bombings",
+          "question": "How did modern weapons and media change crimes against authority?",
+          "digest": "Political violence aimed at intimidating governments—terrorism—continues medieval and early modern crimes against authority like the 1605 Gunpowder Plot. What changed after 1900 were compact high explosives, global…"
+        },
+        {
+          "step": 4,
+          "title": "Changing Definitions of Crime: Mass Motoring and Driving Offences",
+          "question": "Why did Parliament create strict new driving offences from 1934?",
+          "digest": "Mass car ownership triggered changing definitions of crime across everyday criminal activity on Britain’s busy roads. Driving a horse-drawn coach while drunk had been fined since 1872, yet millions of fast petrol…"
+        },
+        {
+          "step": 5,
+          "title": "Race Crimes, Hate Laws, Drug Crimes and 1967 Decriminalisations",
+          "question": "What shifting values reshaped race, drug, and 1967 social laws?",
+          "digest": "As Britain grew more multicultural and equal after 1945, public campaigning created new race crimes. The 1965 and 1968 Race Relations Acts outlawed racial discrimination in public places, housing, and jobs. Later, the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Modern Forensic DNA Electrophoresis Bench and Micropipette",
+          "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in…",
+          "summary": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Ministry of Transport Public Campaign on the 1967 Breathalyser Law",
+          "provenance": "Summary of the Ministry of Transport public information notice introducing Barbara Castle’s Road Safety Act, October…",
+          "summary": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Race Relations Act (1968) and Criminal Justice Act (2005) on Race and Hate Crimes",
+          "provenance": "Paired statutory extracts from the Race Relations Act 1968 (c. 71) and the Criminal Justice Act 2003/2005 hate-crime…",
+          "summary": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Roadside Recorded CCTV and Neighbourhood Watch Warning Sign",
+          "provenance": "Photograph of a British rural CCTV and Neighbourhood Watch warning sign (Wikimedia Commons, CC BY-SA).",
+          "summary": "A UK roadside deterrence sign combining a \"RECORDED CCTV\" camera warning with the yellow \"NEIGHBOURHOOD WATCH\" emblem to deter vehicle and rural property theft."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Contrasting Statutory Shifts — 1967 Sexual Offences Act vs 1971 Misuse of Drugs Act",
+          "provenance": "Extracts from the Sexual Offences Act 1967 (c. 60) following the Wolfenden Report, and the Misuse of Drugs Act 1971 (c.…",
+          "summary": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May…"
+        }
+      ],
+      "vocab": [
+        "Cybercrime",
+        "Phishing",
+        "People-trafficking",
+        "Driving offences",
+        "Race crimes",
+        "Misuse of Drugs Act 1971",
+        "Decriminalisation",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_4_2",
+      "index": 13,
+      "title": "KT 4.2: Modern Policing — Neighbourhood Watch, Specialisation, Tech and DNA",
+      "enquiry": "How far have science, technology, and specialisation transformed British policing since 1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q5. \"The use of science and technology was the most important factor in improving law enforcement in Britain in the period c1900–present.\" How far do you agree? Explain your answer. You may use the following in your answer: • DNA profiling and the Police…",
+          "stimulus": [
+            "DNA profiling and the Police National Computer",
+            "increasing specialisation within the police force"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why police methods of catching criminals and preventing crime changed so rapidly in the period c1900–present. You may use the following in your answer: • DNA and forensic science • Neighbourhood Watch You must also use information of your own. [12…",
+          "stimulus": [
+            "DNA and forensic science",
+            "Neighbourhood Watch"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Authorities and Local Communities: Mollington Neighbourhood Watch (1982)",
+          "question": "How did Neighbourhood Watch in 1982 revive community policing?",
+          "digest": "Although salaried officers lead modern investigations, authorities and local communities in law enforcement still share responsibility for safe streets. In 1982, residents in Mollington, Cheshire, set up Britain’s first…"
+        },
+        {
+          "step": 2,
+          "title": "Changes Within the Police Force: Women Officers and Specialisation",
+          "question": "Why did complex modern crimes require increasing specialisation?",
+          "digest": "Sophisticated twentieth-century crime drove major changes within the police force, led by wider recruitment and increasing specialisation. Women first joined regular Metropolitan patrols in 1919, gaining full arrest…"
+        },
+        {
+          "step": 3,
+          "title": "Patrol Cars, Two-Way Radios, 999 Calls, the PNC and Surveillance",
+          "question": "What transport and digital tools transformed police response times?",
+          "digest": "Rapid use of science and technology transformed how quickly officers reach emergencies and track mobile suspects. During the 1930s, fast police cars, motorbikes, and two-way radios gradually replaced slow foot and…"
+        },
+        {
+          "step": 4,
+          "title": "Forensic Science: 1901 Fingerprints, Sir Alec Jeffreys and 1984 DNA",
+          "question": "How did 1901 fingerprints and 1984 DNA revolutionise crime detection?",
+          "digest": "Forensic science and technology turned microscopic crime-scene traces into decisive courtroom proof across twentieth-century Britain. In 1901, Scotland Yard founded the Metropolitan Fingerprint Branch using Edward…"
+        },
+        {
+          "step": 5,
+          "title": "The Move Towards Prevention: Target Hardening, Education and Prevent",
+          "question": "In what ways does modern policing prioritise crime prevention?",
+          "digest": "Echoing Sir Robert Peel’s original 1829 vision, modern policing prioritises the move towards prevention rather than merely reacting after offences happen. Dedicated crime-prevention officers advise households and shops…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sir Francis Galton’s Rolled Fingerprint Pattern Specimens (1892)",
+          "provenance": "Plate from Sir Francis Galton, Finger Prints (Macmillan, London, 1892; Wellcome Collection, CC BY 4.0 / Public Domain).",
+          "summary": "Plate \"FIG. 9. EXAMPLES OF OUTLINED PATTERNS\" from Sir Francis Galton’s Finger Prints (1892, Wellcome Collection), proving human friction ridges form permanent, unique arches, loops, and whorls."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Pioneer Policewoman Edith Smith’s Diary on Female Policing (1915–19)",
+          "provenance": "Adapted from the memoirs and Home Office reports of pioneer British policewoman Edith Smith (sworn with full power of…",
+          "summary": "At first many senior officers doubted whether a woman had any place in a police station. Yet day after day young girls and assaulted women came forward to tell a woman constable truths they had been too ashamed or terrified to speak before a roomful of male…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Professor Sir Alec Jeffreys at the University of Leicester",
+          "provenance": "Portrait of Professor Sir Alec Jeffreys at the University of Leicester (Wikimedia Commons, CC BY-SA 3.0 / Public Domain…",
+          "summary": "Professor Sir Alec Jeffreys in his office at the University of Leicester, where on 10 September 1984 he discovered genetic DNA fingerprinting."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Sir Alec Jeffreys Recalls the 1986–88 Colin Pitchfork DNA Investigation",
+          "provenance": "Adapted from Professor Sir Alec Jeffreys’s public lectures recalling the world’s first forensic DNA murder…",
+          "summary": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Home Office Neighbourhood Watch Guidance Leaflet (1980s)",
+          "provenance": "Adapted from early Home Office and Cheshire Constabulary Neighbourhood Watch guidance issued following the 1982…",
+          "summary": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and…"
+        }
+      ],
+      "vocab": [
+        "Neighbourhood Watch",
+        "PCSOs",
+        "Specialisation",
+        "Police National Computer",
+        "ANPR",
+        "DNA profiling",
+        "Prevent programme",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_4_3",
+      "index": 14,
+      "title": "KT 4.3: Conscientious Objectors, Open Prisons, Young Offenders and Non-Custodial Sentences",
+      "enquiry": "Why did British governments treat conscientious objectors and prisoners more rehabilitatively after 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why conscientious objectors were treated less harshly by the authorities in the Second World War than in the First World War. You may use the following in your answer: • military and civilian tribunals • alternative war work You must also use…",
+          "stimulus": [
+            "military and civilian tribunals",
+            "alternative war work"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q3. Explain one way in which prison regimes in twentieth-century Britain were different from prison regimes in late nineteenth-century Britain. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "First World War Conscientious Objectors: 1916 Tribunals and Hard Labour",
+          "question": "Why were First World War conscientious objectors treated so harshly?",
+          "digest": "Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows how wartime crisis briefly criminalised pacifist belief. Under the March 1916 Military Service Act, First World War…"
+        },
+        {
+          "step": 2,
+          "title": "Second World War Conscientious Objectors: Civilian Tribunals vs Public Hostility",
+          "question": "Why did official treatment of conscientious objectors soften in 1939?",
+          "digest": "When conscription returned in April 1939—and extended to women in December 1941—for the Second World War, official government policy had softened markedly. Ashamed of First World War prison deaths and determined to…"
+        },
+        {
+          "step": 3,
+          "title": "Changes to Prisons: Alexander Paterson and Open Prisons (1933)",
+          "question": "How did Alexander Paterson and open prisons reform jail regimes?",
+          "digest": "Following the 1895 Gladstone Report, twentieth-century changes to prisons replaced Victorian Silent System cruelty with rehabilitation. Appointed Prison Commissioner in 1922, Alexander Paterson declared that offenders…"
+        },
+        {
+          "step": 4,
+          "title": "Specialised Treatment of Young Offenders: 1902 Borstal to YOIs",
+          "question": "What milestones shaped specialised treatment of young offenders?",
+          "digest": "Convinced that adult cells corrupted children, twentieth-century reformers built specialised treatment of young offenders. In 1902, an experimental centre at Borstal in Kent separated boys aged sixteen to twenty-one…"
+        },
+        {
+          "step": 5,
+          "title": "The Development of Non-Custodial Alternatives to Prison",
+          "question": "Why did governments expand non-custodial alternatives to prison?",
+          "digest": "Overcrowded jails above 85,000 inmates, £40,000-a-year cell costs, and high reoffending drove the development of non-custodial alternatives to prison. Under the 1907 Probation of Offenders Act, minor offenders stayed in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Official Military Service Act Local Tribunal \"Certificate of Exemption\" Poster (1916)",
+          "provenance": "Parliamentary and Joint Labour Recruiting Committees Poster No. 159, London, February 1916 (Imperial War Museums PST…",
+          "summary": "Official Parliamentary and Joint Labour Recruiting Committees Poster No. 159 (February 1916, IWM PST 5042), warning men seeking a Local Tribunal \"Certificate of Exemption\" under the Military Service Act 1916 to apply before Thursday 2 March."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Quaker Absolutist Stephen Hobhouse on Hard Labour and Silence in Exeter Prison (1917)",
+          "provenance": "Adapted from Quaker absolutist Conscientious Objector Stephen Hobhouse’s prison testimony (1917), co-published in…",
+          "summary": "Locked alone for twenty-three hours a day, forbidden to speak a single word to the prisoner beside me as we stitched mailbags, I felt my mind dulling week by week. Because my conscience forbade me to aid the slaughter of fellow men even in an ambulance…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Second World War Conscientious Objector Serving in the London Blitz (1940)",
+          "provenance": "Composite oral-history testimony from Friends’ Ambulance Unit and Civil Defence Conscientious Objectors during the…",
+          "summary": "The Bristol civilian tribunal listened courteously for twenty minutes and registered me conditionally for full-time ambulance and bomb-rescue duty. Night after night in East London we dug families out of collapsed streets while incendiaries fell—yet my old…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Prison Commissioner Sir Alexander Paterson on Rehabilitation (1930s)",
+          "provenance": "Adapted from Prison Commissioner Sir Alexander Paterson’s principles of penal administration (1930–34).",
+          "summary": "Men are sent to prison as a punishment, not for punishment. The loss of liberty itself is the penalty fixed by the court. You cannot train men for freedom in a condition of captivity where every decision, every word, and every shred of self-respect is crushed…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Portrait of Eighteenth-Century Prison Reformer John Howard (c1789)",
+          "provenance": "Portrait painting of Bedfordshire High Sheriff John Howard (1726–1790), whose 1777 report The State of the Prisons…",
+          "summary": "Portrait of John Howard (c1789), whose inspection of squalid county gaols began a long reform journey culminating in twentieth-century Borstals, open prisons, and probation."
+        }
+      ],
+      "vocab": [
+        "Conscientious Objectors",
+        "Absolutists",
+        "Alternativists",
+        "Open prisons",
+        "Borstals",
+        "Probation",
+        "Non-custodial alternatives",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_4_4",
+      "index": 15,
+      "title": "KT 4.4: The Derek Bentley Case (1952–53) and Abolition of the Death Penalty",
+      "enquiry": "How significant was the Derek Bentley case for abolishing the death penalty in Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "Q6. \"The Derek Bentley case (1952–53) was the main reason why the death penalty was abolished in twentieth-century Britain.\" How far do you agree? Explain your answer. You may use the following in your answer: • the execution of Derek Bentley, 1953 • changing…",
+          "stimulus": [
+            "the execution of Derek Bentley, 1953",
+            "changing attitudes in Parliament and society"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Q4. Explain why the death penalty for murder was abolished in Britain in 1965. You may use the following in your answer: • the Derek Bentley case (1952–53) • Sydney Silverman MP You must also use information of your own. [12 marks]",
+          "stimulus": [
+            "the Derek Bentley case (1952–53)",
+            "Sydney Silverman MP"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Early Limits on Hanging and the Timothy Evans Miscarriage (1950)",
+          "question": "Why did Timothy Evans’s 1950 hanging shake faith in capital justice?",
+          "digest": "Across early twentieth-century Britain, MPs steadily narrowed the death penalty long before full abolition of the death penalty arrived. The 1908 Children Act barred hanging children under sixteen, and the 1922…"
+        },
+        {
+          "step": 2,
+          "title": "Croydon Rooftop to the Old Bailey: The Derek Bentley Case",
+          "question": "Why was Derek Bentley sentenced to hang when Craig fired the gun?",
+          "digest": "No single trial did more to discredit mandatory hanging than the Derek Bentley case and its significance for the abolition of the death penalty. On 2 November 1952, nineteen-year-old Derek Bentley climbed onto a Croydon…"
+        },
+        {
+          "step": 3,
+          "title": "Wandsworth Hanging (1953) and the Execution of Ruth Ellis (1955)",
+          "question": "How did the hangings of Bentley and Ruth Ellis fuel public protest?",
+          "digest": "Over 200 MPs signed a House of Commons motion urging clemency for Bentley, yet it went undebated before his death. Home Secretary Sir David Maxwell Fyfe refused to grant a reprieve despite the jury’s recommendation to…"
+        },
+        {
+          "step": 4,
+          "title": "The 1957 Homicide Act and Sydney Silverman’s 1965–69 Abolition Acts",
+          "question": "How did Parliament dismantle hanging between 1957 and 1969?",
+          "digest": "Hoping to quieten critics without ending the gallows, Parliament passed the compromise 1957 Homicide Act. It introduced a diminished responsibility defence for mental impairment and cut hangings to roughly four a year.…"
+        },
+        {
+          "step": 5,
+          "title": "MPs Ahead of Polls, 1998 Complete Abolition and Iris Bentley’s Victory",
+          "question": "What double milestone completed capital punishment reform in 1998?",
+          "digest": "Strikingly, MPs ended murder hangings in 1965–69 against opinion polls in which over sixty percent of voters still favoured executions. Principled lawmakers prioritised human rights, rehabilitation, and preventing…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Lady Justice Atop the Central Criminal Court (Old Bailey), London",
+          "provenance": "Photograph of the Old Bailey dome statue of Lady Justice, London (Wikimedia Commons / Public Domain).",
+          "summary": "The gilded statue of Lady Justice above the Central Criminal Court (Old Bailey), London, where Timothy Evans (1950), Derek Bentley (1952), and Ruth Ellis (1955) were sentenced to death."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Old Bailey Evidence and Lord Bingham’s 1998 Appeal Ruling on \"Let Him Have It, Chris\"",
+          "provenance": "Paired extracts from the Old Bailey murder trial of Craig and Bentley (December 1952) and Regina v. Derek William…",
+          "summary": "1952 Police Testimony (DC Fairfax): Craig had a revolver in his hand. Bentley broke away from me for a moment and shouted, \"Let him have it, Chris!\" Immediately afterwards Craig fired and PC Miles fell dead. // 1998 Court of Appeal Judgment (Lord Chief…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Labour MPs Reginald Paget and Sydney Silverman in the House of Commons (January 1953)",
+          "provenance": "Adapted from the speeches of Labour MPs Reginald Paget and Sydney Silverman in the House of Commons debate on Derek…",
+          "summary": "Here we are hanging a three-quarter-witted boy of nineteen for a murder committed while he stood unarmed in the custody of a police detective—whilst the sixteen-year-old youth who held the pistol, aimed it, and pulled the trigger lives! If the Home Secretary…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Iris Bentley on Standing Outside Wandsworth Prison (28 January 1953)",
+          "provenance": "Adapted from Iris Bentley’s campaign memoir Let Him Have Justice (1988), recalling the morning of 28 January 1953.",
+          "summary": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sydney Silverman MP Moving the Second Reading of the Murder (Abolition of Death Penalty) Bill (21 December 1964)",
+          "provenance": "Extract from Labour MP Sydney Silverman’s House of Commons speech introducing the Private Member’s Bill that suspended…",
+          "summary": "There is no longer any division of opinion about the facts: innocent men have been hanged, and the law has proved arbitrary in deciding who shall live and who shall die. The 1957 compromise has broken down completely in practice. Let this House now end a…"
+        }
+      ],
+      "vocab": [
+        "Timothy Evans",
+        "Derek Bentley",
+        "Joint enterprise",
+        "Ruth Ellis",
+        "Homicide Act 1957",
+        "Sydney Silverman",
+        "Abolition of the death penalty",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_5_1",
+      "index": 16,
+      "title": "KT 5.1: Whitechapel’s Environment — Rookeries, the Peabody Estate & Workhouses",
+      "enquiry": "How did overcrowded rookeries, model housing limits, and deterrent workhouses shape poverty and crime in Whitechapel, c1870–c1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into housing conditions and poverty in Whitechapel, c1870–c1900? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Q2(b). Study Source A. How could you follow up Source A to find out more about household overcrowding and occupations inside Whitechapel’s poorest rookery streets? In your answer, you must give the question you would ask and the type of source you would use.…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Rookeries, Overcrowding & Unsanitary Slums",
+          "question": "Why were Whitechapel’s rookeries so overcrowded and unhealthy?",
+          "digest": "Just east of the wealthy City of London lay Whitechapel, an inner city area of poverty and discontent choked by coal soot and tannery fumes. Within this harsh local context of Whitechapel, severe problems of housing and…"
+        },
+        {
+          "step": 2,
+          "title": "Attempts to Improve Housing: The Peabody Estate",
+          "question": "How far did the 1881 Peabody Estate solve Whitechapel’s slum crisis?",
+          "digest": "Alarmed by cholera and typhus, Parliament passed the 1875 Artisans’ Dwellings Act, allowing councils to buy and demolish condemned slums. American philanthropist George Peabody funded major attempts to improve housing…"
+        },
+        {
+          "step": 3,
+          "title": "Whitechapel Workhouses, Casual Wards & Barnardo’s Homes",
+          "question": "In what ways did Whitechapel workhouses deter destitute families?",
+          "digest": "Under Victorian Poor Law rules, official provision for the poor in the Whitechapel workhouses relied on strict deterrence so only destitute people sought help. Sick, elderly, and long-term paupers entered the South…"
+        },
+        {
+          "step": 4,
+          "title": "Sweated Trades, Booth’s 1889 Survey & Inner-City Discontent",
+          "question": "What did Charles Booth’s 1889 survey reveal about East End poverty?",
+          "digest": "Daily life in Whitechapel as an inner city area of poverty and discontent revolved around exhausting \"sweated\" trades including tailoring, bootmaking, and matchbox pasting. Mothers and children stitched coats or glued…"
+        },
+        {
+          "step": 5,
+          "title": "Links Between the Environment and Crime in Whitechapel",
+          "question": "Which environmental pressures drove Whitechapel residents into crime?",
+          "digest": "Social investigators traced unmistakable links between the environment and crime across Whitechapel. Desperate to find fourpence for a nightly doss-house bed and stay out of the workhouse, jobless inhabitants turned to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
+          "provenance": "Colour-coded street survey map published in Charles Booth’s Life and Labour of the People in London (1889), compiled…",
+          "summary": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\")."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Medical Officer of Health Dr John Liddle’s Sanitary Report on Whitechapel Rookeries (1881)",
+          "provenance": "Extract from an official sanitary inspection report to the Whitechapel District Board of Works by Medical Officer of…",
+          "summary": "In many courts off Flower and Dean Street and Dorset Street, the houses are dark, damp, and dilapidated beyond repair. Families of seven or eight persons eat, work, and sleep in a single room measuring ten feet square, the walls streaming with moisture. A…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: \"The Nemesis of Neglect\" — Punch Cartoon on Whitechapel Slums (29 September 1888)",
+          "provenance": "Full-page satirical wood-engraving by Sir John Tenniel in Punch, or the London Charivari, 29 September 1888.",
+          "summary": "John Tenniel’s famous Punch cartoon \"The Nemesis of Neglect\" (29 September 1888), portraying a spectral killer branded \"CRIME\" emerging directly from Whitechapel’s neglected slum squalor."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Dr Thomas Barnardo Recalls Finding Homeless Boys on a Whitechapel Roof (c1870)",
+          "provenance": "Adapted from Dr Thomas John Barnardo’s account of rescuing East End street Arab boys in Whitechapel (published in Night…",
+          "summary": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Matchbox Maker & Casual-Ward Inmate Mary Connell on Piecework Starvation (1888)",
+          "provenance": "Composite witness testimony from East End matchbox home-workers interviewed during the 1888 Sweating System and Poor…",
+          "summary": "My children and I paste fourteen gross of matchboxes—over two thousand boxes—between five in the morning and ten at night for twopence-farthing a gross, buying our own flour paste and string. When slack weeks come at the factory and the landlord turns us into…"
+        }
+      ],
+      "vocab": [
+        "Rookeries",
+        "Peabody Estate",
+        "Artisans’ Dwellings Act",
+        "Casual wards",
+        "Oakum-picking",
+        "Sweated trades",
+        "Charles Booth’s survey",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_5_2",
+      "index": 17,
+      "title": "KT 5.2: Whitechapel’s Inhabitants — Lodging Houses, Irish & Jewish Migration",
+      "enquiry": "Why did casual work, transient lodging houses, and 1880s migration fuel deep social and ethnic tensions in Whitechapel?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and transience in Whitechapel’s common lodging houses? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Q2(b). Study Source B. How could you follow up Source B to find out more about how transience in Whitechapel’s common lodging houses hindered police crime investigations? In your answer, you must give the question you would ask and the type of source you…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Casual Dock Labour, Sweatshops & Unemployment",
+          "question": "Why was regular paid work so scarce for Whitechapel’s inhabitants?",
+          "digest": "For most working-class inhabitants of Whitechapel, survival was dictated by a chronic lack of employment opportunities and a crushing level of poverty. Apart from local breweries, railways, and the historic Whitechapel…"
+        },
+        {
+          "step": 2,
+          "title": "Common Lodging Houses, Pubs & Transient Residents",
+          "question": "How did lodging houses and pubs create a fluctuating population?",
+          "digest": "Over 200 common lodging houses (\"doss-houses\") around Flower and Dean Street and Dorset Street rented roughly 8,500 beds every night. They housed nearly a quarter of the district’s inhabitants. A lodger paid the deputy…"
+        },
+        {
+          "step": 3,
+          "title": "Irish Migrants, Dock Navvies & Fenian Fears",
+          "question": "What prejudices faced Irish migrants settling in Whitechapel?",
+          "digest": "The social fabric of the East End was reshaped by changing patterns of migration. This began with the large-scale settlement of migrants from Ireland from the 1840s Famine onward. Many impoverished Irish families had…"
+        },
+        {
+          "step": 4,
+          "title": "1880s Russian Pogroms & Eastern European Jewish Refugees",
+          "question": "Which crisis drove 1880s Jewish migration from Eastern Europe?",
+          "digest": "After revolutionaries assassinated Tsar Alexander II in March 1881, scapegoating mobs unleashed bloody anti-Jewish pogroms across Eastern Europe. Fleeing burned villages in Russia and Poland, refugees drove a dramatic…"
+        },
+        {
+          "step": 5,
+          "title": "Sweatshop Rivalry, Radical Clubs & Anti-Jewish Attacks",
+          "question": "In what ways did migration and sweatshops spark street tensions?",
+          "digest": "Overcrowding and job scarcity ignited fierce resentment between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ sweatshops,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
+          "provenance": "Street photograph of Dorset Street taken c1900 (published in Jack London’s East End study The People of the Abyss,…",
+          "summary": "Dorset Street, Whitechapel/Spitalfields (c1900); nearly every multi-storey brick building on Dorset Street operated as a fourpenny or eightpenny common lodging house."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
+          "provenance": "Description of a Whitechapel common lodging house by philanthropist and later MP Hugh Edward Hoare, published in the…",
+          "summary": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Polish-Jewish Refugee Tailor Abraham Mund’s Sweating-Committee Testimony (1888)",
+          "provenance": "Adapted from verbatim refugee tailor evidence given through a Yiddish interpreter before the House of Lords Select…",
+          "summary": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
+          "provenance": "The History Revision Hub Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic…",
+          "summary": "Whitechapel Historic Environment Street Map (c1870–c1900), showing how the London Docks, Brick Lane Jewish settlement, Berner Street Socialist Club, and Dorset Street lodging houses compressed into one square mile."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: East London Observer Report on Anti-Jewish Disturbances in Whitechapel (September 1888)",
+          "provenance": "Adapted from contemporary local press reports in the East London Observer following the murder of Annie Chapman,…",
+          "summary": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew…"
+        }
+      ],
+      "vocab": [
+        "Common lodging houses",
+        "Fluctuating population",
+        "Call-on",
+        "Fenians",
+        "Pogroms",
+        "Arbeter Fraint",
+        "Anarchism",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_5_3",
+      "index": 18,
+      "title": "KT 5.3: Policing Whitechapel — Sir Charles Warren, H Division & Beat Constables",
+      "enquiry": "Why did H Division beat constables find Whitechapel’s slums, gangs, and disorder so hard to police?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the difficulties of policing Whitechapel in the late 1880s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Q2(b). Study Source B. How could you follow up Source B to find out more about violent assaults on H Division beat constables in Whitechapel? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Metropolitan Police, Rural Recruits & the 1878 CID",
+          "question": "What weaknesses affected Metropolitan Police recruits and the early CID?",
+          "digest": "Within the national and regional context, the working of the Metropolitan Police covered all of Greater London except the separately policed City of London. By 1885 just 13,319 officers guarded over five million…"
+        },
+        {
+          "step": 2,
+          "title": "Home Secretary Control, Sir Charles Warren & Bloody Sunday (1887)",
+          "question": "Why did Sir Charles Warren’s military style alienate East End workers?",
+          "digest": "Unlike provincial borough forces run by local councils, the Met reported directly to the Home Secretary—Conservative minister Henry Matthews from 1886. Direct Whitehall control let ministers suppress radical unrest in…"
+        },
+        {
+          "step": 3,
+          "title": "H Division at Leman Street & the ‘Beat Constable’ Routine",
+          "question": "How was everyday beat policing organised inside Whitechapel’s H Division?",
+          "digest": "The organisation of policing in Whitechapel fell to H Division, headquartered at Leman Street station under Superintendent Thomas Arnold and CID Inspector Edmund Reid. At peak strength in 1888, roughly 575 officers…"
+        },
+        {
+          "step": 4,
+          "title": "Policing Dark Rookeries, Alleys, Courts & Hostile Crowds",
+          "question": "Which street features made Whitechapel’s rookeries perilous for beat police?",
+          "digest": "Few districts in Britain matched the difficulties of policing the slum area of Whitechapel, with its rookeries, alleys, and courts. Gas lamps stood only along main roads like Whitechapel Road and Commercial Street. Step…"
+        },
+        {
+          "step": 5,
+          "title": "Alcohol, Prostitution, Gangs, Rackets & Street Violence",
+          "question": "In what ways did gangs, alcohol, and rackets overwhelm H Division?",
+          "digest": "Night after night, problems of policing caused by crime and antisocial behaviour drained H Division’s strength. Cheap alcohol from hundreds of pubs and gin palaces fuelled stabbings and drunken brawls. Meanwhile,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: \"Blind-Man’s Buff (As Played by the Police)\" — Punch Cartoon (22 September 1888)",
+          "provenance": "Satirical full-page wood-engraving by Sir John Tenniel published in Punch, or the London Charivari, 22 September 1888.",
+          "summary": "Sir John Tenniel’s Punch cartoon \"Blind-Man’s Buff. (As played by the Police.) — Turn round three times, and catch whom you may!\" (22 September 1888)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
+          "provenance": "Composite extract from H Division Leman Street station night-duty testimony and Inspector Edmund Reid’s recollections…",
+          "summary": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Metropolitan Police Instruction Book on Beat Constables’ Duties (1886)",
+          "provenance": "Official regulations from the Metropolitan Police Instruction Book issued to every recruit joining the force, revised…",
+          "summary": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Gustave Doré’s Engraving of Crowded Wentworth Street, Whitechapel (1872)",
+          "provenance": "Wood-engraving by French illustrator Gustave Doré from Blanchard Jerrold and Gustave Doré’s London: A Pilgrimage (1872).",
+          "summary": "Gustave Doré’s engraving of Wentworth Street, Whitechapel (1872); dense street crowds, open tenement doorways, and upper-floor lookouts made hot-pursuit arrests extraordinarily difficult."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Thames Police Court Testimony on Bessarabian Tigers Extortion & Language Barriers (1888)",
+          "provenance": "Adapted from Thames Police Court magistrates’ summary hearing reports in Arbour Square, Stepney/Whitechapel, 1888.",
+          "summary": "The prosecutor, Solomon Kosminski, a tailor speaking through the court’s Yiddish interpreter, stated that four men known as the \"Bessarabian Tigers\" entered his shop on Friday evening demanding five shillings weekly \"protection\", and upon his refusal smashed…"
+        }
+      ],
+      "vocab": [
+        "H Division",
+        "Beat constable",
+        "CID",
+        "Sir Charles Warren",
+        "Bloody Sunday",
+        "Protection rackets",
+        "Home Secretary",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    },
+    {
+      "id": "lesson_5_4",
+      "index": 19,
+      "title": "KT 5.4: Investigative Policing in 1888, Police Rivalry, Media & Archival Sources",
+      "enquiry": "Why did detectives fail to catch Jack the Ripper, and how do historians evaluate Whitechapel sources?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into why the police failed to catch ‘Jack the Ripper’ in 1888? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Q2(b). Study Source A. How could you follow up Source A to find out more about how CID detectives investigated public tip-offs in Whitechapel after 30 September 1888? In your answer, you must give the question you would ask and the type of source you would…",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Detective Techniques: Sketches, Photographs, Inquests & Interviews",
+          "question": "How did Inspector Abberline’s detectives investigate the 1888 murders?",
+          "digest": "Between August and November 1888, five destitute women were murdered in or near Whitechapel, testing investigative policing in Whitechapel to breaking point. Scotland Yard sent seasoned CID Inspector Frederick…"
+        },
+        {
+          "step": 2,
+          "title": "Jurisdiction Rivalry: Met Police, City Police & Goulston Street",
+          "question": "Why did rivalry between the Met and City Police hinder 1888 enquiries?",
+          "digest": "Whitechapel’s western border exposed problems caused by the need for cooperation between the Metropolitan Police, the City of London Police, and Scotland Yard. Inside the Met, H Division resented central CID control. On…"
+        },
+        {
+          "step": 3,
+          "title": "Sensationalist Press, Hoax Letters & the Vigilance Committee",
+          "question": "What added problems did press reporting and Lusk’s committee create?",
+          "digest": "Exhausted officers dealing with the crimes of Jack the Ripper faced added problems caused by the media reporting of the ‘Ripper’ murders. Cheap papers like The Star and woodcuts in The Illustrated Police News stirred…"
+        },
+        {
+          "step": 4,
+          "title": "Local Whitechapel Sources: Census, Booth, Workhouse & Coroners’ Files",
+          "question": "Which local archival sources reveal everyday life and crime in Whitechapel?",
+          "digest": "Studying Whitechapel requires knowing all prescribed local source types and evaluating source strengths and limitations for historical enquiries. Official housing and employment records, Board of Works council records,…"
+        },
+        {
+          "step": 5,
+          "title": "National Sources, Old Bailey Trials, Punch & Follow-Up Enquiries",
+          "question": "In what ways do historians cross-reference national archives in follow-ups?",
+          "digest": "Complementing local East End archives are four key national source types used in enquiries. These comprise national newspapers, central records of crimes and police investigations (National Archives MEPO 3 and HO 144…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
+          "provenance": "Official printed Metropolitan Police Office house-to-house handbill dated 30 September 1888 (The National Archives,…",
+          "summary": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Red-Ink \"Dear Boss\" Letter Sent to the Central News Agency (25 September 1888)",
+          "provenance": "Anonymous red-ink letter dated 25 September 1888 sent to the Central News Agency in London and forwarded to Scotland…",
+          "summary": "Page 2 of the original red-ink \"Dear Boss\" letter (received by the Central News Agency on 27 September 1888, MEPO 3/142), signed \"yours truly Jack the Ripper\" (\"Dont mind me giving the trade name\")."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Coroner Wynne Baxter & Surgeon Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+          "provenance": "Adapted from verbatim medical inquest testimony recorded by East Middlesex Coroner Wynne Baxter at the Whitechapel…",
+          "summary": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: George Lusk’s Whitechapel Vigilance Committee Petition to the Home Secretary (September 1888)",
+          "provenance": "Adapted from public petitions and press notices issued by Chairman George Lusk on behalf of the Whitechapel Vigilance…",
+          "summary": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Interior of the Old Bailey Central Criminal Court, London (19th Century)",
+          "provenance": "Hand-coloured aquatint engraving of the Old Bailey courtroom by Thomas Rowlandson and Augustus Pugin (Microcosm of…",
+          "summary": "The Old Bailey Central Criminal Court (Rowlandson & Pugin aquatint, Public Domain); verbatim Old Bailey trial records document serious Whitechapel felonies, though unsolved crimes and petty summary cases never appeared here."
+        }
+      ],
+      "vocab": [
+        "Frederick Abberline",
+        "City of London Police",
+        "Goulston Street",
+        "Whitechapel Vigilance Committee",
+        "Coroners’ reports",
+        "Old Bailey records",
+        "Bertillon system",
+        "King William I (William the Conqueror)",
+        "King Henry II",
+        "Pope Innocent III",
+        "Anne Askew",
+        "Displaced Tudor Vagrants & the Rural Poor",
+        "Robert Catesby & Guy Fawkes",
+        "King James I (James VI of Scotland)",
+        "Matthew Hopkins",
+        "Elizabeth Clarke & East Anglian Accused Women",
+        "Richard \"Dick\" Turpin",
+        "George Loveless & The Tolpuddle Martyrs",
+        "Henry Fielding & Sir John Fielding",
+        "John Howard",
+        "Elizabeth Fry",
+        "Sir Robert Peel",
+        "WWI & WWII Conscientious Objectors",
+        "Timothy Evans, Derek Bentley & Ruth Ellis",
+        "Professor Sir Alec Jeffreys"
+      ]
+    }
+  ]
+}

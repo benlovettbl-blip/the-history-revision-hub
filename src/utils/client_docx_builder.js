@@ -47,7 +47,7 @@ function getDosDateTime(date = new Date()) {
   return { dosTime, dosDate };
 }
 
-function createStoredZip(entries) {
+export function createStoredZip(entries) {
   const now = new Date();
   const { dosTime, dosDate } = getDosDateTime(now);
   const localParts = [];
@@ -132,7 +132,7 @@ function createStoredZip(entries) {
   return out;
 }
 
-function escapeXml(str) {
+export function escapeXml(str) {
   return String(str ?? '')
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
     .replace(/&/g, '&amp;')
@@ -142,7 +142,7 @@ function escapeXml(str) {
     .replace(/'/g, '&apos;');
 }
 
-function wRun(text, opts = {}) {
+export function wRun(text, opts = {}) {
   const {
     bold = false,
     italic = false,
@@ -165,7 +165,7 @@ function wRun(text, opts = {}) {
   return `<w:r><w:rPr>${rPr}</w:rPr><w:t xml:space="preserve">${escapeXml(text)}</w:t></w:r>`;
 }
 
-function wPara(runsXml, opts = {}) {
+export function wPara(runsXml, opts = {}) {
   const {
     spaceBefore = 0,
     spaceAfter = 60,
@@ -183,7 +183,7 @@ function wPara(runsXml, opts = {}) {
   return `<w:p><w:pPr>${kn}${pBdr}${shd}<w:spacing w:before="${spaceBefore}" w:after="${spaceAfter}" w:line="${line}" w:lineRule="auto"/><w:jc w:val="${align}"/></w:pPr>${runsXml}</w:p>`;
 }
 
-function wCell(innerParagraphsXml, widthDxa, opts = {}) {
+export function wCell(innerParagraphsXml, widthDxa, opts = {}) {
   const {
     shading = '',
     vAlign = 'top',
@@ -198,7 +198,7 @@ function wCell(innerParagraphsXml, widthDxa, opts = {}) {
   return `<w:tc><w:tcPr><w:tcW w:w="${widthDxa}" w:type="dxa"/>${span}${shd}<w:tcMar><w:top w:w="${padTop}" w:type="dxa"/><w:bottom w:w="${padBottom}" w:type="dxa"/><w:left w:w="${padLeft}" w:type="dxa"/><w:right w:w="${padRight}" w:type="dxa"/></w:tcMar><w:vAlign w:val="${vAlign}"/></w:tcPr>${innerParagraphsXml}</w:tc>`;
 }
 
-function wTable(colWidthsDxa, rowsXml, opts = {}) {
+export function wTable(colWidthsDxa, rowsXml, opts = {}) {
   const { borderColor = 'CBD5E1', borderSize = 4 } = opts;
   const gridCols = colWidthsDxa.map((w) => `<w:gridCol w:w="${w}"/>`).join('');
   const totalWidth = colWidthsDxa.reduce((s, w) => s + w, 0);

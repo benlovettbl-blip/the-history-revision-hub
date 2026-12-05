@@ -1,0 +1,2980 @@
+{
+  "unitId": "edexcel_medicine",
+  "unitTitle": "Paper 1: Medicine Through Time with the Western Front",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT1.1: Supernatural & Religious Explanations of Disease (c1250–c1500)",
+      "enquiry": "Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘In the medieval period (c1250–c1500), ideas about the cause of illness were mainly based on religion.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "the Church",
+            "miasma"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the cause of disease in the Medieval period (c1250–c1500) were similar to ideas in the Renaissance period (c1500–c1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Divine Retribution and Original Sin",
+          "question": "Why did medieval Christians view epidemic disease as punishment from God?",
+          "digest": "Between 1250 and 1500, the Roman Catholic Church held supreme authority over medieval thought and daily parish life across England. Ordinary villagers and university scholars alike turned to supernatural and religious…"
+        },
+        {
+          "step": 2,
+          "title": "Moral Taint: Leprosy and Social Exclusion",
+          "question": "How did Biblical moral stigma shape the treatment of medieval lepers?",
+          "digest": "Few conditions showed how medieval Christians fused physical sickness with moral judgment more starkly than leprosy, a disfiguring skin and nerve disease. Sufferers faced fierce biblical moral stigma, as neighbours…"
+        },
+        {
+          "step": 3,
+          "title": "Astrological Influences and the Zodiac Man",
+          "question": "How did physicians use Zodiac Man charts and the 1345 alignment?",
+          "digest": "Alongside God's wrath, medieval healers used astrology, the study of stars and planets, to explain why epidemics arrived without warning. Drawing on translated Arabic scholarship, university doctors believed heavenly…"
+        },
+        {
+          "step": 4,
+          "title": "Spiritual Intercession, Relics, and Miracle Cures",
+          "question": "Why did sick people turn to pilgrimage shrines rather than doctors?",
+          "digest": "Viewing illness as supernatural in origin made saintly intercession seem far more potent than earthly medicine. Sick travellers trekked on pilgrimage to Canterbury Cathedral to pray at murdered Archbishop Thomas…"
+        },
+        {
+          "step": 5,
+          "title": "Monastic Scriptoria, Galen and Church Censorship",
+          "question": "Why did church enforcement of Galen prevent medical progress?",
+          "digest": "Although monks saved ancient medical books by hand-copying Latin manuscripts in monastic scriptoria, monastery writing rooms gave the Church tight control over medical learning. Church leaders endorsed the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Pastoral Letter of William Zouche, Archbishop of York, on the Pestilence (July 1348)",
+          "provenance": "Pastoral mandate of William Zouche, Archbishop of York, to the clergy of his diocese, 28 July 1348.",
+          "summary": "The mortal pestilence and plagues which now afflict the Christian world are the just judgments of Almighty God. For the sins of men—their pride, unchastity, and neglect of holy worship—provoke the righteous wrath of Heaven. No medicine of earthly herbs or…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written Extract): The Sarum Rite for the Seclusion of Lepers (c.1300)",
+          "provenance": "The Sarum Liturgical Manual for the diocese of Salisbury, England, c.1300.",
+          "summary": "When a man is judged by the bishop to be afflicted with leprosy, he must be cast out from the fellowship of sound men. For this terrible disease is viewed as the outward corruption of sin. The priest shall lead him to the churchyard, cast earth upon his feet…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Astrological Chart): The Zodiac Man (Homo Signorum), Almanac of Gutun Owain (c.1488–1489)",
+          "provenance": "Compiled by Welsh scribe Gutun Owain at Basingwerk Abbey, c.1488–1489 (National Library of Wales, Aberystwyth, NLW MS…",
+          "summary": "Illuminated Zodiac Man (Homo Signorum) from the medical and astrological manuscript compiled by Gutun Owain (National Library of Wales, NLW MS 3026C, c.1488–1489), with Middle Welsh labels linking each constellation—such as Aries the ram on the head and…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Material Artefact): Openwork Pewter Pilgrim Badge of St Thomas Becket’s Shrine, Canterbury (c.1350–1400)",
+          "provenance": "Cast lead-tin pewter pilgrim badge sold at Canterbury Cathedral, late 14th century (recovered from the River Thames…",
+          "summary": "Cast openwork pewter pilgrim souvenir badge (c.1350–1400) depicting the gabled, jewel-studded feretory shrine of St Thomas Becket resting atop vaulted arches at Canterbury Cathedral, with an attendant pointing to the reliquary chest."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): Roger Bacon, Opus Majus, on Authority and Experience (c.1267)",
+          "provenance": "Roger Bacon, Opus Majus, Part VI: Experimental Science, sent to Pope Clement IV, c.1267.",
+          "summary": "There are four chief obstacles to grasping the truth: the example of frail and unworthy authority, long-established custom, the sense of the ignorant crowd, and the hiding of one’s own ignorance under the show of wisdom. Reasoning draws a conclusion, but it…"
+        }
+      ],
+      "vocab": [
+        "God's Punishment",
+        "Flagellation",
+        "Astrology",
+        "Miasma",
+        "The Medieval Church",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT1.2: Rational Explanations: Hippocrates, Galen & The Four Humours (c1250–c1500)",
+      "enquiry": "Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why there was little change in medicine in England during the medieval period (c1250–c1500). [12 marks]",
+          "stimulus": [
+            "Galen",
+            "monastery hospitals"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the cause of disease in the Medieval period (c1250–c1500) were different from ideas in the Modern period (c1900–present). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Hippocrates and the Secular Shift in Medicine",
+          "question": "How did Hippocrates separate medicine from superstition?",
+          "digest": "Between 1250 and 1500, university doctors in England also used rational explanations inherited from Hippocrates, an ancient Greek physician. Rejecting gods and demonic possession, the Hippocratic clinical method…"
+        },
+        {
+          "step": 2,
+          "title": "The Four Humours and Humoral Equilibrium",
+          "question": "Why did humoral theory seem logical to medieval people?",
+          "digest": "At the heart of classical rational medicine lay the Theory of the Four Humours, created by Hippocrates and expanded by Galen. This theory taught that every human body held four vital liquids: blood, phlegm, yellow bile,…"
+        },
+        {
+          "step": 3,
+          "title": "Galen's Theory of Opposites and Animal Dissections",
+          "question": "How did the Theory of Opposites provide practical treatment rules?",
+          "digest": "In England, medieval physicians relied above all on the enduring influence of Claudius Galen, a Greek doctor in second-century Rome who built the Theory of Opposites. Where Hippocrates favoured passive rest, Galen…"
+        },
+        {
+          "step": 4,
+          "title": "Diagnostic Uroscopy: The Matula and the Urine Wheel",
+          "question": "Why did uroscopy give physicians great diagnostic authority?",
+          "digest": "University physicians won great diagnostic authority without ever cutting skin or touching wealthy patients directly. Their main bedside emblem was a matula, a pear-shaped glass uroscopy urine flask blown to resemble a…"
+        },
+        {
+          "step": 5,
+          "title": "Miasma Theory and Foul Environmental Vapours",
+          "question": "Why did rational physicians link bad smells directly to epidemics?",
+          "digest": "To explain why whole neighbourhoods fell sick with deadly pestilence together, ancient and medieval physicians turned to the miasma theory. Inherited from classical Greece, miasma blamed epidemics on poisonous bad air…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Hippocratic Corpus, Epidemics Book I & On the Sacred Disease (5th Century BC)",
+          "provenance": "Classical Greek medical treatise attributed to Hippocrates of Cos (translated into medieval Latin via Arabic…",
+          "summary": "Men regard epilepsy as divine and sacred merely because they do not understand it. In truth, it is no more divine or sacred than any other disease, but arises from natural physical causes like all other affections. In examining the sick, the physician must…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Illuminated Manuscript): Humoral Qualities of Herbs & Foods, Tacuinum Sanitatis (c.1390)",
+          "provenance": "Illuminated medieval health handbook translated into Latin from the 11th-century Arabic manual of Ibn Butlan.",
+          "summary": "Fourteenth-century illuminated page classifying garden plants by their degree of heat, cold, moisture, and dryness to keep the Four Humours in balance."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Written Extract): Galen of Pergamon, Method of Medicine, on the Theory of Opposites (c.1280 translation)",
+          "provenance": "Galen, Methodus Medendi (Method of Medicine), Latin translation taught at the University of Paris and Oxford, c.1280.",
+          "summary": "Every disease is cured by that which is contrary to its nature. If the distemper be of cold and moisture, such as phlegmatic rheum, it must be counteracted with remedies that are hot and dry. Therefore, administer pepper, mustard, and warming electuaries, and…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Diagnostic Woodcut): Uroscopy Consultation from Johannes de Ketham’s Fasciculo de medicina (1493/1494)",
+          "provenance": "Printed woodcut in Johannes de Ketham, Fasciculo de medicina, Venice, 1494.",
+          "summary": "Venetian woodcut of Petrus de Montagnana’s consultation from Johannes de Ketham’s Fasciculo de medicina (Venice, 1494), showing a university-trained physician seated among classical medical tomes while attendants wait below with wicker baskets carrying glass…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): London Assize of Nuisance Court Record on Filth and Bad Air (1371)",
+          "provenance": "London Assize of Nuisance Roll, Guildhall Records Office, Corporation of London, 1371.",
+          "summary": "The jurors present that the butchers of the Shambles near St Nicholas do throw entrails, blood, and corrupt offal into the public streets, whence arise horrible stenches and corrupt vapours. By these rotten miasmas the air is corrupted, whereby grave…"
+        }
+      ],
+      "vocab": [
+        "Four Humours",
+        "Theory of Opposites",
+        "Hippocratic Oath",
+        "Clinical Observation",
+        "Galenic Dogma",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT1.3: Approaches to Prevention & Treatment: Rituals, Bleeding & Purging (c1250–c1500)",
+      "enquiry": "Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘The main reason why medical care and treatment was ineffective during the medieval period, c1250–c1500, was because medical knowledge was based on Galen’s ideas.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Theory of Opposites",
+            "hospitals"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the prevention of illness in the medieval period (c1250–c1500) were similar to ideas about the prevention of illness in the Renaissance period (c1500–c1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Spiritual Remedies: Prayer, Penance and Processions",
+          "question": "Why did ordinary people consider prayer more vital than medicine?",
+          "digest": "In medieval England, approaches to prevention and treatment grew directly out of everyday beliefs about disease and illness. Because sickness was interpreted as a trial or punishment from God, religious actions always…"
+        },
+        {
+          "step": 2,
+          "title": "Phlebotomy: Restoring Humoral Balance by Bloodletting",
+          "question": "Why was bloodletting the most universal physical treatment?",
+          "digest": "Among physical cures, bloodletting, also called phlebotomy, was the most universal treatment for restoring humoral balance. Humoral theory blamed fevers and inflammation on excess blood, so opening a vein seemed the…"
+        },
+        {
+          "step": 3,
+          "title": "Purging, Emetics and Clysters: Evacuating Corrupt Humours",
+          "question": "How was purging believed to restore bodily equilibrium?",
+          "digest": "When bleeding failed to shift stubborn fevers, healers ordered purging to flush corrupt humours from the digestive gut. Doctors mixed fierce vomiting brews called emetics from black hellebore, bitter herbs, and antimony…"
+        },
+        {
+          "step": 4,
+          "title": "Herbal Remedies, Simples and the Great Theriac",
+          "question": "Why did herbal recipes remain popular across all social classes?",
+          "digest": "For everyday coughs, cuts, and joint aches, peasant families relied on cheap herbal remedies rather than violent purges. Literate healers consulted ancient botanical guides like Dioscorides' Herbal Materia Medica ,…"
+        },
+        {
+          "step": 5,
+          "title": "The Regimen Sanitatis and Preventative Health",
+          "question": "How did wealthy barons attempt to prevent sickness before it struck?",
+          "digest": "Wealthy barons also tried to prevent sickness before it struck by following the Regimen Sanitatis , Latin health rules from the Italian medical school at Salerno. Its verses told nobles to keep six habits in moderation:…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Benedict of Peterborough, Miracles of St Thomas Becket (c.1200)",
+          "provenance": "Benedict of Peterborough, Miracula Sancti Thomae Cantuariensis, Canterbury, c.1200.",
+          "summary": "A knight of Kent, long stricken with a burning dropsy and swollen with foul water, had spent all his substance upon physicians who could do nothing to relieve his agony. Despairing of earthly aid, he made pilgrimage to Canterbury and drank of the Water of St…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Surgical Woodcut): The Phlebotomy \"Vein Man\" Chart, Fasciculo de medicina (1493/1494)",
+          "provenance": "Printed surgical phlebotomy guide in Johannes de Ketham, Fasciculo de medicina, Venice, 1494.",
+          "summary": "Woodcut Phlebotomy Chart (\"Vein Man\") from the Venetian edition of Johannes de Ketham’s Fasciculo di medicina (Venice, 1494, Metropolitan Museum of Art DP817217), mapping dozens of incision points across the human body—from forehead veins for migraines to arm…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Surgical Engraving): Early Modern Clyster Syringe & Enema Pipes",
+          "provenance": "Early modern surgical instrument engraving illustrating clyster syringe barrels and curved pipes (Wellcome Collection…",
+          "summary": "Engraved surgical instrument plate (\"TAB XI\", François Rousset, Wellcome Collection L0017852) illustrating a metal clyster syringe barrel (1) fitted with curved enema pipes and perforated nozzles (2–5) used by surgeons and apothecaries to flush warm herbal…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Written Extract): Compendium on the Preparation of Theriac, Guild of Apothecaries (c.1400)",
+          "provenance": "Apothecary Guild Compendium on Electuaries and Antidotes, Northern Italy, c.1400. Wellcome MS 547.",
+          "summary": "Theriac is the sovereign preservative against all poisons and corrupt pestilences. It must be compounded of sixty-four chosen simples, including the flesh of dried vipers, opium of Thebes, cinnamon, saffron, and asphaltum, boiled together in aged white wine…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): Regimen Sanitatis Salernitanum (The Salernitan Rule of Health, c.1250–1300)",
+          "provenance": "Widely copied medieval Latin verse manual of preventative hygiene from the Medical School of Salerno, circulated across…",
+          "summary": "If thou to health and vigour wouldst attain, / Shun weighty cares, all anger deem profane; / From heavy suppers and much wine abstain; / Rise early, wash thy hands and eyes with clean cold water, / Walk gently in pure air, nor sleep at noon, / And thou shalt…"
+        }
+      ],
+      "vocab": [
+        "Bloodletting",
+        "Purging",
+        "Regimen Sanitatis",
+        "Theriaca",
+        "Herbal Remedies",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_1_4",
+      "index": 3,
+      "title": "KT1.4: Medical Care Providers & Monastic Hospitals: ‘Care Not Cure’ (c1250–c1500)",
+      "enquiry": "How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why hospital care in medieval England was based on the concept of ‘care rather than cure’ in the period c1250–c1500. [12 marks]",
+          "stimulus": [
+            "the role of the Church",
+            "lack of medical knowledge"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which the work of hospitals in the Medieval period (c1250–c1500) was different from hospitals in the nineteenth century. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "University-Trained Physicians: Theory Over Practice",
+          "question": "Why were university physicians accessible only to the ultra-wealthy?",
+          "digest": "Medieval medical training, treatment, and care were sharply divided by wealth and social rank. At the top stood elite university-trained physicians, who spent up to ten years studying Latin treatises and astrology at…"
+        },
+        {
+          "step": 2,
+          "title": "Guild Apothecaries and Spicers: Retail Medicine",
+          "question": "How did apothecaries provide accessible medicines to townspeople?",
+          "digest": "Urban merchants and craft artisans who could not afford a physician visited the local apothecary, an experienced retail mixer of medicines. Medieval apothecaries qualified through rigorous guild apprenticeships rather…"
+        },
+        {
+          "step": 3,
+          "title": "Barber-Surgeons and Practical Craft Medicine",
+          "question": "Why were barber-surgeons viewed as lower-status craftsmen?",
+          "digest": "For broken bones and everyday wound care, townspeople relied on the guild barber-surgeon, who served apprenticeships alongside haircutting barbers rather than studying Latin at university. Working with sharp razors in…"
+        },
+        {
+          "step": 4,
+          "title": "Monastic Hospitals: The Philosophy of 'Care Not Cure'",
+          "question": "Why did monastic hospitals deliberately avoid medical treatment?",
+          "digest": "By 1500, Catholic monks and nuns ran over 1,100 monastic charity hospitals across England, valuing immortal souls above physical cures. Famous London foundations like St Bartholomew's and St Thomas' admitted weary…"
+        },
+        {
+          "step": 5,
+          "title": "Domestic Women Healers and Household Medicine",
+          "question": "Why did the vast majority of sick people rely on female family members?",
+          "digest": "Because over ninety percent of medieval people lived in rural villages far from town guilds, everyday care within the community and at home fell to female relatives. Domestic women healers, mothers, and village wise…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Geoffrey Chaucer, Description of the \"Doctour of Phisik\", The Canterbury Tales (c.1387)",
+          "provenance": "Contemporary English portrait of an elite university-educated medieval physician by royal official and poet Geoffrey…",
+          "summary": "With us there was a Doctour of Phisik; / In all this world ne was there none him lik, / To speke of phisik and of surgerye, / For he was grounded in astronomye... / Well knew he the olde Esculapius, / And Deyscorides, and eek Rufus, / Olde Ypocras…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Civic Record): Ordinance of the Pepperers and Apothecaries of Cheapside, City of London (1316)",
+          "provenance": "Guild regulation recorded in the Letter-Books of the Corporation of the City of London governing spice and medicine…",
+          "summary": "No one of the trade of Pepperers and Apothecaries of Soper Lane shall mix any old or corrupt wares with good and pure spices, nor moisten saffron, ginger, or medicinal herbs to make them weigh heavier; and every master shall be sworn before the Mayor to…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Surgical Illumination): Medieval Surgeon Treating a Head Wound, Chirurgia of Roger Frugardi (c.1300)",
+          "provenance": "Anglo-Norman illuminated surgical treatise, Roger Frugardi, Chirurgia, c.1300 (British Library, MS Sloane 1977).",
+          "summary": "Illuminated surgical folio from an Anglo-Norman manuscript of Roger of Salerno’s (Roger Frugardi’s) Chirurgia (c.1300, British Library MS Sloane 1977, Wellcome Collection M0006984), depicting practical surgeons probing, trepanning, and dressing cranial…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Written Extract): Statutes of St Bartholomew’s Hospital, London (1123 / 1316 revision)",
+          "provenance": "Statutes of the Hospital of St Bartholomew in West Smithfield, London, revised 1316. St Bartholomew's Hospital Archives.",
+          "summary": "Let the brethren receive every poor, sick, and helpless wanderer with humility and love. The patient shall be washed, laid in a clean bed with fresh sheets, and fed with nourishing bread and warm broth. Above all, a priest shall hear his confession and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): Domestic Recipe Book of a Household Healer (c.1450)",
+          "provenance": "Extract from a Middle English vernacular domestic recipe book, Norfolk, c.1450. British Library Sloane MS 521.",
+          "summary": "For a feverish ague when the physician is far off or too costly: take fresh leaves of plantain, sage, and mint; crush them with pure honey and spring water, and give the sick person to drink upon waking. For aching joints, rub with warmed lard mixed with…"
+        }
+      ],
+      "vocab": [
+        "Monastic Infirmary",
+        "Barber-Surgeon",
+        "Apothecary",
+        "University-Trained Physician",
+        "Wise Woman",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_1_5",
+      "index": 4,
+      "title": "KT1.5: Case Study: Dealing with the Black Death (1348–1349)",
+      "enquiry": "Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘There was little progress in understanding the cause of disease in the years c1250–c1700.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "the Great Plague in London, 1665",
+            "Thomas Sydenham"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which responses to the Black Death (1348–49) were similar to responses to the Great Plague of London (1665). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
+          "question": "How did trade routes unwittingly bring the plague to England?",
+          "digest": "In June 1348, the Black Death arrived at Melcombe Regis in Dorset aboard a merchant cog sailing from wine-trading Gascony across the English Channel. Hidden deep inside the ship's dark hold, wool and grain crates…"
+        },
+        {
+          "step": 2,
+          "title": "The Dual Pathology: Bubonic Swellings and Pneumonic Terror",
+          "question": "Why was the pneumonic strain far deadlier than the bubonic form?",
+          "digest": "Across 1348–49, the plague struck terrified English communities in two deadly forms. In bubonic plague, rat flea bites injected bacteria into the lymph nodes, raising agonising blackened swellings called buboes in the…"
+        },
+        {
+          "step": 3,
+          "title": "Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds",
+          "question": "Why were medical treatments completely useless against the plague?",
+          "digest": "Medieval responses to the Black Death failed completely because healers lacked any knowledge of bacterial pathology. Blaming divine wrath and foul air instead, every approach to treatment targeted the wrong cause. Folk…"
+        },
+        {
+          "step": 4,
+          "title": "Quarantine, Butchery Orders and Environmental Cleansing",
+          "question": "How did belief in miasma shape royal prevention orders?",
+          "digest": "As parish churchyards filled, royal and town officials improvised urgent attempts to prevent its spread. Town councils in Gloucester and London enforced early quarantine isolation rules, locking sick households indoors…"
+        },
+        {
+          "step": 5,
+          "title": "Demographic Collapse: Mass Graves and Feudal Transformation",
+          "question": "How did losing a third of England’s people weaken feudal serfdom?",
+          "digest": "By winter 1349, London's churchyards overflowed so badly that officials dug deep mass burial trenches at East Smithfield, stacking rough coffins five deep. Between 1348 and 1350, between one-third and one-half of…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Giovanni Boccaccio, The Decameron, Eyewitness Account of Plague in Florence (1348)",
+          "provenance": "Giovanni Boccaccio, The Decameron, Introduction describing the Black Death in Florence, 1348.",
+          "summary": "In men and women alike, it first betrayed itself by the emergence of certain tumours in the groin or the armpits, some of which grew as large as a common apple, others as an egg, which the common people called buboes. From these two parts, the deadly…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Clinical Woodcut): Physician Attending a Bedridden Plague Victim, Fasciculo de medicina (1493/1494)",
+          "provenance": "Printed medical woodcut in Johannes de Ketham, Fasciculo de medicina, Venice, 1493/1494.",
+          "summary": "Venetian woodcut from Johannes de Ketham’s Fasciculo de medicina (1493/1494) depicting a physician taking the wrist pulse of a bedridden plague victim while holding an aromatic vinegar sponge to his nose and flanked by attendants carrying blazing fumigation…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Historical Miniature): The Flagellants Performing Public Penance at Doornik (1349)",
+          "provenance": "Chronicle of Gilles li Muisis, Abbot of Saint-Martin of Tournai, 1349. Royal Library of Belgium.",
+          "summary": "Fourteenth-century manuscript miniature depicting the Brotherhood of Flagellants marching into the Flemish town of Doornik in 1349, whipping themselves with iron-tipped scourges to appease God's anger."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Written Extract): Royal Proclamation of King Edward III to the Mayor of London (April 1349)",
+          "provenance": "Close Roll, 23 Edward III, Part 1, membrane 19d. The National Archives, Kew (C 54/187).",
+          "summary": "Whereas the city of London, by reason of the dung, filth, and corruption lying in the streets and lanes, and the entrails of slaughtered beasts, is infected with an unbearable stench, whereby the air is corrupted and poisoned, and the plague increaseth daily…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Monastic Chronicle): Henry Knighton, Canon of Leicester Abbey, on Mass Mortality and Empty Villages (1349)",
+          "provenance": "Contemporary English chronicle written by Augustinian canon Henry Knighton at St Mary of the Meadows Abbey, Leicester.",
+          "summary": "Then the grievous plague penetrated the seacoasts from Southampton and came to Bristol, and virtually the whole strength of the town died... In the same year there was a great mortality of sheep, and crops rotted in the fields for want of reapers; for so…"
+        }
+      ],
+      "vocab": [
+        "Black Death",
+        "Buboes",
+        "Quarantine",
+        "Pomander",
+        "Winchester Cemetery Order",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 5,
+      "title": "KT2.1: The New Spirit of Enquiry: Humanism, The Printing Press & The Royal Society (c1500–c1700)",
+      "enquiry": "How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why new ideas in medicine were able to spread more rapidly in the period c1500–c1700. [12 marks]",
+          "stimulus": [
+            "The invention of the printing press (c1440)",
+            "The Royal Society (1660)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the cause of disease in the Renaissance (c1500–c1700) were similar to ideas in the Medieval period (c1250–c1500). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Printing Press and the Information Revolution (c1440–c1500)",
+          "question": "Why did printing break the clerical monopoly on medical learning?",
+          "digest": "During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith Johannes Gutenberg invented his movable metal-type…"
+        },
+        {
+          "step": 2,
+          "title": "Renaissance Humanism: Questioning Ancient Authority",
+          "question": "How did humanism inspire physicians to challenge Galen?",
+          "digest": "Alongside printing, Renaissance Humanism prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the fall of Constantinople in 1453, scholars recovered ancient…"
+        },
+        {
+          "step": 3,
+          "title": "The Royal Society and the Spirit of Nullius in Verba (1660)",
+          "question": "Why was experimental observation central to the Royal Society?",
+          "digest": "In November 1660, natural philosophers Christopher Wren, Robert Boyle, and John Wilkins met at Gresham College in London to found the Royal Society. Their new academy promoted repeatable laboratory tests and practical…"
+        },
+        {
+          "step": 4,
+          "title": "Philosophical Transactions and Empirical Peer Review (1665)",
+          "question": "How did scientific journals speed up the exchange of medical knowledge?",
+          "digest": "To share new findings beyond London, energetic Royal Society secretary Henry Oldenburg launched Philosophical Transactions in 1665. Serving as the world's first continuous scientific journal, it created a regular…"
+        },
+        {
+          "step": 5,
+          "title": "Early Microscopes and Microscopic Anatomy (1665–1680s)",
+          "question": "Why did 17th-century microscopes fail to transform medical treatment?",
+          "digest": "Skilled seventeenth-century lens grinders also built stronger compound microscopes to peer beyond naked human sight. In 1665, Royal Society experimenter Robert Hooke published Micrographia , revealing magnified fleas…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Renaissance Printing House with Movable Metal Type, by Jan van der Straet (Stradanus, c.1580)",
+          "provenance": "Jan van der Straet (Stradanus), Nova Reperta (New Discoveries), Plate 4: Impressio Librorum, Antwerp, c.1580. Wellcome…",
+          "summary": "Sixteenth-century engraving showing the bustling division of labour inside a printing house: compositors setting metal type, proofreaders checking text, and pressmen operating the heavy wooden screw press."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Desiderius Erasmus, The Praise of Folly, on Humanism and Scholastic Ignorance (1511)",
+          "provenance": "Desiderius Erasmus of Rotterdam, The Praise of Folly, Latin edition, 1511.",
+          "summary": "The scholastic doctors and academic professors wrap themselves in obscure terms and ancient dogmas, fancying themselves closest to Heaven. They despise the study of Greek, preferring corrupt Latin translations of Aristotle and Galen riddled with scribal…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Second Royal Charter Granted to the Royal Society of London by King Charles II (1662)",
+          "provenance": "Second Royal Charter granted by King Charles II to the Royal Society of London, 22 April 1662.",
+          "summary": "We have long resolved to establish and encourage a Society whose chief design shall be to promote, by the authority of experiments, the knowledge of natural things and of all useful arts. In their assemblies, the Fellows shall admit no doctrine upon mere…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Henry Oldenburg, Preface to Philosophical Transactions, Volume 1 (March 1665)",
+          "provenance": "Henry Oldenburg, Philosophical Transactions: Giving Some Accompt of the Present Undertakings, Studies, and Labours of…",
+          "summary": "Whereas there is nothing more necessary for promoting the improvement of Philosophical Matters, than the communicating to such as apply their Studies and Endeavours that way, such things as are discovered or put in practise by others: It is therefore thought…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Robert Hooke’s Microscopic Study of a Flea, Micrographia (1665)",
+          "provenance": "Robert Hooke, Micrographia: or Some Physiological Descriptions of Minute Bodies Made by Magnifying Glasses, London,…",
+          "summary": "Fold-out copperplate engraving of a common flea (Scheme XXXIV) from Robert Hooke’s Micrographia (published by the Royal Society, London, 1665, Wellcome Collection L0043504), revealing microscopic armoured scales, bristles, and jointed legs invisible to the…"
+        }
+      ],
+      "vocab": [
+        "Church Monasteries",
+        "Printing Press",
+        "The Royal Society",
+        "Nullius in Verba",
+        "Philosophical Transactions",
+        "Renaissance Paradox",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 6,
+      "title": "KT2.2: Thomas Sydenham & The Art of Bedside Observation (1676)",
+      "enquiry": "How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Thomas Sydenham was an important figure in the development of medicine in the seventeenth century. [12 marks]",
+          "stimulus": [
+            "Observationes Medicae (1676)",
+            "Treatments for smallpox and malaria (cinchona bark)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the treatment of disease in the Renaissance (c1500–c1700) were different from the Medieval period (c1250–c1500). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Thomas Sydenham: The Art of Bedside Observation",
+          "question": "Why did Sydenham believe bedside observation surpassed textbook learning?",
+          "digest": "In mid-seventeenth-century London, practical physician Dr Thomas Sydenham pioneered a scientific approach to improving diagnosis. Insisting true medical skill came from sickrooms rather than Galenic books or star…"
+        },
+        {
+          "step": 2,
+          "title": "Empirical Therapeutics: Cinchona Bark for Malaria",
+          "question": "Why did cinchona bark for malaria challenge traditional humoral balance?",
+          "digest": "Sydenham also championed remedies whose clinical results worked in practice rather than matching ancient humoral theory. Treating ague—seventeenth-century England's name for shivering malaria fevers—he popularised…"
+        },
+        {
+          "step": 3,
+          "title": "The Cool Therapy for Smallpox Fevers",
+          "question": "Why did Sydenham’s cool treatment drastically cut smallpox deaths?",
+          "digest": "Close bedside observation next led Sydenham to challenge orthodox cures for raging smallpox epidemics. Traditional Galenic doctors relied on the sweating method in sealed rooms under heavy blankets and poured down hot…"
+        },
+        {
+          "step": 4,
+          "title": "Disease Classification and Observationes Medicae (1676)",
+          "question": "How did classifying diseases challenge traditional individual humoral theory?",
+          "digest": "Sydenham's boldest step in improving diagnosis borrowed medical botany taxonomy—the scientific grouping of plants—to classify illnesses into families and species. Treating diseases as uniform external entities, he…"
+        },
+        {
+          "step": 5,
+          "title": "Conservative Resistance and the Limits of Sydenham's Impact",
+          "question": "Why did medical treatments remain mostly medieval despite Sydenham?",
+          "digest": "Nevertheless, Sydenham's outspoken attacks on bookish Latin tradition provoked stubborn opposition inside the Royal College of Physicians, London's elite doctors' guild. Conservative Fellows repeatedly blocked…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Title Page of Thomas Sydenham’s Observationes Medicae (1676; Geneva Edition, 1683)",
+          "provenance": "Title page of Thomas Sydenham, Observationes Medicae, printed by Samuel de Tournes, Geneva, 1683 (first London edition…",
+          "summary": "Latin title page of Thomas Sydenham’s Observationes Medicae circa Morborum Acutorum Historiam et Curationem (originally published in London in 1676; continental Geneva edition printed by Samuel de Tournes, 1683), demonstrating the European reach of Sydenham’s…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Thomas Sydenham on Treating Malarial \"Agues\" with Peruvian Bark (1676)",
+          "provenance": "Thomas Sydenham, Observationes Medicae, Chapter on Intermittent Fevers, London, 1676.",
+          "summary": "Peruvian Bark (Cinchona) hath gained great credit for curing intermittents and ague fevers when given in due proportion. It cureth not by evacuating corrupt humours through bleeding or violent purges, as Galenists falsely insist all remedies must do, but by…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Thomas Sydenham on the \"Cool Regimen\" for Smallpox (1676)",
+          "provenance": "Thomas Sydenham, Observationes Medicae, Chapter III: Of the Small-Pox, London, 1676.",
+          "summary": "It is common practice among our doctors to stifle smallpox patients with blazing fires, heavy blankets, and heating cordials, driving the poison inward and burning the patient to death in their own sweat. I have found by experience that the patient should be…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Thomas Sydenham, Observationes Medicae, on Bedside Observation (1676)",
+          "provenance": "Thomas Sydenham, Observationes Medicae, Preface, London, 1676. Royal College of Physicians Library.",
+          "summary": "The physician must observe nature attentively, noting the exact symptoms of disease as a botanist classifies species of plants. Sickness is not an arbitrary mystery: each disease hath its own uniform symptoms, course, and crises. He who would understand…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Jan Steen, The Quack (De Kwakzalver, c.1650–1660)",
+          "provenance": "Oil on panel by Jan Havicksz. Steen, c.1650–1660 (Rijksmuseum, Amsterdam, Object SK-A-387).",
+          "summary": "Jan Steen, The Quack (De Kwakzalver, c.1650–1660, Rijksmuseum Amsterdam, SK-A-387): Standing beside a bogus wax-sealed diploma on a fairground stage, a travelling charlatan holds up a palmed \"stone of madness\" allegedly cut from a gullible villager’s neck."
+        }
+      ],
+      "vocab": [
+        "English Hippocrates",
+        "Observationes Medicae (1676)",
+        "Disease Classification",
+        "Cinchona Bark",
+        "Cooling Regime",
+        "Humoural Persistence",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 7,
+      "title": "KT2.3: Andreas Vesalius & The Anatomical Revolution (1543)",
+      "enquiry": "Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Andreas Vesalius made significant breakthroughs in the understanding of human anatomy in the sixteenth century. [12 marks]",
+          "stimulus": [
+            "De Humani Corporis Fabrica (1543)",
+            "Dissection of human corpses rather than animals"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which methods of anatomical training in the Renaissance (c1500–c1700) were similar to anatomical training in the nineteenth century. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Andreas Vesalius and Anatomical Dissection at Padua (1537)",
+          "question": "Why was a professor dissecting human bodies revolutionary in 1537?",
+          "digest": "Major improvements in medical training began in 1537, when twenty-two-year-old Flemish anatomist Andreas Vesalius became Professor of Surgery and Anatomy at the University of Padua in Italy. Medieval professors read…"
+        },
+        {
+          "step": 2,
+          "title": "De Humani Corporis Fabrica: A Printing Masterpiece (1543)",
+          "question": "Why was The Fabrica considered a masterpiece of Renaissance science?",
+          "digest": "In 1543, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, De Humani Corporis Fabrica , or On the Fabric of the Human Body . Printed in Swiss Basel by master humanist printer Johannes…"
+        },
+        {
+          "step": 3,
+          "title": "Correcting Ancient Dogma: Jawbone, Septum and Sternum",
+          "question": "How did human dissection prove Galen had relied on apes, pigs, and dogs?",
+          "digest": "Through firsthand human dissection, Vesalius systematically overturned Galen's most famous animal-based claims. First, he proved the human lower jawbone was a single fused bone rather than two halves, overturning…"
+        },
+        {
+          "step": 4,
+          "title": "Academic Backlash and Resignation from Padua (1544)",
+          "question": "Why did Galenist attacks drive Vesalius to resign from Padua in 1544?",
+          "digest": "Challenging fifteen centuries of revered classical texts unleashed fierce Galenist attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor Jacobus…"
+        },
+        {
+          "step": 5,
+          "title": "English Dissemination: Thomas Geminus and Surgical Training",
+          "question": "How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?",
+          "digest": "Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver Thomas Geminus copied Vesalius's illustrations onto sharp engraved copperplates in his manual…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Woodcut Frontispiece): Title Page of De Humani Corporis Fabrica, Basel (1543)",
+          "provenance": "Andreas Vesalius, De Humani Corporis Fabrica Libri Septem, Johannes Oporinus, Basel, June 1543. British Library.",
+          "summary": "The celebrated frontispiece of Vesalius’s Fabrica showing the crowded anatomy theatre at Padua, with Vesalius himself at the dissecting table surrounded by students, scholars, and a standing skeleton."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written Extract): Andreas Vesalius, Preface to De Humani Corporis Fabrica (1543)",
+          "provenance": "Andreas Vesalius, De Humani Corporis Fabrica, Preface dedicated to Emperor Charles V, Basel, 1543.",
+          "summary": "Those who teach anatomy today sit aloft in a high chair like rooks, croaking with lofty pride about things they have never seen, but only learned by rote from the books of others. Meanwhile, an ignorant barber-surgeon hacketh at the cadaver without…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Written Extract): Andreas Vesalius Disproving Pores in the Septum of the Heart (1543)",
+          "provenance": "Andreas Vesalius, De Humani Corporis Fabrica, Book VI: The Heart, Basel, 1543.",
+          "summary": "The septum of the heart is thick and dense, composed of the hardest muscle. Galen declared that blood sweated directly through invisible pores from the right ventricle into the left ventricle. But in truth, however much one may probe and inspect the septum,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Two Clashing Views on Galen’s Authority — Andreas Vesalius (1543) and Professor Jacobus Sylvius (1551)",
+          "provenance": "Comparison of Andreas Vesalius’s Fabrica (Basel, 1543) with his former Paris professor Jacobus Sylvius’s Vindication of…",
+          "summary": "Renaissance scientific clash between empirical human dissection at Padua and conservative Galenic orthodoxy at the University of Paris."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): Thomas Geminus, Dedication of Compendiosa Totius Anatomie Delineatio to Tudor Surgeons (London, 1545 / 1553…",
+          "provenance": "Preface to the London copperplate edition of Vesalius’s anatomical plates engraved by Thomas Geminus and translated…",
+          "summary": "Seeing that unlearned surgeons who understand not the Latin tongue do daily put men’s lives in peril through ignorance of the true situation of veins, arteries, sinews, and bones, I have set forth in English these lively figures of Andreas Vesalius, newly…"
+        }
+      ],
+      "vocab": [
+        "De Fabrica (1543)",
+        "Padua Anatomical Theatre",
+        "Cathedra",
+        "Galenic Errors",
+        "Heart Septum",
+        "Empirical Anatomy",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities"
+      ]
+    },
+    {
+      "id": "lesson_2_4",
+      "index": 8,
+      "title": "KT2.4: William Harvey & The Circulation of the Blood (1628)",
+      "enquiry": "Why did William Harvey's discovery of blood circulation meet fierce medical resistance?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why William Harvey’s discovery of the circulation of the blood was a major breakthrough in medicine in the seventeenth century. [12 marks]",
+          "stimulus": [
+            "De Motu Cordis (1628)",
+            "Mechanical pump calculations and vein experiments"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the human body in the Renaissance (c1500–c1700) were different from the Medieval period (c1250–c1500). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "William Harvey and Dissecting Cold-Blooded Animals",
+          "question": "Why did Harvey study cold-blooded animals to understand the human heart?",
+          "digest": "Born in Kent, English royal physician William Harvey trained at Padua under Italian anatomist Girolamo Fabricius, who had discovered tiny flap-like venous valves inside human veins. Fabricius thought those flaps merely…"
+        },
+        {
+          "step": 2,
+          "title": "The Mechanical Pump and Mathematical Proof of Circulation",
+          "question": "How did mathematical calculations prove Galen’s theory impossible?",
+          "digest": "Next, Harvey used quantitative mathematical calculations to prove the discovery of the circulation of the blood beyond reasonable doubt. Measuring human heart ventricles, he calculated two ounces of blood left the heart…"
+        },
+        {
+          "step": 3,
+          "title": "De Motu Cordis (1628) and the Tourniquet Experiment",
+          "question": "How did Harvey’s 1628 forearm ligature test prove one-way venous flow?",
+          "digest": "In 1628, Harvey published his landmark Latin treatise De Motu Cordis in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature tourniquet test to demonstrate arterial and…"
+        },
+        {
+          "step": 4,
+          "title": "Professional Scepticism and the Limits of Immediate Impact",
+          "question": "Why was Harvey’s discovery fiercely rejected by established doctors?",
+          "digest": "Despite repeatable physical proof, conservative doctors clung to fifteen centuries of revered Galenic authority across Europe. Traditionalist critics mocked Harvey as a circulator, a sneering Latin pun meaning wandering…"
+        },
+        {
+          "step": 5,
+          "title": "Completing the Circulatory Puzzle: Marcello Malpighi (1661)",
+          "question": "Why was the discovery of capillaries the final proof Harvey was right?",
+          "digest": "One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through capillaries. Instead, he could only hypothesise that tiny arterial…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): William Harvey, De Motu Cordis, Chapter 2–4, on Dissecting Cold-Blooded Reptiles (1628)",
+          "provenance": "Experimental account by Royal Physician Dr William Harvey explaining how slow-beating reptile hearts revealed cardiac…",
+          "summary": "In warm-blooded animals the motion of the heart is so rapid that the eye can scarce distinguish contraction from dilatation, like the flash of a flintlock gun. Yet in colder creatures—such as serpents, frogs, toads, and fishes—the heart beats slowly and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written Extract): William Harvey, De Motu Cordis, Mathematical Proof of Blood Volume (1628)",
+          "provenance": "William Harvey, De Motu Cordis, Chapter IX: Quantitative Demonstration of Blood Circulation, Frankfurt, 1628.",
+          "summary": "Let us calculate the quantity of blood pumped by the heart. If the left ventricle contains two ounces of blood, and the pulse beats seventy times in a minute, the heart must expel over five hundred ounces of blood in an hour—which is thrice the weight of the…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Copperplate Engraving): Forearm Venous Valve Experiment, De Motu Cordis (1628)",
+          "provenance": "William Harvey, De Motu Cordis, Chapter XIII, Frankfurt, 1628. British Library.",
+          "summary": "The celebrated copperplate engraving plate from De Motu Cordis showing a patient's arm with a ligature applied, demonstrating how internal venous valves (nodes O and H) block blood from being pushed backwards toward the hand."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Two Clashing Views on Circulation — John Aubrey on Harvey’s Reception & Dr Jean Riolan’s Galenic Objection (1648)",
+          "provenance": "Comparison of John Aubrey’s biographical interview with William Harvey (Brief Lives) and Dr Jean Riolan the Younger’s…",
+          "summary": "Professional clash showing why traditional physicians resisted Harvey’s circulation theory because it threatened humoral bloodletting."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Microscopic Drawing): Marcello Malpighi’s Observation of Capillaries in Frog Lungs, De Pulmonibus (1661)",
+          "provenance": "Marcello Malpighi, De Pulmonibus Observationes Anatomicae, Bologna, 1661. Wellcome Collection.",
+          "summary": "Seventeenth-century microscopic drawing by Italian anatomist Marcello Malpighi, showing the microscopic capillary network connecting branching arteries and veins in the lung tissue of a frog."
+        }
+      ],
+      "vocab": [
+        "De Motu Cordis (1628)",
+        "Mechanical Pump",
+        "Vein Valves",
+        "Circulator",
+        "Capillaries",
+        "Blood Volume Calculation",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities"
+      ]
+    },
+    {
+      "id": "lesson_2_5",
+      "index": 9,
+      "title": "KT2.5: Continuity in Treatment & The Great Plague of London (1665)",
+      "enquiry": "Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘Approaches to dealing with the Great Plague in 1665 were completely different from approaches to the Black Death in 1348.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Mayor’s plague orders and quarantine (red crosses)",
+            "Beliefs in miasma, astrology, and supernatural causes"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which government responses to the Great Plague of London (1665) were different from government responses to the Black Death (1348). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Great Plague Strikes London: St Giles and Royal Flight (1665)",
+          "question": "Why did the rich flee London while the poor suffered catastrophic mortality?",
+          "digest": "In spring 1665, bubonic pestilence struck England's capital again in the Great Plague in London. Starting in overcrowded timber slums in St Giles parish outside the city walls, raw sewage and uncollected street rubbish…"
+        },
+        {
+          "step": 2,
+          "title": "Supernatural Fears and Humoral Continuity (1665)",
+          "question": "Why did citizens in London still rely on miasma, pomanders, and pigeons?",
+          "digest": "Across 1665, approaches to plague prevention and treatment showed striking continuity with the Middle Ages. Knowing nothing of Yersinia pestis bacteria or rat fleas, Londoners clung to the wrath of God and poisonous…"
+        },
+        {
+          "step": 3,
+          "title": "Civic Regulation: Quarantines, Red Crosses and Pest Houses (1665)",
+          "question": "How did the Lord Mayor’s quarantine orders and watchmen top 1348 rules?",
+          "digest": "Where responses to the Great Plague in London went far beyond 1348 rules was in strict civic attempts to prevent its spread. Under the Lord Mayor's Plague Orders, infected houses were nailed shut from outside for forty…"
+        },
+        {
+          "step": 4,
+          "title": "Misguided Prevention: Animal Culls and Tobacco Fires (1665)",
+          "question": "Why was slaughtering cats and dogs a tragic medical mistake?",
+          "digest": "Misguided faith in miasma also drove civic officials into a tragic public-health mistake. Blaming household pet fur and foul air for spreading plague, the Lord Mayor ordered the mass slaughter of 200,000 dogs and cats…"
+        },
+        {
+          "step": 5,
+          "title": "The Dead Carts and the Great Demographic Toll (1665)",
+          "question": "What did 100,000 plague deaths in 1665 reveal about Renaissance medicine?",
+          "digest": "At the epidemic's terrible peak in September 1665, London's toll surpassed eight thousand deaths per week. With parish churchyards filled to bursting, municipal London dead carts with tolling handbells rolled through…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Copperplate Broadside): Nine Scenes of the Great Plague of London by John Dunstall (c.1665–1666)",
+          "provenance": "Broadside on the Great Plague of London, woodcut with letterpress, London, 1665. Wellcome Collection.",
+          "summary": "Contemporary nine-panel copperplate broadside engraving attributed to John Dunstall (c.1665–1666), chronicling London under the Great Plague: citizens praying for mercy, families fleeing on foot and horseback, watched doors marked with crosses, dead carts…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written Extract): Royal College of Physicians, Directions for the Prevention and Cure of the Plague (1665)",
+          "provenance": "Royal College of Physicians of London, Directions for the Plague, London, 1665. RCP Library.",
+          "summary": "To defend the brain and heart from pestilential miasmas, let fires of pitch, resin, and frankincense be kept burning in rooms and streets. Hold in the mouth a piece of angelica root, rue, or zedoary steeped in vinegar. If swellings appear, let the surgeon…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Written Extract): Orders Conceived and Published by the Lord Mayor and Aldermen of London (July 1665)",
+          "provenance": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London, Concerning the Infection of the…",
+          "summary": "Every visited house shall be shut up with a red cross of a foot long painted on the middle of the door, with these words: \"Lord have mercy upon us\", there to continue until forty days after the infection hath ceased. Two watchmen shall be appointed to every…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Written Extract): Daniel Defoe / Civic Plague Records on the Slaughter of Dogs and Cats & Street Bonfires (Summer 1665)",
+          "provenance": "Compiled from 1665 London parish Dog-Killer payment accounts (St Margaret’s Westminster) and Daniel Defoe’s A Journal…",
+          "summary": "Wherefore it was ordered by the Magistrates that all dogs and cats should be immediately killed and buried deep by officers appointed for that purpose, lest they carry the effluvia of infected houses in their fur; whereby it was computed that forty thousand…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Samuel Pepys’s Diary (31 Aug 1665) & The Annual London Bill of Mortality (68,596 Recorded Plague Deaths)",
+          "provenance": "Samuel Pepys, Diary, manuscript entry for 31 August 1665. Pepys Library, Magdalene College, Cambridge.",
+          "summary": "In the City died this week 7,496, and of them 6,102 of the plague. But it is feared that the true number is nearer 10,000, partly by the Quakers and others that will not have any bell ring for them, and partly that the clerks do not report the dead. Thus one…"
+        }
+      ],
+      "vocab": [
+        "Bills of Mortality",
+        "Municipal Quarantine",
+        "Searchers of the Dead",
+        "Plague Doctor Beak",
+        "Miasmatic Pomander",
+        "Mass Lime Pits",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 10,
+      "title": "KT3.1: Ideas on Causes: Pasteur’s Germ Theory & Koch’s Microbe Hunters (c.1861–c.1883)",
+      "enquiry": "Why did it take over two decades for British doctors to accept Louis Pasteur’s Germ Theory?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why there was rapid progress in understanding the causes of disease in the period c1860–c1890. [12 marks]",
+          "stimulus": [
+            "Louis Pasteur's Germ Theory (1861)",
+            "Robert Koch's work on bacteria"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which ideas about the cause of disease in the late nineteenth century (c1860–c1890) were different from ideas in the Renaissance (c1500–c1700). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
+          "question": "Why did doctors believe disease created germs, rather than vice versa?",
+          "digest": "Into the nineteenth century, doctors across Britain still struggled to explain epidemic disease and everyday illness. Before 1861, orthodox medical science backed spontaneous generation theory. Because tiny microbes…"
+        },
+        {
+          "step": 2,
+          "title": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
+          "question": "How did the swan-neck flask disprove spontaneous generation?",
+          "digest": "That old orthodoxy collapsed in 1861 through French industrial chemist Louis Pasteur. Hired by alcohol distillers in Lille to investigate vats of beetroot alcohol turning sour, Pasteur used compound microscopes to spot…"
+        },
+        {
+          "step": 3,
+          "title": "British Medical Scepticism and John Tyndall (1867–1876)",
+          "question": "Why did British doctors refuse to believe germs caused human illness?",
+          "digest": "Even so, the impact in Britain of Pasteur's Germ Theory was delayed for over a decade by stubborn medical scepticism. Influential London physician Dr Charlton Bastian defended spontaneous generation, arguing internal…"
+        },
+        {
+          "step": 4,
+          "title": "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
+          "question": "How did Koch’s staining and culture methods prove specificity?",
+          "digest": "While Pasteur showed germs caused decay, Koch's work on microbes turned Germ Theory into exact human bacteriology. German country doctor Robert Koch first tracked the bacterial life cycle of anthrax in sheep in 1876.…"
+        },
+        {
+          "step": 5,
+          "title": "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)",
+          "question": "How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?",
+          "digest": "Armed with solid agar and chemical stains, Koch's Berlin research team unmasked humanity's deadliest bacterial killers. In 1882, Koch isolated the tuberculosis bacillus ( Mycobacterium tuberculosis ), proving Europe's…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Early Victorian Medical Textbook on \"Spontaneous Generation\" & Atmospheric Miasma (c.1852)",
+          "provenance": "Representative mid-19th-century British pathology summary describing how rotting matter was thought to generate…",
+          "summary": "Where animal or vegetable matter falls into putrefaction under warm, stagnant miasmatic air, minute living corpuscles and vibrios arise spontaneously out of the decaying fluid itself. These microscopic organisms are therefore the consequence and accompaniment…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864)",
+          "provenance": "Louis Pasteur, 'Des particules organisées qui existent dans l'atmosphère', Sorbonne Public Lecture, Paris, 1864.",
+          "summary": "Never will the doctrine of spontaneous generation recover from the mortal blow struck by this simple experiment. No, there is no circumstance known in which it can be affirmed that microscopic beings came into the world without germs, without parents similar…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Two Clashing Views in Britain — Dr Henry Charlton Bastian (1875) vs Physicist John Tyndall (1876)",
+          "provenance": "Comparison of Dr Henry Charlton Bastian in The Lancet (1875) and Royal Institution physicist John Tyndall’s Lectures on…",
+          "summary": "The fierce 1870s British debate over whether Pasteur’s French chemistry experiments applied to human disease."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Robert Koch’s Chromolithographic Plate of Stained Tuberculosis Bacilli (1884)",
+          "provenance": "Published in Robert Koch, \"Die Aetiologie der Tuberkulose\", Mittheilungen aus dem Kaiserlichen Gesundheitsamte, vol. 2,…",
+          "summary": "Culturing & Staining the Tuberculosis Bacillus by Robert Koch’s Method (Wellcome Collection M0012591): Pure single-species Mycobacterium tuberculosis colonies grown on solid sloped medium (Fig. 1) and a flat glass Petri capsule (Fig. 2) alongside dye-stained…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Robert Koch, Address to the Berlin Physiological Society (24 March 1882)",
+          "provenance": "Robert Koch’s address \"Die Aetiologie der Tuberkulose\" delivered to the Physiological Society of Berlin, 24 March 1882,…",
+          "summary": "In all tissues in which the disease process of tuberculosis has recently developed, these bacilli are present in enormous numbers. They can be isolated from these tissues and cultivated on solidified blood serum in pure cultures entirely free from foreign…"
+        }
+      ],
+      "vocab": [
+        "Spontaneous Generation",
+        "Germ Theory (1861)",
+        "Agar Jelly",
+        "Aniline Dyes",
+        "Koch’s Postulates (1882)",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 11,
+      "title": "KT3.2: Approaches to Prevention: Edward Jenner & The Smallpox Vaccine (1796–1853)",
+      "enquiry": "Why did Edward Jenner’s smallpox vaccine face ferocious opposition despite proving scientifically successful?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘Edward Jenner’s development of the smallpox vaccine was the most significant breakthrough in the prevention of disease in the period c1700–c1900.’ How far do you agree? [16+4 marks]",
+          "stimulus": [
+            "Inoculation",
+            "The Public Health Act (1875)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which methods of preventing smallpox in the late eighteenth century were different from methods used in the seventeenth century. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Scourge of Smallpox and Suttonian Inoculation (1721–1795)",
+          "question": "Why was inoculation dangerous for poor urban communities?",
+          "digest": "Across eighteenth-century Britain, smallpox was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of…"
+        },
+        {
+          "step": 2,
+          "title": "Edward Jenner and the James Phipps Vaccination (1796)",
+          "question": "How did Jenner use scientific experimentation to test folklore?",
+          "digest": "In 1796 in Gloucestershire, observant country physician Edward Jenner investigated local dairy folklore claiming milkmaids who caught mild cowpox never caught lethal smallpox. In May 1796, Jenner extracted fresh cowpox…"
+        },
+        {
+          "step": 3,
+          "title": "Scepticism, Caricatures and Anti-Vaccination Backlash (1798–1810s)",
+          "question": "Why did London doctors and church leaders resist vaccination?",
+          "digest": "When Jenner sent his paper to London in 1798, the Royal Society refused to publish it. Jenner could not explain biologically how cowpox vaccination worked to confer immunity because Germ Theory lay sixty-three years…"
+        },
+        {
+          "step": 4,
+          "title": "Government Intervention: Grants and the 1840 Vaccination Act",
+          "question": "Why did the British government abandon laissez-faire for vaccination?",
+          "digest": "Yet cowpox vaccination proved far safer and cheaper than variolation, pushing Parliament to act. Impressed by falling smallpox deaths across England, MPs awarded Jenner £30,000 in grants across 1802 and 1807 to fund…"
+        },
+        {
+          "step": 5,
+          "title": "Compulsory Vaccination and Eradication (1853–1871)",
+          "question": "Why did making vaccination compulsory spark fierce public protests?",
+          "digest": "Because epidemics still struck unvaccinated towns, Parliament passed the 1853 Compulsory Vaccination Act for all infants within three months of birth. Working-class parents and the Anti-Vaccination League protested…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Lady Mary Wortley Montagu, Letter from Adrianople on Smallpox Inoculation (Variolation, 1 April 1717)",
+          "provenance": "Personal letter written by British aristocrat and smallpox survivor Lady Mary Wortley Montagu from the Ottoman Empire…",
+          "summary": "The small-pox, so fatal and so general amongst us in England, is here rendered entirely harmless by the invention of ingrafting. Old women come with a nutshell full of the matter of the best sort of small-pox, open a vein with a needle, and put in as much…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr Edward Jenner’s Inquiry (1798) — Case of James Phipps & Hand Plate of Milkmaid Sarah Nelmes",
+          "provenance": "Dr Edward Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae, Sampson Low, London, 1798.",
+          "summary": "In order to ascertain whether the cowpox was a certain preservative against smallpox, I selected a healthy boy, about eight years old, named James Phipps. The matter was taken from a sore on the hand of a dairymaid, Sarah Nelmes, who was infected by her…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: James Gillray, 'The Cow-Pock—or—the Wonderful Effects of the New Inoculation!' (12 June 1802)",
+          "provenance": "British Museum Department of Prints and Drawings, 1868,0808.7042 / Wikimedia Commons (Public Domain).",
+          "summary": "Hand-coloured satirical etching by James Gillray, published by Hannah Humphrey, London. Dr Jenner inoculates fearful patients at the Smallpox and Inoculation Hospital, St Pancras, as miniature bovine heads and cows burst out of their arms, noses, and bodies."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Debate in the House of Commons on Dr Jenner's Petition (2 June 1802)",
+          "provenance": "Hansard Parliamentary Debates, House of Commons, 2 June 1802, debate on granting £10,000 to Dr Edward Jenner.",
+          "summary": "Mr. Bankes reported from the Committee to whom the Petition of Edward Jenner, Doctor of Physic, was referred... That Dr. Jenner has discovered a disease called the Cow-Pox, which is introduced by inoculation, and that this disease is a complete preservative…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Two Clashing Views on State Compulsion — Epidemiological Society Report (1853) vs The Anti-Vaccination League (1871)",
+          "provenance": "Comparison of the Epidemiological Society’s Parliamentary report backing the Compulsory Vaccination Act (1853) and the…",
+          "summary": "Victorian clash between state public-health compulsion and working-class/libertarian resistance to forced infant vaccination."
+        }
+      ],
+      "vocab": [
+        "Inoculation",
+        "Vaccination",
+        "Cowpox",
+        "1853 Compulsory Act",
+        "Anti-Vaccination League",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 12,
+      "title": "KT3.3: Improvements in Hospital Care: Florence Nightingale, Mary Seacole & The Sanitary Revolution (1854–1863)",
+      "enquiry": "How did nursing pioneers and sanitary reform transform 19th-century hospital care?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why the standard of hospital care and nursing improved so significantly in the second half of the nineteenth century. [12 marks]",
+          "stimulus": [
+            "Florence Nightingale's work in the Crimea (1854–56)",
+            "The pavilion hospital plan"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which hospital care in the late nineteenth century was different from hospital care in the Medieval period. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
+          "question": "Why were early Victorian hospital wards notorious death traps?",
+          "digest": "In early nineteenth-century Britain, cramped voluntary hospitals offered poor standards of care and treatment inside unventilated pauper wards that bred typhus and septic fever. Sick patients shared unwashed linen…"
+        },
+        {
+          "step": 2,
+          "title": "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)",
+          "question": "How did Nightingale’s sanitary reforms drastically cut the death rate?",
+          "digest": "Wartime outrage drove major improvements in hospital care after Britain entered the 1854 Crimean War against Russia. Frontline dispatches in The Times by war reporter William Howard Russell exposed neglected British…"
+        },
+        {
+          "step": 3,
+          "title": "Notes on Nursing and Statistical Reform (1859)",
+          "question": "Why did Nightingale’s belief in miasma still produce effective hygiene?",
+          "digest": "Returning home a national heroine, Nightingale exerted lasting influence on nursing and hospitals in Britain. In 1859, she published her plain-English bestseller Notes on Nursing for ordinary homemakers across Britain.…"
+        },
+        {
+          "step": 4,
+          "title": "The Pavilion Plan: Revolutionising Hospital Architecture (1860s)",
+          "question": "How did the pavilion plan prevent cross-infection between wards?",
+          "digest": "In 1859, Nightingale's second landmark book, Notes on Hospitals , reshaped Victorian hospital architecture around her pavilion plan, notably when St Thomas' Hospital was rebuilt beside the Thames. Abandoning cramped…"
+        },
+        {
+          "step": 5,
+          "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+          "question": "How did nurse training permanently raise the standard of hospital care?",
+          "digest": "In 1860, Nightingale turned nursing into an educated, respectable career at St Thomas' Hospital in London, financed by the £44,000 Nightingale Fund raised by grateful public donations. Year-long clinical training was…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Hospital Physician’s Testimony on Pre-Reform Voluntary Wards & Untrained Nurses (1848)",
+          "provenance": "Mid-19th-century medical testimony describing overcrowded London hospital wards and untrained domestic ward-maids…",
+          "summary": "In too many of our metropolitan wards the air is heavy and fetid day and night; bandages are washed in the same basin from bed to bed, floors are rarely scrubbed clean, and the women hired as night-nurses are drawn from the lowest domestic service—untrained,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854)",
+          "provenance": "Florence Nightingale, Letter to Dr William Bowman, 14 November 1854, British Library Add. MS 43402.",
+          "summary": "There are no vessels for water, no soap, no towels, no bandages, no hospital clothes; the men lie in the filth of their uniforms, stiff with blood and covered with vermin. We have four miles of beds packed within eighteen inches of each other, over an…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858)",
+          "provenance": "National Army Museum, London, Accession NAM. 1975-03-61 / Wellcome Collection (Public Domain).",
+          "summary": "Diagram of the Causes of Mortality in the Army in the East (Florence Nightingale, 1858, Wellcome Collection L0041105): Vast blue wedges of deaths from preventable \"zymotic\" diseases (typhus, cholera, dysentery) dwarf red battle-wound slices in 1854–55 before…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Florence Nightingale, 'Notes on Hospitals' (1859)",
+          "provenance": "Florence Nightingale, Notes on Hospitals: Being Two Papers Read Before the National Association for the Promotion of…",
+          "summary": "The very first requirement in a hospital is that it should do the sick no harm. Yet in our existing crowded, poorly-built infirmaries, diseases are generated which kill more patients than their original ailments. The only true architectural design is the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Mary Seacole’s Wonderful Adventures (1857) & Portrait Wearing Her Crimean Medals (c.1873)",
+          "provenance": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands, James Blackwood, London, 1857.",
+          "summary": "I applied to the War Office and to the Nightingale Fund to be sent out as a nurse to the Crimea, but was repeatedly rebuffed... Did these ladies shrink from accepting my aid because by blood and complexion I was of a darker caste? I resolved that if the…"
+        }
+      ],
+      "vocab": [
+        "Hospitalism",
+        "Scutari Barrack Hospital",
+        "Coxcomb (Polar Area Chart)",
+        "Pavilion Hospital Plan",
+        "Nightingale Training School (1860)",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_3_4",
+      "index": 13,
+      "title": "KT3.4: The Surgical Revolution: Simpson, Lister & The Conquest of Pain and Sepsis (1847–1870s)",
+      "enquiry": "How did 19th-century surgeons overcome the twin killers of pain and infection?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why surgery became significantly safer in the period c1840–c1900. [12 marks]",
+          "stimulus": [
+            "James Simpson's discovery of chloroform (1847)",
+            "Joseph Lister's use of carbolic acid (1865)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which surgical operations in the early nineteenth century (before 1846) were similar to surgery in the Medieval period. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)",
+          "question": "Why was surgical speed essential before the discovery of anaesthetics?",
+          "digest": "Before 1846, surgery was an ordeal of raw terror because unanaesthetised patients were fully conscious and suffered unimaginable pain, writhing in agony while burly orderlies pinned them down. Surgeons raced the…"
+        },
+        {
+          "step": 2,
+          "title": "James Simpson and the Discovery of Chloroform (1847)",
+          "question": "How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?",
+          "digest": "Effective pain relief arrived in November 1847, when Edinburgh midwifery professor James Young Simpson hunted a smoother chemical alternative to irritating ether for childbirth. When Simpson and two assistants tested…"
+        },
+        {
+          "step": 3,
+          "title": "The Black Period of Surgery: Sepsis and Gangrene (1847–1865)",
+          "question": "Why did conquering surgical pain lead to higher patient death rates?",
+          "digest": "Paradoxically, conquering pain plunged Victorian hospital wards into the Black Period of Surgery between 1847 and 1865. Unconscious, relaxed patients now lay completely still on the operating table without screaming.…"
+        },
+        {
+          "step": 4,
+          "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
+          "question": "How did Lister apply Germ Theory to solve hospital gangrene?",
+          "digest": "Surgical survival turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and antiseptics on surgery. Inspired by Pasteur's 1861 Germ Theory…"
+        },
+        {
+          "step": 5,
+          "title": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
+          "question": "What is the crucial difference between antiseptic and aseptic surgery?",
+          "digest": "Many sceptical surgeons still disliked Lister's harsh chemical mist because it cracked surgeons' hands, irritated lungs, and made instruments slippery to hold during delicate cuts. From the late 1880s, surgical pioneers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Contemporary Medical Account of Pre-Anaesthetic Surgery under Robert Liston (c.1840s)",
+          "provenance": "Wellcome Collection Archives, London, Surgical Memoirs.",
+          "summary": "Before the introduction of ether and chloroform, the surgical amphitheatre was a chamber of terror. Strong orderlies pinioned the screaming patient to the wooden table with leather straps. The surgeon’s primary virtue was sheer speed: Mr Liston was famous for…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Two Clashing Views on Chloroform Anaesthesia — Prof. James Young Simpson (1847) vs Dr John Hall (Crimea, 1854)",
+          "provenance": "Comparison of James Young Simpson’s Account of a New Anaesthetic Agent (Edinburgh, Nov 1847) and Principal Medical…",
+          "summary": "Discovery of Chloroform Anaesthesia in Edinburgh (4 November 1847, Wellcome Collection M0003274): Professor James Young Simpson regains consciousness beside Drs George Keith and Matthews Duncan after inhaling chloroform—sparking intense debate with…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: John Eric Erichsen, Professor of Surgery, on \"Hospitalism\" and Post-Operative Mortality (1874)",
+          "provenance": "John Eric Erichsen, On Hospitalism and the Causes of Death after Operations, Longmans, London, 1874.",
+          "summary": "A man laid on an operating table in one of our large metropolitan hospitals is exposed to greater danger of death than a soldier on the battlefield of Waterloo. The very atmosphere of the surgical wards is impregnated with septic poisons generated by…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Surgical Engraving): Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+          "provenance": "Published surgical manual illustration in William Watson Cheyne, Antiseptic Surgery: Its Principles, Practice, History,…",
+          "summary": "In the course of an extended enquiry into the nature of inflammation, the author was struck with the analogy between that condition and the process of fermentation. The research of M. Pasteur had demonstrated that fermentation is caused by living microscopic…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Robert Lawson Tait, Address to the British Medical Association, 'British Medical Journal' (1880)",
+          "provenance": "Robert Lawson Tait, 'On the Treatment of Pelvic Peritonitis and the Fallacies of the Carbolic Spray', British Medical…",
+          "summary": "I have abandoned Professor Lister's carbolic spray entirely, and my success in abdominal surgery has increased rather than diminished. Carbolic acid is a corrosive poison; it damages healthy human tissue, chills the patient, and deadens the surgeon's fingers.…"
+        }
+      ],
+      "vocab": [
+        "Chloroform (1847)",
+        "The \"Black Period\" of Surgery",
+        "Antiseptic Surgery",
+        "Aseptic Surgery",
+        "Autoclave (1881)",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_3_5",
+      "index": 14,
+      "title": "KT3.5: Public Health & Cholera: John Snow, The Broad Street Pump & The 1875 Public Health Act (1854–1875)",
+      "enquiry": "Why did the British government abandon its laissez-faire policy to pass the compulsory 1875 Public Health Act?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘The work of John Snow was the main reason for improvements in public health in the nineteenth century.’ How far do you agree? [16+4 marks]",
+          "stimulus": [
+            "Edwin Chadwick’s 1842 Report",
+            "The Public Health Act (1875)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which government action on public health in the late nineteenth century was different from government action in the Renaissance. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Industrial Slums, Cholera and the 1848 Public Health Act",
+          "question": "Why did towns refuse to set up health boards under the 1848 Act?",
+          "digest": "Rapid Industrial Revolution factory growth crammed working-class families into damp cellars lacking sewers, privies, or clean water pipes. Filthy urban courts fuelled terrifying cholera waves between 1831 and 1854 that…"
+        },
+        {
+          "step": 2,
+          "title": "John Snow and the Broad Street Pump Handle (1854)",
+          "question": "How did Snow use epidemiological mapping to prove water transmission?",
+          "digest": "In August 1854, combating cholera in London turned urgent when a sudden outbreak in crowded Soho killed over five hundred people within ten days. Local physician Dr John Snow rejected miasma because cholera caused…"
+        },
+        {
+          "step": 3,
+          "title": "The Water Company Comparison and Statistical Proof (1854)",
+          "question": "How did Snow’s Southwark and Lambeth study prove waterborne cholera?",
+          "digest": "To clinch indisputable statistical proof across south London, Snow ran his famous 'Grand Experiment' comparing rival water firms Southwark and Vauxhall versus Lambeth. Both companies piped water directly into…"
+        },
+        {
+          "step": 4,
+          "title": "The Great Stink of 1858 and Bazalgette's London Sewers",
+          "question": "Why did fear of miasma paradoxically save thousands from cholera?",
+          "digest": "Political self-interest finally broke Westminster's sanitary deadlock during the Great Stink of 1858. Sweltering summer heat baked untreated human sewage in the River Thames until a suffocating stench filled the Houses…"
+        },
+        {
+          "step": 5,
+          "title": "The 1875 Public Health Act: The Death of Laissez-Faire",
+          "question": "Why was the 1875 Act the definitive death blow to laissez-faire?",
+          "digest": "By the 1870s, two decisive changes forced national reform: the 1867 Reform Act enfranchising working-class men and Pasteur's 1861 Germ Theory proving dirty water bred lethal bacteria. Needing newly enfranchised urban…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population of Great Britain (1842)",
+          "provenance": "Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population, Poor Law Commission, London, 1842.",
+          "summary": "The primary and most important condition that affects the health of the labouring classes is the defective drainage, the lack of clean water, and the accumulation of decaying refuse in their dwellings and streets. Such conditions generate atmospheric…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr John Snow's Spot Map of the Broad Street Cholera Outbreak (1854)",
+          "provenance": "Wellcome Collection / British Library, London (Public Domain).",
+          "summary": "Epidemiological spot map compiled by Dr John Snow, published in his 1855 treatise. Each black bar represents a cholera death at that address, clustered overwhelmingly around the Broad Street public water pump in Soho, London."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Two Clashing Conclusions on Cholera (1855) — Dr John Snow’s Water-Company Table vs The General Board of Health",
+          "provenance": "Comparison of Dr John Snow’s On the Mode of Communication of Cholera (2nd ed., 1855) and the General Board of Health’s…",
+          "summary": "Scientific clash between Snow’s south-London \"Grand Experiment\" across 300,000 residents and official government commitment to miasma."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Political Cartoon): \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858)",
+          "provenance": "Wood-engraved political cartoon by John Leech, Punch, or the London Charivari, 3 July 1858.",
+          "summary": "Satirical Punch cartoon (John Leech, 3 July 1858, Vol. XXXV, p. 5) showing filthy \"Father Thames\" emerging from sewage sludge to present Diphtheria, Scrofula, and Cholera to a horrified Britannia during the Great Stink."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Public Health Act 1875 (38 & 39 Vict. c. 55), Key Statutory Provisions",
+          "provenance": "Statutes of the Realm, Public Health Act 1875, Her Majesty's Stationery Office, London, 1875.",
+          "summary": "Section 13: All existing and future sewers within the district of a local authority shall vest in and be under the control of such local authority, which shall cause them to be properly cleansed and emptied... Section 64: All existing public cisterns, pumps,…"
+        }
+      ],
+      "vocab": [
+        "Cholera",
+        "Laissez-faire",
+        "Broad Street Pump (1854)",
+        "The Great Stink (1858)",
+        "1875 Public Health Act",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_4_1",
+      "index": 15,
+      "title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+      "enquiry": "How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why there was rapid progress in understanding the causes of disease in the period c1950 to the present. [12 marks]",
+          "stimulus": [
+            "Rosalind Franklin's Photograph 51 (1952)",
+            "The Human Genome Project (1990–2003)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which scientific methods for investigating disease causes in the late twentieth century (c1950–c2000) were different from methods used in the late nineteenth century (c1870–c1900). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mendel, Heredity & The Chromosomal Mystery (c1900–1940s)",
+          "question": "Why did doctors assume proteins carried hereditary traits?",
+          "digest": "Across modern Britain, major advances in understanding the causes of illness and disease revealed the influence of genetic and lifestyle factors on health. Family bleeding disorders like haemophilia proved bacteria…"
+        },
+        {
+          "step": 2,
+          "title": "Rosalind Franklin & Photograph 51 (1951–1952)",
+          "question": "How did Photograph 51 prove DNA’s helical structure?",
+          "digest": "In 1951, British physical chemist Rosalind Franklin joined King's College London to investigate DNA's molecular structure alongside PhD student Raymond Gosling. Using X-ray crystallography, they beamed narrow X-rays…"
+        },
+        {
+          "step": 3,
+          "title": "Watson & Crick’s Double Helix Model (1953)",
+          "question": "How did base pairing explain hereditary replication?",
+          "digest": "Armed with Franklin's crystallography measurements, researchers James Watson and Francis Crick built three-dimensional wire-and-metal models at the Cavendish Laboratory in Cambridge. Rather than running wet test-tube…"
+        },
+        {
+          "step": 4,
+          "title": "The Human Genome Project (1990–2003)",
+          "question": "Why was mapping 3 billion base pairs a medical milestone?",
+          "digest": "Solving DNA's double helix eventually inspired the international Human Genome Project from 1990 to 2003. Coordinated by the Wellcome Trust and the Medical Research Council in Britain alongside major US laboratories,…"
+        },
+        {
+          "step": 5,
+          "title": "Genetic Screening & The Treatment Gap (2000s–Present)",
+          "question": "Why did understanding causes outpace finding cures?",
+          "digest": "Cheap DNA tests like BRCA1/2 gene testing soon let women with family breast-cancer histories spot inherited cancer risk early and elect a preventative mastectomy. Routine genetic screening shifted clinical care from…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Gregor Mendel, 'Experiments in Plant Hybridisation' (1866 / translated 1901)",
+          "provenance": "Gregor Mendel, Augustinian monk, research paper presented to the Natural History Society of Brno, 1866.",
+          "summary": "The object of the experiment was to observe the changes in each pair of differentiating characters and to deduce the law according to which they appear in successive generations... If two plants which differ constantly in one or several characters are…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr Rosalind Franklin, MRC Laboratory Research Report, King's College London (1952)",
+          "provenance": "Confidential laboratory report submitted by Dr Rosalind Franklin to the Medical Research Council, December 1952.",
+          "summary": "Conclusion: The results show that the helical structure must be of the type in which the phosphate groups lie on the outside of the cylinder, in close contact with water, with the organic purine and pyrimidine bases packed tightly into the hydrophobic core.…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Watson and Crick’s DNA Double Helix Demonstration Model, Science Museum, London (1953)",
+          "provenance": "Full-scale museum wire-and-plate molecular reconstruction of Watson and Crick’s April 1953 Cavendish Laboratory DNA…",
+          "summary": "Museum reconstruction of James Watson and Francis Crick’s 1953 three-dimensional metal-rod and base-plate molecular model of the DNA double helix, showing complementary purine and pyrimidine base rungs twisting around twin sugar-phosphate backbones."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: President Bill Clinton and Prime Minister Tony Blair, Joint Declaration on the Human Genome Project (26 June 2000)",
+          "provenance": "Joint international press statement by US President Bill Clinton and UK Prime Minister Tony Blair, 26 June 2000.",
+          "summary": "Nearly fifty years ago, in a Cambridge laboratory, Watson and Crick first deciphered the structure of DNA... Today, we are learning the language in which God created life. We are gaining ever more awe for the complexity, the beauty, and the wonder of God's…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Dr Francis Collins, Commentary on the 'Treatment Gap' in Genomic Medicine (2003)",
+          "provenance": "Dr Francis Collins, Director of the NHGRI, address on the completion of the Human Genome Project, April 2003.",
+          "summary": "The immediate medical payoff of sequencing the human genome is diagnostic, not curative. We can now test patients with unprecedented precision to identify whether they carry faulty genes that predispose them to breast cancer, Huntington's disease, or cystic…"
+        }
+      ],
+      "vocab": [
+        "DNA (Deoxyribonucleic Acid)",
+        "X-ray Crystallography",
+        "Human Genome Project",
+        "Hereditary Disease",
+        "Base Pairing",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_4_2",
+      "index": 16,
+      "title": "KT4.2: Lifestyle Factors & The Technological Revolution in Diagnosis (c.1900–present)",
+      "enquiry": "How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘Technological innovations in medical diagnosis were more important than public health lifestyle campaigns in improving health in Britain c1900–present.’ How far do you agree? [16+4 marks]",
+          "stimulus": [
+            "Wilhelm Röntgen’s X-rays (1895)",
+            "The 2007 smoking ban in public places"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which methods of diagnosing illness in the late twentieth century (c1970–present) were different from methods used in the nineteenth century (c1800–c1900). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wilhelm Röntgen & The Discovery of X-Rays (1895–1918)",
+          "question": "How did X-rays transform surgical trauma diagnosis in WWI?",
+          "digest": "Modern improvements in diagnosis began in November 1895, when German physicist Wilhelm Röntgen discovered electromagnetic X-rays while testing glass cathode-ray tubes in a darkened laboratory. Invisible rays passed…"
+        },
+        {
+          "step": 2,
+          "title": "Blood Testing & Flexible Endoscopy (1930s–1960s)",
+          "question": "Why was fibre-optic endoscopy superior to exploratory surgery?",
+          "digest": "Mid-twentieth-century hospital labs transformed diagnosis through the wide availability of blood tests, scans, and electronic monitors. Routine blood testing and ABO blood-group typing let clinicians check diabetes…"
+        },
+        {
+          "step": 3,
+          "title": "Godfrey Hounsfield, CT Scans & MRI (1971–1980s)",
+          "question": "Why did CT scans transform internal soft-tissue diagnosis?",
+          "digest": "Standard flat radiographs still carried a major blind spot: conventional X-rays could not depict soft internal organs hidden behind bone shadows of the skull and ribs. In 1971, British electrical engineer Godfrey…"
+        },
+        {
+          "step": 4,
+          "title": "The Shift to Chronic & Lifestyle Diseases (c1950–1980s)",
+          "question": "What drove the shift from infectious to lifestyle diseases?",
+          "digest": "Meanwhile, Britain's pattern of sickness changed completely after clean municipal water, compulsory childhood immunisations, and antibiotics curbed bacterial epidemics that had dominated death certificates in 1900.…"
+        },
+        {
+          "step": 5,
+          "title": "State Lifestyle Campaigns & Prevention vs Cure (1980s–Present)",
+          "question": "Why do governments favour lifestyle prevention over treatment?",
+          "digest": "Because treating advanced heart disease, diabetes, and cancer drained billions from NHS budgets, Whitehall embraced new approaches to prevention through government lifestyle campaigns. Parliament passed mandatory…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Wilhelm Conrad Röntgen, 'On a New Kind of Rays', Würzburg (28 December 1895)",
+          "provenance": "Wilhelm Conrad Röntgen, 'Über eine neue Art von Strahlen', Sitzungsberichte der Würzburger Physik.-Med. Gesellschaft,…",
+          "summary": "If the discharge of a fairly large induction coil be passed through a vacuum Crookes tube... a paper screen washed with barium platino-cyanide lights up brilliantly and fluoresces even at a distance of nearly two metres... It is soon discovered that all…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Medical Report on the Clinical Introduction of Fibre-Optic Gastrointestinal Endoscopy (1960s)",
+          "provenance": "British Medical Journal, Vol. 2, Clinical Review Series, London, 1968.",
+          "summary": "The transmission of light through flexible bundles of coated glass fibres has transformed internal diagnosis. Instead of subjecting patients to exploratory laparotomies, clinicians can now visually examine the mucosal lining of the stomach and duodenum in…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Clinician Positioning a Patient in Godfrey Hounsfield’s Original EMI CT Brain Scanner (early 1970s)",
+          "provenance": "Archival clinical photograph recording early hospital operation of Godfrey Hounsfield’s EMI-Scanner, England,…",
+          "summary": "Clinical photograph (c.1972–1975) showing a hospital clinician in a white coat carefully positioning a flat-lying patient’s head inside the circular gantry aperture of Godfrey Hounsfield’s EMI-Scanner—the world’s first commercial computed tomography (CT)…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Annual Report of the Chief Medical Officer on Chronic & Lifestyle Mortality in Britain (1972)",
+          "provenance": "Extract from Sir George Godber, Chief Medical Officer of the Department of Health and Social Security, On the State of…",
+          "summary": "Whereas fifty years ago our hospital wards were filled with young victims of diphtheria, scarlet fever, and tuberculosis, today premature mortality among middle-aged Britons is dominated by coronary thrombosis, chronic bronchitis, lung carcinoma, and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Department of Health & Social Security, 'Prevention and Health: Everybody's Business' (1976)",
+          "provenance": "Department of Health and Social Security (DHSS), Prevention and Health: Everybody's Business, Her Majesty's Stationery…",
+          "summary": "The great infectious killers of the past—cholera, typhus, smallpox, and tuberculosis—have been conquered through clean water, improved housing, vaccination, and antibiotics. Today, the chief causes of premature death in Britain are non-communicable lifestyle…"
+        }
+      ],
+      "vocab": [
+        "X-ray",
+        "CT Scanner (Computed Tomography)",
+        "MRI (Magnetic Resonance Imaging)",
+        "Endoscope",
+        "Epidemiological Transition",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_4_3",
+      "index": 17,
+      "title": "KT4.3: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS (1909–1948)",
+      "enquiry": "How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘The establishment of the National Health Service in 1948 was the most significant turning point in medical care in the period c1900–present.’ How far do you agree? [16+4 marks]",
+          "stimulus": [
+            "The National Health Service (1948)",
+            "The discovery of Salvarsan 606 (1909)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which healthcare access in Britain after 1948 was different from healthcare access in the 1930s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "question": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
+          "digest": "Once German bacteriologist Robert Koch identified specific disease bacteria, scientist Paul Ehrlich pioneered chemical advances in medicines by hunting magic bullets. Reasoning from selective bacterial dyes, Ehrlich…"
+        },
+        {
+          "step": 2,
+          "title": "Gerhard Domagk & Prontosil (1932–1935)",
+          "question": "How did Prontosil prove synthetic drugs could kill microbes?",
+          "digest": "Because arsenic-based Salvarsan 606 could not cure everyday blood poisoning or pneumonia, German pathologist Gerhard Domagk screened hundreds of industrial leather dyes at Bayer laboratories. In 1932, Domagk showed…"
+        },
+        {
+          "step": 3,
+          "title": "The Beveridge Report & Wartime Reconstruction (1942)",
+          "question": "How did WWII unity create momentum for state healthcare?",
+          "digest": "Despite life-saving new medicines, access to doctors in Britain before 1948 stayed deeply unequal under the 1911 National Insurance Act. Only insured male workers received GP care, excluding wives, children, and the…"
+        },
+        {
+          "step": 4,
+          "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
+          "question": "How did Bevan compromise to persuade resistant doctors?",
+          "digest": "Britain's biggest transformation in care and treatment arrived after 1945, when Labour appointed former Welsh coalminer Aneurin Bevan as Minister of Health to build the NHS. Over ninety percent of doctors initially…"
+        },
+        {
+          "step": 5,
+          "title": "High-Tech Care, Surgical Milestones & Escalating Costs (1950s–Present)",
+          "question": "Why has modern medical success created financial strain?",
+          "digest": "Post-war science and technology also delivered high-tech medical and surgical treatment in hospitals free across Britain. In 1962, orthopaedic surgeon Sir John Charnley perfected low-friction hip replacements for…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913)",
+          "provenance": "Paul Ehrlich, 'Chemotherapy: Scientific Principles and Practical Results', British Medical Journal, vol. 2, no. 2746,…",
+          "summary": "The organism of the host must be protected, while the invading parasite alone is attacked. In chemotherapy, we must learn to aim, and to aim chemically! We must search for synthetic chemical substances which possess a specific affinity for the parasitic…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Gerhard Domagk, \"A Contribution to the Chemotherapy of Bacterial Infections\" (15 February 1935)",
+          "provenance": "Published by Dr Gerhard Domagk (Bayer Laboratories, Elberfeld) in Deutsche Medizinische Wochenschrift, 15 February 1935.",
+          "summary": "Mice infected with ten times the lethal dose of haemolytic streptococci from human septicaemia all perished within forty-eight hours when left untreated. Every animal treated orally or by injection with Prontosil survived in good health. Clinical trials…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sir William Beveridge, 'Social Insurance and Allied Services' (The Beveridge Report, November 1942)",
+          "provenance": "Sir William Beveridge, Social Insurance and Allied Services, Cmd. 6404, Her Majesty's Stationery Office, London, 1942.",
+          "summary": "Now, when the social fabric is in a state of flux, is a time for revolutions, not for patching... Social insurance should be treated as one part of a comprehensive policy of social progress. The Plan for Social Security is an attack upon Want. But Want is…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Battle Over the NHS (1946–1948) — Aneurin Bevan vs The British Medical Association (BMA)",
+          "provenance": "Comparison of Health Minister Aneurin Bevan’s NHS Bill speech (30 April 1946) & 1948 Ministry of Health Leaflet…",
+          "summary": "Health Minister Aneurin Bevan Defending the New NHS (February 1949): Photographed by Geoff Charles at Corwen Pavilion shortly after launching the National Health Service, Bevan had overcome fierce British Medical Association plebiscite resistance by…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: NHS Clinical Review on High-Tech Hospital Medicine — Dialysis, Joint Replacements, Transplants & Microsurgery (c.1978)",
+          "provenance": "Adapted from Department of Health & Royal College of Surgeons review of post-war hospital specialisms (c.1978).",
+          "summary": "Within a single generation, conditions once uniformly fatal or crippling have yielded to hospital engineering: mechanical haemodialysis sustains patients in total renal failure, prosthetic low-friction hip replacements restore mobility to thousands,…"
+        }
+      ],
+      "vocab": [
+        "Magic Bullet",
+        "Salvarsan 606",
+        "Prontosil",
+        "National Health Service (NHS)",
+        "Beveridge Report",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_4_4",
+      "index": 18,
+      "title": "KT4.4: Case Study 1: The Antibiotic Revolution: Fleming, Florey & Chain and Penicillin (1928–1945)",
+      "enquiry": "How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why penicillin was successfully developed and mass-produced in the period 1928–1945. [12 marks]",
+          "stimulus": [
+            "Alexander Fleming’s discovery (1928)",
+            "The impact of the Second World War"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which Alexander Fleming’s discovery of penicillin in 1928 was similar to Edward Jenner’s discovery of the smallpox vaccine in 1796. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "question": "Why could Fleming not turn mould into a clinical medicine?",
+          "digest": "Treating wounded troops during the First World War showed Scottish bacteriologist Alexander Fleming how badly chemical antiseptics failed inside shrapnel wounds. Harsh antiseptics like carbolic acid failed because they…"
+        },
+        {
+          "step": 2,
+          "title": "Florey, Chain & The Oxford Team (1938–1940)",
+          "question": "How did Norman Heatley solve the purification challenge?",
+          "digest": "In 1938, Australian pathologist Howard Florey and German-Jewish refugee biochemist Ernst Chain revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the…"
+        },
+        {
+          "step": 3,
+          "title": "Mice Trials & The Tragic Case of Albert Alexander (1940–1941)",
+          "question": "Why was Alexander’s trial both a success and a tragedy?",
+          "digest": "In May 1940, the Oxford team staged their decisive animal trial: eight mice were injected with deadly streptococci bacteria, and four were treated with penicillin. Within twenty-four hours, the four penicillin-treated…"
+        },
+        {
+          "step": 4,
+          "title": "Peoria & US Industrial Mass Production (1941–1944)",
+          "question": "How did US industrial fermentation enable mass production?",
+          "digest": "Because British chemical plants were making explosives and faced Luftwaffe bombing, Florey and Heatley flew to the United States in July 1941 carrying mould spores in their coat linings. At the government lab in Peoria,…"
+        },
+        {
+          "step": 5,
+          "title": "D-Day Allied Victory & The Superbug Threat (1944–Present)",
+          "question": "Why did Fleming warn that antibiotic overuse causes resistance?",
+          "digest": "Mass-produced penicillin slashed Allied wound sepsis across Normandy and won Fleming, Florey, and Chain the joint Nobel Prize in Medicine in 1945. Dispensed free on the post-war NHS after 1948, penicillin wiped out…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Alexander Fleming’s Penicillium Culture Plate & Paper in the British Journal of Experimental Pathology (1928–1929)",
+          "provenance": "Preserved culture plate (St Mary’s Hospital / Wellcome Collection) alongside Fleming’s paper \"On the Antibacterial…",
+          "summary": "While working with staphylococcus variants a number of culture-plates were set aside on the laboratory bench and examined from time to time... It was noticed that around a large colony of a contaminating mould the staphylococcal colonies became transparent…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940)",
+          "provenance": "Account by biochemist Dr Norman Heatley, Sir William Dunn School of Pathology, University of Oxford (recorded in Oxford…",
+          "summary": "Because conventional laboratory glassware was unobtainable in wartime Britain, we grew Penicillium notatum in shallow layers across hundreds of glazed ceramic hospital bedpans, biscuit tins, and milk churns, extracting the fragile acid through chilled ether…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Howard Florey, Ernst Chain, and Norman Heatley, 'Further Observations on Penicillin', 'The Lancet' (16 August 1941)",
+          "provenance": "H. W. Florey, E. Chain, et al., 'Further Observations on Penicillin', The Lancet, vol. 238, no. 6155, 1941, pp. 177–189.",
+          "summary": "Case 1: A policeman, aged 43, developed severe staphylococcal and streptococcal septicaemia after scratching his face on a rose thorn. When treatment began on February 12th, he was in a desperate condition: an abscess had destroyed his left eye, his scalp was…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+          "provenance": "National Library of Medicine, Bethesda, NLM ID 101454641 (Public Domain).",
+          "summary": "'Penicillin Saves Soldiers' Lives!' (1944) — Official US wartime industrial motivational poster urging pharmaceutical plant workers to maximise deep-tank fermentation output so wounded Allied servicemen on the fighting fronts would survive bacterial infection…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sir Alexander Fleming, Nobel Prize Acceptance Lecture, Stockholm (11 December 1945)",
+          "provenance": "Alexander Fleming, 'Penicillin', Nobel Lecture in Physiology or Medicine, Stockholm, 11 December 1945.",
+          "summary": "I would like to sound one note of warning. Penicillin may not be entirely a blessing if it is used unwisely. It is not difficult to make microbes resistant to penicillin in the laboratory by exposing them to concentrations not sufficient to kill them, and the…"
+        }
+      ],
+      "vocab": [
+        "Penicillin",
+        "Antibiotic",
+        "Freeze-Drying",
+        "Deep-Tank Fermentation",
+        "Antibiotic Resistance",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_4_5",
+      "index": 19,
+      "title": "KT4.5: Case Study 2: Public Health & The Fight Against Lung Cancer (c.1950–present)",
+      "enquiry": "How have modern science and government action combined to fight lung cancer?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16+4 marks",
+          "prompt": "‘Government action was the main reason for progress in combating lung cancer in the twenty-first century.’ How far do you agree? [16+4 marks]",
+          "stimulus": [
+            "The Health Act 2006 (2007 public smoking ban)",
+            "High-tech diagnostic scans and treatments"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Explain one way in which the diagnosis of lung cancer was different in the twenty-first century from diagnosis in the nineteenth century. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection",
+          "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
+          "digest": "Driven by mass twentieth-century cigarette smoking, lung cancer became Britain's deadliest cancer epidemic and a central challenge in the fight against lung cancer in the twenty-first century. Spotting tumours early…"
+        },
+        {
+          "step": 2,
+          "title": "High-Tech Diagnostic Scans: CT, PET-CT & Bronchoscopy",
+          "question": "How do CT, PET-CT scans, and bronchoscopy detect lung tumours early?",
+          "digest": "Conventional flat 2D chest radiographs often missed curable early nodules because small tumours remained hidden behind the heart and ribcage shadows. Twenty-first-century hospitals transformed diagnosis through the use…"
+        },
+        {
+          "step": 3,
+          "title": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
+          "question": "How have VATS keyhole surgery and CyberKnife helped frail lung patients?",
+          "digest": "Traditional open-chest lung operations cut through thick chest muscles and spread ribs wide apart, causing severe post-operative pain and slow recovery. Modern thoracic surgeons instead adopted video-assisted keyhole…"
+        },
+        {
+          "step": 4,
+          "title": "Targeted Genetic Oncology: Gene Sequencing & Immunotherapy",
+          "question": "How do DNA sequencing and immunotherapy improve on blunt chemotherapy?",
+          "digest": "Decoding the human genome in 2003 also shifted advanced lung-cancer treatment beyond blunt chemotherapy toward precision genetic oncology. Hospital pathologists routinely sequenced tumour biopsy DNA to identify specific…"
+        },
+        {
+          "step": 5,
+          "title": "Government Statutory Action: Legislation & Prevention Campaigns",
+          "question": "Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?",
+          "digest": "High mortality once lung cancer spread convinced Whitehall to pair hospital technology with firm government action, since prevention was vastly more effective than attempting to cure advanced disease. Following earlier…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Richard Doll and Austin Bradford Hill, 'Smoking and Carcinoma of the Lung', 'BMJ' (30 September 1950)",
+          "provenance": "Richard Doll and A. Bradford Hill, 'Smoking and Carcinoma of the Lung: Preliminary Report', British Medical Journal,…",
+          "summary": "A statistical investigation was carried out in twenty London hospitals to determine whether patients suffering from cancer of the lung differed in their smoking habits from patients suffering from other diseases... Among 649 men with carcinoma of the lung,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: NHS Thoracic Diagnostic Pathway — Low-Dose CT, PET-CT & Fibre-Optic Bronchoscopy (c.2015)",
+          "provenance": "Adapted from National Institute for Health and Care Excellence (NICE) Guidelines on Lung Cancer Diagnosis and…",
+          "summary": "Patients with suspected thoracic malignancy undergo rapid-access contrast CT followed by fluorodeoxyglucose PET-CT scanning, which highlights metabolically active tumour cells across both lungs and lymph nodes. Tissue confirmation and genetic sub-typing are…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Royal College of Surgeons Clinical Briefing on Keyhole VATS Lobectomy & Stereotactic Radiotherapy (c.2016)",
+          "provenance": "Adapted from Royal College of Surgeons & NHS England Thoracic Oncology Clinical Standards (c.2016).",
+          "summary": "Video-Assisted Thoracoscopic Surgery (VATS) enables surgeons to resect cancerous lung lobes through three small intercostal ports guided by high-definition cameras, halving post-operative pain and hospital stay. For patients unfit for anaesthesia,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Cancer Research UK Briefing on Pharmacogenomics & Immunotherapy in Non-Small-Cell Lung Cancer (c.2018)",
+          "provenance": "Adapted from Cancer Research UK & NHS Genomic Medicine Service clinical briefing on targeted lung oncology (c.2018).",
+          "summary": "Routine genomic profiling of lung biopsy tissue now screens for actionable mutations including EGFR, ALK, and ROS1. Instead of exposing every patient solely to systemic cytotoxic chemotherapy, clinicians prescribe targeted tyrosine-kinase inhibitors or…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: UK Government Compulsion — The Health Act 2006 Indoor Smoking Ban & 2016 Standardised Plain Packaging",
+          "provenance": "UK Parliament Health Act 2006 (c. 28, enforced in England 1 July 2007) and statutory plain-packaging legislation (May…",
+          "summary": "Section 2: Smoke-free premises. (1) Premises are smoke-free if they are open to the public, or are used as a place of work by more than one person, or where persons are providing goods or services to the public... Section 3: Smoke-free vehicles. Regulations…"
+        }
+      ],
+      "vocab": [
+        "Carcinoma",
+        "Epidemiology",
+        "Bronchoscopy",
+        "Immunotherapy",
+        "Plain Packaging",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_1",
+      "index": 20,
+      "title": "KT5.1: The Theatre of War: The British Sector, Trench Geography & Battles (1914–1918)",
+      "enquiry": "How did the geography of the British sector and trench design shape medical challenges on the Western Front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Study Sources A and B. How useful are Sources A and B for an enquiry into the problems of evacuating wounded soldiers across the trench system in the Ypres Salient? Explain your answer, using Sources A and B and your knowledge of the historical context. [8…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of the trench system and medical facilities on the Western Front: (a) Describe one feature of the system of communication trenches. [2 marks] (b) Describe one feature of the underground hospital at Arras (Thompson’s Cave). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Flanders Terrain & The Ypres Salient (1914–1915)",
+          "question": "Why was the low-lying topography of Ypres a tactical and medical nightmare?",
+          "digest": "From autumn 1914, troops in the British sector of the Western Front defended the Ypres salient in Flanders, western Belgium. Jutting outward as a vulnerable bulge into enemy territory, the salient exposed British…"
+        },
+        {
+          "step": 2,
+          "title": "Trench Architecture & Defensive Features (1914–1918)",
+          "question": "How did zig-zag traverses limit shrapnel injuries and contain shell explosions?",
+          "digest": "Across the theatre of war in Flanders and northern France, careful organisation of the trench system kept soldiers alive inside earthworks dug six to seven feet deep. Army engineers zig-zagged frontline trenches to stop…"
+        },
+        {
+          "step": 3,
+          "title": "The Trench System & Evacuation Bottlenecks (1915–1918)",
+          "question": "Why did narrow communication trenches create acute bottlenecks for stretchers?",
+          "digest": "Each British defensive sector arranged the frontline, support, and reserve trenches in three parallel lines stretching back from No Man's Land. Fresh relief battalions, hot food rations, and ammunition moved forward…"
+        },
+        {
+          "step": 4,
+          "title": "Arras Underground Hospital & Caves (1916–1917)",
+          "question": "How did the chalk geology at Arras allow safe, sterile surgical conditions?",
+          "digest": "Further south in northern France, firm chalk hills around Arras offered completely different geology from waterlogged Flanders clay. In late 1916, British and New Zealand tunnelling companies linked medieval caves into…"
+        },
+        {
+          "step": 5,
+          "title": "Mass Battles: The Somme & Cambrai (1916–1917)",
+          "question": "Why did Somme and Cambrai casualties force medical evacuation reforms?",
+          "digest": "Giant industrial offensives placed unprecedented triage strain on casualty clearing lines. On 1 July 1916, the opening day of the Somme, British forces suffered 57,470 casualties before nightfall. That sudden flood of…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Aerial Photograph): Belgian Military Aviation Reconnaissance of Frontline Trench Lines in Flanders near Ypres (3 January 1918)",
+          "provenance": "Official vertical aerial reconnaissance photograph taken at 1,500 metres altitude over the Belgian Flanders sector, 3…",
+          "summary": "Belgian Military Aviation vertical aerial reconnaissance photograph of the Flanders front (\"Tranchée du Cimetière\", 3 January 1918, altitude 1,500m), clearly revealing zig-zagging communication trenches (upper right), a bisected railway embankment, and…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917)",
+          "provenance": "RAMC Field Ambulance War Diaries, Ypres Sector, The National Archives, Kew (WO 95).",
+          "summary": "The state of the ground defies description. The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Photograph): Troops Crossing Chateau Wood on a Duckboard Track, Ypres Salient (29 October 1917)",
+          "provenance": "Official wartime photograph by Captain J. F. (Frank) Hurley, Australian Official Photographer, Chateau Wood, Ypres…",
+          "summary": "Official photograph taken by Captain Frank Hurley at Chateau Wood in the Ypres Salient during the Third Battle of Ypres (Passchendaele, 29 October 1917, AWM E01220 / IWM E(AUS) 1220), showing troops filing along a narrow raised wooden duckboard track across…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: From an Account by a British Army Medical Officer at the Underground Hospital, Arras (April 1917)",
+          "provenance": "Wellcome Collection, London (RAMC Historical Records / Educational Use).",
+          "summary": "Beneath the ruined city of Arras lies a subterranean city carved out of ancient chalk quarries by the New Zealand Tunnelling Company. Here, thirty feet below ground, safe from the heaviest German artillery, the RAMC has established a fully equipped hospital…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: From an Official Report by the Director-General of Army Medical Services on Casualties at the Somme (1916)",
+          "provenance": "The National Archives, Kew (WO 222/RAMC Official Histories / Crown Copyright).",
+          "summary": "The scale of casualties on the opening day of the Somme offensive (1 July 1916) completely overwhelmed all pre-arranged medical calculations. Over 57,000 British casualties occurred in twenty-four hours, of whom nearly 20,000 were killed. Casualty Clearing…"
+        }
+      ],
+      "vocab": [
+        "Frontline Trench",
+        "Communication Trench",
+        "Traverse",
+        "Ypres Salient",
+        "Thompson’s Cave",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_2",
+      "index": 21,
+      "title": "KT5.2: The Trench Environment: Mud, Vermin & Non-Combat Illnesses (1914–1918)",
+      "enquiry": "How did the horrific physical environment of the trenches create widespread non-combat medical crises?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of ill health arising from the trench environment: (a) Describe one feature of the methods used to prevent trench foot on the Western Front. [2 marks] (b) Describe one feature of the causes of trench fever among British troops. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Study Source A. How could you follow up Source A to find out more about the living conditions and non-combat illnesses experienced by British soldiers in frontline trenches? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Flanders Mud & Trench Foot (1914–1915)",
+          "question": "How did prolonged cold water immersion destroy tissue and produce gangrene?",
+          "digest": "Beyond enemy gunfire, filthy living conditions inside the trench environment on the Western Front caused widespread ill health that required urgent medical treatment. In winter 1914–1915, British soldiers stood for days…"
+        },
+        {
+          "step": 2,
+          "title": "Preventing Trench Foot: Whale Oil & The Buddy System (1915–1918)",
+          "question": "Why did mandatory officer inspections succeed where voluntary advice had failed?",
+          "digest": "Alarmed that preventable cold injuries drained frontline rifle strength, army commanders enforced strict daily discipline from spring 1915. Battalions issued ten gallons of whale oil daily so every soldier rubbed his…"
+        },
+        {
+          "step": 3,
+          "title": "Trench Fever, Body Lice & Delousing (1914–1918)",
+          "question": "How did body lice cause trench fever, and how did steam baths fight it?",
+          "digest": "Crowded earth dugouts also bred relentless body lice in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites…"
+        },
+        {
+          "step": 4,
+          "title": "Sanitation, Dysentery & Water Chlorination (1914–1918)",
+          "question": "How did strict sanitation and chemical water chlorination prevent epidemics?",
+          "digest": "Warm summer weather brought equally dangerous gut infections across crowded frontline sectors. Overflowing latrines, unwashed hands, and flies feeding on excrement and corpses spread bacterial dysentery through…"
+        },
+        {
+          "step": 5,
+          "title": "Shell Shock & Psychological Trauma (1914–1918)",
+          "question": "How did army responses to shell shock shift toward Craiglockhart care?",
+          "digest": "Days-long concussive artillery shelling and terrifying dugout burials also caused over eighty thousand British soldiers to suffer psychological shell-shock breakdowns. Cautious military authorities initially coded cases…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Clinical Photograph): Bilateral Trench Foot in a British Soldier (c.1915)",
+          "provenance": "The Wellcome Collection, London (Wellcome Images / Public Domain).",
+          "summary": "RAMC clinical photograph from King George V Military Hospital (\"155. Waldron. 62. Trench Feet. 29.11.16\", Wellcome Collection L0025834) documenting severe bilateral trench foot caused by prolonged immersion in freezing Flanders mud."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915)",
+          "provenance": "The National Archives, Kew (WO 95/Infantry Battalion Standing Orders / Crown Copyright).",
+          "summary": "1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores. 2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From a Report by the British War Office Committee on Trench Fever (February 1918)",
+          "provenance": "British Medical Journal / War Office Trench Fever Investigation (Public Domain).",
+          "summary": "Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Report of an RAMC Divisional Sanitary Squad on Latrines & Water Chlorination, Somme Sector (August 1916)",
+          "provenance": "Extract from an RAMC Sanitary Section inspection report attached to Fourth Army medical records, August 1916.",
+          "summary": "Summer heat and swarms of bluebottle flies breeding around shallow trench latrines have caused sharp outbreaks of bacillary dysentery. Every regimental water-cart drawing from village wells or canal barges must be dosed strictly with chloride of lime thirty…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: From Medical Case Notes of an RAMC Medical Officer on Shellshock (Recorded as NYDN, 1917)",
+          "provenance": "Wellcome Collection, London (RAMC Clinical Archives / Educational Use).",
+          "summary": "Private J. H., aged 21. Admitted to casualty post classified as NYDN (Not Yet Diagnosed, Nervous). The patient was subjected to forty-eight hours of ceaseless drumfire barrage in a dugout near Sanctuary Wood that was twice buried by high-explosive shell…"
+        }
+      ],
+      "vocab": [
+        "Trench Foot",
+        "Whale Oil",
+        "Trench Fever",
+        "Body Lice",
+        "Chloride of Lime",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_3",
+      "index": 22,
+      "title": "KT5.3: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks & Infection (1914–1918)",
+      "enquiry": "How did industrialised weaponry and manured soil create terrifying new forms of wound trauma and infection?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Study Sources A and B. How useful are Sources A and B for an enquiry into the impact of poison gas attacks and British anti-gas protection on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of weapons and injuries on the Western Front: (a) Describe one feature of the effects of poison gas attacks on soldiers on the Western Front. [2 marks] (b) Describe one feature of the design of the British Brodie steel helmet. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Artillery Firepower & Jagged Shrapnel Trauma (1914–1918)",
+          "question": "Why did jagged shrapnel fragments cause far worse infections than rifle bullets?",
+          "digest": "Industrial weapons transformed the nature of wounds from rifles and explosives along the Western Front. Across the war, artillery inflicted fifty-eight percent of all British wounds, while rifle bullets and machine guns…"
+        },
+        {
+          "step": 2,
+          "title": "Soil Bacteria & The Gas Gangrene Crisis (1914–1918)",
+          "question": "Why was Clostridium welchii so lethal in deep, airless shrapnel wounds?",
+          "digest": "Even survivable shrapnel cuts rapidly turned lethal through wound infection because centuries of crop farming had enriched the farmland with animal manure fertiliser across northern France and Flanders. Heavily…"
+        },
+        {
+          "step": 3,
+          "title": "Chemical Warfare: Chlorine & Phosgene (Apr–Dec 1915)",
+          "question": "How did the rapid evolution of chemical respirators counter suffocating gases?",
+          "digest": "Frontline troops also endured terrifying effects of gas attacks, starting in April 1915 during the Second Battle of Ypres when German troops opened cylinders of greenish-yellow chlorine gas. Blown across No Man's Land,…"
+        },
+        {
+          "step": 4,
+          "title": "Head Trauma & The Brodie Steel Helmet (Late 1915–1916)",
+          "question": "How did introducing the steel Brodie helmet in 1915 cut fatal head wounds?",
+          "digest": "Static trench warfare also brought increased numbers of head injuries because sandbagged earthworks shielded soldiers' torsos while heads peered above parapets to watch enemy lines. In 1914, British infantry wore soft…"
+        },
+        {
+          "step": 5,
+          "title": "Mustard Gas & The Small Box Respirator (1917–1918)",
+          "question": "Why was mustard gas far harder to counter than chlorine or phosgene?",
+          "digest": "In July 1917 at Ypres, German artillery escalated chemical warfare again with mustard gas. Exploding rounds scattered an oily liquid in shells that soaked uniforms, blistering skin and blinding eyes while searing…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Report of an RAMC Consulting Surgeon on High Explosive Shrapnel Trauma in Flanders (1916)",
+          "provenance": "British Medical Journal, Vol. 2, Clinical War Reports, London, 1916.",
+          "summary": "The devastating nature of modern artillery shrapnel exceeds anything in medical history. When a high explosive shell detonates, it shatters into hundreds of jagged, irregular steel fragments travelling at supersonic velocity. These hot jagged fragments rip…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From an RAMC Surgical Report on Wound Infections in Flanders (1916)",
+          "provenance": "The National Archives, Kew (WO 222/RAMC Medical History Series / Crown Copyright).",
+          "summary": "Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli (Clostridium perfringens). When a shell splinter tears into a thigh or buttock, it drives…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From an Account by an RAMC Medical Officer of the First Chlorine Gas Attack at Second Ypres (22 April 1915)",
+          "provenance": "British Medical Journal / Wellcome Collection (Public Domain).",
+          "summary": "At 5 p.m. a strange, greenish-yellow vapour was seen creeping toward the Allied trenches from the German lines near Langemarck. Carried on a gentle breeze, it settled into every hollow and trench bay. Within minutes, hundreds of French and Algerian soldiers…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916)",
+          "provenance": "Official medical report submitted by RAMC Consulting Surgeons in France to the War Office Medical Department, 1916.",
+          "summary": "Prior to the general issue of the protective steel helmet in the spring of 1916, low-velocity shrapnel balls and jagged shell splinters striking the soft cloth service cap almost invariably fractured the skull and drove infected cloth and bone fragments deep…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Photograph): British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916)",
+          "provenance": "Official British War Office photograph by Second Lieutenant Ernest Brooks, near Ovillers, Somme, July 1916 (Imperial…",
+          "summary": "Official British photograph by Lieutenant John Warwick Brooke near Ovillers during the Battle of the Somme (July 1916, IWM Q 3995), showing a Vickers machine-gun crew wearing Phenate-Hexamine (PH) flannel anti-gas helmets tucked into their tunics."
+        }
+      ],
+      "vocab": [
+        "High-Explosive Shell",
+        "Gas Gangrene",
+        "Tetanus",
+        "Brodie Helmet",
+        "Mustard Gas",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_4",
+      "index": 23,
+      "title": "KT5.4: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations & CCS (1914–1918)",
+      "enquiry": "How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of the casualty evacuation chain on the Western Front: (a) Describe one feature of the triage system used at Casualty Clearing Stations (CCS) on the Western Front. [2 marks] (b) Describe one feature of the work of the First Aid Nursing…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Study Source A. How could you follow up Source A to find out more about the difficulties stretcher bearers faced evacuating casualties from the Western Front? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Stretcher Bearers & Frontline Retrieval (1914–1918)",
+          "question": "Why was stretcher-bearer retrieval under fire so slow and exhausting?",
+          "digest": "Lifesaving medical treatment on the Western Front depended on the work of the RAMC and nurses operating a rapid, staged chain of evacuation. Frontline rescue started with battalion stretcher bearers—only sixteen men per…"
+        },
+        {
+          "step": 2,
+          "title": "Regimental Aid Posts: First Aid Under Fire (1914–1918)",
+          "question": "Why did Regimental Aid Posts treat bleeding and shock instead of operating?",
+          "digest": "First among the stages of treatment in the chain of evacuation stood the frontline Regimental Aid Post—an aid post sited within 200 yards of firing trenches. Sheltered inside a reinforced dugout, ruined farm cellar, or…"
+        },
+        {
+          "step": 3,
+          "title": "Advanced Dressing Stations & Field Ambulances (1914–1918)",
+          "question": "How did Advanced Dressing Stations and motor ambulances speed triage?",
+          "digest": "Roughly half a mile behind the line stood tented Advanced Dressing Stations (ADS), forward posts staffed by mobile RAMC Field Ambulances of doctors, orderlies, and nurses from 1915. Running systematic triage inside…"
+        },
+        {
+          "step": 4,
+          "title": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
+          "question": "Why was operating within 24 hours at Casualty Clearing Stations vital?",
+          "digest": "Sited seven to twelve miles behind the front near railway junctions beyond ordinary field artillery stood the Casualty Clearing Station (CCS). Each CCS housed X-ray vans, blood flasks, anaesthetists, and trained nurses…"
+        },
+        {
+          "step": 5,
+          "title": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
+          "question": "How did ambulance trains, canal barges, and port base hospitals aid recovery?",
+          "digest": "Once stabilised after surgery, casualties moved onward to giant multi-thousand-bed coastal base hospitals near French ports at Boulogne, Le Havre, and Rouen. Staffed by RAMC specialists, military sisters, and Volunteer…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Photograph): Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917)",
+          "provenance": "Imperial War Museum, London (IWM Q 5935 / Public Domain).",
+          "summary": "Official British photograph by Lieutenant John Warwick Brooke during the Third Battle of Ypres (Passchendaele, August 1917, IWM Q 5935), showing seven mud-splattered stretcher-bearers struggling up to their knees in liquid clay to evacuate a single wounded…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916)",
+          "provenance": "The War the Infantry Knew 1914–1919 (Jane's Publishing / Public Domain).",
+          "summary": "The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From an Inspection Report on Advanced Dressing Stations in the Somme Sector (August 1916)",
+          "provenance": "RAMC Field Ambulance Inspection Reports, Somme Sector, The National Archives, Kew (WO 95).",
+          "summary": "The Advanced Dressing Station at Becourt received 2,400 casualties in the space of forty-eight hours. The station comprises several reinforced sandbag huts and dugouts capable of accommodating sixty lying cases under cover. Three medical officers and…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Surgical Sister’s Triage & Operating Theatre Account at No. 10 Casualty Clearing Station, Remy Siding near Poperinghe (August…",
+          "provenance": "Extract from the wartime nursing journal of a Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) Sister at…",
+          "summary": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: From the Memoir of an Ambulance Driver in the First Aid Nursing Yeomanry (FANY), Calais Sector (1917)",
+          "provenance": "Imperial War Museum Documents Archive (IWM Documents / Educational Use).",
+          "summary": "In the winter of 1916, our FANY convoy took over the transport of casualties between the railway siding and the coastal Base Hospitals in Calais. The British military authorities had initially refused to allow women drivers near the front, claiming the work…"
+        }
+      ],
+      "vocab": [
+        "Chain of Evacuation",
+        "Regimental Aid Post (RAP)",
+        "Casualty Clearing Station (CCS)",
+        "Triage",
+        "FANY",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_5",
+      "index": 24,
+      "title": "KT5.5: Surgical Breakthroughs: The Thomas Splint, Wound Debridement & Mobile X-Rays (1914–1918)",
+      "enquiry": "How did pioneering surgical techniques and mechanical innovations conquer the crisis of compound fractures and wound sepsis?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Study Sources A and B. How useful are Sources A and B for an enquiry into the methods used to treat wounded soldiers with fractured limbs on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of surgical breakthroughs on the Western Front: (a) Describe one feature of the Thomas Splint used on the Western Front. [2 marks] (b) Describe one feature of the Carrel-Dakin method of treating infected wounds. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wound Debridement & Surgical Excision (1914–1918)",
+          "question": "Why was surgical excision of dead tissue more effective than chemical antiseptics?",
+          "digest": "By the early twentieth century, civilian hospitals understood bacterial infection and had moved towards aseptic surgery, yet sterile city habits failed inside manure-soaked Flanders trenches. In 1914, carbolic acid…"
+        },
+        {
+          "step": 2,
+          "title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
+          "question": "How did continuous chemical irrigation solve the problem of deep wound infection?",
+          "digest": "Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In 1915, French surgeon Alexis Carrel and English biochemist Henry…"
+        },
+        {
+          "step": 3,
+          "title": "The Thomas Splint Revolution (Dec 1915–1916)",
+          "question": "How did rigid traction prevent fatal haemorrhage and shock from broken femurs?",
+          "digest": "Compound fractures of the thigh bone proved catastrophically deadly early in the war: eighty percent of British soldiers with broken femurs died in 1914–1915 from blood loss and shock. During bumpy stretcher carries…"
+        },
+        {
+          "step": 4,
+          "title": "Mobile X-Ray Units & Radiology (1914–1918)",
+          "question": "Why was locating shrapnel on an X-ray vital before operating on gas gangrene?",
+          "digest": "Building on Wilhelm Röntgen's 1895 development of X-rays, military doctors stopped probing wounds blindly with metal forceps. Blind probing proved lethal because surgeons risked tearing deep arteries or pushing soil…"
+        },
+        {
+          "step": 5,
+          "title": "Tactical Limits of Battlefield X-Rays (1914–1918)",
+          "question": "Why did undetected cloth fragments remain the primary cause of post-op gangrene?",
+          "digest": "Under relentless Somme and Passchendaele casualty surges, however, battlefield radiology hit frustrating technical limits. Busy operators had to pause repeatedly for cooling because fragile glass X-ray tubes overheated…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Photograph): Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916)",
+          "provenance": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q…",
+          "summary": "Official British photograph of the interior of the prefabricated wooden operating theatre hut at No. 23 Casualty Clearing Station at Lozinghem behind the Western Front (IWM Q 33441), equipped with multiple parallel operating tables, electric ceiling lights,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916)",
+          "provenance": "The Lancet / British Medical Journal (Public Domain).",
+          "summary": "Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells and coagulated proteins without reaching bacteria sheltered in deep muscle crevices. Our method involves two vital…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917)",
+          "provenance": "British Medical Journal / RAMC Historical Records (Public Domain).",
+          "summary": "In 1914 and 1915, fractured thigh bones (compound fractures of the femur) resulted in a mortality rate exceeding 80 per cent. The jagged bone ends, vibrating freely in transit over rutted roads, lacerated muscles, severed the femoral artery causing fatal…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Marie Curie at the Wheel of a Mobile Field Radiography Car ('Petite Curie') on the Western Front (c.1915)",
+          "provenance": "Curie Institute Archive / Wellcome Collection (Public Domain).",
+          "summary": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\", Agence Rol / Bibliothèque nationale de France, 1914–1915): Organised on the Western Front by Marie Curie alongside six British Sector mobile X-ray lorries, these petrol-dynamo vans…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: From the Memoir of a British Army Surgeon at CCS No. 44 near Poperinghe (1917)",
+          "provenance": "Wellcome Collection, London (RAMC Historical Archives / Educational Use).",
+          "summary": "During the heavy fighting at Passchendaele, our Casualty Clearing Station operated day and night without interruption. Each surgical team worked a twelve-hour shift, but when the push peaked, we worked twenty-four to thirty-six hours at a stretch. The…"
+        }
+      ],
+      "vocab": [
+        "Compound Fracture",
+        "Thomas Splint",
+        "Traction",
+        "Wound Debridement",
+        "Carrel-Dakin Method",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    },
+    {
+      "id": "lesson_5_6",
+      "index": 25,
+      "title": "KT5.6: Lifesaving Innovations: Blood Storage, Brain Surgery & Plastic Reconstruction (1914–1918)",
+      "enquiry": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe two features of lifesaving medical and surgical innovations on the Western Front: (a) Describe one feature of Harvey Cushing’s surgical techniques in operating on head wounds on the Western Front. [2 marks] (b) Describe one feature of the surgical…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Study Source A. How could you follow up Source A to find out more about the success of stored blood transfusions at the Battle of Cambrai in 1917? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "question": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
+          "digest": "Severe arterial bleeding killed thousands of Western Front casualties through haemorrhagic shock before surgery could even begin. Early blood transfusions were rare and impractical inside shelled frontline posts in…"
+        },
+        {
+          "step": 2,
+          "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "question": "Why was glucose addition essential to prevent red blood cell breakdown?",
+          "digest": "Even with sodium citrate preventing clots, bottled blood still deteriorated within forty-eight hours as red blood cells starved and broke down. That two-day shelf life stopped Casualty Clearing Stations stockpiling…"
+        },
+        {
+          "step": 3,
+          "title": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "question": "Why did pre-stored blood transform surgical survival during surprise assaults?",
+          "digest": "In autumn 1917, Canadian-American RAMC medical officer Captain Oswald Robertson combined Lewisohn's citrate and Rous-Turner glucose for the creation of a blood bank for the Battle of Cambrai. Preparing ahead of…"
+        },
+        {
+          "step": 4,
+          "title": "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
+          "question": "Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?",
+          "digest": "Penetrating skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely treated as hopeless cases early in the war. Operating at a Passchendaele Casualty Clearing Station in 1917,…"
+        },
+        {
+          "step": 5,
+          "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
+          "question": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
+          "digest": "High-velocity rifle bullets and jagged shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench parapets. In 1917, New Zealand surgeon Harold Gillies opened Queen's Hospital in Sidcup, Kent,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Dr. Richard Lewisohn, Clinical Report on the Use of Sodium Citrate in Blood Transfusion (1915)",
+          "provenance": "Annals of Surgery, Vol. 62, New York, July 1915.",
+          "summary": "The paramount obstacle in military blood transfusion has been rapid coagulation, which prevented the transfer of blood from donor to recipient without direct vein-to-vein suture. By adding a small, non-toxic dosage of sodium citrate (0.2%), coagulation is…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916)",
+          "provenance": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
+          "summary": "While sodium citrate prevents immediate clotting, erythrocytes deteriorate rapidly unless provided with chemical nutrition. By combining sodium citrate with a dextrose (glucose) solution and maintaining the mixture in chilled containers, human red blood cells…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917)",
+          "provenance": "British Medical Journal (June 1918) / Wellcome Collection (Public Domain).",
+          "summary": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
+          "provenance": "Harvey Cushing, 'From a Surgeon's Journal: 1915–1918' (Little, Brown and Company / Public Domain).",
+          "summary": "At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: From an Account by Sir Harold Gillies on the Foundation of Queen's Hospital, Sidcup (1920)",
+          "provenance": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press / Hodder & Stoughton, 1920, Public Domain).",
+          "summary": "The men who came to us from the front had faces shattered by bullet and shell fragments: noses blown away, jaws pulverised, eyelids burned off by chemical gas. In civilian life, such men were objects of horror who shrank from public view, avoiding their own…"
+        }
+      ],
+      "vocab": [
+        "Sodium Citrate",
+        "Blood Depot",
+        "Harvey Cushing",
+        "Harold Gillies",
+        "Tubed Pedicle",
+        "Hippocrates",
+        "Claudius Galen",
+        "Roger Bacon",
+        "The Medieval Catholic Church",
+        "Andreas Vesalius",
+        "William Harvey",
+        "Thomas Sydenham",
+        "The Royal Society",
+        "Edward Jenner",
+        "Edwin Chadwick",
+        "John Snow",
+        "Sir Joseph Bazalgette",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "James Simpson",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Robert Koch",
+        "Victorian Government & Local Authorities",
+        "Wilhelm Röntgen"
+      ]
+    }
+  ]
+}

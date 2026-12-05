@@ -31,6 +31,7 @@ import {
 } from '../ocr_prescribed_sources_vault.js';
 import { openOcrAncientAtlasModal } from '../ocr_ancient_atlas.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
+import './viva_studio.js';
 import { getIconicLessonVisuals } from '../data/iconic_lesson_visuals.js';
 import {
   getSourceTourForAsset,

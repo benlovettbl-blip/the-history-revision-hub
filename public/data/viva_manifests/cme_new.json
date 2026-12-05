@@ -1,0 +1,1503 @@
+{
+  "unitId": "cme_new",
+  "unitTitle": "Paper 2: Conflict in the Middle East, 1945-1995",
+  "keyStage": "GCSE",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_0",
+      "index": 0,
+      "title": "KT 1.0: Imperial Promises & The British Mandate, 1915–1939",
+      "enquiry": "How did conflicting British promises make war in Palestine inevitable?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did conflicting British promises make war in Palestine inevitable?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The McMahon-Hussein Correspondence",
+          "question": "Why did Arab leaders believe McMahon promised them independence?",
+          "digest": "For over four centuries, the Middle East lay under the rule of the Turkish Ottoman Empire. When Ottoman leaders joined Imperial Germany in 1914, Turkish armies threatened the Suez Canal in Egypt, Britain’s vital sea…"
+        },
+        {
+          "step": 2,
+          "title": "The Secret Sykes-Picot Agreement",
+          "question": "Why was the secret Sykes-Picot Agreement viewed as an imperial betrayal?",
+          "digest": "Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the…"
+        },
+        {
+          "step": 3,
+          "title": "The Balfour Declaration",
+          "question": "How did the Balfour Declaration create contradictory British commitments?",
+          "digest": "By late 1917, Britain faced exhausting losses on the Western Front and sought Jewish support in America and Russia. Prime Minister David Lloyd George and Foreign Secretary Arthur Balfour courted the Zionist movement,…"
+        },
+        {
+          "step": 4,
+          "title": "The British Mandate & Rising Immigration",
+          "question": "Why did rising Jewish immigration spark communal violence under the Mandate?",
+          "digest": "In December 1917, British soldiers under General Edmund Allenby captured Jerusalem from retreating Ottoman troops. Five years later, in 1922, the newly created League of Nations granted London formal authority over…"
+        },
+        {
+          "step": 5,
+          "title": "The Arab Revolt & The 1939 White Paper",
+          "question": "Why did the 1939 White Paper turn Zionists against British rule?",
+          "digest": "In 1936, Arab anger erupted into a three-year Arab Revolt demanding independence and an end to Jewish immigration. Haj Amin al-Husseini, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: McMahon's Letter to Sharif Hussein of Mecca (24 October 1915)",
+          "provenance": "Letter from Sir Henry McMahon, British High Commissioner in Egypt, to Sharif Hussein of Mecca, 24 October 1915 (English…",
+          "summary": "The districts of MERSINA and ALEXANDRETTA and portions of SYRIA lying to the West of the districts of DAMASCUS, HAMA, HOMS and ALEPPO cannot be said to be purely Arab, and should be excluded from the proposed limits and Boundaries. … Subject to the above…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Sykes-Picot Agreement Map (May 1916)",
+          "provenance": "Map signed by Sir Mark Sykes and François Georges-Picot, May 1916 (The National Archives, Kew).",
+          "summary": "Map attached to the secret Anglo-French agreement of May 1916, signed by Sir Mark Sykes and François Georges-Picot. It divides Ottoman Arab lands into areas of British and French control or influence, with Palestine marked for international administration."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The Balfour Declaration (2 November 1917)",
+          "provenance": "Letter from Arthur James Balfour, Foreign Secretary, to Lord Rothschild, 2 November 1917 (British Library, London).",
+          "summary": "His Majesty's Government view with favour the establishment in Palestine of a national home for the Jewish people, and will use their best endeavours to facilitate the achievement of this object, it being clearly understood that nothing shall be done which…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: General Allenby Enters Jerusalem (11 December 1917)",
+          "provenance": "Contemporary photograph, Jaffa Gate, Jerusalem, 11 December 1917 (public domain).",
+          "summary": "General Sir Edmund Allenby enters the Old City of Jerusalem on foot through the Jaffa Gate on 11 December 1917, watched by soldiers and local people. British rule in Palestine had begun."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Two Responses to the 1939 White Paper — Arab Higher Committee and Jewish Agency",
+          "provenance": "Photograph: Matson Photo Service, Jerusalem, 18 May 1939 (Library of Congress, matpc.18338; public domain). Extracts:…",
+          "summary": "Jewish protesters march along King George Avenue, Jerusalem, on 18 May 1939, the day after Britain published the White Paper limiting Jewish immigration. The Arab Higher Committee also rejected the policy, for very different reasons."
+        }
+      ],
+      "vocab": [
+        "Sykes-Picot Agreement",
+        "Mandate",
+        "Balfour Declaration",
+        "Zionism",
+        "Arab Nationalism",
+        "Chokepoint",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_1",
+      "index": 1,
+      "title": "KT 1.1: The End of the British Mandate, 1945–1947",
+      "enquiry": "Why did Britain hand Palestine back to the UN in 1947?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the bombing of the King David Hotel (1946). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of UN Resolution 181 (November 1947). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the conflicting interests and demands of Jews and Arabs within the British Mandate for Britain’s decision to withdraw from Palestine in 1947. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Holocaust Survivors & The 1,500 Monthly Limit",
+          "question": "Why could Britain satisfy neither Jewish nor Arab demands after 1945?",
+          "digest": "When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European Displaced Persons camps. Refusing to return to ruined towns, survivors demanded passage to…"
+        },
+        {
+          "step": 2,
+          "title": "The Zionist Paramilitary Insurgency",
+          "question": "How did the Haganah, Irgun, and Lehi disrupt British rule across Palestine?",
+          "digest": "Angered by Bevin’s blockade on Holocaust survivors, three Jewish underground militias united in October 1945 inside the United Resistance Movement (the Hebrew Resistance Movement, Tenuat HaMeri ). It linked the…"
+        },
+        {
+          "step": 3,
+          "title": "The King David Hotel Bombing",
+          "question": "Why was the Irgun bombing of the King David Hotel a turning point for Britain?",
+          "digest": "On 22 July 1946, Menachem Begin’s Irgun carried out the devastating bombing of the King David Hotel in Jerusalem. Its southern wing housed the central headquarters of British military command and the civil Secretariat…"
+        },
+        {
+          "step": 4,
+          "title": "The Sergeants Affair & Public Backlash",
+          "question": "How did post-war debt and the Sergeants Affair fuel British demands to leave?",
+          "digest": "Violence worsened in July 1947 after British military courts executed three captured Irgun men. In retaliation, Irgun gunmen kidnapped two off-duty British intelligence sergeants, Clifford Martin and Mervyn Paice,…"
+        },
+        {
+          "step": 5,
+          "title": "The SS Exodus Crisis & Handover to the UN",
+          "question": "How did SS Exodus damage Britain, and what did UN Resolution 181 propose?",
+          "digest": "That same July 1947, Royal Navy warships boarded the SS Exodus 1947, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary Ernest Bevin ordered the refugees shipped all the way…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Survivors in the Bergen-Belsen Camp Hospital after Liberation (1945)",
+          "provenance": "British Army Film and Photographic Unit, Bergen-Belsen, 1945 (Imperial War Museums; Crown copyright expired).",
+          "summary": "A woman and a child recovering in the hospital set up by the British Army at Bergen-Belsen, which British troops liberated in April 1945. Many survivors had lost their families and homes and waited for years in displaced persons camps."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Jewish Leaders Detained at Latrun after Operation Agatha (June 1946)",
+          "provenance": "Photograph, Latrun detention camp, 1946 (public domain; published in a photographic history of Israel, via Wikimedia…",
+          "summary": "Zionist and Jewish Agency leaders held at Latrun detention camp after Operation Agatha (29 June 1946), when British forces arrested about 2,700 people in an attempt to break the Jewish underground's campaign of sabotage."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The King David Hotel after the Bombing (22 July 1946)",
+          "provenance": "Photograph taken in Jerusalem after the bombing, 22 July 1946 (public domain).",
+          "summary": "The collapsed south-western wing of the King David Hotel in Jerusalem, home of the British administration and military headquarters, after the Irgun bomb attack of 22 July 1946. 91 people were killed — British, Arab and Jewish."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Sergeants Affair, Netanya (July 1947)",
+          "provenance": "Photograph taken near Netanya when the bodies were found, 31 July 1947; published in the British press (public domain).",
+          "summary": "The bodies of British Army Sergeants Clifford Martin and Mervyn Paice, hanged by the Irgun in a eucalyptus grove near Netanya in July 1947 in revenge for the execution of three Irgun fighters. Photographs like this appeared in British newspapers."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The SS Exodus 1947 at Haifa and Two Responses to UN Partition (July–November 1947)",
+          "provenance": "Photograph, Haifa harbour, July 1947 (United States Holocaust Memorial Museum collection). Extracts: summaries of each…",
+          "summary": "The damaged ship Exodus 1947, carrying about 4,500 Holocaust survivors, in Haifa harbour after being stopped by the Royal Navy in July 1947. The passengers were sent back to Europe and eventually to camps in Germany — a public-relations disaster for Britain."
+        }
+      ],
+      "vocab": [
+        "1939 White Paper",
+        "Jewish Agency",
+        "Irgun",
+        "King David Hotel",
+        "Mandate",
+        "UN Resolution 181",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 2,
+      "title": "KT 1.2: The Creation of Israel & The 1948–49 War",
+      "enquiry": "How did Israel survive the 1948–49 War, and at what human cost?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the refugee status of Palestinian Arabs following the 1948–49 war. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the Israeli Law of Return (1950). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of the Arab-Israeli war in the years 1948–49. [8 marks]",
+          "stimulus": [
+            "The creation of Israel (May 1948)",
+            "Arab invasion and armistice agreements"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Declaration of the State of Israel & The Pan-Arab Invasion",
+          "question": "Why did Ben-Gurion declare Israel on 14 May, and why did Arab armies invade?",
+          "digest": "On 14 May 1948, hours before British rule ended at midnight, Zionist leader David Ben-Gurion proclaimed the independent State of Israel in Tel Aviv. US President Harry S. Truman and the Soviet Union both recognised the…"
+        },
+        {
+          "step": 2,
+          "title": "The First UN Truce & The Czech Arms Supply",
+          "question": "How did the first UN truce, Czech arms, and a unified IDF turn the war?",
+          "digest": "After four weeks of costly fighting left Israeli units short of ammunition, Swedish UN mediator Count Folke Bernadotte arranged a four-week First Truce in June 1948. Although a UN embargo barred weapons deliveries to…"
+        },
+        {
+          "step": 3,
+          "title": "The Palestinian Refugee Crisis (The Nakba)",
+          "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
+          "digest": "For Palestinian Arabs, the war brought social collapse remembered as the Nakba, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out Plan Dalet, capturing villages along strategic roads to secure…"
+        },
+        {
+          "step": 4,
+          "title": "The 1949 Armistice Agreements (The Green Line)",
+          "question": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
+          "digest": "Between February and July 1949, acting UN mediator Dr Ralph Bunche chaired separate bilateral talks on the island of Rhodes. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew…"
+        },
+        {
+          "step": 5,
+          "title": "The Israeli Law of Return & Demographic Surge",
+          "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
+          "digest": "To strengthen the fragile state, Israel’s Knesset passed the landmark Law of Return on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Arab Invasion of 15 May 1948 — Two Explanations",
+          "provenance": "Map: United States Military Academy (West Point), Department of History atlas (public domain). Extracts: Declaration of…",
+          "summary": "Military history map of the Arab attacks of 15 May–10 June 1948, showing the advances of the Egyptian, Jordanian (Arab Legion), Iraqi, Syrian and Lebanese forces and estimated troop numbers. Note that its title uses the Israeli name for the war."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: An Israeli Avia S-199 Fighter Supplied by Czechoslovakia (June 1948)",
+          "provenance": "Israeli Air Force photograph, June 1948 (public domain in Israel; via Wikimedia Commons).",
+          "summary": "An Avia S-199 of the new Israeli Air Force, June 1948. The S-199 was a Czech-built version of the German Messerschmitt Bf 109; Israel bought these planes, with rifles and machine guns, from Czechoslovakia despite the UN arms embargo."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Refugees at Khan Yunis Camp, Gaza (1948–49) — Return or Resettlement?",
+          "provenance": "UNRWA Photo and Film Archive, Khan Yunis, Gaza, c. 1948–49. Extracts: summaries of each side's stated position, 1948–49.",
+          "summary": "A Palestinian refugee woman and child beside their tent at Khan Yunis in the Gaza Strip, 1948–49. More than 700,000 Palestinian Arabs fled or were expelled during the war; most ended up in camps like this."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Jordan's Arab Legion on the Walls of Jerusalem's Old City (1948)",
+          "provenance": "Photograph, Jerusalem, 1948, published in Sir John Bagot Glubb ('Glubb Pasha'), A Soldier with the Arabs (public…",
+          "summary": "Soldiers of Jordan's British-trained Arab Legion take up positions on the walls of Jerusalem's Old City in 1948. Under the 1949 armistice Jordan kept East Jerusalem and the West Bank, while Israel held West Jerusalem."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Jewish Immigrants Arrive at Haifa (1949) and the Law of Return (5 July 1950)",
+          "provenance": "Photograph: Israel Government Press Office collection, Haifa, 1949. Extract: Law of Return, passed by the Knesset, 5…",
+          "summary": "Every Jew has the right to come to this country as an oleh."
+        }
+      ],
+      "vocab": [
+        "Declaration of the State of Israel",
+        "First Truce",
+        "Al-Nakba",
+        "Green Line",
+        "UNRWA",
+        "Law of Return",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 3,
+      "title": "KT 1.3: Nasser and the Suez Crisis, 1955–1957",
+      "enquiry": "Why did the Suez Crisis happen, and who really won?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the Israeli attack on Gaza in February 1955. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the 1956 Suez Crisis for Britain and France as global powers. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of the Suez Crisis (1956). [8 marks]",
+          "stimulus": [
+            "Nasser’s nationalisation of the Suez Canal (July 1956)",
+            "Israeli attack on Sinai (October 1956)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Gaza Raid",
+          "question": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
+          "digest": "In 1954, ambitious colonel Gamal Abdel Nasser took power in Cairo and asserted Egypt’s leadership of the Arab world through bold Pan-Arabism. He championed Arab political, cultural, and economic unity free from Western…"
+        },
+        {
+          "step": 2,
+          "title": "The Czech Arms Deal",
+          "question": "Why did Nasser sign the Czech arms deal and blockade the Straits of Tiran?",
+          "digest": "Nasser first asked Washington and London to sell him modern weapons, but Western powers demanded that Cairo join anti-Soviet Cold War pacts. Refusing foreign strings, Nasser championed neutralism at Bandung inside the…"
+        },
+        {
+          "step": 3,
+          "title": "Dam Loans Cancelled & Suez Canal Nationalised",
+          "question": "Why did losing Aswan Dam loans lead Nasser to nationalise the Suez Canal?",
+          "digest": "At home, Nasser staked his prestige on building the Aswan High Dam across the River Nile to control floods and industrialise Egypt with hydroelectric power. Initially, Washington and London offered a $56 million World…"
+        },
+        {
+          "step": 4,
+          "title": "The Secret Sèvres Plot & Invasion",
+          "question": "How did Israel, Britain, and France collude in the secret Sèvres invasion?",
+          "digest": "In late October 1956, British Prime Minister Sir Anthony Eden and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the secret Sèvres agreement at the heart of the Suez…"
+        },
+        {
+          "step": 5,
+          "title": "US Ultimatum & British Retreat",
+          "question": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
+          "digest": "Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President Dwight D. Eisenhower was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Gaza Raid (28 February 1955) — Reprisal or Aggression?",
+          "provenance": "IDF General Staff, History Branch, diagram of Operation Black Arrow, July 1955 (released by the IDF Spokesperson's…",
+          "summary": "A secret Israeli army diagram (July 1955) of the Egyptian army camp near Gaza attacked in Operation Black Arrow. The arrowed line traces the paratroopers' route; labels include 'to Gaza' (railway and road), the camp gates, the water station and the…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Nasser with Nehru at Bandung (April 1955) and the Czech Arms Announcement (27 September 1955)",
+          "provenance": "Photograph, Bandung Conference, 17 April 1955 (public domain; via Wikimedia Commons). Extract: summary of Nasser's…",
+          "summary": "On 27 September 1955 Nasser announced that Egypt had agreed to buy weapons from Czechoslovakia, paid for largely with Egyptian cotton. He said Egypt had asked the Western powers for arms for years but had only been offered them on conditions that would limit…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Al-Ahram Front Page Announcing the Nationalisation of the Suez Canal Company (27 July 1956)",
+          "provenance": "Al-Ahram (Egyptian daily newspaper), Cairo, 27 July 1956. Headlines translated from Arabic.",
+          "summary": "Front page of Al-Ahram, Cairo, 27 July 1956. The banner headline reads 'Nationalisation of the Suez Canal Company'; beneath it: 'The President announces in the name of the nation: our money and our rights have been returned to us' and 'We will build the High…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: RAF Reconnaissance Photograph of Port Said (November 1956)",
+          "provenance": "Royal Air Force reconnaissance photograph, Port Said, November 1956 (Imperial War Museums; Crown copyright expired).",
+          "summary": "Royal Air Force aerial photograph of Port Said in November 1956, showing thick smoke from oil storage tanks set on fire during the Anglo-French attack on the canal zone."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: British Troops and Armour in Port Said (November 1956)",
+          "provenance": "British official photograph, Port Said, November 1956 (Imperial War Museums; Crown copyright expired).",
+          "summary": "British troops and armoured vehicles in a damaged street in Port Said, November 1956. Although they controlled the northern canal zone, Britain agreed to a ceasefire on 6 November under heavy US pressure and withdrew by December."
+        }
+      ],
+      "vocab": [
+        "Pan-Arabism",
+        "Czech Arms Deal",
+        "Nationalisation",
+        "Secret Sèvres Agreement",
+        "UNEF",
+        "Straits of Tiran",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 4,
+      "title": "KT 2.1: Rising Tensions: Water & Border Raids, 1964–1967",
+      "enquiry": "Why did border tensions spiral towards another war by 1967?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of Israel’s raid on Samu in November 1966. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the Cairo Conference (1964) and the growth of Fatah for escalating tension in the Middle East in the years 1964–67. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The 1964 Cairo Conference & Founding of the PLO",
+          "question": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
+          "digest": "In January 1964, President Nasser hosted thirteen Arab monarchs and presidents at the Cairo Conference to oppose Israeli water plans without stumbling into premature war. Escalating tension between Israel, Syria, and…"
+        },
+        {
+          "step": 2,
+          "title": "The Dispute Over the River Jordan Waterways",
+          "question": "How did rival River Jordan water plans trigger cross-border military strikes?",
+          "digest": "Rival water schemes soon turned diplomatic anger into gunfire along Israel’s northern frontier. Later in 1964, Israel switched on its National Water Carrier. Giant pipes, canals, and pumping stations drew fresh water…"
+        },
+        {
+          "step": 3,
+          "title": "Syrian Support for Fatah Border Raids",
+          "question": "Why did Fatah launch raids into Israel, and how did Syria’s regime back them?",
+          "digest": "Meanwhile, younger Palestinian militants led by Yasser Arafat refused to wait on cautious Arab governments and built an independent guerrilla group called Fatah. Launching its first sabotage raid into Israel in January…"
+        },
+        {
+          "step": 4,
+          "title": "The Israeli Raid on Samu",
+          "question": "Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?",
+          "digest": "In November 1966, a Fatah landmine killed three Israeli paratroopers patrolling near Israel’s southern border. Determined to force King Hussein to police Jordan’s frontier, Israeli commanders ordered Israel’s raid on…"
+        },
+        {
+          "step": 5,
+          "title": "The Aerial Battle of 7 April 1967",
+          "question": "How did the 7 April 1967 air battle humiliate Syria and escalate tension?",
+          "digest": "Northern border clashes reached flashpoint on 7 April 1967 below the Golan Heights. When an Israeli armoured tractor began ploughing disputed fields in the demilitarised zone beside the Sea of Galilee, Syrian artillery…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The PLO Charter and Prime Minister Eshkol on the Threats of 1964",
+          "provenance": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964…",
+          "summary": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964 (English translation). Side B: summary of Israeli government statements, 1964. Photo: PLO founding chairman Ahmad Shukeiri addressing a rally,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Banias Spring, One of the River Jordan's Headwaters",
+          "provenance": "Israel Government Press Office (GPO) National Photo Collection, June 1967 (via Wikimedia Commons, File:Banias_1967.jpg).",
+          "summary": "The Banias spring at the foot of the Golan Heights, one of the three main sources of the River Jordan. Photographed in June 1967, after Israeli forces captured the area — the tank shows how closely water and war were linked."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Relief Map of the Golan Heights Above the Hula Valley",
+          "provenance": "US Central Intelligence Agency relief map of the Golan Heights (published after 1974; public domain US government…",
+          "summary": "The Golan Heights plateau rises steeply above the Hula Valley and the Sea of Galilee. Before June 1967 Syrian gun positions on these slopes overlooked Israeli farms and kibbutzim below."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: UN Security Council Resolution 228 on the Samu Raid",
+          "provenance": "Text: UN Security Council Resolution 228, adopted 25 November 1966. Photo: Mickey Astel / Bamahane (IDF magazine), 13…",
+          "summary": "1. Deplores the loss of life and heavy damage to property resulting from the action of the Government of Israel on 13 November 1966; 2. Censures Israel for this large-scale military action in violation of the United Nations Charter and of the General…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Israeli and Syrian Accounts of the Air Battle of 7 April 1967",
+          "provenance": "Side A: summary of Israel Defense Forces statements, April 1967. Side B: summary of Syrian government statements, April…",
+          "summary": "An Israeli Air Force Mirage IIICJ of 117 Squadron landing at Ramat David air base in northern Israel, photographed in 1970. Mirages like this fought the Syrian MiG-21s on 7 April 1967."
+        }
+      ],
+      "vocab": [
+        "Cairo Conference (1964)",
+        "PLO (Palestine Liberation Organisation)",
+        "Fatah",
+        "National Water Carrier",
+        "Samu Raid (1966)",
+        "7 April 1967 Dogfight",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 5,
+      "title": "KT 2.2: The Six-Day War, May–June 1967",
+      "enquiry": "How did the May 1967 crisis end in a six-day Israeli victory?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the events of 7 April 1967. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the outbreak of the Six-Day War (1967). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events leading up to and during the Six Day War in May–June 1967. [8 marks]",
+          "stimulus": [
+            "The closure of the Straits of Tiran (22 May 1967)",
+            "Israel’s pre-emptive air strike (5 June 1967)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Soviet Warning, UNEF Expelled & Straits of Tiran Closed",
+          "question": "Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?",
+          "digest": "On 13 May 1967, the Soviet Union (USSR) passed a false intelligence warning to Cairo claiming Israel had massed brigades near Syria’s border. UN Truce observers found no troop build-up, yet Nasser could not risk looking…"
+        },
+        {
+          "step": 2,
+          "title": "The Jordan Defence Pact & National Unity Cabinet",
+          "question": "Why did the Jordan Pact and failed US diplomacy convince Israel to strike?",
+          "digest": "Israel’s encirclement tightened on 30 May 1967 when Jordan’s King Hussein flew to Cairo and signed a mutual Joint Defence Pact. Jordanian forces came under an Egyptian general while Iraqi troops entered Jordan.…"
+        },
+        {
+          "step": 3,
+          "title": "Operation Focus: Pre-Emptive Air Supremacy",
+          "question": "How did Operation Focus win total air supremacy within three hours on 5 June?",
+          "digest": "At 7:45 am on 5 June 1967, nearly 200 Israeli aircraft roared off runways to launch Operation Focus, a surprise pre-emptive air strike on Egypt’s airfields. Pilots skimmed just metres above the Mediterranean under…"
+        },
+        {
+          "step": 4,
+          "title": "Sinai Blitzkrieg & Capture of East Jerusalem",
+          "question": "How did Israeli forces capture Gaza, East Jerusalem, and the West Bank?",
+          "digest": "Shielded by clear skies between 5 and 8 June, Israeli armoured divisions under Generals Israel Tal and Ariel Sharon smashed through Egyptian defences in Gaza and Sinai. Panicking, Egyptian Field Marshal Amer ordered a…"
+        },
+        {
+          "step": 5,
+          "title": "Storming the Golan Heights & Six-Day Victory",
+          "question": "How did storming the Golan Heights complete Israel’s victory by 10 June?",
+          "digest": "With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a final northern assault on 9–10 June 1967 up Syria’s fortified Golan Heights. Backed by dive-bombers and armoured bulldozers clearing minefields under…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Nasser and Eshkol on the Closure of the Straits of Tiran",
+          "provenance": "Map: US Central Intelligence Agency relief map of the Sinai Peninsula (public domain US government work). Side A:…",
+          "summary": "The Sinai Peninsula: Israeli ships reached the port of Eilat only through the narrow Strait of Tiran at Sharm el-Sheikh, which Egypt closed to Israeli shipping on 22 May 1967."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Egyptian–Jordanian Defence Pact and Israel's Fear of Encirclement",
+          "provenance": "Photo: photographer not credited, Cairo, 30 May 1967 (Wikimedia Commons, public domain). Side A: summary of the terms…",
+          "summary": "King Hussein of Jordan (left), President Nasser and Egyptian army commander Abdel Hakim Amer in Cairo before signing the Egyptian–Jordanian defence pact, 30 May 1967."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Israeli Armour Advancing Across Sinai, June 1967",
+          "provenance": "Israel Defense Forces archive photograph, June 1967 (via Wikimedia Commons,…",
+          "summary": "Tanks of the Israeli 14th Armoured Brigade advance across open Sinai desert in June 1967, with no Egyptian aircraft overhead."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Israeli Commanders Enter Jerusalem's Old City Through Lions' Gate",
+          "provenance": "Israel Government Press Office (GPO), Jerusalem, 7 June 1967.",
+          "summary": "Defence Minister Moshe Dayan, Chief of Staff Yitzhak Rabin and General Uzi Narkiss enter Jerusalem's Old City through the Lions' Gate, 7 June 1967."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Israeli Forces Prepare to Climb the Golan Heights, 9 June 1967",
+          "provenance": "Yosef Levita / Bamahane (Israel Defense Forces magazine), 9 June 1967, via Wikimedia Commons (CC BY-SA 3.0).",
+          "summary": "Israeli troops in half-tracks gather before the assault up the Golan Heights on 9 June 1967, the last offensive of the Six-Day War."
+        }
+      ],
+      "vocab": [
+        "UNEF (UN Emergency Force)",
+        "Straits of Tiran",
+        "Pre-emptive Strike",
+        "Air Supremacy",
+        "West Bank",
+        "Western Wall",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 6,
+      "title": "KT 2.3: Occupied Territories & UN Resolution 242",
+      "enquiry": "Why did Israel’s 1967 victory make lasting peace even harder?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the continued dispute over the Suez Canal after June 1967. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of UN Resolution 242 (November 1967) for Arab-Israeli relations after the Six Day War. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Capture of East Jerusalem",
+          "question": "How did annexing East Jerusalem and new refugees transform the conflict?",
+          "digest": "Victory in June 1967 left Israel governing vast occupied territories: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and East Jerusalem. Amid the six-day fighting, between 300,000 and 350,000 Palestinian…"
+        },
+        {
+          "step": 2,
+          "title": "The Khartoum Summit & The \"Three No’s\"",
+          "question": "Why did Arab leaders adopt the \"Three Noes\" at the Khartoum Summit in 1967?",
+          "digest": "Shaken by catastrophic territorial losses—including Syria losing the Golan Heights—eight Arab heads of state met in Sudan’s capital, Khartoum, in late August 1967. Hardline Damascus boycotted the summit to demand…"
+        },
+        {
+          "step": 3,
+          "title": "UN Resolution 242: \"Land for Peace\"",
+          "question": "How did UN Resolution 242 define \"Land for Peace\", and why was it disputed?",
+          "digest": "To break the diplomatic deadlock on 22 November 1967, the UN Security Council unanimously adopted Resolution 242, drafted by British diplomat Lord Caradon. It established the famous \"Land for Peace\" formula at the UN.…"
+        },
+        {
+          "step": 4,
+          "title": "The Beginning of Israeli Settlements",
+          "question": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
+          "digest": "As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under Israeli Military Rule in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the Allon Plan for…"
+        },
+        {
+          "step": 5,
+          "title": "The Bar-Lev Line on the Suez Canal",
+          "question": "How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?",
+          "digest": "Far to the south, the continued dispute over the Suez Canal turned Israel’s new western armistice boundary in Sinai into a fortified trench line. Blocked by sunken ships and naval mines since June 1967, the vital…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: CIA Map of the Territories Held by Israel After June 1967",
+          "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
+          "summary": "A US intelligence map of the ceasefire lines after June 1967, showing the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem and Golan Heights under Israeli control."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Khartoum Resolution and Israel's Response",
+          "provenance": "Side A: Khartoum Resolution of the Arab League summit, 1 September 1967, paragraph 3 (standard English translation).…",
+          "summary": "The territories captured in June 1967. At Khartoum the Arab states demanded their return, but refused to negotiate with Israel to get them back."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: UN Security Council Resolution 242 and Its Competing Readings",
+          "provenance": "Text: UN Security Council Resolution 242 (S/RES/242), 22 November 1967. Side A: summary of Israeli government…",
+          "summary": "The Security Council … Affirms that the fulfilment of Charter principles requires the establishment of a just and lasting peace in the Middle East which should include the application of both the following principles: (i) Withdrawal of Israel armed forces…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Map of the Allon Plan",
+          "provenance": "Map of the Allon Plan as proposed by Yigal Allon, 1967–68.",
+          "summary": "The Allon Plan (1967–68): Israel would keep a security strip along the Jordan Valley, while the densely populated Arab hill areas would return to Arab rule."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Plan of the Bar-Lev Line Fortifications on the Suez Canal",
+          "provenance": "Map of the Bar-Lev Line based on Israeli military sources (via Wikimedia Commons, File:Bar_Lev_Line_1973_map.svg, CC…",
+          "summary": "The Bar-Lev Line: a chain of fortified strongpoints behind a high sand rampart along the east bank of the Suez Canal, built by Israel in 1968–69."
+        }
+      ],
+      "vocab": [
+        "Occupied Territories",
+        "Khartoum Conference",
+        "The Three Noes",
+        "UN Resolution 242",
+        "Land for Peace",
+        "Israeli Settlements",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 7,
+      "title": "KT 2.4: The PLO, Black September & Munich, 1968–1972",
+      "enquiry": "Why did Palestinian groups turn to international violence, and did it work?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the expulsion of the PLO from Jordan (1970). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Black September and the Munich Olympics (1972) for international attitudes towards the Palestine issue. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Battle of Karameh",
+          "question": "How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?",
+          "digest": "With regular Arab armies crushed in 1967, Palestinian guerrilla fighters stepped forward to strike Israel from camps inside Jordan. On 21 March 1968, Israeli tanks and paratroopers crossed the River Jordan to destroy…"
+        },
+        {
+          "step": 2,
+          "title": "The PFLP Airplane Hijacks at Dawson’s Field",
+          "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
+          "digest": "Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by Dr George Habash, the PFLP (Popular Front for the Liberation of Palestine) pioneered…"
+        },
+        {
+          "step": 3,
+          "title": "Black September (Civil War in Jordan)",
+          "question": "Why did King Hussein expel the PLO in Black September, and where did it move?",
+          "digest": "By mid-1970, armed Palestinian militias operated inside Jordan as an autonomous state-within-a-state, manning armed checkpoints in Amman, taxing residents, and clashing with royal police. Outraged by Dawson’s Field,…"
+        },
+        {
+          "step": 4,
+          "title": "The Munich Olympics Massacre",
+          "question": "What happened during the Black September attack at the 1972 Munich Olympics?",
+          "digest": "Seeking vengeance after the Black September civil war in Jordan, Fatah intelligence chiefs formed a covert militant splinter group of the same name. Before dawn on 5 September 1972, eight Black September gunmen scaled…"
+        },
+        {
+          "step": 5,
+          "title": "Israeli Retaliation (Operation Wrath of God)",
+          "question": "How did Israel retaliate, and how did Munich shape attitudes to Palestine?",
+          "digest": "Watched live on satellite television by 900 million viewers worldwide, the Munich massacre stunned international opinion. Shaping Israel’s response, Prime Minister Golda Meir ordered immediate air strikes against PLO…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Yasser Arafat in Battle Fatigues (1969)",
+          "provenance": "Press photograph, c. 1969 (Gamma-Rapho agency).",
+          "summary": "Yasser Arafat, leader of Fatah, in military fatigues around 1969, the year he became Chairman of the PLO after the Battle of Karameh."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Airliners Blown Up at Dawson's Field, Jordan (12 September 1970)",
+          "provenance": "Associated Press news photograph, 12 September 1970.",
+          "summary": "PFLP members blow up one of the hijacked airliners at Dawson's Field in the Jordanian desert, 12 September 1970, after the passengers had been taken off."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Map of Fedayeen Bases and the Syrian Incursion, Jordan (1970)",
+          "provenance": "Modern explanatory map, \"Map of Fedayeen concentrations in Jordan in 1970\", drawn by Wikimedia contributor Makeandtoss…",
+          "summary": "Areas of fedayeen concentration in Jordan in 1970 (grey outlines) and the Syrian armoured incursion from Daraa (arrows) during the September fighting."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Golda Meir and Palestinian and Arab Responses to the Munich Massacre",
+          "provenance": "Side A: summary of Golda Meir's statement to the Knesset, 12 September 1972. Side B: summary of Black September's…",
+          "summary": "Prime Minister Golda Meir addressing the Knesset on 16 October 1972, five weeks after the Munich Olympics massacre."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Palestinian Refugee Children Amid Camp Ruins in Amman After Black September (1970)",
+          "provenance": "UNRWA Photo Archive, Amman, Jordan, autumn 1970 (CC BY-SA 3.0 IGO).",
+          "summary": "A Palestinian girl carries her younger brother past shelled concrete homes in an Amman refugee camp after the Black September civil war of September 1970 (UNRWA Archive, CC BY-SA 3.0 IGO)."
+        }
+      ],
+      "vocab": [
+        "Fedayeen",
+        "Battle of Karameh (1968)",
+        "PFLP",
+        "Dawson's Field (1970)",
+        "Black September (1970)",
+        "Munich Olympics (1972)",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 8,
+      "title": "KT 2.5: The War of Attrition & Yom Kippur War, 1969–1973",
+      "enquiry": "How did war and oil in 1973 finally break the diplomatic deadlock?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the Yom Kippur War (1973). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing Egyptian relations with Israel, the USA and the USSR in the years 1969–73. [8 marks]",
+          "stimulus": [
+            "The War of Attrition (1969–70)",
+            "The Yom Kippur War (October 1973)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The War of Attrition",
+          "question": "Why did Nasser wage the War of Attrition, and how did fighting end in 1970?",
+          "digest": "Refusing to accept defeat in Sinai, Egyptian President Nasser waged the static War of Attrition along the Suez Canal across 1969–1970. Egyptian heavy artillery shelled Israeli bunkers daily to prevent the 1967 ceasefire…"
+        },
+        {
+          "step": 2,
+          "title": "Sadat Expels Soviet Advisers",
+          "question": "Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?",
+          "digest": "After Nasser died suddenly of a heart attack in September 1970, his successor Anwar Sadat inherited a drained Egyptian economy. In February 1971, Sadat offered to reopen the Suez Canal if Israel pulled its forces back…"
+        },
+        {
+          "step": 3,
+          "title": "The Surprise Attack on Yom Kippur",
+          "question": "How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?",
+          "digest": "At 2:00 pm on 6 October 1973, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on Yom Kippur, Judaism’s holiest fast day, during the Islamic holy month of Ramadan. Blinded…"
+        },
+        {
+          "step": 4,
+          "title": "The US Emergency Airlift & Israeli Counter-Attack",
+          "question": "How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?",
+          "digest": "In the opening days, counter-attacking Israeli tanks and Skyhawk jets suffered heavy losses beneath Egypt’s protective SAM-6 missile umbrella and portable Sagger anti-tank rockets. Israeli shells ran dangerously low as…"
+        },
+        {
+          "step": 5,
+          "title": "The Arab Oil Embargo & Ceasefire",
+          "question": "How did the OPEC oil embargo and Resolution 338 push rivals toward talks?",
+          "digest": "Meanwhile, on 17 October 1973, Arab oil ministers inside OPEC unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Nasser and the Israeli Army on the War of Attrition",
+          "provenance": "Diagram: explanatory cross-section drawn for this unit. Side A: summary of President Nasser's public statements,…",
+          "summary": "Explanatory cross-section of the Suez Canal front, 1969–73: Israel's sand rampart and Bar-Lev bunkers on the east bank faced Egyptian artillery and, from 1970, a Soviet-supplied missile \"umbrella\" on the west bank."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sadat's 1971 Peace Initiative and Israel's Reply",
+          "provenance": "Photo: Anwar Sadat, 1971 (Wikimedia Commons, public domain). Side A: summary of Sadat's initiative of 4 February 1971…",
+          "summary": "President Anwar Sadat speaking in 1971, the year he offered a deal to reopen the Suez Canal and told the UN envoy Egypt was ready for a peace agreement with Israel."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Egyptian Forces Cross the Suez Canal (October 1973)",
+          "provenance": "Egyptian armed forces photograph, October 1973.",
+          "summary": "Egyptian vehicles cross a pontoon bridge over the Suez Canal through a gap washed out of the Bar-Lev sand rampart, October 1973."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Israeli Tanks Cross the Canal at Deversoir (October 1973)",
+          "provenance": "Israel Defense Forces archive photograph, October 1973.",
+          "summary": "Israeli armour crosses the Suez Canal near Deversoir in mid-October 1973 during the counter-attack that encircled Egypt's Third Army."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Kissinger, Golda Meir and Nixon at the White House (1 November 1973)",
+          "provenance": "White House Photo Office, 1 November 1973 (Richard Nixon Presidential Library; public domain US government work).",
+          "summary": "Secretary of State Henry Kissinger, Prime Minister Golda Meir and President Richard Nixon at the White House on 1 November 1973, as the Arab oil embargo began to bite."
+        }
+      ],
+      "vocab": [
+        "War of Attrition",
+        "Bar-Lev Line",
+        "Anwar Sadat",
+        "Yom Kippur",
+        "OPEC Oil Embargo",
+        "Shuttle Diplomacy",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said",
+        "Yitzhak Rabin"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 9,
+      "title": "KT 3.1: Shuttle Diplomacy to Camp David, 1974–1981",
+      "enquiry": "How did Egypt and Israel make peace—and why did it cost Sadat his life?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the Treaty of Washington (1979). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of US President Carter and Camp David (1978) for peace between Israel and Egypt. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kissinger’s Shuttle Diplomacy",
+          "question": "How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?",
+          "digest": "Shocked by the 1973–74 oil crisis that quadrupled fuel prices, US Secretary of State Henry Kissinger moved fast to deepen USA involvement in Middle Eastern diplomacy and sideline the USSR. Boarding Air Force jets…"
+        },
+        {
+          "step": 2,
+          "title": "Sadat’s Historic Visit to Jerusalem",
+          "question": "Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?",
+          "digest": "Even so, heavy military spending crushed Egypt’s economy, and cutting food subsidies sparked deadly January 1977 bread riots across Cairo. That May, former Irgun commander Menachem Begin led Israel’s right-wing Likud…"
+        },
+        {
+          "step": 3,
+          "title": "The Camp David Summit",
+          "question": "How did Jimmy Carter broker the two frameworks of the Camp David Accords?",
+          "digest": "To rescue the stalled negotiations in September 1978, US President Jimmy Carter invited Sadat and Begin to the secluded presidential retreat at Camp David, Maryland. Sequestering both national delegations behind guarded…"
+        },
+        {
+          "step": 4,
+          "title": "The Egypt-Israel Peace Treaty",
+          "question": "What territorial and aid terms were agreed in the 1979 Treaty of Washington?",
+          "digest": "On 26 March 1979, Sadat and Begin signed the formal Egypt-Israel Peace Treaty—officially known as the Treaty of Washington—on the White House lawn beside President Carter. Ending thirty years of bitter warfare, it…"
+        },
+        {
+          "step": 5,
+          "title": "Arab Boycott & The Assassination of Sadat",
+          "question": "How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?",
+          "digest": "Across the Arab world, the separate treaty provoked fury that Sadat had abandoned homeless Palestinians simply to recover Egyptian desert. Arab states suspended Egypt from the Arab League, severed diplomatic relations,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Official Portrait of US Secretary of State Henry Kissinger (1970s)",
+          "provenance": "Official US government portrait, Gerald R. Ford Presidential Library / US National Archives (US federal government…",
+          "summary": "Henry Kissinger, US Secretary of State (1973–77), whose \"shuttle diplomacy\" between Jerusalem, Cairo and Damascus produced the Sinai I (1974), Golan (1974) and Sinai II (1975) disengagement agreements."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sadat's Knesset Speech and Begin's Reply (20 November 1977)",
+          "provenance": "Photograph: Israel Government Press Office, National Photo Collection (D3-004), November 1977, via Wikimedia Commons…",
+          "summary": "Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin talking at the official dinner held for Sadat at the King David Hotel, Jerusalem, during his visit of 19–21 November 1977."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sadat, Carter and Begin at the Signing of the Camp David Accords (17 September 1978)",
+          "provenance": "White House Photographic Office, Jimmy Carter Administration, 17 September 1978; US National Archives (US federal…",
+          "summary": "Anwar Sadat, Jimmy Carter and Menachem Begin at the White House signing of the two Camp David framework agreements, 17 September 1978, after thirteen days of talks."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Sadat, Carter and Begin Join Hands at the Treaty Signing (26 March 1979)",
+          "provenance": "Jimmy Carter Presidential Library (NAID 175653), 26 March 1979 (US federal government work, public domain).",
+          "summary": "Sadat, Carter and Begin clasp hands on the North Lawn of the White House after signing the Egypt–Israel Peace Treaty, 26 March 1979."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Arab League Boycott and Sadat's Defence of the Treaty (1979)",
+          "provenance": "Portrait photograph of Anwar Sadat (Egyptian official portrait, 1970s). Texts: Arab League Council resolutions,…",
+          "summary": "President Anwar Sadat in military dress uniform. In 1979 Arab states isolated Egypt over the treaty; in October 1981 Sadat was assassinated at a military parade."
+        }
+      ],
+      "vocab": [
+        "Stagflation",
+        "Shuttle Diplomacy",
+        "Sinai II Agreement",
+        "Likud",
+        "Camp David Accords",
+        "Treaty of Washington",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 10,
+      "title": "KT 3.2: The PLO in Lebanon & The 1982 Invasion, 1974–1985",
+      "enquiry": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of Arafat’s speech to the UN (1974). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Israel’s invasion of Lebanon (1982) for international attitudes towards the Palestinian issue. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Arafat’s 1974 Speech to the UN",
+          "question": "Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?",
+          "digest": "In October 1974, Arab League leaders formally recognised the PLO as the sole legitimate representative of the Palestinian people. Weeks later, the United Nations invited Yasser Arafat to address the General Assembly in…"
+        },
+        {
+          "step": 2,
+          "title": "PLO Activities in Lebanon & Operation Litani",
+          "question": "How did PLO activities in Lebanon spark civil war and Operation Litani?",
+          "digest": "Expelled from Jordan by 1971, PLO leaders and fighters relocated to Lebanon, home to 300,000 Palestinian refugees. Inside the camps, PLO activities in Lebanon built schools, clinics, roads, and clean water supplies.…"
+        },
+        {
+          "step": 3,
+          "title": "Operation Peace for Galilee & Siege of Beirut",
+          "question": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
+          "digest": "Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June 1982, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the…"
+        },
+        {
+          "step": 4,
+          "title": "The Sabra and Shatila Massacres",
+          "question": "Why did the Sabra and Shatila massacres provoke outrage around the world?",
+          "digest": "Under Habib’s withdrawal deal, Western envoys promised that unarmed Palestinian families left behind in Beirut’s camps would be safe. However, in mid-September 1982, Lebanon’s newly elected Christian president was…"
+        },
+        {
+          "step": 5,
+          "title": "Results of the 1982 Invasion",
+          "question": "What were the main results of the 1982 Lebanon invasion by 1985?",
+          "digest": "In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in Tunis. Yet Israel’s attempt to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Yasser Arafat’s Speech to the UN General Assembly (13 November 1974)",
+          "provenance": "United Nations General Assembly Official Records, 29th Session, Plenary Meeting 2282 (13 November 1974).",
+          "summary": "“Today I have come bearing an olive branch and a freedom fighter’s gun. Do not let the olive branch fall from my hand. I repeat: do not let the olive branch fall from my hand.” — Yasser Arafat, address to the UN General Assembly, 13 November 1974 (Official UN…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Israeli Troops Beside Lebanese Civilians During Operation Litani (March 1978)",
+          "provenance": "Dan Hadani Collection, Prizament Press Agency, National Library of Israel, March 1978 (CC BY 4.0).",
+          "summary": "Israeli soldiers and an armoured carrier in a southern Lebanese village beside local women and children during Operation Litani, March 1978 (Dan Hadani Archive, National Library of Israel, CC BY 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Defence Minister Ariel Sharon Overlooking Besieged West Beirut (Summer 1982)",
+          "provenance": "National Photo Collection of Israel, Government Press Office, Jerusalem, summer 1982.",
+          "summary": "Israeli Defence Minister Ariel Sharon studies tactical maps overlooking besieged West Beirut during Operation Peace for Galilee, summer 1982 (Government Press Office, Israel)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Official Inquiry Into the Sabra and Shatila Massacres (February 1983)",
+          "provenance": "Report of the Commission of Inquiry into the Events at the Refugee Camps in Beirut, Israel Ministry of Foreign Affairs,…",
+          "summary": "“It was the duty of the Defence Minister to take into account all the reasonable considerations against allowing the Phalangists to enter the refugee camps… Failure to consider the danger of acts of slaughter and failure to order appropriate measures to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: US Marines Guarding a Razor-Wire Post in Beirut (1983)",
+          "provenance": "US National Archives and Records Administration (NARA), Department of Defense Still Media Collection, 1983 (Public…",
+          "summary": "US Marines behind razor wire at Beirut Airport during the Multinational Force peacekeeping deployment, 1983 (US National Archives / DoD, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "UN Observer Status",
+        "Fatahland",
+        "Operation Litani",
+        "Operation Peace for Galilee",
+        "Sabra and Shatila",
+        "Hezbollah",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 11,
+      "title": "KT 3.3: The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993",
+      "enquiry": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the First Palestinian Intifada (1987–93) for attempts to find a solution in the Middle East. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Tension in the Israeli Occupied Territories",
+          "question": "Why had Palestinian anger boiled over in the occupied territories by 1987?",
+          "digest": "By 1987, Palestinians in the Gaza Strip and West Bank had lived inside the Israeli occupied territories for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security.…"
+        },
+        {
+          "step": 2,
+          "title": "Outbreak of the First Palestinian Intifada",
+          "question": "How did the First Intifada break out and spread across Gaza and the West Bank?",
+          "digest": "Anger erupted in December 1987 after an Israeli trader was stabbed in Gaza. The very next day, an Israeli army lorry crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the…"
+        },
+        {
+          "step": 3,
+          "title": "Israel’s Response & Consequences of the Intifada",
+          "question": "How did Israel respond to the Intifada, and what were its main consequences?",
+          "digest": "Israeli Defence Minister Yitzhak Rabin answered the Intifada with a harsh \"Iron Fist\" crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial,…"
+        },
+        {
+          "step": 4,
+          "title": "Arafat Renounces Terrorism at the UN (1988)",
+          "question": "Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?",
+          "digest": "Watching from Tunis, Yasser Arafat realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In July 1988,…"
+        },
+        {
+          "step": 5,
+          "title": "Significance of Arafat’s 1988 UN Speech",
+          "question": "Why was Arafat’s 1988 UN speech so significant for attempts at peace?",
+          "digest": "Arafat’s speech at the UN in 1988 was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the USA immediately opened official talks with the PLO and pressed Israel to negotiate as well.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Reference Map: Israel and the Occupied Territories (West Bank & Gaza Strip)",
+          "provenance": "United States Central Intelligence Agency Cartographic Division (Public Domain, 17 U.S.C. § 105).",
+          "summary": "Reference Map: The West Bank and Gaza Strip under Israeli military occupation. Between 1967 and 1987, expanding Jewish settlements and army checkpoints deepened Palestinian frustration (US Government Map, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Underground UNLU Leaflet Calling for Strikes and Boycotts (January 1988)",
+          "provenance": "Palestinian National Forces / Unified National Leadership of the Uprising (UNLU), West Bank and Gaza, January 1988.",
+          "summary": "“All sectors of our people in every city, camp, and village: observe a comprehensive general strike from 11 to 13 January 1988 covering all public and private trade, Palestinian workers, and public transport… Boycott Israeli goods, strengthen neighbourhood…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Defence Minister Yitzhak Rabin Inspecting Gaza During the Intifada (1987–88)",
+          "provenance": "Israel Press / Archival Collection, Gaza Strip, winter 1987–88.",
+          "summary": "Israeli Defence Minister Yitzhak Rabin in Gaza during the opening phase of the First Intifada, winter 1987–88."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Militant Islamist Opposition — The Rise of Hamas in Gaza (1987–1990)",
+          "provenance": "IDF Spokesperson’s Unit Archive via Wikimedia Commons, 1990 (CC BY-SA 3.0).",
+          "summary": "A senior Hamas figure flanked by Israeli Military Police guards in Gaza, 1990. Founded at the start of the Intifada in December 1987, Hamas rejected any two-state compromise with Israel (IDF Spokesperson’s Unit, CC BY-SA 3.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+          "provenance": "United Nations General Assembly Session in Geneva & Official Press Statement, 13–14 December 1988.",
+          "summary": "“Our desire for peace is a strategy and not an interim tactic… We accept two states, the Palestine state and the Jewish state of Israel, side by side on the basis of UN Resolutions 242 and 338, and we totally and absolutely renounce all forms of terrorism,…"
+        }
+      ],
+      "vocab": [
+        "Occupied Territories",
+        "Jewish Settlements",
+        "First Palestinian Intifada",
+        "UNLU",
+        "Hamas",
+        "Two-State Solution",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 12,
+      "title": "KT 3.4: Superpower Shifts, the Oslo Accords & Oslo II, 1989–1995",
+      "enquiry": "Why did the Oslo Accords bring hope for peace, yet fail to end the conflict?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the setting up of the Palestinian National Authority in 1994. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1. Explain one consequence of the assassination of Yitzhak Rabin on 4 November 1995. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing attempts at a solution between Israel and the Palestinians in the years 1993–95. [8 marks]",
+          "stimulus": [
+            "The Oslo Accords (1993)",
+            "Oslo II (1995)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Madrid Peace Conference",
+          "question": "How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?",
+          "digest": "Between 1989 and 1991, the end of the Cold War and the collapse of the Soviet Union transformed superpower strategy across the Middle East. Arab hardliners and the PLO lost their superpower sponsor and diplomatic…"
+        },
+        {
+          "step": 2,
+          "title": "The Secret Oslo Negotiations",
+          "question": "Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?",
+          "digest": "Deadlock eased in June 1992 when Israelis elected the Labour Party led by Yitzhak Rabin. Labour campaigned on halting settlement construction and reaching an interim peace deal with the Palestinians. While official…"
+        },
+        {
+          "step": 3,
+          "title": "The Oslo I Accord & The White House Handshake",
+          "question": "What did the 1993 Oslo I Accord establish — and leave unresolved?",
+          "digest": "Days after Israel and the PLO exchanged formal letters of mutual recognition, US President Bill Clinton hosted Yitzhak Rabin, Shimon Peres, and Yasser Arafat on 13 September 1993. After signing the Oslo Accords (Oslo I)…"
+        },
+        {
+          "step": 4,
+          "title": "Israel-Jordan Peace Treaty & Oslo II",
+          "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
+          "digest": "Once the Palestinian National Authority (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed…"
+        },
+        {
+          "step": 5,
+          "title": "Extremist Violence & The Assassination of Rabin",
+          "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
+          "digest": "Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler Baruch Goldstein murdered 29 Palestinian worshippers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Opening Session of the Madrid Peace Conference (30 October 1991)",
+          "provenance": "White House Photographic Office, George H. W. Bush Administration, 30 October 1991; US National Archives (US federal…",
+          "summary": "Delegations from Israel, Syria, Lebanon and a joint Jordanian–Palestinian delegation at the Royal Palace of Madrid, as US President George H. W. Bush addresses the opening session, 30 October 1991."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Shimon Peres Signs the Agreement Drafted in the Secret Oslo Channel (13 September 1993)",
+          "provenance": "Television broadcast still, White House South Lawn, 13 September 1993, via Wikimedia Commons (CC BY-SA 3.0).",
+          "summary": "Israeli Foreign Minister Shimon Peres signs the Declaration of Principles (Oslo I) at the White House, 13 September 1993. The text had been negotiated in secret in Norway earlier that year."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: The Rabin–Arafat Handshake on the White House Lawn (13 September 1993)",
+          "provenance": "White House Photographic Office / William J. Clinton Presidential Library, 13 September 1993 (US federal government…",
+          "summary": "Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shake hands as President Bill Clinton spreads his arms behind them, after the signing of the Declaration of Principles, 13 September 1993."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Oslo II Map (1995): Rabin and Edward Said on the Oslo Process",
+          "provenance": "Map: Israeli–Palestinian Interim Agreement on the West Bank and the Gaza Strip, Map No. 1, September 1995. Texts:…",
+          "summary": "Map No. 1 of the Israeli–Palestinian Interim Agreement (Oslo II), September 1995: the first phase of redeployment, showing scattered Palestinian Areas A and B (shaded) surrounded by Area C under full Israeli control."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Yitzhak Rabin at the Tel Aviv Peace Rally (4 November 1995)",
+          "provenance": "Press photograph, Kings of Israel Square, Tel Aviv, 4 November 1995.",
+          "summary": "Yitzhak Rabin speaks at the peace rally in Tel Aviv on 4 November 1995. The Hebrew sign on the podium reads 'Yes to peace, no to violence'. Minutes after leaving the stage he was shot dead by Yigal Amir."
+        }
+      ],
+      "vocab": [
+        "Two-State Solution",
+        "Madrid Conference",
+        "Oslo I Accords",
+        "Oslo II Accords",
+        "Area A, B, C",
+        "Yigal Amir",
+        "Theodor Herzl",
+        "Arthur Balfour",
+        "David Ben-Gurion",
+        "Harry S. Truman",
+        "King Abdullah I of Jordan",
+        "Gamal Abdel Nasser",
+        "Sir Anthony Eden",
+        "Moshe Dayan",
+        "Golda Meir",
+        "King Hussein of Jordan",
+        "Yasser Arafat",
+        "Anwar Sadat",
+        "Henry Kissinger",
+        "Menachem Begin",
+        "Jimmy Carter",
+        "Ariel Sharon",
+        "Yitzhak Shamir",
+        "Hanan Ashrawi",
+        "Edward Said"
+      ]
+    }
+  ]
+}
