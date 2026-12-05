@@ -1114,6 +1114,93 @@
           "subtitle": "Below, prisoners shear a woman’s hair on the stone floor. Williams’s brave eyewitness testimony shocked Britain and forced full freedom two years early in 1838."
         }
       ]
+    },
+    "fbe_cf_roaring_river_1778": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (0:40)",
+      "matchSourceIds": [
+        "fbe_cf_roaring_river_1778"
+      ],
+      "title": "Planter’s Myth: Roaring River Estate, Jamaica (1778)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • GEORGE ROBERTSON, 1778",
+      "image": "/images/upgraded/ks3-early/fbe_l3_banner_roaring_river_jamaica_1778.jpg",
+      "audio": "/audio/source_tours/fbe_cf_roaring_river_1778.mp3",
+      "credit": "James Mason after George Robertson, A View in the Island of Jamaica, of the Spring-Head of Roaring River on the Estate of William Beckford (1778) • Public Domain",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tropical Canopy",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 46,
+          "subtitle": "Start on the sunlit palm trees and calm water. Engraved in 1778 for wealthy absentee planter William Beckford, the estate looks like a peaceful paradise."
+        },
+        {
+          "id": "b2",
+          "label": "2. Staged Tranquillity",
+          "startSec": 13.3,
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 82,
+          "subtitle": "Look down at the shallow ford. Cattle cross gently beside two calm figures with a woven basket, hiding the exhausted cane gangs driven through sixteen-hour harvests."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outside the Frame",
+          "startSec": 27.1,
+          "scale": 1.85,
+          "originX": 25,
+          "originY": 38,
+          "subtitle": "Scan left into the shaded trees. No boiling house, no overseer’s whip, and no Maroon ridge appear here—propaganda built to reassure London society."
+        }
+      ]
+    },
+    "fbe_cf_roehampton_1832": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Audio Guide (0:37)",
+      "matchSourceIds": [
+        "fbe_cf_roehampton_1832"
+      ],
+      "title": "Resistance From Below: Roehampton Estate, Jamaica (1832)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • ADOLPHE DUPERLY, 1832",
+      "image": "/images/ks3_fbe/fbe_l7_b2_duperly_roehampton_baptist_war_1832.jpg",
+      "audio": "/audio/source_tours/fbe_cf_roehampton_1832.mp3",
+      "credit": "Adolphe Duperly, Destruction of the Roehampton Estate, January 1832 (St James Parish, Jamaica — Baptist War lithograph) • Public Domain",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sugar Works Ablaze",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 57,
+          "originY": 50,
+          "subtitle": "Begin at the blazing centre. Towering flames consume the Roehampton sugar mill and boiling works during the Baptist War of January 1832."
+        },
+        {
+          "id": "b2",
+          "label": "2. Torchbearers on Ridge",
+          "startSec": 11.4,
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 82,
+          "subtitle": "Look at the lower-left ridge. Enslaved fighters raise flaming torches, turning a peaceful Christmas labour strike under Sam Sharpe into open island-wide rebellion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Conch & Militia",
+          "startSec": 23.3,
+          "scale": 1.9,
+          "originX": 76,
+          "originY": 74,
+          "subtitle": "Scan right across the hillside. People sound conch horns beside the estate huts while colonial troops march down from the distant ridge to crush resistance."
+        }
+      ]
     }
   }
 }

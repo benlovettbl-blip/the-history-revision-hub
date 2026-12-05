@@ -337,7 +337,7 @@ const UNIT_HEALTH_DATA = [
     name: 'The First British Empire (1600–1838)',
     enquiries: '7 Enquiries',
     hours: '14 Hours',
-    workbookText: '20-Page Pupil Workbook',
+    workbookText: '36-Page Pupil Workbook',
     textbookText: '12-Page Master Textbook',
     mapText: 'Atlantic World, Bengal, Haiti & Jamaica',
     workbookPdf: '/pdfs/first_british_empire_pupil_workbook.pdf',

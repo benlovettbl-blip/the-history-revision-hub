@@ -1342,8 +1342,8 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'The First British Empire Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '32 Pages',
-      desc: '4-page-per-enquiry master workbook: 2-page open Cornell note spreads (53 lines/enquiry), 7 facing Thinking Labs & Extended Judgement pages, and 1600–1838 mind-map spine.',
+      pages: '36 Pages',
+      desc: 'Gold-standard 36-page (9 A3 sheets) master workbook: monochrome Open Cornell note spreads, 7 bespoke Thinking Labs & Extended Judgements, pp. 18–19 Contrasting Artworks & Audio-Guide Centrefold (1778 vs 1832), 1600–1838 mind-map spine, and Home Read-Aloud Passport back cover.',
       htmlUrl: '/units/first_british_empire/pupil_workbook.html',
       pdfUrl: '/pdfs/first_british_empire_pupil_workbook.pdf',
       downloadName: 'KS3_First_British_Empire_Pupil_Workbook.pdf',
