@@ -294,6 +294,217 @@ await runTest('handleCoachFeedbackRequest handles <4 words (400), missing key (5
   assert.equal(lastStatus, 429);
 });
 
+// 5. Phase 2 Smart Paper ephemeral vision pipeline & guardrails
+await runTest('Smart Paper runs 3-stage vision -> decision -> coaching with high-res ImageContent and store:false', async () => {
+  const calls = [];
+  const fakeFetch = async (url, options) => {
+    const body = JSON.parse(options.body);
+    calls.push({ url, body });
+
+    if (url.includes('/v1/interactions') && Array.isArray(body.input) && body.input[0]?.type === 'user_input') {
+      return new Response(
+        JSON.stringify({
+          output_text: JSON.stringify({
+            transcribed_text: 'Elizabeth became queen in 1558 and wanted a middle way.',
+            legibility: 'clear',
+            legibility_note: '',
+          }),
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      );
+    }
+
+    if (url.includes('/v1beta/decisions')) {
+      return new Response(
+        JSON.stringify({
+          answers: {
+            on_topic: { noul: 0.94, confidence: 0.92 },
+            specific_evidence: { score: 1.6 },
+            causal_or_explained: { noul: 0.4, confidence: 0.8 },
+            hits_misconception: { noul: 0.05, confidence: 0.9 },
+          },
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      );
+    }
+
+    if (url.includes('/v1/interactions')) {
+      return new Response(
+        JSON.stringify({
+          output_text: JSON.stringify({
+            what_you_nailed: 'Brilliant naming of 1558 and Elizabeth looking for a Middle Way.',
+            one_next_upgrade: 'Next, look at paragraph [2.1] to add one thing Puritans wanted removed.',
+            starter_suggestion: 'This caused tension because Puritans wanted...',
+            reading_clue: 'Look back at paragraph [2.1]',
+          }),
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      );
+    }
+
+    throw new Error(`Unexpected URL: ${url}`);
+  };
+
+  const req = makeMockRequest(
+    'POST',
+    {
+      mode: 'smart_paper',
+      keyStage: 'KS3',
+      questionType: 'stage_check',
+      questionText: 'Why was England divided in 1558?',
+      imageBase64: 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA==',
+      imageMimeType: 'image/jpeg',
+      keyTerms: ['Middle Way', 'Puritans'],
+      narrativeText: 'Elizabeth I inherited a divided kingdom in 1558.',
+    },
+    '10.0.0.60',
+  );
+
+  const res = await handleCoachFeedbackRequest(req, { GEMINI_API_KEY: 'test-key-123' }, { fetchImpl: fakeFetch });
+  assert.equal(res.status, 200);
+  const data = await res.json();
+  assert.equal(data.ok, true);
+  assert.equal(data.mode, 'smart_paper');
+  assert.equal(data.transcription.legibility, 'clear');
+  assert.match(data.transcription.text, /Middle Way/i);
+  assert.equal(calls.length, 3);
+  assert.equal(calls[0].body.store, false);
+  assert.equal(calls[0].body.input[0].type, 'user_input');
+  assert.equal(calls[0].body.input[0].content[1].type, 'image');
+  assert.equal(calls[0].body.input[0].content[1].resolution, 'high');
+  assert.equal(calls[1].body.model, 'gemini-decision-1');
+  assert.equal(calls[2].body.model, 'gemini-4-hydrogen');
+  assert.equal(calls[2].body.store, false);
+});
+
+await runTest('Smart Paper unreadable photo returns needsClearerPhoto with zero Stage A/B calls', async () => {
+  let callCount = 0;
+  const fakeFetch = async () => {
+    callCount += 1;
+    return new Response(
+      JSON.stringify({
+        output_text: JSON.stringify({
+          transcribed_text: '...',
+          legibility: 'unreadable',
+          legibility_note: 'The writing is slightly blurred — hold steady in brighter light.',
+        }),
+      }),
+      { status: 200, headers: { 'Content-Type': 'application/json' } },
+    );
+  };
+
+  const req = makeMockRequest(
+    'POST',
+    {
+      mode: 'smart_paper',
+      keyStage: 'KS2',
+      questionType: 'workbook_task',
+      questionText: 'What happened during the Blitz?',
+      imageBase64: '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA==',
+      imageMimeType: 'image/jpeg',
+    },
+    '10.0.0.61',
+  );
+
+  const res = await handleCoachFeedbackRequest(req, { GEMINI_API_KEY: 'test-key-123' }, { fetchImpl: fakeFetch });
+  assert.equal(res.status, 200);
+  const data = await res.json();
+  assert.equal(data.ok, true);
+  assert.equal(data.needsClearerPhoto, true);
+  assert.equal(callCount, 1);
+});
+
+await runTest('Smart Paper rejects missing image (400) and oversized image (413)', async () => {
+  const missingRes = await handleCoachFeedbackRequest(
+    makeMockRequest(
+      'POST',
+      {
+        mode: 'smart_paper',
+        questionText: 'Why did 1066 matter?',
+      },
+      '10.0.0.62',
+    ),
+    { GEMINI_API_KEY: 'test-key-123' },
+  );
+  assert.equal(missingRes.status, 400);
+  const missingJson = await missingRes.json();
+  assert.equal(missingJson.code, 'MISSING_IMAGE');
+
+  const hugeRes = await handleCoachFeedbackRequest(
+    makeMockRequest(
+      'POST',
+      {
+        mode: 'smart_paper',
+        questionText: 'Why did 1066 matter?',
+        imageBase64: 'A'.repeat(2_500_000),
+        imageMimeType: 'image/jpeg',
+      },
+      '10.0.0.63',
+    ),
+    { GEMINI_API_KEY: 'test-key-123' },
+  );
+  assert.equal(hugeRes.status, 413);
+  const hugeJson = await hugeRes.json();
+  assert.equal(hugeJson.code, 'IMAGE_TOO_LARGE');
+});
+
+await runTest('Paragraph-first GCSE routing prioritizes provenance before Source B and handles Conclusion-only drafts', () => {
+  const utilityPayload = normalizeCoachPayload({
+    keyStage: 'GCSE',
+    questionType: 'gcse_exam',
+    marks: 8,
+    isSourceOrInterp: true,
+    questionText: 'How useful are Sources A and B for an enquiry into treating fractured limbs?',
+    pupilAnswer: 'Source A shows the Thomas Splint lowering deaths from 80% to 20%.',
+  });
+  const qs = buildDecisionQuestions(utilityPayload);
+  assert.ok(qs.evaluates_provenance);
+  assert.ok(qs.is_conclusion_only);
+
+  // Source A paragraph missing provenance -> must coach provenance BEFORE Source B!
+  const provMove = selectCoachingMove(
+    {
+      on_topic: { noul: 0.95, confidence: 0.95 },
+      hits_misconception: { noul: 0.05, confidence: 0.9 },
+      specific_evidence: { score: 1.8 },
+      uses_source_detail: { noul: 0.9, confidence: 0.9 },
+      evaluates_provenance: { noul: 0.12, confidence: 0.9 },
+      causal_or_explained: { noul: 0.8, confidence: 0.85 },
+      balanced_or_developed: { noul: 0.1, confidence: 0.9 },
+      is_conclusion_only: { noul: 0.05, confidence: 0.9 },
+    },
+    utilityPayload,
+  );
+  assert.equal(provMove.move, 'add_provenance');
+
+  // Conclusion-only draft -> routes to polish_conclusion (never asks for Source B or body paragraphs!)
+  const concMove = selectCoachingMove(
+    {
+      on_topic: { noul: 0.95, confidence: 0.95 },
+      hits_misconception: { noul: 0.05, confidence: 0.9 },
+      specific_evidence: { score: 1.5 },
+      balanced_or_developed: { noul: 0.2, confidence: 0.8 },
+      is_conclusion_only: { noul: 0.92, confidence: 0.88 },
+    },
+    utilityPayload,
+  );
+  assert.equal(concMove.move, 'polish_conclusion');
+
+  // SPaG tip sanitization preserves gentle literacy tip and strips banned words
+  const clean = sanitizeCoachResponse(
+    {
+      what_you_nailed: 'Great judgement.',
+      one_next_upgrade: 'Weigh both factors.',
+      starter_suggestion: 'Compared to the other factor...',
+      reading_clue: '',
+      spag_tip: 'Quick spelling check: capital E for Elizabeth (not wrong or weak!).',
+    },
+    utilityPayload,
+  );
+  assert.match(clean.spag_tip, /Elizabeth/);
+  assert.equal(/\b(wrong|weak)\b/i.test(clean.spag_tip), false);
+});
+
 // Optional live smoke test
 if (process.argv.includes('--live') && process.env.GEMINI_API_KEY) {
   await runTest('Live Gemini Decisions + Hydrogen smoke test', async () => {

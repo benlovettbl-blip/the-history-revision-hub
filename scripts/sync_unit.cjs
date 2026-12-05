@@ -117,6 +117,7 @@ function reconcileCanonicalAndDataJs(rootDir, id, preferDataJs = false) {
 const unitId = process.argv[2];
 const isWatch = process.argv.includes('--watch') || process.argv.includes('-w');
 const withAudio = process.argv.includes('--audio');
+const skipPdfs = process.argv.includes('--skip-pdfs');
 
 if (!unitId || unitId.startsWith('-')) {
   console.error('❌ Error: Please provide a unit ID.');
@@ -425,9 +426,27 @@ async function runSync(preferDataJs = false) {
     }
   }
 
+  // Step 2d: Auto-sync Cross-Archive Explorer Index & Catch the AI Integrity Gate (KS3 & GCSE only)
+  if (unitId !== 'trip_ypres' && !unitId.startsWith('ks2_')) {
+    console.log(`\n[Step 2d/6] 🧭 Syncing Cross-Archive Explorer & Auditing Catch the AI source links for ${unitId}...`);
+    try {
+      execSync(`node scripts/build_cross_archive_index.mjs --if-key`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+      execSync(`node scripts/audit_catch_the_ai.cjs ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(`❌ Fatal: Cross-Archive / Catch the AI integrity gate failed for ${unitId}. Build aborted.`);
+      return false;
+    }
+  }
+
   // Step 3: Check if digital-only (trip_ypres) or physical PDF required
-  if (unitId === 'trip_ypres') {
-    console.log(`\n[Step 3/6] ⏭️ Unit ${unitId} is fully digital. Skipping PDF export.`);
+  if (unitId === 'trip_ypres' || skipPdfs) {
+    console.log(`\n[Step 3/6] ⏭️ Skipping PDF export (${skipPdfs ? '--skip-pdfs' : 'digital-only unit'}).`);
   } else {
     console.log(`\n[Step 3/6] 📄 Compiling fresh HTML workbooks & PDFs with Puppeteer...`);
     try {
@@ -687,7 +706,21 @@ async function runSync(preferDataJs = false) {
     }
   }
 
-  // Step 5b: Pedagogical Standards & Rollout Audit
+  // Step 5b: Right-Hand Write-Up & Word-Bank Grounding Audit + Pedagogical Standards Audit
+  if (unitId !== 'trip_ypres') {
+    console.log(
+      `\n[Step 5a-wb/6] 🧭 Auditing Right-Hand Write-Up & Word-Bank Grounding for ${unitId}...`,
+    );
+    try {
+      execSync(`node scripts/audit_writeup_grounding.cjs ${unitId}`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.warn(`⚠️ Warning: Write-up grounding audit reported issues for ${unitId}.`);
+    }
+  }
+
   console.log(
     `\n[Step 5b/6] 🏛️ Auditing Pedagogical Standards & Rollout Progress for ${unitId}...`,
   );

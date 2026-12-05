@@ -16,6 +16,8 @@ const INTERACTIONS_ENDPOINT = 'https://generativelanguage.googleapis.com/v1/inte
 
 const RATE_LIMIT_WINDOW_MS = 60_000;
 const RATE_LIMIT_MAX_REQUESTS = 12;
+const MAX_IMAGE_BASE64_LEN = 2_400_000;
+const ALLOWED_IMAGE_MIMES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const ipRateBuckets = new Map();
 
 export const COACH_BADGES = {
@@ -135,7 +137,20 @@ export function normalizeCoachPayload(raw) {
       }
     : null;
 
+  const mode = String(raw.mode || 'text').toLowerCase() === 'smart_paper' ? 'smart_paper' : 'text';
+  const rawScope = String(raw.draftScope || 'auto').toLowerCase().trim();
+  const draftScope = ['auto', 'single_paragraph', 'conclusion', 'full_answer'].includes(rawScope)
+    ? rawScope
+    : 'auto';
+  const rawImg = String(raw.imageBase64 || '').replace(/^data:image\/[a-z0-9.+-]+;base64,/i, '').replace(/\s+/g, '');
+  const imageTooLarge = rawImg.length > MAX_IMAGE_BASE64_LEN;
+  const imageBase64 = imageTooLarge ? '' : rawImg;
+  const rawMime = String(raw.imageMimeType || 'image/jpeg').toLowerCase().trim();
+  const imageMimeType = ALLOWED_IMAGE_MIMES.has(rawMime) ? rawMime : 'image/jpeg';
+
   return {
+    mode,
+    draftScope,
     keyStage,
     questionType,
     marks,
@@ -143,6 +158,9 @@ export function normalizeCoachPayload(raw) {
     questionLabel: cleanText(raw.questionLabel, 120),
     questionText: cleanText(raw.questionText, 500),
     pupilAnswer: cleanText(raw.pupilAnswer, 4000),
+    imageBase64,
+    imageTooLarge,
+    imageMimeType,
     narrativeText: cleanText(raw.narrativeText, 2500),
     stageRef: cleanText(raw.stageRef, 40),
     stageBullets: sanitizeArray(raw.stageBullets, 6, 220),
@@ -150,6 +168,7 @@ export function normalizeCoachPayload(raw) {
     watchOut: cleanText(raw.watchOut, 450),
     stimulus: sanitizeArray(raw.stimulus, 4, 180),
     sourceExtract: cleanText(raw.sourceExtract, 1400),
+    provenanceClue: cleanText(raw.provenanceClue, 500),
     examinerTip: cleanText(raw.examinerTip, 400),
     specPoints: sanitizeArray(raw.specPoints, 5, 220),
     referenceExample: cleanText(raw.referenceExample, 900),
@@ -169,6 +188,9 @@ export function buildDecisionInput(payload) {
   }
   if (payload.sourceExtract) {
     sections.push(`SOURCE_OR_INTERPRETATION_EXTRACT: ${payload.sourceExtract}`);
+  }
+  if (payload.provenanceClue) {
+    sections.push(`PROVENANCE_CLUE: ${payload.provenanceClue}`);
   }
   if (payload.narrativeText) {
     sections.push(`LESSON_READING: ${payload.narrativeText}`);
@@ -220,6 +242,8 @@ export function buildDecisionQuestions(payload) {
     },
   };
 
+  const isUtility = /\buseful\b/i.test(payload.questionText || '');
+
   if (payload.questionType === 'gcse_exam' && payload.isSourceOrInterp) {
     questions.uses_source_detail = {
       type: 'noul',
@@ -228,7 +252,36 @@ export function buildDecisionQuestions(payload) {
     };
   }
 
+  if (payload.questionType === 'gcse_exam' && isUtility) {
+    questions.evaluates_provenance = {
+      type: 'noul',
+      instructions:
+        'Does PUPIL_DRAFT genuinely evaluate how the provenance of the source it discusses (who created it, when, type of source, or purpose) affects its usefulness or limitations for THIS enquiry?',
+      criteria: {
+        true_description:
+          'Identifies a concrete provenance feature (author, date, type, or purpose) AND explains how that makes the source useful or limited for this specific enquiry.',
+        false_description:
+          'Ignores provenance completely, OR only drops a generic/dismissive label like "it is biased so it is not useful", "it is a primary source so it is reliable", or "it was written at the time" without explaining why that matters for this enquiry.',
+      },
+    };
+  }
+
+  if (payload.questionType === 'gcse_exam' && !isUtility && payload.marks >= 12) {
+    questions.links_back_to_question = {
+      type: 'noul',
+      instructions:
+        'Does PUPIL_DRAFT clearly link its historical evidence back to the exact wording, impact, or judgement asked in QUESTION?',
+    };
+  }
+
   if (payload.questionType === 'gcse_exam' && payload.marks >= 8) {
+    if (payload.draftScope === 'auto') {
+      questions.is_conclusion_only = {
+        type: 'noul',
+        instructions:
+          'Does PUPIL_DRAFT appear to be ONLY a standalone final essay conclusion/judgement (e.g. starting with "In conclusion...", "Overall...") rather than a body paragraph or full essay?',
+      };
+    }
     questions.balanced_or_developed = {
       type: 'noul',
       instructions:
@@ -249,9 +302,20 @@ export function selectCoachingMove(answers, payload) {
   const causal = answers.causal_or_explained;
   const miscon = answers.hits_misconception;
   const srcDetail = answers.uses_source_detail;
+  const prov = answers.evaluates_provenance;
+  const linkBack = answers.links_back_to_question;
   const balanced = answers.balanced_or_developed;
+  const isConcAns = answers.is_conclusion_only;
 
   const evScore = specEv && typeof specEv.score === 'number' ? specEv.score : 1;
+
+  let effectiveSection = 'auto';
+  if (payload.draftScope === 'conclusion') effectiveSection = 'conclusion_only';
+  else if (payload.draftScope === 'single_paragraph') effectiveSection = 'single_paragraph';
+  else if (payload.draftScope === 'full_answer') effectiveSection = 'full_answer';
+  else if (isConcAns && Number(isConcAns.noul) >= 0.65 && Number(isConcAns.confidence) >= 0.65) {
+    effectiveSection = 'conclusion_only';
+  }
 
   if (onTopic && Number(onTopic.noul) < 0.35 && Number(onTopic.confidence) >= 0.65) {
     return { move: 'gentle_redirect', badge: COACH_BADGES.great_start };
@@ -264,12 +328,28 @@ export function selectCoachingMove(answers, payload) {
     };
   }
 
+  if (effectiveSection === 'conclusion_only') {
+    return {
+      move: 'polish_conclusion',
+      badge: evScore >= 1.4 ? COACH_BADGES.strong_evidence : COACH_BADGES.causal_link,
+    };
+  }
+
   if (evScore < 1.15) {
     return { move: 'add_one_fact', badge: COACH_BADGES.great_start };
   }
 
   if (srcDetail && Number(srcDetail.noul) < 0.45 && Number(srcDetail.confidence) >= 0.65) {
     return { move: 'add_source_quote', badge: COACH_BADGES.fact_spotted };
+  }
+
+  // Paragraph-first GCSE checks: strengthen the CURRENT paragraph before asking for Source B / Paragraph 2
+  if (prov && Number(prov.noul) < 0.50 && Number(prov.confidence) >= 0.65) {
+    return { move: 'add_provenance', badge: COACH_BADGES.strong_evidence };
+  }
+
+  if (linkBack && Number(linkBack.noul) < 0.50 && Number(linkBack.confidence) >= 0.65) {
+    return { move: 'link_to_question', badge: COACH_BADGES.strong_evidence };
   }
 
   if (causal && Number(causal.noul) < 0.50 && Number(causal.confidence) >= 0.65) {
@@ -303,10 +383,28 @@ function describeCoachingMove(move, payload) {
       return 'Praise the idea they already started, then nudge them to look back at the reading and pick ONE concrete name, date, or detail themselves (do NOT hand them the full list of facts).';
     case 'add_source_quote':
       return 'Praise their point, then nudge them to weave in ONE short quote or visual detail from the source/interpretation.';
+    case 'add_provenance':
+      return [
+        'Celebrate their strong content and own knowledge in this source paragraph first! Do NOT tell them to move to the other source yet.',
+        'Check WHICH source the pupil is actually discussing (Source A or Source B) and pull ONE CONCRETE CLUE from that exact source caption/PROVENANCE_CLUE to nudge them toward the EASIEST provenance angle for that source type:',
+        '- Private diary / personal letter -> honest eyewitness view, or limited to one person/place.',
+        '- Poster / speech / censored newspaper -> useful for showing official aims or what people were told, even if exaggerated (never dismiss as "biased so useless").',
+        '- Official record / medical log / report -> detailed factual record, though may miss ordinary feelings.',
+        '- Later memoir / interview -> useful reflection, though shaped by hindsight/memory.',
+        'If they already dropped a bare label like "it is biased" or "it is a primary source", kindly nudge them to explain HOW that origin still makes it useful or limited for this exact enquiry.',
+        'ALWAYS name the exact enquiry topic from QUESTION (e.g. "for an enquiry into the treatment of wounds on the Western Front") instead of saying generic "for this enquiry", and nudge them away from generic phrases like "useful for learning about the war".',
+        'Give them ONLY that one concrete clue + a "so what?" nudge (do NOT write the evaluation for them), and anchor `starter_suggestion` directly to that source origin and exact enquiry focus (e.g. "Because Source A is a private diary from 1916, it is useful for an enquiry into...").',
+      ].join(' ');
+    case 'link_to_question':
+      return 'Celebrate their strong historical evidence in this paragraph first! Then, BEFORE they start another paragraph, nudge them to finish THIS paragraph with ONE sentence linking directly back to the exact wording of the question.';
+    case 'polish_conclusion':
+      return 'The pupil is showing you ONLY their essay conclusion — do NOT ask them to write earlier body paragraphs or cover both sources! Celebrate their clear final judgement, then offer ONE concrete way to sharpen this conclusion (e.g., weighing why their chosen factor mattered more than another factor, or anchoring it with one crisp piece of evidence).';
     case 'add_causal_link':
       return 'Praise their historical fact, then nudge them to add ONE short "because" or "this meant that" sentence explaining why or how it mattered.';
     case 'add_second_point':
-      return 'Celebrate their strong first point, then nudge them to add ONE second distinct reason or side from the reading (without writing it for them).';
+      return /\buseful\b/i.test(payload.questionText || '')
+        ? 'Celebrate that they hit the Sweet Spot on this source (combining source details, own knowledge, and provenance)! Then invite them to move on to their second paragraph and repeat that exact same pattern on the other source (without writing it for them).'
+        : 'Celebrate that their first paragraph is now really solid and well-supported! Then let them know they are ready to move on to their next paragraph (e.g., a second distinct factor or side from the reading, without writing it for them).';
     case 'polish_and_stretch':
       return 'Celebrate how solid their answer already is, and offer ONE tiny stretch nudge (e.g., adding one precise term, date, or linking back to the question).';
     default:
@@ -333,6 +431,7 @@ export function buildHydrogenSystemInstruction(payload) {
     '5. PROGRESS MEMORY: If PREVIOUS_COACHING_TARGET is provided and the pupil has improved or fixed part of it, celebrate that specific improvement FIRST in `what_you_nailed`!',
     '6. ZERO REPEATED STARTERS: NEVER repeat any phrase in PREVIOUS_STARTERS and NEVER start `starter_suggestion` with words already written in PUPIL_DRAFT. Always write a fresh 5-12 word continuation starter ending with "..." that flows smoothly onto the end of their draft.',
     '7. SEND BREVITY: Keep text ultra-clear and scannable — 1-2 short sentences for `what_you_nailed`, 1 short sentence for `one_next_upgrade` (strictly ONE next step only), and a short `reading_clue` like "Look back at paragraph [2.1]".',
+    '8. GENTLE LITERACY / SPaG TIP (`spag_tip`): Support whole-school literacy kindly! ONLY if you spot a clear spelling slip (especially key History terms), a missing capital letter on a proper noun (e.g. "elizabeth" -> "Elizabeth"), or a missing full stop/run-on sentence, write ONE short, warm sentence fixing at most 1-2 items. Never overwhelm SEND learners; if SPaG is fine, return "".',
   ].join('\n');
 }
 
@@ -353,6 +452,7 @@ export function buildHydrogenInput(payload, move) {
   if (payload.stageRef) lines.push(`READING_REF: ${payload.stageRef}`);
   if (payload.stimulus.length > 0) lines.push(`PRINTED_STIMULUS: ${payload.stimulus.join(' | ')}`);
   if (payload.sourceExtract) lines.push(`SOURCE_EXTRACT: ${payload.sourceExtract}`);
+  if (payload.provenanceClue) lines.push(`PROVENANCE_CLUE: ${payload.provenanceClue}`);
   if (payload.narrativeText) lines.push(`LESSON_READING: ${payload.narrativeText}`);
   if (payload.stageBullets.length > 0) lines.push(`KEY_FACTS: ${payload.stageBullets.join(' ; ')}`);
   if (payload.keyTerms.length > 0) lines.push(`KEY_TERMS: ${payload.keyTerms.join(', ')}`);
@@ -396,8 +496,12 @@ export const COACH_RESPONSE_SCHEMA = {
         type: 'string',
         description: 'Short optional pointer like "Look back at paragraph [1.2]" or empty string.',
       },
+      spag_tip: {
+        type: 'string',
+        description: 'Optional 1-sentence friendly SPaG/literacy tip fixing at most 1-2 spelling, capital-letter, or punctuation slips, or empty string if writing is clean.',
+      },
     },
-    required: ['what_you_nailed', 'one_next_upgrade', 'starter_suggestion', 'reading_clue'],
+    required: ['what_you_nailed', 'one_next_upgrade', 'starter_suggestion', 'reading_clue', 'spag_tip'],
   },
 };
 
@@ -415,6 +519,7 @@ export function sanitizeCoachResponse(rawObj, payload) {
   let upgrade = scrubBannedLanguage(obj.one_next_upgrade);
   let starter = scrubBannedLanguage(obj.starter_suggestion);
   let clue = scrubBannedLanguage(obj.reading_clue);
+  const spag = scrubBannedLanguage(obj.spag_tip);
 
   if (!nailed) {
     nailed = 'You have made a thoughtful start and engaged directly with this historical question.';
@@ -437,6 +542,7 @@ export function sanitizeCoachResponse(rawObj, payload) {
     one_next_upgrade: upgrade.slice(0, 360),
     starter_suggestion: starter,
     reading_clue: clue.slice(0, 140),
+    spag_tip: spag.slice(0, 220),
   };
 }
 
@@ -482,6 +588,120 @@ async function fetchJsonWithTimeout(url, options, timeoutMs = 12000) {
   }
 }
 
+export const VISION_TRANSCRIBE_SCHEMA = {
+  type: 'text',
+  mime_type: 'application/json',
+  schema: {
+    type: 'object',
+    properties: {
+      transcribed_text: {
+        type: 'string',
+        description: 'Exact verbatim transcription of ONLY the pupil handwritten answer, omitting names and printed headings.',
+      },
+      legibility: {
+        type: 'string',
+        enum: ['clear', 'partial', 'unreadable'],
+        description: 'Whether the handwritten answer could be read clearly, partially, or is unreadable.',
+      },
+      legibility_note: {
+        type: 'string',
+        description: 'Short friendly note only if blurred, sideways, or cropped; otherwise empty string.',
+      },
+    },
+    required: ['transcribed_text', 'legibility', 'legibility_note'],
+  },
+};
+
+export async function transcribeHandwrittenImage(payload, apiKey, fetchJson) {
+  const promptLines = [
+    `KEY_STAGE: ${payload.keyStage}`,
+    `TARGET_QUESTION: ${payload.questionText}`,
+  ];
+  if (payload.keyTerms.length > 0) {
+    promptLines.push(`LESSON_VOCABULARY (use only to spell recognised words accurately): ${payload.keyTerms.join(', ')}`);
+  }
+  promptLines.push(
+    'Transcribe ONLY the pupil handwritten answer for TARGET_QUESTION. Ignore any printed workbook instructions, dates, page numbers, or personal names.',
+  );
+
+  const visionBody = {
+    model: 'gemini-4-hydrogen',
+    store: false,
+    system_instruction: [
+      'You are an accurate UK classroom handwriting transcriber.',
+      '1. Transcribe ONLY the pupil handwritten answer on paper or in a workbook.',
+      '2. NEVER output personal names, class codes, or school headers if visible.',
+      '3. Preserve the pupil actual historical words, dates, spelling, and capitalisation verbatim — do NOT silently fix historical mistakes, spelling slips, or lowercase proper nouns so the coach and literacy tip can help accurately.',
+      '4. If handwriting is completely blurred, dark, blank, or upside-down so words cannot be read, set legibility to "unreadable" and give a brief friendly tip in legibility_note.',
+    ].join('\n'),
+    input: [
+      {
+        type: 'user_input',
+        content: [
+          { type: 'text', text: promptLines.join('\n\n') },
+          {
+            type: 'image',
+            data: payload.imageBase64,
+            mime_type: payload.imageMimeType,
+            resolution: 'high',
+          },
+        ],
+      },
+    ],
+    generation_config: {
+      thinking_level: 'low',
+      max_output_tokens: 1400,
+    },
+    response_format: VISION_TRANSCRIBE_SCHEMA,
+  };
+
+  const vRes = await fetchJson(
+    INTERACTIONS_ENDPOINT,
+    {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': apiKey,
+      },
+      body: JSON.stringify(visionBody),
+    },
+    18000,
+  );
+
+  if (!vRes.ok) {
+    return { ok: false, status: vRes.status };
+  }
+
+  const rawText = extractInteractionText(vRes.data);
+  let parsed = null;
+  try {
+    parsed = rawText ? JSON.parse(rawText) : null;
+  } catch (_) {
+    const jsonMatch = String(rawText || '').match(/\{[\s\S]*\}/);
+    if (jsonMatch) {
+      try {
+        parsed = JSON.parse(jsonMatch[0]);
+      } catch (_) {}
+    }
+  }
+
+  const transcribed = cleanText(parsed?.transcribed_text || '', 4000);
+  const legRaw = String(parsed?.legibility || '').toLowerCase().trim();
+  const legibility = ['clear', 'partial', 'unreadable'].includes(legRaw)
+    ? legRaw
+    : transcribed.split(/\s+/).filter(Boolean).length >= 4
+      ? 'partial'
+      : 'unreadable';
+  const legibilityNote = cleanText(parsed?.legibility_note || '', 220);
+
+  return {
+    ok: true,
+    transcribed_text: transcribed,
+    legibility,
+    legibility_note: legibilityNote,
+  };
+}
+
 export async function handleCoachFeedbackRequest(request, env, deps = {}) {
   if (request.method === 'OPTIONS') {
     return new Response(null, { status: 204, headers: corsHeaders(request) });
@@ -491,7 +711,7 @@ export async function handleCoachFeedbackRequest(request, env, deps = {}) {
     return jsonResponse(request, {
       ok: true,
       service: 'coach_feedback',
-      phase: 1,
+      phase: 2,
       configured: Boolean(env?.GEMINI_API_KEY),
     });
   }
@@ -542,19 +762,6 @@ export async function handleCoachFeedbackRequest(request, env, deps = {}) {
     return jsonResponse(request, { ok: false, error: 'Question context is required.' }, 400);
   }
 
-  const wordCount = payload.pupilAnswer.split(/\s+/).filter(Boolean).length;
-  if (wordCount < 4) {
-    return jsonResponse(
-      request,
-      {
-        ok: false,
-        code: 'DRAFT_TOO_SHORT',
-        error: 'Write at least 4 words first so the coach has something to build on.',
-      },
-      400,
-    );
-  }
-
   const startedAt = Date.now();
   const runFetch = deps.fetchImpl || fetch;
   const fetchJson = async (url, options, timeoutMs) => {
@@ -571,6 +778,122 @@ export async function handleCoachFeedbackRequest(request, env, deps = {}) {
     }
     return fetchJsonWithTimeout(url, options, timeoutMs);
   };
+
+  let transcriptionInfo = null;
+  if (payload.mode === 'smart_paper') {
+    if (payload.imageTooLarge) {
+      return jsonResponse(
+        request,
+        {
+          ok: false,
+          code: 'IMAGE_TOO_LARGE',
+          error: 'That photo is a bit too big — try moving closer to your answer and taking a smaller shot.',
+        },
+        413,
+      );
+    }
+    if (!payload.imageBase64) {
+      return jsonResponse(
+        request,
+        {
+          ok: false,
+          code: 'MISSING_IMAGE',
+          error: 'Please take or choose a photo of your handwritten answer first.',
+        },
+        400,
+      );
+    }
+
+    try {
+      const vision = await transcribeHandwrittenImage(payload, apiKey, fetchJson);
+      if (!vision.ok) {
+        console.log(
+          JSON.stringify({
+            event: 'smart_paper_vision_error',
+            status: vision.status,
+            keyStage: payload.keyStage,
+            latencyMs: Date.now() - startedAt,
+          }),
+        );
+        return jsonResponse(
+          request,
+          {
+            ok: false,
+            code: 'UPSTREAM_ERROR',
+            error: 'Could not read that photo right now — please try again in a moment.',
+          },
+          502,
+        );
+      }
+
+      const transWords = vision.transcribed_text.split(/\s+/).filter(Boolean).length;
+      if (vision.legibility === 'unreadable' || transWords < 4) {
+        console.log(
+          JSON.stringify({
+            event: 'coach_check',
+            ok: true,
+            mode: 'smart_paper',
+            needsClearerPhoto: true,
+            keyStage: payload.keyStage,
+            latencyMs: Date.now() - startedAt,
+          }),
+        );
+        return jsonResponse(request, {
+          ok: true,
+          mode: 'smart_paper',
+          needsClearerPhoto: true,
+          transcription: {
+            text: vision.transcribed_text,
+            legibility: vision.legibility,
+            legibilityNote: vision.legibility_note,
+          },
+          badge: COACH_BADGES.great_start,
+          coaching: {
+            what_you_nailed: 'Thanks for snapping your written work — let us grab one clearer photo so I can read every word properly.',
+            one_next_upgrade:
+              vision.legibility_note ||
+              'Hold your device flat above the page in good light, rotate if needed, and zoom close onto your writing.',
+            starter_suggestion: 'Tip: rotate or trim the page edges, then snap again...',
+            reading_clue: '',
+          },
+          meta: {
+            move: 'clearer_photo',
+            decisionFallback: true,
+          },
+        });
+      }
+
+      payload.pupilAnswer = vision.transcribed_text;
+      transcriptionInfo = {
+        text: vision.transcribed_text,
+        legibility: vision.legibility,
+        legibilityNote: vision.legibility_note,
+      };
+    } catch (_) {
+      return jsonResponse(
+        request,
+        {
+          ok: false,
+          code: 'UPSTREAM_TIMEOUT',
+          error: 'Reading your photo took a bit too long — try snapping a closer photo.',
+        },
+        504,
+      );
+    }
+  } else {
+    const wordCount = payload.pupilAnswer.split(/\s+/).filter(Boolean).length;
+    if (wordCount < 4) {
+      return jsonResponse(
+        request,
+        {
+          ok: false,
+          code: 'DRAFT_TOO_SHORT',
+          error: 'Write at least 4 words first so the coach has something to build on.',
+        },
+        400,
+      );
+    }
+  }
 
   // Stage A: Calibrated rubric check via gemini-decision-1 (0 output tokens)
   let move = 'balanced_check';
@@ -672,6 +995,7 @@ export async function handleCoachFeedbackRequest(request, env, deps = {}) {
       JSON.stringify({
         event: 'coach_check',
         ok: true,
+        mode: payload.mode,
         keyStage: payload.keyStage,
         questionType: payload.questionType,
         move,
@@ -682,8 +1006,10 @@ export async function handleCoachFeedbackRequest(request, env, deps = {}) {
 
     return jsonResponse(request, {
       ok: true,
+      mode: payload.mode,
       badge,
       coaching,
+      ...(transcriptionInfo ? { transcription: transcriptionInfo } : {}),
       meta: {
         move,
         decisionFallback: usedDecisionFallback,

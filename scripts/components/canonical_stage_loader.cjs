@@ -108,6 +108,51 @@ function applyCanonicalStageOverrides(unitId, lessonConfigs, options = {}) {
         if ('para_ref' in st) st.para_ref = canonicalPara;
       }
     });
+
+    // Sync Right-Hand Page (Recto) tasks from canonical `cLesson.tasks` (KS3 single source of truth)
+    const rp = cfg.rightPage;
+    const cTasks = Array.isArray(cLesson.tasks) ? cLesson.tasks : [];
+    if (rp && cTasks.length > 0) {
+      const fmtWb = (arr, maxItems = 7) =>
+        Array.isArray(arr) && arr.length > 0
+          ? arr
+              .map((x) => (typeof x === 'string' ? x : x?.term || x?.word || ''))
+              .filter(Boolean)
+              .slice(0, maxItems)
+              .join(' &bull; ')
+          : '';
+
+      if (rp.type === 'single_12' && cTasks[0]) {
+        const t0 = cTasks[0];
+        if (t0.question) rp.examStem = t0.question;
+        if (Array.isArray(t0.stimulus) && t0.stimulus.length >= 2) {
+          rp.stimulus = t0.stimulus.slice(0, 2);
+        }
+        const wb0 = fmtWb(t0.scaffolding?.word_bank || t0.word_bank, 8);
+        if (wb0) rp.wordBank = wb0;
+      } else if ((rp.type === 'two_part' || rp.type === 'equal_split') && cTasks.length >= 2) {
+        const [tA, tB] = cTasks;
+        if (rp.partA && tA) {
+          if (tA.question) rp.partA.question = tA.question;
+          if (Array.isArray(tA.stimulus) && tA.stimulus.length >= 2) {
+            rp.partA.stimulus = tA.stimulus.slice(0, 2);
+          }
+          const wbA = fmtWb(tA.scaffolding?.word_bank || tA.word_bank, 7);
+          if (wbA && 'wordBank' in rp.partA) rp.partA.wordBank = wbA;
+        }
+        if (rp.partB && tB) {
+          if (tB.question) rp.partB.question = tB.question;
+          if (Array.isArray(tB.stimulus) && tB.stimulus.length >= 2) {
+            rp.partB.stimulus = tB.stimulus.slice(0, 2);
+          }
+          const wbB = fmtWb(tB.scaffolding?.word_bank || tB.word_bank, 7);
+          if (wbB && 'wordBank' in rp.partB) rp.partB.wordBank = wbB;
+        }
+      } else if (rp.type === 'interpretations' && cTasks.length >= 2) {
+        if (cTasks[0]?.question) rp.questionB = cTasks[0].question;
+        if (cTasks[1]?.question) rp.questionC = cTasks[1].question;
+      }
+    }
   });
 
   return lessonConfigs;

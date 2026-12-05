@@ -46,7 +46,7 @@ const GCSE_UNIT_IDS = new Set([
   'maos_china',
 ]);
 
-function escHtml(str) {
+export function escHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -94,7 +94,7 @@ function inferKeyStage(unitId, unitData) {
   return 'KS3';
 }
 
-function resolveCoachEndpoint() {
+export function resolveCoachEndpoint() {
   if (typeof window !== 'undefined' && window.HH_COACH_API_URL) {
     return String(window.HH_COACH_API_URL);
   }
@@ -304,7 +304,7 @@ export async function getLocalStarter(meta, draftText = '', usedList = []) {
   return fallbackPool.find((cand) => !starterAlreadyUsed(cand, draftText, usedList)) || fallbackPool[0];
 }
 
-async function buildCoachRequestPayload(meta, pupilAnswer) {
+export async function buildCoachRequestPayload(meta, pupilAnswer) {
   const lesson = meta?.lesson || {};
   const unitData = meta?.unitData || (typeof window !== 'undefined' ? window.currentUnitData : null) || {};
   const keyStage = inferKeyStage(meta.unitId, unitData);
@@ -367,15 +367,30 @@ async function buildCoachRequestPayload(meta, pupilAnswer) {
   let sourceExtract = stripHtml(matched.sourceExtract || matched.passage_extract || '');
   if (!sourceExtract && Array.isArray(matched.sources) && matched.sources.length > 0) {
     sourceExtract = matched.sources
-      .map((s) => `${s.title || ''}: ${s.content || s.text || s.extract || ''}`)
+      .map((s) => {
+        const prov = s.provenance || s.caption || s.attribution || s.origin || '';
+        const body = s.content || s.text || s.extract || '';
+        return `${s.title || ''}${prov ? ` (${prov})` : ''}: ${body}`;
+      })
       .map(stripHtml)
       .join(' | ');
   }
   if (!sourceExtract && lesson.exam_practice?.stimulus && Array.isArray(lesson.exam_practice.stimulus)) {
     sourceExtract = lesson.exam_practice.stimulus
-      .map((s) => stripHtml(typeof s === 'string' ? s : `${s.title || ''} ${s.content || ''}`))
+      .map((s) => stripHtml(typeof s === 'string' ? s : `${s.title || ''} ${s.provenance || s.caption || ''} ${s.content || ''}`))
       .join(' | ');
   }
+
+  const provenanceClue = [
+    matched.provenance_clue,
+    lesson.extended?.provenance_clue,
+    lesson.exam_practice?.provenance_clue,
+    ...(Array.isArray(matched.sources) ? matched.sources.map((s) => s?.provenance_clue) : []),
+  ]
+    .map((x) => stripHtml(x || ''))
+    .filter(Boolean)
+    .slice(0, 2)
+    .join(' | ');
 
   const lessonSummary = blocks
     .map((b, i) => `Stage ${i + 1}: ${stripHtml(b.text || b.content || '')}`)
@@ -420,13 +435,14 @@ async function buildCoachRequestPayload(meta, pupilAnswer) {
     watchOut: misconceptions,
     stimulus,
     sourceExtract,
+    provenanceClue,
     examinerTip: stripHtml(matched.examiner_tip || matched.exam_tip || ''),
     specPoints: lesson.teacher_notes?.curriculum_link ? [stripHtml(lesson.teacher_notes.curriculum_link)] : [],
     referenceExample: refExample,
   };
 }
 
-function stopCoachSpeech(btnEl) {
+export function stopCoachSpeech(btnEl) {
   cancelSpeech();
   if (activeSpeakButton && activeSpeakButton !== btnEl) {
     activeSpeakButton.setAttribute('aria-pressed', 'false');
@@ -439,7 +455,7 @@ function stopCoachSpeech(btnEl) {
   activeSpeakButton = null;
 }
 
-function speakCoachCard(btnEl, coaching) {
+export function speakCoachCard(btnEl, coaching) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
 
   const wasActive = activeSpeakButton === btnEl && window.speechSynthesis.speaking;
@@ -450,6 +466,7 @@ function speakCoachCard(btnEl, coaching) {
     coaching.what_you_nailed ? `What you nailed: ${coaching.what_you_nailed}` : '',
     coaching.one_next_upgrade ? `One next step: ${coaching.one_next_upgrade}` : '',
     coaching.starter_suggestion ? `Try this starter: ${coaching.starter_suggestion.replace(/\.{3}$/, '')}` : '',
+    coaching.spag_tip ? `Quick literacy tip: ${coaching.spag_tip}` : '',
   ]
     .filter(Boolean)
     .join(' ');
@@ -612,7 +629,7 @@ function appendStarterToTextarea(textarea, starterText) {
   return true;
 }
 
-function ensureCoachLensStyles() {
+export function ensureCoachLensStyles() {
   if (typeof document === 'undefined' || document.getElementById('hh-coach-lens-styles')) return;
   const st = document.createElement('style');
   st.id = 'hh-coach-lens-styles';
@@ -840,6 +857,19 @@ function ensureCoachLensStyles() {
     .hh-coach-insert-btn:hover {
       background: #fef3c7;
     }
+    .hh-coach-spag-pill {
+      margin-top: 8px;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: #f5f3ff;
+      border: 1px solid #ddd6fe;
+      color: #4c1d95;
+      font-size: 0.8rem;
+      line-height: 1.45;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
     .hh-coach-note {
       margin-top: 7px;
       font-size: 0.74rem;
@@ -926,6 +956,11 @@ function renderCoachPanelContent(panelEl, textarea, data, meta, boxKey) {
         </div>
       </div>
     </div>
+    ${
+      c.spag_tip
+        ? `<div class="hh-coach-spag-pill"><i class="fa-solid fa-spell-check" style="margin-top:2px;flex-shrink:0;" aria-hidden="true"></i><span><strong>Quick Literacy Tip:</strong> ${escHtml(c.spag_tip)}</span></div>`
+        : ''
+    }
     ${devNote ? `<div class="hh-coach-note">${escHtml(devNote)}</div>` : ''}
   `;
   panelEl.hidden = false;

@@ -13,6 +13,7 @@
  */
 
 import { attachCoachControlsToBox, resetLessonCoachSession } from './coach_lens.js';
+import { closeSmartPaperLensIfOpen, initSmartPaperLensForLesson } from './smart_paper_lens.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
 
 const MODE_STORAGE_KEY = 'hh_laptop_mode_enabled';
@@ -2713,6 +2714,7 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
   if (typeof document === 'undefined' || !container || !lesson) return;
   stopActiveDictation();
   resetLessonCoachSession();
+  closeSmartPaperLensIfOpen();
   initGlobalLaptopModeHeader();
 
   const cleanUnitTitle = String(unitData?.title || unitId || 'History Unit')
@@ -2732,6 +2734,7 @@ export function initLaptopModeForLesson({ container, unitData, unitId, lesson, l
   };
 
   injectTypingBoxes(container, activeContext);
+  initSmartPaperLensForLesson({ container, activeContext });
   injectExportDrawer(container);
   syncHeaderControls();
   handleDeepLinkFromUrl(container);

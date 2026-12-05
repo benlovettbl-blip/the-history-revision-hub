@@ -20761,7 +20761,7 @@ export default {
             "marks": 4,
             "question": "1. Explain one consequence of Arafat’s renunciation of terrorism in a speech at the UN (1988). [4 marks]",
             "prompt": "State one clear consequence -> support with a specific date, name, or fact -> explain what this directly led to.",
-            "examiner_tip": "Focus strictly on December 1988: show how Arafat's UN speech accepting Israel's right to exist and renouncing terrorism led the USA to lift its ban on official talks with the PLO.",
+            "examiner_tip": "Immediate consequence (in this lesson): show how Arafat's December 1988 Geneva UN speech accepting Israel's right to exist and Resolution 242 led the USA to lift its diplomatic ban and open official talks with the PLO (and won recognition from over 80 countries). Spaced-Retrieval Tip: once you study KT 3.4 (Madrid & Oslo), you can also link this breakthrough forward to Palestinian participation in the 1991–93 peace talks.",
             "model": "One consequence of Yasser Arafat’s December 1988 UN speech in Geneva was the end of America’s 13-year diplomatic boycott of the PLO, unlocking Palestinian participation in peace negotiations. By explicitly renouncing terrorism and accepting UN Resolutions 242 and 338, Arafat met Washington’s 1975 preconditions, prompting President Reagan to open official US–PLO talks and paving the way toward the 1993 Oslo Accords.",
             "model_tiers": {
               "tier_1m": {
@@ -20855,16 +20855,16 @@ export default {
                 "Significantly"
               ],
               "vocab_bank": [
-                "1974 UN Observer Status",
-                "Israeli Reprisals & Operation Litani (1978)",
-                "Operation Peace for Galilee (1982)",
-                "Sabra & Shatila Massacre (Sept 1982)",
-                "Kahan Commission & Hezbollah",
-                "First Intifada (Dec 1987)",
+                "Gaza Strip & West Bank Jewish Settlements",
+                "First Palestinian Intifada (Dec 1987)",
                 "Unified National Leadership (UNLU)",
-                "Yitzhak Rabin’s \"Iron Fist\" Policy",
-                "Hamas (Founded Dec 1987)",
-                "Arafat’s Geneva UN Speech (Dec 1988)"
+                "Boycotts of Israeli Goods & Tax Strikes",
+                "Yitzhak Rabin’s \"Iron Fist\" Crackdown",
+                "International Television Broadcasts",
+                "Hamas Founded in Gaza (Late 1987)",
+                "King Hussein Drops West Bank Claim (July 1988)",
+                "Arafat’s Geneva UN Speech & Resolution 242",
+                "US–PLO Official Talks & Two-State Solution"
               ]
             },
             "inWorkbook": true
