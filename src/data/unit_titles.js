@@ -268,6 +268,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'aqa-gcse',
     board: 'AQA',
   },
+  aqa_norman_england: {
+    paperPrefix: 'Paper 2B',
+    title: 'Norman England (c1066–c1100)',
+    shortTitle: 'Norman England',
+    stage: 'aqa-gcse',
+    board: 'AQA',
+  },
 
   // =========================================================================
   // OCR ANCIENT HISTORY (J198 — 4 UNITS)

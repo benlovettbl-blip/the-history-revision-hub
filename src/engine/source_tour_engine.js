@@ -58,6 +58,7 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_america_opportunity',
+  'aqa_norman_england',
   'masterpiece_gallery',
 ]);
 
@@ -80,6 +81,7 @@ export const UNITS_WITH_OVERTURES = new Set([
   'migrants_britain',
   'anglo_saxon_norman',
   'eee',
+  'aqa_norman_england',
 ]);
 
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);

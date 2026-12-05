@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sD": {
+      "hash": "177c31787c37095e",
+      "bytes": 72812,
+      "voiceKey": "female_historian",
+      "badge": "An Anglo-Saxon Noblewoman Rememb…",
+      "updatedAt": "2026-12-05T18:02:35.271Z"
+    },
+    "lesson_2_sD": {
+      "hash": "c6edb4433cbc24fe",
+      "bytes": 94508,
+      "voiceKey": "female_historian",
+      "badge": "The Anglo-Saxon Chronicle (D) Mo…",
+      "updatedAt": "2026-12-05T18:02:35.780Z"
+    },
+    "lesson_5_sD": {
+      "hash": "c8c4b531c469bdc2",
+      "bytes": 77708,
+      "voiceKey": "female_historian",
+      "badge": "A Dispossessed Anglo-Saxon Famil…",
+      "updatedAt": "2026-12-05T18:02:36.269Z"
+    },
+    "lesson_8_sD": {
+      "hash": "ad56b181572ad252",
+      "bytes": 78668,
+      "voiceKey": "female_historian",
+      "badge": "Merchant & Weaver Guild Rules in…",
+      "updatedAt": "2026-12-05T18:02:36.858Z"
+    },
+    "lesson_10_sD": {
+      "hash": "5a0287e21906a3b5",
+      "bytes": 79724,
+      "voiceKey": "female_historian",
+      "badge": "Domesday Survey & Bishoprics’ Fe…",
+      "updatedAt": "2026-12-05T18:02:37.377Z"
+    },
+    "lesson_13_sD": {
+      "hash": "d8ff127a8a52125b",
+      "bytes": 96908,
+      "voiceKey": "female_historian",
+      "badge": "The Carmen de Hastingae Proelio…",
+      "updatedAt": "2026-12-05T18:02:37.870Z"
+    },
+    "lesson_1_sE": {
+      "hash": "a4d4f43e31e89c97",
+      "bytes": 65036,
+      "voiceKey": "male_historian",
+      "badge": "William of Poitiers Summarises N…",
+      "updatedAt": "2026-12-05T18:02:41.331Z"
+    },
+    "lesson_2_sE": {
+      "hash": "a13dc66fb2219eb9",
+      "bytes": 71180,
+      "voiceKey": "male_historian",
+      "badge": "William of Poitiers Describes th…",
+      "updatedAt": "2026-12-05T18:02:41.766Z"
+    },
+    "lesson_3_sD": {
+      "hash": "15eb3ef33a1be331",
+      "bytes": 110156,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis Condemns the Har…",
+      "updatedAt": "2026-12-05T18:02:42.287Z"
+    },
+    "lesson_3_sE": {
+      "hash": "e74722d2b19ed42d",
+      "bytes": 78860,
+      "voiceKey": "male_historian",
+      "badge": "Peterborough Chronicle Account o…",
+      "updatedAt": "2026-12-05T18:02:42.769Z"
+    },
+    "lesson_4_sD": {
+      "hash": "ab327b6c60487c4f",
+      "bytes": 79724,
+      "voiceKey": "male_historian",
+      "badge": "Orderic Vitalis on English Loyal…",
+      "updatedAt": "2026-12-05T18:02:43.284Z"
+    },
+    "lesson_4_sE": {
+      "hash": "ad2aecbdbffad696",
+      "bytes": 96236,
+      "voiceKey": "male_historian",
+      "badge": "The Anglo-Saxon Chronicle Judges…",
+      "updatedAt": "2026-12-05T18:02:43.869Z"
+    },
+    "lesson_5_sC": {
+      "hash": "327623eb1ed08cb9",
+      "bytes": 74540,
+      "voiceKey": "male_historian",
+      "badge": "King William I Summons Abbot Æth…",
+      "updatedAt": "2026-12-05T18:02:44.383Z"
+    },
+    "lesson_5_sE": {
+      "hash": "dc145f8f4fc2476e",
+      "bytes": 80012,
+      "voiceKey": "male_historian",
+      "badge": "Countess Judith & The Disputed M…",
+      "updatedAt": "2026-12-05T18:02:44.852Z"
+    },
+    "lesson_6_sD": {
+      "hash": "3a8e9108bfbb5e95",
+      "bytes": 121772,
+      "voiceKey": "male_historian",
+      "badge": "The Anglo-Saxon Chronicle Reacts…",
+      "updatedAt": "2026-12-05T18:02:45.566Z"
+    },
+    "lesson_6_sE": {
+      "hash": "811ab7c3d01a497e",
+      "bytes": 100268,
+      "voiceKey": "male_historian",
+      "badge": "English Complaints About William…",
+      "updatedAt": "2026-12-05T18:02:46.104Z"
+    },
+    "lesson_7_sC": {
+      "hash": "b33e2ab9ea1f8afc",
+      "bytes": 96044,
+      "voiceKey": "male_historian",
+      "badge": "The Ploughman’s Daily Work",
+      "updatedAt": "2026-12-05T18:02:46.701Z"
+    },
+    "lesson_7_sD": {
+      "hash": "c0d70967efe67ac3",
+      "bytes": 87116,
+      "voiceKey": "male_historian",
+      "badge": "A Yorkshire Villager’s Lament Af…",
+      "updatedAt": "2026-12-05T18:02:47.349Z"
+    },
+    "lesson_7_sE": {
+      "hash": "18fa20511705cec3",
+      "bytes": 84620,
+      "voiceKey": "male_historian",
+      "badge": "Manorial Mill & Rent Changes in…",
+      "updatedAt": "2026-12-05T18:02:47.943Z"
+    },
+    "lesson_8_sC": {
+      "hash": "c117f3c3974e94c3",
+      "bytes": 69452,
+      "voiceKey": "male_historian",
+      "badge": "Burgage Tenure Customs in Herefo…",
+      "updatedAt": "2026-12-05T18:02:48.404Z"
+    },
+    "lesson_8_sE": {
+      "hash": "42548b347251e346",
+      "bytes": 75788,
+      "voiceKey": "male_historian",
+      "badge": "An Anglo-Norman Chronicler Refle…",
+      "updatedAt": "2026-12-05T18:02:48.900Z"
+    },
+    "lesson_9_sC": {
+      "hash": "431c03b98fff24ca",
+      "bytes": 87020,
+      "voiceKey": "male_historian",
+      "badge": "Decrees of Lanfranc’s Council of…",
+      "updatedAt": "2026-12-05T18:02:49.381Z"
+    },
+    "lesson_12_sD": {
+      "hash": "a152f93ce2fd8b8c",
+      "bytes": 94508,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from Archbishop Lanfran…",
+      "updatedAt": "2026-12-05T18:03:11.160Z"
+    },
+    "lesson_12_sE": {
+      "hash": "5f071effaec97c0e",
+      "bytes": 92108,
+      "voiceKey": "male_historian",
+      "badge": "William de Warenne’s Charter for…",
+      "updatedAt": "2026-12-05T18:03:11.814Z"
+    },
+    "lesson_13_sE": {
+      "hash": "56f31fed04295b6a",
+      "bytes": 94604,
+      "voiceKey": "male_historian",
+      "badge": "William de Warenne II’s Foundati…",
+      "updatedAt": "2026-12-05T18:03:12.696Z"
+    },
+    "lesson_9_sD": {
+      "hash": "254e7ef3d94d5e7b",
+      "bytes": 72140,
+      "voiceKey": "male_historian",
+      "badge": "The Accord of Winchester on Cant…",
+      "updatedAt": "2026-12-05T18:03:42.113Z"
+    },
+    "lesson_9_sE": {
+      "hash": "0ac8348899d85112",
+      "bytes": 87116,
+      "voiceKey": "male_historian",
+      "badge": "Bishop Wulfstan of Worcester Def…",
+      "updatedAt": "2026-12-05T18:03:43.077Z"
+    },
+    "lesson_10_sC": {
+      "hash": "e95fd08c2ca75678",
+      "bytes": 79916,
+      "voiceKey": "male_historian",
+      "badge": "William of Malmesbury Describes…",
+      "updatedAt": "2026-12-05T18:03:44.414Z"
+    },
+    "lesson_10_sE": {
+      "hash": "5848c5111699090e",
+      "bytes": 81740,
+      "voiceKey": "male_historian",
+      "badge": "Rules of a Norman Cathedral Gram…",
+      "updatedAt": "2026-12-05T18:03:45.485Z"
+    },
+    "lesson_11_sC": {
+      "hash": "d0f6db96e4ccf97c",
+      "bytes": 104204,
+      "voiceKey": "male_historian",
+      "badge": "King William I’s Famous Three-Po…",
+      "updatedAt": "2026-12-05T18:03:46.201Z"
+    },
+    "lesson_11_sD": {
+      "hash": "a821d7452ab8e0b7",
+      "bytes": 84908,
+      "voiceKey": "male_historian",
+      "badge": "Eadmer Describes Anselm at the C…",
+      "updatedAt": "2026-12-05T18:03:47.262Z"
+    },
+    "lesson_11_sE": {
+      "hash": "c17556d8cff4318e",
+      "bytes": 103724,
+      "voiceKey": "male_historian",
+      "badge": "The Anglo-Saxon Chronicle Condem…",
+      "updatedAt": "2026-12-05T18:03:47.948Z"
+    },
+    "lesson_12_sC": {
+      "hash": "40362e5ed7a5ee3a",
+      "bytes": 108332,
+      "voiceKey": "male_historian",
+      "badge": "The Anglo-Saxon Chronicle Record…",
+      "updatedAt": "2026-12-05T18:03:48.928Z"
+    }
+  }
+}

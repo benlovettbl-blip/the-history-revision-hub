@@ -2280,6 +2280,77 @@ export const ICONIC_LESSON_VISUALS = {
       cameoAlt: "John Tenniel’s 22 September 1888 Punch cartoon “Blind-Man’s Buff (As played by the Police)” mocking blindfolded Whitechapel detectives",
     },
   },
+
+  // =========================================================================
+  // AQA 8145/2B/A: Norman England, c1066–c1100
+  // =========================================================================
+  aqa_norman_england: {
+    lesson_1: {
+      cardImage: "/images/aqa_norman_england/l01_bayeux_harold_coronation.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_edward_confessor.jpg",
+      cameoAlt: "Bayeux Tapestry Scene 1 depicting King Edward the Confessor enthroned in royal council ('Edward Rex')",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_harold_godwinson.jpg",
+      cameoAlt: "Silver PAX penny of King Harold II Godwinson minted in London in 1066",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_william_conqueror.jpg",
+      cameoAlt: "Bayeux Tapestry Scene 44 showing Duke William seated with drawn sword flanked by Bishop Odo and Robert of Mortain",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_norman_england/l04_rochester_castle.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_bishop_odo.jpg",
+      cameoAlt: "Bayeux Tapestry Scene 43 showing Bishop Odo of Bayeux blessing Duke William's banquet on English soil",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_norman_england/l05_bayeux_dinan.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_robert_de_mortain.jpg",
+      cameoAlt: "Bayeux Tapestry Scene 44 detail showing Count Robert of Mortain, William's half-brother and great landowner",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_norman_england/l06_domesday_yorkshire.jpg",
+      heroCameo: "/images/aqa_norman_england/l06_domesday_chest.jpg",
+      cameoAlt: "Iron-bound medieval wooden Domesday Chest kept to guard royal survey records and tallies",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+      heroCameo: "/images/aqa_norman_england/l07_ox_plough_ms.jpg",
+      cameoAlt: "Eleventh-century Anglo-Saxon illuminated calendar illustration of ox-team ploughing on a rural manor",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_norman_england/l08_wareham_burh.jpg",
+      heroCameo: "/images/aqa_norman_england/l08_lewis_chessmen.jpg",
+      cameoAlt: "Walrus-ivory medieval chess pieces illustrating elite court life and North Atlantic trade links",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_norman_england/l09_bayeux_odo_blessing.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_archbishop_lanfranc.jpg",
+      cameoAlt: "Manuscript portrait of Archbishop Lanfranc of Canterbury holding pastoral crozier and gospel",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg",
+      heroCameo: null,
+      cameoAlt: null,
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_norman_england/l04_rufus_stone.jpg",
+      heroCameo: "/images/aqa_norman_england/ki_william_rufus.jpg",
+      cameoAlt: "Silver penny of King William II Rufus displaying the royal portrait with sword and diadem",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+      heroCameo: "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
+      cameoAlt: "Twelfth-century illuminated manuscript showing a monastic scribe copying texts in an abbey scriptorium",
+    },
+    lesson_13: {
+      cardImage: "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+      heroCameo: "/images/aqa_norman_england/he_2027_battle_abbey_gatehouse.jpg",
+      cameoAlt: "Fortified stone gatehouse of Battle Abbey on Senlac Hill, East Sussex, beside the 1066 Hastings battlefield",
+    },
+  },
 };
 
 export function getIconicLessonVisuals(unitId, lesson) {

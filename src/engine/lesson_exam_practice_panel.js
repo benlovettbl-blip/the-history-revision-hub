@@ -64,6 +64,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'AQA Paper 2A (8145/2A/A)';
     case 'aqa_elizabethan_england':
       return 'AQA Paper 2B (8145/2B/C)';
+    case 'aqa_norman_england':
+      return 'AQA Paper 2B (8145/2B/A)';
     default:
       return 'Pearson Edexcel GCSE (9–1)';
   }

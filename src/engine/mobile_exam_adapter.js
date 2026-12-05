@@ -194,6 +194,15 @@ export const GCSE_EXAM_COURSES = [
     optionCode: '40m (0 SPaG · 60 mins)',
     examBoard: 'AQA_8145',
   },
+  {
+    id: 'aqa_norman_england',
+    pillLabel: 'Norman England (AQA)',
+    shortTitle: 'Norman England, c1066–c1100',
+    fullTitle: 'Norman England, c1066–c1100',
+    paperLabel: 'AQA 8145/2B/A · Paper 2 Sec B British Depth',
+    optionCode: '40m (0 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
 ];
 
 export const TARIFF_FILTERS = [
@@ -350,6 +359,12 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Part 2: Life in Elizabethan Times',
     KT3: 'Part 3: Troubles at Home and Abroad',
     KT4: 'Part 4: The Historic Environment of Elizabethan England (2027–2029)',
+  },
+  aqa_norman_england: {
+    KT1: 'Part 1: The Normans: conquest and control, c1066–c1100',
+    KT2: 'Part 2: Life under the Normans',
+    KT3: 'Part 3: The Norman Church and monasticism',
+    KT4: 'Part 4: The Historic Environment of Norman England (2027–2029)',
   },
 };
 

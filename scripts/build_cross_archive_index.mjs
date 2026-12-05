@@ -266,6 +266,9 @@ function getBoardFamily(unitId) {
   if (unitId === 'eee' || unitId === 'aqa_elizabethan_england') {
     return 'elizabethan';
   }
+  if (unitId === 'anglo_saxon_norman' || unitId === 'aqa_norman_england') {
+    return 'norman';
+  }
   if (unitId === 'cold_war' || unitId === 'gcse_cold_war') {
     return 'cold_war';
   }

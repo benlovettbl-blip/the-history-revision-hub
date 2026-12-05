@@ -1,0 +1,1518 @@
+{
+  "unitId": "aqa_norman_england",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Norman England, c1066–c1100",
+  "eyebrow": "AQA GCSE 8145/2B/A (PAPER 2B) • NORMAN ENGLAND TIMELINE & 2027–2029 SITES • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "1. Context / Historical Catalyst",
+    "turningPoint": "2. Crucial Turning Point / Action",
+    "impact": "3. Political, Social & Church Impact",
+    "bridgeBadge": "🔗 Causal Chain Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "conquest_control",
+      "label": "Conquest, Castles & Rufus"
+    },
+    {
+      "id": "society_law",
+      "label": "Feudalism, Law & Domesday"
+    },
+    {
+      "id": "church_monasticism",
+      "label": "Church, Anselm & Monasticism"
+    },
+    {
+      "id": "historic_env",
+      "label": "Historic Environment (2027–29)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: Conquest & Control",
+      "title": "Part 1: The Normans: conquest and control, c1066–c1100",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Life Under Normans",
+      "title": "Part 2: Life under the Normans, c1066–c1100",
+      "color": "#92400e",
+      "accent": "#b45309",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Church & Abbeys",
+      "title": "Part 3: The Norman Church and monasticism, c1066–c1100",
+      "color": "#6b1d2f",
+      "accent": "#991b1b",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt4",
+      "code": "Part 4",
+      "badge": "PART 4 (KT4)",
+      "pillLabel": "Part 4: Historic Environment",
+      "title": "Part 4: Historic Environment Sites (2027 · 2028 · 2029)",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_norman_england_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "5–6 Jan 1066",
+      "shortDate": "Jan 1066",
+      "shortTitle": "Edward Dies & Harold Crowned",
+      "title": "Death of Edward the Confessor & The Four-Way Succession Crisis",
+      "specTag": "Part 1.1 • Claimants & Crisis",
+      "factorTags": [
+        "Witan Election",
+        "Deathbed Gift",
+        "4 Claimants"
+      ],
+      "q3Compare": "Account for why Edward the Confessor’s death immediately triggered rival claims in 1066.",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_norman_england/l01_edward_funeral_westminster.jpg",
+      "image": "/images/aqa_norman_england/l01_edward_funeral_westminster.jpg",
+      "caption": "Bayeux Tapestry Scene 26: King Edward’s funeral beside newly built Westminster Abbey in January 1066 (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Childless King Edward the Confessor died on 5 January 1066, leaving an immensely wealthy kingdom without an adult royal son.",
+      "turningPoint": "Passing over young blood heir Edgar Ætheling, the Witan elected England’s richest nobleman, Earl Harold Godwinson, on 6 January.",
+      "impact": "Triggered rival claims from Norwegian King Harald Hardrada and Duke William of Normandy—backed by Pope Alexander II’s consecrated banner.",
+      "bridgeToNext": "Two separate overseas invasion fleets gathered to strike England in September 1066.",
+      "keyAgents": [
+        "Edward the Confessor",
+        "Harold II Godwinson",
+        "Edgar Ætheling"
+      ],
+      "keyTerms": [
+        {
+          "term": "Succession crisis",
+          "definition": "A dangerous political vacuum when a ruler dies without a clear or undisputed heir."
+        },
+        {
+          "term": "Edward the Confessor",
+          "definition": "Pious Anglo-Saxon king (1042–1066) whose childless death in January 1066 triggered the conquest."
+        },
+        {
+          "term": "Witan",
+          "definition": "The great royal council of English earls and bishops that advised the king and helped elect successors."
+        },
+        {
+          "term": "Harold Godwinson",
+          "definition": "Wealthy Earl of Wessex crowned King Harold II on 6 January 1066 with Witan support."
+        }
+      ],
+      "vocabTerms": [
+        "Succession crisis",
+        "Edward the Confessor",
+        "Witan",
+        "Harold Godwinson"
+      ],
+      "stageQuestion": "Why did the death of Edward the Confessor spark a 1066 succession crisis?"
+    },
+    {
+      "id": "aqa_norman_england_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "25 Sept 1066",
+      "shortDate": "Sept 1066",
+      "shortTitle": "Stamford Bridge Triumph",
+      "title": "Harald Hardrada & Tostig Crushed at Stamford Bridge",
+      "specTag": "Part 1.2 • Northern Campaign",
+      "factorTags": [
+        "190-Mile March",
+        "Housecarls",
+        "Attrition"
+      ],
+      "q3Compare": "Explain what was important about the Battle of Stamford Bridge for the outcome of 1066.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_norman_england/l02_stamford_bridge_derwent.jpg",
+      "image": "/images/aqa_norman_england/l02_stamford_bridge_derwent.jpg",
+      "caption": "River Derwent crossing at Stamford Bridge in Yorkshire, site of Harold II’s surprise victory on 25 September 1066 (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Allied with Harold’s bitter brother Tostig, Harald Hardrada sailed 300 longships up the Ouse and defeated Edwin and Morcar at Gate Fulford.",
+      "turningPoint": "Harold marched 190 miles north in four days, surprising unarmoured Vikings at Stamford Bridge and killing both Hardrada and Tostig.",
+      "impact": "Ended Scandinavian conquest threats permanently—only 24 Norse ships returned—yet killed key English housecarls days before William landed.",
+      "bridgeToNext": "Three days later, southerly winds carried Duke William’s fleet onto the unguarded Sussex coast.",
+      "keyAgents": [
+        "Harold II Godwinson",
+        "Harald Hardrada",
+        "Tostig Godwinson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stamford Bridge",
+          "definition": "Battle on 25 September 1066 where Harold II destroyed Harald Hardrada’s Viking army near York."
+        },
+        {
+          "term": "Housecarls",
+          "definition": "Highly trained, chainmailed full-time English bodyguard troops armed with shields and Danish axes."
+        },
+        {
+          "term": "The fyrd",
+          "definition": "Part-time Anglo-Saxon shire militia called out to fight alongside housecarls in emergencies."
+        },
+        {
+          "term": "Shieldwall",
+          "definition": "Tightly locked defensive formation of overlapping shields used along Senlac Ridge at Hastings."
+        }
+      ],
+      "vocabTerms": [
+        "Stamford Bridge",
+        "Housecarls",
+        "The fyrd",
+        "Shieldwall"
+      ],
+      "stageQuestion": "How did Harold win Stamford Bridge, and what price did his army pay?"
+    },
+    {
+      "id": "aqa_norman_england_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "28 Sept – 14 Oct 1066",
+      "shortDate": "Oct 1066",
+      "shortTitle": "Pevensey & Battle of Hastings",
+      "title": "Duke William’s Landing, Combined Arms & Hastings Victory",
+      "specTag": "Part 1.2 • 14 October 1066",
+      "factorTags": [
+        "Pevensey Fort",
+        "Shieldwall",
+        "Feigned Retreats"
+      ],
+      "q3Compare": "Account for how Norman tactics broke Harold’s shieldwall after six hours at Hastings.",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+      "image": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+      "caption": "Bayeux Tapestry Scene 55: Duke William lifting his helmet beside Bishop Odo to rally retreating knights at Hastings (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Landing unopposed at Pevensey (28 Sept), Normans raised pre-cut timber castles and harried Harold’s estates to lure him into a hasty clash.",
+      "turningPoint": "When Breton flight showed fyrdmen breaking rank downhill, William rallied knights and combined feigned retreats with high-angle archers.",
+      "impact": "King Harold and brothers Gyrth and Leofwine died on Senlac Ridge, leaving surviving English nobles to surrender at Berkhamsted.",
+      "bridgeToNext": "Crowned on Christmas Day 1066, William needed rapid fortresses to hold two million hostile English subjects.",
+      "keyAgents": [
+        "William I",
+        "Harold II",
+        "Bishop Odo of Bayeux"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stamford Bridge",
+          "definition": "Battle on 25 September 1066 where Harold II destroyed Harald Hardrada’s Viking army near York."
+        },
+        {
+          "term": "Housecarls",
+          "definition": "Highly trained, chainmailed full-time English bodyguard troops armed with shields and Danish axes."
+        },
+        {
+          "term": "The fyrd",
+          "definition": "Part-time Anglo-Saxon shire militia called out to fight alongside housecarls in emergencies."
+        },
+        {
+          "term": "Shieldwall",
+          "definition": "Tightly locked defensive formation of overlapping shields used along Senlac Ridge at Hastings."
+        }
+      ],
+      "vocabTerms": [
+        "Stamford Bridge",
+        "Housecarls",
+        "The fyrd",
+        "Shieldwall"
+      ],
+      "stageQuestion": "How did Norman cavalry, archers, and feigned retreats break the shieldwall?"
+    },
+    {
+      "id": "aqa_norman_england_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "1067–1068",
+      "shortDate": "1067–68",
+      "shortTitle": "Castles, Marches & Early Revolts",
+      "title": "Motte-and-Bailey Network, Marcher Earls & Exeter Siege",
+      "specTag": "Part 1.3 • Early Consolidation",
+      "factorTags": [
+        "500 Castles",
+        "Marcher Earldoms",
+        "Exeter 1068"
+      ],
+      "q3Compare": "Explain why rapid motte-and-bailey castles and Marcher earldoms were decisive in 1067–68.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_norman_england/l03_berkhamsted_castle_plan.jpg",
+      "image": "/images/aqa_norman_england/l03_berkhamsted_castle_plan.jpg",
+      "caption": "Archaeological plan of Berkhamsted Castle’s steep circular motte mound and defensive ditches (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Fewer than ten thousand Normans faced tax protests from Eadric the Wild, Gytha Thorkelsdóttir in Exeter (1068), and Earls Edwin and Morcar.",
+      "turningPoint": "Forced English labour erected ~500 timber motte-and-bailey forts within weeks while Chester, Shrewsbury, and Hereford guarded Wales.",
+      "impact": "Exeter yielded after an 18-day siege onto generous terms and Rougemont Castle, crushing uncoordinated southern and Mercian risings.",
+      "bridgeToNext": "Once Danish ships joined northern English rebels in 1069, measured mercy ended completely.",
+      "keyAgents": [
+        "William I",
+        "Gytha Thorkelsdóttir",
+        "Edwin & Morcar"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harrying of the North",
+          "definition": "William’s brutal 1069–70 winter scorched-earth campaign destroying Yorkshire farms, crops, and livestock."
+        },
+        {
+          "term": "Marcher earldoms",
+          "definition": "Three special heavily fortified border earldoms at Chester, Shrewsbury, and Hereford guarding Wales."
+        },
+        {
+          "term": "Exeter",
+          "definition": "South-western walled city besieged for eighteen days by William I in 1068 after Gytha led tax resistance."
+        },
+        {
+          "term": "Edwin and Morcar",
+          "definition": "Powerful Anglo-Saxon brother earls of Mercia and Northumbria who rebelled briefly in 1068 and 1071."
+        }
+      ],
+      "vocabTerms": [
+        "Harrying of the North",
+        "Marcher earldoms",
+        "Exeter",
+        "Edwin and Morcar"
+      ],
+      "stageQuestion": "How did motte-and-bailey castles help Normans establish and maintain control?"
+    },
+    {
+      "id": "aqa_norman_england_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "1069–1075",
+      "shortDate": "1069–75",
+      "shortTitle": "Harrying, Ely & 1075 Earls",
+      "title": "Harrying of the North (1069–70), Hereward at Ely & 1075 Plot",
+      "specTag": "Part 1.3 • Scorched Earth & Resistance",
+      "factorTags": [
+        "Yorkshire Waste",
+        "Hereward 1071",
+        "Waltheof 1076"
+      ],
+      "q3Compare": "Account for how William’s methods shifted between the Harrying of the North and 1075.",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg",
+      "image": "/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg",
+      "caption": "Richmond Castle in North Yorkshire, built to rivet Norman baronial power over devastated northern shires (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Edgar Ætheling and Sweyn’s Danes wiped out York’s garrison in 1069 before Hereward the Wake fortified Ely’s fens in 1070–71.",
+      "turningPoint": "William burned Yorkshire barns, ploughs, and herds—then bridged two miles of swamp at Ely and relied on Lanfranc to smash the 1075 Earls.",
+      "impact": "Domesday listed a third of Yorkshire \"waste\" and Waltheof’s 1076 execution left England entirely devoid of native higher earls.",
+      "bridgeToNext": "Conquest then pivoted from military suppression into cross-Channel writs, patronage, and dynastic inheritance.",
+      "keyAgents": [
+        "William I",
+        "Hereward the Wake",
+        "Earl Waltheof"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harrying of the North",
+          "definition": "William’s brutal 1069–70 winter scorched-earth campaign destroying Yorkshire farms, crops, and livestock."
+        },
+        {
+          "term": "Marcher earldoms",
+          "definition": "Three special heavily fortified border earldoms at Chester, Shrewsbury, and Hereford guarding Wales."
+        },
+        {
+          "term": "Exeter",
+          "definition": "South-western walled city besieged for eighteen days by William I in 1068 after Gytha led tax resistance."
+        },
+        {
+          "term": "Edwin and Morcar",
+          "definition": "Powerful Anglo-Saxon brother earls of Mercia and Northumbria who rebelled briefly in 1068 and 1071."
+        }
+      ],
+      "vocabTerms": [
+        "Harrying of the North",
+        "Marcher earldoms",
+        "Exeter",
+        "Edwin and Morcar"
+      ],
+      "stageQuestion": "Why did William unleash the Harrying of the North, and what were its effects?"
+    },
+    {
+      "id": "aqa_norman_england_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "1075–1087",
+      "shortDate": "1082–87",
+      "shortTitle": "Writs, Regents & 1087 Split",
+      "title": "Great Seal Writs, Odo’s Arrest & William I’s 1087 Inheritance",
+      "specTag": "Part 1.4 • Cross-Channel Government",
+      "factorTags": [
+        "Royal Writs",
+        "Odo Arrest 1082",
+        "1087 Split"
+      ],
+      "q3Compare": "Explain what was important about William I’s division of his realm in September 1087.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/l04_william_great_seal.jpg",
+      "image": "/images/aqa_norman_england/l04_william_great_seal.jpg",
+      "caption": "Double-sided Great Seal of William I depicting him enthroned as King of England and charging as Duke of Normandy (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "Spending half his reign fighting in France, William ruled via sealed writs, Winchester’s treasury, and regents like Lanfranc—jailing Odo in 1082.",
+      "turningPoint": "Dying in Rouen in September 1087, William left Normandy to rebel Robert Curthose and England to loyal second son William II Rufus.",
+      "impact": "Splitting Normandy from England tore cross-Channel barons between two rival brothers holding their continental and English fiefs.",
+      "bridgeToNext": "Freed from Rouen tower, ambitious Bishop Odo immediately launched a 1088 baronial war.",
+      "keyAgents": [
+        "William I",
+        "William II Rufus",
+        "Robert Curthose"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal writs",
+          "definition": "Crisp, formal royal letters stamped with the Great Seal carrying the king’s orders swiftly across shires."
+        },
+        {
+          "term": "Royal treasury",
+          "definition": "Heavily guarded silver reserve inside Winchester Castle funding William I and II’s armies."
+        },
+        {
+          "term": "Patronage",
+          "definition": "Granting confiscated lands, earldoms, and offices to loyal followers while keeping estates scattered."
+        },
+        {
+          "term": "William II Rufus",
+          "definition": "Second surviving son of William I who inherited England in 1087 and ruled harshly until 1100."
+        }
+      ],
+      "vocabTerms": [
+        "Royal writs",
+        "Royal treasury",
+        "Patronage",
+        "William II Rufus"
+      ],
+      "stageQuestion": "Why did William I’s 1087 deathbed inheritance spark immediate trouble?"
+    },
+    {
+      "id": "aqa_norman_england_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "conquest_control",
+      "date": "1088–c1100",
+      "shortDate": "1088–1100",
+      "shortTitle": "1088 Revolt & Rufus to c1100",
+      "title": "Bishop Odo’s 1088 Revolt, Ranulf Flambard & Rufus’s Death (1100)",
+      "specTag": "Part 1.4 • William II Rufus",
+      "factorTags": [
+        "Rochester 1088",
+        "Flambard Taxes",
+        "1096 Lease"
+      ],
+      "q3Compare": "Account for how William II Rufus secured his throne in 1088 and extended power to c1100.",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_norman_england/l04_rochester_castle.jpg",
+      "image": "/images/aqa_norman_england/l04_rochester_castle.jpg",
+      "caption": "Rochester Castle in Kent, where William II Rufus and English fyrd armies forced Bishop Odo to surrender in 1088 (CC BY-SA 3.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "Reference Map: Conquest & Control Corridors — Pevensey, Senlac, Exeter, Ely, York & Rochester (1066–c1100).",
+      "catalyst": "In 1088 Bishop Odo rallied barons behind Robert Curthose across Kent and Sussex to reunite England and Normandy under one weak ruler.",
+      "turningPoint": "Promising English fyrd troops fairer laws and lower taxes, Rufus took Pevensey and Rochester while minister Ranulf Flambard squeezed royal cash.",
+      "impact": "Danegeld taxes funded Rufus’s 1096 10,000-mark lease of Normandy and Carlisle border fort until an arrow slew him in August 1100.",
+      "bridgeToNext": "Across every reign from 1066 to c1100, feudal landholding tied knights, courts, and villages straight to royal power.",
+      "keyAgents": [
+        "William II Rufus",
+        "Bishop Odo of Bayeux",
+        "Ranulf Flambard"
+      ],
+      "keyTerms": [
+        {
+          "term": "Royal writs",
+          "definition": "Crisp, formal royal letters stamped with the Great Seal carrying the king’s orders swiftly across shires."
+        },
+        {
+          "term": "Royal treasury",
+          "definition": "Heavily guarded silver reserve inside Winchester Castle funding William I and II’s armies."
+        },
+        {
+          "term": "Patronage",
+          "definition": "Granting confiscated lands, earldoms, and offices to loyal followers while keeping estates scattered."
+        },
+        {
+          "term": "William II Rufus",
+          "definition": "Second surviving son of William I who inherited England in 1087 and ruled harshly until 1100."
+        }
+      ],
+      "vocabTerms": [
+        "Royal writs",
+        "Royal treasury",
+        "Patronage",
+        "William II Rufus"
+      ],
+      "stageQuestion": "What were the main features of William II Rufus’s rule between 1088 and c1100?"
+    },
+    {
+      "id": "aqa_norman_england_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "1066–1086",
+      "shortDate": "1066–86",
+      "shortTitle": "Feudal Pyramid & Scutage",
+      "title": "Feudal Landholding, Knight Service, Reliefs & Subinfeudation",
+      "specTag": "Part 2.1 • Feudal Structures",
+      "factorTags": [
+        "Tenants-in-Chief",
+        "40 Days Service",
+        "Primogeniture"
+      ],
+      "q3Compare": "Explain how feudal inheritance rules and scutage strengthened Norman monarchy.",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_norman_england/l05_bayeux_dinan.jpg",
+      "image": "/images/aqa_norman_england/l05_bayeux_dinan.jpg",
+      "caption": "Bayeux Tapestry Scene 19 showing mounted knights storming Dinan castle, capturing warrior feudal loyalty (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "Claiming ownership of every English acre, William I kept 20% for the Crown and granted scattered fiefs to ~200 tenants-in-chief.",
+      "turningPoint": "Knights owed forty days’ yearly cavalry service via subinfeudation (or cash scutage by the 1090s) while reliefs and wardship bound noble heirs.",
+      "impact": "Combined with primogeniture and forfeiture, feudalism supplied ~5,000 knights and swept native owners below 5% of land by 1086.",
+      "bridgeToNext": "Controlling aristocratic fiefs ran alongside tight Norman policing, trial by battle, and Royal Forests.",
+      "keyAgents": [
+        "William I",
+        "Tenants-in-Chief",
+        "Mounted Knights"
+      ],
+      "keyTerms": [
+        {
+          "term": "Feudal system",
+          "definition": "Hierarchy where the king owned all land and granted estates downward in exchange for military service and labour."
+        },
+        {
+          "term": "Tenants-in-chief",
+          "definition": "Roughly two hundred Norman barons, earls, and bishops holding estates directly from the king."
+        },
+        {
+          "term": "Knight service",
+          "definition": "Forty days of unpaid armed cavalry duty per year owed by knights in return for holding a manor."
+        },
+        {
+          "term": "Homage",
+          "definition": "Solemn ceremony where a vassal knelt, placed hands inside his lord’s hands, and swore lifelong loyalty."
+        }
+      ],
+      "vocabTerms": [
+        "Feudal system",
+        "Tenants-in-chief",
+        "Knight service",
+        "Homage"
+      ],
+      "stageQuestion": "How did knight service supply the Norman army without a permanent royal payroll?"
+    },
+    {
+      "id": "aqa_norman_england_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "1067–c1100",
+      "shortDate": "1067–1100",
+      "shortTitle": "Ordeal, Battle & Murdrum Law",
+      "title": "Shire Continuity, Trial by Battle & Collective Murdrum Fines",
+      "specTag": "Part 2.2 • Law & Justice",
+      "factorTags": [
+        "Shire Courts",
+        "Trial by Battle",
+        "46-Mark Murdrum"
+      ],
+      "q3Compare": "Account for how Normans blended Saxon policing with harsher conqueror justice.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_norman_england/l06_trial_by_ordeal_ms.jpg",
+      "image": "/images/aqa_norman_england/l06_trial_by_ordeal_ms.jpg",
+      "caption": "Twelfth-century liturgical manuscript illuminating priests blessing red-hot iron before an Anglo-Norman trial by ordeal (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "Saxon shire courts, hundred courts, tithings, and trial by ordeal (hot iron and cold water) already kept cheap village order.",
+      "turningPoint": "William retained Saxon courts under Norman sheriffs while adding knightly trial by battle, baronial honorial courts, and abolishing wergild.",
+      "impact": "Collective 46-mark murdrum fines halted hidden guerrilla killings of Normans by forcing entire hundreds to surrender killers within five days.",
+      "bridgeToNext": "Even bitterer local anger greeted Norman kings carving royal deer reserves out of English woodland.",
+      "keyAgents": [
+        "Norman Sheriffs",
+        "Hundred Tithings",
+        "Crown Judges"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trial by ordeal",
+          "definition": "Religious test using red-hot iron or blessed cold water, trusting God to prove guilt or innocence."
+        },
+        {
+          "term": "Trial by battle",
+          "definition": "Norman judicial duel using weapons to decide serious disputes, trusting God to favour truth."
+        },
+        {
+          "term": "Murdrum fine",
+          "definition": "Heavy 46-mark collective fine laid on an entire hundred if a slain Norman’s killer was not caught."
+        },
+        {
+          "term": "Forest laws",
+          "definition": "Harsh royal decrees banning villagers from hunting, cutting wood, or carrying bows inside royal deer reserves."
+        }
+      ],
+      "vocabTerms": [
+        "Trial by ordeal",
+        "Trial by battle",
+        "Murdrum fine",
+        "Forest laws"
+      ],
+      "stageQuestion": "How did trial by battle and the murdrum fine protect Norman conquerors?"
+    },
+    {
+      "id": "aqa_norman_england_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "1079–c1100",
+      "shortDate": "1079+",
+      "shortTitle": "Forest Laws & New Forest",
+      "title": "Norman Forest Laws: Royal Leisure, Fines & Blinding Penalties",
+      "specTag": "Part 2.2 • Forest Laws",
+      "factorTags": [
+        "New Forest",
+        "Woodland Fines",
+        "Poaching Blinding"
+      ],
+      "q3Compare": "Explain the purpose and harsh social impact of Norman Forest laws.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/l06_new_forest_oak.jpg",
+      "image": "/images/aqa_norman_england/l06_new_forest_oak.jpg",
+      "caption": "Ancient woodland in Hampshire’s New Forest near Winchester, cleared of villages under William I’s Forest laws (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "William I and William II Rufus loved deer hunting and wanted fresh judicial income across nearly one-third of English counties.",
+      "turningPoint": "Harsh Forest laws forbade bows, firewood cutting, fenced fields, or unclipped hunting dogs inside New Forest reserves.",
+      "impact": "Cleared peasant hamlets, stoked intense hatred of Norman \"love of tall deer\", and punished poachers with blinding or mutilation.",
+      "bridgeToNext": "When invasion threatened in 1085, the Crown counted every hide, plough, and penny in an unprecedented survey.",
+      "keyAgents": [
+        "William I",
+        "William II Rufus",
+        "Royal Foresters"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trial by ordeal",
+          "definition": "Religious test using red-hot iron or blessed cold water, trusting God to prove guilt or innocence."
+        },
+        {
+          "term": "Trial by battle",
+          "definition": "Norman judicial duel using weapons to decide serious disputes, trusting God to favour truth."
+        },
+        {
+          "term": "Murdrum fine",
+          "definition": "Heavy 46-mark collective fine laid on an entire hundred if a slain Norman’s killer was not caught."
+        },
+        {
+          "term": "Forest laws",
+          "definition": "Harsh royal decrees banning villagers from hunting, cutting wood, or carrying bows inside royal deer reserves."
+        }
+      ],
+      "vocabTerms": [
+        "Trial by ordeal",
+        "Trial by battle",
+        "Murdrum fine",
+        "Forest laws"
+      ],
+      "stageQuestion": "What were the purpose and impact of royal Forest laws?"
+    },
+    {
+      "id": "aqa_norman_england_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "1085–1086",
+      "shortDate": "1085–86",
+      "shortTitle": "Domesday Survey & Salisbury",
+      "title": "The Domesday Book (1085–1086) & August 1086 Oath of Salisbury",
+      "specTag": "Part 2.2 • Great Survey",
+      "factorTags": [
+        "13,418 Villages",
+        "No Appeal",
+        "Salisbury 1086"
+      ],
+      "q3Compare": "Explain why the Domesday Book was significant for royal wealth and legal control.",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/l06_great_domesday_book.jpg",
+      "image": "/images/aqa_norman_england/l06_great_domesday_book.jpg",
+      "caption": "Great Domesday Book (1086), compiled in Latin on sheepskin at Winchester to audit taxable estates across England (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "Facing Cnut IV of Denmark’s 1085 invasion fleet, William needed exact taxable revenue to pay mercenary armies.",
+      "turningPoint": "Seven commissioner circuits audited 13,418 settlements under oath within eight months, backed by the August 1086 Oath of Salisbury.",
+      "impact": "Locked into Winchester’s triple-locked chest, Domesday let William and Rufus squeeze Danegeld while making Norman seizures irreversible.",
+      "bridgeToNext": "Down inside Domesday’s 13,000 villages, ordinary English families experienced deep continuity beneath harsher rents.",
+      "keyAgents": [
+        "William I",
+        "Royal Commissioners",
+        "English Shire Juries"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trial by ordeal",
+          "definition": "Religious test using red-hot iron or blessed cold water, trusting God to prove guilt or innocence."
+        },
+        {
+          "term": "Trial by battle",
+          "definition": "Norman judicial duel using weapons to decide serious disputes, trusting God to favour truth."
+        },
+        {
+          "term": "Murdrum fine",
+          "definition": "Heavy 46-mark collective fine laid on an entire hundred if a slain Norman’s killer was not caught."
+        },
+        {
+          "term": "Forest laws",
+          "definition": "Harsh royal decrees banning villagers from hunting, cutting wood, or carrying bows inside royal deer reserves."
+        }
+      ],
+      "vocabTerms": [
+        "Trial by ordeal",
+        "Trial by battle",
+        "Murdrum fine",
+        "Forest laws"
+      ],
+      "stageQuestion": "Why and how did William I carry out the Domesday Book survey (1085–1086)?"
+    },
+    {
+      "id": "aqa_norman_england_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "c1066–c1100",
+      "shortDate": "Villages",
+      "shortTitle": "Peasant Continuity vs Villeinage",
+      "title": "Rural Continuity (Open Strips & Cottages) vs Rising Manorial Dues",
+      "specTag": "Part 2.3 • Rural Villages",
+      "factorTags": [
+        "Open Fields",
+        "Wattle & Daub",
+        "Villein Labour"
+      ],
+      "q3Compare": "Account for why rural village life mixed unchanging farming routines with shrinking freedom.",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_norman_england/l07_ox_plough_ms.jpg",
+      "image": "/images/aqa_norman_england/l07_ox_plough_ms.jpg",
+      "caption": "Medieval illumination of peasant villagers guiding heavy ox-drawn ploughs across open-field strips (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "Norman lords relied on experienced English reeves to keep open-field wheat, oats, and barley productive across stable southern manors.",
+      "turningPoint": "Peasants kept eating barley bread and pottage inside smoky wattle-and-daub huts, while lords pushed free ceorls into tied villeins.",
+      "impact": "Two or three weekly demesne days, mill/oven tolls, and northern harried \"waste\" coexisted alongside declining chattel slavery.",
+      "bridgeToNext": "Meanwhile, English towns and trade pivoted away from Scandinavia toward France and Flanders.",
+      "keyAgents": [
+        "English Reeves",
+        "Unfree Villeins",
+        "Village Parish Priests"
+      ],
+      "keyTerms": [
+        {
+          "term": "Open-field system",
+          "definition": "Medieval village farming using large shared fields split into narrow scattered strips and crop rotation."
+        },
+        {
+          "term": "Reeve",
+          "definition": "Experienced local English peasant chosen to oversee daily ploughing, seed sowing, and manor labour."
+        },
+        {
+          "term": "Pottage",
+          "definition": "Thick everyday peasant stew boiled from oats, peas, beans, cabbage, and herbs."
+        },
+        {
+          "term": "Wattle and daub",
+          "definition": "Cheap walling woven from hazel sticks (wattle) plastered with mud, straw, and dung (daub)."
+        }
+      ],
+      "vocabTerms": [
+        "Open-field system",
+        "Reeve",
+        "Pottage",
+        "Wattle and daub"
+      ],
+      "stageQuestion": "Was rural village life marked more by continuity or change?"
+    },
+    {
+      "id": "aqa_norman_england_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "society_law",
+      "date": "1070–c1100",
+      "shortDate": "Towns & Law",
+      "shortTitle": "Norman Towns, Guilds & French",
+      "title": "Norman Towns, Guilds, Rouen Jewish Credit & Bilingual England",
+      "specTag": "Part 2.4 • Towns & Language",
+      "factorTags": [
+        "Burgage Tenure",
+        "Wool Trade",
+        "French & Latin"
+      ],
+      "q3Compare": "Explain how cross-Channel towns, guilds, and language shifts changed Norman society.",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_norman_england/l08_lincoln_jews_house.jpg",
+      "image": "/images/aqa_norman_england/l08_lincoln_jews_house.jpg",
+      "caption": "Norman stone townhouse (\"Jew’s House\") in Lincoln, showcasing stone urban architecture and Rouen credit networks (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_2_feudal_domesday_towns.svg",
+      "mapCaption": "Reference Map: Feudalism, Forests & Domesday Boroughs — Winchester, Salisbury, New Forest, Lincoln & Norwich (1066–c1100).",
+      "catalyst": "After initial house demolitions for urban castles, garrison demand, cathedrals, and royal markets revived English boroughs.",
+      "turningPoint": "Burgesses paid cash burgage rent and formed guilds, wool exports linked ports to Flanders, and Rouen Jewish financiers lent building credit.",
+      "impact": "Monumental stone skylines and a lasting bilingual split left French in law courts, Latin in scrolls, and Old English on village streets.",
+      "bridgeToNext": "Rebuilding those towering stone cathedrals formed the centrepiece of Archbishop Lanfranc’s Church revolution.",
+      "keyAgents": [
+        "Town Burgesses",
+        "Craft Guilds",
+        "Rouen Jewish Financiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Burgess",
+          "definition": "A free town citizen holding a house plot and trading rights inside a royal or baronial borough."
+        },
+        {
+          "term": "Burgage tenure",
+          "definition": "Urban system where townsfolk paid fixed cash rent without owing unpaid agricultural labour."
+        },
+        {
+          "term": "Guild",
+          "definition": "Association of town merchants or skilled craftsmen controlling prices, quality, and training."
+        },
+        {
+          "term": "French borough",
+          "definition": "New commercial quarter planted beside a Norman castle, as in Norwich, Nottingham, and Hereford."
+        }
+      ],
+      "vocabTerms": [
+        "Burgess",
+        "Burgage tenure",
+        "Guild",
+        "French borough"
+      ],
+      "stageQuestion": "What social and economic consequences reshaped language and society?"
+    },
+    {
+      "id": "aqa_norman_england_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1070",
+      "shortDate": "1070 Purge",
+      "shortTitle": "Stigand Deposed & Normanisation",
+      "title": "Deposition of Archbishop Stigand & Normanisation of Bishops (1070)",
+      "specTag": "Part 3.1 • Church Purge",
+      "factorTags": [
+        "Simony & Pluralism",
+        "1070 Legates",
+        "Lanfranc Named"
+      ],
+      "q3Compare": "Explain why deposing Stigand and appointing Lanfranc in 1070 transformed English bishops.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_norman_england/ki_archbishop_stigand.jpg",
+      "image": "/images/aqa_norman_england/ki_archbishop_stigand.jpg",
+      "caption": "Bayeux Tapestry Scene 31 showing Archbishop Stigand—soon deposed by papal legates at Winchester in 1070 (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "Archbishop Stigand practised pluralism and received his pallium from an antipope, handing William moral backing from Rome in 1066.",
+      "turningPoint": "After quelling northern revolts, William used papal legates at Winchester (1070) to depose Stigand and elevate Abbot Lanfranc of Caen.",
+      "impact": "Rapid Normanisation replaced nearly every Saxon bishop and abbot within a decade—leaving pious Wulfstan of Worcester as sole native survivor.",
+      "bridgeToNext": "With loyal French prelates in charge, Lanfranc overhauled Church discipline, courts, and bishopric seats.",
+      "keyAgents": [
+        "Archbishop Stigand",
+        "Archbishop Lanfranc",
+        "Bishop Wulfstan"
+      ],
+      "keyTerms": [
+        {
+          "term": "Archbishop Stigand",
+          "definition": "Wealthy pre-1066 Archbishop of Canterbury deposed in 1070 for pluralism and uncanonical appointment."
+        },
+        {
+          "term": "Normanisation",
+          "definition": "Systematic replacement of Anglo-Saxon bishops, abbots, and lords with Norman appointments."
+        },
+        {
+          "term": "Archbishop Lanfranc",
+          "definition": "Brilliant Italian-Norman monk-lawyer appointed in 1070 who reformed English Church morals and structures."
+        },
+        {
+          "term": "Simony",
+          "definition": "Corrupt practice of buying or selling sacred Church offices such as bishoprics for money."
+        }
+      ],
+      "vocabTerms": [
+        "Archbishop Stigand",
+        "Normanisation",
+        "Archbishop Lanfranc",
+        "Simony"
+      ],
+      "stageQuestion": "Why and how did William carry out the Normanisation of English bishops in 1070?"
+    },
+    {
+      "id": "aqa_norman_england_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1070–1089",
+      "shortDate": "1072–76",
+      "shortTitle": "Synods, Church Courts & Primacy",
+      "title": "Lanfranc’s Reforms: Celibacy, Church Courts & 1072 Accord",
+      "specTag": "Part 3.1 • Lanfranc’s Reforms",
+      "factorTags": [
+        "Canon Law Courts",
+        "Urban Sees",
+        "1072 Accord"
+      ],
+      "q3Compare": "Account for how Lanfranc reorganised Church law, celibacy, and Canterbury’s authority.",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/ki_archbishop_lanfranc.jpg",
+      "image": "/images/aqa_norman_england/ki_archbishop_lanfranc.jpg",
+      "caption": "Archival manuscript illumination of Archbishop Lanfranc (1070–89), architect of Norman Church synods and courts (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "Anglo-Saxon priests frequently married and sat inside secular shire courts while York challenged Canterbury’s rank.",
+      "turningPoint": "Lanfranc held national synods, eased celibacy for existing village priests (1076), split off Church courts, and moved sees into fortified towns.",
+      "impact": "At the 1072 Accord of Winchester, York bowed to Canterbury—creating a unified Church working smoothly beside William I until 1087.",
+      "bridgeToNext": "Backed by 26% of Domesday soil, Norman bishops soon reshaped every major English skyline.",
+      "keyAgents": [
+        "Archbishop Lanfranc",
+        "Archbishop Thomas of York",
+        "William I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Archbishop Stigand",
+          "definition": "Wealthy pre-1066 Archbishop of Canterbury deposed in 1070 for pluralism and uncanonical appointment."
+        },
+        {
+          "term": "Normanisation",
+          "definition": "Systematic replacement of Anglo-Saxon bishops, abbots, and lords with Norman appointments."
+        },
+        {
+          "term": "Archbishop Lanfranc",
+          "definition": "Brilliant Italian-Norman monk-lawyer appointed in 1070 who reformed English Church morals and structures."
+        },
+        {
+          "term": "Simony",
+          "definition": "Corrupt practice of buying or selling sacred Church offices such as bishoprics for money."
+        }
+      ],
+      "vocabTerms": [
+        "Archbishop Stigand",
+        "Normanisation",
+        "Archbishop Lanfranc",
+        "Simony"
+      ],
+      "stageQuestion": "Why were councils, synods, and separate Church courts important reforms?"
+    },
+    {
+      "id": "aqa_norman_england_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1070–c1100",
+      "shortDate": "1070–1100",
+      "shortTitle": "Romanesque Cathedrals & Schools",
+      "title": "Romanesque Cathedrals, Parish Chancels & Latin Education",
+      "specTag": "Part 3.2 • Cathedrals & Learning",
+      "factorTags": [
+        "Romanesque Arches",
+        "Durham 1093",
+        "Latin Grammar"
+      ],
+      "q3Compare": "Explain what was important about Norman cathedral rebuilding and Latin cathedral schools.",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg",
+      "image": "/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg",
+      "caption": "Three-tiered Romanesque round-arched arcade at Peterborough Cathedral, showcasing massive piers and symmetry (CC0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "Owning over a quarter of Domesday estates and parish tithes, Norman bishops disliked smaller Saxon minsters and vernacular schooling.",
+      "turningPoint": "Masons demolished nearly every pre-1066 cathedral to raise Caen- and Barnack-stone Romanesque giants at Canterbury, Ely, Winchester, and Durham (1093).",
+      "impact": "Two thousand village churches gained stone chancels as cathedral schools replaced Old English tuition with European Latin and Canon Law.",
+      "bridgeToNext": "Under William II Rufus after 1089, royal greed smashed the easy truce between Crown and Church.",
+      "keyAgents": [
+        "Norman Bishops",
+        "Master Masons",
+        "Cathedral Schoolmasters"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tithes",
+          "definition": "Compulsory Church tax requiring every parishioner to hand over one-tenth of yearly crops and animals."
+        },
+        {
+          "term": "Romanesque architecture",
+          "definition": "Monumental Norman building style marked by thick stone walls, rounded semicircular arches, and drum piers."
+        },
+        {
+          "term": "Chevron carving",
+          "definition": "Deep zigzag geometric pattern carved around Romanesque stone arches and church doorways."
+        },
+        {
+          "term": "Archdeacon",
+          "definition": "Senior diocesan officer beneath the bishop who inspected parishes and ran local Church courts."
+        }
+      ],
+      "vocabTerms": [
+        "Tithes",
+        "Romanesque architecture",
+        "Chevron carving",
+        "Archdeacon"
+      ],
+      "stageQuestion": "What were the key physical features of Norman Romanesque architecture?"
+    },
+    {
+      "id": "aqa_norman_england_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1073–1093",
+      "shortDate": "1080–93",
+      "shortTitle": "Gregory VII & Vacant Abbey Greed",
+      "title": "William I’s Papal Balance vs Rufus & Flambard’s Exploitation",
+      "specTag": "Part 3.3 • Crown & Papacy",
+      "factorTags": [
+        "Peter’s Pence",
+        "Canterbury Empty",
+        "1093 Illness"
+      ],
+      "q3Compare": "Account for why relations with the Papacy worsened sharply from William I to William II Rufus.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_norman_england/ki_william_rufus.jpg",
+      "image": "/images/aqa_norman_england/ki_william_rufus.jpg",
+      "caption": "Silver coin portrait of King William II Rufus, whose financial raids on Church vacancies sparked clerical outrage (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "William I paid Peter’s Pence while flatly refusing Pope Gregory VII’s 1080 demand for feudal homage and vetoing unread papal letters.",
+      "turningPoint": "After Lanfranc died in 1089, William II Rufus and Ranulf Flambard plundered vacant bishoprics—keeping Canterbury empty nearly four years.",
+      "impact": "Terrified of hell during sudden 1093 sickness, Rufus forced weeping Italian scholar Anselm onto Canterbury—only to clash immediately upon recovery.",
+      "bridgeToNext": "Whether an archbishop owed supreme obedience to the king or Pope Urban II exploded at Rockingham in 1095.",
+      "keyAgents": [
+        "William I",
+        "William II Rufus",
+        "Ranulf Flambard"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pope Gregory VII",
+          "definition": "Assertive reforming Pope (1073–85) who challenged kings’ control over bishops while respecting William I."
+        },
+        {
+          "term": "Peter’s Pence",
+          "definition": "Traditional annual English penny-per-hearth gift sent to the Pope in Rome, paid loyally by William I."
+        },
+        {
+          "term": "Church vacancies",
+          "definition": "Keeping deceased bishops’ or abbots’ posts empty so the king could pocket their rich estate rents."
+        },
+        {
+          "term": "Ranulf Flambard",
+          "definition": "William II Rufus’s financial minister who sold Church posts and squeezed vacant abbey incomes."
+        }
+      ],
+      "vocabTerms": [
+        "Pope Gregory VII",
+        "Peter’s Pence",
+        "Church vacancies",
+        "Ranulf Flambard"
+      ],
+      "stageQuestion": "How did William II Rufus and Ranulf Flambard exploit the English Church?"
+    },
+    {
+      "id": "aqa_norman_england_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1095–c1100",
+      "shortDate": "1095–1100",
+      "shortTitle": "Rockingham 1095 & Investiture",
+      "title": "Council of Rockingham (1095), Anselm’s Exile & Investiture Clash",
+      "specTag": "Part 3.3 • Anselm vs Rufus",
+      "factorTags": [
+        "Rockingham 1095",
+        "1097 Exile",
+        "Ring & Staff"
+      ],
+      "q3Compare": "Explain what was important about the 1095 Council of Rockingham and Anselm’s exile.",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/l11_council_rockingham_king_bishops.jpg",
+      "image": "/images/aqa_norman_england/l11_council_rockingham_king_bishops.jpg",
+      "caption": "Medieval depiction of English bishops and barons assembled in royal council—mirroring the tense 1095 Rockingham standoff (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "Anselm demanded empty abbeys be filled, refused inflated royal gifts, and sought his archbishop’s pallium straight from Pope Urban II.",
+      "turningPoint": "At Rockingham Castle (March 1095), lay barons blocked Rufus from deposing Anselm over spiritual obedience to Rome vs Crown custom.",
+      "impact": "Harried over Welsh knight quotas, Anselm fled into 1097 exile until Rufus died in August 1100, joining Europe’s wider Investiture Controversy.",
+      "bridgeToNext": "Meanwhile inside cloisters across England, monastic life surged from 60 Saxon houses past 250 foundations.",
+      "keyAgents": [
+        "Archbishop Anselm",
+        "William II Rufus",
+        "Pope Urban II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pope Gregory VII",
+          "definition": "Assertive reforming Pope (1073–85) who challenged kings’ control over bishops while respecting William I."
+        },
+        {
+          "term": "Peter’s Pence",
+          "definition": "Traditional annual English penny-per-hearth gift sent to the Pope in Rome, paid loyally by William I."
+        },
+        {
+          "term": "Church vacancies",
+          "definition": "Keeping deceased bishops’ or abbots’ posts empty so the king could pocket their rich estate rents."
+        },
+        {
+          "term": "Ranulf Flambard",
+          "definition": "William II Rufus’s financial minister who sold Church posts and squeezed vacant abbey incomes."
+        }
+      ],
+      "vocabTerms": [
+        "Pope Gregory VII",
+        "Peter’s Pence",
+        "Church vacancies",
+        "Ranulf Flambard"
+      ],
+      "stageQuestion": "What happened at the 1095 Council of Rockingham, and what did it reveal?"
+    },
+    {
+      "id": "aqa_norman_england_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "church_monasticism",
+      "date": "1077–c1100",
+      "shortDate": "1077–1100",
+      "shortTitle": "Cluniac Revival & Constitutions",
+      "title": "Monastic Constitutions, Cluniac Priories, Charity & Scriptoria",
+      "specTag": "Part 3.4 • Monasticism",
+      "factorTags": [
+        "Glastonbury 1083",
+        "Cluniac Order",
+        "Scriptoria Latin"
+      ],
+      "q3Compare": "Account for how Norman rule reshaped monastic discipline, charity, and scholarship.",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
+      "image": "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
+      "caption": "Canterbury monk Eadwine copying manuscripts in the monastic scriptorium (Public Domain).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "Reference Map: Norman Church & Monasticism — Canterbury, Durham, Lewes, Castle Acre, Rockingham & Glastonbury (1066–c1100).",
+      "catalyst": "William replaced rebellious native abbots (triggering Glastonbury’s 1083 altar bloodshed) while barons feared purgatory after 1066.",
+      "turningPoint": "Lanfranc’s Monastic Constitutions (c1077) enforced silence, poverty, and eight daily services as Warenne founded Cluniac Lewes (1077) and Castle Acre (c1089).",
+      "impact": "Over 250 abbeys combined gatehouse bread charity and herb infirmaries with rich Latin libraries—while only Peterborough kept Old English chronicles.",
+      "bridgeToNext": "Three prescribed Historic Environment sites turn every strand of Part 1–3 history into 16-mark Q4 evidence.",
+      "keyAgents": [
+        "Abbot Thurstan",
+        "William de Warenne",
+        "Orderic Vitalis"
+      ],
+      "keyTerms": [
+        {
+          "term": "Monasticism",
+          "definition": "Religious way of life where monks or nuns lived apart inside abbeys under vows of poverty, chastity, and obedience."
+        },
+        {
+          "term": "Benedictine houses",
+          "definition": "Monasteries following the sixth-century Rule of St Benedict, expanded across England under Norman lords."
+        },
+        {
+          "term": "Cluniac orders",
+          "definition": "Strict Burgundian reform movement of Cluny Abbey founding ornate priories at Lewes (1077) and Castle Acre (c1089)."
+        },
+        {
+          "term": "Monastic Constitutions",
+          "definition": "Archbishop Lanfranc’s c1077 rulebook regulating daily prayer, silence, clothing, and obedience."
+        }
+      ],
+      "vocabTerms": [
+        "Monasticism",
+        "Benedictine houses",
+        "Cluniac orders",
+        "Monastic Constitutions"
+      ],
+      "stageQuestion": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?"
+    },
+    {
+      "id": "aqa_norman_england_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2027 Site · 14 Oct 1066",
+      "shortDate": "2027 Site",
+      "shortTitle": "2027 HE: Senlac Ridge Slope",
+      "title": "2027 Battle of Hastings: Terrain, Pevensey Fort & Battle Abbey",
+      "specTag": "Part 4 · 2027 Battle of Hastings",
+      "factorTags": [
+        "750m Ridge",
+        "Boggy Flanks",
+        "Battle Abbey"
+      ],
+      "q3Compare": "2027 Q4: Weigh tactics and leadership against Senlac terrain and Stamford Bridge fatigue.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
+      "image": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
+      "caption": "View uphill toward Senlac Ridge and Battle Abbey in East Sussex, 2027 Historic Environment site (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg",
+      "mapCaption": "2027 Historic Environment Map: Senlac Ridge Shieldwall & Flanking Valleys (14 October 1066).",
+      "catalyst": "Blocking the dry Weald road atop 750-metre Senlac Ridge with marshy flanks let Harold’s tired housecarls blunt morning Norman attacks.",
+      "turningPoint": "William’s Pevensey fort forced hasty battle before feigned retreats and plunging arrows finally shattered the crest and slew Harold.",
+      "impact": "Remembering to tie slope gradient, Anderida forest, and Battle Abbey’s altar directly to conquest avoids the descriptive Q4 tour-guide trap.",
+      "bridgeToNext": "Turning Hastings victory into permanent rule over London required Bishop Gundulf’s gleaming limestone keep.",
+      "keyAgents": [
+        "William I",
+        "Harold II",
+        "Housecarls & Fyrd"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "Prescribed physical site (battlefield or building) analysed across five lenses for 16-mark Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay (0 SPaG) evaluating a statement using site-specific physical evidence."
+        },
+        {
+          "term": "Battle of Hastings (2027)",
+          "definition": "AQA’s 2027 site study analysing Senlac Ridge terrain, Pevensey fort, combined arms, and Battle Abbey."
+        },
+        {
+          "term": "The White Tower (2028)",
+          "definition": "AQA’s 2028 site study of Bishop Gundulf’s c1078 Caen-stone London keep, St John’s Chapel, and royal halls."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)"
+      ],
+      "stageQuestion": "How did terrain features and tactics decide the 2027 Battle of Hastings site?"
+    },
+    {
+      "id": "aqa_norman_england_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2028 Site · c1078–1100",
+      "shortDate": "2028 Site",
+      "shortTitle": "2028 HE: White Tower Design",
+      "title": "2028 The White Tower: Roman Wall Corner, 4.6m Caen Walls & Defence",
+      "specTag": "Part 4 · 2028 White Tower Defence",
+      "factorTags": [
+        "4.6m Walls",
+        "First-Floor Door",
+        "Roman Corner"
+      ],
+      "q3Compare": "2028 Q4: Link the White Tower’s masonry, height, and siting to intimidation and Thames control.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/he_2028_white_tower_exterior.jpg",
+      "image": "/images/aqa_norman_england/he_2028_white_tower_exterior.jpg",
+      "caption": "The White Tower keep at the Tower of London with pale Caen stone dressings, 2028 Historic Environment site (CC BY 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "2028 Historic Environment Corridor: The White Tower watching Thames trade inside London’s Roman wall.",
+      "catalyst": "London’s huge timber city sheltered rebellious citizens and rich Thames port shipping exposed to Danish fleets after 1066.",
+      "turningPoint": "From c1078 monk-architect Bishop Gundulf raised a 27m stone keep inside London’s south-east Roman wall with 4.6m walls, raised doorway, and deep well.",
+      "impact": "Its gleaming whitewashed Caen stone broadcast unmistakable conquest intimidation over Londoners while Rufus added outer curtain walls in 1097.",
+      "bridgeToNext": "Yet climbing past lower stores reveals St John’s Chapel and royal palace grandeur inside those thick walls.",
+      "keyAgents": [
+        "Bishop Gundulf",
+        "William I",
+        "William II Rufus"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "Prescribed physical site (battlefield or building) analysed across five lenses for 16-mark Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay (0 SPaG) evaluating a statement using site-specific physical evidence."
+        },
+        {
+          "term": "Battle of Hastings (2027)",
+          "definition": "AQA’s 2027 site study analysing Senlac Ridge terrain, Pevensey fort, combined arms, and Battle Abbey."
+        },
+        {
+          "term": "The White Tower (2028)",
+          "definition": "AQA’s 2028 site study of Bishop Gundulf’s c1078 Caen-stone London keep, St John’s Chapel, and royal halls."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)"
+      ],
+      "stageQuestion": "What does the White Tower reveal about conquest and feudal control?"
+    },
+    {
+      "id": "aqa_norman_england_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2028 Site · c1080–1100",
+      "shortDate": "2028 Palace",
+      "shortTitle": "2028 HE: St John’s Chapel & Hall",
+      "title": "2028 The White Tower: Palace Splendour, St John’s Chapel & Status",
+      "specTag": "Part 4 · 2028 Palace & Religion",
+      "factorTags": [
+        "St John’s Chapel",
+        "Council Chamber",
+        "Royal Status"
+      ],
+      "q3Compare": "2028 Q4: Balance royal prestige and Christian kingship against military intimidation at the White Tower.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 3,
+      "imageUrl": "/images/aqa_norman_england/he_2028_st_johns_chapel.jpg",
+      "image": "/images/aqa_norman_england/he_2028_st_johns_chapel.jpg",
+      "caption": "Round Romanesque arches and smooth Caen ashlar columns inside St John’s Chapel, White Tower (CC BY-SA 3.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_1_conquest_control.svg",
+      "mapCaption": "2028 Historic Environment Corridor: The White Tower watching Thames trade inside London’s Roman wall.",
+      "catalyst": "Norman kings sought not merely frightened submission, but sacred royal legitimacy beside England’s largest commercial port.",
+      "turningPoint": "Upper floors boasted stone fireplaces, latrines, the Council Chamber, and serene St John’s Chapel carved cleanly from imported Caen ashlar.",
+      "impact": "High-scoring 2028 Q4 essays weigh palace authority, Romanesque piety, and trade security equally beside fortress terror.",
+      "bridgeToNext": "In rural Norfolk, a decade later, aristocratic wealth and pious fear of purgatory raised Castle Acre Priory.",
+      "keyAgents": [
+        "William I",
+        "William II Rufus",
+        "Ranulf Flambard (1100 Prisoner)"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "Prescribed physical site (battlefield or building) analysed across five lenses for 16-mark Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay (0 SPaG) evaluating a statement using site-specific physical evidence."
+        },
+        {
+          "term": "Battle of Hastings (2027)",
+          "definition": "AQA’s 2027 site study analysing Senlac Ridge terrain, Pevensey fort, combined arms, and Battle Abbey."
+        },
+        {
+          "term": "The White Tower (2028)",
+          "definition": "AQA’s 2028 site study of Bishop Gundulf’s c1078 Caen-stone London keep, St John’s Chapel, and royal halls."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)"
+      ],
+      "stageQuestion": "What does the White Tower reveal about conquest and feudal control?"
+    },
+    {
+      "id": "aqa_norman_england_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2029 Site · c1089–1100",
+      "shortDate": "2029 Site",
+      "shortTitle": "2029 HE: Warenne Castle & Valley",
+      "title": "2029 Castle Acre Priory: Warenne Lordship, Cluny & River Nar",
+      "specTag": "Part 4 · 2029 Castle Acre Priory",
+      "factorTags": [
+        "Warenne Earls",
+        "Cluniac Daughter",
+        "River Nar Drain"
+      ],
+      "q3Compare": "2029 Q4: Weigh baronial feudal status against Cluniac religious reform at Castle Acre Priory.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/he_2029_castle_acre_aerial_plan.jpg",
+      "image": "/images/aqa_norman_england/he_2029_castle_acre_aerial_plan.jpg",
+      "caption": "Wide precinct view of Castle Acre Priory beside Norfolk’s River Nar valley, 2029 Historic Environment site (CC BY 3.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "2029 Historic Environment Corridor: Cluniac expansion from Lewes into Norfolk’s River Nar valley at Castle Acre.",
+      "catalyst": "Outgrowing cramped rooms inside Warenne’s Norfolk castle bailey around 1089, monks needed peace beside Peddars Way and running water.",
+      "turningPoint": "William de Warenne II endowed two carucates, mills, and River Nar drainage half a mile west of his fortress under Cluniac Lewes Priory.",
+      "impact": "River channels flushed the two-storey stone reredorter cleanly while gatehouse alms fed Norfolk poor—pairing baronial sword and Cluniac prayer.",
+      "bridgeToNext": "Meanwhile, Castle Acre’s soaring West Front and Prior’s Lodging flaunted dazzling Norman status.",
+      "keyAgents": [
+        "William de Warenne II",
+        "Gundrada de Warenne",
+        "Cluniac Priors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "Prescribed physical site (battlefield or building) analysed across five lenses for 16-mark Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay (0 SPaG) evaluating a statement using site-specific physical evidence."
+        },
+        {
+          "term": "Battle of Hastings (2027)",
+          "definition": "AQA’s 2027 site study analysing Senlac Ridge terrain, Pevensey fort, combined arms, and Battle Abbey."
+        },
+        {
+          "term": "The White Tower (2028)",
+          "definition": "AQA’s 2028 site study of Bishop Gundulf’s c1078 Caen-stone London keep, St John’s Chapel, and royal halls."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)"
+      ],
+      "stageQuestion": "How does Castle Acre Priory reflect Norman monasticism and aristocratic patronage?"
+    },
+    {
+      "id": "aqa_norman_england_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt4",
+      "stream": "historic_env",
+      "date": "2029 Site · c1090–1100",
+      "shortDate": "2029 Front",
+      "shortTitle": "2029 HE: Castle Acre Priory",
+      "title": "2029 Castle Acre Priory: Barnack West Front, Cloister & Prior’s Lodging",
+      "specTag": "Part 4 · 2029 Architecture & Faith",
+      "factorTags": [
+        "Barnack Stone",
+        "Blind Arcading",
+        "Prior’s Lodging"
+      ],
+      "q3Compare": "2029 Q4: Explain how the West Front, cloister, and Prior’s Lodging reflect both wealth and salvation.",
+      "lessonId": "lesson_13",
+      "lessonIndex": 12,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+      "image": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
+      "caption": "Tiered Romanesque Barnack-limestone blind arcading on Castle Acre Priory’s West Front (CC BY-SA 2.0).",
+      "mapUrl": "/images/aqa_norman_england/atlas/aqa_norman_england_era_3_church_monasticism.svg",
+      "mapCaption": "2029 Historic Environment Corridor: Cluniac expansion from Lewes into Norfolk’s River Nar valley at Castle Acre.",
+      "catalyst": "Warenne magnates wanted Norfolk’s finest Romanesque display alongside heated noble hospitality next to silent monastic cloisters.",
+      "turningPoint": "Shipped via Fenland barges, cream Barnack limestone shaped tiered West Front blind arcading beside the comfortable Prior’s Lodging and cloister.",
+      "impact": "Evaluative 2029 essays balance aristocratic prestige and Cluniac worship—anchored strictly in site evidence without provenance.",
+      "bridgeToNext": "Practise all three Historic Environment sites inside the Lesson 13 Interactive Studio and 3 unseen Mocks.",
+      "keyAgents": [
+        "William de Warenne II",
+        "Master Masons",
+        "Cluniac Monks"
+      ],
+      "keyTerms": [
+        {
+          "term": "Historic environment",
+          "definition": "Prescribed physical site (battlefield or building) analysed across five lenses for 16-mark Q4."
+        },
+        {
+          "term": "Paper 2B Question 4",
+          "definition": "Compulsory 16-mark essay (0 SPaG) evaluating a statement using site-specific physical evidence."
+        },
+        {
+          "term": "Battle of Hastings (2027)",
+          "definition": "AQA’s 2027 site study analysing Senlac Ridge terrain, Pevensey fort, combined arms, and Battle Abbey."
+        },
+        {
+          "term": "The White Tower (2028)",
+          "definition": "AQA’s 2028 site study of Bishop Gundulf’s c1078 Caen-stone London keep, St John’s Chapel, and royal halls."
+        }
+      ],
+      "vocabTerms": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)"
+      ],
+      "stageQuestion": "How does Castle Acre Priory reflect Norman monasticism and aristocratic patronage?"
+    }
+  ]
+}

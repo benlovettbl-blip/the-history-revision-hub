@@ -1,0 +1,1883 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Norman England, c1066–c1100 • Walk-In Teacher Guide &amp; Scheme of Work (14 Pages) | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #1b365d;
+      --accent-dark: #0f223d;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 1.1mm;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 1.2mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 3.0mm 4.0mm;
+      border-bottom: 2.5px solid #f59e0b;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  thead th { color: #ffffff !important; }
+[data-page-kind="overview"] tbody td { padding-top: 0.68mm !important; padding-bottom: 0.68mm !important; line-height: 1.16 !important; }
+</style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">Norman England, c1066–c1100 &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 14 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=aqa_norman_england">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/aqa_norman_england_scheme_of_work.pdf" download>&darr; Download PDF (14p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>THE HISTORY REVISION HUB &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">AQA GCSE (9–1) History • Paper 2 Section B Option BA (8145/2B/A)</span>
+          <span class="hero-pill">Staff Guide &bull; 13 Enquiries &bull; 14 Pages A4</span>
+        </div>
+        <h1 class="hero-title">Norman England, c1066–c1100</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> AQA GCSE (9–1) History Paper 2 Section B Option BA: Norman England, c1066–c1100 (8145/2B/A).
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">Covers 12 permanent lessons across Conquest &amp; Control (KT1), Life under the Normans (KT2), Norman Church &amp; Monasticism (KT3), plus Lesson 13 Interactive Historic Environment Hub (KT4). Extends through William II Rufus to c1100.</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Strict AQA Paper 2B Tariffs (40 marks, 60 mins, 0 SPaG marks): Q1 How convincing is Interpretation A?
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Classroom Textbook:</strong> 28 Pages (or 3 × 12p) • Pure reading narrative</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Pupil Workbook:</strong> 32 Pages (Unified Saddle-Stitch) • 5-Stage Spine + Tasks + Staff Mark Scheme</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Retrieval Companion:</strong> 120 Qs • 16 Pages + Rear Marking Bank</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Mastery Exam Pack:</strong> 3 × 40-Mark AQA 2B Mocks + 3 × 8p HE Site Packs • Exam Papers &amp; WAGOLLs</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Pedagogical &amp; Historical Framing Note: Teach the Harrying of the North (1069–70), capital punishment under Forest law, and Anglo-Jewish urban settlement under Norman royal charters with factual precision, solemn…
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 13 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f172a; color:#ffffff;">
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:13mm; font-weight:800;">Enq #</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:86mm; font-weight:800;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:52mm; font-weight:800;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:38mm; font-weight:800;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Causes of Norman Conquest — Claimants and Claims (1066)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Edward’s death trigger a four-way struggle for the English throne…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.1 Causes of Norman Conquest, including the death of Edward the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Military Aspects — Stamford Bridge, Hastings &amp; Tactics…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Harold II win at Stamford Bridge yet fall three weeks later at…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.2 Military aspects: Battle of Stamford Bridge and Battle of Hastings…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Establishing Control — Harrying, Castles &amp; Revolts…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did King William I turn military victory at Hastings into permanent…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.3 Establishing and maintaining control: the Harrying of the North and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">William’s Government &amp; William II’s Inheritance…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did William I govern England, and how securely did William II Rufus…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.4 King William’s leadership and government, patronage, writs, royal…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Feudalism, Landholding, Lordship &amp; Patronage</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Norman feudal system transform landholding, lordship, and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.1 Feudalism and government: roles, rights, and responsibilities of the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Law, Justice, Forest Laws &amp; the Domesday Book</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the legal system, Forest laws, and the Domesday Book tighten Norman…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.2 Anglo-Saxon and Norman government systems, justice, trial by ordeal…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Continuity &amp; Change in Rural Villages (c1066–c1100)</strong>
+          <span style="color:#475569; font-style:italic;"> — How much did daily life really change for ordinary peasants in Norman…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.3 Economic and social changes and their consequences: continuity and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Norman Towns, Trade, Guilds &amp; Social Consequences</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Norman rule transform English towns, commerce, architecture, and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.4 Growth of Norman towns, markets, trade, commerce, guilds, and stone…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</strong>
+          <span style="color:#475569; font-style:italic;"> — Why and how did Archbishop Lanfranc reform and Normanise the English Church…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.1 The Anglo-Saxon Church before 1066, Archbishop Stigand, and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Cathedrals, Romanesque Architecture, Wealth &amp; Education</strong>
+          <span style="color:#475569; font-style:italic;"> — How did monumental Romanesque cathedrals, Church wealth, and education…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.2 The wealth and role of the Church, cathedral-building programmes, and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did harmonious Crown–Papacy partnership under William I collapse into…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.3 Relations with the Papacy under William I and William II (William…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Norman Monasticism, Cluniac Orders &amp; Monastic Life</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Norman rulers and monks transform English monasteries, learning…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.4 Monasticism: reform of English monasteries, replacement of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Historic Environment Studio Hub — Hastings, White Tower…</strong>
+          <span style="color:#475569; font-style:italic;"> — How do Norman battlefields, stone keeps, and priories illuminate conquest…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">4.1 Location, physical layout, architectural/terrain features, and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">GCSE Exam Practice</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (GCSE)</span>
+      <span class="sow-pill">Page 1 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.1</span>
+            <h2 class="enquiry-h2">Causes of Norman Conquest — Claimants and Claims (1066)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Edward’s death trigger a four-way struggle for the English throne in 1066?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.1 Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis; the claimants and claims to the English throne: Harold…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the causes of the 1066 succession crisis and evaluate the strengths and weaknesses of the four claimants to the English throne. Spec Anchor (KT 1.1): 1.1 Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis; the claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Death of Edward the Confessor &amp; Succession Crisis (5 Jan 1066)</li><li class="body-copy">Edgar Ætheling: The Forgotten Blood Heir (Jan 1066)</li><li class="body-copy">Harold Godwinson: Witan Choice vs Broken Oath (6 Jan 1066)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Death of Edward the Confessor &amp; Succession Crisis to Harold…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 1.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 1.1 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Harald Hardrada: The Fierce Viking Claim &amp; William of Normandy’s…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 1 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the death of Edward the Confessor spark a 1066 succession crisis?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Edward the Confessor died on 5 January 1066 leaving no children, deep Anglo-Norman ties from his exile in Normandy, and competing deathbed promises that triggered an immediate succession crisis.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Succession crisis, Edward the Confessor, Witan, Harold Godwinson) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Anglo-Saxons • Q2: Scandinavia • Q3: Normandy • Q4: King Cnut • Q5: Earls
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows England possessed a tightly controlled, wealthy silver currency regulated…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B presents Harold touching sacred Church relics before William, framing Harold as a…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C preserves native English voices written in Old English rather than Latin, showing…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D explains that practical survival outweighed bloodline in January 1066, since a…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E backs Source B by repeating the official Norman legal claim that Edward named…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>Why did Edward’s death trigger a four-way struggle for the English throne in 1066?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across The Death of Edward the Confessor &amp; Succession Crisis → Edgar Ætheling: The Forgotten Blood Heir → Harold Godwinson: Witan Choice vs Broken Oath.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.2</span>
+            <h2 class="enquiry-h2">Military Aspects — Stamford Bridge, Hastings &amp; Tactics (1066)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.2 Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066); Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Compare Anglo-Saxon and Norman tactics and military innovations across the Battles of Stamford Bridge and Hastings, including cavalry, archers, housecarls, and castles. Spec Anchor (KT 1.2): 1.2 Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066); Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Battle of Stamford Bridge (25 Sept 1066)</li><li class="body-copy">Pevensey Landing &amp; Norman Castles (28 Sept – 13 Oct 1066)</li><li class="body-copy">Anglo-Saxon Shieldwall vs Norman Assault (14 Oct Morning)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Battle of Stamford Bridge to Anglo-Saxon Shieldwall vs Norman…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 2.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 1.2 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Cavalry, Archers &amp; Feigned Retreats &amp; Death of Harold &amp; Decisive…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 2 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did Harold win Stamford Bridge, and what price did his army pay?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Harold marched 190 miles in four days to surprise Harald Hardrada and Tostig at Stamford Bridge on 25 September 1066, crushing the Viking force—yet losing vital housecarls and exhausting…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Stamford Bridge, Housecarls, The fyrd, Shieldwall) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: 5 January 1066 • Q2: He was too young with no military backing • Q3: Archbishop Stigand • Q4: Tostig Godwinson • Q5: Papal banner
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals the sleek, shallow-draught hull of Scandinavian longships, which enabled…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B highlights the coordinated power of Norman mounted cavalry armed with lances and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C pairs high-angle archery with a final cavalry breakthrough cutting down Harold’s…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D explicitly notes that Harold engaged William too hastily &quot;before all his folk had…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E explains that direct attacks could not pierce the dense Saxon shieldwall (&quot;forest…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across The Battle of Stamford Bridge → Pevensey Landing &amp; Norman Castles → Anglo-Saxon Shieldwall vs Norman Assault.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.3</span>
+            <h2 class="enquiry-h2">Establishing Control — Harrying, Castles &amp; Revolts (1067–1075)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did King William I turn military victory at Hastings into permanent mastery across England?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.3 Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles; revolts, 1067–1075 (Exeter, Edwin and Morcar…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Present the 1069–70 Harrying of the North and winter starvation in calm, dignified historical terms without sensationalised physical violence.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain how William I crushed the 1067–1075 revolts using motte-and-bailey castles, Marcher earldoms, and the Harrying of the North. Spec Anchor (KT 1.3): 1.3 Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles; revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Motte-and-Bailey Castles &amp; Marcher Earldoms (1067–1070s)</li><li class="body-copy">Early Revolts: Exeter, Edwin and Morcar (1067–1068)</li><li class="body-copy">Edgar Ætheling &amp; The Harrying of the North (1069–1070)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Motte-and-Bailey Castles &amp; Marcher Earldoms to Edgar Ætheling &amp; The…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 3.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 1.3 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Hereward the Wake &amp; The Ely Fenland Stand &amp; The Revolt of the Earls…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 3 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did motte-and-bailey castles help Normans establish and maintain control?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Forced local labour built over five hundred motte-and-bailey castles within months inside key towns and Marcher earldoms (Hereford, Shrewsbury, Chester), giving tiny Norman garrisons…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Harrying of the North, Marcher earldoms, Exeter, Edwin and Morcar) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Both were killed in battle • Q2: Pevensey Bay • Q3: Housecarls • Q4: Feigned retreat • Q5: Berkhamsted
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows William fitzOsbern commanding vast stone masonry and cliff-top river…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B highlights the lethal close-combat iron weapons carried by Anglo-Danish fighters…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C reveals how Normans planted steep earthen mottes directly inside ancient hilltop…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that Orderic Vitalis—despite serving a Norman monastery—condemned…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows that English villagers and monks viewed new French abbots arriving with…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did King William I turn military victory at Hastings into permanent mastery across England?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across Motte-and-Bailey Castles &amp; Marcher Earldoms → Early Revolts: Exeter, Edwin and Morcar → Edgar Ætheling &amp; The Harrying of the North.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.4</span>
+            <h2 class="enquiry-h2">William’s Government &amp; William II’s Inheritance (1087–c1100)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did William I govern England, and how securely did William II Rufus rule?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.4 King William’s leadership and government, patronage, writs, royal treasury, and authority; William II (William Rufus) and his inheritance, 1087–c1100, including…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain how William I used writs, patronage, and the Winchester treasury to rule, and assess William II Rufus’s 1087 inheritance, Odo’s 1088 rebellion, and Rufus’s rule to c1100. Spec Anchor (KT 1.4): 1.4 King William’s leadership and government, patronage, writs, royal treasury, and authority; William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">King William’s Leadership, Writs &amp; Royal Treasury (1066–1087)</li><li class="body-copy">Patronage, Crown-Wearing &amp; Royal Authority (1066–1087)</li><li class="body-copy">William’s Death &amp; Divided Inheritance (1087) (Sept 1087)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: King William’s Leadership, Writs &amp; Royal Treasury to William’s…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 4.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 1.4 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Bishop Odo’s 1088 Rebellion &amp; Rufus’s Victory &amp; William II Rufus’s…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 4 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did writs and the royal treasury support King William’s government?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> King William’s leadership and government blended Norman force with English writs stamped with his Great Seal and the Winchester royal treasury, letting regents tax and enforce authority while…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Royal writs, Royal treasury, Patronage, William II Rufus) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Chester, Shrewsbury, and Hereford • Q2: Gytha Thorkelsdóttir • Q3: Harrying of the North • Q4: Isle of Ely • Q5: Earl Waltheof
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reflects how Norman kings used rich English abbeys and sealed royal writs to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B demonstrates that Rufus maintained his father’s strict royal monopoly over English…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C marks the sudden death of William II Rufus on 2 August 1100, which ended his…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that William Rufus survived Odo’s revolt by appealing directly to native…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E is highly revealing of deep monastic hatred toward Rufus, accurately noting his…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did William I govern England, and how securely did William II Rufus rule?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across King William’s Leadership, Writs &amp; Royal Treasury → Patronage, Crown-Wearing &amp; Royal Authority → William’s Death &amp; Divided Inheritance (1087).
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.1</span>
+            <h2 class="enquiry-h2">Feudalism, Landholding, Lordship &amp; Patronage</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.1 Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants; landholding, lordship, patronage, military…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the roles, rights, and responsibilities of the feudal system, landholding, knight service, inheritance, and the replacement of the Anglo-Saxon aristocracy. Spec Anchor (KT 2.1): 2.1 Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants; landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">King, Tenants-in-Chief &amp; Feudal Landholding (1066–1086)</li><li class="body-copy">Knights, Knight Service &amp; Subinfeudation (1066–c1100)</li><li class="body-copy">Peasants, Villeins &amp; Manorial Duties (1066–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: King, Tenants-in-Chief &amp; Feudal Landholding to Peasants, Villeins &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 5.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 2.1 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Patronage, Primogeniture &amp; Feudal Inheritance &amp; Replacement of the…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 5 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What were the roles and rights of the king and tenants-in-chief under feudalism?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Under Norman Feudalism and government, the king owned all land and granted fiefs to roughly two hundred tenants-in-chief (barons and bishops), who held rights to manor income and local courts in…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Feudal system, Tenants-in-chief, Knight service, Homage) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Royal writs • Q2: Odo raised knights without royal permission • Q3: Robert Curthose took Normandy and William II… • Q4: Pevensey and Rochester • Q5: The New Forest
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows how top Norman barons like the Lacy family used immense confiscated English…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B visually contrasts unarmed labourers digging earthworks with an armoured Norman…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C proves that even abbots and bishops acted as tenants-in-chief, required by royal…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D highlights the sharp drop in social status suffered by ordinary English…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows that while Norman conquest enriched royal kinswomen like Countess Judith…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across King, Tenants-in-Chief &amp; Feudal Landholding → Knights, Knight Service &amp; Subinfeudation → Peasants, Villeins &amp; Manorial Duties.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.2</span>
+            <h2 class="enquiry-h2">Law, Justice, Forest Laws &amp; the Domesday Book</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.2 Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine; the Domesday Book (1085–1086) and Forest laws…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Explain medieval corporal and Forest law punishments (blinding, mutilation, hanging) objectively as instruments of conqueror deterrence.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Compare continuity and change in Anglo-Saxon and Norman justice (ordeal, trial by battle, murdrum fine) and evaluate the purpose, impact, and significance of Forest laws and the Domesday Book (1085–1086). Spec Anchor (KT 2.2): 2.2 Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine; the Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Continuity in Government, Courts &amp; Trial by Ordeal (1066–c1100)</li><li class="body-copy">Norman Legal Changes: Trial by Battle &amp; Murdrum Fine (1066–c1100)</li><li class="body-copy">Forest Laws: Purpose, Impact &amp; Social Anger (1079–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Continuity in Government, Courts &amp; Trial by Ordeal to Forest Laws…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 6.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 2.2 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Domesday Book (1085–1086): Purpose &amp; Execution &amp; Domesday’s…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 6 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Normans keep much of the Anglo-Saxon government and justice system?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Comparing Anglo-Saxon and Norman government systems shows wide continuity: Normans kept shire and hundred courts, tithing groups, local sheriffs (now French-speaking), and God-judging trial by…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Trial by ordeal, Trial by battle, Murdrum fine, Forest laws) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Around two hundred • Q2: Forty days • Q3: Unpaid weekly farm work plus fees • Q4: Primogeniture • Q5: Less than five per cent
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows dense woodland packed with fallen timber and grazing cover that villagers…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows neat two-column Latin entries comparing land values &quot;TRE&quot; (Time of King…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C demonstrates how Norman kings fused French drive with Anglo-Saxon shire courts and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals intense English humiliation and anger at Domesday’s intrusive questioning…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows that Forest laws alienated both rich barons and poor peasants alike by…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across Continuity in Government, Courts &amp; Trial by Ordeal → Norman Legal Changes: Trial by Battle &amp; Murdrum Fine → Forest Laws: Purpose, Impact &amp; Social Anger.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.3</span>
+            <h2 class="enquiry-h2">Continuity &amp; Change in Rural Villages (c1066–c1100)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How much did daily life really change for ordinary peasants in Norman villages?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.3 Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life; impact on peasants, work, food, housing, and…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Evaluate continuity and change in Anglo-Saxon and Norman village life, focusing on peasants, work, food, housing, and regional devastation across rural England. Spec Anchor (KT 2.3): 2.3 Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life; impact on peasants, work, food, housing, and regional devastation across rural England.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Continuity in Open-Field Farming &amp; Village Rhythms (c1066–c1100)</li><li class="body-copy">Peasant Work, Food &amp; Seasonal Hardship (c1066–c1100)</li><li class="body-copy">Peasant Housing &amp; Village Church Life (c1066–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Continuity in Open-Field Farming &amp; Village Rhythms to Peasant…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 7.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 2.3 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Rising Rents, Lost Freedom &amp; Regional Devastation &amp; Weighing…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 7 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did farming routines show strong continuity across rural England after 1066?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Showing deep continuity in Anglo-Saxon and Norman village life, peasants across rural England still farmed three-field open strips with yoked ox-ploughs guided by English reeves, keeping seasons…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Open-field system, Reeve, Pottage, Wattle and daub) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Tithing • Q2: Murdrum fine • Q3: Blinding or mutilation • Q4: 13,418 settlements • Q5: There was no appeal against it
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A proves northern villages suffered catastrophic regional devastation rather than…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B illustrates that ordinary villagers continued living in simple, windowless…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows that exhausting dawn-till-dusk ox-ploughing under a strict lord’s eye…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that northern peasants faced years of starvation without seed or…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves Norman lords sharply pushed up cash rents by fifty per cent, enforced…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How much did daily life really change for ordinary peasants in Norman villages?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across Continuity in Open-Field Farming &amp; Village Rhythms → Peasant Work, Food &amp; Seasonal Hardship → Peasant Housing &amp; Village Church Life.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="9" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 8 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.4</span>
+            <h2 class="enquiry-h2">Norman Towns, Trade, Guilds &amp; Social Consequences</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Norman rule transform English towns, commerce, architecture, and everyday language?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.4 Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings; social and economic consequences of conquest on Anglo-Saxon and Norman society…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Teach William I’s invitation of Rouen Jewish financiers and rising medieval hostility sensitively without stereotyping, highlighting their royal protection and urban economic role.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the growth of Norman towns, markets, trade, guilds, burgage tenure, and stone buildings, and assess wider social and economic consequences including language. Spec Anchor (KT 2.4): 2.4 Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings; social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Growth of Norman Towns &amp; Castle Boroughs (1066–c1100)</li><li class="body-copy">Markets, Cross-Channel Trade &amp; Commerce (c1066–c1100)</li><li class="body-copy">Craft Guilds &amp; Burgage Tenure Freedom (c1066–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Growth of Norman Towns &amp; Castle Boroughs to Craft Guilds &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 8.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 2.4 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stone Buildings &amp; England’s First Jewish Townsfolk &amp; Language &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 8 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did many Norman towns grow rapidly despite early castle clearances?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Though early urban castles demolished English homes in Lincoln and York, Norman towns soon grew around castle garrisons, cathedrals, and peaceful ports—adding thriving new French quarters in…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Burgess, Burgage tenure, Guild, French borough) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Open-field system • Q2: Pottage • Q3: Wattle and daub • Q4: Waste • Q5: Mill and oven fees
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A proves English urban mints like Lincoln kept producing uniform, high-purity silver…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B illustrates how Norman kings planted colossal Caen-stone buildings directly above…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C reveals that burgage tenure freed townspeople from humiliating unpaid farm labour…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows guilds protected local burgesses from outside price-cutting while defending…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves Norman conquest created a clear linguistic class barrier—with Latin in…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did Norman rule transform English towns, commerce, architecture, and everyday language?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across The Growth of Norman Towns &amp; Castle Boroughs → Markets, Cross-Channel Trade &amp; Commerce → Craft Guilds &amp; Burgage Tenure Freedom.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 9 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="10" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 9 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.1</span>
+            <h2 class="enquiry-h2">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.1 The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy; Archbishop Lanfranc’s Church reforms: councils and synods…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Examine the condition of the Anglo-Saxon Church before 1066, the replacement of Stigand and native bishops, and Archbishop Lanfranc’s moral and structural Church reforms. Spec Anchor (KT 3.1): 3.1 The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy; Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Late Anglo-Saxon Church &amp; Norman Criticism (Before 1066)</li><li class="body-copy">Fall of Archbishop Stigand &amp; Normanisation of Bishops (1070)</li><li class="body-copy">Archbishop Lanfranc’s Moral &amp; Administrative Reforms (1070–1089)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Late Anglo-Saxon Church &amp; Norman Criticism to Archbishop…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 9.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 3.1 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Councils, Synods &amp; Separate Church Courts &amp; Urban Sees &amp; Canterbury…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 9 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What strengths and weaknesses marked the Anglo-Saxon Church before 1066?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> The Anglo-Saxon Church before 1066 produced rich vernacular art, parish devotion, and saints like Wulfstan, yet drew papal criticism because village priests married and Archbishop Stigand…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Archbishop Stigand, Normanisation, Archbishop Lanfranc, Simony) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Cleared for urban castles • Q2: Raw sheep wool • Q3: Burgage tenure • Q4: Rouen • Q5: French and Latin
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows the monumental Norman stone architecture raised at Winchester right beside…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B demonstrates that pre-1066 English churchmen ran sophisticated written…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows Lanfranc enforcing strict celibacy on cathedral canons and all newly…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that William saw Church unity under Canterbury as vital political…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows that devout English bishops like Wulfstan admired Norman skill yet mourned…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across The Late Anglo-Saxon Church &amp; Norman Criticism → Fall of Archbishop Stigand &amp; Normanisation of Bishops → Archbishop Lanfranc’s Moral &amp; Administrative Reforms.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 10 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="11" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 10 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.2</span>
+            <h2 class="enquiry-h2">Cathedrals, Romanesque Architecture, Wealth &amp; Education</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.2 The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture; changes in diocesan administration, parish priests, and education…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the wealth and political role of the Church, cathedral-building programmes in Romanesque architecture, diocesan and parish administration, and educational changes. Spec Anchor (KT 3.2): 3.2 The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture; changes in diocesan administration, parish priests, and education under Norman rule.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Wealth &amp; Political Role of the Norman Church (1066–c1100)</li><li class="body-copy">Monumental Cathedral-Building Programmes (1070–c1100)</li><li class="body-copy">Romanesque Architecture: Arches, Piers &amp; Vaults (1070–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: The Wealth &amp; Political Role of the Norman Church to Romanesque…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 10.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 3.2 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Diocesan Administration &amp; Everyday Parish Priests &amp; Changes in…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 10 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the Church hold such huge wealth and political power under Norman rule?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Controlling roughly a quarter of all English land in Domesday Book plus parish tithes and pious gifts, Norman bishops played a major political role—supplying royal knights, serving as judges and…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Tithes, Romanesque architecture, Chevron carving, Archdeacon) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Simony and pluralism • Q2: Archbishop Lanfranc • Q3: Existing rural married priests kept wives • Q4: To try clergy and moral sins under Canon Law • Q5: The Accord of Winchester
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A proves Norman Romanesque architecture was embedded straight inside royal…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B reveals that Norman bishops copied continental prototypes like William and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C reflects Anglo-Norman monastic pride in the sheer speed and gleaming Caen-stone…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D exposes the stark wealth gap between prince-bishops acting as rich feudal…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows cathedral schools raised rigorous Latin literacy and accounting standards…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across The Wealth &amp; Political Role of the Norman Church → Monumental Cathedral-Building Programmes → Romanesque Architecture: Arches, Piers &amp; Vaults.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 11 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="12" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 11 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.3</span>
+            <h2 class="enquiry-h2">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.3 Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies; Archbishop Anselm, the…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Compare relations with the Papacy under William I and William II Rufus, including Ranulf Flambard’s exploitation of Church vacancies, Archbishop Anselm, the 1095 Council of Rockingham, and the Investiture Controversy. Spec Anchor (KT 3.3): 3.3 Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies; Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">William I &amp; Pope Gregory VII: Firm Royal Boundaries (1073–1087)</li><li class="body-copy">William II Rufus, Ranulf Flambard &amp; Church Vacancies (1087–1093)</li><li class="body-copy">Anselm Becomes Reluctant Archbishop of Canterbury (1093–1094)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: William I &amp; Pope Gregory VII: Firm Royal Boundaries to Anselm…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 11.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 3.3 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: The Council of Rockingham (1095): King vs Pope &amp; Anselm’s Exile &amp;…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 11 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did William I manage the Papacy while guarding royal power?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> William I kept warm Relations with the Papacy by backing Lanfranc’s moral reforms and paying Peter’s Pence, yet firmly rejected Pope Gregory VII’s demand for feudal homage and barred papal…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Pope Gregory VII, Peter’s Pence, Church vacancies, Ranulf Flambard) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Around one quarter (26%) • Q2: To build monumental Norman stone cathedrals • Q3: Rounded arches and chevron zigzags • Q4: Archdeacons • Q5: Latin
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reflects Rufus’s constant demand for royal silver to pay mercenaries and Normandy…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B housed England’s richest church estates, sixty royal knight fees, and the sole…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows William I kept cordial relations by honouring traditional cash gifts…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that royal-appointed bishops feared Rufus enough to back royal supremacy…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves Ranulf Flambard’s vacancy policies shocked clergy by treating sacred abbeys…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across William I &amp; Pope Gregory VII: Firm Royal Boundaries → William II Rufus, Ranulf Flambard &amp; Church Vacancies → Anselm Becomes Reluctant Archbishop of Canterbury.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 12 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="13" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 12 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.4</span>
+            <h2 class="enquiry-h2">Norman Monasticism, Cluniac Orders &amp; Monastic Life</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.4 Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders; Lanfranc’s Monastic Constitutions…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Teach the 1083 Glastonbury Abbey bloodshed beside the altar objectively as evidence of resistance to enforced Norman liturgical reform.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Explain the reform of English monasteries, replacement of Saxon abbots, growth of Benedictine and Cluniac orders, Lanfranc’s Monastic Constitutions, daily life, charity, schools, and Latin usage. Spec Anchor (KT 3.4): 3.4 Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders; Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Reform of Monasteries &amp; Replacement of Anglo-Saxon Abbots (1066–1086)</li><li class="body-copy">Growth of Benedictine Houses &amp; Cluniac Orders (1077–c1100)</li><li class="body-copy">Lanfranc’s Monastic Constitutions &amp; Strict Discipline (1077–c1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Reform of Monasteries &amp; Replacement of Anglo-Saxon Abbots to…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 12.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 3.4 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Monastic Daily Life, Charity &amp; Healthcare &amp; Monastic Learning…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Pupil Workbook Recto task and draft a timed Paper 2B Q1/Q2/Q3 response without provenance fluff on Q1.</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 12 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Norman reform of English monasteries drove a rapid replacement of Anglo-Saxon abbots after abbeys like Ely and Peterborough resisted conquest; clashes flared—notably at Glastonbury in 1083—when…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Monasticism, Benedictine houses, Cluniac orders, Monastic Constitutions) alongside the 6-card Quick Story before shared paragraph reading.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: He refused homage while keeping Peter’s Pence • Q2: Ranulf Flambard • Q3: Archbishop Anselm • Q4: Council of Rockingham • Q5: Investiture Controversy
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows the self-contained square cloister connecting church, chapter house, and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B proves Norman rulers founded grand Benedictine abbeys like Battle directly over…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C proves that forcing French abbots, new chants, and armed retainers onto proud…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D combines ruthless personal poverty and silent cloister discipline with active…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows that barons like the Warennes admired Cluny’s pure reputation and ceaseless…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across Reform of Monasteries &amp; Replacement of Anglo-Saxon Abbots → Growth of Benedictine Houses &amp; Cluniac Orders → Lanfranc’s Monastic Constitutions &amp; Strict Discipline.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 13 of 14</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="14" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 13 OF 13</span>
+        <span>Norman England, c1066–c1100</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.1</span>
+            <h2 class="enquiry-h2">Historic Environment Studio Hub — Hastings, White Tower &amp; Castle Acre</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How do Norman battlefields, stone keeps, and priories illuminate conquest, control, and monasticism?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 4.1 Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Master AQA Paper 2B Question 4 (16 marks, 0 SPaG) by analysing location, layout, architectural/terrain features, functions, and key people across the 2027 Battle of Hastings, 2028 White Tower, and 2029 Castle Acre Priory. Spec Anchor (KT 4.1): 4.1 Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory); key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism; using…</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Mastering the Five Historic Environment Lenses (2027–2029 Sites)</li><li class="body-copy">2027 Specified Site: The Battle of Hastings (1066) (2027 Site · Oct 1066)</li><li class="body-copy">2028 Specified Site: The White Tower, London (2028 Site · c1078–1100)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Mastering the Five Historic Environment Lenses to 2028 Specified…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Do Now Starter:</strong> Complete spaced retrieval questions reinforcing earlier Norman topics before teaching Lesson 13.</div><div class="body-copy phase-row"><span class="time-chip">15m</span> <strong>Story Onboarding:</strong> Introduce KT 4.1 using the 6-card Quick Story, Era Atlas, and Concept Stepper.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Shared Reading:</strong> Read Narrative Stages 1–3 aloud using paragraph refs [1.1]–[3.2] and complete open ruled notes on Workbook Verso.</div><div class="body-copy phase-row"><span class="time-chip">10m</span> <strong>Class Discussion:</strong> Interrogate Sources A–C in pairs and lead the Class Discussion enquiry question.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: 2029 Specified Site: Castle Acre Priory, Norfolk &amp; Answering Paper…</div>
+          <div class="body-copy phase-row"><span class="time-chip">8m</span> <strong>Stages 1–3 Recall:</strong> Rapid partner recap of Stages 1–3 dates, names, and causal links.</div><div class="body-copy phase-row"><span class="time-chip">17m</span> <strong>Stages 4–5 Analysis:</strong> Read Narrative Stages 4–5 aloud, complete Sources D–E, and finish Verso Cornell notes.</div><div class="body-copy phase-row"><span class="time-chip">18m</span> <strong>Paper 2B Writing:</strong> Complete the Historic Environment Recto matrix and draft a timed Paper 2B Q4 paragraph linking site evidence to wider…</div><div class="body-copy phase-row"><span class="time-chip">7m</span> <strong>Quick Check Plenary:</strong> Run the four-corners enquiry debate and check pupil answers against the Spotlight Stage 13 criteria.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How do the five historic environment lenses unlock Paper 2B Question 4?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Top Paper 2B Question 4 answers link location, physical layout, architectural or terrain features, functions, and key people connected with the site directly to Norman conquest, feudal control…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Pre-teach core Tier-3 vocabulary (Historic environment, Paper 2B Question 4, Battle of Hastings (2027), The White Tower (2028)) alongside the 6-card Quick Story before shared…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Challenge higher-attaining pupils to weigh all three physical-context lenses comparatively without writing provenance or listing disconnected facts (16 marks, 0 SPaG).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Only three • Q2: Lewes Priory • Q3: Lanfranc’s Monastic Constitutions • Q4: Eight daily services • Q5: Peterborough Abbey
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals the steep uphill gradient facing Norman infantry and cavalry charges…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B demonstrates that the White Tower functioned simultaneously as an intimidating…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C juxtaposes the soaring Romanesque blind-arcaded church front—built in costly…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D proves Senlac’s steep wooded hill made Harold’s shieldwall nearly impenetrable…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows Castle Acre Priory grew directly out of feudal loyalty and religious…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Analytical Synthesis]</strong>
+          <em>How do Norman battlefields, stone keeps, and priories illuminate conquest, control, and monasticism?</em>
+          &rarr; <strong>Core Model Argument:</strong> Synthesise key developments across Mastering the Five Historic Environment Lenses → 2027 Specified Site: The Battle of Hastings (1066) → 2028 Specified Site: The White Tower, London.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 14 of 14</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while (page.scrollHeight > page.clientHeight && guard < 36) {
+            guard++;
+            if (guard <= 10) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(1.0, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.2, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(1.0, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.65, 1.2 - guard * 0.055);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 20) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.16, bodyLh - 0.009);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.5, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.13, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.8mm';
+                foot.style.paddingTop = '0.8mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>

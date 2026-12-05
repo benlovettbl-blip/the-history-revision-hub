@@ -237,6 +237,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   aqa_cold_war: 'male_historian',
   aqa_health_people: 'female_historian',
   aqa_elizabethan_england: 'male_historian',
+  aqa_norman_england: 'male_historian',
   ocr_persian_empire: 'male_historian',
   ocr_alexander: 'female_historian',
   ocr_foundations_of_rome: 'male_historian',

@@ -1,0 +1,1955 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>Norman Church &amp; Monasticism (c1066–c1100) · Classroom Textbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&amp;family=Inter:wght@400;500;600;700;800;900&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    :root {
+      --acc: #7c2d12;
+      --acc-dark: #431407;
+      --acc-soft: #ffedd5;
+      --acc-tint: #fff7ed;
+      --sec: #b45309;
+      --navy: #0f172a;
+      --ink: #1e293b;
+    }
+    html, body { background: #cbd5e1; font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: var(--navy); }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 0 auto 8mm auto;
+      padding: 9.5mm 12.5mm 8.5mm 12.5mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .page:last-of-type {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    @media print {
+      html, body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+
+    .ftr {
+      height: 19px;
+      flex: 0 0 19px;
+      border-top: 1.5px solid var(--navy);
+      padding-top: 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.4pt;
+      color: #475569;
+      font-weight: 600;
+    }
+    .ftr > span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ftr .pg { font-weight: 800; color: var(--navy); white-space: nowrap; flex-shrink: 0; margin-left: 10px; }
+
+    /* ================= PAGE 1: COVER ================= */
+    .cover-body-wrap { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding-bottom: 12px; min-height: 0; }
+    .cover-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.2pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+      text-transform: uppercase;
+    }
+    .cover-hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 11px;
+      height: 92mm;
+      margin-bottom: 11px;
+    }
+    .cover-wide-title {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 11px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 4px solid var(--acc);
+      margin-bottom: 8px;
+    }
+    .cover-wide-art {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1.5px solid var(--navy);
+      margin-bottom: 10px;
+    }
+    .cover-wide-img-wrap {
+      width: 100%;
+      height: 68mm;
+      background: #0b1120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-wide-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+    .cover-title-card {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 15px 17px 13px 17px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 4px solid var(--acc);
+    }
+    .cover-kicker {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      color: #fbbf24;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .cover-h1 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 22pt;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+    .cover-period {
+      font-size: 15pt;
+      font-weight: 900;
+      color: #38bdf8;
+      margin-top: 4px;
+    }
+    .cover-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.6pt;
+      line-height: 1.36;
+      color: #e2e8f0;
+      margin-top: 7px;
+    }
+    .cover-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+    }
+    .meta-chip {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #f8fafc;
+      font-size: 6.9pt;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 4px;
+    }
+    .cover-art-card {
+      background: var(--navy);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 1.5px solid var(--navy);
+    }
+    .cover-art-frame {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cover-art-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .cover-art-cap {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 6.9pt;
+      line-height: 1.32;
+      padding: 5.5px 9px;
+      border-top: 2px solid var(--acc);
+    }
+
+    .cover-synopsis-card {
+      background: #fdfbf7;
+      border: 1.5px solid #e2d9cc;
+      border-left: 4.5px solid var(--acc);
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .syn-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+    .syn-kicker {
+      font-size: 7.6pt;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .syn-tag { font-size: 7.1pt; font-weight: 700; color: #64748b; }
+    .syn-body {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 10.6pt;
+      line-height: 1.5;
+      color: var(--ink);
+      text-align: justify;
+    }
+
+    .cover-dir-wrap {
+      border: 1.5px solid var(--navy);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .dir-banner {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 6px 11px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+    .dir-sub-note { font-size: 7.0pt; font-weight: 600; letter-spacing: 0; color: #cbd5e1; }
+
+    .dir-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+    }
+    .dir-table th {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 5.5px 10px;
+      text-align: left;
+      border-bottom: 1.5px solid #cbd5e1;
+    }
+    .dir-table td {
+      padding: 11px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    .dir-table.dir-table-dense td { padding: 7px 9px; }
+    .dir-table tr:last-child td { border-bottom: none; }
+    .dir-table tr:nth-child(even) td { background: #f8fafc; }
+    .code-pill {
+      display: inline-block;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.2pt;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      padding: 2.5px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .dir-title {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.22;
+    }
+    .dir-table-dense .dir-title { font-size: 9.8pt; }
+    .dir-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 10.0pt;
+      color: var(--navy);
+      margin-top: 2.5px;
+      line-height: 1.28;
+    }
+    .dir-table-dense .dir-eq { font-size: 8.8pt; }
+    .dir-date {
+      font-size: 7.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .dir-pg {
+      font-size: 8.6pt;
+      font-weight: 900;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    /* Compact 2-Column TOC for 11-Lesson KS2 */
+    .dir-compact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #ffffff;
+    }
+    .dir-compact-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      border-right: 1px solid #e2e8f0;
+    }
+    .dir-compact-item:nth-child(2n) { border-right: none; }
+    .dir-compact-tt {
+      flex: 1;
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .dir-compact-pg {
+      font-size: 8.0pt;
+      font-weight: 900;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+
+    /* ================= SUBPAGE HEADERS ================= */
+    .subpage-hdr {
+      display: flex;
+      align-items: stretch;
+      gap: 9px;
+      margin-bottom: 6px;
+    }
+    .subpage-num {
+      width: 60px;
+      background: var(--acc);
+      color: #ffffff;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 2px;
+      flex-shrink: 0;
+    }
+    .subpage-num small { font-size: 6.1pt; font-weight: 800; letter-spacing: 0.08em; opacity: 0.92; }
+    .subpage-num span { font-size: 16.5pt; font-weight: 900; line-height: 1.1; }
+    .subpage-tt {
+      flex: 1;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .subpage-kicker {
+      font-size: 7.1pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+    }
+    .subpage-tt h2 {
+      font-size: 13.8pt;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.18;
+      margin-top: 1px;
+    }
+    .subpage-pill {
+      align-self: center;
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 8.0pt;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ================= PAGE 2: CHRONOLOGY SPINE ================= */
+    .spine-main, .ref-main, .quiz-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .spine-lead {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.9pt;
+      color: #475569;
+      margin-bottom: 7px;
+    }
+    .ms-list {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      min-height: 0;
+      padding: 2px 0;
+    }
+    .ms-line {
+      position: absolute;
+      left: 108px;
+      top: 12px;
+      bottom: 12px;
+      width: 2.5px;
+      background: var(--acc);
+      z-index: 1;
+    }
+    .ms-row {
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .ms-date-col {
+      width: 96px;
+      text-align: right;
+      padding-right: 8px;
+      flex-shrink: 0;
+    }
+    .ms-date-pill {
+      display: inline-block;
+      background: var(--acc-soft);
+      color: var(--acc-dark);
+      font-size: 7.0pt;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--acc);
+    }
+    .ms-dot-col {
+      width: 26px;
+      display: flex;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .ms-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 1.5px var(--acc);
+    }
+    .ms-card {
+      flex: 1;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      margin-left: 6px;
+    }
+    .ms-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+    .ms-title { font-size: 9.3pt; font-weight: 800; color: var(--navy); }
+    .ms-stage-tag {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--sec);
+      background: #e0f2fe;
+      padding: 1px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ms-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    /* ================= LESSON PAGES ================= */
+    .lesson-top { flex: 0 0 auto; margin-bottom: 8px; }
+    .hdr { display: flex; align-items: stretch; gap: 9px; }
+    .hdr-num {
+      width: 54px;
+      border-radius: 6px;
+      background: var(--acc);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 0;
+      flex-shrink: 0;
+    }
+    .hdr-num small { font-size: 6.1pt; letter-spacing: 0.1em; font-weight: 800; opacity: 0.92; }
+    .hdr-num span { font-size: 18pt; font-weight: 900; line-height: 1.1; }
+    .hdr-tt {
+      flex: 1;
+      min-width: 0;
+      border-bottom: 3px solid var(--acc);
+      padding-bottom: 3px;
+    }
+    .hdr-kt {
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--acc-dark);
+    }
+    .hdr-h2 {
+      font-size: 13.8pt;
+      line-height: 1.16;
+      font-weight: 900;
+      color: var(--navy);
+      margin-top: 1px;
+    }
+    .hdr-dt {
+      align-self: center;
+      font-size: 8.0pt;
+      font-weight: 800;
+      background: var(--acc);
+      color: #ffffff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .flow {
+      display: grid;
+      gap: 4px;
+      margin-top: 6px;
+    }
+    .flow-st {
+      background: #f1f5f9;
+      border-top: 2.8px solid var(--acc);
+      border-radius: 3px;
+      padding: 4px 6px 4.5px 6px;
+      min-width: 0;
+    }
+    .flow-st:nth-child(even) { background: #e8eef6; }
+    .flow-kicker {
+      font-size: 6.1pt;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--acc-dark);
+      text-transform: uppercase;
+      line-height: 1.18;
+    }
+    .flow-lbl {
+      font-size: 7.0pt;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--navy);
+      margin-top: 1.5px;
+    }
+
+    .eq-bar {
+      margin-top: 5px;
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 4px;
+      padding: 3.5px 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .eq-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 6.3pt;
+      font-weight: 900;
+      letter-spacing: 0.07em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .eq-txt {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 9.0pt;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .prose-wrap {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .prose-columns {
+      column-count: 2;
+      column-gap: 18px;
+      column-rule: 1px solid #e2e8f0;
+      column-fill: balance;
+    }
+    /* KS2 Single Wide-Margin Column Standard */
+    .prose-single-wide {
+      width: 100%;
+      max-width: 164mm;
+      margin: 2px auto 0 auto;
+    }
+    .block-section {
+      break-inside: auto;
+      margin-bottom: 8px;
+    }
+    .page-spread-verso .block-section:nth-child(2) {
+      break-before: column;
+      -webkit-column-break-before: always;
+    }
+    .block-hdr {
+      break-after: avoid;
+      break-inside: avoid;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1.2px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 3.5px;
+    }
+    .stage-pill {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .block-title {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.18;
+      flex: 1;
+    }
+    .page-lesson-ks2 .block-title { font-size: 10.0pt; }
+    .block-date {
+      font-size: 6.8pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .spread-stage-q {
+      break-after: avoid;
+      break-inside: avoid;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 9.2pt;
+      color: var(--acc-dark);
+      margin-bottom: 4.5px;
+      line-height: 1.28;
+    }
+    .spread-stage-q-bottom {
+      break-before: avoid;
+      page-break-before: avoid;
+      break-after: auto;
+      break-inside: avoid;
+    }
+    .page-lesson:not(.page-spread):not(.page-lesson-ks2) .spread-stage-q {
+      font-size: 8.15pt;
+      line-height: 1.22;
+      margin-bottom: 3px;
+    }
+    .page-lesson-ks2 .spread-stage-q {
+      font-size: 9.4pt;
+      line-height: 1.28;
+      margin-bottom: 4px;
+    }
+    .block-prose .prose-p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.2pt;
+      line-height: 1.52;
+      color: var(--ink);
+      margin-bottom: 5px;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
+    .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
+    .block-prose strong { font-weight: 700; color: #0b1324; }
+
+    /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
+    .ref-sec-label {
+      background: var(--navy);
+      color: #ffffff;
+      font-size: 7.4pt;
+      font-weight: 900;
+      letter-spacing: 0.09em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 7px;
+      margin-top: 4px;
+    }
+    .ref-figs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .ref-fig-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 8px 10px;
+    }
+    .ref-fig-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+    .ref-fig-name { font-size: 9.2pt; font-weight: 800; color: var(--navy); }
+    .ref-fig-role {
+      font-size: 6.9pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ref-fig-desc {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 8.8pt;
+      line-height: 1.38;
+      color: #334155;
+    }
+    .ref-terms-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      flex: 1;
+      align-content: start;
+    }
+    .ref-term-row {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 2.5px solid var(--sec);
+      border-radius: 4px;
+      padding: 7px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .ref-term-k { font-size: 8.8pt; font-weight: 800; color: var(--navy); }
+    .ref-term-v { font-family: 'Lora', Georgia, serif; font-size: 8.5pt; line-height: 1.35; color: #334155; }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .vocab-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 7.5px 10px;
+    }
+    .vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+    .vocab-word { font-size: 9.6pt; font-weight: 800; color: var(--navy); }
+    .vocab-loc {
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      background: var(--acc-soft);
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .vocab-def {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.0pt;
+      line-height: 1.36;
+      color: var(--ink);
+    }
+
+    /* ================= QUIZ PAGES ================= */
+    .quiz-inst {
+      background: var(--acc-tint);
+      border: 1px solid var(--acc-soft);
+      border-left: 3.5px solid var(--acc);
+      border-radius: 5px;
+      padding: 6px 10px;
+      font-size: 8.0pt;
+      line-height: 1.38;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .quiz-grid {
+      flex: 0 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 9px;
+    }
+    .quiz-grid.quiz-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .quiz-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--acc);
+      border-radius: 5px;
+      padding: 9px 12px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .quiz-card-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3.5px;
+      margin-bottom: 5px;
+    }
+    .quiz-card-tt {
+      font-size: 9.0pt;
+      font-weight: 800;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .quiz-e-pill {
+      background: var(--acc);
+      color: #ffffff;
+      font-size: 7.0pt;
+      font-weight: 900;
+      padding: 1.5px 6px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+    .quiz-card-loc {
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: var(--acc-dark);
+      white-space: nowrap;
+    }
+    .quiz-ol {
+      padding-left: 19px;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 10.2pt;
+      line-height: 1.46;
+      color: var(--ink);
+    }
+    .quiz-ol li { margin-bottom: 3px; }
+    .quiz-ol li:last-child { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+
+  <section class="page textbook-page page-cover" id="page-1" data-page="1">
+    <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
+      <div class="cover-top-bar">
+        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
+      </div>
+
+      
+      <div class="cover-wide-title">
+        <div>
+          <div class="cover-kicker">AQA GCSE (9–1) HISTORY · PAPER 2B (8145/2B/A) · PART 3</div>
+          <h1 class="cover-h1" style="font-size:21pt;">Norman Church &amp; Monasticism <span style="color:#38bdf8; font-family:'Inter',sans-serif; font-size:15pt;">c1066–c1100</span></h1>
+          <p class="cover-sub" style="margin-top:3px;">Lanfranc’s Reforms, Romanesque Cathedrals, Crown vs Papacy, Rufus, Anselm &amp; Cluniac Abbeys</p>
+        </div>
+        <div class="cover-meta-pills" style="flex-direction:column; align-items:flex-end; margin-top:0;">
+          <span class="meta-chip">4 Canonical Enquiries</span>
+          <span class="meta-chip">20 Recall Questions</span>
+        </div>
+      </div>
+      <div class="cover-wide-art">
+        <div class="cover-wide-img-wrap" style="background: rgb(15, 23, 42); height: 68mm;">
+          <img src="data:image/jpeg;base64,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kMgLKpVhLiRME4yo4jVLQE70x64r271vbKe8VurWtDlJ05rAsQgogZWCqi+cYGspftPX/jJ9TReLfobVf6P6eSCWe5XR0RklGVULGD+489cjb1mdqk2Ors+8y7RErLT3G1HIZltCB/05BDLxIB8lSVB0xL6rty76/rGw0F1pJzYh6qPwJJ7cQGwY8hSQRjWb5EqIstvr6W/bvtvpa3NLslehamkw0yzVweQRECEniPvLzbB76+jPTe/vX9Ix1pN0pyydKWWC1XLXIQo9xDyLkN5wDnv4/dr5S3fdq26er7E3pO5LFUsOs1uSZ4q7F8e6JREQMNnAA8jVvsXrC/b33bVjs2rO8izFHI/R6xeATJxU8DiXB+CFUauM7dMlM+yH3iksssKTk2I4fqGjVCW4544I+5IwB518xfxlh9VbBvu7vvFnc939Hb5E8teCUs60rHlV+0WH1taXrNty9Q7juyb7Zp7VRvLBDXEhiWSFMgu5kCgROUwpBfW19ZbhPsfpKGNbe17VdeciOvue7zxi2fss4ZWyfuQwGtOuKHJWj4ciG3jadrK2nguvKzzvdl6MElcqAoT85DZOn7m3bluvp67vOyUuNanLHJehxiDbklcpApLEmQezzr31vVrrfvbbvNNth3Xb7En1KLdkvCP7J7zjJPfK6zG571ej2yhttW6n08SYPRTpiyq4KGT/ADY/Pg65utOmc2GXBltwbLbfdodu3CptjxIFruYWJl8HJAJGqCPapdz+ovV54uCd5E6iyFPj4IwPtq89KSbJAu8X97WS+0UMcVTborPTa7M7YC+D7VHJ86rP596nk2FPSsHqKzPt6AGPb60vUQlznwgwzZOqUU8smjPurxsXhWSPseofx476mUK24XNqmrU4hZlzkYRZDGPxy8E48jUurtG6vFBPve0SRbNApssvNIZnRhyyGYFsNpyhSO61pv5PBLTZgwsWJZkirFfwzgEdvOrcGimqKylLNZarSek87o+RKr9wnkjj417JcrqtarSUt+ifq+rOxjd8nuoXAACcdV9mW1BZ4G5HKtZuCdGQtF2Oex+2nY50t3rFmzDGgmLmP6dDgynuF/tpdfYU6LaGfaYVlSRxw5x8oJUIV4wfLFe4zjvjUWTblazJiufpGkaOGRHabgucghQScadqXWOf+BSVnLSH2E8wPcOPyD98edSOXp+dbrx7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" alt="Norman Church &amp; Monasticism">
+        </div>
+        <div class="cover-art-cap">Romanesque arches of Winchester Cathedral transept, begun 1079 (CC BY-SA / Public Domain) — monumental stone symbol of Norman Church authority.</div>
+      </div>
+
+      <div class="cover-synopsis-card" style="">
+        <div class="syn-head">
+          <span class="syn-kicker">THE BIG STORY · c1066–c1100</span>
+          <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
+        </div>
+        <p class="syn-body" style="font-size: 11.07pt;">Explore Archbishop Lanfranc’s sweeping 1070–89 reforms, Romanesque cathedral building and Church wealth, William II Rufus and Ranulf Flambard’s fierce clash with Anselm at the 1095 Council of Rockingham, and the Cluniac monastic revival.</p>
+      </div>
+
+      
+      <div class="cover-dir-wrap">
+        <div class="dir-banner">
+          <span>CANONICAL ENQUIRY TABLE OF CONTENTS</span>
+          <span class="dir-sub-note">Two-Page Spreads · Stage 1–5 Narrative Architecture</span>
+        </div>
+        <table class="dir-table ">
+          <thead>
+            <tr>
+              <th style="width:86px;">ENQUIRY</th>
+              <th>ENQUIRY TITLE &amp; KEY HISTORICAL QUESTION</th>
+              <th style="width:98px;">PERIOD</th>
+              <th style="width:66px; text-align:right;">PAGES</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+          <tr>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?</div>
+            </td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1066–1089</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 4–5</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Cathedrals, Romanesque Architecture, Wealth &amp; Education</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?</div>
+            </td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1066–1100</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 6–7</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?</div>
+            </td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1073–1100</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 8–9</td>
+          </tr>
+
+          <tr>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Norman Monasticism, Cluniac Orders &amp; Monastic Life</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?</div>
+            </td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1066–1100</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">pp. 10–11</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Independent Publication for AQA GCSE (Not Endorsed by AQA)</span>
+      <span class="pg">Page 1 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-ref" id="page-2" data-page="2">
+    <div class="ref-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>DOSSIER</small>
+          <span>REF</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">SPECIFICATION DOSSIER · KEY INDIVIDUALS &amp; CORE TERMINOLOGY (KT3)</div>
+          <h2>Key Historical Figures &amp; Core Concepts (c1066–c1100)</h2>
+        </div>
+        <div class="subpage-pill">c1066–c1100</div>
+      </div>
+
+      <div class="ref-sec-label">KEY HISTORICAL INDIVIDUALS &amp; ACTORS</div>
+      <div class="ref-figs-grid">
+        
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Archbishop Stigand of Canterbury</span>
+          <span class="ref-fig-role">Last Anglo-Saxon Archbisho</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Archbishop Lanfranc of Canterbury</span>
+          <span class="ref-fig-role">Norman Archbishop &amp; Monast</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">St Anselm of Canterbury</span>
+          <span class="ref-fig-role">Philosopher-Archbishop &amp; P</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Bishop Wulfstan of Worcester</span>
+          <span class="ref-fig-role">Last Surviving Anglo-Saxon</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Ranulf Flambard</span>
+          <span class="ref-fig-role">Royal Treasurer, Justiciar</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+
+      <div class="ref-fig-card" style="padding: 12px 10px;">
+        <div class="ref-fig-top">
+          <span class="ref-fig-name">Robert Curthose (Duke of Normandy)</span>
+          <span class="ref-fig-role">Eldest Son of William I &amp;</span>
+        </div>
+        <p class="ref-fig-desc" style="font-size: 10.6pt; line-height: 1.48;"></p>
+      </div>
+      </div>
+
+      <div class="ref-sec-label" style="margin-top:10px;">ESSENTIAL DISCIPLINARY CONCEPTS &amp; TERMINOLOGY</div>
+      <div class="ref-terms-grid">
+        
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Archbishop Stigand</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Wealthy pre-1066 Archbishop of Canterbury deposed in 1070 for pluralism and uncanonical appointment.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Normanisation</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Systematic replacement of Anglo-Saxon bishops, abbots, and lords with Norman appointments.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Tithes</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Compulsory Church tax requiring every parishioner to hand over one-tenth of yearly crops and animals.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Romanesque architecture</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Monumental Norman building style marked by thick stone walls, rounded semicircular arches, and drum piers.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Pope Gregory VII</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Assertive reforming Pope (1073–85) who challenged kings’ control over bishops while respecting William I.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Peter’s Pence</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Traditional annual English penny-per-hearth gift sent to the Pope in Rome, paid loyally by William I.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Monasticism</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Religious way of life where monks or nuns lived apart inside abbeys under vows of poverty, chastity, and obedience.</span>
+      </div>
+
+      <div class="ref-term-row" style="padding: 12px 10px;">
+        <span class="ref-term-k">Benedictine houses</span>
+        <span class="ref-term-v" style="font-size: 10.6pt; line-height: 1.48;">Monasteries following the sixth-century Rule of St Benedict, expanded across England under Norman lords.</span>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Norman Church &amp; Monasticism · Key Figures &amp; Terminology Dossier</span>
+      <span class="pg">Page 2 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-spine" id="page-3" data-page="3">
+    <div class="spine-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>TIMELINE</small>
+          <span>8</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2>Eight Defining Turning Points of Part 3 (c1066–c1100)</h2>
+        </div>
+        <div class="subpage-pill">c1066–c1100</div>
+      </div>
+      <p class="spine-lead">Lanfranc’s Reforms, Romanesque Cathedrals, Crown vs Papacy, Rufus, Anselm &amp; Cluniac Abbeys</p>
+
+      <div class="ms-list">
+        <div class="ms-line"></div>
+        
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1066–1070</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">1</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Stigand Deposed at the Council of Winchester</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Papal legates remove pluralist Archbishop Stigand and appoint Lanfranc of Bec, opening systematic Norman replacement of English bishops.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1070–1076</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">2</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Council of Winchester &amp; Archbishop Lanfranc’s Church Reforms</span>
+            <span class="ms-stage-tag">Enquiry 1</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Reforming Archbishop Lanfranc replaces Stigand, enforces clerical celibacy, bans simony, creates Church courts, and shifts sees from villages to major cities.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1075–1077</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">3</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Revolt of the Earls &amp; Foundation of Lewes Cluniac Priory</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Waltheof’s betrayal crushes the 1075 earls’ conspiracy while William de Warenne and Gundrada plant England’s first Cluniac priory at Lewes.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1078–1097</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">4</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Construction of the White Tower &amp; Monumental Romanesque Cathedrals</span>
+            <span class="ms-stage-tag">Enquiry 2</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Gundulf supervises London’s mighty limestone keep while Normans rebuild Canterbury, Winchester, Ely, and Durham on vast stone arches.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1080</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">5</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">William I Refuses Fealty to Pope Gregory VII</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">William pays customary Peter’s Pence cleanly yet draws a clear line rejecting papal overlordship over the English Crown.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1093–1095</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">6</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Anselm Made Archbishop &amp; the Showdown at Rockingham Council</span>
+            <span class="ms-stage-tag">Enquiry 3</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Rufus exploits vacant sees via Ranulf Flambard before investing reluctant scholar Anselm, then tries blocking Anselm’s loyalty to Pope Urban II.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1096–1097</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">7</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Robert Curthose Pawns Normandy &amp; Anselm Goes into Exile</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">William II lends 10,000 marks for Robert’s First Crusade pledge while deadlock over papal reform drives Archbishop Anselm out of England.</p>
+        </div>
+      </div>
+
+      <div class="ms-row">
+        <div class="ms-date-col">
+          <span class="ms-date-pill">1099–1100</span>
+        </div>
+        <div class="ms-dot-col">
+          <span class="ms-dot">8</span>
+        </div>
+        <div class="ms-card" style="padding: 4px 9px;">
+          <div class="ms-card-top">
+            <span class="ms-title">Trial of Ranulf Flambard’s Vacancies &amp; Crisis Before New Forest</span>
+            <span class="ms-stage-tag">Enquiry 4</span>
+          </div>
+          <p class="ms-desc" style="font-size: 7.2pt;">Chronicles denounce Flambard for squeezing vacant bishoprics and abbeys while Norman rule reaches peak fiscal strain across England.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Norman Church &amp; Monasticism · Master Chronological Spine</span>
+      <span class="pg">Page 3 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-4" data-page="4">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</h2>
+        </div>
+        <div class="hdr-dt">1066–1089</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">Before 1066</div>
+          <div class="flow-lbl">Late Anglo-Saxon Church &amp; Norman Criticism</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070</div>
+          <div class="flow-lbl">Fall of Archbishop Stigand &amp; Normanisation of Bishops</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–1089</div>
+          <div class="flow-lbl">Archbishop Lanfranc’s Moral &amp; Administrative Reforms</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1072–1076</div>
+          <div class="flow-lbl">Councils, Synods &amp; Separate Church Courts</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1072–1089</div>
+          <div class="flow-lbl">Urban Sees &amp; Canterbury Primacy Over York</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">The Late Anglo-Saxon Church &amp; Norman Criticism</span>
+              <span class="block-date">Before 1066</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Historians view the <strong>Anglo-Saxon Church before 1066</strong> with nuance. Far from dead, England boasted thriving stone parish churches, glorious illuminated Gospels, and devout native bishops like Wulfstan of Worcester. Ordinary English people attended Mass, baptised babies, and honoured local saints faithfully in their own language.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Yet continental Church reformers in Rome looked at England with alarm. Many rural English priests lived openly with wives and passed parish jobs to sons. Worse still, leading bishops ignored papal rules against <strong>simony</strong> (buying church offices), <strong>pluralism</strong> (holding multiple posts for cash), and <strong>nepotism</strong>. Reform became William’s promised mission in 1066.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> What strengths and weaknesses marked the Anglo-Saxon Church before 1066?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Fall of Archbishop Stigand &amp; Normanisation of Bishops</span>
+              <span class="block-date">1070</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">For four cautious years after Hastings, King William allowed native bishops to keep their cathedrals. He even employed controversial <strong>Archbishop Stigand</strong>, who held Canterbury and rich Winchester simultaneously through <strong>pluralism</strong> while accepting his pallium from an unrecognised anti-pope. However, once northern rebels fell in 1070, William moved swiftly.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Inviting papal legates from Rome to Winchester in Easter 1070, William deposed Stigand and several English bishops. Rapid <strong>Normanisation</strong> transformed England’s Church leadership under incoming <strong>Archbishop Lanfranc</strong>. Whenever native <strong>bishops</strong> or senior <strong>clergy</strong> died or rebelled, Norman monks replaced them—until Wulfstan of Worcester stood as the sole English bishop by 1080.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why and how did William carry out the Normanisation of English bishops in 1070?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</span>
+      <span class="pg">Page 4 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-5" data-page="5">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>01</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1070–1089</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Archbishop Lanfranc’s Moral &amp; Administrative Reforms</span>
+              <span class="block-date">1070–1089</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">To lead renewal, William summoned brilliant Italian scholar <strong>Archbishop Lanfranc</strong> from Caen’s abbey in 1070. Famous across Europe for sharp legal logic, Lanfranc launched sweeping <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism outright, insisting bishops live cleanly inside their dioceses rather than treating cathedrals like family cash chests.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Just as boldly, Lanfranc championed strict <strong>clerical celibacy</strong> so priests devoted all care to God instead of raising heirs on parish land. Knowing hundreds of English village priests were already married, he struck a wise compromise in 1076. Existing rural married priests kept their wives for life, yet no future priest or cathedral canon could wed.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What abuses did Archbishop Lanfranc attack through his Church reforms?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Councils, Synods &amp; Separate Church Courts</span>
+              <span class="block-date">1072–1076</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Before 1066, English bishops seldom met together and sat beside earls inside ordinary shire courts. Lanfranc changed Church governance permanently by holding frequent national <strong>councils and synods</strong>. These assemblies of bishops and abbots issued binding rules on liturgy, clergy conduct, and fasting across every English diocese.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Equally historic, William’s 1072–76 decree removed spiritual cases from sheriffs into separate <strong>Church courts</strong> ruled by Roman Canon Law. Priests accused of crimes answered now to bishops and new archdeacons rather than local hundred courts, alongside layfolk charged with adultery, perjury, heresy, or disputed wills. This boosted Church independence while planting future crown disputes.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why were councils, synods, and separate Church courts important reforms?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Urban Sees &amp; Canterbury Primacy Over York</span>
+              <span class="block-date">1072</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Under King Edward, several bishops sat inside sleepy rural villages like Dorchester, Elmham, or Sherborne—far from markets and sheriffs. From 1075 onward, Lanfranc shifted those cathedral seats straight into major fortified towns: Lincoln, Thetford (soon Norwich), Old Sarum (Salisbury), Chichester, and Chester. Putting cathedrals beside royal castles bound bishop and sheriff into twin pillars of urban authority.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Finally, Lanfranc crushed any northern clerical split. When Norman Archbishop Thomas of York claimed equal rank, Lanfranc produced ancient papal letters at the 1072 Accord of Winchester—persuading William that one united Church prevented northern rebellion. Thomas swore obedience to Canterbury, letting Lanfranc and William rule Church and Crown in remarkable harmony until 1087.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did moving bishoprics and the 1072 Accord strengthen Canterbury?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 01: The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</span>
+      <span class="pg">Page 5 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-6" data-page="6">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Cathedrals, Romanesque Architecture, Wealth &amp; Education</h2>
+        </div>
+        <div class="hdr-dt">1066–1100</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">1066–c1100</div>
+          <div class="flow-lbl">Wealth &amp; Political Role of the Norman Church</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–c1100</div>
+          <div class="flow-lbl">Monumental Cathedral-Building Programmes</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–c1100</div>
+          <div class="flow-lbl">Romanesque Architecture: Arches, Piers &amp; Vaults</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–c1100</div>
+          <div class="flow-lbl">Diocesan Administration &amp; Everyday Parish Priests</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–c1100</div>
+          <div class="flow-lbl">Changes in Education &amp; Cathedral Schools</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">The Wealth &amp; Political Role of the Norman Church</span>
+              <span class="block-date">1066–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Studying the <strong>wealth</strong> and role of the Church reveals why Norman kings guarded bishoprics so jealously. According to the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six per cent of England’s land—more than the king’s own private estates. Every parish villager also paid compulsory annual tithes (a tenth of all crops and livestock) plus burial and feast dues.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Because Norman bishops held vast fiefs directly from the Crown as tenants-in-chief, they performed huge political roles. Bishops like Lanfranc, Odo of Bayeux, and Durham’s Prince-Bishop served as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty essential to stable <strong>Norman rule</strong>.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the Church hold such huge wealth and political power under Norman rule?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Monumental Cathedral-Building Programmes</span>
+              <span class="block-date">1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Between 1070 and c1100, England witnessed one of Europe’s fastest <strong>cathedral-building programmes</strong>. Newly appointed Norman bishops disliked smaller, darker Anglo-Saxon stone minsters. They swept away old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham—replacing almost every English cathedral within one generation.</p>
+<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Raising these towering giants beside royal castles at Lincoln, Norwich, and Durham served both faith and conquest. Financed by rich English farmland and imported Barnack or Caen limestone, soaring bell towers announced God’s glory. They dwarfed wooden English cottages below, reminding townsfolk that heaven and stone architecture now spoke Norman.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Normans launch massive cathedral-building programmes across England?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Cathedrals, Romanesque Architecture, Wealth &amp; Education</span>
+      <span class="pg">Page 6 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-7" data-page="7">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>02</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Cathedrals, Romanesque Architecture, Wealth &amp; Education — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1070–1100</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Romanesque Architecture: Arches, Piers &amp; Vaults</span>
+              <span class="block-date">1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Norman masons built in continental <strong>Romanesque architecture</strong>, inspired by Roman arches and Normandy’s great Abbey of Saint-Étienne at Caen. Rather than pointed Gothic spires, Romanesque buildings featured massive stone walls pierced by narrow windows. Clean symmetrical three-storey interiors displayed unmistakable rounded semicircular arches towering row upon row.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Inside naves like Durham and Peterborough, enormous cylindrical piers supported heavy stone galleries and vaulted ceilings—Durham’s 1093 stone rib vault became an engineering marvel across Europe. Outside, deep stepped stone doorways glowed with geometric zigzags (chevron), diamond patterns, and carved beasts reminding illiterate villagers of heaven, judgement, and Norman might.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What were the key physical features of Norman Romanesque architecture?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Diocesan Administration &amp; Everyday Parish Priests</span>
+              <span class="block-date">1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Keeping order across huge English sees required tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman archdeacons, subdivided further into smaller rural deaneries. Archdeacons toured parishes yearly inspecting altars, books, clerical behaviour, and Church court fines.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">At ground level, village <strong>parish priests</strong> experienced far more continuity than lofty cathedral bishops. Appointed by the local manor lord and paid humbly from glebe strips and tithe shares, most remained native-born Englishmen sharing peasant hardships. Still, over two thousand wooden village churches gained sturdy stone chancels and carved Norman doorways.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did diocesan administration and parish priests operate under Norman rule?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Changes in Education &amp; Cathedral Schools</span>
+              <span class="block-date">1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Sweeping <strong>changes in education</strong> accompanied the cathedral boom. Before 1066, English monasteries had produced fine Old English prose and poetry alongside Latin. Under Norman bishops trained in European hubs like Bec and Paris, Old English teaching faded rapidly in favour of international Latin grammar, rhetoric, and Canon Law.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Gifted continental masters expanded cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter alongside grammar schools inside booming boroughs. They taught male novices, priests’ sons, and bright town boys while aristocratic girls learned privately in nunneries or castles. These schools supplied literate clerks for royal writs, Domesday audits, and Church courts.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did education change under Norman rule?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 02: Cathedrals, Romanesque Architecture, Wealth &amp; Education</span>
+      <span class="pg">Page 7 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-8" data-page="8">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Crown, Papacy, William II Rufus &amp; Archbishop Anselm</h2>
+        </div>
+        <div class="hdr-dt">1073–1100</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">1073–1087</div>
+          <div class="flow-lbl">William I &amp; Pope Gregory VII: Firm Royal Boundaries</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1087–1093</div>
+          <div class="flow-lbl">William II Rufus, Ranulf Flambard &amp; Church Vacancies</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1093–1094</div>
+          <div class="flow-lbl">Anselm Becomes Reluctant Archbishop of Canterbury</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">Mar 1095</div>
+          <div class="flow-lbl">Council of Rockingham (1095): King vs Pope</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1097–c1100</div>
+          <div class="flow-lbl">Anselm’s Exile &amp; The Investiture Controversy</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.9px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">William I &amp; Pope Gregory VII: Firm Royal Boundaries</span>
+              <span class="block-date">1073–1087</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 12.3px;">Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 0px;">William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did William I manage the Papacy while guarding royal power?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">William II Rufus, Ranulf Flambard &amp; Church Vacancies</span>
+              <span class="block-date">1087–1093</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 12.3px;">Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.76; margin-bottom: 0px;">Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Royal bailiffs stripped manor profits and taxed tenants directly into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did William II Rufus and Ranulf Flambard exploit the English Church?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: Crown, Papacy, William II Rufus &amp; Archbishop Anselm</span>
+      <span class="pg">Page 8 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-9" data-page="9">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>03</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Crown, Papacy, William II Rufus &amp; Archbishop Anselm — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1093–1100</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Anselm Becomes Reluctant Archbishop of Canterbury</span>
+              <span class="block-date">1093–1094</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">In March 1093, King William II fell desperately ill at Gloucester. Fearing eternal damnation for robbing churches, Rufus vowed reform—forcing weeping Italian scholar <strong>Archbishop Anselm</strong> of Bec Abbey to take Canterbury as bishops jammed the pastoral staff into his fist. Anselm warned he was a weak old sheep yoked to an untamed young bull.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Immediately after recovering, Rufus snapped back to old ways. Furious when Anselm offered just five hundred pounds instead of a massive gift—and demanded Rufus fill empty abbeys and hold reform synods—the king rejected Anselm’s gift coldly. Worse, Anselm insisted on travelling to collect his archbishop’s woollen pallium directly from reform Pope Urban II, whom Rufus refused to recognise.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did forcing Archbishop Anselm into Canterbury anger William II?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">The Council of Rockingham (1095): King vs Pope</span>
+              <span class="block-date">1095</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Tensions boiled over at the <strong>Council of Rockingham</strong> in March <strong>1095</strong> over <strong>royal power</strong> versus <strong>papal authority</strong>. Summoning bishops and lay barons to his Northamptonshire castle, Rufus accused Anselm of treason for obeying Pope Urban II without consent. The king insisted subjects could recognise a pope only if he picked him first.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Calmly defending <strong>papal authority</strong>, Anselm replied he rendered taxes and land service to Caesar, yet owed spiritual obedience straight to St Peter’s successor in Rome. Surprisingly, while royal-appointed Norman bishops urged Anselm to submit, lay barons refused to strip an archbishop’s office—leaving Rufus furious and outmanoeuvred into an uneasy truce.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> What happened at the 1095 Council of Rockingham, and what did it reveal?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Anselm’s Exile &amp; The Investiture Controversy</span>
+              <span class="block-date">1097–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Stalemate could not last. Though Rufus quietly recognised Urban II to obtain the pallium himself, he soon hauled Anselm into court claiming his Canterbury knights in Wales were poorly equipped. Tired of constant bullying and empty abbeys, Anselm sailed into voluntary exile in 1097. Rufus promptly reclaimed Canterbury’s income and rewarded Flambard with Durham in 1099.</p>
+<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Living in Rome and Lyons until c1100, Anselm joined Europe’s roaring <strong>Investiture Controversy</strong>. Papal councils strictly banned lay kings from "investing" new bishops with their sacred ring and staff or taking feudal homage from priests. When Rufus died in the New Forest in August 1100, Henry I recalled Anselm—yet bitter debate continued.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Anselm’s exile spark Europe’s Investiture Controversy debate?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 03: Crown, Papacy, William II Rufus &amp; Archbishop Anselm</span>
+      <span class="pg">Page 9 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread page-spread-verso" id="page-10" data-page="10">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Norman Monasticism, Cluniac Orders &amp; Monastic Life</h2>
+        </div>
+        <div class="hdr-dt">1066–1100</div>
+      </div>
+
+      <div class="flow" style="grid-template-columns: repeat(5, 1fr);">
+        
+        <div class="flow-st">
+          <div class="flow-kicker">1066–1086</div>
+          <div class="flow-lbl">Reform of Monasteries &amp; Replacement of Anglo-Saxon Abbots</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1077–c1100</div>
+          <div class="flow-lbl">Growth of Benedictine Houses &amp; Cluniac Orders</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1077–c1100</div>
+          <div class="flow-lbl">Lanfranc’s Monastic Constitutions &amp; Strict Discipline</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">c1070–c1100</div>
+          <div class="flow-lbl">Monastic Daily Life, Charity &amp; Healthcare</div>
+        </div>
+
+        <div class="flow-st">
+          <div class="flow-kicker">1070–c1100</div>
+          <div class="flow-lbl">Monastic Learning, Schools &amp; Shift to Latin Usage</div>
+        </div>
+      </div>
+
+      
+      <div class="eq-bar">
+        <span class="eq-pill">KEY ENQUIRY</span>
+        <span class="eq-txt">“How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?”</span>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.4px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 1</span>
+              <span class="block-title">Reform of Monasteries &amp; Replacement of Anglo-Saxon Abbots</span>
+              <span class="block-date">1066–1086</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism. Abbots fought at Hastings, sheltered Hereward at Ely, and guarded English relics. Determined on the <strong>reform of English monasteries</strong> and tighter royal loyalty, William and Lanfranc carried out a swift <strong>replacement of Anglo-Saxon abbots</strong>; by 1087 only three native abbots survived.</p>
+<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Bringing Norman monks from Caen or Bec into ancient English cloisters often sparked bitter resentment. At Glastonbury Abbey in 1083, fiery Norman Abbot Thurstan ordered English monks to abandon familiar Gregorian chant for harsher continental singing. When monks refused, Thurstan’s soldiers shot arrows from the gallery—killing three monks beside the altar before William banished him.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 2</span>
+              <span class="block-title">Growth of Benedictine Houses &amp; Cluniac Orders</span>
+              <span class="block-date">1077–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Despite early clashes, Norman conquest triggered an extraordinary monastic revival—expanding England’s roughly sixty monasteries past two hundred and fifty houses. Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory. They founded grand new <strong>Benedictine houses</strong> like Battle Abbey and turned cathedrals like Durham into monasteries.</p>
+<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Even more influential were new continental <strong>Cluniac orders</strong>. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung services—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077. Soon daughter houses rose, including Norfolk’s ornate Castle Acre Priory around 1089.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: Norman Monasticism, Cluniac Orders &amp; Monastic Life</span>
+      <span class="pg">Page 10 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-lesson page-spread" id="page-11" data-page="11">
+    <div class="lesson-top">
+      <div class="hdr">
+        <div class="hdr-num" style="background: var(--navy);">
+          <small>ENQUIRY</small>
+          <span>04</span>
+        </div>
+        <div class="hdr-tt" style="border-bottom-color: var(--navy);">
+          <div class="hdr-kt">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100)</div>
+          <h2 class="hdr-h2">Norman Monasticism, Cluniac Orders &amp; Monastic Life — Escalation &amp; Consequences</h2>
+        </div>
+        <div class="hdr-dt" style="background: var(--navy);">1077–1100</div>
+      </div>
+    </div>
+
+    <div class="prose-wrap">
+      <div class="prose-columns">
+        
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 3</span>
+              <span class="block-title">Lanfranc’s Monastic Constitutions &amp; Strict Discipline</span>
+              <span class="block-date">1077–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> What did Lanfranc’s Monastic Constitutions change inside English abbeys?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 12.3px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 4</span>
+              <span class="block-title">Monastic Daily Life, Charity &amp; Healthcare</span>
+              <span class="block-date">c1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Rigid clocks governed <strong>monastic daily life</strong>. Awakened around 2 a.m. by abbey bells, hooded monks filed down night stairs for candlelit Matins—completing eight Latin prayer offices before nightfall. Between services, monks spoke via hand signs inside the cloister, ate silent refectory meals of bread, beans, cheese, and fish, and attended daily Chapter meetings where rule-breakers were disciplined.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Yet monasteries never cut themselves off entirely from suffering neighbours. Gatehouse almoners handed surplus bread, ale, and old woollen habits in daily <strong>charity</strong> to hungry villagers and widows. Monastic infirmaries tended sick brothers and travellers using herbal gardens—exemplified at Cluniac Castle Acre Priory—while nuns in reformed houses taught noble girls and aided local women.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did monastic daily life serve both spiritual devotion and local communities?</div>
+          </div>
+
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
+            <div class="block-hdr">
+              <span class="stage-pill">STAGE 5</span>
+              <span class="block-title">Monastic Learning, Schools &amp; Shift to Latin Usage</span>
+              <span class="block-date">1070–c1100</span>
+            </div>
+            
+            <div class="block-prose">
+              <p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 6.4px;">Across scriptoria—warmed writing rooms where patient scribes copied manuscripts on calfskin vellum—Norman abbeys sparked a major burst of <strong>learning</strong>. Abbots imported classical works, Church fathers, and medicine texts straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans anchored abbey <strong>schools</strong> training oblates and future bishops.</p>
+<p class="prose-p" style="font-size: 12.75pt; line-height: 1.59; margin-bottom: 0px;">Equally historic was the rapid shift to universal <strong>Latin usage</strong>. Apart from Peterborough Abbey, where English monks kept writing the Anglo-Saxon Chronicle until 1154, Old English monastic literature died back sharply. Instead, a brilliant generation of Anglo-Norman monks—such as Eadmer, Simeon of Durham, and Orderic Vitalis—wrote vivid Latin histories preserving both Norman feats and English memory.</p>
+            </div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Norman monasticism transform learning, schools, and Latin usage?</div>
+          </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Enquiry 04: Norman Monasticism, Cluniac Orders &amp; Monastic Life</span>
+      <span class="pg">Page 11 / 12</span>
+    </footer>
+  </section>
+
+  <section class="page textbook-page page-quiz" id="page-12" data-page="12">
+    <div class="quiz-main">
+      <div class="subpage-hdr">
+        <div class="subpage-num">
+          <small>QUIZ BANK</small>
+          <span>20</span>
+        </div>
+        <div class="subpage-tt">
+          <div class="subpage-kicker">NORMAN ENGLAND, c1066–c1100 · KT3 (c1066–c1100) · ACTIVE RECALL</div>
+          <h2>Master Knowledge Retrieval Quiz (Questions 1–20)</h2>
+        </div>
+        <div class="subpage-pill">Partner / Solo</div>
+      </div>
+
+      <div class="quiz-inst">
+        <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
+      </div>
+
+      <div class="quiz-grid " style="gap: 10.6px;">
+        
+        <div class="quiz-card" style="padding: 11.4px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Anglo-Saxon Church &amp; Archbishop Lanfranc’s Reforms</span>
+            <span class="quiz-card-loc">pp. 4–5</span>
+          </div>
+          <ol class="quiz-ol" start="1" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Why did continental Church reformers criticise many pre-1066 English village priests?</li><li style="margin-bottom: 5.1px;">What corrupt Church abuse meant buying or selling sacred offices for money?</li><li style="margin-bottom: 5.1px;">What abuse meant holding two or more bishoprics simultaneously to collect multiple incomes?</li><li style="margin-bottom: 5.1px;">Which native English bishop was widely respected for personal devotion before and after 1066?</li><li style="margin-bottom: 0px;">In which year did papal legates depose Archbishop Stigand at Winchester?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.4px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Cathedrals, Romanesque Architecture, Wealth &amp; Education</span>
+            <span class="quiz-card-loc">pp. 6–7</span>
+          </div>
+          <ol class="quiz-ol" start="6" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Roughly what proportion of all English land was owned by the Church in the 1086 Domesday Book?</li><li style="margin-bottom: 5.1px;">What annual compulsory tax did villagers pay to support their local church?</li><li style="margin-bottom: 5.1px;">Which political roles did wealthy Norman bishops regularly perform for the king?</li><li style="margin-bottom: 5.1px;">Why did King William guard bishopric appointments so carefully?</li><li style="margin-bottom: 0px;">What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.4px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Crown, Papacy, William II Rufus &amp; Archbishop Anselm</span>
+            <span class="quiz-card-loc">pp. 8–9</span>
+          </div>
+          <ol class="quiz-ol" start="11" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">Which reforming Pope demanded in 1080 that King William I swear feudal homage to Rome?</li><li style="margin-bottom: 5.1px;">How did William I respond to Gregory VII’s 1080 demand for feudal homage?</li><li style="margin-bottom: 5.1px;">Which strict rules did William I enforce over papal letters and excommunications in England?</li><li style="margin-bottom: 5.1px;">Why did Pope Gregory VII tolerate William I’s independence without launching war?</li><li style="margin-bottom: 0px;">After Archbishop Lanfranc died in 1089, how long did William II Rufus leave Canterbury empty?</li>
+          </ol>
+        </div>
+
+        <div class="quiz-card" style="padding: 11.4px 12px;">
+          <div class="quiz-card-hdr">
+            <span class="quiz-card-tt" style="font-size: 9.68pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Norman Monasticism, Cluniac Orders &amp; Monastic Life</span>
+            <span class="quiz-card-loc">pp. 10–11</span>
+          </div>
+          <ol class="quiz-ol" start="16" style="font-size: 11.4pt; line-height: 1.49;">
+            <li style="margin-bottom: 5.1px;">By 1087, how many native Anglo-Saxon abbots still held office across England’s monasteries?</li><li style="margin-bottom: 5.1px;">Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?</li><li style="margin-bottom: 5.1px;">What sparked the deadly 1083 riot at Glastonbury Abbey under Abbot Thurstan?</li><li style="margin-bottom: 5.1px;">How did King William punish Norman Abbot Thurstan after the 1083 Glastonbury bloodshed?</li><li style="margin-bottom: 0px;">Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <footer class="ftr">
+      <span>The History Revision Hub · Norman Church &amp; Monasticism · Knowledge Retrieval Quiz</span>
+      <span class="pg">Page 12 / 12</span>
+    </footer>
+  </section>
+
+</body></html>

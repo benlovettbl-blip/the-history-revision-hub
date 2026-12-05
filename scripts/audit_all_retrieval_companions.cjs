@@ -246,6 +246,13 @@ const COMPANIONS_CATALOG = [
     expectedPages: 16,
     sheets: 4,
   },
+  {
+    tier: 'GCSE',
+    name: 'AQA 8145/2B/A: Norman England, c1066–c1100',
+    file: 'aqa_norman_england_retrieval_companion.pdf',
+    expectedPages: 16,
+    sheets: 4,
+  },
 ];
 
 async function runAudit() {

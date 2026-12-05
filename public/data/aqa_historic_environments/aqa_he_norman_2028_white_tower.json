@@ -1,0 +1,201 @@
+{
+  "unitId": "aqa_norman_england",
+  "siteId": "aqa_he_norman_2028_white_tower",
+  "siteName": "The White Tower, London",
+  "examYear": "2028",
+  "paperCode": "AQA 8145/2B/A • Question 4 (16 Marks · 0 SPaG)",
+  "mode": "building",
+  "summary": "Investigate why King William I ordered Bishop Gundulf to build the soaring Caen-stone White Tower beside London's Roman wall around 1078—connecting thick stone walls, first-floor entrances, St John's Chapel, and royal council halls to conquest, authority, and feudal kingship.",
+  "packPdfUrl": "/pdfs/aqa_norman_england/aqa_he_norman_2028_white_tower_pack.pdf",
+  "visual": {
+    "imageUrl": "/images/aqa_norman_england/he_2028_white_tower_plan.jpg",
+    "imageAlt": "Architectural floorplan of the White Tower in London showing the Great Hall, Council Chamber, St John's Chapel apse, corner spiral staircases, and thick masonry walls",
+    "caption": "Architectural plan of the White Tower (begun c1078): massive outer stone walls, spiral corner stairs, St John's Chapel, and royal council halls (Public Domain)."
+  },
+  "hotspots": [
+    {
+      "id": "council_chamber",
+      "label": "Upper Council Chamber & Royal State Apartments",
+      "xPct": 50,
+      "yPct": 68,
+      "physicalFeature": "Filling the upper storeys, the vast Council Chamber and royal apartments featured dressed Caen limestone fireplaces, private latrines inside thick walls, and broad hall spaces.",
+      "widerContextLink": "Proves the White Tower was no mere border barracks: it doubled as a glittering royal palace where William I and William II Rufus projected majesty over London's wealthy citizens and barons."
+    },
+    {
+      "id": "st_johns_chapel",
+      "label": "St John's Chapel (Romanesque Royal Chapel)",
+      "xPct": 78,
+      "yPct": 28,
+      "physicalFeature": "Projecting cleanly out of the south-east corner as a rounded apse, St John's Chapel showcases soaring rounded Romanesque arches, heavy cylindrical stone piers, and plain carved capitals in pale imported Caen stone.",
+      "widerContextLink": "Demonstrates the tight bond between Norman kingship and the reformed Church: crowned monarchs worshipped inside monumental Romanesque stone reflecting Lanfranc's architectural revolution."
+    },
+    {
+      "id": "great_banqueting_hall",
+      "label": "The Great Hall & Inner Defensive Dividing Wall",
+      "xPct": 39,
+      "yPct": 38,
+      "physicalFeature": "A massive internal stone spine wall divided the entire keep vertically into two halves, supporting heavy oak floors for the Great Hall and stopping attackers if one room fell.",
+      "widerContextLink": "Balanced magnificent royal feasting and feudal court display with ruthless military caution in a restless conquered city."
+    },
+    {
+      "id": "thick_caen_walls",
+      "label": "4.6-Metre Walls & Imported Caen Stone Quoins",
+      "xPct": 54,
+      "yPct": 86,
+      "physicalFeature": "Built from Kentish ragstone rubble faced and cornered with cream limestone shipped across the Channel from Caen in Normandy—walls reached 4.6 metres thick at the base and rose 27 metres high.",
+      "widerContextLink": "Whitewashed outer masonry gleamed visibly across London's timber skyline, stamping permanent foreign dominance—unlike temporary timber motte-and-bailey forts—and proving William's command of cross-Channel resources."
+    },
+    {
+      "id": "spiral_staircases",
+      "label": "Corner Turret Spiral Stairs & First-Floor Entry",
+      "xPct": 11,
+      "yPct": 19,
+      "physicalFeature": "Corner turrets housed tight clockwise spiral staircases designed to hamper right-handed attackers climbing upward, while the original doorway sat high on the first floor above a removable wooden stair.",
+      "widerContextLink": "Reflects constant Norman anxiety over urban rebellion (as in 1066–75) and baronial treachery—especially after Bishop Odo's 1088 revolt and Flambard's later Tower escape in 1100."
+    },
+    {
+      "id": "well_basement",
+      "label": "Subterranean Basement Vaults & Internal Well",
+      "xPct": 12,
+      "yPct": 83,
+      "physicalFeature": "Windowless stone-vaulted ground basements stored grain, barrels, and weaponry above a deep internal freshwater well sunk straight into London's gravel.",
+      "widerContextLink": "Allowed a small Norman garrison to survive months-long siege inside England's richest river port without surrendering to hostile Londoners or rival nobles."
+    }
+  ],
+  "five_lenses": [
+    {
+      "lens": "Location",
+      "headline": "South-East Corner of London's Roman Wall on the Thames",
+      "analysis": "William I built his stronghold right in the south-east angle of London's old Roman city wall overlooking the River Thames. This strategic chokepoint commanded river trade ships arriving from Europe, watched over London's restless Anglo-Saxon citizens, and plugged smoothly into royal Channel links."
+    },
+    {
+      "lens": "Function",
+      "headline": "Fortress, Royal Palace, Treasury Symbol & State Prison",
+      "analysis": "Begun around 1078 by Bishop Gundulf of Rochester, the White Tower replaced an earlier 1066 timber enclosure with an invincible stone keep. It served simultaneously to intimidate London, house royal court ceremonies in comfort, hold royal arms, and imprison political threats—most famously Bishop Ranulf Flambard in 1100."
+    },
+    {
+      "lens": "Structure & Design",
+      "headline": "27-Metre Caen-Stone Keep, Romanesque Chapel & First-Floor Door",
+      "analysis": "Rising nearly 90 feet above single-storey timber Saxon houses, its 4.6-metre thick ragstone walls, pale Caen limestone trim, first-floor entrance, and integrated St John's Chapel merged continental Romanesque church beauty with brutal siege architecture."
+    },
+    {
+      "lens": "Key People",
+      "headline": "William I, Bishop Gundulf, William II Rufus & Ranulf Flambard",
+      "analysis": "William I ordered the keep, Bishop Gundulf of Rochester (a gifted Norman monk-architect) supervised construction, and William II Rufus completed the upper walls and added an outer stone curtain wall around 1097—turning the Tower into a symbol of Rufus's harsh taxation managed by Ranulf Flambard."
+    },
+    {
+      "lens": "Culture & Values",
+      "headline": "Permanent Norman Supremacy Over Anglo-Saxon London",
+      "analysis": "Importing costly Caen stone straight from William's Normandy duchy proclaimed that Norman rule was irreversible. Unlike King Edward's open timber halls, the White Tower physically towered over English merchants as an emblem of feudal lordship, Romanesque piety, and royal majesty."
+    }
+  ],
+  "feature_linker": [
+    {
+      "feature": "Walls 4.6 metres thick at the base, faced with bright imported Caen limestone",
+      "widerContext": "Demonstrated permanent stone intimidation over London and William I's cross-Channel wealth and engineering skill."
+    },
+    {
+      "feature": "Position inside the south-east corner of London's Roman wall beside the Thames",
+      "widerContext": "Controlled England's richest commercial port while sealing off potential Viking river raids or citizen uprisings."
+    },
+    {
+      "feature": "St John's Chapel built cleanly inside the upper floors with rounded Romanesque arches",
+      "widerContext": "Linked royal kingship directly to Norman Church authority and continental architectural grandeur."
+    },
+    {
+      "feature": "Elevated first-floor main entrance reached only by removable external steps",
+      "widerContext": "Showed persistent Norman fear of sudden citizen or baronial attack inside conquered London."
+    },
+    {
+      "feature": "Spacious Council Chamber, Great Hall, stone fireplaces, and wall-built latrines",
+      "widerContext": "Proved the keep operated as a prestige royal residence and centre of feudal patronage, not just a grim fort."
+    },
+    {
+      "feature": "Internal deep freshwater well and vast vaulted basement storage",
+      "widerContext": "Enabled a small Norman garrison to endure prolonged siege by hostile townsmen or rebellious earls."
+    }
+  ],
+  "inspector_missions": [
+    {
+      "id": "seal_1",
+      "targetHotspotId": "thick_caen_walls",
+      "clue": "Tap the massive outer stone perimeter (Pin 4) built 4.6 metres thick and trimmed with pale French limestone.",
+      "contextPrompt": "Beat the Tour-Guide Trap: What did shipping Caen stone from Normandy for the White Tower signify to Londoners?",
+      "contextOptions": [
+        { "text": "It broadcast permanent foreign conquest and royal wealth, towering brightly above modest timber English houses.", "correct": true },
+        { "text": "Local English quarries had completely run out of stone across Britain by 1078.", "correct": false },
+        { "text": "It proved William I intended to hand London back to Saxon thegns within five years.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_2",
+      "targetHotspotId": "st_johns_chapel",
+      "clue": "Locate the rounded Romanesque apse projecting out of the east side (Pin 2) where monarchs attended royal Mass.",
+      "contextPrompt": "How does St John's Chapel inside the White Tower connect architecture to Part 3 Norman Church themes?",
+      "contextOptions": [
+        { "text": "Its rounded Romanesque arches and thick cylindrical piers mirrored continental church reforms linking royal rule with God's favour.", "correct": true },
+        { "text": "It was a Cluniac parish tavern built exclusively for peasant traders.", "correct": false },
+        { "text": "Its pointed Gothic spires copied late thirteenth-century French parliaments.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_3",
+      "targetHotspotId": "council_chamber",
+      "clue": "Inspect the spacious upper Council Chamber (Pin 1) equipped with stone fireplaces and royal apartments.",
+      "contextPrompt": "Why do historians argue the White Tower was designed for royal prestige and governance as well as warfare?",
+      "contextOptions": [
+        { "text": "Upper state apartments, fireplaces, and council halls allowed William I and Rufus to hold royal court and display feudal majesty.", "correct": true },
+        { "text": "The upper chamber held 10,000 peasant ploughs collected for the Domesday Book.", "correct": false },
+        { "text": "Townspeople elected city mayors inside the Council Chamber every Christmas.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_4",
+      "targetHotspotId": "spiral_staircases",
+      "clue": "Find the corner spiral turret (Pin 5) guarding access up through the keep from the elevated entrance.",
+      "contextPrompt": "What wider political anxiety explains defensive features like first-floor doors and narrow spiral stairs?",
+      "contextOptions": [
+        { "text": "After the 1067–75 revolts and Danish invasion threats, small Norman elites remained vulnerable inside a huge conquered city.", "correct": true },
+        { "text": "Architect Bishop Gundulf forgot to design ground-floor windows or doors.", "correct": false },
+        { "text": "London merchants asked William to lock out rival wool weavers from Flanders.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_5",
+      "targetHotspotId": "well_basement",
+      "clue": "Locate the vaulted lower storage basement and internal freshwater well (Pin 6) deep inside the keep.",
+      "contextPrompt": "How did this internal supply system strengthen Norman control over London and the Crown?",
+      "contextOptions": [
+        { "text": "An internal well and vast grain vaults let a royal garrison outlast any siege until Norman field armies arrived.", "correct": true },
+        { "text": "It pumped Thames water directly out to flood surrounding Kentish castles.", "correct": false },
+        { "text": "It served solely as a public bathhouse open to London apprentices.", "correct": false }
+      ]
+    }
+  ],
+  "essay_sandbox": {
+    "statements": [
+      {
+        "statement": "‘The main reason for building the White Tower was to intimidate London and crush rebellions.’ How far does a study of the White Tower support this statement? [16 marks]",
+        "cards": [
+          { "text": "Rising 27 metres with 4.6-metre thick walls inside London's Roman wall, it towered over timber Saxon houses as an unmistakable military deterrent.", "bucket": "supports", "explanation": "Shows sheer vertical scale and strategic corner siting aimed to overawe London." },
+          { "text": "A first-floor entrance, narrow spiral stairs, internal well, and vaulted food stores ensured a small garrison could withstand prolonged citizen or Danish attack.", "bucket": "supports", "explanation": "Confirms deep defensive planning against rebellion after 1067–75 risings." },
+          { "text": "Upper royal apartments, stone fireplaces, and the Council Chamber show William I and Rufus also used the Tower as a luxurious palace to display royal prestige.", "bucket": "other", "explanation": "Alternative factor: royal residence, kingship, and feudal status display." },
+          { "text": "St John's Chapel imported Caen limestone and Romanesque arches to fuse Norman monarchy visibly with God's blessing and Church reform.", "bucket": "other", "explanation": "Religious legitimation and continental Romanesque culture." },
+          { "text": "Standing right beside the River Thames, the keep guarded England's richest trade artery, customs income, and royal treasury links.", "bucket": "other", "explanation": "Economic control and maritime defence of the Thames estuary." }
+        ],
+        "modelJudgement": "Although the White Tower's royal apartments, St John's Chapel, and Thames-side trade grip prove it functioned as a prestige palace and symbol of Christian kingship, military intimidation and survival against urban or Danish revolt remained its primary driving purpose—seen unmistakably in its 4.6-metre walls, first-floor entrance, and internal siege well."
+      },
+      {
+        "statement": "‘The White Tower tells historians more about Norman royal status and wealth than about fear of English resistance.’ How far does a study of the White Tower support this statement? [16 marks]",
+        "cards": [
+          { "text": "Shipping tons of pale Caen limestone across the English Channel and hiring Bishop Gundulf displayed immense royal wealth and European ambition.", "bucket": "supports", "explanation": "Proves monumental status projection and economic power." },
+          { "text": "The spacious Council Chamber, Great Hall, wall-built latrines, and gleaming whitewashed walls rivalled the grandest palaces in Normandy.", "bucket": "supports", "explanation": "Shows deliberate court display and prestige." },
+          { "text": "William I built it immediately inside London's Roman wall beside two other forts (Baynard's Castle and Montfichet) to pin down a huge wary city.", "bucket": "other", "explanation": "Reveals security anxiety inside England's largest urban centre." },
+          { "text": "Windowless ground floors, 4.6-metre ramparts, clockwise stairs, and an internal well were pure siege-survival engineering.", "bucket": "other", "explanation": "Shows overriding caution against assault or long blockade." },
+          { "text": "Under William II Rufus (1097), heavy forced labour added a surrounding stone curtain wall, sparking chronicler complaints over harsh royal extortion.", "bucket": "other", "explanation": "Links the Tower to Rufus's coercive rule and taxation." }
+        ],
+        "modelJudgement": "While its imported Caen stone, Council Chamber, and Romanesque chapel certainly broadcast unmatched royal status, those displays sat atop a stark military fortress: thick windowless basements, first-floor entrances, and Rufus's 1097 outer wall reveal that Norman kings never stopped guarding against sudden English or baronial resistance."
+      }
+    ]
+  }
+}

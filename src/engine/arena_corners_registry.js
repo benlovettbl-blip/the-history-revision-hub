@@ -58,6 +58,7 @@ import { AQA_CONFLICT_INTERWAR_CORNERS } from './arena_corners/aqa_conflict_inte
 import { AQA_COLD_WAR_CORNERS } from './arena_corners/aqa_cold_war.js';
 import { AQA_HEALTH_PEOPLE_CORNERS } from './arena_corners/aqa_health_people.js';
 import { AQA_ELIZABETHAN_ENGLAND_CORNERS } from './arena_corners/aqa_elizabethan_england.js';
+import { AQA_NORMAN_ENGLAND_CORNERS } from './arena_corners/aqa_norman_england.js';
 
 export const ARENA_CORNERS_REGISTRY = {
   cme_new: CME_NEW_CORNERS,
@@ -105,6 +106,7 @@ export const ARENA_CORNERS_REGISTRY = {
   aqa_cold_war: AQA_COLD_WAR_CORNERS,
   aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_CORNERS,
+  aqa_norman_england: AQA_NORMAN_ENGLAND_CORNERS,
 };
 
 /**

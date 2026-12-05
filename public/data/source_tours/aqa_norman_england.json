@@ -1,0 +1,1803 @@
+{
+  "unitId": "aqa_norman_england",
+  "version": 1,
+  "tours": {
+    "aqanorm_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (2:25)",
+      "matchSourceIds": [
+        "aqa_norman_england_unit_cover"
+      ],
+      "title": "Norman England, c1066–c1100",
+      "eyebrow": "AQA GCSE HISTORY 8145/2B/A • UNIT TRAILER",
+      "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
+      "audio": "/audio/source_tours/aqanorm_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aqanorm_unit_cover_score.mp3",
+      "credit": "The Bayeux Tapestry, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 145.2,
+      "openingTitle": {
+        "eyebrow": "AQA GCSE 8145/2B/A · c1066–c1100",
+        "title": "Conquest, Lordship & Church",
+        "subtitle": "From Senlac Ridge and the Harrying of the North to Domesday, the White Tower, and St Anselm"
+      },
+      "closingTitle": {
+        "eyebrow": "Unit Trailer Complete",
+        "title": "How Deeply Did Norman Rule Transform England?",
+        "tagline": "Thirteen Enquiries • Three Historic Sites"
+      },
+      "endDilemma": {
+        "eyebrow": "Four Parts • Thirteen Enquiries",
+        "question": "How did a Norman elite conquer England at Hastings, remake lordship and law, and reshape the Church by 1100?",
+        "tip": "Trace armed force, castles, Domesday taxation, peasant continuity, Romanesque architecture, and Crown–Papacy conflict across all thirteen enquiries.",
+        "bookendNote": "Look again at those embroidered Norman horsemen charging across linen threads in Bayeux—stitched inside a conquered kingdom forever changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "1066 Succession Crisis & Four Claimants"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Stamford Bridge, Hastings & Tactics"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Harrying of the North, Castles & Revolts"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "William I’s Governance & William II Rufus"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Feudalism, Homage & Lordship"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Law, Forest Laws & Domesday Book"
+          },
+          {
+            "index": 6,
+            "num": "7",
+            "title": "Rural Villages & Ordinary Peasantry"
+          },
+          {
+            "index": 7,
+            "num": "8",
+            "title": "Norman Towns, Trade & French Culture"
+          },
+          {
+            "index": 8,
+            "num": "9",
+            "title": "Lanfranc’s Norman Church Reforms"
+          },
+          {
+            "index": 9,
+            "num": "10",
+            "title": "Romanesque Cathedrals, Wealth & Learning"
+          },
+          {
+            "index": 10,
+            "num": "11",
+            "title": "Crown, Papacy, Rufus & St Anselm"
+          },
+          {
+            "index": 11,
+            "num": "12",
+            "title": "Cluniac Monasticism & Cloister Life"
+          },
+          {
+            "index": 12,
+            "num": "13",
+            "title": "Historic Environment Studio (2027–2029)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Throne Without an Heir",
+          "eraBadge": "JANUARY 1066",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/l01_edward_funeral_westminster.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 20.14,
+          "durSec": 20.14,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Westminster Abbey, January 1066. King Edward the Confessor died leaving no son, sparking a four-way struggle among young Edgar Ætheling, Harald Hardrada of Norway, Duke William of Normandy, and England’s newly crowned King Harold II."
+        },
+        {
+          "id": "b2",
+          "label": "Stamford Bridge to Senlac",
+          "eraBadge": "SEPTEMBER–OCTOBER 1066",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.03,
+          "startSec": 20.69,
+          "speechStartSec": 21.24,
+          "speechEndSec": 38.34,
+          "durSec": 17.65,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "After marching north to shatter Hardrada at Stamford Bridge, exhausted English housecarls hurried south to Senlac Ridge. On the fourteenth of October, Norman archers, cavalry, and feigned retreats broke the shieldwall and killed Harold."
+        },
+        {
+          "id": "b3",
+          "label": "Castles & Scorched Earth",
+          "eraBadge": "1067–1075",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.04,
+          "startSec": 38.89,
+          "speechStartSec": 39.44,
+          "speechEndSec": 56.27,
+          "durSec": 17.38,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Winning Hastings was only the start. Confronted by Exeter, Edwin and Morcar, Danish fleets, and Hereward at Ely, King William pinned down towns with motte-and-bailey castles and burned Yorkshire villages during the Harrying of the North."
+        },
+        {
+          "id": "b4",
+          "label": "Feudalism & The White Tower",
+          "eraBadge": "c1070–1086",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.03,
+          "startSec": 56.82,
+          "speechStartSec": 57.37,
+          "speechEndSec": 72.24,
+          "durSec": 15.42,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "William stripped roughly four thousand English thegns in favour of two hundred Norman barons bound by feudal homage and knight service, raising mighty stone fortresses like London’s White Tower along the Thames."
+        },
+        {
+          "id": "b5",
+          "label": "Forests & Domesday Parchment",
+          "eraBadge": "1085–1086",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/l06_domesday_yorkshire.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.04,
+          "startSec": 72.79,
+          "speechStartSec": 73.34,
+          "speechEndSec": 89.88,
+          "durSec": 17.09,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Meanwhile royal Forest laws threatened deer poachers with blinding, and in 1086 Domesday inquisitors rode through every shire recording hides, oxen, and watermills to lock in Norman landholding and royal taxation."
+        },
+        {
+          "id": "b6",
+          "label": "Ploughshares, Boroughs & Wool",
+          "eraBadge": "c1066–c1100",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 90.43,
+          "speechStartSec": 90.98,
+          "speechEndSec": 107.48,
+          "durSec": 17.05,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In rural open fields, peasants drove the same ox-ploughs yet faced steeper rents, lordly mills, and creeping unfreedom—even as charters, guilds, and wool exports revived Norman boroughs speaking French law."
+        },
+        {
+          "id": "b7",
+          "label": "Lanfranc & Towering Stone",
+          "eraBadge": "1070–1095",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_norman_england/l10_winchester_transept.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.04,
+          "startSec": 108.03,
+          "speechStartSec": 108.58,
+          "speechEndSec": 123.21,
+          "durSec": 15.18,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Archbishop Lanfranc banned simony, enforced clerical celibacy, built separate Church courts, and raised vast Romanesque cathedrals—while patron families planted strict Cluniac priories like Castle Acre across Norfolk."
+        },
+        {
+          "id": "b8",
+          "label": "Rufus, Anselm & The Forest",
+          "eraBadge": "1087–1100",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 123.76,
+          "speechStartSec": 124.31,
+          "speechEndSec": 141.61,
+          "durSec": 17.85,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Under King William II Rufus, royal treasurers drained vacant sees and drove Archbishop Anselm into exile after Rockingham—until a New Forest arrow ended Rufus’s reign in 1100, sealing thirty-four decisive years of conquest."
+        }
+      ]
+    },
+    "aqanorm_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_1_banner"
+      ],
+      "title": "West Stow Settlement & Anglo-Saxon Wealth (1066)",
+      "eyebrow": "LESSON SCENE SETTER • ENGLAND, 1066",
+      "image": "/images/aqa_norman_england/l01_west_stow_village.jpg",
+      "audio": "/audio/source_tours/aqanorm_l01_banner.mp3",
+      "credit": "Reconstructed Anglo-Saxon Timber Village Halls, West Stow, Suffolk (Geograph 6442982, CC BY-SA 2.0)",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Timber Halls",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 58,
+          "subtitle": "Step across a quiet Suffolk clearing of steep thatched roofs and oak-framed timber halls—the kind of settled farming community sustaining Anglo-Saxon England in 1066."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Riches",
+          "startSec": 12.9,
+          "scale": 1.8,
+          "originX": 70,
+          "originY": 55,
+          "subtitle": "Behind modest rural villages lay Europe’s best-ordered royal treasury, silver currency, and tax-paying shires—wealth watched closely by Normandy and Norway alike."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Crown",
+          "startSec": 24.2,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When King Edward the Confessor died without a son in January 1066, four rivals prepared to fight for that rich kingdom. Who held the strongest claim?"
+        }
+      ]
+    },
+    "aqanorm_l01_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:22)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_1_cameo"
+      ],
+      "title": "King Edward the Confessor Enthroned (Bayeux Scene 1)",
+      "eyebrow": "KEY INDIVIDUAL • WESTMINSTER, 1065",
+      "image": "/images/aqa_norman_england/ki_edward_confessor.jpg",
+      "audio": "/audio/source_tours/aqanorm_l01_cameo.mp3",
+      "credit": "Bayeux Tapestry Scene 1, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 21.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crown & Sceptre",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 44,
+          "subtitle": "Follow the embroidered Latin letters spelling Edward Rex as the bearded old king sits crowned under twin arches holding a gilded sceptre."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gesturing Hand",
+          "startSec": 10.3,
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 55,
+          "subtitle": "Notice how Edward leans forward to address Earl Harold beside him—leaving Normandy and Wessex to quarrel bitterly over what the dying monarch promised."
+        }
+      ]
+    },
+    "aqanorm_l01_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l01_source_b"
+      ],
+      "matchImageSubstrings": [
+        "l01_bayeux_harold_oath.jpg"
+      ],
+      "title": "Bayeux Tapestry Scene 23: Harold’s Oath on Relics (1064)",
+      "eyebrow": "GUIDED SOURCE TOUR • NORMANDY, c1064",
+      "image": "/images/aqa_norman_england/l01_bayeux_harold_oath.jpg",
+      "audio": "/audio/source_tours/aqanorm_l01_src_b.mp3",
+      "credit": "Bayeux Tapestry Scene 23, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Duke Enthroned",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 48,
+          "subtitle": "On the left sits Duke William holding a drawn sword of authority, watching his English guest beneath the canopy of a Norman hall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Outstretched Hands",
+          "startSec": 11.4,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 52,
+          "subtitle": "In the centre, Earl Harold stretches each hand toward two covered golden reliquary chests—Norman chroniclers claimed sacred bones were concealed beneath."
+        },
+        {
+          "id": "b3",
+          "label": "3. Norman Justification",
+          "startSec": 21.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stitched under Bishop Odo’s supervision after Hastings, this linen panel branded Harold an oath-breaker before Christendom. Yet how freely was any vow sworn?"
+        }
+      ]
+    },
+    "aqanorm_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_2_banner"
+      ],
+      "title": "Duke William’s Invasion Fleet Crossing the Channel (1066)",
+      "eyebrow": "LESSON SCENE SETTER • ENGLISH CHANNEL, SEPT 1066",
+      "image": "/images/aqa_norman_england/l02_bayeux_norman_fleet.jpg",
+      "audio": "/audio/source_tours/aqanorm_l02_banner.mp3",
+      "credit": "Bayeux Tapestry Scene 38 Digital Survey • Musée de Bayeux (Public Domain)",
+      "durationSec": 33.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Overlapping Hulls",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 50,
+          "subtitle": "Look at the forest of tall masts, billowing striped sails, and rows of painted Norman shields lining the gunwales through choppy Channel waters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Warhorses",
+          "startSec": 11.9,
+          "scale": 2,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Stretched inside open dragon-prowed hulls stand armoured warhorse heads shoulder to shoulder—an amphibious cavalry transport unseen in northern Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fatal Timing",
+          "startSec": 21.7,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Delayed for weeks at Saint-Valery, southern winds struck at the very hour Harold’s tired housecarls were still celebrating victory in Yorkshire."
+        }
+      ]
+    },
+    "aqanorm_l02_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:22)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_2_cameo"
+      ],
+      "title": "Silver PAX Penny of King Harold II Godwinson (1066)",
+      "eyebrow": "KEY INDIVIDUAL • LONDON MINT, 1066",
+      "image": "/images/aqa_norman_england/ki_harold_godwinson.jpg",
+      "audio": "/audio/source_tours/aqanorm_l02_cameo.mp3",
+      "credit": "Yorkshire Museum YORYM 2000.1348 • Silver PAX Penny of Harold II (CC BY-SA 4.0 / PD)",
+      "durationSec": 21.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Diadem & Sceptre",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 50,
+          "subtitle": "Examine the left silver coin face stamped for Harold Rex Anglorum—depicting the bearded English monarch wearing a pearl crown with royal sceptre."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Word PAX",
+          "startSec": 10.3,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 50,
+          "subtitle": "Across the reverse sits the single Latin word PAX—peace. Within nine months, that crowned king marched twice across England and died at Senlac."
+        }
+      ]
+    },
+    "aqanorm_l02_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l02_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l02_bayeux_harold_death.jpg"
+      ],
+      "title": "Bayeux Tapestry Scene 57: The Fall of King Harold II",
+      "eyebrow": "GUIDED SOURCE TOUR • SENLAC RIDGE, 14 OCT 1066",
+      "image": "/images/aqa_norman_england/l02_bayeux_harold_death.jpg",
+      "audio": "/audio/source_tours/aqanorm_l02_src_c.mp3",
+      "credit": "Bayeux Tapestry Scene 57, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Eye Arrow",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Beneath the Latin caption Harold Rex Interfectus Est stands a mailed warrior gripping an arrow shaft beside his eye underneath plunging Norman volleys."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mounted Blow",
+          "startSec": 12.2,
+          "scale": 2,
+          "originX": 68,
+          "originY": 56,
+          "subtitle": "Right alongside, a charging Norman knight slashes downward with a broadsword against a falling axeman—representing either two stages of Harold’s death or slain companions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shieldwall Broken",
+          "startSec": 24.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Notice the broken spears and fallen horses strewn along the lower margin: late afternoon attrition finally cracked England’s resistance."
+        }
+      ]
+    },
+    "aqanorm_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_3_banner"
+      ],
+      "title": "Clifford’s Tower Atop William’s Steep Motte at York",
+      "eyebrow": "LESSON SCENE SETTER • YORK, 1068–1070",
+      "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+      "audio": "/audio/source_tours/aqanorm_l03_banner.mp3",
+      "credit": "York Castle Motte and Clifford's Tower • Steven Fruitsmaak (Public Domain)",
+      "durationSec": 33.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Man-Made Mound",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Look up the steep grass-covered slopes of the artificial earthen motte—heaped high by forced labour where River Ouse and River Foss guard the northern capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Twin Strongholds",
+          "startSec": 12.4,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "After rebels burned his first wooden keep in 1069, William returned within weeks to raise a second motte opposite—making rebellion fatal across Yorkshire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winter Devastation",
+          "startSec": 23.7,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When timber keeps alone could not halt Anglo-Danish alliances, William unleashed the Harrying of the North across winter 1069–70."
+        }
+      ]
+    },
+    "aqanorm_l03_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Emblem Clue (0:24)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_3_cameo"
+      ],
+      "title": "Duke William Seated With Drawn Sword (Bayeux Scene 44)",
+      "eyebrow": "KEY INDIVIDUAL • HASTINGS CAMP, 1066",
+      "image": "/images/aqa_norman_england/ki_william_conqueror.jpg",
+      "audio": "/audio/source_tours/aqanorm_l03_cameo.mp3",
+      "credit": "Bayeux Tapestry Scene 44, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 24.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Central Commander",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "William sits in the centre resting an upright broadsword across his knee—projected as an iron-willed ruler dispensing orders rather than mere battlefield raider."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flanking Kin",
+          "startSec": 11.4,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 55,
+          "subtitle": "Directly beside him sit his half-brothers Bishop Odo on the left and Count Robert of Mortain pointing outward on the right—already planning earthwork castles."
+        }
+      ]
+    },
+    "aqanorm_l03_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l03_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l03_chepstow_great_tower.jpg"
+      ],
+      "title": "William fitzOsbern’s Great Stone Tower at Chepstow",
+      "eyebrow": "GUIDED SOURCE TOUR • WELSH MARCHES, c1067",
+      "image": "/images/aqa_norman_england/l03_chepstow_great_tower.jpg",
+      "audio": "/audio/source_tours/aqanorm_l03_src_a.mp3",
+      "credit": "The Great Tower at Chepstow Castle • Geograph 8152567 (CC BY-SA 2.0)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cliff-Top Keep",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Rising sheer above the River Wye stands William fitzOsbern’s rectangular limestone hall-keep—begun in stone while most English castles remained earth and oak."
+        },
+        {
+          "id": "b2",
+          "label": "2. Roman Spoils",
+          "startSec": 11.4,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 62,
+          "subtitle": "Notice the warm red Roman tile bands stitched inside its lower stonework, salvaged from nearby Roman ruins to display imperial continuity and vast lordship."
+        },
+        {
+          "id": "b3",
+          "label": "3. Marcher Autonomy",
+          "startSec": 23.8,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Along the Welsh frontier, William handed compact blocks of territory to fitzOsbern, Roger of Montgomery, and Hugh of Avranches to pacify border raids."
+        }
+      ]
+    },
+    "aqanorm_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_4_banner"
+      ],
+      "title": "Norwich Castle Keep Rebuilt Under William II Rufus",
+      "eyebrow": "LESSON SCENE SETTER • EAST ANGLIA, c1095",
+      "image": "/images/aqa_norman_england/l04_norwich_castle_keep.jpg",
+      "audio": "/audio/source_tours/aqanorm_l04_banner.mp3",
+      "credit": "Norwich Castle Keep • Geograph (CC BY-SA 2.0)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Palace Citadel",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Towering over East Anglia’s cleared urban heart stands Norwich’s pale stone keep—ordered by King William II Rufus around 1094–95 in gleaming Caen limestone."
+        },
+        {
+          "id": "b2",
+          "label": "2. Royal Continuity",
+          "startSec": 12.6,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 65,
+          "subtitle": "Though Normans built colossal stone monuments, royal control still depended on Anglo-Saxon shire courts, loyal sheriffs, written writs, and silver taxation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Realms Split",
+          "startSec": 24.1,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When William I died in 1087 dividing Normandy and England between his eldest sons, could William II Rufus hold his crown safely to 1100?"
+        }
+      ]
+    },
+    "aqanorm_l04_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Portrait Clue (0:23)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_4_cameo"
+      ],
+      "title": "Bishop Odo Blessing the Norman Banquet (Bayeux Scene 43)",
+      "eyebrow": "KEY INDIVIDUAL • HASTINGS & KENT, 1066–88",
+      "image": "/images/aqa_norman_england/ki_bishop_odo.jpg",
+      "audio": "/audio/source_tours/aqanorm_l04_cameo.mp3",
+      "credit": "Bayeux Tapestry Scene 43, c.1070s • Musée de Bayeux (Public Domain)",
+      "durationSec": 23.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Clerical Tonsure",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Look under the central arch at Bishop Odo of Bayeux raising two fingers in blessing above a semicircular feast before Hastings."
+        },
+        {
+          "id": "b2",
+          "label": "2. Proud Rebel",
+          "startSec": 10.5,
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Made Earl of Kent and trusted regent by William I, Odo later backed Robert Curthose in the 1088 Baronial Rebellion against William II Rufus."
+        }
+      ]
+    },
+    "aqanorm_l04_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l04_source_c"
+      ],
+      "matchImageSubstrings": [
+        "l04_rufus_stone.jpg"
+      ],
+      "title": "The Rufus Stone in Hampshire’s New Forest",
+      "eyebrow": "GUIDED SOURCE TOUR • NEW FOREST, AUG 1100",
+      "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
+      "audio": "/audio/source_tours/aqanorm_l04_src_c.mp3",
+      "credit": "The Rufus Stone Monument, New Forest, Hampshire • Geograph (CC BY-SA 2.0)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cast-Iron Obelisk",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Enclosed inside protective Victorian cast-iron plating stands the traditional memorial stone marking where King William II Rufus fell during a royal deer hunt."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forest Shadow",
+          "startSec": 13.8,
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 60,
+          "subtitle": "Around the monument stand oak and beech trees of the New Forest—reserved strictly under hated royal Forest laws for royal sport."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fatal Arrow",
+          "startSec": 26.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Struck on 2 August 1100, Rufus died instantly before Henry I seized Winchester’s treasury—leaving chroniclers torn between accident and divine judgement."
+        }
+      ]
+    },
+    "aqanorm_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_5_banner"
+      ],
+      "title": "Portchester Castle’s Norman Great Keep in Hampshire",
+      "eyebrow": "LESSON SCENE SETTER • PORTSMOUTH HARBOUR, c1100",
+      "image": "/images/aqa_norman_england/l05_portchester_castle.jpg",
+      "audio": "/audio/source_tours/aqanorm_l05_banner.mp3",
+      "credit": "Norman Keep at Portchester Castle, Hampshire • Geograph (CC BY-SA 2.0)",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Seaward Stronghold",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Built directly inside an ancient Roman shore fort at Portchester, this heavy stone keep commanded southern shipping lanes linking Hampshire estates to Normandy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Conditional Land",
+          "startSec": 12.1,
+          "scale": 1.85,
+          "originX": 35,
+          "originY": 58,
+          "subtitle": "Normans did not hold manors outright like modern property—every acre belonged to King William I, leased downward on strict pledges of knight service."
+        },
+        {
+          "id": "b3",
+          "label": "3. Aristocratic Revolution",
+          "startSec": 24.3,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Between 1066 and 1086, roughly four thousand English thegns vanished beneath two hundred French tenants-in-chief and their sub-vassal knights."
+        }
+      ]
+    },
+    "aqanorm_l05_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:22)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_5_cameo"
+      ],
+      "title": "Count Robert de Mortain (Bayeux Tapestry Scene 44)",
+      "eyebrow": "KEY INDIVIDUAL • CORNWALL & YORKSHIRE",
+      "image": "/images/aqa_norman_england/ki_robert_de_mortain.jpg",
+      "audio": "/audio/source_tours/aqanorm_l05_cameo.mp3",
+      "credit": "Bayeux Tapestry Scene 44 Detail • Musée de Bayeux (Public Domain)",
+      "durationSec": 21.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pointing Hand",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Turned toward his half-brother William sits Count Robert of Mortain, wearing a belted tunic and gesturing urgently across the Hastings council."
+        },
+        {
+          "id": "b2",
+          "label": "2. Scattered Manors",
+          "startSec": 10.9,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Rewarded with nearly eight hundred English manors across twenty shires, Mortain proved how richly loyal kin profited from Anglo-Saxon dispossession."
+        }
+      ]
+    },
+    "aqanorm_l05_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l05_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l03_ludlow_castle.jpg"
+      ],
+      "title": "Ludlow Castle Above the River Teme in Shropshire",
+      "eyebrow": "GUIDED SOURCE TOUR • SHROPSHIRE MARCH, c1086",
+      "image": "/images/aqa_norman_england/l03_ludlow_castle.jpg",
+      "audio": "/audio/source_tours/aqanorm_l05_src_a.mp3",
+      "credit": "Ludlow Castle Ruins, Shropshire • User:Giano II (Public Domain)",
+      "durationSec": 34.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ridge Gatehouse",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Crowning a rocky Shropshire bluff stands the square Norman gatehouse-keep raised by the Lacy barons to anchor their feudal honour above Ludlow’s river ford."
+        },
+        {
+          "id": "b2",
+          "label": "2. Curtain Ramparts",
+          "startSec": 11.7,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 55,
+          "subtitle": "Stretching outward run stout stone curtain walls protecting knights’ quarters, stables, and the lord’s honorial hall—where vassal tenants gathered to settle land disputes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Knight Quotas",
+          "startSec": 22.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Subinfeudation let barons like the Lacys carve out smaller knight’s fees around castles in return for forty days’ armed garrison duty each year."
+        }
+      ]
+    },
+    "aqanorm_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Inspect the Folio (0:38)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_6_banner"
+      ],
+      "title": "Folio From the 1086 Great Domesday Book",
+      "eyebrow": "LESSON SCENE SETTER • WINCHESTER TREASURY, 1086",
+      "image": "/images/aqa_norman_england/l06_great_domesday_book.jpg",
+      "audio": "/audio/source_tours/aqanorm_l06_banner.mp3",
+      "credit": "Great Domesday Book Folio • The National Archives, Kew (OGL v3.0)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red Rubric Headings",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 35,
+          "originY": 28,
+          "subtitle": "Look at the bright red-ink Latin rubric crossing through pre-1066 English names and flagging each numbered baronial tenant-in-chief holding manors in the shire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crisp Columns",
+          "startSec": 12.2,
+          "scale": 2,
+          "originX": 62,
+          "originY": 58,
+          "subtitle": "Every tidy black line beneath tallies taxable hides, plough teams, mills, woodlands, and cash valuations under King Edward versus King William."
+        },
+        {
+          "id": "b3",
+          "label": "3. Total Audit",
+          "startSec": 23.4,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Compiled within eight months of Gloucester Council 1085, this written parchment book left English chroniclers stunned that not even an ox or pig escaped royal notice."
+        }
+      ]
+    },
+    "aqanorm_l06_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Artefact Clue (0:25)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_6_cameo"
+      ],
+      "title": "The Iron-Bound Domesday Treasury Chest",
+      "eyebrow": "ARCHIVE ARTEFACT • WESTMINSTER & WINCHESTER",
+      "image": "/images/aqa_norman_england/l06_domesday_chest.jpg",
+      "audio": "/audio/source_tours/aqanorm_l06_cameo.mp3",
+      "credit": "Iron-Bound Domesday Chest • Public Domain Engraving",
+      "durationSec": 25.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Triple Iron Locks",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Examine the three heavy wrought-iron padlocks bolted across the front plank—designed so no royal official could open the survey chests without witnesses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Binding Record",
+          "startSec": 11.9,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Why did men call this audit Domesday—Judgement Day? Because once recorded inside those volumes, royal tax demands and baronial titles allowed zero appeal."
+        }
+      ]
+    },
+    "aqanorm_l06_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l06_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_new_forest_beech.jpg"
+      ],
+      "title": "Ancient Pollarded Beech Woodland in the New Forest",
+      "eyebrow": "GUIDED SOURCE TOUR • NEW FOREST, c1079–1100",
+      "image": "/images/aqa_norman_england/l06_new_forest_beech.jpg",
+      "audio": "/audio/source_tours/aqanorm_l06_src_a.mp3",
+      "credit": "Pollarded Beech Trees in the New Forest, Hampshire • Geograph (CC BY-SA 2.0)",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pollarded Trunks",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Look at the ancient gnarled trunks cut high off the ground so livestock and wild deer could graze below without stripping tender upper branches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Law Apart",
+          "startSec": 12.5,
+          "scale": 1.9,
+          "originX": 70,
+          "originY": 62,
+          "subtitle": "Declared a royal Forest by William I around 1079, Hampshire hamlets lost common pasture and firewood rights under hated Forest wardens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Harsh Penalties",
+          "startSec": 23.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Under Forest law outside ordinary shire justice, killing a royal hart or hind carried blinding—deepening peasant bitterness toward Norman rule."
+        }
+      ]
+    },
+    "aqanorm_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Village (0:35)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_7_banner"
+      ],
+      "title": "Thatched Timber Peasant Hall at West Stow",
+      "eyebrow": "LESSON SCENE SETTER • RURAL MANOR, c1086",
+      "image": "/images/aqa_norman_england/l07_west_stow_hall.jpg",
+      "audio": "/audio/source_tours/aqanorm_l07_banner.mp3",
+      "credit": "Reconstructed Medieval Timber Hall, West Stow, Suffolk • Mike Tinnion (CC BY-SA 3.0)",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reed Thatch",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 45,
+          "originY": 40,
+          "subtitle": "Follow the steep reed thatch and split-oak plank walls—techniques passed unchanged across rural English families long after French earls took over at Westminster."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mud & Fire",
+          "startSec": 11.9,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Inside cramped wattle-and-daub rooms, nine in ten English households still cooked stew over open hearths, baked coarse barley bread, and wintered sheep indoors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Paid?",
+          "startSec": 23.8,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet even where ploughing seasons barely shifted, Norman bailiffs squeezed higher rents, guarded watermills, and pushed free peasants toward villeinage."
+        }
+      ]
+    },
+    "aqanorm_l07_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Manuscript Clue (0:23)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_7_cameo"
+      ],
+      "title": "Eleventh-Century Calendar Scene of Ox-Team Ploughing",
+      "eyebrow": "CONTEMPORARY MANUSCRIPT • BRITISH LIBRARY",
+      "image": "/images/aqa_norman_england/l07_ox_plough_ms.jpg",
+      "audio": "/audio/source_tours/aqanorm_l07_cameo.mp3",
+      "credit": "Eleventh-Century Anglo-Saxon Calendar Manuscript • British Library (Public Domain)",
+      "durationSec": 23.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Heavy Yoke",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Notice the four sturdy oxen yoked shoulder to shoulder dragging a heavy wheeled wooden ploughshare across open-field clay strips."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unbroken Rhythm",
+          "startSec": 10.5,
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "Behind walks the peasant driver with a long goad while his mate scatters winter seed—reminding historians that rural labour stayed stubbornly continuous."
+        }
+      ]
+    },
+    "aqanorm_l07_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l07_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l06_domesday_yorkshire.jpg"
+      ],
+      "title": "Yorkshire Domesday Folio Recording Wasta After 1069",
+      "eyebrow": "GUIDED SOURCE TOUR • SNEKULFCROS HUNDRED, YORKS",
+      "image": "/images/aqa_norman_england/l06_domesday_yorkshire.jpg",
+      "audio": "/audio/source_tours/aqanorm_l07_src_a.mp3",
+      "credit": "Great Domesday Book Yorkshire Folio, 1086 • The National Archives (Public Domain)",
+      "durationSec": 36.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Counted Fields",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 42,
+          "originY": 45,
+          "subtitle": "Scan these tight Latin abbreviations tallying northern Yorkshire vills held under Count Robert of Mortain sixteen winters after the 1069 rebellion."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Word Wasta",
+          "startSec": 11.7,
+          "scale": 2,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Time after time beside lost plough values appears the stark Latin verdict Wasta—meaning waste, uncultivated, and bereft of tax-paying oxen or peasants."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scars That Endured",
+          "startSec": 23.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "While southern villages suffered rising rents without war, Domesday’s Yorkshire pages preserve physical proof of how brutally northern rural life collapsed."
+        }
+      ]
+    },
+    "aqanorm_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Borough (0:35)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_8_banner"
+      ],
+      "title": "Norwich’s Historic Market Place & Guildhall Quarter",
+      "eyebrow": "LESSON SCENE SETTER • NORWICH BOROUGH, c1090s",
+      "image": "/images/aqa_norman_england/l08_medieval_market_port.jpg",
+      "audio": "/audio/source_tours/aqanorm_l08_banner.mp3",
+      "credit": "Norwich Market Place & Guildhall • Juha Agren (CC BY-SA 4.0)",
+      "durationSec": 34.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Open Market Square",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 58,
+          "subtitle": "Stretching below Norwich Castle’s mound opens the wide marketplace laid out beside a new French borough—bringing Norman wool buyers and weavers together."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flint Guildhall",
+          "startSec": 12,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 32,
+          "subtitle": "Standing over the stalls rises Norwich’s civic flint hall—echoing the merchant guilds that later policed town weights, prices, and trade charters."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Ruin to Growth",
+          "startSec": 23.5,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Normans demolished urban streets for castles in 1067, yet by 1100 cross-Channel wool trade and Anglo-Jewish moneylending revitalised boroughs."
+        }
+      ]
+    },
+    "aqanorm_l08_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Artefact Clue (0:24)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_8_cameo"
+      ],
+      "title": "Walrus-Ivory Lewis Chessmen (Twelfth-Century Court Life)",
+      "eyebrow": "ELITE CULTURE • BRITISH MUSEUM",
+      "image": "/images/aqa_norman_england/l08_lewis_chessmen.jpg",
+      "audio": "/audio/source_tours/aqanorm_l08_cameo.mp3",
+      "credit": "The Lewis Chessmen (Walrus Ivory) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 24,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Enthroned King",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 45,
+          "subtitle": "Look at the carved walrus-ivory king and queen gripping sword and cheek—elite leisure items linked across Scandinavian and Anglo-Norman sea trade."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mounted Knight",
+          "startSec": 11.9,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 52,
+          "subtitle": "Beside them stands a kite-shielded horseman in conical nasal helm—mirroring French chivalry and Latin-French words reshaping noble speech after 1066."
+        }
+      ]
+    },
+    "aqanorm_l08_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l08_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_paxs_lincoln_penny.jpg"
+      ],
+      "title": "Lincoln PAXS Silver Penny Minted Under William I (c1083–86)",
+      "eyebrow": "GUIDED SOURCE TOUR • LINCOLN ROYAL MINT",
+      "image": "/images/aqa_norman_england/l05_paxs_lincoln_penny.jpg",
+      "audio": "/audio/source_tours/aqanorm_l08_src_a.mp3",
+      "credit": "Lincoln Silver PAXS Penny of William I • Wikimedia Commons (CC BY-SA 2.0)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cross & Letters",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Trace the short equal-armed cross dividing four tiny circles stamped P-A-X-S—peace—set cleanly inside pure hammered English silver."
+        },
+        {
+          "id": "b2",
+          "label": "2. Civic Identity",
+          "startSec": 11,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 24,
+          "subtitle": "Around the rim reads the moneyer’s name and Lincoln mint signature—proving how Norman kings kept strict urban mint standards operating."
+        },
+        {
+          "id": "b3",
+          "label": "3. Urban Resilience",
+          "startSec": 23.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Though 166 houses fell to clear Lincoln Castle, steady coinage and river-borne wool commerce restored thriving town markets before 1100."
+        }
+      ]
+    },
+    "aqanorm_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter Canterbury (0:39)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_9_banner"
+      ],
+      "title": "Canterbury Cathedral Rebuilt Under Archbishop Lanfranc",
+      "eyebrow": "LESSON SCENE SETTER • CANTERBURY, 1070–1089",
+      "image": "/images/aqa_norman_england/l09_canterbury_cathedral.jpg",
+      "audio": "/audio/source_tours/aqanorm_l09_banner.mp3",
+      "credit": "Canterbury Cathedral, Kent • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Mother Church",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "Rising high above Kent’s ancient Roman city stands Christ Church Cathedral, rebuilt in pale Normandy stone by Archbishop Lanfranc after a devastating 1067 fire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clean Sweep",
+          "startSec": 14.2,
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 62,
+          "subtitle": "Summoned from Caen in 1070 to replace disgraced Archbishop Stigand, Lanfranc imposed European discipline: banning simony, plural office-holding, and clerical marriage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Separate Courts",
+          "startSec": 26.7,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By asserting primacy over York and creating independent Church courts and Archdeacons, Lanfranc rebuilt English religion around Norman bishops."
+        }
+      ]
+    },
+    "aqanorm_l09_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Manuscript Portrait (0:25)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_9_cameo"
+      ],
+      "title": "Archbishop Lanfranc of Canterbury (Medieval Illumination)",
+      "eyebrow": "KEY INDIVIDUAL • BEC & CANTERBURY, 1070–89",
+      "image": "/images/aqa_norman_england/ki_archbishop_lanfranc.jpg",
+      "audio": "/audio/source_tours/aqanorm_l09_cameo.mp3",
+      "credit": "Illuminated Manuscript Portrait of Archbishop Lanfranc • Wikimedia Commons (Public Domain)",
+      "durationSec": 25.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crozier & Pallium",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Look at the curved golden bishop’s crozier and white woollen pallium band draped across Lanfranc’s vestments—marks of papal trust and English primacy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Loyal Statesman",
+          "startSec": 11.8,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 64,
+          "subtitle": "Born in Lombardy and famed as abbot of Bec and Caen, Lanfranc served King William I loyally—reforming clergy without surrendering royal power to Rome."
+        }
+      ]
+    },
+    "aqanorm_l09_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l09_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_winchester_transept.jpg"
+      ],
+      "title": "Untouched 1079 Norman Transept of Winchester Cathedral",
+      "eyebrow": "GUIDED SOURCE TOUR • WINCHESTER, 1070–1079",
+      "image": "/images/aqa_norman_england/l10_winchester_transept.jpg",
+      "audio": "/audio/source_tours/aqanorm_l09_src_a.mp3",
+      "credit": "Winchester Cathedral Norman North Transept • Geograph (CC BY-SA 2.0)",
+      "durationSec": 42.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rounded Arches",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Gaze up three soaring tiers of semicircular stone arches and recessed gallery arcades erected by Norman Bishop Walkelin in the royal capital from 1079."
+        },
+        {
+          "id": "b2",
+          "label": "2. Massive Piers",
+          "startSec": 15.3,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 65,
+          "subtitle": "Beneath stand towering clustered piers built from Isle of Wight limestone—engineers replacing delicate Anglo-Saxon stone churches with sheer monumental weight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Synods & Crowns",
+          "startSec": 28,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Inside Winchester’s precinct sat Lanfranc’s 1070–76 reform councils while King William wore his crown at Easter, fusing royal and ecclesiastical majesty."
+        }
+      ]
+    },
+    "aqanorm_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter Durham Nave (0:36)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_10_banner"
+      ],
+      "title": "Romanesque Nave of Durham Cathedral (Begun 1093)",
+      "eyebrow": "LESSON SCENE SETTER • DURHAM, 1093",
+      "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+      "audio": "/audio/source_tours/aqanorm_l10_banner.mp3",
+      "credit": "Durham Cathedral Norman Nave • Wikimedia Commons (CC0)",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Pillars",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 60,
+          "subtitle": "Look along Durham’s colossal alternating drum piers—incised with bold diamond, chevron, and spiral patterns meant to intimidate visitors across northern England."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ribbed Stone Vault",
+          "startSec": 11.6,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Overhead arches England’s earliest surviving high stone rib-vault ceiling, lifting pale warm sandstone high above St Cuthbert’s northern shrine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wealth & Learning",
+          "startSec": 22.2,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Funded by bishops holding roughly a quarter of Domesday land, cathedrals like Durham also trained literate Latin clerks and canon lawyers for royal service."
+        }
+      ]
+    },
+    "aqanorm_l10_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l10_source_a"
+      ],
+      "matchImageSubstrings": [
+        "he_2028_st_johns_chapel.jpg"
+      ],
+      "title": "St John’s Chapel Inside the White Tower (c1080s)",
+      "eyebrow": "GUIDED SOURCE TOUR • TOWER OF LONDON, c1080s",
+      "image": "/images/aqa_norman_england/he_2028_st_johns_chapel.jpg",
+      "audio": "/audio/source_tours/aqanorm_l10_src_a.mp3",
+      "credit": "St John’s Chapel, White Tower, London • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Caen Limestone",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 42,
+          "originY": 52,
+          "subtitle": "Run your eye down these thick cylindrical columns and plain cushion capitals—cut from smooth pale freestone shipped straight across the Channel from Caen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barrel Vault",
+          "startSec": 12.7,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 25,
+          "subtitle": "High above stretches a semicircular Romanesque barrel vault ringing the eastern apse where royal chaplains sang Latin liturgy for King William’s court."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crown & Altar",
+          "startSec": 24.9,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Placing a cathedral-grade stone chapel inside London’s greatest fortress showed how tightly Norman kingship fused military force with divine sanction."
+        }
+      ]
+    },
+    "aqanorm_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter Rockingham (0:39)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_11_banner"
+      ],
+      "title": "Rockingham Castle: Stage of the 1095 Crown–Church Crisis",
+      "eyebrow": "LESSON SCENE SETTER • ROCKINGHAM, MARCH 1095",
+      "image": "/images/aqa_norman_england/l11_council_rockingham_king_bishops.jpg",
+      "audio": "/audio/source_tours/aqanorm_l11_banner.mp3",
+      "credit": "Rockingham Castle Twin Drum Gatehouse • Wikimedia Commons (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hilltop Citadel",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Perched high above the Welland valley stands Rockingham Castle—where William I had raised a royal fortress overlooking Northamptonshire’s royal hunting forests."
+        },
+        {
+          "id": "b2",
+          "label": "2. March 1095 Clash",
+          "startSec": 11.4,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Behind those ramparts in March 1095, King William II Rufus tried forcing Archbishop Anselm to renounce Pope Urban II—only for lay barons to refuse to condemn Anselm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Broken Truce",
+          "startSec": 26,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Why did William I’s quiet partnership with Rome break down under William II Rufus and his ruthless treasurer Ranulf Flambard by 1097?"
+        }
+      ]
+    },
+    "aqanorm_l11_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Coin Clue (0:25)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_11_cameo"
+      ],
+      "title": "Silver Penny of King William II Rufus (1087–1100)",
+      "eyebrow": "KEY INDIVIDUAL • WINCHESTER & ROCKINGHAM",
+      "image": "/images/aqa_norman_england/ki_william_rufus.jpg",
+      "audio": "/audio/source_tours/aqanorm_l11_cameo.mp3",
+      "credit": "Portable Antiquities Scheme Silver Penny of William II • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 25.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowned Portrait",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Staring straight forward from this hammered silver coin is William II Rufus wearing his arched crown and grasping an upright royal sword beside stars."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hard Bargainer",
+          "startSec": 12.1,
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 64,
+          "subtitle": "Fierce in battle and greedy for revenue, Rufus kept bishoprics empty for years with Ranulf Flambard until driving Archbishop Anselm into continental exile in 1097."
+        }
+      ]
+    },
+    "aqanorm_l11_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l11_source_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_william_rufus_penny.jpg"
+      ],
+      "title": "William II Rufus Coinage Minting Sovereign Claim",
+      "eyebrow": "GUIDED SOURCE TOUR • ROYAL TREASURY, c1090s",
+      "image": "/images/aqa_norman_england/l04_william_rufus_penny.jpg",
+      "audio": "/audio/source_tours/aqanorm_l11_src_a.mp3",
+      "credit": "Silver Penny of William II Rufus • Wikimedia Commons (CC BY-SA 4.0)",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Obverse Majesty",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 50,
+          "subtitle": "Notice how William II copies his father’s royal die—holding a bare sword rather than peaceful olive branch under the Latin title Willelm Rex."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reverse Cross",
+          "startSec": 12.9,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 50,
+          "subtitle": "On the reverse gleams an ornamental cross voided within four pellets—coinage minted nationwide to gather scutage, feudal reliefs, and empty abbey revenues."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sovereign Clash",
+          "startSec": 25.3,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Because Rufus viewed bishops like feudal barons owing cash and knights, Pope Urban II’s ban on lay investiture sparked irreconcilable deadlock."
+        }
+      ]
+    },
+    "aqanorm_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter Cluny (0:42)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_12_banner"
+      ],
+      "title": "Cluny Abbey Tower in Burgundy: Inspiration for English Priories",
+      "eyebrow": "LESSON SCENE SETTER • BURGUNDY & NORFOLK, 1077–1100",
+      "image": "/images/aqa_norman_england/l12_cluny_abbey_monastic.jpg",
+      "audio": "/audio/source_tours/aqanorm_l12_banner.mp3",
+      "credit": "Octagonal Bell Tower of Cluny Abbey, Burgundy • Wikimedia Commons (CC BY-SA 3.0)",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Romanesque Lantern",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Soaring above steep tiled roofs rises Cluny’s octagonal bell tower pierced by paired Romanesque round arches—heartbeat of Western Europe’s strictest monastic revival."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pure Obedience",
+          "startSec": 13.4,
+          "scale": 1.85,
+          "originX": 45,
+          "originY": 65,
+          "subtitle": "Shocked by lax English abbeys yet deeply moved by Cluny’s devotion, William de Warenne and Gundrada brought Cluniac monks to Lewes in 1077 and Castle Acre thereafter."
+        },
+        {
+          "id": "b3",
+          "label": "3. Continental Ties",
+          "startSec": 29.9,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every Cluniac priory answered directly to Cluny’s abbot in France—transforming monastic prayer, stone cloisters, and Latin learning across England."
+        }
+      ]
+    },
+    "aqanorm_l12_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Manuscript Clue (0:31)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_12_cameo"
+      ],
+      "title": "Monastic Scribe Copying Manuscripts in the Scriptorium",
+      "eyebrow": "CLOISTER CULTURE • TWELFTH-CENTURY MANUSCRIPT",
+      "image": "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
+      "audio": "/audio/source_tours/aqanorm_l12_cameo.mp3",
+      "credit": "Medieval Illuminated Scriptorium Scene • Wikimedia Commons (Public Domain)",
+      "durationSec": 30.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quill & Knife",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Look closely inside this gilded initial at the tonsured monk hunched over sloped lectern parchment—holding quill pen in right hand and scraping knife in left."
+        },
+        {
+          "id": "b2",
+          "label": "2. Latin Revival",
+          "startSec": 16.3,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Between 1070 and 1100, Norman scriptoria multiplied Bibles, patristic theology, and abbey chronicles in crisp Caroline minuscule Latin—eclipsing Old English books."
+        }
+      ]
+    },
+    "aqanorm_l12_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l12_source_a"
+      ],
+      "matchImageSubstrings": [
+        "he_2029_castle_acre_cloister.jpg"
+      ],
+      "title": "Cloister Garth and Chapter House at Castle Acre Priory",
+      "eyebrow": "GUIDED SOURCE TOUR • CASTLE ACRE, NORFOLK, c1090",
+      "image": "/images/aqa_norman_england/he_2029_castle_acre_cloister.jpg",
+      "audio": "/audio/source_tours/aqanorm_l12_src_a.mp3",
+      "credit": "Castle Acre Priory Cloister Remains, Norfolk • Geograph (CC BY-SA 2.0)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Central Cloister",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 60,
+          "subtitle": "Walk mentally around this sunlit grass courtyard once ringed by covered stone walkways—linking church, chapter house, warming room, and refectory in strict order."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flint & Barnack",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 38,
+          "subtitle": "Examine the dark Norfolk flint walls dressed cleanly with pale carved Barnack freestone—showing how Warenne wealth funded enduring stone monastic living."
+        },
+        {
+          "id": "b3",
+          "label": "3. Prayer & Work",
+          "startSec": 25.6,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Seven times daily, Cluniac monks processed silently out of this cloister to chant Latin offices—trading manual farm labour for constant intercession."
+        }
+      ]
+    },
+    "aqanorm_l13_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Inspect the Keep (0:39)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_13_banner"
+      ],
+      "title": "The White Tower of London (2028 Historic Environment)",
+      "eyebrow": "HISTORIC ENVIRONMENT STUDIO • LONDON, c1078",
+      "image": "/images/aqa_norman_england/he_2028_white_tower_exterior.jpg",
+      "audio": "/audio/source_tours/aqanorm_l13_banner.mp3",
+      "credit": "The White Tower, Tower of London • Wikimedia Commons (CC BY 2.0)",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Caen Dressing",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Look closely at the pale imported Caen limestone quoins, corner turrets, and twin-arched Romanesque windows rising twenty-seven metres beside London’s river approach."
+        },
+        {
+          "id": "b2",
+          "label": "2. Palace & Fortress",
+          "startSec": 13,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Built over decades under Bishop Gundulf of Rochester, thick walls protected three residential storeys—merging intimidation of Londoners with an opulent royal palace."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Rotating Sites",
+          "startSec": 25.9,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Study how Hastings (2027), London’s White Tower (2028), and Norfolk’s Castle Acre Priory (2029) anchor Question 4’s sixteen-mark Historic Environment essay."
+        }
+      ]
+    },
+    "aqanorm_l13_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Site Gatehouse (0:25)",
+      "matchSourceIds": [
+        "aqa_norman_england_lesson_13_cameo"
+      ],
+      "title": "Battle Abbey Gatehouse on Senlac Hill (2027 Site)",
+      "eyebrow": "2027 SPECIFIED SITE • BATTLE, EAST SUSSEX",
+      "image": "/images/aqa_norman_england/he_2027_battle_abbey_gatehouse.jpg",
+      "audio": "/audio/source_tours/aqanorm_l13_cameo.mp3",
+      "credit": "Battle Abbey Gatehouse, East Sussex • Geograph 6203788 (CC BY-SA 2.0)",
+      "durationSec": 24.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Penance on Senlac",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Standing high along Battle’s ridge rises this stone abbey gatehouse—marking the monastic complex King William vowed to build over the 1066 field of slaughter."
+        },
+        {
+          "id": "b2",
+          "label": "2. High Altar Spot",
+          "startSec": 12.5,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 62,
+          "subtitle": "Local tradition placed Battle Abbey’s high altar over the very crest where Harold’s standard fell—turning bloody military terrain into permanent Norman triumph."
+        }
+      ]
+    },
+    "aqanorm_l13_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "aqa_norman_england_l13_source_b"
+      ],
+      "matchImageSubstrings": [
+        "he_2028_white_tower_plan.jpg"
+      ],
+      "title": "Ground & Upper Floorplan of the White Tower (c1078–1100)",
+      "eyebrow": "GUIDED SOURCE TOUR • 2028 SPECIFIED SITE",
+      "image": "/images/aqa_norman_england/he_2028_white_tower_plan.jpg",
+      "audio": "/audio/source_tours/aqanorm_l13_src_b.mp3",
+      "credit": "Architectural Survey Plan of the White Tower • Wikimedia Commons (Public Domain)",
+      "durationSec": 34.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three-Chamber Plan",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 52,
+          "subtitle": "Trace the massive external walls measuring nearly five metres thick at base—dividing each floor cleanly into western hall, eastern chamber, and eastern chapel."
+        },
+        {
+          "id": "b2",
+          "label": "2. Apse Chapel",
+          "startSec": 11.8,
+          "scale": 2,
+          "originX": 74,
+          "originY": 60,
+          "subtitle": "Notice the projecting semicircular eastern apse of St John’s Chapel pushing boldly beyond the rectangle—lighting the king’s private altar inside the keep."
+        },
+        {
+          "id": "b3",
+          "label": "3. Spiral Turrets",
+          "startSec": 23.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Linking basement wells to battlements ran tight spiral staircases—letting armed garrisons hold the tower while royal ministers worked in upper chambers."
+        }
+      ]
+    }
+  }
+}

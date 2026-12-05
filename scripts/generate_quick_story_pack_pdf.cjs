@@ -763,8 +763,9 @@ async function main() {
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
-    await page.goto(`http://127.0.0.1:${port}/booklet.html`, { waitUntil: 'networkidle0' });
-    await page.evaluate(() => document.fonts && document.fonts.ready);
+    await page.goto(`http://127.0.0.1:${port}/booklet.html`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await Promise.race([page.evaluateHandle('document.fonts.ready'), new Promise((r) => setTimeout(r, 1500))]);
+    await new Promise((r) => setTimeout(r, 400));
 
     // Print PDF
     await page.pdf({

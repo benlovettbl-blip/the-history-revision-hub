@@ -842,7 +842,9 @@ async function compileSitePack(siteId, browser) {
 
   const page = await browser.newPage();
   await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await Promise.race([page.evaluateHandle('document.fonts.ready'), new Promise((r) => setTimeout(r, 1500))]);
+  await new Promise((r) => setTimeout(r, 300));
 
   // DOM Overflow Gate across all 8 pages
   const overflows = await page.evaluate(() => {

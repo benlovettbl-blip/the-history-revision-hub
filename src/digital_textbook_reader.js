@@ -705,6 +705,48 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_norman_england: {
+    unitTitle: 'Norman England, c1066–c1100',
+    shortTitle: 'AQA Norman England (c1066–c1100)',
+    unitCode: 'AQA Paper 2 Sec B (8145/2B/A)',
+    badgeColor: '#1e3a8a',
+    lessonPageType: 'gcse_kt_3',
+    keyTopics: {
+      MASTER: {
+        id: 'MASTER',
+        title: 'Complete 28-Page Master Classroom Textbook (Parts 1–3)',
+        shortTitle: '28p Master Textbook',
+        period: 'c1066–c1100',
+        htmlUrl: '/units/aqa_norman_england/textbook.html',
+        pdfUrl: '/pdfs/aqa_norman_england_textbook.pdf',
+      },
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: The Normans: conquest and control (c1066–c1100)',
+        shortTitle: 'Part 1: Conquest & Control (12p)',
+        period: 'c1066–c1100',
+        htmlUrl: '/units/aqa_norman_england/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_norman_england_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Life under the Normans (c1066–c1100)',
+        shortTitle: 'Part 2: Feudalism & Domesday (12p)',
+        period: 'c1066–c1100',
+        htmlUrl: '/units/aqa_norman_england/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_norman_england_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: The Norman Church and monasticism (c1066–c1100)',
+        shortTitle: 'Part 3: Church & Abbeys (12p)',
+        period: 'c1066–c1100',
+        htmlUrl: '/units/aqa_norman_england/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_norman_england_textbook_KT3.pdf',
+      },
+    },
+  },
+
   migrants_britain: {
     unitTitle: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     shortTitle: 'Migrants in Britain',

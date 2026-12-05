@@ -4,6 +4,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "anglo_saxon_norman",
   "aqa_america_opportunity",
   "aqa_cold_war",
+  "aqa_norman_england",
   "australia",
   "cme_new",
   "cold_war",
@@ -631,5 +632,21 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "aqa_america_opportunity::9": {
     "id": "aqa_america_l10_civil_rights",
     "label": "Historical Claim Audit: Did Supreme Court Rulings Integrate the South Without Grassroots Protest?"
-  }
+  },
+  "aqa_norman_england::0": {
+    "id": "aqa_norman_l01_claimants",
+    "label": "Catch the AI: Did Duke William Have the Only Lawful Claim to the English Throne in 1066?"
+  },
+  "aqa_norman_england::2": {
+    "id": "aqa_norman_l03_harrying",
+    "label": "Historical Claim Audit: Did Castle Building Alone End Northern and Fenland Resistance?"
+  },
+  "aqa_norman_england::5": {
+    "id": "aqa_norman_l06_domesday_forest",
+    "label": "Catch the AI: Were Domesday Book and Forest Law Popular Measures Accepted Calmly by English Subjects?"
+  },
+  "aqa_norman_england::10": {
+    "id": "aqa_norman_l11_crown_papacy",
+    "label": "Catch the AI: Did Norman Kings Yield Easily to Papal Supremacy Over English Bishops?"
+  },
 };

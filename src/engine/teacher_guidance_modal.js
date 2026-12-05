@@ -29,6 +29,7 @@ const GCSE_UNIT_IDS = new Set([
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_elizabethan_england',
+  'aqa_norman_england',
   'american_west',
   'gcse_cold_war',
   'crime_punishment',

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840" viewBox="0 0 1400 840" role="img">
+  <defs>
+    <style type="text/css"><![CDATA[
+      svg, svg g { opacity: 1 !important; }
+      .hdr-eyebrow { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #fbbf24; letter-spacing: 1.4px; text-transform: uppercase; }
+      .hdr-title { font-family: Georgia, 'Times New Roman', serif; font-size: 20.5px; font-weight: 700; fill: #ffffff; }
+      .hdr-pill { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 800; fill: #fef3c7; letter-spacing: 1px; }
+      .sea-lbl { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; font-style: italic; font-weight: 700; fill: #0369a1; letter-spacing: 1.4px; paint-order: stroke fill; stroke: rgba(219,234,254,0.95); stroke-width: 3.5px; }
+      .pol-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #334155; letter-spacing: 1.2px; paint-order: stroke fill; stroke: rgba(237,233,221,0.95); stroke-width: 3.5px; }
+      .city-lbl { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 800; fill: #0f172a; paint-order: stroke fill; stroke: rgba(255,255,255,0.97); stroke-width: 3.5px; }
+      .callout-title { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.2px; font-weight: 900; }
+      .callout-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 9.8px; font-weight: 600; fill: #1e293b; }
+      .pin-num { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; font-weight: 900; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .ftr-badge { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.5px; font-weight: 900; fill: #0f172a; letter-spacing: 1.1px; }
+      .ftr-main { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.1px; font-weight: 700; fill: #f8fafc; }
+      .ftr-sub { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.6px; font-weight: 500; fill: #cbd5e1; }
+      .leg-hdr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10.4px; font-weight: 900; fill: #0f172a; letter-spacing: 0.9px; text-transform: uppercase; }
+      .leg-item { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 700; fill: #1e293b; }
+    ]]></style>
+    <clipPath id="frame_has3"><rect x="0" y="64" width="1400" height="708"/></clipPath>
+    <marker id="arr_red_has3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr_blue_has3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr_amber_has3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr_green_has3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="64" width="1400" height="708" fill="#dbeafe"/>
+  <g clip-path="url(#frame_has3)">
+    <path d="M245.3,782L264.1,54M723.9,782L722.9,54M1202.5,782L1181.7,54M-10,182.8L144.9,190.5L723.1,199.6L1301.2,188.9L1410,183.2" fill="none" stroke="#bfdbfe" stroke-width="0.9" stroke-dasharray="3,4"/>
+    <path d="M1099.7,782L1100.7,779.2L1100.3,761.4L1100.8,746.2L1108.4,740.3L1101.3,730.3L1100.3,725.2L1099.1,707.5L1096.1,691.7L1096.0,684.1L1096.7,677.1L1101.5,662.4L1103.9,656.6L1105.5,649.6L1103.5,640.8L1098.9,626.9L1098.8,621.8L1098.8,619.9L1103.8,615.4L1106.3,614.1L1110.6,614.0L1115.7,611.9L1119.0,608.0L1125.6,597.7L1133.1,591.2L1177.7,569.7L1182.0,570.9L1190.3,565.6L1227.6,560.0L1268.0,545.4L1270.5,543.4L1272.2,543.4L1286.7,544.8L1306.1,539.0L1315.2,534.3L1318.6,531.6L1323.5,527.6L1331.9,524.1L1363.2,498.9L1410,468.5L1410,782ZM1115.7,54L1109.4,72.7L1102.3,86.2L1099.8,88.8L1097.5,93.3L1097.7,102.8L1098.9,119.9L1097.4,126.9L1093.6,140.3L1092.9,146.7L1089.8,156.9L1089.1,162.6L1088.3,164.6L1070.2,172.6L1067.0,177.1L1062.8,174.6L1062.0,177.8L1061.3,182.3L1059.7,184.9L1058.0,186.2L1052.4,195.2L1036.9,213.3L1034.5,217.7L1032.0,219.1L1015.8,199.1L1009.1,196.7L997.3,187.3L990.6,186.2L990.6,188.7L999.1,196.8L1004.2,199.9L1015.0,202.3L1016.7,203.5L1018.4,205.4L1018.5,211.1L1017.7,213.0L1012.7,211.8L1010.2,212.5L1005.3,213.9L1001.9,214.5L999.4,214.0L992.7,209.6L987.7,209.7L976.9,213.7L970.3,215.1L977.0,217.5L1015.4,219.4L1020.3,216.7L1019.6,223.7L1001.6,243.1L1004.1,245.0L1008.4,246.8L1016.7,247.9L1019.2,245.3L1020.8,241.5L1021.6,240.8L1021.8,249.1L1019.4,254.8L1006.2,267.8L994.6,275.6L987.2,278.9L970.5,281.7L966.3,281.1L964.6,279.3L960.3,271.7L952.6,261.7L950.9,256.6L950.1,263.6L946.8,267.5L937.7,272.0L931.1,279.1L929.4,279.8L929.5,281.7L928.7,286.8L927.9,291.2L926.3,293.1L923.8,293.8L919.6,297.0L918.0,298.3L914.6,298.4L909.6,295.9L907.0,295.3L902.0,296.0L891.2,300.5L886.2,303.8L889.6,305.6L893.8,306.2L898.0,308.1L900.6,313.8L907.2,307.3L921.4,304.0L928.9,300.7L935.5,294.9L939.7,294.2L943.1,298.0L944.0,301.1L943.2,305L942.4,307.5L941.6,308.1L942.4,311.3L943.3,313.8L945.1,318.9L942.6,320.8L941.8,324.0L941.9,332.9L941.1,334.8L939.4,336.7L936.1,339.3L942.0,338.6L944.5,339.8L945.4,341.7L938.8,352.6L927.2,363.5L917.2,370.0L913.9,372.0L903.8,375.9L885.3,372.9L878.5,373.6L878.5,373.0L875.2,373.0L874.3,373.0L873.5,373.7L869.3,378.2L866.0,379.5L862.6,379.5L859.3,380.2L856.8,383.4L852.5,380.2L851.7,380.2L845.8,380.3L829.8,384.9L829.0,387.4L828.2,391.2L826.5,395.7L824.0,399.5L820.7,401.4L816.5,402.7L813.1,404.6L828.3,402.0L829.9,400.7L831.6,398.2L832.4,395.6L833.3,394.3L848.4,389.8L886.3,395.1L889.7,397.6L892.3,402.7L892.4,406.5L890.7,408.4L885.7,409.1L877.2,407.3L873.8,407.3L866.3,415.0L857.9,417.0L853.7,419.6L855.4,422.1L857.1,424.6L858.8,426.5L860.5,427.7L880.8,427.5L890.9,430.0L888.4,425.6L887.5,420.5L888.3,416.7L893.3,416.6L894.2,421.7L896.8,428.6L900.3,434.3L902.9,437.4L952.8,442.5L981.3,432.5L1057.1,424.1L1063.1,427.8L1060.9,439.9L1060.1,442.5L1059.3,444.4L1057.6,446.3L1056.8,447.6L1048.3,447.8L1046.7,449.1L1047.7,457.3L1049.5,463.6L1053.9,473.7L1055.9,488.3L1054.5,502.9L1049.7,515.0L1043.1,522.8L1027.9,528.1L1021.2,533.3L1018.7,534.0L1013.6,533.5L1011.0,534.8L1008.5,536.8L1006.9,540.0L1005.2,541.3L1000.1,543.9L984.8,544.1L979.8,545.5L975.6,548.7L966.4,557.8L954.7,575.7L952.2,580.2L953.2,589.7L956.0,604.2L947.5,607.5L929.5,602.1L913.3,596.6L903.9,599.8L881.1,622.9L871.8,627.5L820.6,638.7L811.3,643.2L810.4,643.2L807.9,646.4L805.3,650.2L805.3,652.1L796.8,657.2L788.3,670.0L778.9,670.0L774.6,669.4L763.5,665.6L760.9,665.0L752.4,665.0L750.7,663.8L746.4,660.0L742.1,658.1L731.8,657.5L727.6,656.2L682.2,639.7L674.6,638.5L673.7,639.1L668.6,642.3L660.0,638.4L629.2,649.7L588.2,649.5L549.6,661.9L547.9,661.3L545.4,659.4L543.7,658.1L541.1,659.3L540.2,662.5L541.9,669.5L540.1,673.3L535.8,675.8L530.7,673.8L508.6,659.6L506.9,657.7L508.6,653.9L512.1,651.4L519.0,649.0L519.0,646.4L516.4,644.5L511.4,640.0L508.8,638.1L508.0,639.3L504.5,641.2L502.8,640.5L505.4,635.5L502.9,634.2L501.2,632.9L493.5,631.5L487.5,631.5L485.8,631.4L481.6,632.7L478.1,639.0L476.2,648.5L472.7,655.4L466.7,655.9L461.7,650.8L464.3,643.9L468.7,637.6L470.4,632.5L465.4,629.9L450.8,631.0L447.4,632.2L455.8,639.3L456.7,641.8L457.4,648.8L456.5,653.3L453.0,655.8L450.5,655.7L446.2,653.8L442.0,651.2L440.3,649.2L438.7,645.4L431.0,641.5L426.0,636.3L418.3,633.7L414.9,631.7L410.8,626.6L406.6,620.8L380.4,605.1L376.2,603.1L376.1,605.6L378.7,606.3L382.9,609.6L386.3,610.3L391.3,617.3L409.7,638.6L411.3,643.7L411.3,648.1L405.2,649.9L390.7,651.0L386.4,652.1L388.1,653.4L389.8,654.7L389.7,657.3L379.4,659.0L372.5,660.8L369.9,663.3L369.1,663.2L361.4,661.8L353.4,675.6L352.5,677.5L347.4,676.1L342.4,672.2L326.2,668.7L321.0,668.6L315.8,670.4L306.3,675.3L302.0,675.8L296.1,674.4L287.5,672.9L282.4,672.8L277.2,674.6L272.9,676.4L272.9,677.0L268.5,680.1L265.0,683.8L262.4,685.6L260.7,683.1L260.8,679.3L260.0,677.3L250.7,674.6L244.6,675.0L243.0,674.4L242.1,673.1L242.1,672.4L240.6,667.9L238.9,666.6L237.1,668.5L228.2,682.2L231.6,681.7L234.2,680.5L236.8,679.3L239.5,676.8L244.4,686.5L246.9,689.1L251.1,690.4L255.4,690.5L258.8,691.3L260.4,694.5L258.6,700.8L261.9,702.8L263.6,703.4L254.8,713.4L255.5,719.1L250.3,720.9L231.4,721.0L227.1,720.3L209.4,710.9L165.8,704.5L157.4,699.2L152.2,699.7L143.5,702.6L140.8,706.3L137.2,713.8L136.0,722.0L137.6,725.9L143.6,728.0L144.3,732.4L141.5,738.7L137.9,743.7L136.2,743.6L136.6,729.6L131.8,720.0L82.5,679.6L42.9,662.9L36.9,662.7L23.1,665.3L19.6,665.8L10.8,671.2L4.8,671.6L-3.5,668.7L-7.0,669.8L-10,672.2L-10,483.5L-5.4,483.8L3.9,483.0L10.8,478.8L12.4,481.4L8.8,486.3L12.1,489.0L16.6,481.6L17.6,479.1L17.8,474.0L17.9,471.5L17.1,469.5L16.4,466.3L17.0,451.7L16.4,444.7L14.0,440.2L18.2,441.6L20.8,441.1L21.8,437.3L22.8,431.7L24.7,428.5L28.2,424.9L29.1,421.7L25.9,417.8L31.2,412.3L38.7,414.5L47.5,405.9L64.3,385.6L68.6,382.6L72.9,380.2L78.0,379.1L83.1,378.7L88.2,377.0L93.4,372.1L114.8,337.3L116.6,335.4L119.1,334.9L121.7,333.1L122.6,329.9L122.7,326.8L124.6,323.0L126.3,319.9L127.2,318.0L141.1,304.5L149.8,294.0L154.1,291.6L163.4,288.1L167.7,285.1L169.5,280.7L168.8,276.2L165.6,272.9L164.5,279.9L160.2,283.5L155.1,285.3L150.1,285.8L145.9,286.9L142.4,291.2L139.7,296.2L136.2,300.5L121.6,309.6L119.9,311.4L117.3,315.1L101.5,333.0L94.5,340.4L90.2,344.0L79.2,346.2L69.7,352.2L65.4,354.6L55.2,358.0L35.8,358.5L32.5,357.1L30.9,354.5L30.2,351.9L28.6,350.6L26.8,352.4L19.8,359.8L18.8,362.3L5.1,370.0L4.2,370.6L0.8,371.1L-2.6,374.1L-8.8,380.2L-9.6,381.4L-10,382.2L-10,54ZM937.2,418.6L942.4,424.2L944.1,429.9L943.3,434.4L937.5,437.0L909.6,434.8L905.3,433.0L901.1,429.2L897.6,423.5L895.0,419.1L898.3,408.9L900.0,406.4L903.3,405.7L932.1,415.5L934.7,416.7ZM466.4,681.3L470.6,689.0L470.5,692.2L469.7,692.1L468.8,692.8L468.8,693.4L467.9,694.7L458.5,697.1L455.0,698.9L448.1,704.5L447.2,706.4L446.3,708.3L446.2,716.6L446.1,720.4L445.2,722.3L418.5,730.1L409.9,727.4L379.4,704.7L377.8,702.1L370.2,696.3L367.6,694.9L358.2,696.0L354.7,697.9L350.4,700.3L355.7,689.6L365.3,681.6L386.0,672.4L386.0,673.7L385.1,676.2L385.1,677.5L390.2,677.0L396.3,672.6L404.2,662.6L410.2,658.3L416.2,658.4L451.9,673.5L457.9,673.6L459.6,674.2L463.0,676.2L463.0,677.5L463.0,680.6L463.0,681.3L463.8,681.9L465.5,681.3ZM495.9,646.2L495.9,648.7L496.7,650.0L499.3,652.5L501.0,653.8L500.9,656.4L481.3,653.6L481.3,651.1L486.5,648.6L492.6,637.9L496.0,637.9L498.5,640.5L498.5,642.4L497.6,644.3Z" fill="#ede9dd" stroke="#64748b" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M837.4,608.5L978.9,573.0L1032.4,523.2L977.2,467.9L704.6,387.4L461.9,348.2L593.0,289.4L695.3,387.4" fill="none" stroke="#b91c1c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr_red_has3)"/>
+    <text x="445.8" y="178.9" text-anchor="middle" class="pol-lbl" data-check-box="1">SOUTHERN ENGLAND</text>
+    <text x="842.9" y="706.2" text-anchor="middle" class="sea-lbl" data-check-box="1">ENGLISH CHANNEL</text>
+    
+    <circle cx="837.4" cy="608.6" r="5.2" fill="#b45309" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="847.4" y="600.6" text-anchor="start" class="city-lbl" data-check-box="1">Hastings / Battle Abbey</text>
+    
+    <circle cx="1032.4" cy="523.3" r="4.8" fill="#b91c1c" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="1042.4" y="527.3" text-anchor="start" class="city-lbl" data-check-box="1">Dover (Burned &amp; Fortified)</text>
+    
+    <circle cx="977.3" cy="467.9" r="4.8" fill="#0f172a" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="965.3" y="459.9" text-anchor="end" class="city-lbl" data-check-box="1">Canterbury</text>
+    
+    <circle cx="414.3" cy="550.4" r="4.8" fill="#047857" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="424.3" y="554.4" text-anchor="start" class="city-lbl" data-check-box="1">Winchester (Treasury Yields)</text>
+    
+    <circle cx="593.0" cy="289.5" r="5.2" fill="#047857" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="581.0" y="281.5" text-anchor="end" class="city-lbl" data-check-box="1">Berkhamsted (Surrender)</text>
+    
+    <circle cx="695.3" cy="387.5" r="5.4" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.6"/>
+    <text x="707.3" y="397.5" text-anchor="start" class="city-lbl" data-check-box="1">Westminster (25 Dec 1066)</text>
+    
+    <line x1="837.4" y1="608.6" x2="428.0" y2="156.0" stroke="#b45309" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <circle cx="837.4" cy="608.6" r="10.5" fill="#b45309" stroke="#ffffff" stroke-width="2"/>
+    <text x="837.4" y="608.6" class="pin-num">1</text>
+    <g data-check-box="1">
+      <rect x="28" y="110" width="400" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#b45309" stroke-width="1.7"/>
+      <text x="38" y="128" class="callout-title" fill="#b45309">1. Feigned Retreats &amp; High-Angle Arrows</text>
+      <text x="38" y="144" class="callout-sub">Normans lured fyrd troops downhill; Harold fell late afternoon.</text>
+    </g>
+    
+    <line x1="1032.4" y1="523.3" x2="1032.4" y2="211.0" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <circle cx="1032.4" cy="523.3" r="10.5" fill="#b91c1c" stroke="#ffffff" stroke-width="2"/>
+    <text x="1032.4" y="523.3" class="pin-num">2</text>
+    <g data-check-box="1">
+      <rect x="960" y="165" width="390" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#b91c1c" stroke-width="1.7"/>
+      <text x="970" y="183" class="callout-title" fill="#b91c1c">2. Coastal Supply Ports Secured</text>
+      <text x="970" y="199" class="callout-sub">Romney, Dover &amp; Canterbury protected William’s Channel lifeline.</text>
+    </g>
+    
+    <line x1="593.0" y1="289.5" x2="428.0" y2="290.0" stroke="#047857" stroke-width="1.8" stroke-dasharray="3,2"/>
+    <circle cx="593.0" cy="289.5" r="10.5" fill="#047857" stroke="#ffffff" stroke-width="2"/>
+    <text x="593.0" y="289.5" class="pin-num">3</text>
+    <g data-check-box="1">
+      <rect x="28" y="290" width="400" height="46" rx="6" fill="rgba(255,255,255,0.96)" stroke="#047857" stroke-width="1.7"/>
+      <text x="38" y="308" class="callout-title" fill="#047857">3. Berkhamsted &amp; Coronation (Dec 1066)</text>
+      <text x="38" y="324" class="callout-sub">Edgar Ætheling, Stigand &amp; earls submitted; crowned Christmas Day.</text>
+    </g>
+  
+    
+    <g data-check-box="1" transform="translate(24, 638)">
+      <rect x="0" y="0" width="375" height="112" rx="8" fill="rgba(255,255,255,0.96)" stroke="#0f172a" stroke-width="1.6"/>
+      <text x="14" y="21" class="leg-hdr">Phase 3 Victory &amp; Submission Key (Oct–Dec 1066)</text>
+      <line x1="14" y1="42" x2="48" y2="42" stroke="#b91c1c" stroke-width="3.2" marker-end="url(#arr_red_has3)"/>
+      <text x="58" y="46" class="leg-item">William’s coastal &amp; Thames encirclement march</text>
+      <line x1="14" y1="67" x2="48" y2="67" stroke="#b45309" stroke-width="2.8" stroke-dasharray="5,3"/>
+      <text x="58" y="71" class="leg-item">Combined arms &amp; feigned retreats break shieldwall</text>
+      <circle cx="31" cy="92" r="6" fill="#047857" stroke="#fff" stroke-width="1.5"/>
+      <text x="58" y="96" class="leg-item">Berkhamsted surrender &amp; Westminster Coronation</text>
+    </g>
+  </g>
+
+  <rect x="0" y="0" width="1400" height="64" fill="#0f172a"/>
+  <line x1="0" y1="64" x2="1400" y2="64" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="26" y="23" class="hdr-eyebrow">AQA 2027 Historic Environment • Battle of Hastings Phase 3</text>
+  <text x="26" y="49" class="hdr-title">Feigned Retreats, Harold’s Death &amp; the March to Coronation (Oct–Dec 1066)</text>
+  <rect x="1130" y="16" width="244" height="32" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="1252" y="36" text-anchor="middle" class="hdr-pill">DECISIVE AFTERMATH</text>
+
+  <rect x="0" y="772" width="1400" height="68" fill="#0f172a"/>
+  <line x1="0" y1="772" x2="1400" y2="772" stroke="#f59e0b" stroke-width="2"/>
+  <rect x="24" y="786" width="144" height="24" rx="4" fill="#fbbf24"/>
+  <text x="96" y="802" text-anchor="middle" class="ftr-badge">AQA 8145/2B/A</text>
+  <text x="184" y="800" class="ftr-main">From Senlac Ridge to Dover, Winchester, Berkhamsted &amp; Westminster Abbey</text>
+  <text x="184" y="821" class="ftr-sub">After feigned retreats and archers broke Harold’s shieldwall, William circled London to force Edgar Ætheling’s surrender.</text>
+</svg>

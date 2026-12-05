@@ -59,6 +59,7 @@ import { AQA_CONFLICT_INTERWAR_STANDOFFS } from './arena_standoffs/aqa_conflict_
 import { AQA_COLD_WAR_STANDOFFS } from './arena_standoffs/aqa_cold_war.js';
 import { AQA_HEALTH_PEOPLE_STANDOFFS } from './arena_standoffs/aqa_health_people.js';
 import { AQA_ELIZABETHAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_elizabethan_england.js';
+import { AQA_NORMAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_norman_england.js';
 
 export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
@@ -106,6 +107,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   aqa_cold_war: AQA_COLD_WAR_STANDOFFS,
   aqa_health_people: AQA_HEALTH_PEOPLE_STANDOFFS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_STANDOFFS,
+  aqa_norman_england: AQA_NORMAN_ENGLAND_STANDOFFS,
 };
 
 /**

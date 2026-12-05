@@ -119,6 +119,7 @@ const TEXTBOOK_MAP = {
     mode: 'proxy',
     files: ['Edexcel 9-1 GCSE - Early Elizabethan England.pdf'],
   },
+  aqa_norman_england: { mode: 'spec_only', files: [] },
   aqa_america_opportunity: { mode: 'spec_only', files: [] },
   cme_new: { mode: 'spec_only', files: [] },
   migrants_britain: { mode: 'spec_only', files: [] },

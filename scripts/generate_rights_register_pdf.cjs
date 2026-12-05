@@ -1917,6 +1917,7 @@ async function renderRegister() {
     'ocr_cleopatra',
     'aqa_cold_war',
     'aqa_america_opportunity',
+    'aqa_norman_england',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

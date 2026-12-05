@@ -8777,5 +8777,280 @@
         "Stage 6 (AQA 8145/1A/D • KT 3.4): KT 3.4 Exam Link — AQA 1A • Q1–Q3 Interps (16m) + Q4–Q6 Knowledge (24m)"
       ]
     }
+  ],
+  "aqa_norman_england": [
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_1",
+      "slug": "aqa_norman_england_l01_visual_story_sheet",
+      "title": "KT 1.1: Causes of Norman Conquest — Claimants and Claims (1066) (Jan–Sept 1066)",
+      "topic": "Part 1 (KT1): The Normans: conquest and control",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l01_west_stow_village.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (5 Jan 1066): Edward’s Death & Succession Crisis — 5 January 1066 • Childless Monarch",
+        "Stage 2 (Jan 1066): Edgar Ætheling: Royal Blood Heir — Age ~14 • Great-Nephew of Edward",
+        "Stage 3 (6 Jan 1066): Harold Godwinson: Crown & Oath — Crowned 6 Jan 1066 • Richest Earl",
+        "Stage 4 (Spring–Sept 1066): Harald Hardrada: The Viking Claim — 300 Longships • Allied with Tostig",
+        "Stage 5 (Jan–Sept 1066): William of Normandy’s Claim & Pope — 700+ Ships • Pope’s Consecrated Banner",
+        "Exam Link (Jan–Sept 1066): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_2",
+      "slug": "aqa_norman_england_l02_visual_story_sheet",
+      "title": "KT 1.2: Military Aspects — Stamford Bridge, Hastings & Tactics (1066) (Sept–Oct 1066)",
+      "topic": "Part 1 (KT1): The Normans: conquest and control",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l02_bayeux_norman_fleet.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (25 Sept 1066): The Battle of Stamford Bridge — 25 Sept 1066 • 300 Ships -> 24 Left",
+        "Stage 2 (28 Sept – 13 Oct 1066): Pevensey Landing & Norman Castles — 28 Sept Landing • Prefabricated Timber Fort",
+        "Stage 3 (14 Oct Morning): English Shieldwall vs Normans — 200-Foot Ridge • ~6 Hours Unbroken",
+        "Stage 4 (14 Oct Afternoon): Cavalry, Archers & Feigned Retreats — Combined Arms • Feigned Retreat Trap",
+        "Stage 5 (14 Oct Late Afternoon): Harold’s Death & Norman Victory — 14 Oct Dusk • King & Brothers Slain",
+        "Exam Link (Sept–Oct 1066): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_3",
+      "slug": "aqa_norman_england_l03_visual_story_sheet",
+      "title": "KT 1.3: Establishing Control — Harrying, Castles & Revolts (1067–1075) (1067–1075)",
+      "topic": "Part 1 (KT1): The Normans: conquest and control",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1067–1070s): Motte-and-Bailey Castles & Marchers — ~500 Castles • Built in 1–2 Weeks",
+        "Stage 2 (1067–1068): Early Revolts: Exeter & Mercia — 18-Day Siege • Exeter 1068",
+        "Stage 3 (1069–1070): The Harrying of the North (1069–70) — Winter 1069–70 • \"Waste\" in Domesday",
+        "Stage 4 (1070–1071): Hereward’s Stand at Ely (1070–71) — 1070–1071 • Two-Mile Timber Causeway",
+        "Stage 5 (1075): Revolt of the Earls & Waltheof — 1075 Plot • Only Executed Earl",
+        "Exam Link (1067–1075): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_4",
+      "slug": "aqa_norman_england_l04_visual_story_sheet",
+      "title": "KT 1.4: William’s Government & William II’s Inheritance (1087–c1100) (1066–c1100)",
+      "topic": "Part 1 (KT1): The Normans: conquest and control",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l04_norwich_castle_keep.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–1087): Royal Writs, Treasury & Sheriffs — Double-Sided Seal • Winchester Silver",
+        "Stage 2 (1066–1087): Patronage & Crown-Wearing Display — 3 Annual Crown-Wearings • 1082 Odo Arrest",
+        "Stage 3 (Sept 1087): William’s Death & Divided Realm — 9 Sept 1087 • Two Sons, Two Realms",
+        "Stage 4 (1088): Odo’s 1088 Revolt & Rufus’s Victory — 1088 • Pevensey & Rochester Sieges",
+        "Stage 5 (1088–c1100): William II Rufus & New Forest 1100 — 1087–c1100 • Sold & Taxed Relentlessly",
+        "Exam Link (1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_5",
+      "slug": "aqa_norman_england_l05_visual_story_sheet",
+      "title": "KT 2.1: Feudalism, Landholding, Lordship & Patronage (1066–c1100)",
+      "topic": "Part 2 (KT2): Life under the Normans",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l05_portchester_castle.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–1086): Tenants-in-Chief & Homage System — ~200 Tenants-in-Chief • Owned All Soil",
+        "Stage 2 (1066–c1100): Knights, Service & Subinfeudation — 40 Days Service • ~5,000 Knights",
+        "Stage 3 (1066–c1100): Villeins & Manorial Labour Duties — 90%+ Population • Lost Free Status",
+        "Stage 4 (1066–c1100): Patronage, Reliefs & Primogeniture — Eldest Son Inherits • Heavy Reliefs",
+        "Stage 5 (1066–1086): Replacing the English Aristocracy — <5% English Land Left • 1086",
+        "Exam Link (1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_6",
+      "slug": "aqa_norman_england_l06_visual_story_sheet",
+      "title": "KT 2.2: Law, Justice, Forest Laws & the Domesday Book (1066–c1100)",
+      "topic": "Part 2 (KT2): Life under the Normans",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l06_great_domesday_book.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–c1100): Continuity: Shire Courts & Ordeal — Shire Courts & Ordeal Kept • Cheap Order",
+        "Stage 2 (1066–c1100): Trial by Battle & Murdrum Fines — 46-Mark Murdrum • Combat Trials",
+        "Stage 3 (1079–c1100): Royal Forest Laws & Social Anger — ~30% England Forest Law • Blinding Penalty",
+        "Stage 4 (1085–1086): The Domesday Book Survey (1085–86) — 13,418 Villages • Completed in ~8 Months",
+        "Stage 5 (Aug 1086–c1100): Domesday’s Impact on Royal Power — Final Judgement • Oath of Salisbury 1086",
+        "Exam Link (1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_7",
+      "slug": "aqa_norman_england_l07_visual_story_sheet",
+      "title": "KT 2.3: Continuity & Change in Rural Villages (c1066–c1100) (c1066–c1100)",
+      "topic": "Part 2 (KT2): Life under the Normans",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l07_west_stow_hall.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (c1066–c1100): Continuity in Open-Field Villages — Open Strips & Ox-Ploughs • Unchanged",
+        "Stage 2 (c1066–c1100): Peasant Labour, Diet & Hardship — Pottage, Barley & Ale • Dawn to Dusk",
+        "Stage 3 (c1066–c1100): Peasant Homes & Village Parish Life — Wattle & Daub Homes • Stone Churches",
+        "Stage 4 (1066–1086): Higher Rents, Taxes & Devastation — 1/3 Yorkshire Waste • Higher Manor Rents",
+        "Stage 5 (c1086–c1100): Rural Continuity vs Norman Change — Farming Same • Status & Rents Harder",
+        "Exam Link (c1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_8",
+      "slug": "aqa_norman_england_l08_visual_story_sheet",
+      "title": "KT 2.4: Norman Towns, Trade, Guilds & Social Consequences (c1066–c1100)",
+      "topic": "Part 2 (KT2): Life under the Normans",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l08_medieval_market_port.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–c1100): Norman Towns & Castle Boroughs — 100+ Towns • French New Boroughs",
+        "Stage 2 (c1066–c1100): Markets, Wool & Channel Commerce — Wool Exports • French Wine & Caen Stone",
+        "Stage 3 (c1066–c1100): Craft Guilds & Burgage Freedoms — Cash Rent • Guild Price & Quality",
+        "Stage 4 (1070–c1100): Stone Towns & Jewish Communities — Rouen Financiers • Romanesque Stonework",
+        "Stage 5 (1066–c1100): French Language & Social Change — French Courts · Latin Scrolls · English Homes",
+        "Exam Link (c1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_9",
+      "slug": "aqa_norman_england_l09_visual_story_sheet",
+      "title": "KT 3.1: The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms (1066–1089)",
+      "topic": "Part 3 (KT3): The Norman Church and monasticism",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l09_canterbury_cathedral.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Before 1066): Late Anglo-Saxon Church Criticism — Vibrant Parish Faith • Reform Critics",
+        "Stage 2 (1070): Stigand’s Fall & Norman Bishops — 1070 Council • Only 1 Saxon Bishop Left by 1080",
+        "Stage 3 (1070–1089): Lanfranc’s Moral & Church Reforms — Anti-Simony • Celibacy • Canon Law",
+        "Stage 4 (1072–1076): Councils, Synods & Church Courts — Separate Canon Law • National Synods",
+        "Stage 5 (1072–1089): Urban Sees & Canterbury Primacy — 1072 Accord • Sees Moved to Towns",
+        "Exam Link (1066–1089): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_10",
+      "slug": "aqa_norman_england_l10_visual_story_sheet",
+      "title": "KT 3.2: Cathedrals, Romanesque Architecture, Wealth & Education (1070–c1100)",
+      "topic": "Part 3 (KT3): The Norman Church and monasticism",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–c1100): Church Wealth & Political Power — ~25% of English Land • Dual Role",
+        "Stage 2 (1070–c1100): Grand Norman Cathedral Building — Nearly Every Cathedral Rebuilt • 1070–1100",
+        "Stage 3 (1070–c1100): Romanesque Arches, Piers & Vaults — Round Arches • Thick Piers • Chevron Carvings",
+        "Stage 4 (1070–c1100): Archdeacons & Parish Priests — Archdeacons • 2,000+ Village Churches",
+        "Stage 5 (1070–c1100): Cathedral Schools & Education — Grammar Schools • Latin Scholarship",
+        "Exam Link (1070–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_11",
+      "slug": "aqa_norman_england_l11_visual_story_sheet",
+      "title": "KT 3.3: Crown, Papacy, William II Rufus & Archbishop Anselm (1073–c1100)",
+      "topic": "Part 3 (KT3): The Norman Church and monasticism",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l11_council_rockingham_king_bishops.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1073–1087): William I & Pope Gregory VII — 1080 Letter • Refused Feudal Homage",
+        "Stage 2 (1087–1093): William II, Flambard & Vacancies — 1089–1093 • Canterbury Left Empty",
+        "Stage 3 (1093–1094): Anselm Made Reluctant Archbishop — 1093 Sickness • \"Wild Bull & Old Sheep\"",
+        "Stage 4 (March 1095): Council of Rockingham (1095) — March 1095 • Bishops Split vs Barons",
+        "Stage 5 (1097–c1100): Anselm’s Exile & Investiture Row — 1097–1100 Exile • Ring & Staff Debate",
+        "Exam Link (1073–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_12",
+      "slug": "aqa_norman_england_l12_visual_story_sheet",
+      "title": "KT 3.4: Norman Monasticism, Cluniac Orders & Monastic Life (1066–c1100)",
+      "topic": "Part 3 (KT3): The Norman Church and monasticism",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/l12_cluny_abbey_monastic.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1066–1086): Reforming Monasteries & Abbots — 35+ Abbots Replaced • 1083 Glastonbury Riot",
+        "Stage 2 (1077–c1100): Benedictine & Cluniac Expansion — 60 -> 250+ Monasteries • Lewes & Castle Acre",
+        "Stage 3 (1077–c1100): Lanfranc’s Monastic Constitutions — 8 Daily Services • Strict Vows",
+        "Stage 4 (c1070–c1100): Monastic Life, Charity & Healing — 2 a.m. Matins • Alms & Infirmaries",
+        "Stage 5 (1070–c1100): Scriptoria, Learning & Latin Shift — Latin Libraries • Eadmer & Orderic",
+        "Exam Link (1066–c1100): AQA Paper 2B Exam & Judgement — 8m Stems · 0 SPaG"
+      ]
+    },
+    {
+      "unit": "aqa_norman_england",
+      "lessonId": "lesson_13",
+      "slug": "aqa_norman_england_l13_visual_story_sheet",
+      "title": "KT 4.1: Historic Environment Studio Hub — Hastings, White Tower & Castle Acre (2027–2029 Exam Sites)",
+      "topic": "Part 4 (KT4): The historic environment of Norman England",
+      "type": "visual_story_sheet",
+      "cinemaMode": true,
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/aqa_norman_england/he_2028_white_tower_exterior.jpg",
+      "interactiveUrl": "/units/aqa_norman_england/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (2027–2029 Sites): Five Historic Environment Lenses — 16 Marks • 0 SPaG • 10% of GCSE",
+        "Stage 2 (2027 Site · Oct 1066): 2027 Site: Battle of Hastings — 2027 Exam • Senlac Ridge & Pevensey",
+        "Stage 3 (2028 Site · c1078–1100): 2028 Site: The White Tower — 2028 Exam • 27m Caen Keep (c1078)",
+        "Stage 4 (2029 Site · c1089–1100): 2029 Site: Castle Acre Priory — 2029 Exam • Cluniac House (c1089)",
+        "Stage 5 (Exam Mastery): Mastering Paper 2B Question 4 — 0 Tour-Guide Trap • Weigh 3 Factors",
+        "Exam Link (2027–2029 Exam Sites): AQA Paper 2B Exam & Judgement — Q4 16m · 0 SPaG"
+      ]
+    }
   ]
 }

@@ -1,0 +1,257 @@
+{
+  "unit_id": "aqa_norman_england",
+  "unit_overview": {
+    "curriculum_focus": "AQA GCSE (9–1) History Paper 2 Section B Option BA: Norman England, c1066–c1100 (8145/2B/A).",
+    "disciplinary_threads": "Strict AQA Paper 2B Tariffs (40 marks, 60 mins, 0 SPaG marks): Q1 How convincing is Interpretation A? (8m — zero provenance!), Q2 Explain what was important about X (8m), Q3 Write an account of... (8m), Q4 Historic Environment Site Study (16m — 2027 Battle of Hastings, 2028 The White Tower, 2029 Castle Acre Priory).",
+    "non_specialist_summary": "Covers 12 permanent lessons across Conquest & Control (KT1), Life under the Normans (KT2), Norman Church & Monasticism (KT3), plus Lesson 13 Interactive Historic Environment Hub (KT4). Extends through William II Rufus to c1100."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "1.1 Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis; the claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling.",
+      "discussion_question": "Why did Edward’s death trigger a four-way struggle for the English throne in 1066?",
+      "discussion_guidance": "Duke William of Normandy cited Edward’s 1051 succession promise and Harold’s 1064 oath, then won Pope Alexander II’s sacred papal banner to recruit knights from Brittany and Flanders alongside a vast Dives fleet.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Assuming Norman control rested purely on knights without Anglo-Saxon institutions such as writs, shire courts, Danegeld, and the fyrd."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Succession crisis, Edward the Confessor, Witan, Harold Godwinson) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "English kings called in and re-minted coins every few years across dozens of royal boroughs, raising huge silver income. Class Discussion: Why did England’s wealth make it harder for a boy king like Edgar Ætheling to survive in 1066?",
+        "Commissioned after 1066 under Bishop Odo, the tapestry reflects the Norman story of events rather than Harold’s view. Class Discussion: Why did religious oaths over saintly relics carry such serious political weight across eleventh-century Europe?",
+        "Different versions of the Chronicle at Worcester, Peterborough, and Abingdon show regional English loyalties. Class Discussion: How do historians balance native Old English chronicles against triumphant post-1066 Norman histories?",
+        "English women such as Queen Edith and Harold’s mother Gytha held vast lands and helped shape Wessex political alliances. Class Discussion: Would Edgar Ætheling have stood any chance if Tostig and William had delayed invading by five years?",
+        "William of Poitiers fought as a knight before becoming Duke William’s chaplain and trusted biographer. Class Discussion: What critical facts about Edward’s deathbed and the English Witan does William of Poitiers deliberately leave out?"
+      ]
+    },
+    "lesson_2": {
+      "curriculum_link": "1.2 Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066); Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles.",
+      "discussion_question": "Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?",
+      "discussion_guidance": "When King Harold II and his brothers Gyrth and Leofwine fell late on 14 October, England lost both its royal leadership and elite housecarls in one afternoon, clearing William’s path toward Berkhamsted and coronation.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Assuming Norman control rested purely on knights without Anglo-Saxon institutions such as writs, shire courts, Danegeld, and the fyrd."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Stamford Bridge, Housecarls, The fyrd, Shieldwall) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Unlike deep-bellied Norman horse transports, Norse longships could beach anywhere along shallow riverbanks without harbours. Class Discussion: Why did Hardrada leave a third of his warriors guarding those longships at Riccall on 25 September?",
+        "Norman transport ships were specially adapted with stalls and ramps to ferry hundreds of trained warhorses across the Channel. Class Discussion: Why did cavalry struggle uphill at Hastings in the morning yet become deadly in the afternoon?",
+        "Notice how the Tapestry embroidery shows both an arrow wound and a knight striking down a figure under \"HIC HAROLD REX INTERFECTUS EST\". Class Discussion: Does it matter more to historians *how* Harold died or *why* his death left England unable to regroup?",
+        "English chroniclers often blamed national sins alongside practical mistakes like marching south before Edwin and Morcar arrived. Class Discussion: Why did the English monk record \"great slaughter on either hand\" rather than claiming Normans won easily?",
+        "Calling English warriors \"barbarians\" reflects Norman propaganda portraying the invasion as civilising and divinely guided. Class Discussion: Could raw part-time fyrd troops tell a genuine Breton panic apart from a staged feigned retreat?"
+      ]
+    },
+    "lesson_3": {
+      "curriculum_link": "1.3 Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles; revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls).",
+      "discussion_question": "How did King William I turn military victory at Hastings into permanent mastery across England?",
+      "discussion_guidance": "Plotted by disgruntled Norman earls Ralph de Gael and Roger de Breteuil alongside English Earl Waltheof, the 1075 Revolt of the Earls collapsed when Waltheof confessed to Lanfranc and English militia blocked the rebels.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Assuming Norman control rested purely on knights without Anglo-Saxon institutions such as writs, shire courts, Danegeld, and the fyrd."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Harrying of the North, Marcher earldoms, Exeter, Edwin and Morcar) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": "Present the 1069–70 Harrying of the North and winter starvation in calm, dignified historical terms without sensationalised physical violence.",
+      "source_context": [
+        "While most early castles used timber, William’s closest friend fitzOsbern raised stone halls at Chepstow to awe Welsh princes. Class Discussion: Why did giving Marcher earls such huge military independence carry risks later in 1075 when Roger de Breteuil rebelled?",
+        "Danish sea power turned local English rebellions into international crises until William bribed Sweyn’s captains with silver. Class Discussion: Why did William repeatedly bribe Danish fleets to sail home instead of fighting them at sea?",
+        "Old Sarum housed both a royal castle and a new Norman cathedral moved down from nearby Sherborne. Class Discussion: Compare Old Sarum’s rural ridge with urban castles like York and Exeter—how did their jobs differ?",
+        "Orderic had an English mother and Norman father, giving him sharp empathy for devastated northern villagers. Class Discussion: Does Orderic’s figure of 100,000 dead prove exact numbers, or convey the horrific scale remembered fifty years later?",
+        "Notice how Abbot Turold arrived at Peterborough with 160 armed knights—showing Church takeovers relied on military force. Class Discussion: Why did Ely monks eventually help William’s soldiers find a path across the marshes in 1071?"
+      ]
+    },
+    "lesson_4": {
+      "curriculum_link": "1.4 King William’s leadership and government, patronage, writs, royal treasury, and authority; William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule.",
+      "discussion_question": "How did William I govern England, and how securely did William II Rufus rule?",
+      "discussion_guidance": "Between 1088 and c1100, Rufus’s rule combined bold military grip over Normandy, Wales, and Scotland with harsh taxation and Church exploitation run by Ranulf Flambard, until Rufus died by an arrow in the New Forest in 1100.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Royal writs, Royal treasury, Patronage, William II Rufus) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "William I and Rufus issued hundreds of short parchment writs commanding sheriffs and abbots in Old English and Latin. Class Discussion: Why did keeping familiar English royal writs help Normans rule more smoothly than scrapping local government?",
+        "Every penny carried the king’s crowned portrait and moneyer’s town name, stopping barons minting private coins. Class Discussion: How did holding Winchester’s full silver treasury in 1087 give Rufus an instant edge over Robert Curthose?",
+        "Monastic chroniclers widely portrayed Rufus’s death in his father’s hated hunting forest as God’s judgement on Forest laws and Church taxes. Class Discussion: Why were medieval chroniclers quick to see moral justice when Rufus died inside the New Forest?",
+        "English peasants feared tyrannical local barons like Odo far more than a strong crowned king in Westminster. Class Discussion: Why did William Rufus feel safe breaking his 1088 tax promises once Odo was banished?",
+        "Because monks wrote almost all medieval chronicles, secular kings who taxed churches heavily received scathing portraits. Class Discussion: Compare Source D and Source E: could a king be simultaneously effective at keeping order and deeply hated?"
+      ]
+    },
+    "lesson_5": {
+      "curriculum_link": "2.1 Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants; landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies.",
+      "discussion_question": "How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?",
+      "discussion_guidance": "By 1086 the Anglo-Saxon and Norman aristocracies had swapped places completely: after Hastings and the 1067–75 revolts, native English families kept under five per cent of England’s land while roughly two hundred Norman barons and bishops ruled the shires.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Feudal system, Tenants-in-chief, Knight service, Homage) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Walter de Lacy held scores of English manors, owing knight service and border defence directly to King William. Class Discussion: Why could a tenant-in-chief afford stone castles like Ludlow while disinherited English thegns vanished?",
+        "Under feudal custom, local villagers owed both farm work and compulsory castle-building or bridge-repair duties. Class Discussion: How did feudal castle-building duties affect peasant daily life across Norman shires?",
+        "Evesham Abbey had to supply five knights, while richer bishoprics like Winchester or Canterbury owed sixty knights each. Class Discussion: Why did turning bishops and abbots into feudal tenants-in-chief sometimes create clashes between king and Pope?",
+        "Domesday Book contains hundreds of \"clamores\" (disputed claims) where English widows and thegns begged commissioners to restore stolen hides. Class Discussion: Why did so few English claimants win their land back even when Domesday proved Norman seizures were illegal?",
+        "Judith remained one of the wealthiest female tenants-in-chief in 1086 despite losing parts of her Northamptonshire estates. Class Discussion: Why did Norman kings guard the marriages of wealthy widows and heiresses so closely?"
+      ]
+    },
+    "lesson_6": {
+      "curriculum_link": "2.2 Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine; the Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control.",
+      "discussion_question": "How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?",
+      "discussion_guidance": "The Domesday Book held lasting significance for royal control: it maximised Danegeld taxes, settled disputed Norman land claims permanently in the king’s favour, backed up the 1086 Oath of Salisbury, and left English villagers feeling stripped of appeal.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Trial by ordeal, Trial by battle, Murdrum fine, Forest laws) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": "Explain medieval corporal and Forest law punishments (blinding, mutilation, hanging) objectively as instruments of conqueror deterrence.",
+      "source_context": [
+        "Special royal foresters patrolled woodland zones, arresting anyone carrying bows or axes inside royal bounds. Class Discussion: Why were Norman kings willing to provoke bitter hatred across nearly a third of England just to protect deer?",
+        "Notice red ink rubrics highlighting each tenant-in-chief’s name so treasury clerks could audit tax quotas rapidly. Class Discussion: Why did clerks record values at three separate dates—1066, when granted, and 1086?",
+        "East Anglia’s returns (Norfolk, Suffolk, Essex) were so packed with tiny freemen that scribes bound them separately in Little Domesday. Class Discussion: Why were northernmost areas like Durham and Cumbria omitted from Domesday Book in 1086?",
+        "Notice the chronicler admits William himself felt zero shame—believing strong kings had every right to know their kingdom’s full value. Class Discussion: Why did English observers call the survey \"Domesday\" after the Day of Final Judgement?",
+        "Unlike Saxon kings who let nobles hunt freely on their own estates, Normans monopolised huge royal hunting zones across thirty counties. Class Discussion: Why did chroniclers note even rich Norman barons murmured against royal Forest laws?"
+      ]
+    },
+    "lesson_7": {
+      "curriculum_link": "2.3 Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life; impact on peasants, work, food, housing, and regional devastation across rural England.",
+      "discussion_question": "How much did daily life really change for ordinary peasants in Norman villages?",
+      "discussion_guidance": "Overall, daily work, open-field farming, plain food, and wattle-and-daub housing across rural England showed strong continuity, yet Norman lordship drove harsh social change through lost peasant freedom, Forest laws, higher rents, and regional devastation.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Open-field system, Reeve, Pottage, Wattle and daub) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Notice how values fell from pounds under King Edward to zero shillings or tiny fractions in 1086. Class Discussion: Why did Yorkshire values stay collapsed in 1086 when southern Kentish villages had mostly recovered from 1066?",
+        "Local timber, hazel wattle, clay daub, and reed thatch remained cheap, practical building materials across rural manors. Class Discussion: Why did peasant housing change far less between 1060 and 1100 than noble castles or cathedrals?",
+        "Notice how Ælfric recorded unfree labour around AD 1000—yet Normans expanded unfree villein status over formerly free ceorls. Class Discussion: If peasants already worked hard before 1066, what specifically made life feel worse under new Norman lords?",
+        "Archaeology and Domesday both show slow recovery across Yorkshire well into the 1090s. Class Discussion: Why could broken iron ploughs and killed oxen keep a village starving long after soldiers marched away?",
+        "Domesday shows hundreds of eastern and Midland free peasants (\"sokemen\" and \"liberi homines\") losing independent status after 1066. Class Discussion: Why does checking Domesday manor values show change where village houses and ploughs suggest continuity?"
+      ]
+    },
+    "lesson_8": {
+      "curriculum_link": "2.4 Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings; social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language.",
+      "discussion_question": "How did Norman rule transform English towns, commerce, architecture, and everyday language?",
+      "discussion_guidance": "Wide Social and economic consequences split Anglo-Saxon and Norman society by language and law: rulers spoke Anglo-Norman French (giving royal/food words like \"beef\", \"crown\", and \"justice\") and wrote in Latin, while ordinary folk spoke Old English.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Burgess, Burgage tenure, Guild, French borough) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": "Teach William I’s invitation of Rouen Jewish financiers and rising medieval hostility sensitively without stereotyping, highlighting their royal protection and urban economic role.",
+      "source_context": [
+        "Lincoln remained one of England’s wealthiest trading cities despite 166 houses being cleared for its hilltop castle. Class Discussion: How did keeping reliable silver coins help merchants trade smoothly across English markets and Flanders?",
+        "Ninety-eight English houses were cleared to build Norwich’s castle, yet a booming new French borough of 125 burgesses soon grew beside it. Class Discussion: Why did French artisans and merchants settle inside separate \"French boroughs\" next to English towns?",
+        "Even escaped villeins who lived peacefully inside a chartered town for a year and a day often gained legal freedom. Class Discussion: Why were Norman barons willing to give townspeople cash-only burgage rights they denied rural peasants?",
+        "By c1100 guilds in Winchester, London, and Oxford paid Crown silver fees for formal trading monopolies. Class Discussion: Could guilds sometimes keep prices artificially high by shutting out newcomers?",
+        "Modern English absorbed thousands of French words for law (\"court\", \"jury\"), government (\"crown\", \"parliament\"), and dining (\"pork\", \"venison\"). Class Discussion: How long would ordinary English townspeople and Norman knights stay separate before intermarriage blended both tongues?"
+      ]
+    },
+    "lesson_9": {
+      "curriculum_link": "3.1 The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy; Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism.",
+      "discussion_question": "Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?",
+      "discussion_guidance": "Lanfranc moved rural bishoprics into fortified towns like Lincoln, Norwich, and Salisbury to tighten supervision, and won the 1072 Accord of Winchester forcing Archbishop Thomas of York to swear obedience to Canterbury.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Archbishop Stigand, Normanisation, Archbishop Lanfranc, Simony) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Bishop Walkelin replaced Stigand at Winchester in 1070 and began rebuilding the huge cathedral in 1079. Class Discussion: Why did William and Lanfranc choose Winchester and London repeatedly for national Church synods?",
+        "Monastic scholars before 1066 wrote fluently in both Old English and Latin, though married clergy and pluralism existed. Class Discussion: Why did Normans stress Stigand’s flaws while playing down saintly Saxon bishops like Wulfstan?",
+        "Gradually over a generation, celibacy took root as older married Saxon priests retired or passed away. Class Discussion: Why would instantly sacking every married village priest in 1076 have backfired on Norman rule?",
+        "Only three years earlier in 1069, York had formed the epicentre of northern rebellion. Class Discussion: How did keeping York subordinate to Canterbury help safeguard William’s throne?",
+        "Wulfstan kept his post because even Lanfranc respected his spotless personal holiness and pastoral care. Class Discussion: Why did Normans dismiss many Anglo-Saxon saints at first before eventually adopting figures like Edward and Wulfstan?"
+      ]
+    },
+    "lesson_10": {
+      "curriculum_link": "3.2 The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture; changes in diocesan administration, parish priests, and education under Norman rule.",
+      "discussion_question": "How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?",
+      "discussion_guidance": "Education expanded inside urban cathedral and abbey schools led by continental scholars teaching Latin grammar, theology, and logic to train priests and royal clerks, while ending formal Old English school traditions.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Tithes, Romanesque architecture, Chevron carving, Archdeacon) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Carved from pale imported Caen limestone, St John’s Chapel hosted royal prayers right beside the Council Chamber. Class Discussion: Why did William I put an immaculate stone chapel inside his toughest London fortress?",
+        "Canterbury Cathedral’s 1070s rebuild copied Saint-Étienne at Caen almost stone for stone. Class Discussion: Why was building churches matching Normandy’s greatest abbeys a political statement inside conquered English cities?",
+        "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints. Class Discussion: How might an ordinary taxed English villager contributing tithes and cart-work view that \"white garment of new churches\"?",
+        "Bishops of Durham, Lincoln, and Winchester ranked among England’s richest magnates, whereas rural priests rarely learned advanced theology. Class Discussion: Why did having such wealthy feudal bishops make kings eager to control who got appointed to every cathedral?",
+        "Most grammar schools remained attached to cathedrals or monasteries, training boys destined for clergy or royal writs. Class Discussion: Who gained and who lost out when Norman cathedral schools banned Old English speech in classrooms?"
+      ]
+    },
+    "lesson_11": {
+      "curriculum_link": "3.3 Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies; Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority.",
+      "discussion_question": "Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?",
+      "discussion_guidance": "Driven into exile in 1097 as Rufus rewarded Ranulf Flambard with Durham, Anselm attended papal councils condemning lay investiture (kings handing ring and staff to bishops), sparking the wider Investiture Controversy after 1100.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Pope Gregory VII, Peter’s Pence, Church vacancies, Ranulf Flambard) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "In 1096 Anselm had to strip cathedral gold plate just to help Rufus raise 10,000 marks to lease Normandy. Class Discussion: Was William II Rufus’s clash with Anselm driven mainly by money, or by principles of royal supremacy?",
+        "Whoever held Canterbury controlled synods, royal coronations, and vast Kentish revenues. Class Discussion: Why did William I and William II guard royal control over Canterbury far more fiercely than smaller bishoprics?",
+        "Gregory VII respected William’s honesty and moral standards so much he chose not to excommunicate England. Class Discussion: Compare William I’s polite firmness in Source C with Rufus’s open bullying of Anselm at Rockingham.",
+        "Eadmer sat beside Anselm throughout the tense Rockingham debates and wrote England’s fullest account of his struggles. Class Discussion: Why did Norman bishops side with King Rufus at Rockingham while lay barons stayed fairer to Anselm?",
+        "When Henry I took power in August 1100, his first popular move was locking Flambard inside the White Tower. Class Discussion: Why was Flambard’s exploitation of Church vacancies even harder for clergy to bear than William I’s stern control?"
+      ]
+    },
+    "lesson_12": {
+      "curriculum_link": "3.4 Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders; Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage.",
+      "discussion_question": "How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?",
+      "discussion_guidance": "Norman monasteries boosted learning and abbey schools across England by importing fine European libraries and training great chroniclers like Eadmer and William of Malmesbury, while shifting writing decisively into Latin usage over Old English.",
+      "misconceptions": [
+        "Evaluating author reliability or provenance on AQA Paper 2B Q1 (\"How convincing is Interpretation A?\")—Question 1 awards zero provenance marks and tests contextual knowledge only.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Monasticism, Benedictine houses, Cluniac orders, Monastic Constitutions) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Ask top-band candidates to evaluate both immediate turning points and long-term structural continuity vs change across c1066–c1100.",
+      "safeguarding_impartiality": "Teach the 1083 Glastonbury Abbey bloodshed beside the altar objectively as evidence of resistance to enforced Norman liturgical reform.",
+      "source_context": [
+        "Every Cluniac and Benedictine house across England followed this uniform cloister blueprint for tight daily discipline. Class Discussion: Why did medieval monasteries place their cloister square tightly against the south wall of the church?",
+        "William brought monks from Marmoutier in France and freed Battle Abbey from local bishop control. Class Discussion: Why did William I and his barons believe founding abbeys could save their souls after bloody conquest?",
+        "Even King William was horrified by bloodshed at the altar, sending Abbot Thurstan back to Normandy. Class Discussion: Why did something seemingly small—changing liturgical music chants—spark such furious resistance at Glastonbury?",
+        "Lanfranc listed dozens of silent sign-language gestures so monks could ask for bread, ink, or shoes without speaking. Class Discussion: How did strict hand-sign silence help turn monasteries into disciplined scriptoria and schools?",
+        "Cluniac houses remained strictly loyal daughter priories of Cluny in Burgundy, bypassing local interference. Class Discussion: Why did having Cluny’s mother abbey sitting abroad in France later bother English kings during wars with France?"
+      ]
+    },
+    "lesson_13": {
+      "curriculum_link": "4.1 Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory); key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism; using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements.",
+      "discussion_question": "How do Norman battlefields, stone keeps, and priories illuminate conquest, control, and monasticism?",
+      "discussion_guidance": "To hit Level 4 on 16-mark Paper 2B Question 4, test the stated factor first using concrete site-specific physical evidence tied to wider Norman context, evaluate two alternative factors equally well, and end with a comparative judgement.",
+      "misconceptions": [
+        "Writing a descriptive tour-guide list of rooms or battle manoeuvres without explaining how physical features illuminate wider Norman conquest, control, wealth, or faith.",
+        "Stopping Norman England at 1087–88—AQA 8145/2B/A runs c1066–c1100, requiring William II Rufus, Ranulf Flambard, Council of Rockingham (1095), and Archbishop Anselm."
+      ],
+      "send_adaptation": "Pre-teach core Tier-3 vocabulary (Historic environment, Paper 2B Question 4, Battle of Hastings (2027), The White Tower (2028)) alongside the 6-card Quick Story before shared paragraph reading.",
+      "stretch_challenge": "Challenge higher-attaining pupils to weigh all three physical-context lenses comparatively without writing provenance or listing disconnected facts (16 marks, 0 SPaG).",
+      "safeguarding_impartiality": null,
+      "source_context": [
+        "Norman horsemen attacking uphill lost charge speed rapidly against axe-wielding housecarls standing on the crest. Class Discussion: How can mentioning the slope visible in Source A turn a battle narrative into sharp Question 4 terrain analysis?",
+        "Bishop Gundulf’s internal spine wall divided the hall cleanly for defensive survival while framing royal ceremonies. Class Discussion: If asked whether status or intimidation mattered more at the White Tower, which details in Source B back each side?",
+        "Water from the nearby River Nar flushed the monks’ stone reredorter and stocked fishponds just south of the priory. Class Discussion: Why did Cluniac priors need private heated guest halls like the Prior’s Lodging right next to monks’ silent cloisters?",
+        "Notice how Source D distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill. Class Discussion: What does Source D suggest about the interaction between terrain, English mistakes, and Norman cunning?",
+        "Within one village, Castle Acre paired a mighty baronial earth-and-stone castle with a daughter priory of Lewes and Cluny. Class Discussion: Compare Castle Acre’s charter motives with King William’s motive for raising Battle Abbey over Harold’s death spot."
+      ]
+    }
+  }
+}

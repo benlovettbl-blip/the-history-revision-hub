@@ -36,6 +36,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'aqa_cold_war', title: 'AQA Paper 1B: Cold War East & West (1945–1972)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_health_people', title: 'AQA Paper 2A: Britain: Health & the People (c1000–Present)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_elizabethan_england', title: 'AQA Paper 2B: Elizabethan England (c1568–1603)', group: 'GCSE', track: 'aqa_gcse' },
+  { id: 'aqa_norman_england', title: 'AQA Paper 2B: Norman England (c1066–c1100)', group: 'GCSE', track: 'aqa_gcse' },
   // KS3 Chronological Track
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3', track: 'ks3' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3', track: 'ks3' },

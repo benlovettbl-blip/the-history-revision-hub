@@ -304,6 +304,12 @@ export function renderDashboard() {
       paperBadge: 'Paper 2B • British Depth + HE',
       stageLabel: 'AQA Paper 2 (Sec B)',
     },
+    aqa_norman_england: {
+      paper: '8145/2B/A',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 2B • British Depth + HE',
+      stageLabel: 'AQA Paper 2 (Sec B)',
+    },
   };
   const aqaGcseOrder = Object.keys(aqaGcseMeta);
   const aqaGcseUnits = units
@@ -3175,6 +3181,11 @@ const AQA_PORTAL_UNITS = {
     paperName: 'Paper 2 Section B (BC): Elizabethan England, c1568–1603',
     searchHint: 'Select GCSE History (8145) → Paper 2 Section B (BC: Elizabethan England) for Question Papers, Interpretations Booklets, and Mark Schemes.',
   },
+  aqa_norman_england: {
+    paperCode: '8145/2B/A',
+    paperName: 'Paper 2 Section B (BA): Norman England, c1066–c1100',
+    searchHint: 'Select GCSE History (8145) → Paper 2 Section B (BA: Norman England) for Question Papers, Interpretations Booklets, and Mark Schemes.',
+  },
 };
 
 function renderOfficialPastPapers(container, unitId) {
@@ -3420,11 +3431,20 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '40 Marks + 4 SPaG';
     pacingSummary =
       'Section B Duration: 60 mins &bull; Q1 Source A (4m) &bull; Q2 Sources B &amp; C Utility (12m) &bull; Q3 Write an Account (8m) &bull; Q4 Essay (16m + 4 SPaG)';
-  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_elizabethan_england') {
-    specTitle = unitId === 'aqa_health_people'
-      ? 'AQA Paper 2 Sec A (AA): Britain: Health and the people: c1000 to the present day'
-      : 'AQA Paper 2 Sec B (BC): Elizabethan England, c1568–1603';
-    specPaperRef = unitId === 'aqa_health_people' ? '8145/2A/A' : '8145/2B/C';
+  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
+    if (unitId === 'aqa_health_people') {
+      specTitle = 'AQA Paper 2 Sec A (AA): Britain: Health and the people: c1000 to the present day';
+      specPaperRef = '8145/2A/A';
+      defaultMarks = '40 Marks + 4 SPaG';
+    } else if (unitId === 'aqa_norman_england') {
+      specTitle = 'AQA Paper 2 Sec B (BA): Norman England, c1066–c1100';
+      specPaperRef = '8145/2B/A';
+      defaultMarks = '40 Marks (0 SPaG)';
+    } else {
+      specTitle = 'AQA Paper 2 Sec B (BC): Elizabethan England, c1568–1603';
+      specPaperRef = '8145/2B/C';
+      defaultMarks = '40 Marks (0 SPaG)';
+    }
     defaultTime = '60 Minutes';
     defaultMarks = unitId === 'aqa_health_people' ? '40 Marks + 4 SPaG' : '40 Marks (0 SPaG)';
     pacingSummary = 'Single Section Duration: 60 mins &bull; Q1 (8m) &bull; Q2 (8m) &bull; Q3 (8m) &bull; Q4 (16m)';

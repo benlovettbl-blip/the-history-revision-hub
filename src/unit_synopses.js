@@ -279,6 +279,18 @@ export const unitSynopses = {
       'AQA Paper 2B Skills (Q1 Plausibility–Q4 16m HE)',
     ],
   },
+  aqa_norman_england: {
+    period: 'c1066 – c1100 (AQA 8145/2B/A)',
+    synopsis:
+      'Trace England’s transformation from Edward the Confessor’s death and four-way 1066 succession crisis through Stamford Bridge, Hastings, 500 motte-and-bailey castles, the Harrying of the North, Hereward at Ely, William II Rufus, and Ranulf Flambard down to c1100. Analyse feudal knight service, reliefs, shire policing, trial by battle, murdrum fines, Forest laws, the 1086 Domesday Book, rural peasant continuity vs villeinage, towns, guilds, and bilingual speech; and evaluate Archbishop Lanfranc’s synods, Romanesque cathedrals, Rockingham (1095), Anselm, and Cluniac monasticism alongside all three rotating Historic Environment Specified Sites (2027 Battle of Hastings, 2028 White Tower, 2029 Castle Acre Priory).',
+    tags: [
+      'Part 1: 1066, Castles, Harrying & Rufus (to c1100)',
+      'Part 2: Feudalism, Law, Domesday, Villages & Towns',
+      'Part 3: Lanfranc, Cathedrals, Anselm & Cluniac Abbeys',
+      'Part 4: 2027 Hastings · 2028 White Tower · 2029 Castle Acre',
+      'AQA Paper 2B Skills (Q1–Q4 16m HE, 0 SPaG)',
+    ],
+  },
   migrants_britain: {
     period: 'c800 – Present & Notting Hill (c1948–70)',
     synopsis:
@@ -616,6 +628,8 @@ export const UNIT_HOME_HOOKS = {
     'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
   aqa_elizabethan_england:
     'Examine Elizabeth I’s court, Parliament, gentry ‘Golden Age’, Shakespeare’s theatre, 1601 Poor Law, voyages, Catholic plots, Mary Stuart, and the 1588 Armada—plus full interactive 2027, 2028 & 2029 Historic Environment site packs.',
+  aqa_norman_england:
+    'Trace 1066 claimants, Stamford Bridge, Hastings, castles, Harrying of the North, and William II Rufus (c1066–c1100) alongside feudalism, Domesday Book, peasant continuity, Lanfranc, Anselm, and Cluniac monasticism—plus 2027, 2028 & 2029 Historic Environment site packs.',
   migrants_britain:
     'Trace twelve centuries of migration shaping Britain’s cities, economy, and identity—from Viking York and Huguenot Spitalfields to Irish Liverpool and Bristol’s Bus Boycott. Includes a Historic Environment study of post-war Notting Hill (c1948–c1970).',
   henry_viii_ministers:

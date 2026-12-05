@@ -5418,5 +5418,199 @@ export const SCHEMES_OF_WORK_DATA = {
         "examFocus": "AQA Paper 2B Q4: Historic Environment Specified Site Essay (16m, 0 SPaG: 2027 Armada / 2028 Kenilworth / 2029 Burghley)"
       }
     ]
+  },
+  "aqa_norman_england": {
+    "unitId": "aqa_norman_england",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Norman England, c1066–c1100",
+    "specCode": "AQA Paper 2 Sec B (8145/2B/A)",
+    "overarchingEnquiry": "How far did the Norman Conquest transform England’s kingship, society, law, Church, and landscape between c1066 and c1100?",
+    "textbookPdf": "/pdfs/aqa_norman_england_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_norman_england_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Causes of Norman Conquest — Claimants and Claims (1066)",
+        "enquiryQuestion": "Why did Edward’s death trigger a four-way struggle for the English throne in 1066?",
+        "keyTopic": "Part 1 (KT1): The Normans: conquest and control, c1066–c1100",
+        "stages": [
+          "Death of Edward the Confessor & Succession Crisis",
+          "Edgar Ætheling: The Forgotten Blood Heir",
+          "Harold Godwinson: Witan Choice vs Broken Oath",
+          "Harald Hardrada: The Fierce Viking Claim",
+          "William of Normandy’s Claim & Papal Blessing"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m, 0 provenance) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Military Aspects — Stamford Bridge, Hastings & Tactics (1066)",
+        "enquiryQuestion": "Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?",
+        "keyTopic": "Part 1 (KT1): The Normans: conquest and control, c1066–c1100",
+        "stages": [
+          "Battle of Stamford Bridge (25 Sept 1066)",
+          "Pevensey Landing & Norman Castles",
+          "Anglo-Saxon Shieldwall vs Norman Assault",
+          "Cavalry, Archers & Feigned Retreats",
+          "Death of Harold & Decisive Norman Victory"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Establishing Control — Harrying, Castles & Revolts (1067–1075)",
+        "enquiryQuestion": "How did King William I turn military victory at Hastings into permanent mastery across England?",
+        "keyTopic": "Part 1 (KT1): The Normans: conquest and control, c1066–c1100",
+        "stages": [
+          "Motte-and-Bailey Castles & Marcher Earldoms",
+          "Early Revolts: Exeter, Edwin and Morcar",
+          "Edgar Ætheling & The Harrying of the North",
+          "Hereward the Wake & The Ely Fenland Stand",
+          "The Revolt of the Earls & Execution of Waltheof"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: William’s Government & William II’s Inheritance (1087–c1100)",
+        "enquiryQuestion": "How did William I govern England, and how securely did William II Rufus rule?",
+        "keyTopic": "Part 1 (KT1): The Normans: conquest and control, c1066–c1100",
+        "stages": [
+          "King William’s Leadership, Writs & Royal Treasury",
+          "Patronage, Crown-Wearing & Royal Authority",
+          "William’s Death & Divided Inheritance (1087)",
+          "Bishop Odo’s 1088 Rebellion & Rufus’s Victory",
+          "William II Rufus’s Rule to c1100 & New Forest Death"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Feudalism, Landholding, Lordship & Patronage (1066–c1100)",
+        "enquiryQuestion": "How did feudal landholding and patronage replace the Anglo-Saxon aristocracy?",
+        "keyTopic": "Part 2 (KT2): Life under the Normans",
+        "stages": [
+          "King, Tenants-in-Chief & Feudal Landholding",
+          "Knights, Knight Service & Subinfeudation",
+          "Peasants, Villeins & Manorial Duties",
+          "Patronage, Primogeniture & Feudal Inheritance",
+          "Replacement of the Anglo-Saxon Aristocracy"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Law, Justice, Forest Laws & the Domesday Book (1066–1086)",
+        "enquiryQuestion": "How did Norman law courts, Forest laws, and Domesday strengthen royal control?",
+        "keyTopic": "Part 2 (KT2): Life under the Normans",
+        "stages": [
+          "Continuity in Government, Courts & Trial by Ordeal",
+          "Norman Legal Changes: Trial by Battle & Murdrum Fine",
+          "Forest Laws: Purpose, Impact & Social Anger",
+          "The Domesday Book (1085–1086): Purpose & Execution",
+          "Domesday’s Significance for Royal Control"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Continuity & Change in Rural Villages (c1066–c1100)",
+        "enquiryQuestion": "How far did Norman rule transform everyday life inside rural English villages?",
+        "keyTopic": "Part 2 (KT2): Life under the Normans",
+        "stages": [
+          "Continuity in Open-Field Farming & Village Rhythms",
+          "Peasant Work, Food & Seasonal Hardship",
+          "Peasant Housing & Village Church Life",
+          "Rising Rents, Lost Freedom & Regional Devastation",
+          "Weighing Continuity vs Change in Rural England"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Norman Towns, Trade, Guilds & Social Consequences (c1066–c1100)",
+        "enquiryQuestion": "How did towns, trade, stone architecture, and bilingual speech reshape English society?",
+        "keyTopic": "Part 2 (KT2): Life under the Normans",
+        "stages": [
+          "The Growth of Norman Towns & Castle Boroughs",
+          "Markets, Cross-Channel Trade & Commerce",
+          "Craft Guilds & Burgage Tenure Freedom",
+          "Stone Buildings & England’s First Jewish Townsfolk",
+          "Language & Wide Social Consequences of Conquest"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms (1066–1089)",
+        "enquiryQuestion": "How did Archbishop Lanfranc reform and Normanise the English Church after 1066?",
+        "keyTopic": "Part 3 (KT3): The Norman Church and monasticism",
+        "stages": [
+          "The Late Anglo-Saxon Church & Norman Criticism",
+          "Fall of Archbishop Stigand & Normanisation of Bishops",
+          "Archbishop Lanfranc’s Moral & Administrative Reforms",
+          "Councils, Synods & Separate Church Courts",
+          "Urban Sees & Canterbury Primacy Over York (1072)"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Cathedrals, Romanesque Architecture, Wealth & Education (1070–c1100)",
+        "enquiryQuestion": "How did Romanesque cathedrals, Church wealth, and Latin education transform England?",
+        "keyTopic": "Part 3 (KT3): The Norman Church and monasticism",
+        "stages": [
+          "Wealth & Political Role of the Norman Church",
+          "Monumental Cathedral-Building Programmes",
+          "Romanesque Architecture: Arches, Piers & Vaults",
+          "Diocesan Administration & Everyday Parish Priests",
+          "Changes in Education & Cathedral Schools"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Crown, Papacy, William II Rufus & Archbishop Anselm (1073–c1100)",
+        "enquiryQuestion": "Why did Crown–Papacy relations break into open conflict under William II Rufus and Anselm?",
+        "keyTopic": "Part 3 (KT3): The Norman Church and monasticism",
+        "stages": [
+          "William I & Pope Gregory VII: Firm Royal Boundaries",
+          "William II Rufus, Ranulf Flambard & Church Vacancies",
+          "Anselm Becomes Reluctant Archbishop of Canterbury",
+          "The Council of Rockingham (1095): King vs Pope",
+          "Anselm’s Exile & The Investiture Controversy"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Norman Monasticism, Cluniac Orders & Monastic Life (1070–c1100)",
+        "enquiryQuestion": "How did Norman rule transform English monasteries, Cluniac devotion, and Latin learning?",
+        "keyTopic": "Part 3 (KT3): The Norman Church and monasticism",
+        "stages": [
+          "Reform of Monasteries & Replacement of Anglo-Saxon Abbots",
+          "Growth of Benedictine Houses & Cluniac Orders",
+          "Lanfranc’s Monastic Constitutions & Strict Discipline",
+          "Monastic Daily Life, Charity & Healthcare",
+          "Monastic Learning, Schools & Shift to Latin Usage"
+        ],
+        "examFocus": "AQA Paper 2B Q1: Interpretation Plausibility (8m) • Q2: Importance (8m) • Q3: Narrative Account (8m)"
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Historic Environment Studio Hub — Hastings, White Tower & Castle Acre",
+        "enquiryQuestion": "How do Norman battlefields, stone keeps, and priories illuminate conquest, control, and monasticism?",
+        "keyTopic": "Part 4 (KT4): The historic environment of Norman England",
+        "stages": [
+          "Mastering the Five Historic Environment Lenses",
+          "2027 Specified Site: The Battle of Hastings (1066)",
+          "2028 Specified Site: The White Tower, London",
+          "2029 Specified Site: Castle Acre Priory, Norfolk",
+          "Answering Paper 2B Question 4 & Launching the Studio"
+        ],
+        "examFocus": "AQA Paper 2B Q4: Historic Environment Specified Site Essay (16m, 0 SPaG: 2027 Battle of Hastings / 2028 White Tower / 2029 Castle Acre Priory)"
+      }
+    ]
   }
 };

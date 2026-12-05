@@ -1089,6 +1089,50 @@ const PAPER_BLUEPRINTS = {
       },
     ],
   },
+  aqa_norman_england: {
+    code: 'AQA 8145/2B/A',
+    paperTitle: 'AQA Paper 2 Sec B (BA): Norman England, c1066–c1100 (+ Historic Environment)',
+    duration: '60 Mins (of 2h Paper)',
+    marks: '40 Marks (0 SPaG · 25% of GCSE)',
+    sittingAlert:
+      'Combined Paper (AQA 8145/2 · 2h total): Covers c1066–c1100 (through William II Rufus & Anselm). Q4 (16m, 0 SPaG) tests your exam-year Historic Environment site (2027 Battle of Hastings · 2028 White Tower · 2029 Castle Acre Priory).',
+    pairedUnitId: 'aqa_health_people',
+    pairedLabel: 'Flip to Health & the People (Sec A) ↗',
+    slots: [
+      {
+        id: 'aqan_q1',
+        qNum: 'Q1 (Interp A)',
+        marksLabel: '8m · 10 mins',
+        stem: 'How convincing is Interpretation A about…?',
+        formula: 'Test claims in Interpretation A against own contextual knowledge (NO provenance needed!).',
+        families: ['aqa_interp_convincing_8'],
+      },
+      {
+        id: 'aqan_q2',
+        qNum: 'Q2',
+        marksLabel: '8m · 10 mins',
+        stem: 'Explain what was important about…',
+        formula: '2–3 developed paragraphs explaining political, feudal, social, or Church importance.',
+        families: ['aqa_importance_8'],
+      },
+      {
+        id: 'aqan_q3',
+        qNum: 'Q3',
+        marksLabel: '8m · 10 mins',
+        stem: 'Write an account of the ways in which…',
+        formula: 'Analytical narrative showing sequence, causation, and wider Norman impact to c1100.',
+        families: ['aqa_account_8'],
+      },
+      {
+        id: 'aqan_q4',
+        qNum: 'Q4 (Historic Env)',
+        marksLabel: '16m · 25 mins',
+        stem: '‘The main reason for / consequence of [Historic Site] was…’ How far does a study of [Site] support this?',
+        formula: 'Link physical site features directly to wider Norman conquest, feudal control, or Cluniac faith (avoid the tour-guide trap!).',
+        families: ['aqa_historic_env_16', 'judgement'],
+      },
+    ],
+  },
 };
 
 const hubState = {

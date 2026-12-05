@@ -1,0 +1,255 @@
+{
+  "unitId": "aqa_norman_england",
+  "siteId": "aqa_he_norman_2027_battle_of_hastings",
+  "siteName": "The Battle of Hastings (1066)",
+  "examYear": "2027",
+  "paperCode": "AQA 8145/2B/A • Question 4 (16 Marks · 0 SPaG)",
+  "mode": "battle",
+  "summary": "Explore the tactical geography of Pevensey, Telham Hill, Senlac Ridge, marshy flanking valleys, and Anderida Weald—and evaluate how terrain, leadership, cavalry, archers, feigned retreats, and English exhaustion decided 14 October 1066.",
+  "packPdfUrl": "/pdfs/aqa_norman_england/aqa_he_norman_2027_battle_of_hastings_pack.pdf",
+  "visual": {
+    "imageUrl": "/images/aqa_norman_england/hastings_phase1_landing_march.svg",
+    "imageAlt": "Natural Earth d3-geo tactical campaign map showing Stamford Bridge, Pevensey landing, and the forced march to Senlac Ridge (Sept–Oct 1066)",
+    "caption": "Natural Earth campaign map: Stamford Bridge (25 Sept), William's Pevensey landing (28 Sept), and the clash on Senlac Ridge (14 Oct 1066)."
+  },
+  "phases": [
+    {
+      "id": "phase_1",
+      "label": "Phase 1: Approach & Landing (Sept–13 Oct)",
+      "date": "25 September – 13 October 1066",
+      "imageUrl": "/images/aqa_norman_england/hastings_phase1_landing_march.svg",
+      "imageAlt": "Tactical campaign map showing Stamford Bridge, Pevensey landing, Hastings castle, and the race to Senlac Ridge",
+      "summary": "After crushing Harald Hardrada at Stamford Bridge, Harold raced 300 miles south to block William along the narrow London road at Senlac Ridge.",
+      "hotspots": [
+        {
+          "id": "pevensey_landing",
+          "label": "Pevensey Roman Fort & Hastings Base",
+          "xPct": 55,
+          "yPct": 68,
+          "physicalFeature": "On 28 September 1066 William's fleet landed unopposed inside the ruined Roman walls of Pevensey before raising a wooden motte-and-bailey fort at Hastings.",
+          "widerContextLink": "Immediate coastal fortification protected William's supply line back to Normandy and provoked Harold into risking a decisive battle quickly rather than starving the Normans out."
+        },
+        {
+          "id": "stamford_march",
+          "label": "Forced March from Stamford Bridge",
+          "xPct": 49,
+          "yPct": 22,
+          "physicalFeature": "Harold's army marched roughly 190 miles north to crush Hardrada on 25 September, then raced back via London in under two weeks.",
+          "widerContextLink": "Exhausted housecarls and depleted ranks meant Harold fought at Hastings without fresh northern levies under Earls Edwin and Morcar."
+        },
+        {
+          "id": "senlac_bottleneck",
+          "label": "Senlac Ridge Road Bottleneck",
+          "xPct": 56,
+          "yPct": 66,
+          "physicalFeature": "On 13 October Harold deployed along a 750-metre east-west sandstone ridge blocking the only dry track emerging from the Sussex coast toward London.",
+          "widerContextLink": "Harold chose ground deliberately so William could not bypass him toward London, forcing an uphill Norman assault."
+        }
+      ]
+    },
+    {
+      "id": "phase_2",
+      "label": "Phase 2: Shieldwall & Ridge (Morning–Midday)",
+      "date": "14 October 1066, c9:00–14:00",
+      "imageUrl": "/images/aqa_norman_england/hastings_phase2_senlac_shieldwall.svg",
+      "imageAlt": "Tactical battlefield map of Senlac Ridge showing the Anglo-Saxon shieldwall, marshy flanks, Anderida Weald rear, and Telham Hill",
+      "summary": "Harold's tight shieldwall held the high ground above boggy flanking streams while Norman archers and Breton cavalry struggled uphill.",
+      "hotspots": [
+        {
+          "id": "senlac_shieldwall",
+          "label": "Senlac Ridge & Housecarl Shieldwall",
+          "xPct": 51,
+          "yPct": 44,
+          "physicalFeature": "Standing shoulder to shoulder along the 200-foot ridge crest, housecarls locked kite shields and swung two-handed Danish axes downward at climbing knights.",
+          "widerContextLink": "The steep slope neutralised Norman cavalry momentum for hours, proving traditional Anglo-Saxon infantry tactics remained formidable on strong terrain."
+        },
+        {
+          "id": "marshy_flanks",
+          "label": "Marshy Streams & Steep Approaches",
+          "xPct": 51,
+          "yPct": 52,
+          "physicalFeature": "Boggy ground and narrow steep stream valleys hemmed both left and right ends of Senlac Ridge, while dense Anderida Weald forest guarded Harold's rear.",
+          "widerContextLink": "Because flanking manoeuvres bogged down in mud, William's Norman, Breton, and Franco-Flemish divisions were funnelled into costly frontal charges."
+        },
+        {
+          "id": "breton_rumour",
+          "label": "Breton Left-Flank Break & Helmet Rally",
+          "xPct": 48,
+          "yPct": 48,
+          "physicalFeature": "When Breton cavalry on the lower slope broke downhill under heavy missile and axe fire, panic spread that Duke William had fallen.",
+          "widerContextLink": "William lifted his nasal helmet to prove he lived and counter-attacked isolated Saxon pursuers—inspiring the decisive feigned retreats later that day."
+        }
+      ]
+    },
+    {
+      "id": "phase_3",
+      "label": "Phase 3: Feigned Retreats & Victory (Late Day–Dec)",
+      "date": "14 October – 25 December 1066",
+      "imageUrl": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg",
+      "imageAlt": "Tactical aftermath map showing Hastings feigned retreats, Dover, Winchester, Berkhamsted submission, and Westminster coronation",
+      "summary": "Repeated feigned retreats and high-angle archery fractured the shieldwall, Harold fell late in the afternoon, and William circled London to force surrender.",
+      "hotspots": [
+        {
+          "id": "feigned_retreats",
+          "label": "Feigned Retreats & Combined Arms",
+          "xPct": 60,
+          "yPct": 72,
+          "physicalFeature": "Norman cavalry pretended to flee down Senlac's muddy slopes twice more, drawing part-time fyrd soldiers out of the protective ridge wall before wheeling to cut them down.",
+          "widerContextLink": "Combining disciplined cavalry tactics with high-angle archers shooting over raised shields gradually thinned Harold's line until knights breached the crest."
+        },
+        {
+          "id": "battle_abbey_altar",
+          "label": "Harold's Death & Battle Abbey High Altar",
+          "xPct": 60,
+          "yPct": 72,
+          "physicalFeature": "Harold was killed late in the day near the dragon standard on the ridge; years later William built Battle Abbey with its high altar placed directly over the spot where Harold fell.",
+          "widerContextLink": "Building a Benedictine abbey on Senlac Ridge turned battlefield bloodshed into royal penance and permanent Norman religious propaganda backed by papal approval."
+        },
+        {
+          "id": "berkhamsted_coronation",
+          "label": "Coastal Ports & Berkhamsted Surrender",
+          "xPct": 42,
+          "yPct": 35,
+          "physicalFeature": "After Hastings, William secured Dover and Winchester's royal treasury before ravaging south-east counties until Edgar Ætheling surrendered at Berkhamsted.",
+          "widerContextLink": "Losing England's king and trained warrior elite in one afternoon left surviving earls divided, enabling William's Westminster coronation on 25 December 1066."
+        }
+      ]
+    }
+  ],
+  "five_lenses": [
+    {
+      "lens": "Location",
+      "headline": "Sussex Coastline, Weald Bottleneck & London Road",
+      "analysis": "Hastings lay just across the Channel from Normandy's St-Valery muster yet sat on a narrow peninsula ringed by marsh and thick Anderida Weald woodland. By building a wooden fort at Hastings beside Pevensey's Roman stone walls, William anchored his ships while baiting Harold down the sole dry ridge track toward London."
+    },
+    {
+      "lens": "Function",
+      "headline": "Blocking the Capital vs Breaking the Saxon Shieldwall",
+      "analysis": "For King Harold, Senlac Ridge functioned as an instant earth-and-timber blocking position designed to trap William against the sea until fresh English troops arrived. For Duke William, the ground had to be stormed before dusk or winter supply shortages shattered his polyglot invasion army."
+    },
+    {
+      "lens": "Structure & Terrain",
+      "headline": "200-Foot Ridge Crest, Marshy Streams & Telham Slope",
+      "analysis": "The battlefield's steep 750-metre ridge, flanked by muddy streams and backed by forest, initially gave Harold's packed shieldwall decisive height advantage. Yet once disciplined fyrd troops chased downhill into open ground below Telham Hill, that same steep climb left them exposed to circling Norman horsemen."
+    },
+    {
+      "lens": "Key People",
+      "headline": "William of Normandy, Harold Godwinson & Housecarls",
+      "analysis": "Duke William's calm nerve—lifting his helmet to halt panic, coordinating infantry, archers, and cavalry, and launching feigned retreats—contrasted with Harold's hasty southward dash after Stamford Bridge. Brave housecarls fought to the death around Harold's banner, yet part-time fyrd discipline cracked under prolonged pressure."
+    },
+    {
+      "lens": "Culture & Legacy",
+      "headline": "Papal Banner, Chivalric Warfare & Battle Abbey",
+      "analysis": "Fighting under Pope Alexander II's consecrated banner framed the conquest as a moral crusade against Harold's broken oath. Founding Battle Abbey on the exact ridge where Harold fell embedded continental Benedictine monasticism and Norman victory directly into the Sussex landscape."
+    }
+  ],
+  "feature_linker": [
+    {
+      "feature": "Steep 750-metre sandstone ridge crest flanked by marshy stream valleys (Senlac Ridge)",
+      "widerContext": "Forced Normans into frontal uphill charges where Harold's shieldwall initially negated heavy cavalry speed."
+    },
+    {
+      "feature": "Anderida Weald woodland behind the Saxon line along the narrow London track",
+      "widerContext": "Blocked William's advance inland yet made orderly English retreat nearly impossible once the ridge broke."
+    },
+    {
+      "feature": "Ruined Roman walls of Pevensey and hastily dug Hastings motte-and-bailey fort",
+      "widerContext": "Showed Norman military engineering securing supply ports and provoking Harold into an early decisive battle."
+    },
+    {
+      "feature": "High altar of Battle Abbey built directly over the ridge top where Harold fell",
+      "widerContext": "Demonstrated papal sanction, royal penance, and Norman use of monasteries to legitimise conquest."
+    },
+    {
+      "feature": "Open lower slopes facing Telham Hill where English fyrdmen pursued retreating cavalry",
+      "widerContext": "Proved how William's disciplined feigned retreats turned defensive terrain into a lethal trap."
+    },
+    {
+      "feature": "Telham Hill ridge opposite Senlac where Norman archers and knights deployed",
+      "widerContext": "Allowed William to coordinate combined arms—archers, foot soldiers, and mounted knights—for nine straight hours."
+    }
+  ],
+  "inspector_missions": [
+    {
+      "id": "seal_1",
+      "targetHotspotId": "pevensey_landing",
+      "clue": "Locate where Duke William's fleet landed unopposed on 28 September inside ruined Roman stone walls before raiding Sussex.",
+      "contextPrompt": "Beat the Tour-Guide Trap: Why did fortifying Pevensey and Hastings matter strategically for the wider Norman Conquest?",
+      "contextOptions": [
+        { "text": "It secured Channel supply lines from Normandy and pressured Harold into marching south quickly before full English reinforcements arrived.", "correct": true },
+        { "text": "It served purely as a peaceful monastery for Benedictine monks to copy Latin manuscripts.", "correct": false },
+        { "text": "It was the northernmost river bridge where Harold defeated Harald Hardrada in Yorkshire.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_2",
+      "targetHotspotId": "senlac_shieldwall",
+      "clue": "Switch to Phase 2 and locate the 200-foot high-ground crest where housecarls locked kite shields above the slope.",
+      "contextPrompt": "How did Senlac Ridge's physical slope shape the morning battle between Anglo-Saxon and Norman tactics?",
+      "contextOptions": [
+        { "text": "The steep uphill slope blunted heavy Norman cavalry charges and allowed housecarl axes to repel assaults for hours.", "correct": true },
+        { "text": "Flat open sandy beaches let Norman knights gallop effortlessly behind Harold's line at dawn.", "correct": false },
+        { "text": "High stone keep walls prevented any Norman arrows from ever reaching the English soldiers.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_3",
+      "targetHotspotId": "marshy_flanks",
+      "clue": "On Phase 2, inspect the boggy stream valleys and terrain flanking both sides of the Saxon defensive line.",
+      "contextPrompt": "What wider tactical limitation did those marshy valleys reveal about medieval warfare at Hastings?",
+      "contextOptions": [
+        { "text": "They prevented rapid flanking encirclements, forcing William to wear down the shieldwall in brutal frontal waves.", "correct": true },
+        { "text": "They let Harald Hardrada's Viking longships sail straight up onto the ridge.", "correct": false },
+        { "text": "They forced both kings to abandon weapons and settle the crown through Domesday clerks.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_4",
+      "targetHotspotId": "feigned_retreats",
+      "clue": "Switch to Phase 3 and tap where feigned cavalry retreats and high-angle archery finally broke the English line.",
+      "contextPrompt": "Why were feigned retreats down the Telham-facing slope decisive for Norman victory?",
+      "contextOptions": [
+        { "text": "They lured less disciplined fyrd troops off the high crest, opening lethal gaps for knights and archers to exploit.", "correct": true },
+        { "text": "They proved Normans lacked horsemen and had to surrender Dover Castle.", "correct": false },
+        { "text": "They occurred after Christmas Day 1066 during the northern Harrying.", "correct": false }
+      ]
+    },
+    {
+      "id": "seal_5",
+      "targetHotspotId": "battle_abbey_altar",
+      "clue": "Locate the ridge summit marked later by Battle Abbey's high altar where King Harold II fell in late afternoon.",
+      "contextPrompt": "What does William I's decision to build Battle Abbey directly over Harold's death site prove about Norman rule?",
+      "contextOptions": [
+        { "text": "Conquest was fused with papal penance and religious display, using monumental monasteries to stamp Norman legitimacy onto England.", "correct": true },
+        { "text": "William secretly restored Anglo-Saxon earls to run all southern counties independently.", "correct": false },
+        { "text": "Normans abandoned Christianity and tore down every stone abbey across Sussex.", "correct": false }
+      ]
+    }
+  ],
+  "essay_sandbox": {
+    "statements": [
+      {
+        "statement": "‘The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.’ How far does a study of the Battle of Hastings support this statement? [16 marks]",
+        "cards": [
+          { "text": "William lifted his nasal helmet mid-battle to stop panic when Breton troops broke downhill and rallied horsemen against isolated pursuers.", "bucket": "supports", "explanation": "Shows Duke William's personal leadership and presence of mind turning near-disaster into discipline." },
+          { "text": "William coordinated combined arms—infantry, high-angle archers, and cavalry—and used deliberate feigned retreats down Senlac Ridge to thin the shieldwall.", "bucket": "supports", "explanation": "Proves Norman tactical flexibility outperformed a static defensive wall." },
+          { "text": "Harold's army was exhausted after marching 190 miles north to fight Hardrada at Stamford Bridge (25 Sept) and racing south without northern earls.", "bucket": "other", "explanation": "Alternative factor: Anglo-Saxon fatigue and missing troops weakened Harold's ridge defence." },
+          { "text": "Harold locked a dense shieldwall atop steep Senlac Ridge flanked by boggy valleys, holding off Norman attacks for roughly six hours.", "bucket": "other", "explanation": "Shows terrain and Saxon housecarl resistance nearly defeated William until late afternoon." },
+          { "text": "Papal support and cross-Channel logistics from St-Valery gave William professional mercenaries, horses, and fortified bases at Pevensey and Hastings.", "bucket": "other", "explanation": "Highlights preparation, morale, and logistical superiority before battle began." }
+        ],
+        "modelJudgement": "Overall, while Anglo-Saxon exhaustion from Stamford Bridge and strong ridge terrain decisively shaped the first six hours of fighting, William's tactical flexibility—above all combining archers with disciplined feigned retreats and rallying shaken troops in person—was the decisive catalyst that cracked an unbroken shieldwall and won England."
+      },
+      {
+        "statement": "‘Geography and terrain were the most important factors shaping the outcome of the Battle of Hastings.’ How far does a study of the Battle of Hastings support this statement? [16 marks]",
+        "cards": [
+          { "text": "Senlac Ridge's steep 200-foot crest and marshy stream flanks prevented Norman encirclement and blunted uphill cavalry charges until afternoon.", "bucket": "supports", "explanation": "Shows terrain handed Harold's smaller, tired army a massive defensive shield." },
+          { "text": "The narrow dry track through the Anderida Weald allowed Harold to block the road to London directly outside Hastings.", "bucket": "supports", "explanation": "Explains why battle had to happen precisely on that ridge on 14 October." },
+          { "text": "Favourable winds finally carried William's fleet across the Channel unopposed on 28 September while Harold was still in Yorkshire.", "bucket": "supports", "explanation": "Links coastal geography and weather luck to William's unchallenged landing at Pevensey." },
+          { "text": "William's feigned retreats lured less experienced fyrd troops off the high crest onto flat ground where knights cut them down.", "bucket": "other", "explanation": "Proves human tactical cunning overrode terrain advantage once discipline cracked." },
+          { "text": "Harold's rushed return without Edwin and Morcar's troops, plus his death in late afternoon, shattered English cohesion.", "bucket": "other", "explanation": "Highlights English strategic mistakes and leadership loss." }
+        ],
+        "modelJudgement": "Terrain on Senlac Ridge dictated how the battle was fought and initially protected Harold's exhausted men for hours, yet geography alone could not win the day: William's combined-arms tactics and Harold's fateful rush from Stamford Bridge ultimately decided who held the ridge at nightfall."
+      }
+    ]
+  }
+}

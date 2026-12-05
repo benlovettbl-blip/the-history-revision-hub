@@ -147,6 +147,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_norman_england',
+    slug: 'aqa-gcse-norman-england-1066-1100',
+    aliases: ['aqa-gcse-norman-england-c1066-c1100', 'aqa-norman-england', 'aqa-8145-norman-england', 'norman-england-c1066-c1100'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 2 Sec B • 8145/2B/A)',
+    heading: 'Norman England, c1066–c1100',
+    seoTitle:
+      'AQA GCSE Norman England (c1066–c1100) | Revision, Lessons & Historic Environment | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 2 Section B Option BA (8145/2B/A) revision, lessons, and Historic Environment site packs for Norman England, c1066–c1100: 1066 Claimants, Stamford Bridge & Hastings, Castles & Harrying of the North, William II Rufus, Feudalism, Law, Forest Laws & Domesday Book, Rural Villages & Towns, Lanfranc, Anselm & Cluniac Abbeys, Battle of Hastings (2027), White Tower (2028), and Castle Acre Priory (2029).',
+    priority: '0.9',
+  },
+  {
     unitId: 'migrants_britain',
     slug: 'gcse-migrants-in-britain-notting-hill',
     aliases: ['edexcel-migrants-in-britain', 'migrants-in-britain-c800-present'],

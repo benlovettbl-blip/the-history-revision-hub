@@ -66397,6 +66397,1714 @@
       "bytes": 54668,
       "mtimeMs": 1796474059766,
       "uploadedAt": "2026-12-05T12:39:20.462Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s6.mp3": {
+      "sha256": "21d695bd339eabd168a8de7082d2cce8f08d86a994939935c62ebe443791204e",
+      "md5": "b78c6faeebfd341fedf7023ed29deb50",
+      "bytes": 64556,
+      "mtimeMs": 1796493262231,
+      "uploadedAt": "2026-12-05T17:57:25.330Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s1.mp3": {
+      "sha256": "8f1505107b540c227e5feb4874ee4c84aa63266ed5aa53f0699d4785eea7afc9",
+      "md5": "439832146dc09d577e6a8359658db842",
+      "bytes": 97196,
+      "mtimeMs": 1796493257571,
+      "uploadedAt": "2026-12-05T17:57:25.335Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s5.mp3": {
+      "sha256": "594d0d93fe605ff915cac43e850bdfca2dc8b30f767c6895380d68e755181c3e",
+      "md5": "e4fe000a69a49792a157e8e7456e0719",
+      "bytes": 59660,
+      "mtimeMs": 1796493261400,
+      "uploadedAt": "2026-12-05T17:57:25.343Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s2.mp3": {
+      "sha256": "8cbd6244d7188391bc2a4d2985626bdf7f528c03ee355de13054165270bd2b4b",
+      "md5": "992b0c76481846b4437c8bdd9e891651",
+      "bytes": 53612,
+      "mtimeMs": 1796493264801,
+      "uploadedAt": "2026-12-05T17:57:25.348Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s4.mp3": {
+      "sha256": "1b573812f8ac7ca154a6bb6b43c88591658b4599c364b1249ba5f7a57511fa10",
+      "md5": "47ae97d0221f8a157ac4bb18707e56e9",
+      "bytes": 61964,
+      "mtimeMs": 1796493260564,
+      "uploadedAt": "2026-12-05T17:57:25.358Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s2.mp3": {
+      "sha256": "2927ab44460bae0b1d543e2673675a786b58cb2187e79528c0eea77e86847a4c",
+      "md5": "6abe95b8d94cd8bde2e5ba50430dc70f",
+      "bytes": 53420,
+      "mtimeMs": 1796493258315,
+      "uploadedAt": "2026-12-05T17:57:25.362Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_takeaway.mp3": {
+      "sha256": "84d327fe97868db63cfd8d2b701fbe4b5b8374e74e1c3919d89bb39614023c2e",
+      "md5": "24df047f21bc18aa311b3ccdc7ee403a",
+      "bytes": 75308,
+      "mtimeMs": 1796493263066,
+      "uploadedAt": "2026-12-05T17:57:25.379Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s4.mp3": {
+      "sha256": "cf9163ae108113ddc8d5d8ad25985a0598b716610e8c29f6adabeb35d33371b8",
+      "md5": "40134139cf98916ba924f815d3dd5dd9",
+      "bytes": 52268,
+      "mtimeMs": 1796493266954,
+      "uploadedAt": "2026-12-05T17:57:25.390Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s3.mp3": {
+      "sha256": "7f3879ec0f2ffe8fdd84be038f4d05b7ed48cb4b827ea8a7897332ecfd6b8bb9",
+      "md5": "cc5b90ea9002598b79656bafbd77bd90",
+      "bytes": 60428,
+      "mtimeMs": 1796493266038,
+      "uploadedAt": "2026-12-05T17:57:25.394Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_takeaway.mp3": {
+      "sha256": "a0e3099d71770909de20f3aed51dc414b0a03119f74f8afaa985331b1464112f",
+      "md5": "172186f3c76ea0a985d9140fa51ca631",
+      "bytes": 74828,
+      "mtimeMs": 1796493268833,
+      "uploadedAt": "2026-12-05T17:57:25.409Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s1.mp3": {
+      "sha256": "e8ca44ce12d35fd48f79eba244a1b10c09776df276ed5ac91633680c4d2e260f",
+      "md5": "c0439e6bbc35eeabbc02df1ebfb609dd",
+      "bytes": 92876,
+      "mtimeMs": 1796493264168,
+      "uploadedAt": "2026-12-05T17:57:25.412Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_s3.mp3": {
+      "sha256": "70d7a9b0e4bf7f19b70b899a93da46ab8eee35af1fdfeac986fd92414c804366",
+      "md5": "d06c39f8ec64c41d5bf6b4734288a92f",
+      "bytes": 67628,
+      "mtimeMs": 1796493259275,
+      "uploadedAt": "2026-12-05T17:57:25.418Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s2.mp3": {
+      "sha256": "8001d2509764dbc679f1fe53aa8f53a83d6238a2ed50a99000402fd9d8c271a6",
+      "md5": "b1b2d891cea0369b7205ad2e6e82033d",
+      "bytes": 69932,
+      "mtimeMs": 1796493201143,
+      "uploadedAt": "2026-12-05T17:57:25.430Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s5.mp3": {
+      "sha256": "6fe5a1bdf90b78f9a0f0c09863ce8c0bb635f51a9c0b08edd744008b712d9256",
+      "md5": "51f2ea1a1cd2b66cd179abdf490f3925",
+      "bytes": 52172,
+      "mtimeMs": 1796493267703,
+      "uploadedAt": "2026-12-05T17:57:25.440Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_s6.mp3": {
+      "sha256": "7bf2a2a4e0e4d11210624044775ff0e90c4397d4dc19ec3cba46595da7756058",
+      "md5": "691ff9547e068ab3b7110d514d42b38a",
+      "bytes": 57068,
+      "mtimeMs": 1796493268221,
+      "uploadedAt": "2026-12-05T17:57:25.458Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s1.mp3": {
+      "sha256": "30950678a1e805496b155fc0dcbd4086f8867d1cf31cbb0f3bc1519bed4fd296",
+      "md5": "3b3f9016f99b7b9061283178bcbe61fd",
+      "bytes": 102956,
+      "mtimeMs": 1796493269498,
+      "uploadedAt": "2026-12-05T17:57:25.490Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s4.mp3": {
+      "sha256": "0a1e6bd8a3d8202d3210f9f07f96758b4cd6bd16384d5e7ef9bc370470717594",
+      "md5": "65b75fae2b3728663069d9bdadde4655",
+      "bytes": 58892,
+      "mtimeMs": 1796493205368,
+      "uploadedAt": "2026-12-05T17:57:25.525Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_takeaway.mp3": {
+      "sha256": "6cce54a93512ab918ea7ede963a5b07aa13eef7b7189f4c01e5657645e8f3042",
+      "md5": "cca1070702534dca6be2c3473dbc77f6",
+      "bytes": 71468,
+      "mtimeMs": 1796493210379,
+      "uploadedAt": "2026-12-05T17:57:25.533Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s1.mp3": {
+      "sha256": "704453f1e01ca856c7bd7f68bf175a9ba52f854dba03a92181ce54970494d141",
+      "md5": "040516db8df294015a3678f351efb5af",
+      "bytes": 94508,
+      "mtimeMs": 1796493211405,
+      "uploadedAt": "2026-12-05T17:57:25.559Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s3.mp3": {
+      "sha256": "3c2164a04b278129f7fc7172393f69777d081795190094196cd76ecb55fb7198",
+      "md5": "8517f29da6db5256a9982507a68ceef2",
+      "bytes": 71660,
+      "mtimeMs": 1796493213863,
+      "uploadedAt": "2026-12-05T17:57:25.572Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s2.mp3": {
+      "sha256": "994a652b60ce557c6452f064c63dbcdc28ef63c0f8201fae6c12340dd30adf76",
+      "md5": "f9e9f32b3f3edca34796f5646fab61b5",
+      "bytes": 58892,
+      "mtimeMs": 1796493212694,
+      "uploadedAt": "2026-12-05T17:57:25.579Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s5.mp3": {
+      "sha256": "04e8df8f1eef275d5b8d994a266b5ab77aa5ab69714458ab8f1b922f9cf4daef",
+      "md5": "c9231e9e91947f52722c576ed54a4d49",
+      "bytes": 64268,
+      "mtimeMs": 1796493207311,
+      "uploadedAt": "2026-12-05T17:57:25.597Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s5.mp3": {
+      "sha256": "fac35a9651059cfe48568b67169b57875110b9f643a6caf2b36debad23bbf7ae",
+      "md5": "ce5f2b69380b516f2778468f1e115aeb",
+      "bytes": 77804,
+      "mtimeMs": 1796493216081,
+      "uploadedAt": "2026-12-05T17:57:25.609Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s6.mp3": {
+      "sha256": "637602cd07c89dc510c10493d8394db4fadfc2a3da371fb5ef99f8368f707eb6",
+      "md5": "690891b107d210e62c1020791fb22043",
+      "bytes": 62444,
+      "mtimeMs": 1796493216931,
+      "uploadedAt": "2026-12-05T17:57:25.616Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_s4.mp3": {
+      "sha256": "82d087652cb5ffa6f4a7d59cba7872bfc7447f58a71d051feade69790d2a4b22",
+      "md5": "5e641d12350fd3bb507edfce89961dd1",
+      "bytes": 56012,
+      "mtimeMs": 1796493215246,
+      "uploadedAt": "2026-12-05T17:57:25.643Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s3.mp3": {
+      "sha256": "83f1d76bfb12cdac108d1acc276fcc3857dd1db26897561c7ff38ceb47c52b07",
+      "md5": "824d64934d0ffe4d1dcabafebdccff1d",
+      "bytes": 54860,
+      "mtimeMs": 1796493203017,
+      "uploadedAt": "2026-12-05T17:57:25.655Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s1.mp3": {
+      "sha256": "880f36315ee1d40a849cae0e92a431cfc512af886c859edc0d3be0426204439c",
+      "md5": "b88e7e7185f9fa7e5e6fdb8ae4ec2542",
+      "bytes": 81932,
+      "mtimeMs": 1796493220329,
+      "uploadedAt": "2026-12-05T17:57:25.660Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_takeaway.mp3": {
+      "sha256": "2bb0a75976f8315c9a86e296e38bc68f9aaf2fe77057acabdbcd749c44335ed2",
+      "md5": "6f0948b91e3a0abe578460d05d2ae68d",
+      "bytes": 84620,
+      "mtimeMs": 1796493218404,
+      "uploadedAt": "2026-12-05T17:57:25.667Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s2.mp3": {
+      "sha256": "c9d612dbc702ef9fe22a35b25a133ade66702551e02b7f9a0a95b4a41c5cf1e1",
+      "md5": "0ebd57900877874c74e962669e10adf6",
+      "bytes": 57740,
+      "mtimeMs": 1796493221913,
+      "uploadedAt": "2026-12-05T17:57:25.677Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_s6.mp3": {
+      "sha256": "26153034fa2cf4f6421e644c2007d160726351361e3d9d2bd9beb981871d0260",
+      "md5": "943704f194e01dc1ffd356fb22087827",
+      "bytes": 58988,
+      "mtimeMs": 1796493208866,
+      "uploadedAt": "2026-12-05T17:57:25.683Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s3.mp3": {
+      "sha256": "86e2e07f725091f2e2b3de0f031969bd1da35c1589a9f9919039fbece292bb1f",
+      "md5": "7cbd013d517fbd9114b7cf562d39be41",
+      "bytes": 61868,
+      "mtimeMs": 1796493223458,
+      "uploadedAt": "2026-12-05T17:57:25.698Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s5.mp3": {
+      "sha256": "ba4dbdf135694b7fa9613dff2f73dd280acc610f924b788132d5a0a58fd2f97a",
+      "md5": "5ca5927793510b4db4c6ed5e2e51e2ce",
+      "bytes": 63212,
+      "mtimeMs": 1796493226157,
+      "uploadedAt": "2026-12-05T17:57:25.710Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s6.mp3": {
+      "sha256": "97dc30ac7c2cf8a6d0650cf57000deb2fcc9cdc8f38c6b55ba8a48d056127e30",
+      "md5": "3525bbbdf947d9f2edd9f4929a75ac35",
+      "bytes": 55148,
+      "mtimeMs": 1796493226998,
+      "uploadedAt": "2026-12-05T17:57:25.716Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_s4.mp3": {
+      "sha256": "7a340eaee9f525714ac8b24cc4178dc0b1c593d144f7bd1fc70b94951a7e23be",
+      "md5": "1dfb533fef5fe2ba559574e63bc27bf9",
+      "bytes": 59756,
+      "mtimeMs": 1796493224658,
+      "uploadedAt": "2026-12-05T17:57:25.736Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s3.mp3": {
+      "sha256": "5309eedbfafb13373af0d0591ca98f691e66cdaa8be720f5d15ce7de38a31c06",
+      "md5": "25a37e4acdd43a1fc879b246092b4874",
+      "bytes": 62252,
+      "mtimeMs": 1796493231242,
+      "uploadedAt": "2026-12-05T17:57:25.751Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s1.mp3": {
+      "sha256": "c6f38a9f98dbc7c70b3926f8758a64ab72c6b0645be8dc491497776f2e428f68",
+      "md5": "d882244f7fc1c9df9d6af0725b7dd873",
+      "bytes": 86540,
+      "mtimeMs": 1796493229057,
+      "uploadedAt": "2026-12-05T17:57:25.781Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s2.mp3": {
+      "sha256": "89ae881443b1cdf1c72a41d956492df6dc08c14dd3624ab071c78cb7f5ca225d",
+      "md5": "0dfad2b77759c0c56726468d95a01dcc",
+      "bytes": 70412,
+      "mtimeMs": 1796493230565,
+      "uploadedAt": "2026-12-05T17:57:25.808Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_takeaway.mp3": {
+      "sha256": "246c3796235ca3cd609cfc9ebe70d8073b3b903d4461d0a20e17932a77821c6a",
+      "md5": "fd4c935bbc7d6ef69ae58e0f5115c428",
+      "bytes": 86828,
+      "mtimeMs": 1796493227912,
+      "uploadedAt": "2026-12-05T17:57:25.814Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s6.mp3": {
+      "sha256": "be2c325cb4a4cdbb4cf137564e5964cf6e8bf2c7438b4a45ea28922322fc1eee",
+      "md5": "7cff60ba79d80900837b16e8b50d66fc",
+      "bytes": 62060,
+      "mtimeMs": 1796493234296,
+      "uploadedAt": "2026-12-05T17:57:25.825Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s5.mp3": {
+      "sha256": "353d982d4fad77df407d5117fd8086a6d8ef665fcd9ae193d753c5bb7005f63e",
+      "md5": "d7bd1de04562449029065ef58109fd1a",
+      "bytes": 62828,
+      "mtimeMs": 1796493233451,
+      "uploadedAt": "2026-12-05T17:57:25.838Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_s4.mp3": {
+      "sha256": "228fa967cd736dcc3fae63284105809b8993521ea32f52760a57cccdbc81eb45",
+      "md5": "37259d4391067cbbba713472b95bc5e0",
+      "bytes": 88460,
+      "mtimeMs": 1796493232581,
+      "uploadedAt": "2026-12-05T17:57:25.850Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_takeaway.mp3": {
+      "sha256": "a62e2d4285c69615e99f952698c60955457d70c3914282f7933bdbd880e5fd8a",
+      "md5": "190d102d03bb7847686e9bba404b0454",
+      "bytes": 72716,
+      "mtimeMs": 1796493234991,
+      "uploadedAt": "2026-12-05T17:57:25.864Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s3.mp3": {
+      "sha256": "0437b7ce64b5fb42f1f383fd8671f157e77c61081b00ca1d269e5392dd331033",
+      "md5": "6e188ddce2932d0e563b3d8737bc57d5",
+      "bytes": 54956,
+      "mtimeMs": 1796493237364,
+      "uploadedAt": "2026-12-05T17:57:25.870Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s2.mp3": {
+      "sha256": "cb4f691bce61c9578e7da3908530bbb65797e1e2620fc1c13b173b4c81422e64",
+      "md5": "69b00e3e2bdef10b2e8819b2051d7616",
+      "bytes": 62444,
+      "mtimeMs": 1796493236763,
+      "uploadedAt": "2026-12-05T17:57:25.878Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s4.mp3": {
+      "sha256": "2276a31f29c2cc6cdb5c5ae543747a20dece54f0213ac18ad9d91edf0e45889d",
+      "md5": "e8f7153f716b2d0eb88dc0440251cb14",
+      "bytes": 66860,
+      "mtimeMs": 1796493238788,
+      "uploadedAt": "2026-12-05T17:57:25.882Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s6.mp3": {
+      "sha256": "08d9429a30d0cfbec40442091cdce82ed6fdf0bcc637d3ab5105d2ce867548ac",
+      "md5": "7594e08ea6fc6c052c77c7e5716c7bc4",
+      "bytes": 57932,
+      "mtimeMs": 1796493241359,
+      "uploadedAt": "2026-12-05T17:57:25.894Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_takeaway.mp3": {
+      "sha256": "bc7afb145a7f0b5e727d1cf2e1584071b2a6ebe3abceb6f2e32151e5c7fdc967",
+      "md5": "8a4357d87b6e453f0785b9c5188e2c3e",
+      "bytes": 82892,
+      "mtimeMs": 1796493242482,
+      "uploadedAt": "2026-12-05T17:57:25.920Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s4.mp3": {
+      "sha256": "9031417db027b6dcddbd89ef8085e2677b644f899b7d6131a7c54f421e397c19",
+      "md5": "05b79c65fa01b97a665ba3db0b32ca23",
+      "bytes": 69068,
+      "mtimeMs": 1796493247600,
+      "uploadedAt": "2026-12-05T17:57:25.974Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s2.mp3": {
+      "sha256": "6d2010b069f5858d64562083eb053d5e5a04ecd0ca5ee508929fe9180e2b6aad",
+      "md5": "6060f48ff88f59e6450d06a764c572b8",
+      "bytes": 58604,
+      "mtimeMs": 1796493245039,
+      "uploadedAt": "2026-12-05T17:57:25.981Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s1.mp3": {
+      "sha256": "c5bd1ac675836133bf5d2005ffd5eeff7706d6952f486af78acbc5574c750d91",
+      "md5": "f5fe0ea0adb5c166747125640803b10f",
+      "bytes": 89516,
+      "mtimeMs": 1796493244121,
+      "uploadedAt": "2026-12-05T17:57:25.993Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s5.mp3": {
+      "sha256": "7f4243bbf6a74f16e65ebc719484bfc45ee111e52e86d530e08ddb2991155038",
+      "md5": "acd7a04180173fc4aae216df92ed030e",
+      "bytes": 67148,
+      "mtimeMs": 1796493248975,
+      "uploadedAt": "2026-12-05T17:57:25.998Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s1.mp3": {
+      "sha256": "8ed1ad656875262b02c248593f524393a7dcdab6aee8b3f03028879db77358b2",
+      "md5": "581aea100972053d6a14a96d22d014a2",
+      "bytes": 101996,
+      "mtimeMs": 1796493235728,
+      "uploadedAt": "2026-12-05T17:57:26.005Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s1.mp3": {
+      "sha256": "8e9c7d5f29f82a49eac7fc78c9a2484dd6b66826d50b894c59ecdd828336caa7",
+      "md5": "dad034efdebf795de89a8752328cb42b",
+      "bytes": 94604,
+      "mtimeMs": 1796493251792,
+      "uploadedAt": "2026-12-05T17:57:26.018Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s3.mp3": {
+      "sha256": "8fac95baf11aa054bb29a767494e7298cb632331af14f3ab653240a2f8e4e05f",
+      "md5": "4df912d156d1ae9e1d314c8ef2c73e1b",
+      "bytes": 64076,
+      "mtimeMs": 1796493246318,
+      "uploadedAt": "2026-12-05T17:57:26.029Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_s6.mp3": {
+      "sha256": "fff2363971874643a84dd1b5e8b02a8184e386f23563ebe1c3f5f061b364bfb1",
+      "md5": "4b9cd481f34eb3f0bbe5048c45f7d96d",
+      "bytes": 58508,
+      "mtimeMs": 1796493249566,
+      "uploadedAt": "2026-12-05T17:57:26.039Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_s5.mp3": {
+      "sha256": "fa0095f465ee2172399856dc4d3fca2ea962c2ec48c2ec8d77dc1a6d47091f74",
+      "md5": "e0d76ad715a99c4b50682c7e2c908b1c",
+      "bytes": 93836,
+      "mtimeMs": 1796493239580,
+      "uploadedAt": "2026-12-05T17:57:26.045Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_takeaway.mp3": {
+      "sha256": "9e23a3c2706b1d63f7d873084882063826dfa32eedf0d87ea8839916df9dbde2",
+      "md5": "aaba7b19a9754429c104a14ceb71c88b",
+      "bytes": 84428,
+      "mtimeMs": 1796493250896,
+      "uploadedAt": "2026-12-05T17:57:26.061Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s2.mp3": {
+      "sha256": "7a2fb8a9ce2d062ebbbee26743a0ae3faef126ee8f8a68ba8ef2c810319b25f6",
+      "md5": "82b69deb9796e1c379f78a8dbb2bcae6",
+      "bytes": 63692,
+      "mtimeMs": 1796493252360,
+      "uploadedAt": "2026-12-05T17:57:26.064Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s5.mp3": {
+      "sha256": "5543019e6732a30445a3a1559b4563fcd0c736612909fc40b41892806b7a8d85",
+      "md5": "cd81d455fc89c6a919a67e848007831f",
+      "bytes": 66956,
+      "mtimeMs": 1796493369673,
+      "uploadedAt": "2026-12-05T17:57:26.068Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s4.mp3": {
+      "sha256": "21672011183c7241c3d9b7464d476080dfdfe6deab605fa242f099b2ae443aef",
+      "md5": "32dfdcc0603a82ef12f523ffa7bc2c9e",
+      "bytes": 54956,
+      "mtimeMs": 1796493254004,
+      "uploadedAt": "2026-12-05T17:57:26.073Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s6.mp3": {
+      "sha256": "fb07f4a692b1d0bf84c06201194d9ac8c0254373c3ee04c3f85e9d75219d098b",
+      "md5": "12503c9884ea2e09239a740810020103",
+      "bytes": 61580,
+      "mtimeMs": 1796493370589,
+      "uploadedAt": "2026-12-05T17:57:26.077Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_s3.mp3": {
+      "sha256": "b1db3dbf3b26fb708427aeb3430e721fb551437f9b9075f5c3fd95b93d572c4d",
+      "md5": "c8c540460e591e5e08e5eaea3edfcee1",
+      "bytes": 60428,
+      "mtimeMs": 1796493253038,
+      "uploadedAt": "2026-12-05T17:57:26.081Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_takeaway.mp3": {
+      "sha256": "5e0b7f57fcb065a9d484794e75dd8c4363c7693ed3aec0b8cf9c805dbf6e027d",
+      "md5": "7559b6e6178e13c211a40e2d38da24fe",
+      "bytes": 68108,
+      "mtimeMs": 1796493371203,
+      "uploadedAt": "2026-12-05T17:57:26.115Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s1.mp3": {
+      "sha256": "14b2aa1c40926250607b6eccaf46e36f5841d1031e54c829fae7b2fd39635a19",
+      "md5": "a9be86ad17a6a8ea452e21d41deb94b8",
+      "bytes": 90764,
+      "mtimeMs": 1796493371929,
+      "uploadedAt": "2026-12-05T17:57:26.190Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s5.mp3": {
+      "sha256": "39b59aed732441029c260678e81112baec37f4247f7145a6b7d1f258b1f9e687",
+      "md5": "fa3a963c3006a6c20fa030249cdbb4e3",
+      "bytes": 61868,
+      "mtimeMs": 1796493374843,
+      "uploadedAt": "2026-12-05T17:57:26.194Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s2.mp3": {
+      "sha256": "c4593ebca94533144747fe8ebfbf347575bbd4be8a045f116767920bc7341bc3",
+      "md5": "7a5e1df7219b02af875efcc955edd9b3",
+      "bytes": 64268,
+      "mtimeMs": 1796493372740,
+      "uploadedAt": "2026-12-05T17:57:26.201Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s6.mp3": {
+      "sha256": "0d76fd40dbf093ba122d6eaf6616df9be642cc4ec2eb3467483bb8772893bd4f",
+      "md5": "3d4b53296b2f715328d90d6121f5051a",
+      "bytes": 60908,
+      "mtimeMs": 1796493375641,
+      "uploadedAt": "2026-12-05T17:57:26.214Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s2.mp3": {
+      "sha256": "85a276c5c6692bf0e6f1391dfe0f4e859b9966e2b7c8097f0668f6c426f8e0d9",
+      "md5": "9cd6be2568aa1ef4efbcbdf7cdba8db4",
+      "bytes": 69548,
+      "mtimeMs": 1796493380204,
+      "uploadedAt": "2026-12-05T17:57:26.219Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s4.mp3": {
+      "sha256": "34ef03573c57211c57c11aaa7997c3a4d72757d3b0cdfdc3d526681c0a824987",
+      "md5": "65d0413d1b3417b0d613f492ff293ff5",
+      "bytes": 57740,
+      "mtimeMs": 1796493381816,
+      "uploadedAt": "2026-12-05T17:57:26.230Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s3.mp3": {
+      "sha256": "50bca3d492c255c8cc7efa4b2803c48bbb03ae6abaa1316b23f78e1daf17a640",
+      "md5": "aafc992b34725c60a214c603c0fa2d54",
+      "bytes": 66092,
+      "mtimeMs": 1796493373625,
+      "uploadedAt": "2026-12-05T17:57:26.243Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_takeaway.mp3": {
+      "sha256": "4460894a3992fa02db8af358dcaeb42c56796cc5da2055fcb969cc19f6ccbef8",
+      "md5": "db5b3d4e82bf427583b1dcfe6a4eade4",
+      "bytes": 69164,
+      "mtimeMs": 1796493376556,
+      "uploadedAt": "2026-12-05T17:57:26.250Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s1.mp3": {
+      "sha256": "b392954f8224894894e205009d6448c0302dd16bd07affff74ed99e1f94fb038",
+      "md5": "8c72894992cc0fb7040e8cb287a6afbb",
+      "bytes": 99788,
+      "mtimeMs": 1796493379062,
+      "uploadedAt": "2026-12-05T17:57:26.262Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s3.mp3": {
+      "sha256": "660038b27fd498a3bc8eb9b54962e8202500d0e60470e2c997bb340151f92859",
+      "md5": "dbc46264856d4056a9fbeab99e01b1b0",
+      "bytes": 67916,
+      "mtimeMs": 1796493380939,
+      "uploadedAt": "2026-12-05T17:57:26.275Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s1.mp3": {
+      "sha256": "73fe4fe5ac11d718bd431b37f7ab04359c0ac3ea9eaf53e850a4ec595986ff53",
+      "md5": "6df0f16b469e635f78db06d13513723a",
+      "bytes": 94700,
+      "mtimeMs": 1796493410262,
+      "uploadedAt": "2026-12-05T17:57:26.288Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s5.mp3": {
+      "sha256": "6e14989b0f30af19eb351cf06dcbd0be0fa99661040f9397ed6c87aca193699f",
+      "md5": "54526a30ac5d92536c3e30987d9958fb",
+      "bytes": 56684,
+      "mtimeMs": 1796493382809,
+      "uploadedAt": "2026-12-05T17:57:26.298Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_takeaway.mp3": {
+      "sha256": "07e1b0831a6ab7f815a3a8ea80e346496f12b1b3112535479ca0b77b52135ecd",
+      "md5": "42113fe1271111f0dfd9a58ff5d5af44",
+      "bytes": 77900,
+      "mtimeMs": 1796493407138,
+      "uploadedAt": "2026-12-05T17:57:26.392Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_s6.mp3": {
+      "sha256": "1c5312331d6dabed554dd096d4de2772aac8050b92e5ef526e30b7a83f5af369",
+      "md5": "7d8c180b30aa65c39023efe05c809243",
+      "bytes": 61388,
+      "mtimeMs": 1796493403876,
+      "uploadedAt": "2026-12-05T17:57:26.477Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s2.mp3": {
+      "sha256": "c5ff3d9a4a4f4bd5daddb76e8c6a709bb80078f29ba6e429c1663f58b259961d",
+      "md5": "5cca13df80f7cee9438bfc9db3fd259a",
+      "bytes": 71180,
+      "mtimeMs": 1796493412266,
+      "uploadedAt": "2026-12-05T17:57:26.577Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_s4.mp3": {
+      "sha256": "5bc3c5cdb18c1d32c10f90448e2980a48707afc3950ebbf1429eb40653f56088",
+      "md5": "c1f90078652d96208503e7ee741b905f",
+      "bytes": 57260,
+      "mtimeMs": 1796493374242,
+      "uploadedAt": "2026-12-05T17:57:26.698Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s3.mp3": {
+      "sha256": "9a6c00586526c077129c2167cd638f0ade6c388eaa50a5af49f6925e03023852",
+      "md5": "94caf84528c2e48b379b1bbc76ebe218",
+      "bytes": 63212,
+      "mtimeMs": 1796493413148,
+      "uploadedAt": "2026-12-05T17:57:26.748Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s4.mp3": {
+      "sha256": "4b00a97f0c14dda550aea81a92fa3d75aef8fe92a5ee5f6c33c7729a061819fc",
+      "md5": "7dfbcbf24f248e662fe142afd2d6fdd6",
+      "bytes": 61772,
+      "mtimeMs": 1796493413897,
+      "uploadedAt": "2026-12-05T17:57:26.776Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s6.mp3": {
+      "sha256": "083108bf8b17bde22e9be4b616951ea7320be231f97ffbe5c63e6eae8f2c9582",
+      "md5": "aa4ea0084dd62492aa7809d0fac0e243",
+      "bytes": 57452,
+      "mtimeMs": 1796493415309,
+      "uploadedAt": "2026-12-05T17:57:26.784Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_takeaway.mp3": {
+      "sha256": "0e418c756ab6371f5acff02a249e1bafb8c4ab85aebed3116e82a8810c7866f3",
+      "md5": "cdc56299b6c84b18ae440ed214607a89",
+      "bytes": 69068,
+      "mtimeMs": 1796493415926,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_s5.mp3": {
+      "sha256": "aadb35786d08416e088d63c56f7c0ddc7b32daba5856279e3f7c34d4d472d7a6",
+      "md5": "b4415e44d9fcc64704503dfd0bd20eb7",
+      "bytes": 59660,
+      "mtimeMs": 1796493414617,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s1.mp3": {
+      "sha256": "63d3e6b3097f4073fc4d555e27ec65cf47f84e5bd5cb53ba121c80baa4bcfce7",
+      "md5": "3214fc687a66a169a810cc277fde6f8f",
+      "bytes": 107372,
+      "mtimeMs": 1796493416734,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s4.mp3": {
+      "sha256": "56ecb6644507b36cbf64bc6cd971b769637b07dd105c6bd1ea838e8b40cc6b01",
+      "md5": "6355d2de083ed1fb2584369433fc8148",
+      "bytes": 79052,
+      "mtimeMs": 1796493419546,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s2.mp3": {
+      "sha256": "8c8343d7126fe3d9b282af28602eda61201ac6df02c3c722c4980f9c627d7aa8",
+      "md5": "430e1da608ae2db1225f6d13327495d6",
+      "bytes": 67628,
+      "mtimeMs": 1796493417371,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s3.mp3": {
+      "sha256": "4ec1e47684304163e407f93494f76b8ac9fb8575232800142ed810eb0cc286d5",
+      "md5": "72811934432254763910099d463a3cfe",
+      "bytes": 73868,
+      "mtimeMs": 1796493418738,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s5.mp3": {
+      "sha256": "1d0ebd04e527b231cc7d169ec2448fe6b6eb40841837e3c701b2bd3b3fa7071f",
+      "md5": "08ca127410f0b4d60c732c5aa1809735",
+      "bytes": 62540,
+      "mtimeMs": 1796493420391,
+      "uploadedAt": "2026-12-05T17:57:26.785Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_s6.mp3": {
+      "sha256": "47de089e5c2ecd13d99aa21d87a7e609ec24b0eab6e5d0d30c805589e363ab2c",
+      "md5": "05c31e21de7d7a18aaf9fe32429843ed",
+      "bytes": 54956,
+      "mtimeMs": 1796493421954,
+      "uploadedAt": "2026-12-05T17:57:26.786Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_11_b2.mp3": {
+      "sha256": "14d81f10587e9d3606244f1aa363fa2e62ac522b117277600dd406dcd7a56768",
+      "md5": "c72f65f2af440998e0bc8aa86cc44ec4",
+      "bytes": 204332,
+      "mtimeMs": 1796493599316,
+      "uploadedAt": "2026-12-05T18:03:57.249Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_10_b4.mp3": {
+      "sha256": "fdb015db4b546c1defa5dd0bc704d4edb7377e72eee98472cf0a51d10094ba81",
+      "md5": "fa91dbcd8b601b31bf2f599e3844b0e1",
+      "bytes": 213548,
+      "mtimeMs": 1796493595401,
+      "uploadedAt": "2026-12-05T18:03:57.253Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_10_b1.mp3": {
+      "sha256": "27feef2b202e46dcd9d43b27e48adb62c1d526a2dfbaf37f7f55f1940374446e",
+      "md5": "fe0a5aaef8f96d65ffc4f28b08cd43d5",
+      "bytes": 208460,
+      "mtimeMs": 1796493591681,
+      "uploadedAt": "2026-12-05T18:03:57.267Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_1_b3.mp3": {
+      "sha256": "427540c38b7f2f08124b065609998671f9cae3d7a4840a630bdaa8de5239d90b",
+      "md5": "765a7a1bead09cd5e09f0ca4865d7300",
+      "bytes": 199628,
+      "mtimeMs": 1796493479760,
+      "uploadedAt": "2026-12-05T18:03:57.273Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_10_b5.mp3": {
+      "sha256": "c87e5a3c9aa80662f8565a0821ee477cbfe39ba923d99756512f9f1e35bbc190",
+      "md5": "e7eeb64b1ff030f86ae51caeb79329cc",
+      "bytes": 209516,
+      "mtimeMs": 1796493596905,
+      "uploadedAt": "2026-12-05T18:03:57.291Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_11_b3.mp3": {
+      "sha256": "5c75f5d8025654b65711ce923743f29b320557b29a60467c03574e995b0343a2",
+      "md5": "2a7c22a8f876d6c476f576fa177b132e",
+      "bytes": 228908,
+      "mtimeMs": 1796493600571,
+      "uploadedAt": "2026-12-05T18:03:57.302Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_1_b1.mp3": {
+      "sha256": "c3e0e054ec3f7ebed4f0ed96cd2aa3ec45c417344d633850143ff4806b7d432f",
+      "md5": "0abba7eb3108d2719a8f792bec0e2e00",
+      "bytes": 214796,
+      "mtimeMs": 1796493477216,
+      "uploadedAt": "2026-12-05T18:03:57.307Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_11_b4.mp3": {
+      "sha256": "4fce10a6754e58418c5c8be0f641fab7da3aefed82f168f2bb4cc9b1b2546f03",
+      "md5": "e1469f938fa31d7a91b2c28e56aed654",
+      "bytes": 195692,
+      "mtimeMs": 1796493602442,
+      "uploadedAt": "2026-12-05T18:03:57.317Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_11_b5.mp3": {
+      "sha256": "4723bbbbc7397d50daaed18c3ae2322885b35063787c0c2f57e1ff4bbe987afd",
+      "md5": "fc3167273404c81a640fb578a6d0b15d",
+      "bytes": 209900,
+      "mtimeMs": 1796493604502,
+      "uploadedAt": "2026-12-05T18:03:57.325Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_1_b5.mp3": {
+      "sha256": "cdc06727adb2d5cf67a4d86777e7194f79f10c187ae8ce6fa145c32be703be75",
+      "md5": "367fb000181a1e4f07ebd83bd03fb00f",
+      "bytes": 194348,
+      "mtimeMs": 1796493481821,
+      "uploadedAt": "2026-12-05T18:03:57.330Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_11_b1.mp3": {
+      "sha256": "70c52857fbe0631ff3945d15ea9846932dee2ae5473643b291ee77c2f2e66dd9",
+      "md5": "6d3569a5dbdff3d7470e077b63ab2c6c",
+      "bytes": 252236,
+      "mtimeMs": 1796493598093,
+      "uploadedAt": "2026-12-05T18:03:57.335Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_10_b3.mp3": {
+      "sha256": "63a2ef3f9eb5ce6b4146a18fb3b96911ec9c7618acc381f73fa308b6670798df",
+      "md5": "21f2e077bc26090391f7b605b31be3c1",
+      "bytes": 228908,
+      "mtimeMs": 1796493593969,
+      "uploadedAt": "2026-12-05T18:03:57.340Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_10_b2.mp3": {
+      "sha256": "88836b236290b12282a6afa56da2d9e7aea47c242face43db1b9a45280264dc0",
+      "md5": "4c69c394a7c2e1d3476630267729e639",
+      "bytes": 227276,
+      "mtimeMs": 1796493592752,
+      "uploadedAt": "2026-12-05T18:03:57.390Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_12_b1.mp3": {
+      "sha256": "64102f5c884e92c1fbb71f1596e928f6b828125f765c16d863d8a8c062e795ca",
+      "md5": "efe44bfe5d023771f5bf2d8f07e22d57",
+      "bytes": 244556,
+      "mtimeMs": 1796493605435,
+      "uploadedAt": "2026-12-05T18:03:57.401Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_1_b2.mp3": {
+      "sha256": "f57d8c9d156729df0af9146a4f487ea97053f6fdd2db078243705797392757bf",
+      "md5": "572f36cebdb17b13520103d0da79addb",
+      "bytes": 194348,
+      "mtimeMs": 1796493478712,
+      "uploadedAt": "2026-12-05T18:03:57.405Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_12_b5.mp3": {
+      "sha256": "9a884c1e88dad6dfe8491b62edcb7691c4a6a7bd62960ea35573fcebb8d2ff7d",
+      "md5": "2584b33b5b9b8c2159215d6bb4c048d4",
+      "bytes": 235148,
+      "mtimeMs": 1796493620827,
+      "uploadedAt": "2026-12-05T18:03:57.434Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_12_b4.mp3": {
+      "sha256": "38f9ae58f63276670a5fe89d605a76b1192b39366b64fc79e79410a048e5237f",
+      "md5": "960d98ef35f0877117de0d333b764777",
+      "bytes": 227852,
+      "mtimeMs": 1796493608488,
+      "uploadedAt": "2026-12-05T18:03:57.450Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_12_b3.mp3": {
+      "sha256": "e532859d1a059edc7e3636986513d6d2b97514bbc3c5db9a1fe6accb396aa6e1",
+      "md5": "b56014f3c46e4cd5dab60e31da07c3b3",
+      "bytes": 193676,
+      "mtimeMs": 1796493607192,
+      "uploadedAt": "2026-12-05T18:03:57.455Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_13_b1.mp3": {
+      "sha256": "54146b1fecf28183b62c6de07e7e87036a987378c7f51822c55608ba519c70df",
+      "md5": "7e384cce9fa50f93175801a94a52a35a",
+      "bytes": 220460,
+      "mtimeMs": 1796493622245,
+      "uploadedAt": "2026-12-05T18:03:57.460Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_1_b4.mp3": {
+      "sha256": "35c56c9089daf8c2b25cfdea2fb6dc5a86d3174730cf06fbab7a0a949aaa40f1",
+      "md5": "5e74a902e33940652a327b8f73a72b3e",
+      "bytes": 204236,
+      "mtimeMs": 1796493480922,
+      "uploadedAt": "2026-12-05T18:03:57.475Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_13_b3.mp3": {
+      "sha256": "c11da0d763cd6e171001448d5d1ca3f86293af7878ec8850425d873b0da48d48",
+      "md5": "d50c2f0392cc565e0c18d71b4585e938",
+      "bytes": 198956,
+      "mtimeMs": 1796493624075,
+      "uploadedAt": "2026-12-05T18:03:57.506Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_13_b5.mp3": {
+      "sha256": "1ce173e451ad93dfd9723cfe587d4c0c7af98694492bb0c6294b70ce9a4b07f8",
+      "md5": "2a85110b93478ed47aaaad20ee20b8c1",
+      "bytes": 203372,
+      "mtimeMs": 1796493625938,
+      "uploadedAt": "2026-12-05T18:03:57.521Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_13_b2.mp3": {
+      "sha256": "4869cefacd57f938bbb407e38b1fee843b07e77eb8e48f8d48aaa4edb4c38816",
+      "md5": "8f65ac4ac9b335fce32baa88ba8842a1",
+      "bytes": 235532,
+      "mtimeMs": 1796493623217,
+      "uploadedAt": "2026-12-05T18:03:57.525Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_12_b2.mp3": {
+      "sha256": "c7d576fd6d1be748cf5c3e5c181b535cbe47eb309d95875c9f14b9264ccc0706",
+      "md5": "af345f12b084b488e39b901c2b25d24e",
+      "bytes": 210860,
+      "mtimeMs": 1796493606180,
+      "uploadedAt": "2026-12-05T18:03:57.531Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_2_b2.mp3": {
+      "sha256": "d6341ef1c179dca08b51563ad953dfcb3aaf92791707836dde832d29ec20e350",
+      "md5": "2d340c20fe8b71d2616cff451169aab0",
+      "bytes": 216620,
+      "mtimeMs": 1796493484070,
+      "uploadedAt": "2026-12-05T18:03:57.558Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_2_b1.mp3": {
+      "sha256": "456571f204f4fc2d7413c55d78354ac6b19e7bcc6cb8ac25607c1aa80fc97a9d",
+      "md5": "ec69e5eabb90ae5aedf94f564b0165e9",
+      "bytes": 202412,
+      "mtimeMs": 1796493482784,
+      "uploadedAt": "2026-12-05T18:03:57.585Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_13_b4.mp3": {
+      "sha256": "b0eac7f05f11e85c5ef8169935e18141f7be7405ad8e581efa37bbc4be8a6e76",
+      "md5": "aad865d5abc7332280f6f854ef75b792",
+      "bytes": 210380,
+      "mtimeMs": 1796493624988,
+      "uploadedAt": "2026-12-05T18:03:57.590Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_2_b5.mp3": {
+      "sha256": "e12c73ea656795f1bec28bb06e8ba29e6d5c15ef43e07bd1794b5da0b80246d7",
+      "md5": "f33f2dd5de1ecd1ce8e66a28a8a0e697",
+      "bytes": 197420,
+      "mtimeMs": 1796493487520,
+      "uploadedAt": "2026-12-05T18:03:57.626Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_3_b4.mp3": {
+      "sha256": "812b4af34baabec428b32bd9b8a49f7568c20d045f38ae6999047667966acc87",
+      "md5": "dabfcddd0d13884af76005745e6317ed",
+      "bytes": 232268,
+      "mtimeMs": 1796493495873,
+      "uploadedAt": "2026-12-05T18:03:57.631Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_3_b3.mp3": {
+      "sha256": "6531a4fc46cf4a2c6cf757c4ff99ed3ba5c794af051910886c62efebc435ee98",
+      "md5": "4a397a43f3ab2305b1e843c7bd89cc1d",
+      "bytes": 233996,
+      "mtimeMs": 1796493494121,
+      "uploadedAt": "2026-12-05T18:03:57.658Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_3_b1.mp3": {
+      "sha256": "df670a2ed9cbb16fab81100ce6ccc6d53b2e7f6ced7d77a4ed21ac2462b43492",
+      "md5": "736bf88894db46f34af6e1761e6ea401",
+      "bytes": 229004,
+      "mtimeMs": 1796493489207,
+      "uploadedAt": "2026-12-05T18:03:57.666Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_2_b4.mp3": {
+      "sha256": "0565c4852f21b39270bbc53ccb129394e09784d22ad61754536150fe6bdf8aec",
+      "md5": "7a2088ffe0f1d822c5235b10c740d195",
+      "bytes": 179948,
+      "mtimeMs": 1796493486432,
+      "uploadedAt": "2026-12-05T18:03:57.674Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_2_b3.mp3": {
+      "sha256": "93c801fd309981da4f5a35910b807166506f4a50699de23eced23bf8d3c5e46f",
+      "md5": "92e2571df200c7f35b7474713891b0f7",
+      "bytes": 206348,
+      "mtimeMs": 1796493485462,
+      "uploadedAt": "2026-12-05T18:03:57.682Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_3_b5.mp3": {
+      "sha256": "1bccf26da322dbd5454fa26eaff819f8d15ec31dd217e68e18d6f52ac2afe0fc",
+      "md5": "e1cd49f62372703b3bf85583babc2613",
+      "bytes": 247244,
+      "mtimeMs": 1796493499142,
+      "uploadedAt": "2026-12-05T18:03:57.688Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_4_b1.mp3": {
+      "sha256": "6d026f9ae6c9a7294d7af3f0051baf0ddd7f11dfa0e53b0ed8f1fc6e3b52ebf7",
+      "md5": "2bdb45ff55d27c261e6d7b4868686341",
+      "bytes": 220748,
+      "mtimeMs": 1796493503025,
+      "uploadedAt": "2026-12-05T18:03:57.692Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_4_b3.mp3": {
+      "sha256": "d42817c21e527f2d4b65ffecc17504038ffd9c3a0ae9c6cbbaef403cdb97ed48",
+      "md5": "261abf0aec2c7c13ec85331397b81dd4",
+      "bytes": 212396,
+      "mtimeMs": 1796493507024,
+      "uploadedAt": "2026-12-05T18:03:57.698Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_3_b2.mp3": {
+      "sha256": "fb643b2075a2ca84aa56a0b10017b5c6376f44e78fc833868c64b3938c1dc944",
+      "md5": "bbc0dfeefee64e4c77b6360c955e4e3f",
+      "bytes": 219596,
+      "mtimeMs": 1796493491344,
+      "uploadedAt": "2026-12-05T18:03:57.708Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_4_b4.mp3": {
+      "sha256": "6baffafa8d8dcb9d718f7ed0412254ad7879c71032f55bf866556273618045dc",
+      "md5": "6f609da30c415d53cb8fc108938239f7",
+      "bytes": 215276,
+      "mtimeMs": 1796493508027,
+      "uploadedAt": "2026-12-05T18:03:57.716Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_4_b5.mp3": {
+      "sha256": "1f64c5ce92c8c8f9fad26b4b60afc1d1b8abeee6129729b1ca2d13c1234d0151",
+      "md5": "d2cd88a1737bbe32ecd92e13a1e9155b",
+      "bytes": 238604,
+      "mtimeMs": 1796493509063,
+      "uploadedAt": "2026-12-05T18:03:57.737Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_5_b1.mp3": {
+      "sha256": "6a4b34eb0193a20ebd0f9649834b360adef84ad8ff1beaacf3e418f8dda2175d",
+      "md5": "30613be958287821b3de4bbbcb3e9085",
+      "bytes": 226796,
+      "mtimeMs": 1796493510109,
+      "uploadedAt": "2026-12-05T18:03:57.760Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_5_b2.mp3": {
+      "sha256": "7ad66c62c1146e0a5e0e9936967d70f8cab75a7467a3b80682453eb822df19b0",
+      "md5": "dd1aff82cdfa9cc9c9b8a76ebc19cce1",
+      "bytes": 208076,
+      "mtimeMs": 1796493511004,
+      "uploadedAt": "2026-12-05T18:03:57.834Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_5_b3.mp3": {
+      "sha256": "cfa7c9c16ff69aa717e32267951ba856d44e52a20618ceaba080484889b1aa21",
+      "md5": "872a0c4de793bd01644f0680e6e4e744",
+      "bytes": 200876,
+      "mtimeMs": 1796493511897,
+      "uploadedAt": "2026-12-05T18:03:57.851Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_6_b2.mp3": {
+      "sha256": "3e56a13b6d9fff3442a187caa32cc39e0e2e2053d20e2ff864995e8c70ca97e6",
+      "md5": "46604203fece5505e3171c979fcd0b77",
+      "bytes": 226508,
+      "mtimeMs": 1796493516645,
+      "uploadedAt": "2026-12-05T18:03:57.864Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_4_b2.mp3": {
+      "sha256": "fefa1d04fa8b0d702df39811e07270e6f98ecf5143fe2233357c1bfa4c73f2c8",
+      "md5": "96d59a30ccaa6f4c59905e55b883ce77",
+      "bytes": 222860,
+      "mtimeMs": 1796493505407,
+      "uploadedAt": "2026-12-05T18:03:57.868Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_7_b3.mp3": {
+      "sha256": "599f3386e3154b18687c6b223eea4a5ae428a3ebef7c53d6bf6a6219e297ef6f",
+      "md5": "b5030041f374f6f93c06a8fddd29879f",
+      "bytes": 205100,
+      "mtimeMs": 1796493554651,
+      "uploadedAt": "2026-12-05T18:03:57.873Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_6_b3.mp3": {
+      "sha256": "a34e224405770dc1a40df57bd88fa7d48464d7fa9ddde07715db86de12cfce3f",
+      "md5": "ae74911abab4cdb8555a05480bf3f2cb",
+      "bytes": 200780,
+      "mtimeMs": 1796493517570,
+      "uploadedAt": "2026-12-05T18:03:57.883Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_6_b5.mp3": {
+      "sha256": "720daeecc553178b6897c568f16649a2b5f96f6050712635e209da915dcb1016",
+      "md5": "0139cf6fa502a93c389d209d5321bb97",
+      "bytes": 204140,
+      "mtimeMs": 1796493548816,
+      "uploadedAt": "2026-12-05T18:03:57.888Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_7_b1.mp3": {
+      "sha256": "c24e837f126ed34bb930016062edc29178a475322ed04faae969ea8c32b20951",
+      "md5": "c351b711576c1b541baa72f3c64b9353",
+      "bytes": 231116,
+      "mtimeMs": 1796493550114,
+      "uploadedAt": "2026-12-05T18:03:57.892Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_7_b4.mp3": {
+      "sha256": "09e19d0e44773a7392f5c8d3a12f3bc700e71be705c6c09f332317512e42d8b2",
+      "md5": "b873cacc2783e77fd879adc411a123cc",
+      "bytes": 237260,
+      "mtimeMs": 1796493556192,
+      "uploadedAt": "2026-12-05T18:03:57.909Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_6_b4.mp3": {
+      "sha256": "5b89772030b482ffa849078d318d5435c776c2e42ae5972f093a432e09855438",
+      "md5": "27af1aa245c7473a1141a79a0f691f66",
+      "bytes": 215372,
+      "mtimeMs": 1796493518643,
+      "uploadedAt": "2026-12-05T18:03:57.916Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_6_b1.mp3": {
+      "sha256": "eb5134ce7ed7761ba02e135102725b3df212ccc20c3f0395af72223208f9a488",
+      "md5": "da1403652a7bafb57804dcd0f6625f7c",
+      "bytes": 236780,
+      "mtimeMs": 1796493515479,
+      "uploadedAt": "2026-12-05T18:03:57.919Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_5_b4.mp3": {
+      "sha256": "40590edaf39a96a29bcaa149a9ded9740ca9f150f8257817ecd91cf40ddfa80e",
+      "md5": "38d4e83fc4cf6b3105445083e94ceb64",
+      "bytes": 224300,
+      "mtimeMs": 1796493512912,
+      "uploadedAt": "2026-12-05T18:03:57.922Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_5_b5.mp3": {
+      "sha256": "6f59bfbf9d0aee31448c98443369e9027f6fe95ce4ca55b565eeb857faa9735e",
+      "md5": "5a10299148e0db3317d479013ddc0354",
+      "bytes": 230444,
+      "mtimeMs": 1796493514257,
+      "uploadedAt": "2026-12-05T18:03:57.924Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_7_b5.mp3": {
+      "sha256": "4271e5fea045a90a862cebf543697de2e840c63187327f745354711023c726fd",
+      "md5": "91791c3d2b1015b14c80c78d32868932",
+      "bytes": 217868,
+      "mtimeMs": 1796493557374,
+      "uploadedAt": "2026-12-05T18:03:57.943Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_8_b1.mp3": {
+      "sha256": "1d0a8997c38ac3b6e5ad233a746abddf91f295092c563c465944285953900494",
+      "md5": "bf56613f765d37b69a86f693f87722df",
+      "bytes": 226316,
+      "mtimeMs": 1796493558705,
+      "uploadedAt": "2026-12-05T18:03:57.955Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_7_b2.mp3": {
+      "sha256": "7ccb645b82f9174352ca89f0b7f328520f2338349569d6373b642d4a7e393482",
+      "md5": "a3ae8029837575b703ce2d41df26a605",
+      "bytes": 184076,
+      "mtimeMs": 1796493552401,
+      "uploadedAt": "2026-12-05T18:03:58.008Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_8_b4.mp3": {
+      "sha256": "9712a680e7bdcd9b482f0455d90f96fbd698524d47517fc43d2fbe75407196b8",
+      "md5": "12ae13620a6df0554491bcd5c25ba999",
+      "bytes": 216908,
+      "mtimeMs": 1796493561127,
+      "uploadedAt": "2026-12-05T18:03:58.026Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_8_b2.mp3": {
+      "sha256": "485d13f7963474b24943d4aa9b839b288b46f090e1cf9927f7a89f6d98246d62",
+      "md5": "fded3c110ffcf009665405ed491cb3c4",
+      "bytes": 198668,
+      "mtimeMs": 1796493559657,
+      "uploadedAt": "2026-12-05T18:03:58.032Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_8_b5.mp3": {
+      "sha256": "a45b2dfdb85238d6372d90ddd920aea4845473b8375aaf71a4b4de4c1df95b51",
+      "md5": "66977453981c68e72c75ce0fd357179c",
+      "bytes": 219692,
+      "mtimeMs": 1796493561500,
+      "uploadedAt": "2026-12-05T18:03:58.044Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_9_b4.mp3": {
+      "sha256": "2928fc010cff85349f4334aa6e59c91a3cda6f1369a39e8a744f53301eff183b",
+      "md5": "0d0e77884d0f0cc7ae0ef8c69c49125a",
+      "bytes": 227660,
+      "mtimeMs": 1796493562940,
+      "uploadedAt": "2026-12-05T18:03:58.071Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_9_b1.mp3": {
+      "sha256": "001d4ad8f49f199b8026bc6461204a30a84a9990a2789b74d7e3dcff45e813b3",
+      "md5": "9ced921aafd2664375ce3e3d4b2df967",
+      "bytes": 206348,
+      "mtimeMs": 1796493561862,
+      "uploadedAt": "2026-12-05T18:03:58.078Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_10_sD.mp3": {
+      "sha256": "25a83352e1a4b67f1130fe204af8589b16b9dac93af5231a81de3581ba455563",
+      "md5": "6141ad2eddb7516965c7473d8f08606f",
+      "bytes": 79724,
+      "mtimeMs": 1796493757353,
+      "uploadedAt": "2026-12-05T18:03:58.107Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_8_b3.mp3": {
+      "sha256": "867064e5dc506dba15a637d04db46eb1850a26d811a47e2657c5ce827114cac5",
+      "md5": "40ad2a9bf6a761888a3a7d602b613e5a",
+      "bytes": 208652,
+      "mtimeMs": 1796493560592,
+      "uploadedAt": "2026-12-05T18:03:58.113Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_9_b5.mp3": {
+      "sha256": "d1a260d0c16007a93c6c796ee82b2e127968a6d4adc2920c3a76bb700ea52542",
+      "md5": "8d3fc6d19641b37c6a5d1fe2f7153a83",
+      "bytes": 236588,
+      "mtimeMs": 1796493590653,
+      "uploadedAt": "2026-12-05T18:03:58.116Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_1_sD.mp3": {
+      "sha256": "f0492ac2bb8d5eb8d664d4fe58110f2ad44a68b2912309f2fad65fe2d35cad46",
+      "md5": "7c4253cd50bea5a140119a9d5e4df544",
+      "bytes": 72812,
+      "mtimeMs": 1796493755250,
+      "uploadedAt": "2026-12-05T18:03:58.136Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_1_sE.mp3": {
+      "sha256": "3ad19bf4df7b1b44f9e9ebe35ce4eecb502d9b139083bca9c70bfc879bf5c53d",
+      "md5": "578ff88a324cea5644a6fbfd758f8f0f",
+      "bytes": 65036,
+      "mtimeMs": 1796493761314,
+      "uploadedAt": "2026-12-05T18:03:58.139Z"
+    },
+    "audio/lessons/aqa_norman_england/timings.json": {
+      "sha256": "4b82f7f4dc7c5022c979fa2045ba2d3eec61837165d74e69aa9b67919c59bd14",
+      "md5": "f55b2b1e919613bf51bb67ebfb92e6e3",
+      "bytes": 22420,
+      "mtimeMs": 1796493654107,
+      "uploadedAt": "2026-12-05T18:03:58.142Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_9_b3.mp3": {
+      "sha256": "448350be84ff44b936a1327693bc47dc30ba4d0d30b401c60832be4c773097b0",
+      "md5": "882bd2deae9cb5854bbfdfca348e2dd4",
+      "bytes": 220460,
+      "mtimeMs": 1796493562562,
+      "uploadedAt": "2026-12-05T18:03:58.145Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_11_sD.mp3": {
+      "sha256": "8b7462abd8f7009eb94320b79ef420af008a6927e32c9c76cf56ad996ea42902",
+      "md5": "d0f028d17ac44e94aa86f296a5f65fce",
+      "bytes": 84908,
+      "mtimeMs": 1796493827234,
+      "uploadedAt": "2026-12-05T18:03:58.159Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_10_sE.mp3": {
+      "sha256": "3c60f854e80063121a4aabc2a244b74d49e69a2a57ef0d4b7e201693a37ba967",
+      "md5": "365e27502a571175a638624a082d3642",
+      "bytes": 81740,
+      "mtimeMs": 1796493825449,
+      "uploadedAt": "2026-12-05T18:03:58.170Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_11_sE.mp3": {
+      "sha256": "7747f915ad14e3f028d0c06fa8554f3b65c79332518c72cfdad2f9190a5680be",
+      "md5": "59389ddb3065e6efd2669d2fd3b70ec1",
+      "bytes": 103724,
+      "mtimeMs": 1796493827909,
+      "uploadedAt": "2026-12-05T18:03:58.190Z"
+    },
+    "audio/lessons/aqa_norman_england/lesson_9_b2.mp3": {
+      "sha256": "c4c17f76e9781537b4781a56112ce6be10ed67eb29f287db319bf1b4b8cf8f13",
+      "md5": "4f09f2734a42e4344006e6661239b856",
+      "bytes": 206444,
+      "mtimeMs": 1796493562208,
+      "uploadedAt": "2026-12-05T18:03:58.195Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_11_sC.mp3": {
+      "sha256": "4822e7931b44973c7f11fad73805afa6cc3ce7bf320560d234d129bf194fbc17",
+      "md5": "bb833907d80ef9f7718b8b4285ae2b9c",
+      "bytes": 104204,
+      "mtimeMs": 1796493826183,
+      "uploadedAt": "2026-12-05T18:03:58.208Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_12_sC.mp3": {
+      "sha256": "160136c70de68b327401dc2166eaefb0cc46e09bcaf62a2854de00dccb96acad",
+      "md5": "17183b90393d86dcf6c66d1fd17c0618",
+      "bytes": 108332,
+      "mtimeMs": 1796493828908,
+      "uploadedAt": "2026-12-05T18:03:58.212Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_10_sC.mp3": {
+      "sha256": "79ba85a97762be9508f9eb9817c4019c8677ef5781c40978f10827bdde6fd171",
+      "md5": "a9cbc7bb4497bc4b9037bb51349c7c54",
+      "bytes": 79916,
+      "mtimeMs": 1796493824384,
+      "uploadedAt": "2026-12-05T18:03:58.214Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_12_sD.mp3": {
+      "sha256": "57686d1c3daa7f385866b753a0eb4db6c8cc1ca5da03d7c647a777c3f56e2bfe",
+      "md5": "b4a69880d8a8f75c858d1732f2163f51",
+      "bytes": 94508,
+      "mtimeMs": 1796493791140,
+      "uploadedAt": "2026-12-05T18:03:58.269Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_12_sE.mp3": {
+      "sha256": "35890870a09adf56a3422cf8b95b5f9cf5981f25a21bb5bdb4d7f2af48f720af",
+      "md5": "25e8650b537341347b589cea86f49d13",
+      "bytes": 92108,
+      "mtimeMs": 1796493791793,
+      "uploadedAt": "2026-12-05T18:03:58.272Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_2_sD.mp3": {
+      "sha256": "8d67c21bedfc0d3ca3e3cfce7caf5384849afa434bda5e0202e85c6b25909ae6",
+      "md5": "23532394457d2250125dbb7c847817d2",
+      "bytes": 94508,
+      "mtimeMs": 1796493755763,
+      "uploadedAt": "2026-12-05T18:03:58.337Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_13_sD.mp3": {
+      "sha256": "cb875a11aa464e5a0554c4d8b9a131c34a7641a8ff57aa40d4fdb2db2dacc26e",
+      "md5": "47937ec38d3234b701a767d87dd5093b",
+      "bytes": 96908,
+      "mtimeMs": 1796493757849,
+      "uploadedAt": "2026-12-05T18:03:58.339Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_2_sE.mp3": {
+      "sha256": "bd2cf9a5d24687f2aaed23f59983258886a86a2398e08fa7bc3c19763d835a63",
+      "md5": "fe74d954728a715d6122d013a6594431",
+      "bytes": 71180,
+      "mtimeMs": 1796493761749,
+      "uploadedAt": "2026-12-05T18:03:58.341Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_5_sC.mp3": {
+      "sha256": "37ccc6e06d0edfe383b6164fb9fafe2da16ff9d22bf425dcd99496b10c27b922",
+      "md5": "1081c5c72a6461e2b63e7ab786895bed",
+      "bytes": 74540,
+      "mtimeMs": 1796493764364,
+      "uploadedAt": "2026-12-05T18:03:58.355Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_5_sD.mp3": {
+      "sha256": "5a1eef8949d79eb047decad668abb4c2bf58311edf3583e2411471fe7d9bbc15",
+      "md5": "0bdaa2ee5b3c50e7272f5ff7ae94aa99",
+      "bytes": 77708,
+      "mtimeMs": 1796493756252,
+      "uploadedAt": "2026-12-05T18:03:58.385Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_4_sE.mp3": {
+      "sha256": "6e54dc4224fe8b72ee884a5f4df125a2cbff33c59899987011a30fe36c39cba1",
+      "md5": "2d43116bc3ded11c3e1e059e59712749",
+      "bytes": 96236,
+      "mtimeMs": 1796493763846,
+      "uploadedAt": "2026-12-05T18:03:58.387Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_13_sE.mp3": {
+      "sha256": "5619ed7d0e1256ee742f858c5019b82950fd7a6a7e1d6b2e12f34c1dd400f1dc",
+      "md5": "bdaa9d8978ccbbee6027ce8aff1b9ac2",
+      "bytes": 94604,
+      "mtimeMs": 1796493792660,
+      "uploadedAt": "2026-12-05T18:03:58.390Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_3_sD.mp3": {
+      "sha256": "e096c1edc9832d39158a29ae6c1d0cf78a82569334d1a6112c76557c41727539",
+      "md5": "927f5a388eac744b2f5d0c7669b01cf5",
+      "bytes": 110156,
+      "mtimeMs": 1796493762268,
+      "uploadedAt": "2026-12-05T18:03:58.392Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_7_sC.mp3": {
+      "sha256": "409b19b54923cd0fadb2a27f28cdf2169523dc5d65bfa6ae629517e7e2734f28",
+      "md5": "fb4b79077442ee114b8986735dd30411",
+      "bytes": 96044,
+      "mtimeMs": 1796493766603,
+      "uploadedAt": "2026-12-05T18:03:58.396Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_4_sD.mp3": {
+      "sha256": "4c396d9d3bf3c76326e27889c958d47cb33d5e47b45c6398b27ceb57b792149d",
+      "md5": "87de7330c9d382e554e077882c3d5bf6",
+      "bytes": 79724,
+      "mtimeMs": 1796493763254,
+      "uploadedAt": "2026-12-05T18:03:58.396Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_3_sE.mp3": {
+      "sha256": "ca1a1b42526e9a3a876af1908b0b117f65d396c2ac3ef9b4bbe6a3922a62f914",
+      "md5": "5d21ecc5523f3e0d4682697fdf330d81",
+      "bytes": 78860,
+      "mtimeMs": 1796493762753,
+      "uploadedAt": "2026-12-05T18:03:58.402Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_5_sE.mp3": {
+      "sha256": "ff940629dc82f35f899764ad14550af3c14a4acd579ac74c4082157c3016c1f7",
+      "md5": "cc893fca601d2898d85f10e3dfc8b32f",
+      "bytes": 80012,
+      "mtimeMs": 1796493764831,
+      "uploadedAt": "2026-12-05T18:03:58.431Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_6_sE.mp3": {
+      "sha256": "9fecccecbaf34365edf97a4f60d4eaed43e80e224ecdde84ddc32425ebd75435",
+      "md5": "360e899e3d0cd5cd2dd0ab3e58f616bb",
+      "bytes": 100268,
+      "mtimeMs": 1796493766086,
+      "uploadedAt": "2026-12-05T18:03:58.432Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_7_sD.mp3": {
+      "sha256": "b027a65134b881f8586528095a0e5ccb5f4520e96cb1cf30f81919eacd07e164",
+      "md5": "77a7c6d4cc2274237f52ffc0f3a4841b",
+      "bytes": 87116,
+      "mtimeMs": 1796493767317,
+      "uploadedAt": "2026-12-05T18:03:58.432Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_7_sE.mp3": {
+      "sha256": "aa7fdfddcd4957ee53589532f19787e970895d477e224bd803a698b27848441b",
+      "md5": "91b4acd87fb5cd037e87318f22b580b2",
+      "bytes": 84620,
+      "mtimeMs": 1796493767927,
+      "uploadedAt": "2026-12-05T18:03:58.505Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_8_sC.mp3": {
+      "sha256": "e4d731f303df894192ca4173ae7df0aeb4e7077e061cdd4f974393da6f49aea1",
+      "md5": "84afb0c800187bfb0ff3bc19b69570e4",
+      "bytes": 69452,
+      "mtimeMs": 1796493768386,
+      "uploadedAt": "2026-12-05T18:03:58.521Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_8_sD.mp3": {
+      "sha256": "aade8277cfcc64d0fdb12acce2825ab56c3cec18c869e4ac4eb2ab13e5f4b456",
+      "md5": "026d5a4b47a142f498b9d45796cb7a38",
+      "bytes": 78668,
+      "mtimeMs": 1796493756834,
+      "uploadedAt": "2026-12-05T18:03:58.538Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_8_sE.mp3": {
+      "sha256": "21ffcf4f4dd90466578bc0b240456bfd8d90ceffcb950fdf54f8ebc19b76762a",
+      "md5": "31eeb5a12fae9f162b719a1f1d7f6fa5",
+      "bytes": 75788,
+      "mtimeMs": 1796493768883,
+      "uploadedAt": "2026-12-05T18:03:58.538Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_9_sC.mp3": {
+      "sha256": "304cac8c1943539ec4b13238af6363655f93ee1681006b02115cbc71e5879999",
+      "md5": "8eaa77bf06b35fe21a8a6f3410b63efa",
+      "bytes": 87020,
+      "mtimeMs": 1796493769366,
+      "uploadedAt": "2026-12-05T18:03:58.538Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_9_sD.mp3": {
+      "sha256": "e5d789e015f4cc7f9ea5265f0114a6a4e511b7b0a1a20bc8e3df74a903fcfbf1",
+      "md5": "9dde471970cdd7bb1f3dfb7faad6c899",
+      "bytes": 72140,
+      "mtimeMs": 1796493822047,
+      "uploadedAt": "2026-12-05T18:03:58.590Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_6_sD.mp3": {
+      "sha256": "0e0e5186da4cefa1a33d2fa1fd22cea4252059f846061f81db99e7e0596247f9",
+      "md5": "d0723a62565202832ad84f5cd019f110",
+      "bytes": 121772,
+      "mtimeMs": 1796493765550,
+      "uploadedAt": "2026-12-05T18:03:58.590Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_takeaway.mp3": {
+      "sha256": "73715e2b35c357bbe5c1e50fed09218d96e441eb5ee16ab3ea44be04f6ce862c",
+      "md5": "ae5da482decf89f6a2c5a133ca1824b4",
+      "bytes": 81260,
+      "mtimeMs": 1796493475979,
+      "uploadedAt": "2026-12-05T18:03:58.591Z"
+    },
+    "audio/sources/aqa_norman_england/timings.json": {
+      "sha256": "56040ac7ffe4c97a79fd353332c58b6bf63c05a29b5bc68e5e9b9ed774a9f481",
+      "md5": "7f98ac56ffdebe7f69692fa80e904556",
+      "bytes": 4870,
+      "mtimeMs": 1796493835240,
+      "uploadedAt": "2026-12-05T18:03:58.591Z"
+    },
+    "audio/sources/aqa_norman_england/lesson_9_sE.mp3": {
+      "sha256": "9eef32c9aa4f5f8d9137a4d49f80319ea1616f6079934c86d269b46b5fcf9abd",
+      "md5": "88e4c6dca7d2f1d234dd2140c7d1b0b3",
+      "bytes": 87116,
+      "mtimeMs": 1796493823018,
+      "uploadedAt": "2026-12-05T18:03:58.618Z"
+    },
+    "audio/source_tours/aqanorm_l01_banner.mp3": {
+      "sha256": "22a3e598e4ae8db8a52dc90238bf1d8cc10f6ce4b2f7cfd1f36c5a454007f684",
+      "md5": "f453bc9a5bd7be77a6a992500de52b78",
+      "bytes": 233660,
+      "mtimeMs": 1796493847317,
+      "uploadedAt": "2026-12-05T18:04:27.985Z"
+    },
+    "audio/source_tours/aqanorm_l01_cameo.mp3": {
+      "sha256": "601793d5c85c13de58cfdb21da20f5c02883a23c2ea3830622dde1c049ca7027",
+      "md5": "6994f01a3aba5c555e46f512d35d9bbb",
+      "bytes": 131708,
+      "mtimeMs": 1796493844961,
+      "uploadedAt": "2026-12-05T18:04:27.995Z"
+    },
+    "audio/source_tours/aqanorm_l01_src_b.mp3": {
+      "sha256": "ee7d184a0fb54a417bde632047eb745ebce44a56314d33f12ad661d646026e54",
+      "md5": "f26053a12c7daeb2edcd893611a10947",
+      "bytes": 203564,
+      "mtimeMs": 1796493845829,
+      "uploadedAt": "2026-12-05T18:04:28.028Z"
+    },
+    "audio/source_tours/aqanorm_l05_src_a.mp3": {
+      "sha256": "117979e5eb2a9a7826ec7b551f6513a53f39607115ab63e6d4960b4f14fc595b",
+      "md5": "3bc89a669522bec01b8e6a6b07300357",
+      "bytes": 209324,
+      "mtimeMs": 1796493861339,
+      "uploadedAt": "2026-12-05T18:04:28.039Z"
+    },
+    "audio/source_tours/aqanorm_l02_cameo.mp3": {
+      "sha256": "3be9f0ae9b9a3bbf624600cf59fc75eb6a8039cb2effbb8c9a11cc6520bd97e3",
+      "md5": "df6829480f4e378a5db8e7cd397a8c9b",
+      "bytes": 131276,
+      "mtimeMs": 1796493844523,
+      "uploadedAt": "2026-12-05T18:04:28.065Z"
+    },
+    "audio/source_tours/aqanorm_l03_cameo.mp3": {
+      "sha256": "27646bcf4a52c5373a7b1ef19cdcd8203e880cdb8e66379e7c2cc2a4b36b03f8",
+      "md5": "cb6d961fc18930c5c59b4b14eda64201",
+      "bytes": 144956,
+      "mtimeMs": 1796493849148,
+      "uploadedAt": "2026-12-05T18:04:28.079Z"
+    },
+    "audio/source_tours/aqanorm_l02_banner.mp3": {
+      "sha256": "b4928d8c1cf37c722d1a5a3899c0927e64247b2f9dde590c33cdc0821902789b",
+      "md5": "a0a5f02ca4f72530c7b5e908edfaf05c",
+      "bytes": 200108,
+      "mtimeMs": 1796493846597,
+      "uploadedAt": "2026-12-05T18:04:28.095Z"
+    },
+    "audio/source_tours/aqanorm_l03_src_a.mp3": {
+      "sha256": "c48e2483f0d6a9d39977e9ef06864e5cae831f9e3328f6b47d3c32494e4b4f93",
+      "md5": "243fd066680d7e98abbb17f062c38c13",
+      "bytes": 218972,
+      "mtimeMs": 1796493852041,
+      "uploadedAt": "2026-12-05T18:04:28.133Z"
+    },
+    "audio/source_tours/aqanorm_l02_src_c.mp3": {
+      "sha256": "b73a82a74df7405ef5736f31ed0bd317e3fe4dc4eb2243cc0cb79b53d1d52faf",
+      "md5": "642f83feee2f1f9a42a4cdafb8838583",
+      "bytes": 214796,
+      "mtimeMs": 1796493847998,
+      "uploadedAt": "2026-12-05T18:04:28.151Z"
+    },
+    "audio/source_tours/aqanorm_l03_banner.mp3": {
+      "sha256": "566fcc32bd6fdc04d28075f40eae9e91543981a166246994bdcef32471770348",
+      "md5": "11db35a0fa742381aeadb9828ed9dc34",
+      "bytes": 203420,
+      "mtimeMs": 1796493849698,
+      "uploadedAt": "2026-12-05T18:04:28.170Z"
+    },
+    "audio/source_tours/aqanorm_l04_cameo.mp3": {
+      "sha256": "5f3ee15801e98b47dcc7d061d95cf8268a3d57fdfd22d366aa4607b58e0d170e",
+      "md5": "d7a3f395d8e8615387e945ba8ebc4816",
+      "bytes": 140204,
+      "mtimeMs": 1796493851361,
+      "uploadedAt": "2026-12-05T18:04:28.201Z"
+    },
+    "audio/source_tours/aqanorm_l04_banner.mp3": {
+      "sha256": "6cf9606df87236d0893972e6084040d55c7514d79785e4fa799a54f4d406688b",
+      "md5": "db82a5f7adb4034191da629b583eec00",
+      "bytes": 228044,
+      "mtimeMs": 1796493852734,
+      "uploadedAt": "2026-12-05T18:04:28.234Z"
+    },
+    "audio/source_tours/aqanorm_l05_banner.mp3": {
+      "sha256": "41ff598c592992060182791749d1a53b4d5a5a5d7526e52732325e636c65dc4a",
+      "md5": "772f7c69162945394429253073e1179c",
+      "bytes": 210620,
+      "mtimeMs": 1796493855491,
+      "uploadedAt": "2026-12-05T18:04:28.252Z"
+    },
+    "audio/source_tours/aqanorm_l05_cameo.mp3": {
+      "sha256": "5691c21d383999b2c5f9218304e4cccae8949d64bfb0cc73b23e32794dd1e3fc",
+      "md5": "f454191aa22532a440421b820c11f6fa",
+      "bytes": 132284,
+      "mtimeMs": 1796493992034,
+      "uploadedAt": "2026-12-05T18:20:34.609Z"
+    },
+    "audio/source_tours/aqanorm_l04_src_c.mp3": {
+      "sha256": "ccb1f7aad2d97273e908f50b7538f8e1e048691d429ebc772cae84e4df1e693f",
+      "md5": "7349082ed77f00ba2aa6220ee1c8b125",
+      "bytes": 238844,
+      "mtimeMs": 1796493991693,
+      "uploadedAt": "2026-12-05T18:20:34.613Z"
+    },
+    "audio/source_tours/aqanorm_l06_src_a.mp3": {
+      "sha256": "d67a6bcaeeb9ffeae15baf09d5d27ca1f820666234d7a5cc9bea9b6422cf2ac4",
+      "md5": "eb9c6ae711ed24806bee5f750c0e8ddb",
+      "bytes": 207164,
+      "mtimeMs": 1796493992874,
+      "uploadedAt": "2026-12-05T18:20:34.616Z"
+    },
+    "audio/source_tours/aqanorm_l07_src_a.mp3": {
+      "sha256": "5ac0f7f03acea3d57b7c79dc8fd6d3c5ee30aff78044b24a5eff70cc8a05aa99",
+      "md5": "7fc08b139a5ab35e4159b2e3f7d8288d",
+      "bytes": 218396,
+      "mtimeMs": 1796493984133,
+      "uploadedAt": "2026-12-05T18:20:34.632Z"
+    },
+    "audio/source_tours/aqanorm_l09_banner.mp3": {
+      "sha256": "7587b5c46f80355d9ed72ab0d8cc42e019bd62902213c12c3c39feb2acc6a65e",
+      "md5": "7794a3032ceea6e76306c997043a9573",
+      "bytes": 232364,
+      "mtimeMs": 1796493984973,
+      "uploadedAt": "2026-12-05T18:20:34.654Z"
+    },
+    "audio/source_tours/aqanorm_l08_banner.mp3": {
+      "sha256": "75d52f44d55d51ba5e2aa0ce15a40f35699da4d2ee82c2939c8d7b6c0278e2b1",
+      "md5": "d6f95eb2d81d1a7836aef79542e4bd31",
+      "bytes": 207884,
+      "mtimeMs": 1796493993695,
+      "uploadedAt": "2026-12-05T18:20:34.670Z"
+    },
+    "audio/source_tours/aqanorm_l10_banner.mp3": {
+      "sha256": "18c47485cdbe9110bfb084d9cc53f4733f06caecae24ae81f6b9adc0e7aea4dd",
+      "md5": "20c7857d5ee5b30d7a05c959660bada2",
+      "bytes": 217820,
+      "mtimeMs": 1796493995023,
+      "uploadedAt": "2026-12-05T18:20:34.675Z"
+    },
+    "audio/source_tours/aqanorm_l08_src_a.mp3": {
+      "sha256": "b01fec9e226b68d88ee784219beb8366a6c256848339fb25f98e71b9276f537b",
+      "md5": "e2bf9910befcb77bf2e5106d5e674324",
+      "bytes": 225596,
+      "mtimeMs": 1796493994189,
+      "uploadedAt": "2026-12-05T18:20:34.681Z"
+    },
+    "audio/source_tours/aqanorm_l06_cameo.mp3": {
+      "sha256": "147e4a117910d25dd2f8fb399278bcab346fef52477db7f5d78349a1221c8da4",
+      "md5": "18c5c11f8eff1b565b8beb0aad2708f0",
+      "bytes": 151004,
+      "mtimeMs": 1796493982952,
+      "uploadedAt": "2026-12-05T18:20:34.685Z"
+    },
+    "audio/source_tours/aqanorm_l06_banner.mp3": {
+      "sha256": "bdb9aefeae62c9c76c26177aa5ddb48ca7505d0d8764e3f57280a345f2bee7ff",
+      "md5": "c6dabb4cf5544432e2015a2a31b42bfd",
+      "bytes": 227900,
+      "mtimeMs": 1796493992478,
+      "uploadedAt": "2026-12-05T18:20:34.703Z"
+    },
+    "audio/source_tours/aqanorm_l09_src_a.mp3": {
+      "sha256": "120c2b8354747d4bc5d6fb496c7cc8462c45eab679b4be55848081aa9bae6f73",
+      "md5": "9104a4f3c7d2f117c1ed06aa7dca9727",
+      "bytes": 253244,
+      "mtimeMs": 1796493985430,
+      "uploadedAt": "2026-12-05T18:20:34.747Z"
+    },
+    "audio/source_tours/aqanorm_l07_cameo.mp3": {
+      "sha256": "18103754f441e760a239232348f18369a4c9ef7cecbba05a0ad5a26eb9d6a96c",
+      "md5": "a84d85f237e74b6267b5dedcd9cc573a",
+      "bytes": 140924,
+      "mtimeMs": 1796493993225,
+      "uploadedAt": "2026-12-05T18:20:34.782Z"
+    },
+    "audio/source_tours/aqanorm_l09_cameo.mp3": {
+      "sha256": "34146c5cd094114c8868cb1fd60a20af6c8e5eadeba55c9cb0eecb6fd7da8a01",
+      "md5": "6f6590849e1aa0949669b4331ecce496",
+      "bytes": 152876,
+      "mtimeMs": 1796493994540,
+      "uploadedAt": "2026-12-05T18:20:34.819Z"
+    },
+    "audio/source_tours/aqanorm_l08_cameo.mp3": {
+      "sha256": "d43bbd77535e0f0f66ea5d37579a66d200046fc70dbd74caa81ecbe1b1ab6f19",
+      "md5": "806094a294d5bec7e7ab37907ff75079",
+      "bytes": 144524,
+      "mtimeMs": 1796493984509,
+      "uploadedAt": "2026-12-05T18:20:34.853Z"
+    },
+    "audio/source_tours/aqanorm_l07_banner.mp3": {
+      "sha256": "69878f598e2a804e719c786c2f008642e16d62b5abcc3bc58b914ddd8d54bd89",
+      "md5": "37dc4a1448bf40310528c874cec3f4e2",
+      "bytes": 210044,
+      "mtimeMs": 1796493983547,
+      "uploadedAt": "2026-12-05T18:20:34.909Z"
+    },
+    "audio/source_tours/aqanorm_l10_src_a.mp3": {
+      "sha256": "351511ba4fd8f7cb63f55ae98a442536a46f8248fb4b46be3fa584ef7b48b3cc",
+      "md5": "6f3d34ccd19fe39a18e9389a53557799",
+      "bytes": 220556,
+      "mtimeMs": 1796493985907,
+      "uploadedAt": "2026-12-05T18:20:34.954Z"
+    },
+    "audio/source_tours/aqanorm_l11_cameo.mp3": {
+      "sha256": "716aaef38f9f2ec8c1dad17f9bc6e6ca6b64f931be697721181dfc805a53d694",
+      "md5": "d8d6cdcd565908622ab9aceaea9b55ba",
+      "bytes": 153020,
+      "mtimeMs": 1796493986706,
+      "uploadedAt": "2026-12-05T18:20:34.986Z"
+    },
+    "audio/source_tours/aqanorm_l12_banner.mp3": {
+      "sha256": "8f006c5126b682728c7c56ab1ebe26d76e693aae43b8cddc7fe9903bc0490ca5",
+      "md5": "1dd064955920c121c3fe2f2b0eb69671",
+      "bytes": 253820,
+      "mtimeMs": 1796493987618,
+      "uploadedAt": "2026-12-05T18:20:35.007Z"
+    },
+    "audio/source_tours/aqanorm_l12_cameo.mp3": {
+      "sha256": "a7cfbd6c1bfdd116fdd67365f68e1fdbc668d5792d900ed56363ec4c21bcd3ed",
+      "md5": "35293cc1e7231e6a1a1f4591eed95ef1",
+      "bytes": 184844,
+      "mtimeMs": 1796493996244,
+      "uploadedAt": "2026-12-05T18:20:35.019Z"
+    },
+    "audio/source_tours/aqanorm_l11_banner.mp3": {
+      "sha256": "89059254e9e0399354d9d0a002c6e3b5c2c82cd517f123051db33305d0b8ff8b",
+      "md5": "a2fbfa628c5ecea6b369da08bb2fb586",
+      "bytes": 232076,
+      "mtimeMs": 1796493995441,
+      "uploadedAt": "2026-12-05T18:20:35.053Z"
+    },
+    "audio/source_tours/aqanorm_l13_src_b.mp3": {
+      "sha256": "4a269babfa26651fe7d8ead5f89a999f1c9c4c8bfd059a158f381ce0bf5b91ef",
+      "md5": "62fc92cd703b4818a4f201596f4ec87a",
+      "bytes": 208604,
+      "mtimeMs": 1796493997369,
+      "uploadedAt": "2026-12-05T18:20:35.085Z"
+    },
+    "audio/source_tours/aqanorm_l13_cameo.mp3": {
+      "sha256": "ae3a05d48a07f8538de9da42435bd94158d15749edb7000437f548ccea956837",
+      "md5": "e933328ab9fc903d4d4237f95e55b74a",
+      "bytes": 148988,
+      "mtimeMs": 1796493988599,
+      "uploadedAt": "2026-12-05T18:20:35.117Z"
+    },
+    "audio/source_tours/aqanorm_l11_src_a.mp3": {
+      "sha256": "1c0a497109ab44b521410852afd27440c7f5ae72ea36bbffef7dfd60589e5be9",
+      "md5": "18046537712a104d0777d5ea212eb7ef",
+      "bytes": 227612,
+      "mtimeMs": 1796493995870,
+      "uploadedAt": "2026-12-05T18:20:35.185Z"
+    },
+    "audio/source_tours/aqanorm_l12_src_a.mp3": {
+      "sha256": "88f05d8024ec6cfa7d25cf65a2aed6b4bf78bfb3f8710f3945fa9f2e2069a2bb",
+      "md5": "3c03d1d070e7c5068e04b85b36e16762",
+      "bytes": 231644,
+      "mtimeMs": 1796493988235,
+      "uploadedAt": "2026-12-05T18:20:35.220Z"
+    },
+    "audio/source_tours/aqanorm_unit_cover_voice.mp3": {
+      "sha256": "055b663e42ba0d2c02efbf00c13acc58a936eef37a4b05d1832ef1828bdfc947",
+      "md5": "6c7a8ac309abc5f43c8dfd9ab5f80c3a",
+      "bytes": 1162412,
+      "mtimeMs": 1796494219110,
+      "uploadedAt": "2026-12-05T18:20:35.237Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l02_cinema.mp3": {
+      "sha256": "e942962f020c48a3f940363eaf5200ed856ee05e490a93c6f53d41666ca31c63",
+      "md5": "ad1e0281318bcea8ba008bb8f43c856c",
+      "bytes": 1393964,
+      "mtimeMs": 1796494643264,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l01_cinema.mp3": {
+      "sha256": "3e95f5c8f42789f90709df73a86fa6f29a88b72d6b1d31b5cc793bebd6f032a7",
+      "md5": "b82864f8402ca288798b8266e38f24c4",
+      "bytes": 1402220,
+      "mtimeMs": 1796494622547,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/source_tours/aqanorm_unit_cover_score.mp3": {
+      "sha256": "8d364fedb1bfb8ad9e982b734d98fbc8e2b702a7386dc5f0ed495897ea18bf5f",
+      "md5": "6ba5f083d3e120db1c229d1786508fe6",
+      "bytes": 1743247,
+      "mtimeMs": 1796494265899,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/source_tours/aqanorm_l13_banner.mp3": {
+      "sha256": "9fa9b7e313e9bef20c464dfa886f9d23025d4d3a47a765b47ac858fa95752637",
+      "md5": "a1e49b9c3bf83e8b83b6fb82addf5e6c",
+      "bytes": 234668,
+      "mtimeMs": 1796493996776,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l05_cinema.mp3": {
+      "sha256": "556557856382e0178c02e3c5b97e017e0cc5c0441c288e0434943c9526cbcbf8",
+      "md5": "fa39c60f2cf380c833bde1140e8dfd6c",
+      "bytes": 1410092,
+      "mtimeMs": 1796494683354,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l03_cinema.mp3": {
+      "sha256": "adf97ac4292d4695d5519ce53b7efdcc9dd538364f63769ef44f492f70442782",
+      "md5": "dd7991fd4b4f70beeee2ef63fdd3c27a",
+      "bytes": 1497644,
+      "mtimeMs": 1796494663119,
+      "uploadedAt": "2026-12-05T18:20:35.248Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l08_cinema.mp3": {
+      "sha256": "f5481bcaa156716a8bbc176864ab9e283af614ecd5ec4f3d49b26c377aaef562",
+      "md5": "fa3f3865b869506c0d540760d387a819",
+      "bytes": 1497836,
+      "mtimeMs": 1796494712060,
+      "uploadedAt": "2026-12-05T18:20:35.251Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l09_cinema.mp3": {
+      "sha256": "7844b93db4f992627e458bd623f131b51387373df90cb458d1a59cd078cd7ded",
+      "md5": "79f7e5eca2f19cff8fec620d9f003af0",
+      "bytes": 1524524,
+      "mtimeMs": 1796494724014,
+      "uploadedAt": "2026-12-05T18:20:35.317Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l04_cinema.mp3": {
+      "sha256": "18079283145bc369b962e2efea328849532477294c0433812293c77fa90a864e",
+      "md5": "72d67e328ac6089f13e870ae5770abd8",
+      "bytes": 1468076,
+      "mtimeMs": 1796494669484,
+      "uploadedAt": "2026-12-05T18:20:35.333Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l10_cinema.mp3": {
+      "sha256": "0a41f9d1b577c0c6910a99eb18ebfef6dd85c33b66bf001effbae7a821f13117",
+      "md5": "1e9a64659ab0860fa5c806f085b5e3b8",
+      "bytes": 1401068,
+      "mtimeMs": 1796494732387,
+      "uploadedAt": "2026-12-05T18:20:35.343Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l11_cinema.mp3": {
+      "sha256": "af3bac31f9dc9190db28af104250462520e136ed0e0d4e4aa837fac7bdc75c46",
+      "md5": "e4bab86fe8442bf4a10c5010dafb8da4",
+      "bytes": 1490348,
+      "mtimeMs": 1796494740157,
+      "uploadedAt": "2026-12-05T18:20:35.463Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l07_cinema.mp3": {
+      "sha256": "3e8ddd0567c9e21307ac37e321eccd9cafc1e637f44195ccca4f58ce8b825603",
+      "md5": "5b38250e84ab9da530afb5029f16e590",
+      "bytes": 1442540,
+      "mtimeMs": 1796494698825,
+      "uploadedAt": "2026-12-05T18:20:35.501Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l12_cinema.mp3": {
+      "sha256": "ef9d31547aa20ba0fe4843c5bc910bf45e63d2c249f908eaf5ae930e290896c7",
+      "md5": "dc87973abe653cc339b51649241fee36",
+      "bytes": 1483628,
+      "mtimeMs": 1796494747742,
+      "uploadedAt": "2026-12-05T18:20:35.504Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l13_cinema.mp3": {
+      "sha256": "926628880db2946aea183e561c554d913f7fd931976ca8660567e698893b765f",
+      "md5": "87deacc30056293fa37e38d9cb210735",
+      "bytes": 1491308,
+      "mtimeMs": 1796494754598,
+      "uploadedAt": "2026-12-05T18:20:35.566Z"
+    },
+    "audio/visual_sheets/aqa_norman_england/l06_cinema.mp3": {
+      "sha256": "c4b396377e4df226eb708695dae9bbdfea2db293ecb8bb13d6c4ee439ad4c51b",
+      "md5": "d46a53d8739592b9720ae6377ab9cb93",
+      "bytes": 1437548,
+      "mtimeMs": 1796494689552,
+      "uploadedAt": "2026-12-05T18:20:35.575Z"
     }
   }
 }

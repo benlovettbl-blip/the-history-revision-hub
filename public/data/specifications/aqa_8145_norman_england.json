@@ -1,0 +1,163 @@
+{
+  "id": "aqa_8145_norman_england",
+  "code": "8145/2B/A",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 2 Section B (British Depth Study)",
+  "paperType": "AQA British Depth Study & Historic Environment",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 2B/A: Norman England, c1066–c1100",
+  "shortTitle": "Norman England, c1066–c1100 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/2B/A",
+    "paper_name": "Paper 2 Section B: British Depth Study (Norman England, c1066–c1100)",
+    "total_marks": 40,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (incl. 16m Historic Environment = 10% of GCSE)",
+    "overview": "Q1 How convincing is Interpretation A about...? (8m), Q2 Explain what was important about... (8m), Q3 Write an account of... (8m), Q4 Historic Environment essay linking physical features of the specified site to wider Norman context (16m, 0 SPaG)."
+  },
+  "historicEnvironmentYears": [
+    { "year": 2027, "siteId": "aqa_he_norman_2027_battle_of_hastings", "title": "The Battle of Hastings (1066)", "mode": "battle" },
+    { "year": 2028, "siteId": "aqa_he_norman_2028_white_tower", "title": "The White Tower, London", "mode": "building" },
+    { "year": 2029, "siteId": "aqa_he_norman_2029_castle_acre_priory", "title": "Castle Acre Priory, Norfolk", "mode": "building" }
+  ],
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 13,
+    "pointsCount": 31
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: The Normans: conquest and control",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Causes of Norman Conquest: claimants and claims (1066)",
+          "points": [
+            "Causes of Norman Conquest, including the death of Edward the Confessor and the succession crisis",
+            "The claimants and claims to the English throne: Harold Godwinson, Harald Hardrada, William of Normandy, and Edgar Ætheling"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Military aspects: Stamford Bridge, Hastings, and tactics",
+          "points": [
+            "Military aspects: Battle of Stamford Bridge and Battle of Hastings (1066)",
+            "Anglo-Saxon and Norman tactics and military innovations, including cavalry, archers, housecarls, and castles"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Establishing and maintaining control: Harrying and revolts",
+          "points": [
+            "Establishing and maintaining control: the Harrying of the North and the building of motte-and-bailey castles",
+            "Revolts, 1067–1075 (Exeter, Edwin and Morcar, Edgar Ætheling, Hereward the Wake at Ely, and the Revolt of the Earls)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. King William’s leadership, government, and William II’s inheritance",
+          "points": [
+            "King William’s leadership and government, patronage, writs, royal treasury, and authority",
+            "William II (William Rufus) and his inheritance, 1087–c1100, including Odo’s 1088 rebellion, Robert Curthose, and Rufus’s rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Life under the Normans",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Feudalism, landholding, lordship, and patronage",
+          "points": [
+            "Feudalism and government: roles, rights, and responsibilities of the king, tenants-in-chief, knights, and peasants",
+            "Landholding, lordship, patronage, military service (knight service), inheritance, and changes to the Anglo-Saxon and Norman aristocracies"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Law, justice, Forest laws, and the Domesday Book",
+          "points": [
+            "Anglo-Saxon and Norman government systems, justice, trial by ordeal, trial by battle, and the murdrum fine",
+            "The Domesday Book (1085–1086) and Forest laws: purpose, impact, and significance for royal control"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Economic and social changes in villages and the countryside",
+          "points": [
+            "Economic and social changes and their consequences: continuity and change in Anglo-Saxon and Norman village life",
+            "Impact on peasants, work, food, housing, and regional devastation across rural England"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Towns, trade, commerce, and daily life under Norman rule",
+          "points": [
+            "Growth of Norman towns, markets, trade, commerce, guilds, and stone buildings",
+            "Social and economic consequences of conquest on Anglo-Saxon and Norman society, including burgage tenure and language"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: The Norman Church and monasticism",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Anglo-Saxon Church and Archbishop Lanfranc’s reforms",
+          "points": [
+            "The Anglo-Saxon Church before 1066, Archbishop Stigand, and Normanisation of bishops and clergy",
+            "Archbishop Lanfranc’s Church reforms: councils and synods, Church courts, clerical celibacy, simony, pluralism, and nepotism"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Cathedrals, Church wealth, architecture, and education",
+          "points": [
+            "The wealth and role of the Church, cathedral-building programmes, and Romanesque architecture",
+            "Changes in diocesan administration, parish priests, and education under Norman rule"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Crown, Papacy, William II Rufus, and Archbishop Anselm",
+          "points": [
+            "Relations with the Papacy under William I and William II (William Rufus), Ranulf Flambard, and royal exploitation of Church vacancies",
+            "Archbishop Anselm, the Council of Rockingham (1095), and the Investiture Controversy over royal power versus papal authority"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Norman monasticism, Cluniac reform, and monastic life",
+          "points": [
+            "Monasticism: reform of English monasteries, replacement of Anglo-Saxon abbots, Benedictine houses, and Cluniac orders",
+            "Lanfranc’s Monastic Constitutions, monastic daily life, charity, learning, schools, and the shift to Latin usage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "keyTopicNumber": 4,
+      "title": "Part four: The historic environment of Norman England (Rotating Specified Site)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Specified Site Enquiry (5 AQA Lenses: Location, Function, Structure, People, Culture)",
+          "points": [
+            "Location, physical layout, architectural/terrain features, and functions of the specified site (2027 Battle of Hastings; 2028 The White Tower; 2029 Castle Acre Priory)",
+            "Key people connected with the site and how its physical features reflect Norman conquest, feudal control, architecture, or monasticism",
+            "Using site-specific physical evidence to evaluate 16-mark Paper 2B Question 4 historical statements"
+          ]
+        }
+      ]
+    }
+  ]
+}

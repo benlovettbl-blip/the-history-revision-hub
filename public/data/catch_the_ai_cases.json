@@ -25,7 +25,8 @@
       "american_west",
       "anglo_saxon_norman",
       "henry_viii_ministers",
-      "aqa_cold_war"
+      "aqa_cold_war",
+      "aqa_norman_england"
     ],
     "error_tags": {
       "fact_slip": {
@@ -4789,6 +4790,252 @@
             "aqa_america_opportunity::9::E"
           ],
           "historianNote": "Accurate! Together, Sources C and E show the direct link between mass civil rights mobilisation and federal statutory reform."
+        }
+      ]
+    },
+    {
+      "id": "aqa_norman_l01_claimants",
+      "unitId": "aqa_norman_england",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Norman England (c1066–c1100)",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "KT 1.1: Causes of Norman Conquest — Claimants and Claims (1066)",
+      "title": "Did Duke William Have the Only Lawful Claim to the English Throne in 1066?",
+      "examLink": "Paper 2B Q1 & Q2: Succession Crisis & Rival Claims (1066)",
+      "missingVoicesPrompt": "Norman court chronicles frame Duke William’s claim as unquestionable while passing over the Witan’s English-backed election of Harold Godwinson to shield southern shires from invasion.",
+      "sourceUids": [
+        "aqa_norman_england::0::A",
+        "aqa_norman_england::0::B",
+        "aqa_norman_england::0::C",
+        "aqa_norman_england::0::D",
+        "aqa_norman_england::0::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Because Edgar Ætheling was King Edward’s closest surviving blood kinsman, every English noble on the Witan united immediately to crown the fourteen-year-old boy in January 1066.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "aqa_norman_england::0::C",
+            "aqa_norman_england::0::D"
+          ],
+          "historianNote": "Fact slip! The Witan judged young Edgar too inexperienced to defend England against Tostig and foreign claimants, crowning Earl Harold Godwinson on 6 January 1066 instead (Sources C–D).",
+          "correctedSentence": "Although Edgar Ætheling held royal blood, the Witan chose experienced Earl Harold Godwinson to defend England in January 1066."
+        },
+        {
+          "id": "s2",
+          "text": "King Edward’s silver coinage and royal governance relied on a tightly organised Anglo-Saxon monarchy whose succession carried enormous wealth and legitimacy.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::0::A"
+          ],
+          "historianNote": "Accurate! Edward the Confessor’s silver pennies (Source A) show the centralised royal minting and authority every claimant wanted to inherit."
+        },
+        {
+          "id": "s3",
+          "text": "Bayeux Tapestry embroidery depicts Harold swearing a solemn oath to Duke William on sacred relics, which William’s chaplain used to brand Harold a perjurer.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::0::B",
+            "aqa_norman_england::0::E"
+          ],
+          "historianNote": "Accurate! Both Scene 23 of the Bayeux Tapestry (Source B) and William of Poitiers (Source E) turn Harold’s disputed 1064 oath into the centrepiece of Normandy’s legal case."
+        },
+        {
+          "id": "s4",
+          "text": "From an Anglo-Saxon viewpoint, choosing Harold Godwinson offered proven military strength and English protection when invasion threatened from abroad.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::0::D"
+          ],
+          "historianNote": "Accurate! Source D highlights why English nobles saw Harold’s wealth and housecarls as indispensable against external threats."
+        }
+      ]
+    },
+    {
+      "id": "aqa_norman_l03_harrying",
+      "unitId": "aqa_norman_england",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "AQA Norman England (c1066–c1100)",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Establishing Control — Harrying, Castles & Revolts (1067–1075)",
+      "title": "Did Castle Building Alone End Northern and Fenland Resistance?",
+      "examLink": "Paper 2B Q2 & Q3: Conquest Control, Castles & the Harrying of the North",
+      "missingVoicesPrompt": "Stone castles showcase royal architecture, yet chroniclers like Orderic Vitalis and the Peterborough Chronicle reveal mass starvation across Yorkshire and sustained English resistance in Ely.",
+      "sourceUids": [
+        "aqa_norman_england::2::A",
+        "aqa_norman_england::2::B",
+        "aqa_norman_england::2::C",
+        "aqa_norman_england::2::D",
+        "aqa_norman_england::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "During the Harrying of the North, King William ordered his soldiers to spare all crops, ploughs, and granaries so that northern villagers would willingly accept Norman lordship.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "aqa_norman_england::2::D"
+          ],
+          "historianNote": "Fact slip! Orderic Vitalis (Source D) condemns William for burning crops, herds, and food stocks across Yorkshire, triggering catastrophic winter famine.",
+          "correctedSentence": "During the Harrying of the North (1069–70), William’s armies systematically burned crops, livestock, and stores, causing mass starvation across Yorkshire."
+        },
+        {
+          "id": "s2",
+          "text": "William constructed strategic strongholds such as Chepstow’s stone tower along the Welsh border and concentric earthworks at Old Sarum to project permanent Norman power.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::2::A",
+            "aqa_norman_england::2::C"
+          ],
+          "historianNote": "Accurate! Chepstow Castle (Source A) and Old Sarum (Source C) demonstrate how stone keeps and earthwork ringworks anchored military domination."
+        },
+        {
+          "id": "s3",
+          "text": "Armed Scandinavian intervention remained a sharp threat to Norman rule across northern England, as northern rebels repeatedly looked to Danish fleets for support.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::2::B",
+            "aqa_norman_england::2::E"
+          ],
+          "historianNote": "Accurate! Viking weaponry (Source B) and Danish alliance raids with Hereward at Peterborough (Source E) underline England’s continuing Scandinavian connections."
+        },
+        {
+          "id": "s4",
+          "text": "In 1070, English rebels under Hereward allied with Danes to raid Peterborough Abbey rather than surrender abbey treasures to armed French forces under Abbot Turold.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::2::E"
+          ],
+          "historianNote": "Accurate! The Peterborough Chronicle (Source E) records Hereward’s Fenland resistance and raid before Norman troops seized the monastery’s wealth."
+        }
+      ]
+    },
+    {
+      "id": "aqa_norman_l06_domesday_forest",
+      "unitId": "aqa_norman_england",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Norman England (c1066–c1100)",
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "lessonLabel": "KT 2.2: Law, Justice, Forest Laws & the Domesday Book",
+      "title": "Were Domesday Book and Forest Law Popular Measures Accepted Calmly by English Subjects?",
+      "examLink": "Paper 2B Q1 & Q2: Norman Government, Domesday Survey & Forest Laws",
+      "missingVoicesPrompt": "The bound parchment volumes of Domesday Book display administrative precision, yet the Anglo-Saxon Chronicle captures the anger of rich and poor alike at intrusive taxation and harsh Forest penalties.",
+      "sourceUids": [
+        "aqa_norman_england::5::A",
+        "aqa_norman_england::5::B",
+        "aqa_norman_england::5::C",
+        "aqa_norman_england::5::D",
+        "aqa_norman_england::5::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "After William I ordered the 1085–86 Domesday survey and protected royal hunting woodlands, both noblemen and English peasants praised the king’s mild forest rules as a generous welcome gift.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "aqa_norman_england::5::D",
+            "aqa_norman_england::5::E"
+          ],
+          "historianNote": "Missing voice! The Anglo-Saxon Chronicle reports deep shame at every ox and pig recorded in Domesday (Source D), and says both rich and poor resented blinding penalties for hunting royal deer (Source E).",
+          "correctedSentence": "Both rich landowners and poor villagers deeply resented the Domesday survey’s intrusive counting and the blinding punishments enforced under William’s Forest Laws."
+        },
+        {
+          "id": "s2",
+          "text": "Royal hunting reserves such as the New Forest were placed outside ordinary common law so only the king could authorise hunting deer and wild boar.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::5::A",
+            "aqa_norman_england::5::E"
+          ],
+          "historianNote": "Accurate! Woodland landscapes like the New Forest (Source A) came under special Forest Law enforced with severe mutilation penalties (Source E)."
+        },
+        {
+          "id": "s3",
+          "text": "Commissioned at Gloucester at midwinter 1085, Domesday inquisitors systematically recorded landholdings, hides, plough teams, and values across England in red and black Latin script.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::5::B",
+            "aqa_norman_england::5::D"
+          ],
+          "historianNote": "Accurate! The surviving Warwickshire folio (Source B) and Chronicle account (Source D) confirm the survey’s thorough shire-by-shire fiscal audit."
+        },
+        {
+          "id": "s4",
+          "text": "Great Domesday and Little Domesday together form an enduring written baseline that confirmed Norman tenure and strengthened royal tax collection across the kingdom.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::5::C"
+          ],
+          "historianNote": "Accurate! The twin bound volumes (Source C) demonstrate how Domesday codified Norman landholding rights alongside royal revenue."
+        }
+      ]
+    },
+    {
+      "id": "aqa_norman_l11_crown_papacy",
+      "unitId": "aqa_norman_england",
+      "keyStage": "GCSE",
+      "unitLabel": "AQA Norman England (c1066–c1100)",
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "lessonLabel": "KT 3.3: Crown, Papacy, William II Rufus & Archbishop Anselm",
+      "title": "Did Norman Kings Yield Easily to Papal Supremacy Over English Bishops?",
+      "examLink": "Paper 2B Q2 & Q3: Crown–Church Relations & William II’s Quarrel with Anselm",
+      "missingVoicesPrompt": "Royal silver pennies project unbroken royal authority, yet William I’s 1080 letter, Eadmer’s Rockingham record, and the Anglo-Saxon Chronicle show fierce struggles over Church independence and empty sees.",
+      "sourceUids": [
+        "aqa_norman_england::10::A",
+        "aqa_norman_england::10::B",
+        "aqa_norman_england::10::C",
+        "aqa_norman_england::10::D",
+        "aqa_norman_england::10::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Because William the Conqueror depended on papal blessing in 1066, he promptly swore fealty to Pope Gregory VII in 1080, while William II Rufus always left Canterbury richly funded.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "aqa_norman_england::10::C",
+            "aqa_norman_england::10::E"
+          ],
+          "historianNote": "Too sweeping! In 1080 William I politely sent Peter’s Pence yet flatly refused fealty (Source C), and under William II Rufus royal minister Ranulf Flambard kept bishoprics and abbeys vacant to seize their rents (Source E).",
+          "correctedSentence": "William I guarded English royal independence by refusing fealty to Rome in 1080, and William II Rufus frequently left Church posts vacant for royal profit before clashing with Archbishop Anselm."
+        },
+        {
+          "id": "s2",
+          "text": "Canterbury Cathedral stood at the heart of a protracted dispute between Archbishop Anselm and King William II over whether the archbishop could obey Pope Urban II.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::10::B",
+            "aqa_norman_england::10::D"
+          ],
+          "historianNote": "Accurate! At the 1095 Council of Rockingham (Source D), Anselm defended spiritual obedience to Rome while loyal bishops and royalists sided with Rufus."
+        },
+        {
+          "id": "s3",
+          "text": "William II’s silver coinage and firm assertion of royal customs reflected his determination to hold investiture and church revenues firmly in royal hands.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::10::A"
+          ],
+          "historianNote": "Accurate! Coinage minted under William II Rufus (Source A) expresses the Crown’s insistence on sole earthly sovereignty across England."
+        },
+        {
+          "id": "s4",
+          "text": "Contemporary monastic chroniclers denounced Ranulf Flambard’s policy of farming vacant bishoprics and abbeys for Crown cash until Rufus’s death in 1100.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "aqa_norman_england::10::E"
+          ],
+          "historianNote": "Accurate! The Anglo-Saxon Chronicle (Source E) specifically blames Flambard and William II for keeping church offices empty to collect their rents."
         }
       ]
     }

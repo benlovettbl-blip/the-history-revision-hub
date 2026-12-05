@@ -90,6 +90,7 @@ export const AQA_GCSE_CANONICAL_UNITS = [
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_elizabethan_england',
+  'aqa_norman_england',
 ];
 
 export const isGCSEInteractiveUnit = (uId) =>

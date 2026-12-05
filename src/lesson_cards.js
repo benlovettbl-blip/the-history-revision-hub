@@ -243,6 +243,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'aqa_cold_war' ||
     currentUnitId === 'aqa_health_people' ||
     currentUnitId === 'aqa_elizabethan_england' ||
+    currentUnitId === 'aqa_norman_england' ||
     currentUnitId === 'ocr_persian_empire' ||
     currentUnitId === 'ocr_alexander' ||
     currentUnitId === 'ocr_foundations_of_rome' ||
@@ -1104,6 +1105,49 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg',
           bgPos: 'center 40%',
           enquiry: 'Master the 16-mark Question 4 specified site study: 2027 The Spanish Armada, 2028 Kenilworth Castle, and 2029 Lord Burghley’s Almshouses.',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_norman_england') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: The Normans: Conquest & Control, c1066–c1100',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #0f172a, #1e3a8a)',
+          border: '#3b82f6',
+          image: '/images/aqa_norman_england/l03_cliffords_tower_york.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did William of Normandy claim, win, and hold England from 1066 through castles, Harrying of the North, and William II Rufus to c1100?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Life Under the Normans',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#f59e0b',
+          image: '/images/aqa_norman_england/l06_great_domesday_book.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did feudalism, trial by battle, Forest laws, the 1086 Domesday Book, rural village continuity, and towns reshape English society?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: The Norman Church & Monasticism, c1066–c1100',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #2d0c18, #6b1d2f)',
+          border: '#dc2626',
+          image: '/images/aqa_norman_england/l10_durham_cathedral_nave.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Archbishop Lanfranc, Romanesque cathedrals, Rockingham (1095), Anselm, and Cluniac monasteries transform English religion?',
+        },
+        {
+          id: 'KT4',
+          title: 'Part 4: Historic Environment Rotating Sites (2027 · 2028 · 2029)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #064e3b, #047857)',
+          border: '#10b981',
+          image: '/images/aqa_norman_england/he_2028_white_tower_exterior.jpg',
+          bgPos: 'center 40%',
+          enquiry: 'Master the 16-mark Question 4 specified site study: 2027 Battle of Hastings, 2028 The White Tower, and 2029 Castle Acre Priory.',
         },
       ];
     }

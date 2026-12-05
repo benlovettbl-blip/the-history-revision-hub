@@ -77,6 +77,7 @@ const CANONICAL_UNITS = [
   'aqa_cold_war',
   'aqa_health_people',
   'aqa_elizabethan_england',
+  'aqa_norman_england',
   'aqa_america_opportunity',
 ];
 
