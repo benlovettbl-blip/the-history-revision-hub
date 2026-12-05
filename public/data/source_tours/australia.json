@@ -2,6 +2,192 @@
   "unitId": "australia",
   "version": 1,
   "tours": {
+    "aus_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:37)",
+      "matchSourceIds": [
+        "australia_unit_cover"
+      ],
+      "title": "The History of Australia — The Big Story (1770–1901)",
+      "eyebrow": "UNIT OVERTURE • 1770–1901",
+      "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
+      "audio": "/audio/source_tours/aus_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/aus_unit_cover_score.mp3",
+      "credit": "Archival plates: E. Phillips Fox (1902, NGV), Lt. William Bradley (1788, SLNSW), Joseph Lycett (c. 1820, NLA), John Black Henderson (1854, SLNSW), Day of Mourning (1938, AIATSIS / SLNSW) • Public Domain",
+      "durationSec": 96.7,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1770–1901",
+        "title": "The History of Australia",
+        "subtitle": "Invasion, Settlement, or Survival? How did British colonisation transform Australia?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE HISTORY OF AUSTRALIA • 1770–1901",
+        "title": "Invasion, Settlement, or Survival? How did British colonisation transform Australia?",
+        "tagline": "Five Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Looking at the scenes you have just seen, was British colonisation in Australia driven most by land, gold, and profit—or met at every turn by First Nations survival and resistance?",
+        "tip": "Partner A picks one scene or headline from the trailer that suggests rapid British expansion; Partner B picks one that reveals resistance or survival. Share your gut-instinct prediction before Enquiry 1.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Cook, Tupaia & Terra Nullius (1768–70)"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "First Fleet & Convict Colony (1783–92)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Smallpox, Bennelong & Pemulwuy (1788–1802)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Frontier Wars & Black War (1803–40)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Gold Rush, Eureka & 1938 Legacy"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kamay, 1770",
+          "eraBadge": "KAMAY • APRIL 1770",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
+          "objectPosition": "50% 44%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 15.39,
+          "durSec": 15.39,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 90,
+          "originY": 36,
+          "subtitle": "Kamay, Botany Bay, April 1770. On the headland above the beach, two Gweagal warriors raise spears—defending land cared for across sixty thousand years."
+        },
+        {
+          "id": "b2",
+          "label": "2. Terra Nullius",
+          "eraBadge": "TERRA NULLIUS",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
+          "objectPosition": "50% 44%",
+          "startSec": 15.74,
+          "speechStartSec": 15.74,
+          "speechEndSec": 28.22,
+          "durSec": 12.48,
+          "isPullBack": false,
+          "scale": 1.26,
+          "originX": 44,
+          "originY": 44,
+          "subtitle": "On the sand below, Lieutenant James Cook points inland beside the Red Ensign. Britain soon declared an entire inhabited continent terra nullius—nobody’s land."
+        },
+        {
+          "id": "b3",
+          "label": "3. First Fleet, 1788",
+          "eraBadge": "FIRST FLEET • 1788",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l2_banner_first_fleet_port_jackson_1788.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 28.77,
+          "speechStartSec": 29.32,
+          "speechEndSec": 40.4,
+          "durSec": 11.63,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Eighteen years later, eleven First Fleet ships sailed between the sandstone cliffs of Port Jackson. Over seven hundred convicts stepped ashore in chains."
+        },
+        {
+          "id": "b4",
+          "label": "4. Frontier Resistance",
+          "eraBadge": "FRONTIER RESISTANCE",
+          "voiceKey": "male_historian",
+          "image": "/images/ks3_aus/aus_l3_b3_aborigines_spears_clash_lycett.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.03,
+          "startSec": 40.95,
+          "speechStartSec": 41.5,
+          "speechEndSec": 52.41,
+          "durSec": 11.46,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 42,
+          "originY": 62,
+          "subtitle": "As sheep pastures spread across stolen hunting grounds, smallpox ravaged coastal clans. First Nations warriors waged decades of fierce guerrilla resistance."
+        },
+        {
+          "id": "b5",
+          "label": "5. Eureka, 1854",
+          "eraBadge": "GOLD & EUREKA • 1854",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l5_banner_eureka_stockade_1854_henderson.jpg",
+          "objectPosition": "50% 50%",
+          "startScale": 1.03,
+          "startSec": 52.96,
+          "speechStartSec": 53.51,
+          "speechEndSec": 65.42,
+          "durSec": 12.46,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 50,
+          "subtitle": "Then came the 1851 gold rush, drawing prospectors from across the globe. At Ballarat in 1854, miners raised the Southern Cross against British bayonets."
+        },
+        {
+          "id": "b6",
+          "label": "6. Day of Mourning",
+          "eraBadge": "CITIZEN RIGHTS • 1938",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l5_srce_day_of_mourning_hall_1938.jpg",
+          "objectPosition": "50% 46%",
+          "startScale": 1.03,
+          "startSec": 65.97,
+          "speechStartSec": 66.52,
+          "speechEndSec": 78.01,
+          "durSec": 12.04,
+          "isPullBack": false,
+          "scale": 1.18,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Yet democratic gains left First Nations people out. In 1938, Aboriginal families stood outside Australian Hall on a Day of Mourning, demanding citizen rights."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1770–1901",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/aus_l1_banner_cook_landing_botany_bay_1770.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.16,
+          "startSec": 78.56,
+          "speechStartSec": 79.11,
+          "speechEndSec": 93.14,
+          "durSec": 14.58,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Invasion, settlement, or survival? Across five enquiries, compare explorers’ maps, convict journals, and First Nations resistance to decide how colonisation transformed Australia."
+        }
+      ]
+    },
     "aus_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",

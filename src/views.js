@@ -24,7 +24,7 @@ import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
-import { UNITS_WITH_OVERTURES } from './engine/source_tour_engine.js';
+import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -280,6 +280,12 @@ export function renderDashboard() {
       paperBadge: 'Paper 1B • Wider World',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
+    aqa_cold_war: {
+      paper: '8145/1B/C',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1B • East & West',
+      stageLabel: 'AQA Paper 1 (Sec B)',
+    },
     aqa_health_people: {
       paper: '8145/2A/A',
       stage: 'aqa-gcse',
@@ -420,8 +426,11 @@ export function renderDashboard() {
         : ' loading="lazy" decoding="async"';
     const bgLoadingAttr = isAboveFoldCard ? ' decoding="async"' : ' loading="lazy" decoding="async"';
     const hasOverture = UNITS_WITH_OVERTURES.has(unit.id);
+    const isSolemnOverture = hasOverture && SOLEMN_ATROCITY_UNITS.has(unit.id);
     const trailerBadgeHtml = hasOverture
-      ? `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.88); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.5); font-size: 0.6rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-play" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Trailer</span></span>`
+      ? isSolemnOverture
+        ? `<span class="module-card-trailer-badge is-solemn" title="Includes Solemn Archival Context Introduction" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.9); color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.52); font-size: 0.58rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-headphones" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Archival Context</span></span>`
+        : `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.88); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.5); font-size: 0.6rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-play" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Trailer</span></span>`
       : '';
     const cardImgHtml = imageUrl
       ? `

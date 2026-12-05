@@ -1,0 +1,143 @@
+{
+  "unitId": "great_war",
+  "id": "gw1_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "great_war_unit_cover"
+  ],
+  "title": "Causes of the Great War — The Big Story (1871–1914)",
+  "eyebrow": "UNIT OVERTURE • 1871–1914",
+  "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+  "credit": "Archival plates: Anton von Werner (1885, Bismarck Museum), Bundesarchiv (SMS Panther, 1911), Alma Claude Burlton Cull (1910), Nelson Harding (Brooklyn Daily Eagle, 1914), W. Tausch (Sarajevo, 1914) • Public Domain",
+  "coldOpenSec": 3.2,
+  "actSwellSec": 1.1,
+  "turnPauseSec": 0.35,
+  "finalLingerSec": 3.6,
+  "openingTitle": {
+    "eyebrow": "KS3 HISTORY • 1871–1914",
+    "title": "Causes of the Great War",
+    "subtitle": "How did decades of imperial rivalry and fear culminate in thirty days of madness?"
+  },
+  "closingTitle": {
+    "eyebrow": "CAUSES OF THE GREAT WAR • 1871–1914",
+    "title": "How did decades of imperial rivalry and fear culminate in thirty days of madness?",
+    "tagline": "Six Enquiries • You Decide"
+  },
+  "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for late-19th and early-20th century Europe leading up to 1914. Strictly NO vocals, NO singing, NO humming, NO choir, NO loud cymbals or brass fanfares. Taut brooding solo cello ostinato, quiet ticking pizzicato low strings at 72 BPM in C minor, and restrained dark French horn swells held gently beneath. Builds steady suspense from uneasy peace through diplomatic crisis and resolves on one stark sustained low string chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+    "question": "Before we open Enquiry 1: Looking at the battleships, imperial rivalries, alliance cartoon, and Sarajevo motorcar you just saw, did the 1914 catastrophe build slowly over forty years—or explode in five chaotic weeks?",
+    "tip": "Partner A picks one long-term rivalry scene from the trailer that looks most dangerous; Partner B points to the final Sarajevo spark. Lock in your gut-instinct prediction before Enquiry 1.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "enquiries": [
+      { "index": 0, "num": "1", "title": "German Unification & Bismarck (1871–90)" },
+      { "index": 1, "num": "2", "title": "Scramble for Africa & Morocco (1884–1911)" },
+      { "index": 2, "num": "3", "title": "Naval Race & HMS Dreadnought (1898–1914)" },
+      { "index": 3, "num": "4", "title": "Alliances & Balkan Powder Keg (1879–1913)" },
+      { "index": 4, "num": "5", "title": "The July Crisis & Sarajevo (1914)" },
+      { "index": 5, "num": "6", "title": "Masterclass: Outbreak of War in 1914" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Versailles, 1871",
+      "eraBadge": "VERSAILLES • 1871",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 56,
+      "originY": 52,
+      "text": "Versailles, January 1871. Beneath glittering mirrors and drawn Prussian swords, Otto von Bismarck proclaimed a powerful new German Empire—after humbling France in war."
+    },
+    {
+      "id": "b2",
+      "label": "2. Bitter Fracture",
+      "eraBadge": "ALSACE-LORRAINE",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.24,
+      "originX": 30,
+      "originY": 42,
+      "text": "France lost Alsace-Lorraine and vowed revenge, planting forty-three years of fear and suspicion right across the continent."
+    },
+    {
+      "id": "b3",
+      "label": "3. Agadir, 1911",
+      "eraBadge": "IMPERIAL RIVALRY • 1911",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/units/great_war/assets/sms_panther_agadir_1911.jpg",
+      "objectPosition": "50% 54%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 48,
+      "originY": 54,
+      "text": "Soon Europe’s powers scrambled across Africa for empire and prestige. In 1911, the German gunboat SMS Panther anchored off Morocco—pushing rivals closer to war."
+    },
+    {
+      "id": "b4",
+      "label": "4. Dreadnought Race",
+      "eraBadge": "NAVAL ARMS RACE",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/upgraded/ks3-empire-gw/gw1_l3_banner_first_battle_squadron_dreadnoughts.jpg",
+      "objectPosition": "50% 56%",
+      "startScale": 1.03,
+      "scale": 1.2,
+      "originX": 42,
+      "originY": 58,
+      "text": "Out on the North Sea, Britain and Germany built giant steel Dreadnought battleships. Every new keel launched made the other capital fear sudden attack."
+    },
+    {
+      "id": "b5",
+      "label": "5. Armed Alliances",
+      "eraBadge": "ALLIANCES • 1914",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.03,
+      "scale": 1.18,
+      "originX": 48,
+      "originY": 46,
+      "text": "By 1914, Europe stood wired into two armed alliance blocs. One spark in the Balkans, warned this cartoon, could drag every empire down."
+    },
+    {
+      "id": "b6",
+      "label": "6. Sarajevo, 1914",
+      "eraBadge": "JULY CRISIS • 1914",
+      "voiceKey": "male_historian",
+      "style": "clear, composed British BBC Radio 4 documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
+      "objectPosition": "50% 46%",
+      "startScale": 1.03,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 48,
+      "text": "Sarajevo, 28 June 1914. Minutes after this photograph, Archduke Franz Ferdinand was shot dead—lighting a five-week fuse of ultimatums, railway timetables, and total mobilisation."
+    },
+    {
+      "id": "b7",
+      "label": "7. The Big Question",
+      "eraBadge": "1871–1914",
+      "voiceKey": "female_historian",
+      "style": "clear, composed British BBC Radio 4 female documentary narrator speaking at a natural, engaging broadcast pace and steady normal volume, zero whispering",
+      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.16,
+      "scale": 1.0,
+      "originX": 50,
+      "originY": 50,
+      "isPullBack": true,
+      "text": "Did Europe sleepwalk into catastrophe through rival alliances—or did ambitious leaders deliberately gamble on war? Test the 1914 evidence across six enquiries."
+    }
+  ]
+}

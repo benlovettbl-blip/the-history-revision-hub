@@ -2,6 +2,185 @@
   "unitId": "the_shoah",
   "version": 1,
   "tours": {
+    "shoah_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "tone": "solemn",
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Archival Context · The Big Story (1:42)",
+      "matchSourceIds": [
+        "the_shoah_unit_cover"
+      ],
+      "title": "The Shoah — Archival Context (1933–1948)",
+      "eyebrow": "ARCHIVAL CONTEXT • 1933–1948",
+      "image": "/images/shoah_cover.jpg",
+      "audio": "/audio/source_tours/shoah_unit_cover_voice.mp3",
+      "credit": "Archival plates: Kracowski Family Białystok (1935, CC0), Stadtarchiv Aachen (1938), ŻIH Warsaw (1942), Treblinka II Siding (1945), Nationalmuseet Denmark (1943, CC BY-SA 2.0) • Public Domain / CC",
+      "durationSec": 102.1,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • THE SHOAH",
+        "title": "The Shoah",
+        "subtitle": "Understanding the Holocaust: How and why did it happen, and what was lost?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE SHOAH • 1933–1948",
+        "title": "How and why did the Holocaust happen, and what was lost?",
+        "tagline": "Seven Enquiries • Bearing Witness"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON REFLECTION • QUIET CONTEXT",
+        "question": "Before we open Enquiry 1: Looking back from the Kracowski family portrait in 1935 to the burned synagogue, ghetto bridge, railway spur, and rescue boat—what turned everyday prejudice into genocide, and why do ordinary choices matter?",
+        "tip": "Take sixty quiet seconds to reflect on the individual lives in these photographs before beginning Enquiry 1.",
+        "bookendNote": "Day 1: hold these opening lives in mind before tracing how persecution escalated. Final lesson: revisit this archival context to reflect on what was lost and why witness testimony endures.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "Pre-War Diversity & Antisemitism"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Stripping Rights & Kristallnacht (1933–39)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "WWII Outbreak & Ghettoisation (1939–41)"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Barbarossa & Holocaust by Bullets (1941–42)"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "The Final Solution & Resistance (1942–44)"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Responsibility, Complicity & Rescue"
+          },
+          {
+            "index": 6,
+            "num": "7",
+            "title": "Liberation, Aftermath & Memory (1944–48)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pre-War Life, 1935",
+          "eraBadge": "BIAŁYSTOK • 1935",
+          "voiceKey": "female_historian",
+          "image": "/images/shoah_cover.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.02,
+          "startSec": 0,
+          "speechStartSec": 1.8,
+          "speechEndSec": 16.45,
+          "durSec": 16.45,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Białystok, Poland, September 1935. Three generations of the Kracowski family sat together in their garden—just one household among nine and a half million European Jews."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stripping Rights, 1938",
+          "eraBadge": "KRISTALLNACHT • 1938",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-modern/shoah_l2_banner_aachen_synagogue_kristallnacht_1938.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.02,
+          "startSec": 16.55,
+          "speechStartSec": 17.1,
+          "speechEndSec": 33.72,
+          "durSec": 17.17,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Across Germany, Nazi laws slowly stripped Jewish neighbours of schools, jobs, and citizenship. In November 1938, state-backed terror burned over fourteen hundred synagogues like this one in Aachen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ghettos, 1939–42",
+          "eraBadge": "WARSAW GHETTO • 1942",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
+          "objectPosition": "50% 42%",
+          "startScale": 1.02,
+          "startSec": 33.82,
+          "speechStartSec": 34.37,
+          "speechEndSec": 50.46,
+          "durSec": 16.64,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 32,
+          "subtitle": "After war began in 1939, occupying forces walled Jewish families inside overcrowded ghettos. In Warsaw, this wooden footbridge spanned a Polish street to link separated ghetto districts."
+        },
+        {
+          "id": "b4",
+          "label": "4. Systematic Murder",
+          "eraBadge": "1941–1944",
+          "voiceKey": "male_historian",
+          "image": "/images/treblinka_railway_siding_1945.jpg",
+          "objectPosition": "50% 58%",
+          "startScale": 1.02,
+          "startSec": 50.56,
+          "speechStartSec": 51.11,
+          "speechEndSec": 65.48,
+          "durSec": 14.92,
+          "isPullBack": false,
+          "scale": 1.15,
+          "originX": 42,
+          "originY": 52,
+          "subtitle": "Following the 1941 invasion of the Soviet Union, mass shootings escalated into industrial murder. Silent railway spurs like this carried entire communities straight to death camps."
+        },
+        {
+          "id": "b5",
+          "label": "5. Choices & Rescue",
+          "eraBadge": "RESISTANCE & RESCUE",
+          "voiceKey": "female_historian",
+          "image": "/images/the_shoah/shoah_l6_s4_danish_jews_boat_sweden_1943.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.02,
+          "startSec": 65.58,
+          "speechStartSec": 66.13,
+          "speechEndSec": 82.04,
+          "durSec": 16.46,
+          "isPullBack": false,
+          "scale": 1.14,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Everywhere across Europe, ordinary people made choices. While millions collaborated or looked away, armed ghetto fighters resisted—and Danish crews ferried over seven thousand Jewish neighbours to safety."
+        },
+        {
+          "id": "b6",
+          "label": "6. Bearing Witness",
+          "eraBadge": "1933–1948",
+          "voiceKey": "male_historian",
+          "image": "/images/shoah_cover.jpg",
+          "objectPosition": "50% 38%",
+          "startScale": 1.12,
+          "startSec": 82.14,
+          "speechStartSec": 82.69,
+          "speechEndSec": 99.69,
+          "durSec": 17.55,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Behind every historical statistic stands a family like the Kracowskis. Across seven enquiries, ask how ordinary societies slid toward genocide, what was lost, and why witness testimony endures."
+        }
+      ]
+    },
     "shoah_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",

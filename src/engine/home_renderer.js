@@ -104,9 +104,9 @@ function buildUnitCoverToolsHTML({ unitCoverTour, isSolemnCover, heroImageUrl, s
           <span class="overture-play-dot"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
           <span>${unitCoverTour.ctaLabel || 'Unit Trailer · The Big Story'}</span>
         </button>`
-      : `<button type="button" class="btn-banner-listen unit-cover-listen-btn" data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" title="${isSolemnCover ? 'Listen to archival context for this cover artwork' : 'Listen to whole-unit audio introduction for this cover artwork'}">
+      : `<button type="button" class="btn-banner-listen unit-cover-listen-btn" data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" title="${isSolemnCover ? 'Watch archival context for this unit' : 'Listen to whole-unit audio introduction for this cover artwork'}">
           <i class="fas fa-headphones" aria-hidden="true"></i>
-          <span>${isSolemnCover ? 'Archival Context' : 'Listen'}</span>
+          <span>${isSolemnCover ? (unitCoverTour.ctaLabel || 'Archival Context') : 'Listen'}</span>
         </button>`
     : hasCoverCaption
       ? `<button type="button" class="btn-unit-cover-source" data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" title="${safeUnitCoverCap}" aria-label="View cover image source and caption">

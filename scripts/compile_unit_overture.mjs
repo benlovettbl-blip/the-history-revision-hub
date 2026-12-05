@@ -368,48 +368,56 @@ async function compileUnitOverture(unitId) {
     const totalDur = getDurationSec(voiceMp3Path);
     console.log(`   ✅ Voice stem built: ${voiceMp3Path} (${totalDur.toFixed(1)}s)`);
 
-    // 3. Generate & shape instrumental score via Lyria 3.5
-    const scoreHash = crypto
-      .createHash('sha256')
-      .update(spec.scorePrompt)
-      .digest('hex')
-      .slice(0, 16);
-    const rawScorePath = path.join(SCORE_CACHE_DIR, `${spec.id}_raw_${scoreHash}.mp3`);
-    if (!fs.existsSync(rawScorePath)) {
-      console.log(`   🎻 Composing period instrumental score via Lyria 3.5...`);
-      await generateLyriaScoreRaw(apiKey, spec.scorePrompt, rawScorePath);
-    } else {
-      console.log(`   ⚡ Using cached Lyria 3.5 score (${path.basename(rawScorePath)})`);
-    }
-
-    const rawScoreDur = getDurationSec(rawScorePath);
+    // 3. Generate & shape instrumental score via Lyria 3.5 (skipped cleanly for zero-score solemn units)
+    const hasScore = !spec.noScore && Boolean(String(spec.scorePrompt || '').trim());
     const scoreMp3Path = path.join(AUDIO_DIR, `${spec.id}_score.mp3`);
-    const fadeOutStart = Math.max(1, totalDur - 3.0).toFixed(2);
-    const scoreFilter = `lowpass=f=5200,acompressor=threshold=-18dB:ratio=2:attack=20:release=200,loudnorm=I=-16:TP=-1.5:LRA=9,afade=t=in:st=0:d=0.6,afade=t=out:st=${fadeOutStart}:d=3.0`;
-    const ffArgs = ['-y'];
-    if (rawScoreDur < totalDur) {
-      ffArgs.push('-stream_loop', '-1');
+    if (hasScore) {
+      const scoreHash = crypto
+        .createHash('sha256')
+        .update(spec.scorePrompt)
+        .digest('hex')
+        .slice(0, 16);
+      const rawScorePath = path.join(SCORE_CACHE_DIR, `${spec.id}_raw_${scoreHash}.mp3`);
+      if (!fs.existsSync(rawScorePath)) {
+        console.log(`   🎻 Composing period instrumental score via Lyria 3.5...`);
+        await generateLyriaScoreRaw(apiKey, spec.scorePrompt, rawScorePath);
+      } else {
+        console.log(`   ⚡ Using cached Lyria 3.5 score (${path.basename(rawScorePath)})`);
+      }
+
+      const rawScoreDur = getDurationSec(rawScorePath);
+      const fadeOutStart = Math.max(1, totalDur - 3.0).toFixed(2);
+      const scoreFilter = `lowpass=f=5200,acompressor=threshold=-18dB:ratio=2:attack=20:release=200,loudnorm=I=-16:TP=-1.5:LRA=9,afade=t=in:st=0:d=0.6,afade=t=out:st=${fadeOutStart}:d=3.0`;
+      const ffArgs = ['-y'];
+      if (rawScoreDur < totalDur) {
+        ffArgs.push('-stream_loop', '-1');
+      }
+      ffArgs.push(
+        '-i',
+        rawScorePath,
+        '-t',
+        totalDur.toFixed(2),
+        '-af',
+        scoreFilter,
+        '-codec:a',
+        'libmp3lame',
+        '-ar',
+        '44100',
+        '-ac',
+        '2',
+        '-b:a',
+        '96k',
+        scoreMp3Path
+      );
+      execFileSync('ffmpeg', ffArgs, { stdio: 'pipe' });
+      const shapedScoreDur = getDurationSec(scoreMp3Path);
+      console.log(`   ✅ Score stem shaped: ${scoreMp3Path} (${shapedScoreDur.toFixed(1)}s, raw was ${rawScoreDur.toFixed(1)}s)`);
+    } else {
+      if (fs.existsSync(scoreMp3Path)) {
+        fs.unlinkSync(scoreMp3Path);
+      }
+      console.log(`   🕯️ Zero-score solemn mode (${spec.noScore ? 'noScore: true' : 'empty scorePrompt'}) — skipping Lyria 3.5.`);
     }
-    ffArgs.push(
-      '-i',
-      rawScorePath,
-      '-t',
-      totalDur.toFixed(2),
-      '-af',
-      scoreFilter,
-      '-codec:a',
-      'libmp3lame',
-      '-ar',
-      '44100',
-      '-ac',
-      '2',
-      '-b:a',
-      '96k',
-      scoreMp3Path
-    );
-    execFileSync('ffmpeg', ffArgs, { stdio: 'pipe' });
-    const shapedScoreDur = getDurationSec(scoreMp3Path);
-    console.log(`   ✅ Score stem shaped: ${scoreMp3Path} (${shapedScoreDur.toFixed(1)}s, raw was ${rawScoreDur.toFixed(1)}s)`);
 
     // 4. Merge into public/data/source_tours/<unit_id>.json
     const outJsonPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
@@ -425,6 +433,7 @@ async function compileUnitOverture(unitId) {
     const overtureTour = {
       mode: spec.mode || 'unit_cover_intro',
       isOverture: true,
+      ...(spec.tone ? { tone: spec.tone } : {}),
       voice: 'Two-Voice Documentary Overture',
       ctaLabel: `${spec.ctaLabel || 'Unit Trailer · The Big Story'} (${durFmt})`,
       matchSourceIds: spec.matchSourceIds,
@@ -432,7 +441,7 @@ async function compileUnitOverture(unitId) {
       eyebrow: spec.eyebrow,
       image: spec.image,
       audio: `/audio/source_tours/${spec.id}_voice.mp3`,
-      scoreAudio: `/audio/source_tours/${spec.id}_score.mp3`,
+      ...(hasScore ? { scoreAudio: `/audio/source_tours/${spec.id}_score.mp3` } : {}),
       credit: spec.credit,
       durationSec: Number(totalDur.toFixed(1)),
       ...(spec.openingTitle ? { openingTitle: spec.openingTitle } : {}),

@@ -2,6 +2,192 @@
   "unitId": "great_war_part2",
   "version": 1,
   "tours": {
+    "gw2_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:36)",
+      "matchSourceIds": [
+        "great_war_part2_unit_cover"
+      ],
+      "title": "The Great War: Apocalypse & Aftermath — The Big Story (1914–1919)",
+      "eyebrow": "UNIT OVERTURE • 1914–1919",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
+      "audio": "/audio/source_tours/gw2_unit_cover_voice.mp3",
+      "scoreAudio": "/audio/source_tours/gw2_unit_cover_score.mp3",
+      "credit": "Archival plates: Imperial War Museums Q 53285 (1914), Ernest Brooks Q 1302 (1916), IWM Indian MG Crew (1914–15), Horace Nicholls Q 30018 (1917), Kirtland / U.S. National Archives (1919) • Public Domain",
+      "durationSec": 95.6,
+      "openingTitle": {
+        "eyebrow": "KS3 HISTORY • 1914–1919",
+        "title": "Apocalypse & Aftermath",
+        "subtitle": "How did total industrialised war shatter societies and transform the modern world?"
+      },
+      "closingTitle": {
+        "eyebrow": "THE GREAT WAR • 1914–1919",
+        "title": "How did total industrialised war shatter societies and transform the modern world?",
+        "tagline": "Five Enquiries • You Decide"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
+        "question": "Before we open Enquiry 1: Based on the scenes you have just watched, what transformed Britain and the world most between 1914 and 1919—the fighting on the battlefields, or total war in factories and across the empire?",
+        "tip": "Partner A picks one scene from the trenches or the 1919 peace; Partner B picks the Chilwell shell factory or Indian soldiers in Flanders. Share your first-impression prediction.",
+        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
+        "enquiries": [
+          {
+            "index": 0,
+            "num": "1",
+            "title": "1914 & The Rush to the Colours"
+          },
+          {
+            "index": 1,
+            "num": "2",
+            "title": "Trenches, Somme & Combined Arms (1914–18)"
+          },
+          {
+            "index": 2,
+            "num": "3",
+            "title": "Global Empire & Forgotten Fronts"
+          },
+          {
+            "index": 3,
+            "num": "4",
+            "title": "Home Front & Women’s Total War"
+          },
+          {
+            "index": 4,
+            "num": "5",
+            "title": "Treaty of Versailles & Flawed Peace (1919)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lincoln, 1914",
+          "eraBadge": "LINCOLN • SEPT 1914",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 0,
+          "speechStartSec": 3.2,
+          "speechEndSec": 14.83,
+          "durSec": 14.83,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 58,
+          "originY": 58,
+          "subtitle": "Lincoln Racecourse, September 1914. Young men in everyday flat caps and cloth coats lined up with white kitbags—most believing the war would end by Christmas."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Somme, 1916",
+          "eraBadge": "THE SOMME • 1916",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
+          "objectPosition": "50% 56%",
+          "startScale": 1.03,
+          "startSec": 15.38,
+          "speechStartSec": 15.93,
+          "speechEndSec": 28.26,
+          "durSec": 12.88,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 48,
+          "originY": 72,
+          "subtitle": "Instead, four hundred miles of mud, barbed wire, and machine guns locked Europe in stalemate. Look closely at this real photograph from the Somme in 1916."
+        },
+        {
+          "id": "b3",
+          "label": "3. Myth vs Evidence",
+          "eraBadge": "MYTH VS EVIDENCE",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l2_banner_somme_advance_ginchy_1916_q1302.jpg",
+          "objectPosition": "50% 42%",
+          "startSec": 28.61,
+          "speechStartSec": 28.61,
+          "speechEndSec": 39.12,
+          "durSec": 10.51,
+          "isPullBack": false,
+          "scale": 1.28,
+          "originX": 42,
+          "originY": 38,
+          "subtitle": "Beyond the shell crater, infantry cross open ground under bursting artillery—forcing bitter debate over whether lions were truly led by donkeys."
+        },
+        {
+          "id": "b4",
+          "label": "4. Forgotten Fronts",
+          "eraBadge": "GLOBAL EMPIRE • 1914–18",
+          "voiceKey": "male_historian",
+          "image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.03,
+          "startSec": 39.67,
+          "speechStartSec": 40.22,
+          "speechEndSec": 53.12,
+          "durSec": 13.45,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 42,
+          "originY": 50,
+          "subtitle": "Nor was this only a European white man’s war. Four million Indian, African, Caribbean, ANZAC, and Chinese troops and labourers fought and died across global fronts."
+        },
+        {
+          "id": "b5",
+          "label": "5. Chilwell, 1917",
+          "eraBadge": "HOME FRONT • 1917",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l4_banner_chilwell_canary_girls_1917_q30018.jpg",
+          "objectPosition": "50% 54%",
+          "startScale": 1.03,
+          "startSec": 53.67,
+          "speechStartSec": 54.22,
+          "speechEndSec": 66.08,
+          "durSec": 12.41,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Back home, Britain turned into one vast war factory. Inside Chilwell’s shell sheds, women filled deadly explosives day and night under strict wartime rules."
+        },
+        {
+          "id": "b6",
+          "label": "6. Versailles, 1919",
+          "eraBadge": "VERSAILLES • 1919",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l5_banner_versailles_signing_hall_of_mirrors_1919.jpg",
+          "objectPosition": "50% 48%",
+          "startScale": 1.03,
+          "startSec": 66.63,
+          "speechStartSec": 67.18,
+          "speechEndSec": 77.97,
+          "durSec": 11.34,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "In June 1919, victorious leaders crowded into the Hall of Mirrors at Versailles—imposing harsh peace terms that left Europe deeply scarred."
+        },
+        {
+          "id": "b7",
+          "label": "7. The Big Question",
+          "eraBadge": "1914–1919",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/ks3-empire-gw/gw2_l1_banner_lincolnshire_recruits_1914_q53285.jpg",
+          "objectPosition": "50% 52%",
+          "startScale": 1.16,
+          "startSec": 78.52,
+          "speechStartSec": 79.07,
+          "speechEndSec": 92.02,
+          "durSec": 13.5,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Remember these hopeful 1914 faces. Across five enquiries, test popular myths of the trenches against real evidence from Britain’s Home Front and forgotten battlefields."
+        }
+      ]
+    },
     "gw2_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
