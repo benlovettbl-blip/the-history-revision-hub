@@ -6029,7 +6029,7 @@
             "inWorkbook": true,
             "question": "3. Explain the importance of the Hungarian Uprising (1956) for US-Soviet relations. [8 marks]",
             "prompt": "Write two distinct PEEL paragraphs explaining WHY Hungary 1956 mattered for US-Soviet relations: (1) Exposing the limits of US rollback/intervention and emboldening Khrushchev, and (2) Shattering peaceful coexistence and souring East–West trust.",
-            "examiner_tip": "Keep every sentence anchored to US-Soviet relations (Eisenhower’s H-bomb restraint, Suez distraction, Khrushchev’s confidence, and collapse of the post-Stalin thaw).",
+            "examiner_tip": "Immediate 1956 focus: keep every sentence anchored to US-Soviet relations (Eisenhower’s H-bomb restraint, Suez distraction, Khrushchev’s confidence, and collapse of the post-Stalin thaw). Spaced-Retrieval Tip: once you study KT 2.1 (Berlin 1958–61), you can also link Khrushchev’s 1956 confidence forward to his 1958 Berlin Ultimatum.",
             "model": "First, the Hungarian Uprising in 1956 was important for US-Soviet relations because it exposed the practical limits of American containment inside Eastern Europe and emboldened Nikita Khrushchev. Although US-funded Radio Free Europe broadcasts and John Foster Dulles had spoken of \"rolling back\" communism, President Eisenhower refused to send troops to save Imre Nagy because intervening inside an existing Warsaw Pact state risked thermonuclear hydrogen-bomb war—especially while Britain and France distracted NATO in the Suez Crisis. Seeing Washington restrict itself to UN condemnation and $20 million in relief convinced Khrushchev that the West dared not challenge Soviet control militarily. Therefore, the Hungarian Uprising reshaped US-Soviet relations by proving Washington would not intervene militarily inside the Soviet sphere, emboldening Moscow.<br><br>Second, the Hungarian Uprising was also important for US-Soviet relations because its brutal suppression shattered the mid-1950s thaw and deepened Cold War hostility. Watching over 1,000 Soviet tanks kill around 2,500 Hungarians, drive 200,000 refugees into Austria, and install János Kádár exposed Khrushchev’s \"peaceful coexistence\" slogan as hollow. Western outrage—including 1956 Melbourne Olympics boycotts and mass resignations from Western Communist parties—poisoned diplomatic trust in US-Soviet relations and set up a sharper superpower confrontation over Berlin in 1958.",
             "model_tiers": {
               "tier_2m": {
@@ -6076,7 +6076,7 @@
                 "Radio Free Europe & Rollback",
                 "Hydrogen-Bomb Deterrence",
                 "Suez Crisis (Oct–Nov 1956)",
-                "$20m Humanitarian Aid",
+                "United Nations Condemnation",
                 "Peaceful Coexistence",
                 "Operation Whirlwind",
                 "200,000 Refugees",
@@ -10783,7 +10783,7 @@
             "marks": 8,
             "question": "3. Explain the importance of opposition in Czechoslovakia in 1968 for Soviet control in Eastern Europe. [8 marks]",
             "prompt": "Write two distinct analytical paragraphs: (1) Exposed how fragile Soviet-backed Stalinist rule was once censorship lifted (forcing Brezhnev to invade with 500,000 troops), and (2) Led directly to the Brezhnev Doctrine & Husák’s \"normalisation\" locking down the Eastern Bloc until 1989.",
-            "examiner_tip": "Always connect Czechoslovak opposition directly to how Moscow maintained control across Eastern Europe as a whole.",
+            "examiner_tip": "Immediate 1968 focus: connect Czechoslovak opposition (Dubček, ending censorship, \"Two Thousand Words\", Warsaw Letter) directly to Moscow’s fear of losing control across Eastern Europe. Spaced-Retrieval Tip: after Lesson 8 (The Soviet Invasion), revisit this answer to add the August 1968 invasion, the Brezhnev Doctrine, and Gustáv Husák’s \"Normalisation\".",
             "model": "First, opposition in Czechoslovakia during the 1968 Prague Spring was important because it exposed that Soviet control in Eastern Europe could not survive free expression even under a loyal Warsaw Pact government. Although Alexander Dubček promised to keep Czechoslovakia inside the Warsaw Pact, abolishing press censorship unleashed anti-Soviet newspapers and the \"Two Thousand Words\" manifesto, terrifying East German leader Walter Ulbricht and Polish leader Władysław Gomułka that reform would spill across their borders and compelling Moscow to deploy 500,000 troops in August 1968. This directly explains why Czechoslovak opposition threatened Soviet control in Eastern Europe, proving Moscow had to use overwhelming military force whenever satellite reforms risked spreading.<br><br>Second, crushing Czechoslovak opposition hardened the rules of Soviet bloc control for the next twenty years through \"normalisation\" and the Brezhnev Doctrine. By replacing Dubček with Gustáv Husák (April 1969), purging 500,000 party members, and proclaiming a collective military duty to defend one-party Communist rule in any socialist state, Leonid Brezhnev deterred open reform movements across Warsaw Pact governments until Gorbachev abandoned the doctrine in 1989. Therefore, suppressing opposition in Czechoslovakia tightened Soviet control in Eastern Europe for two decades by codifying Moscow’s right to intervene militarily.",
             "model_tiers": {
               "tier_2m": {
@@ -10832,7 +10832,7 @@
                 "Ulbricht & Gomułka fears",
                 "20–21 August 1968 invasion",
                 "Gustáv Husák (April 1969)",
-                "\"Normalisation\"",
+                "Warsaw Letter (July 1968)",
                 "Brezhnev Doctrine"
               ]
             },
@@ -17118,7 +17118,7 @@
                 "Perestroika & Glasnost",
                 "Geneva Summit (Nov 1985)",
                 "Reykjavik Summit (Oct 1986)",
-                "Uncoupling SDI (Feb 1987)",
+                "SDI (Strategic Defence Initiative)",
                 "INF Treaty (Dec 1987)",
                 "On-Site Inspections",
                 "Moscow Summit (May 1988)",

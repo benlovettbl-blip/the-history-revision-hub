@@ -1431,10 +1431,10 @@ export default {
                 "Sacred Circle of Life",
                 "Mother Earth",
                 "Private Land Ownership",
-                "Ploughing & Fencing",
+                "Nomadic Tipi Camps",
                 "Pahá Sápa (Black Hills)",
                 "Buffalo Heart",
-                "Treaty Misunderstanding"
+                "Council Elders & Chiefs"
               ]
             }
           }
@@ -15355,7 +15355,7 @@ export default {
                 "End of Grant’s Peace Policy",
                 "2,500 Extra Cavalrymen",
                 "Yellowstone Forts & Winter War",
-                "1868 Treaty Torn Up",
+                "Crazy Horse & Sitting Bull",
                 "1877 \"Sell or Starve\" Ultimatum",
                 "Pahá Sápa (Black Hills) Seized",
                 "Military Control of Reservations"

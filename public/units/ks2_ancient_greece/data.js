@@ -868,12 +868,40 @@ window.UNIT_DATA = {
             "heading": "Mountains, Islands & Poleis",
             "date": "c. 2000–500 BC",
             "img": "/units/ks2_ancient_greece/assets/ancient_greece_aegean_map_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1,000+ Aegean Islands & Rival City-States",
             "connective": "Why was Ancient Greece split into rival city-states, yet united by culture?",
             "html": "Steep mountains and over a thousand <strong>Aegean islands</strong> kept Greek valleys apart. Instead of one king, towns like <strong>Athens and Sparta</strong> formed rival <strong>city-states</strong> with their own laws.",
             "paired_prose_hash": "7566ad3f98",
-            "spoken": "Why was Ancient Greece split into rival city-states, yet united by culture? <short pause> Steep mountains and over a thousand Aegean islands kept Greek valleys apart. Instead of one king, towns like Athens and Sparta formed rival city-states with their own laws."
+            "spoken": "Why was Ancient Greece split into rival city-states, yet united by culture? <short pause> Steep mountains and over a thousand Aegean islands kept Greek valleys apart. Instead of one king, towns like Athens and Sparta formed rival city-states with their own laws.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Mountains and islands split Greece into rival city-states",
+              "kicker": "C. 2000–500 BC • WHY CITY-STATES?",
+              "steps": [
+                {
+                  "label": "Steep Land",
+                  "sub1": "High mountains &",
+                  "sub2": "1,000+ islands",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Split Valleys",
+                  "sub1": "Towns stay apart",
+                  "sub2": "without one king",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Rival Poleis",
+                  "sub1": "Athens & Sparta",
+                  "sub2": "make own laws",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -893,13 +921,25 @@ window.UNIT_DATA = {
             "heading": "24 Letters & Sea Trade",
             "date": "From c. 800 BC",
             "img": "/units/ks2_ancient_greece/assets/athenian_agora_hephaestus_temple.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 38%",
             "stat": "24-Letter Alphabet, Olive Oil & Pottery",
             "connective": "Across the sea, wooden trading ships carried goods and ideas together.",
             "html": "Proud Greeks called themselves <strong>Hellenes</strong> and adapted Phoenician signs into a <strong>24-letter alphabet</strong> with vowels. Merchant ships traded golden <strong>olive oil and painted pottery</strong> overseas for vital wheat grain.",
             "paired_prose_hash": "c4e34606ef",
-            "spoken": "Across the sea, wooden trading ships carried goods and ideas together. <short pause> Proud Greeks called themselves Hellenes and adapted Phoenician signs into a 24-letter alphabet with vowels. Merchant ships traded golden olive oil and painted pottery overseas for vital wheat grain."
+            "spoken": "Across the sea, wooden trading ships carried goods and ideas together. <short pause> Proud Greeks called themselves Hellenes and adapted Phoenician signs into a 24-letter alphabet with vowels. Merchant ships traded golden olive oil and painted pottery overseas for vital wheat grain.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "24-letter Greek alphabet with vowels and busy sea trade",
+              "percent": 85,
+              "statText": "24",
+              "gaugeLabel": "LETTERS",
+              "ringColor": "#2563eb",
+              "fromTitle": "PHOENICIAN SIGNS",
+              "fromSub": "Greeks added vowels to write",
+              "toTitle": "BUSY SEA TRADE",
+              "toSub": "Sold olive oil & pots for wheat"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1526,13 +1566,13 @@ window.UNIT_DATA = {
           "starter": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens...",
           "word_bank": [
             "Pericles",
-            "strategos",
+            "battle helmet",
             "citizen Assembly",
             "no kings"
           ],
           "key_terms": [
             "Pericles",
-            "strategos",
+            "battle helmet",
             "citizen Assembly",
             "no kings"
           ],
@@ -1890,12 +1930,38 @@ window.UNIT_DATA = {
             "heading": "Schoolrooms vs Outdoor Sport",
             "date": "5th Century BC",
             "img": "/units/ks2_ancient_greece/assets/athens_vs_sparta_comparison_ks2.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Athenian Tutors vs Spartan Women Landowners",
             "connective": "Childhood for boys and girls looked completely different in the two cities.",
             "html": "Wealthy <strong>Athenian boys</strong> studied reading, music, and poetry while girls learned weaving indoors. Meanwhile, <strong>Spartan girls</strong> wrestled and threw javelins outdoors, and <strong>Spartan women</strong> owned land themselves.",
             "paired_prose_hash": "a6ed34f215",
-            "spoken": "Childhood for boys and girls looked completely different in the two cities. <short pause> Wealthy Athenian boys studied reading, music, and poetry while girls learned weaving indoors. Meanwhile, Spartan girls wrestled and threw javelins outdoors, and Spartan women owned land themselves."
+            "spoken": "Childhood for boys and girls looked completely different in the two cities. <short pause> Wealthy Athenian boys studied reading, music, and poetry while girls learned weaving indoors. Meanwhile, Spartan girls wrestled and threw javelins outdoors, and Spartan women owned land themselves.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Growing up in Athens compared with growing up in Sparta",
+              "leftHeader": "ATHENS CHILDREN",
+              "rightHeader": "SPARTA CHILDREN",
+              "leftItems": [
+                {
+                  "title": "Boys at School",
+                  "sub": "Reading, music & poems"
+                },
+                {
+                  "title": "Girls Indoors",
+                  "sub": "Learned weaving at home"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Outdoor Sport",
+                  "sub": "Girls wrestled & threw"
+                },
+                {
+                  "title": "Women’s Rights",
+                  "sub": "Spartan women owned land"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1903,12 +1969,26 @@ window.UNIT_DATA = {
             "heading": "Votes & Art vs Army Order",
             "date": "c. 508–430 BC",
             "img": "/units/ks2_ancient_greece/assets/pnyx_speakers_platform_athens.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Sea-Trading Democracy vs Land Army Power",
             "connective": "Athens and Sparta proved two Greek cities could live in opposite ways.",
             "html": "Sea-trading Athens prized <strong>citizen debates</strong>, silver coins, and marble art, though women lacked rights. Landlocked Sparta rejected luxury for <strong>strict army discipline</strong>, yet gave women far <strong>greater freedom</strong>.",
-            "spoken": "Athens and Sparta proved two Greek cities could live in opposite ways. <short pause> Sea-trading Athens prized citizen debates , silver coins, and marble art, though women lacked rights. Landlocked Sparta rejected luxury for strict army discipline , yet gave women far greater freedom ."
+            "spoken": "Athens and Sparta proved two Greek cities could live in opposite ways. <short pause> Sea-trading Athens prized citizen debates , silver coins, and marble art, though women lacked rights. Landlocked Sparta rejected luxury for strict army discipline , yet gave women far greater freedom .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Athens sea democracy compared with Sparta land army power",
+              "leftTitle": "Athens",
+              "leftRole": "Sea Democracy",
+              "leftNeed": "Debates & art",
+              "leftGive": "Women lacked vote",
+              "rightTitle": "Sparta",
+              "rightRole": "Army City-State",
+              "rightNeed": "Strict discipline",
+              "rightGive": "More women freedom",
+              "centerLabel": "RIVALS",
+              "bottomNote": "Two Greek city-states with totally different ways of life"
+            }
           }
         ],
         "takeaway": "Sea-trading Athens invented citizen democracy and prized arts, while warrior Sparta trained boys in agoge barracks from age seven and gave women greater freedom.",
@@ -2816,13 +2896,27 @@ window.UNIT_DATA = {
             "heading": "776 BC: Games at Olympia",
             "date": "From 776 BC",
             "img": "/units/ks2_ancient_greece/assets/olympia_temple_of_zeus_ruins.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Sacred Truce, Chariots & Wild-Olive Crowns",
             "connective": "Every four summers, honouring Zeus brought rival cities together in peace.",
             "html": "From <strong>776 BC</strong>, a <strong>Sacred Truce</strong> paused wars so athletes travelled safely to Olympia. Barefoot runners, wrestlers, and charioteers competed for a sacred wild-olive <strong>kotinos crown</strong>.",
             "paired_prose_hash": "91aa806de4",
-            "spoken": "Every four summers, honouring Zeus brought rival cities together in peace. <short pause> From 776 BC , a Sacred Truce paused wars so athletes travelled safely to Olympia. Barefoot runners, wrestlers, and charioteers competed for a sacred wild-olive kotinos crown ."
+            "spoken": "Every four summers, honouring Zeus brought rival cities together in peace. <short pause> From 776 BC , a Sacred Truce paused wars so athletes travelled safely to Olympia. Barefoot runners, wrestlers, and charioteers competed for a sacred wild-olive kotinos crown .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Sacred Truce pauses wars so athletes compete at Olympia",
+              "leftTitle": "Rival Cities",
+              "leftRole": "Often at War",
+              "leftNeed": "Pause all fighting",
+              "leftGive": "Safe travel roads",
+              "rightTitle": "Olympia Games",
+              "rightRole": "From 776 BC",
+              "rightNeed": "Run, wrestle, race",
+              "rightGive": "Wild-olive crown",
+              "centerLabel": "TRUCE",
+              "bottomNote": "776 BC: Sacred Truce lets rival Greeks compete safely"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2830,12 +2924,40 @@ window.UNIT_DATA = {
             "heading": "Faith Uniting Rival Greeks",
             "date": "776–400 BC",
             "img": "/units/ks2_ancient_greece/assets/olympia_ancient_running_track.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "One Stadium Track & Shared Hero Stories",
             "connective": "Temples, painted jars, and stadium races wove Greek life into one story.",
             "html": "Worshipping the <strong>twelve Olympians</strong> filled Greece with marble temples and painted <strong>myth vases</strong>. Every four years at <strong>Olympia's running track</strong>, warring city-states cheered side by side.",
-            "spoken": "Temples, painted jars, and stadium races wove Greek life into one story. <short pause> Worshipping the twelve Olympians filled Greece with marble temples and painted myth vases . Every four years at Olympia's running track , warring city-states cheered side by side."
+            "spoken": "Temples, painted jars, and stadium races wove Greek life into one story. <short pause> Worshipping the twelve Olympians filled Greece with marble temples and painted myth vases . Every four years at Olympia's running track , warring city-states cheered side by side.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Shared gods, temples and Olympic Games unite rival Greeks",
+              "kicker": "776–400 BC • FAITH UNITES GREECE",
+              "steps": [
+                {
+                  "label": "12 Olympians",
+                  "sub1": "Zeus & gods on",
+                  "sub2": "Mount Olympus",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Art & Temples",
+                  "sub1": "Marble shrines",
+                  "sub2": "& myth vases",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "One Track",
+                  "sub1": "Rival cities",
+                  "sub2": "cheer together",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Belief in the twelve Olympian gods inspired marble temples like the Parthenon, hero myths on painted vases, and peaceful Olympic Games from 776 BC.",
@@ -3712,25 +3834,65 @@ window.UNIT_DATA = {
             "heading": "490 BC: Phalanx at Marathon",
             "date": "490 BC",
             "img": "/units/ks2_ancient_greece/assets/marathon_athenian_burial_mound.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Shield-Wall Charge & 26-Mile Victory Run",
             "connective": "How did tiny Greek city-states defeat the giant Persian Empire?",
             "html": "In <strong>490 BC</strong>, King Darius's Persian army landed at <strong>Marathon</strong> to punish Athens. Charging citizen <strong>hoplites</strong> locked bronze shields in a tight phalanx and smashed the invaders.",
             "paired_prose_hash": "f37c86d95b",
-            "spoken": "How did tiny Greek city-states defeat the giant Persian Empire? <short pause> In 490 BC , King Darius's Persian army landed at Marathon to punish Athens. Charging citizen hoplites locked bronze shields in a tight phalanx and smashed the invaders."
+            "spoken": "How did tiny Greek city-states defeat the giant Persian Empire? <short pause> In 490 BC , King Darius's Persian army landed at Marathon to punish Athens. Charging citizen hoplites locked bronze shields in a tight phalanx and smashed the invaders.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Athenian hoplites defeat the Persian army at Marathon in 490 BC",
+              "kicker": "490 BC • VICTORY AT MARATHON",
+              "steps": [
+                {
+                  "label": "Persia Lands",
+                  "sub1": "King Darius aims",
+                  "sub2": "to punish Athens",
+                  "fill": "#fef2f2",
+                  "stroke": "#dc2626"
+                },
+                {
+                  "label": "Shield Wall",
+                  "sub1": "Hoplites charge",
+                  "sub2": "in tight phalanx",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Athens Wins",
+                  "sub1": "Invaders pushed",
+                  "sub2": "back to the sea",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "480 BC: Stand at Thermopylae",
             "date": "480 BC",
             "img": "/images/upgraded/ks2-world/greece_l4_banner_thermopylae_defile_1816.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "300 Spartans Hold Narrow Pass for 3 Days",
             "connective": "Ten years later, Darius's son King Xerxes led an even bigger invasion.",
             "html": "Spartan <strong>King Leonidas</strong> and <strong>300 Spartans</strong> guarded the narrow coastal pass of <strong>Thermopylae</strong> for three days. When a traitor showed Xerxes a mountain path, Leonidas fought on so allies escaped.",
             "paired_prose_hash": "d6966cd2d7",
-            "spoken": "Ten years later, Darius's son King Xerxes led an even bigger invasion. <short pause> Spartan King Leonidas and 300 Spartans guarded the narrow coastal pass of Thermopylae for three days. When a traitor showed Xerxes a mountain path, Leonidas fought on so allies escaped."
+            "spoken": "Ten years later, Darius's son King Xerxes led an even bigger invasion. <short pause> Spartan King Leonidas and 300 Spartans guarded the narrow coastal pass of Thermopylae for three days. When a traitor showed Xerxes a mountain path, Leonidas fought on so allies escaped.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "300 Spartans hold Thermopylae narrow pass for three days",
+              "percent": 78,
+              "statText": "300",
+              "gaugeLabel": "SPARTANS",
+              "ringColor": "#b91c1c",
+              "fromTitle": "3-DAY COASTAL STAND",
+              "fromSub": "King Leonidas blocks narrow pass",
+              "toTitle": "ALLIES ESCAPE SAFELY",
+              "toSub": "Fought on after traitor’s path"
+            }
           },
           {
             "badge": "Stage 3",
@@ -4728,26 +4890,66 @@ window.UNIT_DATA = {
             "heading": "Socrates, Plato & Aristotle",
             "date": "c. 430–322 BC",
             "img": "/units/ks2_ancient_greece/assets/death_of_socrates_david_painting.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Questioning Beliefs & Sorting Nature's Facts",
             "connective": "In Athens, philosophers — meaning lovers of wisdom — asked bold new questions.",
             "html": "Barefoot <strong>Socrates</strong> questioned citizens in the Agora, while <strong>Plato</strong> opened his Academy school. Next, <strong>Aristotle</strong> observed and sorted hundreds of plants and animals to build science.",
             "paired_prose_hash": "b4759ba133",
-            "spoken": "In Athens, philosophers — meaning lovers of wisdom — asked bold new questions. <short pause> Barefoot Socrates questioned citizens in the Agora, while Plato opened his Academy school. Next, Aristotle observed and sorted hundreds of plants and animals to build science."
+            "spoken": "In Athens, philosophers — meaning lovers of wisdom — asked bold new questions. <short pause> Barefoot Socrates questioned citizens in the Agora, while Plato opened his Academy school. Next, Aristotle observed and sorted hundreds of plants and animals to build science.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Socrates, Plato and Aristotle build philosophy and science",
+              "leftTitle": "Socrates & Plato",
+              "leftRole": "Questioners",
+              "leftNeed": "Asked big questions",
+              "leftGive": "Opened the Academy",
+              "rightTitle": "Aristotle",
+              "rightRole": "Nature Observer",
+              "rightNeed": "Studied real world",
+              "rightGive": "Sorted plants & life",
+              "centerLabel": "IDEAS",
+              "bottomNote": "c. 430–322 BC: Greek thinkers build questioning & science"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Hippocrates, Geometry & Eureka",
             "date": "c. 420–212 BC",
             "img": "/units/ks2_ancient_greece/assets/kos_asclepieion_healing_terraces.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Bedside Notes, Triangles & Clever Levers",
             "connective": "Doctors and mathematicians also looked for natural rules instead of magic.",
             "html": "On Kos, doctor <strong>Hippocrates</strong> checked natural symptoms and wrote the ethical <strong>Hippocratic Oath</strong>. Meanwhile, Pythagoras and <strong>Euclid</strong> mastered geometry, and Archimedes shouted \"Eureka!\" over water puzzles.",
             "paired_prose_hash": "c10bf492f0",
-            "spoken": "Doctors and mathematicians also looked for natural rules instead of magic. <short pause> On Kos, doctor Hippocrates checked natural symptoms and wrote the ethical Hippocratic Oath . Meanwhile, Pythagoras and Euclid mastered geometry, and Archimedes shouted \"Eureka!\" over water puzzles."
+            "spoken": "Doctors and mathematicians also looked for natural rules instead of magic. <short pause> On Kos, doctor Hippocrates checked natural symptoms and wrote the ethical Hippocratic Oath . Meanwhile, Pythagoras and Euclid mastered geometry, and Archimedes shouted \"Eureka!\" over water puzzles.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Greek breakthroughs in medicine, geometry and inventions",
+              "leftHeader": "GREEK MEDICINE",
+              "rightHeader": "MATHS & SCIENCE",
+              "leftItems": [
+                {
+                  "title": "Doctor Hippocrates",
+                  "sub": "Checked natural signs"
+                },
+                {
+                  "title": "Hippocratic Oath",
+                  "sub": "Promise to care well"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Geometry Rules",
+                  "sub": "Pythagoras & Euclid"
+                },
+                {
+                  "title": "Archimedes",
+                  "sub": "Water & lever puzzles"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5661,13 +5863,25 @@ window.UNIT_DATA = {
             "heading": "Votes, Words & 1896 Olympics",
             "date": "1896 – Today",
             "img": "/units/ks2_ancient_greece/assets/panathenaic_stadium_1896_athens.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 55%",
             "stat": "14 Nations Revive Modern Olympics in Athens",
             "connective": "More than two thousand years later, Greek gifts still surround us every day.",
             "html": "Elections, juries, stone <strong>columns</strong>, and words like <em>school</em>, <em>planet</em>, and <em>history</em> come from Greece. In <strong>1896</strong>, fourteen nations launched the <strong>Modern Olympic Games</strong> inside Athens's marble stadium.",
             "paired_prose_hash": "bd51477bdf",
-            "spoken": "More than two thousand years later, Greek gifts still surround us every day. <short pause> Elections, juries, stone columns , and words like school , planet , and history come from Greece. In 1896 , fourteen nations launched the Modern Olympic Games inside Athens's marble stadium."
+            "spoken": "More than two thousand years later, Greek gifts still surround us every day. <short pause> Elections, juries, stone columns , and words like school , planet , and history come from Greece. In 1896 , fourteen nations launched the Modern Olympic Games inside Athens's marble stadium.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "14 nations revive the Modern Olympic Games in Athens in 1896",
+              "percent": 92,
+              "statText": "1896",
+              "gaugeLabel": "OLYMPICS",
+              "ringColor": "#059669",
+              "fromTitle": "ANCIENT GREEK IDEAS",
+              "fromSub": "Votes, juries & everyday words",
+              "toTitle": "14 NATIONS IN ATHENS",
+              "toSub": "Modern Games open in marble bowl"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -5675,12 +5889,38 @@ window.UNIT_DATA = {
             "heading": "Greek Ideas Across the World",
             "date": "2,000+ Year Legacy",
             "img": "/images/upgraded/ks2-world/greece_l6_banner_library_of_celsus_ephesus.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Democracy, Science, Architecture & Sport",
             "connective": "Conquests, libraries, and Roman admirers carried Greek ideas across centuries.",
             "html": "From <strong>Alexandria's scrolls</strong> to modern town halls and sports tracks, Ancient Greece left a <strong>lasting legacy</strong>. Its curiosity still shapes <strong>democracy, language, and science</strong> worldwide.",
-            "spoken": "Conquests, libraries, and Roman admirers carried Greek ideas across centuries. <short pause> From Alexandria's scrolls to modern town halls and sports tracks, Ancient Greece left a lasting legacy . Its curiosity still shapes democracy, language, and science worldwide."
+            "spoken": "Conquests, libraries, and Roman admirers carried Greek ideas across centuries. <short pause> From Alexandria's scrolls to modern town halls and sports tracks, Ancient Greece left a lasting legacy . Its curiosity still shapes democracy, language, and science worldwide.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Ancient Greek roots shaping the modern world today",
+              "leftHeader": "ANCIENT ROOTS",
+              "rightHeader": "TODAY’S WORLD",
+              "leftItems": [
+                {
+                  "title": "Great Library",
+                  "sub": "Scrolls at Alexandria"
+                },
+                {
+                  "title": "City Debates",
+                  "sub": "Votes & open curiosity"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Town Halls & Sport",
+                  "sub": "Democracy & Olympics"
+                },
+                {
+                  "title": "Words & Science",
+                  "sub": "School, planet, history"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Alexander the Great and Alexandria's Great Library spread Greek learning afar, leaving a lasting legacy in our democracy, language, buildings, and Olympic Games.",

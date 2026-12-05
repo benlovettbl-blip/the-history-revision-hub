@@ -339,13 +339,13 @@ window.UNIT_DATA = {
           "starter": "Each part of the 1939 Home Front Emergency Kit had a practical safety job: first, the cardboard gas mask box...",
           "word_bank": [
             "cardboard box",
-            "anti-dimming soap",
+            "anti-dimming stick",
             "criss-cross tape",
             "Identity Card"
           ],
           "key_terms": [
             "cardboard box",
-            "anti-dimming soap",
+            "anti-dimming stick",
             "criss-cross tape",
             "Identity Card"
           ],
@@ -1197,13 +1197,13 @@ window.UNIT_DATA = {
             "luggage label",
             "Operation Pied Piper",
             "reception areas",
-            "English Channel"
+            "Devon, Cornwall & Wales"
           ],
           "key_terms": [
             "luggage label",
             "Operation Pied Piper",
             "reception areas",
-            "English Channel"
+            "Devon, Cornwall & Wales"
           ],
           "hints": [
             "Explain what details were written on the coat label so no child got lost among 1.5 million travellers.",
@@ -1222,13 +1222,13 @@ window.UNIT_DATA = {
           "starter": "The official September 1939 evacuee packing list was carefully chosen so children arrived prepared...",
           "word_bank": [
             "gas mask box",
-            "woollen jumper",
+            "warm jumper",
             "wash kit",
             "stamped postcard"
           ],
           "key_terms": [
             "gas mask box",
-            "woollen jumper",
+            "warm jumper",
             "wash kit",
             "stamped postcard"
           ],
@@ -4884,13 +4884,13 @@ window.UNIT_DATA = {
           "word_bank": [
             "15 inches of soil",
             "Morrison shelter",
-            "flask of tea",
+            "hot tea and biscuits",
             "All Clear siren"
           ],
           "key_terms": [
             "15 inches of soil",
             "Morrison shelter",
-            "flask of tea",
+            "hot tea and biscuits",
             "All Clear siren"
           ],
           "hints": [

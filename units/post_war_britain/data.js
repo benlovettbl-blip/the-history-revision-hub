@@ -1027,7 +1027,7 @@ export default {
               "Canary Girls",
               "Women’s Land Army",
               "Representation of the People Act 1918",
-              "Herbert Asquith",
+              "Cat and Mouse arrests",
               "enfranchisement"
             ]
           },

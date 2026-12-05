@@ -76,6 +76,8 @@ function matchesCorpus(tokens, corpus) {
   if (!tokens || tokens.length === 0) return true;
   return tokens.some((tok) => {
     if (corpus.includes(tok)) return true;
+    // Allow simple plural/singular stem match (e.g. U-boats / U-boat)
+    if (tok.length >= 5 && tok.endsWith('s') && corpus.includes(tok.slice(0, -1))) return true;
     // Allow simple stem match (e.g. industrial / industrialisation, conform / conformity)
     if (tok.length >= 6 && corpus.includes(tok.slice(0, tok.length - 2))) return true;
     return false;
@@ -114,6 +116,7 @@ function buildLessonCorpus(lesson) {
 
 function extractTaskStimulusAndModel(item, lesson) {
   const stimParts = [];
+  if (item.question) stimParts.push(item.question);
   if (Array.isArray(item.stimulus)) stimParts.push(item.stimulus.join(' '));
   else if (typeof item.stimulus === 'string') stimParts.push(item.stimulus);
   if (item.stimulus_text) stimParts.push(item.stimulus_text);
@@ -231,13 +234,21 @@ function auditUnit(unitId) {
     }
   });
 
-  // Check printed KS3 pupil_workbook.html parity if present
+  // Check printed KS3 pupil_workbook.html parity if present (for lessons included in the printed booklet)
   const wbHtmlPath = path.join(ROOT_DIR, 'units', unitId, 'pupil_workbook.html');
   if (fs.existsSync(wbHtmlPath)) {
     const wbHtmlNorm = normalizeForMatch(fs.readFileSync(wbHtmlPath, 'utf8'));
     unit.lessons.forEach((lesson, lIdx) => {
+      const lTitleNorm = normalizeForMatch(lesson.title || '');
+      const titleProbe = lTitleNorm.slice(0, Math.min(28, lTitleNorm.length)).trim();
+      const lessonInWorkbook =
+        wbHtmlNorm.includes(`enquiry ${lIdx + 1}`) ||
+        wbHtmlNorm.includes(`lesson ${lIdx + 1}`) ||
+        (titleProbe.length >= 12 && wbHtmlNorm.includes(titleProbe));
+      if (!lessonInWorkbook || /summative/i.test(lesson.title || '')) return;
+
       (lesson.tasks || []).forEach((t, ti) => {
-        if (t.type !== 'extended_writing') return;
+        if (t.type !== 'extended_writing' || t.inWorkbook === false) return;
         const qClean = normalizeForMatch(String(t.question || '').replace(/\[\s*\d+\s*marks?\]/gi, ''));
         // Check a distinctive 35-char substring of the question stem
         const probe = qClean.slice(0, Math.min(48, qClean.length)).trim();

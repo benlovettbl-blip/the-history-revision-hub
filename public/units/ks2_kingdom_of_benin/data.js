@@ -894,13 +894,39 @@ window.UNIT_DATA = {
             "heading": "AD 900 Britain Contrast",
             "date": "c. AD 900",
             "img": "/units/ks2_kingdom_of_benin/assets/anglo_saxon_west_stow_contrast.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Saxon Timber Burhs vs Giant Edo Moats",
             "connective": "Meanwhile, Anglo-Saxon Britain built on a much smaller scale.",
             "html": "While <strong>Anglo-Saxon</strong> monks wrote on parchment inside small <strong>timber burhs</strong>, Edo built vast walls and oral history.",
             "paired_prose_hash": "b9db02cd29",
-            "spoken": "Meanwhile, Anglo-Saxon Britain built on a much smaller scale. <short pause> While Anglo-Saxon monks wrote on parchment inside small timber burhs, Edo built vast walls and oral history."
+            "spoken": "Meanwhile, Anglo-Saxon Britain built on a much smaller scale. <short pause> While Anglo-Saxon monks wrote on parchment inside small timber burhs, Edo built vast walls and oral history.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing the Kingdom of Benin and Anglo-Saxon Britain around AD 900",
+              "leftHeader": "KINGDOM OF BENIN",
+              "rightHeader": "SAXON BRITAIN",
+              "leftItems": [
+                {
+                  "title": "16,000 km Walls",
+                  "sub": "500+ linked Edo towns"
+                },
+                {
+                  "title": "Oral History",
+                  "sub": "Memory & master craft"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Timber Burhs",
+                  "sub": "Small walled towns"
+                },
+                {
+                  "title": "Parchment Books",
+                  "sub": "Monks wrote in Latin"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -908,12 +934,24 @@ window.UNIT_DATA = {
             "heading": "A West African Engineering Power",
             "date": "c. AD 900–1180",
             "img": "/units/ks2_kingdom_of_benin/assets/banner_l1_rainforest_nigeria_canopy.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "500+ Linked Rainforest Settlements",
             "connective": "Rich forest farming and teamwork built an enduring kingdom.",
             "html": "Early <strong>Edo</strong> communities turned southern Nigeria’s rainforest into one of the medieval world’s greatest <strong>earthwork kingdoms</strong>.",
-            "spoken": "Rich forest farming and teamwork built an enduring kingdom. <short pause> Early Edo communities turned southern Nigeria’s rainforest into one of the medieval world’s greatest earthwork kingdoms."
+            "spoken": "Rich forest farming and teamwork built an enduring kingdom. <short pause> Early Edo communities turned southern Nigeria’s rainforest into one of the medieval world’s greatest earthwork kingdoms.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 500 rainforest settlements connected by 16,000 km of red-clay Iya earthworks",
+              "percent": 92,
+              "statText": "500+",
+              "gaugeLabel": "EDO TOWNS",
+              "ringColor": "#b45309",
+              "fromTitle": "RAINFOREST FARMS",
+              "fromSub": "Yams, palm oil & iron hoes",
+              "toTitle": "16,000 KM OF IYA",
+              "toSub": "4x longer than Great Wall"
+            }
           }
         ],
         "takeaway": "Around AD 900 in southern Nigeria, Edo communities united under Ogiso rulers and dug 16,000 kilometres of red-clay Iya earthworks far larger than Anglo-Saxon burhs.",
@@ -1783,13 +1821,27 @@ window.UNIT_DATA = {
             "heading": "Sacred Ife to Oba Eweka I",
             "date": "c. AD 1180",
             "img": "/units/ks2_kingdom_of_benin/assets/ife_brass_royal_head_nigeria.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "800+ Year Royal Oba Dynasty",
             "connective": "How did Oba Ewuare the Great turn Benin City into a golden capital?",
             "html": "Around <strong>AD 1180</strong>, <strong>Prince Oranmiyan</strong> came from <strong>sacred Ife</strong> and his son <strong>Oba Eweka I</strong> founded Benin’s Oba line.",
             "paired_prose_hash": "9b73c92ac1",
-            "spoken": "How did Oba Ewuare the Great turn Benin City into a golden capital? <short pause> Around AD 1180, Prince Oranmiyan came from sacred Ife and his son Oba Eweka I founded Benin’s Oba line."
+            "spoken": "How did Oba Ewuare the Great turn Benin City into a golden capital? <short pause> Around AD 1180, Prince Oranmiyan came from sacred Ife and his son Oba Eweka I founded Benin’s Oba line.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Sacred Ife and Benin united through Prince Oranmiyan and his son Oba Eweka I",
+              "leftTitle": "Sacred Ife",
+              "leftRole": "Prince Oranmiyan",
+              "leftNeed": "Invited to Benin",
+              "leftGive": "Guides new order",
+              "rightTitle": "Benin Kingdom",
+              "rightRole": "Oba Eweka I",
+              "rightNeed": "First royal Oba",
+              "rightGive": "800+ yr dynasty",
+              "centerLabel": "ROYAL",
+              "bottomNote": "AD 1180: Oranmiyan’s son Eweka I founds Benin’s Oba line"
+            }
           },
           {
             "badge": "Stage 2",
@@ -1823,12 +1875,40 @@ window.UNIT_DATA = {
             "heading": "West Africa’s Planned Royal City",
             "date": "c. AD 1180–1500",
             "img": "/units/ks2_kingdom_of_benin/assets/banner_l2_dapper_benin_city_panorama.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Safe Gates + Clean Streets + Master Guilds",
             "connective": "Strong kingship and town planning launched Benin’s Golden Age.",
             "html": "From <strong>Oba Eweka I</strong> to <strong>Ewuare the Great</strong>, Benin City grew into one of the fifteenth-century world’s most <strong>orderly capitals</strong>.",
-            "spoken": "Strong kingship and town planning launched Benin’s Golden Age. <short pause> From Oba Eweka I to Ewuare the Great, Benin City grew into one of the fifteenth-century world’s most orderly capitals."
+            "spoken": "Strong kingship and town planning launched Benin’s Golden Age. <short pause> From Oba Eweka I to Ewuare the Great, Benin City grew into one of the fifteenth-century world’s most orderly capitals.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Oba Eweka I and Ewuare the Great built Benin City into a planned royal capital",
+              "kicker": "AD 1180–1500 • GOLDEN BENIN CITY",
+              "steps": [
+                {
+                  "label": "9 City Gates",
+                  "sub1": "Deep inner moat",
+                  "sub2": "guards the city",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Lit Avenues",
+                  "sub1": "Drained roads &",
+                  "sub2": "palm-oil lamps",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "40 Guilds",
+                  "sub1": "Coral crowns &",
+                  "sub2": "master artisans",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Founded through sacred Ife under Oba Eweka I around AD 1180, Benin City was rebuilt around 1440 by Oba Ewuare with nine gates, wide avenues, palm-oil lamps, coral regalia, and forty guilds.",
@@ -2471,13 +2551,13 @@ window.UNIT_DATA = {
             "beeswax model",
             "wet clay",
             "clay crucible",
-            "unique"
+            "clay core & soft yellow wax"
           ],
           "key_terms": [
             "beeswax model",
             "wet clay",
             "clay crucible",
-            "unique"
+            "clay core & soft yellow wax"
           ],
           "hints": [
             "Step 1: Describe shaping a clay core and carving fine details into a warm yellow beeswax model.",
@@ -2781,26 +2861,68 @@ window.UNIT_DATA = {
             "heading": "Golden Brass on Igun Street",
             "date": "c. AD 1400–1600",
             "img": "/units/ks2_kingdom_of_benin/assets/beeswax_honeycomb_lost_wax.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Copper + Zinc = Gleaming Brass",
             "connective": "How did Igun Street artists cast brass plaques to record Benin’s history?",
             "html": "Most <strong>Benin Bronzes</strong> were golden <strong>brass</strong> cast solely for the <strong>Oba</strong> by hereditary families on <strong>Igun Street</strong>.",
             "paired_prose_hash": "388e7ab7ab",
-            "spoken": "How did Igun Street artists cast brass plaques to record Benin’s history? <short pause> Most Benin Bronzes were golden brass cast solely for the Oba by hereditary families on Igun Street."
+            "spoken": "How did Igun Street artists cast brass plaques to record Benin’s history? <short pause> Most Benin Bronzes were golden brass cast solely for the Oba by hereditary families on Igun Street.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Hereditary Igun Street brass-casters created gleaming palace artworks for the Oba",
+              "leftTitle": "Igun Street",
+              "leftRole": "Master Casters",
+              "leftNeed": "Family guild skill",
+              "leftGive": "Mix copper & zinc",
+              "rightTitle": "The Oba",
+              "rightRole": "Royal Patron",
+              "rightNeed": "Protects the guild",
+              "rightGive": "Orders brass art",
+              "centerLabel": "GUILD",
+              "bottomNote": "AD 1400–1600: Igun Street families cast brass for the Oba"
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "3-Step Lost-Wax Casting",
             "date": "c. AD 1400–1700",
             "img": "/units/ks2_kingdom_of_benin/assets/benin_brass_commemorative_oba_head.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Beeswax → Clay Mould → Liquid Brass",
             "connective": "Sculptors turned soft yellow beeswax into solid metal masterpieces.",
             "html": "Heat melted out the carved <strong>beeswax model</strong>, casters poured brass from a <strong>clay crucible</strong>, and cool clay was cracked open.",
             "paired_prose_hash": "7608faf2c4",
-            "spoken": "Sculptors turned soft yellow beeswax into solid metal masterpieces. <short pause> Heat melted out the carved beeswax model, casters poured brass from a clay crucible, and cool clay was cracked open."
+            "spoken": "Sculptors turned soft yellow beeswax into solid metal masterpieces. <short pause> Heat melted out the carved beeswax model, casters poured brass from a clay crucible, and cool clay was cracked open.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "The three-step lost-wax casting process used by Igun Street master brass-casters",
+              "kicker": "IGUN STREET • LOST-WAX CASTING",
+              "steps": [
+                {
+                  "label": "Beeswax",
+                  "sub1": "Carve wax model",
+                  "sub2": "over clay core",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "Clay Mould",
+                  "sub1": "Heat melts wax",
+                  "sub2": "out of shell",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Liquid Brass",
+                  "sub1": "Pour hot metal",
+                  "sub2": "& crack clay",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -3716,26 +3838,80 @@ window.UNIT_DATA = {
             "heading": "Oba Esigie & Iyoba Idia",
             "date": "c. AD 1504–1550",
             "img": "/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "First Queen Mother & Ivory Mask",
             "connective": "Strong female wisdom helped steer Benin’s sixteenth-century Golden Age.",
             "html": "<strong>Oba Esigie</strong> honoured his wise mother <strong>Idia</strong> as first <strong>Iyoba</strong> with <strong>Uselu palace</strong> and a <strong>carved ivory mask</strong>.",
             "paired_prose_hash": "420ac3dea6",
-            "spoken": "Strong female wisdom helped steer Benin’s sixteenth-century Golden Age. <short pause> Oba Esigie honoured his wise mother Idia as first Iyoba with Uselu palace and a carved ivory mask."
+            "spoken": "Strong female wisdom helped steer Benin’s sixteenth-century Golden Age. <short pause> Oba Esigie honoured his wise mother Idia as first Iyoba with Uselu palace and a carved ivory mask.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "How Oba Esigie honoured his wise mother Idia as the first Queen Mother Iyoba",
+              "kicker": "AD 1504–1550 • FIRST QUEEN MOTHER",
+              "steps": [
+                {
+                  "label": "Wise Advice",
+                  "sub1": "Idia guides her",
+                  "sub2": "son Oba Esigie",
+                  "fill": "#fffbeb",
+                  "stroke": "#d97706"
+                },
+                {
+                  "label": "First Iyoba",
+                  "sub1": "Given Uselu",
+                  "sub2": "palace & rank",
+                  "fill": "#ffffff",
+                  "stroke": "#94a3b8"
+                },
+                {
+                  "label": "Ivory Mask",
+                  "sub1": "Master carvers",
+                  "sub2": "honour Idia",
+                  "fill": "#eff6ff",
+                  "stroke": "#1d4ed8"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Edo Farms, Cloth & Igue",
             "date": "c. AD 1500–1700",
             "img": "/units/ks2_kingdom_of_benin/assets/west_african_yams_harvest.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "White Yams, Cotton & Winter Feasts",
             "connective": "Beyond palace walls, hardworking villages sustained the whole kingdom.",
             "html": "Families in red-clay compounds grew <strong>white yams</strong>, wove <strong>cotton cloth</strong>, and danced at the annual <strong>Igue festival</strong>.",
             "paired_prose_hash": "7dd9fc8f20",
-            "spoken": "Beyond palace walls, hardworking villages sustained the whole kingdom. <short pause> Families in red-clay compounds grew white yams, wove cotton cloth, and danced at the annual Igue festival."
+            "spoken": "Beyond palace walls, hardworking villages sustained the whole kingdom. <short pause> Families in red-clay compounds grew white yams, wove cotton cloth, and danced at the annual Igue festival.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Harmony between Benin palace court rituals and thriving Edo village life",
+              "leftHeader": "ROYAL PALACE",
+              "rightHeader": "EDO VILLAGES",
+              "leftItems": [
+                {
+                  "title": "Oba & Iyoba",
+                  "sub": "Respected royal leaders"
+                },
+                {
+                  "title": "Igue Festival",
+                  "sub": "Annual winter dances"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Red-Clay Homes",
+                  "sub": "Families grow white yams"
+                },
+                {
+                  "title": "Cotton Weavers",
+                  "sub": "Fine woven Edo cloth"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4729,13 +4905,25 @@ window.UNIT_DATA = {
             "heading": "Olfert Dapper’s 1668 Praise",
             "date": "AD 1668",
             "img": "/units/ks2_kingdom_of_benin/assets/monetaria_moneta_cowrie_shells.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "30 Straight 120-Foot Clean Streets",
             "connective": "Dutch merchant diaries amazed readers across seventeenth-century Europe.",
             "html": "In <strong>1668</strong>, <strong>Olfert Dapper</strong> praised Benin’s <strong>thirty straight streets</strong>, <strong>polished clay walls</strong>, and Haarlem-sized palace.",
             "paired_prose_hash": "e36cbe25de",
-            "spoken": "Dutch merchant diaries amazed readers across seventeenth-century Europe. <short pause> In 1668, Olfert Dapper praised Benin’s thirty straight streets, polished clay walls, and Haarlem-sized palace."
+            "spoken": "Dutch merchant diaries amazed readers across seventeenth-century Europe. <short pause> In 1668, Olfert Dapper praised Benin’s thirty straight streets, polished clay walls, and Haarlem-sized palace.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Olfert Dapper praised Benin City in 1668 for its thirty straight 120-foot wide streets",
+              "percent": 85,
+              "statText": "30",
+              "gaugeLabel": "WIDE ROADS",
+              "ringColor": "#0f766e",
+              "fromTitle": "1668 DUTCH ACCOUNT",
+              "fromSub": "Olfert Dapper describes Benin",
+              "toTitle": "MODEL ROYAL CITY",
+              "toSub": "120-ft streets & polished walls"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4743,12 +4931,26 @@ window.UNIT_DATA = {
             "heading": "West Africa’s Proud Trading Power",
             "date": "c. AD 1485–1850",
             "img": "/units/ks2_kingdom_of_benin/assets/banner_l5_portuguese_caravel_ships_maritime.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Diplomatic Equals With European Crowns",
             "connective": "For four centuries, Benin traded on its own royal rules.",
             "html": "Pre-colonial <strong>Benin</strong> regulated European ships, turned imported <strong>manillas</strong> into art, and maintained <strong>model avenues</strong>.",
-            "spoken": "For four centuries, Benin traded on its own royal rules. <short pause> Pre-colonial Benin regulated European ships, turned imported manillas into art, and maintained model avenues."
+            "spoken": "For four centuries, Benin traded on its own royal rules. <short pause> Pre-colonial Benin regulated European ships, turned imported manillas into art, and maintained model avenues.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Benin traded as diplomatic equals with Portuguese ships at Gwato port",
+              "leftTitle": "Benin Kingdom",
+              "leftRole": "Oba Sets Prices",
+              "leftNeed": "Trades pepper, cloth",
+              "leftGive": "Sends Lisbon envoys",
+              "rightTitle": "European Ships",
+              "rightRole": "Gwato Port Trade",
+              "rightNeed": "Bring brass manillas",
+              "rightGive": "Bring cowrie shells",
+              "centerLabel": "TRADE",
+              "bottomNote": "AD 1485–1850: Benin led trade & melted manillas into art"
+            }
           }
         ],
         "takeaway": "From 1485, the Oba regulated foreign ships at Gwato port, melted imported brass manillas into plaques, and impressed Europe in Olfert Dapper’s 1668 account of Benin’s thirty wide streets.",
@@ -5618,13 +5820,39 @@ window.UNIT_DATA = {
             "heading": "1897 Trade Clash & Invasion",
             "date": "1888–Feb 1897",
             "img": "/units/ks2_kingdom_of_benin/assets/british_punitive_expedition_1897_troops.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "1,200 Troops in Feb 1897",
             "connective": "Why did Britain invade Benin in 1897, and should looted bronzes return?",
             "html": "Clashing with <strong>Oba Ovonramwen</strong> over <strong>palm oil and rubber</strong>, Britain launched the <strong>February 1897 invasion</strong>.",
             "paired_prose_hash": "f5874f2158",
-            "spoken": "Why did Britain invade Benin in 1897, and should looted bronzes return? <short pause> Clashing with Oba Ovonramwen over palm oil and rubber, Britain launched the February 1897 invasion."
+            "spoken": "Why did Britain invade Benin in 1897, and should looted bronzes return? <short pause> Clashing with Oba Ovonramwen over palm oil and rubber, Britain launched the February 1897 invasion.",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Trade dispute between Benin and Britain leading to the February 1897 invasion",
+              "leftHeader": "BENIN RIGHTS",
+              "rightHeader": "1897 BRITISH RAID",
+              "leftItems": [
+                {
+                  "title": "Oba Ovonramwen",
+                  "sub": "Guarded Edo trade rules"
+                },
+                {
+                  "title": "Palm Oil & Rubber",
+                  "sub": "Valuable Edo resources"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "1,200 Troops Sent",
+                  "sub": "February 1897 invasion"
+                },
+                {
+                  "title": "4,000+ Works Taken",
+                  "sub": "Sold to world museums"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -5658,12 +5886,24 @@ window.UNIT_DATA = {
             "heading": "A Living Thousand-Year Edo Story",
             "date": "c. AD 900–Present",
             "img": "/units/ks2_kingdom_of_benin/assets/banner_l6_benin_city_modern_edo_nigeria.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Earthworks + Master Bronzes + Living Court",
             "connective": "From AD 900 Ogiso moats to today’s Igun Street, Edo heritage endures.",
             "html": "The <strong>Kingdom of Benin</strong> shines on through giant <strong>Iya walls</strong>, <strong>lost-wax bronzes</strong>, <strong>restitution</strong>, and <strong>living Edo pride</strong>.",
-            "spoken": "From AD 900 Ogiso moats to today’s Igun Street, Edo heritage endures. <short pause> The Kingdom of Benin shines on through giant Iya walls, lost-wax bronzes, restitution, and living Edo pride."
+            "spoken": "From AD 900 Ogiso moats to today’s Igun Street, Edo heritage endures. <short pause> The Kingdom of Benin shines on through giant Iya walls, lost-wax bronzes, restitution, and living Edo pride.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Over 1,000 years of living Edo heritage from ancient Iya walls to modern restitution",
+              "percent": 95,
+              "statText": "1000+",
+              "gaugeLabel": "EDO YEARS",
+              "ringColor": "#7c3aed",
+              "fromTitle": "ANCIENT TO 1897",
+              "fromSub": "Iya walls & lost-wax bronzes",
+              "toTitle": "LIVING HERITAGE",
+              "toSub": "Restitution & Igun casters today"
+            }
           }
         ],
         "takeaway": "After British forces invaded over palm-oil trade in February 1897 and looted 4,000+ bronzes, modern restitution is returning treasures to Nigeria where Oba Ewuare II and Igun Street casters thrive today.",

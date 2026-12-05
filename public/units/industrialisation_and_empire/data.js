@@ -1499,7 +1499,7 @@ export default {
               "Portsmouth Dockyard",
               "Royal Navy",
               "Swedish Orgrounds iron",
-              "decarburisation"
+              "purifying coal-smelted metal"
             ]
           },
           "model_answer": "A primary reason Henry Cort achieved his breakthrough in wrought iron production at Funtley in 1784 was his innovative combination of the puddling furnace and grooved rollers. By stirring pig iron in a reverberatory furnace with iron oxide, Cort burned away impurities using coal instead of scarce charcoal, while grooved rollers squeezed out slag fifteen times faster than traditional hammering.<br><br>Furthermore, the Royal Navy provided huge commercial demand. Britain’s dockyards needed thousands of durable iron hoops, bolts, and anchors to maintain naval supremacy. Cort's ability to produce cheap, high-quality British iron freed the Admiralty from dependence on expensive Swedish and Russian imports.",
@@ -3008,7 +3008,7 @@ export default {
               "factory inspectors",
               "Sadler Committee",
               "state regulation",
-              "laissez-faire"
+              "Lord Ashley (Shaftesbury)"
             ]
           },
           "model_answer": "One significant consequence of the 1833 Factory Act was the introduction of statutory legal limits on child labour and independent factory inspectors. Specifically, the Act banned the employment of children under nine and limited nine- to thirteen-year-olds to an eight-hour workday. Crucially, appointing four independent government inspectors broke laissez-faire, establishing the legal principle that the state must protect vulnerable workers.",

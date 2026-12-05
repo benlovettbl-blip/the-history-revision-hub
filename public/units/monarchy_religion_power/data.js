@@ -2993,7 +2993,7 @@ export default {
               "Supreme Governor",
               "Act of Uniformity (1559)",
               "12d recusancy fines",
-              "outward conformity"
+              "English prayer book"
             ],
             "connective_bank": [
               "One key reason...",
@@ -3043,7 +3043,7 @@ export default {
               "Act of Uniformity",
               "Book of Common Prayer",
               "recusancy fines (12d)",
-              "outward conformity"
+              "English prayer book"
             ],
             "connective_bank": [
               "One key reason...",
@@ -4875,7 +4875,7 @@ export default {
               "Sir John Hawkins",
               "race-built galleons",
               "low forecastles",
-              "manoeuvrability",
+              "faster, lower hulls",
               "culverin cannons",
               "long-range broadsides"
             ],
@@ -8522,7 +8522,7 @@ export default {
               "Parliamentary Sovereignty",
               "Constitutional Monarchy",
               "taxation by consent",
-              "suspension of laws",
+              "ending the royal veto",
               "William and Mary"
             ],
             "connective_bank": [

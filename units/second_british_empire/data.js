@@ -1165,8 +1165,8 @@ export default {
               "Royal Navy",
               "Pax Britannica",
               "naval supremacy",
-              "coaling stations",
-              "Suez Canal"
+              "Admiral Lord Nelson (Trafalgar)",
+              "HMS Victory"
             ]
           },
           "model_answer": "A primary reason naval supremacy was vital for the British Empire was the protection of vital global trade routes. The Royal Navy enforced the 'Pax Britannica', guarding merchant ships carrying raw materials like cotton, tea, and sugar back to British factories. Royal dockyards like Portsmouth built and repaired steam-powered ironclads, ensuring Britain maintained a two-power standard.<br><br>Furthermore, industrial dockyards enabled rapid military force projection. Coaling stations at strategic choke points like Gibraltar, Malta, and Singapore allowed steam warships to patrol worldwide, deterring rival empires and securing Britain's global trade monopoly.",
@@ -4009,7 +4009,7 @@ export default {
               "Lord Dalhousie",
               "Awadh (Oudh)",
               "Rani of Jhansi",
-              "Mangal Pandey",
+              "Meerut garrison (May 1857)",
               "Bahadur Shah Zafar"
             ]
           },
@@ -6677,8 +6677,8 @@ export default {
             "word_bank": [
               "Drain of Wealth",
               "Dadabhai Naoroji",
-              "Niall Ferguson",
-              "Shashi Tharoor",
+              "Great Exhibition (1851)",
+              "1876–78 Indian Famine",
               "famines",
               "railways",
               "common law",

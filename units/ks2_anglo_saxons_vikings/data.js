@@ -3433,13 +3433,13 @@ window.UNIT_DATA = {
             "Alfred Jewel",
             "Old English",
             "reading pointer",
-            "education"
+            "court schools"
           ],
           "key_terms": [
             "Alfred Jewel",
             "Old English",
             "reading pointer",
-            "education"
+            "court schools"
           ],
           "hints": [
             "Translate the Old English gold lettering around the edge (\"Alfred ordered me to be made\").",

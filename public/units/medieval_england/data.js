@@ -4934,7 +4934,7 @@ export default {
             "word_bank": [
               "eyewitness monk",
               "medieval hagiography",
-              "canonisation (1173)",
+              "healing miracles at Canterbury",
               "modern secular historian",
               "Constitutions of Clarendon (1164)",
               "criminous clerks",

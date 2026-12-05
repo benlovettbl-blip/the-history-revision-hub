@@ -3446,13 +3446,13 @@ window.UNIT_DATA = {
           "word_bank": [
             "Milecastle 39",
             "steep crags",
-            "sentries",
+            "auxiliary regiments",
             "border taxes"
           ],
           "key_terms": [
             "Milecastle 39",
             "steep crags",
-            "sentries",
+            "auxiliary regiments",
             "border taxes"
           ],
           "hints": [

@@ -1727,8 +1727,8 @@
               "vocab_bank": [
                 "divine punishment",
                 "original sin",
-                "flagellants",
-                "tithes",
+                "penitential street processions",
+                "holy relics & indulgences",
                 "pilgrimage",
                 "Canterbury",
                 "Galen",
@@ -2623,9 +2623,9 @@
           "decimal": "[1.2.1]",
           "title": "Hippocrates and the Secular Shift in Medicine",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, university doctors in England also used **rational explanations** inherited from **Hippocrates**, an ancient Greek physician. Rejecting gods and demonic possession, the **Hippocratic clinical method** championed careful bedside observation and recording patient symptoms. Physicians logged pulse, rashes, and fevers systematically, explaining sickness as a physical imbalance inside the human body.</p><p><span class=\"para-ref\">[1.2]</span> Medieval doctors also swore the **Hippocratic Oath**, a secular ethical code binding physicians to preserve life, protect confidentiality, and cause no deliberate harm. Preserved by Islamic scholars and translated into Latin by the thirteenth century, Hippocrates' books anchored European **university medical faculties** at Oxford, Cambridge, and Paris. Yet professors revered his pages as fixed truth rather than testing them afresh.</p>",
-          "image": "/images/edexcel_medicine/kt12/med_l1_2_b0_hippocrates_portrait_wellcome.jpg",
-          "image_alt": "Seventeenth-century line engraving inscribed HIPPOCRATIS COI showing Hippocrates of Cos seated at a writing desk with quill, open medical treatise, surgical scissors, herbs, and lidded apothecary vessels",
-          "caption": "Hippocrates of Cos (c.460–c.370 BC, engraving by Pieter Philippe, 1665, Wellcome Collection L0046422): Rejecting supernatural curses, Hippocrates pioneered secular bedside observation, detailed symptom recording, and the ethical Hippocratic Oath.",
+          "image": "/images/edexcel_medicine/kt12/med_l1_2_hippocrates_aphorisms_wellcome.jpg",
+          "image_alt": "Illuminated medieval manuscript spread of Hippocrates' Aphorisms (Wellcome Collection L0030310), with a miniature of a seated physician writing outdoors on the left folio and decorated Latin text beginning 'VITA brevis, ars uero longa' on the right",
+          "caption": "Medieval Manuscript of Hippocrates’ Aphorisms (Wellcome Collection L0030310): Opening with the famous motto 'Life is short, the art long' ('Vita brevis, ars vero longa'), Latin copies of Hippocratic texts anchored European university medicine and bedside clinical observation.",
           "theme_heading": "Hippocrates and the Secular Shift in Medicine",
           "sources": [
             {
@@ -2706,9 +2706,9 @@
           "decimal": "[1.2.3]",
           "title": "Galen's Theory of Opposites and Animal Dissections",
           "text": "<p><span class=\"para-ref\">[3.1]</span> In England, medieval physicians relied above all on the enduring influence of **Claudius Galen**, a Greek doctor in second-century Rome who built the **Theory of Opposites**. Where Hippocrates favoured passive rest, Galen argued that contraries cure contraries through active rebalancing. Doctors treated cold, moist phlegm with hot crushed pepper and wine, or calmed hot fevers with cooling cucumber.</p><p><span class=\"para-ref\">[3.2]</span> Medieval anatomy also rested on Galen's treatises, even though ancient Roman law had forbidden **human dissection**. Forced to cut open pigs, monkeys, and dogs instead, Galen passed over three hundred animal dissection errors into medieval Europe. His mistakes—including a two-bone human jawbone and invisible **heart septum** pores—went unquestioned in Church-backed universities until 1500.</p>",
-          "image": "/images/edexcel_medicine/kt12/med_l1_2_b2_galen_portrait_wellcome.jpg",
-          "image_alt": "Classical portrait line engraving inscribed Galen showing the bearded Roman physician Claudius Galen of Pergamon in draped classical tunic and cloak",
-          "caption": "Claudius Galen of Pergamon (AD 129–c.216, Wellcome Collection L0012587): Physician to gladiators and Roman emperors, Galen expanded the Four Humours with his active Theory of Opposites and animal dissections endorsed by the medieval Church.",
+          "image": "/images/edexcel_medicine/kt12/med_l1_2_galen_opera_omnia_title_wellcome.jpg",
+          "image_alt": "1556 Venice woodcut title page of Galen's collected Latin works (Galeni Extra ordinem Classium Libri, Giunta press, Wellcome Collection L0005026), bordered by clinical scenes and a lower frieze depicting Claudius Galen dissecting a pig before Roman scholars",
+          "caption": "Galen’s Collected Medical Works and Pig Dissection (Woodcut title page, Venice, 1556, Wellcome Collection L0005026): Border panels depict bedside diagnosis while the bottom frieze shows Galen dissecting a pig before Roman scholars—reflecting the animal dissections behind his enduring anatomical errors.",
           "theme_heading": "Galen's Theory of Opposites and Animal Dissections",
           "sources": [
             {
@@ -3944,7 +3944,7 @@
             "badge": "Stage 1",
             "heading": "Hippocrates & Bedside Observation",
             "date": "c1250–1500",
-            "img": "/images/hippocrates_portrait.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l1_2_hippocrates_aphorisms_wellcome.jpg",
             "mode": "contain-light",
             "stat": "Hippocratic Oath & Careful Symptom Notes",
             "html": "Medieval universities taught the ancient books of <strong>Hippocrates</strong>, which rejected angry gods, urged doctors to <strong>observe symptoms</strong> carefully, and set the ethical <strong>Hippocratic Oath</strong>.",
@@ -3995,7 +3995,7 @@
             "badge": "Stage 3",
             "heading": "Galen’s Theory of Opposites",
             "date": "c1250–1500",
-            "img": "/images/galen_portrait.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l1_2_galen_opera_omnia_title_wellcome.jpg",
             "mode": "caviglioli_svg",
             "stat": "Hot Pepper for Chills; Cucumber for Fever",
             "html": "Using <strong>Claudius Galen’s</strong> <strong>Theory of Opposites</strong>, doctors treated hot fevers with cooling cucumber—repeating 300 <strong>animal dissection mistakes</strong> across England until 1500.",
@@ -4056,7 +4056,7 @@
             "isOutcome": true,
             "heading": "Logical Theory, Zero Germs",
             "date": "By c1500",
-            "img": "/images/edexcel_medicine/kt12/med_l1_2_b2_galen_portrait_wellcome.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l1_2_four_humours_thurneisser_1574.jpg",
             "mode": "caviglioli_svg",
             "stat": "1,400 Years of Unchallenged Authority",
             "html": "The Four Humours felt <strong>logical and complete</strong> because every symptom matched a fluid or season—hiding the true <strong>bacterial causes</strong> of disease until the 1800s.",
@@ -7707,7 +7707,7 @@
             "isOutcome": true,
             "heading": "Care Shaped by Class & Faith",
             "date": "By c1500",
-            "img": "/images/rahere_st_bartholomew.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l1_4_st_bartholomews_courtyard_wellcome.jpg",
             "mode": "caviglioli_svg",
             "stat": "Rich Bought Theory; Poor Relied on Kin",
             "html": "Medieval care split sharply by wealth: nobles paid <strong>physicians</strong>, monasteries offered <strong>spiritual rest</strong>, and peasant families relied on <strong>women healers</strong> and craft surgeons.",
@@ -9974,8 +9974,9 @@
             "<p><span class=\"para-ref\">[2.1]</span> Alongside printing, **Renaissance Humanism** prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the **fall of Constantinople** in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p>",
             "<p><span class=\"para-ref\">[2.2]</span> Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through **direct human dissection** rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a **scientific approach** to medicine.</p>"
           ],
-          "image": "/images/med_stage_erasmus_holbein.jpg",
-          "caption": "Desiderius Erasmus of Rotterdam Writing (Oil on panel by Hans Holbein the Younger, 1523, Kunstmuseum Basel): Leading Renaissance Christian humanists returned directly to original Greek manuscripts (\"ad fontes\"), exposing translation errors in medieval scholastic editions of Galen and encouraging critical enquiry."
+          "image": "/images/edexcel_medicine/kt12/med_l2_1_erasmus_1516_titlepage.jpg",
+          "caption": "Renaissance Humanist Printing and Greek Scholarship (Title page of Erasmus’s Greek-Latin New Testament, printed by Johann Froben, Basel, 1516): Humanist scholars returned directly to original Greek manuscripts ('ad graecam veritatem'), exposing medieval Latin copyist errors and inspiring physicians to question ancient authority.",
+          "image_alt": "Printed 1516 Basel title page of the humanist Greek-Latin Novum Instrumentum printed by Johann Froben, with Latin lines stating the text was checked directly against original Greek manuscripts ('ad graecam ueritatem')"
         },
         {
           "theme": "The Royal Society and the Spirit of Nullius in Verba (1660)",
@@ -11155,7 +11156,7 @@
               "vocab_bank": [
                 "Gutenberg press (c1440)",
                 "William Caxton (1476)",
-                "clerical monopoly",
+                "Renaissance Humanism",
                 "vernacular translations",
                 "Royal Society (1660)",
                 "Royal Charter (1662)",
@@ -11304,7 +11305,7 @@
             "badge": "Stage 2",
             "heading": "Humanism Questions Ancient Texts",
             "date": "c1500",
-            "img": "/images/med_stage_erasmus_holbein.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l2_1_erasmus_1516_titlepage.jpg",
             "mode": "caviglioli_svg",
             "stat": "Fresh Greek Copies Exposed Errors",
             "html": "<strong>Renaissance Humanists</strong> studied original <strong>Greek books</strong>, spotting copying mistakes and urging doctors to <strong>test Galen’s claims</strong> with their own eyes.",
@@ -11818,9 +11819,9 @@
             "<p><span class=\"para-ref\">[1.1]</span> In mid-seventeenth-century London, practical physician **Dr Thomas Sydenham** pioneered a scientific approach to improving **diagnosis**. Insisting true medical skill came from sickrooms rather than Galenic books or star charts, he earned the admiring nickname **the English Hippocrates**. Medical knowledge, Sydenham declared, had to be learned directly at the patient's bedside among suffering London families.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Sitting beside hundreds of feverish London sickbeds, Sydenham tracked pulse, skin tone, breathing, and fever patterns to capture how real illnesses progressed day by day. Observing that human bodies often healed without aggressive interference, he urged doctors to observe natural healing without intervening with unnecessary purges. Careful daily **case notes** curbed harmful over-treatment at the **bedside**.</p>"
           ],
-          "image": "/images/edexcel_medicine/kt12/med_l2_2_b0_thomas_sydenham_mary_beale.jpg",
-          "image_alt": "Oil portrait on canvas of Dr Thomas Sydenham painted by Mary Beale in 1688 showing Sydenham with silver-grey shoulder-length hair, floral lace collar, and brown cloak",
-          "caption": "Dr Thomas Sydenham, \"The English Hippocrates\" (Oil on canvas by Mary Beale, 1688, National Portrait Gallery NPG 3901): Rejecting armchair reliance on ancient Latin treatises, Sydenham insisted doctors must visit the sickbed and record patients’ actual symptoms."
+          "image": "/images/edexcel_medicine/kt12/med_l2_2_steen_doctors_visit_wga.jpg",
+          "image_alt": "Seventeenth-century Dutch oil painting showing a physician taking the wrist pulse of a reclining female patient beside a curtained sickbed, candle, medicine glass, and spoon (Apsley House)",
+          "caption": "Seventeenth-Century Bedside Examination (The Doctor’s Visit, oil painting by Jan Steen, c.1660s, Apsley House): Feeling a patient’s pulse and inspecting symptoms directly at the sickbed reflected the shift championed by Dr Thomas Sydenham away from textbook guesswork toward careful clinical observation."
         },
         {
           "theme": "Empirical Therapeutics: Cinchona Bark for Malaria",
@@ -13061,7 +13062,7 @@
             "badge": "Stage 1",
             "heading": "“The English Hippocrates”",
             "date": "1660s",
-            "img": "/images/thomas_sydenham_portrait.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l2_2_steen_doctors_visit_wga.jpg",
             "mode": "contain",
             "stat": "Hands-On Symptom Notes Over Latin Books",
             "html": "London doctor <strong>Thomas Sydenham</strong> told physicians to leave dusty libraries for the sickbed, keeping <strong>bedside logs</strong> of pulse, rash, and fever across hundreds of cases.",
@@ -15025,7 +15026,7 @@
             "badge": "Stage 4",
             "heading": "Galenist Anger & Padua Exit",
             "date": "1544",
-            "img": "/images/galen_portrait.jpg",
+            "img": "/images/edexcel_medicine/kt12/med_l2_3_ketham_anatomy_1494_met.jpg",
             "mode": "caviglioli_svg",
             "stat": "Sylvius Claimed Human Bodies Had Changed!",
             "html": "Traditionalists like Jacobus Sylvius called Vesalius mad, claiming human bodies had changed since <strong>Galen’s day</strong>! Hurt by attacks, Vesalius <strong>left Padua in 1544</strong> to serve Charles V.",
@@ -15498,9 +15499,9 @@
             "<p><span class=\"para-ref\">[2.1]</span> Next, Harvey used quantitative **mathematical calculations** to prove the discovery of the **circulation of the blood** beyond reasonable doubt. Measuring human heart ventricles, he calculated two ounces of blood left the heart with each beat. Across seventy beats per minute, the heart pumped **over five hundred pints** of blood hourly—three times adult body weight.</p>",
             "<p><span class=\"para-ref\">[2.2]</span> Digested food could never produce that vast quantity of fresh blood continually without bursting every artery apart. Harvey's maths permanently refuted Galen's ancient claim that the **liver** continuously manufactured fresh blood from food burned up as bodily fuel. Instead, Harvey proved the exact same blood moved through the body by circulating continuously in an **endless closed loop**.</p>"
           ],
-          "image": "/images/edexcel_medicine/kt12/med_l2_4_b1_william_harvey_rolls_park_wellcome.jpg",
-          "caption": "Dr William Harvey (c.1627, The Rolls Park Portrait, Wellcome Collection M0015998): Physician Extraordinary to King James I and Physician in Ordinary to King Charles I, Harvey combined mechanical pump models with quantitative blood-volume calculations.",
-          "image_alt": "Contemporary oval portrait inscribed Doctor William Harvey showing the bearded English royal physician in white ruff collar and dark buttoned doublet (c.1627, Rolls Park Portrait, Wellcome Collection M0015998)"
+          "image": "/images/lower_tractatus_de_corde_heart_1669.jpg",
+          "caption": "Muscular Anatomy of the Heart and Great Vessels (1669 copperplate engraving from Tractatus de Corde, Wellcome Collection L0019687): Detailed seventeenth-century heart dissections confirmed William Harvey’s breakthrough that the heart functions as a muscular mechanical pump driving blood continuously around the body.",
+          "image_alt": "Seventeenth-century copperplate anatomical engraving (Tab. 1, Figs. 1–6, Tractatus de Corde, 1669, Wellcome Collection L0019687) depicting the heart's muscular chambers, spiral muscle fibres, and major arterial arches"
         },
         {
           "theme": "De Motu Cordis (1628) and the Tourniquet Experiment",
@@ -15633,9 +15634,9 @@
             "<p><span class=\"para-ref\">[5.1]</span> One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through **capillaries**. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> In **1661**, four years after Harvey's death, Italian anatomist **Marcello Malpighi** examined thin living frog lungs under a new compound microscope. There he observed delicate **microscopic capillary vessels** connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>"
           ],
-          "image": "/images/med_stage_marcello_malpighi.jpg",
-          "caption": "Professor Marcello Malpighi of Bologna (1628–1694): Armed with compound lenses in 1661, Malpighi identified microscopic capillary vessels inside frog lungs—discovering the missing physical bridge between arteries and veins that completed William Harvey's circulation theory.",
-          "image_alt": "Seventeenth-century oil portrait of Italian anatomist and microscopist Marcello Malpighi in academic robes"
+          "image": "/images/med_stage_hooke_microscope.jpg",
+          "caption": "Seventeenth-Century Compound Microscope and Illuminator (Engraving, 1665, Royal Society / Wellcome Collection): Improved compound lenses allowed Marcello Malpighi in 1661 to magnify frog lung tissue and observe microscopic capillaries bridging arteries and veins.",
+          "image_alt": "Seventeenth-century copperplate engraving (Figs. 5–6, 1665, The Royal Society / Wellcome Collection) depicting a brass-and-leather compound microscope alongside a spherical water-filled glass condenser and oil lamp for illuminating tiny specimens"
         }
       ],
       "vocab": [
@@ -16775,7 +16776,7 @@
             "badge": "Stage 2",
             "heading": "Heart as Pump & Volume Maths",
             "date": "1620s",
-            "img": "/images/william_harvey_npg.jpg",
+            "img": "/images/lower_tractatus_de_corde_heart_1669.jpg",
             "mode": "contain-light",
             "stat": "Over 500 Pints Pumped Every Hour",
             "html": "Calculating that the heart pumps over 500 pints <strong>an hour</strong>, Harvey proved the liver could never make new blood that fast—disproving <strong>Galen’s liver idea</strong> with a <strong>mechanical pump</strong>.",
@@ -16848,7 +16849,7 @@
             "isOutcome": true,
             "heading": "Physiology Reborn, Bleeding Kept",
             "date": "After 1661",
-            "img": "/images/med_stage_marcello_malpighi.jpg",
+            "img": "/images/med_stage_hooke_microscope.jpg",
             "mode": "caviglioli_svg",
             "stat": "Base of Modern Heart & Blood Science",
             "html": "Harvey’s <strong>experiments</strong> and maths overturned 1,400 years of Galen, founding <strong>modern body science</strong>—even though safe <strong>blood transfusions</strong> had to wait until 1901.",
@@ -19391,9 +19392,9 @@
             "<p><span class=\"para-ref\">[3.1]</span> Even so, the impact in Britain of **Pasteur's Germ Theory** was delayed for over a decade by stubborn medical scepticism. Influential London physician **Dr Charlton Bastian** defended spontaneous generation, arguing internal human diseases arose from chemical imbalances inside tissue. Conservative doctors also dismissed Pasteur because he was a laboratory chemist studying wine fermentation rather than human pathology.</p>",
             "<p><span class=\"para-ref\">[3.2]</span> Senior British physicians clung to traditional miasma orthodoxy rather than overturn careers built on bad air. Opinion shifted in the 1870s after physicist **John Tyndall** staged dusty light-beam lectures at the Royal Society proving airborne particles carried microbes, countering Bastian. Meanwhile, Scottish surgeon **Joseph Lister** cut ward infections using antiseptic surgery, winning younger doctors over.</p>"
           ],
-          "image": "/images/upgraded/gcse-med-eee/med_l3_1_john_tyndall_portrait.jpg",
-          "caption": "Professor John Tyndall FRS (1820–1893, Royal Institution, London): Using an illuminated dust-free optical chamber in the 1870s, physicist John Tyndall demonstrated airborne heat-resistant bacterial spores and lectured tirelessly to win sceptical British doctors over to Pasteur’s Germ Theory.",
-          "image_alt": "Nineteenth-century studio portrait photograph of physicist Professor John Tyndall FRS, defender of Louis Pasteur's Germ Theory in Britain"
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l1_tyndall_optical_box_1876.jpg",
+          "caption": "John Tyndall’s Dust-Free Optical Box (Royal Society illustration, 1876): By shining a light beam through sealed glass windows until floating dust settled, Tyndall proved that optically pure air left broth tubes sterile—refuting Bastian’s spontaneous generation claims and backing Pasteur’s Germ Theory.",
+          "image_alt": "1876 Royal Society scientific diagram of John Tyndall's sealed wooden dust-free optical box with a beam of light passing through side windows (w), coiled swan-neck air tubes (a, b) on top, and glass infusion tubes below"
         },
         {
           "act": 4,
@@ -20631,7 +20632,7 @@
             "badge": "Stage 3",
             "heading": "Slow Acceptance in Britain",
             "date": "1867–1876",
-            "img": "/images/med_stage_john_tyndall.jpg",
+            "img": "/images/edexcel_medicine/kt3/med_kt3_l1_tyndall_optical_box_1876.jpg",
             "mode": "caviglioli_svg",
             "stat": "Many British Doctors Still Trusted Miasma",
             "html": "Traditional British doctors like <strong>Dr Henry Bastian</strong> doubted Pasteur because he was a chemist, clinging to <strong>spontaneous generation</strong> until John Tyndall and Koch proved germs right.",
@@ -21091,9 +21092,9 @@
             "<p><span class=\"para-ref\">[1.1]</span> Across eighteenth-century Britain, **smallpox** was the nation's deadliest epidemic killer, claiming roughly forty thousand people annually and blinding or scarring survivors. Before Jenner and the development of vaccination, the sole defence was **inoculation**, also called variolation. Aristocratic traveller **Lady Mary Wortley Montagu** introduced it from the Ottoman Empire in 1721 after watching Constantinople healers rub smallpox pus into scratches.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> By the 1760s, commercial doctors charged steep **Suttonian method** fees for weeks of isolation, excluding working-class families completely. Worse still, variolation rubbed **live smallpox matter** into open skin and left inoculated patients actively contagious. Consequently, live smallpox matter killed 2–3% of patients and sparked fresh epidemics whenever treated people walked through unimmunised urban slums.</p>"
           ],
-          "image": "/images/edexcel_medicine/kt3/med_kt3_l2_b0_lady_mary_montagu_1803.jpg",
-          "caption": "Lady Mary Wortley Montagu (1689–1762, stipple engraving by Caroline Watson, 1803, Wellcome Collection V0004079): Having survived disfiguring smallpox herself and witnessed Ottoman variolation in Constantinople, she had her young children inoculated in 1718 and 1721.",
-          "image_alt": "Oval 1803 stipple engraving by Caroline Watson titled Lady Mary Pierrepont, 1710 portraying Lady Mary Wortley Montagu, who introduced smallpox variolation to Britain in 1721"
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l2_variolation_vs_cowpox_arm.jpg",
+          "caption": "Smallpox Variolation vs Cowpox Vaccination on Day 14 (Contemporary medical watercolour, Wellcome Collection L0015949): Rubbing live smallpox matter into the skin produced severe contagious pustules (left) that could kill 2–3% of patients and trigger fresh outbreaks—far riskier than the single localised cowpox lesion (right).",
+          "image_alt": "Contemporary colour medical watercolour comparing two bare arms on the 14th Day (Wellcome Collection L0015949): the left arm covered in a severe cluster of live smallpox variolation pustules and surrounding rash, contrasted with a single neat cowpox vesicle on the right arm"
         },
         {
           "act": 2,
@@ -22045,7 +22046,7 @@
                 "Royal Society scepticism",
                 "1840 Vaccination Act",
                 "Compulsory Vaccination (1853)",
-                "1871 Enforcement Act",
+                "Vaccination Act of 1871",
                 "Anti-Vaccination League",
                 "Public Health Act (1875)"
               ]
@@ -22515,7 +22516,7 @@
             "badge": "Stage 4",
             "heading": "£30,000 Grants & 1840 Ban",
             "date": "1802–1840",
-            "img": "/images/edward_jenner.jpg",
+            "img": "/images/edexcel_medicine/kt3/med_kt3_l2_vaccination_clinic_wellcome.jpg",
             "mode": "caviglioli_svg",
             "stat": "1840 Act: Free Vaccine & Inoculation Banned",
             "html": "Real results won Parliament over: MPs gave Jenner <strong>£30,000 in grants</strong> (1802–07), and the <strong>1840 Vaccination Act</strong> funded free infant vaccines while banning smallpox <strong>inoculation</strong>.",
@@ -23871,7 +23872,7 @@
                 "trained nurses",
                 "pavilion hospital plan",
                 "cross-ventilation",
-                "sanitation"
+                "Sanitary Commission"
               ]
             },
             "model_tiers": {
@@ -24379,7 +24380,7 @@
             "badge": "Stage 5",
             "heading": "St Thomas’ School & Mary Seacole",
             "date": "1855–1860",
-            "img": "/images/mary_seacole.jpg",
+            "img": "/images/edexcel_medicine/kt3/med_kt3_l3_seacole_british_hotel_blackwood.png",
             "mode": "contain",
             "stat": "£44,000 Nightingale Fund Opened School (1860)",
             "html": "Using the <strong>£44,000 Nightingale Fund</strong>, she opened <strong>St Thomas’ Training School (1860)</strong> under strict matrons, while <strong>Mary Seacole’s</strong> Crimean care also showed skilled nursing.",
@@ -24392,7 +24393,7 @@
             "isOutcome": true,
             "heading": "Respectable, Clean Modern Wards",
             "date": "By c1880",
-            "img": "/images/nightingale.jpg",
+            "img": "/images/pre_nightingale_hospital_conditions.jpg",
             "mode": "caviglioli_svg",
             "stat": "Right Sanitary Habits—Even Before Germs",
             "html": "Even though Nightingale still blamed <strong>miasma</strong>, her <strong>pavilion wards</strong>, spotless linen, and <strong>trained matrons</strong> turned Victorian death traps into clean, respected hospitals.",
@@ -24800,9 +24801,9 @@
           "title": "James Simpson and the Discovery of Chloroform (1847)",
           "theme_heading": "James Simpson and the Discovery of Chloroform (1847)",
           "text": "<p><span class=\"para-ref\">[2.1]</span> Effective pain relief arrived in November **1847**, when Edinburgh midwifery professor **James Young Simpson** hunted a smoother chemical alternative to irritating ether for childbirth. When Simpson and two assistants tested bottled chemicals after dinner, they inhaled **chloroform** vapour and knocked themselves unconscious under a dining table, waking convinced of chloroform's rapid, smooth sleep.</p><p><span class=\"para-ref\">[2.2]</span> Early **anaesthetics** still met stiff resistance across Britain. Cautious doctors feared sudden fatal cardiac overdoses after fifteen-year-old Hannah Greener died under chloroform in 1848. Meanwhile, conservative clergy claimed relieving labour pain violated God's biblical curse on Eve. Moral doubt vanished in 1853 after **Queen Victoria** inhaled chloroform from **Dr John Snow** during Prince Leopold's birth, praising its blessed relief.</p>",
-          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b1_queen_victoria_winterhalter.jpg",
-          "image_alt": "Oval royal oil portrait of young Queen Victoria by Franz Xaver Winterhalter wearing the Diamond Diadem, crimson off-the-shoulder gown, and blue ribbon and star of the Order of the Garter",
-          "caption": "Queen Victoria & \"Chloroform à la Reine\" (Portrait by Franz Xaver Winterhalter, Royal Collection): When Dr John Snow administered regulated chloroform vapour to thirty-three-year-old Queen Victoria during the birth of Prince Leopold in April 1853—which she praised as \"blessed chloroform, soothing, quieting and delightful beyond measure\"—religious and social hostility to obstetric pain relief evaporated.",
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_snow_chloroform_inhaler_wellcome.jpg",
+          "image_alt": "Museum photograph of Dr John Snow's silver-plated chloroform inhaler (Savigny & Co., St James's Street, Wellcome Collection L0018260), showing the cylindrical metal vaporising chamber, ribbed breathing tube, detachable valve cap, and dark face mask",
+          "caption": "Dr John Snow’s Regulated Chloroform Inhaler (Savigny & Co., London, Wellcome Collection L0018260): After James Simpson discovered chloroform in 1847 and Hannah Greener’s 1848 overdose death sparked safety fears, John Snow’s metered inhaler controlled vapour concentration—and was used when Queen Victoria praised chloroform during childbirth in 1853.",
           "isReversed": false,
           "sources": [
             {
@@ -26140,7 +26141,7 @@
             "badge": "Stage 3",
             "heading": "The “Black Period” of Surgery",
             "date": "1847–1865",
-            "img": "/images/med_stage_liston_ether_1846.jpg",
+            "img": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
             "mode": "caviglioli_svg",
             "pos": "center 50%",
             "stat": "Up to 50% Died from Wound Infection",
@@ -29905,7 +29906,7 @@
             "badge": "Stage 1",
             "heading": "Mendel & Family Illnesses",
             "date": "c1900–1940s",
-            "img": "/images/gregor_mendel_pea_experiments.jpg",
+            "img": "/images/edexcel_medicine/kt4/med_kt4_1_b2_mendel_pea_traits.png",
             "mode": "caviglioli_svg",
             "stat": "Germ Theory Could Not Explain Inherited Disease",
             "html": "Germ Theory could not explain family illnesses like haemophilia. Rediscovering <strong>Gregor Mendel’s work</strong> (1900) and spotting chromosomes proved traits passed down—yet the <strong>DNA code</strong> stayed hidden.",
@@ -33213,7 +33214,7 @@
                 "William Beveridge (1942)",
                 "Aneurin Bevan",
                 "NHS (1948)",
-                "BMA compromise",
+                "British Medical Association",
                 "free at point of delivery",
                 "kidney dialysis"
               ]
@@ -35429,7 +35430,7 @@
             "badge": "Stage 2",
             "heading": "Florey, Chain & Oxford Team",
             "date": "1938–1940",
-            "img": "/images/med_person_florey_chain.jpg",
+            "img": "/images/edexcel_medicine/kt4/med_kt4_4_b1_oxford_fermentation_vessel_wellcome.jpg",
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Milk Churns & Bedpans Brewed Pure Powder",
@@ -39211,7 +39212,7 @@
             "badge": "Stage 1",
             "heading": "Flanders Clay & Ypres Salient",
             "date": "1914–1917",
-            "img": "/images/ypres_salient_map_new.png",
+            "img": "/images/edexcel_medicine/kt5/med_kt5_l52_banner_passchendaele_mud_q5943.jpg",
             "mode": "caviglioli_svg",
             "stat": "Surrounded on 3 Sides by German Ridges",
             "html": "Across the <strong>British sector in Flanders</strong>, German high ground overlooked the <strong>Ypres Salient</strong> amid <strong>Hill 60 mines</strong> and deep <strong>Passchendaele liquid mud</strong>.",
@@ -39248,7 +39249,7 @@
             "badge": "Stage 2",
             "heading": "Zig-Zag Trench Layout",
             "date": "1914–1918",
-            "img": "/images/trench_construction_diagram_1914.png",
+            "img": "/images/cheshire_regiment_trench_opt.jpg",
             "mode": "caviglioli_svg",
             "stat": "Square Corners Blocked Shell Blasts",
             "html": "The <strong>trench system</strong> used a <strong>zig-zag layout</strong> of firebays and sharp corners (<strong>traverses</strong>) with sandbags and duckboards to stop blasts—making long stretchers hard to turn.",
@@ -44641,7 +44642,7 @@
             "isOutcome": true,
             "heading": "FANY Drivers & Forward Surgery",
             "date": "1914–1918",
-            "img": "/images/med_person_beauchamp.png",
+            "img": "/images/edexcel_medicine/kt5/med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg",
             "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Forward CCS Surgery Beat Sepsis",
@@ -46403,7 +46404,7 @@
             "isOutcome": true,
             "heading": "Limbs & Lives Saved at Scale",
             "date": "By 1918",
-            "img": "/images/med_person_jones.jpg",
+            "img": "/images/edexcel_medicine/kt5/med_kt5_l55_b4_thomas_splint_wellcome_l0057928.jpg",
             "mode": "caviglioli_svg",
             "stat": "Thousands Spared Amputation or Sepsis",
             "html": "Combining <strong>wound debridement</strong>, <strong>Carrel-Dakin tubes</strong>, <strong>Sir Robert Jones’s Thomas splint</strong>, and mobile X-rays conquered broken thighs and wound sepsis at British Clearing Stations.",

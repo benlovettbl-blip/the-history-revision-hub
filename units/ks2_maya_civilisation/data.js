@@ -603,13 +603,13 @@ window.UNIT_DATA = {
             "maize cobs",
             "dried and stored",
             "tortilla dough",
-            "Popol Vuh"
+            "Three Sisters"
           ],
           "key_terms": [
             "maize cobs",
             "dried and stored",
             "tortilla dough",
-            "Popol Vuh"
+            "Three Sisters"
           ],
           "hints": [
             "Explain how dried maize kernels could be stored safely for months through the dry season.",

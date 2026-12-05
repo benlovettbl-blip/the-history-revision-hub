@@ -339,13 +339,13 @@ window.UNIT_DATA = {
           "starter": "Each part of the 1939 Home Front Emergency Kit had a practical safety job: first, the cardboard gas mask box...",
           "word_bank": [
             "cardboard box",
-            "anti-dimming soap",
+            "anti-dimming stick",
             "criss-cross tape",
             "Identity Card"
           ],
           "key_terms": [
             "cardboard box",
-            "anti-dimming soap",
+            "anti-dimming stick",
             "criss-cross tape",
             "Identity Card"
           ],
@@ -495,8 +495,8 @@ window.UNIT_DATA = {
           "question": "How did adults and schoolchildren carry their gas masks around with them every day?",
           "q": "How did adults and schoolchildren carry their gas masks around with them every day?",
           "options": [
-            "Inside leather briefcases",
-            "Wrapped in newspaper parcels",
+            "Inside heavy leather briefcases locked with keys",
+            "Wrapped loosely inside damp daily newspaper parcels",
             "Inside square cardboard boxes on shoulder strings",
             "Inside tin lunchboxes"
           ],
@@ -510,9 +510,9 @@ window.UNIT_DATA = {
           "question": "What brightly coloured gas masks were given to toddlers to make them less frightening to wear?",
           "q": "What brightly coloured gas masks were given to toddlers to make them less frightening to wear?",
           "options": [
-            "Yellow \"Donald Duck\" gas masks",
+            "Bright yellow \"Donald Duck\" gas masks",
             "Red-and-blue \"Mickey Mouse\" gas masks",
-            "Green \"Peter Rabbit\" gas masks",
+            "Green painted \"Peter Rabbit\" gas masks",
             "Silver astronaut helmets"
           ],
           "correct": 1,
@@ -526,8 +526,8 @@ window.UNIT_DATA = {
           "q": "Why did the British government hand out 38 million free gas masks before war was even declared?",
           "options": [
             "They feared enemy aircraft might drop gas bombs on crowded towns",
-            "To keep faces warm during freezing winter nights",
-            "To protect workers from coal dust in mines",
+            "To keep people's faces warm while walking during freezing blackouts",
+            "To protect factory workers from thick coal dust inside deep mines",
             "To block thick smoke from steam trains"
           ],
           "correct": 0,
@@ -883,24 +883,50 @@ window.UNIT_DATA = {
             "heading": "38 Million Free Gas Masks",
             "date": "September 1939",
             "img": "/units/ks2_ww2/assets/gas_mask_warning_poster_1939.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "38 Million Respirators in Cardboard Boxes",
             "connective": "Fearing poison gas attacks, officials acted before any bombs fell.",
             "html": "Britain gave out <strong>38 million gas masks</strong> in cardboard shoulder boxes. Schoolchildren practised drills, while toddlers wore bright <strong>Mickey Mouse masks</strong>.",
             "paired_prose_hash": "fc78bad18a",
-            "spoken": "Fearing poison gas attacks, officials acted before any bombs fell. <short pause> Britain gave out 38 million gas masks in cardboard shoulder boxes. Schoolchildren practised drills, while toddlers wore bright Mickey Mouse masks ."
+            "spoken": "Fearing poison gas attacks, officials acted before any bombs fell. <short pause> Britain gave out 38 million gas masks in cardboard shoulder boxes. Schoolchildren practised drills, while toddlers wore bright Mickey Mouse masks .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "38 million free gas masks issued in September 1939 to protect British families",
+              "percent": 95,
+              "statText": "38m",
+              "gaugeLabel": "MASKS",
+              "ringColor": "#1e40af",
+              "fromTitle": "SEPT 1939 FEAR",
+              "fromSub": "Officials prepare before raids",
+              "toTitle": "EVERY HOME READY",
+              "toSub": "Boxed masks & Mickey Mouse sets"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "Blackout Curtains & Wardens",
             "date": "From 1 Sept 1939",
             "img": "/units/ks2_ww2/assets/arp_warden_duty_1941.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "1.4 Million Volunteer ARP Wardens Patrol",
             "connective": "Every town also had to hide itself after sunset.",
             "html": "Strict <strong>Blackout rules</strong> switched off streetlights and covered windows with <strong>thick curtains</strong>, while volunteer <strong>ARP wardens</strong> shouted if light showed.",
             "paired_prose_hash": "0d54311667",
-            "spoken": "Every town also had to hide itself after sunset. <short pause> Strict Blackout rules switched off streetlights and covered windows with thick curtains , while volunteer ARP wardens shouted if light showed."
+            "spoken": "Every town also had to hide itself after sunset. <short pause> Strict Blackout rules switched off streetlights and covered windows with thick curtains , while volunteer ARP wardens shouted if light showed.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Families hanging blackout curtains while 1.4 million volunteer ARP wardens patrol",
+              "leftTitle": "Families Inside",
+              "leftRole": "At Sunset",
+              "leftNeed": "Switch off lights",
+              "leftGive": "Hang thick curtains",
+              "rightTitle": "ARP Wardens",
+              "rightRole": "1.4m Volunteers",
+              "rightNeed": "Patrol dark streets",
+              "rightGive": "Spot window chinks",
+              "centerLabel": "DARK",
+              "bottomNote": "From 1 Sept 1939, Blackout rules hid towns from bombers"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -1171,13 +1197,13 @@ window.UNIT_DATA = {
             "luggage label",
             "Operation Pied Piper",
             "reception areas",
-            "English Channel"
+            "Devon, Cornwall & Wales"
           ],
           "key_terms": [
             "luggage label",
             "Operation Pied Piper",
             "reception areas",
-            "English Channel"
+            "Devon, Cornwall & Wales"
           ],
           "hints": [
             "Explain what details were written on the coat label so no child got lost among 1.5 million travellers.",
@@ -1196,13 +1222,13 @@ window.UNIT_DATA = {
           "starter": "The official September 1939 evacuee packing list was carefully chosen so children arrived prepared...",
           "word_bank": [
             "gas mask box",
-            "woollen jumper",
+            "warm jumper",
             "wash kit",
             "stamped postcard"
           ],
           "key_terms": [
             "gas mask box",
-            "woollen jumper",
+            "warm jumper",
             "wash kit",
             "stamped postcard"
           ],
@@ -1263,8 +1289,8 @@ window.UNIT_DATA = {
           "q": "What was pinned to every evacuee child's coat before boarding the train?",
           "options": [
             "A silver medal",
-            "A ration coupon book",
-            "A railway timetable",
+            "A green food and sweet ration booklet",
+            "A pocket steam train timetable sheet",
             "An official cardboard luggage label"
           ],
           "correct": 3,
@@ -1278,9 +1304,9 @@ window.UNIT_DATA = {
           "q": "Why were parents kept back from railway station platforms during evacuation departures?",
           "options": [
             "Because tickets cost too much",
-            "Because trains only departed at midnight",
+            "Because all evacuation steam trains only departed after midnight",
             "To prevent dangerous overcrowding and panic on the platforms",
-            "Because photography was banned"
+            "Because taking farewell photographs was forbidden across stations"
           ],
           "correct": 2,
           "answer": "To prevent dangerous overcrowding and panic on the platforms",
@@ -1352,10 +1378,10 @@ window.UNIT_DATA = {
           "question": "Where were evacuees led after stepping off country trains to have drinks and biscuits and meet host families?",
           "q": "Where were evacuees led after stepping off country trains to have drinks and biscuits and meet host families?",
           "options": [
-            "The nearest army barracks",
+            "The nearest brick army barracks",
             "The local church or village hall",
             "A country railway hotel",
-            "The town police station"
+            "The small countryside police post"
           ],
           "correct": 1,
           "answer": "The local church or village hall",
@@ -1369,8 +1395,8 @@ window.UNIT_DATA = {
           "options": [
             "A small weekly government payment for food",
             "A brand-new tractor",
-            "Free coal for ten years",
-            "A gold medal from the King"
+            "Free sacks of winter coal for ten whole years",
+            "A shiny gold medal signed by King George VI"
           ],
           "correct": 0,
           "answer": "A small weekly government payment for food",
@@ -1397,10 +1423,10 @@ window.UNIT_DATA = {
           "question": "Why do historians say British evacuees had mixed experiences in the countryside?",
           "q": "Why do historians say British evacuees had mixed experiences in the countryside?",
           "options": [
-            "Every evacuee was sent back to the city after one week",
+            "Every single evacuee was sent straight back to crowded city streets after one week",
             "All evacuees were forced to work in coal mines",
             "Some were treated like family, while others felt lonely or lived in strict homes",
-            "Only older teenagers were allowed to stay with host families"
+            "Only older teenagers were allowed to stay overnight with country host families"
           ],
           "correct": 2,
           "answer": "Some were treated like family, while others felt lonely or lived in strict homes",
@@ -1428,9 +1454,9 @@ window.UNIT_DATA = {
           "q": "Why did thousands of evacuees return home to cities at the end of 1939, before having to be evacuated again in 1940?",
           "options": [
             "No bombs fell during the quiet \"Phoney War\"",
-            "All country schools closed down",
+            "Every small countryside school closed for good",
             "Rationing ended at Christmas 1939",
-            "Trains stopped running to the countryside"
+            "Steam trains stopped running to country towns"
           ],
           "correct": 0,
           "answer": "No bombs fell during the quiet \"Phoney War\"",
@@ -1442,8 +1468,8 @@ window.UNIT_DATA = {
           "question": "What everyday countryside sights surprised many inner-city evacuees who had only seen food in shop crates?",
           "q": "What everyday countryside sights surprised many inner-city evacuees who had only seen food in shop crates?",
           "options": [
-            "Double-decker trams and streetlights",
-            "Factory chimneys and dockyard cranes",
+            "Double-decker city trams and bright streetlamps",
+            "Tall smoking factory chimneys and dockyard cranes",
             "Underground Tube escalators",
             "Live cows being milked and apples growing on trees"
           ],
@@ -1458,9 +1484,9 @@ window.UNIT_DATA = {
           "q": "What shocked some country host families when poorer inner-city evacuees first arrived?",
           "options": [
             "How many suitcases they brought",
-            "How much farm work they already knew",
+            "How much heavy farm ploughing they already knew",
             "How thin poorer inner-city children looked",
-            "How tall city children had grown"
+            "How remarkably tall the city children had grown"
           ],
           "correct": 2,
           "answer": "How thin poorer inner-city children looked",
@@ -1722,12 +1748,40 @@ window.UNIT_DATA = {
             "heading": "Operation Pied Piper Begins",
             "date": "1 Sept 1939",
             "img": "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "1.5 Million Evacuees Leave Big Cities",
             "connective": "What was it like for children sent away from home with a luggage label?",
             "html": "Under <strong>Operation Pied Piper</strong>, around <strong>1.5 million</strong> children and mothers kissed family goodbye and boarded trains wearing <strong>luggage labels</strong>.",
             "paired_prose_hash": "077871d58e",
-            "spoken": "What was it like for children sent away from home with a luggage label? <short pause> Under Operation Pied Piper , around 1.5 million children and mothers kissed family goodbye and boarded trains wearing luggage labels ."
+            "spoken": "What was it like for children sent away from home with a luggage label? <short pause> Under Operation Pied Piper , around 1.5 million children and mothers kissed family goodbye and boarded trains wearing luggage labels .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Operation Pied Piper moving 1.5 million evacuees from cities to village halls and country homes",
+              "kicker": "SEPT 1939 • OPERATION PIED PIPER",
+              "steps": [
+                {
+                  "label": "1.5m Leave",
+                  "sub1": "Wear labels &",
+                  "sub2": "board trains",
+                  "fill": "#ffffff",
+                  "stroke": "#64748b"
+                },
+                {
+                  "label": "Village Hall",
+                  "sub1": "Billeting picks",
+                  "sub2": "host families",
+                  "fill": "#f1f5f9",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Country Life",
+                  "sub1": "Safer from",
+                  "sub2": "city bombs",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -1747,13 +1801,39 @@ window.UNIT_DATA = {
             "heading": "Surprises on Country Farms",
             "date": "1940 Onwards",
             "img": "/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Fresh Country Air, Farm Chores & Homesickness",
             "connective": "Life in rural villages brought big surprises for city children.",
             "html": "Many children saw <strong>cows and farm pigs</strong> for the first time. Thousands found <strong>kind country homes</strong>, though others felt <strong>lonely and homesick</strong>.",
             "paired_prose_hash": "492439d928",
-            "spoken": "Life in rural villages brought big surprises for city children. <short pause> Many children saw cows and farm pigs for the first time. Thousands found kind country homes , though others felt lonely and homesick ."
+            "spoken": "Life in rural villages brought big surprises for city children. <short pause> Many children saw cows and farm pigs for the first time. Thousands found kind country homes , though others felt lonely and homesick .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing new country surprises with difficult feelings for evacuees",
+              "leftHeader": "COUNTRY SURPRISES",
+              "rightHeader": "HARD FEELINGS",
+              "leftItems": [
+                {
+                  "title": "Farm Animals",
+                  "sub": "First cows & pigs"
+                },
+                {
+                  "title": "Kind Hosts",
+                  "sub": "New rural friends"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Far From Home",
+                  "sub": "Missed city parents"
+                },
+                {
+                  "title": "Homesickness",
+                  "sub": "Hoped to stay paired"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -2114,8 +2194,8 @@ window.UNIT_DATA = {
           "question": "What was a Schultüte carried by six-year-olds in Germany on their first day of school?",
           "q": "What was a Schultüte carried by six-year-olds in Germany on their first day of school?",
           "options": [
-            "A leather satchel for gym shoes",
-            "A cardboard gas mask box",
+            "A heavy leather school satchel made only for outdoor gym shoes",
+            "A square cardboard gas mask box carried on a shoulder string",
             "A decorated cardboard cone filled with sweets and pencils",
             "A wooden ruler"
           ],
@@ -2145,8 +2225,8 @@ window.UNIT_DATA = {
           "q": "What everyday jobs did Jewish citizens across Germany work in before 1933?",
           "options": [
             "Shopkeepers, doctors, teachers, musicians, and factory workers",
-            "Only royal palace guards",
-            "Only deep-sea fishermen",
+            "Only uniformed royal palace guards stationed around city gates",
+            "Only deep-sea trawler fishermen working along northern coasts",
             "Only foreign diplomats"
           ],
           "correct": 0,
@@ -2159,9 +2239,9 @@ window.UNIT_DATA = {
           "question": "What everyday activities did Jewish children in Germany enjoy alongside their school classmates before 1933?",
           "q": "What everyday activities did Jewish children in Germany enjoy alongside their school classmates before 1933?",
           "options": [
-            "Training as fighter pilots at primary school",
+            "They trained as fighter plane pilots during afternoon primary school lessons",
             "Living on ocean liners all year",
-            "Working night shifts in coal mines",
+            "They worked long night shifts digging deep coal mines all year round",
             "They played in local football teams, rode bicycles, and joined scout groups"
           ],
           "correct": 3,
@@ -2249,10 +2329,10 @@ window.UNIT_DATA = {
           "question": "What happened to Jewish pupils across Germany on 15 November 1938?",
           "q": "What happened to Jewish pupils across Germany on 15 November 1938?",
           "options": [
-            "They were given longer summer holidays",
+            "They were granted six extra weeks of sunny summer school holidays",
             "They were completely banned from attending German state schools",
             "They were sent to country farms",
-            "They had to wear school uniforms"
+            "They were ordered to wear brand-new navy wool school uniforms"
           ],
           "correct": 1,
           "answer": "They were completely banned from attending German state schools",
@@ -2592,13 +2672,39 @@ window.UNIT_DATA = {
             "heading": "Over 400 Unfair Nazi Laws",
             "date": "1933–1937",
             "img": "/units/ks2_ww2/assets/nazi_boycott_jewish_shops_berlin_1933.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "1935 Nuremberg Laws Strip German Citizenship",
             "connective": "Everything changed when Adolf Hitler took power in January 1933.",
             "html": "Nazi leaders passed over <strong>400 unfair laws</strong> taking away citizenship and banning Jewish children from <strong>public parks</strong>, pools, and <strong>bicycles</strong>.",
             "paired_prose_hash": "071292abe8",
-            "spoken": "Everything changed when Adolf Hitler took power in January 1933. <short pause> Nazi leaders passed over 400 unfair laws taking away citizenship and banning Jewish children from public parks , pools, and bicycles ."
+            "spoken": "Everything changed when Adolf Hitler took power in January 1933. <short pause> Nazi leaders passed over 400 unfair laws taking away citizenship and banning Jewish children from public parks , pools, and bicycles .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing happy Jewish childhoods before 1933 with unfair Nazi laws after 1933",
+              "leftHeader": "BEFORE 1933",
+              "rightHeader": "AFTER 1933 LAWS",
+              "leftItems": [
+                {
+                  "title": "Ordinary Lives",
+                  "sub": "Football & bicycles"
+                },
+                {
+                  "title": "School Cones",
+                  "sub": "Shared local towns"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "400+ Unfair Laws",
+                  "sub": "Lost citizenship"
+                },
+                {
+                  "title": "Banned Places",
+                  "sub": "No parks or pools"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -2619,12 +2725,40 @@ window.UNIT_DATA = {
             "heading": "Parents Search for Safe Refuge",
             "date": "Late 1938",
             "img": "/units/ks2_ww2/assets/hakoah_vienna_football_1925.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Loving Families Seek Foreign Rescue Visas",
             "connective": "Faced with growing danger, terrified parents made a brave choice.",
             "html": "Robbed of <strong>civil rights</strong> and safety at home, loving parents urgently looked for <strong>rescue trains</strong> to send their children to <strong>Britain</strong>.",
-            "spoken": "Faced with growing danger, terrified parents made a brave choice. <short pause> Robbed of civil rights and safety at home, loving parents urgently looked for rescue trains to send their children to Britain ."
+            "spoken": "Faced with growing danger, terrified parents made a brave choice. <short pause> Robbed of civil rights and safety at home, loving parents urgently looked for rescue trains to send their children to Britain .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Escalation from 1933 unfair laws to November 1938 attacks and parents seeking refuge in Britain",
+              "kicker": "1933–1938 • RIGHTS TAKEN AWAY",
+              "steps": [
+                {
+                  "label": "1933–37 Laws",
+                  "sub1": "400+ unfair",
+                  "sub2": "Nazi rules",
+                  "fill": "#f8fafc",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Nov 1938",
+                  "sub1": "Shops smashed",
+                  "sub2": "& school ban",
+                  "fill": "#fef2f2",
+                  "stroke": "#991b1b"
+                },
+                {
+                  "label": "Seek Refuge",
+                  "sub1": "Parents look",
+                  "sub2": "to Britain",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Between 1933 and 1938, over 400 unfair Nazi laws and the November Pogrom stripped Jewish children of their civil rights, safety, and schooling.",
@@ -2958,9 +3092,9 @@ window.UNIT_DATA = {
           "q": "What violent event in November 1938 prompted Britain to allow the Kindertransport rescue?",
           "options": [
             "The London Blitz",
-            "The Battle of the Atlantic",
+            "The long Battle of the Atlantic convoys",
             "The November Pogrom (Kristallnacht)",
-            "D-Day"
+            "The D-Day landings in northern France"
           ],
           "correct": 2,
           "answer": "The November Pogrom (Kristallnacht)",
@@ -2988,9 +3122,9 @@ window.UNIT_DATA = {
           "q": "What does the German word \"Kindertransport\" mean in English?",
           "options": [
             "\"Children's Transport\"",
-            "\"Secret Railway\"",
+            "\"Secret Night Railway\"",
             "\"Safe Harbour\"",
-            "\"Across the Sea\""
+            "\"Safe Sea Crossing\""
           ],
           "correct": 0,
           "answer": "\"Children's Transport\"",
@@ -3092,10 +3226,10 @@ window.UNIT_DATA = {
           "question": "Which two treasured items did nine-year-old Vera pack alongside her warm clothes in May 1939?",
           "q": "Which two treasured items did nine-year-old Vera pack alongside her warm clothes in May 1939?",
           "options": [
-            "A wireless radio and a silver watch",
+            "A bulky wireless radio set and a heavy silver watch",
             "Her autograph diary and her English porcelain doll",
             "A pair of ice skates and a violin",
-            "A family photo album and a pet kitten"
+            "A large leather family album and her striped kitten"
           ],
           "correct": 1,
           "answer": "Her autograph diary and her English porcelain doll",
@@ -3137,8 +3271,8 @@ window.UNIT_DATA = {
           "question": "From which Dutch port did the Kindertransport children sail overnight by ferry to England?",
           "q": "From which Dutch port did the Kindertransport children sail overnight by ferry to England?",
           "options": [
-            "Calais",
-            "Dunkirk",
+            "Calais harbour, France",
+            "Dunkirk beach, France",
             "The Hook of Holland",
             "Hamburg"
           ],
@@ -3443,12 +3577,24 @@ window.UNIT_DATA = {
             "heading": "Britain Approves Rescue Trains",
             "date": "Dec 1938",
             "img": "/units/ks2_ww2/assets/kindertransport_route_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Nearly 10,000 Unaccompanied Children Saved",
             "connective": "How did ten thousand Kindertransport children travel alone to safety in Britain?",
             "html": "Shocked by Nazi attacks, <strong>Parliament</strong> let nearly <strong>10,000 refugee children</strong> enter Britain on the <strong>Kindertransport</strong> without their parents.",
             "paired_prose_hash": "4270c1da49",
-            "spoken": "How did ten thousand Kindertransport children travel alone to safety in Britain? <short pause> Shocked by Nazi attacks, Parliament let nearly 10,000 refugee children enter Britain on the Kindertransport without their parents."
+            "spoken": "How did ten thousand Kindertransport children travel alone to safety in Britain? <short pause> Shocked by Nazi attacks, Parliament let nearly 10,000 refugee children enter Britain on the Kindertransport without their parents.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "Nearly 10,000 refugee children admitted to Britain on the Kindertransport",
+              "percent": 90,
+              "statText": "10,000",
+              "gaugeLabel": "CHILDREN",
+              "ringColor": "#1e40af",
+              "fromTitle": "DEC 1938 DANGER",
+              "fromSub": "Nazi attacks threaten families",
+              "toTitle": "RESCUE TRAINS",
+              "toSub": "Britain admits children alone"
+            }
           },
           {
             "badge": "Stage 2",
@@ -3467,13 +3613,41 @@ window.UNIT_DATA = {
             "heading": "Ferries to Harwich & London",
             "date": "Summer 1939",
             "img": "/units/ks2_ww2/assets/kindertransport_arrival.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 35%",
             "stat": "Hook of Holland Ferry to Liverpool Street",
             "connective": "After two tense days, the train crossed into the Netherlands.",
             "html": "Kind Dutch helpers served <strong>hot chocolate</strong> before ferries carried the children to <strong>Harwich</strong> and foster families at <strong>Liverpool Street</strong>.",
             "paired_prose_hash": "ea586cbdcc",
-            "spoken": "After two tense days, the train crossed into the Netherlands. <short pause> Kind Dutch helpers served hot chocolate before ferries carried the children to Harwich and foster families at Liverpool Street ."
+            "spoken": "After two tense days, the train crossed into the Netherlands. <short pause> Kind Dutch helpers served hot chocolate before ferries carried the children to Harwich and foster families at Liverpool Street .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Kindertransport route from Prague train to Dutch ferry and Liverpool Street Station",
+              "kicker": "1938–1939 • JOURNEY TO SAFETY",
+              "steps": [
+                {
+                  "label": "Prague Train",
+                  "sub1": "1 suitcase &",
+                  "sub2": "numbered tag",
+                  "fill": "#f8fafc",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Dutch Ferry",
+                  "sub1": "Hot cocoa &",
+                  "sub2": "sea crossing",
+                  "fill": "#f1f5f9",
+                  "stroke": "#334155"
+                },
+                {
+                  "label": "Harwich & UK",
+                  "sub1": "Liverpool St",
+                  "sub2": "foster homes",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -3879,9 +4053,9 @@ window.UNIT_DATA = {
           "question": "Where in Prague did Nicholas Winton set up his makeshift office to record endangered children's names and photos?",
           "q": "Where in Prague did Nicholas Winton set up his makeshift office to record endangered children's names and photos?",
           "options": [
-            "Inside Prague Castle",
+            "Inside the great hall of Prague Castle",
             "At his dining table in a Prague hotel",
-            "In an underground railway tunnel",
+            "Inside a dark underground railway tunnel",
             "Aboard a river barge"
           ],
           "correct": 1,
@@ -3896,8 +4070,8 @@ window.UNIT_DATA = {
           "options": [
             "The British Committee for Refugees from Czechoslovakia",
             "The Ministry of Food",
-            "The Air Transport Auxiliary",
-            "The Women's Voluntary Services"
+            "The Air Transport Auxiliary ferrying planes across Britain",
+            "The Women's Voluntary Services serving tea in bombed towns"
           ],
           "correct": 0,
           "answer": "The British Committee for Refugees from Czechoslovakia",
@@ -3984,10 +4158,10 @@ window.UNIT_DATA = {
           "question": "How did the world finally learn about the Prague rescue list in 1988?",
           "q": "How did the world finally learn about the Prague rescue list in 1988?",
           "options": [
-            "It was carved on a war memorial in 1945",
+            "The full list was carved onto a stone London war memorial in 1945",
             "It was found inside an Enigma machine",
             "Winton's wife Grete found his 1939 scrapbook in their attic",
-            "Winston Churchill read it on the radio"
+            "Winston Churchill read out all 669 names on BBC wireless radio"
           ],
           "correct": 2,
           "answer": "Winton's wife Grete found his 1939 scrapbook in their attic",
@@ -4015,8 +4189,8 @@ window.UNIT_DATA = {
           "q": "Why was the largest ninth rescue train with 250 children stopped from leaving Prague on 1 September 1939?",
           "options": [
             "Germany invaded Poland and borders slammed shut",
-            "Heavy snow blocked the railway tracks",
-            "The train engine broke down outside Prague",
+            "Heavy autumn snow blocked the mountain rail lines",
+            "The steam engine broke down just outside Prague",
             "British dockworkers went on strike"
           ],
           "correct": 0,
@@ -4306,24 +4480,50 @@ window.UNIT_DATA = {
             "heading": "Teamwork Across Two Cities",
             "date": "Spring 1939",
             "img": "/units/ks2_ww2/assets/trevor_chadwick_portrait_pd.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Warriner, Chadwick & Babi Winton Unite",
             "connective": "Saving hundreds of children took a brave team across two countries.",
             "html": "<strong>Doreen Warriner</strong> and teacher <strong>Trevor Chadwick</strong> guided children onto Prague trains while Winton and his mother found British <strong>foster homes</strong>.",
             "paired_prose_hash": "bc20d2c311",
-            "spoken": "Saving hundreds of children took a brave team across two countries. <short pause> Doreen Warriner and teacher Trevor Chadwick guided children onto Prague trains while Winton and his mother found British foster homes ."
+            "spoken": "Saving hundreds of children took a brave team across two countries. <short pause> Doreen Warriner and teacher Trevor Chadwick guided children onto Prague trains while Winton and his mother found British foster homes .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Prague volunteers Doreen Warriner and Trevor Chadwick working with Nicholas Winton in London",
+              "leftTitle": "Prague Team",
+              "leftRole": "Warriner & Chadwick",
+              "leftNeed": "Listed children",
+              "leftGive": "Guided trains",
+              "rightTitle": "London Team",
+              "rightRole": "Nicholas & Babi",
+              "rightNeed": "Found UK homes",
+              "rightGive": "Arranged visas",
+              "centerLabel": "TEAM",
+              "bottomNote": "Brave volunteers in Prague & London worked together"
+            }
           },
           {
             "badge": "Stage 3",
             "heading": "669 Saved & Secret Scrapbook",
             "date": "1939 & 1988",
             "img": "/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "8 Trains Save 669 Children Before War Begins",
             "connective": "Eight rescue trains reached London before war slammed the borders shut.",
             "html": "Winton saved <strong>669 children</strong> yet stayed silent for fifty years, until his wife Grete found his <strong>1939 scrapbook</strong> in their <strong>attic</strong>.",
             "paired_prose_hash": "8776abbf21",
-            "spoken": "Eight rescue trains reached London before war slammed the borders shut. <short pause> Winton saved 669 children yet stayed silent for fifty years, until his wife Grete found his 1939 scrapbook in their attic ."
+            "spoken": "Eight rescue trains reached London before war slammed the borders shut. <short pause> Winton saved 669 children yet stayed silent for fifty years, until his wife Grete found his 1939 scrapbook in their attic .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "669 children rescued on eight Prague trains before the 1988 scrapbook reveal",
+              "percent": 88,
+              "statText": "669",
+              "gaugeLabel": "RESCUED",
+              "ringColor": "#1e40af",
+              "fromTitle": "1939: 8 TRAINS",
+              "fromSub": "Children reach London safely",
+              "toTitle": "1988 SCRAPBOOK",
+              "toSub": "50-year secret finally shared"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -4684,13 +4884,13 @@ window.UNIT_DATA = {
           "word_bank": [
             "15 inches of soil",
             "Morrison shelter",
-            "flask of tea",
+            "hot tea and biscuits",
             "All Clear siren"
           ],
           "key_terms": [
             "15 inches of soil",
             "Morrison shelter",
-            "flask of tea",
+            "hot tea and biscuits",
             "All Clear siren"
           ],
           "hints": [
@@ -4839,9 +5039,9 @@ window.UNIT_DATA = {
           "question": "What was a Morrison shelter designed for?",
           "q": "What was a Morrison shelter designed for?",
           "options": [
-            "A floating lifeboat in London docks",
+            "A floating steel lifeboat moored in London docks for harbour families",
             "A strong steel-mesh indoor table cage for families without gardens",
-            "A rooftop lookout hut for ARP wardens",
+            "A wooden rooftop lookout hut built for ARP wardens during night raids",
             "A bunker at Bletchley Park"
           ],
           "correct": 1,
@@ -4929,9 +5129,9 @@ window.UNIT_DATA = {
           "question": "Which women's volunteer organisation drove mobile canteens into bombed streets to serve hot sweet tea and rehouse neighbours?",
           "q": "Which women's volunteer organisation drove mobile canteens into bombed streets to serve hot sweet tea and rehouse neighbours?",
           "options": [
-            "The Women's Timber Corps",
+            "The Women's Timber Corps (Lumberjills)",
             "The Suffragettes",
-            "The Nursing Yeomanry",
+            "The First Aid Nursing Yeomanry (FANY)",
             "The Women's Voluntary Services (WVS)"
           ],
           "correct": 3,
@@ -4944,8 +5144,8 @@ window.UNIT_DATA = {
           "question": "What facilities were installed on London Tube station platforms to turn them into underground dormitories?",
           "q": "What facilities were installed on London Tube station platforms to turn them into underground dormitories?",
           "options": [
-            "Cinema screens and swimming pools",
-            "Greenhouses and vegetable plots",
+            "Brightly lit cinema screens and heated swimming pools",
+            "Glass greenhouses and rows of indoor vegetable plots",
             "Triple bunk beds, first-aid posts, and lending libraries",
             "School laboratories and gyms"
           ],
@@ -5216,24 +5416,78 @@ window.UNIT_DATA = {
             "heading": "Black Saturday & Night Raids",
             "date": "Sept 1940",
             "img": "/units/ks2_ww2/assets/uk_blitz_cities_map_1940.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "London Bombed for 57 Nights in a Row",
             "connective": "How did ordinary families protect themselves night after night during the Blitz?",
             "html": "Starting on <strong>7 September 1940</strong>, German bombers attacked London for <strong>57 nights</strong> and raided ports and factories from <strong>Coventry to Clydebank</strong>.",
             "paired_prose_hash": "c3d94f0bed",
-            "spoken": "How did ordinary families protect themselves night after night during the Blitz? <short pause> Starting on the seventh of September 1940 , German bombers attacked London for 57 nights and raided ports and factories from Coventry to Clydebank ."
+            "spoken": "How did ordinary families protect themselves night after night during the Blitz? <short pause> Starting on the seventh of September 1940 , German bombers attacked London for 57 nights and raided ports and factories from Coventry to Clydebank .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "The Blitz beginning on 7 September 1940 across London and British ports and cities",
+              "kicker": "SEPT 1940 • THE BLITZ BEGINS",
+              "steps": [
+                {
+                  "label": "7 Sept 1940",
+                  "sub1": "London bombed",
+                  "sub2": "for 57 nights",
+                  "fill": "#fef2f2",
+                  "stroke": "#991b1b"
+                },
+                {
+                  "label": "UK Cities",
+                  "sub1": "Coventry to",
+                  "sub2": "Clydebank",
+                  "fill": "#f1f5f9",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Take Cover",
+                  "sub1": "Shelters &",
+                  "sub2": "Tube bunks",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
             "heading": "Anderson & Morrison Shelters",
             "date": "1939–1941",
             "img": "/units/ks2_ww2/assets/anderson_shelter_family.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Over 2 Million Garden Steel Anderson Shelters",
             "connective": "Families quickly built strong shelters right inside their gardens and homes.",
             "html": "Households buried curved steel <strong>Anderson shelters</strong> under <strong>garden soil</strong>, while families without gardens slept inside steel-mesh <strong>Morrison table cages</strong>.",
             "paired_prose_hash": "1c1f529131",
-            "spoken": "Families quickly built strong shelters right inside their gardens and homes. <short pause> Households buried curved steel Anderson shelters under garden soil , while families without gardens slept inside steel-mesh Morrison table cages ."
+            "spoken": "Families quickly built strong shelters right inside their gardens and homes. <short pause> Households buried curved steel Anderson shelters under garden soil , while families without gardens slept inside steel-mesh Morrison table cages .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing garden Anderson shelters with indoor Morrison table shelters",
+              "leftHeader": "ANDERSON SHELTER",
+              "rightHeader": "MORRISON SHELTER",
+              "leftItems": [
+                {
+                  "title": "In the Garden",
+                  "sub": "Buried steel arch"
+                },
+                {
+                  "title": "2 Million Built",
+                  "sub": "Soil stopped blasts"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Inside the Home",
+                  "sub": "Steel table cage"
+                },
+                {
+                  "title": "No Garden Needed",
+                  "sub": "Slept under mesh"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -5658,8 +5912,8 @@ window.UNIT_DATA = {
           "q": "Roughly what share of its food did island Britain import by ship before the war in 1939?",
           "options": [
             "About 10%",
-            "About 30%",
-            "100%",
+            "About 30% (less than one-third)",
+            "Almost 100% (every bite of food)",
             "Over 70% (more than two-thirds)"
           ],
           "correct": 3,
@@ -5717,8 +5971,8 @@ window.UNIT_DATA = {
           "question": "Why did the government introduce rationing instead of letting scarce food rise in price?",
           "q": "Why did the government introduce rationing instead of letting scarce food rise in price?",
           "options": [
-            "Because British shops had run out of coins and banknotes",
-            "To stop farmers growing wheat and potatoes in Britain",
+            "Because British high-street shops had completely run out of coins and banknotes",
+            "To stop countryside farmers growing any spare wheat and potatoes across Britain",
             "Because refrigerators had not been invented yet",
             "So wealthy shoppers could not buy everything while poorer families went hungry"
           ],
@@ -5747,10 +6001,10 @@ window.UNIT_DATA = {
           "question": "What extra free items were given to young children to keep them healthy during rationing?",
           "q": "What extra free items were given to young children to keep them healthy during rationing?",
           "options": [
-            "Free chocolate bars and fizzy drinks",
+            "Free sweet chocolate bars and bottles of fizzy lemonade",
             "Free milk, cod liver oil, and concentrated orange juice",
             "Free white bread and butter",
-            "Free tinned pineapple and bananas"
+            "Free tins of sweet pineapple chunks and yellow bananas"
           ],
           "correct": 1,
           "answer": "Free milk, cod liver oil, and concentrated orange juice",
@@ -6140,12 +6394,40 @@ window.UNIT_DATA = {
             "heading": "U-Boats & Atlantic Convoys",
             "date": "January 1940",
             "img": "/units/ks2_ww2/assets/atlantic_lifeline_map.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Over 70% of Pre-War Food Arrived by Ship",
             "connective": "Why did Britain ration food and ask families to Dig for Victory?",
             "html": "When German <strong>U-boat submarines</strong> sank food ships crossing the <strong>Atlantic Ocean</strong>, Britain introduced <strong>rationing</strong> in 1940 so nobody went hungry.",
             "paired_prose_hash": "ddd36e219d",
-            "spoken": "Why did Britain ration food and ask families to Dig for Victory? <short pause> When German U-boat submarines sank food ships crossing the Atlantic Ocean , Britain introduced rationing in 1940 so nobody went hungry."
+            "spoken": "Why did Britain ration food and ask families to Dig for Victory? <short pause> When German U-boat submarines sank food ships crossing the Atlantic Ocean , Britain introduced rationing in 1940 so nobody went hungry.",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "U-boat attacks on food ships leading to 1940 rationing and Dig for Victory allotments",
+              "kicker": "1940–1945 • FEEDING BRITAIN",
+              "steps": [
+                {
+                  "label": "U-Boat Threat",
+                  "sub1": "Sank Atlantic",
+                  "sub2": "food ships",
+                  "fill": "#fef2f2",
+                  "stroke": "#991b1b"
+                },
+                {
+                  "label": "1940 Ration",
+                  "sub1": "Coupon books",
+                  "sub2": "fair shares",
+                  "fill": "#f8fafc",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Dig for Veg",
+                  "sub1": "1.4m garden",
+                  "sub2": "allotments",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 2",
@@ -6178,11 +6460,23 @@ window.UNIT_DATA = {
             "heading": "Potato Pete & Healthier Kids",
             "date": "By 1945",
             "img": "/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "Less Sugar + Fresh Veg = Healthier Generation",
             "connective": "Fair shares and fresh garden vegetables brought a wonderful surprise.",
             "html": "Guided by <strong>Potato Pete</strong> and Doctor Carrot, eating less sugar and more <strong>fresh vegetables</strong> helped British children grow <strong>taller and healthier</strong>.",
-            "spoken": "Fair shares and fresh garden vegetables brought a wonderful surprise. <short pause> Guided by Potato Pete and Doctor Carrot, eating less sugar and more fresh vegetables helped British children grow taller and healthier ."
+            "spoken": "Fair shares and fresh garden vegetables brought a wonderful surprise. <short pause> Guided by Potato Pete and Doctor Carrot, eating less sugar and more fresh vegetables helped British children grow taller and healthier .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "1.4 million vegetable allotments helping British children grow healthier by 1945",
+              "percent": 90,
+              "statText": "1.4m",
+              "gaugeLabel": "PLOTS",
+              "ringColor": "#1e40af",
+              "fromTitle": "PRE-WAR (70% SHIP)",
+              "fromSub": "Most UK food arrived by sea",
+              "toTitle": "BY 1945 FAIR SHARE",
+              "toSub": "Fresh veg & healthier children"
+            }
           }
         ],
         "takeaway": "Ration books shared scarce imported food fairly while 1.4 million Dig for Victory allotments helped British children grow up healthier than ever before.",
@@ -6575,10 +6869,10 @@ window.UNIT_DATA = {
           "question": "Which three main choices of war work were offered to women conscripted under the National Service Act?",
           "q": "Which three main choices of war work were offered to women conscripted under the National Service Act?",
           "options": [
-            "Coal mining, submarine command, or front-line infantry",
+            "Deep coal mining, submarine commanding, or front-line rifle fighting",
             "Newspaper editing, banking, or Parliament",
             "Farming, factory engineering, or uniformed branches of the armed forces",
-            "Deep-sea trawling, firefighting abroad, or diplomacy"
+            "Deep-sea North Atlantic trawling, firefighting abroad, or diplomacy"
           ],
           "correct": 2,
           "answer": "Farming, factory engineering, or uniformed branches of the armed forces",
@@ -6620,8 +6914,8 @@ window.UNIT_DATA = {
           "question": "What working clothes did Women's Land Army (\"Land Girls\") wear on British farms?",
           "q": "What working clothes did Women's Land Army (\"Land Girls\") wear on British farms?",
           "options": [
-            "Blue silk dresses and white aprons",
-            "Silver fireproof suits and steel helmets",
+            "Light blue silk dresses, white cotton aprons, and shiny leather shoes",
+            "Heavy silver fireproof overalls and wide steel ARP warden helmets",
             "Khaki kilts and leather sandals",
             "Green jumpers, brown corduroy breeches, and heavy Wellington boots"
           ],
@@ -6666,9 +6960,9 @@ window.UNIT_DATA = {
           "q": "Why were female munitions workers packing TNT explosive shells nicknamed \"Canary Girls\"?",
           "options": [
             "Chemicals stained their skin and hair bright yellow",
-            "They kept pet canaries in the factory",
+            "They kept singing pet canaries inside wooden cages",
             "They wore yellow paper hats",
-            "They sang songs during air raids"
+            "They whistled cheerful tunes during night air raids"
           ],
           "correct": 0,
           "answer": "Chemicals stained their skin and hair bright yellow",
@@ -6680,8 +6974,8 @@ window.UNIT_DATA = {
           "question": "What vital job did the 168 female pilots of the Air Transport Auxiliary (ATA) perform?",
           "q": "What vital job did the 168 female pilots of the Air Transport Auxiliary (ATA) perform?",
           "options": [
-            "Dropping paratroopers over Germany",
-            "Operating radar masts on the coast",
+            "They dropped paratroopers behind enemy lines over mainland Germany during night invasions",
+            "They staffed tall coastal radar towers tracking incoming enemy bombers across the Channel",
             "Driving mobile tea vans in London",
             "They ferried new Spitfires, Hurricanes, and Lancaster bombers from factories to RAF airfields"
           ],
@@ -7020,12 +7314,38 @@ window.UNIT_DATA = {
             "heading": "Land Girls & Lumberjills",
             "date": "1939–1945",
             "img": "/units/ks2_ww2/assets/land_girl_tractor_ww2.jpg",
-            "mode": "contain",
+            "mode": "caviglioli_svg",
             "stat": "Over 80,000 Women's Land Army Workers",
             "connective": "Across the countryside, tens of thousands stepped into fields and woods.",
             "html": "Over <strong>80,000 Land Girls</strong> ploughed fields and milked cows, while strong <strong>Lumberjills</strong> felled tall forest pines for <strong>coal mines</strong>.",
             "paired_prose_hash": "f4a73f037c",
-            "spoken": "Across the countryside, tens of thousands stepped into fields and woods. <short pause> Over 80,000 Land Girls ploughed fields and milked cows, while strong Lumberjills felled tall forest pines for coal mines ."
+            "spoken": "Across the countryside, tens of thousands stepped into fields and woods. <short pause> Over 80,000 Land Girls ploughed fields and milked cows, while strong Lumberjills felled tall forest pines for coal mines .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Comparing women war workers in countryside farms and forests with factories and flying",
+              "leftHeader": "FARMS & FORESTS",
+              "rightHeader": "FACTORIES & AIR",
+              "leftItems": [
+                {
+                  "title": "80,000 Land Girls",
+                  "sub": "Ploughed & milked"
+                },
+                {
+                  "title": "Lumberjills",
+                  "sub": "Felled pit timber"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Canary Girls",
+                  "sub": "Packed war shells"
+                },
+                {
+                  "title": "168 Ferry Pilots",
+                  "sub": "Flew Spitfires"
+                }
+              ]
+            }
           },
           {
             "badge": "Stage 3",
@@ -7046,12 +7366,26 @@ window.UNIT_DATA = {
             "heading": "Flying Spitfires & Equal Pay",
             "date": "1943–1945",
             "img": "/units/ks2_ww2/assets/ata_women_pilots_1942.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 40%",
             "stat": "168 Women Ferry Pilots Win Equal Pay in 1943",
             "connective": "High in the clouds, women pilots proved their skill too.",
             "html": "Flying new <strong>Spitfires and bombers</strong> to airfields without radios, <strong>168 women ferry pilots</strong> won <strong>equal pay</strong> and changed attitudes forever.",
-            "spoken": "High in the clouds, women pilots proved their skill too. <short pause> Flying new Spitfires and bombers to airfields without radios, 168 women ferry pilots won equal pay and changed attitudes forever."
+            "spoken": "High in the clouds, women pilots proved their skill too. <short pause> Flying new Spitfires and bombers to airfields without radios, 168 women ferry pilots won equal pay and changed attitudes forever.",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "168 women ATA ferry pilots flying Spitfires and winning equal pay in 1943",
+              "leftTitle": "168 ATA Pilots",
+              "leftRole": "Air Transport",
+              "leftNeed": "Flew without radio",
+              "leftGive": "Moved Spitfires",
+              "rightTitle": "1943 Equal Pay",
+              "rightRole": "Historic Change",
+              "rightNeed": "Same pay as men",
+              "rightGive": "Changed UK views",
+              "centerLabel": "FIRST",
+              "bottomNote": "168 women ferry pilots proved skill & won equal pay"
+            }
           }
         ],
         "takeaway": "From Land Girls and Lumberjills to Canary Girls and Spitfire ferry pilots, millions of women powered Britain's farms, factories, and skies.",
@@ -7451,9 +7785,9 @@ window.UNIT_DATA = {
           "question": "Why was the German Enigma cipher machine so difficult to crack by hand?",
           "q": "Why was the German Enigma cipher machine so difficult to crack by hand?",
           "options": [
-            "Messages were written in invisible ink",
+            "Secret German messages were written in invisible lemon-juice ink that vanished before touching paper",
             "Spinning rotors and a plugboard created over 158 million million million settings changed every midnight",
-            "Only three machines existed in Germany",
+            "Only three wooden Enigma machines existed in Berlin, and none were ever sent to submarine crews",
             "Messages were sent by carrier pigeon"
           ],
           "correct": 1,
@@ -7496,10 +7830,10 @@ window.UNIT_DATA = {
           "question": "Which internal parts of an Enigma machine scrambled every letter pressed on the keyboard?",
           "q": "Which internal parts of an Enigma machine scrambled every letter pressed on the keyboard?",
           "options": [
-            "Glass radio valves and paper punch-cards",
+            "Glowing glass radio valves and thick strips of punched paper",
             "Clockwork pendulums and brass bells",
             "Spinning wired wheels (rotors) and an electrical plugboard",
-            "Magnetic tape reels and magnifying lenses"
+            "Heavy magnetic tape reels and brass magnifying glass lenses"
           ],
           "correct": 2,
           "answer": "Spinning wired wheels (rotors) and an electrical plugboard",
@@ -7951,13 +8285,25 @@ window.UNIT_DATA = {
             "heading": "7,500 Women & Colossus",
             "date": "1941–1945",
             "img": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "Three-Quarters of Bletchley's 10,000 Staff",
             "connective": "Round the clock, thousands of women kept the wooden huts running.",
             "html": "Around <strong>7,500 women</strong>, including naval <strong>Wrens</strong>, wired Bombe drums and ran the <strong>Colossus computer</strong> while keeping total secrecy.",
             "paired_prose_hash": "dfaef4c97c",
-            "spoken": "Round the clock, thousands of women kept the wooden huts running. <short pause> Around 7,500 women , including naval Wrens , wired Bombe drums and ran the Colossus computer while keeping total secrecy."
+            "spoken": "Round the clock, thousands of women kept the wooden huts running. <short pause> Around 7,500 women , including naval Wrens , wired Bombe drums and ran the Colossus computer while keeping total secrecy.",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "7,500 women out of 10,000 staff at Bletchley Park wiring Bombe drums and running Colossus",
+              "percent": 75,
+              "statText": "7,500",
+              "gaugeLabel": "WOMEN",
+              "ringColor": "#1e40af",
+              "fromTitle": "10,000 STAFF TOTAL",
+              "fromSub": "Three-quarters women & Wrens",
+              "toTitle": "TOTAL SECRECY",
+              "toSub": "Wired Bombe & ran Colossus"
+            }
           },
           {
             "badge": "⚡ Outcome",
@@ -7965,12 +8311,40 @@ window.UNIT_DATA = {
             "heading": "Shortening the War in Secret",
             "date": "1945–1970s",
             "img": "/units/ks2_ww2/assets/bletchley_park_mansion.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Ultra Intelligence Shortens War by 2+ Years",
             "connective": "Nobody breathed a word about their secret work for thirty years.",
             "html": "Bletchley's decoded <strong>Ultra intelligence</strong> steered food ships past U-boats, shortened the war by <strong>two years</strong>, and saved <strong>millions of lives</strong>.",
-            "spoken": "Nobody breathed a word about their secret work for thirty years. <short pause> Bletchley's decoded Ultra intelligence steered food ships past U-boats, shortened the war by two years , and saved millions of lives ."
+            "spoken": "Nobody breathed a word about their secret work for thirty years. <short pause> Bletchley's decoded Ultra intelligence steered food ships past U-boats, shortened the war by two years , and saved millions of lives .",
+            "svgConfig": {
+              "type": "flow",
+              "ariaLabel": "Cracking daily Enigma settings at Bletchley Park to produce Ultra intelligence and shorten the war",
+              "kicker": "1939–1945 • BLETCHLEY PARK CODE",
+              "steps": [
+                {
+                  "label": "Enigma Code",
+                  "sub1": "Changed every",
+                  "sub2": "midnight",
+                  "fill": "#f8fafc",
+                  "stroke": "#475569"
+                },
+                {
+                  "label": "Bombe Code",
+                  "sub1": "Cracked daily",
+                  "sub2": "in minutes",
+                  "fill": "#f1f5f9",
+                  "stroke": "#334155"
+                },
+                {
+                  "label": "2 Years Saved",
+                  "sub1": "Ultra steered",
+                  "sub2": "ships safely",
+                  "fill": "#eff6ff",
+                  "stroke": "#1e40af"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "Working in total secrecy at Bletchley Park, Alan Turing, Tommy Flowers, and 7,500 women cracked German ciphers and shortened the war by two years.",
@@ -8349,8 +8723,8 @@ window.UNIT_DATA = {
           "options": [
             "Going on skiing holidays across Europe",
             "With street parties, red, white, and blue bunting, cakes, and bonfires",
-            "Ending all food rationing that same evening",
-            "Taking steam trains back to wartime shelters"
+            "By ripping up all paper food ration books and ending rationing that night",
+            "By boarding crowded steam trains back to dusty Anderson garden shelters"
           ],
           "correct": 1,
           "answer": "With street parties, red, white, and blue bunting, cakes, and bonfires",
@@ -8797,13 +9171,27 @@ window.UNIT_DATA = {
             "heading": "Sorrow & Building the NHS",
             "date": "1945–1948",
             "img": "/units/ks2_ww2/assets/bevan_first_day_nhs_1948.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 30%",
             "stat": "2 Million Bombed Homes & Free NHS in 1948",
             "connective": "Amidst the cheering, millions mourned loved ones who never came home.",
             "html": "Families mourned fallen <strong>British and Commonwealth</strong> troops, rebuilt bombed homes, and created the free <strong>National Health Service</strong> in <strong>1948</strong>.",
             "paired_prose_hash": "3d5988604d",
-            "spoken": "Amidst the cheering, millions mourned loved ones who never came home. <short pause> Families mourned fallen British and Commonwealth troops, rebuilt bombed homes, and created the free National Health Service in 1948 ."
+            "spoken": "Amidst the cheering, millions mourned loved ones who never came home. <short pause> Families mourned fallen British and Commonwealth troops, rebuilt bombed homes, and created the free National Health Service in 1948 .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Mourning wartime loss alongside rebuilding homes and creating the free NHS in 1948",
+              "leftTitle": "Quiet Sorrow",
+              "leftRole": "Heavy War Loss",
+              "leftNeed": "Mourned the fallen",
+              "leftGive": "2m bombed homes",
+              "rightTitle": "Rebuilding",
+              "rightRole": "1945–1948 Peace",
+              "rightNeed": "New homes built",
+              "rightGive": "1948 Free NHS",
+              "centerLabel": "HOPE",
+              "bottomNote": "After deep loss, Britain rebuilt homes & founded the NHS"
+            }
           },
           {
             "badge": "Stage 3",
@@ -8823,12 +9211,38 @@ window.UNIT_DATA = {
             "heading": "Guarding Peace Together",
             "date": "1945 to Today",
             "img": "/units/ks2_ww2/assets/ve_day_children_table_1945.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 25%",
             "stat": "Shared Sacrifice Builds a Fairer Peace",
             "connective": "Waving flags atop bomb rubble showed both relief and heavy loss.",
             "html": "<strong>VE Day</strong> celebrated freedom while reminding every new generation to honour <strong>ordinary courage</strong> and protect <strong>peace</strong>.",
-            "spoken": "Waving flags atop bomb rubble showed both relief and heavy loss. <short pause> VE Day celebrated freedom while reminding every new generation to honour ordinary courage and protect peace ."
+            "spoken": "Waving flags atop bomb rubble showed both relief and heavy loss. <short pause> VE Day celebrated freedom while reminding every new generation to honour ordinary courage and protect peace .",
+            "svgConfig": {
+              "type": "balance",
+              "ariaLabel": "Balancing VE Day joy on 8 May 1945 with quiet Remembrance each November",
+              "leftHeader": "VE DAY (MAY 1945)",
+              "rightHeader": "REMEMBRANCE",
+              "leftItems": [
+                {
+                  "title": "Peace in Europe",
+                  "sub": "Blackout came down"
+                },
+                {
+                  "title": "Street Parties",
+                  "sub": "Neighbours celebrated"
+                }
+              ],
+              "rightItems": [
+                {
+                  "title": "Red Poppies",
+                  "sub": "Honour the fallen"
+                },
+                {
+                  "title": "2-Min Silence",
+                  "sub": "Every Nov at 11am"
+                }
+              ]
+            }
           }
         ],
         "takeaway": "VE Day on 8 May 1945 mixed joyful street parties with quiet grief, inspiring post-war rebuilding, the free NHS, and annual poppy Remembrance.",
@@ -9273,8 +9687,8 @@ window.UNIT_DATA = {
           "q": "Why did many Windermere child survivors secretly hide slices of bread under their pillows at bedtime at first?",
           "options": [
             "They could not believe food would still be there tomorrow",
-            "To feed wild ducks on Lake Windermere at dawn",
-            "Because meals were only served once a week",
+            "To feed hungry wild ducks paddling on Lake Windermere",
+            "Because hot meals were only served once every single week",
             "To swap bread for English textbooks"
           ],
           "correct": 0,
@@ -9302,10 +9716,10 @@ window.UNIT_DATA = {
           "question": "Who had the wooden chalets on the Calgarth Estate originally been built to house during the war?",
           "q": "Who had the wooden chalets on the Calgarth Estate originally been built to house during the war?",
           "options": [
-            "Evacuated London zoo animals",
+            "Evacuated London Zoo animals and pets",
             "German prisoners of war",
             "Wartime flying-boat factory workers",
-            "Bletchley Park codebreakers"
+            "Secret Bletchley Park Enigma breakers"
           ],
           "correct": 2,
           "answer": "Wartime flying-boat factory workers",
@@ -9651,12 +10065,24 @@ window.UNIT_DATA = {
             "heading": "RAF Mercy Flight from Prague",
             "date": "14 Aug 1945",
             "img": "/units/ks2_ww2/assets/windermere_rescue_flight_map_1945.png",
-            "mode": "contain-light",
+            "mode": "caviglioli_svg",
             "stat": "10 Converted RAF Stirling Bombers Fly 300 Kids",
             "connective": "How did three hundred child survivors rebuild their lives by Lake Windermere?",
             "html": "In August 1945, ten converted <strong>RAF bombers</strong> flew <strong>300 orphaned</strong> Holocaust child survivors from Prague to peaceful <strong>Lake Windermere</strong>.",
             "paired_prose_hash": "630d554309",
-            "spoken": "How did three hundred child survivors rebuild their lives by Lake Windermere? <short pause> In August 1945, ten converted RAF bombers flew 300 orphaned Holocaust child survivors from Prague to peaceful Lake Windermere ."
+            "spoken": "How did three hundred child survivors rebuild their lives by Lake Windermere? <short pause> In August 1945, ten converted RAF bombers flew 300 orphaned Holocaust child survivors from Prague to peaceful Lake Windermere .",
+            "svgConfig": {
+              "type": "gauge",
+              "ariaLabel": "300 orphaned child survivors flown by RAF bombers from Prague to Lake Windermere",
+              "percent": 90,
+              "statText": "300",
+              "gaugeLabel": "CHILDREN",
+              "ringColor": "#1e40af",
+              "fromTitle": "14 AUG 1945 PRAGUE",
+              "fromSub": "10 RAF bombers fly 300 orphans",
+              "toTitle": "LAKE WINDERMERE",
+              "toSub": "Warplanes fly children to peace"
+            }
           },
           {
             "badge": "Stage 2",
@@ -9676,13 +10102,27 @@ window.UNIT_DATA = {
             "heading": "The '45 Aid Society & Voices",
             "date": "1963 to Today",
             "img": "/units/ks2_ww2/assets/lake_windermere_cumbria.jpg",
-            "mode": "landscape",
+            "mode": "caviglioli_svg",
             "pos": "center 45%",
             "stat": "Survivors Share Eyewitness Memories in Schools",
             "connective": "Calling themselves The Boys, those young friends stayed close for life.",
             "html": "Rebuilding proud lives, survivors founded the <strong>Forty-Five Aid Society</strong> in 1963 and shared <strong>oral history</strong> memories in <strong>British schools</strong>.",
             "paired_prose_hash": "efc88914e7",
-            "spoken": "Calling themselves The Boys, those young friends stayed close for life. <short pause> Rebuilding proud lives, survivors founded the Forty-Five Aid Society in 1963 and shared oral history memories in British schools ."
+            "spoken": "Calling themselves The Boys, those young friends stayed close for life. <short pause> Rebuilding proud lives, survivors founded the Forty-Five Aid Society in 1963 and shared oral history memories in British schools .",
+            "svgConfig": {
+              "type": "pact",
+              "ariaLabel": "Care at Calgarth Estate in 1945 growing into the lifelong 45 Aid Society",
+              "leftTitle": "Calgarth Care",
+              "leftRole": "Autumn 1945",
+              "leftNeed": "English & art",
+              "leftGive": "Red bicycles",
+              "rightTitle": "'45 Aid Society",
+              "rightRole": "1963 to Today",
+              "rightNeed": "Lifelong friends",
+              "rightGive": "School memories",
+              "centerLabel": "HEAL",
+              "bottomNote": "Kindness by Lake Windermere helped 300 children heal"
+            }
           },
           {
             "badge": "⚡ Outcome",
