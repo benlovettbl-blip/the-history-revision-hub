@@ -24,6 +24,7 @@ import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
+import { UNITS_WITH_OVERTURES } from './engine/source_tour_engine.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -418,14 +419,19 @@ export function renderDashboard() {
         ? ' decoding="async"'
         : ' loading="lazy" decoding="async"';
     const bgLoadingAttr = isAboveFoldCard ? ' decoding="async"' : ' loading="lazy" decoding="async"';
+    const hasOverture = UNITS_WITH_OVERTURES.has(unit.id);
+    const trailerBadgeHtml = hasOverture
+      ? `<span class="module-card-trailer-badge" title="Includes Scored Unit Trailer" style="position: absolute; bottom: 7px; right: 7px; z-index: 10; display: inline-flex; align-items: center; gap: 4px; background: rgba(15, 23, 42, 0.88); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.5); font-size: 0.6rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.4); backdrop-filter: blur(4px); pointer-events: none;"><i class="fa-solid fa-play" style="font-size: 0.54rem;" aria-hidden="true"></i><span>Trailer</span></span>`
+      : '';
     const cardImgHtml = imageUrl
       ? `
         <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
           <img src="${imageUrl}" alt="" aria-hidden="true"${bgLoadingAttr} style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
           <img src="${imageUrl}" alt="${displayTitle}"${imgLoadingAttr} onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+          ${trailerBadgeHtml}
         </div>
       `
-      : `<div class="module-card-img" style="height: 130px; background: var(--primary); margin: -12px -12px 10px -12px;"></div>`;
+      : `<div class="module-card-img" style="position: relative; height: 130px; background: var(--primary); margin: -12px -12px 10px -12px;">${trailerBadgeHtml}</div>`;
 
     return `
       <div class="module-card ${isUnlocked ? '' : 'locked'}" data-year="${meta.year || ''}" data-era="${meta.eraGroup || ''}" data-paper="${meta.paper || ''}" data-stage="${meta.stage}" style="animation-delay: ${index * 0.04}s; cursor: pointer; position: relative; ${cardTopBorder}" data-action="launch-subapp" data-unit="${unit.id}">

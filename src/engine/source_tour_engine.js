@@ -59,6 +59,10 @@ export const UNITS_WITH_SOURCE_TOURS = new Set([
   'masterpiece_gallery',
 ]);
 
+export const UNITS_WITH_OVERTURES = new Set([
+  'industrialisation_and_empire',
+]);
+
 export const SOLEMN_ATROCITY_UNITS = new Set(['the_shoah']);
 
 export const SOURCE_TOUR_REGISTRY = {};
@@ -602,8 +606,23 @@ function ensureTourStyles() {
       font-size: 0.88rem;
       line-height: 1.48;
       color: #cbd5e1;
-      margin: 0 auto 16px auto;
+      margin: 0 auto 14px auto;
       max-width: 640px;
+    }
+    .hrh-overture-dilemma-bookend {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      line-height: 1.38;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.1);
+      border: 1px solid rgba(251, 191, 36, 0.25);
+      border-radius: 8px;
+      padding: 6px 12px;
+      margin: 0 auto 14px auto;
+      max-width: 620px;
     }
     .hrh-overture-enquiries-grid {
       display: flex;
@@ -635,9 +654,11 @@ function ensureTourStyles() {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 18px;
+      min-width: 18px;
       height: 18px;
-      border-radius: 50%;
+      padding: 0 5px;
+      border-radius: 999px;
+      box-sizing: border-box;
       background: rgba(251, 191, 36, 0.22);
       color: #fde68a;
       font-size: 0.7rem;
@@ -874,6 +895,7 @@ function ensureTourStyles() {
       .hrh-overture-dilemma-eyebrow { font-size: 0.62rem; padding: 2px 8px; margin-bottom: 6px; }
       .hrh-overture-dilemma-q { font-size: 1.02rem; line-height: 1.28; margin-bottom: 7px; }
       .hrh-overture-dilemma-tip { font-size: 0.78rem; line-height: 1.38; margin-bottom: 10px; }
+      .hrh-overture-dilemma-bookend { font-size: 0.7rem; padding: 5px 9px; margin-bottom: 10px; }
       .hrh-overture-enquiries-grid { gap: 5px; margin-bottom: 12px; }
       .hrh-overture-enquiry-pill { font-size: 0.68rem; padding: 4px 8px; }
       .hrh-overture-start-btn { padding: 8px 14px; font-size: 0.82rem; }
@@ -980,6 +1002,18 @@ export function openSourceTour(tourId) {
       </div>`
       : '';
 
+  const dilemmaKeyTopics =
+    Array.isArray(tour.endDilemma?.keyTopics) && tour.endDilemma.keyTopics.length
+      ? tour.endDilemma.keyTopics
+      : null;
+  const dilemmaEnquiries =
+    Array.isArray(tour.endDilemma?.enquiries) && tour.endDilemma.enquiries.length
+      ? tour.endDilemma.enquiries
+      : null;
+  const dilemmaJumpItems = dilemmaKeyTopics || dilemmaEnquiries;
+  const dilemmaStartLabel =
+    tour.endDilemma?.startLabel || (dilemmaKeyTopics ? 'Start Key Topic 1' : 'Start Enquiry 1');
+
   const dilemmaHtml =
     tour.endDilemma && tour.endDilemma.question
       ? `
@@ -989,14 +1023,19 @@ export function openSourceTour(tourId) {
           <h2 class="hrh-overture-dilemma-q">${tour.endDilemma.question}</h2>
           ${tour.endDilemma.tip ? `<p class="hrh-overture-dilemma-tip">${tour.endDilemma.tip}</p>` : ''}
           ${
-            Array.isArray(tour.endDilemma.enquiries) && tour.endDilemma.enquiries.length
+            tour.endDilemma.bookendNote
+              ? `<div class="hrh-overture-dilemma-bookend"><i class="fa-solid fa-repeat" aria-hidden="true"></i><span>${tour.endDilemma.bookendNote}</span></div>`
+              : ''
+          }
+          ${
+            dilemmaJumpItems
               ? `<div class="hrh-overture-enquiries-grid">
-                  ${tour.endDilemma.enquiries
+                  ${dilemmaJumpItems
                     .map(
-                      (enq) => `
-                    <button type="button" class="hrh-overture-enquiry-pill" data-overture-start-enquiry="${enq.index}">
-                      <span class="hrh-overture-enquiry-num">${enq.num}</span>
-                      <span>${enq.title}</span>
+                      (item) => `
+                    <button type="button" class="hrh-overture-enquiry-pill" data-overture-start-enquiry="${item.index}">
+                      <span class="hrh-overture-enquiry-num">${item.num}</span>
+                      <span>${item.title}</span>
                     </button>
                   `,
                     )
@@ -1006,7 +1045,7 @@ export function openSourceTour(tourId) {
           }
           <div class="hrh-overture-dilemma-actions">
             <button type="button" class="hrh-overture-start-btn" data-overture-start-enquiry="0">
-              <span>Start Enquiry 1</span>
+              <span>${dilemmaStartLabel}</span>
               <i class="fa-solid fa-arrow-right"></i>
             </button>
             <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-overture-replay>
@@ -1129,12 +1168,75 @@ export function openSourceTour(tourId) {
   activeTourAudioEl = audio;
   window.__hrhActiveTourAudio = audio;
 
-  const scoreAudio = scoreAudioUrl ? new Audio(scoreAudioUrl) : null;
+  const scoreAudio = scoreAudioUrl ? new Audio() : null;
   if (scoreAudio) {
+    scoreAudio.crossOrigin = 'anonymous';
     scoreAudio.preload = 'auto';
+    scoreAudio.src = scoreAudioUrl;
     scoreAudio.volume = musicEnabled ? 0.26 : 0;
   }
   activeTourScoreAudioEl = scoreAudio;
+
+  let scoreAudioCtx = null;
+  let scoreGainNode = null;
+  let scoreWebAudioFailed = false;
+  let currentScoreGain = musicEnabled ? 0.26 : 0;
+
+  const initScoreWebAudio = () => {
+    if (!scoreAudio || scoreWebAudioFailed) return;
+    if (scoreAudioCtx) {
+      if (scoreAudioCtx.state === 'suspended') {
+        scoreAudioCtx.resume().catch(() => {});
+      }
+      return;
+    }
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) {
+      scoreWebAudioFailed = true;
+      modal.dataset.scoreAudioMode = 'html5';
+      return;
+    }
+    try {
+      scoreAudioCtx = new AudioCtx();
+      const srcNode = scoreAudioCtx.createMediaElementSource(scoreAudio);
+      scoreGainNode = scoreAudioCtx.createGain();
+      const initVal = musicEnabled ? computeScoreTargetVol(audio.currentTime || 0) : 0;
+      currentScoreGain = initVal;
+      scoreGainNode.gain.setValueAtTime(initVal, scoreAudioCtx.currentTime);
+      srcNode.connect(scoreGainNode);
+      scoreGainNode.connect(scoreAudioCtx.destination);
+      scoreAudio.volume = 1;
+      modal.dataset.scoreAudioMode = 'webaudio';
+      if (scoreAudioCtx.state === 'suspended') {
+        scoreAudioCtx.resume().catch(() => {});
+      }
+    } catch (_) {
+      scoreWebAudioFailed = true;
+      scoreAudioCtx = null;
+      scoreGainNode = null;
+      modal.dataset.scoreAudioMode = 'html5';
+    }
+  };
+
+  const applyScoreGain = (val) => {
+    if (!scoreAudio) return;
+    const v = Math.max(0, Math.min(1, Number(val) || 0));
+    currentScoreGain = v;
+    if (scoreGainNode && scoreAudioCtx) {
+      if (scoreAudioCtx.state === 'suspended') {
+        scoreAudioCtx.resume().catch(() => {});
+      }
+      scoreGainNode.gain.setValueAtTime(v, scoreAudioCtx.currentTime);
+    } else {
+      scoreAudio.volume = v;
+    }
+  };
+
+  const stepScoreGain = (target) => {
+    const t = Math.max(0, Math.min(1, Number(target) || 0));
+    currentScoreGain += (t - currentScoreGain) * 0.045;
+    applyScoreGain(currentScoreGain);
+  };
 
   let duckRafId = null;
   const computeScoreTargetVol = (t) => {
@@ -1183,8 +1285,11 @@ export function openSourceTour(tourId) {
         return;
       }
       const target = computeScoreTargetVol(audio.currentTime);
-      scoreAudio.volume += (target - scoreAudio.volume) * 0.045;
+      stepScoreGain(target);
       syncOvertureTitleCards(audio.currentTime);
+      if (musicEnabled && !scoreAudio.paused && !audio.ended && Math.abs(scoreAudio.currentTime - audio.currentTime) > 0.35) {
+        scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+      }
       if (musicEnabled && scoreAudio.paused && !audio.ended) {
         if (Math.abs(scoreAudio.currentTime - audio.currentTime) > 0.25) {
           scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
@@ -1207,15 +1312,17 @@ export function openSourceTour(tourId) {
       musicToggleBtn.setAttribute('aria-pressed', String(musicEnabled));
       musicToggleBtn.innerHTML = `<i class="fa-solid ${musicEnabled ? 'fa-music' : 'fa-volume-xmark'}"></i><span>${musicEnabled ? 'Music: On' : 'Music: Off'}</span>`;
       if (!musicEnabled) {
-        scoreAudio.volume = 0;
+        applyScoreGain(0);
         try {
           scoreAudio.pause();
         } catch (_) {}
       } else {
-        scoreAudio.volume = computeScoreTargetVol(audio.currentTime);
+        initScoreWebAudio();
+        applyScoreGain(computeScoreTargetVol(audio.currentTime));
         if (!audio.paused) {
           scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
           scoreAudio.play().catch(() => {});
+          startDuckLoop();
         }
       }
     });
@@ -1797,19 +1904,61 @@ export function openSourceTour(tourId) {
     wakeVisualChrome();
   };
 
+  let playAttemptToken = 0;
+
+  const awaitStemReady = (mediaEl, timeoutMs) =>
+    new Promise((resolve) => {
+      if (!mediaEl || mediaEl.readyState >= 2) {
+        resolve();
+        return;
+      }
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        mediaEl.removeEventListener('canplay', finish);
+        mediaEl.removeEventListener('loadeddata', finish);
+        mediaEl.removeEventListener('error', finish);
+        resolve();
+      };
+      const timer = setTimeout(finish, timeoutMs);
+      mediaEl.addEventListener('canplay', finish, { once: true });
+      mediaEl.addEventListener('loadeddata', finish, { once: true });
+      mediaEl.addEventListener('error', finish, { once: true });
+    });
+
   const playBothStems = () => {
+    const myToken = ++playAttemptToken;
     pauseAllOtherPageAudio(audio, scoreAudio);
     setDilemmaVisible(false);
-    audio.play().catch(() => {});
     if (scoreAudio && musicEnabled) {
-      scoreAudio.volume = computeScoreTargetVol(audio.currentTime);
-      scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
-      scoreAudio.play().catch(() => {});
-      startDuckLoop();
+      initScoreWebAudio();
+    }
+    const launchNow = () => {
+      if (isCleanedUp || myToken !== playAttemptToken) return;
+      audio.play().catch(() => {});
+      if (scoreAudio && musicEnabled) {
+        applyScoreGain(computeScoreTargetVol(audio.currentTime));
+        scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+        scoreAudio.play().catch(() => {});
+        startDuckLoop();
+      }
+    };
+    const needsColdSync =
+      scoreAudio &&
+      musicEnabled &&
+      audio.currentTime < 0.25 &&
+      (audio.readyState < 2 || scoreAudio.readyState < 2);
+    if (needsColdSync) {
+      Promise.all([awaitStemReady(audio, 900), awaitStemReady(scoreAudio, 900)]).then(launchNow);
+    } else {
+      launchNow();
     }
   };
 
   const pauseBothStems = () => {
+    playAttemptToken++;
     cancelIntroHold();
     audio.pause();
     stopDuckLoop();
@@ -1985,6 +2134,7 @@ export function openSourceTour(tourId) {
   activeTourCleanup = () => {
     if (isCleanedUp) return;
     isCleanedUp = true;
+    playAttemptToken++;
     cancelIntroHold();
     cancelEndDilemmaTimer();
     stopDuckLoop();
@@ -2015,6 +2165,18 @@ export function openSourceTour(tourId) {
         scoreAudio.pause();
         scoreAudio.src = '';
       } catch (_) {}
+    }
+    if (scoreGainNode) {
+      try {
+        scoreGainNode.disconnect();
+      } catch (_) {}
+      scoreGainNode = null;
+    }
+    if (scoreAudioCtx) {
+      try {
+        scoreAudioCtx.close().catch(() => {});
+      } catch (_) {}
+      scoreAudioCtx = null;
     }
     if (activeTourAudioEl === audio) activeTourAudioEl = null;
     if (activeTourScoreAudioEl === scoreAudio) activeTourScoreAudioEl = null;

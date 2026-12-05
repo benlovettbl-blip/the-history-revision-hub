@@ -27,9 +27,10 @@
   },
   "scorePrompt": "Create a 2-minute strictly instrumental cinematic historical documentary underscore for 19th-century industrial Britain. Strictly NO vocals, NO singing, NO humming, NO choir, NO drums or bright cymbals. Warm low-register solo cello and resonant double bass sustaining long atmospheric notes, joined gently by a restrained muted low timpani and subtle rhythmic iron-hearth pulse at 68 BPM. Starts sparse and misty in D minor, swells subtly with noble momentum in the middle, grows poignant and tender, and resolves on a warm sustained cello chord. Intimate BBC historical documentary chamber score mixed gently for voiceover clarity.",
   "endDilemma": {
-    "eyebrow": "LESSON 1 KICK-OFF DILEMMA • 60-SECOND TURN & TALK",
+    "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
     "question": "Before we open Enquiry 1: Was the Industrial Revolution Britain’s greatest triumph—or a catastrophe for ordinary working families?",
     "tip": "Partner A defends ‘Triumph’ using scale, iron, and railways; Partner B challenges with factory children, slums, and Peterloo. Hold your verdict as we investigate all five enquiries.",
+    "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
     "enquiries": [
       { "index": 0, "num": "1", "title": "Steam, Coal & Cort’s Iron (1750–1800)" },
       { "index": 1, "num": "2", "title": "Factory Mills & Child Labour (1833)" },
