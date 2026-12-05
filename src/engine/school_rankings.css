@@ -605,6 +605,39 @@
   color: #ffffff;
 }
 
+.wsr-speak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: 5px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(251, 191, 36, 0.42);
+  background: rgba(251, 191, 36, 0.12);
+  color: #fde68a;
+  font-size: 0.68rem;
+  cursor: pointer;
+  vertical-align: middle;
+  flex-shrink: 0;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+}
+
+.wsr-speak-btn:hover {
+  background: rgba(251, 191, 36, 0.28);
+  border-color: #fbbf24;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.wsr-speak-btn.is-playing {
+  background: #f59e0b;
+  border-color: #fde68a;
+  color: #0f172a;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28);
+}
+
 .wsr-callsign-link {
   border: none;
   background: none;

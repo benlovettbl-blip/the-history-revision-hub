@@ -226,18 +226,29 @@ function buildExpandedPortraitMap() {
   }
 
   const batchMap = new Map();
-  for (const metaFile of ['.callsign_portraits_batch1_meta.json', '.callsign_portraits_batch2_meta.json']) {
+  for (const metaFile of ['.callsign_portraits_batch1_meta.json', '.callsign_portraits_batch2_meta.json', '.callsign_portraits_batch3_meta.json']) {
     const p = path.join(__dirname, metaFile);
     if (!fs.existsSync(p)) continue;
     try {
       const bm = JSON.parse(fs.readFileSync(p, 'utf8'));
-      for (const m of bm.localMatches || []) {
-        const res = resolvePhysicalPortrait(m.assetPath, '');
-        if (res) batchMap.set(m.callsign.toLowerCase(), res);
+      if (Array.isArray(bm.localMatches)) {
+        for (const m of bm.localMatches) {
+          const res = resolvePhysicalPortrait(m.assetPath, '');
+          if (res) batchMap.set(m.callsign.toLowerCase(), res);
+        }
+      } else if (bm.localMatches && typeof bm.localMatches === 'object') {
+        for (const [cs, rel] of Object.entries(bm.localMatches)) {
+          const res = resolvePhysicalPortrait(rel, '');
+          if (res) batchMap.set(cs.toLowerCase(), res);
+        }
       }
       for (const s of Object.values(bm.sourced || {})) {
         const res = resolvePhysicalPortrait(s.assetPath, '');
         if (res) batchMap.set(s.callsign.toLowerCase(), res);
+      }
+      for (const [cs, w] of Object.entries(bm.wikimedia || {})) {
+        const res = resolvePhysicalPortrait(w.localPath, '');
+        if (res) batchMap.set(cs.toLowerCase(), res);
       }
     } catch (_) {}
   }

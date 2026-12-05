@@ -1013,6 +1013,7 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = true,
           <div class="wsr-my-standing-name">
             ${buildCallsignThumbHtml(passport.callsign, 'row')}
             <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
+            ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
             <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">Bio</button>
             <span style="font-size:0.74rem;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,0.2);color:#7dd3fc;">${escapeHtml(passport.yearGroup)}</span>
             <span class="wsr-house-badge" style="border-color:${myHouse.border};background:${myHouse.badgeBg};color:${myHouse.text};">
@@ -1366,6 +1367,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                   <div class="wsr-podium-identity-text">
                     <div class="wsr-podium-name">
                       <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">${displayHandle}</button>
+                      ${buildCallsignQuickSpeakBtnHtml(rawName)}
                       <button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeAttr}');">Bio</button>
                       ${staffStealthBadge}
                     </div>
@@ -1579,6 +1581,10 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                     !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
                       ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
                       : '';
+                  const speakBtn =
+                    !masked && e.callsign
+                      ? buildCallsignQuickSpeakBtnHtml(rawHandle)
+                      : '';
                   const bioBtn =
                     !masked && e.callsign
                       ? `<button type="button" class="wsr-bio-btn" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');" title="Read about ${displayHandle}">Bio</button>`
@@ -1605,7 +1611,7 @@ function buildResultsRegionHtml(board, isKs2, staffOn, passport, { precomputedMa
                         <div class="wsr-row-identity">
                           ${e.callsign ? buildCallsignThumbHtml(rawHandle, 'row') : ''}
                           <div class="wsr-row-identity-main">
-                            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${staffStealthBadge}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
+                            <button type="button" class="wsr-callsign-link" onclick="window.wsrOpenCallsignProfile('${safeHandleAttr}');">${displayHandle}</button>${speakBtn}${bioBtn}${rankingsState.pillar !== 'alumni' ? lockIcon : ''}${staffStealthBadge}${multiDeviceBadge}${isMe ? '<span class="wsr-me-tag">You</span>' : ''}${quickLoginBtn}
                           </div>
                         </div>
                       `;
@@ -2191,6 +2197,40 @@ function buildCallsignThumbHtml(callsign, size = 'row') {
   return `<button type="button" class="wsr-avatar-btn wsr-avatar-${size}" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" aria-hidden="true" tabindex="-1">${inner}</button>`;
 }
 
+function buildCallsignQuickSpeakBtnHtml(callsign) {
+  const cleanName = String(callsign || '').trim();
+  if (!cleanName) return '';
+  const safeAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
+  const isPlaying = Boolean(inlineIntroActiveCallsign && inlineIntroActiveCallsign === cleanName && inlineIntroAudioEl && !inlineIntroAudioEl.paused);
+  return `<button type="button" class="wsr-speak-btn${isPlaying ? ' is-playing' : ''}" data-callsign="${escapeHtml(cleanName)}" onclick="event.stopPropagation(); window.wsrToggleInlineIntro(this, '${safeAttr}');" title="${isPlaying ? 'Stop quick intro' : `Hear quick intro for ${escapeHtml(cleanName)}`}" aria-label="${isPlaying ? `Stop quick intro for ${escapeHtml(cleanName)}` : `Hear quick intro for ${escapeHtml(cleanName)}`}" aria-pressed="${isPlaying ? 'true' : 'false'}"><i class="fa-solid ${isPlaying ? 'fa-stop' : 'fa-volume-high'}" aria-hidden="true"></i></button>`;
+}
+
+let inlineIntroAudioEl = null;
+let inlineIntroActiveCallsign = '';
+
+function syncInlineSpeakButtons() {
+  if (typeof document === 'undefined') return;
+  document.querySelectorAll('.wsr-speak-btn').forEach((btn) => {
+    const cs = btn.getAttribute('data-callsign') || '';
+    const active = Boolean(inlineIntroActiveCallsign && cs === inlineIntroActiveCallsign && inlineIntroAudioEl && !inlineIntroAudioEl.paused);
+    btn.classList.toggle('is-playing', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    btn.title = active ? 'Stop quick intro' : `Hear quick intro for ${cs}`;
+    btn.innerHTML = `<i class="fa-solid ${active ? 'fa-stop' : 'fa-volume-high'}" aria-hidden="true"></i>`;
+  });
+}
+
+function stopInlineIntroAudio() {
+  if (inlineIntroAudioEl) {
+    inlineIntroAudioEl.pause();
+    try {
+      inlineIntroAudioEl.currentTime = 0;
+    } catch (_) {}
+  }
+  inlineIntroActiveCallsign = '';
+  syncInlineSpeakButtons();
+}
+
 function getBioAudioButtonLabel(mode, state = 'idle') {
   if (state === 'playing') return 'Pause';
   if (state === 'paused') return mode === 'intro' ? 'Resume Intro' : 'Resume Story';
@@ -2666,7 +2706,57 @@ if (typeof window !== 'undefined') {
   };
 
   window.wsrOpenCallsignProfile = function (callsign) {
+    stopInlineIntroAudio();
     openCallsignProfileDialog(callsign);
+  };
+
+  window.wsrToggleInlineIntro = async function (_btnEl, callsign) {
+    const cleanName = String(callsign || '').trim();
+    if (!cleanName) return;
+
+    // Clicking the currently playing speaker stops it cleanly
+    if (inlineIntroActiveCallsign === cleanName && inlineIntroAudioEl && !inlineIntroAudioEl.paused) {
+      stopInlineIntroAudio();
+      return;
+    }
+
+    stopPodiumAudioPlayback();
+    stopCallsignBioAudio();
+
+    let d = getCallsignDossierSync(cleanName);
+    if (!d) {
+      await loadCallsignDossiers();
+      d = getCallsignDossierSync(cleanName);
+    }
+    const relPath = d?.audioPath || (d?.slug ? `/audio/callsigns/${d.slug}.mp3` : '');
+    const src = relPath ? resolveAudioUrl(relPath) : '';
+    if (!src) return;
+
+    if (!inlineIntroAudioEl) {
+      inlineIntroAudioEl = new Audio();
+      inlineIntroAudioEl.preload = 'auto';
+      inlineIntroAudioEl.addEventListener('ended', () => {
+        inlineIntroActiveCallsign = '';
+        syncInlineSpeakButtons();
+      });
+      inlineIntroAudioEl.addEventListener('error', () => {
+        inlineIntroActiveCallsign = '';
+        syncInlineSpeakButtons();
+      });
+    }
+
+    inlineIntroAudioEl.pause();
+    inlineIntroAudioEl.src = src;
+    inlineIntroAudioEl.currentTime = 0;
+    inlineIntroActiveCallsign = cleanName;
+    syncInlineSpeakButtons();
+    try {
+      await inlineIntroAudioEl.play();
+      syncInlineSpeakButtons();
+    } catch (_) {
+      inlineIntroActiveCallsign = '';
+      syncInlineSpeakButtons();
+    }
   };
 
   window.wsrCloseCallsignProfile = function () {
@@ -2761,6 +2851,7 @@ if (typeof window !== 'undefined') {
     if (!src) return;
     const mode = dlg?.dataset?.audioMode === 'intro' ? 'intro' : 'full';
     stopPodiumAudioPlayback();
+    stopInlineIntroAudio();
     const audio = ensureBioAudioInstance(src);
     const card = document.getElementById('wsr-prof-audio-card');
     const btn = document.getElementById('wsr-prof-audio-btn');
@@ -2784,6 +2875,7 @@ if (typeof window !== 'undefined') {
     const src = dlg?.dataset?.audioSrc || '';
     if (!src) return;
     stopPodiumAudioPlayback();
+    stopInlineIntroAudio();
     const audio = ensureBioAudioInstance(src);
     audio.currentTime = 0;
     const card = document.getElementById('wsr-prof-audio-card');
@@ -2827,6 +2919,8 @@ if (typeof window !== 'undefined') {
         ? getScopedChessEndpoint('/api/chess_sync', `action=school_podium_audio&id=${encodeURIComponent(pa.id)}`)
         : '');
     if (!src) return;
+    stopInlineIntroAudio();
+    stopCallsignBioAudio();
 
     if (!podiumAudioEl) {
       podiumAudioEl = new Audio();
