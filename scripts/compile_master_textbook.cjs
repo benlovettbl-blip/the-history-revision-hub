@@ -2089,7 +2089,27 @@ async function buildUnitHtml(cfg) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
-  <style>${css}</style>
+  <style>${css}${
+    cfg.unitId === 'water_and_sanitation'
+      ? `
+    .page-cover .cover-top-bar,
+    .page-cover .cover-top-bar *,
+    .page-cover .cover-kicker,
+    .page-cover .meta-chip,
+    .page-cover .cover-art-cap,
+    .page-cover .syn-tag,
+    .page-cover .dir-sub-note,
+    .page-cover .dir-table th,
+    .page-cover .ftr,
+    .page:last-of-type .subpage-kicker,
+    .page:last-of-type .subpage-num small,
+    .page:last-of-type .quiz-e-pill,
+    .page:last-of-type .quiz-card-loc,
+    .page:last-of-type .ftr {
+      font-size: 7.55pt !important;
+    }`
+      : ''
+  }</style>
 </head>
 <body>
 ${page1Html}

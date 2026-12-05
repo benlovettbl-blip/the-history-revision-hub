@@ -394,7 +394,7 @@ function renderOverlayVisualsForHost(ctrl, lockedPupils) {
               <line x1="${xAt(i)}" y1="30" x2="${xAt(i)}" y2="256" stroke="${isSelected ? 'rgba(56,189,248,0.55)' : 'rgba(255,255,255,0.12)'}" stroke-dasharray="4 4" />
               <g onclick="window.tlabSelectPonr(${i})" style="cursor: pointer;">
                 <rect x="${xAt(i) - 58}" y="6" width="116" height="20" rx="10" fill="${isSelected ? '#0284c7' : ponrVotes > 0 ? 'rgba(239,68,68,0.28)' : 'rgba(255,255,255,0.05)'}" stroke="${isSelected ? '#7dd3fc' : ponrVotes > 0 ? '#f87171' : '#334155'}" stroke-width="${isSelected ? '2' : '1'}" />
-                <text x="${xAt(i)}" y="19.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="${isSelected ? '#ffffff' : ponrVotes > 0 ? '#fca5a5' : '#94a3b8'}">⭕ No Return: ${ponrVotes}</text>
+                <text x="${xAt(i)}" y="19.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="${isSelected ? '#ffffff' : ponrVotes > 0 ? '#fca5a5' : '#94a3b8'}">${esc(ctrl?.recto?.ponrLabel || '⭕ No Return')}: ${ponrVotes}</text>
               </g>
               <text x="${xAt(i)}" y="276" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="900" fill="#ffffff">${esc(ev.stage)}</text>
               <text x="${xAt(i)}" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#cbd5e1">${esc(ev.label.slice(0, 32))}</text>
@@ -869,7 +869,7 @@ function renderPupilInteractiveBody(ctrl, draft, isBridge, isRevote) {
     return `
       <div style="display: flex; flex-direction: column; gap: 10px;">
         <div style="font-size: 0.88rem; font-weight: 800; color: #0f172a;">
-          Set a Tension Score (0–10) for each Stage, then tap ⭕ on your "Point of No Return":
+          ${r.stepHint ? `Set ${esc(r.stepHint)} for each Stage, then tap your ${esc(r.pinShortLabel || 'Turning Point')}:` : 'Set a Tension Score (0–10) for each Stage, then tap ⭕ on your "Point of No Return":'}
         </div>
         ${(r.events || [])
           .slice(0, 5)
@@ -879,7 +879,7 @@ function renderPupilInteractiveBody(ctrl, draft, isBridge, isRevote) {
             <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px;">
               <span style="font-size: 0.8rem; font-weight: 800; color: #0f172a;">${esc(ev.stage)}: ${esc(ev.label)}</span>
               <button type="button" ${isBridge ? 'disabled' : ''} onclick="window.tlabSetPonr(${idx})" style="background: ${draft.ponrIdx === idx ? '#dc2626' : '#ffffff'}; color: ${draft.ponrIdx === idx ? '#ffffff' : '#475569'}; border: 1px solid #cbd5e1; border-radius: 999px; padding: 2px 8px; font-size: 0.68rem; font-weight: 900; cursor: pointer;">
-                ${draft.ponrIdx === idx ? '⭕ Point of No Return' : 'Set No Return'}
+                ${draft.ponrIdx === idx ? esc(r.pinShortLabel || '⭕ Point of No Return') : r.pinShortLabel ? 'Pick Turning Point' : 'Set No Return'}
               </button>
             </div>
             <div style="display: flex; align-items: center; gap: 8px;">
@@ -1171,7 +1171,7 @@ export function registerLiveThinkingLabGlobals() {
     if (!recto) return;
 
     const meta = ARCHETYPE_BADGES[recto.archetype] || ARCHETYPE_BADGES.causal_pie;
-    const code = `${meta.codePrefix}-${Math.floor(10 + Math.random() * 89)}`;
+    const code = `${recto.codePrefix || meta.codePrefix}-${Math.floor(10 + Math.random() * 89)}`;
     const res = await tlabPost({
       action: 'tlab_create',
       roomCode: code,

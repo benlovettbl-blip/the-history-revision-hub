@@ -263,7 +263,7 @@ function renderMapAndSourcePreview(r) {
       ${mapTask.prompt ? `<div style="font-size: 0.86rem; font-weight: 700; color: #0f172a; margin-bottom: 10px; line-height: 1.4;">${esc(mapTask.prompt)}</div>` : ''}
       <div class="ks3-tlab-map-grid">
         <div>
-          <img src="${esc(mapUrl)}" alt="Atlantic Triangular Trade Map" style="width: 100%; height: auto; border: 1.4px solid #cbd5e1; border-radius: 8px; background: #ffffff; display: block;">
+          <img src="${esc(mapUrl)}" alt="${esc(mapTask.map_alt || 'Source & Evidence Study')}" style="width: 100%; height: auto; border: 1.4px solid #cbd5e1; border-radius: 8px; background: #ffffff; display: block;">
         </div>
         <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
           ${boxes
@@ -288,7 +288,7 @@ function renderMapAndSourcePreview(r) {
               ${esc(srcTask.badge || 'Primary Record')}
             </span>
             <span style="font-size: 0.74rem; font-weight: 700; color: #9a3412;">
-              <i class="fa-solid fa-highlighter"></i> Underline Two Dehumanising Phrases in Print
+              <i class="fa-solid fa-highlighter"></i> ${esc(srcTask.highlightPrompt || 'Underline Two Dehumanising Phrases in Print')}
             </span>
           </div>
           ${srcTask.attribution ? `<div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 6px;">${esc(srcTask.attribution)}</div>` : ''}
@@ -356,8 +356,8 @@ function renderLivingGraphPreview(r) {
   return `
     <div>
       <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 7px 11px; margin-bottom: 10px; font-size: 0.78rem; font-weight: 700; color: #1e293b;">
-        <span><strong>Steps:</strong> 1. Plot tension (0–10) for Stages 1–5 &bull; 2. Join with a ruler &bull; 3. Add 1 proof note per dot</span>
-        <span style="background: #9a3412; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 800;">4. Circle your Point of No Return</span>
+        <span><strong>Steps:</strong> 1. Plot ${esc(r.stepHint || 'tension (0–10)')} for Stages 1–5 &bull; 2. Join with a ruler &bull; 3. Add 1 proof note per dot</span>
+        <span style="background: #9a3412; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 800;">${esc(r.pinStepLabel || '4. Circle your Point of No Return')}</span>
       </div>
       <div style="border: 1.2px solid #cbd5e1; border-radius: 8px; padding: 8px; background: #ffffff; overflow-x: auto;">
         <svg viewBox="0 0 960 335" style="width: 100%; min-width: 560px; height: auto; display: block;">
@@ -366,8 +366,10 @@ function renderLivingGraphPreview(r) {
               const val = 10 - idx;
               const y = 18 + idx * 25.5;
               const isEven = val % 2 === 0;
+              const customY = r.yAxisLabels && (r.yAxisLabels[val] || r.yAxisLabels[String(val)]);
               const desc =
-                val === 10
+                customY ||
+                (val === 10
                   ? '10 — Open Rebellion'
                   : val === 8
                     ? '8 — Street Violence'
@@ -379,14 +381,14 @@ function renderLivingGraphPreview(r) {
                           ? '2 — Grumbling'
                           : val === 0
                             ? '0 — Loyal Calm'
-                            : String(val);
+                            : String(val));
               return `
                 <line x1="150" y1="${y}" x2="938" y2="${y}" stroke="${isEven ? '#475569' : '#cbd5e1'}" stroke-width="${val === 0 ? '2.1' : isEven ? '0.9' : '0.6'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
-                <text x="142" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '10.2' : '8.8'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="${isEven ? '#0f172a' : '#64748b'}">${desc}</text>`;
+                <text x="142" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '10.2' : '8.8'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="${isEven ? '#0f172a' : '#64748b'}">${esc(desc)}</text>`;
             })
             .join('')}
           <line x1="150" y1="14" x2="150" y2="275" stroke="#0f284e" stroke-width="2.2"/>
-          <text x="16" y="145" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" text-anchor="middle" transform="rotate(-90 16,145)" fill="#0f284e" letter-spacing="0.4">COLONIAL TENSION SCORE (0–10)</text>
+          <text x="16" y="145" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" text-anchor="middle" transform="rotate(-90 16,145)" fill="#0f284e" letter-spacing="0.4">${esc(r.yAxisTitle || 'COLONIAL TENSION SCORE (0–10)')}</text>
           ${events
             .map((ev, idx) => {
               const x = 226 + idx * 164;
@@ -612,9 +614,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
                  }
                  ${
                    anchor.unitPdf
-                     ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full 32-page unit pupil workbook PDF">
+                     ? `<a href="${esc(anchor.unitPdf)}" target="_blank" rel="noopener" class="ks3-tlab-pdf-btn ks3-tlab-pdf-btn--secondary no-print" title="Open the full ${anchor.unitPageCount || 32}-page unit pupil workbook PDF">
                           <i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i>
-                          <span>Full 32p Booklet</span>
+                          <span>Full ${anchor.unitPageCount || 32}p Booklet</span>
                         </a>`
                      : ''
                  }

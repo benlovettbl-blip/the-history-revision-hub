@@ -732,6 +732,94 @@
           "text": "The secret lies in this deep U-shaped bend: gravity trapped dust and living microbes inside the curve, proving invisible germs cause decay and disease."
         }
       ]
+    },
+    {
+      "id": "was_cf_lieferinxe_1497",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_2_plate_3",
+        "was_cf_lieferinxe_1497"
+      ],
+      "matchImageSubstrings": [
+        "was_l2_b3_lieferinxe_plague_burial_1497"
+      ],
+      "title": "Plague Prayer & Panic Outside Walled Towns (1497)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • JOSSE LIEFERINXE, 1497",
+      "image": "/images/ks3_was/was_l2_b3_lieferinxe_plague_burial_1497.jpg",
+      "credit": "Saint Sebastian Interceding for the Plague-Stricken by Josse Lieferinxe (1497–1499) • The Walters Art Museum, CC0",
+      "styleSuffix": "speaking with sombre storytelling clarity suitable for Year 7 learners",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrows in the Sky",
+          "scale": 2.0,
+          "originX": 36,
+          "originY": 16,
+          "text": "Look up into the blue sky at the top left: Saint Sebastian kneels in prayer while sharp plague arrows rain down over the walled town."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clergy and Bells",
+          "scale": 1.9,
+          "originX": 84,
+          "originY": 54,
+          "text": "Along the stone gateway on the right, a priest lifts a tall processional cross while onlookers pray, convinced sin or poisoned miasma air brought death."
+        },
+        {
+          "id": "b3",
+          "label": "3. No Cure Below",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 74,
+          "text": "Down in the muddy foreground, a collapsing gravedigger drops beside a white-shrouded body—showing townspeople buried victims fast without knowing what spread plague."
+        }
+      ]
+    },
+    {
+      "id": "was_cf_pasteur_1885",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_6_plate_3",
+        "was_cf_pasteur_1885"
+      ],
+      "matchImageSubstrings": [
+        "was_l6_b3_pasteur_laboratory_edelfelt_1885"
+      ],
+      "title": "Inside Louis Pasteur’s Germ Theory Laboratory (1885)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • ALBERT EDELFELT, 1885",
+      "image": "/images/ks3_was/was_l6_b3_pasteur_laboratory_edelfelt_1885.jpg",
+      "credit": "Louis Pasteur in His Laboratory by Albert Edelfelt (1885) • Musée d’Orsay, Paris, Public Domain",
+      "styleSuffix": "speaking with crisp analytical poise and warm British curiosity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Testing the Sealed Flask",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "text": "Follow Louis Pasteur’s steady eyes onto the sealed glass bottle in his hand, inspecting real biological material instead of blaming invisible bad smells."
+        },
+        {
+          "id": "b2",
+          "label": "2. Controlled Science",
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 64,
+          "text": "Sunlight gleams across glass tubes and clean workbenches—proof that careful laboratory experiments let doctors identify tiny microbes and test every hypothesis."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Fear to Law",
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "text": "Four centuries after Lieferinxe’s frantic burial pit, Germ Theory convinced British parliaments and councils that piped clean water and covered sewers saved lives."
+        }
+      ]
     }
   ]
 }

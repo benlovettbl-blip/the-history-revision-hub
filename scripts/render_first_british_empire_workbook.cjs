@@ -10,10 +10,13 @@
  *    with Olaudah Equiano (1789, British Library) + 7-Enquiry Course Directory (pp. 2–29).
  *  - Pages 2–29 (7 × 4-Page Enquiry Cycles — Two Facing Double-Page Spreads per Enquiry):
  *      * Spread A (Pages P & P+1 — Two-Page Open Cornell Note-Taking Canvas):
- *          - Left Verso (Page P): Stages 1–3 Roadmap + 26 Cornell Rows (35mm Cue | 163mm Notes @ 8.5mm pitch;
- *            Stage 1 Worked Shorthand on Enquiry 1 Page 2 Lines 1–3 ONLY).
- *          - Right Recto (Page P+1): Stages 4–5 Roadmap + 20 Cornell Rows + 5-Line Verbatim Big Enquiry
- *            Summary Box + 6-Term Tier-3 Vocabulary Strip (= 51 total note/summary lines per enquiry!).
+ *          - Left Verso (Page P): ALL 5 Stage Questions grouped together at the top
+ *            (`5-Stage Narrative Roadmap • Paragraphs [X.1]–[X.5]`) + uninterrupted Cornell Rows
+ *            (35mm Cue | 163mm Notes @ 8.5mm pitch; Stage 1 Worked Shorthand on Enquiry 1 Page 2 Lines 1–3 ONLY).
+ *          - Right Recto (Page P+1): Seamless uninterrupted Cornell continuation rows + compact
+ *            6-Term Tier-3 Vocabulary tick strip & 2-Min Fold Check.
+ *            (Note: New KS3 rollouts import the pure #000000 borderless shared component
+ *            `scripts/components/render_ks3_cornell_spread.cjs` — zero mid-canvas stage bands.)
  *      * Spread B (Pages P+2 & P+3 — Facing Thinking Lab & Extended Disciplinary Judgement):
  *          - Left Verso (Page P+2): Spacious Self-Contained Bespoke Thinking Lab Graphic / Primary Sources /
  *            Historians / Full-Page 90° Panoramic Living Graph (p. 16).

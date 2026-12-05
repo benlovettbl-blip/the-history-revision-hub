@@ -283,21 +283,22 @@
       white-space: nowrap;
     }
     .dir-title {
-      font-size: 9.5pt;
+      font-size: 11.2pt;
       font-weight: 800;
       color: var(--navy);
-      line-height: 1.24;
+      line-height: 1.22;
     }
-    .dir-table-dense .dir-title { font-size: 8.9pt; }
+    .dir-table-dense .dir-title { font-size: 9.8pt; }
     .dir-eq {
       font-family: 'Lora', Georgia, serif;
       font-style: italic;
-      font-size: 8.5pt;
-      color: #475569;
-      margin-top: 2px;
+      font-weight: 500;
+      font-size: 10.0pt;
+      color: var(--navy);
+      margin-top: 2.5px;
       line-height: 1.28;
     }
-    .dir-table-dense .dir-eq { font-size: 8.0pt; }
+    .dir-table-dense .dir-eq { font-size: 8.8pt; }
     .dir-date {
       font-size: 7.8pt;
       font-weight: 800;
@@ -627,6 +628,10 @@
       break-inside: auto;
       margin-bottom: 8px;
     }
+    .page-spread-verso .block-section:nth-child(2) {
+      break-before: column;
+      -webkit-column-break-before: always;
+    }
     .block-hdr {
       break-after: avoid;
       break-inside: avoid;
@@ -879,7 +884,23 @@
     }
     .quiz-ol li { margin-bottom: 3px; }
     .quiz-ol li:last-child { margin-bottom: 0; }
-  </style>
+  
+    .page-cover .cover-top-bar,
+    .page-cover .cover-top-bar *,
+    .page-cover .cover-kicker,
+    .page-cover .meta-chip,
+    .page-cover .cover-art-cap,
+    .page-cover .syn-tag,
+    .page-cover .dir-sub-note,
+    .page-cover .dir-table th,
+    .page-cover .ftr,
+    .page:last-of-type .subpage-kicker,
+    .page:last-of-type .subpage-num small,
+    .page:last-of-type .quiz-e-pill,
+    .page:last-of-type .quiz-card-loc,
+    .page:last-of-type .ftr {
+      font-size: 7.55pt !important;
+    }</style>
 </head>
 <body>
 
@@ -891,7 +912,7 @@
       </div>
 
       
-      <div class="cover-hero-grid" style="height: 100mm;">
+      <div class="cover-hero-grid" style="height: 86mm;">
         <div class="cover-title-card">
           <div>
             <div class="cover-kicker">KEY STAGE 3 · YEAR 7 THEMATIC CLASSROOM TEXTBOOK</div>
@@ -919,7 +940,7 @@
           <span class="syn-kicker">THE BIG STORY · AD 43–1900</span>
           <span class="syn-tag">100% Verbatim Curriculum Narrative</span>
         </div>
-        <p class="syn-body" style="font-size: 11.38pt;">For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.</p>
+        <p class="syn-body" style="font-size: 11.07pt;">For nearly two thousand years, human survival in British towns depended on securing clean water and removing deadly waste. Trace the dramatic arc of public health across four eras: from monumental Roman aqueducts and bathhouses, through medieval cesspits and early-modern plague orders, to industrial cholera epidemics, the 1858 Great Stink, Dr John Snow’s epidemiology, and Joseph Bazalgette’s Victorian sewer network.</p>
       </div>
 
       
@@ -940,53 +961,53 @@
           <tbody>
             
           <tr>
-            <td class="dir-code" style="padding: 19px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
-            <td class="dir-main" style="padding: 19px 10px;">
-              <div class="dir-title">Roman Water Engineering: Aqueducts, Baths &amp; Sewers</div>
-              <div class="dir-eq">Did Roman water engineering protect ordinary Britons or showcase imperial luxury?</div>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 01</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Roman Water Engineering: Aqueducts, Baths &amp; Sewers</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">Did Roman water engineering protect ordinary Britons or showcase imperial luxury?</div>
             </td>
-            <td class="dir-date" style="padding: 19px 10px;">AD 43</td>
-            <td class="dir-pg" style="text-align: right; padding: 19px 10px;">Page 3</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">AD 43</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">Page 3</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 19px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
-            <td class="dir-main" style="padding: 19px 10px;">
-              <div class="dir-title">Medieval Towns, Monasteries &amp; Public Health</div>
-              <div class="dir-eq">Why did medieval towns struggle so badly to keep streets and water clean?</div>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 02</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Medieval Towns, Monasteries &amp; Public Health</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">Why did medieval towns struggle so badly to keep streets and water clean?</div>
             </td>
-            <td class="dir-date" style="padding: 19px 10px;">1100–1388</td>
-            <td class="dir-pg" style="text-align: right; padding: 19px 10px;">Page 4</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1100–1388</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">Page 4</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 19px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
-            <td class="dir-main" style="padding: 19px 10px;">
-              <div class="dir-title">Early Modern London, Cesspits &amp; Plague</div>
-              <div class="dir-eq">Why did rapid growth make Tudor and Stuart London filthier and deadlier?</div>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 03</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Early Modern London, Cesspits &amp; Plague</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">Why did rapid growth make Tudor and Stuart London filthier and deadlier?</div>
             </td>
-            <td class="dir-date" style="padding: 19px 10px;">1500–1665</td>
-            <td class="dir-pg" style="text-align: right; padding: 19px 10px;">Page 5</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1500–1665</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">Page 5</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 19px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
-            <td class="dir-main" style="padding: 19px 10px;">
-              <div class="dir-title">Industrial Slums, Cholera &amp; The Great Stink</div>
-              <div class="dir-eq">How did cholera and the 1858 ‘Great Stink’ force London to build sewers?</div>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 04</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">Industrial Slums, Cholera &amp; The Great Stink</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">How did cholera and the 1858 ‘Great Stink’ force London to build sewers?</div>
             </td>
-            <td class="dir-date" style="padding: 19px 10px;">1800–1865</td>
-            <td class="dir-pg" style="text-align: right; padding: 19px 10px;">Page 6</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1800–1865</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">Page 6</td>
           </tr>
 
           <tr>
-            <td class="dir-code" style="padding: 19px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
-            <td class="dir-main" style="padding: 19px 10px;">
-              <div class="dir-title">John Snow, Germ Theory &amp; The 1875 Public Health Act</div>
-              <div class="dir-eq">How did science and government laws finally defeat water-borne cholera?</div>
+            <td class="dir-code" style="padding: 10.2px 10px;"><span class="code-pill">ENQUIRY 05</span></td>
+            <td class="dir-main" style="padding: 10.2px 10px;">
+              <div class="dir-title" style="font-size: 11.97pt;">John Snow, Germ Theory &amp; The 1875 Public Health Act</div>
+              <div class="dir-eq" style="font-size: 10.49pt;">How did science and government laws finally defeat water-borne cholera?</div>
             </td>
-            <td class="dir-date" style="padding: 19px 10px;">1854–1875</td>
-            <td class="dir-pg" style="text-align: right; padding: 19px 10px;">Page 7</td>
+            <td class="dir-date" style="padding: 10.2px 10px; font-size: 8.79pt;">1854–1875</td>
+            <td class="dir-pg" style="text-align: right; padding: 10.2px 10px; font-size: 9.59pt;">Page 7</td>
           </tr>
           </tbody>
         </table>
@@ -1885,55 +1906,55 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid " style="gap: 8.4px;">
+      <div class="quiz-grid " style="gap: 8.2px;">
         
-        <div class="quiz-card" style="padding: 8.9px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.18pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Roman Water Engineering: Aqueducts, Baths &amp; Sewers</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: Roman Water Engineering: Aqueducts, Baths &amp; Sewers</span>
             <span class="quiz-card-loc">Page 3 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 10.15pt; line-height: 1.42;">
-            <li style="margin-bottom: 3.7px;">What kind of houses did Celtic Britons live in before AD 43?</li><li style="margin-bottom: 3.7px;">Why did Celtic roundhouse communities produce very little concentrated sewage?</li><li style="margin-bottom: 3.7px;">In what year did Emperor Claudius invade Britain?</li><li style="margin-bottom: 3.7px;">What natural force did Roman engineers rely on to transport water through aqueducts?</li><li style="margin-bottom: 0px;">What was the central water distribution tower in a Roman city called?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">What kind of houses did Celtic Britons live in before AD 43?</li><li style="margin-bottom: 3.6px;">Why did Celtic roundhouse communities produce very little concentrated sewage?</li><li style="margin-bottom: 3.6px;">In what year did Emperor Claudius invade Britain?</li><li style="margin-bottom: 3.6px;">What natural force did Roman engineers rely on to transport water through aqueducts?</li><li style="margin-bottom: 0px;">What was the central water distribution tower in a Roman city called?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.9px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.18pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Medieval Towns, Monasteries &amp; Public Health</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: Medieval Towns, Monasteries &amp; Public Health</span>
             <span class="quiz-card-loc">Page 4 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 10.15pt; line-height: 1.42;">
-            <li style="margin-bottom: 3.7px;">What was a self-governing medieval town granted a royal charter called?</li><li style="margin-bottom: 3.7px;">Which three medieval street trades polluted lanes and rivers with animal offal, urine vats, and chemical dyes?</li><li style="margin-bottom: 3.7px;">In what foul liquid did medieval tanners soak animal hides during leather production?</li><li style="margin-bottom: 3.7px;">Where did medieval cloth dyers empty their toxic chemical dyes after colouring wool?</li><li style="margin-bottom: 0px;">What was a deep pit dug behind a house to collect human toilet waste called?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">What was a self-governing medieval town granted a royal charter called?</li><li style="margin-bottom: 3.6px;">Which three medieval street trades polluted lanes and rivers with animal offal, urine vats, and chemical dyes?</li><li style="margin-bottom: 3.6px;">In what foul liquid did medieval tanners soak animal hides during leather production?</li><li style="margin-bottom: 3.6px;">Where did medieval cloth dyers empty their toxic chemical dyes after colouring wool?</li><li style="margin-bottom: 0px;">What was a deep pit dug behind a house to collect human toilet waste called?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.9px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.18pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Early Modern London, Cesspits &amp; Plague</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Early Modern London, Cesspits &amp; Plague</span>
             <span class="quiz-card-loc">Page 5 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 10.15pt; line-height: 1.42;">
-            <li style="margin-bottom: 3.7px;">What happened to England’s national population between 1500 and 1700?</li><li style="margin-bottom: 3.7px;">What was London’s approximate population by 1700?</li><li style="margin-bottom: 3.7px;">What material was used to make the underground pipes distributing New River water across London?</li><li style="margin-bottom: 3.7px;">What great disaster in September 1666 destroyed much of London’s overcrowded timber housing?</li><li style="margin-bottom: 0px;">Who invented the world’s first mechanical flush toilet in 1596?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">What happened to England’s national population between 1500 and 1700?</li><li style="margin-bottom: 3.6px;">What was London’s approximate population by 1700?</li><li style="margin-bottom: 3.6px;">What material was used to make the underground pipes distributing New River water across London?</li><li style="margin-bottom: 3.6px;">What great disaster in September 1666 destroyed much of London’s overcrowded timber housing?</li><li style="margin-bottom: 0px;">Who invented the world’s first mechanical flush toilet in 1596?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.9px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.18pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Industrial Slums, Cholera &amp; The Great Stink</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: Industrial Slums, Cholera &amp; The Great Stink</span>
             <span class="quiz-card-loc">Page 6 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 10.15pt; line-height: 1.42;">
-            <li style="margin-bottom: 3.7px;">Why did laissez-faire governments initially refuse to fund clean water and sewers in industrial towns?</li><li style="margin-bottom: 3.7px;">Which water-borne epidemic disease first struck Britain in 1831–1832, killing tens of thousands in crowded slums?</li><li style="margin-bottom: 3.7px;">Whose 1842 sanitary report proved that industrial labourers had far lower life expectancy than rural workers?</li><li style="margin-bottom: 3.7px;">Why was Edwin Chadwick’s 1848 Public Health Act ineffective in forcing town councils to build sewers?</li><li style="margin-bottom: 0px;">What summer 1858 crisis along the River Thames finally forced Parliament to fund London’s modern sewer system?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">Why did laissez-faire governments initially refuse to fund clean water and sewers in industrial towns?</li><li style="margin-bottom: 3.6px;">Which water-borne epidemic disease first struck Britain in 1831–1832, killing tens of thousands in crowded slums?</li><li style="margin-bottom: 3.6px;">Whose 1842 sanitary report proved that industrial labourers had far lower life expectancy than rural workers?</li><li style="margin-bottom: 3.6px;">Why was Edwin Chadwick’s 1848 Public Health Act ineffective in forcing town councils to build sewers?</li><li style="margin-bottom: 0px;">What summer 1858 crisis along the River Thames finally forced Parliament to fund London’s modern sewer system?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 8.9px 12px;">
+        <div class="quiz-card" style="padding: 8.7px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 9.18pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: John Snow, Germ Theory &amp; The 1875 Public Health Act</span>
+            <span class="quiz-card-tt" style="font-size: 9.14pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: John Snow, Germ Theory &amp; The 1875 Public Health Act</span>
             <span class="quiz-card-loc">Page 7 · Stages 1–5</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 10.15pt; line-height: 1.42;">
-            <li style="margin-bottom: 3.7px;">Which Soho street pump handle did Dr John Snow remove in September 1854 after mapping local cholera deaths?</li><li style="margin-bottom: 3.7px;">Why did many doctors and officials initially reject John Snow’s water-borne explanation for cholera?</li><li style="margin-bottom: 3.7px;">Which French scientist published Germ Theory in 1861, disproving miasma and spontaneous generation?</li><li style="margin-bottom: 3.7px;">Which chief engineer designed 1,100 miles of brick sewers and embankments across London after 1858?</li><li style="margin-bottom: 0px;">How did the 1875 Public Health Act differ decisively from the earlier 1848 Public Health Act?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 10.05pt; line-height: 1.41;">
+            <li style="margin-bottom: 3.6px;">Which Soho street pump handle did Dr John Snow remove in September 1854 after mapping local cholera deaths?</li><li style="margin-bottom: 3.6px;">Why did many doctors and officials initially reject John Snow’s water-borne explanation for cholera?</li><li style="margin-bottom: 3.6px;">Which French scientist published Germ Theory in 1861, disproving miasma and spontaneous generation?</li><li style="margin-bottom: 3.6px;">Which chief engineer designed 1,100 miles of brick sewers and embankments across London after 1858?</li><li style="margin-bottom: 0px;">How did the 1875 Public Health Act differ decisively from the earlier 1848 Public Health Act?</li>
           </ol>
         </div>
       </div>

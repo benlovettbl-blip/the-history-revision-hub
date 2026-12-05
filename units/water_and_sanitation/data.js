@@ -1203,6 +1203,14 @@ export default {
               "This meant that...",
               "Furthermore...",
               "Therefore..."
+            ],
+            "word_bank": [
+              "Aqueduct",
+              "Thermae",
+              "Hypocaust",
+              "Latrine",
+              "Tersorium",
+              "Romanitas"
             ]
           },
           "hints": [
@@ -2215,7 +2223,40 @@ export default {
       "enquiryQuestion": "Did Roman water engineering protect ordinary Britons or showcase imperial luxury?",
       "banner_caption": "The Great Roman Bath and Colonnade at Aquae Sulis (Bath, Somerset, c. AD 70): Fed continuously by geothermal hot springs through lead conduits, showcasing imperial Roman hydraulic engineering in Britain.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "causal_pie",
+        "live_lab": true,
+        "codePrefix": "AQUA",
+        "kicker": "Part 1 · Causal Contribution Pie (Live Class Lab)",
+        "title": "Why Did Rome Build Aqueducts, Baths & Latrines in Britain?",
+        "cornellBridge": "Check Stages 1–4 before slicing 100% across Rome’s motives and limits.",
+        "question": "Divide 100% between these four Roman public health drivers [A]–[D]. Which mattered most?",
+        "factors": [
+          {
+            "code": "A",
+            "label": "Crowded Cities & Forts",
+            "hint": "AD 43 conquest packed Londinium & Lincoln, creating urgent fresh water needs [1.1]."
+          },
+          {
+            "code": "B",
+            "label": "Gravity Aqueducts & Flush",
+            "hint": "Sloped stone conduits delivered spring water to fountains & flushing latrines [1.2, 1.4]."
+          },
+          {
+            "code": "C",
+            "label": "Heated Thermae & Romanitas",
+            "hint": "Hypocaust baths and Fishbourne luxuries won Celtic elites to Roman rule [1.3, 1.5]."
+          },
+          {
+            "code": "D",
+            "label": "Lead & Tersorium Limits",
+            "hint": "Leaking plumbism lead pipes and shared sponges spread invisible risks [1.4]."
+          }
+        ],
+        "stems": "Whereas [Factor] mainly explains ..., [Romanitas / urban survival] outweighs it because ...",
+        "writingPrompt": "Which wedge deserves your largest share — survival hygiene or imperial luxury (Romanitas)? Explain why."
+      }
     },
     {
       "id": "lesson_2",
@@ -3072,6 +3113,14 @@ export default {
               "This meant that...",
               "Furthermore...",
               "Therefore..."
+            ],
+            "word_bank": [
+              "Borough",
+              "Cesspit",
+              "Gong Farmer",
+              "Settling Tank",
+              "Miasma",
+              "Statute of Cambridge"
             ]
           },
           "hints": [
@@ -4081,7 +4130,33 @@ export default {
       "enquiryQuestion": "Why did medieval towns struggle so badly to keep streets and water clean?",
       "banner_caption": "Giuseppe Maria Crespi, Blessed Bernardo Tolomei Visiting Victims of the 1348 Plague (c. 1735): Depicting monastic charity amid the catastrophic Black Death pandemic that killed up to half of Europe’s population.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "historiography_spectrum",
+        "live_lab": false,
+        "kicker": "Part 1 · Clash of Historians Spectrum",
+        "title": "Did Medieval People Really Not Care About Dirt?",
+        "cornellBridge": "Compare Stage 2 urban fines & Stage 3 Canterbury tanks against Stage 4 Black Death.",
+        "interp1": {
+          "label": "The Traditional View [T]",
+          "author": "Early Victorian Critics",
+          "extract": "Medieval townspeople supposedly ignored filth completely—tipping chamber pots into muddy streets while relying blindly on prayer when the 1348 Black Death struck."
+        },
+        "interp2": {
+          "label": "The Modern View [M]",
+          "author": "Modern Archaeological Historians",
+          "extract": "Monks at Canterbury built five settling tanks (c.1165), town councils hired rakers and gong farmers, and Parliament’s 1388 Statute of Cambridge fined polluters £20—they lacked pumps and germ theory, not effort."
+        },
+        "spectrumPrompt": "Place the Traditional View [T], Modern View [M], and YOUR verdict [X] from 0 to 10:",
+        "leftPole": "0 = People Ignored Dirt Completely",
+        "rightPole": "10 = Councils & Monks Fought Filth Constantly",
+        "evidenceSort": [
+          "Court Leet fines & 12 London rakers",
+          "Canterbury Priory’s 5 settling tanks (c.1165)",
+          "1348 Black Death blamed on miasma foul air",
+          "1388 Statute of Cambridge £20 river-dumping fine"
+        ]
+      }
     },
     {
       "id": "lesson_3",
@@ -4854,6 +4929,14 @@ export default {
               "This meant that...",
               "On the other hand...",
               "Overall, I mostly..."
+            ],
+            "word_bank": [
+              "Metropolis",
+              "Sir John Harington",
+              "New River",
+              "Samuel Pepys",
+              "Nightsoil",
+              "Great Plague"
             ]
           },
           "hints": [
@@ -5855,7 +5938,43 @@ export default {
       "enquiryQuestion": "Why did rapid growth make Tudor and Stuart London filthier and deadlier?",
       "banner_caption": "Wenceslaus Hollar, Long View of London from Bankside (1647): Showing the densely packed gabled timber and brick tenements crowding the north bank of the River Thames between Blackfriars and Baynard’s Castle before the 1665 Plague and 1666 Fire.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "Part 1 · Invention vs Everyday Squalor",
+        "title": "Clever Gadgets for the Rich, Leaking Cellars for London?",
+        "cornellBridge": "Contrast Harington’s 1596 Ajax & Myddelton’s 1613 New River with Pepys’s 1660 cellar.",
+        "mapTask": {
+          "prompt": "Examine Sir John Harington’s 1596 flush toilet diagram alongside these 4 Tudor–Stuart water facts:",
+          "map_svg_url": "/units/water_and_sanitation/assets/harington_toilet.jpg",
+          "map_alt": "Technical Schematic from The Metamorphosis of Ajax by Sir John Harington (1596)",
+          "boxes": [
+            {
+              "leg": "1. Morris 1582 & Harington 1596",
+              "placeholder": "Thames wheel & royal flush toilet"
+            },
+            {
+              "leg": "2. New River Paywall (1613)",
+              "placeholder": "38 miles of clean water — for subscribers"
+            },
+            {
+              "leg": "3. Pepys’s Flooded Cellar (1660)",
+              "placeholder": "Rich homes still had leaking cesspits"
+            },
+            {
+              "leg": "4. 1665 Great Plague Crosses",
+              "placeholder": "100,000 dead; fleas still blamed on miasma"
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "Primary Diary Record • 20 Oct 1660",
+          "highlightPrompt": "Underline Two Clues Showing Even Rich Homes Lacked Sewers",
+          "attribution": "Samuel Pepys, Navy Board Official, London Diary (20 October 1660)",
+          "extract": "“Going down to my cellar this morning, I put my foot into a great heap of turds, by which I find that Sir Luke Crew’s house of office is fallen into my cellar, which do trouble me, but for this day I could do no more... tomorrow we must get people to dig and carry it away.”"
+        }
+      }
     },
     {
       "id": "lesson_4",
@@ -6400,6 +6519,14 @@ export default {
               "This meant that...",
               "Furthermore...",
               "Therefore..."
+            ],
+            "word_bank": [
+              "Back-to-back",
+              "Privy",
+              "Cholera",
+              "Miasma",
+              "Laissez-faire",
+              "Intercepting Sewer"
             ]
           },
           "model_answer": "A primary reason was the rapid, uncontrolled growth of industrial factory towns. Between 1800 and 1850, thousands of workers moved to cities like Manchester and Leeds. Greedy landlords built cramped, unventilated back-to-back houses with no piped water or drainage. Up to a hundred people often shared a single overflowing privy.<br><br>Furthermore, governments followed a strict laissez-faire policy, refusing to spend taxpayers' money on public sanitation. With no clean piped water, sewage seeped into local rivers and pump wells. Consequently, when cholera struck Britain in 1831, it spread rapidly through contaminated water, killing thousands of factory workers.",
@@ -7421,7 +7548,57 @@ export default {
       "enquiryQuestion": "How did cholera and the 1858 ‘Great Stink’ force London to build sewers?",
       "banner_caption": "Section of the Thames Embankment Showing Sir Joseph Bazalgette’s Low-Level Intercepting Sewer (The Illustrated London News, 1867): Built after the 1858 Great Stink to carry London’s sewage eastward away from central drinking supplies.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": true,
+        "codePrefix": "THAMES",
+        "kicker": "Part 1 · Crisis-to-Action Living Graph (Live Class Lab)",
+        "title": "From 1800 Slums to the 1858 Great Stink: Why Did MPs Wait?",
+        "cornellBridge": "Plot how public health panic changed from Chadwick (1842) to Bazalgette (1858–65).",
+        "stepHint": "crisis & reform urgency (0–10)",
+        "pinStepLabel": "4. Circle the Turning Point That Ended Laissez-Faire",
+        "pinShortLabel": "⭕ Turning Point",
+        "ponrLabel": "⭕ Action Point",
+        "yAxisTitle": "CRISIS & ACTION URGENCY (0–10)",
+        "yAxisLabels": {
+          "0": "0 — Calm",
+          "2": "2 — Complaints",
+          "4": "4 — Laissez-Faire",
+          "6": "6 — Weak Laws",
+          "8": "8 — City Panic",
+          "10": "10 — £3m Action"
+        },
+        "events": [
+          {
+            "stage": "Stage 1",
+            "year": "1800–40",
+            "label": "Back-to-Back Slums & Privies"
+          },
+          {
+            "stage": "Stage 2",
+            "year": "1831",
+            "label": "Asiatic Cholera & Miasma Tar"
+          },
+          {
+            "stage": "Stage 3",
+            "year": "1842–48",
+            "label": "Chadwick & Weak 1848 Act"
+          },
+          {
+            "stage": "Stage 4",
+            "year": "June 1858",
+            "label": "The Great Stink & Thames Heatwave"
+          },
+          {
+            "stage": "Stage 5",
+            "year": "1858–65",
+            "label": "Bazalgette’s 82-Mile Sewers"
+          }
+        ],
+        "verdictPrompt": "Why did the June 1858 Great Stink unlock £3 million when 1848 failed?",
+        "stems": "While Chadwick’s 1848 Act stayed ..., the 1858 Great Stink forced MPs because ..."
+      }
     },
     {
       "id": "lesson_5",
@@ -7983,6 +8160,14 @@ export default {
               "This meant that...",
               "Furthermore...",
               "Therefore..."
+            ],
+            "word_bank": [
+              "Spot Map",
+              "Broad Street",
+              "Germ Theory",
+              "Bacterium",
+              "Spontaneous Generation",
+              "Compulsory"
             ]
           },
           "model_answer": "A primary reason was Dr John Snow’s discovery during the 1854 Soho cholera outbreak. By mapping deaths around the Broad Street pump, Snow proved cholera was a water-borne disease swallowed in contaminated water, not inhaled from miasma. Removing the pump handle ended the local epidemic and provided clear evidence that clean drinking water was vital.<br><br>Furthermore, the 1858 Great Stink forced Parliament to abandon laissez-faire. Joseph Bazalgette built 82 miles of underground brick sewers to carry London's sewage safely away from drinking supplies. Finally, the compulsory 1875 Public Health Act forced all councils to provide clean water and sewers, permanently conquering cholera.",
@@ -9004,7 +9189,22 @@ export default {
       "enquiryQuestion": "How did science and government laws finally defeat water-borne cholera?",
       "banner_caption": "William Heath, \"Monster Soup Commonly Called Thames Water\" (1828, Wellcome Collection): Satirical print exposing the invisible sewage filth pumped into London homes decades before Dr John Snow and Louis Pasteur proved waterborne germs.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "weighing_pyramid",
+        "live_lab": false,
+        "kicker": "Part 1 · Cholera Conquest Priority Pyramid",
+        "title": "Who & What Finally Conquered Water-Borne Cholera?",
+        "cornellBridge": "Rank all 6 drivers from John Snow’s 1854 map to Disraeli’s compulsory 1875 Act.",
+        "cards": [
+          "John Snow’s 1854 Soho Spot Map",
+          "Rev Henry Whitehead & 40 Broad Street",
+          "Pasteur’s 1861 Swan-Neck Flasks",
+          "Robert Koch Isolates Cholera Microbe (1884)",
+          "1867 Working-Class Town Vote",
+          "Disraeli’s Compulsory 1875 Public Health Act"
+        ]
+      }
     },
     {
       "id": "lesson_6",
@@ -9014,7 +9214,7 @@ export default {
       "title": "Summative Assessment Masterclass: Rapid Progress in Public Health (1800–1900)",
       "short_title": "Summative Assessment Masterclass",
       "period": "1800–1900",
-      "enquiry": "Why was there rapid progress in Public Health between 1800 and 1900? [12 marks • 30 mins]",
+      "enquiry": "Why was there rapid progress in public health between 1800 and 1900?",
       "subtitle": "Step-by-step PEEL Planning & Revision Workshop: John Snow, Joseph Bazalgette, Louis Pasteur, and the 1875 Public Health Act",
       "skill": "Historical Explanation & Evaluation",
       "card_image": "/images/ks3_was/was_l6_card_crossness_main_drainage_1865.jpg",
@@ -9693,6 +9893,14 @@ export default {
               "This meant that...",
               "Furthermore...",
               "Therefore..."
+            ],
+            "word_bank": [
+              "John Snow",
+              "Epidemiology",
+              "Bazalgette",
+              "Germ Theory",
+              "Miasma Theory",
+              "Laissez-Faire"
             ]
           },
           "hints": [
@@ -10606,8 +10814,8 @@ export default {
       "banner_image": "/images/upgraded/ks3-early/was_l6_banner_thames_embankment_1869.jpg",
       "hero_image": "/images/upgraded/ks3-early/was_l6_banner_thames_embankment_1869.jpg",
       "banner_position": "centre 42%",
-      "enquiry_question": "Why was there rapid progress in Public Health between 1800 and 1900? [12 marks • 30 mins]",
-      "enquiryQuestion": "Why was there rapid progress in Public Health between 1800 and 1900? [12 marks • 30 mins]",
+      "enquiry_question": "Why was there rapid progress in public health between 1800 and 1900?",
+      "enquiryQuestion": "Why was there rapid progress in public health between 1800 and 1900?",
       "banner_caption": "Opening of the Southern Embankment of the Thames at Lambeth (The Illustrated London News, 1869): Celebrating the monumental civil-engineering and sanitary transformation of Victorian London between 1858 and 1875.",
       "prologue_audio": "/audio/lessons/water_and_sanitation/lesson_6_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",

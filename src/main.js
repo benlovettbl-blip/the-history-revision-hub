@@ -1145,6 +1145,20 @@ const bootHistoryHubApp = async () => {
     }, 150);
   }
 
+  // Direct Guided Audio Source Tour QR Deep-Link (?unit=...&tour=...)
+  const tourParam = (urlParams.get('tour') || '').trim();
+  if (tourParam) {
+    const tourUnit = unit || 'water_and_sanitation';
+    import('./engine/source_tour_engine.js')
+      .then(async ({ preloadUnitSourceTours, openSourceTour }) => {
+        await preloadUnitSourceTours(tourUnit);
+        setTimeout(() => {
+          openSourceTour(tourParam);
+        }, 180);
+      })
+      .catch(() => {});
+  }
+
   // Direct Infographic / Revision Mat Modal Experience
   const matParam = urlParams.get('mat') || urlParams.get('infographic');
   if (matParam) {

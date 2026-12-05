@@ -2,197 +2,6 @@
   "unitId": "water_and_sanitation",
   "version": 1,
   "tours": {
-    "was_unit_cover": {
-      "mode": "unit_cover_intro",
-      "isOverture": true,
-      "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:35)",
-      "matchSourceIds": [
-        "water_and_sanitation_unit_cover"
-      ],
-      "title": "Water and Sanitation Through Time — The Big Story",
-      "eyebrow": "UNIT OVERTURE • c. AD 43–PRESENT",
-      "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
-      "audio": "/audio/source_tours/was_unit_cover_voice.mp3",
-      "scoreAudio": "/audio/source_tours/was_unit_cover_score.mp3",
-      "credit": "Archival plates: Great Roman Bath at Aquae Sulis (CC BY-SA), Wenceslaus Hollar (1647), William Heath (1828), Dr John Snow (1854), Illustrated London News (1867) • Public Domain / CC BY-SA",
-      "durationSec": 95,
-      "openingTitle": {
-        "eyebrow": "KS3 HISTORY • c. AD 43–PRESENT",
-        "title": "Water & Sanitation Through Time",
-        "subtitle": "Why did it take so long to clean up Britain?"
-      },
-      "closingTitle": {
-        "eyebrow": "WATER & SANITATION • TWO MILLENNIA",
-        "title": "Why did it take so long to clean up Britain?",
-        "tagline": "Six Enquiries • You Decide"
-      },
-      "endDilemma": {
-        "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
-        "question": "Before we open Enquiry 1: Why did Britain take nearly two thousand years after Rome to build clean cities—ignorance of germs, cost, or fear of government interference?",
-        "tip": "Based just on the clues you saw in this trailer, tell your partner your 60-second gut instinct—why do you think Britain took so long to clean up its towns? Hold that prediction as we investigate all six enquiries.",
-        "bookendNote": "Day 1: lock in your gut instinct. Final lesson: replay this trailer and test how your verdict changed.",
-        "enquiries": [
-          {
-            "index": 0,
-            "num": "1",
-            "title": "Roman Aqueducts, Baths & Sewers"
-          },
-          {
-            "index": 1,
-            "num": "2",
-            "title": "Medieval Towns, Monasteries & Health"
-          },
-          {
-            "index": 2,
-            "num": "3",
-            "title": "Early Modern London & Plague (1500–1665)"
-          },
-          {
-            "index": 3,
-            "num": "4",
-            "title": "Slums, Cholera & The Great Stink (1800–65)"
-          },
-          {
-            "index": 4,
-            "num": "5",
-            "title": "John Snow, Germ Theory & 1875 Act"
-          },
-          {
-            "index": 5,
-            "num": "6",
-            "title": "Masterclass: Rapid Progress (1800–1900)"
-          }
-        ]
-      },
-      "beats": [
-        {
-          "id": "b1",
-          "label": "1. Roman Bath, AD 70",
-          "eraBadge": "ROMAN BRITAIN • AD 70",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
-          "objectPosition": "50% 52%",
-          "startScale": 1.03,
-          "startSec": 0,
-          "speechStartSec": 3.2,
-          "speechEndSec": 14.56,
-          "durSec": 14.56,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 48,
-          "originY": 62,
-          "subtitle": "Roman Bath, seventy AD. Long before modern plumbing, Roman engineers piped hot spring water through lead channels, heated baths, and flushed stone latrines."
-        },
-        {
-          "id": "b2",
-          "label": "2. Towns & Plague",
-          "eraBadge": "MEDIEVAL TO STUART",
-          "voiceKey": "female_historian",
-          "image": "/images/upgraded/ks3-early/was_l3_banner_hollar_london_1647.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 15.11,
-          "speechStartSec": 15.66,
-          "speechEndSec": 27.72,
-          "durSec": 12.61,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 46,
-          "originY": 48,
-          "subtitle": "Then Rome collapsed—and for over a thousand years, Britain’s growing towns fought losing battles against overflowing cesspits, filthy gutters, and repeated waves of plague."
-        },
-        {
-          "id": "b3",
-          "label": "3. Monster Soup, 1828",
-          "eraBadge": "MONSTER SOUP • 1828",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/ks3-early/was_l5_banner_monster_soup_thames_water.jpg",
-          "objectPosition": "50% 48%",
-          "startScale": 1.03,
-          "startSec": 28.27,
-          "speechStartSec": 28.82,
-          "speechEndSec": 40.92,
-          "durSec": 12.65,
-          "isPullBack": false,
-          "scale": 1.22,
-          "originX": 60,
-          "originY": 48,
-          "subtitle": "By 1828, industrial cities boomed, and Londoners drank straight from a sewage-choked Thames. Yet doctors still blamed miasma—poisonous bad air—for killing thousands."
-        },
-        {
-          "id": "b4",
-          "label": "4. Soho, 1854",
-          "eraBadge": "SOHO • 1854",
-          "voiceKey": "female_historian",
-          "image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 41.47,
-          "speechStartSec": 42.02,
-          "speechEndSec": 55.66,
-          "durSec": 14.19,
-          "isPullBack": false,
-          "scale": 1.28,
-          "originX": 54,
-          "originY": 48,
-          "subtitle": "Cholera changed everything. In 1854, Doctor John Snow mapped black death-bars across Soho—tracing a deadly outbreak straight to one contaminated Broad Street water pump."
-        },
-        {
-          "id": "b5",
-          "label": "5. The Great Stink",
-          "eraBadge": "GREAT STINK • 1858",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
-          "objectPosition": "50% 50%",
-          "startScale": 1.03,
-          "startSec": 56.21,
-          "speechStartSec": 56.76,
-          "speechEndSec": 68.36,
-          "durSec": 12.15,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 62,
-          "originY": 62,
-          "subtitle": "Still Parliament stalled—until the unbearable Great Stink of 1858 drove MPs from the chamber, forcing London to fund Joseph Bazalgette’s vast sewer network."
-        },
-        {
-          "id": "b6",
-          "label": "6. Germs & The 1875 Act",
-          "eraBadge": "GERM THEORY & 1875 ACT",
-          "voiceKey": "female_historian",
-          "image": "/images/upgraded/ks3-early/was_l4_banner_bazalgette_sewer_construction.jpg",
-          "objectPosition": "50% 50%",
-          "startSec": 68.71,
-          "speechStartSec": 68.71,
-          "speechEndSec": 80.68,
-          "durSec": 11.97,
-          "isPullBack": false,
-          "scale": 1.24,
-          "originX": 28,
-          "originY": 58,
-          "subtitle": "Over three hundred million bricks carried filth safely downstream, while Pasteur proved germs caused disease and the 1875 Act made clean towns the law."
-        },
-        {
-          "id": "b7",
-          "label": "7. The Big Question",
-          "eraBadge": "TWO MILLENNIA",
-          "voiceKey": "male_historian",
-          "image": "/images/upgraded/ks3-early/was_l1_banner_roman_baths_aquae_sulis.jpg",
-          "objectPosition": "50% 52%",
-          "startScale": 1.16,
-          "startSec": 81.23,
-          "speechStartSec": 81.78,
-          "speechEndSec": 91.42,
-          "durSec": 10.19,
-          "isPullBack": true,
-          "scale": 1,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Two millennia from Roman pipes to modern public health. Why did it take so long to clean up Britain—and what finally broke the deadlock?"
-        }
-      ]
-    },
     "was_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
@@ -976,6 +785,100 @@
           "originX": 40,
           "originY": 46,
           "subtitle": "The secret lies in this deep U-shaped bend: gravity trapped dust and living microbes inside the curve, proving invisible germs cause decay and disease."
+        }
+      ]
+    },
+    "was_cf_lieferinxe_1497": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (0:33)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_2_plate_3",
+        "was_cf_lieferinxe_1497"
+      ],
+      "matchImageSubstrings": [
+        "was_l2_b3_lieferinxe_plague_burial_1497"
+      ],
+      "title": "Plague Prayer & Panic Outside Walled Towns (1497)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • JOSSE LIEFERINXE, 1497",
+      "image": "/images/ks3_was/was_l2_b3_lieferinxe_plague_burial_1497.jpg",
+      "audio": "/audio/source_tours/was_cf_lieferinxe_1497.mp3",
+      "credit": "Saint Sebastian Interceding for the Plague-Stricken by Josse Lieferinxe (1497–1499) • The Walters Art Museum, CC0",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrows in the Sky",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 36,
+          "originY": 16,
+          "subtitle": "Look up into the blue sky at the top left: Saint Sebastian kneels in prayer while sharp plague arrows rain down over the walled town."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clergy and Bells",
+          "startSec": 11.3,
+          "scale": 1.9,
+          "originX": 84,
+          "originY": 54,
+          "subtitle": "Along the stone gateway on the right, a priest lifts a tall processional cross while onlookers pray, convinced sin or poisoned miasma air brought death."
+        },
+        {
+          "id": "b3",
+          "label": "3. No Cure Below",
+          "startSec": 22.7,
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 74,
+          "subtitle": "Down in the muddy foreground, a collapsing gravedigger drops beside a white-shrouded body—showing townspeople buried victims fast without knowing what spread plague."
+        }
+      ]
+    },
+    "was_cf_pasteur_1885": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (0:37)",
+      "matchSourceIds": [
+        "water_and_sanitation_lesson_6_plate_3",
+        "was_cf_pasteur_1885"
+      ],
+      "matchImageSubstrings": [
+        "was_l6_b3_pasteur_laboratory_edelfelt_1885"
+      ],
+      "title": "Inside Louis Pasteur’s Germ Theory Laboratory (1885)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • ALBERT EDELFELT, 1885",
+      "image": "/images/ks3_was/was_l6_b3_pasteur_laboratory_edelfelt_1885.jpg",
+      "audio": "/audio/source_tours/was_cf_pasteur_1885.mp3",
+      "credit": "Louis Pasteur in His Laboratory by Albert Edelfelt (1885) • Musée d’Orsay, Paris, Public Domain",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Testing the Sealed Flask",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "subtitle": "Follow Louis Pasteur’s steady eyes onto the sealed glass bottle in his hand, inspecting real biological material instead of blaming invisible bad smells."
+        },
+        {
+          "id": "b2",
+          "label": "2. Controlled Science",
+          "startSec": 12.4,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 64,
+          "subtitle": "Sunlight gleams across glass tubes and clean workbenches—proof that careful laboratory experiments let doctors identify tiny microbes and test every hypothesis."
+        },
+        {
+          "id": "b3",
+          "label": "3. From Fear to Law",
+          "startSec": 23.8,
+          "scale": 1.02,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Four centuries after Lieferinxe’s frantic burial pit, Germ Theory convinced British parliaments and councils that piped clean water and covered sewers saved lives."
         }
       ]
     }

@@ -9,7 +9,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 1. **Commercial Independence:** All software and publications are independent commercial products for multi-school adoption.
 2. **Approved Branding:** Use **"The History Revision Hub"** (`historyrevisionhub.co.uk`) or generic labels (`"The History Department"`, `"The History Portal"`, `"Fieldwork Primary Record"`, `"Fieldwork Archive"`).
 3. **Zero School Identifiers:** Never include `@meoncross.co.uk`, school phone numbers, seals, teacher surname nameplates (use `<span class="line"></span>`), family links, or the retired legacy Netlify domain.
-4. **Cover Customizer:** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=School+Name` / `SCHOOL_NAME`).
+4. **Cover & Grading Customizer (Commercial White-Label):** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=School+Name` / `SCHOOL_NAME`) and tag KS3 back-cover band columns with `data-ks3-scale` (`?grading=5-band|9-1|mastery|blank`) so purchasing schools can stamp their own name, logo, and grading system without touching the neutral codebase.
 5. **Sanitization Gate:** Run `node scripts/verify_sanitization.cjs` before finishing or committing.
 6. **Production Hosting (Cloudflare Only):** The History Revision Hub runs on **Cloudflare** (Pages/Workers), NOT Netlify—never propose Netlify Functions or Netlify deployments.
 
