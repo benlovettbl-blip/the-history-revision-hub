@@ -74,6 +74,8 @@ const units = [
   'aqa_conflict_interwar',
   'aqa_cold_war',
   'aqa_america_opportunity',
+  'aqa_elizabethan_england',
+  'aqa_norman_england',
 ];
 
 // Runtime matcher parity helper

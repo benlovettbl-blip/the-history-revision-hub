@@ -99,7 +99,7 @@ const MILESTONE_SPINE = [
   { date: 'c1089–1095', title: 'Castle Acre Priory Charter & Towns Growing Around Stone Keeps', desc: 'Normans expand urban markets and wool/silver trade alongside Cluniac daughter-houses like Norfolk’s Castle Acre and Jewish merchant quarters.' },
   { date: '1093–1095', title: 'Anselm Made Archbishop & the Showdown at Rockingham Council', desc: 'Rufus exploits vacant sees via Ranulf Flambard before investing reluctant scholar Anselm, then tries blocking Anselm’s loyalty to Pope Urban II.' },
   { date: '1096–1097', title: 'Robert Curthose Pawns Normandy & Anselm Goes into Exile', desc: 'William II lends 10,000 marks for Robert’s First Crusade pledge while deadlock over papal reform drives Archbishop Anselm out of England.' },
-  { date: '1099–1100', title: 'Trial of Ranulf Flambard’s Vacancies & Crisis Before New Forest', desc: 'Chronicles denounce Flambard for squeezing vacant bishoprics and abbeys while Norman rule reaches peak fiscal strain across England.' },
+  { date: '1099–1100', title: 'Trial of Ranulf Flambard’s Vacancies & Crisis Before New Forest', desc: 'Chronicles denounce Flambard for squeezing vacant bishoprics and abbeys while Norman rule reaches peak tax strain across England.' },
   { date: 'Aug 1100', title: 'Sudden Death of William II Rufus in the New Forest', desc: 'Struck fatally by a hunting arrow on 2 August 1100, Rufus leaves England to his younger brother Henry I, who recalls Anselm.' },
 ];
 

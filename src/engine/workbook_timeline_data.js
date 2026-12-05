@@ -7071,6 +7071,380 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "On Pages 26–27, trace reform through LBJ’s Great Society to 1973 feminist milestones."
     }
   ],
+  "aqa_norman_england": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "KT 1.1 (Jan–Sept 1066)",
+      "date": "Jan–Sept 1066",
+      "title": "Causes of Norman Conquest — Claimants and Claims (1066)",
+      "pageRef": "Pupil Workbook • pp. 2–3",
+      "desc": "Explain the causes of the 1066 succession crisis and evaluate the strengths and weaknesses of the four claimants to the English throne.",
+      "sketchPrompt": "Causes of Norman Conquest — Claimants and Claims (1066) (Jan–Sept 1066)",
+      "sketchIdeas": [
+        "📌 The Death of Edward the Confessor & Succession Crisis",
+        "📌 Edgar Ætheling: The Forgotten Blood Heir",
+        "📌 Harold Godwinson: Witan Choice vs Broken Oath"
+      ],
+      "conceptTitle": "Part 1 (KT1): The Normans: conquest and control",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Death of Edward the Confessor & Succession Crisis"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Harold Godwinson: Witan Choice vs Broken Oath"
+        },
+        {
+          "label": "Consequence",
+          "value": "William of Normandy’s Claim & Papal Blessing"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: Why did Edward’s death trigger a four-way struggle for the English throne in 1066?"
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "KT 1.2 (Sept–Oct 1066)",
+      "date": "Sept–Oct 1066",
+      "title": "Military Aspects — Stamford Bridge, Hastings & Tactics (1066)",
+      "pageRef": "Pupil Workbook • pp. 4–5",
+      "desc": "Compare Anglo-Saxon and Norman tactics and military innovations across the Battles of Stamford Bridge and Hastings, including cavalry, archers, housecarls, and castles.",
+      "sketchPrompt": "Military Aspects — Stamford Bridge, Hastings & Tactics (1066) (Sept–Oct 1066)",
+      "sketchIdeas": [
+        "📌 The Battle of Stamford Bridge",
+        "📌 Pevensey Landing & Norman Castles",
+        "📌 Anglo-Saxon Shieldwall vs Norman Assault"
+      ],
+      "conceptTitle": "Part 1 (KT1): The Normans: conquest and control",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Battle of Stamford Bridge"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Anglo-Saxon Shieldwall vs Norman Assault"
+        },
+        {
+          "label": "Consequence",
+          "value": "Death of Harold & Decisive Norman Victory"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 4–5 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?"
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "KT 1.3 (1067–1075)",
+      "date": "1067–1075",
+      "title": "Establishing Control — Harrying, Castles & Revolts (1067–1075)",
+      "pageRef": "Pupil Workbook • pp. 6–7",
+      "desc": "Explain how William I crushed the 1067–1075 revolts using motte-and-bailey castles, Marcher earldoms, and the Harrying of the North.",
+      "sketchPrompt": "Establishing Control — Harrying, Castles & Revolts (1067–1075) (1067–1075)",
+      "sketchIdeas": [
+        "📌 Motte-and-Bailey Castles & Marcher Earldoms",
+        "📌 Early Revolts: Exeter, Edwin and Morcar",
+        "📌 Edgar Ætheling & The Harrying of the North"
+      ],
+      "conceptTitle": "Part 1 (KT1): The Normans: conquest and control",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Motte-and-Bailey Castles & Marcher Earldoms"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Edgar Ætheling & The Harrying of the North"
+        },
+        {
+          "label": "Consequence",
+          "value": "The Revolt of the Earls & Execution of Waltheof"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 6–7 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did King William I turn military victory at Hastings into permanent mastery across England?"
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "KT 1.4 (1066–c1100)",
+      "date": "1066–c1100",
+      "title": "William’s Government & William II’s Inheritance (1087–c1100)",
+      "pageRef": "Pupil Workbook • pp. 8–9",
+      "desc": "Explain how William I used writs, patronage, and the Winchester treasury to rule, and assess William II Rufus’s 1087 inheritance, Odo’s 1088 rebellion, and Rufus’s rule to c1100.",
+      "sketchPrompt": "William’s Government & William II’s Inheritance (1087–c1100) (1066–c1100)",
+      "sketchIdeas": [
+        "📌 King William’s Leadership, Writs & Royal Treasury",
+        "📌 Patronage, Crown-Wearing & Royal Authority",
+        "📌 William’s Death & Divided Inheritance (1087)"
+      ],
+      "conceptTitle": "Part 1 (KT1): The Normans: conquest and control",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "King William’s Leadership, Writs & Royal Treasury"
+        },
+        {
+          "label": "Turning Point",
+          "value": "William’s Death & Divided Inheritance (1087)"
+        },
+        {
+          "label": "Consequence",
+          "value": "William II Rufus’s Rule to c1100 & New Forest Death"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did William I govern England, and how securely did William II Rufus rule?"
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "KT 2.1 (1066–c1100)",
+      "date": "1066–c1100",
+      "title": "Feudalism, Landholding, Lordship & Patronage",
+      "pageRef": "Pupil Workbook • pp. 10–11",
+      "desc": "Explain the roles, rights, and responsibilities of the feudal system, landholding, knight service, inheritance, and the replacement of the Anglo-Saxon aristocracy.",
+      "sketchPrompt": "Feudalism, Landholding, Lordship & Patronage (1066–c1100)",
+      "sketchIdeas": [
+        "📌 King, Tenants-in-Chief & Feudal Landholding",
+        "📌 Knights, Knight Service & Subinfeudation",
+        "📌 Peasants, Villeins & Manorial Duties"
+      ],
+      "conceptTitle": "Part 2 (KT2): Life under the Normans",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "King, Tenants-in-Chief & Feudal Landholding"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Peasants, Villeins & Manorial Duties"
+        },
+        {
+          "label": "Consequence",
+          "value": "Replacement of the Anglo-Saxon Aristocracy"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 10–11 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?"
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "KT 2.2 (1066–c1100)",
+      "date": "1066–c1100",
+      "title": "Law, Justice, Forest Laws & the Domesday Book",
+      "pageRef": "Pupil Workbook • pp. 12–13",
+      "desc": "Compare continuity and change in Anglo-Saxon and Norman justice (ordeal, trial by battle, murdrum fine) and evaluate the purpose, impact, and significance of Forest laws and the Domesday Book (1085–1086).",
+      "sketchPrompt": "Law, Justice, Forest Laws & the Domesday Book (1066–c1100)",
+      "sketchIdeas": [
+        "📌 Continuity in Government, Courts & Trial by Ordeal",
+        "📌 Norman Legal Changes: Trial by Battle & Murdrum Fine",
+        "📌 Forest Laws: Purpose, Impact & Social Anger"
+      ],
+      "conceptTitle": "Part 2 (KT2): Life under the Normans",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Continuity in Government, Courts & Trial by Ordeal"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Forest Laws: Purpose, Impact & Social Anger"
+        },
+        {
+          "label": "Consequence",
+          "value": "Domesday’s Significance for Royal Control"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 12–13 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?"
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "KT 2.3 (c1066–c1100)",
+      "date": "c1066–c1100",
+      "title": "Continuity & Change in Rural Villages (c1066–c1100)",
+      "pageRef": "Pupil Workbook • pp. 14–15",
+      "desc": "Evaluate continuity and change in Anglo-Saxon and Norman village life, focusing on peasants, work, food, housing, and regional devastation across rural England.",
+      "sketchPrompt": "Continuity & Change in Rural Villages (c1066–c1100) (c1066–c1100)",
+      "sketchIdeas": [
+        "📌 Continuity in Open-Field Farming & Village Rhythms",
+        "📌 Peasant Work, Food & Seasonal Hardship",
+        "📌 Peasant Housing & Village Church Life"
+      ],
+      "conceptTitle": "Part 2 (KT2): Life under the Normans",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Continuity in Open-Field Farming & Village Rhythms"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Peasant Housing & Village Church Life"
+        },
+        {
+          "label": "Consequence",
+          "value": "Weighing Continuity vs Change in Rural England"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How much did daily life really change for ordinary peasants in Norman villages?"
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "KT 2.4 (c1066–c1100)",
+      "date": "c1066–c1100",
+      "title": "Norman Towns, Trade, Guilds & Social Consequences",
+      "pageRef": "Pupil Workbook • pp. 16–17",
+      "desc": "Explain the growth of Norman towns, markets, trade, guilds, burgage tenure, and stone buildings, and assess wider social and economic consequences including language.",
+      "sketchPrompt": "Norman Towns, Trade, Guilds & Social Consequences (c1066–c1100)",
+      "sketchIdeas": [
+        "📌 The Growth of Norman Towns & Castle Boroughs",
+        "📌 Markets, Cross-Channel Trade & Commerce",
+        "📌 Craft Guilds & Burgage Tenure Freedom"
+      ],
+      "conceptTitle": "Part 2 (KT2): Life under the Normans",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Growth of Norman Towns & Castle Boroughs"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Craft Guilds & Burgage Tenure Freedom"
+        },
+        {
+          "label": "Consequence",
+          "value": "Language & Wide Social Consequences of Conquest"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 16–17 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did Norman rule transform English towns, commerce, architecture, and everyday language?"
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "KT 3.1 (1066–1089)",
+      "date": "1066–1089",
+      "title": "The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms",
+      "pageRef": "Pupil Workbook • pp. 18–19",
+      "desc": "Examine the condition of the Anglo-Saxon Church before 1066, the replacement of Stigand and native bishops, and Archbishop Lanfranc’s moral and structural Church reforms.",
+      "sketchPrompt": "The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms (1066–1089)",
+      "sketchIdeas": [
+        "📌 The Late Anglo-Saxon Church & Norman Criticism",
+        "📌 Fall of Archbishop Stigand & Normanisation of Bishops",
+        "📌 Archbishop Lanfranc’s Moral & Administrative Reforms"
+      ],
+      "conceptTitle": "Part 3 (KT3): The Norman Church and monasticism",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Late Anglo-Saxon Church & Norman Criticism"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Archbishop Lanfranc’s Moral & Administrative Reforms"
+        },
+        {
+          "label": "Consequence",
+          "value": "Urban Sees & Canterbury Primacy Over York (1072)"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 18–19 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?"
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "KT 3.2 (1070–c1100)",
+      "date": "1070–c1100",
+      "title": "Cathedrals, Romanesque Architecture, Wealth & Education",
+      "pageRef": "Pupil Workbook • pp. 20–21",
+      "desc": "Explain the wealth and political role of the Church, cathedral-building programmes in Romanesque architecture, diocesan and parish administration, and educational changes.",
+      "sketchPrompt": "Cathedrals, Romanesque Architecture, Wealth & Education (1070–c1100)",
+      "sketchIdeas": [
+        "📌 The Wealth & Political Role of the Norman Church",
+        "📌 Monumental Cathedral-Building Programmes",
+        "📌 Romanesque Architecture: Arches, Piers & Vaults"
+      ],
+      "conceptTitle": "Part 3 (KT3): The Norman Church and monasticism",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "The Wealth & Political Role of the Norman Church"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Romanesque Architecture: Arches, Piers & Vaults"
+        },
+        {
+          "label": "Consequence",
+          "value": "Changes in Education & Cathedral Schools"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 20–21 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?"
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "KT 3.3 (1073–c1100)",
+      "date": "1073–c1100",
+      "title": "Crown, Papacy, William II Rufus & Archbishop Anselm",
+      "pageRef": "Pupil Workbook • pp. 22–23",
+      "desc": "Compare relations with the Papacy under William I and William II Rufus, including Ranulf Flambard’s exploitation of Church vacancies, Archbishop Anselm, the 1095 Council of Rockingham, and the Investiture Controversy.",
+      "sketchPrompt": "Crown, Papacy, William II Rufus & Archbishop Anselm (1073–c1100)",
+      "sketchIdeas": [
+        "📌 William I & Pope Gregory VII: Firm Royal Boundaries",
+        "📌 William II Rufus, Ranulf Flambard & Church Vacancies",
+        "📌 Anselm Becomes Reluctant Archbishop of Canterbury"
+      ],
+      "conceptTitle": "Part 3 (KT3): The Norman Church and monasticism",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "William I & Pope Gregory VII: Firm Royal Boundaries"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Anselm Becomes Reluctant Archbishop of Canterbury"
+        },
+        {
+          "label": "Consequence",
+          "value": "Anselm’s Exile & The Investiture Controversy"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 22–23 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?"
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "KT 3.4 (1066–c1100)",
+      "date": "1066–c1100",
+      "title": "Norman Monasticism, Cluniac Orders & Monastic Life",
+      "pageRef": "Pupil Workbook • pp. 24–25",
+      "desc": "Explain the reform of English monasteries, replacement of Saxon abbots, growth of Benedictine and Cluniac orders, Lanfranc’s Monastic Constitutions, daily life, charity, schools, and Latin usage.",
+      "sketchPrompt": "Norman Monasticism, Cluniac Orders & Monastic Life (1066–c1100)",
+      "sketchIdeas": [
+        "📌 Reform of Monasteries & Replacement of Anglo-Saxon Abbots",
+        "📌 Growth of Benedictine Houses & Cluniac Orders",
+        "📌 Lanfranc’s Monastic Constitutions & Strict Discipline"
+      ],
+      "conceptTitle": "Part 3 (KT3): The Norman Church and monasticism",
+      "branches": [
+        {
+          "label": "Catalyst",
+          "value": "Reform of Monasteries & Replacement of Anglo-Saxon Abbots"
+        },
+        {
+          "label": "Turning Point",
+          "value": "Lanfranc’s Monastic Constitutions & Strict Discipline"
+        },
+        {
+          "label": "Consequence",
+          "value": "Monastic Learning, Schools & Shift to Latin Usage"
+        }
+      ],
+      "fullMissionText": "Turn to Pages 24–25 of your Pupil Workbook (and Centrefold Canvas pp. 26–27) to trace: How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?"
+    }
+  ],
   "aqa_cold_war": [
     {
       "lessonIndex": 0,

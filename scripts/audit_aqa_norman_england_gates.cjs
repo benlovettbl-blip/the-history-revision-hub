@@ -143,6 +143,7 @@ async function main() {
   // 9: Sanitization Gate + Explicit Zero-Edexcel/Pearson/1HI0/Hinge Scan
   runGate('9. Strict School Anonymity & Commercial Neutrality Gate', 'node scripts/verify_sanitization.cjs');
   const forbiddenRegex = /\b(edexcel|pearson|1hi0|unlike\s+edexcel)\b/i;
+  const bannedTier2Regex = /\b(syndicate|syndicates|bullion|enclave|enclaves|bastion|bastions|pamphleteer|pamphleteers|clamour|outsourcing|fiscal|austerity|titulary|supine|corvée|corvee|grandee|grandees|remission)\b/i;
   const textTargets = [
     path.join(ROOT, 'data/aqa_norman_england.json'),
     path.join(ROOT, 'data/timelines/aqa_norman_england.json'),
@@ -173,6 +174,8 @@ async function main() {
       : content;
     const m = scanText.match(forbiddenRegex);
     if (m) throw new Error(`Forbidden term "${m[0]}" found in ${path.relative(ROOT, tf)}`);
+    const t2 = scanText.match(bannedTier2Regex);
+    if (t2) throw new Error(`Banned Tier-2 bloat "${t2[0]}" found in ${path.relative(ROOT, tf)}`);
     if (tf.endsWith('.html') && /\bHinge\s+Question\b/i.test(scanText)) {
       throw new Error(`Visible "Hinge Question" UI label found in ${path.relative(ROOT, tf)}`);
     }
@@ -198,6 +201,8 @@ async function main() {
   const jsonPairs = [
     ['data/aqa_norman_england.json', 'public/data/aqa_norman_england.json'],
     ['data/aqa_norman_england.json', 'public/data/units/aqa_norman_england.json'],
+    ['data/aqa_norman_england.json', 'units/aqa_norman_england/data.json'],
+    ['data/aqa_norman_england.json', 'public/units/aqa_norman_england/data.json'],
     ['data/timelines/aqa_norman_england.json', 'public/data/timelines/aqa_norman_england.json'],
     ['data/mindmaps/aqa_norman_england.json', 'public/data/mindmaps/aqa_norman_england.json'],
     ['data/stage_answers/aqa_norman_england.json', 'public/data/stage_answers/aqa_norman_england.json'],

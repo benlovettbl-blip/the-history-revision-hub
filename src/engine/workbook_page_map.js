@@ -2760,6 +2760,112 @@ export const WORKBOOK_PAGE_MAP = {
           "lessonIndex": 12
       }
   },
+  "aqa_norman_england": {
+      "lesson_1": {
+          "page": 2,
+          "endPage": 3,
+          "spread": "pp. 2–3",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 0
+      },
+      "lesson_2": {
+          "page": 4,
+          "endPage": 5,
+          "spread": "pp. 4–5",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 1
+      },
+      "lesson_3": {
+          "page": 6,
+          "endPage": 7,
+          "spread": "pp. 6–7",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 2
+      },
+      "lesson_4": {
+          "page": 8,
+          "endPage": 9,
+          "spread": "pp. 8–9",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 3
+      },
+      "lesson_5": {
+          "page": 10,
+          "endPage": 11,
+          "spread": "pp. 10–11",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 4
+      },
+      "lesson_6": {
+          "page": 12,
+          "endPage": 13,
+          "spread": "pp. 12–13",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 5
+      },
+      "lesson_7": {
+          "page": 14,
+          "endPage": 15,
+          "spread": "pp. 14–15",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 6
+      },
+      "lesson_8": {
+          "page": 16,
+          "endPage": 17,
+          "spread": "pp. 16–17",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 7
+      },
+      "lesson_9": {
+          "page": 18,
+          "endPage": 19,
+          "spread": "pp. 18–19",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 8
+      },
+      "lesson_10": {
+          "page": 20,
+          "endPage": 21,
+          "spread": "pp. 20–21",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 9
+      },
+      "lesson_11": {
+          "page": 22,
+          "endPage": 23,
+          "spread": "pp. 22–23",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 10
+      },
+      "lesson_12": {
+          "page": 24,
+          "endPage": 25,
+          "spread": "pp. 24–25",
+          "booklet": "Norman England Workbook (32p)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 11
+      },
+      "lesson_13": {
+          "page": 1,
+          "endPage": 8,
+          "spread": "pp. 1–8",
+          "booklet": "3 × 8p Historic Environment Site Packs (2027 · 2028 · 2029)",
+          "unitId": "aqa_norman_england",
+          "lessonIndex": 12
+      }
+  },
   "aqa_cold_war": {
       "lesson_1": { "page": 2, "endPage": 3, "spread": "pp. 2–3", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 0 },
       "lesson_2": { "page": 4, "endPage": 5, "spread": "pp. 4–5", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 1 },

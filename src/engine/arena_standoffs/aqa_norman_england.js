@@ -109,7 +109,7 @@ export const AQA_NORMAN_ENGLAND_STANDOFFS = {
       ]
     },
     "right": {
-      "name": "Historian B: Fiscal & Legal Oppression",
+      "name": "Historian B: Financial & Legal Oppression",
       "title": "Danegeld Squeezes & \"Final Judgement\"",
       "points": [
         "Triggered by 1085 mercenary bills, Domesday immediately uncovered under-taxed manors for stiffer geld demands.",

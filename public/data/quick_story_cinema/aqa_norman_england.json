@@ -1453,7 +1453,7 @@
           "date": "c1083–1086",
           "top": {
             "kicker": "SILVER PAXS PENNY",
-            "title": "Nationwide Fiscal Reach",
+            "title": "Nationwide Tax Reach",
             "sub": "Uniform royal coinage kept **taxes flowing**",
             "tone": "blue"
           },
@@ -1588,7 +1588,7 @@
             },
             {
               "kicker": "HEAVY GRIEVANCE",
-              "title": "Fiscal Strain Mounted",
+              "title": "Tax Strain Mounted",
               "sub": "Taxes & empty churches stirred **deep anger**",
               "stat": "RESENTED",
               "tone": "red"
@@ -1683,7 +1683,7 @@
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "image": "/images/aqa_norman_england/l04_william_rufus_penny.jpg",
-          "caption": "Silver penny of King William II Rufus minted during his tight fiscal campaigns (1087–1100).",
+          "caption": "Silver penny of King William II Rufus minted during his heavy tax campaigns (1087–1100).",
           "sourceTag": "WILLIAM II RUFUS · 1087–1100",
           "sourceMeta": "Coinage of William II · CC BY-SA 4.0",
           "graphicIdx": 4,
@@ -1771,7 +1771,7 @@
             },
             {
               "src": "/images/aqa_norman_england/l04_norwich_castle_keep.jpg",
-              "label": "RUFUS’S KEPS",
+              "label": "RUFUS’S KEEPS",
               "sub": "Monumental stone power",
               "tone": "red"
             }
@@ -1928,7 +1928,7 @@
         },
         {
           "type": "pair",
-          "badge": "Fiscal Chains",
+          "badge": "Feudal Payments",
           "date": "1086–1100",
           "top": {
             "kicker": "FEUDAL RELIEF",
@@ -2051,7 +2051,7 @@
               "kicker": "CROWN LEVERAGE",
               "title": "Reliefs & Wardship Cash",
               "sub": "Patrons turned noble heirs into **revenue**",
-              "stat": "FISCAL",
+              "stat": "REVENUE",
               "tone": "gold"
             }
           ]
@@ -2318,7 +2318,7 @@
       "lessonId": "lesson_6",
       "num": "06",
       "shortTitle": "Law, Forest Laws & Domesday Book",
-      "takeaway": "While preserving Anglo-Saxon shire courts and tithings, Normans added trial by combat, Murdrum fines, hated blinding penalties under Forest Law, and the 1086 Domesday Book fiscal survey.",
+      "takeaway": "While preserving Anglo-Saxon shire courts and tithings, Normans added trial by combat, Murdrum fines, hated blinding penalties under Forest Law, and the 1086 Domesday Book royal survey.",
       "cover": {
         "title": "How Did Domesday and Forest Law Tighten Royal Control?",
         "hookLabel": "Enquiry Hook",
@@ -2749,7 +2749,7 @@
             "A request from Pope Gregory VII to map every cathedral school"
           ],
           "ans": 1,
-          "fb": "Facing Cnut IV’s planned Danish invasion, William needed exact fiscal records of troops, tax capacity, and Norman tenure."
+          "fb": "Facing Cnut IV’s planned Danish invasion, William needed exact royal records of troops, tax capacity, and Norman tenure."
         },
         {
           "q": "2. Why did the Anglo-Saxon Chronicle complain bitterly about William’s Forest laws?",
@@ -4998,7 +4998,7 @@
             },
             {
               "src": "/images/aqa_norman_england/l04_norwich_castle_keep.jpg",
-              "label": "RUFUS’S FISCALISM",
+              "label": "RUFUS’S TAX SQUEEZE",
               "sub": "Wars paid from empty sees",
               "tone": "red"
             }
@@ -5016,13 +5016,13 @@
           "graphicIdx": 8,
           "graphicPart": null,
           "startSec": 153.28,
-          "durSec": 15.01,
+          "durSec": 15.88,
           "isPullBack": true,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Pull back to Rockingham’s quiet hillside stone. Under William I, Crown and Papacy balanced reform beside royal sovereignty— under William II Rufus, fiscal greed ruptured both."
+          "subtitle": "Pull back to Rockingham’s quiet hillside stone. Under William I, Crown and Papacy balanced reform beside royal sovereignty— under William II Rufus, relentless greed ruptured both."
         },
         {
           "id": "b9",
@@ -5035,7 +5035,7 @@
           "sourceMeta": "From Rockingham to Cloisters",
           "graphicIdx": 8,
           "graphicPart": null,
-          "startSec": 168.29,
+          "startSec": 169.16,
           "durSec": 17.91,
           "isPullBack": true,
           "scale": 1,
@@ -5077,8 +5077,8 @@
           "fb": "Flambard farmed empty abbey revenues—including four years of Canterbury’s income—to fund Rufus’s Normandy and border campaigns."
         }
       ],
-      "audio": "/audio/visual_sheets/aqa_norman_england/l11_cinema.mp3?v=5c77947f",
-      "durationSec": 186.2
+      "audio": "/audio/visual_sheets/aqa_norman_england/l11_cinema.mp3?v=930d9f80",
+      "durationSec": 187.1
     },
     {
       "lessonId": "lesson_12",

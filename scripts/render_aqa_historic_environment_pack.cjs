@@ -448,7 +448,7 @@ function generateBookletHtml(site) {
       <p>
         Question 4 is worth <strong>16 marks (0 SPaG · 25 minutes)</strong>. Describing physical features alone caps you in Level 1–2.
         To reach <strong>Level 4 (13–16 marks)</strong>, link every physical detail of <em>${esc(siteTitle)}</em> directly to wider historical context
-        (politics, religion, wealth, poverty, or warfare), weigh the named factor against at least two other factors shown by the site, and write a sustained final judgement.
+        ${unitId === 'aqa_norman_england' ? '(conquest &amp; control, feudalism &amp; law, society, or Church &amp; monasticism)' : '(politics, religion, wealth, poverty, or warfare)'}, weigh the named factor against at least two other factors shown by the site, and write a sustained final judgement.
       </p>
     </div>
 
@@ -511,7 +511,7 @@ function generateBookletHtml(site) {
     </table>
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; AQA GCSE History (8145)</span>
+      <span>The History Revision Hub &bull; Independent Practice Pack &bull; Not endorsed by AQA</span>
       <span>Page 2 of 8</span>
     </div>
   </section>
@@ -794,7 +794,7 @@ function generateBookletHtml(site) {
     }
 
     <div class="page-footer">
-      <span>The History Revision Hub &bull; Independent Educational Publication</span>
+      <span>The History Revision Hub &bull; Independent Educational Publication &bull; Not endorsed by AQA</span>
       <span>Page 8 of 8</span>
     </div>
   </section>

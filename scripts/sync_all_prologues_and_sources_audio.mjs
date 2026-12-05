@@ -192,6 +192,8 @@ export function resolvePrologueCast(unitId) {
     'aqa_america_opportunity',
     'aqa_conflict_interwar',
     'aqa_cold_war',
+    'aqa_elizabethan_england',
+    'aqa_norman_england',
     'ocr_persian_empire',
     'ocr_alexander',
     'ocr_foundations_of_rome',

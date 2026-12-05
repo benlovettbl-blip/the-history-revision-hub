@@ -20,6 +20,14 @@ function loadTeacherGuideCompiler() {
     .replace(/^#!.*\r?\n/, '')
     .replace(/Targeted Diagnostic Hinge Question/gi, 'Targeted Class Discussion Check')
     .replace(
+      "const qs = Array.isArray(lesson.exam_practice.questions) ? lesson.exam_practice.questions : [];",
+      "const qs = Array.isArray(lesson.exam_practice) ? lesson.exam_practice : (Array.isArray(lesson.exam_practice.questions) ? lesson.exam_practice.questions : []);"
+    )
+    .replace(
+      "cleanText(q.tariff || (q.marks ? `${q.marks}m` : ''))",
+      "cleanText(q.tariff || q.workbook_badge || (q.marks === 16 ? 'Q4 16m HE (0 SPaG)' : q.type === 'aqa_interpretation_8' ? 'Q1 8m' : q.type === 'aqa_importance_8' ? 'Q2 8m' : q.type === 'aqa_account_8' ? 'Q3 8m' : q.marks ? `${q.marks}m` : ''))"
+    )
+    .replace(
       /<\/style>/,
       'thead th { color: #ffffff !important; }\n[data-page-kind="overview"] tbody td { padding-top: 0.68mm !important; padding-bottom: 0.68mm !important; line-height: 1.16 !important; }\n</style>',
     );
@@ -115,11 +123,11 @@ async function main() {
     curriculumFocus:
       'AQA GCSE (9–1) History Paper 2 Section B Option BA: Norman England, c1066–c1100 (Part 1: Conquest & Control through William II Rufus; Part 2: Feudalism, Law, Forest Laws, Domesday, Villages & Towns; Part 3: Lanfranc, Cathedrals, Crown–Papacy Clash with Anselm & Cluniac Monasticism; Part 4: Rotating Specified Historic Environment Sites for 2027, 2028 & 2029).',
     disciplinaryThreads:
-      'AQA Paper 2B Tariffs (40 Marks • 50 Mins • 0 SPaG): Q1 How Convincing (8m Contextual Knowledge ONLY — zero provenance), Q2 Importance (8m), Q3 Narrative Account (8m), Q4 Historic Environment Site Essay (16m, 0 SPaG).',
+      '40 marks (50 mins, 0 SPaG): Q1 How convincing (8m, 0 provenance); Q2 Importance (8m); Q3 Account (8m); Q4 Site Essay (16m, 0 SPaG).',
     summaryFallback:
-      'Provides walk-in lesson cribs across all 13 canonical lessons covering the 1066 succession crisis, Stamford Bridge and Hastings, the Harrying of the North and rebellions, William I’s governance and William II Rufus’s rule to 1100, feudalism, Forest laws and Domesday Book, rural continuity vs rent rises, towns and trade, Lanfranc’s reforms, Romanesque cathedrals, Rufus vs Anselm at Rockingham, Cluniac monasticism, and all three rotating 8p Historic Environment Site Packs.',
+      'Covers 12 lessons across Conquest & Control (KT1), Life under the Normans (KT2), Norman Church & Monasticism (KT3), plus Lesson 13 Interactive Historic Environment Hub (KT4) through c1100.',
     safeguardingDefault:
-      'Pedagogical & Historical Framing Note: Teach the Harrying of the North (1069–70), capital punishment under Forest law, and Anglo-Jewish urban settlement under Norman royal charters with factual precision, solemn dignity, and balanced multi-perspective primary voices appropriate for Key Stage 4.',
+      'Teach the 1069–70 Harrying of the North, Forest-law mutilation, and Anglo-Jewish urban charters with factual precision, solemn dignity, and multi-perspective voices.',
   };
 
   CATALOG_MAP.aqa_norman_england = {

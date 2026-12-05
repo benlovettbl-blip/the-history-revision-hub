@@ -141,15 +141,15 @@ const CENTREFOLD_DATA = {
   leftNodes: [
     { code: '1.1', date: '1066', title: 'Claimants & Succession Crisis', leftCue: 'Witan, Edgar, Godwin wealth & oath', rightCue: 'Four claims clash by autumn 1066' },
     { code: '1.2', date: 'Sept–Oct 1066', title: 'Stamford Bridge & Hastings', leftCue: 'Fulford Gate, northern march & archers', rightCue: 'Shieldwall broken; Harold slain at Senlac' },
-    { code: '1.3', date: '1067–1075', title: 'Harrying, Castles & Revolts', leftCue: 'Exeter, York, Marcher keeps & Ely', rightCue: 'Harrying scorches North; revolts crushed' },
-    { code: '1.4', date: '1066–c1100', title: 'Government & William II Rufus', leftCue: 'Writs, sheriffs, split inheritance & Odo', rightCue: 'Fyrd loyalty saves Rufus; 1100 New Forest' },
+    { code: '1.3', date: '1067–1075', title: 'Harrying, Castles & Revolts', leftCue: 'Exeter, York, Marcher keeps & Ely', rightCue: 'North harried; 1067–75 revolts crushed' },
+    { code: '1.4', date: '1066–c1100', title: 'Government & William II Rufus', leftCue: 'Writs, sheriffs, split inheritance & Odo', rightCue: 'Fyrd saves Rufus; 1100 New Forest arrow' },
     { code: '2.1', date: 'c1070–1100', title: 'Feudalism & Norman Lordship', leftCue: 'Homage, reliefs & compact baronies', rightCue: '4,000 thegns replaced by 200 barons' },
     { code: '2.2', date: '1066–1086', title: 'Law, Forest & Domesday Book', leftCue: 'Murdrum, combat, deer laws & survey', rightCue: 'Written tax & tenure mastery nationwide' },
   ],
   rightNodes: [
     { code: '2.3', date: 'c1066–c1100', title: 'Rural Villages & Peasantry', leftCue: 'Seasonal ploughing vs Norman bailiffs', rightCue: 'Higher rents, mill dues & lost freedom' },
     { code: '2.4', date: 'c1066–c1100', title: 'Towns, Trade, Guilds & Culture', leftCue: 'Castle clearances, charters & wool trade', rightCue: 'Jewish quarter, guilds & Law French' },
-    { code: '3.1', date: '1070–1089', title: 'Lanfranc’s Church Reforms', leftCue: 'Stigand sacked; celibacy & Church courts', rightCue: 'Urban cathedrals & Archdeacon oversight' },
+    { code: '3.1', date: '1070–1089', title: 'Lanfranc’s Church Reforms', leftCue: 'Stigand sacked; celibacy & Church courts', rightCue: 'Urban sees & Archdeacon oversight' },
     { code: '3.2', date: '1070–c1100', title: 'Cathedrals, Wealth & Education', leftCue: 'Romanesque masonry & Caen limestone', rightCue: 'Church lands & Latin cathedral schools' },
     { code: '3.3', date: '1080–1100', title: 'Crown, Papacy & St Anselm', leftCue: '1080 line vs Flambard vacant bishoprics', rightCue: '1095 Rockingham deadlock & 1097 exile' },
     { code: '3.4', date: '1077–c1100', title: 'Cluniac Reform & Monasticism', leftCue: 'Glastonbury clash & Warenne at Lewes', rightCue: 'Strict Benedictine vows & scriptoria' },
@@ -173,7 +173,7 @@ const WORKOUT_DATA = {
     { cause: '1. Twin Battles in Autumn 1066', prompt: 'How did the northern victory at Stamford Bridge weaken Harold II before Senlac Ridge?' },
     { cause: '2. Danish Fleet Threat & Northern Revolt (1069)', prompt: 'Why did King William I pair castle building with the Harrying of the North?' },
     { cause: '3. Cross-Channel Split Inheritance (1087)', prompt: 'How did separating Normandy and England spark Odo’s 1088 rising and Rufus’s English appeal?' },
-    { cause: '4. Vacant Sees & Papal Schism (1089–1095)', prompt: 'How did Ranulf Flambard’s fiscal exploitation trigger Rufus’s clash with Anselm?' },
+    { cause: '4. Vacant Sees & Papal Schism (1089–1095)', prompt: 'How did Ranulf Flambard’s financial exploitation trigger Rufus’s clash with Anselm?' },
   ],
   q2Drill1: {
     question: 'Explain what was important about the Domesday Book for Norman control of England. [8 marks]',
@@ -648,7 +648,7 @@ function renderCentrefoldCanvas() {
           <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 7.7pt; font-weight: 900; line-height: 1.12; margin-top: 1px;">${esc(b.title)}</div>
         </div>
         <div style="flex: 1; border: 1.1px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 3px 6px; display: flex; flex-direction: column; justify-content: space-between;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; color: #000000; text-transform: uppercase;">Impact &amp; Consequence: <span style="font-weight: 600; text-transform: none;">${esc(b.rightCue)}</span> &#9656;</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 800; color: #000000; text-transform: uppercase;">Impact &amp; Consequence: <span style="font-weight: 600; text-transform: none;">${esc(b.rightCue)}&nbsp;&#9656;</span></div>
           <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
           <div style="height: 8.5mm; border-bottom: 1.0px solid #000000;"></div>
         </div>
