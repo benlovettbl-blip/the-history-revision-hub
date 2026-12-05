@@ -2169,10 +2169,11 @@ function createCollapsibleTypingBox(meta, placeholder) {
           <span class="hh-laptop-save-status">Auto-saves on this device</span>
           <span class="hh-laptop-word-count">0 words</span>
         </div>
-        <div class="hh-laptop-coach-actions">
+        <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="hh-laptop-dictate-btn" aria-pressed="false" title="Speak your answer directly into this box (UK English)">
             <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
           </button>
+          <div class="hh-laptop-coach-actions"></div>
         </div>
       </div>
       <div class="hh-laptop-coach-panel" hidden></div>
@@ -2214,10 +2215,11 @@ function attachSyncBarToExistingTextarea(ta, meta) {
         <span class="hh-laptop-save-status"><i class="fa-solid fa-laptop"></i> Linked to Export My Work${meta.required === false ? ' (Optional Extra Practice)' : ''}</span>
         <span class="hh-laptop-word-count">0 words</span>
       </div>
-      <div class="hh-laptop-coach-actions">
+      <div class="hh-laptop-footer-right" style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
         <button type="button" class="hh-laptop-dictate-btn" aria-pressed="false" title="Speak your answer directly into this box (UK English)">
           <i class="fa-solid fa-microphone"></i> <span>Dictate</span>
         </button>
+        <div class="hh-laptop-coach-actions"></div>
       </div>
     `;
     const panelEl = document.createElement('div');

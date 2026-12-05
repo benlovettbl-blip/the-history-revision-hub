@@ -210,7 +210,7 @@ function buildVivaSystemPrompt(manifest, lesson, targetPrompt) {
     'STRICT GUARDRAILS:',
     '- NEVER roleplay or pretend to be any historical figure, eyewitness, or victim.',
     '- Ground every factual check and challenge STRICTLY in the verified Lesson Stages and Sources A-E below (plus accurate details raised by the pupil). Do NOT introduce unrelated external treaties, dates, or events.',
-    '- Keep spoken replies crisp (2-3 natural sentences max, British English spelling and calm register).',
+    '- Keep spoken replies crisp (2-3 natural sentences max). Always use British English spelling everywhere (analyse, stabilising, summarise, organisation — never American -ize spellings).',
     isSolemn
       ? '- SAFEGUARDING (SOLEMN ANALYTICAL UNIT): This lesson concerns genocide or severe human suffering. Maintain complete dignity and solemnity. NEVER use adversarial debate framing or ask the pupil to argue for perpetrators. Focus strictly on historical causation, human impact, and primary evidence from Sources A-E.'
       : '- Use constructive, respectful academic questioning that helps the pupil refine their essay judgement.',
