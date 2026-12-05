@@ -282,7 +282,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Because herds migrated endlessly, women owned and dismantled the conical buffalo-hide tipi in ten minutes. <short pause> Rounded walls deflected prairie gales, while pine poles lashed to horses formed an A-frame travois hauling children and belongings across open snow.",
-          "ttsText": "Because herds migrated endlessly, women owned and dismantled the conical buffalo-hide tee-pee in ten minutes. <short pause> Rounded walls deflected prairie gales, while pine poles lashed to horses formed an A-frame trav-oy hauling children and belongings across open snow."
+          "ttsText": "Because herds migrated endlessly, women owned and dismantled the conical buffalo-hide tee-pee in ten minutes. <short pause> Rounded walls deflected prairie gales, while pine poles lashed to horses formed an A-frame tra-voy hauling children and belongings across open snow."
         },
         {
           "id": "b5",
@@ -347,24 +347,24 @@
             {
               "src": "/images/american_west/l01_p1_catlin_buffalo_chase.jpg",
               "label": "Tatanka Hunt",
-              "sub": "Pemmican, hides & zero waste",
+              "sub": "Zero-waste hunt",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/l01_p2_travois_plains.jpg",
               "label": "Tipi & Travois",
-              "sub": "Packed in 10 minutes",
+              "sub": "Packed in 10m",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
               "label": "Counting Coup",
-              "sub": "Horse wealth & survival",
+              "sub": "Honour in raids",
               "tone": "green"
             }
           ],
           "text": "Compare the buffalo chase, the travois column, and Kiowa ledger drawings of battle honours. <short pause> Every custom—from leaving the heart upon the prairie to preserving skilled hunters alive—kept small Plains bands resilient against extreme climates.",
-          "ttsText": "Compare the buffalo chase, the trav-oy column, and Kiowa ledger drawings of battle honours. <short pause> Every custom—from leaving the heart upon the prairie to preserving skilled hunters alive—kept small Plains bands resilient against extreme climates."
+          "ttsText": "Compare the buffalo chase, the tra-voy column, and Kiowa ledger drawings of battle honours. <short pause> Every custom—from leaving the heart upon the prairie to preserving skilled hunters alive—kept small Plains bands resilient against extreme climates."
         },
         {
           "id": "b8",
@@ -790,19 +790,19 @@
             {
               "src": "/images/american_west/cinema/cinema_l02_donner_pass_snow.jpg",
               "label": "Donner Pass · 1846",
-              "sub": "Shortcuts brought winter starvation",
+              "sub": "Shortcut failed",
               "tone": "red"
             },
             {
               "src": "/images/american_west/l02_p3_mormon_wagon_train.png",
               "label": "Mormon Trail · 1847",
-              "sub": "Captains & shared irrigation won",
+              "sub": "Utah irrigation",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
               "label": "Gold Rush · 1849",
-              "sub": "100,000 surged toward California",
+              "sub": "100k gold rush",
               "tone": "gold"
             }
           ],
@@ -1240,19 +1240,19 @@
             {
               "src": "/images/american_west/l03_sA_claim_jumping_miners.jpg",
               "label": "Miners’ Creeks",
-              "sub": "Claim jumping & quick bans",
+              "sub": "Claim jumping",
               "tone": "red"
             },
             {
               "src": "/images/american_west/cinema/cinema_l03_overland_stagecoach.jpg",
               "label": "Stage Trails",
-              "sub": "Road agents robbed gold boxes",
+              "sub": "Coaches robbed",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/l03_p2_san_francisco_vigilance.jpg",
               "label": "Vigilante Rule",
-              "sub": "6,000 armed citizens intervened",
+              "sub": "6k vigilantes",
               "tone": "blue"
             }
           ],
@@ -1675,19 +1675,19 @@
             {
               "src": "/images/american_west/l04_p3_old_oregon_trail_map.jpg",
               "label": "Platte Trail Damage",
-              "sub": "Oxen & cholera starved herds",
+              "sub": "Herds & cholera",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/l04_sE_indian_annuity_rations.jpg",
               "label": "1851 Rations Act",
-              "sub": "Shrunk hunting lands to plots",
+              "sub": "1851 reserves",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l04_p2_fort_laramie_routes_map_1858.jpg",
               "label": "Fort Laramie Map",
-              "sub": "Cut annuities & gold breach",
+              "sub": "Gold broke deal",
               "tone": "red"
             }
           ],
@@ -2123,19 +2123,19 @@
             {
               "src": "/images/american_west/l05_p1_chinese_railroad_workers.jpg",
               "label": "Railroad Labour",
-              "sub": "Built trunk & feeder lines",
+              "sub": "Blasted Sierras",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l05_banner_sod_house_nebraska.jpg",
               "label": "Sod Houses",
-              "sub": "Survived without prairie timber",
+              "sub": "Grass-brick hut",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/l05_p3_windmill_sod_farm.jpg",
               "label": "Windmills & Wire",
-              "sub": "Tapped groundwater & fenced soil",
+              "sub": "Wells & wire",
               "tone": "green"
             }
           ],
@@ -2573,19 +2573,19 @@
             {
               "src": "/images/american_west/cinema/cinema_l06_cattle_shipping_abilene_1869.jpg",
               "label": "Railhead Trade",
-              "sub": "Abilene bypassed early farms",
+              "sub": "Railhead pens",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/cinema/cinema_l06_cowboys_roundup_1887.jpg",
               "label": "Northern Range",
-              "sub": "Cowboys turned ranch hands",
+              "sub": "Ranch hands",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l06_p2_chuckwagon_historic_camp.jpg",
               "label": "Bunkhouse Shift",
-              "sub": "Grass, branding & fence feuds",
+              "sub": "Wire & grass",
               "tone": "green"
             }
           ],
@@ -3008,19 +3008,19 @@
             {
               "src": "/images/american_west/cinema/cinema_l07_union_pacific_camp_1868.jpg",
               "label": "Rail Camps",
-              "sub": "Saloons shifted down tracks",
+              "sub": "Rail tent towns",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/cinema/cinema_l07_train_robbery_1873.jpg",
               "label": "Express Heists",
-              "sub": "Pinkertons crossed state lines",
+              "sub": "Pinkerton hunt",
               "tone": "red"
             },
             {
               "src": "/images/american_west/cinema/cinema_l07_indian_territory_map_1885.jpg",
               "label": "Federal Reach",
-              "sub": "200 Deputy Marshals patrolled",
+              "sub": "200 US Marshals",
               "tone": "indigo"
             }
           ],
@@ -3357,7 +3357,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "In 1862, cutworms ruined Minnesota crops and delayed annuities left 7,000 Santee Dakota starving, while trader Andrew Myrick sneered they should eat grass. <short pause> Little Crow—Taoyateduta—led desperate attacks killing 600 whites before troops hanged 38 Dakota at Mankato and exiled survivors.",
-          "ttsText": "In 1862, cutworms ruined Minnesota crops and delayed annuities left seven thousand San-tee Dakota starving, while trader Andrew Myrick sneered they should eat grass. <short pause> Little Crow—Tah-oh-yah-tay-doo-tah—led desperate attacks killing six hundred whites before troops hanged thirty-eight Dakota at Mankato and exiled survivors."
+          "ttsText": "In 1862, cutworms ruined Minnesota crops and delayed annuities left seven thousand San-tee Dakota starving, while trader Andrew Myrick sneered they should eat grass. <short pause> Little Crow—Tah-oh-yah-teh Doo-tah—led desperate attacks killing six hundred whites before troops hanged thirty-eight Dakota at Mankato and exiled survivors."
         },
         {
           "id": "b4",
@@ -3425,7 +3425,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "President Grant hired Quaker agents in 1869 and named Seneca general Ely Parker Commissioner, yet Congress ended tribal treaty-making in 1871. <short pause> Worse still, Custer’s 1874 expedition found gold inside sacred Pahá Sápa—sparking trespassers and an 1876 winter war ultimatum.",
-          "ttsText": "President Grant hired Quaker agents in 1869 and named Seneca general Ely Parker Commissioner, yet Congress ended tribal treaty-making in 1871. <short pause> Worse still, Custer’s 1874 expedition found gold inside sacred Pah-hah Sah-pah—sparking trespassers and an 1876 winter war ultimatum."
+          "ttsText": "President Grant hired Quaker agents in 1869 and named Seneca general Ee-lee Parker Commissioner, yet Congress ended tribal treaty-making in 1871. <short pause> Worse still, Custer’s 1874 expedition found gold inside sacred Pah-hah Sah-pah—sparking trespassers and an 1876 winter war ultimatum."
         },
         {
           "id": "b7",
@@ -3448,19 +3448,19 @@
             {
               "src": "/images/american_west/l08_p1_dakota_war_1862_camp.jpg",
               "label": "Little Crow · 1862",
-              "sub": "Withheld food triggered uprising",
+              "sub": "Rations failed",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/cinema/cinema_l08_sand_creek_howling_wolf.jpg",
               "label": "Sand Creek · 1864",
-              "sub": "Truce camp betrayed by militia",
+              "sub": "Truce betrayed",
               "tone": "red"
             },
             {
               "src": "/images/american_west/cinema/cinema_l08_fort_c_f_smith_1867.png",
               "label": "Red Cloud · 1866–68",
-              "sub": "Forced US Army out of forts",
+              "sub": "US forts burned",
               "tone": "green"
             }
           ],
@@ -3893,19 +3893,19 @@
             {
               "src": "/images/american_west/l09_p1_mechanical_reaper_harvest.jpg",
               "label": "Mechanised Wheat",
-              "sub": "5× harvest & dry farming",
+              "sub": "5× faster wheat",
               "tone": "green"
             },
             {
               "src": "/images/american_west/l09_p2_russell_smoking_cattle_1912.jpg",
               "label": "Winter 1886–87",
-              "sub": "Ended open-range ranches",
+              "sub": "Range ruined",
               "tone": "red"
             },
             {
               "src": "/images/american_west/l09_p3_exodusters_nicodemus_homestead.jpg",
               "label": "Exodusters · 1879",
-              "sub": "40,000 sought Kansas freedom",
+              "sub": "40k to Kansas",
               "tone": "gold"
             }
           ],
@@ -4328,19 +4328,19 @@
             {
               "src": "/images/american_west/l10_banner_tombstone_arizona.jpg",
               "label": "OK Corral · 1881",
-              "sub": "Earps vs Behan Cowboys",
+              "sub": "OK Corral feud",
               "tone": "blue"
             },
             {
               "src": "/images/american_west/l10_p3_ella_watson_wyoming_homesteader.jpg",
               "label": "Ella Watson · 1889",
-              "sub": "Lynched over Sweetwater land",
+              "sub": "Lynched 1889",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/cinema/cinema_l10_ta_ranch_stable_1904.jpg",
               "label": "TA Ranch · 1892",
-              "sub": "300-man posse trapped barons",
+              "sub": "300-man posse",
               "tone": "red"
             }
           ],
@@ -4750,7 +4750,7 @@
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.75,
           "text": "Spotted Elk’s 350 freezing Lakota surrendered under white flags to the Seventh Cavalry at Čhaŋkpé Ópi—Wounded Knee Creek. <short pause> On 29 December 1890, an accidental shot sparked Hotchkiss fire killing 250 to 300 Lakota.",
-          "ttsText": "Spotted Elk’s three hundred and fifty freezing Lah-koh-tah surrendered under white flags at Chahn-kpay Oh-pee, Wounded Knee Creek. <short pause> On the twenty-ninth of December 1890, Seventh Cavalry Hotchkiss cannon opened fire, killing two hundred and fifty to three hundred Lah-koh-tah."
+          "ttsText": "Spotted Elk’s three hundred and fifty freezing Lah-koh-tah surrendered under white flags to the Seventh Cavalry at Chahng-kpay Oh-pee, Wounded Knee Creek. <short pause> On the twenty-ninth of December 1890, an accidental shot sparked Hotchkiss fire killing two hundred and fifty to three hundred Lah-koh-tah."
         },
         {
           "id": "b7",
@@ -4773,19 +4773,19 @@
             {
               "src": "/images/american_west/l11_sA_red_horse_ledger_bighorn.png",
               "label": "Greasy Grass · 1876",
-              "sub": "Lakota victory crushed Custer",
+              "sub": "Custer defeated",
               "tone": "green"
             },
             {
               "src": "/images/american_west/l11_p2_ghost_dance_arapaho.jpg",
               "label": "Ghost Dance · 1890",
-              "sub": "Peaceful prayer amid starvation",
+              "sub": "Peaceful dance",
               "tone": "gold"
             },
             {
               "src": "/images/american_west/l11_p3_wounded_knee_site_church.jpg",
-              "label": "Wounded Knee · Dec 1890",
-              "sub": "Hotchkiss guns ended resistance",
+              "label": "Wounded Knee · 1890",
+              "sub": "250–300 killed",
               "tone": "red"
             }
           ],
@@ -5213,19 +5213,19 @@
             {
               "src": "/images/american_west/l12_p1_buffalo_hides_dodge_city.jpg",
               "label": "Hide Yards · 1878",
-              "sub": "Destroyed nomadic food supply",
+              "sub": "25m herds lost",
               "tone": "red"
             },
             {
               "src": "/images/american_west/l12_p2_carlisle_indian_school.jpg",
               "label": "Carlisle · 1879+",
-              "sub": "Targeted braids & Native tongues",
+              "sub": "Language banned",
               "tone": "indigo"
             },
             {
               "src": "/images/american_west/cinema/cinema_l12_indian_land_for_sale_1911.jpg",
               "label": "Dawes Sales · 1887+",
-              "sub": "Sold half of tribal acres",
+              "sub": "Land sold cheap",
               "tone": "gold"
             }
           ],
