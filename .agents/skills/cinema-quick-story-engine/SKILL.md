@@ -26,7 +26,7 @@ Reference template: `data/quick_story_cinema/edexcel_medicine.json` (`26` lesson
 4. **`b2`–`b6` — Balanced Alternating Narrative (`34–44 words`, `driftScale: 1.13–1.14`):**
    - Keep beats crisp and breathable (`<= 45w` hard cap, target `~36–39w` avg across the lesson).
    - Hand-target `(originX, originY)` via **Eyes-First** `read_file` inspection of every plate (zero generic `(50, 48/50)` defaults unless centred composition genuinely demands it).
-   - Add selective `midImage` (`midAtFrac ~ 0.58`) when a beat pivots between two concrete historical moments/records.
+   - Add selective `midImage` (`midAtFrac ~ 0.55–0.58`) when a beat pivots between two concrete historical moments/records, and whenever a beat introduces a major named historical leader or turning-point event (e.g. President Kennedy escalating Vietnam advisers) ensure they appear in a verified archival action/conference scene rather than remaining unseen.
 5. **`b7` — Three-Way Synthesis / Contrast (`scale: 1.12`, `compareImages[3]`, `strip3.rows[3]`):**
    - Compare 3 distinct visual panels side-by-side; pair with `graphics[6]` (`type: 'strip3'`) defining **`rows: [row1, row2, row3]`** (never `cards`).
 6. **`b8`–`b9` — Pull-Back Verdict (`isPullBack: true`, `scale: 1`, `image: cover.image`, `verdict3.cards[3]`):**
@@ -46,8 +46,9 @@ Reference template: `data/quick_story_cinema/edexcel_medicine.json` (`26` lesson
 3. **Top-Level `lesson.quickCheck[3]` & Beat Chapters (`b.label`):**
    - Every lesson MUST define top-level `quickCheck` (array of **3** items `{ q, opts: [3 strings], ans: 0..2, fb }`, varying correct option index `0`/`1`/`2`) so `#qc-modal` works cleanly.
    - Every beat MUST define a short chapter `label` (`"1. ..."`, `"2. ..."`) so beat-dot hover tooltips never fall back vaguely.
-4. **Spoken Pronunciation Safety (`b.ttsText` + `spoken_date_normalizer.mjs`):**
+4. **Spoken Pronunciation & Date-Range Safety (`b.ttsText` + `spoken_date_normalizer.mjs`):**
    - Keep clean academic spelling in `b.text` for subtitles, and add `b.ttsText` whenever TTS could stumble on proper nouns, shibboleths, or Roman numerals (e.g. `"Leman Street"` -> `"Leeman Street"`, `"JPs"` -> `"Justices of the Peace"`, `"Henry II's"` -> `"Henry the Second's"`, `"4d"` -> `"fourpence"`).
+   - **Unit-Wide Consistency Across All 10 Beats (Including `b8`/`b9`):** Run an automated pre-compile grep over `(b.ttsText || b.text)` across ALL beats (`b0`–`b9`, never forgetting pull-back `b8`/`b9`) so non-English names (`Diem` -> `Zee-em`, `Hue` -> `Hway`, `Thieu` -> `Tyoo`) never switch pronunciation between voices, and always spell out multi-day date ranges in `b.ttsText` as spoken ordinals (`"the first and second of November"`, `"the twenty-ninth and thirtieth of April"` — never raw `"1–2 November"` or `"1 and 2 November"`).
 
 ---
 
