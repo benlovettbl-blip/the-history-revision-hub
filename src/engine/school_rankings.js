@@ -1234,13 +1234,12 @@ function buildFallbackPodiumTranscript(topThree, staffOn = false) {
   return topThree
     .slice(0, 3)
     .map((e, idx) => {
-      const ptsWord = `${(Number(e.displayPts) || 0).toLocaleString()} points`;
       if (isEntryStealthMasked(e, staffOn)) {
-        return `In ${ordinals[idx]} is a Mystery Scholar on ${ptsWord}.`;
+        return `In ${ordinals[idx]} is a Mystery Scholar.`;
       }
       const d = getCallsignDossierSync(e.callsign);
-      const fact = d?.audioFacts?.[0] || d?.teaser || '';
-      return `In ${ordinals[idx]} is ${e.callsign} on ${ptsWord}.${fact ? ` ${fact}` : ''}`;
+      const era = d?.era ? ` (${d.era})` : '';
+      return `In ${ordinals[idx]} is ${e.callsign}${era}.`;
     })
     .join(' ');
 }
@@ -1295,7 +1294,7 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
           <span class="wsr-eq-bar" style="height:10px;"></span>
         </div>
         <div style="min-width:0;font-size:0.77rem;line-height:1.35;">
-          <strong style="color:#fde68a;">Top-Three Historical Audio</strong>
+          <strong style="color:#fde68a;">Top-Three Historical Link</strong>
           <span style="color:#64748b;margin:0 5px;">&bull;</span>
           <span style="color:#cbd5e1;">${names.map(escapeHtml).join(' &bull; ')}</span>
         </div>
@@ -1943,7 +1942,7 @@ function renderSchoolRankingsPageDOM() {
           </div>
           <h1>School Rankings &amp; House Cup</h1>
           <p class="wsr-hero-sub">
-            Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win the <strong>Large Chocolate Bar</strong>. Click any Callsign to discover who they were in history.
+            Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong>. Click any Callsign to discover who they were in history.
           </p>
         </div>
 
@@ -2066,7 +2065,7 @@ function renderWholeSchoolModalDOM() {
       <div class="wsr-header">
         <div class="wsr-title-wrap">
           <h2>School Rankings &amp; House Cup</h2>
-          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win the Large Chocolate Bar (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
+          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenFullPageFromModal();">
@@ -2204,8 +2203,9 @@ function buildCallsignThumbHtml(callsign, size = 'row') {
   const theme = getMedallionTheme(d?.kind);
   const safeAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
   const px = size === 'podium' ? 44 : 30;
+  const posStyle = d?.portraitPosition ? ` style="object-position:${escapeHtml(d.portraitPosition)};"` : '';
   const inner = d?.portrait
-    ? `<img src="${escapeHtml(getAssetUrl(d.portrait))}" alt="" width="${px}" height="${px}" loading="lazy" decoding="async" onerror="window._wsrThumbFallback(this, '${safeAttr}');" />`
+    ? `<img src="${escapeHtml(getAssetUrl(d.portrait))}" alt="" width="${px}" height="${px}"${posStyle} loading="lazy" decoding="async" onerror="window._wsrThumbFallback(this, '${safeAttr}');" />`
     : `<span class="wsr-avatar-mono" style="--med-bg1:${theme.bg1};--med-bg2:${theme.bg2};--med-accent:${theme.accent};">${monogram}</span>`;
   return `<button type="button" class="wsr-avatar-btn wsr-avatar-${size}" onclick="window.wsrOpenCallsignProfile('${safeAttr}');" aria-hidden="true" tabindex="-1">${inner}</button>`;
 }
@@ -2433,10 +2433,11 @@ async function openCallsignProfileDialog(callsign) {
 
   const theme = getMedallionTheme(d.kind);
   const portraitSrc = d.portrait ? escapeHtml(getAssetUrl(d.portrait)) : '';
+  const portraitPosStyle = d.portraitPosition ? ` style="object-position:${escapeHtml(d.portraitPosition)};"` : '';
   const safeCallsignAttr = escapeHtml(cleanName).replace(/'/g, "\\'");
   const visualFrameInner = portraitSrc
     ? `<div class="wsr-prof-portrait-wrap">
-         <img src="${portraitSrc}" alt="${escapeHtml(cleanName)}" loading="eager" decoding="async" onerror="window._wsrPortraitFallback(this, '${safeCallsignAttr}');" />
+         <img src="${portraitSrc}" alt="${escapeHtml(cleanName)}"${portraitPosStyle} loading="eager" decoding="async" onerror="window._wsrPortraitFallback(this, '${safeCallsignAttr}');" />
        </div>`
     : buildCallsignMedallionHtml(cleanName, d);
 
@@ -3239,7 +3240,7 @@ if (typeof window !== 'undefined') {
   window.wsrStaffRefreshPodiumAudio = async function () {
     const res = await runStaffModerationAction('school_refresh_podium_audio');
     rankingsState.statusMsg = res.ok
-      ? { ok: true, text: 'Top-Three Historical Audio refreshed from live standings.' }
+      ? { ok: true, text: 'Top-Three Historical Link refreshed from live podium.' }
       : { ok: false, text: `Warning: ${res.error}` };
     if (res.board) rankingsState.board = res.board;
     stopPodiumAudioPlayback();

@@ -682,8 +682,30 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
   const podiumAudioKey = scopedKey('school_podium_audio_v1', roomParam);
   const podiumAudioLockKey = scopedKey('school_podium_audio_lock_v1', roomParam);
 
-  const PODIUM_COOLDOWN_MS = 90 * 60 * 1000;
+  const PODIUM_COOLDOWN_MS = 45 * 60 * 1000;
   const PODIUM_MAX_AUTO_PER_DAY = 4;
+  const PODIUM_ANGLES = [
+    {
+      name: 'The Hidden Link',
+      instruction:
+        'Find one genuine, surprising historical theme that connects all of these podium figures or roles (such as crisis leadership, survival under pressure, propaganda, reform, or courage) and weave them together around that single thread.',
+    },
+    {
+      name: 'Across the Centuries',
+      instruction:
+        'Highlight the chronological span from the earliest figure or role on the podium to the latest, contrasting how their historical worlds changed while linking their ambitions or challenges.',
+    },
+    {
+      name: 'If They Shared a Room',
+      instruction:
+        'Briefly imagine these podium figures meeting across time: note one sharp, historically grounded thing they would agree or clash on, without sounding cartoonish or breaking documentary dignity.',
+    },
+    {
+      name: 'Under Pressure',
+      instruction:
+        'Connect the podium through the decisive turning-point dilemmas each figure or role faced, showing how history turns on high-stakes choices rather than reciting biography summaries.',
+    },
+  ];
   const PODIUM_VOICES = [
     {
       id: 'voice_inkr8t8ddbka',
@@ -752,16 +774,6 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
 
     const spotlightPayload = top3.map((e, idx) => {
       const place = idx === 0 ? 'first place' : idx === 1 ? 'second place' : 'third place';
-      if (e.stealth) {
-        return {
-          place,
-          callsign: 'a Mystery Scholar',
-          points: Number(e.seasonPts) || 0,
-          era: '',
-          dates: '',
-          freshHistoricalFact: 'A quiet scholar revising in Stealth Mode.',
-        };
-      }
       const info = CALLSIGN_AUDIO_FACTS[e.callsign] || { era: '', dates: '', facts: [] };
       const facts = Array.isArray(info.facts) && info.facts.length > 0 ? info.facts : [];
       const prevCursor = typeof prevCursors[e.callsign] === 'number' ? prevCursors[e.callsign] : -1;
@@ -770,22 +782,31 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
       return {
         place,
         callsign: e.callsign,
-        points: Number(e.seasonPts) || 0,
         era: info.era || '',
         dates: info.dates || '',
-        freshHistoricalFact: facts[nextCursor] || '',
+        historicalAnchor: facts[nextCursor] || '',
       };
     });
 
-    const scriptPrompt = `Write a short, warm, British BBC-style school history bulletin (strictly 55 to 70 words total) announcing the current top ${top3.length} academic revision leaders.
+    const nextAngleIdx =
+      typeof prevMeta.angleIndex === 'number'
+        ? (prevMeta.angleIndex + 1) % PODIUM_ANGLES.length
+        : 0;
+    const angle = PODIUM_ANGLES[nextAngleIdx];
+
+    const scriptPrompt = `Write a short, engaging British BBC Radio 4-style historical crossover bulletin (strictly 60 to 75 words total) celebrating the current top ${top3.length} academic revision podium.
+
+CREATIVE ANGLE (${angle.name}):
+${angle.instruction}
 
 STRICT RULES:
-1. Third-person documentary narrator voice only.
-2. NEVER include hashtags (#), abbreviations like "pts" or "Y10", House names, emojis, or narrator/voice credits.
-3. Spell out ordinals ("first place", "second place", "third place"), numbers, and years naturally for broadcast speech (e.g. "eight hundred and forty points", "nineteen seventeen").
-4. Weave in the exact \`freshHistoricalFact\` for each scholar so pupils learn something new every time the podium changes.
+1. Third-person documentary narrator voice only — warm, curious, and historically accurate.
+2. NEVER mention point totals, scores, numbers of points, hashtags (#), abbreviations like "pts" or "Y10", House names, emojis, or narrator/voice credits.
+3. Announce each callsign naturally by rank ("first place", "second place", "third place") and spell out years naturally for broadcast speech (e.g. "nineteen twenty-three").
+4. DO NOT list three separate mini-biographies or copy the \`historicalAnchor\` sentences verbatim. Instead, connect the ${top3.length} figures/roles to EACH OTHER in one flowing, surprising historical reflection.
+5. Keep every historical claim strictly factual and grounded in their real eras.
 
-CURRENT LEADERS:
+CURRENT PODIUM:
 ${JSON.stringify(spotlightPayload, null, 2)}
 
 Return ONLY the spoken script text with no quotes or markdown.`;
@@ -886,6 +907,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       dailyDate: todayStr,
       dailyCount: force ? prevDailyCount : prevDailyCount + 1,
       voiceIndex: nextVoiceIdx,
+      angleIndex: nextAngleIdx,
+      angleName: angle.name,
       factCursorByCallsign: nextCursors,
       hasAudio: true,
     };
