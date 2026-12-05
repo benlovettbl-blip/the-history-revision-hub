@@ -128,10 +128,11 @@ self.addEventListener('fetch', (event) => {
   // Skip Chrome extensions and non-http schemes
   if (!url.protocol.startsWith('http')) return;
 
-  // Never intercept /pdfs/*, /audio/*, or HTTP Range requests so iOS Safari WebKit <audio> & PDF viewers receive genuine HTTP 206 Partial Content byte ranges
+  // Never intercept /pdfs/*, /audio/*, /units/*, or HTTP Range requests so iOS Safari WebKit <audio>, PDF viewers, and standalone visual story sheets always fetch fresh from network
   if (
     url.pathname.startsWith('/pdfs/') ||
     url.pathname.startsWith('/audio/') ||
+    url.pathname.startsWith('/units/') ||
     event.request.headers.has('range')
   ) {
     return;

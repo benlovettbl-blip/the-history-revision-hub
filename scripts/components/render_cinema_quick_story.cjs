@@ -1550,6 +1550,9 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       audio.currentTime = 0;
     }
     window.stopAllAudio = stopAllAudio;
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistration().then((r) => { if (r) r.update(); }).catch(() => {});
+    }
 
     window.addEventListener('beforeunload', stopAllAudio);
     window.addEventListener('keydown', (e) => {

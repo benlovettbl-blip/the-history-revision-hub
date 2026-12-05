@@ -152,6 +152,9 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
   X-Robots-Tag: noindex, nofollow
 
+/units/*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /database.json
   Cache-Control: public, max-age=0, must-revalidate
 
