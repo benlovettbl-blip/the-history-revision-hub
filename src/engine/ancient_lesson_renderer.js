@@ -1121,23 +1121,19 @@ export function renderAncientLesson(lesson, unitData, unitId) {
     ? `background: linear-gradient(90deg, rgba(28, 12, 6, 0.92) 0%, rgba(28, 12, 6, 0.74) 55%, rgba(15, 23, 42, 0.34) 100%), linear-gradient(to top, rgba(15, 23, 42, 0.90) 0%, rgba(28, 12, 6, 0.32) 60%, rgba(15, 23, 42, 0.18) 100%), #1c0c06 url('${resolvedHeroImage}') ${bannerPosition}/cover no-repeat;`
     : '';
 
-  const ocrHeroCameoHtml = hasHeroCameo
-    ? cameoTour
+  const ocrHeroCameoHtml =
+    hasHeroCameo && cameoTour
       ? `
         <div class="lesson-hero-cameo" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} — Click for Guided Audio Tour" role="button" tabindex="0" style="cursor:pointer;">
           <img src="${esc(cameoImageUrl)}" alt="${safeCameoAlt}" data-action="open-source-tour" data-tour-id="${esc(cameoTour.id)}" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" decoding="async" />
           <span style="position:absolute;bottom:5px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,0.92);color:#fef3c7;border:1px solid #fbbf24;border-radius:999px;padding:2px 8px;font-family:'Inter',sans-serif;font-size:0.65rem;font-weight:800;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;box-shadow:0 2px 8px rgba(0,0,0,0.55);pointer-events:none;"><i class="fa-solid fa-headphones" style="color:#fbbf24;font-size:0.6rem;"></i> Audio Tour</span>
         </div>`
-      : `
-        <div class="lesson-hero-cameo" data-action="open-modal" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" data-cameo-clue="${safeCameoAlt}" title="${safeCameoAlt} (Click to zoom)" role="button" tabindex="0">
-          <img src="${esc(cameoImageUrl)}" alt="${safeCameoAlt}" data-action="open-modal" data-src="${esc(cameoImageUrl)}" data-caption="${safeCameoAlt}" decoding="async" />
-        </div>`
-    : '';
+      : '';
 
   const html = `
     <div class="ocr-ancient-shell" id="ocr-lesson-root">
       <!-- Classical Hero Header -->
-      <header class="ocr-hero-card${hasHeroCameo ? ' has-ocr-cameo' : ''}" style="${ocrHeroBgStyle}" data-banner-clue="${safeBannerCap}">
+      <header class="ocr-hero-card${hasHeroCameo && cameoTour ? ' has-ocr-cameo' : ''}" style="${ocrHeroBgStyle}" data-banner-clue="${safeBannerCap}">
         <div class="ocr-hero-body" style="position:relative;z-index:4;">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">

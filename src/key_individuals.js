@@ -1,5 +1,11 @@
 import { getAssetUrl } from './engine/assets.js';
 import { isKs2UnitId, isKs2ActiveContext, extractKs2ShortHook } from './utils/ks2_mode.js';
+import {
+  getCameoTourForPerson,
+  isSolemnTour,
+  isUnitSourceToursLoaded,
+  preloadUnitSourceTours,
+} from './engine/source_tour_engine.js';
 
 export function isOrganisationEntity(entity) {
   if (!entity || typeof entity !== 'object') return false;
@@ -54,6 +60,20 @@ function buildEntityPronounceBtnHTML(person, compact = false) {
     return `<span role="button" tabindex="0" class="ki-pronounce-btn ki-pronounce-compact no-print" onclick="event.preventDefault(); event.stopPropagation(); if (window.speakVocabWord) { window.speakVocabWord('${safeJsName}', this); }" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); event.stopPropagation(); if (window.speakVocabWord) { window.speakVocabWord('${safeJsName}', this); } }" title="${titleText}" aria-label="${titleText}"><i class="fa-solid fa-volume-high"></i>${phonetic ? `<span class="ki-phonetic-label">[${safePhoneticHtml}]</span>` : ''}</span>`;
   }
   return `<button type="button" class="ki-pronounce-btn no-print" onclick="event.preventDefault(); event.stopPropagation(); if (window.speakVocabWord) { window.speakVocabWord('${safeJsName}', this); }" title="${titleText}" aria-label="${titleText}"><i class="fa-solid fa-volume-high"></i><span>${phonetic ? `[${safePhoneticHtml}]` : 'Pronounce'}</span></button>`;
+}
+
+function buildEntityPortraitAudioBtnHTML(person, compact = false) {
+  const unitId = person?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '';
+  const tour = getCameoTourForPerson(person, unitId);
+  if (!tour) return '';
+  const solemn = isSolemnTour(tour, unitId);
+  const label = solemn ? 'Archival Context' : 'Portrait Audio';
+  const safeTourId = String(tour.id || '').replace(/"/g, '&quot;');
+  const safeName = String(person?.name || label).replace(/"/g, '&quot;');
+  const titleAttr = solemn
+    ? `Listen to archival context for ${safeName}`
+    : `Listen to short portrait audio for ${safeName}`;
+  return `<button type="button" class="ki-portrait-audio-btn${compact ? ' is-compact' : ''}${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${safeTourId}" onclick="event.stopPropagation();" title="${titleAttr}" aria-label="${titleAttr}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
 }
 
 export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
@@ -269,8 +289,10 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
     : isOrg
       ? 'View in People &amp; Organisations &rarr;'
       : 'View Full Dossier in People &amp; Organisations &rarr;';
+  const embedPortraitAudioBtnHtml = buildEntityPortraitAudioBtnHTML(person, false);
   const profileJumpFooterHtml = `
-    <div class="key-individual-dossier-footer no-print" style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: flex-end; align-items: center;">
+    <div class="key-individual-dossier-footer no-print" style="margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0; display: flex; justify-content: ${embedPortraitAudioBtnHtml ? 'space-between' : 'flex-end'}; align-items: center; flex-wrap: wrap; gap: 10px;">
+      ${embedPortraitAudioBtnHtml}
       <button
         type="button"
         class="btn-dossier-profile-jump"
@@ -610,10 +632,11 @@ export function generateKeyIndividualCardHTML(person) {
         <div class="card-front">
           ${frontImgHtml}
           <div style="padding: 18px 20px; flex: 1; display: flex; flex-direction: column;">
-            <div style="margin-bottom: 6px;">
+            <div style="margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;">
               <span style="display: inline-flex; align-items: center; gap: 4px; background: ${pillBg}; color: ${pillColor}; border: 1px solid ${pillBorder}; font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 999px;">
                 <i class="fa-solid ${pillIcon}"></i> ${pillText}
               </span>
+              ${buildEntityPortraitAudioBtnHTML(person, true)}
             </div>
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 0 0 4px 0;">
               <h3 style="margin: 0; color: var(--primary); font-family: var(--font-heading); font-size: 1.2rem; line-height: 1.28;">${person.name}</h3>
@@ -638,6 +661,26 @@ export function initKeyIndividualsTask(
   customDescription,
 ) {
   if (!keyIndividualsData || keyIndividualsData.length === 0) return;
+
+  const activeUnitId = String(
+    (keyIndividualsData[0] && keyIndividualsData[0].unitId) ||
+      (typeof window !== 'undefined' ? window.currentUnitId : '') ||
+      '',
+  ).trim();
+  if (
+    activeUnitId &&
+    !isUnitSourceToursLoaded(activeUnitId) &&
+    container &&
+    container.dataset.toursPreloaded !== activeUnitId
+  ) {
+    container.dataset.toursPreloaded = activeUnitId;
+    preloadUnitSourceTours(activeUnitId).then((loaded) => {
+      if (loaded && container.isConnected && String(window.currentUnitId || '').trim() === activeUnitId) {
+        container.innerHTML = '';
+        initKeyIndividualsTask(container, keyIndividualsData, customTitle, customDescription);
+      }
+    });
+  }
 
   let style = document.getElementById('flip-card-styles');
   if (!style) {

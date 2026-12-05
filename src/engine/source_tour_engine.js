@@ -189,6 +189,65 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '') {
 }
 
 /**
+ * Finds a recorded cameo_intro Guided Source Tour matching a Key Individual
+ * (by portrait image path or canonical name / alias within the active unit).
+ */
+export function getCameoTourForPerson(person, unitId = '') {
+  if (!person || typeof person !== 'object') return null;
+  const activeUnit = String(
+    unitId || person.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '',
+  ).trim();
+  const rawImg = String(person.image_url || person.image || '').trim().toLowerCase();
+  const candidates = Object.values(SOURCE_TOUR_REGISTRY).filter(
+    (t) => t && t.mode === 'cameo_intro' && (!activeUnit || !t.unitId || t.unitId === activeUnit),
+  );
+  if (!candidates.length) return null;
+
+  // Pass 1: Direct portrait image substring match
+  if (rawImg && rawImg !== '/') {
+    const imgBasename = rawImg.split('/').pop().replace(/\?.*$/, '');
+    for (const tour of candidates) {
+      if (
+        tour.matchImageSubstrings?.some((sub) => {
+          const s = String(sub || '').toLowerCase();
+          return s && (rawImg.includes(s) || (imgBasename && imgBasename.includes(s)));
+        })
+      ) {
+        return tour;
+      }
+      const tourImg = String(tour.image || '').toLowerCase();
+      if (tourImg && imgBasename && tourImg.includes(imgBasename)) {
+        return tour;
+      }
+    }
+  }
+
+  // Pass 2: Name / alias match against tour shortTitle or title
+  const rawNames = [
+    person.name,
+    ...(Array.isArray(person.aliases) ? person.aliases : []),
+  ]
+    .map((n) =>
+      String(n || '')
+        .replace(/\s*\([^)]*\)\s*/g, ' ')
+        .trim()
+        .toLowerCase(),
+    )
+    .filter((n) => n.length >= 4);
+
+  if (rawNames.length) {
+    for (const tour of candidates) {
+      const hay = `${tour.shortTitle || ''} ${tour.title || ''}`.toLowerCase();
+      if (rawNames.some((n) => hay.includes(n))) {
+        return tour;
+      }
+    }
+  }
+
+  return null;
+}
+
+/**
  * Returns whether a tour or unit requires dignified Solemn Archival Context styling.
  */
 export function isSolemnTour(tour, unitId = '') {
