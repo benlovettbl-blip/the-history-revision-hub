@@ -1,0 +1,11 @@
+{
+  "name": "coach-feedback-api",
+  "main": "functions/api/coach_feedback.js",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

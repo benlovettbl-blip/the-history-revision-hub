@@ -14,11 +14,16 @@ import { cancelSpeech, getBestVoice, getSpeechRate } from './speech.js';
 const stageAnswersCache = new Map();
 const feedbackResultCache = new Map();
 const boxLastCheckTs = new Map();
+const usedStartersByBox = new Map();
+const boxHistory = new Map();
 
 const SESSION_SOFT_CAP = 15;
-const COOLDOWN_MS = 15_000;
+const COOLDOWN_MS = 8_000;
 let sessionChecksUsed = 0;
 let activeSpeakButton = null;
+let activeRecognition = null;
+let activeDictateBtn = null;
+let activeDictateStatusEl = null;
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -187,46 +192,116 @@ function cleanStarterFromStem(rawStem) {
   return s.endsWith('...') ? s : s + '...';
 }
 
-export async function getLocalStarter(meta) {
+function starterAlreadyUsed(candidate, draftText, usedList) {
+  const norm = stripHtml(candidate || '')
+    .replace(/\.{3}\s*$/, '')
+    .toLowerCase()
+    .trim();
+  if (!norm) return true;
+  const firstWords = norm.split(/\s+/).slice(0, 4).join(' ');
+  const draftNorm = String(draftText || '').toLowerCase();
+  if (firstWords.length >= 10 && draftNorm.includes(firstWords)) return true;
+  if (Array.isArray(usedList)) {
+    for (const prev of usedList) {
+      const pNorm = stripHtml(prev || '')
+        .replace(/\.{3}\s*$/, '')
+        .toLowerCase()
+        .trim();
+      if (!pNorm) continue;
+      if (pNorm === norm) return true;
+      const pFirst = pNorm.split(/\s+/).slice(0, 4).join(' ');
+      if (firstWords.length >= 10 && pFirst === firstWords) return true;
+    }
+  }
+  return false;
+}
+
+export async function getLocalStarter(meta, draftText = '', usedList = []) {
   const lesson = meta?.lesson || {};
   const isCheck = meta?.questionType === 'check';
   const stageNum = Number(meta?.stageNum) || 1;
+  const pool = [];
 
   if (isCheck) {
     const bank = await fetchStageAnswersForUnit(meta.unitId);
     const saEntry = resolveStageAnswersEntry(bank, meta.lessonId, Number(meta.lessonNum || 1) - 1, stageNum);
-    if (saEntry?.stems?.[0]?.stem) {
-      const cleaned = cleanStarterFromStem(saEntry.stems[0].stem);
-      if (cleaned) return cleaned;
+    if (Array.isArray(saEntry?.stems)) {
+      saEntry.stems.forEach((st) => {
+        const cleaned = cleanStarterFromStem(st?.stem || st);
+        if (cleaned) pool.push(cleaned);
+      });
     }
     const wbStage = Array.isArray(lesson.workbook_stages) ? lesson.workbook_stages[stageNum - 1] : null;
-    if (wbStage?.words?.length) {
-      const firstTerm = wbStage.words[0]?.term || wbStage.words[0];
-      if (firstTerm) return `This happened because ${stripHtml(firstTerm)}...`;
+    if (Array.isArray(wbStage?.words)) {
+      wbStage.words.slice(0, 2).forEach((w) => {
+        const term = stripHtml(w?.term || w);
+        if (term) pool.push(`In particular, ${term} was important because...`);
+      });
     }
-    return 'From the reading, one key reason was...';
+    pool.push(
+      'From the reading, one key reason was...',
+      'This mattered because it led to...',
+      'Another important detail from the passage is...',
+      'As a result, this meant that...',
+    );
+  } else {
+    const matched = findMatchingExamQuestion(meta);
+    const starters =
+      matched?.scaffolding?.sentence_starters ||
+      (typeof matched?.starter === 'string' ? [matched.starter] : null) ||
+      matched?.sentence_stems ||
+      matched?.stems;
+
+    if (Array.isArray(starters)) {
+      starters.forEach((s) => {
+        const clean = stripHtml(s);
+        if (clean) pool.push(clean);
+      });
+    }
+    if (matched?.feature_1?.starter) pool.push(stripHtml(matched.feature_1.starter));
+    if (matched?.feature_2?.starter) pool.push(stripHtml(matched.feature_2.starter));
+
+    const qLower = String(meta?.questionText || '').toLowerCase();
+    if (/infer/.test(qLower)) {
+      pool.push(
+        'One thing I can infer from the source is...',
+        'A detail in the source that supports this is "..."',
+      );
+    } else if (/useful/.test(qLower)) {
+      pool.push(
+        'This source is useful for the enquiry because it shows "..."',
+        'From my own knowledge, I know that this fits the period because...',
+      );
+    } else if (/difference|differ/.test(qLower)) {
+      pool.push(
+        'The main difference between the two views is that Interpretation 1 emphasises...',
+        'In contrast, Interpretation 2 suggests that...',
+      );
+    } else if (/agree/.test(qLower)) {
+      pool.push(
+        'On the one hand, I agree with this view because...',
+        'On the other hand, another factor to consider is...',
+        'Overall, I think the most important reason was...',
+      );
+    } else {
+      pool.push(
+        'One key reason for this was...',
+        'For example, in this period...',
+        'Therefore, this led to...',
+        'Another important point was...',
+      );
+    }
   }
 
-  const matched = findMatchingExamQuestion(meta);
-  const starters =
-    matched?.scaffolding?.sentence_starters ||
-    (typeof matched?.starter === 'string' ? [matched.starter] : null) ||
-    matched?.sentence_stems ||
-    matched?.stems;
-
-  if (Array.isArray(starters) && starters.length > 0) {
-    return stripHtml(starters[0]);
-  }
-  if (matched?.feature_1?.starter) {
-    return stripHtml(matched.feature_1.starter);
-  }
-
-  const qLower = String(meta?.questionText || '').toLowerCase();
-  if (/infer/.test(qLower)) return 'One thing I can infer from the source is... Details that tell me this are "..."';
-  if (/useful/.test(qLower)) return 'Source B is useful for this enquiry because it shows "..."';
-  if (/difference|differ/.test(qLower)) return 'The main difference between the two views is that Interpretation 1 emphasises...';
-  if (/agree/.test(qLower)) return 'On the one hand, I agree with this view because...';
-  return 'One key reason for this was... For example, ... Therefore, this meant that...';
+  const fresh = pool.find((cand) => !starterAlreadyUsed(cand, draftText, usedList));
+  if (fresh) return fresh;
+  const fallbackPool = [
+    'This was important because...',
+    'As a result, this led to...',
+    'Another detail that proves this is...',
+    'Overall, this shows that...',
+  ];
+  return fallbackPool.find((cand) => !starterAlreadyUsed(cand, draftText, usedList)) || fallbackPool[0];
 }
 
 async function buildCoachRequestPayload(meta, pupilAnswer) {
@@ -397,10 +472,130 @@ function speakCoachCard(btnEl, coaching) {
   window.speechSynthesis.speak(utt);
 }
 
+function getSpeechRecognitionCtor() {
+  if (typeof window === 'undefined') return null;
+  return window.SpeechRecognition || window.webkitSpeechRecognition || null;
+}
+
+function stopActiveDictation() {
+  if (activeRecognition) {
+    try {
+      activeRecognition.onend = null;
+      activeRecognition.onerror = null;
+      activeRecognition.onresult = null;
+      activeRecognition.stop();
+    } catch (_) {}
+    activeRecognition = null;
+  }
+  if (activeDictateBtn) {
+    activeDictateBtn.setAttribute('aria-pressed', 'false');
+    activeDictateBtn.classList.remove('is-listening');
+    activeDictateBtn.innerHTML = '<i class="fa-solid fa-microphone" aria-hidden="true"></i> <span>Speak Answer</span>';
+    activeDictateBtn = null;
+  }
+  if (activeDictateStatusEl) {
+    activeDictateStatusEl.hidden = true;
+    activeDictateStatusEl.textContent = '';
+    activeDictateStatusEl = null;
+  }
+}
+
+function appendSpokenTextToTextarea(textarea, transcript) {
+  const clean = String(transcript || '').replace(/\s+/g, ' ').trim();
+  if (!textarea || !clean) return;
+  const current = String(textarea.value || '');
+  const trimmed = current.trim();
+  const startsSentence = trimmed.length === 0 || /[.!?\n]$/.test(trimmed);
+  const formatted = startsSentence ? clean.charAt(0).toUpperCase() + clean.slice(1) : clean;
+  const sep = trimmed.length === 0 ? '' : /\s$/.test(current) ? '' : ' ';
+  textarea.value = `${current}${sep}${formatted} `;
+  textarea.dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function toggleDictationForBox(btnEl, statusEl, textarea) {
+  const Ctor = getSpeechRecognitionCtor();
+  if (!Ctor || !textarea) return;
+
+  const wasThisBtn = activeDictateBtn === btnEl && activeRecognition;
+  stopActiveDictation();
+  if (wasThisBtn) return;
+
+  stopCoachSpeech(activeSpeakButton);
+
+  const rec = new Ctor();
+  rec.lang = 'en-GB';
+  rec.continuous = true;
+  rec.interimResults = true;
+
+  activeRecognition = rec;
+  activeDictateBtn = btnEl;
+  activeDictateStatusEl = statusEl;
+
+  btnEl.setAttribute('aria-pressed', 'true');
+  btnEl.classList.add('is-listening');
+  btnEl.innerHTML = '<i class="fa-solid fa-stop" aria-hidden="true"></i> <span>Stop Speaking</span>';
+  if (statusEl) {
+    statusEl.hidden = false;
+    statusEl.textContent = 'Listening... speak clearly, then tap Stop Speaking.';
+  }
+
+  rec.onresult = (event) => {
+    let finalChunk = '';
+    let interimChunk = '';
+    for (let i = event.resultIndex; i < event.results.length; i++) {
+      const res = event.results[i];
+      const txt = res[0]?.transcript || '';
+      if (res.isFinal) finalChunk += txt + ' ';
+      else interimChunk += txt;
+    }
+    if (finalChunk.trim()) {
+      appendSpokenTextToTextarea(textarea, finalChunk);
+    }
+    if (statusEl) {
+      statusEl.textContent = interimChunk.trim()
+        ? `Hearing: "${interimChunk.trim()}"`
+        : 'Listening... speak clearly, then tap Stop Speaking.';
+    }
+  };
+
+  rec.onerror = (event) => {
+    const err = event?.error || '';
+    stopActiveDictation();
+    if (statusEl && (err === 'not-allowed' || err === 'service-not-allowed')) {
+      statusEl.hidden = false;
+      statusEl.textContent = 'Microphone permission was blocked — allow mic access in your browser bar to dictate.';
+    } else if (statusEl && err === 'no-speech') {
+      statusEl.hidden = false;
+      statusEl.textContent = 'No voice heard yet — tap Speak Answer again when ready.';
+    }
+  };
+
+  rec.onend = () => {
+    if (activeRecognition === rec) {
+      stopActiveDictation();
+    }
+  };
+
+  try {
+    rec.start();
+  } catch (_) {
+    stopActiveDictation();
+  }
+}
+
 function appendStarterToTextarea(textarea, starterText) {
-  if (!textarea || !starterText) return;
+  if (!textarea || !starterText) return false;
   const cleanStarter = String(starterText).replace(/\.{3}\s*$/, '').trim();
   const current = String(textarea.value || '');
+  const firstWords = cleanStarter.toLowerCase().split(/\s+/).slice(0, 4).join(' ');
+  if (firstWords.length >= 10 && current.toLowerCase().includes(firstWords)) {
+    textarea.focus();
+    try {
+      const len = textarea.value.length;
+      textarea.setSelectionRange(len, len);
+    } catch (_) {}
+    return false;
+  }
   const needsSpace = current.length > 0 && !/\s$/.test(current);
   const needsPeriod =
     current.trim().length > 0 &&
@@ -414,6 +609,7 @@ function appendStarterToTextarea(textarea, starterText) {
     const len = textarea.value.length;
     textarea.setSelectionRange(len, len);
   } catch (_) {}
+  return true;
 }
 
 function ensureCoachLensStyles() {
@@ -445,6 +641,53 @@ function ensureCoachLensStyles() {
     .hh-coach-mini-btn:focus-visible {
       outline: 2.5px solid #4338ca;
       outline-offset: 2px;
+    }
+    .hh-coach-btn-dictate {
+      background: #f0fdf4;
+      color: #166534;
+      border: 1.5px solid #86efac;
+    }
+    .hh-coach-btn-dictate:hover {
+      background: #dcfce7;
+      border-color: #22c55e;
+    }
+    .hh-coach-btn-dictate.is-listening {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #f87171;
+      box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.25);
+    }
+    .hh-coach-dictate-status {
+      margin-top: 6px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .hh-coach-dictate-status[hidden] {
+      display: none !important;
+    }
+    .hh-coach-progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: #e0e7ff;
+      color: #3730a3;
+      border: 1px solid #c7d2fe;
+    }
+    .hh-coach-insert-btn:disabled {
+      background: #ecfdf5;
+      border-color: #10b981;
+      color: #065f46;
+      cursor: default;
     }
     .hh-coach-btn-starter {
       background: #fffbeb;
@@ -614,6 +857,11 @@ function ensureCoachLensStyles() {
       line-height: 1.66;
     }
 
+    body.hh-laptop-mode-active .laptop-only-response-box,
+    body.hh-laptop-mode-active .student-answer-input {
+      display: block;
+    }
+
     @media print {
       .hh-coach-actions,
       .hh-coach-panel {
@@ -624,18 +872,25 @@ function ensureCoachLensStyles() {
   document.head.appendChild(st);
 }
 
-function renderCoachPanelContent(panelEl, textarea, data, meta) {
+function renderCoachPanelContent(panelEl, textarea, data, meta, boxKey) {
   if (!panelEl) return;
   const badgeLabel = data?.badge?.label || 'Great Start';
   const c = data?.coaching || {};
   const devNote = data?.devNote || '';
+  const progressLabel = data?.progressLabel || '';
+
+  const usedArr = usedStartersByBox.get(boxKey) || [];
+  const alreadyInBox = starterAlreadyUsed(c.starter_suggestion, textarea?.value || '', []);
 
   panelEl.innerHTML = `
     <div class="hh-coach-panel-head">
-      <span class="hh-coach-badge">
-        <i class="fa-solid fa-seedling" aria-hidden="true"></i>
-        <span>${escHtml(badgeLabel)}</span>
-      </span>
+      <div style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <span class="hh-coach-badge">
+          <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+          <span>${escHtml(badgeLabel)}</span>
+        </span>
+        ${progressLabel ? `<span class="hh-coach-progress-pill"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> ${escHtml(progressLabel)}</span>` : ''}
+      </div>
       <div class="hh-coach-head-tools">
         <button type="button" class="hh-coach-mini-btn hh-coach-speak-btn" aria-pressed="false">
           <i class="fa-solid fa-volume-high" aria-hidden="true"></i> <span>Hear Coaching</span>
@@ -665,8 +920,8 @@ function renderCoachPanelContent(panelEl, textarea, data, meta) {
         </div>
         <div class="hh-coach-starter-row">
           <span style="font-style:italic;flex:1 1 200px;">&ldquo;${escHtml(c.starter_suggestion)}&rdquo;</span>
-          <button type="button" class="hh-coach-insert-btn">
-            <i class="fa-solid fa-plus" aria-hidden="true"></i> Add Starter to My Box
+          <button type="button" class="hh-coach-insert-btn" ${alreadyInBox ? 'disabled' : ''}>
+            <i class="fa-solid ${alreadyInBox ? 'fa-check' : 'fa-plus'}" aria-hidden="true"></i> ${alreadyInBox ? 'Already in Box' : 'Add Starter to My Box'}
           </button>
         </div>
       </div>
@@ -689,7 +944,14 @@ function renderCoachPanelContent(panelEl, textarea, data, meta) {
   const insertBtn = panelEl.querySelector('.hh-coach-insert-btn');
   if (insertBtn) {
     insertBtn.addEventListener('click', () => {
+      if (insertBtn.disabled) return;
       appendStarterToTextarea(textarea, c.starter_suggestion);
+      if (boxKey && c.starter_suggestion) {
+        const nextUsed = [...usedArr, c.starter_suggestion].slice(-5);
+        usedStartersByBox.set(boxKey, nextUsed);
+      }
+      insertBtn.disabled = true;
+      insertBtn.innerHTML = '<i class="fa-solid fa-check" aria-hidden="true"></i> Added to Box';
     });
   }
 }
@@ -699,8 +961,19 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
   ensureCoachLensStyles();
 
   const labelShort = meta.questionLabel || 'this question';
+  const supportsDictation = Boolean(getSpeechRecognitionCtor());
+  const hasExistingDictateBtn = Boolean(actionsEl.parentElement?.querySelector('.hh-laptop-dictate-btn'));
+  const showCoachDictate = supportsDictation && !hasExistingDictateBtn;
   actionsEl.classList.add('hh-coach-actions');
   actionsEl.innerHTML = `
+    ${
+      showCoachDictate
+        ? `<button type="button" class="hh-coach-btn hh-coach-btn-dictate" aria-pressed="false" aria-label="Speak your answer for ${escHtml(labelShort)}">
+      <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+      <span>Speak Answer</span>
+    </button>`
+        : ''
+    }
     <button type="button" class="hh-coach-btn hh-coach-btn-starter" aria-label="Give me a starter for ${escHtml(labelShort)}">
       <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
       <span>Give Me a Starter</span>
@@ -711,35 +984,57 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
     </button>
   `;
 
+  let dictateStatusEl = null;
+  if (showCoachDictate) {
+    dictateStatusEl = document.createElement('div');
+    dictateStatusEl.className = 'hh-coach-dictate-status';
+    dictateStatusEl.setAttribute('role', 'status');
+    dictateStatusEl.setAttribute('aria-live', 'polite');
+    dictateStatusEl.hidden = true;
+    panelEl.insertAdjacentElement('beforebegin', dictateStatusEl);
+  }
+
+  const dictateBtn = actionsEl.querySelector('.hh-coach-btn-dictate');
   const starterBtn = actionsEl.querySelector('.hh-coach-btn-starter');
   const checkBtn = actionsEl.querySelector('.hh-coach-btn-check');
   const boxKey = `${meta.unitId}::${meta.lessonId}::${meta.questionId}`;
 
+  if (dictateBtn) {
+    dictateBtn.addEventListener('click', () => {
+      toggleDictationForBox(dictateBtn, dictateStatusEl, textarea);
+    });
+  }
+
   starterBtn.addEventListener('click', async () => {
-    const starter = await getLocalStarter(meta);
+    const used = usedStartersByBox.get(boxKey) || [];
+    const starter = await getLocalStarter(meta, textarea.value || '', used);
+    usedStartersByBox.set(boxKey, [...used, starter].slice(-5));
     renderCoachPanelContent(
       panelEl,
       textarea,
       {
         badge: { id: 'great_start', label: 'Writing Starter' },
         coaching: {
-          what_you_nailed: 'Opening the writing box is half the battle — use the sentence frame below to get your first idea down smoothly.',
-          one_next_upgrade: 'Drop in the starter below, then finish the sentence using one name, date, or event from this lesson.',
+          what_you_nailed: 'Opening the writing box is half the battle — use the sentence frame below to get your next idea down smoothly.',
+          one_next_upgrade: 'Drop in the starter below, then finish the sentence using one name, date, or detail from this lesson.',
           starter_suggestion: starter,
           reading_clue: meta.stageNum ? `Check Stage ${meta.stageNum} above for your key details.` : '',
         },
       },
       meta,
+      boxKey,
     );
   });
 
   checkBtn.addEventListener('click', async () => {
     if (checkBtn.getAttribute('aria-disabled') === 'true') return;
+    stopActiveDictation();
     const draft = String(textarea.value || '').trim();
     const words = countWords(draft);
 
     if (words < 4) {
-      const starter = await getLocalStarter(meta);
+      const used = usedStartersByBox.get(boxKey) || [];
+      const starter = await getLocalStarter(meta, draft, used);
       renderCoachPanelContent(
         panelEl,
         textarea,
@@ -747,24 +1042,26 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           badge: { id: 'great_start', label: 'Ready to Start' },
           coaching: {
             what_you_nailed: 'Your answer box is open and ready whenever you are.',
-            one_next_upgrade: 'Type at least one short sentence first (4+ words), then tap Check My Draft again for personal coaching.',
+            one_next_upgrade: 'Type or speak at least one short sentence first (4+ words), then tap Check My Draft again for personal coaching.',
             starter_suggestion: starter,
             reading_clue: meta.stageNum ? `Look at Stage ${meta.stageNum} for one clue to include.` : '',
           },
         },
         meta,
+        boxKey,
       );
       return;
     }
 
     const cacheKey = `${boxKey}::${draft}`;
     if (feedbackResultCache.has(cacheKey)) {
-      renderCoachPanelContent(panelEl, textarea, feedbackResultCache.get(cacheKey), meta);
+      renderCoachPanelContent(panelEl, textarea, feedbackResultCache.get(cacheKey), meta, boxKey);
       return;
     }
 
     if (sessionChecksUsed >= SESSION_SOFT_CAP) {
-      const starter = await getLocalStarter(meta);
+      const used = usedStartersByBox.get(boxKey) || [];
+      const starter = await getLocalStarter(meta, draft, used);
       renderCoachPanelContent(
         panelEl,
         textarea,
@@ -778,6 +1075,7 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           },
         },
         meta,
+        boxKey,
       );
       return;
     }
@@ -795,6 +1093,7 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           textarea,
           { ...cachedLast[1], devNote: `Add a few edits first — ready for another live check in ${secs}s.` },
           meta,
+          boxKey,
         );
       }
       return;
@@ -806,6 +1105,18 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
 
     try {
       const payload = await buildCoachRequestPayload(meta, draft);
+      const prevHist = boxHistory.get(boxKey);
+      const prevStarters = usedStartersByBox.get(boxKey) || [];
+      payload.previousStarters = prevStarters.slice(-5);
+      if (prevHist) {
+        payload.previousCheck = {
+          checkCount: prevHist.checkCount,
+          lastMove: prevHist.lastMove,
+          lastUpgrade: prevHist.lastUpgrade,
+          lastWordCount: prevHist.lastWordCount,
+        };
+      }
+
       const res = await fetch(resolveCoachEndpoint(), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -816,10 +1127,24 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
       if (res.ok && json?.ok && json?.coaching) {
         sessionChecksUsed += 1;
         boxLastCheckTs.set(boxKey, Date.now());
-        feedbackResultCache.set(cacheKey, json);
-        renderCoachPanelContent(panelEl, textarea, json, meta);
+        const nextCheckCount = (prevHist?.checkCount || 0) + 1;
+        if (json.coaching.starter_suggestion) {
+          usedStartersByBox.set(boxKey, [...prevStarters, json.coaching.starter_suggestion].slice(-5));
+        }
+        boxHistory.set(boxKey, {
+          checkCount: nextCheckCount,
+          lastMove: json.meta?.move || '',
+          lastUpgrade: json.coaching.one_next_upgrade || '',
+          lastWordCount: words,
+        });
+        const enriched = {
+          ...json,
+          progressLabel: nextCheckCount >= 2 ? `Draft ${nextCheckCount} • Growing Stronger` : '',
+        };
+        feedbackResultCache.set(cacheKey, enriched);
+        renderCoachPanelContent(panelEl, textarea, enriched, meta, boxKey);
       } else {
-        const starter = await getLocalStarter(meta);
+        const starter = await getLocalStarter(meta, draft, prevStarters);
         const isNotConfigured = res.status === 404 || res.status === 503 || json?.code === 'COACH_NOT_CONFIGURED';
         renderCoachPanelContent(
           panelEl,
@@ -840,10 +1165,12 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
               : '',
           },
           meta,
+          boxKey,
         );
       }
     } catch (_) {
-      const starter = await getLocalStarter(meta);
+      const prevStarters = usedStartersByBox.get(boxKey) || [];
+      const starter = await getLocalStarter(meta, draft, prevStarters);
       renderCoachPanelContent(
         panelEl,
         textarea,
@@ -858,6 +1185,7 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
           devNote: 'Could not reach the coaching endpoint right now — local starter shown instead.',
         },
         meta,
+        boxKey,
       );
     } finally {
       checkBtn.removeAttribute('aria-disabled');
@@ -868,4 +1196,5 @@ export function attachCoachControlsToBox({ actionsEl, panelEl, textarea, meta })
 
 export function resetLessonCoachSession() {
   stopCoachSpeech(activeSpeakButton);
+  stopActiveDictation();
 }
