@@ -45,6 +45,28 @@ const aiRedFlags = [
   /flux[-_]?1/i,
 ];
 
+// Hardened Commercial IP Red Flag Patterns (blocks non-commercial licences, press/stock agencies, and whole-image Fair Dealing / s.32)
+const commercialIpRedFlags = [
+  {
+    code: 'CC_NC_LICENCE',
+    field: 'rights_status',
+    pattern: /CC[\s-]*BY[^,\n]*-NC|NonCommercial/i,
+    reason: 'Creative Commons Non-Commercial (-NC) licences are forbidden in commercial school products.',
+  },
+  {
+    code: 'CDPA_S32_OR_FAIR_DEALING_PHOTO',
+    field: 'rights_status',
+    pattern: /Fair Dealing|CDPA\s*1988\s*s\.3[02]|Illustration for Instruction/i,
+    reason: 'Whole visual images must not rely on CDPA s.30/s.32 Fair Dealing — use verified PD, CC0, CC BY, CC BY-SA, or OGL.',
+  },
+  {
+    code: 'COMMERCIAL_AGENCY_URL',
+    field: 'source_url',
+    pattern: /apimages\.com|gettyimages\.|corbis\.com|alamy\.com|shutterstock\.com|istockphoto\.com|bridgemanimages\.|solosyndication\./i,
+    reason: 'Commercial press/stock agency URLs require explicit paid licensing and cannot be bundled without clearance.',
+  },
+];
+
 let totalImagesInspected = 0;
 let fileMissingViolations = 0;
 let provenanceViolations = 0;
@@ -517,11 +539,25 @@ function inspectImage(imgPath, unitKey, unitTitle, lTitle, type, caption, requir
   if (!rightsRecord) {
     console.warn(`⚠️ [UNTRACKED PROVENANCE] ${unitKey} -> ${cleanImgPath} (${type})`);
     provenanceViolations++;
-  } else if (requireCommercialClearance && rightsRecord.commercial_use_permitted !== true) {
-    console.error(
-      `❌ [NON-COMMERCIAL LAYER 2 ASSET] ${unitKey} -> ${cleanImgPath} (${type}) has commercial_use_permitted !== true. Layer 2 illustrative plates, banners & slide-compare images MUST be 100% cleared for commercial sale.`,
-    );
-    commercialRightsViolations++;
+  } else {
+    if (requireCommercialClearance && rightsRecord.commercial_use_permitted !== true) {
+      console.error(
+        `❌ [NON-COMMERCIAL LAYER 2 ASSET] ${unitKey} -> ${cleanImgPath} (${type}) has commercial_use_permitted !== true. Layer 2 illustrative plates, banners & slide-compare images MUST be 100% cleared for commercial sale.`,
+      );
+      commercialRightsViolations++;
+    }
+    // Hardened Commercial IP Guardrail across ALL raster visual assets (Layer 2 & Layer 3)
+    if (!normPath.endsWith('.svg')) {
+      for (const rule of commercialIpRedFlags) {
+        const val = String(rightsRecord[rule.field] || '');
+        if (rule.pattern.test(val)) {
+          console.error(
+            `❌ [${rule.code}] ${unitKey} -> ${cleanImgPath} (${type}): ${rule.reason} (matched "${val.slice(0, 80)}")`,
+          );
+          commercialRightsViolations++;
+        }
+      }
+    }
   }
 
   // 3. AI Forensic Check
@@ -553,7 +589,7 @@ console.log(`Total Media Assets Audited:        ${totalImagesInspected}`);
 console.log(`Missing Disk Files (404s):         ${fileMissingViolations}`);
 console.log(`Missing Archive Provenance (DB):   ${provenanceViolations}`);
 console.log(`AI / Synthetic Artifacts Detected: ${aiArtifactViolations}`);
-console.log(`Non-Commercial Layer 2 Violations: ${commercialRightsViolations}`);
+console.log(`Commercial IP / Rights Violations: ${commercialRightsViolations}`);
 console.log('----------------------------------------------------------------------\n');
 
 // Generate Master Visual Audit Gallery
