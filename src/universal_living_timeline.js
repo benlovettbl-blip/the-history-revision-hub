@@ -291,6 +291,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'ocr_foundations_of_rome',
       'ocr_cleopatra',
       'aqa_germany',
+      'aqa_america_opportunity',
     ].includes(unitId) || String(unitId || '').startsWith('aqa_')
   ) {
     return true;

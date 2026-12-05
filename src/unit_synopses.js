@@ -219,6 +219,18 @@ export const unitSynopses = {
       'Total War, Allied Bombing & Resistance (1939–45)',
     ],
   },
+  aqa_america_opportunity: {
+    period: '1920 – 1973 (AQA 8145/1A/D)',
+    synopsis:
+      'Trace over fifty years of social, economic, and political transformation across the United States—from the 1920s consumer ‘Boom’, flappers, Prohibition, and racial intolerance through the Wall Street Crash, Great Depression, FDR’s New Deal, and the Second World War; then examine post-war affluence, McCarthyism, the Civil Rights Movement, Black Power, the Great Society, and Second-Wave Feminism through 1973.',
+    tags: [
+      '1920s Boom, Flappers, Prohibition & Divided Society',
+      'Wall Street Crash, Great Depression & New Deal',
+      'WWII Home Front & Post-War Affluence (1941–60)',
+      'Civil Rights, Malcolm X & Black Power (1954–70)',
+      'Great Society & Women’s Movement (1960–73)',
+    ],
+  },
   aqa_conflict_interwar: {
     period: '1918 – 1939 (AQA 8145/1B/B)',
     synopsis:
@@ -229,6 +241,18 @@ export const unitSynopses = {
       'Great Depression, Manchuria & Abyssinia Crises',
       'Hitler’s Aims, Rhineland, Spain & Anschluss (1933–38)',
       'Appeasement, Munich, Nazi-Soviet Pact & War (1938–39)',
+    ],
+  },
+  aqa_cold_war: {
+    period: '1945 – 1972 (AQA 8145/1B/C)',
+    synopsis:
+      'Follow twenty-seven gripping years from Yalta, Potsdam, and Hiroshima to May 1972 Détente—exploring how ideology, the Iron Curtain, Tito’s Yugoslavia, the Truman Doctrine, and the Berlin Airlift turned wartime allies into rivals before Mao’s 1949 Chinese Revolution, Korea, early Vietnam, the Space Race, Hungary 1956, the U-2 Crisis, the Berlin Wall, the Cuban Missile Crisis, the Prague Spring, Soviet human rights dissidents, and Nixon and Brezhnev’s SALT I agreements reshaped global superpower conflict.',
+    tags: [
+      'Yalta, Potsdam, Atom Bomb & Iron Curtain (1945–49)',
+      'Truman Doctrine, Marshall Plan, Tito & Berlin Airlift',
+      'Asia (China 1949, Korea, Vietnam) & Space Race (1949–69)',
+      'Hungary (1956), U-2 Crisis, Berlin Wall & Cuba (1962)',
+      'Prague Spring, Soviet Dissidents & SALT I Détente (1968–72)',
     ],
   },
   aqa_health_people: {
@@ -582,8 +606,12 @@ export const UNIT_HOME_HOOKS = {
     'Follow Elizabeth I’s thirty-year battle to secure her throne against religious division, financial strain, and Catholic plots around Mary Queen of Scots. Trace Walsingham’s spies, English privateers, and the 1588 defeat of the Spanish Armada.',
   aqa_germany:
     'Trace fifty-five years of German upheaval from Kaiser Wilhelm II’s empire through World War One and the Weimar Republic. Examine how Depression brought Hitler to power and how terror, propaganda, war, and resistance shaped life under Nazi rule.',
+  aqa_america_opportunity:
+    'Trace America’s sharp contrasts of wealth, crisis, and protest from the Roaring Twenties ‘Boom’, Prohibition, and the Great Depression to the New Deal, post-war suburbs, McCarthyism, Civil Rights, Black Power, the Great Society, and 1970s feminism.',
   aqa_conflict_interwar:
     'Explore the twenty-one years between the 1918 Armistice and the outbreak of World War Two. Test the Treaty of Versailles, the League of Nations’ 1930s collapse, Hitler’s aggressive foreign policy, appeasement, and the Nazi-Soviet Pact.',
+  aqa_cold_war:
+    'Trace twenty-seven years from Yalta, Potsdam, Hiroshima, and the Berlin Airlift through China 1949, Korea, Vietnam, the Space Race, Hungary, the U-2 Crisis, the Berlin Wall, Cuba, Prague 1968, Soviet dissidents, and May 1972 SALT I Détente.',
   aqa_health_people:
     'Trace a thousand years of British medicine, surgery, and public health—from medieval humours, Islamic scholarship, and the Black Death through Jenner’s vaccine, Germ Theory, and John Snow to penicillin and the 1948 NHS.',
   aqa_elizabethan_england:

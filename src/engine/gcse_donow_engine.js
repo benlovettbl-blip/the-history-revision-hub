@@ -65,7 +65,9 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'ocr_foundations_of_rome', label: 'Foundations of Rome', title: 'OCR Paper 2: Foundations of Rome, 753–440 BC', bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
   { id: 'ocr_cleopatra', label: 'Cleopatra', title: 'OCR Paper 2: Cleopatra — Rome & Egypt, 69–30 BC', bg: '#f5f3ff', border: '#ddd6fe', text: '#6d28d9' },
   { id: 'aqa_germany', label: 'AQA Germany', title: 'AQA Paper 1A: Germany, 1890–1945 — Democracy & Dictatorship', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
+  { id: 'aqa_america_opportunity', label: 'AQA America', title: 'AQA Paper 1A: America, 1920–1973 — Opportunity & Inequality', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_conflict_interwar', label: 'AQA Inter-War', title: 'AQA Paper 1B: Conflict & Tension — The Inter-War Years, 1918–1939', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
+  { id: 'aqa_cold_war', label: 'AQA Cold War', title: 'AQA Paper 1B: Conflict & Tension — East and West, 1945–1972', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_health_people', label: 'AQA Health & People', title: 'AQA Paper 2A: Britain — Health and the People, c1000–Present', bg: '#f5f3ff', border: '#c4b5fd', text: '#5b21b6' },
   { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },
 ];

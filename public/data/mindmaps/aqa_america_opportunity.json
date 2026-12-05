@@ -1,0 +1,2322 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "8145/1A/D",
+  "paperType": "AQA Paper 1A",
+  "paperLabel": "AQA Paper 1 · Section A (Period Study)",
+  "courseTitle": "America, 1920–1973: Opportunity and inequality",
+  "examDateBoundary": "1920–1973",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1A/D). Independent educational resource — not endorsed by AQA.",
+  "contextBoundaryNote": "Covers domestic Opportunity and Inequality across 1920–1973 only (1920s Boom, Great Depression & New Deal, Post-War Affluence, McCarthyism, Civil Rights, Black Power, Great Society, and Second-Wave Feminism). Overseas combat tactics and post-1973 political scandals lie outside Option 1A/D.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "America, 1920–1973 (AQA)",
+    "subLabel": "AQA 8145/1A/D",
+    "dateChip": "1920–1973",
+    "gloss": "Fifty-three transformative domestic years from Henry Ford’s Model T boom, Jazz Age flappers, Prohibition, and 1920s intolerance through the 1929 Wall Street Crash, New Deal, WWII mobilisation, Levittown and McCarthyism, Civil Rights and Black Power, to the Great Society and Roe v. Wade (1973).",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "Part 1: People & the ‘Boom’",
+        "dateChip": "1920–1929",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "boom",
+        "gloss": "Part one: American people and the ‘Boom’, 1920–1929 — The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways | Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality | Prohibition and organised crime: Prohibition 18th Amendment and Volstead Act: moral, religious, and wartime reasons for banning alcohol; Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed 21st Amendment | A divided society: immigration, Red Scare, and racial tension: Immigration restrictions Emergency Quota Act 1921 and National Origins Act 1924, the Red Scare, and Sacco and Vanzetti; Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 The 1920s economic ‘boom’: benefi…",
+            "dateChip": "1920–1929",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Economic boom",
+            "q2Chain": "Henry Ford, Mass Produc… → Consumerism, Advertisin… → Republican Policies & t…",
+            "gloss": "The 1920s economic ‘boom’: benefits and inequalities: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth; Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Henry Ford, Mass Production & the Motor…",
+                "dateChip": "1920–1929",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Economic boom",
+                "gloss": "Henry Ford’s moving assembly line used mass production to build a Model T every ten seconds by 1925, cutting prices to $295 and stimulating steel, rubber, glass, petrol, and roadbuilding across the motor industry. Radio jingles and slick magazine advertising persuaded families to embrace consumerism, while hire purchase instalment plans let workers buy fridges, vacuum cleaners, and cars without saving the full cash price first.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "economic ‘boom’ → mass production",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "economic ‘boom’",
+                    "gloss": "Moving Assembly Line, cutting Model T prices from $850 to $295. Lowered prices sharply and drove huge demand for glass, rubber, steel, petrol, and paved roads.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "economic ‘boom’: Moving Assembly Line",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "economic ‘boom’",
+                        "gloss": "economic ‘boom’: Moving Assembly Line"
+                      },
+                      {
+                        "id": "kt1_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "mass production: Lowered prices sharply and…",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Henry Ford",
+                        "gloss": "mass production: Lowered prices sharply and…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Consumerism, Advertising & Hire Purchase",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "consumerism",
+                    "gloss": "Hire Purchase Credit, allowing families to buy radios and fridges in instalments. Enabled ordinary wage earners to afford modern electric appliances through weekly instalment debt.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "consumerism: Hire Purchase Credit",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "consumerism",
+                        "gloss": "consumerism: Hire Purchase Credit"
+                      },
+                      {
+                        "id": "kt1_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "advertising: Enabled ordinary wage earners…",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "advertising",
+                        "gloss": "advertising: Enabled ordinary wage earners…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Republican Policies & the Stock Market…",
+                "dateChip": "1921–1929",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Economic boom",
+                "gloss": "Republican policies combined protective tariffs (Fordney-McCumber 1922), tax cuts for the rich, and laissez-faire hands-off regulation, boosting corporate profits and tempting millions into a reckless stock market boom. When European farms recovered after WWI, American farmers suffered severe overproduction and falling prices, while old industries—coal, textiles, and railways—lost markets to oil, rayon, and motor lorries. Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry households—lived below the poverty line.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Republican policies → tariffs",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Republican policies",
+                    "gloss": "Fordney-McCumber Tariff & Tax Cuts, shielding US firms from foreign rivals. Pumped vast profits into corporate shares while encouraging ordinary citizens to speculate on borrowed credit.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Republican policies: Fordney-McCumber Tarif…",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Republican policies",
+                        "gloss": "Republican policies: Fordney-McCumber Tarif…"
+                      },
+                      {
+                        "id": "kt1_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "tariffs: Pumped vast profits into corporate…",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "laissez-faire",
+                        "gloss": "tariffs: Pumped vast profits into corporate…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Farmers & Old Industries Left Behind",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "farmers",
+                    "gloss": "European Farm Recovery & Synthetic Fibres, slashing crop and coal prices. Locked half of America out of prosperity as farm incomes halved and traditional mining towns sank into poverty.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "farmers: European Farm Recovery & Synthetic…",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "farmers",
+                        "gloss": "farmers: European Farm Recovery & Synthetic…"
+                      },
+                      {
+                        "id": "kt1_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "overproduction: Locked half of America out…",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "overproduction",
+                        "gloss": "overproduction: Locked half of America out…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Deepening Inequalities of Wealth Across Ameri…",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "inequalities of wealth",
+                    "gloss": "Corporate profits jumped sixty per cent while industrial wages crept up slowly. Richest five per cent took one-third of income; forty-two per cent of households earned under $1,500, leaving workers unable to buy factory goods.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "inequalities of wealth: Corporate profits j…",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "inequalities of wealth",
+                        "gloss": "inequalities of wealth: Corporate profits j…"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "poverty line: Richest five per cent took on…",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "inequalities of wealth",
+                        "gloss": "poverty line: Richest five per cent took on…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 Roaring Twenties culture and the…",
+            "dateChip": "1920–1929",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Popular culture",
+            "q2Chain": "The Jazz Age, Cinema &… → Radio, Spectator Sport… → The Vote & New Jobs for…",
+            "gloss": "Roaring Twenties culture and the changing lives of women: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car; Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "The Jazz Age, Cinema & ‘Talkies’ & Radi…",
+                "dateChip": "1920–1929",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Popular culture",
+                "gloss": "Black musicians carried jazz from New Orleans to Chicago and Harlem, while Hollywood’s silent films and 1927 sound talkies drew over 100 million weekly cinema tickets by 1929. Over 600 radio stations broadcast live sport and jazz into 10 million living rooms, turning stars like Babe Ruth into national idols, while the affordable motor car gave teenagers and families unprecedented weekend freedom.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "popular culture → entertainment",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "popular culture",
+                    "gloss": "The Jazz Singer, ushering in synchronised sound \"talkies\". United city crowds around shared Hollywood stars and African American musical rhythms for the first time.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "popular culture: The Jazz Singer",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "popular culture",
+                        "gloss": "popular culture: The Jazz Singer"
+                      },
+                      {
+                        "id": "kt1_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "entertainment: United city crowds around sh…",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "entertainment",
+                        "gloss": "entertainment: United city crowds around sh…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Radio, Spectator Sport & the Motor Car",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "radio",
+                    "gloss": "600 Radio Stations & 10m Radio Sets, beaming sport and jazz nationwide. Connected isolated towns to coast-to-coast broadcasts while giving young people weekend mobility in cars.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "radio: 600 Radio Stations & 10m Radio Sets",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "radio",
+                        "gloss": "radio: 600 Radio Stations & 10m Radio Sets"
+                      },
+                      {
+                        "id": "kt1_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "sport: Connected isolated towns to coast-to…",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "sport",
+                        "gloss": "sport: Connected isolated towns to coast-to…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "The Vote & New Jobs for Urban Women to…",
+                "dateChip": "1920–1929",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Popular culture",
+                "gloss": "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s. Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—tripling divorce rates by 1929. While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "changing lives of women → 19th Amendment",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "new jobs",
+                    "gloss": "19th Amendment & Office Expansion, lifting female workers to 10.6 million. Gave single urban women independent wages and legal voting rights, though senior leadership remained blocked.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "changing lives of women: 19th Amendment & O…",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "new jobs",
+                        "gloss": "changing lives of women: 19th Amendment & O…"
+                      },
+                      {
+                        "id": "kt1_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "19th Amendment: Gave single urban women ind…",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "new jobs",
+                        "gloss": "19th Amendment: Gave single urban women ind…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "‘Flappers’ & Urban Social Freedom",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "‘flappers’",
+                    "gloss": "Bobbed Hair, Short Skirts & Jazz Clubs, defying pre-war chaperones. Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "flappers: Bobbed Hair",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "‘flappers’",
+                        "gloss": "flappers: Bobbed Hair"
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "urban freedom: Shattered Victorian dress an…",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "urban freedom",
+                        "gloss": "urban freedom: Shattered Victorian dress an…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Urban Freedom vs Rural & Working-Class Reality",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "contrast",
+                    "gloss": "Rural Poverty & Unwired Homes, keeping most women tied to heavy labour. Exposed that flapper glamour touched mainly affluent city youth while most mothers and rural women worked tirelessly.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "contrast: Rural Poverty & Unwired Homes",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "contrast",
+                        "gloss": "contrast: Rural Poverty & Unwired Homes"
+                      },
+                      {
+                        "id": "kt1_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "urban freedom: Exposed that flapper glamour…",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "urban freedom",
+                        "gloss": "urban freedom: Exposed that flapper glamour…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 Prohibition and organised crime",
+            "dateChip": "1920–1933",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Prohibition",
+            "q2Chain": "The 18th Amendment, Vol… → Speakeasies, Bootlegger… → Weak Enforcement & Wide…",
+            "gloss": "Prohibition and organised crime: Prohibition 18th Amendment and Volstead Act: moral, religious, and wartime reasons for banning alcohol; Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed 21st Amendment",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "The 18th Amendment, Volstead Act & Reas…",
+                "dateChip": "1919–1920",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Prohibition",
+                "gloss": "Moral and religious pressure from rural Protestants, Anti-Saloon League campaigns against crime and family poverty, and wartime anti-German anger at brewers led Congress to ban alcohol via the 18th Amendment and Volstead Act. Millions ignored the ban by visiting secret password-protected speakeasies, buying smuggled liquor from rum-running bootleggers across Canadian and coastal borders, or brewing toxic homemade moonshine in backyard stills.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Prohibition → 18th Amendment",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Prohibition",
+                    "gloss": "18th Amendment & Volstead Act, outlawing drinks above 0.5% alcohol in January 1920. Banned the manufacture, sale, and transport of alcohol nationwide while leaving millions of city drinkers angry.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Prohibition: 18th Amendment & Volstead Act",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Prohibition",
+                        "gloss": "Prohibition: 18th Amendment & Volstead Act"
+                      },
+                      {
+                        "id": "kt1_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "18th Amendment: Banned the manufacture",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "18th Amendment",
+                        "gloss": "18th Amendment: Banned the manufacture"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Speakeasies, Bootleggers & Homemade Moonshine",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "speakeasies",
+                    "gloss": "Mass Public Disobedience, supporting 32,000 hidden New York speakeasies. Turned millions of respectable citizens into regular lawbreakers while flooding gangs with untaxed cash.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "speakeasies: Mass Public Disobedience",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "speakeasies",
+                        "gloss": "speakeasies: Mass Public Disobedience"
+                      },
+                      {
+                        "id": "kt1_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "bootleggers: Turned millions of respectable…",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "bootleggers",
+                        "gloss": "bootleggers: Turned millions of respectable…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Weak Enforcement & Widespread Police Co…",
+                "dateChip": "1920–1929",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Prohibition",
+                "gloss": "Only 1,500–3,000 poorly paid federal agents patrolled 18,700 miles of borders, and massive bootlegging profits funded deep corruption among local police, mayors, and judges who turned a blind eye. Organised crime boss Al Capone built a $60 million Chicago bootlegging empire using bribes and violence, culminating in the 1929 St Valentine’s Day Massacre where gunmen murdered seven rivals. Prohibition failed because millions kept drinking, gang violence shocked citizens, and federal tax prosecutors jailed Capone in 1931; after the Depression struck, FDR backed the 21st Amendment (1933) to restore jobs and tax revenue.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "corruption → underfunded agents",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "corruption",
+                    "gloss": "1,500 Underpaid Agents, patrolled 18,700 miles of borders on $2,500 pay. Made honest policing nearly impossible as gangsters outspent the federal government ten to one.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "corruption: 1",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "corruption",
+                        "gloss": "corruption: 1"
+                      },
+                      {
+                        "id": "kt1_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "underfunded agents: Made honest policing ne…",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "corruption",
+                        "gloss": "underfunded agents: Made honest policing ne…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Al Capone, Gangsterism & the St Valentine’s D…",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Al Capone",
+                    "gloss": "St Valentine’s Day Massacre, gunning down seven rival gangsters. Shocked the American public by revealing how bootleg wealth funded ruthless submachine-gun terror.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Al Capone: St Valentine’s Day Massacre",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Al Capone",
+                        "gloss": "Al Capone: St Valentine’s Day Massacre"
+                      },
+                      {
+                        "id": "kt1_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "organised crime: Shocked the American publi…",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "St Valentine’s Day Massacre",
+                        "gloss": "organised crime: Shocked the American publi…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Why Prohibition Failed & the 21st Amendment",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "why Prohibition failed",
+                    "gloss": "Great Depression & 21st Amendment, legalising alcohol for jobs and taxes. Ended the thirteen-year ban so legal breweries could create jobs and tax revenue during the Depression.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "why Prohibition failed: Great Depression &…",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "why Prohibition failed",
+                        "gloss": "why Prohibition failed: Great Depression &…"
+                      },
+                      {
+                        "id": "kt1_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "tax evasion: Ended the thirteen-year ban so…",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "21st Amendment",
+                        "gloss": "tax evasion: Ended the thirteen-year ban so…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "1.4 A divided society: immigration, R…",
+            "dateChip": "1920–1929",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Red Scare",
+            "q2Chain": "The Red Scare & Palmer… → Closing the Door: 1921… → The Trial of Sacco and…",
+            "gloss": "A divided society: immigration, Red Scare, and racial tension: Immigration restrictions Emergency Quota Act 1921 and National Origins Act 1924, the Red Scare, and Sacco and Vanzetti; Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "The Red Scare & Palmer Raids & Closing…",
+                "dateChip": "1919–1921",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Red Scare",
+                "gloss": "Fear of the 1917 Russian Revolution, four million striking workers in 1919, and anarchist bombings sparked the Red Scare, prompting Attorney General Palmer’s 1919–20 raids arresting 6,000 suspects and deporting hundreds without trial. To preserve White Anglo-Saxon Protestant dominance, the Emergency Quota Act (1921) and National Origins Act (1924) capped total entry at 150,000 yearly using 1890 census numbers—slashing southern and eastern European arrivals and banning Asian migrants.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Red Scare → Palmer Raids",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Red Scare",
+                    "gloss": "1917 Russian Revolution & 1919 Strikes, igniting panic over foreign radicals. Linked foreign immigrants directly to communist subversion and crushed early postwar trade union protests.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Red Scare: 1917 Russian Revolution & 1919 S…",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Red Scare",
+                        "gloss": "Red Scare: 1917 Russian Revolution & 1919 S…"
+                      },
+                      {
+                        "id": "kt1_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Palmer Raids: Linked foreign immigrants dir…",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Red Scare",
+                        "gloss": "Palmer Raids: Linked foreign immigrants dir…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Closing the Door: 1921 & 1924 Immigration Res…",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "immigration restrictions",
+                    "gloss": "Emergency Quota Act & National Origins Act, slashing southern/eastern entry. Favoured White Anglo-Saxon Protestants from northern Europe while virtually barring Italians, Poles, Jews, and Asians.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "immigration restrictions: Emergency Quota A…",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "immigration restrictions",
+                        "gloss": "immigration restrictions: Emergency Quota A…"
+                      },
+                      {
+                        "id": "kt1_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Emergency Quota Act 1921: Favoured White An…",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Emergency Quota Act 1921",
+                        "gloss": "Emergency Quota Act 1921: Favoured White An…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "The Trial of Sacco and Vanzetti to Revi…",
+                "dateChip": "1920–1927",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Red Scare",
+                "gloss": "Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti were convicted of a 1920 Massachusetts robbery-murder despite 107 alibi witnesses and weak ballistics, and executed in 1927 after Judge Thayer showed open hostility. Across southern states, Jim Crow laws enforced strict segregation, stripped Black citizens of voting rights, and enabled terrifying mob lynching—pushing over 1.5 million African Americans north in the Great Migration into northern ghettos. Inspired by the 1915 film Birth of a Nation, the revived Ku Klux Klan reached 5 million members across northern and midwestern states targeting Black people, Catholics, Jews, and immigrants, before collapsing after leader D.C. Stephenson’s 1925 conviction.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Sacco and Vanzetti → anarchists",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Sacco and Vanzetti",
+                    "gloss": "1920 Braintree Robbery Trial, executing two Italian anarchists on shaky evidence. Demonstrated worldwide that Red Scare and anti-immigrant prejudice could override fair justice inside US courts.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Sacco and Vanzetti: 1920 Braintree Robbery…",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Sacco and Vanzetti",
+                        "gloss": "Sacco and Vanzetti: 1920 Braintree Robbery…"
+                      },
+                      {
+                        "id": "kt1_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "anarchists: Demonstrated worldwide that Red…",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Sacco and Vanzetti",
+                        "gloss": "anarchists: Demonstrated worldwide that Red…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Jim Crow Laws, Segregation, Lynching & Great…",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "racial tension",
+                    "gloss": "Plessy Segregation & Mob Lynching, driving 1.5 million Black citizens north. Trapped Black southerners in second-class citizenship while northern migration sparked fierce competition for housing and jobs.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "racial tension: Plessy Segregation & Mob Ly…",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "racial tension",
+                        "gloss": "racial tension: Plessy Segregation & Mob Ly…"
+                      },
+                      {
+                        "id": "kt1_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Jim Crow laws: Trapped Black southerners in…",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Jim Crow laws",
+                        "gloss": "Jim Crow laws: Trapped Black southerners in…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Revival of the Ku Klux Klan",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Ku Klux Klan",
+                    "gloss": "1915 Film Birth of a Nation & Anti-Immigrant Fear, swelling KKK ranks to 5 million. Turned white supremacy into a mainstream national movement targeting Black Americans, Jews, Catholics, and immigrants.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Ku Klux Klan: 1915 Film Birth of a Nation &…",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Ku Klux Klan",
+                        "gloss": "Ku Klux Klan: 1915 Film Birth of a Nation &…"
+                      },
+                      {
+                        "id": "kt1_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "WASP supremacy: Turned white supremacy into…",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Ku Klux Klan",
+                        "gloss": "WASP supremacy: Turned white supremacy into…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#059669",
+        "label": "Part 2: Depression & New Deal",
+        "dateChip": "1929–1945",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "New Deal",
+        "gloss": "Part two: Bust — Americans’ experiences of the Depression and New Deal, 1929–1945 — The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election | Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal Wagner Act and Social Security Act; Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA | Effectiveness and opposition to the New Deal: Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans; Critics and opposition: Huey Long ‘Share Our Wealth’, Father Coughlin, Republicans, business leaders, and the Supreme Court | Popular culture in the 1930s and the impact of the Second World War: Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio; Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans ‘Double V’",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 The Wall Street Crash and the Gre…",
+            "dateChip": "1929–1932",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Wall Street Crash",
+            "q2Chain": "Speculation, Margin Deb… → Black Tuesday, Bank Fai… → Breadlines, Hooverville…",
+            "gloss": "The Wall Street Crash and the Great Depression: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932; Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Speculation, Margin Debt & Hidden Econo…",
+                "dateChip": "1927–1929",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Wall Street Crash",
+                "gloss": "Heavy speculation saw investors buy shares \"on the margin\" using just ten per cent cash and ninety per cent borrowed money, inflating share prices even as unsold goods piled up and rural poverty slowed factory orders. Panic selling culminated on Black Tuesday (29 October 1929) when sixteen million shares were dumped; investors defaulted on margin loans, causing over five thousand bank failures that wiped out family savings and triggered mass unemployment.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "speculation → buying on the margin",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "speculation",
+                    "gloss": "Buying on the margin left twenty billion dollars of share value balanced on borrowed credit. Left stock prices dangerously inflated far above real company profits and factory orders.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "speculation: Buying on the margin left twen…",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "speculation",
+                        "gloss": "speculation: Buying on the margin left twen…"
+                      },
+                      {
+                        "id": "kt2_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "buying on the margin: Left stock prices dan…",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Wall Street Crash",
+                        "gloss": "buying on the margin: Left stock prices dan…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Black Tuesday, Bank Failures & Mass Unemploym…",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Black Tuesday",
+                    "gloss": "Sixteen million shares dumped on Black Tuesday wiped out fortunes and triggered nationwide bank runs. Shattered credit across America, starving businesses of loans and throwing millions out of work.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Black Tuesday: Sixteen million shares dumpe…",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Black Tuesday",
+                        "gloss": "Black Tuesday: Sixteen million shares dumpe…"
+                      },
+                      {
+                        "id": "kt2_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "bank failures: Shattered credit across Amer…",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "bank failures",
+                        "gloss": "bank failures: Shattered credit across Amer…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Breadlines, Hoovervilles & Urban Despai…",
+                "dateChip": "1930–1933",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Wall Street Crash",
+                "gloss": "Without federal dole payments, jobless families relied on charity breadlines for soup and bread, sold apples on street corners, and built scrap-wood shanty towns nicknamed Hoovervilles after the President they blamed. Already weakened in the 1920s, farmers saw wheat and cotton prices collapse below harvest costs while over-ploughed plains suffered severe drought, creating the Dust Bowl that buried crops and displaced 2.5 million people. Herbert Hoover trusted \"rugged individualism\" and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D. Roosevelt a sweeping landslide election win.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Hoovervilles → breadlines",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "breadlines",
+                    "gloss": "Zero national unemployment insurance forced sacked workers onto charity breadlines and into shanty towns. Made federal inaction visible in every major American city and bred bitter anger against the President.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Hoovervilles: Zero national unemployment in…",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "breadlines",
+                        "gloss": "Hoovervilles: Zero national unemployment in…"
+                      },
+                      {
+                        "id": "kt2_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "breadlines: Made federal inaction visible i…",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Hoovervilles",
+                        "gloss": "breadlines: Made federal inaction visible i…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Farmers, Foreclosures & the Dust Bowl",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "farmers",
+                    "gloss": "Wheat fell to thirty cents a bushel and cotton tumbled below five cents a pound, while deep ploughing stripped prairie grass. Severe drought across Oklahoma, Kansas, and Texas created black blizzards across the Dust Bowl, forcing 2.5 million Okies west to California.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "farmers: Wheat fell to thirty cents a bushe…",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "farmers",
+                        "gloss": "farmers: Wheat fell to thirty cents a bushe…"
+                      },
+                      {
+                        "id": "kt2_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Dust Bowl: Severe drought across Oklahoma",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Dust Bowl",
+                        "gloss": "Dust Bowl: Severe drought across Oklahoma"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Herbert Hoover, the Bonus Army & the 1932 Ele…",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Herbert Hoover",
+                    "gloss": "Hoover’s reliance on rugged individualism and the violent eviction of the Bonus Army doomed him in 1932. Persuaded voters across 42 states to reject Republican inaction and elect Franklin D. Roosevelt.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Herbert Hoover: Hoover’s reliance on rugged…",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Herbert Hoover",
+                        "gloss": "Herbert Hoover: Hoover’s reliance on rugged…"
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "rugged individualism: Persuaded voters acro…",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "rugged individualism",
+                        "gloss": "rugged individualism: Persuaded voters acro…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 Franklin D. Roosevelt and the New…",
+            "dateChip": "1933–1938",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Hundred Days",
+            "q2Chain": "The Hundred Days, Banki… → Immediate Relief: The C… → Recovery for Farms, Fac…",
+            "gloss": "Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal Wagner Act and Social Security Act; Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "The Hundred Days, Banking Reform & Fire…",
+                "dateChip": "March – June 1933",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Hundred Days",
+                "gloss": "FDR closed banks for inspection under the Emergency Banking Act, insured deposits, and broadcast warm Fireside Chats on radio, persuading savers to redeposit $1 billion and allowing Congress to pass fifteen Hundred Days laws. The Civilian Conservation Corps (CCC) put three million young men into forest and flood-control camps sending wages home, while Harry Hopkins’s FERA gave $500 million to states for urgent soup kitchens and winter relief jobs.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Franklin D. Roosevelt → Hundred Days",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Franklin D. Roosevelt",
+                    "gloss": "Four-day bank holiday and warm Fireside Chats persuaded savers to put money back into reopened banks. Halted banking panic immediately and built broad public trust for fifteen sweeping relief laws.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Franklin D. Roosevelt: Four-day bank holida…",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Franklin D. Roosevelt",
+                        "gloss": "Franklin D. Roosevelt: Four-day bank holida…"
+                      },
+                      {
+                        "id": "kt2_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Hundred Days: Halted banking panic immediat…",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Hundred Days",
+                        "gloss": "Hundred Days: Halted banking panic immediat…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Immediate Relief: The CCC, FERA & CWA",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Alphabet Agencies",
+                    "gloss": "Creating direct federal jobs and grants broke sharply with Republican reliance on local charity. Put cash quickly into struggling families’ pockets while planting forests and building rural infrastructure.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Alphabet Agencies: Creating direct federal…",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Alphabet Agencies",
+                        "gloss": "Alphabet Agencies: Creating direct federal…"
+                      },
+                      {
+                        "id": "kt2_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "CCC: Put cash quickly into struggling famil…",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "CCC",
+                        "gloss": "CCC: Put cash quickly into struggling famil…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Recovery for Farms, Factories & Valleys…",
+                "dateChip": "1933–1936",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Hundred Days",
+                "gloss": "The AAA paid farmers to cut surplus output so prices doubled, the NRA set minimum wages and shorter hours under its Blue Eagle sign, and the TVA built dams that brought electricity, flood control, and jobs to seven southern states. Because millions remained jobless in 1935, FDR launched the Second New Deal: the Works Progress Administration (WPA) hired eight million people to build roads, schools, and murals, while the Wagner Act protected trade unions legally. Championed by Labour Minister Frances Perkins, the 1935 Social Security Act introduced America’s first federal old-age pensions, unemployment insurance, and disability aid—transforming welfare permanently, despite initially excluding agricultural and domestic workers.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "AAA → NRA",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "AAA",
+                    "gloss": "Federal planning set farm limits, industrial minimum wages, and built hydroelectric dams across seven poor states. Stabilised crop prices and factory pay while bringing cheap electricity to the impoverished rural South.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "AAA: Federal planning set farm limits",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "AAA",
+                        "gloss": "AAA: Federal planning set farm limits"
+                      },
+                      {
+                        "id": "kt2_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "NRA: Stabilised crop prices and factory pay…",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "NRA",
+                        "gloss": "NRA: Stabilised crop prices and factory pay…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "The Second New Deal: WPA & the Wagner Act",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Second New Deal",
+                    "gloss": "Persistent unemployment and Supreme Court rulings pushed FDR into a bolder Second New Deal in 1935. Funded eight million public-works jobs and guaranteed workers the legal right to join independent trade unions.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Second New Deal: Persistent unemployment an…",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Second New Deal",
+                        "gloss": "Second New Deal: Persistent unemployment an…"
+                      },
+                      {
+                        "id": "kt2_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "WPA: Funded eight million public-works jobs…",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "WPA",
+                        "gloss": "WPA: Funded eight million public-works jobs…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "The Social Security Act & Long-Term Reform",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Social Security Act",
+                    "gloss": "America passed its first federal system of pensions, unemployment insurance, and child disability aid. Established a lasting welfare baseline in the United States, even though farm and domestic workers were excluded.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Social Security Act: America passed its fir…",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Social Security Act",
+                        "gloss": "Social Security Act: America passed its fir…"
+                      },
+                      {
+                        "id": "kt2_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Frances Perkins: Established a lasting welf…",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Second New Deal",
+                        "gloss": "Frances Perkins: Established a lasting welf…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 Effectiveness and opposition to t…",
+            "dateChip": "1933–1939",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Industrial workers",
+            "q2Chain": "Industrial Workers, Uni… → Mixed Results for Women… → Indigenous Americans &…",
+            "gloss": "Effectiveness and opposition to the New Deal: Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans; Critics and opposition: Huey Long ‘Share Our Wealth’, Father Coughlin, Republicans, business leaders, and the Supreme Court",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Industrial Workers, Union Gains & Ongoi…",
+                "dateChip": "1935–1939",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Industrial workers",
+                "gloss": "The Wagner Act helped union membership triple to nine million and enabled victories like the 1937 General Motors strike, yet employers still resisted violently—killing ten strikers in Chicago—and unemployment climbed back to 10.5 million in 1937. Women gained Cabinet leadership under Frances Perkins and WPA training, while Mary McLeod Bethune helped Black youths win NYA grants; however, NRA codes allowed lower female pay and Social Security excluded most Black farm and domestic workers.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "industrial workers → Wagner Act",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "industrial workers",
+                    "gloss": "The Wagner Act tripled union membership, though violent clashes and the 1937 \"Roosevelt Recession\" persisted. Gave organised factory workers stronger bargaining power, even as millions stayed jobless until wartime.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "industrial workers: The Wagner Act tripled…",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "industrial workers",
+                        "gloss": "industrial workers: The Wagner Act tripled…"
+                      },
+                      {
+                        "id": "kt2_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Wagner Act: Gave organised factory workers…",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "industrial workers",
+                        "gloss": "Wagner Act: Gave organised factory workers…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Mixed Results for Women & African Americans",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "women",
+                    "gloss": "Female and Black advisers entered Washington, yet New Deal agencies tolerated lower wages and southern segregation. Opened important federal jobs and political influence while failing to dismantle racial discrimination or gender pay gaps.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "women: Female and Black advisers entered Wa…",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "women",
+                        "gloss": "women: Female and Black advisers entered Wa…"
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "African Americans: Opened important federal…",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "African Americans",
+                        "gloss": "African Americans: Opened important federal…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Indigenous Americans & the Indian New D…",
+                "dateChip": "1934–1940",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Industrial workers",
+                "gloss": "Led by John Collier, the 1934 \"Indian Reorganization Act\" ended the destructive Dawes land sell-offs, recognised tribal self-government and religious freedom, and brought seventy-five thousand Indigenous CCC jobs, though severe poverty and forced assimilation scars persisted. Louisiana’s Huey Long argued FDR was too timid and pitched \"Share Our Wealth\" to cap fortunes and fund poor families, while radio priest Father Coughlin urged money nationalisation; conversely, Republicans and business leaders accused FDR of socialism. Conservative Supreme Court justices struck down eleven New Deal laws—including the NRA and AAA—for exceeding federal power; FDR’s 1937 bill to pack the Court with six loyal judges failed in Congress, though justices later upheld Social Security.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Indigenous Americans → \"Indian Reorganization…",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Indigenous Americans",
+                    "gloss": "Ending forced land allotment allowed tribes to rebuild self-rule and protect remaining reservations. Stopped sixty years of reservation land losses while still leaving widespread poverty and federal oversight.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Indigenous Americans: Ending forced land al…",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Indigenous Americans",
+                        "gloss": "Indigenous Americans: Ending forced land al…"
+                      },
+                      {
+                        "id": "kt2_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "\"Indian Reorganization Act\": Stopped sixty…",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Indigenous Americans",
+                        "gloss": "\"Indian Reorganization Act\": Stopped sixty…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Critics from Left & Right: Long, Coughlin & B…",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Huey Long",
+                    "gloss": "Left-wing populists claimed the New Deal did too little for the poor, while conservatives called it creeping socialism. Squeezed Roosevelt from opposite political wings and forced him to design bolder Second New Deal reforms.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Huey Long: Left-wing populists claimed the…",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Huey Long",
+                        "gloss": "Huey Long: Left-wing populists claimed the…"
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Share Our Wealth: Squeezed Roosevelt from o…",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Share Our Wealth",
+                        "gloss": "Share Our Wealth: Squeezed Roosevelt from o…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "The Supreme Court Showdown",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Supreme Court",
+                    "gloss": "Judges struck down the NRA and AAA as unconstitutional, provoking FDR’s backfired \"court-packing\" plan. Capped the expansion of New Deal agencies after Congress defeated FDR’s attempt to add extra judges.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Supreme Court: Judges struck down the NRA a…",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Supreme Court",
+                        "gloss": "Supreme Court: Judges struck down the NRA a…"
+                      },
+                      {
+                        "id": "kt2_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "NRA: Capped the expansion of New Deal agenc…",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Supreme Court",
+                        "gloss": "NRA: Capped the expansion of New Deal agenc…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "2.4 Popular culture in the 1930s and…",
+            "dateChip": "1930–1945",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Escapism",
+            "q2Chain": "1930s Popular Culture &… → Radio, Jazz & Swing Mus… → Lend-Lease, Wartime Pro…",
+            "gloss": "Popular culture in the 1930s and the impact of the Second World War: Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio; Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans ‘Double V’",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "1930s Popular Culture & Escapism: Cinem…",
+                "dateChip": "1930–1939",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Escapism",
+                "gloss": "Even at the height of hardship, eighty-five million Americans visited cinema halls weekly for twenty-five cents to forget worries in musicals, gangster tales, and Snow White, while comics introduced Depression-fighting heroes like Superman in 1938. By 1939, over eighty per cent of families owned a radio for free soap operas, comedies, and FDR’s chats, while energetic jazz and swing music led by Duke Ellington, Count Basie, and Benny Goodman filled dancehalls nationwide.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "popular culture → escapism",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "popular culture",
+                    "gloss": "Cheap twenty-five-cent cinema tickets and ten-cent Superman comics offered colourful escape from Depression gloom. Lifted spirits across hard-hit towns while giving millions shared heroes, humour, and fantasy worlds.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "popular culture: Cheap twenty-five-cent cin…",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "popular culture",
+                        "gloss": "popular culture: Cheap twenty-five-cent cin…"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "escapism: Lifted spirits across hard-hit to…",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "escapism",
+                        "gloss": "escapism: Lifted spirits across hard-hit to…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Radio, Jazz & Swing Music Across America",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "radio",
+                    "gloss": "Free evening radio comedy and infectious big-band swing music united households in small towns and cities. Created shared national entertainment free of charge while giving Black and white bandleaders unprecedented fame.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "jazz: Free evening radio comedy and infecti…",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "radio",
+                        "gloss": "jazz: Free evening radio comedy and infecti…"
+                      },
+                      {
+                        "id": "kt2_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "swing music: Created shared national entert…",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "jazz",
+                        "gloss": "swing music: Created shared national entert…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Lend-Lease, Wartime Production & Econom…",
+                "dateChip": "1939–1945",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Escapism",
+                "gloss": "Once war broke out in Europe, the 1941 Lend-Lease Act sent $50 billion in ships, tanks, and food to Britain and Russia; after Pearl Harbor in December 1941, colossal wartime production created seventeen million new jobs and ended unemployment. Six million women entered the workforce during the war as \"Rosie the Riveter\" welders, crane operators, and three hundred fifty thousand armed-service auxiliaries, gaining confidence and pay; however, women earned roughly 60% of male wages and millions were dismissed in 1945. A. Philip Randolph forced FDR’s 1941 ban on defence-industry discrimination, over a million Black Americans entered war work or forces like the Tuskegee Airmen, yet segregated units and the 1943 Detroit riot sparked the \"Double V\" movement.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Second World War → Lend-Lease",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Second World War",
+                    "gloss": "Supplying Britain under Lend-Lease and then fighting Axis powers after Pearl Harbor ended unemployment completely. Replaced the lingering 1930s slump with booming full employment, tripled factories, and massive farm exports.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Second World War: Supplying Britain under L…",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Second World War",
+                        "gloss": "Second World War: Supplying Britain under L…"
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Lend-Lease: Replaced the lingering 1930s sl…",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "Lend-Lease",
+                        "gloss": "Lend-Lease: Replaced the lingering 1930s sl…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Opportunities & Limits for Women on the Home…",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "opportunities",
+                    "gloss": "Millions of men marching overseas pulled six million women into shipyards, aircraft plants, and clerical roles. Proved women could master heavy industrial work, even though pay lagged behind men and post-war layoffs pushed many back home.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "women: Millions of men marching overseas pu…",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "opportunities",
+                        "gloss": "women: Millions of men marching overseas pu…"
+                      },
+                      {
+                        "id": "kt2_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "wartime production: Proved women could mast…",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "women",
+                        "gloss": "wartime production: Proved women could mast…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "African Americans, the ‘Double V’ Campaign &…",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "African Americans",
+                    "gloss": "Threatening a mass march forced FDR to ban defence-plant job bias while Black troops fought fascism abroad and Jim Crow at home. Turned wartime hypocrisy over segregation into an organised civil rights campaign ready to challenge post-war America.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "African Americans: Threatening a mass march…",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "African Americans",
+                        "gloss": "African Americans: Threatening a mass march…"
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Double V: Turned wartime hypocrisy over seg…",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Double V",
+                        "gloss": "Double V: Turned wartime hypocrisy over seg…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#0284c7",
+        "label": "Part 3: Post-War America",
+        "dateChip": "1945–1973",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Civil Rights",
+        "gloss": "Part three: Post-war America, 1945–1973 — Post-war affluence, teenage culture, and McCarthyism: Post-war economic boom, consumer society, suburbs Levittown, the ‘American Dream’, and teenage culture; McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy | The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965 | Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam Black Muslims, and criticism of non-violence; Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots Watts and the Kerner Report | A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 Post-war affluence, teenage cultu…",
+            "dateChip": "1945–1960",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Consumer society",
+            "q2Chain": "The Post-War Economic B… → Suburbs, Levittown & th… → Teenage Culture, Rock ’…",
+            "gloss": "Post-war affluence, teenage culture, and McCarthyism: Post-war economic boom, consumer society, suburbs Levittown, the ‘American Dream’, and teenage culture; McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "The Post-War Economic Boom & Consumer S…",
+                "dateChip": "1945–1960",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Consumer society",
+                "gloss": "Backed by $140 billion in wartime savings and the 1944 GI Bill’s college and mortgage loans, Americans drove a post-war economic boom and consumer society—buying sixty million cars and putting television sets in nearly ninety per cent of homes by 1960. Builder William Levitt used assembly-line methods to construct seventeen thousand affordable homes in Levittown, embodying the ‘American Dream’ of a house, lawn, and car—yet strict \"whites-only\" covenants excluded Black veterans from buying.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "post-war economic boom → consumer society",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "post-war economic boom",
+                    "gloss": "Wartime savings, GI Bill education grants, and cheap energy powered fifteen years of soaring consumer spending. Created the world’s largest middle class while widening gaps for excluded rural and minority households.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "post-war economic boom: Wartime savings",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "post-war economic boom",
+                        "gloss": "post-war economic boom: Wartime savings"
+                      },
+                      {
+                        "id": "kt3_1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "consumer society: Created the world’s large…",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "consumer society",
+                        "gloss": "consumer society: Created the world’s large…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Suburbs, Levittown & the ‘American Dream’",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "suburbs",
+                    "gloss": "Assembly-line building turned farmland into identical affordable estates while racial covenants kept suburbs white. Delivered spacious home ownership to white middle-class families while locking Black Americans into underfunded city centres.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "suburbs: Assembly-line building turned farm…",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "suburbs",
+                        "gloss": "suburbs: Assembly-line building turned farm…"
+                      },
+                      {
+                        "id": "kt3_1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Levittown: Delivered spacious home ownershi…",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "Levittown",
+                        "gloss": "Levittown: Delivered spacious home ownershi…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Teenage Culture, Rock ’n’ Roll & Genera…",
+                "dateChip": "1950–1960",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Consumer society",
+                "gloss": "Longer schooling and $10 billion in annual spending money fuelled a distinct teenage culture of drive-in cinemas, leather jackets, and rock ’n’ roll stars like Little Richard and Elvis Presley, shocking elders who feared youth delinquency. Soviet expansion, the 1949 atomic bomb, and China’s revolution sparked a Second Red Scare; HUAC jailed ten Hollywood writers and blacklisted hundreds, ex-official Alger Hiss was jailed for perjury, and Julius and Ethel Rosenberg were executed in 1953. Wisconsin Senator Joseph McCarthy sparked McCarthyism by waving a claimed list of 205 State Department Communists in 1950, ruining careers without proof until 1954 televised Army hearings and Edward R. Murrow exposed his bullying.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "teenage culture → rock ’n’ roll",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "teenage culture",
+                    "gloss": "Pocket money, cars, and Rhythm & Blues beats gave young people their own distinct identity for the first time. Challenged cautious parental values while borrowing heavily from African American rhythm and blues traditions.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "teenage culture: Pocket money",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "teenage culture",
+                        "gloss": "teenage culture: Pocket money"
+                      },
+                      {
+                        "id": "kt3_1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "rock ’n’ roll: Challenged cautious parental…",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "teenage culture",
+                        "gloss": "rock ’n’ roll: Challenged cautious parental…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "The Second Red Scare: Communism, HUAC, Hiss &…",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Communism",
+                    "gloss": "Soviet atomic tests, China turning Communist, and dramatic spy trials turned Cold War rivalry into domestic panic. Purged suspected leftists from Hollywood, universities, and federal offices while proving fertile ground for Joseph McCarthy.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Second Red Scare: Soviet atomic tests",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Communism",
+                        "gloss": "Second Red Scare: Soviet atomic tests"
+                      },
+                      {
+                        "id": "kt3_1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Communism: Purged suspected leftists from H…",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Second Red Scare",
+                        "gloss": "Communism: Purged suspected leftists from H…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c3",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Senator Joseph McCarthy & the Collapse of McC…",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Joseph McCarthy",
+                    "gloss": "McCarthy’s unverified lists terrified politicians until televised 1954 hearings exposed his bullying publicly. Ended McCarthy’s personal career in disgrace, yet left anti-communist suspicion entrenched across US politics.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Joseph McCarthy: McCarthy’s unverified list…",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "Joseph McCarthy",
+                        "gloss": "Joseph McCarthy: McCarthy’s unverified list…"
+                      },
+                      {
+                        "id": "kt3_1_s2_c3_t2",
+                        "tier": 5,
+                        "label": "McCarthyism: Ended McCarthy’s personal care…",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "McCarthyism",
+                        "gloss": "McCarthyism: Ended McCarthy’s personal care…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 The Civil Rights Movement, 1954–1…",
+            "dateChip": "1954–1965",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Brown v. Board of Education",
+            "q2Chain": "Brown v. Board of Educa… → Montgomery Bus Boycott… → Direct Action Escalates…",
+            "gloss": "The Civil Rights Movement, 1954–1965: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957; Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Brown v. Board of Education & Emmett Ti…",
+                "dateChip": "1954–1955",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Brown v. Board of Education",
+                "gloss": "Thurgood Marshall’s NAACP victory in Brown v. Board of Education (1954) banned segregated schools, though southern states resisted fiercely; in 1955, an all-white jury’s acquittal of fourteen-year-old Emmett Till’s killers shocked the nation. Rosa Parks’s 1955 arrest launched the 381-day Montgomery Bus Boycott led by Martin Luther King Jr. until courts banned bus segregation; in 1957, Governor Faubus blocked nine Black teenagers at Little Rock Central High, forcing Eisenhower to send paratroopers.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Brown v. Board of Education → Emmett Till",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Brown v. Board of Education",
+                    "gloss": "Supreme Court victory desegregated schools on paper, while Emmett Till’s brutal lynching shocked millions into action. Shattered the legal myth of \"separate but equal\" and ignited urgent grassroots determination across the South.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Brown v. Board of Education: Supreme Court…",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Brown v. Board of Education",
+                        "gloss": "Brown v. Board of Education: Supreme Court…"
+                      },
+                      {
+                        "id": "kt3_2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Emmett Till: Shattered the legal myth of \"s…",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Emmett Till",
+                        "gloss": "Emmett Till: Shattered the legal myth of \"s…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Montgomery Bus Boycott & Little Rock",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Rosa Parks",
+                    "gloss": "A 381-day bus boycott and nine courageous Arkansas teenagers forced federal courts and President Eisenhower to back desegregation. Proved non-violent mass pressure could beat southern councils and compelled federal troops to enforce court orders.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Montgomery Bus Boycott: A 381-day bus boyco…",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Rosa Parks",
+                        "gloss": "Montgomery Bus Boycott: A 381-day bus boyco…"
+                      },
+                      {
+                        "id": "kt3_2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Rosa Parks: Proved non-violent mass pressur…",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "Martin Luther King Jr.",
+                        "gloss": "Rosa Parks: Proved non-violent mass pressur…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Direct Action Escalates: Sit-Ins & Free…",
+                "dateChip": "1960–1962",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Brown v. Board of Education",
+                "gloss": "Starting in Greensboro in 1960, seventy thousand students joined non-violent Sit-Ins that desegregated lunch counters in over one hundred cities; in 1961, CORE Freedom Riders braved Klan firebombs in Alabama until Washington enforced integrated interstate travel. In spring 1963, Birmingham police chief Bull Connor turned fire hoses and dogs on non-violent child marchers on live TV; that August, 250,000 people joined the March on Washington where Martin Luther King Jr. delivered \"I Have a Dream\". Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned literacy tests and tripled Black voter registration in the South.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Sit-Ins → Freedom Rides",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Sit-Ins",
+                    "gloss": "Youths moved beyond courtroom delays by sitting patiently at segregated counters and riding interstate buses. Spread non-violent confrontation across dozens of cities and pressured President Kennedy’s administration to act.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Sit-Ins: Youths moved beyond courtroom dela…",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Sit-Ins",
+                        "gloss": "Sit-Ins: Youths moved beyond courtroom dela…"
+                      },
+                      {
+                        "id": "kt3_2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Freedom Rides: Spread non-violent confronta…",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "Freedom Rides",
+                        "gloss": "Freedom Rides: Spread non-violent confronta…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Birmingham & the March on Washington",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Martin Luther King Jr.",
+                    "gloss": "Police dogs turning on Birmingham pupils shocked TV viewers, building unstoppable support for the March on Washington. Turned northern public opinion decisively behind federal civil rights legislation.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "March on Washington: Police dogs turning on…",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "Martin Luther King Jr.",
+                        "gloss": "March on Washington: Police dogs turning on…"
+                      },
+                      {
+                        "id": "kt3_2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Martin Luther King Jr.: Turned northern pub…",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "March on Washington",
+                        "gloss": "Martin Luther King Jr.: Turned northern pub…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Selma, the Civil Rights Act & Voting Rights A…",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Civil Rights Act",
+                    "gloss": "Johnson’s legislative drive plus Bloody Sunday at Selma crushed legal segregation and southern literacy-test barriers. Ended formal Jim Crow laws across the South, even as deeper poverty and northern ghetto segregation stayed unresolved.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Civil Rights Act: Johnson’s legislative dri…",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Civil Rights Act",
+                        "gloss": "Civil Rights Act: Johnson’s legislative dri…"
+                      },
+                      {
+                        "id": "kt3_2_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Voting Rights Act: Ended formal Jim Crow la…",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "Voting Rights Act",
+                        "gloss": "Voting Rights Act: Ended formal Jim Crow la…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 Malcolm X, Black Power, and urban…",
+            "dateChip": "1965–1970",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Malcolm X",
+            "q2Chain": "Malcolm X, the Nation o… → Urban Riots: Watts, Det… → Stokely Carmichael & th…",
+            "gloss": "Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam Black Muslims, and criticism of non-violence; Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots Watts and the Kerner Report",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Malcolm X, the Nation of Islam & Critic…",
+                "dateChip": "1952–1965",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Malcolm X",
+                "gloss": "Leading spokesperson for the Nation of Islam (Black Muslims), Malcolm X dismissed non-violence as humiliating when police attacked peaceful protesters, urging Black pride, self-reliance, and self-defence \"by any means necessary\" until his 1965 assassination. Just days after the 1965 Voting Rights Act, police hostility ignited six days of Watts urban riots in Los Angeles killing thirty-four people; by 1967 Detroit and Newark erupted too, leading the 1968 Kerner Report to blame systemic white racism and poverty.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Malcolm X → Nation of Islam",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Malcolm X",
+                    "gloss": "Malcolm X argued King’s patient non-violence asked brutalised Black citizens to accept humiliation while northern ghettos burned. Gave northern urban African Americans fierce pride and inspired the shift toward Black Power after his 1965 murder.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Malcolm X: Malcolm X argued King’s patient…",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Malcolm X",
+                        "gloss": "Malcolm X: Malcolm X argued King’s patient…"
+                      },
+                      {
+                        "id": "kt3_3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Nation of Islam: Gave northern urban Africa…",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Nation of Islam",
+                        "gloss": "Nation of Islam: Gave northern urban Africa…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "Urban Riots: Watts, Detroit & the Kerner Repo…",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Watts",
+                    "gloss": "White police confrontations in segregated northern ghettos exploded into four summers of deadly urban rioting. Revealed an economic powder keg outside the South, prompting a landmark federal report blaming white racism.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "urban riots: White police confrontations in…",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Watts",
+                        "gloss": "urban riots: White police confrontations in…"
+                      },
+                      {
+                        "id": "kt3_3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Watts: Revealed an economic powder keg outs…",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "urban riots",
+                        "gloss": "Watts: Revealed an economic powder keg outs…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Stokely Carmichael & the Rise of ‘Black…",
+                "dateChip": "1966–1968",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Malcolm X",
+                "gloss": "During June 1966’s Meredith March, SNCC chair Stokely Carmichael rejected slow integration, rallying crowds behind \"Black Power\"—urging African Americans to control their own schools, politics, and businesses while celebrating \"Black is Beautiful\" pride. Founded in Oakland in 1966 by Huey Newton and Bobby Seale, the Black Panthers patrolled police legally with shotguns while feeding twenty thousand children free breakfasts; alarmed authorities and FBI COINTELPRO raids killed leaders like Fred Hampton. Months after Martin Luther King Jr.’s 1968 assassination sparked riots in over one hundred cities, US sprinters Tommie Smith and John Carlos raised black-gloved fists and wore bare socks at the 1968 Mexico Olympics podium to protest poverty and racism worldwide.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Black Power → Stokely Carmichael",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Stokely Carmichael",
+                    "gloss": "After James Meredith was shot on a Mississippi march, SNCC leader Stokely Carmichael urged \"Black Power\" over patience. Transformed cultural pride and pushed white allies out of militant civil rights leadership.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Black Power: After James Meredith was shot…",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Stokely Carmichael",
+                        "gloss": "Black Power: After James Meredith was shot…"
+                      },
+                      {
+                        "id": "kt3_3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Stokely Carmichael: Transformed cultural pr…",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Black Power",
+                        "gloss": "Stokely Carmichael: Transformed cultural pr…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "The Black Panthers: Self-Defence & Community…",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "Black Panthers",
+                    "gloss": "Oakland youths formed armed street patrols alongside free breakfast kitchens, drawing fierce FBI COINTELPRO raids. Combined practical community welfare with armed deterrence until deadly police raids shattered their leadership.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Black Panthers: Oakland youths formed armed…",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "Black Panthers",
+                        "gloss": "Black Panthers: Oakland youths formed armed…"
+                      },
+                      {
+                        "id": "kt3_3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Huey Newton: Combined practical community w…",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "Black Panthers",
+                        "gloss": "Huey Newton: Combined practical community w…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c3",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "The 1968 Mexico Olympics & Shifting Legacy",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "1968 Mexico Olympics",
+                    "gloss": "Martin Luther King Jr.’s murder and silent Black Power salutes at the Mexico Games broadcast unresolved inequality globally. Left civil rights deeply transformed legally by 1970 yet still divided over northern poverty and policing.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_c3_t1",
+                        "tier": 5,
+                        "label": "1968 Mexico Olympics: Martin Luther King Jr…",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "1968 Mexico Olympics",
+                        "gloss": "1968 Mexico Olympics: Martin Luther King Jr…"
+                      },
+                      {
+                        "id": "kt3_3_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Tommie Smith: Left civil rights deeply tran…",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "1968 Mexico Olympics",
+                        "gloss": "Tommie Smith: Left civil rights deeply tran…"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "3.4 A changing society: New Frontier,…",
+            "dateChip": "1960–1973",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "New Frontier",
+            "q2Chain": "John F. Kennedy’s ‘New… → Lyndon B. Johnson’s ‘Gr… → Head Start, Education &…",
+            "gloss": "A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty; Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "John F. Kennedy’s ‘New Frontier’ & Lynd…",
+                "dateChip": "1961–1963",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "New Frontier",
+                "gloss": "John F. Kennedy’s \"New Frontier\" raised the minimum wage, funded slum clearance, created the Peace Corps, and sparked the Apollo space race; however, southern Democrats and Republicans blocked his Medicare and education bills until his 1963 assassination. Winning a huge 1964 landslide, Lyndon B. Johnson launched the Great Society and War on Poverty: 1965 laws created Medicare (health insurance for over-65s) and Medicaid (medical cover for the poor), cutting overall US poverty from 22% to 12%.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "John F. Kennedy → New Frontier",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "John F. Kennedy",
+                    "gloss": "Youthful optimism raised minimum wages and launched the Peace Corps, yet conservative lawmakers blocked health and civil rights bills. Set an inspiring agenda for overcoming poverty and inequality that only Lyndon Johnson’s legislative mastery later enacted.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "John F. Kennedy: Youthful optimism raised m…",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "John F. Kennedy",
+                        "gloss": "John F. Kennedy: Youthful optimism raised m…"
+                      },
+                      {
+                        "id": "kt3_4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "New Frontier: Set an inspiring agenda for o…",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "New Frontier",
+                        "gloss": "New Frontier: Set an inspiring agenda for o…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Describe",
+                    "label": "Lyndon B. Johnson’s ‘Great Society’: War on P…",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Lyndon B. Johnson",
+                    "gloss": "Sweeping 1964 landslide votes allowed LBJ to enact the boldest federal welfare expansion since FDR’s New Deal. Lifted millions out of medical ruin and cut American poverty nearly in half within a single decade.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Lyndon B. Johnson: Sweeping 1964 landslide…",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Lyndon B. Johnson",
+                        "gloss": "Lyndon B. Johnson: Sweeping 1964 landslide…"
+                      },
+                      {
+                        "id": "kt3_4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Great Society: Lifted millions out of medic…",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "Great Society",
+                        "gloss": "Great Society: Lifted millions out of medic…"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Head Start, Education & Limits of the G…",
+                "dateChip": "1965–1970",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "New Frontier",
+                "gloss": "Johnson’s 1965 Education Act sent $1 billion to poor schools, Head Start prepared deprived toddlers, and Pell grants widened university entry; however, rising overseas military costs squeezed anti-poverty budgets and conservatives claimed welfare created dependency. In 1963, Congress passed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" exposed suburban boredom as \"the problem that has no name\"; in 1966 she co-founded NOW to fight job discrimination and win childcare and equality. Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s Roe v. Wade ruling legalised first-trimester abortion nationwide.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Great Society → Head Start",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "War on Poverty",
+                    "gloss": "Major pre-school and university grants expanded opportunity before overseas war costs and conservative critiques slowed funding. Showed how domestic social programmes expanded education dramatically while still sparking fierce debates over welfare costs.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Great Society: Major pre-school and univers…",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "War on Poverty",
+                        "gloss": "Great Society: Major pre-school and univers…"
+                      },
+                      {
+                        "id": "kt3_4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Head Start: Showed how domestic social prog…",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "War on Poverty",
+                        "gloss": "Head Start: Showed how domestic social prog…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Interp",
+                    "label": "Second-Wave Feminism: Betty Friedan, Equal Pa…",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "second-wave feminism",
+                    "gloss": "Millions of college-educated suburban wives chafed against kitchen conformity and widespread workplace pay discrimination. Turned quiet suburban frustration into a national women’s movement fighting workplace and legal discrimination.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "second-wave feminism: Millions of college-e…",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "second-wave feminism",
+                        "gloss": "second-wave feminism: Millions of college-e…"
+                      },
+                      {
+                        "id": "kt3_4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "women’s movement: Turned quiet suburban fru…",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "Equal Pay Act",
+                        "gloss": "women’s movement: Turned quiet suburban fru…"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c3",
+                    "tier": 4,
+                    "tag": "Compare",
+                    "label": "The Equal Rights Amendment, Roe v. Wade & Lim…",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "women’s movement",
+                    "gloss": "Sweeping legal triumphs in Congress and the Supreme Court provoked conservative counter-mobilisation over family and morality. Remade women’s educational, career, and reproductive freedoms by 1973 while opening enduring national debates.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_c3_t1",
+                        "tier": 5,
+                        "label": "Equal Rights Amendment: Sweeping legal triu…",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "women’s movement",
+                        "gloss": "Equal Rights Amendment: Sweeping legal triu…"
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t2",
+                        "tier": 5,
+                        "label": "Roe v. Wade: Remade women’s educational",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Equal Rights Amendment",
+                        "gloss": "Roe v. Wade: Remade women’s educational"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

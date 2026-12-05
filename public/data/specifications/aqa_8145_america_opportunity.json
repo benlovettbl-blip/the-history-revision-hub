@@ -1,0 +1,144 @@
+{
+  "id": "aqa_8145_america_opportunity",
+  "code": "8145/1A/D",
+  "examBoard": "AQA GCSE (9–1) History (8145)",
+  "paper": "Paper 1 Section A (Period Study)",
+  "paperType": "AQA Period Study",
+  "title": "Hub GCSE History Topic Checklist (Aligned to AQA 8145)",
+  "subtitle": "Option 1A/D: America, 1920–1973: Opportunity and inequality",
+  "shortTitle": "America, 1920–1973 (AQA)",
+  "exam_structure": {
+    "paper_code": "8145/1A/D",
+    "paper_name": "Paper 1 Section A: Period Study (America, 1920–1973)",
+    "total_marks": 40,
+    "duration_minutes": 60,
+    "weighting": "25% of total GCSE (0 SPaG)",
+    "overview": "Q1 How does Interpretation B differ from Interpretation A? (4m), Q2 Why might the authors of Interpretations A and B differ? (4m), Q3 Which interpretation gives the more convincing opinion? (8m), Q4 Describe two problems/features/consequences (4m), Q5 In what ways were lives affected? (8m), Q6 Bullet-point evaluation essay (12m, 0 SPaG)."
+  },
+  "stats": {
+    "sectionsCount": 3,
+    "topicsCount": 12,
+    "pointsCount": 31
+  },
+  "sections": [
+    {
+      "id": "part-1",
+      "keyTopicNumber": 1,
+      "title": "Part one: American people and the ‘Boom’, 1920–1929",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The 1920s economic ‘boom’: benefits and inequalities",
+          "points": [
+            "The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production (Henry Ford and the motor industry)",
+            "Republican policies (tariffs, laissez-faire, tax cuts), the stock market boom, and inequalities of wealth",
+            "Groups left behind: farmers (overproduction and falling prices) and workers in old industries (coal, textiles, and railways)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Roaring Twenties culture and the changing lives of women",
+          "points": [
+            "Popular culture and entertainment: jazz, cinema (talkies), radio, sport, and the motor car",
+            "Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Prohibition and organised crime",
+          "points": [
+            "Prohibition (18th Amendment and Volstead Act): moral, religious, and wartime reasons for banning alcohol",
+            "Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed (21st Amendment)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. A divided society: immigration, Red Scare, and racial tension",
+          "points": [
+            "Immigration restrictions (Emergency Quota Act 1921 and National Origins Act 1924), the Red Scare, and Sacco and Vanzetti",
+            "Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "keyTopicNumber": 2,
+      "title": "Part two: Bust — Americans’ experiences of the Depression and New Deal, 1929–1945",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. The Wall Street Crash and the Great Depression",
+          "points": [
+            "Causes and impact of the Wall Street Crash (1929): speculation, Black Tuesday, bank failures, and mass unemployment",
+            "Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army (1932)",
+            "Herbert Hoover’s response (‘rugged individualism’) and Franklin D. Roosevelt’s victory in the 1932 election"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. Franklin D. Roosevelt and the New Deal",
+          "points": [
+            "FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal (Wagner Act and Social Security Act)",
+            "Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Effectiveness and opposition to the New Deal",
+          "points": [
+            "Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans",
+            "Critics and opposition: Huey Long (‘Share Our Wealth’), Father Coughlin, Republicans, business leaders, and the Supreme Court"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. Popular culture in the 1930s and the impact of the Second World War",
+          "points": [
+            "Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio",
+            "Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans (‘Double V’)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "keyTopicNumber": 3,
+      "title": "Part three: Post-war America, 1945–1973",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1. Post-war affluence, teenage culture, and McCarthyism",
+          "points": [
+            "Post-war economic boom, consumer society, suburbs (Levittown), the ‘American Dream’, and teenage culture",
+            "McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2. The Civil Rights Movement, 1954–1965",
+          "points": [
+            "Brown v. Board of Education (1954), Emmett Till (1955), Montgomery Bus Boycott (Rosa Parks), and Little Rock (1957)",
+            "Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington (Martin Luther King Jr.), Civil Rights Act (1964), and Voting Rights Act (1965)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3. Malcolm X, Black Power, and urban unrest, 1965–1970",
+          "points": [
+            "Malcolm X, the Nation of Islam (Black Muslims), and criticism of non-violence",
+            "Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots (Watts and the Kerner Report)"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "4. A changing society: New Frontier, Great Society, and feminism, 1960–1973",
+          "points": [
+            "John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ (Medicare, Medicaid, War on Poverty)",
+            "Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act (1963), Equal Rights Amendment, and Roe v. Wade (1973)"
+          ]
+        }
+      ]
+    }
+  ]
+}

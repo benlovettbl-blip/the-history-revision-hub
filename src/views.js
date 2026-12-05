@@ -103,7 +103,7 @@ export function renderDashboard() {
             ${
               hasPassportClaimed
                 ? `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${passportLabel}</strong> &mdash; earn Academic points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`
-                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win a <strong>Large Chocolate Bar</strong>!`
+                : `<strong style="color: #92400e;">End-of-Term Challenge:</strong> <strong>1.</strong> Pick your Historical Callsign &amp; 4-digit PIN &nbsp;&bull;&nbsp; <strong>2.</strong> Earn points via <strong>Quizzing &amp; Flashcards</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong> &nbsp;&bull;&nbsp; <strong>3.</strong> Hold <strong>#1</strong> on the last day of term to win <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong>!`
             }
           </div>
         </div>
@@ -270,6 +270,12 @@ export function renderDashboard() {
   const aqaGcseMeta = {
     aqa_germany: {
       paper: '8145/1A/B',
+      stage: 'aqa-gcse',
+      paperBadge: 'Paper 1A • Period Study',
+      stageLabel: 'AQA Paper 1 (Sec A)',
+    },
+    aqa_america_opportunity: {
+      paper: '8145/1A/D',
       stage: 'aqa-gcse',
       paperBadge: 'Paper 1A • Period Study',
       stageLabel: 'AQA Paper 1 (Sec A)',
@@ -3138,7 +3144,74 @@ const PEARSON_PORTAL_UNITS = {
   },
 };
 
+const AQA_PORTAL_UNITS = {
+  aqa_germany: {
+    paperCode: '8145/1A/B',
+    paperName: 'Paper 1 Section A (AB): Germany, 1890–1945: Democracy and dictatorship',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section A (AB: Germany, 1890–1945) for Question Papers, Interpretations Booklets, and Mark Schemes.',
+  },
+  aqa_america_opportunity: {
+    paperCode: '8145/1A/D',
+    paperName: 'Paper 1 Section A (AD): America, 1920–1973: Opportunity and inequality',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section A (AD: America, 1920–1973) for Question Papers, Interpretations Booklets, and Mark Schemes.',
+  },
+  aqa_conflict_interwar: {
+    paperCode: '8145/1B/B',
+    paperName: 'Paper 1 Section B (BB): Conflict and tension: The inter-war years, 1918–1939',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BB: Inter-war years, 1918–1939) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
+  aqa_cold_war: {
+    paperCode: '8145/1B/C',
+    paperName: 'Paper 1 Section B (BC): Conflict and tension between East and West, 1945–1972',
+    searchHint: 'Select GCSE History (8145) → Paper 1 Section B (BC: East and West, 1945–1972) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
+  aqa_health_people: {
+    paperCode: '8145/2A/A',
+    paperName: 'Paper 2 Section A (AA): Britain: Health and the people: c1000 to the present day',
+    searchHint: 'Select GCSE History (8145) → Paper 2 Section A (AA: Health and the people) for Question Papers, Sources Booklets, and Mark Schemes.',
+  },
+  aqa_elizabethan_england: {
+    paperCode: '8145/2B/C',
+    paperName: 'Paper 2 Section B (BC): Elizabethan England, c1568–1603',
+    searchHint: 'Select GCSE History (8145) → Paper 2 Section B (BC: Elizabethan England) for Question Papers, Interpretations Booklets, and Mark Schemes.',
+  },
+};
+
 function renderOfficialPastPapers(container, unitId) {
+  const aqaMeta = AQA_PORTAL_UNITS[unitId];
+  if (aqaMeta) {
+    const aqaResourcesUrl = 'https://www.aqa.org.uk/subjects/history/gcse/history-8145/assessment-resources';
+    container.innerHTML = `
+      <div style="background: #ffffff; border: 2px solid #000000; border-radius: 4px; padding: 26px 28px; margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; border-bottom: 2px solid #000000; padding-bottom: 16px; margin-bottom: 18px;">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #000000;">
+              External Awarding-Body Portal &bull; ${aqaMeta.paperCode}
+            </div>
+            <h2 style="margin: 4px 0 6px 0; font-size: 1.45rem; font-weight: 900; font-family: 'Outfit', sans-serif; color: #000000;">
+              AQA Assessment Resources &amp; Past Papers Portal
+            </h2>
+            <p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">
+              Official AQA GCSE History (8145) question papers, interpretations/sources inserts, and mark schemes are hosted directly by AQA. Independent Practice Papers above are authored by The History Revision Hub and are not endorsed by AQA.
+            </p>
+          </div>
+          <div>
+            <span style="display: inline-block; background: #000000; color: #ffffff; padding: 6px 14px; border-radius: 3px; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.5px;">
+              CODE: ${aqaMeta.paperCode}
+            </span>
+          </div>
+        </div>
+        <div style="background: #f8fafc; border: 1.5px solid #000000; border-radius: 4px; padding: 18px 20px; margin-bottom: 20px; font-size: 0.85rem; color: #1f2937;">
+          <strong>${aqaMeta.paperName}:</strong> ${aqaMeta.searchHint}
+        </div>
+        <a href="${aqaResourcesUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 18px; border-radius: 4px; font-size: 0.86rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Open AQA Assessment Resources (8145)
+        </a>
+      </div>
+    `;
+    return;
+  }
+
   const portalMeta = PEARSON_PORTAL_UNITS[unitId];
   const pastPapersPortalUrl =
     'https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html';
@@ -3324,9 +3397,42 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
       'Section A (Civil Rights): 30 mins (Q1 6m, Q2 24m) &bull; Section B (Vietnam): 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
+  } else if (unitId === 'aqa_america_opportunity') {
+    specTitle = 'AQA Paper 1 Sec A (AD): America, 1920–1973: Opportunity and inequality';
+    specPaperRef = '8145/1A/D';
+    defaultTime = '60 Minutes';
+    defaultMarks = '40 Marks (0 SPaG)';
+    pacingSummary =
+      'Section A Duration: 60 mins &bull; Q1–Q3 Interpretations A &amp; B (4m + 4m + 8m = 16m) &bull; Q4 Describe (4m) &bull; Q5 In What Ways (8m) &bull; Q6 Two-Bullet Essay (12m, 0 SPaG)';
+  } else if (unitId === 'aqa_germany') {
+    specTitle = 'AQA Paper 1 Sec A (AB): Germany, 1890–1945: Democracy and dictatorship';
+    specPaperRef = '8145/1A/B';
+    defaultTime = '60 Minutes';
+    defaultMarks = '40 Marks (0 SPaG)';
+    pacingSummary =
+      'Section A Duration: 60 mins &bull; Q1–Q3 Interpretations A &amp; B (16m) &bull; Q4 Describe (4m) &bull; Q5 In What Ways (8m) &bull; Q6 Two-Bullet Essay (12m, 0 SPaG)';
+  } else if (unitId === 'aqa_conflict_interwar' || unitId === 'aqa_cold_war') {
+    specTitle = unitId === 'aqa_cold_war'
+      ? 'AQA Paper 1 Sec B (BC): Conflict and tension between East and West, 1945–1972'
+      : 'AQA Paper 1 Sec B (BB): Conflict and tension: The inter-war years, 1918–1939';
+    specPaperRef = unitId === 'aqa_cold_war' ? '8145/1B/C' : '8145/1B/B';
+    defaultTime = '60 Minutes';
+    defaultMarks = '40 Marks + 4 SPaG';
+    pacingSummary =
+      'Section B Duration: 60 mins &bull; Q1 Source A (4m) &bull; Q2 Sources B &amp; C Utility (12m) &bull; Q3 Write an Account (8m) &bull; Q4 Essay (16m + 4 SPaG)';
+  } else if (unitId === 'aqa_health_people' || unitId === 'aqa_elizabethan_england') {
+    specTitle = unitId === 'aqa_health_people'
+      ? 'AQA Paper 2 Sec A (AA): Britain: Health and the people: c1000 to the present day'
+      : 'AQA Paper 2 Sec B (BC): Elizabethan England, c1568–1603';
+    specPaperRef = unitId === 'aqa_health_people' ? '8145/2A/A' : '8145/2B/C';
+    defaultTime = '60 Minutes';
+    defaultMarks = unitId === 'aqa_health_people' ? '40 Marks + 4 SPaG' : '40 Marks (0 SPaG)';
+    pacingSummary = 'Single Section Duration: 60 mins &bull; Q1 (8m) &bull; Q2 (8m) &bull; Q3 (8m) &bull; Q4 (16m)';
   }
 
-  const defaultMins = defaultTime.includes('55')
+  const defaultMins = defaultTime.includes('60')
+    ? 60
+    : defaultTime.includes('55')
     ? 55
     : defaultTime.includes('30') || defaultTime.includes('90')
       ? 90
@@ -3348,7 +3454,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       : 'Return to Unit Overview';
 
   const formattedDefaultClock =
-    defaultMins === 55 ? '55:00' : defaultMins === 90 ? '01:30:00' : '01:20:00';
+    defaultMins === 55
+      ? '55:00'
+      : defaultMins === 60
+        ? '01:00:00'
+        : defaultMins === 90
+          ? '01:30:00'
+          : '01:20:00';
 
   let html = `
     <!-- Collapsible On-Demand Invigilator Exam Hall Clock -->
@@ -3401,7 +3513,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
             <div>
               <div style="font-size: 0.78rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.8px;">
-                ⏱ Pearson GCSE History &bull; Exam Timing Strategy &amp; Pacing Matrix
+                ⏱ ${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : 'Pearson GCSE History'} &bull; Exam Timing Strategy &amp; Pacing Matrix
               </div>
               <div style="font-size: 0.78rem; color: #d1d5db; margin-top: 2px;">
                 <strong>The Golden Rule:</strong> 1 Mark &asymp; 1.25 Minutes. Protect your marks by adhering strictly to the recommended planning vs. writing splits below.
@@ -3417,7 +3529,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               <thead>
                 <tr style="background: #111827; color: #93c5fd; border-bottom: 1px solid #374151; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.5px;">
                   <th style="padding: 8px 12px;">Tariff</th>
-                  <th style="padding: 8px 12px;">Question Type (Edexcel Specification)</th>
+                  <th style="padding: 8px 12px;">${String(unitId || '').startsWith('aqa_') ? 'Question Type (AQA Specification)' : 'Question Type (Edexcel Specification)'}</th>
                   <th style="padding: 8px 12px;">Total Time</th>
                   <th style="padding: 8px 12px;">Planning &amp; Prep Split</th>
                   <th style="padding: 8px 12px;">Writing &amp; Evidence Split</th>
@@ -3465,7 +3577,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <i class="fa-solid fa-graduation-cap"></i> Mastery &amp; Mock Papers
         </button>
         <button id="tab-btn-official-past-papers" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i> Pearson Past Papers Portal
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : 'Pearson Past Papers Portal'}
         </button>
         <button id="tab-btn-trend-radar" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
           <i class="fa-solid fa-chart-line"></i> Topic Trend Matrix &amp; Overdue Radar (2018–2025)

@@ -1,0 +1,1424 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "unitTitle": "America, 1920–1973: Opportunity and inequality",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "aqa_america_opportunity_l01",
+      "index": 0,
+      "title": "KT 1.1: The 1920s Economic ‘Boom’: Mass Production, Republican Policies & Inequality (1920–1929)",
+      "enquiry": "Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason for the 1920s economic ‘boom’: • mass production and the motor industry • Republican government policies? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of Americans affected by the 1920s economic ‘boom’? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two problems faced by American farmers during the 1920s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry Ford, Mass Production & the Motor Industry",
+          "question": "How did Henry Ford and mass production drive the 1920s economic ‘boom’?",
+          "digest": "Between 1920 and 1929, the United States experienced a dazzling economic ‘boom’ that lifted industrial output by half. At the heart of this transformation stood industrialist Henry Ford , who revolutionised the motor…"
+        },
+        {
+          "step": 2,
+          "title": "Consumerism, Advertising & Hire Purchase",
+          "question": "Why did advertising and hire purchase transform everyday American consumerism?",
+          "digest": "Cheap electricity powered a wave of middle-class consumerism across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum…"
+        },
+        {
+          "step": 3,
+          "title": "Republican Policies & the Stock Market Boom",
+          "question": "How did Republican policies encourage industrial growth and the stock market boom?",
+          "digest": "Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto \"the business of America is business\", Republican policies rested on…"
+        },
+        {
+          "step": 4,
+          "title": "Farmers & Old Industries Left Behind",
+          "question": "Why did farmers and workers in old industries miss out on 1920s prosperity?",
+          "digest": "Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million farmers faced devastating hardship after 1920. During the First World War, high crop prices had tempted…"
+        },
+        {
+          "step": 5,
+          "title": "Deepening Inequalities of Wealth Across America",
+          "question": "How deep were inequalities of wealth across the United States by 1929?",
+          "digest": "By 1929, glaring inequalities of wealth split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922)",
+          "provenance": "Front cover of Sears, Roebuck and Co. \"Honor Bilt Modern Homes\" catalogue, Chicago, 1922.",
+          "summary": "Sears, Roebuck and Co. mail-order catalogue cover (1922), selling kit homes and consumer appliances nationwide via instalment credit (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Henry Ford Explains the Moving Assembly Line (1922)",
+          "provenance": "Adapted from Henry Ford’s industrial memoir \"My Life and Work\", published in 1922.",
+          "summary": "Ford’s Highland Park and River Rouge plants employed over 100,000 workers and spurred demand for 20% of US steel and 80% of rubber by 1929."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Young Coal Mine Drivers Underground in West Virginia",
+          "provenance": "Documentary photograph by National Child Labor Committee investigator Lewis W. Hine, West Virginia.",
+          "summary": "Lewis Hine photograph of young pit-mule drivers in West Virginia coal mines, an old industry battered by 1920s wage cuts and oil rivalry (LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Cotton Mill Workers Outside Knoxville Mills, Tennessee",
+          "provenance": "Documentary photograph of southern cotton textile workers by Lewis W. Hine, Knoxville, Tennessee.",
+          "summary": "Textile workers and children outside the Knoxville Cotton Mill; traditional cotton mills struggled against synthetic rayon and northern factory competition (LOC, Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: A Kansas Wheat Farmer Describes Hard Times (1927)",
+          "provenance": "Adapted from testimony given by a Midwest grain grower to a US Senate agriculture committee, 1927.",
+          "summary": "President Calvin Coolidge twice vetoed the McNary-Haugen farm relief bill in 1927 and 1928 on laissez-faire grounds, leaving rural poverty unresolved before 1929."
+        }
+      ],
+      "vocab": [
+        "Economic boom",
+        "Mass production",
+        "Hire purchase",
+        "Consumerism",
+        "Laissez-faire",
+        "Tariffs",
+        "Overproduction",
+        "Old industries",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l02",
+      "index": 1,
+      "title": "KT 1.2: Roaring Twenties Popular Culture & the Changing Lives of Women (1920–1929)",
+      "enquiry": "How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate American women?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was more important in changing the lives of American women in the 1920s: • new jobs and the vote • the ‘flapper’ lifestyle and popular culture? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about the lives of American women in the 1920s? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about the lives of American women in the 1920s? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Jazz Age, Cinema & ‘Talkies’",
+          "question": "How did jazz and cinema transform popular culture in the 1920s?",
+          "digest": "Rising city wages and shorter working hours sparked a vibrant explosion in popular culture and commercial entertainment . African American musicians migrating north carried jazz from New Orleans into Chicago dance halls…"
+        },
+        {
+          "step": 2,
+          "title": "Radio, Spectator Sport & the Motor Car",
+          "question": "In what ways did radio, sport, and the motor car change leisure habits?",
+          "digest": "Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family radio . After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations…"
+        },
+        {
+          "step": 3,
+          "title": "The Vote & New Jobs for Urban Women",
+          "question": "What political and employment gains did women make in the 1920s?",
+          "digest": "In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate…"
+        },
+        {
+          "step": 4,
+          "title": "‘Flappers’ & Urban Social Freedom",
+          "question": "How did ‘flappers’ challenge traditional expectations of women in cities?",
+          "digest": "For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed ‘flappers’ , fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed…"
+        },
+        {
+          "step": 5,
+          "title": "Urban Freedom vs Rural & Working-Class Reality",
+          "question": "Why did rural and working-class women experience far less freedom than ‘flappers’?",
+          "digest": "Looking closely at everyday evidence reveals a sharp contrast between glossy magazine urban freedom and rural or working-class reality . Flapper fashion required spare cash, leisure hours, and city anonymity. Across…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: King Oliver & Louis Armstrong Radio Broadcast Poster (1924)",
+          "provenance": "Newspaper radio programme notice for Station WGAZ, April 1924.",
+          "summary": "1924 newspaper notice promoting a live radio broadcast by Black jazz pioneers King Oliver and Louis Armstrong (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Earle Theatre Marquee in Washington, D.C.",
+          "provenance": "Historic American Buildings Survey photograph of the Earle Theatre, Washington, D.C.",
+          "summary": "Warner Bros. Earle Theatre, one of the grand \"picture palaces\" built in American cities during the 1920s cinema boom (HABS/LOC, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Female Telephone Switchboard Operators (1927)",
+          "provenance": "U.S. Department of Labor Women’s Bureau photograph, 7 April 1927.",
+          "summary": "Women working side by side at the Chesapeake and Potomac Telephone Company switchboard in April 1927 (NARA, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: A 1920s Flapper Defends Her Freedom (1922)",
+          "provenance": "Adapted from a young New York office clerk’s letter published in a national magazine debate on the \"Modern Girl\", 1922.",
+          "summary": "Conservative newspapers and rural moral leagues regularly attacked flappers, claiming short skirts and speakeasy visits threatened Christian marriage."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Washing Laundry by Hand in a Working-Class Kitchen",
+          "provenance": "Library of Congress documentary photograph of domestic labour in a non-electrified home.",
+          "summary": "Woman washing clothes by hand in a kitchen lacking electric appliances—reflecting the daily reality for poor rural and Black households (LOC, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Popular culture",
+        "Jazz",
+        "Talkies",
+        "Flappers",
+        "Nineteenth Amendment",
+        "Urban freedom",
+        "Working-class reality",
+        "Traditionalists",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l03",
+      "index": 2,
+      "title": "KT 1.3: Prohibition, Speakeasies & Organised Crime: Why the ‘Noble Experiment’ Failed (1920–1933)",
+      "enquiry": "Why did Prohibition fail to stop drinking and instead unleash organised crime across America?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why Prohibition failed in the United States: • the rise of organised crime and corruption • the lack of public support and weak enforcement? Explain your answer with reference to both bullet points. [12…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways was American society affected by Prohibition between 1920 and 1933? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two reasons why Prohibition failed to stop Americans from drinking alcohol in the 1920s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The 18th Amendment, Volstead Act & Reasons for Prohibition",
+          "question": "Why did moral reformers win Prohibition in January 1920?",
+          "digest": "In January 1920, the United States launched a sweeping social experiment called Prohibition . Under the 18th Amendment and its enforcement law, the Volstead Act , making, selling, or transporting any drink containing…"
+        },
+        {
+          "step": 2,
+          "title": "Speakeasies, Bootleggers & Homemade Moonshine",
+          "question": "How did speakeasies and bootleggers keep illegal alcohol flowing across America?",
+          "digest": "Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called speakeasies via whispered passwords. New York City alone…"
+        },
+        {
+          "step": 3,
+          "title": "Weak Enforcement & Widespread Police Corruption",
+          "question": "Why were federal agents and local police unable to stop illegal alcohol?",
+          "digest": "Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders.…"
+        },
+        {
+          "step": 4,
+          "title": "Al Capone, Gangsterism & the St Valentine’s Day Massacre",
+          "question": "How did Al Capone build his criminal empire and shock America in 1929?",
+          "digest": "Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s Al Capone , whose ruthless gang earned roughly sixty…"
+        },
+        {
+          "step": 5,
+          "title": "Why Prohibition Failed & the 21st Amendment (1933)",
+          "question": "Why did Prohibition fail and get repealed by the 21st Amendment in 1933?",
+          "digest": "Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Anti-Saloon League Pledge Card (Early 20th Century)",
+          "provenance": "Printed campaign subscription card issued by the Anti-Saloon League of America, c. 1910s.",
+          "summary": "Anti-Saloon League five-year subscription card collecting church donations to lobby for National Prohibition (MOHAI/Wikimedia, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: A Female Chicago Speakeasy Patron Recalls the 1920s",
+          "provenance": "Adapted from a Chicago social worker’s 1929 survey of young urban office workers.",
+          "summary": "Across major cities, total alcohol consumption dipped briefly in 1920–21 before rebounding steadily through speakeasies and homemade stills."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: A Former Prohibition Agent Explains Bribery (1928)",
+          "provenance": "Adapted from testimony by a dismissed New Jersey Prohibition agent to a federal inquiry, 1928.",
+          "summary": "Approximately one in twelve Prohibition Bureau officers was dismissed for accepting bribes or stealing confiscated alcohol between 1920 and 1930."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Al Capone Defends His Business to Reporters (1929)",
+          "provenance": "Adapted from newspaper interviews given by Chicago gang boss Al Capone in 1929.",
+          "summary": "Over 400 gangland murders took place in Chicago during the 1920s, yet Capone was rarely convicted in state courts until federal tax agents jailed him in 1931."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Americans Celebrate the End of Prohibition (1933)",
+          "provenance": "Press photograph published following the repeal of Prohibition in 1933.",
+          "summary": "Citizens hoisting beer mugs and kegs in 1933 as the 21st Amendment ended thirteen years of Prohibition (New York Times/Wikimedia, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Prohibition",
+        "18th Amendment",
+        "Volstead Act",
+        "Speakeasies",
+        "Bootleggers",
+        "Organised crime",
+        "Corruption",
+        "21st Amendment",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l04",
+      "index": 3,
+      "title": "KT 1.4: A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow & the Ku Klux Klan (1920–1929)",
+      "enquiry": "Why did racism, fear of immigrants, and intolerance surge inside 1920s \"Land of Opportunity\"?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration (the Red Scare) • racism and white supremacy (Jim Crow and the Ku Klux Klan)? Explain your answer with reference to both bullet…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about intolerance and division in 1920s America? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about intolerance and immigration restrictions in 1920s America? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Red Scare & Palmer Raids",
+          "question": "What sparked the 1919–1920 Red Scare and how did authorities respond?",
+          "digest": "Although America boasted of its \"Open Door\" to newcomers, fears of foreign radicals boiled over in 1919 into the Red Scare . Following Russia’s 1917 Communist Revolution, four million American workers struck for better…"
+        },
+        {
+          "step": 2,
+          "title": "Closing the Door: 1921 & 1924 Immigration Restrictions",
+          "question": "How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?",
+          "digest": "Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened…"
+        },
+        {
+          "step": 3,
+          "title": "The Trial of Sacco and Vanzetti",
+          "question": "Why did the trial and execution of Sacco and Vanzetti divide public opinion?",
+          "digest": "Nothing exposed American intolerance more starkly than the case of Sacco and Vanzetti . In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two…"
+        },
+        {
+          "step": 4,
+          "title": "Jim Crow Laws, Segregation, Lynching & Great Migration",
+          "question": "How did Jim Crow laws and racial violence harm African Americans?",
+          "digest": "Severe racial tension scarred every region of 1920s America. Across southern states, harsh Jim Crow laws enforced rigid segregation across schools, hospitals, buses, and graveyards, keeping Black facilities chronically…"
+        },
+        {
+          "step": 5,
+          "title": "Revival of the Ku Klux Klan",
+          "question": "Why did the Ku Klux Klan grow to millions—and why did it decline?",
+          "digest": "Out of rural fear and postwar intolerance came the dramatic revival of the Ku Klux Klan (KKK). Reborn in Georgia in 1915 after the racist film The Birth of a Nation , the second Klan exploded after 1920 to nearly five…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
+          "provenance": "Cartoon by Hallhan in the Providence Evening Bulletin, reprinted in The Literary Digest, 7 May 1921.",
+          "summary": "1921 cartoon showing Uncle Sam sliding a narrow \"3%\" quota gate across a giant funnel bridging Europe and America (LOC, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Bartolomeo Vanzetti Addresses the Court Before Sentencing (1927)",
+          "provenance": "Adapted from Bartolomeo Vanzetti’s statement in Dedham Superior Court, Massachusetts, April 1927.",
+          "summary": "Judge Webster Thayer privately called Sacco and Vanzetti \"those anarchist bastards\" during the case, fuelling worldwide protests before their 1927 execution."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: A Great Migration Letter to Chicago (1917–1920s)",
+          "provenance": "Adapted from migrant letters published in the Black-owned newspaper The Chicago Defender during the Great Migration.",
+          "summary": "Over 1.5 million African Americans left the rural South between 1916 and 1930, reshaping northern cities like Chicago, Detroit, and New York."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Segregated \"Colored Waiting Room\" Bus Station Sign",
+          "provenance": "Farm Security Administration / OWI documentary photograph by Esther Bubley, Rome, Georgia.",
+          "summary": "Segregated \"Colored Waiting Room\" sign outside a southern Greyhound bus terminal photographed for the federal FSA archive (LOC, Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: NAACP Silent Parade Against Racial Violence in New York",
+          "provenance": "Archival press photograph of an NAACP anti-lynching march along Fifth Avenue, New York.",
+          "summary": "African American citizens marching in the NAACP Silent Parade in New York City, demanding federal anti-lynching protection and civil rights (LOC, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Red Scare",
+        "Immigration restrictions",
+        "Emergency Quota Act 1921",
+        "National Origins Act 1924",
+        "Sacco and Vanzetti",
+        "Jim Crow laws",
+        "Lynching",
+        "Ku Klux Klan",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l05",
+      "index": 4,
+      "title": "KT 2.1: The Wall Street Crash (1929) & the Great Depression (1929–1932)",
+      "enquiry": "Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why Herbert Hoover lost the 1932 presidential election: • his belief in ‘rugged individualism’ • the Bonus Army crisis of 1932? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about Herbert Hoover’s response to the Great Depression? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about Herbert Hoover’s response to the Great Depression? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Speculation, Margin Debt & Hidden Economic Cracks",
+          "question": "Why did stock market speculation make the American economy fragile by 1929?",
+          "digest": "Beneath the glitter of 1929 lay dangerous financial speculation . Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving share values four times higher between 1924…"
+        },
+        {
+          "step": 2,
+          "title": "Black Tuesday, Bank Failures & Mass Unemployment",
+          "question": "How did Black Tuesday spark bank failures and mass unemployment?",
+          "digest": "In late October 1929, nervous investors began selling, and confidence snapped. On Thursday 24 October, nearly thirteen million shares changed hands as prices plunged. Despite big bankers stepping in briefly, panic…"
+        },
+        {
+          "step": 3,
+          "title": "Breadlines, Hoovervilles & Urban Despair",
+          "question": "What hardships hit jobless families in breadlines and Hoovervilles?",
+          "digest": "With no national unemployment insurance, job losses plunged city families into immediate destitution. Tens of thousands queued daily in freezing breadlines outside church halls and charities for watery soup and stale…"
+        },
+        {
+          "step": 4,
+          "title": "Farmers, Foreclosures & the Dust Bowl",
+          "question": "Why did falling crop prices and the Dust Bowl ruin rural farmers?",
+          "digest": "In the countryside, farmers faced catastrophe atop their earlier 1920s debts. As hungry city shoppers bought less food, wheat sank to thirty cents a bushel and cotton tumbled below five cents a pound—less than it cost…"
+        },
+        {
+          "step": 5,
+          "title": "Herbert Hoover, the Bonus Army & the 1932 Election",
+          "question": "Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?",
+          "digest": "Republican President Herbert Hoover struggled to break free from conservative beliefs. He feared direct federal handouts would sap character and weaken initiative. Therefore he championed rugged individualism , urging…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: New York Times Reporter Recalls Black Tuesday (1929)",
+          "provenance": "Adapted from contemporary press dispatches printed in New York following the crash of 29 October 1929.",
+          "summary": "By mid-November 1929, leading industrial shares had lost nearly half their September peak value, wiping out both wealthy speculators and middle-class savers."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Unemployed Men Queuing at Al Capone’s Chicago Soup Kitchen (1931)",
+          "provenance": "Press photograph of a Chicago storefront breadline sponsored by Al Capone, February 1931.",
+          "summary": "Unemployed Chicago men queueing outside a soup kitchen funded by gangster Al Capone in 1931 while official relief funds ran dry (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Black Blizzard Approaching Stratford, Texas (1935)",
+          "provenance": "Documentary photograph taken during a severe Dust Bowl storm in Stratford, Texas, April 1935.",
+          "summary": "A monumental dust cloud engulfing houses in Stratford, Texas in April 1935 during the peak of the Dust Bowl crisis (NOAA, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Franklin D. Roosevelt Campaigning by Train in Raleigh (1932)",
+          "provenance": "Campaign photograph of Democratic presidential nominee Franklin D. Roosevelt, Raleigh, North Carolina, 1932.",
+          "summary": "Franklin D. Roosevelt greeting crowds from the rear platform of his campaign train in 1932 while promising active relief for \"the forgotten man\" (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Bonus Army Veteran Describes the Eviction at Anacostia Flats (1932)",
+          "provenance": "Adapted from a veteran’s eyewitness letter following the clearance of the Bonus Expeditionary Force camp, July 1932.",
+          "summary": "Newsreel footage of tanks and troops clearing uniformed veterans shocked cinema audiences nationwide just four months before the November presidential vote."
+        }
+      ],
+      "vocab": [
+        "Wall Street Crash",
+        "Speculation",
+        "Buying on the margin",
+        "Black Tuesday",
+        "Bank failures",
+        "Hoovervilles",
+        "Dust Bowl",
+        "Rugged individualism",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l06",
+      "index": 5,
+      "title": "KT 2.2: Franklin D. Roosevelt, the Hundred Days & the Alphabet Agencies (1933–1938)",
+      "enquiry": "How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet Agencies) • passing permanent social reforms (the Wagner Act and Social Security Act)? Explain…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of Americans affected by FDR’s Alphabet Agencies between 1933 and 1938? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which FDR tried to help unemployed Americans during the First and Second New Deal. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Hundred Days, Banking Reform & Fireside Chats",
+          "question": "How did Roosevelt calm banking panic during the Hundred Days?",
+          "digest": "Sworn in on 4 March 1933, Franklin D. Roosevelt told anxious Americans that \"the only thing we have to fear is fear itself\". Calling Congress into emergency session, he launched his dramatic Hundred Days of rapid…"
+        },
+        {
+          "step": 2,
+          "title": "Immediate Relief: The CCC, FERA & CWA",
+          "question": "How did Alphabet Agencies like FERA and the CCC aid relief?",
+          "digest": "Alongside saving banks, Roosevelt created relief bureaus nicknamed Alphabet Agencies after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred…"
+        },
+        {
+          "step": 3,
+          "title": "Recovery for Farms, Factories & Valleys: AAA, NRA & TVA",
+          "question": "How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor regions?",
+          "digest": "To cure farm overproduction, the Agricultural Adjustment Administration ( AAA ) paid farmers subsidies to plough up cotton and cull six million piglets. Higher prices doubled farm incomes by 1936, though evicted…"
+        },
+        {
+          "step": 4,
+          "title": "The Second New Deal: WPA & the Wagner Act",
+          "question": "Why did the 1935 Second New Deal widen federal work and trade union protections?",
+          "digest": "By 1935, critics warned that recovery remained too slow, with ten million still unemployed and judges blocking early laws. In response, Roosevelt launched a bolder Second New Deal focused on lasting social justice. Its…"
+        },
+        {
+          "step": 5,
+          "title": "The Social Security Act & Long-Term Reform",
+          "question": "How did the 1935 Social Security Act change welfare despite limits?",
+          "digest": "Before 1935, the United States had no national pension or unemployment scheme. Guided by Frances Perkins—the first female Cabinet minister in US history—Roosevelt signed the landmark Social Security Act in August 1935.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Construction of Norris Dam under the Tennessee Valley Authority (1935)",
+          "provenance": "Official Tennessee Valley Authority progress photograph of Norris Dam construction, Tennessee, 1935.",
+          "summary": "Building the Norris Dam in Tennessee under the TVA (1935), delivering flood control, jobs, and rural hydroelectricity (TVA, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: FDR’s First Fireside Chat on the Banking Crisis (12 March 1933)",
+          "provenance": "Excerpt from President Franklin D. Roosevelt’s first nationwide radio Fireside Chat, 12 March 1933.",
+          "summary": "Around sixty million Americans tuned in to hear FDR’s first Fireside Chat, making radio the White House’s strongest link to ordinary voters."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Works Progress Administration Poster: \"Work Pays America\" (1936)",
+          "provenance": "Federal Art Project silkscreen poster promoting the Works Progress Administration, 1936.",
+          "summary": "WPA poster celebrating public-works employment; Roosevelt insisted federal agencies pay real wages for useful work rather than charity handouts (LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Letter from a Young Civilian Conservation Corps Recruit (1934)",
+          "provenance": "Adapted from a 1934 letter written by a nineteen-year-old CCC enrollee stationed in Michigan.",
+          "summary": "Although almost three million young men served in the CCC, Black recruits were housed in segregated camps and women were largely excluded."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: FDR Signing the Social Security Act with Frances Perkins (August 1935)",
+          "provenance": "Official photograph of the Social Security Act signing ceremony at the White House, 14 August 1935.",
+          "summary": "FDR signing the Social Security Act in August 1935 flanked by Labor Secretary Frances Perkins, architect of America’s first pension law (LOC, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Hundred Days",
+        "Emergency Banking Act",
+        "Fireside Chats",
+        "Alphabet Agencies",
+        "TVA",
+        "WPA",
+        "Wagner Act",
+        "Social Security Act",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l07",
+      "index": 6,
+      "title": "KT 2.3: Effectiveness & Opposition to the New Deal (1933–1939)",
+      "enquiry": "Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about the effectiveness of the New Deal? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_5",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about the effectiveness of the New Deal? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Industrial Workers, Union Gains & Ongoing Hardship",
+          "question": "How effective was the New Deal for industrial workers and displaced families?",
+          "digest": "For industrial workers , the New Deal delivered historic union power alongside stubborn insecurity. Backed by the 1935 Wagner Act, John L. Lewis built the \"Congress of Industrial Organizations\" (CIO) across steel,…"
+        },
+        {
+          "step": 2,
+          "title": "Mixed Results for Women & African Americans",
+          "question": "Why did the New Deal bring only limited progress for women and African Americans?",
+          "digest": "For women , the New Deal brought symbolic breakthroughs alongside traditional prejudice. Labour Minister Frances Perkins and First Lady Eleanor Roosevelt fought tirelessly for equal working rules. WPA sewing, teaching,…"
+        },
+        {
+          "step": 3,
+          "title": "Indigenous Americans & the Indian New Deal",
+          "question": "How did the 1934 \"Indian Reorganization Act\" change life for Indigenous Americans?",
+          "digest": "Indigenous Americans experienced an important reversal of decades of destructive assimilation policy. Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša. He closed…"
+        },
+        {
+          "step": 4,
+          "title": "Critics from Left & Right: Long, Coughlin & Business Leaders",
+          "question": "Why did Huey Long, Father Coughlin, and business leaders oppose FDR?",
+          "digest": "Roosevelt faced blistering opposition from the left for failing to end inequality. Dynamic Louisiana Senator Huey Long launched Share Our Wealth in 1934, rallying over four million followers behind a radical tax plan.…"
+        },
+        {
+          "step": 5,
+          "title": "The Supreme Court Showdown",
+          "question": "Why did the Supreme Court clash with FDR between 1935 and 1937?",
+          "digest": "Roosevelt’s toughest opponent was not Congress, but the nine elderly judges of the US Supreme Court . Conservative Republicans appointed before 1933 dominated the bench and struck down eleven New Deal measures between…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: A Flint Sit-Down Striker Describes Occupying the Car Plant (1937)",
+          "provenance": "Adapted from a United Auto Workers striker’s oral testimony on the Flint Fisher Body sit-down strike, Michigan, 1937.",
+          "summary": "Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sharecropper Family in Crittenden County, Arkansas (1936)",
+          "provenance": "Documentary photograph by Resettlement Administration photographer Arthur Rothstein, Arkansas, 1936.",
+          "summary": "An African American sharecropper mother and children in Arkansas (1936), among thousands left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: American Liberty League Pamphlet Attacking the New Deal (1935)",
+          "provenance": "Adapted from conservative business arguments distributed by the American Liberty League, 1935.",
+          "summary": "Founded in 1934 by Republican politicians and DuPont executives, the Liberty League spent huge sums backing FDR’s opponents—yet failed to stop his 1936 landslide."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Senator Huey Long Speaking on National Radio (1935)",
+          "provenance": "Press photograph of Senator Huey P. Long broadcasting over national radio networks, 1935.",
+          "summary": "Louisiana Senator Huey Long broadcasting his Share Our Wealth message in 1935, warning that FDR had left big wealth intact (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Mary McLeod Bethune Reflects on the Black Cabinet (1938)",
+          "provenance": "Adapted from an address by National Youth Administration director Mary McLeod Bethune in Washington DC, 1938.",
+          "summary": "In 1936, around seventy-five per cent of northern Black voters backed the Democratic Party, reversing loyalty held toward Lincoln’s Republican Party since the 1860s."
+        }
+      ],
+      "vocab": [
+        "Industrial workers",
+        "Sit-down strike",
+        "Black Cabinet",
+        "Indigenous Americans",
+        "Huey Long",
+        "Share Our Wealth",
+        "Father Coughlin",
+        "Supreme Court",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X",
+        "Betty Friedan"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l08",
+      "index": 7,
+      "title": "KT 2.4: 1930s Popular Culture & the Impact of the Second World War (1930–1945)",
+      "enquiry": "Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why America recovered economically and changed socially by 1945: • FDR’s New Deal agencies (1933–1939) • wartime production during the Second World War (1941–1945)? Explain your answer with reference to…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which American women’s or African Americans’ lives changed during the Second World War (1941–1945). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1930s Popular Culture & Escapism: Cinema & Comics",
+          "question": "Why did cinema and comics flourish as 1930s escapism during the Great Depression?",
+          "digest": "Even in the bleakest Depression winters, 1930s popular culture boomed through affordable escapism . For twenty-five cents, roughly eighty-five million Americans packed glittering cinema halls weekly for two films,…"
+        },
+        {
+          "step": 2,
+          "title": "Radio, Jazz & Swing Music Across America",
+          "question": "How did radio, jazz, and swing music shape everyday 1930s life?",
+          "digest": "For families unable to spare cinema change, radio offered nightly entertainment at zero ongoing cost. By 1939, eighty-two per cent of US households owned a wireless set. Families tuned in for daytime soap operas, live…"
+        },
+        {
+          "step": 3,
+          "title": "Lend-Lease, Wartime Production & Economic Recovery",
+          "question": "How did Lend-Lease and the Second World War finally deliver economic recovery?",
+          "digest": "What the New Deal could only ease, the Second World War finally cured. As Nazi Germany conquered Europe, Congress replaced isolationism with the March 1941 Lend-Lease Act, turning America into the \"Arsenal of…"
+        },
+        {
+          "step": 4,
+          "title": "Opportunities & Limits for Women on the Home Front",
+          "question": "What new wartime jobs and tensions shaped women’s lives?",
+          "digest": "With twelve million men called into uniform, wartime factories opened fresh opportunities for women as never before. Over six million women entered paid work between 1941 and 1945, lifting total female employment to…"
+        },
+        {
+          "step": 5,
+          "title": "African Americans, the ‘Double V’ Campaign & Wartime Tensions",
+          "question": "How did the ‘Double V’ campaign expose wartime gains and racism?",
+          "digest": "For African Americans , fighting Nazi racism exposed bitter hypocrisy at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless defence plants dropped racial…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Lionel Hampton and Gene Krupa Performing Swing Jazz (1939)",
+          "provenance": "Documentary photograph of jazz musicians Lionel Hampton and Gene Krupa by William P. Gottlieb, c.1939.",
+          "summary": "Lionel Hampton and Gene Krupa performing together during the 1930s swing boom; integrated quartets challenged commercial music segregation (LOC, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Young Hollywood Fan Explains the Escapism of 1930s Cinema (1936)",
+          "provenance": "Adapted from a 1936 Midwestern teenager’s memoir recalling weekly visits to local Depression-era picture palaces.",
+          "summary": "At the depth of the Depression, roughly two-thirds of the entire US population still visited a cinema theatre at least once every week."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: M3 Tanks Rolling Along a Wartime Detroit Assembly Line (1941–1942)",
+          "provenance": "Office of War Information photograph of tank production inside a Detroit arsenal, 1941–1942.",
+          "summary": "Converted automobile plants building rows of M3 tanks for Lend-Lease and US forces (1941–1942), driving full economic recovery (LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: A Black Soldier Writes to the Pittsburgh Courier’s ‘Double V’ Campaign (1942)",
+          "provenance": "Adapted from letters championing the \"Double V\" campaign launched by the African American newspaper \"Pittsburgh…",
+          "summary": "Initiated in February 1942 after Black defence worker James G. Thompson wrote to the Pittsburgh Courier, the Double V slogan became the wartime rallying cry for civil rights."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Female Defence Worker Drilling Bomber Panels (1943)",
+          "provenance": "Office of War Information documentary photograph by Alfred T. Palmer, aircraft factory, 1943.",
+          "summary": "A wartime aircraft worker drilling wing sections in 1943; women proved skilled industrial competence yet faced lower pay and 1945 layoffs (OWI/LOC, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Escapism",
+        "Swing music",
+        "Lend-Lease",
+        "Wartime production",
+        "Rosie the Riveter",
+        "Executive Order 8802",
+        "Double V campaign",
+        "Tuskegee Airmen",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l09",
+      "index": 8,
+      "title": "KT 3.1: Post-War Affluence, Teenage Culture & McCarthyism (1945–1960)",
+      "enquiry": "Why did 1950s America combine booming consumer prosperity with anxious fears of youth rebellion and Communism?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • international Cold War events and spy cases (Soviet bomb, Hiss, Rosenbergs) • the methods and personality of Senator Joseph McCarthy? Explain…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of Americans affected by post-war affluence and the Second Red Scare between 1945 and 1960? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two features of America’s post-war economic boom or suburban consumer society (1945–1960). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Post-War Economic Boom & Consumer Society",
+          "question": "What fuelled America’s post-war economic boom and new consumer society?",
+          "digest": "Unlike war-battered Europe, the United States emerged from 1945 richer than ever. Households held one hundred and forty billion dollars in unspent wartime savings. Congress also passed the 1944 GI Bill, paying college…"
+        },
+        {
+          "step": 2,
+          "title": "Suburbs, Levittown & the ‘American Dream’",
+          "question": "How did Levittown suburbs show both prosperity and inequality?",
+          "digest": "Home ownership moved from luxury to expectation inside booming new suburbs . Borrowing Henry Ford’s assembly-line logic, builder William Levitt divided construction on New York’s Long Island into twenty-seven timed…"
+        },
+        {
+          "step": 3,
+          "title": "Teenage Culture, Rock ’n’ Roll & Generational Tension",
+          "question": "Why did 1950s teenage culture excite youth yet alarm parents?",
+          "digest": "Prosperity also invented modern teenage culture . Because fewer fifteen-year-olds needed full-time jobs to support parents, more teenagers stayed in high school until eighteen and held around ten billion dollars a year…"
+        },
+        {
+          "step": 4,
+          "title": "The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs",
+          "question": "Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?",
+          "digest": "Beneath suburban optimism lurked acute fear of Communism . Soviet troops held Eastern Europe, Moscow tested an atomic bomb in 1949, and Mao’s Communists won China. Panic swept Washington in a Second Red Scare .…"
+        },
+        {
+          "step": 5,
+          "title": "Senator Joseph McCarthy & the Collapse of McCarthyism",
+          "question": "How did Senator Joseph McCarthy rise—and why fall by 1954?",
+          "digest": "Exploiting this fear, Wisconsin Senator Joseph McCarthy addressed a women’s club in February 1950. He waved a paper claiming to list two hundred and five secret Communists inside the State Department. Though his figures…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Homebuyer & Covenant Clauses in Levittown, Long Island (1948–1951)",
+          "provenance": "Adapted from Levittown sales brochures and original restrictive deed covenants, New York, 1948–1951.",
+          "summary": "When the first Black family moved into Levittown, Pennsylvania in 1957, angry white mobs stoned their house until state police intervened."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Actor Ronald Reagan Testifying Before HUAC (October 1947)",
+          "provenance": "Congressional press photograph of Screen Actors Guild leader Ronald Reagan testifying to HUAC, Washington DC, October…",
+          "summary": "Screen Actors Guild president Ronald Reagan testifying before HUAC in October 1947 during hearings into alleged Communist influence in Hollywood (LOC, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: A 1956 Newspaper Editorial Condemning Rock ’n’ Roll and Teenage Culture",
+          "provenance": "Adapted from conservative small-town newspaper letters criticizing rock ’n’ roll and youth freedom, 1956.",
+          "summary": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Julius and Ethel Rosenberg Inside a Prison Van (1951)",
+          "provenance": "Press photograph of Julius and Ethel Rosenberg following their federal espionage trial in New York, 1951.",
+          "summary": "Julius and Ethel Rosenberg inside a prison van after their 1951 conviction for passing atomic secrets to the USSR; both were executed in 1953 (LOC, Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Senator Margaret Chase Smith’s \"Declaration of Conscience\" (June 1950)",
+          "provenance": "Excerpt from Republican Senator Margaret Chase Smith’s Senate speech rebuking McCarthy’s smear tactics, 1 June 1950.",
+          "summary": "Only six fellow Republican senators signed Margaret Chase Smith’s declaration in 1950; most colleagues waited four years until McCarthy attacked the Army before censuring him."
+        }
+      ],
+      "vocab": [
+        "Consumer society",
+        "Levittown",
+        "American Dream",
+        "Teenage culture",
+        "Second Red Scare",
+        "HUAC",
+        "Alger Hiss",
+        "McCarthyism",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l10",
+      "index": 9,
+      "title": "KT 3.2: The Civil Rights Movement: Boycotts, Direct Action & Federal Laws (1954–1965)",
+      "enquiry": "How did non-violent grassroots campaigns force federal lawmakers to dismantle southern Jim Crow laws by 1965?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important turning point in winning Civil Rights by 1965: • the Montgomery Bus Boycott and Little Rock (1955–1957) • the Birmingham protests, March on Washington, and Selma (1963–1965)? Explain your answer with reference…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about what drove Civil Rights progress between 1954 and 1965? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about why Civil Rights changed between 1954 and 1965? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Brown v. Board of Education (1954) & Emmett Till (1955)",
+          "question": "Why were Brown v. Board (1954) and Emmett Till turning points?",
+          "digest": "Legal struggle cracked southern Jim Crow first. Argued brilliantly by NAACP lawyer Thurgood Marshall on behalf of Kansas schoolgirl Linda Brown, the Supreme Court’s unanimous May 1954 Brown v. Board of Education ruling…"
+        },
+        {
+          "step": 2,
+          "title": "Montgomery Bus Boycott (Rosa Parks) & Little Rock (1957)",
+          "question": "How did the Montgomery Bus Boycott and Little Rock challenge segregation?",
+          "digest": "Three months after Emmett Till’s trial, NAACP activist Rosa Parks refused to yield her Montgomery bus seat on 1 December 1955. Jo Ann Robinson’s Women’s Political Council printed leaflets overnight to rally support. Led…"
+        },
+        {
+          "step": 3,
+          "title": "Direct Action Escalates: Sit-Ins & Freedom Rides",
+          "question": "How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?",
+          "digest": "Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured…"
+        },
+        {
+          "step": 4,
+          "title": "Birmingham & the March on Washington",
+          "question": "Why were Birmingham and the 1963 March on Washington decisive?",
+          "digest": "In spring 1963, Martin Luther King Jr. targeted heavily segregated Birmingham, Alabama. When police chief Bull Connor jailed adults, over a thousand schoolchildren joined May’s Children’s Crusade. Connor blasted…"
+        },
+        {
+          "step": 5,
+          "title": "Selma, the Civil Rights Act (1964) & Voting Rights Act (1965)",
+          "question": "What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?",
+          "digest": "Following Kennedy’s November 1963 assassination, President Lyndon B. Johnson threw his political skill behind passing the landmark Civil Rights Act in July 1964. The law outlawed segregation across hotels, restaurants,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: 101st Airborne Soldiers Escorting the Little Rock Nine (September 1957)",
+          "provenance": "Official photograph of US Army escort for Black students at Central High School, Little Rock, Arkansas, September 1957.",
+          "summary": "Armed 101st Airborne troops escorting the Little Rock Nine into Central High School in September 1957 after Governor Faubus blocked court orders (NARA, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Jo Ann Robinson’s Montgomery Bus Boycott Call to Action (December 1955)",
+          "provenance": "Adapted from leaflets mimeographed overnight by Women’s Political Council leader Jo Ann Robinson, Montgomery, Alabama,…",
+          "summary": "Roughly seventy-five per cent of Montgomery’s bus passengers were Black commuters, meaning the 381-day boycott pushed the bus firm near bankruptcy before the Supreme Court intervened."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Selma-to-Montgomery Voting Rights Marchers (March 1965)",
+          "provenance": "Documentary photograph by Peter Pettus during the third Selma-to-Montgomery voting rights march, Alabama, March 1965.",
+          "summary": "Civil rights marchers carrying US flags along the 54-mile Selma-to-Montgomery highway in March 1965, demanding protection against southern voter barriers (LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Fannie Lou Hamer’s Testimony on Mississippi Voter Registration (1964)",
+          "provenance": "Adapted from Mississippi sharecropper Fannie Lou Hamer’s televised testimony to the Democratic National Convention…",
+          "summary": "President Johnson briefly called an impromptu TV press conference to cut Hamer’s harrowing live testimony off evening screens—yet nightly news broadcasts aired it anyway."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: LBJ Signing the 1964 Civil Rights Act with Martin Luther King Jr. (2 July 1964)",
+          "provenance": "White House photograph by Cecil Stoughton of the Civil Rights Act signing ceremony, 2 July 1964.",
+          "summary": "President Lyndon B. Johnson passing a signing pen to Dr Martin Luther King Jr. at the White House on 2 July 1964 after passing the Civil Rights Act (LBJ Library, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Brown v. Board of Education",
+        "Emmett Till",
+        "Montgomery Bus Boycott",
+        "Little Rock",
+        "Sit-Ins",
+        "Freedom Rides",
+        "Civil Rights Act",
+        "Voting Rights Act",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l11",
+      "index": 10,
+      "title": "KT 3.3: Malcolm X, Black Power & Urban Unrest (1965–1970)",
+      "enquiry": "Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why militant Black Power grew after 1965: • frustration with northern poverty, policing, and the limits of 1964–1965 laws • the leadership and ideas of Malcolm X, Stokely Carmichael, and the Black…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q5. In what ways were the lives of African Americans affected by the rise of Black Power and urban unrest between 1965 and 1970? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q4. Describe two ways in which the Black Power movement (1965–1970) differed from Martin Luther King Jr.’s non-violent campaigns. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Malcolm X, the Nation of Islam & Criticism of Non-Violence",
+          "question": "Why did Malcolm X and the Nation of Islam reject King’s non-violence?",
+          "digest": "While Martin Luther King Jr. focused on southern laws, northern ghetto poverty sparked a sharper voice. Born Malcolm Little, Malcolm X shed his \"slave name\" in prison and joined the Nation of Islam . Known popularly as…"
+        },
+        {
+          "step": 2,
+          "title": "Urban Riots: Watts (1965), Detroit (1967) & the Kerner Report",
+          "question": "What sparked urban riots—and what did the 1968 Kerner Report warn?",
+          "digest": "Five days after the 1965 Voting Rights Act passed, Los Angeles erupted. Inside the segregated Watts district, youth unemployment passed thirty per cent and police tension ran high. An arrest sparked six days of urban…"
+        },
+        {
+          "step": 3,
+          "title": "Stokely Carmichael & the Rise of ‘Black Power’",
+          "question": "How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?",
+          "digest": "Frustration boiled over onto national roads in June 1966. Activist James Meredith was shot while walking alone across Mississippi to encourage Black voters, so leaders finished his march. At a rally in Greenwood, young…"
+        },
+        {
+          "step": 4,
+          "title": "The Black Panthers: Self-Defence & Community Survival",
+          "question": "Why did Black Panthers win city support yet face police raids?",
+          "digest": "In October 1966, Oakland students Huey Newton and Bobby Seale formed the Black Panthers . Wearing black berets, Panthers legally carried lawbooks and shotguns to patrol police cars and halt street brutality. Their…"
+        },
+        {
+          "step": 5,
+          "title": "The 1968 Mexico Olympics & Shifting Legacy",
+          "question": "Why did the 1968 Mexico Olympics protest echo around the world?",
+          "digest": "Tragedy struck in April 1968 when Martin Luther King Jr. was assassinated in Memphis while backing striking dustmen. Riots swept over a hundred cities, yet Congress passed the 1968 Fair Housing Act days later.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Malcolm X Speaks on \"The Ballot or the Bullet\" (April 1964)",
+          "provenance": "Adapted from Malcolm X’s speech \"The Ballot or the Bullet\", delivered in Cleveland, Ohio, 3 April 1964.",
+          "summary": "Shortly after making this speech in 1964, Malcolm X broke from Elijah Muhammad’s Nation of Islam, undertook his pilgrimage to Mecca, and began seeking united civil rights action."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Black Panther Party Rally at Hunter College, New York (1970)",
+          "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
+          "summary": "Supporters raising Black Power salutes at a 1970 Panther 21 defence rally in New York during intense police and FBI crackdowns (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Aftermath of the Detroit Urban Riot on Twelfth Street (July 1967)",
+          "provenance": "Press photograph showing commercial damage in Detroit, Michigan following July 1967 unrest.",
+          "summary": "Burned-out commercial blocks on Twelfth Street in Detroit after five days of July 1967 urban riots left forty-three dead and thousands arrested (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Conclusions of the National Advisory Commission on Civil Disorders (Kerner Report, 1968)",
+          "provenance": "Excerpt from the Report of the National Advisory Commission on Civil Disorders (the Kerner Report), February 1968.",
+          "summary": "Johnson ignored most of the Kerner Report’s costly housing and job recommendations because rising Cold War defence spending and conservative backlash blocked new funding."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Black Panther Newspaper Featuring Huey Newton & Bobby Seale (1969)",
+          "provenance": "Front cover of \"The Black Panther\" newspaper published by the Black Panther Party, late 1960s (Smithsonian NMAAHC).",
+          "summary": "Issue of \"The Black Panther\" community newspaper featuring co-founders Huey Newton and Bobby Seale, promoting both self-defence and community survival projects (NMAAHC, CC0/PD)."
+        }
+      ],
+      "vocab": [
+        "Malcolm X",
+        "Nation of Islam",
+        "Watts",
+        "Kerner Report",
+        "Black Power",
+        "Stokely Carmichael",
+        "Black Panthers",
+        "1968 Mexico Olympics",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Betty Friedan"
+      ]
+    },
+    {
+      "id": "aqa_america_opportunity_l12",
+      "index": 11,
+      "title": "KT 3.4: New Frontier, Great Society & the Women’s Movement (1960–1973)",
+      "enquiry": "How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_5",
+          "tariff": "12 marks (0 SPaG)",
+          "prompt": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade) • campaigning groups and writers (Betty Friedan, NOW, Women’s Strike marches)?…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Which interpretation gives the more convincing opinion about the success of the Great Society (1964–1973)? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. How does Interpretation B differ from Interpretation A about Lyndon B. Johnson’s Great Society? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "John F. Kennedy’s ‘New Frontier’",
+          "question": "What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?",
+          "digest": "Elected in 1960 as America’s youngest president, John F. Kennedy summoned citizens to a bold New Frontier tackling poverty and outdated schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and…"
+        },
+        {
+          "step": 2,
+          "title": "Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare & Medicaid",
+          "question": "How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?",
+          "digest": "Winning a landslide election in 1964, Texan President Lyndon B. Johnson vowed to build a Great Society free of poverty and racial injustice. Touring poor Appalachian porches like Tom Fletcher’s in Kentucky, Johnson…"
+        },
+        {
+          "step": 3,
+          "title": "Head Start, Education & Limits of the Great Society",
+          "question": "What did Great Society school reforms win—and why slow after 1966?",
+          "digest": "Alongside healthcare, Johnson poured federal money into schooling. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from schools resisting integration.…"
+        },
+        {
+          "step": 4,
+          "title": "Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW",
+          "question": "How did Betty Friedan, Equal Pay, and NOW launch feminism?",
+          "digest": "During the 1950s, working women earned just fifty-nine cents for every male dollar. In 1963, two events ignited second-wave feminism . Kennedy signed the Equal Pay Act requiring equal pay for identical jobs, though…"
+        },
+        {
+          "step": 5,
+          "title": "The Equal Rights Amendment, Roe v. Wade (1973) & Limits",
+          "question": "How far did Title IX, the ERA, and Roe v. Wade widen rights?",
+          "digest": "By the early 1970s, the women’s movement reshaped law and campuses. Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities. Congress also passed the Equal Rights…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: JFK Signing the Equal Pay Act (10 June 1963)",
+          "provenance": "White House photograph by Abbie Rowe of President Kennedy signing the Equal Pay Act, 10 June 1963.",
+          "summary": "President Kennedy signing the Equal Pay Act on 10 June 1963 beside Women’s Bureau director Esther Peterson; though a breakthrough, managers and professionals remained exempt (JFK Library, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Betty Friedan Describes \"The Problem That Has No Name\" (1963)",
+          "provenance": "Excerpt from Betty Friedan, \"The Feminine Mystique\", New York, 1963.",
+          "summary": "\"The Feminine Mystique\" sold over three million copies in paperback, though Black and working-class women later pointed out they had always worked outside the home out of economic necessity."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Women’s Strike for Equality Protest Poster (1971)",
+          "provenance": "Screenprint protest poster commemorating the 26 August Women’s Strike for Equality, New York, 1971.",
+          "summary": "Poster for the August 1971 Women’s Strike for Equality march; the raised fist inside the Venus symbol united NOW reformers and younger Women’s Liberation activists (LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Lyndon B. Johnson Outlines the \"Great Society\" (May 1964)",
+          "provenance": "Excerpt from President Lyndon B. Johnson’s commencement address at the University of Michigan, 22 May 1964.",
+          "summary": "Within eighteen months of this speech, Johnson steered Medicare, Medicaid, the Civil Rights Act, the Voting Rights Act, Head Start, and the Education Act through Congress."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: United States Supreme Court Building, Washington DC (Site of Roe v. Wade, 1973)",
+          "provenance": "Architectural photograph of the United States Supreme Court building, Washington DC (Library of Congress).",
+          "summary": "The US Supreme Court building in Washington DC, where justices ruled 7–2 in Roe v. Wade (January 1973) protecting early-pregnancy abortion rights nationwide (LOC, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "New Frontier",
+        "Great Society",
+        "Medicare",
+        "Medicaid",
+        "War on Poverty",
+        "Betty Friedan",
+        "Equal Rights Amendment",
+        "Roe v. Wade",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Nicola Sacco & Bartolomeo Vanzetti",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Huey Long",
+        "Dorothea Lange",
+        "Zitkala-Ša (Gertrude Simmons Bonnin)",
+        "A. Philip Randolph",
+        "Senator Joseph McCarthy",
+        "Rosa Parks",
+        "Dr Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Malcolm X"
+      ]
+    }
+  ]
+}

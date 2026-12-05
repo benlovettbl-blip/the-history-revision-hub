@@ -798,6 +798,8 @@ const PAPER_BLUEPRINTS = {
       'Combined Paper (AQA 8145/1 · 2h total): Sit alongside Paper 1 Section B (Wider World Depth Study). Q1–Q3 test Interpretations A & B (AO4); Q4–Q6 test AO1/AO2 knowledge.',
     pairedUnitId: 'aqa_conflict_interwar',
     pairedLabel: 'Flip to Conflict & Tension 1918–39 (Sec B) ↗',
+    choiceAlert:
+      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth, explain how they link, and reach a decisive verdict — never invent a 3rd factor!',
     slots: [
       {
         id: 'aqag_q1',
@@ -849,6 +851,68 @@ const PAPER_BLUEPRINTS = {
       },
     ],
   },
+  aqa_america_opportunity: {
+    code: 'AQA 8145/1A/D',
+    paperTitle: 'AQA Paper 1 Sec A (AD): America, 1920–1973 — Opportunity and Inequality',
+    duration: '60 Mins (of 2h Paper)',
+    marks: '40 Marks (0 SPaG · 25% of GCSE)',
+    sittingAlert:
+      'Combined Paper (AQA 8145/1 · 2h total): Sit alongside Paper 1 Section B (Wider World Depth Study). Q1–Q3 test Interpretations A & B (AO4); Q4–Q6 test AO1/AO2 knowledge.',
+    pairedUnitId: 'aqa_conflict_interwar',
+    pairedLabel: 'Flip to Conflict & Tension 1918–39 (Sec B) ↗',
+    choiceAlert:
+      'Q6 Two-Bullet Rule: Substantiate BOTH printed bullet points in depth, explain how they link, and reach a decisive verdict — never invent a 3rd factor!',
+    slots: [
+      {
+        id: 'aqaa_q1',
+        qNum: 'Q1 (Interp A & B)',
+        marksLabel: '4m · 5 mins',
+        stem: 'How does Interpretation B differ from Interpretation A about…?',
+        formula: 'Compare what A & B actually SAY (content only — zero provenance, zero own knowledge).',
+        families: ['aqa_interp_diff_4'],
+      },
+      {
+        id: 'aqaa_q2',
+        qNum: 'Q2 (Interp A & B)',
+        marksLabel: '4m · 5 mins',
+        stem: 'Why might the authors of Interpretations A and B have a different interpretation about…?',
+        formula: 'Compare provenance (author background, date, status, audience, or purpose) of BOTH A and B.',
+        families: ['aqa_interp_why_4'],
+      },
+      {
+        id: 'aqaa_q3',
+        qNum: 'Q3 (Interp A & B)',
+        marksLabel: '8m · 10 mins',
+        stem: 'Which interpretation gives the more convincing opinion about…?',
+        formula: 'Test BOTH A & B against own contextual knowledge + clear final judgement (no provenance needed).',
+        families: ['aqa_interp_convincing_8'],
+      },
+      {
+        id: 'aqaa_q4',
+        qNum: 'Q4',
+        marksLabel: '4m · 5 mins',
+        stem: 'Describe two problems / features / consequences…',
+        formula: '2 clear points × 2 marks each with specific dates, laws, or names.',
+        families: ['aqa_describe_4', 'features'],
+      },
+      {
+        id: 'aqaa_q5',
+        qNum: 'Q5',
+        marksLabel: '8m · 10 mins',
+        stem: 'In what ways were the lives of Americans affected by…?',
+        formula: '2–3 developed paragraphs explaining impacts across contrasting social groups or over time.',
+        families: ['aqa_in_what_ways_8'],
+      },
+      {
+        id: 'aqaa_q6',
+        qNum: 'Q6 (2 Bullets)',
+        marksLabel: '12m · 15 mins',
+        stem: 'Which of the following was the more important reason why / way in which…?',
+        formula: 'Analyse BOTH bullet points in depth + explain links + decisive verdict (never add a 3rd factor).',
+        families: ['aqa_two_bullets_12'],
+      },
+    ],
+  },
   aqa_conflict_interwar: {
     code: 'AQA 8145/1B/B',
     paperTitle: 'AQA Paper 1 Sec B (BB): Conflict and Tension — The Inter-War Years, 1918–1939',
@@ -887,6 +951,50 @@ const PAPER_BLUEPRINTS = {
         id: 'aqac_q4',
         qNum: 'Q4 (+4 SPaG)',
         marksLabel: '16m + 4 SPaG · 22 mins',
+        stem: '‘Statement.’ How far do you agree with this statement?',
+        formula: 'Named factor + 2 other factors + links + sustained Level 4 verdict (+SPaG).',
+        families: ['aqa_essay_16_spag', 'judgement'],
+      },
+    ],
+  },
+  aqa_cold_war: {
+    code: 'AQA 8145/1B/C',
+    paperTitle: 'AQA Paper 1 Sec B (BC): Conflict and Tension between East and West, 1945–1972',
+    duration: '60 Mins (of 2h Paper)',
+    marks: '44 Marks (inc. 4 SPaG on Q4 · 25% of GCSE)',
+    sittingAlert:
+      'Combined Paper (AQA 8145/1 · 2h total): Sit alongside Paper 1 Section A (Germany 1890–1945). Strict 1945–1972 boundary (ends at SALT I)! Q4 carries +4 SPaG marks.',
+    pairedUnitId: 'aqa_germany',
+    pairedLabel: 'Flip to Germany 1890–1945 (Sec A) ↗',
+    slots: [
+      {
+        id: 'aqacw_q1',
+        qNum: 'Q1 (Source A)',
+        marksLabel: '4m · 5 mins',
+        stem: 'Source A supports / opposes… How do you know?',
+        formula: 'Pick visual/written details from Source A + link to own contextual knowledge.',
+        families: ['aqa_source_know_4'],
+      },
+      {
+        id: 'aqacw_q2',
+        qNum: 'Q2 (Sources B & C)',
+        marksLabel: '12m · 15 mins',
+        stem: 'How useful are Sources B and C to a historian studying…?',
+        formula: 'Analyse Content + Provenance + Own Knowledge for BOTH B and C + comparative verdict.',
+        families: ['aqa_utility_12'],
+      },
+      {
+        id: 'aqacw_q3',
+        qNum: 'Q3',
+        marksLabel: '8m · 10 mins',
+        stem: 'Write an account of how [event] became an international crisis…',
+        formula: '2–3 linked chronological phases showing escalating superpower tension.',
+        families: ['aqa_account_8'],
+      },
+      {
+        id: 'aqacw_q4',
+        qNum: 'Q4 (+4 SPaG)',
+        marksLabel: '16m + 4 SPaG · 24 mins',
         stem: '‘Statement.’ How far do you agree with this statement?',
         formula: 'Named factor + 2 other factors + links + sustained Level 4 verdict (+SPaG).',
         families: ['aqa_essay_16_spag', 'judgement'],
@@ -1055,9 +1163,13 @@ function renderBlueprintStripHTML(unitId, specProgress) {
                     : ''
                 }
               </div>
-              <div class="ehub-bp-alert choice">
-                <span><i class="fa-solid fa-triangle-exclamation" style="margin-right:5px;"></i><strong>Exam-Room Rule:</strong> ${escapeHtml(bp.choiceAlert)}</span>
-              </div>
+              ${
+                bp.choiceAlert
+                  ? `<div class="ehub-bp-alert choice">
+                      <span><i class="fa-solid fa-triangle-exclamation" style="margin-right:5px;"></i><strong>Exam-Room Rule:</strong> ${escapeHtml(bp.choiceAlert)}</span>
+                    </div>`
+                  : ''
+              }
             </div>
 
             <div class="ehub-slots-grid" role="group" aria-label="Click any exam question slot to practise">
@@ -1171,9 +1283,13 @@ async function openPreExamRescueModal(unitId) {
           <strong>${escapeHtml(bp.paperTitle)}</strong> &mdash; <strong>${escapeHtml(bp.duration)}</strong> &bull; <strong>${escapeHtml(bp.marks)}</strong>
           <div style="margin-top:4px;">${escapeHtml(bp.sittingAlert)}</div>
         </div>
-        <div style="background:#fffbeb;border:1.5px solid #fcd34d;border-radius:10px;padding:10px 13px;margin-bottom:12px;font-size:0.84rem;color:#92400e;">
-          <strong>⚠️ Non-Negotiable Exam-Room Rule:</strong> ${escapeHtml(bp.choiceAlert)}
-        </div>
+        ${
+          bp.choiceAlert
+            ? `<div style="background:#fffbeb;border:1.5px solid #fcd34d;border-radius:10px;padding:10px 13px;margin-bottom:12px;font-size:0.84rem;color:#92400e;">
+                <strong>⚠️ Non-Negotiable Exam-Room Rule:</strong> ${escapeHtml(bp.choiceAlert)}
+              </div>`
+            : ''
+        }
         <div style="display:grid;gap:8px;margin-bottom:14px;">
           ${bp.slots
             .map(
@@ -1501,6 +1617,9 @@ function renderHubShellDOM(mainEl) {
   const meta = getGcseCourseMeta(unitId);
   const pinnedSet = new Set(getPinnedGcseCourseIds());
   const isEdexcel = getCourseBoardKey(unitId) === 'edexcel';
+  if (!isEdexcel && hubState.activeTab === 'review') {
+    hubState.activeTab = 'questions';
+  }
 
   const returnLabel =
     typeof window !== 'undefined' && typeof window.getReturnOriginLabel === 'function'
@@ -1562,15 +1681,19 @@ function renderHubShellDOM(mainEl) {
             <i class="fa-solid fa-file-pdf"></i>
             <span>Mock Papers &amp; Trends</span>
           </button>
-          <button
-            type="button"
-            class="ehub-tab-btn ${hubState.activeTab === 'review' ? 'is-active' : ''}"
-            data-ehub-action="switch-tab"
-            data-tab="review"
-          >
-            <i class="fa-solid fa-clipboard-check"></i>
-            <span>${isEdexcel ? 'Mock Review' : 'Mock Review (Edexcel)'}</span>
-          </button>
+          ${
+            isEdexcel
+              ? `<button
+                  type="button"
+                  class="ehub-tab-btn ${hubState.activeTab === 'review' ? 'is-active' : ''}"
+                  data-ehub-action="switch-tab"
+                  data-tab="review"
+                >
+                  <i class="fa-solid fa-clipboard-check"></i>
+                  <span>Mock Review</span>
+                </button>`
+              : ''
+          }
         </div>
       </header>
 

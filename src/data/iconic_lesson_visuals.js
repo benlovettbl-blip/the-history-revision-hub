@@ -1681,6 +1681,71 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // aqa_america_opportunity
+  // =========================================================================
+  aqa_america_opportunity: {
+    lesson_1: {
+      cardImage: "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+      cameoAlt: "Industrialist Henry Ford, whose moving assembly line turned the Model T into America's mass-produced consumer symbol",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_america_opportunity/l02_banner_jazz_band_1920s.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
+      cameoAlt: "Blues singer Bessie Smith, celebrated as the Empress of the Blues during the 1920s Jazz Age",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_al_capone.jpg",
+      cameoAlt: "Chicago bootlegger and Outfit boss Al Capone, whose criminal syndicate profited from Prohibition",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
+      cameoAlt: "Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti, executed in 1927 after a deeply disputed Red Scare trial",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      cameoAlt: "US President Herbert Hoover (1929–33), whose belief in rugged individualism struggled against the Great Depression",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_franklin_roosevelt.jpg",
+      cameoAlt: "US President Franklin D. Roosevelt, architect of the Hundred Days and New Deal Alphabet Agencies",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_huey_long.jpg",
+      cameoAlt: "Louisiana Senator Huey Long, populist Share Our Wealth critic who argued the New Deal did not go far enough",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_a_philip_randolph.jpg",
+      cameoAlt: "Union leader A. Philip Randolph, whose 1941 threatened march on Washington secured Executive Order 8802",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_joseph_mccarthy.jpg",
+      cameoAlt: "Wisconsin Senator Joseph McCarthy, whose anti-Communist investigations fuelled the 1950s Second Red Scare",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_rosa_parks.jpg",
+      cameoAlt: "Civil rights activist Rosa Parks, whose December 1955 arrest sparked the Montgomery Bus Boycott",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_america_opportunity/l11_banner_mexico_olympics_1968.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_malcolm_x.jpg",
+      cameoAlt: "Black nationalist leader Malcolm X, who championed Black pride, self-reliance, and human rights",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
+      heroCameo: "/images/aqa_america_opportunity/ki_betty_friedan.jpg",
+      cameoAlt: "Author and feminist Betty Friedan, co-founder of NOW and author of The Feminine Mystique (1963)",
+    },
+  },
+  // =========================================================================
   // Queue #09: aqa_conflict_interwar
   // =========================================================================
   aqa_conflict_interwar: {
@@ -1743,6 +1808,71 @@ export const ICONIC_LESSON_VISUALS = {
       cardImage: "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
       heroCameo: "/images/aqa_conflict_interwar/q09_vyacheslav_molotov_1939.jpg",
       cameoAlt: "Soviet Foreign Commissar Vyacheslav Molotov, co-signatory of the 23 August 1939 Nazi–Soviet Pact in Moscow",
+    },
+  },
+  // =========================================================================
+  // aqa_cold_war (AQA Paper 1B: 1945–1972)
+  // =========================================================================
+  aqa_cold_war: {
+    lesson_1: {
+      cardImage: "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_harry_truman.jpg",
+      cameoAlt: "US President Harry S. Truman, whose firmer Potsdam stance and August 1945 atomic bombings transformed superpower trust",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_josip_broz_tito.jpg",
+      cameoAlt: "Yugoslav communist leader Josip Broz Tito, who broke openly with Stalin in 1948 outside Red Army control",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
+      heroCameo: "/images/aqa_cold_war/l03_b3_marshall_plan_aid_1948.jpg",
+      cameoAlt: "German factory displaying the Hier hilft der Marshallplan sign showing American recovery aid in action, 1948",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_joseph_stalin.jpg",
+      cameoAlt: "Soviet leader Joseph Stalin, whose 1948–49 Berlin Blockade was defeated by Western airlift supply lines",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_cold_war/l05_banner_mao_prc_1949.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_mao_zedong.jpg",
+      cameoAlt: "Chinese Communist leader Mao Zedong, whose 1949 victory and 1950 Sino-Soviet Treaty expanded Cold War rivalry across Asia",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_cold_war/l06_banner_dien_bien_phu_1954.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_ho_chi_minh.jpg",
+      cameoAlt: "Vietnamese independence leader Ho Chi Minh, whose Viet Minh victory at Dien Bien Phu ended French Indochina",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_cold_war/l07_banner_apollo_11_launch_1969.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_yuri_gagarin.jpg",
+      cameoAlt: "Soviet cosmonaut Yuri Gagarin, the first human in space aboard Vostok 1 on 12 April 1961",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_cold_war/l08_b2_stalin_boots_budapest_1956.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_imre_nagy.jpg",
+      cameoAlt: "Reformist Hungarian Prime Minister Imre Nagy, executed after Soviet tanks crushed Budapest in November 1956",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_cold_war/l09_banner_brandenburg_wall_1961.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_john_f_kennedy.jpg",
+      cameoAlt: "US President John F. Kennedy, who met Khrushchev at Vienna and backed West Berlin after the Wall went up in August 1961",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_cold_war/l10_banner_excomm_1962.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_vasili_arkhipov.jpg",
+      cameoAlt: "Soviet submarine officer Vasili Arkhipov, whose lone veto on B-59 prevented a nuclear torpedo launch in October 1962",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_cold_war/l11_banner_prague_invasion_1968.jpg",
+      heroCameo: "/images/aqa_cold_war/ki_alexander_dubcek.jpg",
+      cameoAlt: "Czechoslovak reformer Alexander Dubček, architect of 1968’s Prague Spring crushed by the Warsaw Pact invasion",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg",
+      heroCameo: "/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg",
+      cameoAlt: "Soviet physicist and human-rights dissident Andrei Sakharov, co-founder of the 1970 Moscow Human Rights Committee",
     },
   },
   // =========================================================================

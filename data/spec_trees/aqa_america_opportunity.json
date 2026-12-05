@@ -1,0 +1,882 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "optionCode": "8145/1A/D",
+  "paperLabel": "AQA Paper 1 · Section A (Period Study)",
+  "courseTitle": "America, 1920–1973: Opportunity and inequality",
+  "examDateBoundary": "1920–1973",
+  "disclaimer": "Aligned to AQA GCSE (9–1) History (8145/1A/D). Independent educational resource — not endorsed by AQA.",
+  "nonExaminedContextNote": "Focuses strictly on domestic Opportunity and Inequality in America (1920–1973). Exclude overseas Vietnam War battle tactics and post-1973 political scandals.",
+  "rescueTop10": [
+    {
+      "year": "1920–1929",
+      "event": "Mass Production, Consumer Boom, Tariffs & Inequality",
+      "significance": "Henry Ford cut the Model T to $295 alongside hire purchase, electricity, and Republican tariffs/tax cuts—yet farm overproduction and coal/textile slumps left 42% near poverty."
+    },
+    {
+      "year": "1920–1929",
+      "event": "Roaring Twenties Culture, Flappers & Rural Contrast",
+      "significance": "Jazz, 1927 talkies, radio, and sport soared while 10.6m women worked and urban flappers pushed freedoms—yet 85% of rural farms lacked electricity and Black women faced Jim Crow."
+    },
+    {
+      "year": "1920–1933",
+      "event": "Prohibition, Speakeasies, Al Capone & 21st Amendment",
+      "significance": "18th Amendment and Volstead Act sparked 32,000 NYC speakeasies, bribery of 1 in 12 agents, Capone’s $60m gang, and 1929 Valentine’s Massacre until Depression forced 1933 repeal."
+    },
+    {
+      "year": "1919–1929",
+      "event": "Red Scare, Quota Acts, Sacco & Vanzetti, Jim Crow & KKK",
+      "significance": "Palmer Raids, 1921/1924 Quota Acts, and Sacco & Vanzetti’s 1927 execution choked entry while southern Jim Crow, 400+ lynchings, Great Migration, and 5m KKK divided the nation."
+    },
+    {
+      "year": "1929–1932",
+      "event": "Wall Street Crash, Dust Bowl, Bonus Army & 1932 Election",
+      "significance": "Margin speculation crashed on Black Tuesday (29 Oct 1929), closing 5,000 banks and making 13m jobless; Dust Bowl, Hoovervilles, and Bonus Army eviction gave FDR 42 states in 1932."
+    },
+    {
+      "year": "1933–1938",
+      "event": "FDR’s Hundred Days, Alphabet Agencies & Second New Deal",
+      "significance": "Emergency Banking Act and Fireside Chats rebuilt trust alongside CCC, AAA, NRA, and TVA; 1935’s Second New Deal added 8m WPA jobs, Wagner Act union rights, and Social Security."
+    },
+    {
+      "year": "1933–1945",
+      "event": "New Deal Limits, Critics, 1930s Escapism & WWII Recovery",
+      "significance": "Huey Long, Father Coughlin, Liberty League, and Supreme Court challenged FDR while minorities met limits; 1930s cinema/swing eased gloom until Lend-Lease and WWII created 17m jobs and Double V demands."
+    },
+    {
+      "year": "1945–1960",
+      "event": "Post-War Boom, Levittown, Teenage Culture & McCarthyism",
+      "significance": "GI Bill mortgages and $140bn savings built 17,400 Levittown homes (whites-only covenants) and $10bn teen rock ’n’ roll, while HUAC, Hiss, Rosenbergs, and Joseph McCarthy drove the Second Red Scare."
+    },
+    {
+      "year": "1954–1968",
+      "event": "Civil Rights Laws (1954–65) vs Malcolm X, Riots & Black Power",
+      "significance": "Brown v. Board, Emmett Till, Rosa Parks’s boycott, Little Rock, Sit-Ins, Freedom Rides, 1963 March, and Selma won the 1964–65 Acts—yet northern slums erupted in Watts/Detroit, inspiring Malcolm X, Panthers, and 1968 Olympics."
+    },
+    {
+      "year": "1960–1973",
+      "event": "New Frontier, Great Society & Second-Wave Feminism",
+      "significance": "LBJ’s War on Poverty, Medicare, Medicaid, and Head Start halved poverty (22%→12%); Betty Friedan, Equal Pay Act, NOW, Title IX, and Roe v. Wade (1973) reshaped women’s equality despite STOP ERA."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Part one: American people and the ‘Boom’, 1920–1929",
+      "dateFence": "1920–1929 (Prohibition to 1933)",
+      "outsideFenceWarning": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The 1920s economic ‘boom’: benefits and inequalities",
+          "dateFence": "1920–1929",
+          "outsideFenceTrap": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK.",
+          "lessonIndex": 0,
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Henry Ford, Mass Production & the Motor Industry & Consumerism, Advertising & Hire Purchase",
+              "dateTag": "1920–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "How did Henry Ford and mass production drive the 1920s economic ‘boom’?",
+              "facts": [
+                "Henry Ford’s moving assembly line used mass production to build a Model T every ten seconds by 1925, cutting prices to $295 and stimulating steel, rubber, glass, petrol, and roadbuilding across the motor industry.",
+                "Radio jingles and slick magazine advertising persuaded families to embrace consumerism, while hire purchase instalment plans let workers buy fridges, vacuum cleaners, and cars without saving the full cash price first.",
+                "Specification focus: The economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production Henry Ford and the motor industry; Republican policies tariffs, laissez-faire, tax cuts, the stock market boom, and inequalities of wealth."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on henry ford, mass production & the motor industry."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on henry ford, mass production & the motor industry."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "economic boom"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Republican Policies & the Stock Market Boom, Farmers & Old Industries Left Behind & Deepening Inequalities of Wealth Across America",
+              "dateTag": "1920–1929",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did farmers and workers in old industries miss out on 1920s prosperity?",
+              "facts": [
+                "Republican policies combined protective tariffs (Fordney-McCumber 1922), tax cuts for the rich, and laissez-faire hands-off regulation, boosting corporate profits and tempting millions into a reckless stock market boom.",
+                "When European farms recovered after WWI, American farmers suffered severe overproduction and falling prices, while old industries—coal, textiles, and railways—lost markets to oil, rayon, and motor lorries.",
+                "Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry households—lived below the poverty line. (Groups left behind: farmers overproduction and falling prices and workers in old industries coal, textiles, and railways)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1920–1929."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK."
+                  }
+                ]
+              },
+              "questionSearchTerm": "laissez-faire"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Roaring Twenties culture and the changing lives of women",
+          "dateFence": "1920–1929",
+          "outsideFenceTrap": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK.",
+          "lessonIndex": 1,
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "The Jazz Age, Cinema & ‘Talkies’ & Radio, Spectator Sport & the Motor Car",
+              "dateTag": "1920–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "How did jazz and cinema transform popular culture in the 1920s?",
+              "facts": [
+                "Black musicians carried jazz from New Orleans to Chicago and Harlem, while Hollywood’s silent films and 1927 sound talkies drew over 100 million weekly cinema tickets by 1929.",
+                "Over 600 radio stations broadcast live sport and jazz into 10 million living rooms, turning stars like Babe Ruth into national idols, while the affordable motor car gave teenagers and families unprecedented weekend freedom.",
+                "Specification focus: Popular culture and entertainment: jazz, cinema talkies, radio, sport, and the motor car."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the jazz age, cinema & ‘talkies’."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the jazz age, cinema & ‘talkies’."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "popular culture"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "The Vote & New Jobs for Urban Women, ‘Flappers’ & Urban Social Freedom & Urban Freedom vs Rural & Working-Class Reality",
+              "dateTag": "1920–1929",
+              "lessonIndex": 1,
+              "recallPrompt": "How did ‘flappers’ challenge traditional expectations of women in cities?",
+              "facts": [
+                "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s.",
+                "Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—tripling divorce rates by 1929.",
+                "While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery. (Changing lives of women: ‘flappers’, new jobs, and the contrast between urban freedom and rural or working-class reality)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1920–1929."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK."
+                  }
+                ]
+              },
+              "questionSearchTerm": "nineteenth amendment"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Prohibition and organised crime",
+          "dateFence": "1920–1933",
+          "outsideFenceTrap": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK.",
+          "lessonIndex": 2,
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "The 18th Amendment, Volstead Act & Reasons for Prohibition & Speakeasies, Bootleggers & Homemade Moonshine",
+              "dateTag": "1919–1920",
+              "lessonIndex": 2,
+              "recallPrompt": "Why did moral reformers win Prohibition in January 1920?",
+              "facts": [
+                "Moral and religious pressure from rural Protestants, Anti-Saloon League campaigns against crime and family poverty, and wartime anti-German anger at brewers led Congress to ban alcohol via the 18th Amendment and Volstead Act.",
+                "Millions ignored the ban by visiting secret password-protected speakeasies, buying smuggled liquor from rum-running bootleggers across Canadian and coastal borders, or brewing toxic homemade moonshine in backyard stills.",
+                "Specification focus: Prohibition 18th Amendment and Volstead Act: moral, religious, and wartime reasons for banning alcohol."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the 18th amendment, volstead act & reasons for prohibition."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the 18th amendment, volstead act & reasons for prohibition."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "prohibition"
+            },
+            {
+              "id": "kt1_3_a2",
+              "title": "Weak Enforcement & Widespread Police Corruption, Al Capone, Gangsterism & the St Valentine’s Day Massacre & Why Prohibition Failed & the 21st Amendment (1933)",
+              "dateTag": "1925–1931",
+              "lessonIndex": 2,
+              "recallPrompt": "How did Al Capone build his criminal empire and shock America in 1929?",
+              "facts": [
+                "Only 1,500–3,000 poorly paid federal agents patrolled 18,700 miles of borders, and massive bootlegging profits funded deep corruption among local police, mayors, and judges who turned a blind eye.",
+                "Organised crime boss Al Capone built a $60 million Chicago bootlegging empire using bribes and violence, culminating in the 1929 St Valentine’s Day Massacre where gunmen murdered seven rivals.",
+                "Prohibition failed because millions kept drinking, gang violence shocked citizens, and federal tax prosecutors jailed Capone in 1931; after the Depression struck, FDR backed the 21st Amendment (1933) to restore jobs and tax revenue. (Speakeasies, bootleggers, Al Capone, the St Valentine’s Day Massacre, corruption, and why Prohibition failed 21st Amendment)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1931–1933."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK."
+                  }
+                ]
+              },
+              "questionSearchTerm": "bootleggers"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "A divided society: immigration, Red Scare, and racial tension",
+          "dateFence": "1920–1929",
+          "outsideFenceTrap": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK.",
+          "lessonIndex": 3,
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "The Red Scare & Palmer Raids & Closing the Door: 1921 & 1924 Immigration Restrictions",
+              "dateTag": "1919–1921",
+              "lessonIndex": 3,
+              "recallPrompt": "What sparked the 1919–1920 Red Scare and how did authorities respond?",
+              "facts": [
+                "Fear of the 1917 Russian Revolution, four million striking workers in 1919, and anarchist bombings sparked the Red Scare, prompting Attorney General Palmer’s 1919–20 raids arresting 6,000 suspects and deporting hundreds without trial.",
+                "To preserve White Anglo-Saxon Protestant dominance, the Emergency Quota Act (1921) and National Origins Act (1924) capped total entry at 150,000 yearly using 1890 census numbers—slashing southern and eastern European arrivals and banning Asian migrants.",
+                "Specification focus: Immigration restrictions Emergency Quota Act 1921 and National Origins Act 1924, the Red Scare, and Sacco and Vanzetti."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the red scare & palmer raids."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the red scare & palmer raids."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "red scare"
+            },
+            {
+              "id": "kt1_4_a2",
+              "title": "The Trial of Sacco and Vanzetti, Jim Crow Laws, Segregation, Lynching & Great Migration & Revival of the Ku Klux Klan",
+              "dateTag": "1920–1929",
+              "lessonIndex": 3,
+              "recallPrompt": "How did Jim Crow laws and racial violence harm African Americans?",
+              "facts": [
+                "Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti were convicted of a 1920 Massachusetts robbery-murder despite 107 alibi witnesses and weak ballistics, and executed in 1927 after Judge Thayer showed open hostility.",
+                "Across southern states, Jim Crow laws enforced strict segregation, stripped Black citizens of voting rights, and enabled terrifying mob lynching—pushing over 1.5 million African Americans north in the Great Migration into northern ghettos.",
+                "Inspired by the 1915 film Birth of a Nation, the revived Ku Klux Klan reached 5 million members across northern and midwestern states targeting Black people, Catholics, Jews, and immigrants, before collapsing after leader D.C. Stephenson’s 1925 conviction. (Racial tension: Jim Crow laws, segregation, lynching, the Great Migration, and the revival of the Ku Klux Klan)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1915–1929."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 1 covers 1920s Boom, Flappers/Women, Prohibition (including 1933 21st Amendment repeal context), Immigration Quotas, Sacco & Vanzetti, Jim Crow, and the 1920s KKK."
+                  }
+                ]
+              },
+              "questionSearchTerm": "sacco and vanzetti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Part two: Bust — Americans’ experiences of the Depression and New Deal, 1929–1945",
+      "dateFence": "1929–1945",
+      "outsideFenceWarning": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The Wall Street Crash and the Great Depression",
+          "dateFence": "1929–1932",
+          "outsideFenceTrap": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945.",
+          "lessonIndex": 4,
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Speculation, Margin Debt & Hidden Economic Cracks & Black Tuesday, Bank Failures & Mass Unemployment",
+              "dateTag": "1927–1929",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did stock market speculation make the American economy fragile by 1929?",
+              "facts": [
+                "Heavy speculation saw investors buy shares \"on the margin\" using just ten per cent cash and ninety per cent borrowed money, inflating share prices even as unsold goods piled up and rural poverty slowed factory orders.",
+                "Panic selling culminated on Black Tuesday (29 October 1929) when sixteen million shares were dumped; investors defaulted on margin loans, causing over five thousand bank failures that wiped out family savings and triggered mass unemployment.",
+                "Specification focus: Causes and impact of the Wall Street Crash 1929: speculation, Black Tuesday, bank failures, and mass unemployment; Experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army 1932."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on speculation, margin debt & hidden economic cracks."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on speculation, margin debt & hidden economic cracks."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "wall street crash"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Breadlines, Hoovervilles & Urban Despair, Farmers, Foreclosures & the Dust Bowl & Herbert Hoover, the Bonus Army & the 1932 Election",
+              "dateTag": "1931–1935",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did falling crop prices and the Dust Bowl ruin rural farmers?",
+              "facts": [
+                "Without federal dole payments, jobless families relied on charity breadlines for soup and bread, sold apples on street corners, and built scrap-wood shanty towns nicknamed Hoovervilles after the President they blamed.",
+                "Already weakened in the 1920s, farmers saw wheat and cotton prices collapse below harvest costs while over-ploughed plains suffered severe drought, creating the Dust Bowl that buried crops and displaced 2.5 million people.",
+                "Herbert Hoover trusted \"rugged individualism\" and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D. Roosevelt a sweeping landslide election win. (Herbert Hoover’s response ‘rugged individualism’ and Franklin D. Roosevelt’s victory in the 1932 election)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1932."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945."
+                  }
+                ]
+              },
+              "questionSearchTerm": "bank failures"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "Franklin D. Roosevelt and the New Deal",
+          "dateFence": "1933–1938",
+          "outsideFenceTrap": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945.",
+          "lessonIndex": 5,
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "The Hundred Days, Banking Reform & Fireside Chats & Immediate Relief: The CCC, FERA & CWA",
+              "dateTag": "March – June 1933",
+              "lessonIndex": 5,
+              "recallPrompt": "How did Roosevelt calm banking panic during the Hundred Days?",
+              "facts": [
+                "FDR closed banks for inspection under the Emergency Banking Act, insured deposits, and broadcast warm Fireside Chats on radio, persuading savers to redeposit $1 billion and allowing Congress to pass fifteen Hundred Days laws.",
+                "The Civilian Conservation Corps (CCC) put three million young men into forest and flood-control camps sending wages home, while Harry Hopkins’s FERA gave $500 million to states for urgent soup kitchens and winter relief jobs.",
+                "Specification focus: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal Wagner Act and Social Security Act."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the hundred days, banking reform & fireside chats."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the hundred days, banking reform & fireside chats."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "hundred days"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Recovery for Farms, Factories & Valleys: AAA, NRA & TVA, The Second New Deal: WPA & the Wagner Act & The Social Security Act & Long-Term Reform",
+              "dateTag": "1935",
+              "lessonIndex": 5,
+              "recallPrompt": "Why did the 1935 Second New Deal widen federal work and trade union protections?",
+              "facts": [
+                "The AAA paid farmers to cut surplus output so prices doubled, the NRA set minimum wages and shorter hours under its Blue Eagle sign, and the TVA built dams that brought electricity, flood control, and jobs to seven southern states.",
+                "Because millions remained jobless in 1935, FDR launched the Second New Deal: the Works Progress Administration (WPA) hired eight million people to build roads, schools, and murals, while the Wagner Act protected trade unions legally.",
+                "Championed by Labour Minister Frances Perkins, the 1935 Social Security Act introduced America’s first federal old-age pensions, unemployment insurance, and disability aid—transforming welfare permanently, despite initially excluding agricultural and domestic workers. (Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1935–1938."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945."
+                  }
+                ]
+              },
+              "questionSearchTerm": "tva"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Effectiveness and opposition to the New Deal",
+          "dateFence": "1933–1939",
+          "outsideFenceTrap": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945.",
+          "lessonIndex": 6,
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "Industrial Workers, Union Gains & Ongoing Hardship & Mixed Results for Women & African Americans",
+              "dateTag": "1935–1939",
+              "lessonIndex": 6,
+              "recallPrompt": "How effective was the New Deal for industrial workers and displaced families?",
+              "facts": [
+                "The Wagner Act helped union membership triple to nine million and enabled victories like the 1937 General Motors strike, yet employers still resisted violently—killing ten strikers in Chicago—and unemployment climbed back to 10.5 million in 1937.",
+                "Women gained Cabinet leadership under Frances Perkins and WPA training, while Mary McLeod Bethune helped Black youths win NYA grants; however, NRA codes allowed lower female pay and Social Security excluded most Black farm and domestic workers.",
+                "Specification focus: Effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on industrial workers, union gains & ongoing hardship."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on industrial workers, union gains & ongoing hardship."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "industrial workers"
+            },
+            {
+              "id": "kt2_3_a2",
+              "title": "Indigenous Americans & the Indian New Deal, Critics from Left & Right: Long, Coughlin & Business Leaders & The Supreme Court Showdown",
+              "dateTag": "1934–1936",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Huey Long, Father Coughlin, and business leaders oppose FDR?",
+              "facts": [
+                "Led by John Collier, the 1934 \"Indian Reorganization Act\" ended the destructive Dawes land sell-offs, recognised tribal self-government and religious freedom, and brought seventy-five thousand Indigenous CCC jobs, though severe poverty and forced assimilation scars persisted.",
+                "Louisiana’s Huey Long argued FDR was too timid and pitched \"Share Our Wealth\" to cap fortunes and fund poor families, while radio priest Father Coughlin urged money nationalisation; conversely, Republicans and business leaders accused FDR of socialism.",
+                "Conservative Supreme Court justices struck down eleven New Deal laws—including the NRA and AAA—for exceeding federal power; FDR’s 1937 bill to pack the Court with six loyal judges failed in Congress, though justices later upheld Social Security. (Critics and opposition: Huey Long ‘Share Our Wealth’, Father Coughlin, Republicans, business leaders, and the Supreme Court)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1935–1937."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945."
+                  }
+                ]
+              },
+              "questionSearchTerm": "huey long"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "Popular culture in the 1930s and the impact of the Second World War",
+          "dateFence": "1930–1945",
+          "outsideFenceTrap": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945.",
+          "lessonIndex": 7,
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "1930s Popular Culture & Escapism: Cinema & Comics & Radio, Jazz & Swing Music Across America",
+              "dateTag": "1930–1939",
+              "lessonIndex": 7,
+              "recallPrompt": "Why did cinema and comics flourish as 1930s escapism during the Great Depression?",
+              "facts": [
+                "Even at the height of hardship, eighty-five million Americans visited cinema halls weekly for twenty-five cents to forget worries in musicals, gangster tales, and Snow White, while comics introduced Depression-fighting heroes like Superman in 1938.",
+                "By 1939, over eighty per cent of families owned a radio for free soap operas, comedies, and FDR’s chats, while energetic jazz and swing music led by Duke Ellington, Count Basie, and Benny Goodman filled dancehalls nationwide.",
+                "Specification focus: Popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on 1930s popular culture & escapism: cinema & comics."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on 1930s popular culture & escapism: cinema & comics."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "escapism"
+            },
+            {
+              "id": "kt2_4_a2",
+              "title": "Lend-Lease, Wartime Production & Economic Recovery, Opportunities & Limits for Women on the Home Front & African Americans, the ‘Double V’ Campaign & Wartime Tensions",
+              "dateTag": "1941–1945",
+              "lessonIndex": 7,
+              "recallPrompt": "What new wartime jobs and tensions shaped women’s lives?",
+              "facts": [
+                "Once war broke out in Europe, the 1941 Lend-Lease Act sent $50 billion in ships, tanks, and food to Britain and Russia; after Pearl Harbor in December 1941, colossal wartime production created seventeen million new jobs and ended unemployment.",
+                "Six million women entered the workforce during the war as \"Rosie the Riveter\" welders, crane operators, and three hundred fifty thousand armed-service auxiliaries, gaining confidence and pay; however, women earned roughly 60% of male wages and millions were dismissed in 1945.",
+                "A. Philip Randolph forced FDR’s 1941 ban on defence-industry discrimination, over a million Black Americans entered war work or forces like the Tuskegee Airmen, yet segregated units and the 1943 Detroit riot sparked the \"Double V\" movement. (Impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans ‘Double V’)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1941–1945."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 2 spans the 1929 Wall Street Crash, Hoover, New Deal (1933–39), 1930s Popular Culture, and Second World War domestic economic recovery, women, and Double V through 1945."
+                  }
+                ]
+              },
+              "questionSearchTerm": "rosie the riveter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Part three: Post-war America, 1945–1973",
+      "dateFence": "1945–1973",
+      "outsideFenceWarning": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Post-war affluence, teenage culture, and McCarthyism",
+          "dateFence": "1945–1960",
+          "outsideFenceTrap": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals.",
+          "lessonIndex": 8,
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "The Post-War Economic Boom & Consumer Society & Suburbs, Levittown & the ‘American Dream’",
+              "dateTag": "1945–1960",
+              "lessonIndex": 8,
+              "recallPrompt": "What fuelled America’s post-war economic boom and new consumer society?",
+              "facts": [
+                "Backed by $140 billion in wartime savings and the 1944 GI Bill’s college and mortgage loans, Americans drove a post-war economic boom and consumer society—buying sixty million cars and putting television sets in nearly ninety per cent of homes by 1960.",
+                "Builder William Levitt used assembly-line methods to construct seventeen thousand affordable homes in Levittown, embodying the ‘American Dream’ of a house, lawn, and car—yet strict \"whites-only\" covenants excluded Black veterans from buying.",
+                "Specification focus: Post-war economic boom, consumer society, suburbs Levittown, the ‘American Dream’, and teenage culture."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on the post-war economic boom & consumer society."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on the post-war economic boom & consumer society."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "consumer society"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Teenage Culture, Rock ’n’ Roll & Generational Tension, The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs & Senator Joseph McCarthy & the Collapse of McCarthyism",
+              "dateTag": "1947–1953",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?",
+              "facts": [
+                "Longer schooling and $10 billion in annual spending money fuelled a distinct teenage culture of drive-in cinemas, leather jackets, and rock ’n’ roll stars like Little Richard and Elvis Presley, shocking elders who feared youth delinquency.",
+                "Soviet expansion, the 1949 atomic bomb, and China’s revolution sparked a Second Red Scare; HUAC jailed ten Hollywood writers and blacklisted hundreds, ex-official Alger Hiss was jailed for perjury, and Julius and Ethel Rosenberg were executed in 1953.",
+                "Wisconsin Senator Joseph McCarthy sparked McCarthyism by waving a claimed list of 205 State Department Communists in 1950, ruining careers without proof until 1954 televised Army hearings and Edward R. Murrow exposed his bullying. (McCarthyism and the Second Red Scare: fear of Communism, HUAC, Alger Hiss, the Rosenbergs, and Senator Joseph McCarthy)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1950–1954."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals."
+                  }
+                ]
+              },
+              "questionSearchTerm": "second red scare"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "The Civil Rights Movement, 1954–1965",
+          "dateFence": "1954–1965",
+          "outsideFenceTrap": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals.",
+          "lessonIndex": 9,
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Brown v. Board of Education (1954) & Emmett Till (1955) & Montgomery Bus Boycott (Rosa Parks) & Little Rock (1957)",
+              "dateTag": "1954–1955",
+              "lessonIndex": 9,
+              "recallPrompt": "Why were Brown v. Board (1954) and Emmett Till turning points?",
+              "facts": [
+                "Thurgood Marshall’s NAACP victory in Brown v. Board of Education (1954) banned segregated schools, though southern states resisted fiercely; in 1955, an all-white jury’s acquittal of fourteen-year-old Emmett Till’s killers shocked the nation.",
+                "Rosa Parks’s 1955 arrest launched the 381-day Montgomery Bus Boycott led by Martin Luther King Jr. until courts banned bus segregation; in 1957, Governor Faubus blocked nine Black teenagers at Little Rock Central High, forcing Eisenhower to send paratroopers.",
+                "Specification focus: Brown v. Board of Education 1954, Emmett Till 1955, Montgomery Bus Boycott Rosa Parks, and Little Rock 1957."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on brown v. board of education (1954) & emmett till (1955)."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on brown v. board of education (1954) & emmett till (1955)."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "brown v. board of education"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Direct Action Escalates: Sit-Ins & Freedom Rides, Birmingham & the March on Washington & Selma, the Civil Rights Act (1964) & Voting Rights Act (1965)",
+              "dateTag": "1963",
+              "lessonIndex": 9,
+              "recallPrompt": "Why were Birmingham and the 1963 March on Washington decisive?",
+              "facts": [
+                "Starting in Greensboro in 1960, seventy thousand students joined non-violent Sit-Ins that desegregated lunch counters in over one hundred cities; in 1961, CORE Freedom Riders braved Klan firebombs in Alabama until Washington enforced integrated interstate travel.",
+                "In spring 1963, Birmingham police chief Bull Connor turned fire hoses and dogs on non-violent child marchers on live TV; that August, 250,000 people joined the March on Washington where Martin Luther King Jr. delivered \"I Have a Dream\".",
+                "Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned literacy tests and tripled Black voter registration in the South. (Direct action and federal law: Sit-Ins, Freedom Rides, March on Washington Martin Luther King Jr., Civil Rights Act 1964, and Voting Rights Act 1965)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1964–1965."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals."
+                  }
+                ]
+              },
+              "questionSearchTerm": "sit-ins"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Malcolm X, Black Power, and urban unrest, 1965–1970",
+          "dateFence": "1965–1970",
+          "outsideFenceTrap": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals.",
+          "lessonIndex": 10,
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "Malcolm X, the Nation of Islam & Criticism of Non-Violence & Urban Riots: Watts (1965), Detroit (1967) & the Kerner Report",
+              "dateTag": "1952–1965",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did Malcolm X and the Nation of Islam reject King’s non-violence?",
+              "facts": [
+                "Leading spokesperson for the Nation of Islam (Black Muslims), Malcolm X dismissed non-violence as humiliating when police attacked peaceful protesters, urging Black pride, self-reliance, and self-defence \"by any means necessary\" until his 1965 assassination.",
+                "Just days after the 1965 Voting Rights Act, police hostility ignited six days of Watts urban riots in Los Angeles killing thirty-four people; by 1967 Detroit and Newark erupted too, leading the 1968 Kerner Report to blame systemic white racism and poverty.",
+                "Specification focus: Malcolm X, the Nation of Islam Black Muslims, and criticism of non-violence."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on malcolm x, the nation of islam & criticism of non-violence."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on malcolm x, the nation of islam & criticism of non-violence."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "malcolm x"
+            },
+            {
+              "id": "kt3_3_a2",
+              "title": "Stokely Carmichael & the Rise of ‘Black Power’, The Black Panthers: Self-Defence & Community Survival & The 1968 Mexico Olympics & Shifting Legacy",
+              "dateTag": "1966–1970",
+              "lessonIndex": 10,
+              "recallPrompt": "Why did Black Panthers win city support yet face police raids?",
+              "facts": [
+                "During June 1966’s Meredith March, SNCC chair Stokely Carmichael rejected slow integration, rallying crowds behind \"Black Power\"—urging African Americans to control their own schools, politics, and businesses while celebrating \"Black is Beautiful\" pride.",
+                "Founded in Oakland in 1966 by Huey Newton and Bobby Seale, the Black Panthers patrolled police legally with shotguns while feeding twenty thousand children free breakfasts; alarmed authorities and FBI COINTELPRO raids killed leaders like Fred Hampton.",
+                "Months after Martin Luther King Jr.’s 1968 assassination sparked riots in over one hundred cities, US sprinters Tommie Smith and John Carlos raised black-gloved fists and wore bare socks at the 1968 Mexico Olympics podium to protest poverty and racism worldwide. (Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots Watts and the Kerner Report)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1968–1970."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals."
+                  }
+                ]
+              },
+              "questionSearchTerm": "black power"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "A changing society: New Frontier, Great Society, and feminism, 1960–1973",
+          "dateFence": "1960–1973",
+          "outsideFenceTrap": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals.",
+          "lessonIndex": 11,
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "John F. Kennedy’s ‘New Frontier’ & Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare & Medicaid",
+              "dateTag": "1961–1963",
+              "lessonIndex": 11,
+              "recallPrompt": "What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?",
+              "facts": [
+                "John F. Kennedy’s \"New Frontier\" raised the minimum wage, funded slum clearance, created the Peace Corps, and sparked the Apollo space race; however, southern Democrats and Republicans blocked his Medicare and education bills until his 1963 assassination.",
+                "Winning a huge 1964 landslide, Lyndon B. Johnson launched the Great Society and War on Poverty: 1965 laws created Medicare (health insurance for over-65s) and Medicaid (medical cover for the poor), cutting overall US poverty from 22% to 12%.",
+                "Specification focus: John F. Kennedy’s ‘New Frontier’ and Lyndon B. Johnson’s ‘Great Society’ Medicare, Medicaid, War on Poverty."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q1–Q3 Interpretations (4+4+8m)",
+                    "text": "Compare content (Q1), author provenance (Q2), and contextual accuracy (Q3) on john f. kennedy’s ‘new frontier’."
+                  },
+                  {
+                    "label": "Q4 Describe Two (4m)",
+                    "text": "Give two distinct, factually precise points on john f. kennedy’s ‘new frontier’."
+                  },
+                  {
+                    "label": "Q6 Two Bullets (12m)",
+                    "text": "Analyse both printed bullets in depth, explain causal links, and reach a decisive verdict (0 SPaG)."
+                  }
+                ]
+              },
+              "questionSearchTerm": "new frontier"
+            },
+            {
+              "id": "kt3_4_a2",
+              "title": "Head Start, Education & Limits of the Great Society, Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW & The Equal Rights Amendment, Roe v. Wade (1973) & Limits",
+              "dateTag": "1963–1970",
+              "lessonIndex": 11,
+              "recallPrompt": "How did Betty Friedan, Equal Pay, and NOW launch feminism?",
+              "facts": [
+                "Johnson’s 1965 Education Act sent $1 billion to poor schools, Head Start prepared deprived toddlers, and Pell grants widened university entry; however, rising overseas military costs squeezed anti-poverty budgets and conservatives claimed welfare created dependency.",
+                "In 1963, Congress passed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" exposed suburban boredom as \"the problem that has no name\"; in 1966 she co-founded NOW to fight job discrimination and win childcare and equality.",
+                "Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s Roe v. Wade ruling legalised first-trimester abortion nationwide. (Second-wave feminism and the women’s movement: Betty Friedan, NOW, Equal Pay Act 1963, Equal Rights Amendment, and Roe v. Wade 1973)."
+              ],
+              "examLens": {
+                "lensType": "AQA Paper 1 Sec A (8145/1A/D)",
+                "points": [
+                  {
+                    "label": "Q5 In What Ways (8m)",
+                    "text": "Trace contrasting impacts across race, class, region, or gender during 1970–1973."
+                  },
+                  {
+                    "label": "Strict Period Fence",
+                    "text": "Part 3 stops cleanly in 1973 with Roe v. Wade and the ERA debate. Strictly EXCLUDE overseas Vietnam War battle tactics and post-1973 political scandals."
+                  }
+                ]
+              },
+              "questionSearchTerm": "war on poverty"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

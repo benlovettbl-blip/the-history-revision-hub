@@ -1,0 +1,1007 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "tours": [
+    {
+      "id": "aqa_ao_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l01_banner",
+        "aqa_america_opportunity_l01_banner"
+      ],
+      "title": "Moving Assembly Line at Henry Ford’s Plant (c.1920)",
+      "eyebrow": "LESSON SCENE SETTER • DETROIT, MICHIGAN",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "credit": "Workers on Henry Ford’s moving flywheel-magneto assembly line, Highland Park, Michigan (National Archives / Wikimedia Commons, Public Domain)",
+      "styleSuffix": "speaking with brisk documentary clarity and analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Moving Line",
+          "scale": 2.0,
+          "originX": 40,
+          "originY": 55,
+          "text": "Look down Henry Ford’s steel track in Michigan. Instead of skilled craftsmen building one motor car from scratch, assembly workers repeat a single bolt-tightening task as heavy castings glide past."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tray After Tray of Parts",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 78,
+          "text": "Check the iron bins stacked beneath the conveyor rail. Standardised bolts, nuts, and flywheels feed straight into workers’ hands, cutting the time to assemble a Model T chassis to just ninety-three minutes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Reaped the Boom?",
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 38,
+          "text": "Notice the relentless pace along the line. Mass production slashed car prices and enriched millions—yet raised an urgent question about the farmers, miners, and mill hands left outside this boom."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l01_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l1_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_appliance_advert.jpg"
+      ],
+      "title": "Sears, Roebuck & Co. “Honor Bilt Modern Homes” Catalogue (1922)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CHICAGO & PHILADELPHIA, 1922",
+      "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+      "credit": "Sears, Roebuck and Co. Modern Homes Mail-Order Catalogue Cover (1922) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp commercial insight and close attention to consumer detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Selling the Suburban Dream",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the bold painted header: Honor Bilt Modern Homes. By nineteen twenty-two, Sears, Roebuck mailed pre-cut timber kit houses and shiny electric appliances directly to towns across the nation."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Georgian Clapboard Ideal",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 36,
+          "text": "Inspect the symmetrical white house nestled among pink garden blooms and gravel steps. Shiny colour catalogues tempted ordinary families to aspire to middle-class comfort—and to buy on hire purchase."
+        },
+        {
+          "id": "b3",
+          "label": "3. Credit and Quiet Debt",
+          "scale": 2.0,
+          "originX": 62,
+          "originY": 88,
+          "text": "Look below at the Chicago and Philadelphia imprint beside Sears’s medallion seal. Easy monthly instalments powered record retail profits, yet tied millions of households to fragile personal debt."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l02_banner",
+        "aqa_america_opportunity_l02_banner"
+      ],
+      "title": "King Oliver’s Jazz Band Poster — Boyd’s Studio (1924)",
+      "eyebrow": "LESSON SCENE SETTER • JAZZ AGE NIGHTLIFE, 1924",
+      "image": "/images/aqa_america_opportunity/l02_banner_jazz_band_1920s.jpg",
+      "credit": "Printed Newspaper Advertisement for King Oliver’s Jazz Orchestra at Boyd’s Studio (1924) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with lively cultural energy and perceptive historical balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crowned Cornet Leader",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 32,
+          "text": "Focus on the silhouetted band across the poster’s stage. Joe “King” Oliver had carried New Orleans jazz north to Chicago along the Great Migration, electrifying urban dance halls."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sunday Night Dance Prices",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 68,
+          "text": "Look at Boyd’s Studio pricing below: Ladies forty cents, Gents one dollar ten. Promoters courted young office clerks and independent single women who kept disposable wages to spend."
+        },
+        {
+          "id": "b3",
+          "label": "3. Liberation or Illusion?",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the line mocking a staid rival: King Oliver taught Isham Jones’ cornet player plenty. Yet while urban clubs celebrated jazz and flappers, did rural and working-class women share that freedom?"
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l02_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_c_women_typists_1920s.jpg"
+      ],
+      "title": "Female Telephone Switchboard Operators (April 1927)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CHESAPEAKE & POTOMAC TELEPHONE CO., 1927",
+      "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
+      "credit": "Telephone Switchboard Operators, Washington, D.C. (April 1927) • US National Archives / Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with measured social curiosity and close eye for workplace change",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Six Bobbed-Hair Operators",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 48,
+          "text": "Study the row of young women perched on steel swivel stools in April nineteen twenty-seven. Short bobbed hair and lighter sleeves show modern city fashions reaching the working day."
+        },
+        {
+          "id": "b2",
+          "label": "2. Switchboard Jacks 20 to 25",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 24,
+          "text": "Look up at the numbered wooden bays: stations twenty through twenty-five bristle with thousands of copper socket holes. Expanding offices and phone networks created two million white-collar jobs for women."
+        },
+        {
+          "id": "b3",
+          "label": "3. Wage Gaps Beneath New Jobs",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 64,
+          "text": "Notice every operator seated in uniform sequence before a supervisor’s bench. New office wages gave young single women modest independence—yet pay stayed far below men’s, and marriage bars ended careers."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l03_banner",
+        "aqa_america_opportunity_l03_banner"
+      ],
+      "title": "Pouring Confiscated Liquor into a New York Sewer (c.1921)",
+      "eyebrow": "LESSON SCENE SETTER • PROHIBITION ENFORCEMENT, NEW YORK",
+      "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+      "credit": "New York City Deputy Police Commissioner John A. Leach watching agents pour liquor into a sewer (Library of Congress, Public Domain)",
+      "styleSuffix": "speaking with dramatic courtroom clarity and sardonic irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Barrel Tipped Over",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 58,
+          "text": "Two men in vests and caps tilt a wooden cask over an open street drain. Under the Eighteenth Amendment and Volstead Act, brewing, selling, or transporting alcohol became a federal crime."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Commissioner Watches",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 36,
+          "text": "Look right at New York Deputy Police Commissioner John Leach, straw boater angled cleanly while a uniformed captain stands beside him. Authorities staged photographs to show the Noble Experiment was winning."
+        },
+        {
+          "id": "b3",
+          "label": "3. Losing the Hidden War",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 28,
+          "text": "Check the stacked crates numbered five-seven-five-four-five behind the police van. For every barrel dumped in daylight, millions of gallons slipped through speakeasies, corrupt officials, and Al Capone’s gangs."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l03_src_e",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l3_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l03_src_e_repeal_prohibition_1933.jpg"
+      ],
+      "title": "Celebrating the Repeal of Prohibition (1933)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • REPEAL NIGHT, 1933",
+      "image": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
+      "credit": "Americans celebrating the repeal of National Prohibition (1933) • New York Times / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp analytical poise about policy collapse",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Straight From the Keg",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 52,
+          "text": "Watch this barroom scene as the Eighteenth Amendment ends in nineteen thirty-three. A man in formal black bow tie leans back to drink directly from the wooden beer keg’s brass tap."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steins and Glass Boots Raised",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 32,
+          "text": "Look right across the upright piano where customers hoist a huge glass tankard and even a tall glass boot of foaming beer. Legal brewing returned overnight with wild public relief."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why the Ban Collapsed",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice the white-coated bartender hoisting the barrel himself. By nineteen thirty-three, the Depression made lost beer taxes too valuable to ignore, and the Twenty-First Amendment abolished Prohibition forever."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l04_banner",
+        "aqa_america_opportunity_l04_banner"
+      ],
+      "title": "Medical Inspection at Ellis Island (Early 20th Century)",
+      "eyebrow": "LESSON SCENE SETTER • PORT OF NEW YORK, US IMMIGRATION SERVICE",
+      "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      "credit": "United States Immigration Service Medical Inspection Card & Ellis Island Inspection Hall • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with calm, humane dignity and forensic attention to bureaucracy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bared Chests in the Hall",
+          "scale": 2.0,
+          "originX": 34,
+          "originY": 42,
+          "text": "Step inside the tiled inspection room at Ellis Island. Steerage passengers from Europe stand with shirts pulled open, awaiting brief seconds of scrutiny that could send them straight back across the Atlantic."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Stamped Landing Card",
+          "scale": 2.05,
+          "originX": 80,
+          "originY": 76,
+          "text": "Inspect the pasted card bottom right: Edward Schlereth, aged twenty-nine, nativity Germany, stamped OK. Earlier migrants needed health clearance; by nineteen twenty-one, strict ethnic quotas barred newcomers before they sailed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Belonged in 1920s America?",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 38,
+          "text": "Watch the uniformed officer measuring the line of anxious faces. Behind the glittering jazz and consumer wealth of the nineteen twenties lay intense fear of immigrants, radicals, and Black citizens."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l04_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l4_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_a_immigration_quota_cartoon.jpg"
+      ],
+      "title": "“The Only Way to Handle It” — 1921 Immigration Quota Cartoon",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • US PRESS CARTOON, 1921",
+      "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+      "credit": "W. A. Rogers / Milton Halladay, 'The Only Way to Handle It' (1921) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with sharp satirical analysis of xenophobic visual rhetoric",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Faceless European Crowd",
+          "scale": 2.0,
+          "originX": 25,
+          "originY": 22,
+          "text": "Look top left under the wooden sign reading Europe. Millions of bundled migrants are drawn packed like a flood inside an enormous tin funnel tilting toward American shores."
+        },
+        {
+          "id": "b2",
+          "label": "2. Uncle Sam’s Three-Percent Gate",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 46,
+          "text": "Focus right on Uncle Sam sliding a narrow metal shutter marked three percent gate across the funnel’s spout—a direct reference to the Emergency Quota Act of nineteen twenty-one."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shutting the Golden Door",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 84,
+          "text": "Check the tiny handful stepping onto the letters U-S below. Three years later, the nineteen twenty-four Johnson-Reed Act tightened quotas further to two percent based on eighteen-ninety census figures."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l05_banner",
+        "aqa_america_opportunity_l05_banner"
+      ],
+      "title": "Crowds Outside the Stock Exchange on Wall Street (October 1929)",
+      "eyebrow": "LESSON SCENE SETTER • NEW YORK FINANCIAL DISTRICT, OCTOBER 1929",
+      "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+      "credit": "Crowd gathering at Broad and Wall Streets during the Stock Market Crash (October 1929) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with taut documentary urgency and solemn weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packed Beneath the Columns",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 56,
+          "text": "Look down into the shadowed stone canyon at the corner of Wall and Broad. Hundreds of worried investors and office workers press against Federal Hall’s steps as share tickers collapse inside."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gridlock Along Broad Street",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 32,
+          "text": "Trace the lines of nineteen-twenties sedans stalled in both directions up the avenue. Between Black Thursday and Black Tuesday in October nineteen twenty-nine, thirty billion dollars in share value vanished."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crash Into Catastrophe",
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 78,
+          "text": "Watch pedestrians hurrying across the wet stone crosswalks below. Why did a stockbroker panic trigger bank failures, twenty-five percent unemployment, and Hoovervilles nationwide?"
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l05_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l5_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_b_breadline_1931.jpg"
+      ],
+      "title": "Unemployed Men in Chicago Soup Kitchen Queue (1931)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CHICAGO, ILLINOIS, 1931",
+      "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+      "credit": "Unemployed men lining up outside Al Capone’s Chicago soup kitchen (1931) • National Archives / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with empathetic restraint and crisp institutional contrast",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Free Soup, Coffee and Doughnuts",
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 16,
+          "text": "Read the hand-painted banner spanning the brick storefront: Free Soup, Coffee and Doughnuts for the Unemployed. In the early Depression, there was no federal unemployment benefit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Overcoats in the Cold Rain",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 62,
+          "text": "Look closely down the damp Chicago pavement. White and Black working men in collars, fedoras, and flat caps stand shoulder to shoulder waiting for a hot mug and a crust of bread."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paid For by Gangsters",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 58,
+          "text": "Notice the doorway beside the painted bailiff’s sign. This very Chicago kitchen was funded by gangster Al Capone—exposing how President Hoover’s rugged individualism failed starving families."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l06_banner",
+        "aqa_america_opportunity_l06_banner"
+      ],
+      "title": "Hoover and Roosevelt Riding to the Inauguration (4 March 1933)",
+      "eyebrow": "LESSON SCENE SETTER • WASHINGTON, D.C., 4 MARCH 1933",
+      "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      "credit": "President Herbert Hoover and President-elect Franklin D. Roosevelt riding to the US Capitol (4 March 1933) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with vivid political contrast and steady narrative control",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Defeated President",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 28,
+          "text": "Look left at outgoing President Herbert Hoover, staring stonily into the street. Four years after promising prosperity, five thousand banks had collapsed and one in four workers stood jobless."
+        },
+        {
+          "id": "b2",
+          "label": "2. Roosevelt’s Confident Glance",
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 32,
+          "text": "Turn right to Franklin Delano Roosevelt, pince-nez gleaming as he flashes an assured smile beneath his silk top hat. Hours later, he told America the only thing to fear was fear itself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bold, Persistent Experimentation",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "text": "Notice the heavy wool blanket tucked neatly over Roosevelt’s paralysed legs inside the open tourer. Within one hundred days, fifteen landmark laws would remake the role of federal government."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l06_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_c_wpa_poster.jpg"
+      ],
+      "title": "Works Progress Administration Poster — “Work Pays America!” (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FEDERAL ART PROJECT, 1936",
+      "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+      "credit": "Federal Art Project WPA Screenprint Poster 'Work Pays America!' (1936) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with clear appreciation of New Deal visual propaganda",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Work, Not Charity Handouts",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the bold arched ribbon at the top: Work Pays America! Roosevelt insisted Second New Deal relief should pay real wages for useful labour rather than humiliating doles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Farmer and Factory Hand United",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 46,
+          "text": "Look at the central handshake across the rising wheat stalk stamped Prosperity. A farm labourer holding a hay rake clasps hands with an industrial builder holding a heavy mallet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Building Schools, Roads and Art",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 90,
+          "text": "Read the bottom stamp: Works Progress Administration, Federal Art Project. The WPA employed eight and a half million people, constructing hospitals, bridges, murals, and posters like this one."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l07_banner",
+        "aqa_america_opportunity_l07_banner"
+      ],
+      "title": "Dorothea Lange, “Migrant Mother” — Nipomo Pea-Pickers Camp (1936)",
+      "eyebrow": "LESSON SCENE SETTER • NIPOMO, CALIFORNIA, MARCH 1936",
+      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      "credit": "Dorothea Lange, Florence Owens Thompson and children at Nipomo pea-pickers' camp (March 1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "styleSuffix": "speaking gently with quiet human sympathy and measured restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Florence Owens Thompson’s Gaze",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 34,
+          "text": "Look into the weathered lines around Florence Owens Thompson’s brow as her fingers brush her chin. When Dorothea Lange photographed this Cherokee mother in March nineteen thirty-six, freezing rain had ruined the pea crop."
+        },
+        {
+          "id": "b2",
+          "label": "2. Children Turning Away",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 54,
+          "text": "Notice her two older children burying their faces into her worn cardigan while a baby sleeps in her lap. Seven families survived here on frozen vegetables and birds the children caught."
+        },
+        {
+          "id": "b3",
+          "label": "3. Limits of the New Deal",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "text": "Pull back to read the whole frame. Lange’s photograph forced Washington to rush twenty thousand pounds of food to Nipomo—yet exposed millions of migrant workers, women, and minorities still left behind."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l07_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l7_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_b_sharecroppers_1936.jpg"
+      ],
+      "title": "Sharecropper Family in Arkansas Cabin Doorway (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CRITTENDEN COUNTY, ARKANSAS, 1936",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "credit": "Sharecropper mother and children in Arkansas (1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "styleSuffix": "speaking quietly with sober respect for rural hardship",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gripping the Cabin Frame",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 28,
+          "text": "Look at the young sharecropper mother standing inside her unpainted pine cabin in Crittenden County, Arkansas. Her right hand grips her cotton dress while her left braces against the doorframe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barefoot on Split Timber",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 58,
+          "text": "Look down at the three young girls peering around her skirts, standing barefoot on rough floorboards beside a metal pail and frayed straw broom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shut Out of Relief",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "text": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l08_banner",
+        "aqa_america_opportunity_l08_banner"
+      ],
+      "title": "J. Howard Miller, “We Can Do It!” Factory Poster (1942)",
+      "eyebrow": "LESSON SCENE SETTER • WESTINGHOUSE WAR PRODUCTION, 1942",
+      "image": "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
+      "credit": "J. Howard Miller, 'We Can Do It!' War Production Co-Ordinating Committee Poster (1942) • US National Archives (Public Domain)",
+      "styleSuffix": "speaking with crisp analytical distinction between wartime myth and fact",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red Bandana and Rolled Sleeve",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 38,
+          "text": "Look closely at J. Howard Miller’s bold poster painted in nineteen forty-two. A factory worker in polka-dot headscarf and blue denim shirt flexes a forearm beneath the slogan We Can Do It!"
+        },
+        {
+          "id": "b2",
+          "label": "2. The Hidden Company Stamp",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 62,
+          "text": "Inspect the tiny round collar pin and footer stamp: Westinghouse Electric, War Production Co-ordinating Committee. This poster hung inside Pittsburgh factories for just two weeks to discourage strikes and boost morale."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real Gains and 1945 Layoffs",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 22,
+          "text": "Step back to ask how far wartime industry transformed society. Six million women entered factories and shipyards—yet most earned lower pay than men and faced pressure to surrender their jobs in nineteen forty-five."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l08_src_c",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l8_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_c_lend_lease_cargo.jpg"
+      ],
+      "title": "M3 Tanks Inside a Converted Detroit Plant (1941–1942)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ARSENAL OF DEMOCRACY, 1942",
+      "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+      "credit": "Tank assembly bay in Chrysler / Detroit Arsenal (1941–1942) • Library of Congress / FSA-OWI (Public Domain)",
+      "styleSuffix": "speaking with brisk industrial scale and economic precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rows of Armoured Hulls",
+          "scale": 2.0,
+          "originX": 54,
+          "originY": 58,
+          "text": "Look down the endless factory floor bathed in daylight from glass curtain walls. Line after line of riveted M3 medium tank hulls move toward final turret assembly."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Cars to War Production",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 22,
+          "text": "Check the massive steel crane gliding beneath the roof trusses. Once Roosevelt’s Lend-Lease contracts and Pearl Harbor orders surged, Detroit car factories converted overnight into the Arsenal of Democracy."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Ended the Slump?",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 52,
+          "text": "Look at the machinists bending inside half-built hulls. Vast wartime spending slashed unemployment from over fourteen percent in nineteen forty to barely over one percent by nineteen forty-four—completing what the New Deal began."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l09_banner",
+        "aqa_america_opportunity_l09_banner"
+      ],
+      "title": "Aerial View of Levittown Suburb, Pennsylvania (1950s)",
+      "eyebrow": "LESSON SCENE SETTER • SUBURBAN HOUSING BOOM, 1950s",
+      "image": "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
+      "credit": "Aerial photograph of Levittown, Pennsylvania (c.1959) • National Archives / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with wry social perspective on post-war abundance and conformity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Curve After Curve of Homes",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 48,
+          "text": "Look across this vast aerial checkerboard of curving avenues and identical pitched roofs. Builders like William Levitt used assembly-line crews to raise a new suburban house every sixteen minutes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Schools, Lawns and Garages",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 72,
+          "text": "Check the tidy new primary school campus bottom left, waiting for baby-boom families backed by cheap GI Bill mortgages. Inside stood washing machines, fitted kitchens, and glowing televisions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Locked Out?",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 24,
+          "text": "Trace those neat green plots toward the distant highway. Racial covenants written into original deeds barred African American veterans from buying homes in Levittown—exposing deep divisions beneath the American Dream."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l09_src_b",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l9_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_b_huac_hearings.jpg"
+      ],
+      "title": "Ronald Reagan Testifying Before HUAC (October 1947)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WASHINGTON, D.C., OCTOBER 1947",
+      "image": "/images/aqa_america_opportunity/l09_src_b_huac_hearings.jpg",
+      "credit": "Screen Actors Guild president Ronald Reagan testifying before the House Un-American Activities Committee (October 1947) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with tense political clarity on Cold War anxiety at home",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollywood Before Congress",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 24,
+          "text": "Study film actor and union leader Ronald Reagan leaning into witness-table microphones in October nineteen forty-seven. Congress’s House Un-American Activities Committee summoned studio witnesses to hunt suspected Communists."
+        },
+        {
+          "id": "b2",
+          "label": "2. Microphones of Public Suspicion",
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 62,
+          "text": "Look down at the trio of chrome radio and newsreel microphones capturing every hesitation. Ten writers and directors—the Hollywood Ten—who refused to answer political questions were jailed and blacklisted."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Road to McCarthyism",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 48,
+          "text": "Read the harsh contrast behind those horn-rimmed glasses. Even before Senator Joseph McCarthy waved his famous list in nineteen fifty, fear of Soviet espionage was silencing dissent across American workplaces."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l10_banner",
+        "aqa_america_opportunity_l10_banner"
+      ],
+      "title": "March on Washington for Jobs and Freedom (28 August 1963)",
+      "eyebrow": "LESSON SCENE SETTER • WASHINGTON, D.C., 28 AUGUST 1963",
+      "image": "/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg",
+      "credit": "Civil rights leaders marching during the March on Washington for Jobs and Freedom (28 August 1963) • US National Archives (Public Domain)",
+      "styleSuffix": "speaking with poised moral seriousness and historic clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. King and the Lapel Badge",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 54,
+          "text": "Look closely at the white badge pinned to Martin Luther King Jr.’s dark jacket: March on Washington for Jobs and Freedom, August twenty-eighth, nineteen sixty-three. Two hundred and fifty thousand marchers walked beside him."
+        },
+        {
+          "id": "b2",
+          "label": "2. NOW! Above the Crowd",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 16,
+          "text": "Glance upward at the bold printed placards reading NOW! and Employment. Veterans, church leaders, white allies, and young student activists stood shoulder to shoulder linking voting rights with fair jobs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Non-Violent Direct Action",
+          "scale": 1.9,
+          "originX": 62,
+          "originY": 46,
+          "text": "Notice the calm discipline on every face before the Lincoln Memorial. From Rosa Parks’s bus boycott to Birmingham and Selma, grassroots discipline forced hesitant federal politicians to dismantle legal Jim Crow."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l10_src_a",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l10_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_a_little_rock_1957.jpg"
+      ],
+      "title": "101st Airborne Escorting the Little Rock Nine (September 1957)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CENTRAL HIGH SCHOOL, LITTLE ROCK, 1957",
+      "image": "/images/aqa_america_opportunity/l10_src_a_little_rock_1957.jpg",
+      "credit": "US Army 101st Airborne Division troops escorting Black students to Central High School, Little Rock (September 1957) • National Archives (Public Domain)",
+      "styleSuffix": "speaking with taut historical drama and constitutional precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stepping Out Under Guard",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 44,
+          "text": "Watch this teenager clutching her schoolbooks in a pleated skirt beside an open station wagon in September nineteen fifty-seven. Nine Black pupils had dared claim their legal right to attend all-white Central High."
+        },
+        {
+          "id": "b2",
+          "label": "2. Federal Troops on Arkansas Streets",
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 46,
+          "text": "Read the bumper stencil on the Army jeep behind her: One-Oh-First Airborne, Three-Two-Seven. Because Governor Orval Faubus defied the Supreme Court’s Brown ruling, President Eisenhower sent federal paratroopers to enforce integration."
+        },
+        {
+          "id": "b3",
+          "label": "3. Television Turns the Nation",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 48,
+          "text": "Look at the steel-helmeted soldier guiding the student inside. Nightly news cameras brought Arkansas mobs and armed escorts into suburban living rooms—shaming Washington into acting."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l11_banner",
+        "aqa_america_opportunity_l11_banner"
+      ],
+      "title": "Black Power Salute at the Mexico City Olympics (October 1968)",
+      "eyebrow": "LESSON SCENE SETTER • MEXICO CITY OLYMPIC STADIUM, OCTOBER 1968",
+      "image": "/images/aqa_america_opportunity/l11_banner_mexico_olympics_1968.jpg",
+      "credit": "Tommie Smith and John Carlos on the 200m medal podium with Peter Norman, Mexico City Olympics (October 1968) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with vivid symbolic precision and quiet intensity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gloved Fist Against the Sky",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 28,
+          "text": "Look up at gold medallist Tommie Smith on podium one, number three-zero-seven, bowing his head while the Star-Spangled Banner plays. Raised above him are a single black-gloved fist and a track shoe held in silent protest."
+        },
+        {
+          "id": "b2",
+          "label": "2. Black Socks Without Shoes",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 54,
+          "text": "Inspect the podium steps beneath Smith and bronze medallist John Carlos, number two-five-four. Both sprinters stood in black socks to symbolise Black poverty across the United States."
+        },
+        {
+          "id": "b3",
+          "label": "3. Beyond Civil Rights Laws",
+          "scale": 1.9,
+          "originX": 18,
+          "originY": 52,
+          "text": "Notice silver medallist Peter Norman on the left, wearing an Olympic human rights badge in solidarity. Even after nineteen sixty-five voting laws, northern poverty and police brutality fuelled Malcolm X’s challenge and Black Power."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l11_src_c",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l11_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_c_detroit_1967.jpg"
+      ],
+      "title": "Gutted Homes After the Detroit Urban Riot (July 1967)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • DETROIT, MICHIGAN, JULY 1967",
+      "image": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
+      "credit": "Burned brick residential ruins in Detroit after the July 1967 urban riots • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sober gravity about urban inequality and the Kerner Commission",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hollow Brick Shells",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 44,
+          "text": "Look at this scorched Detroit street after five days of unrest in July nineteen sixty-seven. Only blackened brick chimneys and hollow front porches remain standing above piles of shattered timber."
+        },
+        {
+          "id": "b2",
+          "label": "2. Neighbours Beside Ashes",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 46,
+          "text": "Notice the intact neighbouring house standing untouched right beside the rubble. Forty-three people died in Detroit alone—most of them African American residents caught between fires and armed patrols."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Kerner Commission Verdict",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 56,
+          "text": "President Johnson’s Kerner Report investigated the explosions from Watts to Newark and Detroit. Its plain warning in nineteen sixty-eight declared America was moving toward two societies—one Black, one white—separate and unequal."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "aqa_america_opportunity_aqa_america_opportunity_l12_banner",
+        "aqa_america_opportunity_l12_banner"
+      ],
+      "title": "Women’s Strike for Equality March (26 August 1970)",
+      "eyebrow": "LESSON SCENE SETTER • WOMEN’S LIBERATION MARCH, 1970",
+      "image": "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
+      "credit": "Women’s Strike for Equality / GWU Women’s Liberation marchers (August 1970) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with brisk clarity on second-wave feminism and constitutional debate",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Students, Workers and Wives",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 46,
+          "text": "Read the broad cloth banner carried across the street on the right: Women’s Liberation—Students, Employees, Faculty, Wives, Neighbours. Fifty years to the day after women won the vote, marches filled cities nationwide."
+        },
+        {
+          "id": "b2",
+          "label": "2. Demands Written by Hand",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 60,
+          "text": "Zoom onto the hand-lettered placards down the centre lane: I’m a Second Class Citizen, Women Demand Equality, and Free Abortion on Demand. Different generations argued together for workplace, legal, and bodily autonomy."
+        },
+        {
+          "id": "b3",
+          "label": "3. How Far Had America Changed?",
+          "scale": 1.9,
+          "originX": 26,
+          "originY": 48,
+          "text": "Look left along the marching ranks under the banner Women Demand Equality. From Kennedy’s New Frontier and Johnson’s Great Society to NOW, the Equal Rights Amendment, and Roe v. Wade, nineteen seventy-three marked both triumph and fierce backlash."
+        }
+      ]
+    },
+    {
+      "id": "aqa_ao_l12_src_e",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "aqa_america_opportunity_l12_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_e_supreme_court_1973.jpg"
+      ],
+      "title": "United States Supreme Court Building (Roe v. Wade, 1973)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WASHINGTON, D.C., JANUARY 1973",
+      "image": "/images/aqa_america_opportunity/l12_src_e_supreme_court_1973.jpg",
+      "credit": "West Pediment of the United States Supreme Court Building, Washington, D.C. • Library of Congress / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with constitutional clarity on landmark legal transformation",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Equal Justice Under Law",
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 22,
+          "text": "Read the four words carved deep above the Corinthian columns: Equal Justice Under Law. Across half a century, decisions inside these marble walls reshaped schooling, contraception, and privacy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the 1973 Ruling",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 54,
+          "text": "Look down between the tall marble shafts toward the bronze courtroom doors. In January nineteen seventy-three, justices ruled seven-to-two in Roe v. Wade that a constitutional right to privacy protected early abortion nationwide."
+        },
+        {
+          "id": "b3",
+          "label": "3. Progress and New Divisions",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 78,
+          "text": "Step back down the sunlit marble steps. While feminism and Great Society laws expanded legal rights by nineteen seventy-three, Stop ERA campaigns and deep social divisions showed that America’s battle over equality was far from finished."
+        }
+      ]
+    }
+  ]
+}

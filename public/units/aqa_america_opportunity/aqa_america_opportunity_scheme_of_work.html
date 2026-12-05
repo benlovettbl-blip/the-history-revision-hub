@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>America, 1920–1973: Opportunity and inequality • Walk-In Teacher Guide &amp; Scheme of Work (13 Pages) | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #1e3a5f;
+      --accent-dark: #0f172a;
+      --accent-soft: #f0f9ff;
+      --accent-border: #bae6fd;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 1.1mm;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 1.2mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 3.0mm 4.0mm;
+      border-bottom: 2.5px solid #f59e0b;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  thead th { color: #ffffff !important; }
+[data-page-kind="overview"] tbody td { padding-top: 0.68mm !important; padding-bottom: 0.68mm !important; line-height: 1.16 !important; }
+</style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">America, 1920–1973: Opportunity and inequality &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 13 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=aqa_america_opportunity">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/aqa_america_opportunity_scheme_of_work.pdf" download>&darr; Download PDF (13p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>THE HISTORY REVISION HUB &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">AQA GCSE (9–1) History • Paper 1 Section A Option AD (8145/1A/D)</span>
+          <span class="hero-pill">Staff Guide &bull; 12 Enquiries &bull; 13 Pages A4</span>
+        </div>
+        <h1 class="hero-title">America, 1920–1973: Opportunity and inequality</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> AQA GCSE (9–1) History Paper 1 Section A Option AD: America, 1920–1973: Opportunity and inequality (8145/1A/D).
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">AQA Option 1A/D traces domestic social and economic change across 1920–1973: Part 1 covers the 1920s boom, farmers/old industries, jazz/flappers, Prohibition, and Red Scare/quotas/Jim Crow/KKK; Part 2 covers the Wall Street Crash…</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Strict AQA Paper 1A Tariffs (40 marks, 0 SPaG, 60 mins): Q1 Interp Difference (4m content only), Q2 Why Interps Differ (4m provenance…
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Classroom Textbook:</strong> 28 Pages (or 3 × 12p) • Pure reading narrative</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Pupil Workbook:</strong> 32 Pages (Unified Saddle-Stitch) • 5-Stage Spine + Tasks + Staff Mark Scheme</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Retrieval Companion:</strong> 120 Qs • 16 Pages + Rear Marking Bank</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Mastery Exam Pack:</strong> 3 × 40-Mark AQA 1A Mocks • Exam Papers &amp; WAGOLLs</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Pastoral &amp; Historical Safeguarding Note: Teach Jim Crow segregation, Ku Klux Klan terror, lynching, the murder of Emmett Till, and Depression/Dust Bowl poverty with solemn historical dignity.
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 12 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f172a; color:#ffffff;">
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:13mm; font-weight:800;">Enq #</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:86mm; font-weight:800;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:52mm; font-weight:800;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:38mm; font-weight:800;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The 1920s Economic ‘Boom’: Mass Production, Republican…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the 1920s economic ‘boom’ enrich millions of Americans while…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.1 The 1920s economic ‘boom’: benefits, advertising, consumerism, hire…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Roaring Twenties Popular Culture &amp; the Changing Lives…</strong>
+          <span style="color:#475569; font-style:italic;"> — How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.2 Social and cultural developments: popular culture and entertainment…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 12…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Prohibition, Speakeasies &amp; Organised Crime: Why the…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Prohibition fail to stop drinking and instead unleash organised…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.3 Prohibition and organised crime: Prohibition (18th Amendment and…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">A Divided Society: Immigration Restrictions, the Red…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did racism, fear of immigrants, and intolerance surge inside 1920s…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">1.4 A divided society: immigration restrictions (Emergency Quota Act 1921…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 12…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Wall Street Crash (1929) &amp; the Great Depression…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the 1929 Wall Street Crash spiral into the Great Depression and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.1 The Wall Street Crash and the Great Depression: causes and impact of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 12…</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Franklin D. Roosevelt’s New Deal transform the role of the US…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.2 Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Effectiveness &amp; Opposition to the New Deal (1933–1939)</strong>
+          <span style="color:#475569; font-style:italic;"> — Who benefited most from the New Deal—and why did it provoke fierce…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.3 Effectiveness and opposition to the New Deal: effectiveness of the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 8…</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">1930s Popular Culture &amp; the Impact of the Second World…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the Second World War finally end the Great Depression—and how far…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">2.4 Popular culture in the 1930s and the impact of the Second World War…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Post-War Affluence, Teenage Culture &amp; McCarthyism…</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did 1950s America combine booming consumer prosperity with anxious…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.1 Post-war affluence, teenage culture, and McCarthyism: post-war…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Civil Rights Movement: Boycotts, Direct Action &amp;…</strong>
+          <span style="color:#475569; font-style:italic;"> — How did non-violent grassroots campaigns force federal lawmakers to…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.2 The Civil Rights Movement, 1954–1965: Brown v.</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 12…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Malcolm X, Black Power &amp; Urban Unrest (1965–1970)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did many younger African Americans reject non-violence for Black…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.3 Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 8 marks + 12 marks (0 SPaG)</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">New Frontier, Great Society &amp; the Women’s Movement…</strong>
+          <span style="color:#475569; font-style:italic;"> — How far did federal reforms under JFK and LBJ—and the rise of second-wave…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">3.4 A changing society: New Frontier, Great Society, and feminism…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">4 marks + 4 marks + 8 marks + 4 marks + 12…</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (GCSE)</span>
+      <span class="sow-pill">Page 1 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.1</span>
+            <h2 class="enquiry-h2">The 1920s Economic ‘Boom’: Mass Production, Republican Policies &amp; Inequality (1920–1929)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.1 The 1920s economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production (Henry Ford and the motor industry); Republican policies…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 1.1, pupils examine Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind? Structured around five chronological or thematic stages (Mass Production → Credit &amp; Ads → Republican Rule → Stock Surge → Left Behind), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Henry Ford, Mass Production &amp; the Motor Industry: How did Henry Ford and mass production drive the 1920s economic ‘boom’?</li><li class="body-copy">Consumerism, Advertising &amp; Hire Purchase: Why did advertising and hire purchase transform everyday American consumerism?</li><li class="body-copy">Republican Policies &amp; the Stock Market Boom: How did Republican policies encourage industrial growth and the stock market boom?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The First World War • Q2: The US Constitution • Q3: Congress • Q4: Ellis Island • Q5: Republicans and Democrats
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals that mail-order firms like Sears packaged home ownership and modern living…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B explains that splitting assembly into fast, repetitive single-step tasks boosted…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows gruelling, dangerous manual labour inside Appalachian coal mines, proving…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Both Sources C and D show workers in old staple industries—coal and cotton…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows farmers were squeezed by collapsing wheat prices after European recovery…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason for the 1920s economic ‘boom’: • mass production and the motor industry…</em>
+          &rarr; <strong>Core Model Argument:</strong> Mass production and the motor industry provided the core technological engine that transformed American manufacturing and daily life. Henry Ford’s moving assembly line slashed Model T prices from $850 to $295, putting…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.2</span>
+            <h2 class="enquiry-h2">Roaring Twenties Popular Culture &amp; the Changing Lives of Women (1920–1929)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate American women?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.2 Social and cultural developments: popular culture and entertainment: jazz, cinema (talkies), radio, sport, and the motor car; changing lives of women…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 1.2, pupils examine How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate American women? Structured around five chronological or thematic stages (Jazz Age → Talkies &amp; Radio → Sport &amp; Cars → Flapper Freedom → Rural Limits), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Jazz Age, Cinema &amp; ‘Talkies’: How did jazz and cinema transform popular culture in the 1920s?</li><li class="body-copy">Radio, Spectator Sport &amp; the Motor Car: In what ways did radio, sport, and the motor car change leisure habits?</li><li class="body-copy">The Vote &amp; New Jobs for Urban Women: What political and employment gains did women make in the 1920s?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate American women?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: From $850 to $295 • Q2: Take goods home for a small deposit and pay… • Q3: Kept government rules, trade unions, and inspect… • Q4: European farms recovered after WWI and foreign… • Q5: Around one-third (33%)
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows that commercial radio stations broadcast Black jazz musicians such as King…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> From the grand stone facade and illuminated marquee in Source B, historians can infer that…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows that expanding telephone and office firms gave young women clean, salaried…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> The writer openly rejects Victorian chaperones and restrictive dress codes, linking her…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows exhausting manual housework without electric machines in a modest kitchen…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was more important in changing the lives of American women in the 1920s: • new jobs and the vote • the…</em>
+          &rarr; <strong>Core Model Argument:</strong> New jobs and the vote laid the essential practical and legal foundations for female independence during the 1920s. Winning the Nineteenth Amendment in August 1920 finally made women equal federal citizens across most…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.3</span>
+            <h2 class="enquiry-h2">Prohibition, Speakeasies &amp; Organised Crime: Why the ‘Noble Experiment’ Failed (1920–1933)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Prohibition fail to stop drinking and instead unleash organised crime across America?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.3 Prohibition and organised crime: Prohibition (18th Amendment and Volstead Act): moral, religious, and wartime reasons for banning alcohol; speakeasies…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 1.3, pupils examine Why did Prohibition fail to stop drinking and instead unleash organised crime across America? Structured around five chronological or thematic stages (Why Ban Drink? → Speakeasies → Bootleggers → Al Capone → 1933 Repeal), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The 18th Amendment, Volstead Act &amp; Reasons for Prohibition: Why did moral reformers win Prohibition in January 1920?</li><li class="body-copy">Speakeasies, Bootleggers &amp; Homemade Moonshine: How did speakeasies and bootleggers keep illegal alcohol flowing across America?</li><li class="body-copy">Weak Enforcement &amp; Widespread Police Corruption: Why were federal agents and local police unable to stop illegal alcohol?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Prohibition fail to stop drinking and instead unleash organised crime across America?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Prohibition failed because millions kept drinking, gang violence shocked citizens, and federal tax prosecutors jailed Capone in 1931; after the Depression struck, FDR backed the 21st Amendment…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: New Orleans • Q2: Ten million • Q3: The right to vote • Q4: Short skirts, bobbed hair, makeup, jazz dancing… • Q5: Over eighty-five per cent
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals that groups like the Anti-Saloon League mobilised disciplined, long-term…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows that instead of stopping drinking, Prohibition made illegal speakeasies…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C explains that federal agents’ low weekly wages ($48) were dwarfed by massive…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Capone rightly points out that wealthy customers funded his illegal supply, yet as a gang…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E captures public joy that legal beer had returned, ending thirteen years of…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why Prohibition failed in the United States: • the rise of organised…</em>
+          &rarr; <strong>Core Model Argument:</strong> The rise of organised crime and systemic corruption visibly destroyed the credibility of Prohibition. Bootlegging handed a massive untaxed monopoly to ruthless mobs like Al Capone’s Chicago gang, which earned sixty…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.4</span>
+            <h2 class="enquiry-h2">A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow &amp; the Ku Klux Klan (1920–1929)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did racism, fear of immigrants, and intolerance surge inside 1920s &quot;Land of Opportunity&quot;?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 1.4 A divided society: immigration restrictions (Emergency Quota Act 1921 and National Origins Act 1924), the Red Scare, and Sacco and Vanzetti; racial tension: Jim…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle racist violence, mob lynching, KKK terror, Emmett Till’s murder, Depression family destitution, and 1960s police/riot clashes with calm historical dignity—foregrounding minority and working-class human…</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 1.4, pupils examine Why did racism, fear of immigrants, and intolerance surge inside 1920s &quot;Land of Opportunity&quot;? Structured around five chronological or thematic stages (Red Scare → Quota Acts → Sacco &amp; Vanzetti → Jim Crow South → KKK Revival), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Red Scare &amp; Palmer Raids: What sparked the 1919–1920 Red Scare and how did authorities respond?</li><li class="body-copy">Closing the Door: 1921 &amp; 1924 Immigration Restrictions: How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?</li><li class="body-copy">The Trial of Sacco and Vanzetti: Why did the trial and execution of Sacco and Vanzetti divide public opinion?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did racism, fear of immigrants, and intolerance surge inside 1920s &quot;Land of Opportunity&quot;?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Inspired by the 1915 film Birth of a Nation, the revived Ku Klux Klan reached 5 million members across northern and midwestern states targeting Black people, Catholics, Jews, and immigrants…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: 18th Amendment • Q2: Speakeasies • Q3: Fifteen hundred to three thousand agents • Q4: Al Capone • Q5: Tax evasion
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A depicts European migrants as an overwhelming flood pouring through a funnel into…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Vanzetti maintains his complete innocence of the robbery-murder and insists he was…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C highlights southern push factors—lack of legal rights, starved Black schools, and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows that legal segregation separated Black and white travellers physically into…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves that African Americans did not passively accept racial violence; led by the…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration (the…</em>
+          &rarr; <strong>Core Model Argument:</strong> Fear of communism and immigration ignited sharp federal intolerance immediately after the First World War. Inspired by the 1917 Russian Revolution, four million 1919 strikers, and anarchist bombings, the Red Scare…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.1</span>
+            <h2 class="enquiry-h2">The Wall Street Crash (1929) &amp; the Great Depression (1929–1932)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.1 The Wall Street Crash and the Great Depression: causes and impact of the Wall Street Crash (1929): speculation, Black Tuesday, bank failures, and mass…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle racist violence, mob lynching, KKK terror, Emmett Till’s murder, Depression family destitution, and 1960s police/riot clashes with calm historical dignity—foregrounding minority and working-class human…</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 2.1, pupils examine Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office? Structured around five chronological or thematic stages (Margin Bubble → Black Tuesday → Hoovervilles → Dust Bowl → Bonus Army &amp; 1932), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Speculation, Margin Debt &amp; Hidden Economic Cracks: Why did stock market speculation make the American economy fragile by 1929?</li><li class="body-copy">Black Tuesday, Bank Failures &amp; Mass Unemployment: How did Black Tuesday spark bank failures and mass unemployment?</li><li class="body-copy">Breadlines, Hoovervilles &amp; Urban Despair: What hardships hit jobless families in breadlines and Hoovervilles?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Herbert Hoover trusted &quot;rugged individualism&quot; and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The 1917 Russian Revolution • Q2: Capped arrivals at 357,000 and 3% of 1910… • Q3: Two Italian-born anarchists convicted of a 1920… • Q4: Strict segregation across schools, hospitals… • Q5: The Birth of a Nation
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A reveals overwhelming panic on the trading floor, where selling happened so fast…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows neatly dressed, out-of-work citizens forced to queue for basic soup and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows an immense dark wall of loose topsoil rolling over entire towns…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D portrays Roosevelt as energetic, approachable, and connected directly with…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows patriotic war veterans and their families violently tear-gassed and burned…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why Herbert Hoover lost the 1932 presidential election: • his belief in…</em>
+          &rarr; <strong>Core Model Argument:</strong> Herbert Hoover’s stubborn faith in ‘rugged individualism’ alienated millions of voters across three agonising winters of collapse. Because Hoover insisted that direct federal welfare would sap self-reliance, Washington…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.2</span>
+            <h2 class="enquiry-h2">Franklin D. Roosevelt, the Hundred Days &amp; the Alphabet Agencies (1933–1938)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.2 Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal (Wagner Act and Social Security Act)…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 2.2, pupils examine How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938? Structured around five chronological or thematic stages (Hundred Days → Relief &amp; CCC → AAA, NRA &amp; TVA → Second New Deal → Social Security), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Hundred Days, Banking Reform &amp; Fireside Chats: How did Roosevelt calm banking panic during the Hundred Days?</li><li class="body-copy">Immediate Relief: The CCC, FERA &amp; CWA: How did Alphabet Agencies like FERA and the CCC aid relief?</li><li class="body-copy">Recovery for Farms, Factories &amp; Valleys: AAA, NRA &amp; TVA: How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor…</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Championed by Labour Minister Frances Perkins, the 1935 Social Security Act introduced America’s first federal old-age pensions, unemployment insurance, and disability aid—transforming welfare…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Paying roughly ten per cent deposit and borrowin… • Q2: Panicked investors dumped sixteen million… • Q3: Evicted families mocked the President with… • Q4: Oklahoma, Kansas, Texas, and Colorado • Q5: Urged churches and mayors to manage relief
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows monumental federal engineering at Norris Dam, proving the TVA tackled…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Roosevelt used plain, reassuring language as if sitting in listeners’ living rooms to stop…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C promotes the dignity of earned wages over charity dole, portraying WPA…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows the CCC rescued malnourished youths with healthy food and purposeful outdoor…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E marks the birth of federal welfare in America: for the first time, Washington…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating…</em>
+          &rarr; <strong>Core Model Argument:</strong> Restoring confidence in banks and launching immediate relief jobs saved the United States from complete collapse in 1933. Under the Emergency Banking Act and his calm radio Fireside Chats, Roosevelt halted panic runs…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.3</span>
+            <h2 class="enquiry-h2">Effectiveness &amp; Opposition to the New Deal (1933–1939)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.3 Effectiveness and opposition to the New Deal: effectiveness of the New Deal for industrial workers, women, African Americans, and Indigenous Americans; critics…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 2.3, pupils examine Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court? Structured around five chronological or thematic stages (Workers &amp; Migrants → Women &amp; Black Gains → Indigenous Reforms → Left &amp; Right Critics → Supreme Court), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Industrial Workers, Union Gains &amp; Ongoing Hardship: How effective was the New Deal for industrial workers and displaced families?</li><li class="body-copy">Mixed Results for Women &amp; African Americans: Why did the New Deal bring only limited progress for women and African Americans?</li><li class="body-copy">Indigenous Americans &amp; the Indian New Deal: How did the 1934 &quot;Indian Reorganization Act&quot; change life for Indigenous Americans?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Conservative Supreme Court justices struck down eleven New Deal laws—including the NRA and AAA—for exceeding federal power; FDR’s 1937 bill to pack the Court with six loyal judges failed in…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Ordered a four-day bank holiday so sound banks… • Q2: Unemployed unmarried young men aged 18–25 for… • Q3: Paid farmers subsidies to plough up cotton • Q4: Over eight million • Q5: Frances Perkins
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows car workers using bold sit-down tactics backed by community solidarity and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B depicts severe deprivation inside a rural sharecropper cabin in 1936, proving that…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Wealthy industrialists resented federal wage rules, pro-union legislation, and higher taxes…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Long appealed directly to impoverished working-class voters across the country with bold…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E explains that although segregation remained unbroken, New Deal training and relief…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 8 marks]</strong>
+          <em>Q5. In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal?</em>
+          &rarr; <strong>Core Model Argument:</strong> Because Roosevelt compromised with conservative Democrats and faced fierce judicial hurdles, New Deal benefits varied starkly between social groups.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="9" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 8 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.4</span>
+            <h2 class="enquiry-h2">1930s Popular Culture &amp; the Impact of the Second World War (1930–1945)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 2.4 Popular culture in the 1930s and the impact of the Second World War: popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 2.4, pupils examine Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans? Structured around five chronological or thematic stages (Cinema &amp; Comics → Radio &amp; Swing → Lend-Lease Boom → Women War Work → Double V Struggle), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">1930s Popular Culture &amp; Escapism: Cinema &amp; Comics: Why did cinema and comics flourish as 1930s escapism during the Great Depression?</li><li class="body-copy">Radio, Jazz &amp; Swing Music Across America: How did radio, jazz, and swing music shape everyday 1930s life?</li><li class="body-copy">Lend-Lease, Wartime Production &amp; Economic Recovery: How did Lend-Lease and the Second World War finally deliver economic recovery?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> A. Philip Randolph forced FDR’s 1941 ban on defence-industry discrimination, over a million Black Americans entered war work or forces like the Tuskegee Airmen, yet segregated units and the 1943…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Nine million • Q2: Mary McLeod Bethune • Q3: John Collier • Q4: Tax fortunes above five million to fund every… • Q5: The NRA and the AAA
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A captures the energy of big-band swing that captivated youth nationwide, while…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows that cheap matinee tickets gave stressed families temporary warmth, comfort…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows vast mass-production car factories converted to round-the-clock heavy tank…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D links fighting Nazi racial supremacy overseas directly to ending Jim Crow…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows women excelling in skilled heavy engineering during wartime emergency, yet…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why America recovered economically and changed socially by 1945: • FDR’s…</em>
+          &rarr; <strong>Core Model Argument:</strong> FDR’s New Deal agencies laid indispensable foundations between 1933 and 1939 by halting collapse and transforming social rights. The Emergency Banking Act stopped bank runs, the CCC and WPA supplied emergency wages to…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 9 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="10" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 9 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.1</span>
+            <h2 class="enquiry-h2">Post-War Affluence, Teenage Culture &amp; McCarthyism (1945–1960)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did 1950s America combine booming consumer prosperity with anxious fears of youth rebellion and Communism?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.1 Post-war affluence, teenage culture, and McCarthyism: post-war economic boom, consumer society, suburbs (Levittown), the ‘American Dream’, and teenage culture…
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 3.1, pupils examine Why did 1950s America combine booming consumer prosperity with anxious fears of youth rebellion and Communism? Structured around five chronological or thematic stages (Post-War Boom → Suburbs &amp; Dream → Teenage Culture → Second Red Scare → McCarthyism Fall), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">The Post-War Economic Boom &amp; Consumer Society: What fuelled America’s post-war economic boom and new consumer society?</li><li class="body-copy">Suburbs, Levittown &amp; the ‘American Dream’: How did Levittown suburbs show both prosperity and inequality?</li><li class="body-copy">Teenage Culture, Rock ’n’ Roll &amp; Generational Tension: Why did 1950s teenage culture excite youth yet alarm parents?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did 1950s America combine booming consumer prosperity with anxious fears of youth rebellion and Communism?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Wisconsin Senator Joseph McCarthy sparked McCarthyism by waving a claimed list of 205 State Department Communists in 1950, ruining careers without proof until 1954 televised Army hearings and…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Eighty-five million • Q2: Over eighty per cent • Q3: Sent fifty billion dollars of tanks, planes… • Q4: Over six million • Q5: By threatening a 100,000-strong Black march on…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A exposes how Levittown offered generous modern comfort and affordable home…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows even famous Hollywood figures compelled before federal microphones in…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Conservative adults feared cars, spending money, and cross-racial rock ’n’ roll gave…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Convicting an ordinary American couple of leaking atomic secrets to Stalin convinced…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows a lone Republican Senator risking political backlash inside her own party to…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): •…</em>
+          &rarr; <strong>Core Model Argument:</strong> International Cold War shocks and dramatic domestic spy trials laid the essential foundation for the Second Red Scare before Joseph McCarthy rose to fame.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 10 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="11" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 10 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.2</span>
+            <h2 class="enquiry-h2">The Civil Rights Movement: Boycotts, Direct Action &amp; Federal Laws (1954–1965)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did non-violent grassroots campaigns force federal lawmakers to dismantle southern Jim Crow laws by 1965?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.2 The Civil Rights Movement, 1954–1965: Brown v. Board of Education (1954), Emmett Till (1955), Montgomery Bus Boycott (Rosa Parks), and Little Rock (1957)…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle racist violence, mob lynching, KKK terror, Emmett Till’s murder, Depression family destitution, and 1960s police/riot clashes with calm historical dignity—foregrounding minority and working-class human…</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 3.2, pupils examine How did non-violent grassroots campaigns force federal lawmakers to dismantle southern Jim Crow laws by 1965? Structured around five chronological or thematic stages (Brown &amp; Emmett Till → Boycott &amp; Little Rock → Sit-Ins &amp; Rides → 1963 March → 1964–65 Laws), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Brown v. Board of Education (1954) &amp; Emmett Till (1955): Why were Brown v. Board (1954) and Emmett Till turning points?</li><li class="body-copy">Montgomery Bus Boycott (Rosa Parks) &amp; Little Rock (1957): How did the Montgomery Bus Boycott and Little Rock challenge segregation?</li><li class="body-copy">Direct Action Escalates: Sit-Ins &amp; Freedom Rides: How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How did non-violent grassroots campaigns force federal lawmakers to dismantle southern Jim Crow laws by 1965?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: College tuition and cheap mortgages for eight… • Q2: Applied Henry Ford’s assembly-line division of… • Q3: Around $10 billion • Q4: The Soviet atomic bomb test and Mao’s Communist… • Q5: Waved paper claiming he held a list of 205…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A proves that southern white resistance to school integration was so hostile that…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows careful advance planning and grassroots organisation by Black female…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Carrying US flags showed loyal patriotism and presented civil rights activists as peaceful…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that racist landlords evicted Black workers and local police savagely beat…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E symbolises the vital partnership between Martin Luther King Jr.’s sustained…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important turning point in winning Civil Rights by 1965: • the Montgomery Bus Boycott and…</em>
+          &rarr; <strong>Core Model Argument:</strong> The Montgomery Bus Boycott and Little Rock crisis laid crucial early foundations between 1955 and 1957. Inspired by Rosa Parks and organised by Jo Ann Robinson and Martin Luther King Jr., Montgomery’s 381-day boycott…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 11 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="12" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 11 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.3</span>
+            <h2 class="enquiry-h2">Malcolm X, Black Power &amp; Urban Unrest (1965–1970)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.3 Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam (Black Muslims), and criticism of non-violence; Black Power, Stokely…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Handle racist violence, mob lynching, KKK terror, Emmett Till’s murder, Depression family destitution, and 1960s police/riot clashes with calm historical dignity—foregrounding minority and working-class human…</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 3.3, pupils examine Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968? Structured around five chronological or thematic stages (Malcolm X &amp; NOI → Urban Riots → Stokely &amp; Power → Black Panthers → 1968 Olympics), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Malcolm X, the Nation of Islam &amp; Criticism of Non-Violence: Why did Malcolm X and the Nation of Islam reject King’s non-violence?</li><li class="body-copy">Urban Riots: Watts (1965), Detroit (1967) &amp; the Kerner Report: What sparked urban riots—and what did the 1968 Kerner Report warn?</li><li class="body-copy">Stokely Carmichael &amp; the Rise of ‘Black Power’: How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Months after Martin Luther King Jr.’s 1968 assassination sparked riots in over one hundred cities, US sprinters Tommie Smith and John Carlos raised black-gloved fists and wore bare socks at the…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Thurgood Marshall • Q2: Refused to yield her bus seat • Q3: Greensboro • Q4: Bull Connor blasted youngsters with water… • Q5: Racial segregation in public restaurants…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A argues that while Black citizens should remain peaceful toward peaceful…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows strong disciplined urban backing for the Panthers alongside raised clenched…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows entire city blocks reduced to gutted ruins—proving that deep anger over…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Appointed by President Johnson and made up largely of moderate white politicians, the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows the Black Panthers running an organised political newspaper to publicise…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 8 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why militant Black Power grew after 1965: • frustration with northern…</em>
+          &rarr; <strong>Core Model Argument:</strong> Deep social frustration across northern and western cities provided the explosive fuel for militancy after 1965. Although the 1964 Civil Rights Act and 1965 Voting Rights Act dismantled southern Jim Crow, African…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 12 of 13</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="13" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 12 OF 12</span>
+        <span>America, 1920–1973: Opportunity and inequality</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.4</span>
+            <h2 class="enquiry-h2">New Frontier, Great Society &amp; the Women’s Movement (1960–1973)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> 3.4 A changing society: New Frontier, Great Society, and feminism, 1960–1973: John F. Kennedy’s ‘New Frontier’ and Lyndon B.
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 3.4, pupils examine How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973? Structured around five chronological or thematic stages (JFK New Frontier → LBJ Great Society → Welfare &amp; Limits → Friedan &amp; NOW → ERA &amp; Roe v. Wade), pupils secure explicit causal knowledge before analysing rotated primary evidence (Sources A–E) and AQA Paper 1A exam technique.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">John F. Kennedy’s ‘New Frontier’: What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?</li><li class="body-copy">Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare &amp; Medicaid: How did Lyndon Johnson’s ‘Great Society’ and Medicare…</li><li class="body-copy">Head Start, Education &amp; Limits of the Great Society: What did Great Society school reforms win—and why slow after 1966?</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Class Discussion Check:</strong> Run whole-class diagnostic Class Discussion Question check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Class Discussion Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Class Discussion Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s…</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Shed his &quot;slave name&quot; in prison • Q2: Police arrest amid unemployment and tension • Q3: The Meredith March Against Fear • Q4: Huey Newton and Bobby Seale • Q5: For Black poverty and raised fists
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A captures a landmark federal promise of equal pay for identical factory or office…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Friedan articulated the hidden boredom and lost ambition felt by educated suburban wives…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C adopts the raised clenched fist of Black Power inside the female symbol and calls…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Speaking to graduating students, Johnson wanted to rally broad idealistic support for…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Roe v. Wade used constitutional privacy rights to strike down strict state abortion bans…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[4 marks + 4 marks + 8 marks + 4 marks + 12 marks (0 SPaG)]</strong>
+          <em>Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and…</em>
+          &rarr; <strong>Core Model Argument:</strong> Federal laws and Supreme Court rulings provided the concrete legal breakthroughs that transformed women’s rights across workplaces, campuses, and medicine.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 13 of 13</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while (page.scrollHeight > page.clientHeight && guard < 36) {
+            guard++;
+            if (guard <= 10) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(1.0, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.2, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(1.0, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.65, 1.2 - guard * 0.055);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 20) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.16, bodyLh - 0.009);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.5, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.13, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.8mm';
+                foot.style.paddingTop = '0.8mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>

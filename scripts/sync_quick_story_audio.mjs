@@ -283,6 +283,7 @@ async function main() {
       'anglo_saxon_norman',
       'henry_viii_ministers',
       'aqa_germany',
+      'aqa_america_opportunity',
       'ocr_persian_empire',
       'ocr_alexander',
       'ocr_foundations_of_rome',

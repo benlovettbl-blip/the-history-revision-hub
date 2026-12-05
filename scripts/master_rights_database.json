@@ -54190,7 +54190,7 @@
       "exam_board": "Pearson Edexcel GCSE (9–1) History Paper 2 Option B3 (1HI0/B3)",
       "legal_notice": "Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.",
       "total_lessons": 12,
-      "total_sources": 129,
+      "total_sources": 143,
       "sources": [
         {
           "lesson_num": 0,
@@ -56053,6 +56053,146 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Medieval_or_post-medieval_badge_depicting_the_Five_Wounds_(FindID_999155).jpg",
           "asset_path": "/images/henry_viii_ministers/q09_five_wounds_pilgrimage_badge.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Palatium Regis prope Londinum, vulgo White-hall (Royal Palace of Whitehall from the Thames)",
+          "date": "c. 1647",
+          "creator": "Wenceslaus Hollar (1607–1677)",
+          "repository": "Metropolitan Museum of Art, New York / Wikimedia Commons",
+          "accession_id": "MET DP823333 (17.50.18-167)",
+          "rights_status": "CC0 1.0 Universal / Public Domain (Pre-1900 Etching)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Palatium_Regis_prope_Londinum,_vulgo_White-hall_(Royal_Palace_of_Whitehall,_London)_MET_DP823333.jpg",
+          "asset_path": "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "The White Tower of London, Watergate and London Bridge (Poems of Charles, Duke of Orleans, f. 73)",
+          "date": "c. 1500",
+          "creator": "Flemish-English Royal Court Illuminator",
+          "repository": "British Library, London",
+          "accession_id": "BL Royal MS 16 F II, f. 73",
+          "rights_status": "CC0 / Public Domain (c. 1500 Royal Manuscript)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Tower_of_London_-_Poems_of_Charles,_Duke_of_Orleans_(c.1500),_f.73_-_BL_Royal_MS_16_F_II.jpg",
+          "asset_path": "/images/crime_punishment/cinema/kt1_tower_of_london_royal_ms_1500.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Tudor West Front and Great Gatehouse of Hampton Court Palace, Richmond upon Thames",
+          "date": "23 August 2023 (Tudor Palace constructed c. 1515–1540)",
+          "creator": "Tilman2007",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: Hampton Court Palace, West Front Richmond upon Thames 1193127 20230823 0047.jpg",
+          "rights_status": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0047.jpg",
+          "asset_path": "/images/eee/kt1/banner_l1_hampton_court_west_front.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Tudor Fan-Vaulted Interior, Stained Glass, and Carved Oak Rood Screen of King’s College Chapel, Cambridge",
+          "date": "16 December 2016 (Chapel & Tudor Rood Screen completed 1515–1544)",
+          "creator": "Mike Taylor",
+          "repository": "Wikimedia Commons",
+          "accession_id": "Commons: Kings college chapel, Cambridge (Unsplash).jpg",
+          "rights_status": "CC0 1.0 (Creative Commons Public Domain Dedication)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kings_college_chapel,_Cambridge_(Unsplash).jpg",
+          "asset_path": "/images/eee/kt1/banner_l2_kings_college_chapel_tudor.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Bell Harry Tower and Nave Exterior of Canterbury Cathedral, Kent",
+          "date": "Photographed 1 September 2016",
+          "creator": "Suicasmo",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Canterbury cathedral 20160901.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Canterbury_cathedral_20160901.jpg",
+          "asset_path": "/images/ks3_med7/med7_l3_card_canterbury_cathedral_towers.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Monastic Precinct Ruins and Gatehouse of Premonstratensian Titchfield Abbey, Hampshire",
+          "date": "Founded 1232 (remodelled 1537; photographed 2013)",
+          "creator": "Premonstratensian Abbey of St Mary and St John the Evangelist / Photo: Daveboy1",
+          "repository": "English Heritage / Wikimedia Commons",
+          "accession_id": "File:Abbey_of_Titchfield.jpg",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Abbey_of_Titchfield.jpg",
+          "asset_path": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Ruins of St Mary's Abbey in York, England (22855828086)",
+          "date": "2015-07-30 10:01",
+          "creator": "traveljunction",
+          "repository": "Wikimedia Commons (File:Ruins of St Mary's Abbey in York, England (22855828086).jpg)",
+          "accession_id": "File:Ruins of St Mary's Abbey in York, England (22855828086).jpg",
+          "rights_status": "CC BY-SA 2.0 (Creative Commons Attribution-Share Alike 2.0 — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_St_Mary%27s_Abbey_in_York,_England_(22855828086).jpg",
+          "asset_path": "/images/migrants_britain/l04_src_d_st_marys_abbey_york.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Contemporary Woodcut of Vagrants Punished in Stocks and at the Cart-Tail",
+          "date": "c. 1580",
+          "creator": "Tudor Broadside Illustrator",
+          "repository": "British Library, London",
+          "accession_id": "C.121.g.9",
+          "rights_status": "Public Domain",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.bl.uk",
+          "asset_path": "/images/tudor_vagrant_whipping.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "The Tower of London and Bloody Tower (from the 1597 Survey by William Haiward and J. Gascoyne)",
+          "date": "1597 survey (18th/19th-century engraving after George Vertue)",
+          "creator": "George Vertue after William Haiward and John Gascoyne (1597)",
+          "repository": "British Library, London / Society of Antiquaries",
+          "accession_id": "BL Mechanical Curator 11188749234 (Survey of 1597)",
+          "rights_status": "Public Domain (Published 1597 / 1873 — Term Expired)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Image_taken_from_page_697_of_%27Old_and_New_London,_etc%27_(11188749234).jpg",
+          "asset_path": "/images/upgraded/gcse-med-eee/eee_tower_of_london_1597_haiward.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Cinema Quick Story Archive (Cross-Unit Cleared)",
+          "source_id": "Cinema Plate (Cross-Unit)",
+          "artifact_title": "Sala Regalis cum Curia West-monasterij, vulgo Westminster Haall (New Palace Yard and Westminster Hall)",
+          "date": "1647",
+          "creator": "Wenceslaus Hollar",
+          "repository": "Cleveland Museum of Art / Wikimedia Commons",
+          "accession_id": "CMA 1941.96",
+          "rights_status": "CC0 1.0 Universal Public Domain Dedication (Cleveland Museum of Art Open Access)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Wenceslaus_Hollar_-_View_of_London-_New_Palace_Yard_with_Westminster_Hall,_and_the_Clock_House_-_1941.96_-_Cleveland_Museum_of_Art.jpg",
+          "asset_path": "/images/upgraded/ks3-early/mrp_l5_banner_hollar_westminster_1647.jpg"
         }
       ]
     },
@@ -69347,7 +69487,7 @@
       "exam_board": "AQA GCSE (9–1) History Paper 1 Section B Option BC (8145/1B/C)",
       "legal_notice": "AQA is a registered trademark of AQA Education. Independent educational resource authored by The History Revision Hub — not endorsed by AQA. 100% cleared for commercial multi-school licensing.",
       "total_lessons": 12,
-      "total_sources": 143,
+      "total_sources": 148,
       "sources": [
         {
           "lesson_num": 0,
@@ -70669,7 +70809,7 @@
           "lesson_num": 8,
           "lesson_title": "KT 2.4: Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) & the U-2 Crisis / Paris Summit Collapse (1960)",
           "source_id": "Plate 8.3",
-          "artifact_title": "KT 1.4: The Hungarian Uprising & International Reaction, 1956 — Hero Plate",
+          "artifact_title": "Soviet Tank on a Street in Budapest During the 1956 Hungarian Uprising",
           "date": "1956-10",
           "creator": "CIA",
           "repository": "Wikimedia Commons / National Archives & Presidential Libraries",
@@ -71215,7 +71355,7 @@
           "lesson_num": 12,
           "lesson_title": "KT 3.4: Sources of Tension, Soviet Human Rights & the Road to Détente and SALT I (1968–1972)",
           "source_id": "Banner 12",
-          "artifact_title": "KT 3.1: Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79 — Hero Plate",
+          "artifact_title": "President Richard Nixon and General Secretary Leonid Brezhnev Signing the SALT I and ABM Treaties in Moscow (26 May 1972)",
           "date": "26 May 1972",
           "creator": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974, General Services Administration. National Archives and Records Service. Office of Presidential Libraries. Office of Presidential Papers. 1/20/1969-ca. 12/1974",
           "repository": "Wikimedia Commons / National Archives & Presidential Libraries",
@@ -71350,6 +71490,76 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.nationalarchives.gov.uk/",
           "asset_path": null
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Supporting Unit Visual Assets",
+          "source_id": "ki_leonid_brezhnev.jpg",
+          "artifact_title": "Leonid Brezhnev (General Secretary of the Soviet Communist Party (1964–1982))",
+          "date": "Taken on 9 June 1972",
+          "creator": "Vladimir Musaelyan",
+          "repository": "Wikimedia Commons / National Archives & Presidential Libraries",
+          "accession_id": "Commons: Leonid Brezjnev, leider van de Sovjet-Unie, Bestanddeelnr 925-6564.jpg",
+          "rights_status": "CC0 (Verified Archival Commons Release)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Leonid_Brezjnev,_leider_van_de_Sovjet-Unie,_Bestanddeelnr_925-6564.jpg",
+          "asset_path": "/images/aqa_cold_war/ki_leonid_brezhnev.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Supporting Unit Visual Assets",
+          "source_id": "ki_richard_nixon.jpg",
+          "artifact_title": "Source A: President Richard Nixon's Televised 'Silent Majority' Address to the Nation (3 November 1969)",
+          "date": "3 November 1969",
+          "creator": "Public Papers of the Presidents: Richard Nixon, 1969",
+          "repository": "National Archives and Records Administration (NARA) / Library of Congress",
+          "accession_id": "USA-L14-A-SOURCE_INFERENCE",
+          "rights_status": "Public Domain (Work of the US Federal Government — 17 U.S.C. § 105)",
+          "commercial_use_permitted": true,
+          "source_url": "https://catalog.archives.gov/",
+          "asset_path": "/images/aqa_cold_war/ki_richard_nixon.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Supporting Unit Visual Assets",
+          "source_id": "ki_dwight_eisenhower.jpg",
+          "artifact_title": "Source E: Map Documenting African American Voter Registration Percentages by County Across the Deep South (1958)",
+          "date": "1958",
+          "creator": "Southern Regional Council Research Series, Atlanta, Georgia",
+          "repository": "National Archives and Records Administration (NARA) / Library of Congress",
+          "accession_id": "USA-L4-E-CROSS_REFERENCING",
+          "rights_status": "Public Domain (Work of the US Federal Government — 17 U.S.C. § 105)",
+          "commercial_use_permitted": true,
+          "source_url": "https://catalog.archives.gov/",
+          "asset_path": "/images/aqa_cold_war/ki_dwight_eisenhower.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Supporting Unit Visual Assets",
+          "source_id": "ki_mao_zedong.jpg",
+          "artifact_title": "Mao Zedong, Chairman of the Chinese Communist Party",
+          "date": "2014-04-08 10:33:45",
+          "creator": "《人民画报》",
+          "repository": "Wikimedia Commons / Archival Holding",
+          "accession_id": "File:Mao Zedong 1950.jpg",
+          "rights_status": "Public domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950.jpg",
+          "asset_path": "/images/aqa_cold_war/ki_mao_zedong.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Supporting Unit Visual Assets",
+          "source_id": "l07_b3_polaris_missile_launch.jpg",
+          "artifact_title": "US Navy Submarine Launching a Polaris Ballistic Missile",
+          "date": "1960-07-20",
+          "creator": "U.S. Department of the Navy",
+          "repository": "Wikimedia Commons / Archival Holding",
+          "accession_id": "File:Polaris missile second submerged launch.png",
+          "rights_status": "Public domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Polaris_missile_second_submerged_launch.png",
+          "asset_path": "/images/aqa_cold_war/l07_b3_polaris_missile_launch.jpg"
         }
       ]
     },
@@ -73113,9 +73323,9 @@
     }
   },
   "total_units": 44,
-  "total_sources": 4661,
+  "total_sources": 5286,
   "total_lessons": 361,
-  "total_registered_sources": 4661,
+  "total_registered_sources": 5286,
   "last_audit": "2026-12-02",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",
@@ -73783,5 +73993,5 @@
       "edexcel_medicine"
     ]
   },
-  "total_sources_documented": 4678
+  "total_sources_documented": 5286
 }

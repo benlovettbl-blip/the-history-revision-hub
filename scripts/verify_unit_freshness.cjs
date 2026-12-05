@@ -354,7 +354,8 @@ function main() {
         } else {
           for (let cIdx = 0; cIdx < vss.cards.length; cIdx++) {
             const c = vss.cards[cIdx];
-            if (c && c.html && !htmlContent.includes(c.html)) {
+            const jsonSafeCardHtml = c && c.html ? JSON.stringify(c.html).slice(1, -1).replace(/<\//g, '<\\/') : '';
+            if (c && c.html && !htmlContent.includes(c.html) && !htmlContent.includes(jsonSafeCardHtml)) {
               driftErrors.push(
                 `[${unitId}] Stale Visual Story Sheet card ${cIdx + 1} prose in public/${relHtml} (run node scripts/sync_visual_story_sheets.cjs ${unitId})`
               );

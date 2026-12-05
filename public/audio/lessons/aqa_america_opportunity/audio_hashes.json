@@ -1,0 +1,366 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "voiceKey": "female_historian",
+  "blocks": {
+    "aqa_america_opportunity_l04_b1": {
+      "hash": "565c59160dfc307a",
+      "bytes": 244172,
+      "words": 110,
+      "updatedAt": "2026-12-05T12:22:58.351Z"
+    },
+    "aqa_america_opportunity_l04_b2": {
+      "hash": "bf2e85b7c784be72",
+      "bytes": 252428,
+      "words": 110,
+      "updatedAt": "2026-12-05T12:22:59.113Z"
+    },
+    "aqa_america_opportunity_l04_b3": {
+      "hash": "c987fed5b330e79f",
+      "bytes": 224300,
+      "words": 104,
+      "updatedAt": "2026-12-05T12:22:59.722Z"
+    },
+    "aqa_america_opportunity_l04_b4": {
+      "hash": "ff16daeec2c1eab9",
+      "bytes": 237836,
+      "words": 113,
+      "updatedAt": "2026-12-05T12:23:00.438Z"
+    },
+    "aqa_america_opportunity_l04_b5": {
+      "hash": "4a67ef26dd6b6dbc",
+      "bytes": 260012,
+      "words": 128,
+      "updatedAt": "2026-12-05T12:23:01.252Z"
+    },
+    "aqa_america_opportunity_l05_b1": {
+      "hash": "4a5855be78e8c906",
+      "bytes": 256844,
+      "words": 125,
+      "updatedAt": "2026-12-05T12:23:02.057Z"
+    },
+    "aqa_america_opportunity_l05_b2": {
+      "hash": "5fe746ef2845095b",
+      "bytes": 282860,
+      "words": 129,
+      "updatedAt": "2026-12-05T12:23:03.485Z"
+    },
+    "aqa_america_opportunity_l05_b3": {
+      "hash": "5b74c4a57e6589dd",
+      "bytes": 233516,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:04.284Z"
+    },
+    "aqa_america_opportunity_l05_b4": {
+      "hash": "253443c1139178df",
+      "bytes": 261836,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:05.056Z"
+    },
+    "aqa_america_opportunity_l05_b5": {
+      "hash": "6aae880c9ffd7fb8",
+      "bytes": 277484,
+      "words": 132,
+      "updatedAt": "2026-12-05T12:23:05.936Z"
+    },
+    "aqa_america_opportunity_l06_b1": {
+      "hash": "99b13b739fb23f58",
+      "bytes": 231596,
+      "words": 125,
+      "updatedAt": "2026-12-05T12:23:06.638Z"
+    },
+    "aqa_america_opportunity_l06_b2": {
+      "hash": "cfb0a6e45e7c0aad",
+      "bytes": 222092,
+      "words": 100,
+      "updatedAt": "2026-12-05T12:23:07.299Z"
+    },
+    "aqa_america_opportunity_l06_b3": {
+      "hash": "c6937f56640133a7",
+      "bytes": 238220,
+      "words": 107,
+      "updatedAt": "2026-12-05T12:23:08.117Z"
+    },
+    "aqa_america_opportunity_l06_b4": {
+      "hash": "18f424b4f07216b2",
+      "bytes": 226988,
+      "words": 103,
+      "updatedAt": "2026-12-05T12:23:09.104Z"
+    },
+    "aqa_america_opportunity_l06_b5": {
+      "hash": "2e4cda78e7dab26c",
+      "bytes": 259436,
+      "words": 112,
+      "updatedAt": "2026-12-05T12:23:09.918Z"
+    },
+    "aqa_america_opportunity_l01_b1": {
+      "hash": "9210704322373d7d",
+      "bytes": 278828,
+      "words": 120,
+      "updatedAt": "2026-12-05T12:23:13.751Z"
+    },
+    "aqa_america_opportunity_l01_b2": {
+      "hash": "bec41d1ca7fb5d12",
+      "bytes": 240524,
+      "words": 107,
+      "updatedAt": "2026-12-05T12:23:14.433Z"
+    },
+    "aqa_america_opportunity_l01_b3": {
+      "hash": "f62bd328b2267ddb",
+      "bytes": 250124,
+      "words": 106,
+      "updatedAt": "2026-12-05T12:23:15.018Z"
+    },
+    "aqa_america_opportunity_l01_b4": {
+      "hash": "78b9714e47f66a89",
+      "bytes": 244556,
+      "words": 123,
+      "updatedAt": "2026-12-05T12:23:15.581Z"
+    },
+    "aqa_america_opportunity_l01_b5": {
+      "hash": "a27790ff44b01ab9",
+      "bytes": 236108,
+      "words": 116,
+      "updatedAt": "2026-12-05T12:23:16.156Z"
+    },
+    "aqa_america_opportunity_l02_b1": {
+      "hash": "f19fc91931f61128",
+      "bytes": 268268,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:16.784Z"
+    },
+    "aqa_america_opportunity_l02_b2": {
+      "hash": "ed242c1662404cf0",
+      "bytes": 241676,
+      "words": 105,
+      "updatedAt": "2026-12-05T12:23:17.421Z"
+    },
+    "aqa_america_opportunity_l02_b3": {
+      "hash": "1ece4b0ef2e0c83b",
+      "bytes": 243596,
+      "words": 110,
+      "updatedAt": "2026-12-05T12:23:18.233Z"
+    },
+    "aqa_america_opportunity_l02_b4": {
+      "hash": "df1bf6261428778e",
+      "bytes": 258380,
+      "words": 109,
+      "updatedAt": "2026-12-05T12:23:18.956Z"
+    },
+    "aqa_america_opportunity_l02_b5": {
+      "hash": "7091af61b4367b09",
+      "bytes": 237644,
+      "words": 110,
+      "updatedAt": "2026-12-05T12:23:19.600Z"
+    },
+    "aqa_america_opportunity_l03_b1": {
+      "hash": "fdacea32bc09f192",
+      "bytes": 241676,
+      "words": 114,
+      "updatedAt": "2026-12-05T12:23:20.288Z"
+    },
+    "aqa_america_opportunity_l03_b2": {
+      "hash": "c49403161b821b2b",
+      "bytes": 231308,
+      "words": 103,
+      "updatedAt": "2026-12-05T12:23:20.985Z"
+    },
+    "aqa_america_opportunity_l03_b3": {
+      "hash": "67192c92ebb8ae02",
+      "bytes": 204716,
+      "words": 112,
+      "updatedAt": "2026-12-05T12:23:21.664Z"
+    },
+    "aqa_america_opportunity_l03_b4": {
+      "hash": "bb36240efbfcdfc3",
+      "bytes": 229388,
+      "words": 117,
+      "updatedAt": "2026-12-05T12:23:22.305Z"
+    },
+    "aqa_america_opportunity_l03_b5": {
+      "hash": "f322e70f601c76a2",
+      "bytes": 223052,
+      "words": 103,
+      "updatedAt": "2026-12-05T12:23:22.970Z"
+    },
+    "aqa_america_opportunity_l07_b1": {
+      "hash": "8164e295a484c673",
+      "bytes": 262316,
+      "words": 118,
+      "updatedAt": "2026-12-05T12:23:33.149Z"
+    },
+    "aqa_america_opportunity_l07_b2": {
+      "hash": "1119739077eb3394",
+      "bytes": 248876,
+      "words": 120,
+      "updatedAt": "2026-12-05T12:23:34.018Z"
+    },
+    "aqa_america_opportunity_l07_b3": {
+      "hash": "8562aae0dbeb4f16",
+      "bytes": 236780,
+      "words": 100,
+      "updatedAt": "2026-12-05T12:23:34.886Z"
+    },
+    "aqa_america_opportunity_l07_b4": {
+      "hash": "10babf94c0ba26f3",
+      "bytes": 243884,
+      "words": 120,
+      "updatedAt": "2026-12-05T12:23:35.818Z"
+    },
+    "aqa_america_opportunity_l07_b5": {
+      "hash": "422ef49078a1a69e",
+      "bytes": 237164,
+      "words": 113,
+      "updatedAt": "2026-12-05T12:23:36.755Z"
+    },
+    "aqa_america_opportunity_l08_b1": {
+      "hash": "cd717524c300177b",
+      "bytes": 242924,
+      "words": 98,
+      "updatedAt": "2026-12-05T12:23:37.613Z"
+    },
+    "aqa_america_opportunity_l08_b2": {
+      "hash": "0ea9d9f0e4f842fa",
+      "bytes": 223436,
+      "words": 107,
+      "updatedAt": "2026-12-05T12:23:38.418Z"
+    },
+    "aqa_america_opportunity_l08_b3": {
+      "hash": "fb6415fc843fdd1d",
+      "bytes": 247436,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:39.285Z"
+    },
+    "aqa_america_opportunity_l08_b4": {
+      "hash": "ddacc837e0d382e8",
+      "bytes": 258956,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:40.066Z"
+    },
+    "aqa_america_opportunity_l08_b5": {
+      "hash": "762d5f69c883e288",
+      "bytes": 254060,
+      "words": 122,
+      "updatedAt": "2026-12-05T12:23:41.274Z"
+    },
+    "aqa_america_opportunity_l09_b1": {
+      "hash": "f694b3826848f38d",
+      "bytes": 241964,
+      "words": 110,
+      "updatedAt": "2026-12-05T12:23:41.966Z"
+    },
+    "aqa_america_opportunity_l09_b2": {
+      "hash": "90f7a29834adbfcc",
+      "bytes": 250028,
+      "words": 119,
+      "updatedAt": "2026-12-05T12:23:42.869Z"
+    },
+    "aqa_america_opportunity_l09_b3": {
+      "hash": "a008e677cf516f46",
+      "bytes": 251564,
+      "words": 120,
+      "updatedAt": "2026-12-05T12:23:43.745Z"
+    },
+    "aqa_america_opportunity_l09_b4": {
+      "hash": "157b86538f089514",
+      "bytes": 256076,
+      "words": 120,
+      "updatedAt": "2026-12-05T12:23:44.544Z"
+    },
+    "aqa_america_opportunity_l09_b5": {
+      "hash": "8a5be04f6d79d7cb",
+      "bytes": 245996,
+      "words": 114,
+      "updatedAt": "2026-12-05T12:23:45.470Z"
+    },
+    "aqa_america_opportunity_l10_b1": {
+      "hash": "c6eeb36b0fe61e2c",
+      "bytes": 281612,
+      "words": 129,
+      "updatedAt": "2026-12-05T12:23:47.170Z"
+    },
+    "aqa_america_opportunity_l10_b2": {
+      "hash": "2a18c80a56cb30ef",
+      "bytes": 262604,
+      "words": 122,
+      "updatedAt": "2026-12-05T12:23:47.953Z"
+    },
+    "aqa_america_opportunity_l10_b3": {
+      "hash": "11c042605c956034",
+      "bytes": 231020,
+      "words": 112,
+      "updatedAt": "2026-12-05T12:23:48.799Z"
+    },
+    "aqa_america_opportunity_l10_b4": {
+      "hash": "af9b19995218e754",
+      "bytes": 214988,
+      "words": 103,
+      "updatedAt": "2026-12-05T12:23:49.501Z"
+    },
+    "aqa_america_opportunity_l10_b5": {
+      "hash": "88c3e6cd9dc14fc7",
+      "bytes": 296492,
+      "words": 136,
+      "updatedAt": "2026-12-05T12:23:50.435Z"
+    },
+    "aqa_america_opportunity_l11_b1": {
+      "hash": "a2ef8e2ac6e7b283",
+      "bytes": 216812,
+      "words": 109,
+      "updatedAt": "2026-12-05T12:23:51.106Z"
+    },
+    "aqa_america_opportunity_l11_b2": {
+      "hash": "592e30ab9ee981b3",
+      "bytes": 235916,
+      "words": 100,
+      "updatedAt": "2026-12-05T12:23:51.873Z"
+    },
+    "aqa_america_opportunity_l11_b3": {
+      "hash": "4f31e696f0942e0c",
+      "bytes": 214028,
+      "words": 97,
+      "updatedAt": "2026-12-05T12:23:52.543Z"
+    },
+    "aqa_america_opportunity_l11_b4": {
+      "hash": "6becd20894b9e9c2",
+      "bytes": 214028,
+      "words": 97,
+      "updatedAt": "2026-12-05T12:23:53.257Z"
+    },
+    "aqa_america_opportunity_l11_b5": {
+      "hash": "4342e13c1d3ff1bc",
+      "bytes": 204908,
+      "words": 101,
+      "updatedAt": "2026-12-05T12:23:53.920Z"
+    },
+    "aqa_america_opportunity_l12_b1": {
+      "hash": "23550c39af985f3f",
+      "bytes": 218732,
+      "words": 105,
+      "updatedAt": "2026-12-05T12:23:54.572Z"
+    },
+    "aqa_america_opportunity_l12_b2": {
+      "hash": "779626ea63fc10b4",
+      "bytes": 219884,
+      "words": 108,
+      "updatedAt": "2026-12-05T12:23:55.248Z"
+    },
+    "aqa_america_opportunity_l12_b3": {
+      "hash": "e96161dcf095e715",
+      "bytes": 204620,
+      "words": 91,
+      "updatedAt": "2026-12-05T12:23:56.004Z"
+    },
+    "aqa_america_opportunity_l12_b4": {
+      "hash": "244082b6bedcb2ef",
+      "bytes": 236108,
+      "words": 108,
+      "updatedAt": "2026-12-05T12:23:56.749Z"
+    },
+    "aqa_america_opportunity_l12_b5": {
+      "hash": "c79e08afb8b382b9",
+      "bytes": 244460,
+      "words": 104,
+      "updatedAt": "2026-12-05T12:23:57.506Z"
+    }
+  }
+}

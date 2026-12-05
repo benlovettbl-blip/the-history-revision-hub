@@ -140,6 +140,60 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'J198/02 Sec C (45m · Set Sources)',
     examBoard: 'OCR_J198',
   },
+  {
+    id: 'aqa_germany',
+    pillLabel: 'Germany 1890–1945',
+    shortTitle: 'Germany, 1890–1945: Democracy & Dictatorship',
+    fullTitle: 'Germany, 1890–1945: Democracy and dictatorship',
+    paperLabel: 'AQA 8145/1A/B · Paper 1 Sec A Period Study',
+    optionCode: '40m (0 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
+    id: 'aqa_america_opportunity',
+    pillLabel: 'America 1920–73',
+    shortTitle: 'America, 1920–1973: Opportunity & Inequality',
+    fullTitle: 'America, 1920–1973: Opportunity and inequality',
+    paperLabel: 'AQA 8145/1A/D · Paper 1 Sec A Period Study',
+    optionCode: '40m (0 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
+    id: 'aqa_conflict_interwar',
+    pillLabel: 'Inter-War 1918–39',
+    shortTitle: 'Conflict & Tension: Inter-War Years, 1918–39',
+    fullTitle: 'Conflict and tension: The inter-war years, 1918–1939',
+    paperLabel: 'AQA 8145/1B/B · Paper 1 Sec B Wider World Depth',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
+    id: 'aqa_cold_war',
+    pillLabel: 'Cold War 1945–72',
+    shortTitle: 'Conflict & Tension between East and West, 1945–72',
+    fullTitle: 'Conflict and tension between East and West, 1945–1972',
+    paperLabel: 'AQA 8145/1B/C · Paper 1 Sec B Wider World Depth',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
+    id: 'aqa_health_people',
+    pillLabel: 'Health & People',
+    shortTitle: 'Britain: Health and the People, c1000–Present',
+    fullTitle: 'Britain: Health and the people: c1000 to the present day',
+    paperLabel: 'AQA 8145/2A/A · Paper 2 Sec A Thematic Study',
+    optionCode: '44m (inc. 4 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
+  {
+    id: 'aqa_elizabethan_england',
+    pillLabel: 'Elizabethan (AQA)',
+    shortTitle: 'Elizabethan England, c1568–1603',
+    fullTitle: 'Elizabethan England, c1568–1603',
+    paperLabel: 'AQA 8145/2B/C · Paper 2 Sec B British Depth',
+    optionCode: '40m (0 SPaG · 60 mins)',
+    examBoard: 'AQA_8145',
+  },
 ];
 
 export const TARIFF_FILTERS = [
@@ -270,10 +324,20 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Part 2: Germany and the Depression, 1929–1934',
     KT3: 'Part 3: The Experiences of Germans under the Nazis, 1933–1945',
   },
+  aqa_america_opportunity: {
+    KT1: 'Part 1: American People and the ‘Boom’, 1920–1929',
+    KT2: 'Part 2: Bust — Americans’ Experiences of the Depression and New Deal, 1929–1945',
+    KT3: 'Part 3: Post-War America, 1945–1973',
+  },
   aqa_conflict_interwar: {
     KT1: 'Part 1: Peacemaking, 1918–1919',
     KT2: 'Part 2: The League of Nations and International Peace, 1920–1936',
     KT3: 'Part 3: The Origins and Outbreak of the Second World War, 1933–1939',
+  },
+  aqa_cold_war: {
+    KT1: 'Part 1: The origins of the Cold War, 1945–1949',
+    KT2: 'Part 2: The development of the Cold War, 1949–1960',
+    KT3: 'Part 3: Transformation of the Cold War, 1961–1972',
   },
   aqa_health_people: {
     KT1: 'Part 1: Medicine Stands Still (Medieval, c1000–c1500)',
@@ -969,7 +1033,7 @@ function normalizeSourceItem(src, fallbackLabel = 'Source', forceInterp = false)
   const isInterp =
     forceInterp ||
     Boolean(src.isInterp || src.interpNum) ||
-    /^interpretation\s*\d/i.test(String(src.title || src.label || ''));
+    /^interpretation\s*[\dAB]/i.test(String(src.title || src.label || ''));
 
   const letter = src.letter ? `Source ${String(src.letter).toUpperCase()}` : '';
   const interpLabel = src.interpNum ? `Interpretation ${src.interpNum}` : '';
@@ -1058,10 +1122,10 @@ function resolveQuestionStimulusAndSources(qObj, lesson, epContainer, siblingQue
 
   const qRawText = String(qObj.question || qObj.prompt || qObj.questionText || '');
   const needsInterps =
-    /\binterpretations?\s+1\b|\binterpretation\s+[12]\b/i.test(qRawText) ||
+    /\binterpretations?\s+[1AB]\b|\binterpretation\s+[12AB]\b/i.test(qRawText) ||
     /interp|verdict_16m/i.test(String(qObj.type || ''));
 
-  // 3. Resolve Interpretations 1 & 2 if needed
+  // 3. Resolve Interpretations 1 & 2 (Edexcel) or A & B (AQA) if needed
   if (needsInterps) {
     const interpPool =
       (Array.isArray(qObj.interpretations) && qObj.interpretations.length > 0 && qObj.interpretations) ||
@@ -1072,8 +1136,10 @@ function resolveQuestionStimulusAndSources(qObj, lesson, epContainer, siblingQue
         lesson.interpretations.length > 0 &&
         lesson.interpretations) ||
       [];
+    const isAqaInterp = /\binterpretation\s+[AB]\b/i.test(qRawText) || String(qObj.type || '').startsWith('aqa_');
     interpPool.slice(0, 2).forEach((it, idx) => {
-      const norm = normalizeSourceItem(it, `Interpretation ${idx + 1}`, true);
+      const defaultLbl = isAqaInterp ? `Interpretation ${idx === 0 ? 'A' : 'B'}` : `Interpretation ${idx + 1}`;
+      const norm = normalizeSourceItem(it, defaultLbl, true);
       if (norm) resolvedSources.push(norm);
     });
   }

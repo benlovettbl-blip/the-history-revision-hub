@@ -1,0 +1,1729 @@
+{
+  "unitId": "aqa_america_opportunity",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "America, 1920–1973: Opportunity and inequality",
+  "eyebrow": "AQA GCSE (9–1) Paper 1 Sec A (8145/1A/D) • Interactive Chronological Spine",
+  "beatLabels": {
+    "catalyst": "1. Trigger / Cause",
+    "turningPoint": "2. Key Action / Turning Point",
+    "impact": "3. Consequence & Significance (Q5/Q6)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [
+    {
+      "id": "boom_divide",
+      "label": "1920s Boom, Culture & Division (1920–29)"
+    },
+    {
+      "id": "bust_new_deal",
+      "label": "Depression, New Deal & WWII (1929–45)"
+    },
+    {
+      "id": "affluence_rights",
+      "label": "Affluence, Civil Rights & Black Power (1945–70)"
+    },
+    {
+      "id": "welfare_feminism",
+      "label": "Great Society & Feminism (1960–73)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "Part 1",
+      "badge": "PART 1 (KT1)",
+      "pillLabel": "Part 1: The ‘Boom’ (1920–29)",
+      "title": "Part 1: American People and the ‘Boom’, 1920–1929",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt2",
+      "code": "Part 2",
+      "badge": "PART 2 (KT2)",
+      "pillLabel": "Part 2: Bust & New Deal (1929–45)",
+      "title": "Part 2: Bust — Depression and New Deal, 1929–1945",
+      "color": "#047857",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "kt3",
+      "code": "Part 3",
+      "badge": "PART 3 (KT3)",
+      "pillLabel": "Part 3: Post-War America (1945–73)",
+      "title": "Part 3: Post-War America, 1945–1973",
+      "color": "#0369a1",
+      "accent": "#0284c7",
+      "softBg": "#f0f9ff",
+      "softBorder": "#bae6fd"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aqa_america_opportunity_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Ford Model T & Credit",
+      "title": "Henry Ford’s Mass Production, Hire Purchase & Republican Boom",
+      "specTag": "Part 1.1 • Economic Boom",
+      "lessonId": "aqa_america_opportunity_l01",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
+      "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
+      "caption": "Ford Model T chassis moving along the 1923 assembly line, symbolising standardised mass production (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Henry Ford’s moving assembly line cut Model T prices from $850 to $295, creating four million jobs across steel, glass, and petrol.",
+      "turningPoint": "Slick $3bn advertising, 70% home electricity, hire purchase credit, and Republican tariffs and tax cuts lifted urban prosperity.",
+      "impact": "Almost twenty-six million cars filled US roads while banks and speculators poured cash into a surging Wall Street market.",
+      "bridgeToNext": "Yet beneath city luxury, half the country stayed locked out of prosperity.",
+      "keyAgents": [
+        "Henry Ford",
+        "Calvin Coolidge",
+        "Andrew Mellon"
+      ],
+      "keyTerms": [
+        {
+          "term": "Economic boom",
+          "definition": "A period of rapid industrial growth, rising corporate profits, and expanding consumer spending such as the USA saw from 1920 to 1929."
+        },
+        {
+          "term": "Mass production",
+          "definition": "Making large quantities of identical goods cheaply and quickly on moving assembly lines, pioneered by Henry Ford."
+        },
+        {
+          "term": "Hire purchase",
+          "definition": "A credit system allowing shoppers to buy goods with a small deposit and pay the rest in regular monthly instalments."
+        },
+        {
+          "term": "Laissez-faire",
+          "definition": "The Republican belief that government should interfere as little as possible in business, taxes, or workplace rules."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l1_v1",
+          "term": "Economic boom",
+          "definition": "A period of rapid industrial growth, rising corporate profits, and expanding consumer spending such as the USA saw from 1920 to 1929."
+        },
+        {
+          "id": "aqa_america_opportunity_l1_v2",
+          "term": "Mass production",
+          "definition": "Making large quantities of identical goods cheaply and quickly on moving assembly lines, pioneered by Henry Ford."
+        },
+        {
+          "id": "aqa_america_opportunity_l1_v3",
+          "term": "Hire purchase",
+          "definition": "A credit system allowing shoppers to buy goods with a small deposit and pay the rest in regular monthly instalments."
+        },
+        {
+          "id": "aqa_america_opportunity_l1_v5",
+          "term": "Laissez-faire",
+          "definition": "The Republican belief that government should interfere as little as possible in business, taxes, or workplace rules."
+        }
+      ],
+      "stageQuestion": "How did Henry Ford and mass production drive the 1920s economic ‘boom’?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Farmers & Old Industries",
+      "title": "Rural Overproduction, Old-Industry Slump & Wealth Inequality",
+      "specTag": "Part 1.1 • Left Behind",
+      "lessonId": "aqa_america_opportunity_l01",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
+      "caption": "Struggling rural families packed into old cars as falling crop prices and bank foreclosures hit American farmers (FSA/LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "European farming recovery after WWI and tariff barriers left Midwest wheat and cotton farmers crushed by overproduction and falling prices.",
+      "turningPoint": "Six hundred thousand farm families lost land while coal, New England cotton textiles, and railways shrank before oil, rayon, and trucks.",
+      "impact": "By 1929, the richest 5% pocketed a third of national income while 42% of households lived below the poverty line.",
+      "bridgeToNext": "Urban prosperity still transformed music, sport, cinema, and city nightlife.",
+      "keyAgents": [
+        "Midwest Farmers",
+        "Coal Miners",
+        "Textile Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tariffs",
+          "definition": "Taxes placed on imported foreign goods to make them dearer and protect American manufacturers from competition."
+        },
+        {
+          "term": "Overproduction",
+          "definition": "Producing more crops or goods than buyers can afford to purchase, forcing prices and incomes sharply downward."
+        },
+        {
+          "term": "Old industries",
+          "definition": "Traditional staple industries—coal mining, cotton textiles, and railways—that shrank and lost jobs during the 1920s boom."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l1_v6",
+          "term": "Tariffs",
+          "definition": "Taxes placed on imported foreign goods to make them dearer and protect American manufacturers from competition."
+        },
+        {
+          "id": "aqa_america_opportunity_l1_v7",
+          "term": "Overproduction",
+          "definition": "Producing more crops or goods than buyers can afford to purchase, forcing prices and incomes sharply downward."
+        },
+        {
+          "id": "aqa_america_opportunity_l1_v8",
+          "term": "Old industries",
+          "definition": "Traditional staple industries—coal mining, cotton textiles, and railways—that shrank and lost jobs during the 1920s boom."
+        }
+      ],
+      "stageQuestion": "Why did farmers and workers in old industries miss out on 1920s prosperity?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Jazz, Talkies & Radio",
+      "title": "Jazz Age, The Jazz Singer (1927), Radio & Spectator Sport",
+      "specTag": "Part 1.2 • Mass Culture",
+      "lessonId": "aqa_america_opportunity_l02",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      "caption": "Original 1927 lobby card for The Jazz Singer, Hollywood’s breakthrough sound film (\"talkie\") that transformed American cinema (Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Black musicians carried jazz from New Orleans to Chicago and Harlem, turning Bessie Smith, Duke Ellington, and Louis Armstrong into stars.",
+      "turningPoint": "Over 600 radio stations entered ten million homes, Babe Ruth filled stadiums, and The Jazz Singer (1927) pushed weekly cinema visits past 100 million.",
+      "impact": "National networks and motor cars connected towns culturally while handing youths weekend independence from chaperones.",
+      "bridgeToNext": "Expanding cities and the 19th Amendment reshaped gender debates.",
+      "keyAgents": [
+        "Bessie Smith",
+        "Louis Armstrong",
+        "Babe Ruth"
+      ],
+      "keyTerms": [
+        {
+          "term": "Popular culture",
+          "definition": "Mass entertainment enjoyed by ordinary people, including cinema, jazz music, radio broadcasts, and spectator sport."
+        },
+        {
+          "term": "Jazz",
+          "definition": "Lively improvised music rooted in African American communities in New Orleans that swept 1920s dance halls and radio."
+        },
+        {
+          "term": "Talkies",
+          "definition": "Motion pictures with synchronised spoken dialogue and music, launched in 1927 by The Jazz Singer."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l2_v1",
+          "term": "Popular culture",
+          "definition": "Mass entertainment enjoyed by ordinary people, including cinema, jazz music, radio broadcasts, and spectator sport."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_v2",
+          "term": "Jazz",
+          "definition": "Lively improvised music rooted in African American communities in New Orleans that swept 1920s dance halls and radio."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_v3",
+          "term": "Talkies",
+          "definition": "Motion pictures with synchronised spoken dialogue and music, launched in 1927 by The Jazz Singer."
+        }
+      ],
+      "stageQuestion": "How did jazz and cinema transform popular culture in the 1920s?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Flappers vs Rural Limits",
+      "title": "19th Amendment, Urban Flappers & Rural / Working-Class Reality",
+      "specTag": "Part 1.2 • Women’s Lives",
+      "lessonId": "aqa_america_opportunity_l02",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+      "caption": "Two young flappers dancing the Charleston in Washington, D.C.—a carefree lifestyle far beyond the reach of poor rural and working-class women (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Winning the federal vote in August 1920 and new office clerk roles pushed employed women up 25% to 10.6 million.",
+      "turningPoint": "Middle-class city ‘flappers’ embraced short skirts, bobbed hair, smoking, and jazz clubs while doubling national divorce rates.",
+      "impact": "Yet 85% of rural farms lacked electricity, women earned lower pay, and southern Black women remained barred from voting under Jim Crow.",
+      "bridgeToNext": "Moral backlash against modern city freedom also fuelled National Prohibition.",
+      "keyAgents": [
+        "Clara Bow",
+        "Office Workers",
+        "Farm Wives"
+      ],
+      "keyTerms": [
+        {
+          "term": "Flappers",
+          "definition": "Young, mostly middle-class urban women in the 1920s who wore short skirts, bobbed hair, and rejected traditional rules."
+        },
+        {
+          "term": "Nineteenth Amendment",
+          "definition": "The 1920 constitutional change that guaranteed American women the right to vote across the United States."
+        },
+        {
+          "term": "Urban freedom",
+          "definition": "Greater independence in work, fashion, cars, and nightlife enjoyed primarily by young women in large northern cities."
+        },
+        {
+          "term": "Working-class reality",
+          "definition": "Low pay, heavy manual or domestic labour, and lack of electric appliances faced by poorer urban and minority women."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l2_v4",
+          "term": "Flappers",
+          "definition": "Young, mostly middle-class urban women in the 1920s who wore short skirts, bobbed hair, and rejected traditional rules."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_v5",
+          "term": "Nineteenth Amendment",
+          "definition": "The 1920 constitutional change that guaranteed American women the right to vote across the United States."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_v6",
+          "term": "Urban freedom",
+          "definition": "Greater independence in work, fashion, cars, and nightlife enjoyed primarily by young women in large northern cities."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_v7",
+          "term": "Working-class reality",
+          "definition": "Low pay, heavy manual or domestic labour, and lack of electric appliances faced by poorer urban and minority women."
+        }
+      ],
+      "stageQuestion": "Why did rural and working-class women experience far less freedom than ‘flappers’?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "Jan 1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "18th Amendment & Capone",
+      "title": "Volstead Act, Speakeasies, Bootleggers & Al Capone’s Empire",
+      "specTag": "Part 1.3 • Prohibition",
+      "lessonId": "aqa_america_opportunity_l03",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
+      "image": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
+      "caption": "Police officer beside a wrecked bootlegger’s car packed with smuggled cases of liquor in 1922 (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Moral, religious, and wartime anti-German pressure passed the 18th Amendment and Volstead Act banning drinks above 0.5% alcohol in 1920.",
+      "turningPoint": "Cities defied the law across 32,000 New York speakeasies while bootleggers and Al Capone earned $60m yearly and bribed mayors and agents.",
+      "impact": "Only 1,500–3,000 federal agents guarded 18,700 miles of borders, turning lawbreaking into an everyday joke as one in twelve agents took bribes.",
+      "bridgeToNext": "Bloody gangland violence shocked ordinary citizens by 1929.",
+      "keyAgents": [
+        "Al Capone",
+        "Anti-Saloon League",
+        "Izzy & Moe"
+      ],
+      "keyTerms": [
+        {
+          "term": "Prohibition",
+          "definition": "The nationwide ban on making, selling, and transporting alcoholic drinks in the United States from 1920 to 1933."
+        },
+        {
+          "term": "18th Amendment",
+          "definition": "The constitutional amendment passed in 1919 that outlawed intoxicating liquor across the United States."
+        },
+        {
+          "term": "Volstead Act",
+          "definition": "The 1919 federal law defining any drink over 0.5% alcohol as illegal and setting up enforcement rules."
+        },
+        {
+          "term": "Speakeasies",
+          "definition": "Secret, unlicensed 1920s bars hidden behind locked doors where customers entered using passwords."
+        },
+        {
+          "term": "Bootleggers",
+          "definition": "Smugglers and illegal distillers who supplied alcohol across borders or from secret breweries during Prohibition."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l3_v1",
+          "term": "Prohibition",
+          "definition": "The nationwide ban on making, selling, and transporting alcoholic drinks in the United States from 1920 to 1933."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v2",
+          "term": "18th Amendment",
+          "definition": "The constitutional amendment passed in 1919 that outlawed intoxicating liquor across the United States."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v3",
+          "term": "Volstead Act",
+          "definition": "The 1919 federal law defining any drink over 0.5% alcohol as illegal and setting up enforcement rules."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v4",
+          "term": "Speakeasies",
+          "definition": "Secret, unlicensed 1920s bars hidden behind locked doors where customers entered using passwords."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v5",
+          "term": "Bootleggers",
+          "definition": "Smugglers and illegal distillers who supplied alcohol across borders or from secret breweries during Prohibition."
+        }
+      ],
+      "stageQuestion": "How did speakeasies and bootleggers keep illegal alcohol flowing across America?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "Feb 1929–Dec 1933",
+      "shortDate": "1929–1933",
+      "shortTitle": "Valentine Massacre & Repeal",
+      "title": "St Valentine’s Day Massacre (1929), Capone Jailed & 21st Amendment (1933)",
+      "specTag": "Part 1.3 • Failure & Repeal",
+      "lessonId": "aqa_america_opportunity_l03",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+      "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+      "caption": "New York City Deputy Police Commissioner John Leach watching agents empty confiscated alcohol barrels into a street sewer during Prohibition (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "On 14 February 1929, Capone’s gunmen disguised partly as police executed seven rivals in the St Valentine’s Day Massacre.",
+      "turningPoint": "Clean federal Treasury juries jailed Capone for tax evasion in 1931 as Depression misery made lost taxes and brewery jobs intolerable.",
+      "impact": "Congress and President Roosevelt repealed Prohibition in December 1933 through the 21st Amendment.",
+      "bridgeToNext": "Meanwhile, fierce ethnic and racial intolerance divided 1920s society.",
+      "keyAgents": [
+        "Al Capone",
+        "Eliot Ness",
+        "Franklin D. Roosevelt"
+      ],
+      "keyTerms": [
+        {
+          "term": "Organised crime",
+          "definition": "Powerful city gangs like Al Capone’s mob that ran bootlegging, gambling, and extortion using violence and bribes."
+        },
+        {
+          "term": "Corruption",
+          "definition": "The bribing of police officers, judges, mayors, and Prohibition agents to protect illegal gang businesses."
+        },
+        {
+          "term": "21st Amendment",
+          "definition": "The December 1933 constitutional amendment that repealed the 18th Amendment and ended Prohibition."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l3_v6",
+          "term": "Organised crime",
+          "definition": "Powerful city gangs like Al Capone’s mob that ran bootlegging, gambling, and extortion using violence and bribes."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v7",
+          "term": "Corruption",
+          "definition": "The bribing of police officers, judges, mayors, and Prohibition agents to protect illegal gang businesses."
+        },
+        {
+          "id": "aqa_america_opportunity_l3_v8",
+          "term": "21st Amendment",
+          "definition": "The December 1933 constitutional amendment that repealed the 18th Amendment and ended Prohibition."
+        }
+      ],
+      "stageQuestion": "Why did Prohibition fail and get repealed by the 21st Amendment in 1933?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1919–1927",
+      "shortDate": "1919–1927",
+      "shortTitle": "Red Scare, Quotas & Trial",
+      "title": "Palmer Raids, 1921 & 1924 Quota Acts and Sacco & Vanzetti",
+      "specTag": "Part 1.4 • Quotas & Courts",
+      "lessonId": "aqa_america_opportunity_l04",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      "caption": "Inspectors examining new European arrivals at Ellis Island; postwar quota acts slammed America’s \"Open Door\" on southern and eastern Europeans (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Postwar 1919 strikes and anarchist bombs ignited the Red Scare and Palmer Raids arresting six thousand suspects and deporting five hundred.",
+      "turningPoint": "The Emergency Quota Act (1921) and National Origins Act (1924) used 1890 census numbers to cut southern/eastern European visas and ban Asians.",
+      "impact": "Despite weak ballistics, Italian anarchists Sacco and Vanzetti were executed in August 1927 before hostile Judge Thayer.",
+      "bridgeToNext": "Simultaneously, southern Jim Crow terror pushed 1.5 million Black citizens north.",
+      "keyAgents": [
+        "A. Mitchell Palmer",
+        "Nicola Sacco",
+        "Bartolomeo Vanzetti"
+      ],
+      "keyTerms": [
+        {
+          "term": "Red Scare",
+          "definition": "The wave of anti-communist panic across the USA in 1919–20 following Russia’s 1917 revolution, strikes, and bombings."
+        },
+        {
+          "term": "Immigration restrictions",
+          "definition": "Federal laws in 1921 and 1924 that ended open entry by capping visas strictly by nationality."
+        },
+        {
+          "term": "Emergency Quota Act 1921",
+          "definition": "A law limiting yearly immigration to 357,000, using 3% of each country’s 1910 US population."
+        },
+        {
+          "term": "National Origins Act 1924",
+          "definition": "A tighter quota law cutting immigration to 2% of 1890 census numbers and banning Asian immigration."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l4_v1",
+          "term": "Red Scare",
+          "definition": "The wave of anti-communist panic across the USA in 1919–20 following Russia’s 1917 revolution, strikes, and bombings."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v2",
+          "term": "Immigration restrictions",
+          "definition": "Federal laws in 1921 and 1924 that ended open entry by capping visas strictly by nationality."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v3",
+          "term": "Emergency Quota Act 1921",
+          "definition": "A law limiting yearly immigration to 357,000, using 3% of each country’s 1910 US population."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v4",
+          "term": "National Origins Act 1924",
+          "definition": "A tighter quota law cutting immigration to 2% of 1890 census numbers and banning Asian immigration."
+        }
+      ],
+      "stageQuestion": "How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "kt1",
+      "stream": "boom_divide",
+      "date": "1915–1929",
+      "shortDate": "1915–1929",
+      "shortTitle": "Jim Crow & 5m KKK Peak",
+      "title": "Jim Crow Laws, Great Migration & Revival of the Ku Klux Klan",
+      "specTag": "Part 1.4 • Racial Tension",
+      "lessonId": "aqa_america_opportunity_l04",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+      "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+      "caption": "Robed Ku Klux Klan members parading openly down Pennsylvania Avenue in Washington, D.C. on 8 August 1925 at their peak influence (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
+      "mapCaption": "Era 1 Atlas: 1920s Detroit–New York Boom Belt, Midwest Farm Belt, old industries & Great Migration.",
+      "catalyst": "Rigid southern Jim Crow segregation, poll taxes, and over four hundred racist lynchings forced 1.5 million Black families north in the Great Migration.",
+      "turningPoint": "Inspired by 1915’s The Birth of a Nation, the revived Ku Klux Klan swelled to five million members targeting Black people, Jews, Catholics, and migrants.",
+      "impact": "Klansmen paraded 30,000 strong in Washington in 1925 before Grand Dragon D.C. Stephenson’s murder conviction collapsed Klan numbers.",
+      "bridgeToNext": "Just as intolerance stained the decade, speculative boom shattered in October 1929.",
+      "keyAgents": [
+        "Great Migration Families",
+        "NAACP",
+        "D.C. Stephenson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sacco and Vanzetti",
+          "definition": "Two Italian-born anarchists convicted of murder in 1921 on disputed evidence and executed in 1927 amid prejudice."
+        },
+        {
+          "term": "Jim Crow laws",
+          "definition": "State and local laws across the American South enforcing strict racial segregation and denying Black voting rights."
+        },
+        {
+          "term": "Lynching",
+          "definition": "Illegal, racist mob killings—often by hanging—used to terrorise African Americans in southern and border states."
+        },
+        {
+          "term": "Ku Klux Klan",
+          "definition": "A violent white supremacist group revived in 1915 that reached five million members targeting Black people, Jews, Catholics, and immigrants."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l4_v5",
+          "term": "Sacco and Vanzetti",
+          "definition": "Two Italian-born anarchists convicted of murder in 1921 on disputed evidence and executed in 1927 amid prejudice."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v6",
+          "term": "Jim Crow laws",
+          "definition": "State and local laws across the American South enforcing strict racial segregation and denying Black voting rights."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v7",
+          "term": "Lynching",
+          "definition": "Illegal, racist mob killings—often by hanging—used to terrorise African Americans in southern and border states."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_v8",
+          "term": "Ku Klux Klan",
+          "definition": "A violent white supremacist group revived in 1915 that reached five million members targeting Black people, Jews, Catholics, and immigrants."
+        }
+      ],
+      "stageQuestion": "Why did the Ku Klux Klan grow to millions—and why did it decline?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "Oct 1929–1932",
+      "shortDate": "1929–1932",
+      "shortTitle": "Black Tuesday & Bank Runs",
+      "title": "Wall Street Crash (1929), Bank Failures & 13 Million Jobless",
+      "specTag": "Part 2.1 • Economic Crash",
+      "lessonId": "aqa_america_opportunity_l05",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      "caption": "Depositors crowding outside the American Union Bank as bank failures swept away uninsured life savings across US cities (Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "Margin buying left investors paying 10% cash and borrowing 90% even as factory overproduction stalled consumer orders.",
+      "turningPoint": "Panicked selling peaked on Black Tuesday (29 October 1929) as sixteen million shares were dumped, erasing thirty billion dollars.",
+      "impact": "Over five thousand bank failures wiped out nine million uninsured savings accounts and pushed unemployment to thirteen million by 1933.",
+      "bridgeToNext": "Jobless families built Hoovervilles while plains drought forged the Dust Bowl.",
+      "keyAgents": [
+        "Wall Street Brokers",
+        "Bank Depositors",
+        "Jobless Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Wall Street Crash",
+          "definition": "The sudden collapse of American share prices in October 1929 that wiped billions off stock values and triggered the Great Depression."
+        },
+        {
+          "term": "Speculation",
+          "definition": "Buying shares with borrowed money in hopes of quick resale profits rather than long-term business growth."
+        },
+        {
+          "term": "Buying on the margin",
+          "definition": "Paying only a small cash deposit—around ten per cent—for shares while borrowing the rest from stockbrokers."
+        },
+        {
+          "term": "Black Tuesday",
+          "definition": "Tuesday 29 October 1929, when panicked investors dumped sixteen million shares and shattered confidence on Wall Street."
+        },
+        {
+          "term": "Bank failures",
+          "definition": "The collapse of over five thousand US banks between 1929 and 1932 after borrowers defaulted, wiping out uninsured savings."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l5_v1",
+          "term": "Wall Street Crash",
+          "definition": "The sudden collapse of American share prices in October 1929 that wiped billions off stock values and triggered the Great Depression."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v2",
+          "term": "Speculation",
+          "definition": "Buying shares with borrowed money in hopes of quick resale profits rather than long-term business growth."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v3",
+          "term": "Buying on the margin",
+          "definition": "Paying only a small cash deposit—around ten per cent—for shares while borrowing the rest from stockbrokers."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v4",
+          "term": "Black Tuesday",
+          "definition": "Tuesday 29 October 1929, when panicked investors dumped sixteen million shares and shattered confidence on Wall Street."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v5",
+          "term": "Bank failures",
+          "definition": "The collapse of over five thousand US banks between 1929 and 1932 after borrowers defaulted, wiping out uninsured savings."
+        }
+      ],
+      "stageQuestion": "How did Black Tuesday spark bank failures and mass unemployment?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1931–Nov 1932",
+      "shortDate": "1931–1932",
+      "shortTitle": "Dust Bowl, Bonus Army & FDR",
+      "title": "Dust Bowl, Hoovervilles, Bonus Army Eviction & 1932 Landslide",
+      "specTag": "Part 2.1 • Crisis & 1932",
+      "lessonId": "aqa_america_opportunity_l05",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
+      "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
+      "caption": "First World War veterans of the Bonus Army marching in Washington before US troops cleared and burned their camp in July 1932 (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "Severe drought and stripped plains grass triggered the Dust Bowl across Oklahoma and Kansas, driving 2.5 million displaced \"Okies\" west.",
+      "turningPoint": "Trusting \"rugged individualism\", Hoover refused direct dole relief and sent troops with tear gas and fire against twenty thousand Bonus Army veterans in July 1932.",
+      "impact": "Franklin D. Roosevelt promised a \"New Deal\" and crushed Hoover across forty-two states in November 1932.",
+      "bridgeToNext": "FDR took office in March 1933 launching an explosive Hundred Days.",
+      "keyAgents": [
+        "Herbert Hoover",
+        "Bonus Army",
+        "Franklin D. Roosevelt"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hoovervilles",
+          "definition": "Scrap-wood and tin shanty towns built by evicted families, sarcastically named after President Herbert Hoover."
+        },
+        {
+          "term": "Dust Bowl",
+          "definition": "Severe 1930s drought and wind erosion across the Great Plains caused by over-ploughing, forcing millions to migrate west."
+        },
+        {
+          "term": "Rugged individualism",
+          "definition": "Herbert Hoover’s belief that people and charities should solve hardship locally without direct federal government handouts."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l5_v6",
+          "term": "Hoovervilles",
+          "definition": "Scrap-wood and tin shanty towns built by evicted families, sarcastically named after President Herbert Hoover."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v7",
+          "term": "Dust Bowl",
+          "definition": "Severe 1930s drought and wind erosion across the Great Plains caused by over-ploughing, forcing millions to migrate west."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_v8",
+          "term": "Rugged individualism",
+          "definition": "Herbert Hoover’s belief that people and charities should solve hardship locally without direct federal government handouts."
+        }
+      ],
+      "stageQuestion": "Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "Mar 1933–1935",
+      "shortDate": "1933–1935",
+      "shortTitle": "Hundred Days & Agencies",
+      "title": "Emergency Banking Act, Fireside Chats & Alphabet Agencies (CCC/AAA/NRA/TVA)",
+      "specTag": "Part 2.2 • First New Deal",
+      "lessonId": "aqa_america_opportunity_l06",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+      "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+      "caption": "President Franklin D. Roosevelt in 1933, whose reassuring radio Fireside Chats spoke directly to sixty million anxious listeners (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "On 4 March 1933, FDR ordered a four-day bank holiday and passed the Emergency Banking Act so only sound banks reopened.",
+      "turningPoint": "Warm radio Fireside Chats drew $1bn back into banks while the CCC hired 3m youths, AAA doubled crop prices, NRA pushed fair codes, and TVA wired seven southern states.",
+      "impact": "Federal Alphabet Agencies replaced passive Hoover inaction with direct jobs, valley dams, and conservation camps.",
+      "bridgeToNext": "Ongoing joblessness in 1935 drove a bolder Second New Deal.",
+      "keyAgents": [
+        "Franklin D. Roosevelt",
+        "Harry Hopkins",
+        "CCC & TVA Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hundred Days",
+          "definition": "FDR’s explosive first three months in office from March 1933, when Congress passed fifteen major laws to halt panic."
+        },
+        {
+          "term": "Emergency Banking Act",
+          "definition": "March 1933 law shutting all banks for four days so sound banks could reopen with federal backing and insurance."
+        },
+        {
+          "term": "Fireside Chats",
+          "definition": "Warm, plain-English radio broadcasts by FDR into millions of homes explaining New Deal reforms and rebuilding trust."
+        },
+        {
+          "term": "Alphabet Agencies",
+          "definition": "Federal New Deal bodies created from 1933 known by initials—such as CCC, AAA, NRA, TVA, and WPA."
+        },
+        {
+          "term": "TVA",
+          "definition": "Tennessee Valley Authority: agency building twenty-one dams across seven southern states to tame floods and supply cheap electricity."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l6_v1",
+          "term": "Hundred Days",
+          "definition": "FDR’s explosive first three months in office from March 1933, when Congress passed fifteen major laws to halt panic."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v2",
+          "term": "Emergency Banking Act",
+          "definition": "March 1933 law shutting all banks for four days so sound banks could reopen with federal backing and insurance."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v3",
+          "term": "Fireside Chats",
+          "definition": "Warm, plain-English radio broadcasts by FDR into millions of homes explaining New Deal reforms and rebuilding trust."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v4",
+          "term": "Alphabet Agencies",
+          "definition": "Federal New Deal bodies created from 1933 known by initials—such as CCC, AAA, NRA, TVA, and WPA."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v5",
+          "term": "TVA",
+          "definition": "Tennessee Valley Authority: agency building twenty-one dams across seven southern states to tame floods and supply cheap electricity."
+        }
+      ],
+      "stageQuestion": "How did Roosevelt calm banking panic during the Hundred Days?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1935–1938",
+      "shortDate": "1935–1938",
+      "shortTitle": "WPA, Wagner & Social Security",
+      "title": "Second New Deal: WPA Jobs, Wagner Act & Social Security Act (1935)",
+      "specTag": "Part 2.2 • Second New Deal",
+      "lessonId": "aqa_america_opportunity_l06",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
+      "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
+      "caption": "Public relief crewmen clearing drainage ditches under federal emergency schemes that put work wages ahead of empty charity (DPLA, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "Ten million remained unemployed in 1935 while conservative judges struck down early codes.",
+      "turningPoint": "The WPA employed eight million builders, teachers, and artists; the Wagner Act protected unions; and Frances Perkins guided the 1935 Social Security Act.",
+      "impact": "America created national pensions and unemployment insurance for the first time—even though farmhands and domestic maids stayed excluded.",
+      "bridgeToNext": "New Deal limits provoked fierce left, right, and judicial opposition.",
+      "keyAgents": [
+        "Frances Perkins",
+        "Robert Wagner",
+        "Dorothea Lange"
+      ],
+      "keyTerms": [
+        {
+          "term": "WPA",
+          "definition": "Works Progress Administration: 1935 Second New Deal agency hiring eight million workers to build schools, roads, and public art."
+        },
+        {
+          "term": "Wagner Act",
+          "definition": "Landmark 1935 law protecting workers’ rights to join trade unions and bargain collectively with employers."
+        },
+        {
+          "term": "Social Security Act",
+          "definition": "1935 reform establishing America’s first federal old-age pensions, unemployment insurance, and disability support."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l6_v6",
+          "term": "WPA",
+          "definition": "Works Progress Administration: 1935 Second New Deal agency hiring eight million workers to build schools, roads, and public art."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v7",
+          "term": "Wagner Act",
+          "definition": "Landmark 1935 law protecting workers’ rights to join trade unions and bargain collectively with employers."
+        },
+        {
+          "id": "aqa_america_opportunity_l6_v8",
+          "term": "Social Security Act",
+          "definition": "1935 reform establishing America’s first federal old-age pensions, unemployment insurance, and disability support."
+        }
+      ],
+      "stageQuestion": "How did the 1935 Social Security Act change welfare despite limits?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Unions, Minorities & Indians",
+      "title": "Workers, Women, African Americans & Indigenous Americans under New Deal",
+      "specTag": "Part 2.3 • Effectiveness",
+      "lessonId": "aqa_america_opportunity_l07",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
+      "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
+      "caption": "A welding student trained by the National Youth Administration at Bethune-Cookman College, guided by Mary McLeod Bethune (FSA/OWI, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "The Wagner Act tripled union ranks to nine million and enabled Flint’s 1937 sit-down strike victory against General Motors.",
+      "turningPoint": "Mary McLeod Bethune’s \"Black Cabinet\" won NYA training for a million Black workers while John Collier’s 1934 law halted Indigenous land sell-offs.",
+      "impact": "Yet NRA codes paid women less, AAA evictions hit Black sharecroppers, no anti-lynching law passed, and 1937 cuts left ten million jobless.",
+      "bridgeToNext": "Frustrated populists, conservative tycoons, and judges challenged FDR fiercely.",
+      "keyAgents": [
+        "Mary McLeod Bethune",
+        "John Collier",
+        "Zitkala-Ša"
+      ],
+      "keyTerms": [
+        {
+          "term": "Industrial workers",
+          "definition": "Manual employees in mass-production factories whose trade union numbers tripled to nine million under the Wagner Act."
+        },
+        {
+          "term": "Sit-down strike",
+          "definition": "A tactic used effectively in Flint in 1937 where strikers stayed inside a factory to stop strike-breakers replacing them."
+        },
+        {
+          "term": "Black Cabinet",
+          "definition": "Informal group of African American advisers led by Mary McLeod Bethune pushing New Deal bodies to aid Black families."
+        },
+        {
+          "term": "Indigenous Americans",
+          "definition": "Native American peoples whose reservation land loss was halted by John Collier’s 1934 \"Indian Reorganization Act\"."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l7_v1",
+          "term": "Industrial workers",
+          "definition": "Manual employees in mass-production factories whose trade union numbers tripled to nine million under the Wagner Act."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v2",
+          "term": "Sit-down strike",
+          "definition": "A tactic used effectively in Flint in 1937 where strikers stayed inside a factory to stop strike-breakers replacing them."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v3",
+          "term": "Black Cabinet",
+          "definition": "Informal group of African American advisers led by Mary McLeod Bethune pushing New Deal bodies to aid Black families."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v4",
+          "term": "Indigenous Americans",
+          "definition": "Native American peoples whose reservation land loss was halted by John Collier’s 1934 \"Indian Reorganization Act\"."
+        }
+      ],
+      "stageQuestion": "Why did the New Deal bring only limited progress for women and African Americans?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1934–1937",
+      "shortDate": "1934–1937",
+      "shortTitle": "Long, Coughlin & Court Fight",
+      "title": "Huey Long, Father Coughlin, Liberty League & 1937 Supreme Court Clash",
+      "specTag": "Part 2.3 • Opposition",
+      "lessonId": "aqa_america_opportunity_l07",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+      "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+      "caption": "Inside the US Supreme Court chamber in 1937, where conservative justices struck down the NRA and AAA before resisting FDR’s plan to enlarge the bench (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "Leftists Huey Long (Share Our Wealth) and radio priest Father Coughlin said FDR was too timid, while Republicans and the Liberty League cried socialism.",
+      "turningPoint": "Conservative Supreme Court judges struck down eleven laws including the NRA and AAA, provoking FDR’s backfired 1937 plan to add six extra judges.",
+      "impact": "Congress blocked court-packing and weakened FDR’s majority, though key judges later upheld Social Security and the Wagner Act.",
+      "bridgeToNext": "Through hardship, Americans sought comfort in cinema, radio, and war recovery.",
+      "keyAgents": [
+        "Huey Long",
+        "Father Coughlin",
+        "Supreme Court Justices"
+      ],
+      "keyTerms": [
+        {
+          "term": "Huey Long",
+          "definition": "Flamboyant Louisiana Senator who challenged FDR from the left with his populist Share Our Wealth plan until 1935."
+        },
+        {
+          "term": "Share Our Wealth",
+          "definition": "Huey Long’s 1934 scheme proposing steep wealth taxes to fund a home, car, and basic income for every family."
+        },
+        {
+          "term": "Father Coughlin",
+          "definition": "Michigan radio priest reaching thirty million listeners who accused FDR of protecting Wall Street bankers."
+        },
+        {
+          "term": "Supreme Court",
+          "definition": "America’s highest court, which struck down eleven New Deal laws including the NRA and AAA in 1935–1936."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l7_v5",
+          "term": "Huey Long",
+          "definition": "Flamboyant Louisiana Senator who challenged FDR from the left with his populist Share Our Wealth plan until 1935."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v6",
+          "term": "Share Our Wealth",
+          "definition": "Huey Long’s 1934 scheme proposing steep wealth taxes to fund a home, car, and basic income for every family."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v7",
+          "term": "Father Coughlin",
+          "definition": "Michigan radio priest reaching thirty million listeners who accused FDR of protecting Wall Street bankers."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_v8",
+          "term": "Supreme Court",
+          "definition": "America’s highest court, which struck down eleven New Deal laws including the NRA and AAA in 1935–1936."
+        }
+      ],
+      "stageQuestion": "Why did the Supreme Court clash with FDR between 1935 and 1937?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1930–1941",
+      "shortDate": "1930–1941",
+      "shortTitle": "1930s Escapism & Swing",
+      "title": "Popular Culture: Cinema, Superman Comics, Radio & Swing Music",
+      "specTag": "Part 2.4 • 1930s Culture",
+      "lessonId": "aqa_america_opportunity_l08",
+      "lessonIndex": 7,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
+      "image": "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
+      "caption": "J. Howard Miller’s 1942 Westinghouse factory poster \"We Can Do It!\", later celebrated as an emblem of female wartime industrial workers (\"Rosie the Riveter\") (NARA, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "Searching for cheap comfort, eighty-five million cinema visits weekly spent twenty-five cents watching Snow White and The Wizard of Oz.",
+      "turningPoint": "Ten-cent Superman comics debuted in 1938, radios entered 82% of homes, and Benny Goodman toured with Black stars Duke Ellington and Lionel Hampton.",
+      "impact": "Affordable escapism and WPA theatre/arts programmes kept American spirits cohesive until world war orders revived factories.",
+      "bridgeToNext": "Lend-Lease and Pearl Harbor transformed factories overnight.",
+      "keyAgents": [
+        "Benny Goodman",
+        "Orson Welles",
+        "Superman Creators"
+      ],
+      "keyTerms": [
+        {
+          "term": "Escapism",
+          "definition": "Turning to films, radio, comics, and dance music to forget Depression unemployment and anxiety for a few hours."
+        },
+        {
+          "term": "Swing music",
+          "definition": "Fast, upbeat 1930s big-band jazz style popularised by Benny Goodman, Duke Ellington, and Count Basie."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l8_v1",
+          "term": "Escapism",
+          "definition": "Turning to films, radio, comics, and dance music to forget Depression unemployment and anxiety for a few hours."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v2",
+          "term": "Swing music",
+          "definition": "Fast, upbeat 1930s big-band jazz style popularised by Benny Goodman, Duke Ellington, and Count Basie."
+        }
+      ],
+      "stageQuestion": "How did radio, jazz, and swing music shape everyday 1930s life?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "kt2",
+      "stream": "bust_new_deal",
+      "date": "1941–1945",
+      "shortDate": "1941–1945",
+      "shortTitle": "Lend-Lease, Rosie & Double V",
+      "title": "WWII Mobilisation, Rosie the Riveter & Black \"Double V\" Campaign",
+      "specTag": "Part 2.4 • WWII Impact",
+      "lessonId": "aqa_america_opportunity_l08",
+      "lessonIndex": 7,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l08_b4_tuskegee_airmen.jpg",
+      "image": "/images/aqa_america_opportunity/l08_b4_tuskegee_airmen.jpg",
+      "caption": "African American cadets of the famed Tuskegee Airmen in Alabama; despite fighting Nazi Germany heroically, Black servicemen endured segregated US bases (NARA, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
+      "mapCaption": "Era 2 Atlas: Great Plains Dust Bowl, Okie migration west & Tennessee Valley Authority dams (1929–1945).",
+      "catalyst": "March 1941 Lend-Lease ($50bn Allied aid) and Pearl Harbor converted Detroit and US shipyards into 24-hour war production.",
+      "turningPoint": "Seventeen million new jobs cut unemployment to 1.2%, six million women joined industry, and A. Philip Randolph forced FDR’s 1941 Executive Order 8802.",
+      "impact": "Yet women earned 60% of male pay before 1945 layoffs, while segregated troops, Tuskegee Airmen, and 1943 Detroit riots forged the Double V campaign.",
+      "bridgeToNext": "Wartime savings launched an affluent, anxious post-war superpower.",
+      "keyAgents": [
+        "Rosie the Riveter",
+        "A. Philip Randolph",
+        "Tuskegee Airmen"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lend-Lease",
+          "definition": "March 1941 Act allowing the USA to supply Britain and Allied nations with $50 billion of weapons and food on credit."
+        },
+        {
+          "term": "Wartime production",
+          "definition": "Converting US factories to produce planes, ships, and tanks round the clock, creating seventeen million jobs."
+        },
+        {
+          "term": "Rosie the Riveter",
+          "definition": "Popular nickname for the six million American women who entered wartime industrial and shipyard work from 1941."
+        },
+        {
+          "term": "Executive Order 8802",
+          "definition": "June 1941 presidential order banning racial discrimination in defence factories after A. Philip Randolph’s march threat."
+        },
+        {
+          "term": "Double V campaign",
+          "definition": "Wartime civil rights slogan urging victory over Axis tyranny overseas and victory over racism at home."
+        },
+        {
+          "term": "Tuskegee Airmen",
+          "definition": "Famed squadron of African American fighter pilots who won top combat honours despite serving in segregated forces."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l8_v3",
+          "term": "Lend-Lease",
+          "definition": "March 1941 Act allowing the USA to supply Britain and Allied nations with $50 billion of weapons and food on credit."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v4",
+          "term": "Wartime production",
+          "definition": "Converting US factories to produce planes, ships, and tanks round the clock, creating seventeen million jobs."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v5",
+          "term": "Rosie the Riveter",
+          "definition": "Popular nickname for the six million American women who entered wartime industrial and shipyard work from 1941."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v6",
+          "term": "Executive Order 8802",
+          "definition": "June 1941 presidential order banning racial discrimination in defence factories after A. Philip Randolph’s march threat."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v7",
+          "term": "Double V campaign",
+          "definition": "Wartime civil rights slogan urging victory over Axis tyranny overseas and victory over racism at home."
+        },
+        {
+          "id": "aqa_america_opportunity_l8_v8",
+          "term": "Tuskegee Airmen",
+          "definition": "Famed squadron of African American fighter pilots who won top combat honours despite serving in segregated forces."
+        }
+      ],
+      "stageQuestion": "How did the ‘Double V’ campaign expose wartime gains and racism?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1945–1960",
+      "shortDate": "1945–1960",
+      "shortTitle": "Levittown & Rock ’n’ Roll",
+      "title": "Post-War Boom, Suburbs (Levittown), ‘American Dream’ & Teenage Culture",
+      "specTag": "Part 3.1 • 1950s Boom",
+      "lessonId": "aqa_america_opportunity_l09",
+      "lessonIndex": 8,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l09_ex_suburban_car_1950s.jpg",
+      "image": "/images/aqa_america_opportunity/l09_ex_suburban_car_1950s.jpg",
+      "caption": "Self-service grocery counters in 1950 built for car-owning suburban households chasing the post-war American Dream (Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "Over $140bn in wartime savings and 1944 GI Bill mortgages doubled family incomes and put televisions into nearly 90% of homes by 1960.",
+      "turningPoint": "William Levitt mass-built 17,400 Levittown homes embodying the white suburban American Dream as teenagers spent $10bn yearly on rock ’n’ roll.",
+      "impact": "Yet one in four Americans remained poor while whites-only Levittown covenants shut African American veterans out of suburban wealth.",
+      "bridgeToNext": "Beneath shiny suburbs ran fierce Cold War anti-Communist paranoia.",
+      "keyAgents": [
+        "William Levitt",
+        "Little Richard",
+        "Elvis Presley"
+      ],
+      "keyTerms": [
+        {
+          "term": "Consumer society",
+          "definition": "Post-war culture built around buying cars, televisions, fridges, and household goods using rising wages and credit."
+        },
+        {
+          "term": "Levittown",
+          "definition": "Giant post-war housing estate built using assembly-line methods, symbolising affordable white middle-class suburban life."
+        },
+        {
+          "term": "American Dream",
+          "definition": "Belief that hard work guaranteed every family upward mobility, home ownership, cars, and comfortable living."
+        },
+        {
+          "term": "Teenage culture",
+          "definition": "Distinct 1950s youth identity shaped by high schools, pocket money, cars, rock ’n’ roll, and drive-in cinemas."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l9_v1",
+          "term": "Consumer society",
+          "definition": "Post-war culture built around buying cars, televisions, fridges, and household goods using rising wages and credit."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v2",
+          "term": "Levittown",
+          "definition": "Giant post-war housing estate built using assembly-line methods, symbolising affordable white middle-class suburban life."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v3",
+          "term": "American Dream",
+          "definition": "Belief that hard work guaranteed every family upward mobility, home ownership, cars, and comfortable living."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v4",
+          "term": "Teenage culture",
+          "definition": "Distinct 1950s youth identity shaped by high schools, pocket money, cars, rock ’n’ roll, and drive-in cinemas."
+        }
+      ],
+      "stageQuestion": "How did Levittown suburbs show both prosperity and inequality?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1947–1954",
+      "shortDate": "1947–1954",
+      "shortTitle": "HUAC, Rosenbergs & McCarthy",
+      "title": "Second Red Scare, HUAC, Alger Hiss, Rosenbergs & Joseph McCarthy",
+      "specTag": "Part 3.1 • McCarthyism",
+      "lessonId": "aqa_america_opportunity_l09",
+      "lessonIndex": 8,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l09_b4_mccarthy_hearings_1954.jpg",
+      "image": "/images/aqa_america_opportunity/l09_b4_mccarthy_hearings_1954.jpg",
+      "caption": "Senator Joseph McCarthy (right) and aide Roy Cohn at the 1954 Army-McCarthy hearings, where live television exposed his reckless accusations (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "1949 Soviet atomic tests, Mao’s Chinese victory, and the 1950–53 spy trials of Alger Hiss and Julius and Ethel Rosenberg panicked Washington.",
+      "turningPoint": "HUAC jailed the Hollywood Ten and Senator Joseph McCarthy ruined thousands of careers with unproven lists until live 1954 TV hearings exposed his bullying.",
+      "impact": "Censured by the Senate in December 1954, McCarthy faded rapidly—yet Cold War suspicion lingered over reform movements.",
+      "bridgeToNext": "Simultaneously, Black Americans launched an unstoppable assault on southern Jim Crow.",
+      "keyAgents": [
+        "Joseph McCarthy",
+        "Margaret Chase Smith",
+        "Edward R. Murrow"
+      ],
+      "keyTerms": [
+        {
+          "term": "Second Red Scare",
+          "definition": "Fierce post-1947 anti-Communist panic triggered by Soviet expansion, spy trials, and nuclear rivalry."
+        },
+        {
+          "term": "HUAC",
+          "definition": "House Un-American Activities Committee, a congressional body hunting suspected Communists in Hollywood, unions, and government."
+        },
+        {
+          "term": "Alger Hiss",
+          "definition": "Former US diplomat jailed for perjury in 1950 over hidden microfilms, deepening fears of Soviet spies inside Washington."
+        },
+        {
+          "term": "McCarthyism",
+          "definition": "Reckless anti-Communist smear campaign led by Senator Joseph McCarthy (1950–1954), accusing citizens without solid evidence."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l9_v5",
+          "term": "Second Red Scare",
+          "definition": "Fierce post-1947 anti-Communist panic triggered by Soviet expansion, spy trials, and nuclear rivalry."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v6",
+          "term": "HUAC",
+          "definition": "House Un-American Activities Committee, a congressional body hunting suspected Communists in Hollywood, unions, and government."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v7",
+          "term": "Alger Hiss",
+          "definition": "Former US diplomat jailed for perjury in 1950 over hidden microfilms, deepening fears of Soviet spies inside Washington."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_v8",
+          "term": "McCarthyism",
+          "definition": "Reckless anti-Communist smear campaign led by Senator Joseph McCarthy (1950–1954), accusing citizens without solid evidence."
+        }
+      ],
+      "stageQuestion": "How did Senator Joseph McCarthy rise—and why fall by 1954?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1954–1957",
+      "shortDate": "1954–1957",
+      "shortTitle": "Brown, Till, Parks & Little Rock",
+      "title": "Brown v. Board (1954), Emmett Till (1955), Montgomery & Little Rock",
+      "specTag": "Part 3.2 • Early Civil Rights",
+      "lessonId": "aqa_america_opportunity_l10",
+      "lessonIndex": 9,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg",
+      "image": "/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg",
+      "caption": "Dr Martin Luther King Jr. alongside civil rights leaders during the historic March on Washington for Jobs and Freedom, August 1963 (NARA, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "Thurgood Marshall won Brown v. Board (1954) outlawing segregated schools legally before Emmett Till’s brutal 1955 lynching and trial acquittal shook America.",
+      "turningPoint": "Rosa Parks’s 1955 arrest sparked the 381-day Montgomery Bus Boycott led by Jo Ann Robinson and Martin Luther King Jr., while Eisenhower sent troops to Little Rock in 1957.",
+      "impact": "Proved disciplined grassroots non-violence could defeat local segregation and force reluctant presidents to uphold federal court orders.",
+      "bridgeToNext": "Student youth movements soon expanded confrontation nationwide.",
+      "keyAgents": [
+        "Rosa Parks",
+        "Martin Luther King Jr.",
+        "Little Rock Nine"
+      ],
+      "keyTerms": [
+        {
+          "term": "Brown v. Board of Education",
+          "definition": "Landmark 1954 Supreme Court ruling won by Thurgood Marshall declaring segregated public schools unconstitutional."
+        },
+        {
+          "term": "Emmett Till",
+          "definition": "Fourteen-year-old Black boy murdered in Mississippi in 1955 whose killers’ quick acquittal outraged millions."
+        },
+        {
+          "term": "Montgomery Bus Boycott",
+          "definition": "Successful 381-day boycott of segregated city buses led by Martin Luther King Jr. after Rosa Parks’s arrest."
+        },
+        {
+          "term": "Little Rock",
+          "definition": "1957 Arkansas school crisis where federal paratroopers had to escort nine Black teenagers past Governor Faubus’s blockades."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l10_v1",
+          "term": "Brown v. Board of Education",
+          "definition": "Landmark 1954 Supreme Court ruling won by Thurgood Marshall declaring segregated public schools unconstitutional."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v2",
+          "term": "Emmett Till",
+          "definition": "Fourteen-year-old Black boy murdered in Mississippi in 1955 whose killers’ quick acquittal outraged millions."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v3",
+          "term": "Montgomery Bus Boycott",
+          "definition": "Successful 381-day boycott of segregated city buses led by Martin Luther King Jr. after Rosa Parks’s arrest."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v4",
+          "term": "Little Rock",
+          "definition": "1957 Arkansas school crisis where federal paratroopers had to escort nine Black teenagers past Governor Faubus’s blockades."
+        }
+      ],
+      "stageQuestion": "How did the Montgomery Bus Boycott and Little Rock challenge segregation?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1960–1965",
+      "shortDate": "1960–1965",
+      "shortTitle": "Sit-Ins, March & 1964–65 Laws",
+      "title": "Sit-Ins, Freedom Rides, 1963 March on Washington & 1964–1965 Federal Acts",
+      "specTag": "Part 3.2 • Legal Breakthroughs",
+      "lessonId": "aqa_america_opportunity_l10",
+      "lessonIndex": 9,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "image": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "caption": "Era Atlas plotting key 1954–1965 southern Civil Rights campaigns alongside late-1960s northern urban unrest across the United States (Compiled from Natural Earth PD).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "Seventy thousand students staged 1960 lunch-counter Sit-Ins and 1961 CORE Freedom Rides braved Klan firebombs in Anniston before Birmingham’s 1963 police dogs horrified TV viewers.",
+      "turningPoint": "Quarter of a million marched on Washington (\"I Have a Dream\"), driving LBJ to pass the 1964 Civil Rights Act before 1965 Selma Bloody Sunday won the Voting Rights Act.",
+      "impact": "Legal Jim Crow collapsed across the South and Black voting surged—yet northern slums and poverty remained untouched.",
+      "bridgeToNext": "Northern anger sparked Malcolm X, urban riots, and Black Power.",
+      "keyAgents": [
+        "Martin Luther King Jr.",
+        "Fannie Lou Hamer",
+        "Lyndon B. Johnson"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sit-Ins",
+          "definition": "Non-violent 1960 student protests sitting peacefully at segregated whites-only lunch counters until served or arrested."
+        },
+        {
+          "term": "Freedom Rides",
+          "definition": "1961 integrated bus journeys organised by CORE to challenge illegal segregation on southern interstate buses."
+        },
+        {
+          "term": "Civil Rights Act",
+          "definition": "Landmark July 1964 federal law banning Jim Crow segregation across public facilities, schools, and workplaces."
+        },
+        {
+          "term": "Voting Rights Act",
+          "definition": "August 1965 law passed after Selma outlawing racist literacy tests and sending federal voting registrars south."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l10_v5",
+          "term": "Sit-Ins",
+          "definition": "Non-violent 1960 student protests sitting peacefully at segregated whites-only lunch counters until served or arrested."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v6",
+          "term": "Freedom Rides",
+          "definition": "1961 integrated bus journeys organised by CORE to challenge illegal segregation on southern interstate buses."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v7",
+          "term": "Civil Rights Act",
+          "definition": "Landmark July 1964 federal law banning Jim Crow segregation across public facilities, schools, and workplaces."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_v8",
+          "term": "Voting Rights Act",
+          "definition": "August 1965 law passed after Selma outlawing racist literacy tests and sending federal voting registrars south."
+        }
+      ],
+      "stageQuestion": "What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1964–1967",
+      "shortDate": "1964–1967",
+      "shortTitle": "Malcolm X & Urban Riots",
+      "title": "Malcolm X, Nation of Islam, Watts (1965), Detroit (1967) & Kerner Report",
+      "specTag": "Part 3.3 • Militancy & Riots",
+      "lessonId": "aqa_america_opportunity_l11",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
+      "image": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
+      "caption": "Smoke rising across the Watts neighbourhood of Los Angeles during six days of August 1965 urban riots triggered by policing conflict and ghetto poverty (Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "Malcolm X and the Nation of Islam rejected non-violence as defenceless before rivals assassinated him in February 1965.",
+      "turningPoint": "Police tension in poverty-stricken northern ghettos sparked 150+ riots across Watts (1965, 34 dead) and Detroit (1967, 43 dead).",
+      "impact": "The 1968 Kerner Report blamed systemic white racism and warned of \"two societies, separate and unequal\"—even as white voters hardened.",
+      "bridgeToNext": "Younger activists fused cultural pride with Black self-determination.",
+      "keyAgents": [
+        "Malcolm X",
+        "Watts Residents",
+        "Otto Kerner"
+      ],
+      "keyTerms": [
+        {
+          "term": "Malcolm X",
+          "definition": "Charismatic Black nationalist leader who criticized non-violence and urged Black pride and self-defence before his 1965 murder."
+        },
+        {
+          "term": "Nation of Islam",
+          "definition": "Religious Black nationalist movement (Black Muslims) led by Elijah Muhammad advocating self-reliance and separation."
+        },
+        {
+          "term": "Watts",
+          "definition": "Los Angeles district where six days of August 1965 urban riots left thirty-four people dead after a police arrest clash."
+        },
+        {
+          "term": "Kerner Report",
+          "definition": "Landmark 1968 federal report concluding white racism, ghetto slums, and policing caused urban riots and warning of \"two unequal societies\"."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l11_v1",
+          "term": "Malcolm X",
+          "definition": "Charismatic Black nationalist leader who criticized non-violence and urged Black pride and self-defence before his 1965 murder."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v2",
+          "term": "Nation of Islam",
+          "definition": "Religious Black nationalist movement (Black Muslims) led by Elijah Muhammad advocating self-reliance and separation."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v3",
+          "term": "Watts",
+          "definition": "Los Angeles district where six days of August 1965 urban riots left thirty-four people dead after a police arrest clash."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v4",
+          "term": "Kerner Report",
+          "definition": "Landmark 1968 federal report concluding white racism, ghetto slums, and policing caused urban riots and warning of \"two unequal societies\"."
+        }
+      ],
+      "stageQuestion": "What sparked urban riots—and what did the 1968 Kerner Report warn?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "kt3",
+      "stream": "affluence_rights",
+      "date": "1966–1970",
+      "shortDate": "1966–1970",
+      "shortTitle": "Black Power, Panthers & 1968",
+      "title": "Stokely Carmichael, Black Panthers & 1968 Mexico Olympics Salute",
+      "specTag": "Part 3.3 • Black Power",
+      "lessonId": "aqa_america_opportunity_l11",
+      "lessonIndex": 10,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l11_src_d_poor_peoples_campaign_1968.jpg",
+      "image": "/images/aqa_america_opportunity/l11_src_d_poor_peoples_campaign_1968.jpg",
+      "caption": "Demonstrators at the 1968 Poor People’s Campaign in Washington DC, carrying forward King’s final economic justice push weeks after his assassination (LOC, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "In June 1966, SNCC chair Stokely Carmichael rallied crowds behind \"Black Power\" and \"Black is Beautiful\" pride.",
+      "turningPoint": "Huey Newton and Bobby Seale’s Black Panthers patrolled Oakland police while serving 20,000 free children’s breakfasts before FBI COINTELPRO raids decimated leadership.",
+      "impact": "After King’s April 1968 murder brought the Fair Housing Act, Tommie Smith and John Carlos’s raised fists at the 1968 Mexico Olympics beamed Black Power globally.",
+      "bridgeToNext": "Parallel liberal welfare drives and women’s liberation reshaped society through 1973.",
+      "keyAgents": [
+        "Stokely Carmichael",
+        "Huey Newton",
+        "Tommie Smith & John Carlos"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Power",
+          "definition": "Militant slogan popularised in 1966 calling for Black political control, economic self-help, and pride in African identity."
+        },
+        {
+          "term": "Stokely Carmichael",
+          "definition": "Young SNCC chairman who rallied crowds with \"Black Power\" during June 1966’s Meredith March through Mississippi."
+        },
+        {
+          "term": "Black Panthers",
+          "definition": "Oakland militant party formed by Huey Newton and Bobby Seale combining armed police patrols with free children’s breakfasts."
+        },
+        {
+          "term": "1968 Mexico Olympics",
+          "definition": "Global sporting stage where US sprinters Tommie Smith and John Carlos raised black-gloved fists for Black Power and human rights."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l11_v5",
+          "term": "Black Power",
+          "definition": "Militant slogan popularised in 1966 calling for Black political control, economic self-help, and pride in African identity."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v6",
+          "term": "Stokely Carmichael",
+          "definition": "Young SNCC chairman who rallied crowds with \"Black Power\" during June 1966’s Meredith March through Mississippi."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v7",
+          "term": "Black Panthers",
+          "definition": "Oakland militant party formed by Huey Newton and Bobby Seale combining armed police patrols with free children’s breakfasts."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_v8",
+          "term": "1968 Mexico Olympics",
+          "definition": "Global sporting stage where US sprinters Tommie Smith and John Carlos raised black-gloved fists for Black Power and human rights."
+        }
+      ],
+      "stageQuestion": "Why did the 1968 Mexico Olympics protest echo around the world?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "kt3",
+      "stream": "welfare_feminism",
+      "date": "1961–1968",
+      "shortDate": "1961–1968",
+      "shortTitle": "New Frontier & Great Society",
+      "title": "JFK’s New Frontier & LBJ’s Great Society (Medicare, Medicaid, War on Poverty)",
+      "specTag": "Part 3.4 • Welfare Expansion",
+      "lessonId": "aqa_america_opportunity_l12",
+      "lessonIndex": 11,
+      "stageNum": 2,
+      "imageUrl": "/images/aqa_america_opportunity/l12_b1_lbj_war_on_poverty_1964.jpg",
+      "image": "/images/aqa_america_opportunity/l12_b1_lbj_war_on_poverty_1964.jpg",
+      "caption": "President Lyndon B. Johnson visiting unemployed Kentucky miner Tom Fletcher in May 1964 to build backing for his War on Poverty (LBJ Library, Public Domain).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "JFK raised minimum wages and founded the Peace Corps under his New Frontier before conservatives stalled healthcare bills until 1963.",
+      "turningPoint": "LBJ’s 1964 landslide unlocked the Great Society: Job Corps, Head Start, $1bn school aid, 1965 Medicare (elderly healthcare), and Medicaid (low-income healthcare).",
+      "impact": "Overall US poverty nearly halved from 22% to 12% by 1973, even after overseas military bills squeezed War on Poverty budgets after 1966.",
+      "bridgeToNext": "Meanwhile, millions of women organised to dismantle gender barriers.",
+      "keyAgents": [
+        "John F. Kennedy",
+        "Lyndon B. Johnson",
+        "Head Start Families"
+      ],
+      "keyTerms": [
+        {
+          "term": "New Frontier",
+          "definition": "John F. Kennedy’s 1961 domestic agenda raising minimum wages and launching the Peace Corps, though blocked by Congress on healthcare."
+        },
+        {
+          "term": "Great Society",
+          "definition": "Lyndon B. Johnson’s ambitious 1964–1968 legislative programme expanding federal welfare, education, healthcare, and civil rights."
+        },
+        {
+          "term": "Medicare",
+          "definition": "1965 federal Great Society scheme providing hospital and medical insurance for all Americans aged sixty-five and over."
+        },
+        {
+          "term": "Medicaid",
+          "definition": "1965 federal programme funding healthcare for low-income families, blind, and disabled citizens across states."
+        },
+        {
+          "term": "War on Poverty",
+          "definition": "LBJ’s 1964 drive funding Job Corps, Head Start pre-schools, and community grants that helped halve US poverty by 1973."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l12_v1",
+          "term": "New Frontier",
+          "definition": "John F. Kennedy’s 1961 domestic agenda raising minimum wages and launching the Peace Corps, though blocked by Congress on healthcare."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v2",
+          "term": "Great Society",
+          "definition": "Lyndon B. Johnson’s ambitious 1964–1968 legislative programme expanding federal welfare, education, healthcare, and civil rights."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v3",
+          "term": "Medicare",
+          "definition": "1965 federal Great Society scheme providing hospital and medical insurance for all Americans aged sixty-five and over."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v4",
+          "term": "Medicaid",
+          "definition": "1965 federal programme funding healthcare for low-income families, blind, and disabled citizens across states."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v5",
+          "term": "War on Poverty",
+          "definition": "LBJ’s 1964 drive funding Job Corps, Head Start pre-schools, and community grants that helped halve US poverty by 1973."
+        }
+      ],
+      "stageQuestion": "How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?"
+    },
+    {
+      "id": "aqa_america_opportunity_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "kt3",
+      "stream": "welfare_feminism",
+      "date": "1963–1973",
+      "shortDate": "1963–1973",
+      "shortTitle": "Feminism, ERA & Roe v. Wade",
+      "title": "Betty Friedan, Equal Pay Act, NOW, Title IX, ERA & Roe v. Wade (1973)",
+      "specTag": "Part 3.4 • Women’s Movement",
+      "lessonId": "aqa_america_opportunity_l12",
+      "lessonIndex": 11,
+      "stageNum": 5,
+      "imageUrl": "/images/aqa_america_opportunity/l12_b4_era_feminism_march.jpg",
+      "image": "/images/aqa_america_opportunity/l12_b4_era_feminism_march.jpg",
+      "caption": "Marchers in 1972 demanding ratification of the Equal Rights Amendment, which passed Congress smoothly before conservative opponents blocked final state approval (CC BY-SA 4.0).",
+      "mapUrl": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
+      "mapCaption": "Era 3 Atlas: Southern Civil Rights campaigns (1954–65) & northern urban unrest centres (1965–68).",
+      "catalyst": "In 1963, JFK signed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" challenged suburban domestic conformity.",
+      "turningPoint": "Friedan co-founded NOW in 1966, 50,000 marched down Fifth Avenue in 1970, Title IX opened universities in 1972, and Roe v. Wade (1973) legalised early abortion.",
+      "impact": "Though Phyllis Schlafly’s STOP ERA stalled constitutional ratification three states short, women transformed legal, career, and educational rights by 1973.",
+      "bridgeToNext": "End of AQA Option 1A/D period (1920–1973): profound progress achieved alongside ongoing debates over economic and social equality.",
+      "keyAgents": [
+        "Betty Friedan",
+        "Pauli Murray",
+        "Phyllis Schlafly"
+      ],
+      "keyTerms": [
+        {
+          "term": "Betty Friedan",
+          "definition": "Author of 1963’s \"The Feminine Mystique\" and first president of NOW, igniting modern second-wave feminism."
+        },
+        {
+          "term": "Equal Rights Amendment",
+          "definition": "Proposed constitutional amendment passed by Congress in 1972 banning sex discrimination, later blocked by STOP ERA."
+        },
+        {
+          "term": "Roe v. Wade",
+          "definition": "Landmark January 1973 Supreme Court decision legalising early-pregnancy abortion nationwide under privacy rights."
+        }
+      ],
+      "vocabTerms": [
+        {
+          "id": "aqa_america_opportunity_l12_v6",
+          "term": "Betty Friedan",
+          "definition": "Author of 1963’s \"The Feminine Mystique\" and first president of NOW, igniting modern second-wave feminism."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v7",
+          "term": "Equal Rights Amendment",
+          "definition": "Proposed constitutional amendment passed by Congress in 1972 banning sex discrimination, later blocked by STOP ERA."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_v8",
+          "term": "Roe v. Wade",
+          "definition": "Landmark January 1973 Supreme Court decision legalising early-pregnancy abortion nationwide under privacy rights."
+        }
+      ],
+      "stageQuestion": "How far did Title IX, the ERA, and Roe v. Wade widen rights?"
+    }
+  ]
+}

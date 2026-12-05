@@ -1,0 +1,352 @@
+{
+  "aqa_america_opportunity_l01_sB": {
+    "dur": 16.94,
+    "sentences": [
+      [
+        0.08,
+        3.24
+      ],
+      [
+        3.97,
+        16.15
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l01_sE": {
+    "dur": 18.43,
+    "sentences": [
+      [
+        0.08,
+        6.03
+      ],
+      [
+        6.74,
+        17.57
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l02_sD": {
+    "dur": 14.37,
+    "sentences": [
+      [
+        0.08,
+        13.27
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l03_sB": {
+    "dur": 20.83,
+    "sentences": [
+      [
+        0.08,
+        5.19
+      ],
+      [
+        6.02,
+        20.02
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l03_sC": {
+    "dur": 17.56,
+    "sentences": [
+      [
+        0.08,
+        5.55
+      ],
+      [
+        6.6,
+        16.94
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l03_sD": {
+    "dur": 15.78,
+    "sentences": [
+      [
+        0.08,
+        3.22
+      ],
+      [
+        3.89,
+        10.09
+      ],
+      [
+        10.99,
+        15.12
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l04_sB": {
+    "dur": 18.35,
+    "sentences": [
+      [
+        0.23,
+        6.23
+      ],
+      [
+        7.11,
+        17.67
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l04_sC": {
+    "dur": 18.63,
+    "sentences": [
+      [
+        0.08,
+        5.58
+      ],
+      [
+        6.7,
+        17.3
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l05_sA": {
+    "dur": 26.03,
+    "sentences": [
+      [
+        0.23,
+        7.13
+      ],
+      [
+        7.98,
+        15.18
+      ],
+      [
+        16,
+        24.55
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l05_sE": {
+    "dur": 16.73,
+    "sentences": [
+      [
+        0.27,
+        16.4
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l06_sB": {
+    "dur": 22.55,
+    "sentences": [
+      [
+        0.08,
+        5.77
+      ],
+      [
+        6.8,
+        9.11
+      ],
+      [
+        10.17,
+        21.88
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l06_sD": {
+    "dur": 19.72,
+    "sentences": [
+      [
+        0.08,
+        5.42
+      ],
+      [
+        6.96,
+        17.85
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_sA": {
+    "dur": 17.27,
+    "sentences": [
+      [
+        0.08,
+        5.07
+      ],
+      [
+        5.73,
+        16.64
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_sC": {
+    "dur": 20.79,
+    "sentences": [
+      [
+        0.21,
+        14.68
+      ],
+      [
+        15.47,
+        20.13
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l07_sE": {
+    "dur": 21.02,
+    "sentences": [
+      [
+        0.08,
+        10.31
+      ],
+      [
+        11.18,
+        20.29
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l08_sB": {
+    "dur": 19.07,
+    "sentences": [
+      [
+        0.08,
+        5.57
+      ],
+      [
+        6.22,
+        18.25
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l08_sD": {
+    "dur": 18.56,
+    "sentences": [
+      [
+        0.08,
+        12.31
+      ],
+      [
+        13.09,
+        17.89
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l09_sA": {
+    "dur": 24.67,
+    "sentences": [
+      [
+        0.26,
+        11.75
+      ],
+      [
+        12.51,
+        23.93
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l09_sC": {
+    "dur": 25.63,
+    "sentences": [
+      [
+        0.26,
+        14.85
+      ],
+      [
+        15.56,
+        25.07
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l09_sE": {
+    "dur": 20.15,
+    "sentences": [
+      [
+        0.23,
+        18.96
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_sB": {
+    "dur": 21.34,
+    "sentences": [
+      [
+        0.08,
+        8.65
+      ],
+      [
+        9.32,
+        15.92
+      ],
+      [
+        16.76,
+        20.7
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l10_sD": {
+    "dur": 23.55,
+    "sentences": [
+      [
+        0.08,
+        11.02
+      ],
+      [
+        12.08,
+        22.99
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l11_sA": {
+    "dur": 22.86,
+    "sentences": [
+      [
+        0.21,
+        7.44
+      ],
+      [
+        8.26,
+        12.03
+      ],
+      [
+        12.73,
+        22.19
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l11_sD": {
+    "dur": 28.96,
+    "sentences": [
+      [
+        0.08,
+        11.33
+      ],
+      [
+        12.28,
+        28.16
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_sB": {
+    "dur": 28.53,
+    "sentences": [
+      [
+        0.08,
+        18.14
+      ],
+      [
+        19.27,
+        27.12
+      ]
+    ]
+  },
+  "aqa_america_opportunity_l12_sD": {
+    "dur": 24.67,
+    "sentences": [
+      [
+        0.08,
+        4.6
+      ],
+      [
+        5.3,
+        12.53
+      ],
+      [
+        13.34,
+        23.62
+      ]
+    ]
+  }
+}

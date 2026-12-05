@@ -179,6 +179,12 @@
       "specFile": "aqa_8145_conflict_interwar.json",
       "skipLesson0": false
     },
+    "aqa_cold_war": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1B/C",
+      "specFile": "aqa_8145_cold_war.json",
+      "skipLesson0": false
+    },
     "aqa_health_people": {
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2A/A",
@@ -189,6 +195,12 @@
       "examBoard": "AQA GCSE (9-1) History (8145)",
       "code": "8145/2B/C",
       "specFile": "aqa_8145_elizabethan_england.json",
+      "skipLesson0": false
+    },
+    "aqa_america_opportunity": {
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "code": "8145/1A/D",
+      "specFile": "aqa_8145_america_opportunity.json",
       "skipLesson0": false
     }
   }

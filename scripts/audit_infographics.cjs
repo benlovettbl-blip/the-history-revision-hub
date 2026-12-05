@@ -71,6 +71,9 @@ const units = [
   'ks2_crime_and_punishment',
   'ks2_local_history_detective',
   'ks2_ww2',
+  'aqa_conflict_interwar',
+  'aqa_cold_war',
+  'aqa_america_opportunity',
 ];
 
 // Runtime matcher parity helper
@@ -136,15 +139,20 @@ for (const unitId of units) {
       const numMatch = interactiveRel.match(/lesson_(\d+)_visual_story\.html$/);
       if (numMatch) {
         const lPrefix = `l${numMatch[1]}`;
-        const expectedClips =
-          expectedCardCount === 4
-            ? ['s1', 's2', 's3', 's4', 'takeaway']
-            : ['s1', 's2', 's3', 's4', 's5', 's6', 'takeaway'];
-        for (const suffix of expectedClips) {
-          const mp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_${suffix}.mp3`);
-          if (!fs.existsSync(mp3Path)) {
-            console.error(`  ❌ ${prefix} Missing Studio Voice MP3: public/audio/visual_sheets/${unitId}/${lPrefix}_${suffix}.mp3`);
-            totalErrors++;
+        const cinemaMp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_cinema.mp3`);
+        if (item.cinemaMode && fs.existsSync(cinemaMp3Path)) {
+          // Canonical v2 Cinema Quick Story audio verified via single continuous <lesson>_cinema.mp3
+        } else {
+          const expectedClips =
+            expectedCardCount === 4
+              ? ['s1', 's2', 's3', 's4', 'takeaway']
+              : ['s1', 's2', 's3', 's4', 's5', 's6', 'takeaway'];
+          for (const suffix of expectedClips) {
+            const mp3Path = path.join(ROOT_DIR, 'public', 'audio', 'visual_sheets', unitId, `${lPrefix}_${suffix}.mp3`);
+            if (!fs.existsSync(mp3Path)) {
+              console.error(`  ❌ ${prefix} Missing Studio Voice MP3: public/audio/visual_sheets/${unitId}/${lPrefix}_${suffix}.mp3`);
+              totalErrors++;
+            }
           }
         }
       }

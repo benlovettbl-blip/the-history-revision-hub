@@ -2293,49 +2293,66 @@ export const WORKBOOK_PAGE_MAP = {
   "water_and_sanitation": {
     "lesson_1": {
       "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
-      "booklet": "Pupil Workbook",
+      "endPage": 5,
+      "spread": "pp. 2–5",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_01_workbook.pdf",
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 0
     },
     "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
-      "booklet": "Pupil Workbook",
+      "page": 6,
+      "endPage": 9,
+      "spread": "pp. 6–9",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_02_workbook.pdf",
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 1
     },
     "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
-      "booklet": "Pupil Workbook",
+      "page": 10,
+      "endPage": 13,
+      "spread": "pp. 10–13",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_03_workbook.pdf",
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 2
     },
     "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
-      "booklet": "Pupil Workbook",
+      "page": 16,
+      "endPage": 19,
+      "spread": "pp. 16–19",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_04_workbook.pdf",
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 3
     },
     "lesson_5": {
-      "page": 12,
-      "endPage": 13,
-      "spread": "pp. 12–13",
-      "booklet": "Pupil Workbook",
+      "page": 20,
+      "endPage": 23,
+      "spread": "pp. 20–23",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "lessonPdf": "/pdfs/water_and_sanitation/water_and_sanitation_lesson_05_workbook.pdf",
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 4
     },
     "lesson_6": {
-      "page": 14,
-      "endPage": 15,
-      "spread": "pp. 14–15",
-      "booklet": "Pupil Workbook",
+      "page": 24,
+      "endPage": 27,
+      "spread": "pp. 24–27",
+      "booklet": "28p Pupil Workbook",
+      "unitPageCount": 28,
+      "unitPdf": "/pdfs/water_and_sanitation_pupil_workbook.pdf",
       "unitId": "water_and_sanitation",
       "lessonIndex": 5
     }
@@ -2727,6 +2744,34 @@ export const WORKBOOK_PAGE_MAP = {
           "unitId": "aqa_elizabethan_england",
           "lessonIndex": 12
       }
+  },
+  "aqa_cold_war": {
+      "lesson_1": { "page": 2, "endPage": 3, "spread": "pp. 2–3", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 0 },
+      "lesson_2": { "page": 4, "endPage": 5, "spread": "pp. 4–5", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 1 },
+      "lesson_3": { "page": 6, "endPage": 7, "spread": "pp. 6–7", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 2 },
+      "lesson_4": { "page": 8, "endPage": 9, "spread": "pp. 8–9", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 3 },
+      "lesson_5": { "page": 10, "endPage": 11, "spread": "pp. 10–11", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 4 },
+      "lesson_6": { "page": 12, "endPage": 13, "spread": "pp. 12–13", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 5 },
+      "lesson_7": { "page": 14, "endPage": 15, "spread": "pp. 14–15", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 6 },
+      "lesson_8": { "page": 16, "endPage": 17, "spread": "pp. 16–17", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 7 },
+      "lesson_9": { "page": 18, "endPage": 19, "spread": "pp. 18–19", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 8 },
+      "lesson_10": { "page": 20, "endPage": 21, "spread": "pp. 20–21", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 9 },
+      "lesson_11": { "page": 22, "endPage": 23, "spread": "pp. 22–23", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 10 },
+      "lesson_12": { "page": 24, "endPage": 25, "spread": "pp. 24–25", "booklet": "East & West Cold War Workbook (32p)", "unitId": "aqa_cold_war", "lessonIndex": 11 }
+  },
+  "aqa_america_opportunity": {
+      "aqa_america_opportunity_l01": { "page": 2, "endPage": 3, "spread": "pp. 2–3", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 0 },
+      "aqa_america_opportunity_l02": { "page": 4, "endPage": 5, "spread": "pp. 4–5", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 1 },
+      "aqa_america_opportunity_l03": { "page": 6, "endPage": 7, "spread": "pp. 6–7", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 2 },
+      "aqa_america_opportunity_l04": { "page": 8, "endPage": 9, "spread": "pp. 8–9", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 3 },
+      "aqa_america_opportunity_l05": { "page": 10, "endPage": 11, "spread": "pp. 10–11", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 4 },
+      "aqa_america_opportunity_l06": { "page": 12, "endPage": 13, "spread": "pp. 12–13", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 5 },
+      "aqa_america_opportunity_l07": { "page": 14, "endPage": 15, "spread": "pp. 14–15", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 6 },
+      "aqa_america_opportunity_l08": { "page": 16, "endPage": 17, "spread": "pp. 16–17", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 7 },
+      "aqa_america_opportunity_l09": { "page": 18, "endPage": 19, "spread": "pp. 18–19", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 8 },
+      "aqa_america_opportunity_l10": { "page": 20, "endPage": 21, "spread": "pp. 20–21", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 9 },
+      "aqa_america_opportunity_l11": { "page": 22, "endPage": 23, "spread": "pp. 22–23", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 10 },
+      "aqa_america_opportunity_l12": { "page": 24, "endPage": 25, "spread": "pp. 24–25", "booklet": "AQA America Opportunity & Inequality Workbook (32p)", "unitId": "aqa_america_opportunity", "lessonIndex": 11 }
   }
 };
 
@@ -2844,6 +2889,7 @@ export function getWorkbookTaskAnchor(unitId, lessonOrId, fallbackIdx = 0) {
     booklet: entry.booklet || 'Workbook',
     lessonPdf: entry.lessonPdf || null,
     unitPdf: entry.unitPdf || null,
+    unitPageCount: entry.unitPageCount || null,
     lessonPageCount: endPage - page + 1,
   };
 }

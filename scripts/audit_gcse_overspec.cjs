@@ -107,6 +107,10 @@ const TEXTBOOK_MAP = {
     mode: 'textbook',
     files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
   },
+  aqa_cold_war: {
+    mode: 'textbook',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
   aqa_health_people: {
     mode: 'proxy',
     files: ['Edexcel 9-1 GCSE - Medicne through time - 1250-present.pdf'],
@@ -115,6 +119,7 @@ const TEXTBOOK_MAP = {
     mode: 'proxy',
     files: ['Edexcel 9-1 GCSE - Early Elizabethan England.pdf'],
   },
+  aqa_america_opportunity: { mode: 'spec_only', files: [] },
   cme_new: { mode: 'spec_only', files: [] },
   migrants_britain: { mode: 'spec_only', files: [] },
   henry_viii_ministers: { mode: 'spec_only', files: [] },

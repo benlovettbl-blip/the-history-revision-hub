@@ -96,14 +96,14 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   <li><strong>Explain the Difference:</strong> Explicitly link each author's background to why their judgement differs.</li>
 </ul>`;
     }
-    if (qType.includes('aqa_convincing') || (marks === 8 && /convincing/i.test(qText))) {
+    if (qType.includes('aqa_convincing') || qType.includes('aqa_interp_convincing') || (marks === 8 && /convincing/i.test(qText))) {
       return `<strong>8-Mark AQA 'How Convincing' Evaluation Strip (8145 Paper 1A Q3 / Paper 2B Q1):</strong>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Test Claims Against Knowledge [1–6 Marks]:</strong> Evaluate what the interpretation(s) say against precise contextual knowledge (what is accurate vs what is exaggerated or omitted).</li>
   <li><strong>Sustained Judgement [7–8 Marks]:</strong> Reach a clear verdict on <em>how convincing</em> (or <em>which interpretation is more convincing</em>) with specific factual proof.</li>
 </ul>`;
     }
-    if (qType.includes('aqa_source_support') || (marks === 4 && /how do you know/i.test(qText))) {
+    if (qType.includes('aqa_source_support') || qType.includes('aqa_source_know') || (marks === 4 && /how do you know/i.test(qText))) {
       return `<strong>4-Mark AQA Source Support / Opposition Strip (8145 Paper 1B Q1):</strong>
 <ul style="padding-left: 20px; margin-top: 10px; line-height: 1.6;">
   <li><strong>Visual/Text Detail [2 Marks]:</strong> Pick 1–2 literal details from Source A that support or oppose the statement.</li>
@@ -1719,17 +1719,25 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
 
   // Render Mock Exams Section
   if (unitData.mock_exams && unitData.mock_exams.length > 0) {
+    const activeMockUnitId = String(unitData.id || window.currentUnitId || '');
+    const isAqaMocks = activeMockUnitId.startsWith('aqa_');
+    const isOcrMocks = activeMockUnitId.startsWith('ocr_');
+    const mockBoardHeader = isAqaMocks
+      ? 'AQA GCSE (9–1) HISTORY &bull; INDEPENDENT PRACTICE PAPERS (NOT ENDORSED BY AQA)'
+      : isOcrMocks
+        ? 'OCR GCSE (9–1) ANCIENT HISTORY &bull; INDEPENDENT PRACTICE PAPERS'
+        : 'PEARSON EDEXCEL GCSE (9–1) HISTORY';
     const mocksHtml = `
       <div style="margin-top: 50px; background: #ffffff; padding: 28px; border-radius: 4px; border: 2px solid #000000; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
         <div style="border-bottom: 2px solid #000000; padding-bottom: 12px; margin-bottom: 20px;">
           <div style="font-size: 0.75rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #000000;">
-            PEARSON EDEXCEL GCSE (9–1) HISTORY
+            ${mockBoardHeader}
           </div>
           <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.8rem; font-weight: 900; color: #000000; margin: 4px 0 0 0;">
             Printable Mock Examination Papers
           </h2>
         </div>
-        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Authentic past-paper replicas featuring source booklets, question papers, and teacher mark schemes for exam conditions.</p>
+        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">${isAqaMocks ? 'Independent exam-style practice papers featuring source inserts, question booklets, and mark schemes (not endorsed by AQA).' : 'Authentic past-paper replicas featuring source booklets, question papers, and teacher mark schemes for exam conditions.'}</p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
           ${unitData.mock_exams
         .map(
@@ -1738,17 +1746,17 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
                   <span style="font-size: 0.7rem; font-weight: 800; background: #000000; color: #ffffff; padding: 2px 7px; border-radius: 2px; text-transform: uppercase;">
-                    OFFICIAL MOCK
+                    ${isAqaMocks ? 'INDEPENDENT PRACTICE PAPER' : 'OFFICIAL MOCK'}
                   </span>
                   <span style="font-size: 0.8rem; font-weight: 800; color: #000000;">
-                    ${mock.paper_reference || '1HI0'}
+                    ${mock.paper_reference || (isAqaMocks ? '8145' : isOcrMocks ? 'J198' : '1HI0')}
                   </span>
                 </div>
                 <h3 style="margin: 0 0 10px 0; color: #000000; font-size: 1.2rem; font-weight: 800; font-family: 'Outfit', sans-serif;">${mock.title}</h3>
                 ${mock.paper_reference || mock.time_minutes
               ? `<div style="background: #f4f4f5; border: 1px solid #d1d5db; border-radius: 3px; padding: 8px 12px; font-size: 0.82rem; color: #000000; margin-bottom: 15px; font-weight: 600; display: flex; justify-content: space-between;">
-                  <span><strong>Time:</strong> ${mock.time_minutes || 80} mins</span>
-                  <span><strong>Marks:</strong> ${mock.total_marks || 52} marks</span>
+                  <span><strong>Time:</strong> ${mock.time_minutes || (isAqaMocks ? 60 : 80)} mins</span>
+                  <span><strong>Marks:</strong> ${mock.total_marks || (isAqaMocks ? 44 : 52)} marks</span>
                 </div>`
               : ''
             }

@@ -238,7 +238,9 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'henry_viii_ministers' ||
     currentUnitId === 'gcse_cold_war' ||
     currentUnitId === 'aqa_germany' ||
+    currentUnitId === 'aqa_america_opportunity' ||
     currentUnitId === 'aqa_conflict_interwar' ||
+    currentUnitId === 'aqa_cold_war' ||
     currentUnitId === 'aqa_health_people' ||
     currentUnitId === 'aqa_elizabethan_england' ||
     currentUnitId === 'ocr_persian_empire' ||
@@ -919,6 +921,39 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           enquiry: 'How did economic control, social policy, racial persecution, war, and resistance reshape daily life under Nazi rule?',
         },
       ];
+    } else if (currentUnitId === 'aqa_america_opportunity') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: American People and the ‘Boom’, 1920–1929',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Who shared in the 1920s consumer ‘Boom’, and how did Prohibition and intolerance divide American society?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: Bust — Depression and New Deal, 1929–1945',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg',
+          bgPos: 'center 40%',
+          enquiry: 'How did the Wall Street Crash shatter the USA, and how effective were FDR’s New Deal and WWII in reshaping lives?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Post-War America, 1945–1973',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #0f172a, #475569)',
+          border: '#64748b',
+          image: '/images/aqa_america_opportunity/l10_banner_march_washington_1963.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did consumer affluence, McCarthyism, Civil Rights, Black Power, the Great Society, and feminism transform America?',
+        },
+      ];
     } else if (currentUnitId === 'aqa_conflict_interwar') {
       periods = [
         {
@@ -950,6 +985,39 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg',
           bgPos: 'center 30%',
           enquiry: 'How did Hitler’s foreign policy, appeasement at Munich, and the Nazi-Soviet Pact lead Europe to war?',
+        },
+      ];
+    } else if (currentUnitId === 'aqa_cold_war') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Part 1: The origins of the Cold War, 1945–1949',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#3b82f6',
+          image: '/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did ideological rivalry, Yalta and Potsdam, atomic tension, Tito’s Yugoslavia, Containment, and the Berlin Airlift divide Europe by 1949?',
+        },
+        {
+          id: 'KT2',
+          title: 'Part 2: The development of the Cold War, 1949–1960',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_cold_war/l05_banner_mao_prc_1949.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did China’s 1949 revolution, Korea, Vietnam, the Arms and Space Races, Hungary 1956, and the 1960 U-2 Crisis reshape the Cold War?',
+        },
+        {
+          id: 'KT3',
+          title: 'Part 3: Transformation of the Cold War, 1961–1972',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #dc2626)',
+          border: '#ef4444',
+          image: '/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did the Berlin Wall, Cuba, Prague Spring, Soviet human rights dissidents, and Nixon–Brezhnev Détente lead to SALT I in May 1972?',
         },
       ];
     } else if (currentUnitId === 'aqa_health_people') {

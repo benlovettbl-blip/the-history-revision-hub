@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "clips": {
+    "aqa_america_opportunity_l07_sE": {
+      "hash": "5b7c9ff23a17e1c3",
+      "bytes": 84524,
+      "voiceKey": "female_historian",
+      "badge": "Mary McLeod Bethune Reflects on…",
+      "updatedAt": "2026-12-05T12:27:06.256Z"
+    },
+    "aqa_america_opportunity_l09_sA": {
+      "hash": "c6110a14fb097f59",
+      "bytes": 99116,
+      "voiceKey": "female_historian",
+      "badge": "Homebuyer & Covenant Clauses in…",
+      "updatedAt": "2026-12-05T12:27:07.186Z"
+    },
+    "aqa_america_opportunity_l09_sC": {
+      "hash": "48ec938fbef03837",
+      "bytes": 102956,
+      "voiceKey": "female_historian",
+      "badge": "A 1956 Newspaper Editorial Conde…",
+      "updatedAt": "2026-12-05T12:27:07.937Z"
+    },
+    "aqa_america_opportunity_l09_sE": {
+      "hash": "563f617c66a939ff",
+      "bytes": 81068,
+      "voiceKey": "female_historian",
+      "badge": "Senator Margaret Chase Smith’s \"…",
+      "updatedAt": "2026-12-05T12:27:08.471Z"
+    },
+    "aqa_america_opportunity_l10_sB": {
+      "hash": "009bcb174d183945",
+      "bytes": 85868,
+      "voiceKey": "female_historian",
+      "badge": "Jo Ann Robinson’s Montgomery Bus…",
+      "updatedAt": "2026-12-05T12:27:08.965Z"
+    },
+    "aqa_america_opportunity_l10_sD": {
+      "hash": "87ee49000a3f1502",
+      "bytes": 94700,
+      "voiceKey": "female_historian",
+      "badge": "Fannie Lou Hamer’s Testimony on…",
+      "updatedAt": "2026-12-05T12:27:09.481Z"
+    },
+    "aqa_america_opportunity_l12_sB": {
+      "hash": "35d77dbe0585d553",
+      "bytes": 114572,
+      "voiceKey": "female_historian",
+      "badge": "Betty Friedan Describes \"The Pro…",
+      "updatedAt": "2026-12-05T12:27:10.100Z"
+    },
+    "aqa_america_opportunity_l11_sA": {
+      "hash": "4a0092012fea97d9",
+      "bytes": 91916,
+      "voiceKey": "male_historian",
+      "badge": "Malcolm X Speaks on \"The Ballot…",
+      "updatedAt": "2026-12-05T12:27:13.273Z"
+    },
+    "aqa_america_opportunity_l11_sD": {
+      "hash": "cee6de1c96ba7a7e",
+      "bytes": 116300,
+      "voiceKey": "male_historian",
+      "badge": "Conclusions of the National Advi…",
+      "updatedAt": "2026-12-05T12:27:13.915Z"
+    },
+    "aqa_america_opportunity_l12_sD": {
+      "hash": "30482b49e379d0ff",
+      "bytes": 99116,
+      "voiceKey": "male_historian",
+      "badge": "Lyndon B. Johnson Outlines the \"…",
+      "updatedAt": "2026-12-05T12:27:14.532Z"
+    },
+    "aqa_america_opportunity_l01_sB": {
+      "hash": "e3efc6e79288edd9",
+      "bytes": 68204,
+      "voiceKey": "male_historian",
+      "badge": "Henry Ford Explains the Moving A…",
+      "updatedAt": "2026-12-05T12:27:17.157Z"
+    },
+    "aqa_america_opportunity_l03_sB": {
+      "hash": "72f8f42df5f7f9f5",
+      "bytes": 83756,
+      "voiceKey": "male_historian",
+      "badge": "A Female Chicago Speakeasy Patro…",
+      "updatedAt": "2026-12-05T12:27:17.857Z"
+    },
+    "aqa_america_opportunity_l03_sD": {
+      "hash": "0161c1523c502f5a",
+      "bytes": 63596,
+      "voiceKey": "male_historian",
+      "badge": "Al Capone Defends His Business t…",
+      "updatedAt": "2026-12-05T12:27:18.454Z"
+    },
+    "aqa_america_opportunity_l04_sB": {
+      "hash": "f4cf7ff31c5325cb",
+      "bytes": 73868,
+      "voiceKey": "male_historian",
+      "badge": "Bartolomeo Vanzetti Addresses th…",
+      "updatedAt": "2026-12-05T12:27:18.988Z"
+    },
+    "aqa_america_opportunity_l06_sB": {
+      "hash": "bcca7a571a073106",
+      "bytes": 90668,
+      "voiceKey": "male_historian",
+      "badge": "FDR’s First Fireside Chat on the…",
+      "updatedAt": "2026-12-05T12:27:19.537Z"
+    },
+    "aqa_america_opportunity_l06_sD": {
+      "hash": "d0d10524e7e6d7cb",
+      "bytes": 79340,
+      "voiceKey": "male_historian",
+      "badge": "Letter from a Young Civilian Con…",
+      "updatedAt": "2026-12-05T12:27:20.019Z"
+    },
+    "aqa_america_opportunity_l08_sB": {
+      "hash": "632181c1c64b0220",
+      "bytes": 76748,
+      "voiceKey": "male_historian",
+      "badge": "Young Hollywood Fan Explains the…",
+      "updatedAt": "2026-12-05T12:27:20.521Z"
+    },
+    "aqa_america_opportunity_l08_sD": {
+      "hash": "e956fa0d8c8c3289",
+      "bytes": 74732,
+      "voiceKey": "male_historian",
+      "badge": "A Black Soldier Writes to the Pi…",
+      "updatedAt": "2026-12-05T12:27:21.098Z"
+    },
+    "aqa_america_opportunity_l01_sE": {
+      "hash": "f0ec54f80b8e8f5c",
+      "bytes": 74156,
+      "voiceKey": "female_historian",
+      "badge": "A Kansas Wheat Farmer Describes…",
+      "updatedAt": "2026-12-05T12:27:21.681Z"
+    },
+    "aqa_america_opportunity_l02_sD": {
+      "hash": "4dba1fa4bf3e4891",
+      "bytes": 57932,
+      "voiceKey": "female_historian",
+      "badge": "A 1920s Flapper Defends Her Free…",
+      "updatedAt": "2026-12-05T12:27:22.163Z"
+    },
+    "aqa_america_opportunity_l03_sC": {
+      "hash": "c870626e4eba17be",
+      "bytes": 70700,
+      "voiceKey": "female_historian",
+      "badge": "A Former Prohibition Agent Expla…",
+      "updatedAt": "2026-12-05T12:27:22.726Z"
+    },
+    "aqa_america_opportunity_l04_sC": {
+      "hash": "b1b7a9dc7c1f6aba",
+      "bytes": 75020,
+      "voiceKey": "female_historian",
+      "badge": "A Great Migration Letter to Chic…",
+      "updatedAt": "2026-12-05T12:27:23.242Z"
+    },
+    "aqa_america_opportunity_l05_sA": {
+      "hash": "b6a32ed06beda9e8",
+      "bytes": 104588,
+      "voiceKey": "female_historian",
+      "badge": "New York Times Reporter Recalls…",
+      "updatedAt": "2026-12-05T12:27:23.845Z"
+    },
+    "aqa_america_opportunity_l05_sE": {
+      "hash": "c2edf88c61e487bd",
+      "bytes": 67436,
+      "voiceKey": "female_historian",
+      "badge": "Bonus Army Veteran Describes the…",
+      "updatedAt": "2026-12-05T12:27:24.402Z"
+    },
+    "aqa_america_opportunity_l07_sA": {
+      "hash": "d374505a7f5834b2",
+      "bytes": 69548,
+      "voiceKey": "female_historian",
+      "badge": "A Flint Sit-Down Striker Describ…",
+      "updatedAt": "2026-12-05T12:27:25.009Z"
+    },
+    "aqa_america_opportunity_l07_sC": {
+      "hash": "1e7bcc62ece47576",
+      "bytes": 83660,
+      "voiceKey": "female_historian",
+      "badge": "American Liberty League Pamphlet…",
+      "updatedAt": "2026-12-05T12:27:26.009Z"
+    }
+  }
+}

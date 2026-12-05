@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-05T11:46:06.940Z",
+  "updatedAt": "2026-12-05T13:20:46.968Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -64201,18 +64201,18 @@
       "uploadedAt": "2026-12-05T11:20:57.843Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l04_cinema.mp3": {
-      "sha256": "f8c250a814598d7cd31d77a510103c89bf980f89b4cc6384066327a4a296a071",
-      "md5": "f850807b28191103d9700cd7dcdf4516",
-      "bytes": 1569644,
-      "mtimeMs": 1796470638797,
-      "uploadedAt": "2026-12-05T11:37:39.739Z"
+      "sha256": "1cc58610ba7b36d0d2fee9f76e7996d491896aabfe42aaafcf2e2cb2444eea8c",
+      "md5": "b40f21300fa73e4931d64d9dadc25611",
+      "bytes": 1495916,
+      "mtimeMs": 1796475330519,
+      "uploadedAt": "2026-12-05T12:55:35.589Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l07_cinema.mp3": {
-      "sha256": "ff39cfbf15432aca74bc945c451fcc1b0e6a926c81ef4734220a7db4efd71b54",
-      "md5": "ed9cb29e7de2951d7ea4229dbd052b81",
-      "bytes": 1638956,
-      "mtimeMs": 1796469916667,
-      "uploadedAt": "2026-12-05T11:26:26.374Z"
+      "sha256": "5d71590b232abf69741a45d36f15e68780008d595de1cd9263eba10f7c40970e",
+      "md5": "6c95e9eb6afa10070f35c2e3b33dff01",
+      "bytes": 1611116,
+      "mtimeMs": 1796476244104,
+      "uploadedAt": "2026-12-05T13:10:58.711Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l01_cinema.mp3": {
       "sha256": "8d4f83dfac0e2bff1da25b1f0e759f0d048b1307096fd1690789d4457aa5ed0e",
@@ -64222,67 +64222,67 @@
       "uploadedAt": "2026-12-05T11:37:39.763Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l02_cinema.mp3": {
-      "sha256": "d316b55c10172d6ee7e8b72b6f3f1b93315788f38bdbc1b2eb8ce6c2add69417",
-      "md5": "cb18974042b6c481b86455db653f4b75",
-      "bytes": 1597100,
-      "mtimeMs": 1796469859700,
-      "uploadedAt": "2026-12-05T11:26:26.475Z"
+      "sha256": "ce813ee0c3321c0b37f0e625d666618395934660567f7eca2d2243fbdf386e9d",
+      "md5": "018c2a45c8c38ccc682d876afb888915",
+      "bytes": 1591532,
+      "mtimeMs": 1796474678224,
+      "uploadedAt": "2026-12-05T12:45:22.367Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l09_cinema.mp3": {
-      "sha256": "45c949f6a5bf0d79ff5159402fa6c5aab72cdfe8fd15e1c75dd478c1bca74dcf",
-      "md5": "2f8ce2020fc81f64cd984fce53193f96",
-      "bytes": 1621292,
-      "mtimeMs": 1796470650709,
-      "uploadedAt": "2026-12-05T11:37:39.763Z"
+      "sha256": "0d2df308ea1246cc5ad52008e8d514d77a5de01f225e92d95f188aa9499f4422",
+      "md5": "5ecb4a73abb88bf9fd1c0362063f427d",
+      "bytes": 1576364,
+      "mtimeMs": 1796474984377,
+      "uploadedAt": "2026-12-05T12:49:45.505Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l12_cinema.mp3": {
-      "sha256": "66df59a3d946f85b1afdb510dc2d621e4e2a30b07ef27b57065cf5653ac00eee",
-      "md5": "4e5c0b06e103eda26ad8b77d3950bbc5",
-      "bytes": 1668908,
-      "mtimeMs": 1796470657618,
-      "uploadedAt": "2026-12-05T11:37:39.734Z"
+      "sha256": "6b7d0209fc0a151e00a4dc24bc279495f26614cd747f2d7a2cdeb4576c2037ea",
+      "md5": "b0bbfeeda482beb0aa0249e4ad8130f0",
+      "bytes": 1600748,
+      "mtimeMs": 1796476256311,
+      "uploadedAt": "2026-12-05T13:10:58.686Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l08_cinema.mp3": {
-      "sha256": "f73fae9cf5d611b75bf8f70cb61acf8d1180cf170776636122f2a3cb3fee068a",
-      "md5": "ad9f41c2aefaf8af85382aaa4202f902",
-      "bytes": 1631084,
-      "mtimeMs": 1796469928745,
-      "uploadedAt": "2026-12-05T11:26:26.661Z"
+      "sha256": "10e5eb1ca3bd8726e7f39cbb7d7be6b68efb2299b710466186573e71fd6dcfba",
+      "md5": "f6be2f5e012e629654e4e538ead036a0",
+      "bytes": 1537196,
+      "mtimeMs": 1796476845784,
+      "uploadedAt": "2026-12-05T13:20:46.967Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l10_cinema.mp3": {
-      "sha256": "2deb62f8d11fe4746c36973f2013260a15c95e5eb53270ac0640907f54576a91",
-      "md5": "1e73c7f921be695c95d5477686ee020e",
-      "bytes": 1705772,
-      "mtimeMs": 1796469952277,
-      "uploadedAt": "2026-12-05T11:26:26.662Z"
+      "sha256": "ff1a71d78d40529f2c78c537cc4a5f5f2cf91a58af07e999f1a35f613e30b717",
+      "md5": "9344dbef1f8d55a9a90cd10281b6310c",
+      "bytes": 1648748,
+      "mtimeMs": 1796474712122,
+      "uploadedAt": "2026-12-05T12:45:22.471Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l06_cinema.mp3": {
-      "sha256": "b188ab18d117fc652243b3f78f917151decaad1a2f65e28b0577e5f4d6cddb62",
-      "md5": "91dde20dbabf519a3c7eb488128abe38",
-      "bytes": 1610348,
-      "mtimeMs": 1796469907570,
-      "uploadedAt": "2026-12-05T11:26:26.706Z"
+      "sha256": "8a012db14d1496c9c0b5a2703b9bb01ce7c7ee43727caa6eac6511e60995a53f",
+      "md5": "60e1da824ab709e339ffea2adf85375a",
+      "bytes": 1476908,
+      "mtimeMs": 1796474695004,
+      "uploadedAt": "2026-12-05T12:45:22.429Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l03_cinema.mp3": {
-      "sha256": "e36a67669dd5709462a2dca8f04e9d061ca77bceda1fe74d2e8766deff79bec2",
-      "md5": "714fa1c7d14eaa15cfaee4224236bd3a",
-      "bytes": 1630124,
-      "mtimeMs": 1796469878551,
-      "uploadedAt": "2026-12-05T11:26:26.879Z"
+      "sha256": "ced428df7b1cdd9e67f347019f34a8e264857461d45805052a17ba5680406267",
+      "md5": "e420f8b416b86b92cad353eeef674590",
+      "bytes": 1560044,
+      "mtimeMs": 1796476240117,
+      "uploadedAt": "2026-12-05T13:10:58.693Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l11_cinema.mp3": {
-      "sha256": "c9bf90212c4b60c648f3745506c144d237704c1616edc56ed994e6cf309e9240",
-      "md5": "b09cfd2f5fcd13ed4236233dcf6a41ac",
-      "bytes": 1735532,
-      "mtimeMs": 1796469963308,
-      "uploadedAt": "2026-12-05T11:26:27.036Z"
+      "sha256": "838cea302370682479dbeb3cb56e43ae1b8d771889a9c49ac39d5cb0b55b7d05",
+      "md5": "cf5e68d75ee3ec76a9ede7d14074e867",
+      "bytes": 1675244,
+      "mtimeMs": 1796476252330,
+      "uploadedAt": "2026-12-05T13:10:58.963Z"
     },
     "audio/visual_sheets/henry_viii_ministers/l05_cinema.mp3": {
-      "sha256": "2a30bc6e252993f3323eb44d267f5bcbda388b4cf41bd37d2d868683031f0db5",
-      "md5": "f0a7464575f99e8c2b2ed3121f5112d4",
-      "bytes": 1622828,
-      "mtimeMs": 1796470644693,
-      "uploadedAt": "2026-12-05T11:37:39.757Z"
+      "sha256": "eebf079dd2a505f108394d7e50c6d26288701c2c807ddbdfd5df6014a441c309",
+      "md5": "9dbd053dd5f0b80737c0c6f10bae4092",
+      "bytes": 1549100,
+      "mtimeMs": 1796474690924,
+      "uploadedAt": "2026-12-05T12:45:22.640Z"
     },
     "audio/visual_sheets/american_west/l02_cinema.mp3": {
       "sha256": "3684ed472973f488c808a10244b1673dacd26fc2134ea70d16c927c9ba3172f3",
@@ -64299,11 +64299,11 @@
       "uploadedAt": "2026-12-05T11:46:06.531Z"
     },
     "audio/visual_sheets/american_west/l01_cinema.mp3": {
-      "sha256": "9a668076d9d8b295debdca8a5d54243adf93e0582fa6c953403ef54cfaff8caa",
-      "md5": "73470f9fb8f25700c9934cd65deb14cb",
-      "bytes": 1459052,
-      "mtimeMs": 1796471100999,
-      "uploadedAt": "2026-12-05T11:46:06.856Z"
+      "sha256": "cdceb3ff2f4792ce082724fc3226925030a7fa37b8ad7dc773dd16bc16e6260b",
+      "md5": "bf26c2ad51e8afdd770a46cee782f6fe",
+      "bytes": 1465964,
+      "mtimeMs": 1796471329643,
+      "uploadedAt": "2026-12-05T11:48:55.650Z"
     },
     "audio/visual_sheets/american_west/l06_cinema.mp3": {
       "sha256": "9d480d3703953e7e8fa72fe3b2acf060f8ec1a86ea2252bac7b7a6b82cda92b4",
@@ -64320,11 +64320,11 @@
       "uploadedAt": "2026-12-05T11:46:06.532Z"
     },
     "audio/visual_sheets/american_west/l08_cinema.mp3": {
-      "sha256": "911f173b2e901c24d73bb34974f757d291da8bc32d3dad26ceb3b2a78cc2178a",
-      "md5": "e9e6b2c92e4bda3c4fd5284f8c85dec1",
-      "bytes": 1614380,
-      "mtimeMs": 1796471144861,
-      "uploadedAt": "2026-12-05T11:46:06.580Z"
+      "sha256": "98f6919a346a1d8c529b8140a41c66d531c07ae97c81c50b7806d8aed57b4c35",
+      "md5": "fe4defec5a36cd21a04fa51fd479fc51",
+      "bytes": 1618796,
+      "mtimeMs": 1796472969189,
+      "uploadedAt": "2026-12-05T12:16:16.700Z"
     },
     "audio/visual_sheets/american_west/l09_cinema.mp3": {
       "sha256": "8fcef2bfa0d397c68490e13857ce695ea90792c8127a2868b26ffade6ee7c3ce",
@@ -64362,11 +64362,11 @@
       "uploadedAt": "2026-12-05T11:46:06.531Z"
     },
     "audio/visual_sheets/american_west/l11_cinema.mp3": {
-      "sha256": "a7dc1587a9ca9fdb049a8952518a035af21a175b57ff2f598af9efe6decf7a7c",
-      "md5": "e3efbce1102f6cb825e761b16556f651",
-      "bytes": 1583276,
-      "mtimeMs": 1796471159632,
-      "uploadedAt": "2026-12-05T11:46:06.705Z"
+      "sha256": "1a77f99c0bd3e8469cd81421cbd0a9c820b2657871c77da83b8c197bd8ed02f9",
+      "md5": "ab9e78956b99190e55276cd06f06dc3f",
+      "bytes": 1582700,
+      "mtimeMs": 1796473145645,
+      "uploadedAt": "2026-12-05T12:19:07.448Z"
     },
     "audio/source_tours/was_cf_pasteur_1885.mp3": {
       "sha256": "85b55db6c088f77e5939b9940f21e24a4f1796386f17e53b0869cee6d125cbae",
@@ -64381,6 +64381,2022 @@
       "bytes": 200828,
       "mtimeMs": 1796470969746,
       "uploadedAt": "2026-12-05T11:43:31.698Z"
+    },
+    "audio/source_tours/aqa_ao_l07_src_b.mp3": {
+      "sha256": "57c4a8f35acf3059e846aecb52885cfdf8203a74e8dbbc5fbf17adc133d98bc4",
+      "md5": "4196ee0efbbe269827374b8f12862a26",
+      "bytes": 254396,
+      "mtimeMs": 1796472588809,
+      "uploadedAt": "2026-12-05T12:10:08.226Z"
+    },
+    "audio/source_tours/aqa_ao_l02_src_c.mp3": {
+      "sha256": "f954ffb97f9b8f6a484e4f0022226167ff37a29d675e38e320a59c4ed5e1f939",
+      "md5": "2a9e780ff604fa3b4091403b249b13c7",
+      "bytes": 251660,
+      "mtimeMs": 1796472402313,
+      "uploadedAt": "2026-12-05T12:10:08.242Z"
+    },
+    "audio/source_tours/aqa_ao_l04_src_a.mp3": {
+      "sha256": "b0b58dcca5262a29b98bc90884f3f7dbbd89ee6ae64b88325cce825876a98153",
+      "md5": "db212f56e22a421357e51f2258cff13f",
+      "bytes": 241724,
+      "mtimeMs": 1796472413993,
+      "uploadedAt": "2026-12-05T12:10:08.274Z"
+    },
+    "audio/source_tours/aqa_ao_l04_banner.mp3": {
+      "sha256": "3623845166262f27f46fd4f1f96051dcf916c5b7534bf811601f687f0fe61a7e",
+      "md5": "0e242b71eb8c9089b9722e4007673c72",
+      "bytes": 298604,
+      "mtimeMs": 1796472420356,
+      "uploadedAt": "2026-12-05T12:10:08.297Z"
+    },
+    "audio/source_tours/aqa_ao_l03_banner.mp3": {
+      "sha256": "e715c8b3510d337eab04e2c3fcbb25f7b72cbd7de22252f1c2e8b8e7c18880ae",
+      "md5": "95208d103c0cc9519a4bb8c0c80d98ac",
+      "bytes": 257276,
+      "mtimeMs": 1796472400012,
+      "uploadedAt": "2026-12-05T12:10:08.305Z"
+    },
+    "audio/source_tours/aqa_ao_l05_src_b.mp3": {
+      "sha256": "82587b1e8f2351621081c8564359822877fc78c5105cc29239a05d190ef31f6d",
+      "md5": "ffcd888b6c3aa4335e24663740f54940",
+      "bytes": 255692,
+      "mtimeMs": 1796472417506,
+      "uploadedAt": "2026-12-05T12:10:08.309Z"
+    },
+    "audio/source_tours/aqa_ao_l03_src_e.mp3": {
+      "sha256": "763d6cf29db5a50c528495d4b6761c1583da2febf3fad8c8eedc6a69b5137544",
+      "md5": "4f32ad36215fa4f8e5ea90d8086197d3",
+      "bytes": 261740,
+      "mtimeMs": 1796472406308,
+      "uploadedAt": "2026-12-05T12:10:08.328Z"
+    },
+    "audio/source_tours/aqa_ao_l01_src_a.mp3": {
+      "sha256": "825ab9920c9d80dc74cf6646a61b548d9afa70ca7c18c3d9c91357f5eb4587be",
+      "md5": "4b856777c66bcba300edee87f26e8134",
+      "bytes": 270956,
+      "mtimeMs": 1796472403910,
+      "uploadedAt": "2026-12-05T12:10:08.336Z"
+    },
+    "audio/source_tours/aqa_ao_l02_banner.mp3": {
+      "sha256": "56bd1f746c494447ef59ead97422f98e119e29a3b109db49b699577b86057ec4",
+      "md5": "f953b9e9183d662ac7ff2f5416b9c1bc",
+      "bytes": 257420,
+      "mtimeMs": 1796472408519,
+      "uploadedAt": "2026-12-05T12:10:08.343Z"
+    },
+    "audio/source_tours/anglo_saxon_norman_unit_cover_voice.mp3": {
+      "sha256": "48d6793d911c3e6dbe65924e0752fdaba383def8a00d06699ae7c24ad5a22691",
+      "md5": "9219f801269d1dfc0899b977ac773c8e",
+      "bytes": 776684,
+      "mtimeMs": 1796472313331,
+      "uploadedAt": "2026-12-05T12:10:08.351Z"
+    },
+    "audio/source_tours/aqa_ao_l06_src_c.mp3": {
+      "sha256": "bccaf827c6aad8005f0620d6b33cbb166a5b04f6e42a851004b76fcbd1b404e0",
+      "md5": "e5211d29cca8271d377c7226bb22d1d2",
+      "bytes": 246620,
+      "mtimeMs": 1796472569683,
+      "uploadedAt": "2026-12-05T12:10:08.358Z"
+    },
+    "audio/source_tours/aqa_ao_l05_banner.mp3": {
+      "sha256": "da17cc17cc0f5b7ec8fb3c7aefa2e0d56d9c15874b2a34afdc57274a8ec620d8",
+      "md5": "6a03ddab7a1f7db46e7e1a2c3014ed13",
+      "bytes": 246764,
+      "mtimeMs": 1796472411597,
+      "uploadedAt": "2026-12-05T12:10:08.437Z"
+    },
+    "audio/source_tours/aqa_ao_l06_banner.mp3": {
+      "sha256": "fe9d2a66b962eb1d7e73240303c6280948798c6a449b4e927198af2053c2a555",
+      "md5": "be88e37fd16e55986d3d28d5442d6afc",
+      "bytes": 277292,
+      "mtimeMs": 1796472587772,
+      "uploadedAt": "2026-12-05T12:10:08.453Z"
+    },
+    "audio/source_tours/aqa_ao_l01_banner.mp3": {
+      "sha256": "22d9b6004adc2ac30d5b409fa1867568f74ac60ab2cd2e9362efcb03adf56d72",
+      "md5": "7c2a12480fee9dc7f9877f0121fad84d",
+      "bytes": 259580,
+      "mtimeMs": 1796472397080,
+      "uploadedAt": "2026-12-05T12:10:08.525Z"
+    },
+    "audio/source_tours/anglo_saxon_norman_unit_cover_score.mp3": {
+      "sha256": "2958cb15a013467cd6e58369084c193e1f3ab63a18ed46239d41b212357d0b75",
+      "md5": "654ab3c123379991650e5df05ae60cee",
+      "bytes": 1164582,
+      "mtimeMs": 1796472355896,
+      "uploadedAt": "2026-12-05T12:10:08.537Z"
+    },
+    "audio/source_tours/aqa_ao_l07_banner.mp3": {
+      "sha256": "bf8fb9e7fcd5210d86ca3013410b58666486d597ae4e572dbcee45e0ec6ea2f3",
+      "md5": "52b2a7dc5a0316828f55d75bafe7eced",
+      "bytes": 288092,
+      "mtimeMs": 1796472570977,
+      "uploadedAt": "2026-12-05T12:10:08.581Z"
+    },
+    "audio/source_tours/aqa_ao_l09_banner.mp3": {
+      "sha256": "a5d1087630d292cf0c08decafa96f952da2d8e4dde2219fa696608b488e0204c",
+      "md5": "0cdc6f76cd5d48b55fa3a8a9d9c41fba",
+      "bytes": 258284,
+      "mtimeMs": 1796472573683,
+      "uploadedAt": "2026-12-05T12:10:08.608Z"
+    },
+    "audio/source_tours/aqa_ao_l08_src_c.mp3": {
+      "sha256": "61e11995d08e825b5f06f0e78042f21aa2a2e8f110d9dcea31e9b85ab2f7dd33",
+      "md5": "fd6da9136d3183c6013e36823624a459",
+      "bytes": 258860,
+      "mtimeMs": 1796472572043,
+      "uploadedAt": "2026-12-05T12:10:08.656Z"
+    },
+    "audio/source_tours/aqa_ao_l11_src_c.mp3": {
+      "sha256": "dca4d3ffff3fe03514b149793aec103aeb3d1859e4c256089ce599be72a91523",
+      "md5": "d1c9ac2f5d63f84ec95a3448951a3b33",
+      "bytes": 300332,
+      "mtimeMs": 1796472592743,
+      "uploadedAt": "2026-12-05T12:10:08.698Z"
+    },
+    "audio/source_tours/aqa_ao_l09_src_b.mp3": {
+      "sha256": "c0db13dbf74a326d911495790a4879842eb68ad1f28e9fe223cc85716183a7e1",
+      "md5": "84276d625bd6c7efcbdce0506e28dcaa",
+      "bytes": 298172,
+      "mtimeMs": 1796472590697,
+      "uploadedAt": "2026-12-05T12:10:08.698Z"
+    },
+    "audio/source_tours/aqa_ao_l10_src_a.mp3": {
+      "sha256": "9a6be9eecb15df0084f2a1519d28f6b4c0281254db81ecdaf3f3a4000875a77b",
+      "md5": "7a21a1cc451eb59e61f59d7ded775d5c",
+      "bytes": 289676,
+      "mtimeMs": 1796472575302,
+      "uploadedAt": "2026-12-05T12:10:08.698Z"
+    },
+    "audio/source_tours/aqa_ao_l08_banner.mp3": {
+      "sha256": "9fb28f44da8b9f98e5d70b373b3dc3a84f91481b38248172f483982d067c9c84",
+      "md5": "8be5e323841b669bf1e55e2f56edd4be",
+      "bytes": 276284,
+      "mtimeMs": 1796472589604,
+      "uploadedAt": "2026-12-05T12:10:08.699Z"
+    },
+    "audio/source_tours/aqa_ao_l12_src_e.mp3": {
+      "sha256": "50c7fad86a02db43e1cb1549652b05f84d49ed9850828eb18cc6110fcefa89dd",
+      "md5": "32e14ccbdb295d6493dfe35a9a7d67d1",
+      "bytes": 302204,
+      "mtimeMs": 1796472577446,
+      "uploadedAt": "2026-12-05T12:10:08.699Z"
+    },
+    "audio/source_tours/aqa_ao_l12_banner.mp3": {
+      "sha256": "7e57a1b7fcef50c57b7fb24bc2b6a4f8f6424b5b19ffd176f7adc2f897c11531",
+      "md5": "84f77018aeda1c5a67200a8967c1ed23",
+      "bytes": 311852,
+      "mtimeMs": 1796472594404,
+      "uploadedAt": "2026-12-05T12:10:08.699Z"
+    },
+    "audio/source_tours/aqa_ao_l11_banner.mp3": {
+      "sha256": "dad317701e1d83d439fb8ed2c9f71d400707e441708b2363771763cb7c193b70",
+      "md5": "0e065d294701d77e62bdef577e1a1dd3",
+      "bytes": 286796,
+      "mtimeMs": 1796472576421,
+      "uploadedAt": "2026-12-05T12:10:08.699Z"
+    },
+    "audio/source_tours/crime_punishment_unit_cover_score.mp3": {
+      "sha256": "7eb303ad14c9fe46c22d6635a24ab0caa0ba5df654a1d484133c35081ebe7c6f",
+      "md5": "11763023c1dcdb6553fc63759ba7f549",
+      "bytes": 1144834,
+      "mtimeMs": 1796472174079,
+      "uploadedAt": "2026-12-05T12:10:08.699Z"
+    },
+    "audio/source_tours/crime_punishment_unit_cover_voice.mp3": {
+      "sha256": "ab0caed7b6add09c9f732b8692c2c54ce1e8c873ff02535463497d55701fc1ec",
+      "md5": "7509cd7565cd211e0771c5a58491124d",
+      "bytes": 763244,
+      "mtimeMs": 1796472128540,
+      "uploadedAt": "2026-12-05T12:10:08.700Z"
+    },
+    "audio/source_tours/aqa_ao_l10_banner.mp3": {
+      "sha256": "6710189734e338e801ced2d15a735ef2244372c72952f3722e68de1d0af5cb62",
+      "md5": "8827dc9e683254ceb38e5598186e2509",
+      "bytes": 306236,
+      "mtimeMs": 1796472591907,
+      "uploadedAt": "2026-12-05T12:10:08.700Z"
+    },
+    "audio/source_tours/edexcel_medicine_unit_cover_score.mp3": {
+      "sha256": "c53b781e33cd0507b93e2d5493b1829a5763344106bf6fde468682ddc0c62d92",
+      "md5": "4919c7f727fb5704c003585a09d6367a",
+      "bytes": 1149536,
+      "mtimeMs": 1796472089316,
+      "uploadedAt": "2026-12-05T12:10:08.804Z"
+    },
+    "audio/source_tours/eee_unit_cover_voice.mp3": {
+      "sha256": "e69e31f6bf081e86af0857427dc26fcbe440ea43dfef09843a03de07900f0318",
+      "md5": "86224247d931d09c083062a83fa285d9",
+      "bytes": 773420,
+      "mtimeMs": 1796472508935,
+      "uploadedAt": "2026-12-05T12:10:08.804Z"
+    },
+    "audio/source_tours/eee_unit_cover_score.mp3": {
+      "sha256": "7902df25e83195c973be06c66c24763eda3f2f52c7f1cb2d5f8c6b4425757861",
+      "md5": "ada160e8b75fac160cd25d5b018164ad",
+      "bytes": 1159880,
+      "mtimeMs": 1796472560213,
+      "uploadedAt": "2026-12-05T12:10:08.973Z"
+    },
+    "audio/source_tours/migrants_britain_unit_cover_score.mp3": {
+      "sha256": "07139b6751e1d3f86642ba7cca9109a01c121c12eea55be3d46ee45afb82a813",
+      "md5": "0f6bfbdbd09a45e2748fa9129e741d5d",
+      "bytes": 1201572,
+      "mtimeMs": 1796472261960,
+      "uploadedAt": "2026-12-05T12:10:09.007Z"
+    },
+    "audio/source_tours/migrants_britain_unit_cover_voice.mp3": {
+      "sha256": "ad2e52a4b93a124ae28486acba6abc2b18a73e0dbc559c40c776623e5bf97704",
+      "md5": "8cfdf9a7c8c3ea84b8d33a16198bde20",
+      "bytes": 801260,
+      "mtimeMs": 1796472209955,
+      "uploadedAt": "2026-12-05T12:10:09.303Z"
+    },
+    "audio/source_tours/edexcel_medicine_unit_cover_voice.mp3": {
+      "sha256": "ec1d269da5ff86655d474d07850821a3e0c8bbe7d57b13728fbbb25c6437a42c",
+      "md5": "1643b6229c08e1baa654f63d5667fdfb",
+      "bytes": 766508,
+      "mtimeMs": 1796472043734,
+      "uploadedAt": "2026-12-05T12:10:09.369Z"
+    },
+    "audio/source_tours/aqacw_l01_cameo.mp3": {
+      "sha256": "309c66bed2e1b2e8388435788663d236cf78d403ad8aff677ef5ba3cea88d13d",
+      "md5": "8cc13c0e68dc0662e66d2d0873eae9d0",
+      "bytes": 161804,
+      "mtimeMs": 1796472793973,
+      "uploadedAt": "2026-12-05T12:16:16.170Z"
+    },
+    "audio/source_tours/aqacw_l02_cameo.mp3": {
+      "sha256": "4cf7d7d413716cd4e03d395ead63d92918045c8dfd84260637f0a9271aeff188",
+      "md5": "a123e2595695dfdb85e4bf26521a15bb",
+      "bytes": 170300,
+      "mtimeMs": 1796472793214,
+      "uploadedAt": "2026-12-05T12:16:16.213Z"
+    },
+    "audio/source_tours/aqacw_l02_banner.mp3": {
+      "sha256": "af81f258557b7a273ff2fc6f1a7d6d64dfc8214bc58745bf9fef9b7e4ba68e17",
+      "md5": "3b55f5d4646dbd2dd40e5a03d8d10895",
+      "bytes": 221564,
+      "mtimeMs": 1796472795988,
+      "uploadedAt": "2026-12-05T12:16:16.235Z"
+    },
+    "audio/source_tours/aqacw_l04_cameo.mp3": {
+      "sha256": "12165a930d7882c4fca1cc9866e818baa810e8fd1b22f428fbed30e76dbec96d",
+      "md5": "46fe3e4ababad8fd4ab7b48d71998d3f",
+      "bytes": 146396,
+      "mtimeMs": 1796472804039,
+      "uploadedAt": "2026-12-05T12:16:16.252Z"
+    },
+    "audio/source_tours/aqa_america_opportunity_unit_cover_score.mp3": {
+      "sha256": "a46217ec6bae3056cc55d1ea867cbcc632a8ef5038f099443d41d623f00e1714",
+      "md5": "fdc2855a385f96a5ad559ebb78d5f7fc",
+      "bytes": 1545761,
+      "mtimeMs": 1796472782549,
+      "uploadedAt": "2026-12-05T12:16:16.257Z"
+    },
+    "audio/source_tours/aqacw_l01_banner.mp3": {
+      "sha256": "51954e7b83b13e0ff1b13041584243ff777e65bedef6124a05a560868cb6c939",
+      "md5": "fdf1283992982cdd7a016bcc4ce59982",
+      "bytes": 230924,
+      "mtimeMs": 1796472797040,
+      "uploadedAt": "2026-12-05T12:16:16.268Z"
+    },
+    "audio/source_tours/aqacw_l04_src_b.mp3": {
+      "sha256": "297d05c8b29db9e581f6d86ed4b884227f89cec562432b7f60fac2829529dee8",
+      "md5": "332a7667ba3802ccda8c77167b3a20a4",
+      "bytes": 226604,
+      "mtimeMs": 1796472932193,
+      "uploadedAt": "2026-12-05T12:16:16.283Z"
+    },
+    "audio/source_tours/aqacw_l04_banner.mp3": {
+      "sha256": "1fc2402d86f3bd8b6cd598945ce48ea402e115ac1926cd418375a3fce90019ed",
+      "md5": "d486134568cf038b6309f5dbc638a3dd",
+      "bytes": 243164,
+      "mtimeMs": 1796472806715,
+      "uploadedAt": "2026-12-05T12:16:16.297Z"
+    },
+    "audio/source_tours/aqacw_l05_banner.mp3": {
+      "sha256": "5c1476f383b0f55a6d175a2f8a3b60344db42a7ab30fccebf37404fd04213964",
+      "md5": "df7ec48a32155e122fc379e6490bbba1",
+      "bytes": 231932,
+      "mtimeMs": 1796472932678,
+      "uploadedAt": "2026-12-05T12:16:16.317Z"
+    },
+    "audio/source_tours/aqacw_l05_src_c.mp3": {
+      "sha256": "d4b3b94170ecf23448b89ab394ed8d7155478e054250c76be285fdb8393c05b8",
+      "md5": "2bb01648a8643269ea8e9e9aad5dd3cf",
+      "bytes": 242732,
+      "mtimeMs": 1796472942590,
+      "uploadedAt": "2026-12-05T12:16:16.327Z"
+    },
+    "audio/source_tours/aqacw_l01_src_e.mp3": {
+      "sha256": "d98a703bb4b4c793f4637064df60ba7a54fde10d749ef7379808c4baa9704424",
+      "md5": "93e47d32758045f5d7222003ad97cccd",
+      "bytes": 242012,
+      "mtimeMs": 1796472798108,
+      "uploadedAt": "2026-12-05T12:16:16.339Z"
+    },
+    "audio/source_tours/aqacw_l03_banner.mp3": {
+      "sha256": "4c23ac2d257d8abcd31e519f6a49d37a656a59df8860d8e61b193e89a2696fbe",
+      "md5": "cbcbdf5b65c6ebf43fa41c4a8e3c8ab8",
+      "bytes": 208316,
+      "mtimeMs": 1796472802755,
+      "uploadedAt": "2026-12-05T12:16:16.343Z"
+    },
+    "audio/source_tours/aqacw_l02_src_a.mp3": {
+      "sha256": "5263e42d32b7bf7e385378c55d931f652ef649be096f33e53f02c1f31c123c41",
+      "md5": "a5a991ebfb30a9033e47525de8eaefd7",
+      "bytes": 189452,
+      "mtimeMs": 1796472800520,
+      "uploadedAt": "2026-12-05T12:16:16.353Z"
+    },
+    "audio/source_tours/aqacw_l01_src_c.mp3": {
+      "sha256": "3fdbe4e10a068fd84eca45256f95d7651498783b64937ac1ec0c7d5707ae9ba2",
+      "md5": "507f1386de1bd347db582aed94c2c642",
+      "bytes": 248636,
+      "mtimeMs": 1796472799121,
+      "uploadedAt": "2026-12-05T12:16:16.355Z"
+    },
+    "audio/source_tours/aqa_america_opportunity_unit_cover_voice.mp3": {
+      "sha256": "e9f53376791b626431c37d50f122bb01803258a6a4cea50f415d1cd05e4fb160",
+      "md5": "d1a72a282b475a3469d1b790a28a1b46",
+      "bytes": 1030508,
+      "mtimeMs": 1796472737909,
+      "uploadedAt": "2026-12-05T12:16:16.357Z"
+    },
+    "audio/source_tours/aqacw_l03_src_a.mp3": {
+      "sha256": "00826265dc9d9e00dbc5e8c71fa6477e0860b624ea5ab4f515e1a0d2cdf3b0cc",
+      "md5": "5b67bdbcda39b5657409d08904209881",
+      "bytes": 223868,
+      "mtimeMs": 1796472805024,
+      "uploadedAt": "2026-12-05T12:16:16.366Z"
+    },
+    "audio/source_tours/aqacw_l06_cameo.mp3": {
+      "sha256": "cb080d90d4325917e176ebfcfa98bd2d659388eff97542c1dbdab10465f3bff0",
+      "md5": "fd173ebd6a98c36b5b48b106b7010de9",
+      "bytes": 157484,
+      "mtimeMs": 1796472933063,
+      "uploadedAt": "2026-12-05T12:16:16.382Z"
+    },
+    "audio/source_tours/aqacw_l06_src_d.mp3": {
+      "sha256": "a47ba6a2a30cd972c4e8acb6a9a1825ab0237002021e8861308c8ba398bfe1e8",
+      "md5": "18416740c80931b4bdb95758df0da792",
+      "bytes": 227756,
+      "mtimeMs": 1796472933520,
+      "uploadedAt": "2026-12-05T12:16:16.401Z"
+    },
+    "audio/source_tours/aqacw_l06_banner.mp3": {
+      "sha256": "5240d74fa1d33e73e91242b9127a78b0d53a54ee90692af745950f158a54c5e8",
+      "md5": "a8b37949c52f818b33236a4f63a89934",
+      "bytes": 238556,
+      "mtimeMs": 1796472943107,
+      "uploadedAt": "2026-12-05T12:16:16.405Z"
+    },
+    "audio/source_tours/aqacw_l07_cameo.mp3": {
+      "sha256": "235f6e9581b6eeac9b823803e78ebb54abd06e2f2fc365077c97f58309d98fb5",
+      "md5": "9899f1fe628929a01acbfa6614c5db60",
+      "bytes": 147404,
+      "mtimeMs": 1796472943532,
+      "uploadedAt": "2026-12-05T12:16:16.446Z"
+    },
+    "audio/source_tours/aqacw_l08_banner.mp3": {
+      "sha256": "a902a75e457417f112b19bb940c08120f6fc66118cf0a2e4f6c23207e8cbea8c",
+      "md5": "cbba05ec2325b000b1e6a135b9516608",
+      "bytes": 224444,
+      "mtimeMs": 1796472944629,
+      "uploadedAt": "2026-12-05T12:16:16.452Z"
+    },
+    "audio/source_tours/aqacw_l08_cameo.mp3": {
+      "sha256": "3d7f2e49284c74cc2f17eab884f3ef48e13171a8acd42ca68aca84c7d37c6f82",
+      "md5": "814a6d14bbc33e87b5f205be609eb396",
+      "bytes": 147548,
+      "mtimeMs": 1796472935120,
+      "uploadedAt": "2026-12-05T12:16:16.457Z"
+    },
+    "audio/source_tours/aqacw_l07_src_a.mp3": {
+      "sha256": "d126913973829641b56500349f8bd0d5de645249a1f4cfdd38a090e4ce51bcc9",
+      "md5": "984cbad434f240efb27ecf85cc0f44ac",
+      "bytes": 238124,
+      "mtimeMs": 1796472944081,
+      "uploadedAt": "2026-12-05T12:16:16.470Z"
+    },
+    "audio/source_tours/aqacw_l07_banner.mp3": {
+      "sha256": "1ecdb445d27ba6ddee2166e926759a82e33a51e44b1e7f56581564b84ba8a295",
+      "md5": "d0cd9d5978f706d529edc21700b0476d",
+      "bytes": 234236,
+      "mtimeMs": 1796472934043,
+      "uploadedAt": "2026-12-05T12:16:16.475Z"
+    },
+    "audio/source_tours/aqacw_l07_src_c.mp3": {
+      "sha256": "5cbbd92a76674277305b83d42477efb13bf9e01ac2e27df8b28513e3737bdf3c",
+      "md5": "e15419ce2966449aabc5003fbdd9b629",
+      "bytes": 226316,
+      "mtimeMs": 1796472934607,
+      "uploadedAt": "2026-12-05T12:16:16.507Z"
+    },
+    "audio/source_tours/aqacw_l09_banner.mp3": {
+      "sha256": "922f26950d7b8fa75e7210640ec671dc6df05305148d5afc986ac42afe459287",
+      "md5": "8c616d8fefabdaaa8e533b02ac36a445",
+      "bytes": 206732,
+      "mtimeMs": 1796472936524,
+      "uploadedAt": "2026-12-05T12:16:16.547Z"
+    },
+    "audio/source_tours/aqacw_l10_cameo.mp3": {
+      "sha256": "f5431d7ae5e4b10ef06fe58b1f95cba4e7f0192b1fa21bbcccac6e277d8a2b02",
+      "md5": "0415ff109b568b655bb4d47d2fd83466",
+      "bytes": 182252,
+      "mtimeMs": 1796472937144,
+      "uploadedAt": "2026-12-05T12:16:16.547Z"
+    },
+    "audio/source_tours/aqacw_l08_src_e.mp3": {
+      "sha256": "686dd7ca56905fe8ff7e86e746db1836df64371f77410c538294830cd8e68f38",
+      "md5": "2e1f88b671dd538a119acabc23b9e05b",
+      "bytes": 188876,
+      "mtimeMs": 1796472935874,
+      "uploadedAt": "2026-12-05T12:16:16.547Z"
+    },
+    "audio/source_tours/aqacw_l10_src_a.mp3": {
+      "sha256": "fd552e12c676708b10d0e76bf1568e74102e45c04f957a8741debab7263ac478",
+      "md5": "f61be45a68bff955e8b1185eebda4952",
+      "bytes": 227324,
+      "mtimeMs": 1796472938075,
+      "uploadedAt": "2026-12-05T12:16:16.557Z"
+    },
+    "audio/source_tours/aqacw_l08_src_b.mp3": {
+      "sha256": "b9fce6a5c49a81dbd46ea478428b1298ca2fbb8bbe7f19eb08d8e3062d7eb690",
+      "md5": "c2ed4fb37926bbbf29b62da303126d46",
+      "bytes": 226172,
+      "mtimeMs": 1796472945238,
+      "uploadedAt": "2026-12-05T12:16:16.569Z"
+    },
+    "audio/source_tours/aqacw_l11_banner.mp3": {
+      "sha256": "45852138f8ae5e6cb5d34593e938c8c82c6384197c792e20b68d7a5e96611be8",
+      "md5": "b0a0947ae2399ba753cd3de258b8575f",
+      "bytes": 211340,
+      "mtimeMs": 1796472938755,
+      "uploadedAt": "2026-12-05T12:16:16.570Z"
+    },
+    "audio/source_tours/aqacw_l11_cameo.mp3": {
+      "sha256": "8989707382a93ea49744d960e0f495f29239eb7143b4d0196d9dc0722f671741",
+      "md5": "b34a0a1321c8153c361862b52d69bf93",
+      "bytes": 162380,
+      "mtimeMs": 1796472948708,
+      "uploadedAt": "2026-12-05T12:16:16.574Z"
+    },
+    "audio/source_tours/aqacw_l10_banner.mp3": {
+      "sha256": "e86033f64c8d93e7fdef1cf1df80afc293a218fa2bd98312dc1dfe81abb97bd7",
+      "md5": "b814e8588cc7080f171f519f2b82eb15",
+      "bytes": 228476,
+      "mtimeMs": 1796472947805,
+      "uploadedAt": "2026-12-05T12:16:16.575Z"
+    },
+    "audio/source_tours/aqacw_l09_src_a.mp3": {
+      "sha256": "2d431caadc0eb409ffb47a71e172370144c9fdc0e31506739d2518c74877bc6b",
+      "md5": "e4301f639fb412991853da10d8302059",
+      "bytes": 223148,
+      "mtimeMs": 1796472946888,
+      "uploadedAt": "2026-12-05T12:16:16.576Z"
+    },
+    "audio/source_tours/aqacw_l12_src_c.mp3": {
+      "sha256": "0ca7329ca855d2e769bf4bc3e960733f40b2a21267490c46c7bea2bac6c95965",
+      "md5": "9969c12e4e36baac4867c003d6a78eea",
+      "bytes": 235964,
+      "mtimeMs": 1796472939679,
+      "uploadedAt": "2026-12-05T12:16:16.620Z"
+    },
+    "audio/source_tours/aqacw_l12_cameo.mp3": {
+      "sha256": "7acb99473da1e84ed33155efe68d28ff2f5ad9520e00452a3c6440591f8fa091",
+      "md5": "fdf5c723d1058d0f540608807a1754f7",
+      "bytes": 163532,
+      "mtimeMs": 1796472939160,
+      "uploadedAt": "2026-12-05T12:16:16.635Z"
+    },
+    "audio/source_tours/aqacw_l11_src_c.mp3": {
+      "sha256": "626c238caba8e1a93eed90d26cb919011f5f2942b35e5af511cb1b0b6d54116e",
+      "md5": "91942ef373a22aa61bd13c398b01c592",
+      "bytes": 225164,
+      "mtimeMs": 1796472949874,
+      "uploadedAt": "2026-12-05T12:16:16.641Z"
+    },
+    "audio/source_tours/aqacw_l09_cameo.mp3": {
+      "sha256": "2b393e0d1d913e4d996e49c345934cafba8abe05a49738e754fca45ac696f2ce",
+      "md5": "e6d5c8614afe77302c88d18c1b8936f8",
+      "bytes": 152012,
+      "mtimeMs": 1796472945806,
+      "uploadedAt": "2026-12-05T12:16:16.679Z"
+    },
+    "audio/source_tours/aqacw_l12_banner.mp3": {
+      "sha256": "769f4f81640920b87dc1ef9a201cf2f1b3165a07468783df9738629e928d63c2",
+      "md5": "8cab34352d2ea4ed186da20995e273e9",
+      "bytes": 217100,
+      "mtimeMs": 1796472950504,
+      "uploadedAt": "2026-12-05T12:16:16.679Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l09_cinema.mp3": {
+      "sha256": "1d4250b0107db8734902ff580715ea907686e0717c7317595b96bda9f3b4fc1b",
+      "md5": "f44d2ee687341bc27b982bdd24ff3860",
+      "bytes": 1445420,
+      "mtimeMs": 1796473108191,
+      "uploadedAt": "2026-12-05T12:19:07.426Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l02_cinema.mp3": {
+      "sha256": "029fc666643c8442cb62f09b3b02e65076e4df05963434a5a62248b3554e515a",
+      "md5": "62686e1271c175a9d9ce6bf0f2736507",
+      "bytes": 1327916,
+      "mtimeMs": 1796473075467,
+      "uploadedAt": "2026-12-05T12:19:07.426Z"
+    },
+    "audio/source_tours/aqacw_unit_cover_voice.mp3": {
+      "sha256": "d1405cb1fc7d654a2a83f1e7603301f332655ed60939adaf335e8ffefaff436f",
+      "md5": "74ca5481d8b19748e368e3008ae2e9cc",
+      "bytes": 1194668,
+      "mtimeMs": 1796473424664,
+      "uploadedAt": "2026-12-05T12:19:07.427Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l01_cinema.mp3": {
+      "sha256": "f3aa996c745bfc1752ca1e428a3c1adc6767c56d8c73fad2b7a57bfd10a55b9e",
+      "md5": "9fd8a791f97dacd5331e56f56aea766f",
+      "bytes": 1288748,
+      "mtimeMs": 1796473071089,
+      "uploadedAt": "2026-12-05T12:19:07.432Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l06_cinema.mp3": {
+      "sha256": "6c1b271beeec9ac1b9c9f1da8e4734fb8bcf8105d6948e39c84238b99f86089e",
+      "md5": "717a8e9483b04b6095ea3f6bc91684a2",
+      "bytes": 1437164,
+      "mtimeMs": 1796473092471,
+      "uploadedAt": "2026-12-05T12:19:07.435Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l03_cinema.mp3": {
+      "sha256": "2574fccf04d5c9d391fa4e177ddba2f31c3efeb7e00af55a6c680ebe31bdbd3e",
+      "md5": "314a2507a706beda64e36128028fe1df",
+      "bytes": 1244588,
+      "mtimeMs": 1796473079712,
+      "uploadedAt": "2026-12-05T12:19:07.465Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l07_cinema.mp3": {
+      "sha256": "f990d847706c89022c50a021952626b5c7ef91761da4208465439804ca2694bd",
+      "md5": "74a5a1248f342732c2ea97dff84b5f0f",
+      "bytes": 1425260,
+      "mtimeMs": 1796473096776,
+      "uploadedAt": "2026-12-05T12:19:07.521Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l12_cinema.mp3": {
+      "sha256": "aacff9bf78a8841804b681226a7d550dbad42a2f271fbdab16cebb9c873bc7c1",
+      "md5": "28c8ae20a7997f8354ed233dcc4233ea",
+      "bytes": 1490732,
+      "mtimeMs": 1796473127570,
+      "uploadedAt": "2026-12-05T12:19:07.543Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l10_cinema.mp3": {
+      "sha256": "952a9cad0967df13a7714bc2d5312ca14dc2c474ee6a35975ec07172c730c09e",
+      "md5": "b73759d0081a0cc74d5f777098ef2006",
+      "bytes": 1522604,
+      "mtimeMs": 1796473114663,
+      "uploadedAt": "2026-12-05T12:19:07.552Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l04_cinema.mp3": {
+      "sha256": "f68e96a5525c6a0f94c30998ece5ba1263a2e4991444ac9c1231d22220d570b3",
+      "md5": "84776caf0cc73d817e6630f8213ce6ef",
+      "bytes": 1513964,
+      "mtimeMs": 1796473084096,
+      "uploadedAt": "2026-12-05T12:19:07.588Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l08_cinema.mp3": {
+      "sha256": "b069db32223c16352904ec77ea842f9c8f0cd7f0910a263c3a770c86c4a698b0",
+      "md5": "2db1f4a62ff96731f5eb1a4609bf7bb1",
+      "bytes": 1509740,
+      "mtimeMs": 1796473101062,
+      "uploadedAt": "2026-12-05T12:19:07.653Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l05_cinema.mp3": {
+      "sha256": "25c11aed1fd69aca1987538c4569779f2b4503a530df0160f17d93ce601fa138",
+      "md5": "01bf7293a74150c9ed03dd2d6d7ce1fb",
+      "bytes": 1347308,
+      "mtimeMs": 1796473088161,
+      "uploadedAt": "2026-12-05T12:19:07.842Z"
+    },
+    "audio/visual_sheets/aqa_america_opportunity/l11_cinema.mp3": {
+      "sha256": "f157f073b8d34866b126c401346e6adc8cae694c15360019fc78586c7788b356",
+      "md5": "c8dc864ef866c7de7af8cc553de656f6",
+      "bytes": 1573292,
+      "mtimeMs": 1796473120962,
+      "uploadedAt": "2026-12-05T12:19:07.875Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_b5.mp3": {
+      "sha256": "1eb3bd330c0d8918b0013fdb3d30be08532b593e80ff15319a4a3833eef1d5f6",
+      "md5": "fc06a661eefcab4076a3eddc05411ff1",
+      "bytes": 237644,
+      "mtimeMs": 1796473399583,
+      "uploadedAt": "2026-12-05T12:27:40.172Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_b3.mp3": {
+      "sha256": "8319561e0eb49d10cc2199dcad4d713a62e44ecc646cc553e14f6dc1c8a4ad5a",
+      "md5": "41ccc7b05a1b352ae894fe38311b2a27",
+      "bytes": 243596,
+      "mtimeMs": 1796473398206,
+      "uploadedAt": "2026-12-05T12:27:40.177Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_b4.mp3": {
+      "sha256": "93e8b00edbe53f640edd84a6ecf1d520469693f54e524df3fab4436479261908",
+      "md5": "a9b94a96318e37e3ad0693166e73854d",
+      "bytes": 258380,
+      "mtimeMs": 1796473398936,
+      "uploadedAt": "2026-12-05T12:27:40.182Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_b3.mp3": {
+      "sha256": "d1ff9bc23a2368ae96c3e253827daa8f0442d8ebb078e48c8b0ecb156116594d",
+      "md5": "71dc54e985fac5338a344b4feabb25fd",
+      "bytes": 204716,
+      "mtimeMs": 1796473401646,
+      "uploadedAt": "2026-12-05T12:27:40.190Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_b1.mp3": {
+      "sha256": "63c2d7c6946e9942721418ec21cad12195fe6ec29071df86e5aa581431fcd75b",
+      "md5": "613dba0fbf2e0c2925869c252f2ba781",
+      "bytes": 268268,
+      "mtimeMs": 1796473396765,
+      "uploadedAt": "2026-12-05T12:27:40.193Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_b1.mp3": {
+      "sha256": "eb0381edc6e4a4bc361de88e165574edd229f4b4a9561a737a0daa8ae7a4f759",
+      "md5": "e4e9e97306e601f01e8f1a85a88a1895",
+      "bytes": 278828,
+      "mtimeMs": 1796473393722,
+      "uploadedAt": "2026-12-05T12:27:40.200Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_b5.mp3": {
+      "sha256": "e5375451b118ce27f8c854ff45fcf2dfdbba6c4fa31053c6b4104f5f08e0122b",
+      "md5": "cf5ba3ded8ae7f5dc84322aa81985014",
+      "bytes": 223052,
+      "mtimeMs": 1796473402954,
+      "uploadedAt": "2026-12-05T12:27:40.210Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l02_b2.mp3": {
+      "sha256": "14864bc89f3f27eb4b7bf2dd7f0ac26ff7b35b662cfae81f57bfc7021c634984",
+      "md5": "538387d004815a28adb6acdc57ad4828",
+      "bytes": 241676,
+      "mtimeMs": 1796473397394,
+      "uploadedAt": "2026-12-05T12:27:40.246Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_b4.mp3": {
+      "sha256": "08365f8f44865ee0d8ee4a2d175545ef63e9fe9fc6ff0b539b2a7f6e91eea045",
+      "md5": "f8d90b0cab1812b880c2c7724a47ba90",
+      "bytes": 229388,
+      "mtimeMs": 1796473402294,
+      "uploadedAt": "2026-12-05T12:27:40.254Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_b4.mp3": {
+      "sha256": "7dbb80e7e96efb9bb2088011e389e32c0fad6a096788e40040c65d5ba8602e45",
+      "md5": "b062e15b08b9506c1ded9d71574dbe29",
+      "bytes": 244556,
+      "mtimeMs": 1796473395564,
+      "uploadedAt": "2026-12-05T12:27:40.262Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_b2.mp3": {
+      "sha256": "25c16e5f1a6bdbf51690fb24dbce1ee6b13f9b1514e81e67326c21f43aabd6e2",
+      "md5": "bd9b448623461f6699ec800ce901e2e1",
+      "bytes": 240524,
+      "mtimeMs": 1796473394403,
+      "uploadedAt": "2026-12-05T12:27:40.272Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_b2.mp3": {
+      "sha256": "50c2532367a445c19212b5d7e4283e578d47680b80fe75d46abaedb2072973c0",
+      "md5": "5b90dadbb33d60a7237e3a3daf9fbddc",
+      "bytes": 231308,
+      "mtimeMs": 1796473400966,
+      "uploadedAt": "2026-12-05T12:27:40.277Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_b1.mp3": {
+      "sha256": "15051262250f4c5e45f6ed3e9f397582a84d3e96c7daeea76a8f3fb2ad0a2716",
+      "md5": "2ae64581b2a1da122a4d7a8a6209088d",
+      "bytes": 244172,
+      "mtimeMs": 1796473378337,
+      "uploadedAt": "2026-12-05T12:27:40.282Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l03_b1.mp3": {
+      "sha256": "e71bb10cdd38131bf74c4ef93945166633ccae078c66434d085aef0adff55d75",
+      "md5": "23f1e72997aa7c16ea5776277765129c",
+      "bytes": 241676,
+      "mtimeMs": 1796473400269,
+      "uploadedAt": "2026-12-05T12:27:40.288Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_b3.mp3": {
+      "sha256": "05847b3da40f74be3581642a74cf22da4cdb2c4fd168256068af379ae4ad7163",
+      "md5": "28df358804c9b0834570491e3a065fc9",
+      "bytes": 250124,
+      "mtimeMs": 1796473395002,
+      "uploadedAt": "2026-12-05T12:27:40.294Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l01_b5.mp3": {
+      "sha256": "79cdaf56b1fbe7ee94b11d7aaeebe58242f3ca34fb6b66ee21c06311aebc7897",
+      "md5": "ae762ff591dd89bc2b091c60893072d2",
+      "bytes": 236108,
+      "mtimeMs": 1796473396140,
+      "uploadedAt": "2026-12-05T12:27:40.331Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_b3.mp3": {
+      "sha256": "30780844a67025ef383c74d8a705969c197f5a8a68d1786cdac106df52ed08c2",
+      "md5": "c4c01647cc958c57da566658382fb582",
+      "bytes": 233516,
+      "mtimeMs": 1796473384270,
+      "uploadedAt": "2026-12-05T12:27:40.364Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_b2.mp3": {
+      "sha256": "8b50e9c946ef66fdb983c818e8e327d385be1914888c8bd7c5239d879a1fa9e1",
+      "md5": "4fb1fd09f80e1479f27f6f0eea16729e",
+      "bytes": 282860,
+      "mtimeMs": 1796473383456,
+      "uploadedAt": "2026-12-05T12:27:40.370Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_b5.mp3": {
+      "sha256": "bd91c376630a84685e2b044dfceed61bafa428e2bba5dcd6c837cf3b9dccc8ff",
+      "md5": "e06d4eb6ee5f9e2f14f06e67d974f2f5",
+      "bytes": 260012,
+      "mtimeMs": 1796473381234,
+      "uploadedAt": "2026-12-05T12:27:40.397Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_b1.mp3": {
+      "sha256": "257f8505d67901be6d3d97e30da201b0cf94bc006d40405c0bb73f3e3b4f6a87",
+      "md5": "8ca964c2870406d19b11956aa2149183",
+      "bytes": 256844,
+      "mtimeMs": 1796473382040,
+      "uploadedAt": "2026-12-05T12:27:40.402Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_b2.mp3": {
+      "sha256": "cc73275aadfea6bbe72544869d65b9857a2a08a992fc9d9627a1c25f5b7f73fb",
+      "md5": "e7109adc0cac11610a3d8fc66c200fda",
+      "bytes": 252428,
+      "mtimeMs": 1796473379090,
+      "uploadedAt": "2026-12-05T12:27:40.410Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_b3.mp3": {
+      "sha256": "7d41b55e7e2ecd376374fbe4a4a4ac7ebadf33c1e6984283f5235b8d734e948f",
+      "md5": "8cfbd4ff89b251ec4a255e606435333d",
+      "bytes": 224300,
+      "mtimeMs": 1796473379709,
+      "uploadedAt": "2026-12-05T12:27:40.414Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l04_b4.mp3": {
+      "sha256": "fd9a13b3ff295bc49fb5cc6a2808ff95df45eb17eed8e35cceeabc17d263f8e9",
+      "md5": "e61b8b5b2c302a143e59b0387464b379",
+      "bytes": 237836,
+      "mtimeMs": 1796473380421,
+      "uploadedAt": "2026-12-05T12:27:40.421Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_b4.mp3": {
+      "sha256": "b79a0121ab748450b3262acc973b0bed12010e7ac88c6bb343db029d71655712",
+      "md5": "2c505af11474747f9a6cf13e12259691",
+      "bytes": 261836,
+      "mtimeMs": 1796473385014,
+      "uploadedAt": "2026-12-05T12:27:40.429Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l05_b5.mp3": {
+      "sha256": "9d178ea97fffe70e9dbfe0e57271580175d0ba970265af7321805f51124e1445",
+      "md5": "ad96bd7e74e4134ad8a61dd0ca86e1d0",
+      "bytes": 277484,
+      "mtimeMs": 1796473385918,
+      "uploadedAt": "2026-12-05T12:27:40.448Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_b1.mp3": {
+      "sha256": "cf569abfbdea667d8c8901fbcefed97c9f16cd6c19852f7f744d828ec313bef4",
+      "md5": "d6a8d112c17d5beeb895ad061ddcaf10",
+      "bytes": 262316,
+      "mtimeMs": 1796473413103,
+      "uploadedAt": "2026-12-05T12:27:40.462Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_b1.mp3": {
+      "sha256": "b74f15bec37125477a3ffe247142f2c747af6b32a99087c9934d85de9b230ca2",
+      "md5": "e2309e0958586f82583b3870a80ddbbc",
+      "bytes": 231596,
+      "mtimeMs": 1796473386620,
+      "uploadedAt": "2026-12-05T12:27:40.474Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_b5.mp3": {
+      "sha256": "e68bf12f205dadc9ea429624d89711ffde5e7d780f2c8080c74f6e8fdfb59af2",
+      "md5": "f94f332995a37694b98b68f14b857c5a",
+      "bytes": 259436,
+      "mtimeMs": 1796473389904,
+      "uploadedAt": "2026-12-05T12:27:40.480Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_b3.mp3": {
+      "sha256": "c121eb537b53848879b9c5f1ad639bd7f53345df0890032c0cdcf8204ad7d020",
+      "md5": "831b88cc4156e039b8fec774579cdffb",
+      "bytes": 238220,
+      "mtimeMs": 1796473388104,
+      "uploadedAt": "2026-12-05T12:27:40.487Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_b2.mp3": {
+      "sha256": "35027296663ed9a00b3a04ce226b4a747424febe9b6be0c87a9f4cb9bcaf6b98",
+      "md5": "335ff8ae1406a20a9876026d8163f4b8",
+      "bytes": 248876,
+      "mtimeMs": 1796473413986,
+      "uploadedAt": "2026-12-05T12:27:40.493Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_b4.mp3": {
+      "sha256": "258a50ba2ad6e886a671de4a0b8ee84bf0f112dbf507cadf1d89ff887d113106",
+      "md5": "c2779c64e9461cd72b29157fd595576d",
+      "bytes": 226988,
+      "mtimeMs": 1796473389082,
+      "uploadedAt": "2026-12-05T12:27:40.499Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l06_b2.mp3": {
+      "sha256": "2c1aa9c919350f4bf24f98b1e6dc5998d1a01058958d3da5a1edc5f93c4c1f00",
+      "md5": "9c2e3f69d75bf5cd59f6b54b4bc714da",
+      "bytes": 222092,
+      "mtimeMs": 1796473387280,
+      "uploadedAt": "2026-12-05T12:27:40.505Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_b4.mp3": {
+      "sha256": "14b11416a6f95eadf04c7bb91015cc768159997adc5708428bedd52815359af2",
+      "md5": "45beb80b9e6fee470a8e50e29224c15b",
+      "bytes": 243884,
+      "mtimeMs": 1796473415786,
+      "uploadedAt": "2026-12-05T12:27:40.542Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_b5.mp3": {
+      "sha256": "f388135b1cd5853f71c4c91139341fd38dc6bf9e04c1565df6761f149740e567",
+      "md5": "6d62fbe07e508e93f990a32d19d6dc5e",
+      "bytes": 237164,
+      "mtimeMs": 1796473416715,
+      "uploadedAt": "2026-12-05T12:27:40.563Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_b5.mp3": {
+      "sha256": "1f5db27eed4787cf6919f305ca09b3293c1cbf209b5837ec9e5f348099df04fe",
+      "md5": "32af2e46b7cd1f02bd9eb6b98622ae61",
+      "bytes": 254060,
+      "mtimeMs": 1796473421251,
+      "uploadedAt": "2026-12-05T12:27:40.577Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_b2.mp3": {
+      "sha256": "09bb59ff1626aa361b5a0080e5d80bd0aeb9665dbc14f2300268ec6b0e2c101b",
+      "md5": "41e3ac5c864a3c22b091f028e8d993a8",
+      "bytes": 223436,
+      "mtimeMs": 1796473418387,
+      "uploadedAt": "2026-12-05T12:27:40.583Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_b4.mp3": {
+      "sha256": "982fc02e3e9973925510db5d48e9836289609dd45231b6ebe23a44be9f374497",
+      "md5": "d4ec8c0d2dd65581babadded72363bbc",
+      "bytes": 258956,
+      "mtimeMs": 1796473420046,
+      "uploadedAt": "2026-12-05T12:27:40.608Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_b1.mp3": {
+      "sha256": "dfe93eabca4b0228c7bcaa9cac3f32d3653675d469c5b128081c3f4437a418cc",
+      "md5": "8eefb70f6a7af715b79688bae850e0a1",
+      "bytes": 241964,
+      "mtimeMs": 1796473421946,
+      "uploadedAt": "2026-12-05T12:27:40.620Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_b1.mp3": {
+      "sha256": "54708dcca3ed3cddabd851bf78d360d75c0ae079905e2bf22942a949f9469b3f",
+      "md5": "b3b43051179358b5f3cc8217f4f8bec8",
+      "bytes": 242924,
+      "mtimeMs": 1796473417550,
+      "uploadedAt": "2026-12-05T12:27:40.626Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l08_b3.mp3": {
+      "sha256": "1146f2bc433949b91da10ed1e7e36ac2da5c16efa308a7bdd1920d6cc921d629",
+      "md5": "68277b28c01358dcf971810632cb4fd0",
+      "bytes": 247436,
+      "mtimeMs": 1796473419246,
+      "uploadedAt": "2026-12-05T12:27:40.630Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_b3.mp3": {
+      "sha256": "d98ef0c37455b33eca09500677bf0428bb187d7a6645bd145e378f4fda601dfc",
+      "md5": "a27813a1c085dbc3bf09e8bb05bf47a7",
+      "bytes": 251564,
+      "mtimeMs": 1796473423714,
+      "uploadedAt": "2026-12-05T12:27:40.636Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_b2.mp3": {
+      "sha256": "e86384d125132f6844b29b50b74e12f14b48c59532f2d72ff935f1b364993306",
+      "md5": "04362c589322064244ebf3869ec73691",
+      "bytes": 262604,
+      "mtimeMs": 1796473427936,
+      "uploadedAt": "2026-12-05T12:27:40.662Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_b4.mp3": {
+      "sha256": "8a8c652fc976b665565a6468e9985c63ac007760c41071fedcd11943581497be",
+      "md5": "739763b928f2c3a6588fcc4d9493e90f",
+      "bytes": 256076,
+      "mtimeMs": 1796473424520,
+      "uploadedAt": "2026-12-05T12:27:40.676Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_b5.mp3": {
+      "sha256": "e644a01aee1ff714db02d4a94b813c84274ef64a69c684310664e73d54243ff8",
+      "md5": "b0af750088b3244af1e079aa44aa6cd0",
+      "bytes": 245996,
+      "mtimeMs": 1796473425448,
+      "uploadedAt": "2026-12-05T12:27:40.683Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_b3.mp3": {
+      "sha256": "a51054488d9879a0797ac771e0c45c90139cc4e0f57e32064907ccb52084ee84",
+      "md5": "edfe23423f83259a4cafc53a4b9cef96",
+      "bytes": 231020,
+      "mtimeMs": 1796473428778,
+      "uploadedAt": "2026-12-05T12:27:40.699Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_b1.mp3": {
+      "sha256": "be15c5032a379392ad8a1fe6467805d0a14e36f0eef455b0a95d283a62853b34",
+      "md5": "27fc16c62b4f1682ec9d7a5cd6fcca5f",
+      "bytes": 281612,
+      "mtimeMs": 1796473427149,
+      "uploadedAt": "2026-12-05T12:27:40.718Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l09_b2.mp3": {
+      "sha256": "9332ba34145f2796fa7edcfd5bdaa80361353ac0687e8e1198591c1947c432b0",
+      "md5": "2ae63ce6db9f618f955f1302a2baee9a",
+      "bytes": 250028,
+      "mtimeMs": 1796473422849,
+      "uploadedAt": "2026-12-05T12:27:40.738Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_b5.mp3": {
+      "sha256": "9705a2c96f0fca6a6afd92fe5fa817c02b2e7e33a4161dee0b9fb125eff80403",
+      "md5": "28c2764ecbd62d9291fa2766e8db5723",
+      "bytes": 296492,
+      "mtimeMs": 1796473430395,
+      "uploadedAt": "2026-12-05T12:27:40.745Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_b2.mp3": {
+      "sha256": "e264b655d656d3868be620696b0eb4052c58caacb0928a7357e6af2ca6c7ba43",
+      "md5": "655991d25d48f79e733a10b1b8a69e08",
+      "bytes": 235916,
+      "mtimeMs": 1796473431828,
+      "uploadedAt": "2026-12-05T12:27:40.781Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_b5.mp3": {
+      "sha256": "b48e79b06c6a96e8a72d4b2f43b2cc27ac01905c1f12dcf8803b97028fbbcf53",
+      "md5": "8ba2251823c5ad90937db521c7547b03",
+      "bytes": 204908,
+      "mtimeMs": 1796473433904,
+      "uploadedAt": "2026-12-05T12:27:40.783Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l10_b4.mp3": {
+      "sha256": "761cd1efe9ea1eac1db8e99b1a14190b5ee9e25f57c22a7e87f7e324a77ea6ee",
+      "md5": "9f4e548fb86dc479765c76f5e2654d81",
+      "bytes": 214988,
+      "mtimeMs": 1796473429483,
+      "uploadedAt": "2026-12-05T12:27:40.791Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_b4.mp3": {
+      "sha256": "838e8cfe24adc40fe3e9282f9dae882a7d85f20c268f3f214dce6005c3aba2d3",
+      "md5": "9e68c63b5c314b25e7cd1c6720ba35ac",
+      "bytes": 214028,
+      "mtimeMs": 1796473433235,
+      "uploadedAt": "2026-12-05T12:27:40.793Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_b1.mp3": {
+      "sha256": "65b25df105e097bac9ae2b3b302b44a55f805d039573e5a80769987aef9b0fc5",
+      "md5": "0007722d06b3ab1fe976ad2c31e5c3d7",
+      "bytes": 216812,
+      "mtimeMs": 1796473431081,
+      "uploadedAt": "2026-12-05T12:27:40.795Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_b2.mp3": {
+      "sha256": "3076369511c6a24360544ed6f0857010b195c5f11cbd491b6db02ab03eb07e1c",
+      "md5": "aa1e86107a33951ec3319ab0c7700390",
+      "bytes": 219884,
+      "mtimeMs": 1796473435227,
+      "uploadedAt": "2026-12-05T12:27:40.798Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l11_b3.mp3": {
+      "sha256": "c542b973ad50cc649710ad9823adea093504ff807d2d3a652596620a0fcbbe55",
+      "md5": "774b40b22b7ba76a6dbca06ab65126c1",
+      "bytes": 214028,
+      "mtimeMs": 1796473432517,
+      "uploadedAt": "2026-12-05T12:27:40.814Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_b1.mp3": {
+      "sha256": "e9c3bcaced1ab9ac568a6ee7c8740c310b912a3e79f80fbb588fb309e37be4af",
+      "md5": "4f053201fa13c850f51e61f5447ab53a",
+      "bytes": 218732,
+      "mtimeMs": 1796473434550,
+      "uploadedAt": "2026-12-05T12:27:40.816Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_b3.mp3": {
+      "sha256": "4819b281d945dec45f24d16985d8f4fd65d13f0de36d9035df7e0689ff452bd1",
+      "md5": "4bee920e3caf890f209993bcc327c4c2",
+      "bytes": 204620,
+      "mtimeMs": 1796473435949,
+      "uploadedAt": "2026-12-05T12:27:40.831Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_b4.mp3": {
+      "sha256": "7100032b6a7854eaa00bd5bb29f21f14540765f007af3c15be025c77cd27956c",
+      "md5": "b747bf757e068988955830f97bdcb985",
+      "bytes": 236108,
+      "mtimeMs": 1796473436719,
+      "uploadedAt": "2026-12-05T12:27:40.849Z"
+    },
+    "audio/lessons/aqa_america_opportunity/timings.json": {
+      "sha256": "5529f64e8d4a9561121132d27453bc1cbf669d79f93d7d19e92ebc2cef5b5996",
+      "md5": "fa0bea1ddcbcc1c3b0ae012ad2d0e875",
+      "bytes": 23476,
+      "mtimeMs": 1796474102383,
+      "uploadedAt": "2026-12-05T12:27:40.866Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l12_b5.mp3": {
+      "sha256": "ae1cc69088d65757ce39e89547ed3a8302f27d55f3b12a8a93ae478f0f6a74a6",
+      "md5": "4c2accdfa5bc5811b964c6845c945b81",
+      "bytes": 244460,
+      "mtimeMs": 1796473437483,
+      "uploadedAt": "2026-12-05T12:27:40.876Z"
+    },
+    "audio/source_tours/aqacw_l03_cameo.mp3": {
+      "sha256": "ea7412e1d266e0ac0269ed0d96edf6bc6992504cf84a9167ed2fa9fd9a0a47f7",
+      "md5": "0620010976cd8369d597a4a303919862",
+      "bytes": 143516,
+      "mtimeMs": 1796473413179,
+      "uploadedAt": "2026-12-05T12:27:40.894Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l01_sE.mp3": {
+      "sha256": "1e7c09f0d178aa3831e2fc270b3cf4ea4938765bccc3d11633c3c1ea09cf7121",
+      "md5": "a5c0dd573ee09c2db421b20bd8aeafbf",
+      "bytes": 74156,
+      "mtimeMs": 1796473641665,
+      "uploadedAt": "2026-12-05T12:27:40.931Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sD.mp3": {
+      "sha256": "94e2a950cec8c20603622e391567be8db9a5f84cd1e19425226bd61c7f98ab99",
+      "md5": "897ebdba04800a058f204793d31c9c6e",
+      "bytes": 63596,
+      "mtimeMs": 1796473638433,
+      "uploadedAt": "2026-12-05T12:27:40.944Z"
+    },
+    "audio/lessons/aqa_america_opportunity/aqa_america_opportunity_l07_b3.mp3": {
+      "sha256": "83eeade4085cb90cbb4c9217ddcffbee73f9df4b1be8713b5b16fc7d9acea034",
+      "md5": "5983416729eef38a59e46795e51df900",
+      "bytes": 236780,
+      "mtimeMs": 1796473414850,
+      "uploadedAt": "2026-12-05T12:27:40.946Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_sD.mp3": {
+      "sha256": "659625d07ffb48629f6ef619bcb7299659f4a3d8b5b7fc9c06ceb0b4ddd9f410",
+      "md5": "7dd967604b26f14f846bdbc7cdd1994f",
+      "bytes": 57932,
+      "mtimeMs": 1796473642145,
+      "uploadedAt": "2026-12-05T12:27:40.948Z"
+    },
+    "audio/source_tours/aqacw_l05_cameo.mp3": {
+      "sha256": "9710d3c48d32d8920b0385a3dce8cfb4510ef0e9afa65882b22b5bf78d33e55d",
+      "md5": "d87686344ddf3e47cf18a09572abf5ee",
+      "bytes": 131276,
+      "mtimeMs": 1796473412520,
+      "uploadedAt": "2026-12-05T12:27:40.964Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sC.mp3": {
+      "sha256": "b76701d7b19dd353f6758a8e8d6a7ce859d5ff30daa7264797715ace45f26b74",
+      "md5": "9272572ad4a9cf5df77860d3b5dd5056",
+      "bytes": 75020,
+      "mtimeMs": 1796473643218,
+      "uploadedAt": "2026-12-05T12:27:40.967Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sA.mp3": {
+      "sha256": "7d022feadb4153de52a07234e8ed8759774b152df32d05e07c649e7203a9d12b",
+      "md5": "d9812ecd26e26d642d8f9937f3b2e281",
+      "bytes": 104588,
+      "mtimeMs": 1796473643827,
+      "uploadedAt": "2026-12-05T12:27:40.977Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l01_sB.mp3": {
+      "sha256": "4cea3c8949032833c00f04dc22d39812e656183bff38cbc27cfb4480f5536072",
+      "md5": "77be09902958902cb46be36cf757a9ee",
+      "bytes": 68204,
+      "mtimeMs": 1796473637129,
+      "uploadedAt": "2026-12-05T12:27:40.979Z"
+    },
+    "audio/source_tours/aqacw_unit_cover_score.mp3": {
+      "sha256": "d05b40b10768a26b898f9fb00ebe0e551afd9c2f52d408cad0c8f5f157d28e48",
+      "md5": "cef5b5ad0c2cb8bef49cf68acf11413d",
+      "bytes": 1791835,
+      "mtimeMs": 1796473438485,
+      "uploadedAt": "2026-12-05T12:27:40.981Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sB.mp3": {
+      "sha256": "930b6a0d434dad17204dfab676aff5e130eacc540bc4437dafa436e01a9c6eae",
+      "md5": "8d79940e5aad30f406d1205bcf17b02e",
+      "bytes": 73868,
+      "mtimeMs": 1796473638961,
+      "uploadedAt": "2026-12-05T12:27:40.997Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l06_sD.mp3": {
+      "sha256": "ea66af622b47df4809cb8d4e41d74f0f3afd358862a20df842cda3ddd7d98de5",
+      "md5": "defae5bc0278f3a99f28f453b2da7acd",
+      "bytes": 79340,
+      "mtimeMs": 1796473640000,
+      "uploadedAt": "2026-12-05T12:27:41.000Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sB.mp3": {
+      "sha256": "75421fac2877c7680f1baf9254c6b5088ee713567ef3306e0fb58de8adab52d3",
+      "md5": "d53041c486d775878d2013d4d5b4ebd5",
+      "bytes": 83756,
+      "mtimeMs": 1796473637815,
+      "uploadedAt": "2026-12-05T12:27:41.004Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sE.mp3": {
+      "sha256": "a6e756b38f5a1064972a46449e64e3e1c50e2a270b6bf2344182a761aa8b1091",
+      "md5": "de3b8be1929349a69d08764ae8767fc8",
+      "bytes": 67436,
+      "mtimeMs": 1796473644384,
+      "uploadedAt": "2026-12-05T12:27:41.042Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l06_sB.mp3": {
+      "sha256": "15b68f23bb995bc06ae3bd5f67a1e797dbd5133d5705ae8f0bdb8091cb642018",
+      "md5": "dbce48fd021c8b778c8d790ff8dfa617",
+      "bytes": 90668,
+      "mtimeMs": 1796473639513,
+      "uploadedAt": "2026-12-05T12:27:41.063Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sA.mp3": {
+      "sha256": "c8fdb3c38e4a61efef33e4fca9a59b546d920de2f59a621775d25f50d045da3f",
+      "md5": "cd6b1d23914789807f4fef4bd97e44e3",
+      "bytes": 69548,
+      "mtimeMs": 1796473644996,
+      "uploadedAt": "2026-12-05T12:27:41.065Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sC.mp3": {
+      "sha256": "07ff877cd737b57256c4f0b65654eab1a9790cdd16c6be38bcd09738c0a437cc",
+      "md5": "d11c01f379860cd650b0a7f562d0ac6d",
+      "bytes": 70700,
+      "mtimeMs": 1796473642698,
+      "uploadedAt": "2026-12-05T12:27:41.094Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sE.mp3": {
+      "sha256": "e2c89ab256f3a37c7d0e07046efecbf4663897bfdd01e01d50314712d8a525a9",
+      "md5": "8ffa6e1961da812b680e201b73b8d6a3",
+      "bytes": 84524,
+      "mtimeMs": 1796473626234,
+      "uploadedAt": "2026-12-05T12:27:41.127Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l08_sB.mp3": {
+      "sha256": "8e645ff0540bcac5781960597c7fe9d1576a0f946d38a259b123403cf0ca7ec6",
+      "md5": "fdef359f204a21ca17040c0c12239b1f",
+      "bytes": 76748,
+      "mtimeMs": 1796473640495,
+      "uploadedAt": "2026-12-05T12:27:41.127Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sA.mp3": {
+      "sha256": "bf6a2bb7739e63bdc164a43a5dd83b43656ace52701161a89acc7403beee4efe",
+      "md5": "781707156c22fd6e31aba556b884a8b3",
+      "bytes": 99116,
+      "mtimeMs": 1796473627155,
+      "uploadedAt": "2026-12-05T12:27:41.127Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sC.mp3": {
+      "sha256": "f2c3108f55f0466b813ee01bcb2cb93d9da55691427e3343a0db82c843abf360",
+      "md5": "bdd20a64f3631778c06c21efe482116f",
+      "bytes": 83660,
+      "mtimeMs": 1796473645994,
+      "uploadedAt": "2026-12-05T12:27:41.128Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l11_sA.mp3": {
+      "sha256": "86671cad3569263b0d4c30b24d4e818c0271dda575cd776b2dd7e8d71d1d3c83",
+      "md5": "41cca126785a3b1f2fafead2f6b5261c",
+      "bytes": 91916,
+      "mtimeMs": 1796473633250,
+      "uploadedAt": "2026-12-05T12:27:41.132Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sD.mp3": {
+      "sha256": "51bdb4171d6ce0dc391a681a3c2e47a07486a6ccae151f4a280e8fded1a85512",
+      "md5": "913f2866bb86eb1c8f1aef4ec75a0b63",
+      "bytes": 94700,
+      "mtimeMs": 1796473629448,
+      "uploadedAt": "2026-12-05T12:27:41.132Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l08_sD.mp3": {
+      "sha256": "8e1ab77b3f34bfdab5cb3b99b69acc756783efa1c9bb8042dae5a6bafa466256",
+      "md5": "bde3ec6f678421b6221f9fbe0cde396f",
+      "bytes": 74732,
+      "mtimeMs": 1796473641068,
+      "uploadedAt": "2026-12-05T12:27:41.133Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sE.mp3": {
+      "sha256": "59c237efd2a9ef54141ef0fe246acddd734bb6a99dde4e3ff9d8d9b4399f8c9c",
+      "md5": "21c3b183ff66e92a9583080bf3316f50",
+      "bytes": 81068,
+      "mtimeMs": 1796473628451,
+      "uploadedAt": "2026-12-05T12:27:41.148Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sC.mp3": {
+      "sha256": "395fa5ad51d366d86890a1c3979272b84a6b1c5343c84f083e9a5b480bc09292",
+      "md5": "bbd391fbbb84177d65913a9669566228",
+      "bytes": 102956,
+      "mtimeMs": 1796473627910,
+      "uploadedAt": "2026-12-05T12:27:41.177Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l11_sD.mp3": {
+      "sha256": "da54d9cfc3b8a108549151f5f7b67307e80a37fecd004ec585bcb93780da63d8",
+      "md5": "0f56ce2c7d30020400df5cfbc7f60013",
+      "bytes": 116300,
+      "mtimeMs": 1796473633895,
+      "uploadedAt": "2026-12-05T12:27:41.195Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sD.mp3": {
+      "sha256": "360de17ba1c39ed9d03bf51d21220317eceae3cabf7ef5b5975811323b8b127b",
+      "md5": "556b6c9a4f8f1c990f98d79bd8a1ca59",
+      "bytes": 99116,
+      "mtimeMs": 1796473634501,
+      "uploadedAt": "2026-12-05T12:27:41.195Z"
+    },
+    "audio/sources/aqa_america_opportunity/timings.json": {
+      "sha256": "fb2fc7a7c54708950be2577d23dc67cbc305ec3261c3ed183feab777a1cdedf6",
+      "md5": "8e51fc4dfab71fcc3a14df7163227a78",
+      "bytes": 4675,
+      "mtimeMs": 1796473650761,
+      "uploadedAt": "2026-12-05T12:27:41.209Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sB.mp3": {
+      "sha256": "76b776238b87540497a788b9fa240e91645b0f19df23c24ecfe810d57ac61aab",
+      "md5": "4ad094fddd7e00716c94838355db2aa2",
+      "bytes": 114572,
+      "mtimeMs": 1796473630081,
+      "uploadedAt": "2026-12-05T12:27:41.212Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l01_cinema.mp3": {
+      "sha256": "b37888636659172650ac56a494713e4d2102fe1f62a18f6154c8db05b7c5bf73",
+      "md5": "28ae639d1ed8c09c7555a9b6bd1c6891",
+      "bytes": 1444076,
+      "mtimeMs": 1796473654510,
+      "uploadedAt": "2026-12-05T12:27:41.250Z"
+    },
+    "audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sB.mp3": {
+      "sha256": "8c45f4f5d381c5fac40c0bacc86d5a9840b183cfda406b361e5b41f319f3f732",
+      "md5": "b2a227df369820fa2e26016e1266e203",
+      "bytes": 85868,
+      "mtimeMs": 1796473628936,
+      "uploadedAt": "2026-12-05T12:27:41.327Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l02_cinema.mp3": {
+      "sha256": "b844a43215169eeaad6e0062b2f0ce88903907e9e5cba8b91a81b755231fdb47",
+      "md5": "962c78104f8619468ce2e246d5c06d74",
+      "bytes": 1506092,
+      "mtimeMs": 1796473660725,
+      "uploadedAt": "2026-12-05T12:30:08.484Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l07_cinema.mp3": {
+      "sha256": "8dcaa00b9be828087808188f675fa305f20274f8e1c40be03c56996fff0dabb3",
+      "md5": "da7ea86f523fe2f0da4e244e462f4353",
+      "bytes": 1548332,
+      "mtimeMs": 1796473683494,
+      "uploadedAt": "2026-12-05T12:30:08.613Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l12_cinema.mp3": {
+      "sha256": "956ac2faca68fa74f57de5c992699eafdf8720be2d27f54b2b449a39e97e2cbf",
+      "md5": "1c86e2b5aa6ac8a653b815b009ce60ac",
+      "bytes": 1650284,
+      "mtimeMs": 1796473710257,
+      "uploadedAt": "2026-12-05T12:30:08.681Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l06_cinema.mp3": {
+      "sha256": "068d1d6cf6d02a9dc23a6d0ceee3ebee94ac6e2c4273d7fa0059026df71549b7",
+      "md5": "cc6fc0455c818474a43c1d2569d566c1",
+      "bytes": 1608236,
+      "mtimeMs": 1796473679077,
+      "uploadedAt": "2026-12-05T12:30:08.736Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l10_cinema.mp3": {
+      "sha256": "6f216c953c724ff89fba07db676c458d58a7eb985e0210266157d4f1164691fb",
+      "md5": "4ddbc1e0b628025a17e13cefedac090c",
+      "bytes": 1610156,
+      "mtimeMs": 1796473699529,
+      "uploadedAt": "2026-12-05T12:30:08.742Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l09_cinema.mp3": {
+      "sha256": "6e558d592bb13c5adbb06653dad925484075481f84d29395885e85ad32b772b8",
+      "md5": "5964fd08cf0bd83d257a6410ae0b4e40",
+      "bytes": 1556012,
+      "mtimeMs": 1796473694030,
+      "uploadedAt": "2026-12-05T12:30:08.817Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l03_cinema.mp3": {
+      "sha256": "35ff8c948402d889622cf5fb493ad4f011b1bda09a68ea345b109a3c63325a57",
+      "md5": "8cfe39c51aff413d0435f09757168624",
+      "bytes": 1486124,
+      "mtimeMs": 1796473665536,
+      "uploadedAt": "2026-12-05T12:30:08.905Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l11_cinema.mp3": {
+      "sha256": "b6f06f049d747df94d6176732105dd73749106ec333015c2c24d74713d05f74b",
+      "md5": "ffee9336e68f39c52040cb5f9a174b5a",
+      "bytes": 1605356,
+      "mtimeMs": 1796473705137,
+      "uploadedAt": "2026-12-05T12:30:09.049Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l08_cinema.mp3": {
+      "sha256": "155c83d7c44172ab8b1204c5f5855fbe8934de9dfb0d57e98a6b4c7dcd3a78b5",
+      "md5": "0ae42eac172f71b3339bc220406931fa",
+      "bytes": 1539116,
+      "mtimeMs": 1796473688503,
+      "uploadedAt": "2026-12-05T12:30:09.113Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l05_cinema.mp3": {
+      "sha256": "438393bda2112599d87315ea0a9404ca5cd28db35631d32bcec5e00a2e5d8c94",
+      "md5": "8900b375561624904d300d1d176dac80",
+      "bytes": 1494956,
+      "mtimeMs": 1796473673594,
+      "uploadedAt": "2026-12-05T12:30:09.187Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/l04_cinema.mp3": {
+      "sha256": "197e7ba8f25f098f4a38eca4ac1b57af8002872aec56b2bbf4fb835230066b04",
+      "md5": "313ca398ead2d256026bc39f32fd1517",
+      "bytes": 1496492,
+      "mtimeMs": 1796473669459,
+      "uploadedAt": "2026-12-05T12:30:09.577Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_1_b5.mp3": {
+      "sha256": "3709f8c0fedb758876367f8c7b5dd23529b416e5f78b2e2647dedcf2e20d0ee4",
+      "md5": "8e0e42d031c32f03bd3e41727368cbb6",
+      "bytes": 212300,
+      "mtimeMs": 1796474063844,
+      "uploadedAt": "2026-12-05T12:39:19.255Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_1_b1.mp3": {
+      "sha256": "65cb98905c6186d9a68f9c371dccee75a0ca73625f62cd9f9a83294e400751af",
+      "md5": "5ee465f2ffc9392e8df7b06b3306683c",
+      "bytes": 206828,
+      "mtimeMs": 1796474061214,
+      "uploadedAt": "2026-12-05T12:39:19.272Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_11_b1.mp3": {
+      "sha256": "fc5f244d9ae8a49fbe49ae693e58cc2f0793592b2c2a9dd4a28db2b3738dc86e",
+      "md5": "2f809204fdd9451ec896ad2ad4f607e6",
+      "bytes": 224396,
+      "mtimeMs": 1796474177814,
+      "uploadedAt": "2026-12-05T12:39:19.283Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_10_b4.mp3": {
+      "sha256": "c479dc41df2b12d8aaf65cc0f4956c5015f69ee9fba8eacf892a9762191d3ccf",
+      "md5": "16464a460f9d00d6a0f94103546d2ed8",
+      "bytes": 248108,
+      "mtimeMs": 1796474176239,
+      "uploadedAt": "2026-12-05T12:39:19.288Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_10_b1.mp3": {
+      "sha256": "f0aa358be7514bf813dedb30e420fbbc254a26508ebbc256015e9d9b8fd417a0",
+      "md5": "fd567efb44601285f2bdb1ab323153b3",
+      "bytes": 236492,
+      "mtimeMs": 1796474173835,
+      "uploadedAt": "2026-12-05T12:39:19.300Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_1_b2.mp3": {
+      "sha256": "1b1d5f6d92ccc1577327183117a261c879fdcd8dce2d1a272e2ac5c622fe32c1",
+      "md5": "00fa542c51ed2a70b5f086ebf18aa872",
+      "bytes": 191948,
+      "mtimeMs": 1796474061844,
+      "uploadedAt": "2026-12-05T12:39:19.310Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_11_b4.mp3": {
+      "sha256": "268bbbe048f774439d270fc007f76c212a1d64ca86d48d73d634a42602c8c376",
+      "md5": "19496f5d0d7b28be74a78f0d1094d61a",
+      "bytes": 227468,
+      "mtimeMs": 1796474185386,
+      "uploadedAt": "2026-12-05T12:39:19.316Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_1_b4.mp3": {
+      "sha256": "4e3cfbfc699f5218a25ccd8319718e3603a329e15c9a9699a3024eb3be9947de",
+      "md5": "8ae9f135a3ac13c8d42e0aa2508c4dbe",
+      "bytes": 209612,
+      "mtimeMs": 1796474063129,
+      "uploadedAt": "2026-12-05T12:39:19.320Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_10_b2.mp3": {
+      "sha256": "2cd6f13cddf19f8805f5ca94d1f150be770f007f96b3445d6c32abb257feb173",
+      "md5": "c63ef4eaab8933c0aa5b2ee6321376d1",
+      "bytes": 237548,
+      "mtimeMs": 1796474174660,
+      "uploadedAt": "2026-12-05T12:39:19.323Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_11_b5.mp3": {
+      "sha256": "d2420ae974d12ce9b8102a351261290e824445d78e1c63a15803d96ede1efc87",
+      "md5": "390a8479aa3bdcccf1604fc9c5218361",
+      "bytes": 222188,
+      "mtimeMs": 1796474186304,
+      "uploadedAt": "2026-12-05T12:39:19.331Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_10_b5.mp3": {
+      "sha256": "51286a4f93dfb3822c30e9720a5688052873f3c19c9d0da0790cd82650df228d",
+      "md5": "2ed3574427b10561e5a8d8db1a5d8bb2",
+      "bytes": 246188,
+      "mtimeMs": 1796474177037,
+      "uploadedAt": "2026-12-05T12:39:19.336Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_1_b3.mp3": {
+      "sha256": "50fbb23b49248b0a9e73918b54e0757900bbb887cc92b50d24b50b8b7c5164ca",
+      "md5": "b721a210884e46a5db18d34fc49eb29f",
+      "bytes": 204716,
+      "mtimeMs": 1796474062449,
+      "uploadedAt": "2026-12-05T12:39:19.346Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_10_b3.mp3": {
+      "sha256": "7f774408d82466a4b0daf46bb51b5802e568e8038ca10433db585d6aadea1dd8",
+      "md5": "697d6543ce2869a0ad3d1da5eab39693",
+      "bytes": 193388,
+      "mtimeMs": 1796474175439,
+      "uploadedAt": "2026-12-05T12:39:19.367Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_11_b2.mp3": {
+      "sha256": "26fb064e5cc8819884d0cab7c3a13488912e896b4c403a62580a3306a70a2490",
+      "md5": "7a0316525b39e1d5cd4ce892aedaff2e",
+      "bytes": 258188,
+      "mtimeMs": 1796474183618,
+      "uploadedAt": "2026-12-05T12:39:19.379Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_11_b3.mp3": {
+      "sha256": "b575db237dc5dd6d9a0d8c6d03e2f4db16efe521472f2f55f3173579631af3bf",
+      "md5": "992904825761b858f5e9f4dd8cc0a133",
+      "bytes": 253580,
+      "mtimeMs": 1796474184506,
+      "uploadedAt": "2026-12-05T12:39:19.452Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_12_b5.mp3": {
+      "sha256": "6cf63fd43e4e71887041ad9f7342bf5769320faa6ed2e747154f0551cf6bd448",
+      "md5": "8fec38c49630cd75d58080095e84e0fe",
+      "bytes": 227948,
+      "mtimeMs": 1796474190261,
+      "uploadedAt": "2026-12-05T12:39:19.467Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_12_b4.mp3": {
+      "sha256": "2cd902769d8529013a8edb7a75eaf4827ae64e5684dd6e97112ac4c58f494679",
+      "md5": "4017e08aa157c98383c3f94db0b730e9",
+      "bytes": 220460,
+      "mtimeMs": 1796474189501,
+      "uploadedAt": "2026-12-05T12:39:19.474Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_12_b1.mp3": {
+      "sha256": "3ebd6439ed3d65662651857a936618770fb34c326a8d5192317ed8fa301d7ef5",
+      "md5": "5b98afd6ab983152b5eeaad425ba7f6a",
+      "bytes": 196940,
+      "mtimeMs": 1796474187005,
+      "uploadedAt": "2026-12-05T12:39:19.480Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_12_b3.mp3": {
+      "sha256": "3ae649038d43f5abf23f60245f26a7d52a434318b5470cbc67d8a9c3724e29eb",
+      "md5": "8026a53eda1d2801993e4e9f1a5e5601",
+      "bytes": 211820,
+      "mtimeMs": 1796474188581,
+      "uploadedAt": "2026-12-05T12:39:19.496Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_2_b2.mp3": {
+      "sha256": "28c66dd7cc259a7317059bfe7531681d309125b402bd97c1395b8e5d39faefa3",
+      "md5": "f0e161b283f16df0d46c09531263afc7",
+      "bytes": 222860,
+      "mtimeMs": 1796474122259,
+      "uploadedAt": "2026-12-05T12:39:19.508Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_2_b1.mp3": {
+      "sha256": "79950d3109868f535c7e52248b97f6d4fb8e19ac495592ce709307eb79a54196",
+      "md5": "cfa807c37dbfd7830d1ba1cf400daa4f",
+      "bytes": 215180,
+      "mtimeMs": 1796474064492,
+      "uploadedAt": "2026-12-05T12:39:19.529Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_3_b1.mp3": {
+      "sha256": "37db6ff09c79f8e77343dae9655108df7c8c5d8876fb655f8288f867ee1f738d",
+      "md5": "a74606ec1c80ad983551020193291404",
+      "bytes": 203564,
+      "mtimeMs": 1796474126159,
+      "uploadedAt": "2026-12-05T12:39:19.534Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_3_b3.mp3": {
+      "sha256": "c525936dea90a62059752a4087f21ce265ecce804f0c27e4c12d488fe8a191e8",
+      "md5": "479eb49fd66758b183f3a83593effd28",
+      "bytes": 213548,
+      "mtimeMs": 1796474127833,
+      "uploadedAt": "2026-12-05T12:39:19.538Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_3_b2.mp3": {
+      "sha256": "ce28480f929f9b90de8eff6af6e6828fa98fc4723a8d48029c8f98b2fb5e4083",
+      "md5": "444475bc4f0a86d41692a03ccadc82fd",
+      "bytes": 213068,
+      "mtimeMs": 1796474127018,
+      "uploadedAt": "2026-12-05T12:39:19.544Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_2_b3.mp3": {
+      "sha256": "edb8fa99924848b31cd577e7e760d8db148bf25a78022a90c8cc3536b3d3d8c5",
+      "md5": "b83d2e988032254886ccd69d4868cbe9",
+      "bytes": 217484,
+      "mtimeMs": 1796474123537,
+      "uploadedAt": "2026-12-05T12:39:19.549Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_2_b5.mp3": {
+      "sha256": "eb853e9bd81dbcf6a6d12eefee560231c19fadac90c9ade0556f9624fc365bb7",
+      "md5": "0ad717a551a468d8417208dd0dcc0124",
+      "bytes": 220844,
+      "mtimeMs": 1796474125225,
+      "uploadedAt": "2026-12-05T12:39:19.553Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_12_b2.mp3": {
+      "sha256": "5f69085218f14920281123fa778fce763cbaaca0fd7e523fcaa63e855708357a",
+      "md5": "6d7561bf1efc0a6d8fc470aeda0ba3f1",
+      "bytes": 257036,
+      "mtimeMs": 1796474187817,
+      "uploadedAt": "2026-12-05T12:39:19.567Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_3_b4.mp3": {
+      "sha256": "0a6dcb8f9cd5ad2095b5b2220145fc4e0df7d1e408e9598429affcec37f918be",
+      "md5": "5f14b630d945debbe0bb30da6c5dd486",
+      "bytes": 202028,
+      "mtimeMs": 1796474128649,
+      "uploadedAt": "2026-12-05T12:39:19.587Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_2_b4.mp3": {
+      "sha256": "663180843dafa4efd8526294ab1763c7dbe1985577bf936fb8c34185ebc25492",
+      "md5": "497db3b413975d6145712db9cf7b5687",
+      "bytes": 192428,
+      "mtimeMs": 1796474124254,
+      "uploadedAt": "2026-12-05T12:39:19.594Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_3_b5.mp3": {
+      "sha256": "a756f02784b70d38981d23f279cfddee0d89721588c74da4a6a177d2fbd3aa17",
+      "md5": "b1dc95c80e9da48a154a0ae27e1545b2",
+      "bytes": 192620,
+      "mtimeMs": 1796474129438,
+      "uploadedAt": "2026-12-05T12:39:19.599Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_4_b2.mp3": {
+      "sha256": "248325710a7f008527a5a0a5c9f414c85c5ddeadb3885280f57a05887b99ca72",
+      "md5": "7ab3e0512fc671d3563cf1d9feed42c8",
+      "bytes": 208460,
+      "mtimeMs": 1796474131013,
+      "uploadedAt": "2026-12-05T12:39:19.640Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_4_b4.mp3": {
+      "sha256": "202d52495663f9f74f4c531acbeac33923ba8ae79c5646ae66f776d7caf41222",
+      "md5": "dc11c766794242ad5d11b275292032a4",
+      "bytes": 214796,
+      "mtimeMs": 1796474132782,
+      "uploadedAt": "2026-12-05T12:39:19.649Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_4_b3.mp3": {
+      "sha256": "f1665795b4ef0ae813fd507997e47a3a204af7aa97e89ce354057e3d9433d754",
+      "md5": "43d7d4b25ea6a6f9b3ccf6cab75b87c1",
+      "bytes": 209036,
+      "mtimeMs": 1796474131902,
+      "uploadedAt": "2026-12-05T12:39:19.656Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_4_b1.mp3": {
+      "sha256": "6a68254791a130723f23ae19f67bbeadb7e11e494ecb279a9f5e29b8bbc51ba2",
+      "md5": "3429765084c2f9c2288fddc8e8b260ac",
+      "bytes": 217388,
+      "mtimeMs": 1796474130190,
+      "uploadedAt": "2026-12-05T12:39:19.661Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_4_b5.mp3": {
+      "sha256": "0afa31aedca68cfa8c9946f2738cc9c244d8b47653645b3c7bcca3e4c6dabac0",
+      "md5": "139bcde2041af7da1523011ef6b98bcf",
+      "bytes": 213836,
+      "mtimeMs": 1796474133577,
+      "uploadedAt": "2026-12-05T12:39:19.673Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_5_b1.mp3": {
+      "sha256": "1fe585e0bc20cee23bbc11a2bf91f38a72323bb8d3eeae20958fbf5411a6aba6",
+      "md5": "f6bbeb11ce6b03291e07091e79cea458",
+      "bytes": 229196,
+      "mtimeMs": 1796474134456,
+      "uploadedAt": "2026-12-05T12:39:19.683Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_5_b2.mp3": {
+      "sha256": "31d7485d06be9f111722952f7b979f943768c39d8911929d5d9cae3ca59ef5ac",
+      "md5": "713a79e57d8b6410aaa135c266cf9ad0",
+      "bytes": 178316,
+      "mtimeMs": 1796474136065,
+      "uploadedAt": "2026-12-05T12:39:19.704Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_5_b3.mp3": {
+      "sha256": "c8cdcc881d812a400e5ef6c76d1658c11a6b19ace27cb48b6b430c2fd21ec7e2",
+      "md5": "439ba3574b9dba45406a7f207eac5ead",
+      "bytes": 216908,
+      "mtimeMs": 1796474136859,
+      "uploadedAt": "2026-12-05T12:39:19.731Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_5_b5.mp3": {
+      "sha256": "655ece76ab4f54e2fd7106502862191074ca2e0c08147d4939026c26d069a4d2",
+      "md5": "0d7270fa469b131b58d7c37ecea35bbe",
+      "bytes": 233228,
+      "mtimeMs": 1796474138565,
+      "uploadedAt": "2026-12-05T12:39:19.737Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_6_b1.mp3": {
+      "sha256": "99145f4ad56d0ec98d5089fabd12ca0990ced8b3f96ff6bc3e7c959d6f499443",
+      "md5": "332f0195a21dc139599bbad219053a04",
+      "bytes": 214316,
+      "mtimeMs": 1796474139352,
+      "uploadedAt": "2026-12-05T12:39:19.741Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_5_b4.mp3": {
+      "sha256": "63c94210f2841a7ff52325b2f52948d58d007cd8a6d79d934cb528734335c694",
+      "md5": "2449e7f7252b3b651b9d13e4a6670832",
+      "bytes": 232940,
+      "mtimeMs": 1796474137775,
+      "uploadedAt": "2026-12-05T12:39:19.750Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_6_b3.mp3": {
+      "sha256": "170fb6d1030f4522e2ee5fc7e4d1d0ded4fc6d212c7d7500c8160096c25c7284",
+      "md5": "a326f273db225073281229bd5ea87eed",
+      "bytes": 209516,
+      "mtimeMs": 1796474140956,
+      "uploadedAt": "2026-12-05T12:39:19.763Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_6_b5.mp3": {
+      "sha256": "293eccf88d5844dca9952af8177c74947f1d2ae7efc9fc9f3779a6c0fab66027",
+      "md5": "a169c066e9500958e44539e7faa5999d",
+      "bytes": 217196,
+      "mtimeMs": 1796474142567,
+      "uploadedAt": "2026-12-05T12:39:19.771Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_7_b1.mp3": {
+      "sha256": "e621c4679d823da782106410b651373448043d014f17e02cb9f3218d236d1353",
+      "md5": "af6ec5729dfb505c011c6c53c32e9c91",
+      "bytes": 219980,
+      "mtimeMs": 1796474143474,
+      "uploadedAt": "2026-12-05T12:39:19.787Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_7_b2.mp3": {
+      "sha256": "20b2fe7ccf5d6049cd7106d2ad1136049ba9ee2a51dd29493dc9d692d6adf025",
+      "md5": "b525f2e4d79300b1bb8545760fb480de",
+      "bytes": 205580,
+      "mtimeMs": 1796474144306,
+      "uploadedAt": "2026-12-05T12:39:19.829Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_7_b3.mp3": {
+      "sha256": "eee9ef855be990d1701cc8e16157dfbc38b54e84d1067d774484a7d6eccb3b88",
+      "md5": "a33d44f3d854bfe1f59d4b47764475e1",
+      "bytes": 201548,
+      "mtimeMs": 1796474145007,
+      "uploadedAt": "2026-12-05T12:39:19.837Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_6_b4.mp3": {
+      "sha256": "f002d08fa138226d3b64525e6ef488c6e597a04d57987a71a749a4a2419e0a3c",
+      "md5": "88c9a318ab72283e9fa7620a19a3e751",
+      "bytes": 227756,
+      "mtimeMs": 1796474141796,
+      "uploadedAt": "2026-12-05T12:39:19.852Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_8_b3.mp3": {
+      "sha256": "78d22401e669ee0c45caa68c85bcc4dc58ab017b7925634a44f1d1c6af935a46",
+      "md5": "b83a4e5ffc87d52d2cc4efe1321ba54a",
+      "bytes": 235916,
+      "mtimeMs": 1796474167388,
+      "uploadedAt": "2026-12-05T12:39:19.874Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_7_b5.mp3": {
+      "sha256": "cc4daaf899068b5435df850c836054057bbbd0702c7aa1ee708689867586a8d8",
+      "md5": "35b8abbc7df2c0761af4ca1def677813",
+      "bytes": 195596,
+      "mtimeMs": 1796474146472,
+      "uploadedAt": "2026-12-05T12:39:19.879Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_7_b4.mp3": {
+      "sha256": "9789341773e0ced1be728ce131bce0a9c26e0df17dc44068b8988a2e709e98fd",
+      "md5": "5c0c5bbca4901880108d958165041333",
+      "bytes": 189644,
+      "mtimeMs": 1796474145689,
+      "uploadedAt": "2026-12-05T12:39:19.886Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_6_b2.mp3": {
+      "sha256": "9e65c3ce0b9f6d44cee966de985cdec4d4f49b1a4348cd355cfc54854a55f536",
+      "md5": "977c236ded12697ce9d3360958035dfc",
+      "bytes": 234284,
+      "mtimeMs": 1796474140172,
+      "uploadedAt": "2026-12-05T12:39:19.889Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_9_b1.mp3": {
+      "sha256": "a4506ac2ecb144a683c0a095facd6b6ec35c57b6558d8489c0aca230b50f8a1d",
+      "md5": "d315344870db1b3759e54469c2814ad7",
+      "bytes": 219020,
+      "mtimeMs": 1796474169838,
+      "uploadedAt": "2026-12-05T12:39:19.910Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_8_b4.mp3": {
+      "sha256": "d5437745ff098fc66f617c81ad4452a83a1d8f42916737ad8e27b51672f2dc29",
+      "md5": "7f067233868d058fdde91628d73c0b37",
+      "bytes": 254444,
+      "mtimeMs": 1796474168324,
+      "uploadedAt": "2026-12-05T12:39:19.919Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_9_b2.mp3": {
+      "sha256": "4552d2bf0071023fc2f3f2966b4eccc97e0c7f30d874c1d7f0cba8ee682a5260",
+      "md5": "7498b04ad8cd63d110ae97a9ac6ba978",
+      "bytes": 236492,
+      "mtimeMs": 1796474170640,
+      "uploadedAt": "2026-12-05T12:39:19.922Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_8_b2.mp3": {
+      "sha256": "5fcb7d217e0e63a3bce1a8f2d927cdc3aa7090fbd50b2c2397faeba3cded836f",
+      "md5": "585ff7364c63d5f0b1b47df147dad720",
+      "bytes": 216812,
+      "mtimeMs": 1796474166535,
+      "uploadedAt": "2026-12-05T12:39:19.930Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_9_b3.mp3": {
+      "sha256": "f53dc123e5ec1f259d22ccf0b430a698f5cff668d2cba9a1e52187721e16d406",
+      "md5": "ae2b29c7cf532e3553393051284b43e3",
+      "bytes": 229580,
+      "mtimeMs": 1796474171449,
+      "uploadedAt": "2026-12-05T12:39:19.942Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_8_b5.mp3": {
+      "sha256": "70831d8bd15ff75e1eca6d187e94c9c9de00361fa214beb24f26cc15e01a58a7",
+      "md5": "8c717b4b290fb3f85a1e4857f4035cbf",
+      "bytes": 191852,
+      "mtimeMs": 1796474169055,
+      "uploadedAt": "2026-12-05T12:39:19.981Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_9_b4.mp3": {
+      "sha256": "9ca87fd8fd58fd65c64d0ec0774d1f2bac96cedf4de717d4530ca276cacc83c5",
+      "md5": "573d6aed045c994f88a02aac713a43ef",
+      "bytes": 224300,
+      "mtimeMs": 1796474172287,
+      "uploadedAt": "2026-12-05T12:39:19.985Z"
+    },
+    "audio/lessons/aqa_cold_war/timings.json": {
+      "sha256": "7405061fcfefcf3cc7232ffb0a66b4ee0603f4e845cb65cb6c6f090687910192",
+      "md5": "7782782bcbc1abcc895224487c78b152",
+      "bytes": 20340,
+      "mtimeMs": 1796474201871,
+      "uploadedAt": "2026-12-05T12:39:20.005Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_9_b5.mp3": {
+      "sha256": "61d738a521e9879bdc8f7197de768126923799320895d85c0d2cdfb0186ad9a9",
+      "md5": "1e2fd42ae9da0b579c0059f1d4758ba3",
+      "bytes": 226316,
+      "mtimeMs": 1796474173069,
+      "uploadedAt": "2026-12-05T12:39:20.011Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_1_sB.mp3": {
+      "sha256": "4a89b5fe12511821156f41100bfb24c3083836393d4a8cd4c6a61d2ef6259410",
+      "md5": "b4e43f9281dc8867b5d9fd03114df3a5",
+      "bytes": 67052,
+      "mtimeMs": 1796474337291,
+      "uploadedAt": "2026-12-05T12:39:20.015Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_11_sE.mp3": {
+      "sha256": "681da53e46ad3fadc7a593f17a0403aad9abc984c6d5f8ba02b29932a07b6803",
+      "md5": "c77dacb7541858ea9bebc56166896a30",
+      "bytes": 84524,
+      "mtimeMs": 1796474345090,
+      "uploadedAt": "2026-12-05T12:39:20.032Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_10_sE.mp3": {
+      "sha256": "f703965b8c9dea462a413aaddb689e6a80e0237e413d147c932860e918ee27dc",
+      "md5": "facfc4431434d46c391109bf3f0a319c",
+      "bytes": 106796,
+      "mtimeMs": 1796474344176,
+      "uploadedAt": "2026-12-05T12:39:20.036Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_11_sB.mp3": {
+      "sha256": "b742c6dad2d94b208981d0d18aa95d3ce3fd975be5b3ff39bbdff6f6af3d5728",
+      "md5": "aebaf8235ef64169e6abefde5b866e2b",
+      "bytes": 87884,
+      "mtimeMs": 1796474348578,
+      "uploadedAt": "2026-12-05T12:39:20.039Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_2_sE.mp3": {
+      "sha256": "020a7cd9241290c04d9476b3d5b80872b94acd1b00c9a557948c7ad30b230291",
+      "md5": "0270b467761eee3b0eb3a83979bffd5d",
+      "bytes": 77036,
+      "mtimeMs": 1796474338270,
+      "uploadedAt": "2026-12-05T12:39:20.056Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_2_sD.mp3": {
+      "sha256": "2af340049faaa30ca7eaa5b674f69129f43180dd248cfbcfc7c829085466b47f",
+      "md5": "57e2e2b938681be5e6760873a7891d6b",
+      "bytes": 94796,
+      "mtimeMs": 1796474346104,
+      "uploadedAt": "2026-12-05T12:39:20.064Z"
+    },
+    "audio/lessons/aqa_cold_war/lesson_8_b1.mp3": {
+      "sha256": "36c1f87c749ff49116636f20d054fa3d5980a2ef1ca7ff640d707fd01883a65c",
+      "md5": "0546f3c68a97451ec2b9d467b56b3c9e",
+      "bytes": 203852,
+      "mtimeMs": 1796474147303,
+      "uploadedAt": "2026-12-05T12:39:20.068Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_12_sB.mp3": {
+      "sha256": "526be4c8c3d6c358751beaaa6dcfd454bd5bac07b9b75dc16c8284925aeac21a",
+      "md5": "72c9f37ec8494c86242250077fa6c635",
+      "bytes": 103916,
+      "mtimeMs": 1796474349086,
+      "uploadedAt": "2026-12-05T12:39:20.078Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_11_sA.mp3": {
+      "sha256": "c9ea9ea8ef490120f7b9da6a9d40a1b831927e77b0d3b62184300d03026f9530",
+      "md5": "7252cc23bac1ad539e2a1fa4ba0d8889",
+      "bytes": 88268,
+      "mtimeMs": 1796474344646,
+      "uploadedAt": "2026-12-05T12:39:20.082Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_2_sB.mp3": {
+      "sha256": "7df93cba30b762b1f270aa57f821f984168e23735c794bbae92c89feef701887",
+      "md5": "cb8df0faf17d573112219982fd16ead0",
+      "bytes": 92588,
+      "mtimeMs": 1796474337824,
+      "uploadedAt": "2026-12-05T12:39:20.084Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_12_sE.mp3": {
+      "sha256": "d23fd372fa58d5bf64cf7af3ef48a3112ef0796887e1ed9cb95b3b7c073cbdfc",
+      "md5": "aa7791c6ee5d4cba2941d5985405329b",
+      "bytes": 91244,
+      "mtimeMs": 1796474345537,
+      "uploadedAt": "2026-12-05T12:39:20.113Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_3_sB.mp3": {
+      "sha256": "db94f776bf9b8ba34d6c9e1473b202a88357fa7436e612938f32886015f202e4",
+      "md5": "835759f1a1a761acb3d17e4b4cb6755b",
+      "bytes": 122828,
+      "mtimeMs": 1796474338769,
+      "uploadedAt": "2026-12-05T12:39:20.137Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_3_sD.mp3": {
+      "sha256": "f2493d48a9434a2cb2bb1ecb3610f94f3e11af3d6c761a699dee6cd8dabb5905",
+      "md5": "52b51c249b258045500dd58068122b55",
+      "bytes": 101516,
+      "mtimeMs": 1796474346606,
+      "uploadedAt": "2026-12-05T12:39:20.164Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_3_sE.mp3": {
+      "sha256": "32f6af34eb90d920c7056bba6329e3fb6cd8d1b94c3f85afeba0f00dac5561d7",
+      "md5": "0bcea8a06eef31cc204709d6e02a2020",
+      "bytes": 80108,
+      "mtimeMs": 1796474339658,
+      "uploadedAt": "2026-12-05T12:39:20.168Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_4_sA.mp3": {
+      "sha256": "81b7f6467e59f491312eb1091fc87a185820bfc7515fff315f9edecb439939ad",
+      "md5": "81c334b7954af9bc15abafd4afe016db",
+      "bytes": 82412,
+      "mtimeMs": 1796474340079,
+      "uploadedAt": "2026-12-05T12:39:20.172Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_4_sC.mp3": {
+      "sha256": "85a5814c3eac96695b15f0f04bb799705104035861dd50485e38051734233595",
+      "md5": "7b8970f8bfb01181e539b84cbf81ce3c",
+      "bytes": 74828,
+      "mtimeMs": 1796474340557,
+      "uploadedAt": "2026-12-05T12:39:20.176Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_3_sC.mp3": {
+      "sha256": "693953ae51d4a0af4d54e27657c7d3767ba7cf31404973e5abb2c0851a7a1e6c",
+      "md5": "cc116c03d7e4d1a8a15ac761e35c772d",
+      "bytes": 94988,
+      "mtimeMs": 1796474339271,
+      "uploadedAt": "2026-12-05T12:39:20.180Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_5_sA.mp3": {
+      "sha256": "488fde206dfa0542cb523a5ec62e7a26030b5dc2a8e291a3102e40f19ad73ccc",
+      "md5": "0b2ab7097fe2a61408b787b8b2587b21",
+      "bytes": 74828,
+      "mtimeMs": 1796474351118,
+      "uploadedAt": "2026-12-05T12:39:20.183Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_5_sB.mp3": {
+      "sha256": "341cbc625f790495ed2a9504c439d2a4295ed7ec06f191385affb2033bfce02c",
+      "md5": "2b311b1136c919f172671825cf20697d",
+      "bytes": 91628,
+      "mtimeMs": 1796474347075,
+      "uploadedAt": "2026-12-05T12:39:20.187Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_6_sA.mp3": {
+      "sha256": "263a91059ab49f774f24f5503b797b9bbc325d3e9e8a385d89860011d73978e1",
+      "md5": "7320f22944e040142b9ac1a36bd051d7",
+      "bytes": 80204,
+      "mtimeMs": 1796474351915,
+      "uploadedAt": "2026-12-05T12:39:20.189Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_4_sE.mp3": {
+      "sha256": "0af361902997dbd6a6805f478fadc0586f1fdcb7640b412011835132b4242273",
+      "md5": "b56704bc83c9b13c8935d3bea236a8d7",
+      "bytes": 79436,
+      "mtimeMs": 1796474350686,
+      "uploadedAt": "2026-12-05T12:39:20.215Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_5_sE.mp3": {
+      "sha256": "fee0ec538925e7d2e2c5dc950abca7f9677444a69a071bcf691015317a8e1852",
+      "md5": "729608dc377e3d22646a94db1ff8697b",
+      "bytes": 65132,
+      "mtimeMs": 1796474351538,
+      "uploadedAt": "2026-12-05T12:39:20.217Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_6_sB.mp3": {
+      "sha256": "ceab022782ad95c433ec3c929688b61a109c4abccd233921569adfb964989c6a",
+      "md5": "1c890a4f8d30427ab8ba9c944652aaba",
+      "bytes": 67916,
+      "mtimeMs": 1796474352304,
+      "uploadedAt": "2026-12-05T12:39:20.251Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_8_sA.mp3": {
+      "sha256": "c55e7746d8299028806fccc21f503f5985de87c11bddb05cb8cc3ca5471d41a4",
+      "md5": "146d499521baffe65b57d1c0a8e96227",
+      "bytes": 88748,
+      "mtimeMs": 1796474353175,
+      "uploadedAt": "2026-12-05T12:39:20.287Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_6_sC.mp3": {
+      "sha256": "b2c30028dcf583dc288a7780bf53fcea669ce1c9239a7577f336376e16f22213",
+      "md5": "e7f14d06ead43e661dde12cd41aaf11b",
+      "bytes": 87980,
+      "mtimeMs": 1796474352734,
+      "uploadedAt": "2026-12-05T12:39:20.301Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_8_sC.mp3": {
+      "sha256": "4e4f72e512026084c42693d71465fd3316f777dffa8b6e569f45f59682d8d6c4",
+      "md5": "56c25a14699330198292b2632eee7440",
+      "bytes": 106316,
+      "mtimeMs": 1796474353672,
+      "uploadedAt": "2026-12-05T12:39:20.301Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_9_sB.mp3": {
+      "sha256": "5efe59f40576ea94e17c4a8105bbe7f739ea3b0907e62cfd081ac8a98d69e103",
+      "md5": "7239fec6a4fd016b3e9d5e36485f0b11",
+      "bytes": 82028,
+      "mtimeMs": 1796474342782,
+      "uploadedAt": "2026-12-05T12:39:20.317Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_9_sC.mp3": {
+      "sha256": "3e8fd52b56d6c7118a52081889289d4073a911a1249c8ee36b83dedbd87390b7",
+      "md5": "6eee5c7a0ed84cd1b068c5ba79cd13fb",
+      "bytes": 70508,
+      "mtimeMs": 1796474343186,
+      "uploadedAt": "2026-12-05T12:39:20.332Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_7_sB.mp3": {
+      "sha256": "469974355b4caf143e8d6e98ad2328747964c04be34b6e2ecad76425a5ae77e5",
+      "md5": "f9669630692b7f8791b6c4151418eed7",
+      "bytes": 85100,
+      "mtimeMs": 1796474347559,
+      "uploadedAt": "2026-12-05T12:39:20.344Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s3.mp3": {
+      "sha256": "7c3991ac94359fa3bf6bf38fd8169f058fe9a37efd931795b3fb74d113ef4b74",
+      "md5": "f1985f3f3dda0b32fceaddaa388665af",
+      "bytes": 68588,
+      "mtimeMs": 1796474058492,
+      "uploadedAt": "2026-12-05T12:39:20.353Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s1.mp3": {
+      "sha256": "a1b10c91aa70a96ab0ef37ffb288bafb52f3006f5c7f23af525bf06bb53d247a",
+      "md5": "662e788872948342311e57a91b2e6c08",
+      "bytes": 131084,
+      "mtimeMs": 1796474057707,
+      "uploadedAt": "2026-12-05T12:39:20.353Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_9_sD.mp3": {
+      "sha256": "07476caec7a3fe1d5a1f5c3370ba407c90ebd3828f7b0d1d9cdbfb568edfc2fb",
+      "md5": "db3348ea5cca25a10109ac668750532e",
+      "bytes": 70508,
+      "mtimeMs": 1796474348090,
+      "uploadedAt": "2026-12-05T12:39:20.353Z"
+    },
+    "audio/sources/aqa_cold_war/timings.json": {
+      "sha256": "11333974efcb6883b5007d8138103ffcf8e6c162cd803f1816a3cc626e570bab",
+      "md5": "b58bd72822d60d760f18b399efa958f2",
+      "bytes": 4993,
+      "mtimeMs": 1796474358043,
+      "uploadedAt": "2026-12-05T12:39:20.353Z"
+    },
+    "audio/sources/aqa_cold_war/lesson_9_sE.mp3": {
+      "sha256": "00ec81acb756a92740f115245fac477a29b7ab1f6277918a0021073419c8411c",
+      "md5": "7e1b7b3e9f80ac7cc3c36f4f10b0dd2d",
+      "bytes": 91148,
+      "mtimeMs": 1796474343651,
+      "uploadedAt": "2026-12-05T12:39:20.370Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s2.mp3": {
+      "sha256": "5408c4eb606dc9f2a4e9a4d8c050c097b9ada65cf2d66b80e541e92dc175b0ca",
+      "md5": "3fd26ea93fa2ef7446ebc06475b0e202",
+      "bytes": 47948,
+      "mtimeMs": 1796474058041,
+      "uploadedAt": "2026-12-05T12:39:20.370Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s4.mp3": {
+      "sha256": "abc17e61e8b58d3d42347a6c64fc765c5e8fbdfb7042d06046a8a3318673b8f0",
+      "md5": "37e8a43bb4434396b23355c7ba85845d",
+      "bytes": 53996,
+      "mtimeMs": 1796474058874,
+      "uploadedAt": "2026-12-05T12:39:20.370Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s5.mp3": {
+      "sha256": "d7acdf562e74d2b796f0ecfd8b408697e7f24eadffb542ea4f25d6d2c846a8fa",
+      "md5": "a0a406b6d21c443cf540ec6ce9253712",
+      "bytes": 66572,
+      "mtimeMs": 1796474059279,
+      "uploadedAt": "2026-12-05T12:39:20.374Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_takeaway.mp3": {
+      "sha256": "c8e80d85bda841146567a637a72b45b9dcac626c31f21e365d3ac3297f5fd986",
+      "md5": "c290248436228637ee178c37a0df0aba",
+      "bytes": 102476,
+      "mtimeMs": 1796474060464,
+      "uploadedAt": "2026-12-05T12:39:20.431Z"
+    },
+    "audio/visual_sheets/aqa_cold_war/lundefined_s6.mp3": {
+      "sha256": "67f5ec61a7efa5685a2fb6028001928bcce087525425e0090683634a3ed6b6eb",
+      "md5": "cb33be0503559c635c252d9a6d765fea",
+      "bytes": 54668,
+      "mtimeMs": 1796474059766,
+      "uploadedAt": "2026-12-05T12:39:20.462Z"
     }
   }
 }

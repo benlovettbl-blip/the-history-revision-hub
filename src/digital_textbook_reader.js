@@ -519,6 +519,40 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  aqa_america_opportunity: {
+    unitTitle: 'America, 1920–1973: Opportunity and Inequality',
+    shortTitle: 'AQA America (1920–1973)',
+    unitCode: 'AQA Paper 1 Sec A (8145/1A/D)',
+    badgeColor: '#5b21b6',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: American People and the ‘Boom’ (1920–1929)',
+        shortTitle: 'Part 1: 1920–1929 (12p)',
+        period: '1920–1929',
+        htmlUrl: '/units/aqa_america_opportunity/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_america_opportunity_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: Bust — Depression and New Deal (1929–1945)',
+        shortTitle: 'Part 2: 1929–1945 (12p)',
+        period: '1929–1945',
+        htmlUrl: '/units/aqa_america_opportunity/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_america_opportunity_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Post-War America (1945–1973)',
+        shortTitle: 'Part 3: 1945–1973 (12p)',
+        period: '1945–1973',
+        htmlUrl: '/units/aqa_america_opportunity/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_america_opportunity_textbook_KT3.pdf',
+      },
+    },
+  },
+
   aqa_conflict_interwar: {
     unitTitle: 'Conflict and Tension: The Inter-War Years, 1918–1939',
     shortTitle: 'AQA Inter-War Conflict (1918–1939)',
@@ -549,6 +583,40 @@ export const TEXTBOOK_CATALOG = {
         period: '1933–1939',
         htmlUrl: '/units/aqa_conflict_interwar/textbook_KT3.html',
         pdfUrl: '/pdfs/aqa_conflict_interwar_textbook_KT3.pdf',
+      },
+    },
+  },
+
+  aqa_cold_war: {
+    unitTitle: 'Conflict and Tension between East and West, 1945–1972',
+    shortTitle: 'AQA Cold War: East & West (1945–1972)',
+    unitCode: 'AQA Paper 1 Sec B (8145/1B/C)',
+    badgeColor: '#0f172a',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: {
+        id: 'KT1',
+        title: 'Part 1: The origins of the Cold War (1945–1949)',
+        shortTitle: 'Part 1: 1945–1949 (12p)',
+        period: '1945–1949',
+        htmlUrl: '/units/aqa_cold_war/textbook_KT1.html',
+        pdfUrl: '/pdfs/aqa_cold_war_textbook_KT1.pdf',
+      },
+      KT2: {
+        id: 'KT2',
+        title: 'Part 2: The development of the Cold War (1949–1960)',
+        shortTitle: 'Part 2: 1949–1960 (12p)',
+        period: '1949–1960',
+        htmlUrl: '/units/aqa_cold_war/textbook_KT2.html',
+        pdfUrl: '/pdfs/aqa_cold_war_textbook_KT2.pdf',
+      },
+      KT3: {
+        id: 'KT3',
+        title: 'Part 3: Transformation of the Cold War (1961–1972)',
+        shortTitle: 'Part 3: 1961–1972 (12p)',
+        period: '1961–1972',
+        htmlUrl: '/units/aqa_cold_war/textbook_KT3.html',
+        pdfUrl: '/pdfs/aqa_cold_war_textbook_KT3.pdf',
       },
     },
   },

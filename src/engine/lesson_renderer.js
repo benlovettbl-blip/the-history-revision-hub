@@ -5706,7 +5706,7 @@ export function renderLesson(lesson) {
         'cold_war',
         'crime_punishment',
         'edexcel_medicine',
-      ].includes(window.currentUnitId || unitId);
+      ].includes(window.currentUnitId || unitId) || String(window.currentUnitId || unitId || '').startsWith('aqa_');
 
       // Uniform App-Wide Standard: Slim 1-Row Dark Stage Question Bar + Compact White-Box Section Eyebrow
       const isHeaderUnified = Boolean(stageQ);
@@ -8323,7 +8323,9 @@ export function renderLesson(lesson) {
           (epTaskAnchor
             ? `Key Stage 3 History &bull; Workbook ${epTaskAnchor.taskSpread} &bull; Balanced Historical Judgement`
             : 'Key Stage 3 History &bull; Balanced Evaluative Essay Scaffold')
-        : `Edexcel Paper 1 &bull; Section B (Q5/Q6) &bull; ${ep.marks || '16 Marks + 4 SPaG'}`;
+        : String(unitId || '').startsWith('aqa_')
+          ? `${getCanonicalGcsePaperCode(unitId)} &bull; ${ep.marks || '16 Marks + 4 SPaG'}`
+          : `Edexcel Paper 1 &bull; Section B (Q5/Q6) &bull; ${ep.marks || '16 Marks + 4 SPaG'}`;
       htmlHistorian += `
         <div class="phase-card essay-planning-card" style="margin-top: 30px; border: 2px solid #2563eb; border-radius: 10px; background: #ffffff; overflow: hidden; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);">
           <div style="background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center;">
@@ -8525,8 +8527,13 @@ export function renderLesson(lesson) {
         ? 'Pupil Workbook Activities &bull; Key Stage 3'
         : 'Pupil Workbook &amp; GCSE Exam Practice';
       const practiceIcon = isKs3Unit ? 'fa-book-open-reader' : 'fa-graduation-cap';
+      const examBoardPrefix = String(unitId || '').startsWith('aqa_')
+        ? 'AQA GCSE History'
+        : String(unitId || '').startsWith('ocr_')
+          ? 'OCR GCSE Ancient History'
+          : 'Pearson Edexcel GCSE';
       const paperCodeSub = isGCSE
-        ? `Pearson Edexcel GCSE &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; Select any strip to view sources, guidance, timers &amp; model answers`
+        ? `${examBoardPrefix} &bull; ${getCanonicalGcsePaperCode(unitId)} &bull; Select any strip to view sources, guidance, timers &amp; model answers`
         : 'Select any workbook strip below to view scaffolding &amp; model answers';
 
       htmlExamPractice += `
@@ -9552,7 +9559,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['crime_punishment', 'edexcel_medicine', 'weimar_nazi_germany', 'usa'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const isSplitTwoPartFeatures =
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
@@ -9686,7 +9693,7 @@ export function renderLesson(lesson) {
           'gcse_cold_war',
           'weimar_nazi_germany',
           'usa',
-        ].includes(unitId);
+        ].includes(unitId) || String(unitId || '').startsWith('aqa_');
 
         const isConsequence =
           !isPaper3Weimar &&
@@ -10391,7 +10398,8 @@ export function renderLesson(lesson) {
 
           const tabButtonsHtml = tierKeys
             .map((key, idx) => {
-              const t = tiers[key];
+              const rawT = tiers[key];
+              const t = typeof rawT === 'string' ? { title: key.replace(/^tier_/, '').toUpperCase(), text: rawT } : (rawT || {});
               const isActive = key === defaultKey;
               const isTop = (key === defaultKey);
               const isMiddle = (!isTop && idx > 0 && idx < tierKeys.length - 1);
@@ -10414,7 +10422,8 @@ export function renderLesson(lesson) {
 
           const panesHtml = tierKeys
             .map((key, idx) => {
-              const t = tiers[key];
+              const rawT = tiers[key];
+              const t = typeof rawT === 'string' ? { title: key.replace(/^tier_/, '').toUpperCase(), text: rawT } : (rawT || {});
               const isActive = key === defaultKey;
               const isTop = key === defaultKey;
               const isMiddle = !isTop && idx > 0;
@@ -10634,7 +10643,7 @@ export function renderLesson(lesson) {
           registerUnifiedExamQuestion(qUid, {
             id: qUid,
             qCode,
-            type: q.type || q.tariff || 'Edexcel Exam Question',
+            type: q.type || q.tariff || (String(unitId || '').startsWith('aqa_') ? 'AQA Exam Question' : 'Edexcel Exam Question'),
             marks,
             marksDisplay: projectorMarksLabel,
             targetMins,
@@ -11450,9 +11459,12 @@ export function renderLesson(lesson) {
           const qText = gt.question || gt.prompt || '';
           const qNum = gt.qNum ? `Q${gt.qNum}. ` : '';
           const typeStr = (gt.type || '').toLowerCase();
+          const isAqaTaskCard = String(unitId || '').startsWith('aqa_');
           let tariffBadge = 'GCSE Exam Practice';
           if (gt.tariff) {
             tariffBadge = gt.tariff;
+          } else if (isAqaTaskCard) {
+            tariffBadge = getCanonicalGcsePaperCode(unitId);
           } else if (typeStr.includes('12_mark') || qText.includes('12 marks')) {
             tariffBadge = 'Edexcel Paper 1: Explain Why [12 Marks]';
           } else if (
@@ -11497,7 +11509,7 @@ export function renderLesson(lesson) {
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 2px solid #e0f2fe; padding-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <h4 style="margin: 0; color: #1e3a8a; font-size: 1.18rem; font-weight: 800; display: flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-book-open" style="color: #2563eb;"></i>
-                <span>${qNum}Pupil Workbook &bull; Edexcel Exam Practice</span>
+                <span>${qNum}Pupil Workbook &bull; ${isAqaTaskCard ? 'AQA GCSE Exam Practice' : 'Edexcel Exam Practice'}</span>
               </h4>
               <span style="background: #1e3a8a; color: #ffffff; font-size: 0.75rem; font-weight: 800; padding: 4px 12px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-award" style="color: #93c5fd;"></i> ${tariffBadge}
@@ -11513,7 +11525,7 @@ export function renderLesson(lesson) {
               ? `
                 <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-radius: 6px; padding: 10px 14px;">
                   <div style="font-size: 0.8rem; font-weight: 800; color: #475569; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
-                    <i class="fa-solid fa-circle-info" style="color: #3b82f6;"></i> Edexcel Stimulus Points (You must also use information of your own):
+                    <i class="fa-solid fa-circle-info" style="color: #3b82f6;"></i> ${isAqaTaskCard ? 'Stimulus Points' : 'Edexcel Stimulus Points'} (You must also use information of your own):
                   </div>
                   <div style="display: flex; gap: 10px; flex-wrap: wrap;">
                     ${stimulusList

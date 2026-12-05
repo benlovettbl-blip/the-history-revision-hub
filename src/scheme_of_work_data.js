@@ -3296,6 +3296,114 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "aqa_cold_war": {
+    "unitId": "aqa_cold_war",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Conflict and Tension between East and West, 1945–1972",
+    "specCode": "AQA Paper 1 Sec B (8145/1B/C)",
+    "overarchingEnquiry": "Why did wartime alliance fracture into global nuclear brinkmanship—and how did the Cold War shift toward Détente by 1972?",
+    "textbookPdf": "/pdfs/aqa_cold_war_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_cold_war_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Ideological Rivalry, Yalta & Potsdam (1945), Occupation Zones & Impact of the Atomic Bomb",
+        "enquiryQuestion": "Why did the wartime Grand Alliance fracture across Yalta, Potsdam, and the dawn of the atomic age in 1945?",
+        "keyTopic": "Part 1 (KT1): The origins of the Cold War, 1945–1949",
+        "stages": ["Ideological Rivalry & Grand Alliance", "Yalta Conference Agreements", "From Yalta to Potsdam", "Potsdam Disputes Over Germany & Poland", "Hiroshima, Nagasaki & Atomic Mistrust"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The Iron Curtain, Soviet Expansion in Eastern Europe & Tito’s Yugoslavia (1945–48)",
+        "enquiryQuestion": "How did Stalin build an Iron Curtain across Eastern Europe—and why did Tito’s Yugoslavia break Moscow’s grip?",
+        "keyTopic": "Part 1 (KT1): The origins of the Cold War, 1945–1949",
+        "stages": ["Soviet Security Fears", "Salami Tactics Takeover", "Iron Curtain Speech", "1948 Czechoslovakia Coup", "Tito’s Yugoslavia Split (1948)"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: US Containment & Soviet Retaliation: Truman Doctrine, Marshall Plan, Cominform & Comecon (1947–49)",
+        "enquiryQuestion": "Why did America launch the Truman Doctrine and Marshall Plan in 1947, and how did Stalin retaliate?",
+        "keyTopic": "Part 1 (KT1): The origins of the Cold War, 1945–1949",
+        "stages": ["Kennan’s Long Telegram", "The Truman Doctrine (1947)", "The Marshall Plan Billions", "Dollar Imperialism Row", "Cominform (1947) & Comecon (1949)"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Berlin Blockade & Airlift (1948–49): Division of Germany & Formation of NATO",
+        "enquiryQuestion": "How did the 1948–49 Berlin Blockade turn occupied Germany into two rival Cold War states and birth NATO?",
+        "keyTopic": "Part 1 (KT1): The origins of the Cold War, 1945–1949",
+        "stages": ["Bizonia & Deutsche Mark", "Stalin’s Berlin Blockade", "Allied Berlin Airlift", "Two Germanies (FRG & GDR)", "Formation of NATO (1949)"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations & the Korean War (1950–53)",
+        "enquiryQuestion": "How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot Cold War battlefield?",
+        "keyTopic": "Part 2 (KT2): The development of the Cold War, 1949–1960",
+        "stages": ["Mao’s 1949 China & Moscow Pact", "Divided Korea at 38th Parallel", "North Korean Invasion & Inchon", "Chinese Yalu Intervention", "1953 Panmunjom Armistice"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Cold War in Asia (II): French Defeat in Indochina, the Vietcong & Growing US Involvement in Vietnam",
+        "enquiryQuestion": "How did French defeat at Dien Bien Phu in 1954 draw the United States steadily deeper into Vietnam?",
+        "keyTopic": "Part 2 (KT2): The development of the Cold War, 1949–1960",
+        "stages": ["US Aid & Domino Theory", "Dien Bien Phu & Geneva Accords", "Ngo Dinh Diem & Vietcong", "Eisenhower & Kennedy Advisers", "Vietcong Guerrilla Advantage"],
+        "examFocus": "AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Military & Technological Rivalry: Arms Race, Warsaw Pact (1955) & the Space Race (Sputnik to Apollo)",
+        "enquiryQuestion": "How did rival military alliances, ICBMs, and the Space Race transform Cold War fear between 1949 and 1969?",
+        "keyTopic": "Part 2 (KT2): The development of the Cold War, 1949–1960",
+        "stages": ["Nuclear H-Bombs (1952–54)", "Warsaw Pact (May 1955)", "ICBMs & Polaris (MAD)", "Sputnik & Yuri Gagarin", "Apollo Moon Landing (1969)"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Khrushchev’s ‘Thaw’, the Hungarian Uprising (1956) & the U-2 Crisis / Paris Summit Collapse (1960)",
+        "enquiryQuestion": "Why did Khrushchev’s ‘Thaw’ turn into Soviet tanks in Hungary (1956) and collapse at Paris over the 1960 U-2 Crisis?",
+        "keyTopic": "Part 2 (KT2): The development of the Cold War, 1949–1960",
+        "stages": ["Khrushchev’s ‘Thaw’ & Secret Speech", "Hungarian Uprising (Oct 1956)", "Soviet Invasion & Western Silence", "U-2 Crisis & Gary Powers", "Paris Peace Summit Collapse"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: The Berlin Crisis & Construction of the Berlin Wall (1961): Causes, Kennedy’s Response & Impact",
+        "enquiryQuestion": "Why did the Berlin Wall go up in August 1961, and how did it transform East–West relations?",
+        "keyTopic": "Part 3 (KT3): Transformation of the Cold War, 1961–1972",
+        "stages": ["Refugee Crisis & Brain Drain", "Khrushchev’s Vienna Ultimatum", "Building the Berlin Wall (Aug 1961)", "Kennedy & Checkpoint Charlie", "Impact on East–West Relations"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Tensions Over Cuba: Castro’s Revolution, Bay of Pigs (1961) & the Cuban Missile Crisis (October 1962)",
+        "enquiryQuestion": "How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why did peace prevail?",
+        "keyTopic": "Part 3 (KT3): Transformation of the Cold War, 1961–1972",
+        "stages": ["Castro’s 1959 Cuban Revolution", "Failed Bay of Pigs (1961)", "U-2 Discovery (14 Oct 1962)", "Thirteen Days & Naval Blockade", "Deal, Hotline & Test Ban Treaty"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: The Prague Spring (1968): Dubček’s Reforms, Warsaw Pact Invasion & the Brezhnev Doctrine",
+        "enquiryQuestion": "Why did Leonid Brezhnev crush Czechoslovakia’s Prague Spring in August 1968, and what was the Brezhnev Doctrine?",
+        "keyTopic": "Part 3 (KT3): Transformation of the Cold War, 1961–1972",
+        "stages": ["Czech Unrest & Rise of Dubček", "Socialism with a Human Face", "Warsaw Pact Invasion (Aug 1968)", "Brezhnev Doctrine & Normalisation", "Impact & Communist Split"],
+        "examFocus": "AQA Paper 1B Q1: Source Inference (4m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Sources of Tension, Soviet Human Rights & the Road to Détente and SALT I (1968–1972)",
+        "enquiryQuestion": "Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I by May 1972?",
+        "keyTopic": "Part 3 (KT3): Transformation of the Cold War, 1961–1972",
+        "stages": ["Continuing Cold War Tension", "Soviet Human Rights & Dissidents", "Reasons for Détente", "Ostpolitik & Nuclear Parity", "SALT I Moscow Summit (May 1972)"],
+        "examFocus": "AQA Paper 1B Q2: How Useful Are Sources B and C? (12m) • AQA Paper 1B Q3: Write an Account (8m) • AQA Paper 1B Q4: Statement Evaluation Essay (16m + 4 SPaG)"
+      }
+    ]
+  },
   "aqa_germany": {
     "unitId": "aqa_germany",
     "yearGroup": "GCSE (9–1)",
@@ -3436,6 +3544,150 @@ export const SCHEMES_OF_WORK_DATA = {
         "keyFigure": "Historical Actors & Communities",
         "figureRole": "Historical Actor",
         "thematicStrand": "Part 3: Experiences of Germans under the Nazis (1933–1945)",
+        "vocabulary": []
+      }
+    ]
+  },
+  "aqa_america_opportunity": {
+    "unitId": "aqa_america_opportunity",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "AQA Paper 1 Sec A (8145/1A/D): America, 1920–1973 — Opportunity and Inequality",
+    "subtitle": "The 1920s ‘Boom’, Depression & New Deal, WWII Home Front, Civil Rights & Feminist Movements (1920–1973)",
+    "overarchingEnquiry": "Who shared in the American Dream—and how did economic crisis, federal reform, and grassroots protest reshape opportunity and inequality between 1920 and 1973?",
+    "textbookPdf": "/pdfs/aqa_america_opportunity_textbook.pdf",
+    "workbookPdf": "/pdfs/aqa_america_opportunity_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The 1920s Economic ‘Boom’: Mass Production, Republican Policies & Inequality (1920–1929)",
+        "enquiryQuestion": "Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Sears, Roebuck & Co. Catalogue (1922); Henry Ford Explains the Moving Assembly Line (1922); Young Coal Mine Drivers in West Virginia",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: American People and the ‘Boom’ (1920–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Roaring Twenties Popular Culture & the Changing Lives of Women (1920–1929)",
+        "enquiryQuestion": "How far did 1920s jazz, cinema, and ‘flapper’ fashions genuinely liberate American women?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "King Oliver & Louis Armstrong Broadcast Poster (1924); Earle Theatre Marquee; Female Telephone Switchboard Operators (1927)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: American People and the ‘Boom’ (1920–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Prohibition, Speakeasies & Organised Crime: Why the ‘Noble Experiment’ Failed (1920–1933)",
+        "enquiryQuestion": "Why did Prohibition fail to stop drinking and instead unleash organised crime across America?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Anti-Saloon League Pledge Card; Chicago Speakeasy Patron Recollection; Former Prohibition Agent on Bribery (1928)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: American People and the ‘Boom’ (1920–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: A Divided Society: Immigration Restrictions, the Red Scare, Jim Crow & the Ku Klux Klan (1920–1929)",
+        "enquiryQuestion": "Why did racism, fear of immigrants, and intolerance surge inside 1920s \"Land of Opportunity\"?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "\"The Only Way to Handle It\" Quota Cartoon (1921); Bartolomeo Vanzetti’s Court Speech (1927); Great Migration Letter to Chicago",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 1: American People and the ‘Boom’ (1920–1929)",
+        "vocabulary": []
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Wall Street Crash (1929) & the Great Depression (1929–1932)",
+        "enquiryQuestion": "Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "New York Times Report on Black Tuesday (1929); Chicago Breadline Photograph (1931); Black Blizzard Approaching Stratford, Texas (1935)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Bust — Depression and New Deal (1929–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Franklin D. Roosevelt, the Hundred Days & the Alphabet Agencies (1933–1938)",
+        "enquiryQuestion": "How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Norris Dam Construction under TVA (1935); FDR’s First Fireside Chat (1933); WPA Poster: \"Work Pays America\" (1936)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Bust — Depression and New Deal (1929–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Effectiveness & Opposition to the New Deal (1933–1939)",
+        "enquiryQuestion": "Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Flint Sit-Down Striker Account (1937); Arkansas Sharecropper Family (1936); American Liberty League Pamphlet (1935)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Bust — Depression and New Deal (1929–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: 1930s Popular Culture & the Impact of the Second World War (1930–1945)",
+        "enquiryQuestion": "Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Lionel Hampton & Gene Krupa Swing Performance (1939); 1930s Cinema Escapism Testimony; Detroit Wartime Tank Assembly Line",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 2: Bust — Depression and New Deal (1929–1945)",
+        "vocabulary": []
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Post-War Affluence, Teenage Culture & McCarthyism (1945–1960)",
+        "enquiryQuestion": "Why did 1950s America combine booming consumer prosperity with anxious fears of youth rebellion and Communism?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Levittown Covenant Clauses (1948–1951); Ronald Reagan HUAC Testimony (1947); 1956 Rock ’n’ Roll Editorial",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Post-War America (1945–1973)",
+        "vocabulary": []
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: The Civil Rights Movement: Boycotts, Direct Action & Federal Laws (1954–1965)",
+        "enquiryQuestion": "How did non-violent grassroots campaigns force federal lawmakers to dismantle southern Jim Crow laws by 1965?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "101st Airborne Escorting Little Rock Nine (1957); Jo Ann Robinson’s Bus Boycott Leaflet (1955); Selma-to-Montgomery March (1965)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Post-War America (1945–1973)",
+        "vocabulary": []
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Malcolm X, Black Power & Urban Unrest (1965–1970)",
+        "enquiryQuestion": "Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "Malcolm X \"The Ballot or the Bullet\" (1964); Black Panther Rally at Hunter College (1970); Detroit Urban Riot Aftermath (1967)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Post-War America (1945–1973)",
+        "vocabulary": []
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: New Frontier, Great Society & the Women’s Movement (1960–1973)",
+        "enquiryQuestion": "How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973?",
+        "disciplinaryFocus": "AQA Paper 1 Sec A (Q1/Q2 4m Interpretations, Q3 8m Convincing, Q4 4m Describe, Q5 8m In What Ways, Q6 12m Two Bullets)",
+        "sources": "JFK Signing the Equal Pay Act (1963); Betty Friedan on \"The Problem That Has No Name\" (1963); Women’s Strike Poster (1971)",
+        "keyFigure": "Historical Actors & Communities",
+        "figureRole": "Historical Actor",
+        "thematicStrand": "Part 3: Post-War America (1945–1973)",
         "vocabulary": []
       }
     ]

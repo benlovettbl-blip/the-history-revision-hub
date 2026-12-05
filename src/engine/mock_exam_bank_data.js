@@ -32,8 +32,12 @@ export function ensureAqaMockBank(unitId) {
   let loader = null;
   if (uid === 'aqa_germany') {
     loader = () => import('./mock_exam_bank_aqa_germany.js').then((m) => m.MOCK_BANK_AQA_GERMANY);
+  } else if (uid === 'aqa_america_opportunity') {
+    loader = () => import('./mock_exam_bank_aqa_america_opportunity.js').then((m) => m.MOCK_BANK_AQA_AMERICA_OPPORTUNITY);
   } else if (uid === 'aqa_conflict_interwar') {
     loader = () => import('./mock_exam_bank_aqa_conflict_interwar.js').then((m) => m.MOCK_BANK_AQA_CONFLICT_INTERWAR);
+  } else if (uid === 'aqa_cold_war') {
+    loader = () => import('./mock_exam_bank_aqa_cold_war.js').then((m) => m.MOCK_BANK_AQA_COLD_WAR);
   } else if (uid === 'aqa_health_people') {
     loader = () => import('./mock_exam_bank_aqa_health_people.js').then((m) => m.MOCK_BANK_AQA_HEALTH_PEOPLE);
   } else if (uid === 'aqa_elizabethan_england') {

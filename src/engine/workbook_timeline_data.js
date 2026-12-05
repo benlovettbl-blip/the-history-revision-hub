@@ -6852,5 +6852,441 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "fullMissionText": "Turn to Pages 14–15 of your Key Topic 5 (Whitechapel) Pupil Workbook. Complete your Local vs National Source Matrix so you can pair any Q2(b) follow-up question with an exact contemporary archive."
     }
+  ],
+  "aqa_america_opportunity": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "aqa_america_opportunity_l01",
+      "milestoneBadge": "Milestone 1 (1920–1929)",
+      "date": "1920–1929",
+      "title": "The 1920s Economic ‘Boom’ & Left-Behind Groups",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Henry Ford’s moving assembly line, hire purchase, and Republican low-tax tariffs ignite mass consumer prosperity—yet overproduction, synthetic fibres, and foreign tariffs trap Midwest farmers, coal miners, and textile workers in poverty.",
+      "sketchPrompt": "Split sketch: Ford Model T assembly line & Sears appliance vs Midwest wheat tractor & coal pit",
+      "sketchIdeas": ["🚗 Model T line", "💳 credit & boom", "🌾 farm debt crash"],
+      "conceptTitle": "Uneven 1920s Boom",
+      "branches": [
+        { "label": "Catalyst", "value": "Ford assembly line, credit & Republican tariffs" },
+        { "label": "Booming Sectors", "value": "Autos, radio, electrics & mail-order retail" },
+        { "label": "Left Behind", "value": "Farmers, coal miners, textile hands & Sharecroppers" }
+      ],
+      "fullMissionText": "Turn to your Centrefold Mind-Map Canvas on Pages 26–27 and map how mass production created prosperity for urban consumers while leaving farmers and old industries behind."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "aqa_america_opportunity_l02",
+      "milestoneBadge": "Milestone 2 (1920–1929)",
+      "date": "1920–1929",
+      "title": "Jazz, Cinema & Changing Lives of Women",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Commercial radio, talkies, Babe Ruth, and Black-led jazz reshape city leisure while the 19th Amendment and young urban ‘flappers’ challenge Victorian morals—though rural, Southern, and working-class women see slower change.",
+      "sketchPrompt": "1920s jazz horn & cinema marquee beside flapper cloche hat vs rural farmhouse porch",
+      "sketchIdeas": ["🎷 King Oliver jazz", "🎬 cinema & radio", "👒 urban vs rural women"],
+      "conceptTitle": "Roaring Twenties Culture",
+      "branches": [
+        { "label": "Mass Leisure", "value": "Radio networks, 1927 Jazz Singer talkies & sport" },
+        { "label": "New Women", "value": "19th Amendment, office typists & urban flappers" },
+        { "label": "Limits", "value": "Double burden, lower pay & Bible Belt backlash" }
+      ],
+      "fullMissionText": "On Pages 26–27, link jazz, cinema, and urban flappers to their social limits in rural America."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "aqa_america_opportunity_l03",
+      "milestoneBadge": "Milestone 3 (1920–1933)",
+      "date": "1920–1933",
+      "title": "Prohibition, Speakeasies & Al Capone",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "The 18th Amendment and Volstead Act ban alcohol nationwide, yet 1,500 underpaid Prohibition agents cannot police coasts, speakeasies, or bootleggers, letting Al Capone’s Chicago Outfit thrive until FDR signs the 1933 Repeal.",
+      "sketchPrompt": "Dry agent axe smashing barrel vs hidden speakeasy door & St Valentine’s Day newspaper",
+      "sketchIdeas": ["🔨 18th Amendment", "🚪 speakeasy & bribes", "⚖️ 1933 21st Amendment"],
+      "conceptTitle": "Prohibition Failure",
+      "branches": [
+        { "label": "Origins", "value": "Anti-Saloon League, temperance & Volstead Act" },
+        { "label": "Failure", "value": "Corruption, moonshine & Al Capone gang violence" },
+        { "label": "Repeal", "value": "Depression jobs/tax need drives 1933 21st Amendment" }
+      ],
+      "fullMissionText": "On Pages 26–27, trace why the Noble Experiment failed and how repeal ended federal bans in 1933."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "aqa_america_opportunity_l04",
+      "milestoneBadge": "Milestone 4 (1920–1929)",
+      "date": "1920–1929",
+      "title": "A Divided Society: Quotas, Red Scare & KKK",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "The First Red Scare, Palmer Raids, Sacco & Vanzetti’s 1927 execution, and strict 1921/1924 immigration quotas slam America’s Open Door while Jim Crow laws and a four-million-strong Ku Klux Klan terrorise minorities.",
+      "sketchPrompt": "Ellis Island quota gate & NAACP Silent Parade banner demanding federal anti-lynching law",
+      "sketchIdeas": ["🚧 1921/24 quotas", "⚖️ Sacco & Vanzetti", "✊ NAACP & Great Migration"],
+      "conceptTitle": "1920s Intolerance",
+      "branches": [
+        { "label": "Nativism", "value": "Emergency Quota & National Origins Acts" },
+        { "label": "Red Scare", "value": "Palmer Raids & Sacco and Vanzetti trial (1927)" },
+        { "label": "Racism & Resistance", "value": "Jim Crow, KKK terror, Great Migration & NAACP" }
+      ],
+      "fullMissionText": "On Pages 26–27, chart how nativism and Jim Crow clashed with Great Migration activism."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "aqa_america_opportunity_l05",
+      "milestoneBadge": "Milestone 5 (1929–1932)",
+      "date": "1929–1932",
+      "title": "Wall Street Crash & the Great Depression",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Speculation on the margin triggers Black Tuesday (Oct 1929); thousands of banks collapse, 13 million lose work, Dust Bowl winds ruin Plains farms, and President Hoover’s eviction of the 1932 Bonus Army seals FDR’s landslide.",
+      "sketchPrompt": "Wall Street ticker panic beside Hooverville shanty and Dust Bowl black blizzard",
+      "sketchIdeas": ["📉 Oct 1929 Crash", "🏚️ Hoovervilles & breadlines", "🎖️ 1932 Bonus Army"],
+      "conceptTitle": "Crash to Depression",
+      "branches": [
+        { "label": "Crash", "value": "Overproduction & buying shares on the margin" },
+        { "label": "Hardship", "value": "Bank runs, 25% jobless, Hoovervilles & Dust Bowl" },
+        { "label": "1932 Pivot", "value": "Bonus Army clash defeats Hoover’s rugged individualism" }
+      ],
+      "fullMissionText": "On Pages 26–27, connect the 1929 Crash directly to Hoovervilles and the 1932 election."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "aqa_america_opportunity_l06",
+      "milestoneBadge": "Milestone 6 (1933–1938)",
+      "date": "1933–1938",
+      "title": "FDR, Hundred Days & Alphabet Agencies",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Roosevelt reassures savers through Fireside Chats and the Emergency Banking Act before launching the CCC, AAA, NRA, TVA, WPA, Wagner Act, and 1935 Social Security Act to deliver Relief, Recovery, and Reform.",
+      "sketchPrompt": "FDR at microphone beside TVA Norris Dam & CCC forest trail squad",
+      "sketchIdeas": ["📻 Fireside Chats", "🌲 CCC, TVA & WPA", "🛡️ 1935 Social Security"],
+      "conceptTitle": "FDR’s New Deal",
+      "branches": [
+        { "label": "100 Days", "value": "Emergency Banking Act & Fireside Chats restore trust" },
+        { "label": "Alphabet Agencies", "value": "CCC, TVA, WPA jobs; AAA farm aid; NRA Blue Eagle" },
+        { "label": "Second New Deal", "value": "Wagner Act union rights & Social Security Act (1935)" }
+      ],
+      "fullMissionText": "On Pages 26–27, sort the 1933 and 1935 New Deal laws by Relief, Recovery, and Reform."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "aqa_america_opportunity_l07",
+      "milestoneBadge": "Milestone 7 (1933–1939)",
+      "date": "1933–1939",
+      "title": "Effectiveness & Opposition to the New Deal",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Frances Perkins, Mary McLeod Bethune’s Black Cabinet, and John Collier’s Indian Reorganization Act expand federal aid—yet Black sharecroppers face exclusion while the Supreme Court, Republicans, and Huey Long attack FDR.",
+      "sketchPrompt": "Flint GM sit-down strikers at factory window beside Scales of Justice vs Huey Long",
+      "sketchIdeas": ["⚖️ Sick Chicken case", "📣 Huey Long critique", "✊ Flint strike & Black Cabinet"],
+      "conceptTitle": "New Deal Limits & Critics",
+      "branches": [
+        { "label": "Social Impact", "value": "WPA/Black Cabinet gains vs sharecropper/female gaps" },
+        { "label": "Right & Court", "value": "Liberty League & Supreme Court overturns NRA/AAA" },
+        { "label": "Left Critics", "value": "Huey Long Share Our Wealth & Father Coughlin" }
+      ],
+      "fullMissionText": "On Pages 26–27, weigh New Deal achievements against left-wing, conservative, and judicial opposition."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "aqa_america_opportunity_l08",
+      "milestoneBadge": "Milestone 8 (1930–1945)",
+      "date": "1930–1945",
+      "title": "1930s Culture & Impact of World War Two",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Golden-age cinema, comic heroes, and swing bands lift spirits in the 1930s before Lend-Lease and wartime factories wipe out unemployment, propelling 6 million women (‘Rosie the Riveter’) and 1 million Black service personnel into new roles.",
+      "sketchPrompt": "Swing orchestra & cinema reel leading into bomber assembly line with women welders & Double V badge",
+      "sketchIdeas": ["🎺 swing & Superman", "✈️ Lend-Lease & tanks", "✌️ Rosie & Double V"],
+      "conceptTitle": "Culture & WWII Recovery",
+      "branches": [
+        { "label": "1930s Escapism", "value": "Cinema, Grapes of Wrath, comics & Benny Goodman swing" },
+        { "label": "War Boom", "value": "Lend-Lease & War Production Board end unemployment" },
+        { "label": "Home Front Shift", "value": "Rosie workers, Executive Order 8802 & Double V" }
+      ],
+      "fullMissionText": "On Pages 26–27, show how WWII armament spending—not the New Deal alone—ended the Depression."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "aqa_america_opportunity_l09",
+      "milestoneBadge": "Milestone 9 (1945–1960)",
+      "date": "1945–1960",
+      "title": "Post-War Affluence, Teens & McCarthyism",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "The GI Bill and Levittown suburbs ignite a consumer boom—yet suburban racial covenants exclude Black families while teenagers embrace rock ’n’ roll and Senator McCarthy’s anti-Communist hunt ruins careers in Hollywood and Washington.",
+      "sketchPrompt": "Levittown suburban driveway with television aerial beside rock ’n’ roll record & Senate hearing gavel",
+      "sketchIdeas": ["🏡 GI Bill & suburbs", "🎸 Elvis teen culture", "📋 HUAC & McCarthyism"],
+      "conceptTitle": "Affluence & Anxiety",
+      "branches": [
+        { "label": "American Dream", "value": "GI Bill, TV consumerism & unequal suburban access" },
+        { "label": "Youth Culture", "value": "Rock ’n’ roll, spending power & generation gap" },
+        { "label": "Second Red Scare", "value": "HUAC Hollywood Ten, Rosenbergs & McCarthy fall (1954)" }
+      ],
+      "fullMissionText": "On Pages 26–27, contrast 1950s consumer optimism against Red Scare fear and racial exclusion."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "aqa_america_opportunity_l10",
+      "milestoneBadge": "Milestone 10 (1954–1965)",
+      "date": "1954–1965",
+      "title": "Civil Rights: Boycotts, Marches & Federal Acts",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Brown v. Board, Emmett Till’s murder, and Rosa Parks’s stand ignite grassroots boycotts, Little Rock defiance, Greensboro sit-ins, Freedom Rides, and the 1963 March on Washington, forcing Congress to pass the 1964 Civil Rights and 1965 Voting Rights Acts.",
+      "sketchPrompt": "Empty Montgomery bus beside 1963 Lincoln Memorial crowd and 1965 Selma highway bridge",
+      "sketchIdeas": ["🚌 Montgomery boycott", "✊ sit-ins & Freedom Rides", "📜 1964 CRA & 1965 VRA"],
+      "conceptTitle": "Non-Violent Civil Rights",
+      "branches": [
+        { "label": "Early Sparks", "value": "Brown (1954), Emmett Till, Parks & Little Rock Nine" },
+        { "label": "Direct Action", "value": "Sit-ins, Freedom Rides, Birmingham & 1963 March" },
+        { "label": "Federal Law", "value": "1964 Civil Rights Act, Selma & 1965 Voting Rights Act" }
+      ],
+      "fullMissionText": "On Pages 26–27, map how non-violent direct action compelled federal legislation in 1964–65."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "aqa_america_opportunity_l11",
+      "milestoneBadge": "Milestone 11 (1965–1970)",
+      "date": "1965–1970",
+      "title": "Malcolm X, Black Power & Urban Unrest",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "Poverty and police brutality in northern cities fuel Malcolm X’s Nation of Islam appeal, Stokely Carmichael’s Black Power slogan, devastating riots in Watts and Detroit, Black Panther breakfast clinics, and the 1968 Mexico Olympics salute.",
+      "sketchPrompt": "1968 Olympic podium gloved fists beside Black Panther free breakfast clinic sign",
+      "sketchIdeas": ["🗣️ Malcolm X & pride", "🔥 Watts/Kerner Report", "🐾 Black Panther clinics"],
+      "conceptTitle": "Black Power & Cities",
+      "branches": [
+        { "label": "Ideology", "value": "Malcolm X, OAAU & Stokely Carmichael Black Power" },
+        { "label": "Urban Crisis", "value": "1965 Watts, 1967 Detroit & 1968 Kerner Report" },
+        { "label": "Action & Backlash", "value": "Black Panthers, Mexico Olympics & MLK assassination" }
+      ],
+      "fullMissionText": "On Pages 26–27, explain why urban inequality shifted protests beyond southern voting laws."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "aqa_america_opportunity_l12",
+      "milestoneBadge": "Milestone 12 (1960–1973)",
+      "date": "1960–1973",
+      "title": "New Frontier, Great Society & Women’s Movement",
+      "pageRef": "Workbook Centrefold • pp. 26–27",
+      "desc": "JFK’s Peace Corps and LBJ’s Great Society create Head Start, Medicare, and Medicaid while Betty Friedan’s Feminine Mystique and NOW win the 1963 Equal Pay Act, Title IX, the 1972 Equal Rights Amendment vote, and Roe v. Wade (1973).",
+      "sketchPrompt": "Medicare & Head Start classroom desk beside Fifth Avenue Equal Pay / ERA march banner (1970–73)",
+      "sketchIdeas": ["🏥 Great Society/Medicare", "📖 Betty Friedan & NOW", "⚖️ Title IX, ERA & Roe (1973)"],
+      "conceptTitle": "Great Society & Feminism",
+      "branches": [
+        { "label": "JFK & LBJ", "value": "New Frontier, War on Poverty, Medicare & Head Start" },
+        { "label": "Feminist Surge", "value": "Friedan (1963), NOW (1966) & 1970 Equality Strike" },
+        { "label": "1972–73 Milestones", "value": "Equal Pay, Title IX, ERA struggle & Roe v. Wade (1973)" }
+      ],
+      "fullMissionText": "On Pages 26–27, trace reform through LBJ’s Great Society to 1973 feminist milestones."
+    }
+  ],
+  "aqa_cold_war": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "milestoneBadge": "Part 1.1 (Feb–Aug 1945)",
+      "date": "Feb–Aug 1945",
+      "title": "Ideological Rivalry, Yalta, Potsdam & the Atom Bomb",
+      "pageRef": "Pupil Workbook • pp. 2–3",
+      "desc": "Explain how ideological differences, Yalta and Potsdam disputes over Germany and Poland, and Hiroshima and Nagasaki ended the Grand Alliance in 1945.",
+      "sketchPrompt": "Four occupation zones of Germany & Berlin beside August 1945 Hiroshima atomic cloud",
+      "sketchIdeas": ["⚖️ Capitalism vs Communism", "🏛️ Yalta & Potsdam clashes", "☢️ Hiroshima atomic shock"],
+      "conceptTitle": "Yalta, Potsdam & Atom Bomb",
+      "branches": [
+        { "label": "Catalyst", "value": "Ideological suspicion once Hitler fell in May 1945" },
+        { "label": "Turning Point", "value": "Truman vs Stalin over Poland & German reparations" },
+        { "label": "Consequence", "value": "Hiroshima & Nagasaki triggered nuclear mistrust" }
+      ],
+      "fullMissionText": "Turn to Pages 2–3 of your Pupil Workbook to trace how wartime unity fractured between February and August 1945."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_2",
+      "milestoneBadge": "Part 1.2 (1945–1948)",
+      "date": "1945–1948",
+      "title": "The Iron Curtain, Satellite States & Tito’s Yugoslavia",
+      "pageRef": "Pupil Workbook • pp. 4–5",
+      "desc": "Trace Churchill’s 1946 Fulton speech, Stalin’s salami tactics and 1948 Prague coup across Eastern Europe, and Tito’s 1948 Yugoslav split.",
+      "sketchPrompt": "Iron Curtain across Europe with Yugoslavia breaking free from Moscow in 1948",
+      "sketchIdeas": ["🎤 Fulton Iron Curtain (1946)", "🗳️ Salami tactics & Prague Coup", "🛡️ Tito’s 1948 split"],
+      "conceptTitle": "Iron Curtain & Tito",
+      "branches": [
+        { "label": "Mechanism", "value": "Rigged coalitions & February 1948 Prague coup" },
+        { "label": "Buffer Zone", "value": "Soviet satellite shield across Eastern Europe" },
+        { "label": "Exception", "value": "Tito’s partisan-liberated Yugoslavia expelled 1948" }
+      ],
+      "fullMissionText": "Turn to Pages 4–5 of your Pupil Workbook to compare Moscow’s satellite grip with Tito’s independent Yugoslavia."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "milestoneBadge": "Part 1.3 (1947–1949)",
+      "date": "1947–1949",
+      "title": "Truman Doctrine, Marshall Plan, Cominform & Comecon",
+      "pageRef": "Pupil Workbook • pp. 6–7",
+      "desc": "Analyse how Kennan’s Long Telegram, $400m aid to Greece and Turkey, and $13.3bn Marshall Aid provoked Stalin’s Cominform and Comecon.",
+      "sketchPrompt": "Marshall Aid dollars flowing into Western factories vs Cominform & Comecon barrier",
+      "sketchIdeas": ["📜 Truman Doctrine (Mar 1947)", "💵 $13.3bn Marshall Plan", "🚩 Cominform & Comecon"],
+      "conceptTitle": "Containment vs Counter-Blocs",
+      "branches": [
+        { "label": "US Policy", "value": "Active containment & $13.3bn European Recovery" },
+        { "label": "Soviet Reply", "value": "Condemned 'dollar imperialism'; banned satellites" },
+        { "label": "Consequence", "value": "Cominform (1947) & Comecon (1949) locked two camps" }
+      ],
+      "fullMissionText": "Turn to Pages 6–7 of your Pupil Workbook to evaluate how economic containment hardened Europe’s rival blocs."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_4",
+      "milestoneBadge": "Part 1.4 (1948–1949)",
+      "date": "1948–1949",
+      "title": "The Berlin Blockade, Airlift & Formation of NATO",
+      "pageRef": "Pupil Workbook • pp. 8–9",
+      "desc": "Explain why Bizonia’s Deutschmark triggered Stalin’s 1948 Berlin Blockade and how 277,569 airlift flights led to FRG/GDR division and NATO.",
+      "sketchPrompt": "Allied C-54 Skymaster flying coal along Berlin air corridors above blocked rails",
+      "sketchIdeas": ["💷 June 1948 Deutschmark", "✈️ 277,569 Airlift flights", "🛡️ FRG, GDR & NATO (1949)"],
+      "conceptTitle": "Berlin Airlift & NATO",
+      "branches": [
+        { "label": "Trigger", "value": "Trizonia & June 1948 Deutschmark currency reform" },
+        { "label": "Turning Point", "value": "318-day Allied Airlift defeated surface siege" },
+        { "label": "Consequence", "value": "Permanent FRG/GDR split & NATO (April 1949)" }
+      ],
+      "fullMissionText": "Turn to Pages 8–9 of your Pupil Workbook to trace how the Berlin crisis forged two Germanys and NATO."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "milestoneBadge": "Part 2.1 (1949–1953)",
+      "date": "1949–1953",
+      "title": "Cold War in Asia (I): Mao’s 1949 Victory & the Korean War",
+      "pageRef": "Pupil Workbook • pp. 10–11",
+      "desc": "Trace Mao Zedong’s 1949 Chinese Revolution, the 1950 Sino-Soviet Treaty, UN intervention at Inchon, Chinese entry, and the 1953 Korean armistice.",
+      "sketchPrompt": "38th Parallel dividing North & South Korea between Inchon landings and Yalu River",
+      "sketchIdeas": ["🇨🇳 Mao’s PRC & 1950 Treaty", "⚓ UN Inchon counter-strike", "🕊️ 1953 Panmunjom truce"],
+      "conceptTitle": "China 1949 & Korean War",
+      "branches": [
+        { "label": "Catalyst", "value": "China’s 1949 revolution & 1950 Sino-Soviet Pact" },
+        { "label": "Escalation", "value": "North Korean invasion, UN Inchon push & Chinese entry" },
+        { "label": "Impact", "value": "1953 DMZ stalemate & trebled NSC-68 US defence spending" }
+      ],
+      "fullMissionText": "Turn to Pages 10–11 of your Pupil Workbook to explain how events in China and Korea globalised containment."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "Part 2.2 (1954–1968)",
+      "date": "1954–1968",
+      "title": "Cold War in Asia (II): Dien Bien Phu & Early Vietnam",
+      "pageRef": "Pupil Workbook • pp. 12–13",
+      "desc": "Explain how France’s 1954 defeat at Dien Bien Phu, Domino Theory, Diem’s unpopular rule, and Vietcong guerrilla war drew America deeper into Vietnam.",
+      "sketchPrompt": "17th Parallel partition, Ho Chi Minh Trail, and Vietcong tunnel network",
+      "sketchIdeas": ["🏳️ Dien Bien Phu & Geneva (1954)", "🌿 Vietcong tunnels & Trail", "🚁 16,300 US advisers to troops"],
+      "conceptTitle": "Dien Bien Phu & Vietnam",
+      "branches": [
+        { "label": "French Exit", "value": "Giáp’s 1954 Dien Bien Phu win & 17th Parallel split" },
+        { "label": "US Entrapment", "value": "Domino Theory, Diem’s failures & cancelled 1956 vote" },
+        { "label": "Escalation", "value": "Vietcong guerrilla war & post-1964 US combat troops" }
+      ],
+      "fullMissionText": "Turn to Pages 12–13 of your Pupil Workbook to trace America’s step-by-step escalation in Vietnam."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "milestoneBadge": "Part 2.3 (1949–1969)",
+      "date": "1949–1969",
+      "title": "Arms Race, Warsaw Pact (1955) & the Space Race",
+      "pageRef": "Pupil Workbook • pp. 14–15",
+      "desc": "Connect H-bombs, the 1955 Warsaw Pact, ICBMs, and Polaris MAD deterrence with Sputnik (1957), Yuri Gagarin (1961), and Apollo 11 (1969).",
+      "sketchPrompt": "Sputnik 1 satellite & Polaris submarine beside Apollo 11 lunar module",
+      "sketchIdeas": ["💥 H-bombs & 1955 Warsaw Pact", "🛰️ Sputnik (1957) & Gagarin (1961)", "🌕 Polaris MAD & Apollo 11"],
+      "conceptTitle": "Arms & Space Race",
+      "branches": [
+        { "label": "Alliances", "value": "West Germany in NATO -> May 1955 Warsaw Pact" },
+        { "label": "Deterrence", "value": "30-min ICBMs & Polaris subs locked MAD balance" },
+        { "label": "Space Prestige", "value": "Sputnik & Gagarin answered by Apollo 11 (July 1969)" }
+      ],
+      "fullMissionText": "Turn to Pages 14–15 of your Pupil Workbook to link nuclear deterrence underground with rivalry in space."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_8",
+      "milestoneBadge": "Part 2.4 (1956–1960)",
+      "date": "1956–1960",
+      "title": "Khrushchev’s ‘Thaw’, Hungary (1956) & the U-2 Crisis (1960)",
+      "pageRef": "Pupil Workbook • pp. 16–17",
+      "desc": "Evaluate the limits of Khrushchev’s Peaceful Coexistence across the crushed 1956 Hungarian Uprising and Gary Powers’ May 1960 U-2 spy plane crisis.",
+      "sketchPrompt": "Hungarian holed flag & Soviet tank (1956) beside downed U-2 spy plane (1960)",
+      "sketchIdeas": ["🗣️ 1956 Secret Speech & Thaw", "🇭🇺 Nagy’s revolt & Soviet tanks", "🛩️ Gary Powers U-2 & Paris collapse"],
+      "conceptTitle": "Thaw, Hungary & U-2",
+      "branches": [
+        { "label": "Promise", "value": "De-Stalinisation & Peaceful Coexistence (Feb 1956)" },
+        { "label": "Budapest Red Line", "value": "Nagy’s Warsaw Pact exit crushed by 1,000 tanks" },
+        { "label": "Summit Ruin", "value": "1 May 1960 U-2 shootdown wrecked Paris talks" }
+      ],
+      "fullMissionText": "Turn to Pages 16–17 of your Pupil Workbook to judge why Khrushchev’s Thaw ended in tanks and summit collapse."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "milestoneBadge": "Part 3.1 (1961–1963)",
+      "date": "1961–1963",
+      "title": "The Berlin Crisis & Construction of the Berlin Wall (1961)",
+      "pageRef": "Pupil Workbook • pp. 18–19",
+      "desc": "Explain how East Germany’s 2.7m refugee brain drain and Vienna deadlock led to the 13 August 1961 Wall, Checkpoint Charlie, and JFK’s 1963 speech.",
+      "sketchPrompt": "Concrete wall & watchtower behind Brandenburg Gate vs Checkpoint Charlie tanks",
+      "sketchIdeas": ["🏃 2.7m GDR refugee brain drain", "🧱 13 Aug 1961 wire & Wall", "🎤 Checkpoint Charlie & 1963 speech"],
+      "conceptTitle": "The Berlin Wall (1961)",
+      "branches": [
+        { "label": "Cause", "value": "2.7m skilled East Germans fleeing via West Berlin" },
+        { "label": "Crisis", "value": "13 Aug 1961 closure & Oct Checkpoint Charlie tanks" },
+        { "label": "Impact", "value": "Saved GDR economy; handed West moral victory" }
+      ],
+      "fullMissionText": "Turn to Pages 18–19 of your Pupil Workbook to weigh why the Berlin Wall solved a crisis yet shamed Communism."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "milestoneBadge": "Part 3.2 (1959–1963)",
+      "date": "1959–1963",
+      "title": "Cuba: Castro, Bay of Pigs (1961) & Cuban Missile Crisis (1962)",
+      "pageRef": "Pupil Workbook • pp. 20–21",
+      "desc": "Trace Castro’s 1959 revolution, the 1961 Bay of Pigs fiasco, October 1962’s thirteen-day naval quarantine, and the 1963 Hotline and Test Ban Treaty.",
+      "sketchPrompt": "Naval quarantine ring around Cuba beside White House–Kremlin Hotline teletype",
+      "sketchIdeas": ["🇨🇺 Castro (1959) & Bay of Pigs", "🚢 Oct 1962 quarantine & B-59", "☎️ Hotline & 1963 Test Ban"],
+      "conceptTitle": "Cuban Missile Crisis",
+      "branches": [
+        { "label": "Build-Up", "value": "US embargo, failed Bay of Pigs & Soviet MRBMs in Cuba" },
+        { "label": "Thirteen Days", "value": "Naval quarantine, Arkhipov’s veto & secret Turkey deal" },
+        { "label": "Outcome", "value": "1963 Hotline, Limited Test Ban & Khrushchev’s fall" }
+      ],
+      "fullMissionText": "Turn to Pages 20–21 of your Pupil Workbook to analyse why nuclear brinkmanship over Cuba birthed safer rules."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_11",
+      "milestoneBadge": "Part 3.3 (1968)",
+      "date": "1968",
+      "title": "The Prague Spring (1968), Invasion & Brezhnev Doctrine",
+      "pageRef": "Pupil Workbook • pp. 22–23",
+      "desc": "Explain Dubček’s ‘socialism with a human face’, the August 1968 invasion by 500,000 Warsaw Pact troops, the Brezhnev Doctrine, and Communist splits.",
+      "sketchPrompt": "Unarmed Czech citizens facing Warsaw Pact tanks under Brezhnev Doctrine banner",
+      "sketchIdeas": ["🌸 Dubček’s free-press reforms", "🛡️ Aug 1968 invasion (500k troops)", "📜 Brezhnev Doctrine & China split"],
+      "conceptTitle": "Prague Spring & Doctrine",
+      "branches": [
+        { "label": "Reforms", "value": "Abolished censorship while staying inside Warsaw Pact" },
+        { "label": "Crackdown", "value": "500,000 Pact troops & Husák’s 'normalisation'" },
+        { "label": "Consequence", "value": "Nov 1968 Brezhnev Doctrine & deeper Sino-Soviet split" }
+      ],
+      "fullMissionText": "Turn to Pages 22–23 of your Pupil Workbook to explain why Moscow crushed Prague despite Warsaw Pact loyalty."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "milestoneBadge": "Part 3.4 (1968–May 1972)",
+      "date": "1968–May 1972",
+      "title": "Human Rights, Sources of Tension & Détente / SALT I (1972)",
+      "pageRef": "Pupil Workbook • pp. 24–25",
+      "desc": "Weigh ongoing Soviet human-rights repression against Vietnam costs, Soviet grain needs, Ostpolitik, Nixon’s 1972 China trip, and May 1972’s SALT I.",
+      "sketchPrompt": "Triangle linking Washington, Beijing & Moscow above the May 1972 SALT I treaty",
+      "sketchIdeas": ["✍️ Sakharov & Solzhenitsyn samizdat", "🐼 Nixon in Beijing & Ostpolitik", "🕊️ SALT I signed (26 May 1972)"],
+      "conceptTitle": "Détente & SALT I (1972)",
+      "branches": [
+        { "label": "Continuing Friction", "value": "Proxy wars & KGB persecution of Soviet dissidents" },
+        { "label": "Drivers of Thaw", "value": "Vietnam exhaustion, USSR grain needs, Ostpolitik & China" },
+        { "label": "May 1972 Cap", "value": "SALT I ABM Treaty & 5-year launcher freeze (not MIRVs)" }
+      ],
+      "fullMissionText": "Turn to Pages 24–25 of your Pupil Workbook to judge how far Détente and SALT I transformed the Cold War by May 1972."
+    }
   ]
 };

@@ -1,0 +1,2969 @@
+{
+  "unit_id": "aqa_america_opportunity",
+  "lessons": {
+    "aqa_america_opportunity_l01": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "economic boom",
+            "bullet": "economic boom → Moving Assembly Line, cutting Model T prices from $850 to $295"
+          },
+          {
+            "hint": "Henry Ford",
+            "bullet": "Henry Ford → <p class=\"prose-p\">Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by"
+          },
+          {
+            "hint": "motor industry",
+            "bullet": "motor industry → At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast"
+          },
+          {
+            "hint": "mass production",
+            "bullet": "mass production → Lowered prices sharply and drove huge demand for glass, rubber, steel, petrol, and paved roads"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Consumerism, Advertising & Hire Purchase → Why did advertising and hire purchase transform everyday American consumerism?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie economic boom directly to the question with precise American facts",
+        "prose_hash": "5395834c8f",
+        "prose_fp": "e519a4da",
+        "question_hash": "be4ccc3dd8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "consumerism",
+            "bullet": "consumerism → Hire Purchase Credit, allowing families to buy radios and fridges in instalments"
+          },
+          {
+            "hint": "advertising",
+            "bullet": "advertising → <p class=\"prose-p\">Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America"
+          },
+          {
+            "hint": "hire purchase",
+            "bullet": "hire purchase → Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent"
+          },
+          {
+            "hint": "electrification",
+            "bullet": "electrification → Enabled ordinary wage earners to afford modern electric appliances through weekly instalment debt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Republican Policies & the Stock Market Boom → How did Republican policies encourage industrial growth and the stock market boom?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1922–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1922–1929 and tie consumerism directly to the question with precise American facts",
+        "prose_hash": "faf20f9e94",
+        "prose_fp": "5fd125f6",
+        "question_hash": "4954dc3453"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Republican policies",
+            "bullet": "Republican policies → Fordney-McCumber Tariff & Tax Cuts, shielding US firms from foreign rivals"
+          },
+          {
+            "hint": "laissez-faire",
+            "bullet": "laissez-faire → <p class=\"prose-p\">Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly"
+          },
+          {
+            "hint": "tariffs",
+            "bullet": "tariffs → Under Coolidge’s motto \"the business of America is business\", <strong>Republican policies</strong> rested on three pillars"
+          },
+          {
+            "hint": "tax cuts",
+            "bullet": "tax cuts → Pumped vast profits into corporate shares while encouraging ordinary citizens to speculate on borrowed credit"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Farmers & Old Industries Left Behind → Why did farmers and workers in old industries miss out on 1920s prosperity?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1921–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1921–1929 and tie Republican policies directly to the question with precise American facts",
+        "prose_hash": "1bb101da3e",
+        "prose_fp": "a9f0de54",
+        "question_hash": "d2d371747d"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "farmers",
+            "bullet": "farmers → European Farm Recovery & Synthetic Fibres, slashing crop and coal prices"
+          },
+          {
+            "hint": "overproduction",
+            "bullet": "overproduction → <p class=\"prose-p\">Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in"
+          },
+          {
+            "hint": "falling prices",
+            "bullet": "falling prices → Thirty million <strong>farmers</strong> faced devastating hardship after 1920"
+          },
+          {
+            "hint": "old industries",
+            "bullet": "old industries → Locked half of America out of prosperity as farm incomes halved and traditional mining towns sank into poverty"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Deepening Inequalities of Wealth Across America → How deep were inequalities of wealth across the United States by 1929?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie farmers directly to the question with precise American facts",
+        "prose_hash": "49d2e12e17",
+        "prose_fp": "5f5530ca",
+        "question_hash": "8be34e25c5"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "inequalities of wealth",
+            "bullet": "inequalities of wealth → Corporate profits jumped sixty per cent while industrial wages crept up slowly"
+          },
+          {
+            "hint": "poverty line",
+            "bullet": "poverty line → <p class=\"prose-p\">By 1929, glaring <strong>inequalities of wealth</strong> split the United States into two separate nations"
+          },
+          {
+            "hint": "regional divide",
+            "bullet": "regional divide → While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly"
+          },
+          {
+            "hint": "Great Migration",
+            "bullet": "Great Migration → Richest five per cent took one-third of income; forty-two per cent of households earned under $1,500, leaving workers"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Farmers & Old Industries Left Behind → Locked half of America out of prosperity as farm incomes halved and traditional mining towns sank into poverty."
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.1",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie inequalities of wealth directly to the question with precise American facts",
+        "prose_hash": "5a88e65452",
+        "prose_fp": "8c6f1573",
+        "question_hash": "5112756104"
+      }
+    ],
+    "aqa_america_opportunity_l02": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "popular culture",
+            "bullet": "popular culture → The Jazz Singer, ushering in synchronised sound \"talkies\""
+          },
+          {
+            "hint": "entertainment",
+            "bullet": "entertainment → <p class=\"prose-p\">Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>"
+          },
+          {
+            "hint": "jazz",
+            "bullet": "jazz → African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem"
+          },
+          {
+            "hint": "cinema",
+            "bullet": "cinema → United city crowds around shared Hollywood stars and African American musical rhythms for the first time"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Radio, Spectator Sport & the Motor Car → In what ways did radio, sport, and the motor car change leisure habits?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie popular culture directly to the question with precise American facts",
+        "prose_hash": "c38d0e1a49",
+        "prose_fp": "10287039",
+        "question_hash": "00c99f51c5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "radio",
+            "bullet": "radio → 600 Radio Stations & 10m Radio Sets, beaming sport and jazz nationwide"
+          },
+          {
+            "hint": "sport",
+            "bullet": "sport → <p class=\"prose-p\">Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family"
+          },
+          {
+            "hint": "motor car",
+            "bullet": "motor car → After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into"
+          },
+          {
+            "hint": "national culture",
+            "bullet": "national culture → Connected isolated towns to coast-to-coast broadcasts while giving young people weekend mobility in cars"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Vote & New Jobs for Urban Women → What political and employment gains did women make in the 1920s?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie radio directly to the question with precise American facts",
+        "prose_hash": "adcd661e39",
+        "prose_fp": "87558c19",
+        "question_hash": "0aa7b914e7"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "new jobs",
+            "bullet": "new jobs → 19th Amendment & Office Expansion, lifting female workers to 10.6 million"
+          },
+          {
+            "hint": "changing lives of women",
+            "bullet": "changing lives of women → <p class=\"prose-p\">In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of"
+          },
+          {
+            "hint": "19th Amendment",
+            "bullet": "19th Amendment → Alongside legal citizenship came sweeping shifts in employment"
+          },
+          {
+            "hint": "office work",
+            "bullet": "office work → Gave single urban women independent wages and legal voting rights, though senior leadership remained blocked"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "‘Flappers’ & Urban Social Freedom → How did ‘flappers’ challenge traditional expectations of women in cities?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie new jobs directly to the question with precise American facts",
+        "prose_hash": "415f289d11",
+        "prose_fp": "c8a2c47b",
+        "question_hash": "d139af02af"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "flappers",
+            "bullet": "flappers → Bobbed Hair, Short Skirts & Jazz Clubs, defying pre-war chaperones"
+          },
+          {
+            "hint": "urban freedom",
+            "bullet": "urban freedom → <p class=\"prose-p\">For young, mostly middle-class city women, the 1920s brought dramatic personal liberation"
+          },
+          {
+            "hint": "divorce rate",
+            "bullet": "divorce rate → Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and"
+          },
+          {
+            "hint": "traditionalists",
+            "bullet": "traditionalists → Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Urban Freedom vs Rural & Working-Class Reality → Why did rural and working-class women experience far less freedom than ‘flappers’?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie flappers directly to the question with precise American facts",
+        "prose_hash": "1e182ca5ca",
+        "prose_fp": "49f0aea9",
+        "question_hash": "58f74f6e0a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "contrast",
+            "bullet": "contrast → Rural Poverty & Unwired Homes, keeping most women tied to heavy labour"
+          },
+          {
+            "hint": "urban freedom",
+            "bullet": "urban freedom → <p class=\"prose-p\">Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or"
+          },
+          {
+            "hint": "rural or working-class reality",
+            "bullet": "rural or working-class reality → Flapper fashion required spare cash, leisure hours, and city anonymity"
+          },
+          {
+            "hint": "rural",
+            "bullet": "rural → Exposed that flapper glamour touched mainly affluent city youth while most mothers and rural women worked tirelessly"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "‘Flappers’ & Urban Social Freedom → Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches."
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.2",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie contrast directly to the question with precise American facts",
+        "prose_hash": "f8fd6a0b01",
+        "prose_fp": "9276e2b1",
+        "question_hash": "b02751686f"
+      }
+    ],
+    "aqa_america_opportunity_l03": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Prohibition",
+            "bullet": "Prohibition → 18th Amendment & Volstead Act, outlawing drinks above 0.5% alcohol in January 1920"
+          },
+          {
+            "hint": "18th Amendment",
+            "bullet": "18th Amendment → <p class=\"prose-p\">In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>"
+          },
+          {
+            "hint": "Volstead Act",
+            "bullet": "Volstead Act → Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing"
+          },
+          {
+            "hint": "moral",
+            "bullet": "moral → Banned the manufacture, sale, and transport of alcohol nationwide while leaving millions of city drinkers angry"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Speakeasies, Bootleggers & Homemade Moonshine → How did speakeasies and bootleggers keep illegal alcohol flowing across America?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from 1919–1920 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1920 and tie Prohibition directly to the question with precise American facts",
+        "prose_hash": "c7534265c6",
+        "prose_fp": "f8a1b719",
+        "question_hash": "61e8b0f1ad"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "speakeasies",
+            "bullet": "speakeasies → Mass Public Disobedience, supporting 32,000 hidden New York speakeasies"
+          },
+          {
+            "hint": "bootleggers",
+            "bullet": "bootleggers → <p class=\"prose-p\">Far from drying up thirst, Prohibition drove drinking underground"
+          },
+          {
+            "hint": "moonshine",
+            "bullet": "moonshine → Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered"
+          },
+          {
+            "hint": "smuggling",
+            "bullet": "smuggling → Turned millions of respectable citizens into regular lawbreakers while flooding gangs with untaxed cash"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Weak Enforcement & Widespread Police Corruption → Why were federal agents and local police unable to stop illegal alcohol?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie speakeasies directly to the question with precise American facts",
+        "prose_hash": "8d6300c407",
+        "prose_fp": "c68270cb",
+        "question_hash": "3663b329d5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "corruption",
+            "bullet": "corruption → 1,500 Underpaid Agents, patrolled 18,700 miles of borders on $2,500 pay"
+          },
+          {
+            "hint": "underfunded agents",
+            "bullet": "underfunded agents → <p class=\"prose-p\">Enforcing Prohibition proved impossible from day one"
+          },
+          {
+            "hint": "Bribery",
+            "bullet": "Bribery → Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles"
+          },
+          {
+            "hint": "Chicago & NYC",
+            "bullet": "Chicago & NYC → Made honest policing nearly impossible as gangsters outspent the federal government ten to one"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Al Capone, Gangsterism & the St Valentine’s Day Massacre → How did Al Capone build his criminal empire and shock America in 1929?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie corruption directly to the question with precise American facts",
+        "prose_hash": "fccd32f516",
+        "prose_fp": "2942a849",
+        "question_hash": "e117ec8c70"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Al Capone",
+            "bullet": "Al Capone → St Valentine’s Day Massacre, gunning down seven rival gangsters"
+          },
+          {
+            "hint": "St Valentines Day Massacre",
+            "bullet": "St Valentines Day Massacre → <p class=\"prose-p\">Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities"
+          },
+          {
+            "hint": "organised crime",
+            "bullet": "organised crime → The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year"
+          },
+          {
+            "hint": "intimidation",
+            "bullet": "intimidation → Shocked the American public by revealing how bootleg wealth funded ruthless submachine-gun terror"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Why Prohibition Failed & the 21st Amendment → Why did Prohibition fail and get repealed by the 21st Amendment in 1933?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from 1925–1931 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1925–1931 and tie Al Capone directly to the question with precise American facts",
+        "prose_hash": "fd7fdb7453",
+        "prose_fp": "0c3574ce",
+        "question_hash": "58bc21c5ab"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "why Prohibition failed",
+            "bullet": "why Prohibition failed → Great Depression & 21st Amendment, legalising alcohol for jobs and taxes"
+          },
+          {
+            "hint": "21st Amendment",
+            "bullet": "21st Amendment → <p class=\"prose-p\">Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income"
+          },
+          {
+            "hint": "tax evasion",
+            "bullet": "tax evasion → In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison"
+          },
+          {
+            "hint": "Great Depression",
+            "bullet": "Great Depression → Ended the thirteen-year ban so legal breweries could create jobs and tax revenue during the Depression"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Al Capone, Gangsterism & the St Valentine’s Day Massacre → Shocked the American public by revealing how bootleg wealth funded ruthless submachine-gun terror."
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.3",
+            "bullet": "Anchor specific names and dates from 1931–1933 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1931–1933 and tie why Prohibition failed directly to the question with precise American facts",
+        "prose_hash": "a385083a9d",
+        "prose_fp": "70d3370f",
+        "question_hash": "8a70c1d74e"
+      }
+    ],
+    "aqa_america_opportunity_l04": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Red Scare",
+            "bullet": "Red Scare → 1917 Russian Revolution & 1919 Strikes, igniting panic over foreign radicals"
+          },
+          {
+            "hint": "Palmer Raids",
+            "bullet": "Palmer Raids → <p class=\"prose-p\">Although America boasted of its \"Open Door\" to newcomers, fears of foreign radicals boiled over in 1919"
+          },
+          {
+            "hint": "deportation",
+            "bullet": "deportation → Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay"
+          },
+          {
+            "hint": "strikes",
+            "bullet": "strikes → Linked foreign immigrants directly to communist subversion and crushed early postwar trade union protests"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Closing the Door: 1921 & 1924 Immigration Restrictions → How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from 1919–1921 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1919–1921 and tie Red Scare directly to the question with precise American facts",
+        "prose_hash": "e1e738624f",
+        "prose_fp": "a6c8462b",
+        "question_hash": "9cebd40e2e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "immigration restrictions",
+            "bullet": "immigration restrictions → Emergency Quota Act & National Origins Act, slashing southern/eastern entry"
+          },
+          {
+            "hint": "Emergency Quota Act 1921",
+            "bullet": "Emergency Quota Act 1921 → <p class=\"prose-p\">Anti-immigrant hostility quickly hardened into permanent law"
+          },
+          {
+            "hint": "National Origins Act 1924",
+            "bullet": "National Origins Act 1924 → Many White Anglo-Saxon Protestant Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Favoured White Anglo-Saxon Protestants from northern Europe while virtually barring Italians, Poles, Jews, and Asians"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "The Trial of Sacco and Vanzetti → Why did the trial and execution of Sacco and Vanzetti divide public opinion?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from 1921–1924 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1921–1924 and tie immigration restrictions directly to the question with precise American facts",
+        "prose_hash": "e01f96904d",
+        "prose_fp": "f5962d3b",
+        "question_hash": "1e683d817d"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Sacco and Vanzetti",
+            "bullet": "Sacco and Vanzetti → 1920 Braintree Robbery Trial, executing two Italian anarchists on shaky evidence"
+          },
+          {
+            "hint": "anarchists",
+            "bullet": "anarchists → <p class=\"prose-p\">Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>"
+          },
+          {
+            "hint": "prejudice",
+            "bullet": "prejudice → In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts"
+          },
+          {
+            "hint": "1927 execution",
+            "bullet": "1927 execution → Demonstrated worldwide that Red Scare and anti-immigrant prejudice could override fair justice inside US courts"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Jim Crow Laws, Segregation, Lynching & Great Migration → How did Jim Crow laws and racial violence harm African Americans?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from 1920–1927 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1927 and tie Sacco and Vanzetti directly to the question with precise American facts",
+        "prose_hash": "023116bece",
+        "prose_fp": "3475d297",
+        "question_hash": "e33aeedc54"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "racial tension",
+            "bullet": "racial tension → Plessy Segregation & Mob Lynching, driving 1.5 million Black citizens north"
+          },
+          {
+            "hint": "Jim Crow laws",
+            "bullet": "Jim Crow laws → <p class=\"prose-p\">Severe <strong>racial tension</strong> scarred every region of 1920s America"
+          },
+          {
+            "hint": "segregation",
+            "bullet": "segregation → Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black"
+          },
+          {
+            "hint": "lynching",
+            "bullet": "lynching → Trapped Black southerners in second-class citizenship while northern migration sparked fierce competition for housing and jobs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Revival of the Ku Klux Klan → Why did the Ku Klux Klan grow to millions—and why did it decline?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from 1920–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1920–1929 and tie racial tension directly to the question with precise American facts",
+        "prose_hash": "ff7c3e3eb0",
+        "prose_fp": "5503064d",
+        "question_hash": "e3864bfc40"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Ku Klux Klan",
+            "bullet": "Ku Klux Klan → 1915 Film Birth of a Nation & Anti-Immigrant Fear, swelling KKK ranks to 5 million"
+          },
+          {
+            "hint": "WASP supremacy",
+            "bullet": "WASP supremacy → <p class=\"prose-p\">Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong>"
+          },
+          {
+            "hint": "terror",
+            "bullet": "terror → Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded"
+          },
+          {
+            "hint": "1925 scandal",
+            "bullet": "1925 scandal → Turned white supremacy into a mainstream national movement targeting Black Americans, Jews, Catholics, and immigrants"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Jim Crow Laws, Segregation, Lynching & Great Migration → Trapped Black southerners in second-class citizenship while northern migration sparked fierce competition for housing and jobs."
+          },
+          {
+            "hint": "AQA Paper 1A KT 1.4",
+            "bullet": "Anchor specific names and dates from 1915–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1915–1929 and tie Ku Klux Klan directly to the question with precise American facts",
+        "prose_hash": "8797471321",
+        "prose_fp": "4364183e",
+        "question_hash": "dbe714e0d9"
+      }
+    ],
+    "aqa_america_opportunity_l05": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "speculation",
+            "bullet": "speculation → Buying on the margin left twenty billion dollars of share value balanced on borrowed credit"
+          },
+          {
+            "hint": "Wall Street Crash",
+            "bullet": "Wall Street Crash → <p class=\"prose-p\">Beneath the glitter of 1929 lay dangerous financial <strong>speculation</strong>"
+          },
+          {
+            "hint": "buying on the margin",
+            "bullet": "buying on the margin → Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving"
+          },
+          {
+            "hint": "overproduction",
+            "bullet": "overproduction → Left stock prices dangerously inflated far above real company profits and factory orders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Black Tuesday, Bank Failures & Mass Unemployment → How did Black Tuesday spark bank failures and mass unemployment?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from 1927–1929 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1927–1929 and tie speculation directly to the question with precise American facts",
+        "prose_hash": "484a94afaa",
+        "prose_fp": "fa80f00d",
+        "question_hash": "b2c179f136"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Black Tuesday",
+            "bullet": "Black Tuesday → Sixteen million shares dumped on Black Tuesday wiped out fortunes and triggered nationwide bank runs"
+          },
+          {
+            "hint": "bank failures",
+            "bullet": "bank failures → <p class=\"prose-p\">In late October 1929, nervous investors began selling, and confidence snapped"
+          },
+          {
+            "hint": "mass unemployment",
+            "bullet": "mass unemployment → On Thursday 24 October, nearly thirteen million shares changed hands as prices plunged"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Shattered credit across America, starving businesses of loans and throwing millions out of work"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Breadlines, Hoovervilles & Urban Despair → What hardships hit jobless families in breadlines and Hoovervilles?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from Oct 1929 – 1931 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside Oct 1929 – 1931 and tie Black Tuesday directly to the question with precise American facts",
+        "prose_hash": "0eef635a37",
+        "prose_fp": "7ea616f0",
+        "question_hash": "00976933f4"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "breadlines",
+            "bullet": "breadlines → Zero national unemployment insurance forced sacked workers onto charity breadlines and into shanty towns"
+          },
+          {
+            "hint": "Hoovervilles",
+            "bullet": "Hoovervilles → <p class=\"prose-p\">With no national unemployment insurance, job losses plunged city families into immediate destitution"
+          },
+          {
+            "hint": "mass unemployment",
+            "bullet": "mass unemployment → Tens of thousands queued daily in freezing <strong>breadlines</strong> outside church halls and charities for watery soup and stale"
+          },
+          {
+            "hint": "soup kitchens",
+            "bullet": "soup kitchens → Made federal inaction visible in every major American city and bred bitter anger against the President"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Farmers, Foreclosures & the Dust Bowl → Why did falling crop prices and the Dust Bowl ruin rural farmers?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from 1930–1933 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1933 and tie breadlines directly to the question with precise American facts",
+        "prose_hash": "2550fd6a6d",
+        "prose_fp": "434bf9b6",
+        "question_hash": "7ab1878a85"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "farmers",
+            "bullet": "farmers → Wheat fell to thirty cents a bushel and cotton tumbled below five cents a pound, while deep ploughing"
+          },
+          {
+            "hint": "Dust Bowl",
+            "bullet": "Dust Bowl → <p class=\"prose-p\">In the countryside, <strong>farmers</strong> faced catastrophe atop their earlier 1920s debts"
+          },
+          {
+            "hint": "foreclosures",
+            "bullet": "foreclosures → As hungry city shoppers bought less food, wheat sank to thirty cents a bushel and cotton tumbled below"
+          },
+          {
+            "hint": "Okies",
+            "bullet": "Okies → Severe drought across Oklahoma, Kansas, and Texas created black blizzards across the Dust Bowl, forcing 2.5 million Okies"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Herbert Hoover, the Bonus Army & the 1932 Election → Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from 1931–1935 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1931–1935 and tie farmers directly to the question with precise American facts",
+        "prose_hash": "86a60ffcf7",
+        "prose_fp": "70a527f0",
+        "question_hash": "a259be0eb9"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Herbert Hoover",
+            "bullet": "Herbert Hoover → Hoover’s reliance on rugged individualism and the violent eviction of the Bonus Army doomed him in 1932"
+          },
+          {
+            "hint": "rugged individualism",
+            "bullet": "rugged individualism → <p class=\"prose-p\">Republican President <strong>Herbert Hoover</strong> struggled to break free from conservative beliefs"
+          },
+          {
+            "hint": "Bonus Army",
+            "bullet": "Bonus Army → He feared direct federal handouts would sap character and weaken initiative"
+          },
+          {
+            "hint": "Franklin D. Roosevelt",
+            "bullet": "Franklin D. Roosevelt → Persuaded voters across 42 states to reject Republican inaction and elect Franklin D. Roosevelt"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Farmers, Foreclosures & the Dust Bowl → Severe drought across Oklahoma, Kansas, and Texas created black blizzards across the Dust Bowl, forcing 2.5 million Okies west to California."
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.1",
+            "bullet": "Anchor specific names and dates from 1932 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1932 and tie Herbert Hoover directly to the question with precise American facts",
+        "prose_hash": "268d9bc6f4",
+        "prose_fp": "d1496983",
+        "question_hash": "6ac73977fc"
+      }
+    ],
+    "aqa_america_opportunity_l06": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Franklin D. Roosevelt",
+            "bullet": "Franklin D. Roosevelt → Four-day bank holiday and warm Fireside Chats persuaded savers to put money back into reopened banks"
+          },
+          {
+            "hint": "Hundred Days",
+            "bullet": "Hundred Days → <p class=\"prose-p\">Sworn in on 4 March 1933, <strong>Franklin D"
+          },
+          {
+            "hint": "Emergency Banking Act",
+            "bullet": "Emergency Banking Act → Roosevelt</strong> told anxious Americans that \"the only thing we have to fear is fear itself\""
+          },
+          {
+            "hint": "Fireside Chats",
+            "bullet": "Fireside Chats → Halted banking panic immediately and built broad public trust for fifteen sweeping relief laws"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Immediate Relief: The CCC, FERA & CWA → How did Alphabet Agencies like FERA and the CCC aid relief?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from March – June 1933 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside March – June 1933 and tie Franklin D. Roosevelt directly to the question with precise American facts",
+        "prose_hash": "be9f0c6342",
+        "prose_fp": "9f4f9678",
+        "question_hash": "a424b5f13f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Alphabet Agencies",
+            "bullet": "Alphabet Agencies → Creating direct federal jobs and grants broke sharply with Republican reliance on local charity"
+          },
+          {
+            "hint": "CCC",
+            "bullet": "CCC → <p class=\"prose-p\">Alongside saving banks, Roosevelt created relief bureaus nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials"
+          },
+          {
+            "hint": "FERA",
+            "bullet": "FERA → Harry Hopkins led the Federal Emergency Relief Administration"
+          },
+          {
+            "hint": "relief",
+            "bullet": "relief → Put cash quickly into struggling families’ pockets while planting forests and building rural infrastructure"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Recovery for Farms, Factories & Valleys: AAA, NRA & TVA → How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor regions?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from 1933–1934 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1934 and tie Alphabet Agencies directly to the question with precise American facts",
+        "prose_hash": "cea5bf273c",
+        "prose_fp": "c1193bcf",
+        "question_hash": "05268ee230"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "AAA",
+            "bullet": "AAA → Federal planning set farm limits, industrial minimum wages, and built hydroelectric dams across seven poor states"
+          },
+          {
+            "hint": "NRA",
+            "bullet": "NRA → <p class=\"prose-p\">To cure farm overproduction, the Agricultural Adjustment Administration paid farmers subsidies to plough up cotton and cull"
+          },
+          {
+            "hint": "TVA",
+            "bullet": "TVA → Higher prices doubled farm incomes by 1936, though evicted sharecroppers suffered badly"
+          },
+          {
+            "hint": "Dust Bowl",
+            "bullet": "Dust Bowl → Stabilised crop prices and factory pay while bringing cheap electricity to the impoverished rural South"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Second New Deal: WPA & the Wagner Act → Why did the 1935 Second New Deal widen federal work and trade union protections?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from 1933–1936 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1936 and tie AAA directly to the question with precise American facts",
+        "prose_hash": "c67e83c24b",
+        "prose_fp": "cd9bdbdb",
+        "question_hash": "4ec9112044"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Second New Deal",
+            "bullet": "Second New Deal → Persistent unemployment and Supreme Court rulings pushed FDR into a bolder Second New Deal in 1935"
+          },
+          {
+            "hint": "WPA",
+            "bullet": "WPA → <p class=\"prose-p\">By 1935, critics warned that recovery remained too slow, with ten million still unemployed and judges blocking"
+          },
+          {
+            "hint": "Wagner Act",
+            "bullet": "Wagner Act → In response, Roosevelt launched a bolder <strong>Second New Deal</strong> focused on lasting social justice"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Funded eight million public-works jobs and guaranteed workers the legal right to join independent trade unions"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Social Security Act & Long-Term Reform → How did the 1935 Social Security Act change welfare despite limits?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from 1935 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1935 and tie Second New Deal directly to the question with precise American facts",
+        "prose_hash": "ada68b3312",
+        "prose_fp": "fca6705a",
+        "question_hash": "f892e83434"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Social Security Act",
+            "bullet": "Social Security Act → America passed its first federal system of pensions, unemployment insurance, and child disability aid"
+          },
+          {
+            "hint": "Second New Deal",
+            "bullet": "Second New Deal → <p class=\"prose-p\">Before 1935, the United States had no national pension or unemployment scheme"
+          },
+          {
+            "hint": "Frances Perkins",
+            "bullet": "Frances Perkins → Guided by Frances Perkins—the first female Cabinet minister in US history—Roosevelt signed the landmark <strong>Social Security Act</strong> in"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Established a lasting welfare baseline in the United States, even though farm and domestic workers were excluded"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "The Second New Deal: WPA & the Wagner Act → Funded eight million public-works jobs and guaranteed workers the legal right to join independent trade unions."
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.2",
+            "bullet": "Anchor specific names and dates from 1935–1938 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1935–1938 and tie Social Security Act directly to the question with precise American facts",
+        "prose_hash": "7eb0865152",
+        "prose_fp": "b4e8ce1a",
+        "question_hash": "c98e439132"
+      }
+    ],
+    "aqa_america_opportunity_l07": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "industrial workers",
+            "bullet": "industrial workers → The Wagner Act tripled union membership, though violent clashes and the 1937 \"Roosevelt Recession\" persisted"
+          },
+          {
+            "hint": "Wagner Act",
+            "bullet": "Wagner Act → <p class=\"prose-p\">For <strong>industrial workers</strong>, the New Deal delivered historic union power alongside stubborn insecurity"
+          },
+          {
+            "hint": "unions",
+            "bullet": "unions → Backed by the 1935 Wagner Act, John L"
+          },
+          {
+            "hint": "Roosevelt Recession",
+            "bullet": "Roosevelt Recession → Gave organised factory workers stronger bargaining power, even as millions stayed jobless until wartime"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Mixed Results for Women & African Americans → Why did the New Deal bring only limited progress for women and African Americans?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1935–1939 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1935–1939 and tie industrial workers directly to the question with precise American facts",
+        "prose_hash": "b4982ec6df",
+        "prose_fp": "f6019b7b",
+        "question_hash": "86b45976ad"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "women",
+            "bullet": "women → Female and Black advisers entered Washington, yet New Deal agencies tolerated lower wages and southern segregation"
+          },
+          {
+            "hint": "African Americans",
+            "bullet": "African Americans → <p class=\"prose-p\">For <strong>women</strong>, the New Deal brought symbolic breakthroughs alongside traditional prejudice"
+          },
+          {
+            "hint": "Mary McLeod Bethune",
+            "bullet": "Mary McLeod Bethune → Labour Minister Frances Perkins and First Lady Eleanor Roosevelt fought tirelessly for equal working rules"
+          },
+          {
+            "hint": "Frances Perkins",
+            "bullet": "Frances Perkins → Opened important federal jobs and political influence while failing to dismantle racial discrimination or gender pay gaps"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Indigenous Americans & the Indian New Deal → How did the 1934 \"Indian Reorganization Act\" change life for Indigenous Americans?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1933–1940 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1940 and tie women directly to the question with precise American facts",
+        "prose_hash": "1fac30f4e0",
+        "prose_fp": "2b3f115d",
+        "question_hash": "cf41358f25"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Indigenous Americans",
+            "bullet": "Indigenous Americans → Ending forced land allotment allowed tribes to rebuild self-rule and protect remaining reservations"
+          },
+          {
+            "hint": "Indian Reorganization Act",
+            "bullet": "Indian Reorganization Act → <p class=\"prose-p\"><strong>Indigenous Americans</strong> experienced an important reversal of decades of destructive assimilation policy"
+          },
+          {
+            "hint": "John Collier",
+            "bullet": "John Collier → Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Stopped sixty years of reservation land losses while still leaving widespread poverty and federal oversight"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Critics from Left & Right: Long, Coughlin & Business Leaders → Why did Huey Long, Father Coughlin, and business leaders oppose FDR?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1934–1940 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1934–1940 and tie Indigenous Americans directly to the question with precise American facts",
+        "prose_hash": "07d155a175",
+        "prose_fp": "6501fe04",
+        "question_hash": "7352f14507"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Huey Long",
+            "bullet": "Huey Long → Left-wing populists claimed the New Deal did too little for the poor, while conservatives called it creeping socialism"
+          },
+          {
+            "hint": "Share Our Wealth",
+            "bullet": "Share Our Wealth → <p class=\"prose-p\">Roosevelt faced blistering opposition from the left for failing to end inequality"
+          },
+          {
+            "hint": "Father Coughlin",
+            "bullet": "Father Coughlin → Dynamic Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, rallying over four million followers behind a"
+          },
+          {
+            "hint": "Republicans",
+            "bullet": "Republicans → Squeezed Roosevelt from opposite political wings and forced him to design bolder Second New Deal reforms"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Supreme Court Showdown → Why did the Supreme Court clash with FDR between 1935 and 1937?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1934–1936 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1934–1936 and tie Huey Long directly to the question with precise American facts",
+        "prose_hash": "d003b436a3",
+        "prose_fp": "259db3eb",
+        "question_hash": "00fd4a52a2"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Supreme Court",
+            "bullet": "Supreme Court → Judges struck down the NRA and AAA as unconstitutional, provoking FDR’s backfired \"court-packing\" plan"
+          },
+          {
+            "hint": "NRA",
+            "bullet": "NRA → <p class=\"prose-p\">Roosevelt’s toughest opponent was not Congress, but the nine elderly judges of the US <strong>Supreme Court</strong>"
+          },
+          {
+            "hint": "AAA",
+            "bullet": "AAA → Conservative Republicans appointed before 1933 dominated the bench and struck down eleven New Deal measures between 1935 and"
+          },
+          {
+            "hint": "court-packing",
+            "bullet": "court-packing → Capped the expansion of New Deal agencies after Congress defeated FDR’s attempt to add extra judges"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Critics from Left & Right: Long, Coughlin & Business Leaders → Squeezed Roosevelt from opposite political wings and forced him to design bolder Second New Deal reforms."
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.3",
+            "bullet": "Anchor specific names and dates from 1935–1937 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1935–1937 and tie Supreme Court directly to the question with precise American facts",
+        "prose_hash": "b218da3b08",
+        "prose_fp": "64cb89e4",
+        "question_hash": "ede3a22822"
+      }
+    ],
+    "aqa_america_opportunity_l08": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "popular culture",
+            "bullet": "popular culture → Cheap twenty-five-cent cinema tickets and ten-cent Superman comics offered colourful escape from Depression gloom"
+          },
+          {
+            "hint": "escapism",
+            "bullet": "escapism → <p class=\"prose-p\">Even in the bleakest Depression winters, 1930s <strong>popular culture</strong> boomed through affordable <strong>escapism</strong>"
+          },
+          {
+            "hint": "cinema",
+            "bullet": "cinema → For twenty-five cents, roughly eighty-five million Americans packed glittering <strong>cinema</strong> halls weekly for two films, cartoons, and air-conditioned"
+          },
+          {
+            "hint": "comics",
+            "bullet": "comics → Lifted spirits across hard-hit towns while giving millions shared heroes, humour, and fantasy worlds"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Radio, Jazz & Swing Music Across America → How did radio, jazz, and swing music shape everyday 1930s life?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 1930–1939 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1930–1939 and tie popular culture directly to the question with precise American facts",
+        "prose_hash": "37baad42e8",
+        "prose_fp": "72eaf8b5",
+        "question_hash": "cf7318dda4"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "radio",
+            "bullet": "radio → Free evening radio comedy and infectious big-band swing music united households in small towns and cities"
+          },
+          {
+            "hint": "jazz",
+            "bullet": "jazz → <p class=\"prose-p\">For families unable to spare cinema change, <strong>radio</strong> offered nightly entertainment at zero ongoing cost"
+          },
+          {
+            "hint": "swing music",
+            "bullet": "swing music → By 1939, eighty-two per cent of US households owned a wireless set"
+          },
+          {
+            "hint": "popular culture",
+            "bullet": "popular culture → Created shared national entertainment free of charge while giving Black and white bandleaders unprecedented fame"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Lend-Lease, Wartime Production & Economic Recovery → How did Lend-Lease and the Second World War finally deliver economic recovery?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 1933–1940 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1933–1940 and tie radio directly to the question with precise American facts",
+        "prose_hash": "994ec1b35f",
+        "prose_fp": "81a57dd9",
+        "question_hash": "bbc8daec90"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Second World War",
+            "bullet": "Second World War → Supplying Britain under Lend-Lease and then fighting Axis powers after Pearl Harbor ended unemployment completely"
+          },
+          {
+            "hint": "Lend-Lease",
+            "bullet": "Lend-Lease → <p class=\"prose-p\">What the New Deal could only ease, the <strong>Second World War</strong> finally cured"
+          },
+          {
+            "hint": "wartime production",
+            "bullet": "wartime production → As Nazi Germany conquered Europe, Congress replaced isolationism with the March 1941 <strong>Lend-Lease</strong> Act, turning America into the"
+          },
+          {
+            "hint": "economic recovery",
+            "bullet": "economic recovery → Replaced the lingering 1930s slump with booming full employment, tripled factories, and massive farm exports"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Opportunities & Limits for Women on the Home Front → What new wartime jobs and tensions shaped women’s lives?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 1939–1945 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1939–1945 and tie Second World War directly to the question with precise American facts",
+        "prose_hash": "342a25d879",
+        "prose_fp": "2d489a45",
+        "question_hash": "5e82f45d25"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "opportunities",
+            "bullet": "opportunities → Millions of men marching overseas pulled six million women into shipyards, aircraft plants, and clerical roles"
+          },
+          {
+            "hint": "women",
+            "bullet": "women → <p class=\"prose-p\">With twelve million men called into uniform, wartime factories opened fresh <strong>opportunities</strong> for <strong>women</strong> as never before"
+          },
+          {
+            "hint": "wartime production",
+            "bullet": "wartime production → Over six million women entered paid work between 1941 and 1945, lifting total female employment to nineteen million"
+          },
+          {
+            "hint": "Rosie the Riveter",
+            "bullet": "Rosie the Riveter → Proved women could master heavy industrial work, even though pay lagged behind men and post-war layoffs pushed many"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "African Americans, the ‘Double V’ Campaign & Wartime Tensions → How did the ‘Double V’ campaign expose wartime gains and racism?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 1941–1945 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1941–1945 and tie opportunities directly to the question with precise American facts",
+        "prose_hash": "3068652013",
+        "prose_fp": "2cfcd988",
+        "question_hash": "b84f80f29a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "African Americans",
+            "bullet": "African Americans → Threatening a mass march forced FDR to ban defence-plant job bias while Black troops fought fascism abroad and"
+          },
+          {
+            "hint": "Double V",
+            "bullet": "Double V → <p class=\"prose-p\">For <strong>African Americans</strong>, fighting Nazi racism exposed bitter hypocrisy at home"
+          },
+          {
+            "hint": "A. Philip Randolph",
+            "bullet": "A. Philip Randolph → In 1941, union leader A"
+          },
+          {
+            "hint": "Tuskegee Airmen",
+            "bullet": "Tuskegee Airmen → Turned wartime hypocrisy over segregation into an organised civil rights campaign ready to challenge post-war America"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Opportunities & Limits for Women on the Home Front → Proved women could master heavy industrial work, even though pay lagged behind men and post-war layoffs pushed many back home."
+          },
+          {
+            "hint": "AQA Paper 1A KT 2.4",
+            "bullet": "Anchor specific names and dates from 1941–1945 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1941–1945 and tie African Americans directly to the question with precise American facts",
+        "prose_hash": "d0beb8abab",
+        "prose_fp": "669098c9",
+        "question_hash": "07a2d1b0f5"
+      }
+    ],
+    "aqa_america_opportunity_l09": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "post-war economic boom",
+            "bullet": "post-war economic boom → Wartime savings, GI Bill education grants, and cheap energy powered fifteen years of soaring consumer spending"
+          },
+          {
+            "hint": "consumer society",
+            "bullet": "consumer society → <p class=\"prose-p\">Unlike war-battered Europe, the United States emerged from 1945 richer than ever"
+          },
+          {
+            "hint": "television",
+            "bullet": "television → Households held one hundred and forty billion dollars in unspent wartime savings"
+          },
+          {
+            "hint": "GI Bill",
+            "bullet": "GI Bill → Created the world’s largest middle class while widening gaps for excluded rural and minority households"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Suburbs, Levittown & the ‘American Dream’ → How did Levittown suburbs show both prosperity and inequality?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1945–1960 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1945–1960 and tie post-war economic boom directly to the question with precise American facts",
+        "prose_hash": "953538ee28",
+        "prose_fp": "9259b148",
+        "question_hash": "420913260e"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "suburbs",
+            "bullet": "suburbs → Assembly-line building turned farmland into identical affordable estates while racial covenants kept suburbs white"
+          },
+          {
+            "hint": "Levittown",
+            "bullet": "Levittown → <p class=\"prose-p\">Home ownership moved from luxury to expectation inside booming new <strong>suburbs</strong>"
+          },
+          {
+            "hint": "American Dream",
+            "bullet": "American Dream → Borrowing Henry Ford’s assembly-line logic, builder William Levitt divided construction on New York’s Long Island into twenty-seven timed"
+          },
+          {
+            "hint": "segregation",
+            "bullet": "segregation → Delivered spacious home ownership to white middle-class families while locking Black Americans into underfunded city centres"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Teenage Culture, Rock ’n’ Roll & Generational Tension → Why did 1950s teenage culture excite youth yet alarm parents?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1947–1960 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1947–1960 and tie suburbs directly to the question with precise American facts",
+        "prose_hash": "4e8728159a",
+        "prose_fp": "cfd657d3",
+        "question_hash": "44e0091f05"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "teenage culture",
+            "bullet": "teenage culture → Pocket money, cars, and Rhythm & Blues beats gave young people their own distinct identity for the first"
+          },
+          {
+            "hint": "rock n roll",
+            "bullet": "rock n roll → <p class=\"prose-p\">Prosperity also invented modern <strong>teenage culture</strong>"
+          },
+          {
+            "hint": "Elvis Presley",
+            "bullet": "Elvis Presley → Because fewer fifteen-year-olds needed full-time jobs to support parents, more teenagers stayed in high school until eighteen and"
+          },
+          {
+            "hint": "Little Richard",
+            "bullet": "Little Richard → Challenged cautious parental values while borrowing heavily from African American rhythm and blues traditions"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs → Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1950–1960 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1950–1960 and tie teenage culture directly to the question with precise American facts",
+        "prose_hash": "c1fe925a60",
+        "prose_fp": "154d6c22",
+        "question_hash": "d452f23043"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Communism",
+            "bullet": "Communism → Soviet atomic tests, China turning Communist, and dramatic spy trials turned Cold War rivalry into domestic panic"
+          },
+          {
+            "hint": "Second Red Scare",
+            "bullet": "Second Red Scare → <p class=\"prose-p\">Beneath suburban optimism lurked acute fear of <strong>Communism</strong>"
+          },
+          {
+            "hint": "HUAC",
+            "bullet": "HUAC → Soviet troops held Eastern Europe, Moscow tested an atomic bomb in 1949, and Mao’s Communists won China"
+          },
+          {
+            "hint": "Alger Hiss",
+            "bullet": "Alger Hiss → Purged suspected leftists from Hollywood, universities, and federal offices while proving fertile ground for Joseph McCarthy"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Senator Joseph McCarthy & the Collapse of McCarthyism → How did Senator Joseph McCarthy rise—and why fall by 1954?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1947–1953 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1947–1953 and tie Communism directly to the question with precise American facts",
+        "prose_hash": "c2e3080736",
+        "prose_fp": "5d577d7e",
+        "question_hash": "6c96e36c9a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Joseph McCarthy",
+            "bullet": "Joseph McCarthy → McCarthy’s unverified lists terrified politicians until televised 1954 hearings exposed his bullying publicly"
+          },
+          {
+            "hint": "McCarthyism",
+            "bullet": "McCarthyism → <p class=\"prose-p\">Exploiting this fear, Wisconsin Senator <strong>Joseph McCarthy</strong> addressed a women’s club in February 1950"
+          },
+          {
+            "hint": "Second Red Scare",
+            "bullet": "Second Red Scare → He waved a paper claiming to list two hundred and five secret Communists inside the State Department"
+          },
+          {
+            "hint": "Army hearings",
+            "bullet": "Army hearings → Ended McCarthy’s personal career in disgrace, yet left anti-communist suspicion entrenched across US politics"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs → Purged suspected leftists from Hollywood, universities, and federal offices while proving fertile ground for Joseph McCarthy."
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.1",
+            "bullet": "Anchor specific names and dates from 1950–1954 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1950–1954 and tie Joseph McCarthy directly to the question with precise American facts",
+        "prose_hash": "fd98e7ac1b",
+        "prose_fp": "ae7bc778",
+        "question_hash": "5f325c01be"
+      }
+    ],
+    "aqa_america_opportunity_l10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Brown v. Board of",
+            "bullet": "Brown v. Board of → Supreme Court victory desegregated schools on paper, while Emmett Till’s brutal lynching shocked millions into action"
+          },
+          {
+            "hint": "Emmett Till",
+            "bullet": "Emmett Till → <p class=\"prose-p\">Legal struggle cracked southern Jim Crow first"
+          },
+          {
+            "hint": "Thurgood Marshall",
+            "bullet": "Thurgood Marshall → Argued brilliantly by NAACP lawyer Thurgood Marshall on behalf of Kansas schoolgirl Linda Brown, the Supreme Court’s unanimous"
+          },
+          {
+            "hint": "NAACP",
+            "bullet": "NAACP → Shattered the legal myth of \"separate but equal\" and ignited urgent grassroots determination across the South"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Montgomery Bus Boycott & Little Rock → How did the Montgomery Bus Boycott and Little Rock challenge segregation?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1954–1955 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1954–1955 and tie Brown v. Board of directly to the question with precise American facts",
+        "prose_hash": "a8b21b8612",
+        "prose_fp": "dffdb2be",
+        "question_hash": "287886ac93"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Rosa Parks",
+            "bullet": "Rosa Parks → A 381-day bus boycott and nine courageous Arkansas teenagers forced federal courts and President Eisenhower to back desegregation"
+          },
+          {
+            "hint": "Martin Luther King Jr.",
+            "bullet": "Martin Luther King Jr. → <p class=\"prose-p\">Three months after Emmett Till’s trial, NAACP activist <strong>Rosa Parks</strong> refused to yield her Montgomery bus seat"
+          },
+          {
+            "hint": "Montgomery Bus Boycott",
+            "bullet": "Montgomery Bus Boycott → Jo Ann Robinson’s Women’s Political Council printed leaflets overnight to rally support"
+          },
+          {
+            "hint": "Little Rock",
+            "bullet": "Little Rock → Proved non-violent mass pressure could beat southern councils and compelled federal troops to enforce court orders"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Direct Action Escalates: Sit-Ins & Freedom Rides → How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1955–1957 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1955–1957 and tie Rosa Parks directly to the question with precise American facts",
+        "prose_hash": "f979cfabea",
+        "prose_fp": "bc87c987",
+        "question_hash": "eb44d419cc"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Sit-Ins",
+            "bullet": "Sit-Ins → Youths moved beyond courtroom delays by sitting patiently at segregated counters and riding interstate buses"
+          },
+          {
+            "hint": "Freedom Rides",
+            "bullet": "Freedom Rides → <p class=\"prose-p\">Impatient with slow courtrooms, Black college students seized the initiative in February 1960"
+          },
+          {
+            "hint": "SNCC",
+            "bullet": "SNCC → In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee"
+          },
+          {
+            "hint": "CORE",
+            "bullet": "CORE → Spread non-violent confrontation across dozens of cities and pressured President Kennedy’s administration to act"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Birmingham & the March on Washington → Why were Birmingham and the 1963 March on Washington decisive?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1960–1962 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1960–1962 and tie Sit-Ins directly to the question with precise American facts",
+        "prose_hash": "2562de0669",
+        "prose_fp": "d175ced0",
+        "question_hash": "0e9d8a2f8f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Martin Luther King Jr.",
+            "bullet": "Martin Luther King Jr. → Police dogs turning on Birmingham pupils shocked TV viewers, building unstoppable support for the March on Washington"
+          },
+          {
+            "hint": "March on Washington",
+            "bullet": "March on Washington → <p class=\"prose-p\">In spring 1963, <strong>Martin Luther King Jr.</strong> targeted heavily segregated Birmingham, Alabama"
+          },
+          {
+            "hint": "Birmingham",
+            "bullet": "Birmingham → When police chief Bull Connor jailed adults, over a thousand schoolchildren joined May’s Children’s Crusade"
+          },
+          {
+            "hint": "I Have a Dream",
+            "bullet": "I Have a Dream → Turned northern public opinion decisively behind federal civil rights legislation"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "Selma, the Civil Rights Act & Voting Rights Act → What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1963 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1963 and tie Martin Luther King Jr. directly to the question with precise American facts",
+        "prose_hash": "b4f245963d",
+        "prose_fp": "15fe7a01",
+        "question_hash": "4f3ac28c1c"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Civil Rights Act",
+            "bullet": "Civil Rights Act → Johnson’s legislative drive plus Bloody Sunday at Selma crushed legal segregation and southern literacy-test barriers"
+          },
+          {
+            "hint": "Voting Rights Act",
+            "bullet": "Voting Rights Act → <p class=\"prose-p\">Following Kennedy’s November 1963 assassination, President Lyndon B"
+          },
+          {
+            "hint": "Selma",
+            "bullet": "Selma → Johnson threw his political skill behind passing the landmark <strong>Civil Rights Act</strong> in July 1964"
+          },
+          {
+            "hint": "Fannie Lou Hamer",
+            "bullet": "Fannie Lou Hamer → Ended formal Jim Crow laws across the South, even as deeper poverty and northern ghetto segregation stayed unresolved"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Birmingham & the March on Washington → Turned northern public opinion decisively behind federal civil rights legislation."
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.2",
+            "bullet": "Anchor specific names and dates from 1964–1965 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1964–1965 and tie Civil Rights Act directly to the question with precise American facts",
+        "prose_hash": "1dc6f78e67",
+        "prose_fp": "72dc9801",
+        "question_hash": "76945a7cc2"
+      }
+    ],
+    "aqa_america_opportunity_l11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Malcolm X",
+            "bullet": "Malcolm X → Malcolm X argued King’s patient non-violence asked brutalised Black citizens to accept humiliation while northern ghettos burned"
+          },
+          {
+            "hint": "Nation of Islam",
+            "bullet": "Nation of Islam → <p class=\"prose-p\">While Martin Luther King Jr"
+          },
+          {
+            "hint": "Black Muslims",
+            "bullet": "Black Muslims → focused on southern laws, northern ghetto poverty sparked a sharper voice"
+          },
+          {
+            "hint": "non-violence",
+            "bullet": "non-violence → Gave northern urban African Americans fierce pride and inspired the shift toward Black Power after his 1965 murder"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Urban Riots: Watts, Detroit & the Kerner Report → What sparked urban riots—and what did the 1968 Kerner Report warn?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1952–1965 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1952–1965 and tie Malcolm X directly to the question with precise American facts",
+        "prose_hash": "e0404871c0",
+        "prose_fp": "13f854c9",
+        "question_hash": "600ddc8dfd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Watts",
+            "bullet": "Watts → White police confrontations in segregated northern ghettos exploded into four summers of deadly urban rioting"
+          },
+          {
+            "hint": "urban riots",
+            "bullet": "urban riots → <p class=\"prose-p\">Five days after the 1965 Voting Rights Act passed, Los Angeles erupted"
+          },
+          {
+            "hint": "Kerner Report",
+            "bullet": "Kerner Report → Inside the segregated <strong>Watts</strong> district, youth unemployment passed thirty per cent and police tension ran high"
+          },
+          {
+            "hint": "Detroit",
+            "bullet": "Detroit → Revealed an economic powder keg outside the South, prompting a landmark federal report blaming white racism"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Stokely Carmichael & the Rise of ‘Black Power’ → How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1965–1968 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1965–1968 and tie Watts directly to the question with precise American facts",
+        "prose_hash": "a978810357",
+        "prose_fp": "1d0fff43",
+        "question_hash": "cfab40cc85"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Stokely Carmichael",
+            "bullet": "Stokely Carmichael → After James Meredith was shot on a Mississippi march, SNCC leader Stokely Carmichael urged \"Black Power\" over patience"
+          },
+          {
+            "hint": "Black Power",
+            "bullet": "Black Power → <p class=\"prose-p\">Frustration boiled over onto national roads in June 1966"
+          },
+          {
+            "hint": "SNCC",
+            "bullet": "SNCC → Activist James Meredith was shot while walking alone across Mississippi to encourage Black voters, so leaders finished his"
+          },
+          {
+            "hint": "Key point 4",
+            "bullet": "Key point 4 → Transformed cultural pride and pushed white allies out of militant civil rights leadership"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "The Black Panthers: Self-Defence & Community Survival → Why did Black Panthers win city support yet face police raids?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1966–1968 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1966–1968 and tie Stokely Carmichael directly to the question with precise American facts",
+        "prose_hash": "c7faa94034",
+        "prose_fp": "a433fe6c",
+        "question_hash": "8816651794"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Black Panthers",
+            "bullet": "Black Panthers → Oakland youths formed armed street patrols alongside free breakfast kitchens, drawing fierce FBI COINTELPRO raids"
+          },
+          {
+            "hint": "Huey Newton",
+            "bullet": "Huey Newton → <p class=\"prose-p\">In October 1966, Oakland students Huey Newton and Bobby Seale formed the <strong>Black Panthers</strong>"
+          },
+          {
+            "hint": "Bobby Seale",
+            "bullet": "Bobby Seale → Wearing black berets, Panthers legally carried lawbooks and shotguns to patrol police cars and halt street brutality"
+          },
+          {
+            "hint": "Ten-Point Programme",
+            "bullet": "Ten-Point Programme → Combined practical community welfare with armed deterrence until deadly police raids shattered their leadership"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The 1968 Mexico Olympics & Shifting Legacy → Why did the 1968 Mexico Olympics protest echo around the world?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1966–1970 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1966–1970 and tie Black Panthers directly to the question with precise American facts",
+        "prose_hash": "64a9a68fcc",
+        "prose_fp": "f186f264",
+        "question_hash": "fb420ad58a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1968 Mexico Olympics",
+            "bullet": "1968 Mexico Olympics → Martin Luther King Jr.’s murder and silent Black Power salutes at the Mexico Games broadcast unresolved inequality globally"
+          },
+          {
+            "hint": "Tommie Smith",
+            "bullet": "Tommie Smith → <p class=\"prose-p\">Tragedy struck in April 1968 when Martin Luther King Jr"
+          },
+          {
+            "hint": "John Carlos",
+            "bullet": "John Carlos → was assassinated in Memphis while backing striking dustmen"
+          },
+          {
+            "hint": "urban riots",
+            "bullet": "urban riots → Left civil rights deeply transformed legally by 1970 yet still divided over northern poverty and policing"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "The Black Panthers: Self-Defence & Community Survival → Combined practical community welfare with armed deterrence until deadly police raids shattered their leadership."
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.3",
+            "bullet": "Anchor specific names and dates from 1968–1970 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1968–1970 and tie 1968 Mexico Olympics directly to the question with precise American facts",
+        "prose_hash": "d45eea8e2c",
+        "prose_fp": "15e35445",
+        "question_hash": "ae29ee8d23"
+      }
+    ],
+    "aqa_america_opportunity_l12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "John F. Kennedy",
+            "bullet": "John F. Kennedy → Youthful optimism raised minimum wages and launched the Peace Corps, yet conservative lawmakers blocked health and civil rights"
+          },
+          {
+            "hint": "New Frontier",
+            "bullet": "New Frontier → <p class=\"prose-p\">Elected in 1960 as America’s youngest president, <strong>John F"
+          },
+          {
+            "hint": "Peace Corps",
+            "bullet": "Peace Corps → Kennedy</strong> summoned citizens to a bold <strong>New Frontier</strong> tackling poverty and outdated schools"
+          },
+          {
+            "hint": "minimum wage",
+            "bullet": "minimum wage → Set an inspiring agenda for overcoming poverty and inequality that only Lyndon Johnson’s legislative mastery later enacted"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 2",
+            "bullet": "Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare & Medicaid → How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1961–1963 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1961–1963 and tie John F. Kennedy directly to the question with precise American facts",
+        "prose_hash": "4473d84dc5",
+        "prose_fp": "d28b2a2b",
+        "question_hash": "a402a6c969"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Lyndon B. Johnson",
+            "bullet": "Lyndon B. Johnson → Sweeping 1964 landslide votes allowed LBJ to enact the boldest federal welfare expansion since FDR’s New Deal"
+          },
+          {
+            "hint": "Great Society",
+            "bullet": "Great Society → <p class=\"prose-p\">Winning a landslide election in 1964, Texan President <strong>Lyndon B"
+          },
+          {
+            "hint": "War on Poverty",
+            "bullet": "War on Poverty → Johnson</strong> vowed to build a <strong>Great Society</strong> free of poverty and racial injustice"
+          },
+          {
+            "hint": "Medicare",
+            "bullet": "Medicare → Lifted millions out of medical ruin and cut American poverty nearly in half within a single decade"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 3",
+            "bullet": "Head Start, Education & Limits of the Great Society → What did Great Society school reforms win—and why slow after 1966?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1964–1968 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL DRIVER",
+            "stem": "Driven by ____________, American leaders acted to"
+          },
+          {
+            "badge": "KEY MECHANISM",
+            "stem": "Through ____________ and ____________, federal policy"
+          },
+          {
+            "badge": "DIRECT IMPACT",
+            "stem": "Consequently, ____________ reshaped everyday life by"
+          }
+        ],
+        "watch_out": "Stay inside 1964–1968 and tie Lyndon B. Johnson directly to the question with precise American facts",
+        "prose_hash": "6ca6d593fa",
+        "prose_fp": "47506019",
+        "question_hash": "c049234bbb"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "War on Poverty",
+            "bullet": "War on Poverty → Major pre-school and university grants expanded opportunity before overseas war costs and conservative critiques slowed funding"
+          },
+          {
+            "hint": "Great Society",
+            "bullet": "Great Society → <p class=\"prose-p\">Alongside healthcare, Johnson poured federal money into schooling"
+          },
+          {
+            "hint": "Head Start",
+            "bullet": "Head Start → The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from"
+          },
+          {
+            "hint": "limits",
+            "bullet": "limits → Showed how domestic social programmes expanded education dramatically while still sparking fierce debates over welfare costs"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 4",
+            "bullet": "Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW → How did Betty Friedan, Equal Pay, and NOW launch feminism?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1965–1970 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TRIGGER",
+            "stem": "Triggered by ____________, ordinary citizens confronted"
+          },
+          {
+            "badge": "DECISIVE ACTION",
+            "stem": "By deploying ____________ alongside ____________, campaigners secured"
+          },
+          {
+            "badge": "LONG-TERM LEGACY",
+            "stem": "Over time, ____________ transformed the United States by"
+          }
+        ],
+        "watch_out": "Stay inside 1965–1970 and tie War on Poverty directly to the question with precise American facts",
+        "prose_hash": "fba5e9d51d",
+        "prose_fp": "01d6a542",
+        "question_hash": "0f4027cdf2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "second-wave feminism",
+            "bullet": "second-wave feminism → Millions of college-educated suburban wives chafed against kitchen conformity and widespread workplace pay discrimination"
+          },
+          {
+            "hint": "Equal Pay Act",
+            "bullet": "Equal Pay Act → <p class=\"prose-p\">During the 1950s, working women earned just fifty-nine cents for every male dollar"
+          },
+          {
+            "hint": "Betty Friedan",
+            "bullet": "Betty Friedan → In 1963, two events ignited <strong>second-wave feminism</strong>"
+          },
+          {
+            "hint": "NOW",
+            "bullet": "NOW → Turned quiet suburban frustration into a national women’s movement fighting workplace and legal discrimination"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Leads to Stage 5",
+            "bullet": "The Equal Rights Amendment, Roe v. Wade & Limits → How far did Title IX, the ERA, and Roe v. Wade widen rights?"
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1963–1970 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CORE FEATURE",
+            "stem": "A defining feature of ____________ was ____________, which"
+          },
+          {
+            "badge": "CONTRAST",
+            "stem": "While urban elites enjoyed ____________, marginalised groups faced"
+          },
+          {
+            "badge": "HUMAN CONSEQUENCE",
+            "stem": "For working families, ____________ meant that"
+          }
+        ],
+        "watch_out": "Stay inside 1963–1970 and tie second-wave feminism directly to the question with precise American facts",
+        "prose_hash": "363f1f4ab3",
+        "prose_fp": "28b7c835",
+        "question_hash": "7ad84bdd67"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "womens movement",
+            "bullet": "womens movement → Sweeping legal triumphs in Congress and the Supreme Court provoked conservative counter-mobilisation over family and morality"
+          },
+          {
+            "hint": "Equal Rights Amendment",
+            "bullet": "Equal Rights Amendment → <p class=\"prose-p\">By the early 1970s, the <strong>women’s movement</strong> reshaped law and campuses"
+          },
+          {
+            "hint": "Roe v. Wade",
+            "bullet": "Roe v. Wade → Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities"
+          },
+          {
+            "hint": "second-wave feminism",
+            "bullet": "second-wave feminism → Remade women’s educational, career, and reproductive freedoms by 1973 while opening enduring national debates"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Builds from Stage 4",
+            "bullet": "Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW → Turned quiet suburban frustration into a national women’s movement fighting workplace and legal discrimination."
+          },
+          {
+            "hint": "AQA Paper 1A KT 3.4",
+            "bullet": "Anchor specific names and dates from 1970–1973 for full AO1 and AO2 marks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC DILEMMA",
+            "stem": "Faced with ____________, ____________ chose to"
+          },
+          {
+            "badge": "COMBINED FACTORS",
+            "stem": "Combining ____________ with ____________ enabled"
+          },
+          {
+            "badge": "OVERALL VERDICT",
+            "stem": "Ultimately, ____________ mattered most when explaining"
+          }
+        ],
+        "watch_out": "Stay inside 1970–1973 and tie womens movement directly to the question with precise American facts",
+        "prose_hash": "d37b67d6ec",
+        "prose_fp": "09d805a6",
+        "question_hash": "296f793556"
+      }
+    ]
+  }
+}

@@ -53,7 +53,9 @@ import { OCR_ALEXANDER_CORNERS } from './arena_corners/ocr_alexander.js';
 import { OCR_FOUNDATIONS_OF_ROME_CORNERS } from './arena_corners/ocr_foundations_of_rome.js';
 import { OCR_CLEOPATRA_CORNERS } from './arena_corners/ocr_cleopatra.js';
 import { AQA_GERMANY_CORNERS } from './arena_corners/aqa_germany.js';
+import { AQA_AMERICA_OPPORTUNITY_CORNERS } from './arena_corners/aqa_america_opportunity.js';
 import { AQA_CONFLICT_INTERWAR_CORNERS } from './arena_corners/aqa_conflict_interwar.js';
+import { AQA_COLD_WAR_CORNERS } from './arena_corners/aqa_cold_war.js';
 import { AQA_HEALTH_PEOPLE_CORNERS } from './arena_corners/aqa_health_people.js';
 import { AQA_ELIZABETHAN_ENGLAND_CORNERS } from './arena_corners/aqa_elizabethan_england.js';
 
@@ -98,7 +100,9 @@ export const ARENA_CORNERS_REGISTRY = {
   ocr_foundations_of_rome: OCR_FOUNDATIONS_OF_ROME_CORNERS,
   ocr_cleopatra: OCR_CLEOPATRA_CORNERS,
   aqa_germany: AQA_GERMANY_CORNERS,
+  aqa_america_opportunity: AQA_AMERICA_OPPORTUNITY_CORNERS,
   aqa_conflict_interwar: AQA_CONFLICT_INTERWAR_CORNERS,
+  aqa_cold_war: AQA_COLD_WAR_CORNERS,
   aqa_health_people: AQA_HEALTH_PEOPLE_CORNERS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_CORNERS,
 };

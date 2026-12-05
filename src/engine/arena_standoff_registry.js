@@ -54,7 +54,9 @@ import { OCR_ALEXANDER_STANDOFFS } from './arena_standoffs/ocr_alexander.js';
 import { OCR_FOUNDATIONS_OF_ROME_STANDOFFS } from './arena_standoffs/ocr_foundations_of_rome.js';
 import { OCR_CLEOPATRA_STANDOFFS } from './arena_standoffs/ocr_cleopatra.js';
 import { AQA_GERMANY_STANDOFFS } from './arena_standoffs/aqa_germany.js';
+import { AQA_AMERICA_OPPORTUNITY_STANDOFFS } from './arena_standoffs/aqa_america_opportunity.js';
 import { AQA_CONFLICT_INTERWAR_STANDOFFS } from './arena_standoffs/aqa_conflict_interwar.js';
+import { AQA_COLD_WAR_STANDOFFS } from './arena_standoffs/aqa_cold_war.js';
 import { AQA_HEALTH_PEOPLE_STANDOFFS } from './arena_standoffs/aqa_health_people.js';
 import { AQA_ELIZABETHAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_elizabethan_england.js';
 
@@ -99,7 +101,9 @@ export const ARENA_STANDOFF_REGISTRY = {
   ocr_foundations_of_rome: OCR_FOUNDATIONS_OF_ROME_STANDOFFS,
   ocr_cleopatra: OCR_CLEOPATRA_STANDOFFS,
   aqa_germany: AQA_GERMANY_STANDOFFS,
+  aqa_america_opportunity: AQA_AMERICA_OPPORTUNITY_STANDOFFS,
   aqa_conflict_interwar: AQA_CONFLICT_INTERWAR_STANDOFFS,
+  aqa_cold_war: AQA_COLD_WAR_STANDOFFS,
   aqa_health_people: AQA_HEALTH_PEOPLE_STANDOFFS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_STANDOFFS,
 };

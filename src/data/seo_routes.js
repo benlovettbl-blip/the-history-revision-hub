@@ -82,6 +82,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'aqa_america_opportunity',
+    slug: 'aqa-gcse-america-1920-1973',
+    aliases: ['aqa-america-opportunity-inequality', 'aqa-8145-america-opportunity'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec A • 8145/1A/D)',
+    heading: 'America, 1920–1973: Opportunity and inequality',
+    seoTitle:
+      'AQA GCSE America (1920–1973): Opportunity & Inequality | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section A (8145/1A/D) revision and classroom lessons for America, 1920–1973: 1920s Boom, flappers, Prohibition, Red Scare, Wall Street Crash, New Deal, WWII impact, McCarthyism, Civil Rights, Black Power, Great Society, and Feminism.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_conflict_interwar',
     slug: 'aqa-gcse-conflict-interwar-1918-1939',
     aliases: ['aqa-conflict-and-tension-1918-1939', 'aqa-8145-conflict-interwar'],
@@ -92,6 +105,19 @@ export const SEO_UNIT_ROUTES = [
       'AQA GCSE Conflict & Tension (1918–1939): Inter-War Years | Revision & Lessons | The History Revision Hub',
     metaDescription:
       'Complete AQA GCSE (9–1) History Paper 1 Section B (8145/1B/B) revision and classroom lessons for Conflict and Tension, 1918–1939: Big Three peacemaking, Treaty of Versailles, League of Nations, Manchuria, Abyssinia, Hitler’s foreign policy, Appeasement, Munich Agreement, and the Nazi-Soviet Pact.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'aqa_cold_war',
+    slug: 'aqa-gcse-cold-war-1945-1972',
+    aliases: ['aqa-conflict-and-tension-east-west-1945-1972', 'aqa-8145-cold-war'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/C)',
+    heading: 'Conflict and Tension between East and West, 1945–1972',
+    seoTitle:
+      'AQA GCSE Cold War (1945–1972): East & West | Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Complete AQA GCSE (9–1) History Paper 1 Section B Option BC (8145/1B/C) revision and classroom lessons for Conflict and Tension between East and West, 1945–1972: Yalta, Potsdam, Hiroshima, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Berlin Airlift, China 1949, Korea, Vietnam, Arms & Space Race, Hungary 1956, U-2 Crisis, Berlin Wall, Cuban Missile Crisis, Prague Spring, Soviet human rights dissidents, and SALT I Détente.',
     priority: '0.9',
   },
   {

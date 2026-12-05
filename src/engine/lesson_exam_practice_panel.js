@@ -54,8 +54,12 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'Component 2 Sec C (J198/02)';
     case 'aqa_germany':
       return 'AQA Paper 1A (8145/1A/B)';
+    case 'aqa_america_opportunity':
+      return 'AQA Paper 1A (8145/1A/D)';
     case 'aqa_conflict_interwar':
       return 'AQA Paper 1B (8145/1B/B)';
+    case 'aqa_cold_war':
+      return 'AQA Paper 1B (8145/1B/C)';
     case 'aqa_health_people':
       return 'AQA Paper 2A (8145/2A/A)';
     case 'aqa_elizabethan_england':
@@ -185,18 +189,26 @@ function collectLessonCanonicalStimulusBlob(lesson, existingQuestions = []) {
       });
     }
   };
-  (lesson?.sources || []).forEach(pushItem);
-  (lesson?.interpretations || []).forEach(pushItem);
-  (lesson?.exam_practice?.stimulus || []).forEach(pushItem);
-  (lesson?.exam_practice?.sources || []).forEach(pushItem);
-  (lesson?.exam_practice?.supporting_sources || []).forEach(pushItem);
-  (lesson?.exam_practice?.interpretations || []).forEach(pushItem);
-  (existingQuestions || []).forEach((eq) => {
-    (eq?.stimulus || []).forEach(pushItem);
-    (eq?.sources || []).forEach(pushItem);
-    (eq?.supporting_sources || []).forEach(pushItem);
-    (eq?.interpretations || []).forEach(pushItem);
-  });
+  const pushList = (val) => {
+    if (!val) return;
+    if (Array.isArray(val)) val.forEach(pushItem);
+    else if (typeof val === 'string') pushItem(val);
+    else if (typeof val === 'object') Object.values(val).forEach(pushItem);
+  };
+  pushList(lesson?.sources);
+  pushList(lesson?.interpretations);
+  pushList(lesson?.exam_practice?.stimulus);
+  pushList(lesson?.exam_practice?.sources);
+  pushList(lesson?.exam_practice?.supporting_sources);
+  pushList(lesson?.exam_practice?.interpretations);
+  if (Array.isArray(existingQuestions)) {
+    existingQuestions.forEach((eq) => {
+      pushList(eq?.stimulus);
+      pushList(eq?.sources);
+      pushList(eq?.supporting_sources);
+      pushList(eq?.interpretations);
+    });
+  }
   return normalizeForStimulusMatch(chunks.join(' '));
 }
 
@@ -573,7 +585,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_health_people'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'weimar_nazi_germany', 'usa', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||
