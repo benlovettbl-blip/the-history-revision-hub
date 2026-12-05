@@ -3618,7 +3618,7 @@
           "date": "1740s–1784",
           "top": {
             "num": "100%+ Tea & Brandy Tax",
-            "sub": "50-strong **Hawkhurst Gang** murdered informers (**1747–48**)",
+            "sub": "50-strong Hawkhurst Gang murdered informers in 1747–48",
             "tone": "red"
           },
           "pill": "1784 CUT",
@@ -3629,22 +3629,20 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "1723 Black Act",
           "date": "1723–1823",
           "top": {
             "kicker": "WALTHAM BLACKS POACHING",
-            "num": "50+ Capital Crimes in One Law",
+            "title": "50+ Capital Crimes in One Law",
             "sub": "Blackened faces, snares, or **greyhounds** near warrens = death",
             "tone": "red"
           },
-          "connector": "1823 REPEAL →",
+          "connector": "→",
           "bottom": {
             "kicker": "SOCIAL SYMPATHY SHIELD",
-            "num": "Peel Repealed the Black Act",
-            "sub": "Starving **villagers** hid neighbours until **1823** reform",
-            "barPct": 82,
-            "barColor": "#22c55e",
+            "title": "Peel Repealed the Black Act (1823)",
+            "sub": "Starving **villagers** shielded neighbours until **1823** reform",
             "tone": "gold"
           }
         },
@@ -3654,7 +3652,7 @@
           "date": "1700s–1820s",
           "top": {
             "kicker": "WEAK DETECTION",
-            "title": "JPs & Witnesses Silenced",
+            "title": "Magistrates & Witnesses Silenced",
             "sub": "Tiny customs crews and **threats** left suspects untried",
             "tone": "gold"
           },
@@ -3727,107 +3725,103 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Royal Mail Stagecoach Crossing Heathland",
+          "label": "1. Highway & Smuggling Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
           "caption": "Painting of a four-horse Royal Mail stagecoach racing across open English heathland.",
-          "sourceTag": "ROYAL MAIL STAGECOACH · 18TH C.",
-          "sourceMeta": "Open heathland crossing with armed guard",
+          "sourceTag": "Royal Mail Coach • 18th Century",
+          "sourceMeta": "Open heathland crossing",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "A Royal Mail stagecoach tearing across lonely heathland — tempting prize for eighteenth-century highwaymen."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Eighteenth-century Britain, from 1700 to 1831 — <short pause> did Bloody Code hangings stop highwaymen, smugglers, and poachers, or did practical reforms defeat them? Start with this Royal Mail coach."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Guard and Open Heath",
+          "label": "2. Closer Look: Coach Guard",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
           "caption": "Close view of the armed guard perched on the rear boot above open unenclosed grassland.",
-          "sourceTag": "STAGECOACH · CLOSE DETAIL",
-          "sourceMeta": "Armed rear guard & unenclosed heath",
+          "sourceTag": "Rear Boot Guard • Close Detail",
+          "sourceMeta": "Armed footman & mail bags",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 34,
-          "originY": 48,
-          "isPullBack": false,
-          "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.75,
-          "text": "Zoom straight onto the guard clinging to the rear boot with his firearm beside heavy luggage. <short pause> Faster turnpike coaches carried richer passengers across dark, empty heaths — and with scarce rural banks, travellers stuffed bags with gold guineas."
-        },
-        {
-          "id": "b2",
-          "label": "2. Turnpikes, Flintlocks and Dick Turpin",
-          "speaker": "Historian",
-          "voiceKey": "male_historian",
-          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_turnpike_toll_house.jpg",
-          "caption": "Surviving octagonal eighteenth-century turnpike toll house at Smethwick beside a gated road.",
-          "sourceTag": "TURNPIKE TOLL HOUSE · ENGLAND",
-          "sourceMeta": "Fee-paying turnpike highways expanded coach traffic",
-          "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/kt3_dick_turpin_engraving.jpg",
-          "midSourceTag": "EPPING FOREST PRINT · TURPIN",
-          "midSourceMeta": "Dick Turpin depicted inside his woodland hideout",
-          "midCaption": "Engraved print depicting highwayman Dick Turpin, executed at York in 1739.",
-          "graphicIdx": 1,
-          "scale": 1.13,
-          "driftScale": 1.13,
-          "originX": 50,
-          "originY": 50,
+          "originX": 80,
+          "originY": 40,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Highway robbery boomed for clear eighteenth-century reasons. Fee-paying turnpike roads multiplied travellers around London, while cheap surplus army horses and accurate flintlock pistols let gangs strike and vanish across Hounslow Heath. <short pause> Despite flattering ballads, killers like Dick Turpin — hanged in 1739 — terrorised roads even after the 1772 Highway Robbery Act imposed death."
+          "text": "Zoom straight onto the armed guard leaning forward on the rear boot above leather mailbags. <short pause> Turnpike roads carried wealthier passengers across lonely heaths — and scarce rural banks meant travellers stuffed bags with gold guineas."
+        },
+        {
+          "id": "b2",
+          "label": "3. Turnpike Pistols & Turpin",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
+          "image": "/images/crime_punishment/cinema/kt3_dick_turpin_ride.jpg",
+          "caption": "Nineteenth-century engraving of mounted highwayman Dick Turpin firing a flintlock pistol while riders pursue.",
+          "sourceTag": "Dick Turpin Ride • Print",
+          "sourceMeta": "Highway robbery on turnpikes",
+          "midAtFrac": 0.56,
+          "midImage": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
+          "midSourceTag": "Flintlock Pocket Pistol",
+          "midSourceMeta": "Metropolitan Museum · 18th-century weapon",
+          "midCaption": "Eighteenth-century flintlock pistol of the pattern carried by mounted highway robbers.",
+          "graphicIdx": 1,
+          "scale": 1.13,
+          "driftScale": 1.13,
+          "originX": 52,
+          "originY": 36,
+          "isPullBack": false,
+          "pauseBeforeSec": 0.45,
+          "pauseAfterSec": 0.85,
+          "text": "Turnpike roads multiplied London traffic while cheap surplus horses and accurate flintlock pistols let highwaymen strike across Hounslow Heath. <short pause> Despite ballads, killers like Dick Turpin — hanged in 1739 — outlived the 1772 capital Highway Robbery Act."
         },
         {
           "id": "b3",
-          "label": "3. Why Highway Robbery Ended by 1831",
+          "label": "4. Banks, Patrols & Rail",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
-          "caption": "Eighteenth-century flintlock pocket pistol of the style carried by mounted highway robbers.",
-          "sourceTag": "FLINTLOCK PISTOL · 18TH C.",
-          "sourceMeta": "Weapon rendered obsolete by banks, patrols & rail",
-          "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/cinema/cp_bow_street_court.jpg",
-          "midSourceTag": "BOW STREET OFFICE · LONDON",
-          "midSourceMeta": "Headquarters of the 1805 armed Horse Patrol",
-          "midCaption": "Bow Street Magistrates’ Court, whose armed Horse Patrol cleared turnpikes from 1805.",
+          "image": "/images/crime_punishment/cinema/kt3_liverpool_manchester_railway_1831.jpg",
+          "caption": "Hand-coloured 1831 aquatint of an early steam passenger train on the Liverpool and Manchester Railway.",
+          "sourceTag": "Liverpool & Manchester • 1831",
+          "sourceMeta": "Talbot Bury · Steam rail & fenced cuttings",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
           "originX": 50,
-          "originY": 48,
+          "originY": 54,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "What finally silenced highwaymen's pistols was practical prevention, not hanging. Open London commons were hedged under Enclosure Acts, cutting escape routes while JPs shut crooked taverns. <short pause> Expanding banks replaced gold coin with traceable banknotes, Bow Street launched its armed Horse Patrol in 1805, and 1830s steam railways ended stagecoach robberies after 1831."
+          "ttsText": "Practical prevention, not hanging, finally ended mounted hold-ups. Enclosure hedges fenced open heaths and magistrates shut dodgy taverns. <short pause> Expanding banks replaced gold coin with banknotes, Bow Street launched its 1805 Horse Patrol, and 1830s railways ended coach robberies after 1831.",
+          "text": "Practical prevention, not hanging, finally ended mounted hold-ups. Enclosure hedges fenced open heaths and JPs shut dodgy taverns. <short pause> Expanding banks replaced gold coin with banknotes, Bow Street launched its 1805 Horse Patrol, and 1830s railways ended coach robberies after 1831."
         },
         {
           "id": "b4",
-          "label": "4. High Import Duties, the Hawkhurst Gang and 1784 Tax Cuts",
+          "label": "5. Smuggling & 1784 Duty Cut",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg",
-          "caption": "Armed coastal smugglers hauling untaxed brandy kegs ashore by lantern light.",
-          "sourceTag": "NIGHT LANDING · 18TH C.",
-          "sourceMeta": "Armed contraband gangs landing brandy & tea",
+          "caption": "Oil painting of armed coastal smugglers landing untaxed brandy casks beside cliffs.",
+          "sourceTag": "Coastal Smuggling • 18th Century",
+          "sourceMeta": "Brandy casks & overland gangs",
           "midAtFrac": 0.56,
-          "midImage": "/units/ks2_crime_and_punishment/assets/cornwall_smugglers_cove_coast.jpg",
-          "midSourceTag": "CORNISH CLIFF COVE · POLPERRO",
-          "midSourceMeta": "Too many rugged coves for tiny customs crews to guard",
-          "midCaption": "Polperro cove in Cornwall, typical of hundreds of remote cliffs beyond customs patrols.",
+          "midImage": "/images/crime_punishment/cinema/kt3_revenue_cutter_smuggler_rmg.jpg",
+          "midSourceTag": "Revenue Cutter Pursuit",
+          "midSourceMeta": "Royal Museums Greenwich BHC1216",
+          "midCaption": "Painting of a frigate and armed British revenue cutter chasing a French smuggling vessel.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -3836,38 +3830,39 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Smuggling followed the exact same logic. Wartime taxes above 100 percent on tea, brandy, and silk turned lone boatmen into ruthless fifty-man gangs like Kent's Hawkhurst Gang, who murdered informers in 1747. <short pause> Tiny customs crews failed to stop this social crime — until Prime Minister William Pitt slashed tea duty to 12.5 percent in 1784."
+          "ttsText": "Smuggling followed the same rule. Wartime import taxes above a hundred percent on tea, brandy, and silk turned lone boatmen into violent fifty-man gangs like Kent's Hawkhurst Gang in 1747. <short pause> Tiny customs crews failed until William Pitt cut tea duty to twelve and a half percent in 1784.",
+          "text": "Smuggling followed the same rule. Wartime import taxes above 100% on tea, brandy, and silk turned lone boatmen into violent fifty-man gangs like Kent's Hawkhurst Gang in 1747. <short pause> Tiny customs crews failed until William Pitt cut tea duty to 12.5% in 1784."
         },
         {
           "id": "b5",
-          "label": "5. Waltham Blacks and the 1723 Black Act",
+          "label": "6. 1723 Waltham Black Act",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/new_forest_royal_deer_oaks.jpg",
-          "caption": "Hampshire oak forest typical of royal chases raided by disguised nocturnal poaching gangs.",
-          "sourceTag": "HAMPSHIRE WOODLAND · POACHING",
-          "sourceMeta": "Setting of the 1720s Waltham Blacks crisis",
+          "caption": "English oak woodland typical of royal deer parks raided by disguised poaching bands.",
+          "sourceTag": "Royal Deer Woodland • 1720s",
+          "sourceMeta": "Setting of the 1723 Black Act",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
-          "originX": 50,
+          "originX": 46,
           "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Across Hampshire and Berkshire in the 1720s, gangs nicknamed Waltham Blacks blackened their faces to raid fenced deer chases by night. <short pause> Furious landowner MPs passed the 1723 Waltham Black Act — creating over fifty capital offences in one stroke, hanging anyone near a warren with snares or soot until Robert Peel repealed it in 1823."
+          "text": "Across Hampshire in the 1720s, gangs nicknamed Waltham Blacks blackened faces to raid deer chases by night. <short pause> Outraged landowner MPs passed the 1723 Black Act — adding over fifty death penalties for snares or blackened faces until Peel repealed it in 1823."
         },
         {
           "id": "b6",
-          "label": "6. Jury Pious Perjury Exposed the Bloody Code",
+          "label": "7. Old Bailey Pious Perjury",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
           "caption": "Aquatint of London’s Old Bailey courtroom where juries frequently refused to impose the Bloody Code.",
-          "sourceTag": "OLD BAILEY COURTROOM · LONDON",
-          "sourceMeta": "Rowlandson & Pugin · Jury nullification & pious perjury",
+          "sourceTag": "Old Bailey Courtroom • London",
+          "sourceMeta": "Rowlandson & Pugin · Pious perjury",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -3876,18 +3871,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Inside courtrooms like the Old Bailey, savage capital laws crumbled before ordinary jurors. Without paid detectives, informants feared village reprisals along beaches and woods. <short pause> When minor thieves faced hanging for stealing goods worth five shillings, twelve-man juries committed 'pious perjury' — deliberately undervaluing stolen watches at four shillings to spare a neighbour's life."
+          "text": "Inside courtrooms like the Old Bailey, brutal capital statutes collapsed before ordinary jurors. Informants feared community reprisals along beaches and woods. <short pause> Rather than hang thieves for stealing goods worth five shillings, twelve-man juries committed 'pious perjury', undervaluing items below death limits."
         },
         {
           "id": "b7",
-          "label": "7. Tax Cuts, Popular Resistance and Jury Nullification",
+          "label": "8. Why Harsh Capital Threats Failed",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg",
           "caption": "Smuggling gangs, woodland poaching, and courtroom pious perjury exposed weak policing.",
-          "sourceTag": "THREE SOCIAL CHALLENGES · 1700s",
-          "sourceMeta": "Smugglers, poachers & reluctant Old Bailey juries",
+          "sourceTag": "Three Challenges • 1700s",
+          "sourceMeta": "1784 duty cut, Black Act & jury mercy",
           "compareImages": [
             {
               "src": "/images/crime_punishment/kt3_smugglers_brandy_casks_18c.jpg",
@@ -3914,19 +3909,19 @@
           "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.7,
-          "text": "Look at the shared lesson across all three cases. Slashing tea duties in 1784 ended smuggling faster than executions, the 1723 Black Act never deterred starving villagers who protected poachers, and courtroom juries openly sabotaged the Bloody Code with pious perjury."
+          "pauseAfterSec": 0.75,
+          "text": "Look at the pattern across all three crimes. Cutting tea tax in 1784 killed smuggling faster than gallows, the 1723 Black Act failed where hungry villagers hid poachers, and juries undermined the Bloody Code through pious perjury."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: How Trade and Transport Drove Crime",
+          "label": "9. Stepping Back: Trade & Terrain",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
           "caption": "Full view of the Royal Mail coach showing how roads, wealth, and terrain shaped eighteenth-century crime.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "Trade, turnpikes, patrols & banking reform",
+          "sourceTag": "Mail Coach Full View",
+          "sourceMeta": "Roads, coin, banks & steam rail",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -3934,18 +3929,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to the mail coach crossing open heathland. <short pause> Rising trade, turnpikes, and gold coins fuelled eighteenth-century highwaymen — yet banks, enclosed roads, Bow Street Horse Patrols, and steam railways ended that boom by 1831 without adding new gallows."
+          "text": "Step back now to the Royal Mail coach crossing open heathland. <short pause> Rising trade, turnpike roads, and carried gold fuelled highway robbery — yet banknotes, enclosed fields, mounted Horse Patrols, and steam railways ended that boom by 1831 without extra scaffolds."
         },
         {
           "id": "b9",
-          "label": "9. Why Prevention Replaced Hollow Capital Threats",
+          "label": "10. Prevention Beat Empty Terror",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
           "caption": "Fair taxes, reliable patrols, and jury confidence proved essential before modern policing arrived.",
-          "sourceTag": "FACTOR SYNTHESIS · 1700–1831",
-          "sourceMeta": "Economics, public sympathy & practical deterrence",
+          "sourceTag": "Prevention Legacy • 1831",
+          "sourceMeta": "Fair duties & regular patrols",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -3953,39 +3948,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Whenever communities treated smuggling or poaching as fair survival, harsh paper punishments collapsed. <short pause> Pitt's 1784 tax cut and mounted turnpike patrols proved what Robert Peel soon turned into national policy: consistent prevention beats idle terror."
+          "text": "Wherever communities viewed smuggling or poaching as fair survival, harsh paper laws crumbled. <short pause> Pitt's 1784 duty cut and turnpike patrols proved what Robert Peel soon made national law: steady prevention beats hollow terror."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Which combination finally ended mounted highway robbery after 1831?",
+          "q": "1. Why did smuggling collapse sharply after 1784?",
           "opts": [
-            "Expanding banks with banknotes, enclosing open commons, the 1805 Horse Patrol, and 1830s steam railways",
-            "Doubling the number of public hangings on Hounslow Heath",
+            "Parliament appointed 5,000 armed detectives along the Sussex cliffs",
+            "Prime Minister William Pitt cut tea import duty from over 100% down to 12.5%, wiping out gang profits",
+            "Smugglers surrendered voluntarily after the 1723 Black Act"
+          ],
+          "ans": 1,
+          "fb": "Reducing sky-high duties removed the black-market profit that funded violent gangs like the Hawkhurst Gang."
+        },
+        {
+          "q": "2. What was \"pious perjury\" inside eighteenth-century courtrooms?",
+          "opts": [
+            "Priests blessing hot iron during trial by ordeal",
+            "Thief-takers inventing false crimes for £40 blood money",
+            "Juries deliberately undervaluing stolen goods below five shillings so petty thieves escaped hanging"
+          ],
+          "ans": 2,
+          "fb": "Unwilling to execute neighbours for minor property theft, juries bent the value downwards to save lives."
+        },
+        {
+          "q": "3. Which combination finally ended mounted highway robbery after 1831?",
+          "opts": [
+            "Expanding banks with banknotes, enclosing open heaths, the 1805 Horse Patrol, and 1830s steam railways",
+            "Doubling public hangings on Hounslow Heath",
             "Closing every turnpike road across southern England"
           ],
           "ans": 0,
-          "fb": "Practical security — fewer gold coins, enclosed roads, mounted patrols, and fast railways — ended hold-ups."
-        },
-        {
-          "q": "2. Why did smuggling collapse sharply after 1784?",
-          "opts": [
-            "Parliament appointed 5,000 armed CID detectives along the Sussex coast",
-            "Prime Minister William Pitt cut tea import duty from over 100% down to 12.5%, wiping out gang profits",
-            "Smugglers voluntarily surrendered after the Waltham Black Act"
-          ],
-          "ans": 1,
-          "fb": "Reducing sky-high duties removed the black-market margin that funded violent gangs like the Hawkhurst Gang."
-        },
-        {
-          "q": "3. What was \"pious perjury\" inside eighteenth-century courtrooms?",
-          "opts": [
-            "Priests blessing hot iron during trial by ordeal",
-            "Juries deliberately undervaluing stolen goods below five shillings so petty thieves escaped hanging",
-            "Thief-takers inventing false crimes for £40 blood money"
-          ],
-          "ans": 1,
-          "fb": "Unwilling to execute neighbours for minor property theft, juries bent the value downwards to save lives."
+          "fb": "Practical security — fewer gold coins, hedged roads, mounted patrols, and fast railways — ended coach hold-ups."
         }
       ]
     },
@@ -4022,37 +4017,36 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "1736 Turning Point",
           "date": "1660–1751",
           "top": {
             "kicker": "ENLIGHTENMENT & ROYAL SOCIETY",
-            "num": "Scientific Proof Over Magic",
+            "title": "Scientific Proof Over Magic",
             "sub": "Judges rejected curses; **1751 Tring mob** hanged for murder",
             "tone": "blue"
           },
-          "connector": "1736 ACT →",
+          "connector": "→",
           "bottom": {
-            "kicker": "PRETENDED MAGIC = FRAUD",
-            "num": "Max Penalty: 1 Year & Pillory",
-            "sub": "**Witchcraft Act 1736** ended all capital witch trials",
-            "barPct": 90,
-            "barColor": "#22c55e",
+            "kicker": "1736 WITCHCRAFT ACT",
+            "title": "Pretended Magic = Petty Fraud",
+            "sub": "Ended capital trials; max **1 year & pillory**",
             "tone": "green"
           }
         },
         {
-          "type": "hero_dots",
+          "type": "hero_bullets",
           "badge": "Dorset Wage Squeeze",
           "date": "1833–1834",
           "kicker": "WEEKLY FARM PAY SLASHED",
           "num": "9s → 7s",
-          "dotCount": 7,
-          "card": {
-            "title": "Tolpuddle Friendly Society",
-            "sub": "Unions legal since **1824**, yet **George Loveless** faced **6s** threat",
-            "tone": "gold"
-          }
+          "sub": "Unions legal since 1824, yet **George Loveless** faced 6s threat",
+          "tone": "gold",
+          "bullets": [
+            "**Wage Cut Threat**: Farm pay dropped toward starvation **6 shillings**",
+            "**Swing Fear**: Landlords dreaded **Captain Swing** rick-burnings",
+            "**Tolpuddle Society**: Six men swore an oath to protect **wage solidarity**"
+          ]
         },
         {
           "type": "clash",
@@ -4060,7 +4054,7 @@
           "date": "March 1834",
           "top": {
             "num": "1797 Unlawful Oaths Act",
-            "sub": "Passed for **Royal Navy mutineers** 37 years earlier",
+            "sub": "Passed for Royal Navy mutineers 37 years earlier",
             "tone": "red"
           },
           "pill": "SHACKLED",
@@ -4171,57 +4165,57 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Dismasted Convict Prison Hulk at Dusk",
+          "label": "1. Science & Tolpuddle Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
           "caption": "Painting of a dismasted British wooden convict prison hulk moored in an estuary.",
-          "sourceTag": "PRISON HULK · 19TH C.",
-          "sourceMeta": "Floating convict holding ship before Botany Bay sails",
+          "sourceTag": "British Prison Hulk • 19th Century",
+          "sourceMeta": "Floating gaol before Botany Bay",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "A dismasted British prison hulk — where six Dorset labourers waited before exile to Australia."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Industrial Britain, from 1736 to 1836 — <short pause> why did science end witch trials, yet political fear still exile six Dorset farmworkers? Start with this moored prison hulk."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Barred Gunports of the Hulk",
+          "label": "2. Closer Look: Dismasted Hulk",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
-          "caption": "Stripped masts and barred gunports of a rotting naval warship converted into a floating gaol.",
-          "sourceTag": "HULK HULL · CLOSE DETAIL",
-          "sourceMeta": "Barred gunports & moored floating prison",
+          "caption": "Stripped hull and barred gunports of a dismasted naval warship serving as a floating prison.",
+          "sourceTag": "Hulk Gunports • Close Detail",
+          "sourceMeta": "Floating gaol on the estuary",
           "graphicIdx": 0,
           "scale": 1.58,
-          "originX": 50,
-          "originY": 54,
+          "originX": 55,
+          "originY": 72,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.75,
-          "text": "Look straight at that dark, mastless hull resting on still water — every gunport barred like a cell window. <short pause> In 1834, men whose only act was founding a lawful farmworkers' society sat chained inside ships just like this, waiting for seven years' exile."
+          "pauseAfterSec": 0.85,
+          "text": "Zoom right down to that dark, mastless hull resting above shimmering water — every gunport barred like a prison cell. <short pause> In 1834, six men whose crime was forming a lawful union sat chained inside ships just like this."
         },
         {
           "id": "b2",
-          "label": "2. 1736 Enlightenment Repeal of Capital Witchcraft",
+          "label": "3. 1736 Witchcraft Act Repeal",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_gresham_college_royal_society.jpg",
-          "caption": "Gresham College in London, seat of Royal Society empiricism that helped end witchcraft beliefs.",
-          "sourceTag": "ENLIGHTENMENT SCIENCE · 1736",
-          "sourceMeta": "Gresham College · Rational scepticism in court",
+          "caption": "Gresham College in London, home of Royal Society science that ended witchcraft prosecutions.",
+          "sourceTag": "Gresham College • Science",
+          "sourceMeta": "1736 Witchcraft Act empiricism",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/kt2_daemonologie_james_i.jpg",
-          "midSourceTag": "REPEALED STATUTE · 1736 ACT",
-          "midSourceMeta": "1736 Witchcraft Act reduced pretended magic to petty fraud",
-          "midCaption": "James I’s 1597 treatise Daemonologie, whose legal legacy Parliament overturned in 1736.",
+          "midSourceTag": "Overturned Magic Law",
+          "midSourceMeta": "1736 Act turned sorcery into fraud",
+          "midCaption": "James I’s Daemonologie, whose capital witchcraft framework Parliament replaced in 1736.",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -4230,58 +4224,60 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Before looking at Tolpuddle, see how changing ideas first unmade an ancient capital crime. Guided by Royal Society science and calmer post-war politics, educated MPs dismissed curses as impossible. <short pause> Under the 1736 Witchcraft Act, claiming magical powers became minor fraud carrying at most a year in gaol — and mobs still drowning suspects like Ruth Osborne in 1751 hanged for murder."
+          "ttsText": "See first how changing ideas unmade an old crime. Backed by Royal Society science, MPs dismissed curses as impossible. <short pause> Under the 1736 Witchcraft Act, claiming magic became petty fraud carrying up to one year's gaol — while lynch mobs like Tring's in 1751 hanged.",
+          "text": "See first how changing ideas unmade an old crime. Backed by Royal Society science, MPs dismissed curses as impossible. <short pause> Under the 1736 Witchcraft Act, claiming magic became petty fraud carrying up to one year's gaol — while lynch mobs like Tring's in 1751 hanged."
         },
         {
           "id": "b3",
-          "label": "3. The Tolpuddle Wage Cut and Friendly Society (1833)",
+          "label": "4. Swing Panic & Tolpuddle Wages",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/kt3_tolpuddle_martyrs_plaque.jpg",
-          "caption": "Tolpuddle Martyrs Museum and Memorial Cottages commemorating the six Dorset labourers.",
-          "sourceTag": "TOLPUDDLE VILLAGE · DORSET",
-          "sourceMeta": "Site of the 1833 Friendly Society of Agricultural Labourers",
+          "image": "/images/crime_punishment/cinema/kt3_captain_swing_1830_bm.jpg",
+          "caption": "1830 London broadside caricaturing “Captain Swing”, symbol of rural rick-burning unrest before Tolpuddle.",
+          "sourceTag": "Captain Swing • 1830 Print",
+          "sourceMeta": "British Museum 1948,0214.941",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
-          "originX": 52,
-          "originY": 48,
+          "originX": 50,
+          "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Yet just as fear of witches faded, fear of working-class revolt surged. Despite Parliament legalising trade unions in 1824, landlords dreaded rural Swing Riots. <short pause> When Tolpuddle farm wages sank from nine shillings to seven, Methodist preacher George Loveless and five labourers formed a peaceful union — swearing a traditional blindfolded oath simply so masters wouldn't sack members."
+          "ttsText": "Yet as fear of witches died, fear of workers grew. Even after Parliament legalised trade unions in 1824, landlords dreaded rural Swing Riots. <short pause> When Dorset pay fell from nine shillings to seven, George Loveless's Tolpuddle society swore an oath simply against sackings.",
+          "text": "Yet as fear of witches died, fear of workers grew. Even after Parliament legalised trade unions in 1824, landlords dreaded rural Swing Riots. <short pause> When Dorset pay fell from 9s to 7s, George Loveless's Tolpuddle society swore an oath simply against sackings."
         },
         {
           "id": "b4",
-          "label": "4. Dorchester Assizes and the 1797 Unlawful Oaths Act",
+          "label": "5. 1797 Law Used in Court",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_dorchester_shire_hall.jpg",
-          "caption": "Preserved 1797 Crown Courtroom at Shire Hall, Dorchester, where the six men stood trial in 1834.",
-          "sourceTag": "DORCHESTER CROWN COURT · 1834",
-          "sourceMeta": "Shire Hall dock where Judge Williams sentenced the six",
+          "image": "/images/crime_punishment/cinema/kt2_westminster_kings_bench_1688.jpg",
+          "caption": "English Crown courtroom scene before scarlet-robed royal judges and gentry jurors.",
+          "sourceTag": "Crown Assize Court • England",
+          "sourceMeta": "1797 Unlawful Oaths Act trial",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
-          "originX": 50,
-          "originY": 48,
+          "originX": 60,
+          "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Alarmed Dorset magistrate James Frampton wrote to Home Secretary Lord Melbourne asking how to crush the union. Because unions were lawful, Melbourne dusted off an old 1797 Unlawful Oaths Act passed against naval mutineers. <short pause> Inside this very Dorchester courtroom in March 1834, a landlord jury convicted all six — receiving seven years' transportation as an example."
+          "text": "Dorset magistrate James Frampton wrote to Home Secretary Lord Melbourne asking how to crush the union. Because unions were lawful, Melbourne resurrected a 1797 Unlawful Oaths Act passed against naval mutineers. <short pause> A Dorchester jury convicted all six — sentencing them to seven years' transportation."
         },
         {
           "id": "b5",
-          "label": "5. Copenhagen Fields, 800,000 Signatures and 1836 Pardons",
+          "label": "6. Copenhagen Fields & 1836 Pardons",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_copenhagen_fields_1834.jpg",
-          "caption": "1834 London print depicting tens of thousands marching from Copenhagen Fields for the Dorchester labourers.",
-          "sourceTag": "COPENHAGEN FIELDS · 21 APR 1834",
-          "sourceMeta": "Great Trade Union demonstration & 800,000-name petition",
+          "image": "/images/crime_punishment/cinema/kt3_copenhagen_fields_rally_1834.jpg",
+          "caption": "Contemporary 1834 engraving of unionists rallying at Copenhagen Fields for the six Dorchester labourers.",
+          "sourceTag": "Copenhagen Fields Rally • 1834",
+          "sourceMeta": "National Library of Wales",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -4290,43 +4286,44 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Only this time, harsh deterrence backfired in public. Newspapers condemned the distorted verdict, around 100,000 peaceful marchers filled London's Copenhagen Fields in April 1834, and 800,000 people signed national petitions. <short pause> Bowed by sustained outrage and MPs' protests, Home Secretary Lord John Russell granted all six full free pardons in March 1836."
+          "text": "This time, harsh deterrence backfired publicly. Newspapers slammed the twisted sentence, 100,000 unionists marched through London at Copenhagen Fields in April 1834, and 800,000 people signed petitions. <short pause> Bowed by public outrage, Home Secretary Lord John Russell granted full pardons in 1836."
         },
         {
           "id": "b6",
-          "label": "6. Australia, Homecoming and Ontario Emigration",
+          "label": "7. Australia, Homecoming & Ontario",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_sydney_cove_1788.jpg",
-          "caption": "Contemporary view of Sydney Cove, New South Wales, destination of convict transport fleets.",
-          "sourceTag": "NEW SOUTH WALES · EXILE",
-          "sourceMeta": "Convict farm and road labour before pardon news arrived",
+          "caption": "View of Sydney Cove, New South Wales, where Tolpuddle convicts served before pardons arrived.",
+          "sourceTag": "Sydney Cove • New South Wales",
+          "sourceMeta": "Tasmania & NSW convict labour",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/kt3_tolpuddle_martyrs_memorial_portrait.jpg",
-          "midSourceTag": "SILOAM GRAVESTONE · ONTARIO",
-          "midSourceMeta": "George Loveless memorial after five martyrs emigrated",
-          "midCaption": "Ontario gravestone of George and Elizabeth Loveless, where five pardoned martyrs settled.",
+          "midSourceTag": "Loveless Grave • Ontario",
+          "midSourceMeta": "George & Elizabeth Loveless memorial",
+          "midCaption": "Ontario gravestone of George and Elizabeth Loveless, where five pardoned martyrs later farmed.",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 48,
+          "originY": 50,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Before pardon letters crossed the ocean, the six men endured two gruelling years split between New South Wales and Van Diemen's Land — Loveless refusing conditional release until every comrade walked free. <short pause> Welcomed home to cheers between 1837 and 1839, five later emigrated to Ontario, Canada, while James Hammett remained in Tolpuddle."
+          "ttsText": "Before news crossed the oceans, all six endured harsh convict labour across New South Wales and Van Diemen's Land — Loveless refusing conditional freedom without his friends. <short pause> Returning home to cheers in 1837 to 1839, five emigrated to Ontario while James Hammett stayed.",
+          "text": "Before news crossed the oceans, all six endured harsh convict labour across New South Wales and Van Diemen's Land — Loveless refusing conditional freedom without his friends. <short pause> Returning home to cheers in 1837–39, five emigrated to Ontario while James Hammett stayed."
         },
         {
           "id": "b7",
-          "label": "7. Reason Ended Magic; Public Pressure Checked Power",
+          "label": "8. Science & Protest vs Power",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_gresham_college_royal_society.jpg",
-          "caption": "Enlightenment science, courtroom persecution, and mass street protest transformed legal definitions.",
-          "sourceTag": "CENTURY SHIFT · 1736–1836",
-          "sourceMeta": "1736 science, 1834 courtroom & 1834 mass rally",
+          "caption": "Enlightenment science, rural protest fears, and mass street petitions transformed legal boundaries.",
+          "sourceTag": "Century Shift • 1736–1836",
+          "sourceMeta": "1736 science, Swing panic & 1834 march",
           "compareImages": [
             {
               "src": "/images/crime_punishment/cinema/cp_gresham_college_royal_society.jpg",
@@ -4335,13 +4332,13 @@
               "tone": "green"
             },
             {
-              "src": "/images/crime_punishment/cinema/cp_dorchester_shire_hall.jpg",
-              "label": "1834 COURT",
+              "src": "/images/crime_punishment/cinema/kt3_captain_swing_1830_bm.jpg",
+              "label": "ELITE FEAR",
               "sub": "1797 oath law twisted",
               "tone": "red"
             },
             {
-              "src": "/images/crime_punishment/cinema/cp_copenhagen_fields_1834.jpg",
+              "src": "/images/crime_punishment/cinema/kt3_copenhagen_fields_rally_1834.jpg",
               "label": "1836 PARDON",
               "sub": "800,000 names won",
               "tone": "blue"
@@ -4353,19 +4350,19 @@
           "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.7,
-          "text": "Connect those two turning points across a century. In 1736, Enlightenment science ended deadly prosecutions for imaginary magic; a century later, newspapers, petitions, and peaceful union protest defeated a courtroom misuse of law."
+          "pauseAfterSec": 0.75,
+          "text": "Connect those two turning points across a century. In 1736, Enlightenment science ended deadly prosecutions for imaginary magic; a century later, newspapers, petitions, and peaceful marches overturned a politically twisted sentence."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: Power Shapes What Counts as Crime",
+          "label": "9. Stepping Back: Power Defines Crime",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
-          "caption": "Full view of the moored convict hulk linking state deterrence with organised public resistance.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "British prison hulk · Shifting definitions of crime",
+          "caption": "Full view of the moored convict hulk linking elite fears with organised public resistance.",
+          "sourceTag": "Prison Hulk Full View",
+          "sourceMeta": "Changing definitions of crime",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -4373,18 +4370,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to the convict hulk moored in dusk water. <short pause> Both 1736 and 1834 demonstrate that criminal law is never frozen: rulers continually redefine offences around what elites believe or fear, from devilish spells to farmworkers demanding seven shillings a week."
+          "text": "Step back now to the convict hulk floating at dusk. <short pause> Both 1736 and 1834 show criminal law is never fixed: rulers reshape offences around what elites believe or fear, from village curses to labourers demanding seven shillings."
         },
         {
           "id": "b9",
-          "label": "9. Organised Public Opinion Became a Brake on Power",
+          "label": "10. Public Opinion Braked Government",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
-          "caption": "Though the 1834 sentences chilled union recruitment briefly, mass protest won full pardons in 1836.",
-          "sourceTag": "FACTOR SYNTHESIS · 1736–1836",
-          "sourceMeta": "Enlightenment, newspapers & trade-union solidarity",
+          "caption": "Though the 1834 verdict slowed union growth briefly, 1836 pardons proved organised opinion mattered.",
+          "sourceTag": "Protest Legacy • 1836",
+          "sourceMeta": "Press, petitions & union solidarity",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -4392,34 +4389,34 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Even if Tolpuddle slowed rural unionism briefly, the 1836 pardon revealed something new in British politics. <short pause> Mass literacy, cheap newspapers, and peaceful organised protest could now force an anxious government to retreat in full public view."
+          "text": "Even if the 1834 sentences chilled rural recruitment briefly, the 1836 pardon revealed something new in Britain. <short pause> Cheap newspapers, mass literacy, and peaceful organised protest could now force ministers into public retreat."
         }
       ],
       "quickCheck": [
         {
           "q": "1. What did the 1736 Witchcraft Act change in English criminal law?",
           "opts": [
-            "Replaced capital witchcraft executions with at most one year in prison and the pillory for pretending to have magic",
             "Ordered burning at the stake for rural fortune-tellers",
+            "Ended capital witchcraft executions, treating pretended magic as fraud carrying up to one year in gaol",
             "Created the Royal Society to prosecute village healers"
           ],
-          "ans": 0,
+          "ans": 1,
           "fb": "Guided by Enlightenment scepticism, Parliament treated claimed magic as petty fraud rather than real demonic power."
         },
         {
           "q": "2. Why were the Tolpuddle Martyrs convicted under the 1797 Unlawful Oaths Act in 1834?",
           "opts": [
             "They had burned down Squire Frampton’s barn during the Swing Riots",
-            "Trade unions were legal since 1824, so authorities used a 1797 naval mutiny statute against their union initiation oath",
-            "George Loveless refused to pay the Parish Poor Rate"
+            "George Loveless refused to pay the Parish Poor Rate",
+            "Trade unions were legal since 1824, so authorities used a 1797 naval mutiny statute against their initiation oath"
           ],
-          "ans": 1,
+          "ans": 2,
           "fb": "Landlords and Home Secretary Melbourne twisted an old naval mutiny law to punish peaceful wage organisation."
         },
         {
           "q": "3. What forced Home Secretary Lord John Russell to pardon the Tolpuddle Martyrs in March 1836?",
           "opts": [
-            "Sustained public pressure: 100,000 London marchers, friendly newspaper criticism, and 800,000 petition signatures",
+            "100,000 London marchers, newspaper criticism, and 800,000 petition signatures",
             "An armed rebellion by Australian prison guards",
             "Repeal of the 1736 Witchcraft Act"
           ],
@@ -4488,7 +4485,7 @@
           "date": "1822–1827",
           "top": {
             "num": "100+ Hanging Laws Cut",
-            "sub": "Home Secretary **Robert Peel** repealed **1723 Black Act**",
+            "sub": "Home Secretary Robert Peel repealed 1723 Black Act",
             "tone": "green"
           },
           "pill": "+ 1823 GAOLS",
@@ -4513,22 +4510,20 @@
           ]
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "Slow National Rollout",
           "date": "1835–1856",
           "top": {
-            "kicker": "VOLUNTARY ACTS FAILED",
-            "num": "1835 & 1839 Acts Ignored",
-            "sub": "Ratepayers hated taxes; **thieves** hopped county borders",
+            "kicker": "VOLUNTARY ACTS IGNORED",
+            "title": "1835 & 1839 Acts Left Towns Unpoliced",
+            "sub": "Ratepayers hated taxes; **thieves** hopped county borders by train",
             "tone": "red"
           },
-          "connector": "1856 ACT →",
+          "connector": "→",
           "bottom": {
-            "kicker": "COMPULSORY NATIONWIDE",
-            "num": "1856 County & Borough Act",
+            "kicker": "1856 COUNTY & BOROUGH ACT",
+            "title": "Compulsory Forces Nationwide",
             "sub": "Created **HM Inspectors** + **25% Treasury grant**",
-            "barPct": 92,
-            "barColor": "#38bdf8",
             "tone": "green"
           }
         },
@@ -4542,9 +4537,9 @@
             "sub": "Senior inspectors jailed in **Turf Fraud Scandal**",
             "tone": "red"
           },
-          "connector": "1878 →",
+          "connector": "→",
           "bottom": {
-            "kicker": "HOWARD VINCENT REBUILD",
+            "kicker": "HOWARD VINCENT REBUILD (1878)",
             "title": "250 → 800 Plain-Clothes CID",
             "sub": "Used **telegraphs**, criminal files & mugshots",
             "tone": "blue"
@@ -4611,102 +4606,102 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Bow Street Public Office Courtroom",
+          "label": "1. Professional Policing Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
           "caption": "Coloured aquatint of the Bow Street Magistrates’ Public Office in London (c.1808).",
-          "sourceTag": "BOW STREET COURT · c.1808",
-          "sourceMeta": "Rowlandson & Pugin · Birthplace of salaried detectives",
+          "sourceTag": "Bow Street Office • c.1808",
+          "sourceMeta": "Rowlandson & Pugin",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "Bow Street Magistrates' Public Office in London — cradle of Britain's very first salaried detectives."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Eighteenth- and nineteenth-century London — <short pause> why did Britain wait eighty years after Bow Street before making paid police compulsory nationwide? Start inside Bow Street Public Office."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Bow Street Magistrates’ Rail",
+          "label": "2. Closer Look: Bow Street Rail",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
           "caption": "Magistrates seated behind the curved wooden courtroom rail questioning prisoners before spectators.",
-          "sourceTag": "BOW STREET BENCH · CLOSE DETAIL",
-          "sourceMeta": "Curved courtroom bar & magistrate’s bench",
+          "sourceTag": "Magistrates’ Bar • Close Detail",
+          "sourceMeta": "No. 4 Bow Street courtroom",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 48,
-          "originY": 44,
+          "originX": 46,
+          "originY": 60,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.75,
-          "text": "Look past the crowded gallery straight toward the curved wooden rail where Bow Street magistrates heard daily charges. <short pause> From Number Four Bow Street, two half-brothers quietly laid the foundation that eventually ended centuries of unpaid village policing."
+          "pauseAfterSec": 0.85,
+          "text": "Zoom straight onto that iron-and-wood rail dividing magistrates from London witnesses and clerks. <short pause> Inside Number Four Bow Street, two brothers pioneered paid crime patrols that eventually replaced centuries of unpaid parish watchmen."
         },
         {
           "id": "b2",
-          "label": "2. Henry and Sir John Fielding’s Bow Street Runners (1749)",
+          "label": "3. Fieldings & Bow Street Runners",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_bow_street_court.jpg",
-          "caption": "Historic stone entrance of Bow Street Magistrates’ Court, successor to the Fielding brothers’ office.",
-          "sourceTag": "NO. 4 BOW STREET SITE · LONDON",
-          "sourceMeta": "1749 Runners, 1772 Hue & Cry & 1805 Horse Patrol",
+          "image": "/images/crime_punishment/cinema/kt3_hue_and_cry_gazette_1831.jpg",
+          "caption": "Front page of The Police Gazette; or, Hue and Cry (1831), descendant of John Fielding’s Bow Street circular.",
+          "sourceTag": "Police Gazette & Hue and Cry",
+          "sourceMeta": "1749 Runners & 1772 crime circular",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 46,
+          "originY": 44,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "In 1749, Bow Street magistrate Henry Fielding recruited six honest constables — the Bow Street Runners — funded via court fees and a secret Home Office grant to investigate serious crime cleanly. <short pause> After Henry died in 1754, his blind half-brother John widened foot patrols, published The Hue and Cry wanted gazette in 1772, and inspired 1805 Horse Patrols."
+          "text": "In 1749, magistrate Henry Fielding formed six salaried Bow Street Runners backed by a Home Office grant. <short pause> His blind half-brother Sir John Fielding widened patrols, launched The Hue and Cry wanted circular in 1772, and inspired 1805 Horse Patrols."
         },
         {
           "id": "b3",
-          "label": "3. Robert Peel’s 1823 Penal and Gaols Reforms",
+          "label": "4. Peel’s 1823 Gaols & Law Reform",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_newgate_inner_court_wellcome.jpg",
-          "caption": "Eighteenth-century engraving of Newgate Prison’s crowded inner courtyard before Peel’s 1823 Gaols Act.",
-          "sourceTag": "NEWGATE COURTYARD · PRE-REFORM",
-          "sourceMeta": "Squalid conditions targeted by Peel’s 1823 Gaols Act",
+          "caption": "Engraving of Newgate Prison’s crowded inner courtyard before Peel’s 1823 Gaols Act.",
+          "sourceTag": "Newgate Courtyard • Pre-Reform",
+          "sourceMeta": "Targeted by 1823 Gaols Act",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_house_of_commons_1890.jpg",
-          "midSourceTag": "WESTMINSTER DEBATES · REFORM",
-          "midSourceMeta": "Parliament debating over 100 Bloody Code repeals",
-          "midCaption": "The House of Commons debating chamber where Home Secretary Robert Peel piloted legal reforms.",
+          "midSourceTag": "House of Commons Chamber",
+          "midSourceMeta": "Over 100 Bloody Code laws repealed",
+          "midCaption": "The House of Commons debating chamber where Home Secretary Robert Peel piloted criminal law reform.",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
           "originX": 50,
-          "originY": 48,
+          "originY": 50,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Even so, MPs resisted a national police force for decades, dreading French-style secret spies and higher rates. <short pause> Appointed Home Secretary in 1822, Robert Peel built trust first: repealing over a hundred Bloody Code death penalties and passing the 1823 Gaols Act for salaried warders and female matrons across 130 town prisons."
+          "text": "MPs resisted national policing for decades, dreading French secret spies and higher taxes. <short pause> From 1822, Home Secretary Robert Peel earned trust first: repealing over a hundred hanging laws and passing the 1823 Gaols Act for salaried warders."
         },
         {
           "id": "b4",
-          "label": "4. The 1829 Metropolitan Police Act and Civilian Uniform",
+          "label": "5. 1829 Metropolitan Police Act",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_met_custodian_helmet.jpg",
-          "caption": "Metropolitan Police helmet badge echoing Peel’s civilian uniform tradition.",
-          "sourceTag": "METROPOLITAN POLICE · SCOTLAND YARD",
-          "sourceMeta": "1,000 paid constables created by the 1829 Act",
+          "image": "/images/crime_punishment/cinema/kt3_state_watchmen_1829_bm.jpg",
+          "caption": "May 1829 cartoon satirising Wellington and Peel as armed red-coats, explaining why Peel chose civilian blue.",
+          "sourceTag": "State Watchmen • May 1829",
+          "sourceMeta": "William Heath · British Museum",
           "midAtFrac": 0.56,
           "midImage": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-          "midSourceTag": "BEAT EQUIPMENT · 1829",
-          "midSourceMeta": "Wooden truncheon & hand rattle carried on London beats",
-          "midCaption": "Victorian wooden truncheon and alarm rattle carried by unarmed Metropolitan Police beat constables.",
+          "midSourceTag": "Truncheon & Wood Rattle",
+          "midSourceMeta": "Unarmed beat kit of early police",
+          "midCaption": "Wooden truncheons and alarm rattle carried by unarmed Victorian beat constables instead of swords.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -4715,18 +4710,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "By 1829 London neared 1.5 million people, unemployment pushed theft upward, and ministers dreaded using soldiers after Peterloo. Peel's 1829 Metropolitan Police Act launched 1,000 full-time constables across seventeen divisions, leaving the Square Mile separate. <short pause> Wearing navy tailcoats and top hats, Peelers carried only a wooden rattle and truncheon to prevent crime impartially."
+          "text": "London neared 1.5 million people, and ministers dreaded shooting protesters like Peterloo. Peel's 1829 Act created 1,000 Peelers across seventeen divisions, keeping the City separate. <short pause> Rejecting military red, navy tailcoats, top hats, rattles, and truncheons focused on prevention."
         },
         {
           "id": "b5",
-          "label": "5. From Optional 1835–39 Laws to the Compulsory 1856 Act",
+          "label": "6. Compulsory National 1856 Act",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/victorian_peeler_top_hat_bobby.jpg",
-          "caption": "William Nicholson’s 1898 woodcut of a Victorian Metropolitan constable patrolling Constitution Hill.",
-          "sourceTag": "BEAT CONSTABLE WOODCUT · 1898",
-          "sourceMeta": "William Nicholson · London Types: Policeman",
+          "caption": "William Nicholson’s 1898 colour woodcut depicting a mounted Victorian Metropolitan Police constable.",
+          "sourceTag": "Victorian Constable • 1898",
+          "sourceMeta": "William Nicholson · London beat patrols",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -4735,41 +4730,42 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Outside London, progress crawled for a quarter-century because penny-pinching councils resented extra taxes. Fewer than half adopted optional police laws in 1835 and 1839, letting criminals hop out of policed towns by train. <short pause> Finally, Chartist unrest and ending Australian exile forced Parliament's 1856 Act — making paid forces compulsory with HM Inspectors and 25 percent Treasury grants."
+          "ttsText": "Outside London, councils stalled for decades over taxes: fewer than half adopted optional 1835 and 1839 laws, letting criminals escape by train. <short pause> Chartist unrest and ending exile forced the compulsory 1856 Police Act — adding Her Majesty's Inspectors and 25 percent grants.",
+          "text": "Outside London, councils stalled for decades over taxes: fewer than half adopted optional 1835 and 1839 laws, letting criminals escape by train. <short pause> Chartist unrest and ending exile forced the compulsory 1856 Police Act — adding HM Inspectors and 25% grants."
         },
         {
           "id": "b6",
-          "label": "6. From the 1842 Branch to Howard Vincent’s 1878 CID",
+          "label": "7. 1878 Rise of CID Detectives",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_new_scotland_yard_sign.jpg",
-          "caption": "Exterior sign of New Scotland Yard, headquarters of the Metropolitan Police and Criminal Investigation Department.",
-          "sourceTag": "SCOTLAND YARD · CID HEADQUARTERS",
-          "sourceMeta": "Criminal Investigation Department founded in 1878",
+          "image": "/images/crime_punishment/cinema/kt3_electric_telegraph_needle.jpg",
+          "caption": "Engraving of a single-needle Victorian electric telegraph used by Scotland Yard CID stations.",
+          "sourceTag": "Police Electric Telegraph",
+          "sourceMeta": "Instant wire alerts for 1878 CID",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
           "originX": 50,
-          "originY": 48,
+          "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Visible blue coats deterred street muggers, yet warned cunning fraudsters from afar. Britain's tiny 1842 Detective Branch nearly collapsed in 1877 when three inspectors took turf-fraud bribes. <short pause> So in 1878 barrister Howard Vincent created the Criminal Investigation Department — CID — scaling from 250 to 800 plain-clothes detectives armed with telegraphs, mugshots, and case registries."
+          "text": "Blue uniforms deterred street muggers yet alerted cunning fraudsters. Britain's tiny 1842 Detective Branch disgraced itself in the 1877 Turf Fraud bribery scandal. <short pause> In 1878 Howard Vincent rebuilt the Criminal Investigation Department — expanding CID to 800 plain-clothes officers using telegraphs and mugshots."
         },
         {
           "id": "b7",
-          "label": "7. Bow Street, Compulsory Forces and CID",
+          "label": "8. Runners, 1856 Forces & CID",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
-          "image": "/images/crime_punishment/cinema/cp_bow_street_court.jpg",
-          "caption": "Bow Street Runners, the 1856 national rollout, and 1878 CID detectives transformed law enforcement.",
-          "sourceTag": "THREE MILESTONES · 1749–1878",
-          "sourceMeta": "Bow Street, nationwide beat constables & CID",
+          "image": "/images/crime_punishment/cinema/kt3_hue_and_cry_gazette_1831.jpg",
+          "caption": "Bow Street circulars, uniformed national patrols, and telegraph-linked CID detectives rebuilt policing.",
+          "sourceTag": "Policing Evolution • 1749–1878",
+          "sourceMeta": "Bow Street, nationwide beat & telegraph CID",
           "compareImages": [
             {
-              "src": "/images/crime_punishment/cinema/cp_bow_street_court.jpg",
+              "src": "/images/crime_punishment/cinema/kt3_hue_and_cry_gazette_1831.jpg",
               "label": "1749 RUNNERS",
               "sub": "First paid detectives",
               "tone": "gold"
@@ -4781,7 +4777,7 @@
               "tone": "blue"
             },
             {
-              "src": "/images/crime_punishment/cinema/cp_new_scotland_yard_sign.jpg",
+              "src": "/images/crime_punishment/cinema/kt3_electric_telegraph_needle.jpg",
               "label": "1878 CID LAUNCH",
               "sub": "800 plain-clothes",
               "tone": "green"
@@ -4793,19 +4789,19 @@
           "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.7,
-          "text": "Follow the institutional chain from left to right: Fielding's 1749 Runners proved salaried detectives outperformed thief-takers, Peel's 1829 blue coats became nationwide law in 1856, and Scotland Yard's 1878 CID restored plain-clothes investigation."
+          "pauseAfterSec": 0.75,
+          "text": "Trace the institutional chain across three milestones: Fielding's 1749 Runners proved paid policing worked, Peel's 1829 civilian model became compulsory in 1856, and Scotland Yard's 1878 CID restored modern plain-clothes detective work."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: From Watchmen to Full-Time Forces",
+          "label": "9. Stepping Back: Modern Policing",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
-          "caption": "Full view of Bow Street Public Office marking the transition from unpaid parishes to professional policing.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "Bow Street Public Office · Rise of modern policing",
+          "caption": "Full view of Bow Street Public Office marking the shift from unpaid parishes to professional forces.",
+          "sourceTag": "Bow Street Full View",
+          "sourceMeta": "From watchmen to CID detectives",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -4813,18 +4809,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to Bow Street's courtroom. <short pause> Between 1749 and 1885, British law enforcement experienced its deepest structural revolution since Anglo-Saxon tithings — replacing elderly part-time watchmen with salaried uniformed constables and trained CID detectives nationwide."
+          "text": "Step back now to Bow Street's crowded room. <short pause> From 1749 to 1878, British policing experienced its deepest structural revolution since Saxon tithings — replacing elderly part-time watchmen with salaried uniformed constables and trained CID detectives."
         },
         {
           "id": "b9",
-          "label": "9. Why Public Trust and Funding Shaped Reform",
+          "label": "10. Taxes & Spy Fears Explained Delay",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
-          "caption": "Ratepayer opposition slowed reform for decades until industrial cities forced compulsory policing.",
-          "sourceTag": "FACTOR SYNTHESIS · 1749–1878",
-          "sourceMeta": "Individuals, urban panic & parliamentary grants",
+          "caption": "Ratepayer opposition slowed reform until industrial cities and railways made compulsory police unavoidable.",
+          "sourceTag": "Reform Delay • 1749–1878",
+          "sourceMeta": "Public trust & central funding",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -4832,14 +4828,24 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Yet remember why change took over a century. <short pause> Ratepayer anger over taxes and deep English suspicion of state spies stalled compulsory policing until fast industrial cities, railways, and Treasury grants finally made Peel's preventative blueprint irresistible."
+          "text": "Remember why that reform took nearly a century. <short pause> Ratepayer anger over taxes and deep English hatred of state spies delayed compulsory forces until industrial cities, fast railways, and Treasury grants made Peel's model unavoidable."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Why did Sir Robert Peel dress the 1829 Metropolitan Police in blue tailcoats with wooden truncheons?",
+          "q": "1. Why was the 1856 County and Borough Police Act a national turning point?",
           "opts": [
-            "To appear impartial civilian neighbours rather than intimidating red-coated soldiers, focusing on preventing crime",
+            "It closed the Bow Street Runners and City of London force",
+            "Unlike optional 1835 and 1839 laws, it made paid police compulsory nationwide with HM Inspectors and a 25% grant",
+            "It created the 800-strong plain-clothes CID immediately in 1856"
+          ],
+          "ans": 1,
+          "fb": "Making forces compulsory with central funding closed county loopholes exploited by railway criminals."
+        },
+        {
+          "q": "2. Why did Sir Robert Peel dress the 1829 Metropolitan Police in blue tailcoats with wooden truncheons?",
+          "opts": [
+            "To appear impartial civilian neighbours rather than red-coated soldiers, focusing on preventing crime",
             "Because navy cloth was required under the 1797 Unlawful Oaths Act",
             "So plain-clothes CID detectives could hide inside crowds"
           ],
@@ -4847,23 +4853,13 @@
           "fb": "Peel avoided military red uniforms and firearms to overcome fears that police were oppressive state spies."
         },
         {
-          "q": "2. Why was the 1856 County and Borough Police Act a national turning point?",
-          "opts": [
-            "It closed down the Bow Street Runners and City of London force",
-            "Unlike optional 1835 and 1839 laws, it made paid police compulsory nationwide with HM Inspectors and a 25% grant",
-            "It created the 800-strong plain-clothes CID immediately in 1856"
-          ],
-          "ans": 1,
-          "fb": "Making forces compulsory with central funding closed the county loopholes exploited by railway criminals."
-        },
-        {
           "q": "3. What triggered Howard Vincent’s creation of the Criminal Investigation Department (CID) in 1878?",
           "opts": [
-            "The 1877 Turf Fraud Scandal, where three senior detectives were jailed for bribery",
             "The 1834 Tolpuddle Martyrs trial in Dorchester",
-            "Introduction of DNA fingerprinting in London"
+            "The introduction of DNA fingerprinting in London",
+            "The 1877 Turf Fraud Scandal, where three senior detectives were jailed for bribery"
           ],
-          "ans": 0,
+          "ans": 2,
           "fb": "After the 1877 corruption scandal discredited the 1842 branch, Vincent rebuilt detective work under tighter CID rules."
         }
       ]
@@ -4901,22 +4897,20 @@
           }
         },
         {
-          "type": "loophole",
+          "type": "pair",
           "badge": "Bloody Code Collapse",
           "date": "1810–1868",
           "top": {
-            "kicker": "PEAK IN 1810",
-            "num": "222 → 4 Capital Crimes",
+            "kicker": "PEAK 222 CAPITAL CRIMES (1810)",
+            "title": "222 → 4 Capital Offences",
             "sub": "Romilly & **Peel** repealed property death laws; **1861** left 4",
             "tone": "blue"
           },
-          "connector": "1868 ACT →",
+          "connector": "→",
           "bottom": {
-            "kicker": "SYMPATHETIC JURIES & PRESS",
-            "num": "No More Public Executions",
-            "sub": "Executed inside prisons from **1868**",
-            "barPct": 94,
-            "barColor": "#ef4444",
+            "kicker": "1868 CAPITAL AMENDMENT ACT",
+            "title": "No More Public Executions",
+            "sub": "Executed quietly inside **prison walls** from **1868**",
             "tone": "red"
           }
         },
@@ -4926,7 +4920,7 @@
           "date": "1787–1868",
           "top": {
             "num": "160,000+ Convicts Shipped",
-            "sub": "**First Fleet (1787)** to Botany Bay replaced rotting hulks",
+            "sub": "First Fleet (1787) to Botany Bay replaced rotting hulks",
             "tone": "blue"
           },
           "pill": "ENDED 1868",
@@ -4964,7 +4958,7 @@
           "date": "1842",
           "top": {
             "num": "Separate System Gains",
-            "sub": "Clean **520 cells** stopped **typhus** & gang corruption",
+            "sub": "Clean 520 cells stopped typhus and gang corruption",
             "tone": "green"
           },
           "pill": "23H ALONE",
@@ -5049,57 +5043,57 @@
       "beats": [
         {
           "id": "b0",
-          "label": "0. Establish: Hogarth’s Tyburn Public Execution Print",
+          "label": "1. Prisons Replacing Gallows Enquiry",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
           "caption": "Engraving after William Hogarth depicting public hanging before an unruly Tyburn crowd.",
-          "sourceTag": "TYBURN ENGRAVING · 18TH C.",
-          "sourceMeta": "After William Hogarth · Public execution scene",
+          "sourceTag": "Hogarth Tyburn • 18th Century",
+          "sourceMeta": "Public execution & reform",
           "graphicIdx": 0,
           "scale": 1,
           "originX": 50,
           "originY": 50,
           "isPullBack": false,
-          "pauseBeforeSec": 0.25,
-          "pauseAfterSec": 0.7,
-          "text": "Hogarth's engraving of Tyburn — showing Britain's public gallows turning into an unruly street carnival."
+          "pauseBeforeSec": 0.65,
+          "pauseAfterSec": 0.75,
+          "text": "Industrial Britain, from 1773 to 1877 — <short pause> why did prisons replace both public hangings and Australia by 1868? Start here with Hogarth's Tyburn print."
         },
         {
           "id": "b1",
-          "label": "1. Close Eye on the Tyburn Gallows and Grandstands",
+          "label": "2. Closer Look: Tyburn Grandstands",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
-          "caption": "Condemned prisoner in a cart beside grandstands, street hawkers, and fighting spectators.",
-          "sourceTag": "TYBURN CARNIVAL · CLOSE DETAIL",
-          "sourceMeta": "Triple-tree scaffold, grandstands & brawling crowd",
+          "caption": "Triple-tree gallows beside packed wooden grandstands and brawling spectators at Tyburn.",
+          "sourceTag": "Tyburn Scaffold • Close Detail",
+          "sourceMeta": "Triple-tree & wooden grandstands",
           "graphicIdx": 0,
           "scale": 1.56,
-          "originX": 50,
-          "originY": 46,
+          "originX": 64,
+          "originY": 44,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.75,
-          "text": "Focus right on the triple-tree scaffold surrounded by wooden grandstands and jostling crowds. <short pause> Up to fifty thousand people gathered to drink gin, buy broadsheets, and pick pockets beneath the rope — turning grim royal deterrence into disorderly mockery."
+          "pauseAfterSec": 0.85,
+          "text": "Zoom straight onto that three-legged wooden gallows framed by packed spectator stands. <short pause> Crowds of fifty thousand drank gin and picked pockets beneath the rope — turning grim state deterrence into chaotic mockery."
         },
         {
           "id": "b2",
-          "label": "2. Dismantling the Bloody Code and Ending Public Hanging (1868)",
+          "label": "3. Bloody Code & 1868 Privacy",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_tyburn_sledge_wellcome.jpg",
           "caption": "Eighteenth-century engraving of a condemned prisoner drawn on a hurdle to Tyburn.",
-          "sourceTag": "GALLOWS PROCESSION · TYBURN",
-          "sourceMeta": "Eighteenth-century hurdle journey to Tyburn",
+          "sourceTag": "Gallows Sledge • Tyburn",
+          "sourceMeta": "Pre-1868 public execution procession",
           "midAtFrac": 0.56,
-          "midImage": "/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg",
-          "midSourceTag": "COURTROOM REFORM · 1820s–1868",
-          "midSourceMeta": "Capital offences slashed from 222 in 1810 to 4 by 1861",
-          "midCaption": "Central Criminal Court where Peel’s reforms dismantled most Bloody Code hanging statutes.",
+          "midImage": "/images/crime_punishment/cinema/kt3_newgate_temporary_gallows_wellcome.jpg",
+          "midSourceTag": "Newgate Scaffold • Pre-1868",
+          "midSourceMeta": "Temporary street gallows abolished 1868",
+          "midCaption": "Engraving of the public street scaffold outside Newgate ended by the 1868 Capital Amendment Act.",
           "graphicIdx": 1,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5108,23 +5102,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "By 1810, the Bloody Code peaked at 222 capital offences, yet juries acquitted thieves while crime stayed high. <short pause> Guided by Romilly and Sir Robert Peel in the 1820s, Parliament cut death penalties down to just four by 1861 — until campaigns led by Charles Dickens ended public execution behind prison gates in 1868."
+          "text": "Capital laws peaked at 222 offences in 1810, yet juries acquitted thieves. Led by Peel in the 1820s, Parliament cut capital offences to four by 1861. <short pause> After Charles Dickens condemned rowdy crowds, Parliament moved executions behind prison walls in 1868."
         },
         {
           "id": "b3",
-          "label": "3. Australian Transportation Ends in the Same Year (1787–1868)",
+          "label": "4. Australia Ended in 1868",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_convicts_botany_bay.jpg",
-          "caption": "1789 engraving showing British convicts landing in chains at Botany Bay in New South Wales.",
-          "sourceTag": "BOTANY BAY LANDING · 1789",
-          "sourceMeta": "Over 160,000 convicts shipped across 80 years",
+          "caption": "1789 engraving showing chained British convicts landing at Botany Bay in New South Wales.",
+          "sourceTag": "Botany Bay Landing • 1789",
+          "sourceMeta": "160,000+ transported 1787–1868",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_sydney_cove_1788.jpg",
-          "midSourceTag": "SYDNEY COVE · AUSTRALIA",
-          "midSourceMeta": "Growing Australian colony that opposed convict dumping",
-          "midCaption": "First Fleet penal settlement at Sydney Cove in 1788 before free settlers campaigned to end exile.",
+          "midSourceTag": "Sydney Cove • New South Wales",
+          "midSourceMeta": "Colonial opposition to convict ships",
+          "midCaption": "View of Sydney Cove before free Australian colonists campaigned to end convict transportation.",
           "graphicIdx": 2,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -5133,48 +5127,48 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "In that very year — 1868 — Australian transportation ended too. After losing America in 1776 filled rotting prison hulks with typhus, eleven First Fleet ships sailed to Botany Bay in 1787, sending over 160,000 convicts across eighty years. <short pause> Yet half-million-pound costs, angry free Australian settlers, and 1851 gold rushes turning exile into a free ticket finally halted convict ships."
+          "text": "That same year — 1868 — Australian transportation ended too. Eleven First Fleet ships sailed to Botany Bay in 1787, sending over 160,000 convicts across eighty years. <short pause> Half-million-pound costs, angry free colonists, and 1851 gold rushes ended convict fleets."
         },
         {
           "id": "b4",
-          "label": "4. John Howard and Elizabeth Fry Reform Squalid Gaols",
+          "label": "5. Howard & Fry Reformed Gaols",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
-          "caption": "Quaker reformer Elizabeth Fry reading to women inmates and children inside Newgate Prison.",
-          "sourceTag": "NEWGATE REFORM · 1813–1818",
-          "sourceMeta": "Elizabeth Fry & women prisoners at Newgate",
+          "caption": "Quaker reformer Elizabeth Fry reading to women prisoners and children inside Newgate.",
+          "sourceTag": "Elizabeth Fry at Newgate • 1813",
+          "sourceMeta": "Female matrons, sewing & schools",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_newgate_chapel_1809.jpg",
-          "midSourceTag": "NEWGATE CHAPEL · 1809",
-          "midSourceMeta": "Rowlandson & Pugin · Prison conditions before 1823 reform",
-          "midCaption": "Rowlandson and Pugin aquatint of Newgate Prison chapel with condemned inmates inside a dark pen.",
+          "midSourceTag": "Newgate Chapel • 1809",
+          "midSourceMeta": "Rowlandson & Pugin · Pre-1823 squalor",
+          "midCaption": "Rowlandson and Pugin aquatint of Newgate chapel showing cramped unsegregated conditions.",
           "graphicIdx": 3,
           "scale": 1.13,
           "driftScale": 1.13,
-          "originX": 50,
-          "originY": 46,
+          "originX": 46,
+          "originY": 48,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "As hanging and exile shrank, prisons had to carry Britain's justice. Sheriff John Howard inspected filthy fee-charging gaols and published The State of the Prisons in 1777, championing salaried staff and sanitation. <short pause> From 1813, Quaker Elizabeth Fry gave Newgate women classes, paid sewing, and female matrons — directly inspiring Peel's 1823 Gaols Act."
+          "text": "Prisons had to replace the rope. John Howard's 1777 prison survey fought typhus and gaoler extortion, calling for clean water and paid staff. <short pause> From 1813, Elizabeth Fry brought Newgate women schools and female matrons — shaping Peel's 1823 Gaols Act."
         },
         {
           "id": "b5",
-          "label": "5. Pentonville Model Prison (1842) and the Separate System",
+          "label": "6. Pentonville Separate System (1842)",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_pentonville_chapel_1862.jpg",
           "caption": "Joshua Jebb’s 1842 radial architectural plan of Pentonville Model Prison with solo exercise yards.",
-          "sourceTag": "PENTONVILLE RADIAL PLAN · 1842",
-          "sourceMeta": "Joshua Jebb · Copied by 90 Victorian prisons",
+          "sourceTag": "Pentonville Radial Plan • 1842",
+          "sourceMeta": "Joshua Jebb · 90 model prisons",
           "midAtFrac": 0.56,
           "midImage": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
-          "midSourceTag": "SEPARATE CELL · PENTONVILLE",
-          "midSourceMeta": "23 hours daily solitude with washbasin & loom",
-          "midCaption": "Individual cell interior at Pentonville Model Prison showing heated plumbing and solitary work.",
+          "midSourceTag": "Separate Cell Interior • 1842",
+          "midSourceMeta": "Hammock, washbasin & solo confinement",
+          "midCaption": "Single Pentonville cell with hammock, corner washbasin, stool, and barred window for 23-hour solitude.",
           "graphicIdx": 4,
           "scale": 1.14,
           "driftScale": 1.14,
@@ -5183,23 +5177,23 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "Opened in 1842 and copied across ninety gaols, Joshua Jebb's Pentonville Model Prison isolated 520 prisoners for twenty-three hours a day under the Separate System. <short pause> Heated cells with toilets wiped out typhus and prevented gangs corrupting newcomers — yet peaked cloth masks and stifling silence caused twenty-two mental breakdowns and suicides within eight years."
+          "text": "Opened in 1842 and copied across ninety gaols, Joshua Jebb's Pentonville isolated 520 inmates for twenty-three hours daily under the Separate System. <short pause> Clean plumbed cells wiped out typhus and gang mixing — yet peaked masks caused twenty-two mental breakdowns and suicides."
         },
         {
           "id": "b6",
-          "label": "6. Du Cane’s 1865 Silent System and 1877 Nationalisation",
+          "label": "7. 1865 Silent System Hard Labour",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
-          "caption": "London penny broadside depicting convicts climbing the revolving treadwheel at Brixton Prison.",
-          "sourceTag": "TREADWHEEL BROADSIDE · c.1822",
-          "sourceMeta": "Hard labour deterrence inside Victorian prisons",
+          "caption": "Penny broadside showing inmates climbing the revolving treadwheel at Brixton Prison.",
+          "sourceTag": "Brixton Treadwheel • c.1822",
+          "sourceMeta": "Hard labour deterrence",
           "midAtFrac": 0.56,
           "midImage": "/images/crime_punishment/cinema/cp_brixton_convicts_1862.jpg",
-          "midSourceTag": "SILENT SYSTEM GALLERIES · 1862",
-          "midSourceMeta": "Mayhew & Binny · Regimented Victorian prison wings",
-          "midCaption": "1862 engraving of tiered iron prison galleries enforcing silence and uniform discipline.",
+          "midSourceTag": "Silent System Galleries • 1862",
+          "midSourceMeta": "Mayhew & Binny · Strict prison silence",
+          "midCaption": "1862 engraving of tiered iron Victorian prison galleries enforcing silence and uniform discipline.",
           "graphicIdx": 5,
           "scale": 1.13,
           "driftScale": 1.13,
@@ -5208,18 +5202,18 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
           "pauseAfterSec": 0.85,
-          "text": "By the 1860s, street-robbery panics soured faith in Christian reform. Sir Edmund Du Cane's 1865 Prisons Act — followed by Home Office nationalisation in 1877 — imposed the Silent System: hard labour, hard fare, and a hard board. <short pause> Prisoners slept on bare planks, ate thin gruel, and endured pointless treadwheels, cranks, and tarred oakum rope."
+          "text": "By the 1860s, robbery panics soured reform hopes. Sir Edmund Du Cane's 1865 Prisons Act — nationalised by 1877 — imposed hard labour, hard fare, and a hard board. <short pause> Inmates slept on plank beds, ate gruel, and worked treadwheels, cranks, and oakum rope."
         },
         {
           "id": "b7",
-          "label": "7. Exile Ended, Pentonville Built, Hard Labour Returned",
+          "label": "8. Exile End, Pentonville & 1865",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/cinema/cp_convicts_botany_bay.jpg",
           "caption": "Ending Australia in 1868, Pentonville’s Separate System, and 1865 hard labour reshaped punishment.",
-          "sourceTag": "PENAL TRANSFORMATION · 1842–1877",
-          "sourceMeta": "Botany Bay ending, Pentonville & Silent System",
+          "sourceTag": "Penal Shift • 1842–1877",
+          "sourceMeta": "1868 exit, Pentonville & treadwheel",
           "compareImages": [
             {
               "src": "/images/crime_punishment/cinema/cp_convicts_botany_bay.jpg",
@@ -5246,19 +5240,19 @@
           "originY": 46,
           "isPullBack": false,
           "pauseBeforeSec": 0.45,
-          "pauseAfterSec": 0.7,
-          "text": "See how every line met in 1868. With public executions and Australian fleets both finished, purpose-built institutions like Pentonville became Britain's default penalty — swinging first toward separate moral reform and then snapping back to Du Cane's Silent System."
+          "pauseAfterSec": 0.75,
+          "text": "Watch how those three developments met in 1868. With public hanging and Australia both abandoned, model prisons like Pentonville became Britain's core punishment — swinging from Christian solitude to Du Cane's brutal Silent System."
         },
         {
           "id": "b8",
-          "label": "8. Pulling Back: From Public Spectacle to Hidden Cells",
+          "label": "9. Stepping Back: Behind Prison Walls",
           "speaker": "Historian",
           "voiceKey": "male_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
           "caption": "Full Tyburn print marking Britain’s shift from public gallows to enclosed national prisons.",
-          "sourceTag": "HISTORICAL VERDICT · FULL FRAME",
-          "sourceMeta": "After William Hogarth · 1777–1877 punishment shift",
+          "sourceTag": "Tyburn Full Frame",
+          "sourceMeta": "1777–1877 punishment shift",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -5266,18 +5260,18 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.5,
           "pauseAfterSec": 0.75,
-          "text": "Step back now to Hogarth's Tyburn crowd. <short pause> Across a single century from Howard's 1777 report to 1877 Home Office control, the mechanics of British punishment transformed utterly — moving out of rowdy public markets and overseas hulls behind permanent prison walls."
+          "text": "Step back now to Hogarth's Tyburn crowd. <short pause> Across one century from Howard's 1777 survey to 1877 Home Office control, British punishment moved out of roaring streets and ocean hulks behind permanent stone prison walls."
         },
         {
           "id": "b9",
-          "label": "9. Changing Methods Yet Familiar Deterrence Instincts",
+          "label": "10. Deterrence Inside Silent Cells",
           "speaker": "Close Eye",
           "voiceKey": "female_historian",
           "style": "clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume",
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
           "caption": "Deterrence persisted inside silent Victorian cells even after public scaffolds disappeared in 1868.",
-          "sourceTag": "FACTOR SYNTHESIS · 1777–1877",
-          "sourceMeta": "Reformers, colonial politics & crime panics",
+          "sourceTag": "Victorian Deterrence • 1877",
+          "sourceMeta": "Hard labour replaced open gallows",
           "graphicIdx": 7,
           "scale": 1,
           "originX": 50,
@@ -5285,39 +5279,39 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.4,
           "pauseAfterSec": 1.85,
-          "text": "Yet look beneath those stone walls at continuity in human thinking. <short pause> Whenever robbery panics scared Victorian voters, deterrence bounced right back — swapping Tyburn's public noose for silent, gruelling hours upon the treadwheel and wooden plank bed."
+          "text": "Yet look past stone walls at familiar instincts. <short pause> Whenever street-crime panics alarmed Victorian voters, deterrence bounced swiftly back — trading Tyburn's public noose for silent hours on the treadwheel and wooden plank bed."
         }
       ],
       "quickCheck": [
         {
-          "q": "1. Why did Parliament end public executions in 1868?",
-          "opts": [
-            "Rowdy crowds up to 50,000 mocked deterrence while compassionate juries refused to convict under the Bloody Code",
-            "John Howard banned all prisons in 1868",
-            "Australian settlers offered to take every British murderer free of charge"
-          ],
-          "ans": 0,
-          "fb": "Public scaffolds bred disorder rather than solemn awe, so the 1868 Act moved hangings inside prisons."
-        },
-        {
-          "q": "2. Why did Britain stop transporting convicts to Australia in 1868?",
+          "q": "1. Why did Britain stop transporting convicts to Australia in 1868?",
           "opts": [
             "Pentonville Prison held 160,000 prisoners in one building",
-            "Free Australian colonists objected, costs reached £500,000 a year, and the 1851 gold rush ruined deterrence",
+            "Free Australian colonists protested, costs reached £500,000 a year, and the 1851 gold rush ruined deterrence",
             "North American plantations reopened for British convicts"
           ],
           "ans": 1,
           "fb": "Growing free colonies refused convict labour while the 1851 gold rush made an Australian voyage seem tempting."
         },
         {
-          "q": "3. How did Pentonville’s Separate System (1842) differ from Du Cane’s Silent System (1865)?",
+          "q": "2. How did Pentonville’s Separate System (1842) differ from Du Cane’s Silent System (1865)?",
           "opts": [
-            "1842 isolated prisoners in clean cells aiming for Christian reflection; 1865 enforced strict deterrence through hard labour, gruel, and plank beds",
             "Pentonville forced 300 women to live in unheated common wards",
-            "The 1865 Silent System ended treadwheels and cranks completely"
+            "The 1865 Silent System ended treadwheels and cranks completely",
+            "1842 isolated prisoners in clean cells aiming for reflection; 1865 enforced harsh deterrence via hard labour, gruel, and plank beds"
+          ],
+          "ans": 2,
+          "fb": "Pentonville combined hygiene with damaging 23-hour solitude; the 1865 Silent System swung hard back toward harsh deterrence."
+        },
+        {
+          "q": "3. Why did Parliament end public executions in 1868?",
+          "opts": [
+            "Rowdy crowds up to 50,000 mocked deterrence while juries refused to convict under the Bloody Code",
+            "John Howard banned all prisons in 1868",
+            "Australian settlers offered to take every British murderer free of charge"
           ],
           "ans": 0,
-          "fb": "Pentonville combined hygiene with damaging 23-hour solitude; the 1865 Silent System swung hard back toward harsh deterrence."
+          "fb": "Public scaffolds bred disorder rather than solemn awe, so the 1868 Act moved hangings inside prisons."
         }
       ]
     },

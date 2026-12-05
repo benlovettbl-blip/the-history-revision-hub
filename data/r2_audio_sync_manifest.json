@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-05T09:15:51.779Z",
+  "updatedAt": "2026-12-05T10:21:26.522Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -56165,11 +56165,11 @@
       "uploadedAt": "2026-12-05T09:11:45.012Z"
     },
     "audio/visual_sheets/crime_punishment/l09_cinema.mp3": {
-      "sha256": "5a1222e3fc151ca790f3c564598d42a54440b31c3d8eaa9529a3f8111b2012a5",
-      "md5": "ce03b5d14854c4c5897b0d8f1429af2f",
-      "bytes": 1867244,
-      "mtimeMs": 1796413050089,
-      "uploadedAt": "2026-12-04T19:38:21.438Z"
+      "sha256": "dfca20f333e2d31ec44eba011eb701791d9086bac97639dfadb9975df77099ba",
+      "md5": "c18a725387ea898bd2b950e2a9e212a2",
+      "bytes": 1700588,
+      "mtimeMs": 1796466060460,
+      "uploadedAt": "2026-12-05T10:21:26.522Z"
     },
     "audio/visual_sheets/crime_punishment/l08_cinema.mp3": {
       "sha256": "c616720baefa86e2e737ff03418ef34c9624422e33b072c55c9149ff68675df2",
@@ -56179,11 +56179,11 @@
       "uploadedAt": "2026-12-05T09:11:44.808Z"
     },
     "audio/visual_sheets/crime_punishment/l11_cinema.mp3": {
-      "sha256": "668bf2fac0a12aa2e3060bbcef3d26ee1bcd78da3af3868601e733d8770b1473",
-      "md5": "407553dd2362d3afbafbd627591eee65",
-      "bytes": 1978412,
-      "mtimeMs": 1796413059490,
-      "uploadedAt": "2026-12-04T19:38:21.122Z"
+      "sha256": "2feb307b737484cab288effdec24c595848a65d6d2509473875fd85631ab73d2",
+      "md5": "9d52d194736e11e76a91366df2cb7b15",
+      "bytes": 1699628,
+      "mtimeMs": 1796466075576,
+      "uploadedAt": "2026-12-05T10:21:25.912Z"
     },
     "audio/visual_sheets/crime_punishment/l06_cinema.mp3": {
       "sha256": "d540eff2339e7feff79d46d10630c11bc642384c767231f53bacb63ecfed1fa6",
@@ -56193,11 +56193,11 @@
       "uploadedAt": "2026-12-05T09:11:45.055Z"
     },
     "audio/visual_sheets/crime_punishment/l10_cinema.mp3": {
-      "sha256": "f10993a3c7ac6047f392f8332c367fa6bdd63dcffb5a9022047d74c4b7b9d350",
-      "md5": "fb983b9d96b97fbddcec34c5d40edbf6",
-      "bytes": 1944428,
-      "mtimeMs": 1796413054801,
-      "uploadedAt": "2026-12-04T19:38:21.326Z"
+      "sha256": "9549c73b1cc0e21a4e2076781844302b659d0f10bdf7c1c744779a6fdbc99594",
+      "md5": "a34adaef14e607eb9bdc28eecd097acd",
+      "bytes": 1710956,
+      "mtimeMs": 1796466066263,
+      "uploadedAt": "2026-12-05T10:21:26.295Z"
     },
     "audio/visual_sheets/crime_punishment/l13_cinema.mp3": {
       "sha256": "5cd690da1b15c871392935e389103dbe58bc222cd6d9cdd06975cf177e5011b2",
@@ -56214,11 +56214,11 @@
       "uploadedAt": "2026-12-03T01:41:16.103Z"
     },
     "audio/visual_sheets/crime_punishment/l12_cinema.mp3": {
-      "sha256": "bab4e68ae42b0dee4e5bf864832a146993cb1bc933962e7ca15fee9feaa0441d",
-      "md5": "989e63be020b41559128d5161ab93558",
-      "bytes": 1940396,
-      "mtimeMs": 1796413063999,
-      "uploadedAt": "2026-12-04T19:38:21.040Z"
+      "sha256": "076dc074d8d697fe03eb90a1645793f0daaf51d941d81a3f82d108c33f0f72bd",
+      "md5": "3cdf3f51099b3c935c3db9f376ea196d",
+      "bytes": 1645868,
+      "mtimeMs": 1796466083855,
+      "uploadedAt": "2026-12-05T10:21:25.918Z"
     },
     "audio/visual_sheets/crime_punishment/l14_cinema.mp3": {
       "sha256": "2c68ed3ab11feb3f6a56c33eff287de4fbe239ffbbea6cbdb4a8092205ef603f",
@@ -64115,6 +64115,27 @@
       "bytes": 1135743,
       "mtimeMs": 1796430405664,
       "uploadedAt": "2026-12-05T00:26:53.497Z"
+    },
+    "audio/source_tours/med_unit_cover_score.mp3": {
+      "sha256": "9bb28f35a65174245cff8723b31215e7b2375be3381e02be22fb97bf33e43be8",
+      "md5": "12cc59862a508e9968fe98a2f645e680",
+      "bytes": 1084021,
+      "mtimeMs": 1796465995989,
+      "uploadedAt": "2026-12-05T10:21:25.806Z"
+    },
+    "audio/source_tours/mrp_unit_cover_voice.mp3": {
+      "sha256": "b6f4275d281bbef67b77033e938417fe510546b21f837d1ce6456bc27e78718e",
+      "md5": "ac85b1cc3020b301b633411435dd9beb",
+      "bytes": 750764,
+      "mtimeMs": 1796466054239,
+      "uploadedAt": "2026-12-05T10:21:25.878Z"
+    },
+    "audio/source_tours/med_unit_cover_voice.mp3": {
+      "sha256": "93881db36c5c2dc774162e0b4dc11f2fcb28af28db3fc90d8efd5f6c8b77756d",
+      "md5": "f8ed44c2ad4552218dd8dd847b59dfe5",
+      "bytes": 722924,
+      "mtimeMs": 1796465951390,
+      "uploadedAt": "2026-12-05T10:21:25.911Z"
     }
   }
 }
