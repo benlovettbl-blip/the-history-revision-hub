@@ -15,9 +15,9 @@
 ---
 
 ## Live Progress Summary
-- **Completed (v2):** **11 / 43 units** (**171 / 417 lessons**)
+- **Completed (v2):** **12 / 43 units** (**183 / 417 lessons**)
 - **Queued (Parked Chats Ready):** **0 units** (**0 lessons**)
-- **Pending:** **32 units** (**246 lessons**)
+- **Pending:** **31 units** (**234 lessons**)
 
 ---
 
@@ -37,7 +37,7 @@
 ---
 
 ## Phase 2: AQA GCSE (4 Units / 53 Lessons)
-- [ ] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons, v1 → v2) — **⬜ PENDING**
+- [x] `aqa_conflict_interwar` — Conflict and Tension: Inter-War Years, 1918–39 (12 lessons, v1 → v2) — **✅ DONE** (2026-12-05)
 - [ ] `aqa_germany` — Germany, 1890–1945: Democracy and Dictatorship (12 lessons) — **⬜ PENDING**
 - [ ] `aqa_elizabethan_england` — Elizabethan England, c.1568–1603 (13 lessons) — **⬜ PENDING**
 - [ ] `aqa_health_people` — Britain: Health and the People, c.1000–present (16 lessons — split into 2 × 8-lesson batches) — **⬜ PENDING**
