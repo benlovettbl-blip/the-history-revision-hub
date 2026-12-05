@@ -680,8 +680,10 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
   const recallBoardKey = scopedKey('recall_leaderboard_v1', roomParam);
   const schoolBoardKey = scopedKey('school_rankings_v1', roomParam);
   const podiumAudioKey = scopedKey('school_podium_audio_v1', roomParam);
+  const podiumAudioLockKey = scopedKey('school_podium_audio_lock_v1', roomParam);
 
   const PODIUM_COOLDOWN_MS = 90 * 60 * 1000;
+  const PODIUM_MAX_AUTO_PER_DAY = 4;
   const PODIUM_VOICES = [
     {
       id: 'voice_inkr8t8ddbka',
@@ -697,6 +699,7 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
     if (!pa || typeof pa !== 'object') return null;
     return {
       id: String(pa.id || ''),
+      topThreeKey: String(pa.topThreeKey || ''),
       callsigns: Array.isArray(pa.callsigns) ? pa.callsigns.slice(0, 3) : [],
       transcript: String(pa.transcript || ''),
       updatedAt: Number(pa.updatedAt || 0),
@@ -723,15 +726,22 @@ export async function handleChessSyncRequest(request, env, ctx = null) {
       .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
       .slice(0, 3);
     if (top3.length < 2) return null;
+    // Never generate podium commentary if any of the top 3 scholars is in Stealth Mode
+    if (top3.some((e) => Boolean(e?.stealth))) return null;
 
-    const topThreeKey = top3
-      .map((e, idx) => (e.stealth ? `stealth:${e.id || idx}` : e.callsign))
-      .join('|');
+    const topThreeKey = top3.map((e) => e.callsign).join('|');
     const prevMeta = board.podiumAudio || {};
     const prevUpdatedAt = Number(prevMeta.updatedAt || 0);
+    const todayStr = new Date().toISOString().slice(0, 10);
+    const prevDailyCount = prevMeta.dailyDate === todayStr ? Number(prevMeta.dailyCount || 0) : 0;
+
     if (!force) {
       if (topThreeKey === prevMeta.topThreeKey) return null;
       if (prevUpdatedAt > 0 && Date.now() - prevUpdatedAt < PODIUM_COOLDOWN_MS) return null;
+      if (prevDailyCount >= PODIUM_MAX_AUTO_PER_DAY) return null;
+      const lockBox = await readStoreOrMemory(kv, podiumAudioLockKey, null);
+      if (Number(lockBox?.until || 0) > Date.now()) return null;
+      await writeStoreAndMemory(kv, podiumAudioLockKey, { until: Date.now() + 120_000 }, 120);
     }
 
     const prevCursors =
@@ -870,9 +880,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     const podiumAudio = {
       id: audioId,
       topThreeKey,
-      callsigns: top3.map((e) => (e.stealth ? 'Mystery Scholar' : e.callsign)),
+      callsigns: top3.map((e) => e.callsign),
       transcript,
       updatedAt: nowTs,
+      dailyDate: todayStr,
+      dailyCount: force ? prevDailyCount : prevDailyCount + 1,
       voiceIndex: nextVoiceIdx,
       factCursorByCallsign: nextCursors,
       hasAudio: true,
@@ -2064,6 +2076,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         readAndNormalizeSchoolBoard(),
         getReservedChessCallsignsList(),
       ]);
+      // If the top 3 moved earlier and the 90-minute cooldown has now elapsed, regenerate in the background
+      const refreshJob = maybeGenerateTopThreeAudio(board).catch(() => null);
+      if (ctx && typeof ctx.waitUntil === 'function') {
+        ctx.waitUntil(refreshJob);
+      }
       return new Response(
         JSON.stringify({
           ok: true,
@@ -2082,12 +2099,26 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     }
 
     if (actionParam === 'siege_leaderboard') {
-      const board = await readAndNormalizeSiegeBoard();
+      const [board, schoolBoard] = await Promise.all([
+        readAndNormalizeSiegeBoard(),
+        readAndNormalizeSchoolBoard(),
+      ]);
+      const stealthSet = new Set(
+        (schoolBoard.entries || [])
+          .filter((e) => e && e.stealth && e.callsign)
+          .map((e) => String(e.callsign).trim().toLowerCase()),
+      );
+      const maskedEntries = (Array.isArray(board.entries) ? board.entries.slice(0, 20) : []).map((e) => {
+        if (e?.callsign && stealthSet.has(String(e.callsign).trim().toLowerCase())) {
+          return { ...e, callsign: '🕵️ Mystery Scholar', stealth: true };
+        }
+        return e;
+      });
       return new Response(
         JSON.stringify({
           ok: true,
           rebalanceVersion: Number(board.rebalanceVersion) || 2,
-          entries: Array.isArray(board.entries) ? board.entries.slice(0, 20) : [],
+          entries: maskedEntries,
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           updatedAt: board.updatedAt || 0,
         }),
@@ -2096,16 +2127,30 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     }
 
     if (actionParam === 'recall_leaderboard') {
-      const board = await readStoreOrMemory(kv, recallBoardKey, {
-        entries: [],
-        houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
-        weekKey: '',
-        updatedAt: 0,
+      const [board, schoolBoard] = await Promise.all([
+        readStoreOrMemory(kv, recallBoardKey, {
+          entries: [],
+          houseTotals: { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+          weekKey: '',
+          updatedAt: 0,
+        }),
+        readAndNormalizeSchoolBoard(),
+      ]);
+      const stealthSet = new Set(
+        (schoolBoard.entries || [])
+          .filter((e) => e && e.stealth && e.callsign)
+          .map((e) => String(e.callsign).trim().toLowerCase()),
+      );
+      const maskedEntries = (Array.isArray(board.entries) ? board.entries.slice(0, 60) : []).map((e) => {
+        if (e?.callsign && stealthSet.has(String(e.callsign).trim().toLowerCase())) {
+          return { ...e, callsign: '🕵️ Mystery Scholar', stealth: true };
+        }
+        return e;
       });
       return new Response(
         JSON.stringify({
           ok: true,
-          entries: Array.isArray(board.entries) ? board.entries.slice(0, 60) : [],
+          entries: maskedEntries,
           houseTotals: board.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
           weekKey: board.weekKey || '',
           updatedAt: board.updatedAt || 0,
@@ -4096,13 +4141,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       };
       await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
 
-      const top3Ids = [...entries]
-        .filter((e) => e && (Number(e.seasonPts) || 0) > 0)
-        .sort((a, b) => (Number(b.seasonPts) || 0) - (Number(a.seasonPts) || 0))
-        .slice(0, 3)
-        .map((e) => String(e.callsign || '').toLowerCase());
-      if (top3Ids.includes(lower)) {
-        const audioJob = maybeGenerateTopThreeAudio(nextBoard, { force: true }).catch(() => null);
+      // Never force-regenerate on Stealth toggle (turning Stealth ON hides the audio bar immediately at zero token cost)
+      if (!nextStealth) {
+        const audioJob = maybeGenerateTopThreeAudio(nextBoard).catch(() => null);
         if (ctx && typeof ctx.waitUntil === 'function') {
           ctx.waitUntil(audioJob);
         }
@@ -5206,7 +5247,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         return new Response(
           JSON.stringify({
             ok: false,
-            error: 'Requires at least 2 scored scholars and GEMINI_API_KEY configured in Cloudflare.',
+            error: 'Requires at least 2 scored scholars (none in Stealth Mode) and GEMINI_API_KEY configured in Cloudflare.',
           }),
           { status: 400, headers: secHeaders },
         );

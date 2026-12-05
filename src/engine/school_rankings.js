@@ -1256,22 +1256,35 @@ function buildPodiumAudioBarHtml(board, topThree, staffOn = false) {
     return '';
   }
 
-  const pa = board?.podiumAudio || null;
-  const liveMaskedNames = topThree.map((e) =>
-    isEntryStealthMasked(e, staffOn) ? 'Mystery Scholar' : e.callsign,
-  );
-  const hasStealthInTopThree = topThree.some((e) => Boolean(e?.stealth));
-  const names = (
-    !hasStealthInTopThree && pa?.callsigns?.length >= 2 ? pa.callsigns : liveMaskedNames
-  )
-    .filter(Boolean)
-    .slice(0, 3);
-  const transcript =
-    (!hasStealthInTopThree ? String(pa?.transcript || '').trim() : '') ||
-    buildFallbackPodiumTranscript(topThree, staffOn);
-  const hasLiveAudio = Boolean((pa?.hasAudio && pa?.id) || (typeof window !== 'undefined' && window.__LOCAL_PODIUM_AUDIO_URL__));
+  // Never display top-three audio if 1, 2, or 3 of the podium scholars are in Stealth Mode
+  if (topThree.some((e) => Boolean(e?.stealth))) {
+    if (rankingsState.audioPlaying) stopPodiumAudioPlayback();
+    return '';
+  }
 
-  if (!hasLiveAudio && !transcript) return '';
+  const pa = board?.podiumAudio || null;
+  const liveNames = topThree.map((e) => e.callsign).filter(Boolean).slice(0, 3);
+  const liveTopThreeKey = liveNames.join('|');
+  const cachedKey = String(
+    pa?.topThreeKey || (Array.isArray(pa?.callsigns) ? pa.callsigns.join('|') : ''),
+  );
+  const isLocalDevOverride = Boolean(
+    typeof window !== 'undefined' && window.__LOCAL_PODIUM_AUDIO_URL__,
+  );
+  const isFreshMatch = Boolean(pa?.hasAudio && pa?.id && cachedKey === liveTopThreeKey);
+
+  // If the ranking has moved since the last audio clip was recorded, hide the bar completely until it regenerates
+  if (!isLocalDevOverride && !isFreshMatch) {
+    if (rankingsState.audioPlaying) stopPodiumAudioPlayback();
+    return '';
+  }
+
+  const names = (pa?.callsigns?.length >= 2 ? pa.callsigns : liveNames).filter(Boolean).slice(0, 3);
+  const transcript =
+    String(pa?.transcript || '').trim() || buildFallbackPodiumTranscript(topThree, staffOn);
+  const hasLiveAudio = isFreshMatch || isLocalDevOverride;
+
+  if (!hasLiveAudio) return '';
 
   return `
     <div class="wsr-podium-audio-bar ${rankingsState.audioPlaying ? 'is-playing' : ''}" id="wsr-podium-audio-bar">
