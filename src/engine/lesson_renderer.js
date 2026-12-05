@@ -1,4 +1,5 @@
 import { cleanQuestionText } from '../data_parser.js';
+import { CATCH_THE_AI_LESSON_MAP } from '../data/catch_the_ai_lesson_map.js';
 import { getMasterpieceForLesson } from '../data/lesson_masterpiece_map.js';
 import { generateKeyIndividualEmbedHTML } from '../key_individuals.js';
 import { appStore } from './store.js';
@@ -3835,9 +3836,14 @@ export function renderLesson(lesson) {
         }),
       );
       const initialSpot = hotspots[0] || null;
-      const viewportMaxH = isStageHook ? '360px' : '520px';
-      const viewportMinH = isStageHook ? '200px' : '320px';
-      const stageImgMaxH = isStageHook ? '340px' : '492px';
+      const viewportMaxH = isStageHook ? '300px' : '520px';
+      const viewportMinH = isStageHook ? '160px' : '320px';
+      const stageImgMaxH = isStageHook ? '284px' : '492px';
+      const cleanSubtitle = mapBlock.subtitle
+        ? String(mapBlock.subtitle)
+            .replace(/\s*[·•|-]\s*Tap numbered pins[\s\S]*$/i, '')
+            .trim()
+        : '';
 
       const renderInlineIntelHtml = (spot) => {
         if (!spot) return '';
@@ -3864,15 +3870,53 @@ export function renderLesson(lesson) {
         `;
       };
 
-      let mapHtml = `
-        <div class="interactive-hotspot-map-container${isStageHook ? ' stage-hook-map-card' : ''}" id="${mapId}-wrapper" style="margin: ${isStageHook ? '0' : '32px 0'}; background: #0f172a; border: 1.5px solid #334155; border-radius: ${isStageHook ? '10px' : '12px'}; padding: ${isStageHook ? '14px 16px' : '22px'}; color: #f8fafc; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.35);">
-          <div class="hotspot-map-header" style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: ${isStageHook ? '10px' : '12px'}; margin-bottom: ${isStageHook ? '12px' : '16px'}; flex-wrap: wrap; gap: 10px;">
+      const pinCountLabel =
+        hotspots.length > 0
+          ? `Explore Interactive Map (${hotspots.length} ${hotspots.length === 1 ? 'Pin' : 'Pins'})`
+          : 'Enlarge Map';
+
+      let mapHtml = isStageHook
+        ? `
+        <figure class="interactive-hotspot-map-container stage-hook-map-card stage-hook-map-compact" id="${mapId}-wrapper">
+          <div class="hotspot-map-viewport stage-hook-compact-viewport" id="${mapId}-viewport" title="Click map or any pin to open Interactive Map">
+            <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
+              <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; user-select: none; -webkit-user-drag: none;" />
+              ${hotspots
+                .map((spot, sIdx) => {
+                  const isFirst = sIdx === 0;
+                  const isLeftAligned = spot.x > 66 || spot.align === 'left';
+                  return `
+                <button type="button" class="map-hotspot-pin numbered-hotspot-pin ${isFirst ? 'active-pin' : ''} ${isLeftAligned ? 'pin-align-left' : ''}" id="${mapId}-pin-${spot.id}" data-spot-id="${escMapAttr(spot.id)}" data-spot-num="${spot.num}" aria-label="Open Pin ${spot.num}: ${escMapAttr(spot.label)}" style="left: ${spot.x}%; top: ${spot.y}%;" title="${escMapAttr(spot.title)}">
+                  <span class="pin-pulse" style="background: ${spot.color};"></span>
+                  <span class="pin-marker" style="background: ${spot.color};">${spot.num}</span>
+                </button>
+                `;
+                })
+                .join('')}
+            </div>
+          </div>
+          <figcaption class="stage-hook-compact-footer">
+            <div class="stage-hook-compact-meta">
+              <div class="stage-hook-compact-title">${mapBlock.title || 'Historical Map'}</div>
+              ${cleanSubtitle ? `<div class="stage-hook-compact-caption">${cleanSubtitle}</div>` : ''}
+            </div>
+            <button type="button" class="stage-hook-explore-btn no-print" id="${mapId}-whiteboard-btn" title="Open Fullscreen Interactive Map">
+              <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+              <span>${pinCountLabel}</span>
+              <i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true" style="font-size: 0.72em; opacity: 0.85;"></i>
+            </button>
+          </figcaption>
+        </figure>
+      `
+        : `
+        <div class="interactive-hotspot-map-container" id="${mapId}-wrapper" style="margin: 32px 0; background: #0f172a; border: 1.5px solid #334155; border-radius: 12px; padding: 22px; color: #f8fafc; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.35);">
+          <div class="hotspot-map-header" style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 12px; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
             <div style="flex: 1 1 220px; min-width: 0;">
               <span style="display: inline-flex; align-items: center; gap: 5px; background: rgba(14, 165, 233, 0.2); border: 1px solid #0ea5e9; color: #38bdf8; padding: 2px 9px; border-radius: 4px; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">
-                <i class="fa-solid fa-map-location-dot"></i> ${isStageHook ? 'Interactive Hook Map' : 'Interactive Primary Map'}
+                <i class="fa-solid fa-map-location-dot"></i> Interactive Primary Map
               </span>
-              <h3 style="margin: 5px 0 0 0; font-size: ${isStageHook ? '1.12rem' : '1.35rem'}; font-family: 'Playfair Display', Georgia, serif; color: #ffffff; line-height: 1.28;">${mapBlock.title || 'Historical Map'}</h3>
-              ${mapBlock.subtitle ? `<div style="font-size: ${isStageHook ? '0.77rem' : '0.85rem'}; color: #94a3b8; margin-top: 3px; line-height: 1.35;">${mapBlock.subtitle}</div>` : ''}
+              <h3 style="margin: 5px 0 0 0; font-size: 1.35rem; font-family: 'Playfair Display', Georgia, serif; color: #ffffff; line-height: 1.28;">${mapBlock.title || 'Historical Map'}</h3>
+              ${mapBlock.subtitle ? `<div style="font-size: 0.85rem; color: #94a3b8; margin-top: 3px; line-height: 1.35;">${mapBlock.subtitle}</div>` : ''}
             </div>
             <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap;">
               ${mapBlock.shelfmark ? `<span style="font-family: monospace; font-size: 0.68rem; color: #94a3b8; background: rgba(255,255,255,0.06); padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1);">${mapBlock.shelfmark}</span>` : ''}
@@ -3885,7 +3929,7 @@ export function renderLesson(lesson) {
           </div>
 
           <!-- Map Viewport with Numbered Hotspots -->
-          <div class="hotspot-map-viewport" id="${mapId}-viewport" title="Tap a numbered pin or click map to open Classroom Whiteboard Mode" style="position: relative; width: 100%; min-height: ${viewportMinH}; max-height: ${viewportMaxH}; background: #1e293b; border-radius: 8px; overflow: hidden; border: 1px solid #334155; margin-bottom: ${isStageHook ? '12px' : '16px'}; display: flex; justify-content: center; align-items: center; padding: ${isStageHook ? '10px 8px' : '14px 10px'}; cursor: zoom-in; box-sizing: border-box;">
+          <div class="hotspot-map-viewport" id="${mapId}-viewport" title="Tap a numbered pin or click map to open Classroom Whiteboard Mode" style="position: relative; width: 100%; min-height: ${viewportMinH}; max-height: ${viewportMaxH}; background: #1e293b; border-radius: 8px; overflow: hidden; border: 1px solid #334155; margin-bottom: 16px; display: flex; justify-content: center; align-items: center; padding: 14px 10px; cursor: zoom-in; box-sizing: border-box;">
             <div class="hotspot-map-stage" style="position: relative; display: inline-block; max-width: 100%; max-height: ${stageImgMaxH}; line-height: 0; cursor: zoom-in;">
               <img src="${mapImgSrc}" alt="${escMapAttr(mapBlock.title || 'Historical Map')}" class="archival-image hotspot-stage-img" style="max-height: ${stageImgMaxH}; max-width: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); user-select: none; -webkit-user-drag: none;" />
               ${hotspots
@@ -3905,17 +3949,17 @@ export function renderLesson(lesson) {
           </div>
 
           <!-- Hotspot Dispatch Banner -->
-          <div id="${mapId}-intel-card" class="hotspot-intel-card" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-left: 4px solid ${initialSpot ? initialSpot.color : '#38bdf8'}; border-radius: 8px; padding: ${isStageHook ? '12px 14px' : '16px 20px'};">
+          <div id="${mapId}-intel-card" class="hotspot-intel-card" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-left: 4px solid ${initialSpot ? initialSpot.color : '#38bdf8'}; border-radius: 8px; padding: 16px 20px;">
             ${renderInlineIntelHtml(initialSpot)}
           </div>
 
           <!-- Hotspot Buttons Row -->
-          <div class="hotspot-nav-pills-row no-print" style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: ${isStageHook ? '10px' : '14px'}; justify-content: center;">
+          <div class="hotspot-nav-pills-row no-print" style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; justify-content: center;">
             ${hotspots
               .map((spot, sIdx) => {
                 const isFirst = sIdx === 0;
                 return `
-              <button type="button" class="btn btn-sm ${mapId}-nav-btn hotspot-location-pill" data-spot-id="${escMapAttr(spot.id)}" style="background: ${isFirst ? spot.color : 'rgba(255,255,255,0.08)'}; color: #ffffff; border: 1px solid ${isFirst ? '#ffffff' : 'rgba(255,255,255,0.18)'}; border-radius: 20px; padding: ${isStageHook ? '3px 10px' : '4px 12px'}; font-size: ${isStageHook ? '0.71rem' : '0.74rem'}; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s ease;">
+              <button type="button" class="btn btn-sm ${mapId}-nav-btn hotspot-location-pill" data-spot-id="${escMapAttr(spot.id)}" style="background: ${isFirst ? spot.color : 'rgba(255,255,255,0.08)'}; color: #ffffff; border: 1px solid ${isFirst ? '#ffffff' : 'rgba(255,255,255,0.18)'}; border-radius: 20px; padding: 4px 12px; font-size: 0.74rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s ease;">
                 <span style="display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; background: ${spot.color}; color: #fff; font-size: 0.64rem; font-weight: 900; border: 1px solid rgba(255,255,255,0.75); flex-shrink: 0;">${spot.num}</span>
                 <span>${spot.label}</span>
               </button>
@@ -3948,7 +3992,7 @@ export function renderLesson(lesson) {
 
         function selectSpot(spotId) {
           const spot = spotMap[spotId];
-          if (!spot || !card) return;
+          if (!spot) return;
           activeSpotId = spotId;
           exploredIds.add(spotId);
 
@@ -3962,8 +4006,10 @@ export function renderLesson(lesson) {
             b.style.borderColor = active ? '#ffffff' : 'rgba(255,255,255,0.18)';
           });
 
-          card.style.borderLeftColor = spot.color || '#38bdf8';
-          card.innerHTML = renderInlineIntelHtml(spot);
+          if (card) {
+            card.style.borderLeftColor = spot.color || '#38bdf8';
+            card.innerHTML = renderInlineIntelHtml(spot);
+          }
         }
 
         const launchWhiteboard = () => {
@@ -3986,6 +4032,9 @@ export function renderLesson(lesson) {
           p.addEventListener('click', (e) => {
             e.stopPropagation();
             selectSpot(p.dataset.spotId);
+            if (isStageHook) {
+              launchWhiteboard();
+            }
           });
         });
         navBtns.forEach((b) => {
@@ -5540,22 +5589,10 @@ export function renderLesson(lesson) {
         }
       }
 
-      // Pilot "Catch the AI" (Audit the Claim) quick-launch strip on edexcel_medicine & weimar_nazi_germany
+      // Data-driven "Catch the AI" (Audit the Claim) quick-launch strip across covered KS3 & GCSE units
       if (index === lesson.narrative_blocks.length - 1 && !isKs2) {
         const curLi = Number(window.currentLessonIndex);
-        const catchAiMap = {
-          'edexcel_medicine::4': { id: 'med_black_death_1348', label: 'Catch the AI: Did Medieval People Only Pray During the Black Death?' },
-          'edexcel_medicine::9': { id: 'med_great_plague_1665', label: 'Catch the AI: Did Renaissance Science Transform Plague Treatment in 1665?' },
-          'edexcel_medicine::14': { id: 'med_cholera_snow_1854', label: 'Catch the AI: Did Removing One Pump Handle Instantly End Cholera?' },
-          'edexcel_medicine::18': { id: 'med_penicillin_1928_45', label: 'Catch the AI: Did Alexander Fleming Mass-Produce Penicillin Alone?' },
-          'weimar_nazi_germany::1': { id: 'weimar_early_challenges_1919_23', label: 'Catch the AI: Was Weimar Only Threatened by the Far Left?' },
-          'weimar_nazi_germany::7': { id: 'weimar_hitler_chancellor_1933', label: 'Catch the AI: Did Hitler Win an Outright Majority to Become Chancellor?' },
-          'weimar_nazi_germany::8': { id: 'weimar_dictatorship_resistance_1933_39', label: 'Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?' },
-          'weimar_nazi_germany::11': { id: 'weimar_dictatorship_resistance_1933_39', label: 'Catch the AI: Did Everyone Quietly Conform Under Nazi Rule?' },
-          'weimar_nazi_germany::14': { id: 'weimar_economy_persecution_1933_39', label: "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?" },
-          'weimar_nazi_germany::15': { id: 'weimar_economy_persecution_1933_39', label: "Catch the AI: Was Life Under the Nazis an 'Economic Miracle' for Everyone?" },
-        };
-        const pilotCase = catchAiMap[`${unitId}::${curLi}`];
+        const pilotCase = CATCH_THE_AI_LESSON_MAP[`${unitId}::${curLi}`];
         if (pilotCase) {
           blockSourceHtml += `
             <div class="no-print" style="margin-top: 10px; padding: 10px 14px; background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%); border: 1.5px solid #c4b5fd; border-radius: 10px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
