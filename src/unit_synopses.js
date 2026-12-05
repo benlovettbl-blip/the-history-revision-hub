@@ -555,7 +555,7 @@ export const UNIT_HOME_HOOKS = {
   first_british_empire:
     'Investigate how chartered trade monopolies seized power in Mughal Bengal while Britain built an Atlantic plantation empire on chattel slavery. Follow fierce resistance from Queen Nanny, Haiti, and Sam Sharpe through to 1838 emancipation.',
   industrialisation_and_empire:
-    'Discover how steam power, coal, and cotton mills turned Britain into the “Workshop of the World” at a steep human cost. Follow ordinary workers—from Peterloo to the Chartists—fighting for rights and the vote.',
+    'Discover how steam engines, iron furnaces, and cotton mills turned Britain into the “Workshop of the World” at a steep cost in child labour and urban slums. Follow ordinary workers—from Peterloo to the Chartists and the 1872 Secret Ballot—fighting for rights and the vote.',
   second_british_empire:
     'Examine how ironclad naval power and industrial wealth enabled Britain to govern a quarter of humanity across India and Africa. Weigh imperial claims of a “civilising mission” against rebellion, partition, and Dadabhai Naoroji’s drain-of-wealth critique.',
   australia:

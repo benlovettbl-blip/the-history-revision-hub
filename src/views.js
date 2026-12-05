@@ -23,7 +23,7 @@ import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
-import { renderUnitHomeTabHTML } from './engine/home_renderer.js';
+import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -2427,6 +2427,7 @@ export async function renderLessonsView() {
   container.innerHTML = renderUnitHomeTabHTML(data, unitId, {
     videoLibraryHTML: renderUnitVideoLibraryHTML(data, unitId),
   });
+  hydrateUnitHomeCoverTour(unitId, container);
 }
 
 export async function renderBookletView() {

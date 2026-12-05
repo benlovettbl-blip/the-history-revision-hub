@@ -183,6 +183,7 @@ export function isSolemnTour(tour, unitId = '') {
 
 let activeTourCleanup = null;
 let activeTourAudioEl = null;
+let activeTourScoreAudioEl = null;
 
 export function stopActiveSourceTourAudio() {
   if (activeTourAudioEl && !activeTourAudioEl.paused) {
@@ -190,16 +191,21 @@ export function stopActiveSourceTourAudio() {
       activeTourAudioEl.pause();
     } catch (_) {}
   }
+  if (activeTourScoreAudioEl && !activeTourScoreAudioEl.paused) {
+    try {
+      activeTourScoreAudioEl.pause();
+    } catch (_) {}
+  }
 }
 
-function pauseAllOtherPageAudio(exceptAudio = null) {
+function pauseAllOtherPageAudio(exceptAudio = null, exceptPartnerAudio = null) {
   if (window.speechSynthesis && window.speechSynthesis.speaking) {
     try {
       window.speechSynthesis.cancel();
     } catch (_) {}
   }
   document.querySelectorAll('audio').forEach((el) => {
-    if (el !== exceptAudio && !el.paused) {
+    if (el !== exceptAudio && el !== exceptPartnerAudio && !el.paused) {
       try {
         el.pause();
       } catch (_) {}
@@ -208,7 +214,7 @@ function pauseAllOtherPageAudio(exceptAudio = null) {
   // Also pause any floating global Audio object tracked on window
   for (const k of ['currentNarrativeAudio', '_activeStudioAudio', '__hrhCurrentAudio']) {
     const a = window[k];
-    if (a && a !== exceptAudio && typeof a.pause === 'function') {
+    if (a && a !== exceptAudio && a !== exceptPartnerAudio && typeof a.pause === 'function') {
       try {
         a.pause();
       } catch (_) {}
@@ -224,7 +230,12 @@ function bindGlobalAudioCollisionGuard() {
   document.addEventListener(
     'play',
     (e) => {
-      if (activeTourAudioEl && e.target instanceof HTMLMediaElement && e.target !== activeTourAudioEl) {
+      if (
+        activeTourAudioEl &&
+        e.target instanceof HTMLMediaElement &&
+        e.target !== activeTourAudioEl &&
+        e.target !== activeTourScoreAudioEl
+      ) {
         stopActiveSourceTourAudio();
       }
     },
@@ -334,7 +345,7 @@ function ensureTourStyles() {
       background: #e2e8f0;
       color: #0f172a;
     }
-    .hrh-tour-header-play {
+    .hrh-tour-btn.hrh-tour-header-play {
       display: none;
     }
     .hrh-tour-dialog.is-visual-only .hrh-tour-header {
@@ -346,7 +357,7 @@ function ensureTourStyles() {
       border-bottom-color: transparent;
       padding: 14px 20px 26px;
     }
-    .hrh-tour-dialog.is-visual-only .hrh-tour-header-play {
+    .hrh-tour-dialog.is-visual-only .hrh-tour-btn.hrh-tour-header-play {
       display: inline-flex;
     }
     .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-header {
@@ -424,33 +435,321 @@ function ensureTourStyles() {
       height: auto;
       display: block;
       transform-origin: 50% 50%;
-      will-change: transform;
+      will-change: transform, opacity;
       backface-visibility: hidden;
       user-select: none;
       -webkit-user-drag: none;
     }
+    .hrh-tour-img-layer {
+      position: absolute;
+      opacity: 0;
+      transition: opacity 0.72s ease;
+    }
+    .hrh-tour-dialog.is-overture .hrh-tour-img-layer {
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      object-fit: cover;
+      transition: opacity 1.15s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .hrh-tour-img-layer.is-active {
+      opacity: 1;
+      z-index: 2;
+    }
+    .hrh-tour-img-layer.is-standby {
+      z-index: 1;
+    }
     .hrh-tour-vignette {
       position: absolute;
       inset: 0;
+      z-index: 4;
       pointer-events: none;
       box-shadow: inset 0 0 70px rgba(0, 0, 0, 0.45);
+    }
+    .hrh-tour-music-btn {
+      background: rgba(15, 23, 42, 0.72);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .hrh-tour-music-btn:hover {
+      background: rgba(30, 41, 59, 0.92);
+      border-color: rgba(251, 191, 36, 0.75);
+    }
+    .hrh-tour-music-btn.is-muted {
+      color: #94a3b8;
+      border-color: rgba(148, 163, 184, 0.3);
     }
     .hrh-tour-subtitle-bar {
       background: #1e293b;
       border-top: 1px solid rgba(148, 163, 184, 0.2);
       padding: 10px 28px;
-      height: 78px;
+      min-height: 78px;
+      max-height: 110px;
       flex-shrink: 0;
       box-sizing: border-box;
       overflow-y: auto;
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      text-align: center;
+      font-size: 1.04rem;
+      line-height: 1.4;
+      color: #f8fafc;
+      font-weight: 500;
+    }
+    .hrh-overture-meta-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .hrh-overture-era-pill {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fef3c7;
+      background: rgba(217, 119, 6, 0.26);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      border-radius: 999px;
+      padding: 1.5px 9px;
+    }
+    .hrh-overture-speaker-pill {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 1.5px 9px;
+    }
+    .hrh-overture-speaker-pill.is-male {
+      color: #bae6fd;
+      background: rgba(14, 165, 233, 0.2);
+      border: 1px solid rgba(56, 189, 248, 0.38);
+    }
+    .hrh-overture-speaker-pill.is-female {
+      color: #fbcfe8;
+      background: rgba(236, 72, 153, 0.2);
+      border: 1px solid rgba(244, 114, 182, 0.38);
+    }
+    .hrh-overture-dilemma-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 12;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 16px 20px;
+      background: rgba(2, 6, 23, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      overflow-y: auto;
+      box-sizing: border-box;
+    }
+    .hrh-overture-dilemma-overlay.is-visible {
+      display: flex;
+      animation: fadeInUp 0.3s ease-out;
+    }
+    .hrh-overture-dilemma-card {
+      max-width: 780px;
+      width: 100%;
+      margin: auto 0;
+      background: linear-gradient(155deg, rgba(15, 23, 42, 0.96) 0%, rgba(30, 41, 59, 0.96) 100%);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 16px;
+      padding: 24px 26px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65);
+      text-align: center;
+      color: #f8fafc;
+      box-sizing: border-box;
+    }
+    .hrh-overture-dilemma-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: 999px;
+      padding: 3px 11px;
+      margin-bottom: 10px;
+    }
+    .hrh-overture-dilemma-q {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.2rem, 2.3vw, 1.55rem);
+      line-height: 1.32;
+      color: #ffffff;
+      margin: 0 0 10px 0;
+    }
+    .hrh-overture-dilemma-tip {
+      font-size: 0.88rem;
+      line-height: 1.48;
+      color: #cbd5e1;
+      margin: 0 auto 16px auto;
+      max-width: 640px;
+    }
+    .hrh-overture-enquiries-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+    .hrh-overture-enquiry-pill {
+      background: rgba(255, 255, 255, 0.06);
+      color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .hrh-overture-enquiry-pill:hover {
+      background: rgba(59, 130, 246, 0.22);
+      border-color: rgba(147, 197, 253, 0.55);
+      color: #ffffff;
+    }
+    .hrh-overture-enquiry-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(251, 191, 36, 0.22);
+      color: #fde68a;
+      font-size: 0.7rem;
+      font-weight: 800;
+    }
+    .hrh-overture-dilemma-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .hrh-overture-start-btn {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #0f172a;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+    .hrh-overture-start-btn:hover {
+      filter: brightness(1.06);
+    }
+    .hrh-overture-title-card {
+      position: absolute;
+      inset: 0;
+      z-index: 8;
+      display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      font-size: 1.06rem;
+      padding: 28px 36px;
+      pointer-events: none;
+      background: radial-gradient(
+        ellipse at center,
+        rgba(2, 6, 23, 0.72) 0%,
+        rgba(2, 6, 23, 0.44) 55%,
+        rgba(2, 6, 23, 0.16) 100%
+      );
+      opacity: 0;
+      transform: translateY(10px) scale(0.985);
+      transition: opacity 1.55s cubic-bezier(0.22, 1, 0.36, 1), transform 1.75s cubic-bezier(0.22, 1, 0.36, 1);
+      box-sizing: border-box;
+    }
+    .hrh-overture-title-card.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .hrh-overture-title-eyebrow {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+      margin-bottom: 10px;
+    }
+    .hrh-overture-title-rule {
+      width: 68px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent 0%, #fbbf24 50%, transparent 100%);
+      margin: 0 auto 14px auto;
+      opacity: 0.85;
+    }
+    .hrh-overture-title-main {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.85rem, 4.4vw, 3.35rem);
+      font-weight: 700;
+      line-height: 1.14;
+      color: #ffffff;
+      max-width: 860px;
+      margin: 0;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.88), 0 1px 4px rgba(0, 0, 0, 0.9);
+      text-wrap: balance;
+    }
+    .hrh-overture-title-card.is-closing .hrh-overture-title-main {
+      font-size: clamp(1.55rem, 3.4vw, 2.55rem);
+      line-height: 1.22;
+    }
+    .hrh-overture-title-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1rem, 1.9vw, 1.38rem);
       line-height: 1.42;
-      color: #f8fafc;
-      font-weight: 500;
+      color: #fde68a;
+      max-width: 720px;
+      margin: 14px 0 0 0;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+      text-wrap: balance;
+    }
+    .hrh-overture-title-tagline {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #e2e8f0;
+      margin-top: 16px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+    }
+    @media (max-width: 640px) {
+      .hrh-overture-title-card { padding: 18px 18px; }
+      .hrh-overture-title-eyebrow { font-size: 0.65rem; letter-spacing: 0.16em; margin-bottom: 7px; }
+      .hrh-overture-title-rule { width: 48px; margin-bottom: 10px; }
+      .hrh-overture-title-sub { margin-top: 9px; }
     }
     .hrh-tour-subtitle-bar.is-idle {
       color: #94a3b8;
@@ -568,7 +867,16 @@ function ensureTourStyles() {
     }
     @media (max-width: 640px) {
       .hrh-tour-title { font-size: 0.9rem; }
-      .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; height: 84px; }
+      .hrh-tour-subtitle-bar { font-size: 0.88rem; padding: 8px 12px; min-height: 76px; max-height: 112px; }
+      .hrh-tour-music-btn span { display: none; }
+      .hrh-overture-dilemma-overlay { padding: 10px 12px; }
+      .hrh-overture-dilemma-card { padding: 14px 14px; border-radius: 12px; }
+      .hrh-overture-dilemma-eyebrow { font-size: 0.62rem; padding: 2px 8px; margin-bottom: 6px; }
+      .hrh-overture-dilemma-q { font-size: 1.02rem; line-height: 1.28; margin-bottom: 7px; }
+      .hrh-overture-dilemma-tip { font-size: 0.78rem; line-height: 1.38; margin-bottom: 10px; }
+      .hrh-overture-enquiries-grid { gap: 5px; margin-bottom: 12px; }
+      .hrh-overture-enquiry-pill { font-size: 0.68rem; padding: 4px 8px; }
+      .hrh-overture-start-btn { padding: 8px 14px; font-size: 0.82rem; }
       .hrh-tour-controls { padding: 8px 12px 10px; gap: 7px; }
       .hrh-tour-transport { flex-wrap: wrap; gap: 8px; }
       .hrh-tour-progress { order: 10; flex: 1 1 100%; }
@@ -612,6 +920,10 @@ export function openSourceTour(tourId) {
   pauseAllOtherPageAudio();
 
   const solemn = isSolemnTour(tour);
+  const isOverture = Boolean(
+    tour.isOverture || tour.scoreAudio || (tour.beats || []).some((b) => b.image),
+  );
+  const hasScore = Boolean(tour.scoreAudio);
   let viewMode = getSavedTourViewMode(); // 'full' (Words & Controls) | 'visual' (Visual Only)
 
   const modal = document.createElement('dialog');
@@ -620,19 +932,111 @@ export function openSourceTour(tourId) {
 
   const imgUrl = getAssetUrl(tour.image);
   const audioUrl = getAssetUrl(tour.audio);
+  const scoreAudioUrl = hasScore ? getAssetUrl(tour.scoreAudio) : '';
   const canFullscreen = Boolean(document.fullscreenEnabled || modal.requestFullscreen);
 
+  let musicEnabled = false;
+  if (hasScore && !solemn) {
+    let savedPref = '';
+    try {
+      savedPref = window.localStorage.getItem('hrh_overture_music') || '';
+    } catch (_) {}
+    const calmActive =
+      document.body.classList.contains('hh-calm-reading-mode') ||
+      document.body.classList.contains('easy-read-active');
+    musicEnabled = savedPref !== 'off' && !calmActive;
+  }
+
+  if (isOverture) {
+    const preloaded = new Set();
+    (tour.beats || []).forEach((b) => {
+      if (b.image && !preloaded.has(b.image)) {
+        preloaded.add(b.image);
+        const pImg = new Image();
+        pImg.src = getAssetUrl(b.image);
+      }
+    });
+  }
+
+  const openingTitleHtml =
+    tour.openingTitle && tour.openingTitle.title
+      ? `
+      <div class="hrh-overture-title-card is-opening" data-overture-opening-title aria-hidden="true">
+        ${tour.openingTitle.eyebrow ? `<div class="hrh-overture-title-eyebrow">${tour.openingTitle.eyebrow}</div>` : ''}
+        <div class="hrh-overture-title-rule"></div>
+        <div class="hrh-overture-title-main">${tour.openingTitle.title}</div>
+        ${tour.openingTitle.subtitle ? `<p class="hrh-overture-title-sub">${tour.openingTitle.subtitle}</p>` : ''}
+      </div>`
+      : '';
+
+  const closingTitleHtml =
+    tour.closingTitle && tour.closingTitle.title
+      ? `
+      <div class="hrh-overture-title-card is-closing" data-overture-closing-title aria-hidden="true">
+        ${tour.closingTitle.eyebrow ? `<div class="hrh-overture-title-eyebrow">${tour.closingTitle.eyebrow}</div>` : ''}
+        <div class="hrh-overture-title-rule"></div>
+        <div class="hrh-overture-title-main">${tour.closingTitle.title}</div>
+        ${tour.closingTitle.tagline ? `<div class="hrh-overture-title-tagline">${tour.closingTitle.tagline}</div>` : ''}
+      </div>`
+      : '';
+
+  const dilemmaHtml =
+    tour.endDilemma && tour.endDilemma.question
+      ? `
+      <div class="hrh-overture-dilemma-overlay" data-overture-dilemma>
+        <div class="hrh-overture-dilemma-card">
+          <div class="hrh-overture-dilemma-eyebrow">${tour.endDilemma.eyebrow || 'LESSON 1 KICK-OFF DILEMMA'}</div>
+          <h2 class="hrh-overture-dilemma-q">${tour.endDilemma.question}</h2>
+          ${tour.endDilemma.tip ? `<p class="hrh-overture-dilemma-tip">${tour.endDilemma.tip}</p>` : ''}
+          ${
+            Array.isArray(tour.endDilemma.enquiries) && tour.endDilemma.enquiries.length
+              ? `<div class="hrh-overture-enquiries-grid">
+                  ${tour.endDilemma.enquiries
+                    .map(
+                      (enq) => `
+                    <button type="button" class="hrh-overture-enquiry-pill" data-overture-start-enquiry="${enq.index}">
+                      <span class="hrh-overture-enquiry-num">${enq.num}</span>
+                      <span>${enq.title}</span>
+                    </button>
+                  `,
+                    )
+                    .join('')}
+                </div>`
+              : ''
+          }
+          <div class="hrh-overture-dilemma-actions">
+            <button type="button" class="hrh-overture-start-btn" data-overture-start-enquiry="0">
+              <span>Start Enquiry 1</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-overture-replay>
+              <i class="fa-solid fa-rotate-left"></i>
+              <span>Replay Trailer</span>
+            </button>
+          </div>
+        </div>
+      </div>`
+      : '';
+
   modal.innerHTML = `
-    <div class="hrh-tour-dialog ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
+    <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
         <div class="hrh-tour-header-title-wrap">
-          <div class="hrh-tour-eyebrow">${tour.eyebrow}${tour.voice ? ` • ${tour.voice}` : ''}</div>
+          <div class="hrh-tour-eyebrow">${isOverture ? tour.eyebrow : `${tour.eyebrow}${tour.voice ? ` • ${tour.voice}` : ''}`}</div>
           <h1 id="hrh-tour-modal-title" class="hrh-tour-title">${tour.title}</h1>
         </div>
         <div class="hrh-tour-header-actions">
           <button type="button" class="hrh-tour-btn hrh-tour-header-play" data-tour-header-play ${viewMode === 'visual' ? 'autofocus' : ''} title="Play / Pause (Space)">
             <i class="fa-solid fa-play"></i><span>Play</span>
           </button>
+          ${
+            hasScore
+              ? `<button type="button" class="hrh-tour-music-btn ${musicEnabled ? '' : 'is-muted'}" data-tour-music-toggle aria-pressed="${musicEnabled}" title="Toggle background instrumental score (WCAG 1.4.7)">
+                  <i class="fa-solid ${musicEnabled ? 'fa-music' : 'fa-volume-xmark'}"></i>
+                  <span>${musicEnabled ? 'Music: On' : 'Music: Off'}</span>
+                </button>`
+              : ''
+          }
           <div class="hrh-tour-mode-switch" role="group" aria-label="Presentation view">
             <button type="button" class="hrh-tour-mode-btn ${viewMode === 'visual' ? 'is-active' : ''}" data-tour-mode="visual" aria-pressed="${viewMode === 'visual'}" title="Full screen visual source + audio only, no subtitles or bottom bar (Key: V)">
               <i class="fa-solid fa-image"></i><span>Visual Only</span>
@@ -646,10 +1050,18 @@ export function openSourceTour(tourId) {
         </div>
       </div>
       <div class="hrh-tour-stage">
-        <img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />
+        ${
+          isOverture
+            ? `<img class="hrh-tour-img hrh-tour-img-layer is-active" data-layer="a" src="${imgUrl}" alt="${tour.title}" style="object-position: ${tour.beats[0]?.objectPosition || '50% 50%'};" />
+               <img class="hrh-tour-img hrh-tour-img-layer is-standby" data-layer="b" src="${imgUrl}" alt="${tour.title}" />`
+            : `<img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />`
+        }
         <div class="hrh-tour-vignette"></div>
+        ${openingTitleHtml}
+        ${closingTitleHtml}
+        ${dilemmaHtml}
       </div>
-      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">Press Play or Space to begin the Guided Source Tour&hellip;</div>
+      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? 'Press Play or Space to launch the Unit Trailer&hellip;' : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
       <div class="hrh-tour-controls">
         <div class="hrh-tour-chapters">
           ${tour.beats
@@ -666,9 +1078,13 @@ export function openSourceTour(tourId) {
           <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-replay title="Restart from beginning">
             <i class="fa-solid fa-redo"></i>
           </button>
-          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-pause-predict aria-pressed="false" title="Auto-pause between beats for class questioning (Pause & Predict)">
-            <i class="fa-solid fa-chalkboard-user"></i><span>Pause &amp; Predict</span>
-          </button>
+          ${
+            !isOverture
+              ? `<button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-pause-predict aria-pressed="false" title="Auto-pause between beats for class questioning (Pause & Predict)">
+                  <i class="fa-solid fa-chalkboard-user"></i><span>Pause &amp; Predict</span>
+                </button>`
+              : ''
+          }
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
         </div>
@@ -687,7 +1103,15 @@ export function openSourceTour(tourId) {
   const dialogEl = modal.querySelector('.hrh-tour-dialog');
   const headerEl = modal.querySelector('.hrh-tour-header');
   const stageEl = modal.querySelector('.hrh-tour-stage');
-  const imgEl = modal.querySelector('.hrh-tour-img');
+  const primaryImgEl = modal.querySelector('[data-layer="a"]') || modal.querySelector('.hrh-tour-img');
+  const secondaryImgEl = modal.querySelector('[data-layer="b"]');
+  let activeImgEl = primaryImgEl;
+  let standbyImgEl = secondaryImgEl;
+  let activeImgRelSrc = tour.image || '';
+  const openingTitleEl = modal.querySelector('[data-overture-opening-title]');
+  const closingTitleEl = modal.querySelector('[data-overture-closing-title]');
+  const dilemmaEl = modal.querySelector('[data-overture-dilemma]');
+  const musicToggleBtn = modal.querySelector('[data-tour-music-toggle]');
   const subtitleEl = modal.querySelector('.hrh-tour-subtitle-bar');
   const playBtn = modal.querySelector('[data-tour-play]');
   const headerPlayBtn = modal.querySelector('[data-tour-header-play]');
@@ -704,6 +1128,187 @@ export function openSourceTour(tourId) {
   audio.preload = 'auto';
   activeTourAudioEl = audio;
   window.__hrhActiveTourAudio = audio;
+
+  const scoreAudio = scoreAudioUrl ? new Audio(scoreAudioUrl) : null;
+  if (scoreAudio) {
+    scoreAudio.preload = 'auto';
+    scoreAudio.volume = musicEnabled ? 0.26 : 0;
+  }
+  activeTourScoreAudioEl = scoreAudio;
+
+  let duckRafId = null;
+  const computeScoreTargetVol = (t) => {
+    if (!musicEnabled || !scoreAudio) return 0;
+    const beats = tour.beats || [];
+    if (!beats.length) return 0.1;
+    const firstStart = typeof beats[0].speechStartSec === 'number' ? beats[0].speechStartSec : 2.0;
+    const lastBeat = beats[beats.length - 1];
+    const lastEnd = typeof lastBeat.speechEndSec === 'number' ? lastBeat.speechEndSec : tour.durationSec - 2.0;
+
+    // Bloom gently during cold open and final resolution chord
+    if (t < firstStart - 0.18 || t > lastEnd + 0.15) {
+      return 0.26;
+    }
+
+    // Bloom gently ONLY across true canvas-change act swells (>= 0.75s gaps), never short same-canvas pauses
+    for (let i = 1; i < beats.length; i++) {
+      const prev = beats[i - 1];
+      const curr = beats[i];
+      if (
+        prev.image !== curr.image &&
+        typeof prev.speechEndSec === 'number' &&
+        typeof curr.speechStartSec === 'number' &&
+        curr.speechStartSec - prev.speechEndSec >= 0.75
+      ) {
+        if (t >= prev.speechEndSec + 0.08 && t <= curr.speechStartSec - 0.18) {
+          return 0.24;
+        }
+      }
+    }
+    return 0.1;
+  };
+
+  const stopDuckLoop = () => {
+    if (duckRafId) {
+      cancelAnimationFrame(duckRafId);
+      duckRafId = null;
+    }
+  };
+
+  const startDuckLoop = () => {
+    if (!scoreAudio || duckRafId) return;
+    const step = () => {
+      if (!scoreAudio || audio.paused || isCleanedUp) {
+        duckRafId = null;
+        return;
+      }
+      const target = computeScoreTargetVol(audio.currentTime);
+      scoreAudio.volume += (target - scoreAudio.volume) * 0.045;
+      syncOvertureTitleCards(audio.currentTime);
+      if (musicEnabled && scoreAudio.paused && !audio.ended) {
+        if (Math.abs(scoreAudio.currentTime - audio.currentTime) > 0.25) {
+          scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+        }
+        scoreAudio.play().catch(() => {});
+      }
+      duckRafId = requestAnimationFrame(step);
+    };
+    duckRafId = requestAnimationFrame(step);
+  };
+
+  if (musicToggleBtn && scoreAudio) {
+    musicToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      musicEnabled = !musicEnabled;
+      try {
+        window.localStorage.setItem('hrh_overture_music', musicEnabled ? 'on' : 'off');
+      } catch (_) {}
+      musicToggleBtn.classList.toggle('is-muted', !musicEnabled);
+      musicToggleBtn.setAttribute('aria-pressed', String(musicEnabled));
+      musicToggleBtn.innerHTML = `<i class="fa-solid ${musicEnabled ? 'fa-music' : 'fa-volume-xmark'}"></i><span>${musicEnabled ? 'Music: On' : 'Music: Off'}</span>`;
+      if (!musicEnabled) {
+        scoreAudio.volume = 0;
+        try {
+          scoreAudio.pause();
+        } catch (_) {}
+      } else {
+        scoreAudio.volume = computeScoreTargetVol(audio.currentTime);
+        if (!audio.paused) {
+          scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+          scoreAudio.play().catch(() => {});
+        }
+      }
+    });
+  }
+
+  let endDilemmaTimer = null;
+  const cancelEndDilemmaTimer = () => {
+    if (endDilemmaTimer) {
+      clearTimeout(endDilemmaTimer);
+      endDilemmaTimer = null;
+    }
+  };
+
+  const setDilemmaVisible = (show) => {
+    if (!dilemmaEl) return;
+    if (show) {
+      if (openingTitleEl) openingTitleEl.classList.remove('is-visible');
+      if (closingTitleEl) closingTitleEl.classList.remove('is-visible');
+    }
+    dilemmaEl.classList.toggle('is-visible', Boolean(show));
+  };
+
+  const syncOvertureTitleCards = (t) => {
+    if (!isOverture) return;
+    const beats = tour.beats || [];
+    if (!beats.length) return;
+    const firstSpeech = typeof beats[0].speechStartSec === 'number' ? beats[0].speechStartSec : 3.2;
+    const lastBeat = beats[beats.length - 1];
+    const lastSpeechEnd = typeof lastBeat.speechEndSec === 'number' ? lastBeat.speechEndSec : tour.durationSec - 3.2;
+    const dilemmaVisible = Boolean(dilemmaEl && dilemmaEl.classList.contains('is-visible'));
+
+    if (openingTitleEl) {
+      const showOpening = hasStartedPlayback && !audio.ended && !dilemmaVisible && t < firstSpeech + 0.25;
+      openingTitleEl.classList.toggle('is-visible', showOpening);
+    }
+    const showClosing = Boolean(
+      closingTitleEl && hasStartedPlayback && !dilemmaVisible && (audio.ended || t >= lastSpeechEnd - 0.35),
+    );
+    if (closingTitleEl) {
+      closingTitleEl.classList.toggle('is-visible', showClosing);
+    }
+    if (subtitleEl) {
+      if (showClosing || dilemmaVisible) {
+        if (!subtitleEl.dataset.closingCleared) {
+          subtitleEl.dataset.closingCleared = '1';
+          subtitleEl.innerHTML = '';
+        }
+      } else if (subtitleEl.dataset.closingCleared) {
+        delete subtitleEl.dataset.closingCleared;
+        if (currentBeatIdx >= 0 && beats[currentBeatIdx]) {
+          subtitleEl.classList.remove('is-idle');
+          renderBeatSubtitle(beats[currentBeatIdx]);
+        }
+      }
+    }
+    if (hasStartedPlayback && currentBeatIdx === 0 && subtitleEl && !showClosing && !dilemmaVisible) {
+      if (t < firstSpeech - 0.25) {
+        if (!subtitleEl.dataset.coldOpenShown) {
+          subtitleEl.dataset.coldOpenShown = '1';
+          subtitleEl.classList.add('is-idle');
+          subtitleEl.textContent = tour.eyebrow || 'Unit Overture…';
+        }
+      } else if (subtitleEl.dataset.coldOpenShown) {
+        delete subtitleEl.dataset.coldOpenShown;
+        subtitleEl.classList.remove('is-idle');
+        renderBeatSubtitle(beats[0]);
+      }
+    }
+  };
+
+  if (dilemmaEl) {
+    dilemmaEl.addEventListener('click', (e) => e.stopPropagation());
+    dilemmaEl.querySelectorAll('[data-overture-start-enquiry]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const idx = parseInt(btn.getAttribute('data-overture-start-enquiry') || '0', 10) || 0;
+        closeSourceTour();
+        if (typeof window.renderLessonByIndex === 'function') {
+          window.renderLessonByIndex(idx);
+        } else {
+          const card = document.querySelector(`.homepage-lesson-card[data-index="${idx}"]`);
+          if (card) card.click();
+        }
+      });
+    });
+    const ovReplayBtn = dilemmaEl.querySelector('[data-overture-replay]');
+    if (ovReplayBtn) {
+      ovReplayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        replayBtn.click();
+      });
+    }
+  }
 
   let currentBeatIdx = -1;
   let hasStartedPlayback = false;
@@ -815,13 +1420,15 @@ export function openSourceTour(tourId) {
 
   let currentCam = { dx: 0, dy: 0, scale: 1 };
   let activeCamAnim = null;
+  const layerAnims = new WeakMap();
+  const layerCams = new WeakMap();
 
   const fmtCamTransform = (cam) =>
     `translate3d(${cam.dx.toFixed(1)}px, ${cam.dy.toFixed(1)}px, 0) scale(${cam.scale.toFixed(4)})`;
 
-  const readLiveCam = () => {
+  const readLiveCam = (targetImg = activeImgEl) => {
     try {
-      const raw = window.getComputedStyle(imgEl).transform;
+      const raw = window.getComputedStyle(targetImg).transform;
       if (raw && raw !== 'none' && typeof DOMMatrix === 'function') {
         const m = new DOMMatrix(raw);
         if (Number.isFinite(m.a) && m.a > 0) {
@@ -829,18 +1436,28 @@ export function openSourceTour(tourId) {
         }
       }
     } catch (_) {}
-    return { ...currentCam };
+    return { ...(layerCams.get(targetImg) || currentCam) };
   };
 
-  const clampCamForScale = (dx, dy, scale) => {
+  const clampCamForScale = (dx, dy, scale, targetImg = activeImgEl) => {
     const stageW = stageEl?.clientWidth || 0;
     const stageH = stageEl?.clientHeight || 0;
-    const natW = imgEl?.naturalWidth || 0;
-    const natH = imgEl?.naturalHeight || 0;
-    if (!stageW || !stageH || !natW || !natH) return { dx: 0, dy: 0, scale };
+    if (!stageW || !stageH) return { dx: 0, dy: 0, scale };
+    if (isOverture) {
+      const maxDx = Math.max(0, (stageW * scale - stageW) / 2);
+      const maxDy = Math.max(0, (stageH * scale - stageH) / 2);
+      return {
+        dx: Math.max(-maxDx, Math.min(maxDx, dx)),
+        dy: Math.max(-maxDy, Math.min(maxDy, dy)),
+        scale,
+      };
+    }
+    const natW = targetImg?.naturalWidth || 0;
+    const natH = targetImg?.naturalHeight || 0;
+    if (!natW || !natH) return { dx: 0, dy: 0, scale };
     const fitRatio = Math.min(stageW / natW, stageH / natH);
-    const baseW = imgEl.offsetWidth > 0 ? imgEl.offsetWidth : natW * fitRatio;
-    const baseH = imgEl.offsetHeight > 0 ? imgEl.offsetHeight : natH * fitRatio;
+    const baseW = targetImg.offsetWidth > 0 ? targetImg.offsetWidth : natW * fitRatio;
+    const baseH = targetImg.offsetHeight > 0 ? targetImg.offsetHeight : natH * fitRatio;
     const maxDx = Math.max(0, (baseW * scale - stageW) / 2);
     const maxDy = Math.max(0, (baseH * scale - stageH) / 2);
     return {
@@ -850,41 +1467,55 @@ export function openSourceTour(tourId) {
     };
   };
 
-  const computeCameraState = (beat) => {
-    const scale = Math.max(1, Number(beat?.scale) || 1.85);
-    if (scale <= 1.04) return { dx: 0, dy: 0, scale: 1 };
+  const computeCameraState = (beat, targetImg = activeImgEl) => {
+    const scale = Math.max(1, Number(beat?.scale) || (isOverture ? 1.18 : 1.85));
+    if (scale <= 1.02) return { dx: 0, dy: 0, scale: 1 };
     const ox = Math.max(0, Math.min(100, Number(beat.originX ?? 50))) / 100;
     const oy = Math.max(0, Math.min(100, Number(beat.originY ?? 50))) / 100;
 
     const stageW = stageEl?.clientWidth || 0;
     const stageH = stageEl?.clientHeight || 0;
-    const natW = imgEl?.naturalWidth || 0;
-    const natH = imgEl?.naturalHeight || 0;
+    if (!stageW || !stageH) {
+      return { dx: 0, dy: 0, scale };
+    }
+    if (isOverture) {
+      const idealDx = (0.5 - ox) * stageW * scale;
+      const idealDy = (0.5 - oy) * stageH * scale;
+      return clampCamForScale(idealDx, idealDy, scale, targetImg);
+    }
 
-    if (!stageW || !stageH || !natW || !natH) {
+    const natW = targetImg?.naturalWidth || 0;
+    const natH = targetImg?.naturalHeight || 0;
+    if (!natW || !natH) {
       return { dx: 0, dy: 0, scale };
     }
 
     const fitRatio = Math.min(stageW / natW, stageH / natH);
-    const baseW = imgEl.offsetWidth > 0 ? imgEl.offsetWidth : natW * fitRatio;
-    const baseH = imgEl.offsetHeight > 0 ? imgEl.offsetHeight : natH * fitRatio;
+    const baseW = targetImg.offsetWidth > 0 ? targetImg.offsetWidth : natW * fitRatio;
+    const baseH = targetImg.offsetHeight > 0 ? targetImg.offsetHeight : natH * fitRatio;
 
     const idealDx = (0.5 - ox) * baseW * scale;
     const idealDy = (0.5 - oy) * baseH * scale;
-    return clampCamForScale(idealDx, idealDy, scale);
+    return clampCamForScale(idealDx, idealDy, scale, targetImg);
   };
 
-  const glideCameraTo = (target, { instant = false, pullingBack = false } = {}) => {
+  const glideCameraTo = (
+    target,
+    { instant = false, pullingBack = false, targetImg = activeImgEl, durationMs = null } = {},
+  ) => {
+    if (!targetImg) return;
     const prefersReduced =
       typeof window.matchMedia === 'function' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const from = activeCamAnim ? readLiveCam() : { ...currentCam };
+    const prevAnim = layerAnims.get(targetImg);
+    const from = prevAnim ? readLiveCam(targetImg) : { ...(layerCams.get(targetImg) || currentCam) };
 
-    if (activeCamAnim) {
+    if (prevAnim) {
       try {
-        activeCamAnim.cancel();
+        prevAnim.cancel();
       } catch (_) {}
-      activeCamAnim = null;
+      layerAnims.delete(targetImg);
+      if (activeCamAnim === prevAnim) activeCamAnim = null;
     }
 
     const samePos =
@@ -892,9 +1523,10 @@ export function openSourceTour(tourId) {
       Math.abs(target.dy - from.dy) < 0.8 &&
       Math.abs(target.scale - from.scale) < 0.008;
 
-    if (instant || prefersReduced || samePos || typeof imgEl.animate !== 'function') {
-      currentCam = { ...target };
-      imgEl.style.transform = fmtCamTransform(target);
+    if (instant || prefersReduced || samePos || typeof targetImg.animate !== 'function') {
+      layerCams.set(targetImg, { ...target });
+      if (targetImg === activeImgEl) currentCam = { ...target };
+      targetImg.style.transform = fmtCamTransform(target);
       return;
     }
 
@@ -902,32 +1534,38 @@ export function openSourceTour(tourId) {
     const panFrac = Math.hypot(target.dx - from.dx, target.dy - from.dy) / stageSpan;
     const scaleDelta = Math.abs(target.scale - from.scale);
 
-    const duration = pullingBack
-      ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
-      : Math.round(Math.min(3200, Math.max(1850, 1750 + panFrac * 1100 + scaleDelta * 550)));
+    const duration =
+      typeof durationMs === 'number' && durationMs > 0
+        ? Math.round(durationMs)
+        : pullingBack
+          ? Math.round(Math.min(3400, Math.max(2400, 2200 + scaleDelta * 450 + panFrac * 500)))
+          : Math.round(Math.min(3200, Math.max(1850, 1750 + panFrac * 1100 + scaleDelta * 550)));
 
     const keyframes = [{ transform: fmtCamTransform(from) }];
-    if (!pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
+    if (!isOverture && !pullingBack && from.scale > 1.55 && target.scale > 1.55 && panFrac > 0.36) {
       const midScale = Math.max(1.25, Math.min(from.scale, target.scale) * 0.84);
-      const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale);
+      const midCam = clampCamForScale((from.dx + target.dx) / 2, (from.dy + target.dy) / 2, midScale, targetImg);
       keyframes.push({ transform: fmtCamTransform(midCam), offset: 0.5 });
     }
     keyframes.push({ transform: fmtCamTransform(target) });
 
-    currentCam = { ...target };
-    const anim = imgEl.animate(keyframes, {
+    layerCams.set(targetImg, { ...target });
+    if (targetImg === activeImgEl) currentCam = { ...target };
+    const anim = targetImg.animate(keyframes, {
       duration,
-      easing: 'cubic-bezier(0.45, 0.05, 0.25, 1)',
+      easing: isOverture ? 'cubic-bezier(0.25, 0.1, 0.25, 1)' : 'cubic-bezier(0.45, 0.05, 0.25, 1)',
       fill: 'forwards',
     });
-    activeCamAnim = anim;
+    layerAnims.set(targetImg, anim);
+    if (targetImg === activeImgEl) activeCamAnim = anim;
     anim.onfinish = () => {
-      if (activeCamAnim !== anim) return;
-      imgEl.style.transform = fmtCamTransform(target);
+      if (layerAnims.get(targetImg) !== anim) return;
+      targetImg.style.transform = fmtCamTransform(target);
       try {
         anim.cancel();
       } catch (_) {}
-      activeCamAnim = null;
+      layerAnims.delete(targetImg);
+      if (activeCamAnim === anim) activeCamAnim = null;
     };
   };
 
@@ -942,14 +1580,95 @@ export function openSourceTour(tourId) {
     introHoldActive = false;
   };
 
+  const renderBeatSubtitle = (beat) => {
+    if (!subtitleEl || !beat) return;
+    if (!isOverture) {
+      subtitleEl.textContent = beat.subtitle;
+      return;
+    }
+    const metaParts = [];
+    if (beat.eraBadge) {
+      metaParts.push(`<span class="hrh-overture-era-pill">${beat.eraBadge}</span>`);
+    }
+    subtitleEl.innerHTML = `${metaParts.length ? `<div class="hrh-overture-meta-row">${metaParts.join('')}</div>` : ''}<div>${beat.subtitle}</div>`;
+  };
+
+  const getBeatMotionDurationMs = (beat) => {
+    if (!isOverture || !beat) return null;
+    const rawSpan =
+      typeof beat.durSec === 'number' && beat.durSec > 0
+        ? beat.durSec
+        : typeof beat.speechEndSec === 'number' && typeof beat.startSec === 'number'
+          ? beat.speechEndSec - beat.startSec
+          : 10;
+    return Math.max(5000, (rawSpan + 1.4) * 1000);
+  };
+
+  const swapCanvasIfNeeded = (nextRelSrc, beat, { instant = false } = {}) => {
+    if (!isOverture || !nextRelSrc || !standbyImgEl || nextRelSrc === activeImgRelSrc) {
+      return false;
+    }
+    const oldImg = activeImgEl;
+    const newImg = standbyImgEl;
+    activeImgRelSrc = nextRelSrc;
+    activeImgEl = newImg;
+    standbyImgEl = oldImg;
+
+    // Keep oldImg's drift running smoothly while it crossfades out!
+    const startNewCam = () => {
+      newImg.style.objectPosition = beat.objectPosition || '50% 50%';
+      const startScale =
+        typeof beat.startScale === 'number' ? beat.startScale : beat.isPullBack ? 1.16 : 1.04;
+      glideCameraTo({ dx: 0, dy: 0, scale: startScale }, { instant: true, targetImg: newImg });
+      requestAnimationFrame(() => {
+        if (isCleanedUp || activeImgEl !== newImg) return;
+        glideCameraTo(computeCameraState(beat, newImg), {
+          instant,
+          pullingBack: Boolean(beat.isPullBack),
+          targetImg: newImg,
+          durationMs: getBeatMotionDurationMs(beat),
+        });
+      });
+    };
+
+    newImg.style.objectPosition = beat.objectPosition || '50% 50%';
+    newImg.classList.remove('is-standby');
+    newImg.classList.add('is-active');
+    oldImg.classList.remove('is-active');
+    oldImg.classList.add('is-standby');
+
+    const resolvedNext = getAssetUrl(nextRelSrc);
+    if (newImg.getAttribute('src') !== resolvedNext) {
+      newImg.src = resolvedNext;
+    }
+    if (newImg.complete && newImg.naturalWidth > 0) {
+      startNewCam();
+    } else {
+      newImg.addEventListener('load', startNewCam, { once: true });
+    }
+    return true;
+  };
+
   const applyBeat = (idx, { instant = false } = {}) => {
     const beat = tour.beats[idx] || tour.beats[0];
     if (!beat) return;
     cancelIntroHold();
+    setDilemmaVisible(false);
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
     currentBeatIdx = idx;
-    glideCameraTo(computeCameraState(beat), { instant, pullingBack });
-    subtitleEl.textContent = beat.subtitle;
+    const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant });
+    if (!didSwap) {
+      if (isOverture && beat.objectPosition && activeImgEl) {
+        activeImgEl.style.objectPosition = beat.objectPosition;
+      }
+      glideCameraTo(computeCameraState(beat, activeImgEl), {
+        instant,
+        pullingBack,
+        targetImg: activeImgEl,
+        durationMs: getBeatMotionDurationMs(beat),
+      });
+    }
+    renderBeatSubtitle(beat);
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === idx));
   };
 
@@ -957,32 +1676,72 @@ export function openSourceTour(tourId) {
     const beat0 = tour.beats[0];
     if (!beat0) return;
     cancelIntroHold();
+    cancelEndDilemmaTimer();
+    setDilemmaVisible(false);
     currentBeatIdx = 0;
+    if (isOverture && beat0.image && beat0.image !== activeImgRelSrc) {
+      swapCanvasIfNeeded(beat0.image, { ...beat0, scale: beat0.startScale || 1.03 }, { instant: true });
+    }
+    if (isOverture && activeImgEl && beat0.objectPosition) {
+      activeImgEl.style.objectPosition = beat0.objectPosition;
+    }
     if (hasStartedPlayback) {
-      subtitleEl.classList.remove('is-idle');
-      subtitleEl.textContent = beat0.subtitle;
+      if (isOverture && tour.openingTitle && typeof beat0.speechStartSec === 'number' && beat0.speechStartSec >= 1.5) {
+        subtitleEl.dataset.coldOpenShown = '1';
+        subtitleEl.classList.add('is-idle');
+        subtitleEl.textContent = tour.eyebrow || 'Unit Overture…';
+      } else {
+        delete subtitleEl.dataset.coldOpenShown;
+        subtitleEl.classList.remove('is-idle');
+        renderBeatSubtitle(beat0);
+      }
     } else {
       subtitleEl.classList.add('is-idle');
-      subtitleEl.textContent = 'Press Play or Space to begin the Guided Source Tour…';
+      subtitleEl.textContent = isOverture
+        ? 'Press Play or Space to launch the Unit Trailer…'
+        : 'Press Play or Space to begin the Guided Source Tour…';
     }
     chapterBtns.forEach((btn, i) => btn.classList.toggle('is-active', i === 0));
-    glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
+    const initScale = isOverture ? Number(beat0.startScale) || 1.03 : 1;
+    glideCameraTo({ dx: 0, dy: 0, scale: initScale }, { instant: true, targetImg: activeImgEl });
     const b0Scale = Number(beat0.scale) || 1;
-    if (startZoomTimer && b0Scale > 1.08) {
+    if (isOverture && startZoomTimer) {
+      const targetImg = activeImgEl;
+      const launchDrift = () => {
+        requestAnimationFrame(() => {
+          if (isCleanedUp || currentBeatIdx !== 0 || activeImgEl !== targetImg) return;
+          syncOvertureTitleCards(audio.currentTime || 0);
+          glideCameraTo(computeCameraState(beat0, targetImg), {
+            targetImg,
+            durationMs: getBeatMotionDurationMs(beat0),
+          });
+        });
+      };
+      if (targetImg && targetImg.complete && targetImg.naturalWidth > 0) {
+        launchDrift();
+      } else if (targetImg) {
+        targetImg.addEventListener('load', launchDrift, { once: true });
+      }
+      requestAnimationFrame(() => syncOvertureTitleCards(0));
+    } else if (startZoomTimer && b0Scale > 1.08) {
       introHoldActive = true;
       introHoldTimer = setTimeout(() => {
         introHoldTimer = null;
         introHoldActive = false;
         if (currentBeatIdx === 0 && !audio.paused) {
-          glideCameraTo(computeCameraState(beat0));
+          glideCameraTo(computeCameraState(beat0, activeImgEl), { targetImg: activeImgEl });
         }
       }, 2200);
     }
   };
 
-  imgEl.addEventListener('load', () => {
-    if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive) applyBeat(currentBeatIdx, { instant: true });
-  });
+  if (primaryImgEl) {
+    primaryImgEl.addEventListener('load', () => {
+      if (!isOverture && hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive && activeImgEl === primaryImgEl) {
+        applyBeat(currentBeatIdx, { instant: true });
+      }
+    });
+  }
 
   let stageResizeObserver = null;
   if (typeof ResizeObserver === 'function' && stageEl) {
@@ -995,7 +1754,10 @@ export function openSourceTour(tourId) {
       lastStageW = nextW;
       lastStageH = nextH;
       if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
-        glideCameraTo(computeCameraState(tour.beats[currentBeatIdx]), { instant: true });
+        glideCameraTo(computeCameraState(tour.beats[currentBeatIdx], activeImgEl), {
+          instant: true,
+          targetImg: activeImgEl,
+        });
       }
     });
     stageResizeObserver.observe(stageEl);
@@ -1035,19 +1797,40 @@ export function openSourceTour(tourId) {
     wakeVisualChrome();
   };
 
+  const playBothStems = () => {
+    pauseAllOtherPageAudio(audio, scoreAudio);
+    setDilemmaVisible(false);
+    audio.play().catch(() => {});
+    if (scoreAudio && musicEnabled) {
+      scoreAudio.volume = computeScoreTargetVol(audio.currentTime);
+      scoreAudio.currentTime = Math.min(scoreAudio.duration || audio.currentTime, audio.currentTime);
+      scoreAudio.play().catch(() => {});
+      startDuckLoop();
+    }
+  };
+
+  const pauseBothStems = () => {
+    cancelIntroHold();
+    audio.pause();
+    stopDuckLoop();
+    if (scoreAudio && !scoreAudio.paused) {
+      try {
+        scoreAudio.pause();
+      } catch (_) {}
+    }
+  };
+
   const togglePlayPause = () => {
     if (audio.paused) {
-      pauseAllOtherPageAudio(audio);
       const startingFromBeginning = !hasStartedPlayback || audio.ended || audio.currentTime === 0;
       if (audio.ended) audio.currentTime = 0;
       revealTourNarration();
       if (startingFromBeginning) {
         startWithEstablishingShot(true);
       }
-      audio.play().catch(() => {});
+      playBothStems();
     } else {
-      cancelIntroHold();
-      audio.pause();
+      pauseBothStems();
     }
   };
 
@@ -1055,12 +1838,26 @@ export function openSourceTour(tourId) {
     const clamped = Math.max(0, Math.min(tour.beats.length - 1, idx));
     const beat = tour.beats[clamped];
     if (!beat) return;
+    cancelEndDilemmaTimer();
     revealTourNarration();
-    audio.currentTime = beat.startSec;
-    applyBeat(clamped);
+    const targetTime =
+      isOverture && clamped === 0 && typeof beat.speechStartSec === 'number'
+        ? 0
+        : beat.startSec;
+    audio.currentTime = targetTime;
+    if (scoreAudio) {
+      scoreAudio.currentTime = Math.min(scoreAudio.duration || targetTime, targetTime);
+    }
+    if (isOverture && clamped === 0) {
+      startWithEstablishingShot(true);
+    } else {
+      delete subtitleEl.dataset.coldOpenShown;
+      subtitleEl.classList.remove('is-idle');
+      applyBeat(clamped);
+    }
+    syncOvertureTitleCards(targetTime);
     if (audio.paused) {
-      pauseAllOtherPageAudio(audio);
-      audio.play().catch(() => {});
+      playBothStems();
     }
   };
 
@@ -1076,14 +1873,46 @@ export function openSourceTour(tourId) {
     progressEl.value = String(audio.currentTime);
     timeEl.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(dur)}`;
     syncBeatToTime(audio.currentTime);
+    syncOvertureTitleCards(audio.currentTime);
   });
 
-  audio.addEventListener('play', updatePlayButton);
-  audio.addEventListener('pause', updatePlayButton);
+  audio.addEventListener('play', () => {
+    updatePlayButton();
+    if (scoreAudio && musicEnabled) startDuckLoop();
+  });
+  audio.addEventListener('pause', () => {
+    updatePlayButton();
+    stopDuckLoop();
+    if (scoreAudio && !scoreAudio.paused) {
+      try {
+        scoreAudio.pause();
+      } catch (_) {}
+    }
+  });
   audio.addEventListener('ended', () => {
     updatePlayButton();
-    imgEl.style.transformOrigin = '50% 50%';
-    glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true });
+    stopDuckLoop();
+    if (scoreAudio) {
+      try {
+        scoreAudio.pause();
+      } catch (_) {}
+    }
+    if (activeImgEl) {
+      activeImgEl.style.transformOrigin = '50% 50%';
+      glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { pullingBack: true, targetImg: activeImgEl });
+    }
+    if (closingTitleEl && dilemmaEl) {
+      syncOvertureTitleCards(audio.duration || tour.durationSec);
+      cancelEndDilemmaTimer();
+      endDilemmaTimer = setTimeout(() => {
+        endDilemmaTimer = null;
+        if (!isCleanedUp && audio.ended) {
+          setDilemmaVisible(true);
+        }
+      }, 1300);
+    } else if (dilemmaEl) {
+      setDilemmaVisible(true);
+    }
   });
 
   playBtn.addEventListener('click', togglePlayPause);
@@ -1095,25 +1924,30 @@ export function openSourceTour(tourId) {
   }
   if (stageEl) {
     stageEl.addEventListener('click', () => {
-      if (viewMode === 'visual') {
+      if (viewMode === 'visual' && (!dilemmaEl || !dilemmaEl.classList.contains('is-visible'))) {
         togglePlayPause();
       }
     });
   }
 
   replayBtn.addEventListener('click', () => {
-    pauseAllOtherPageAudio(audio);
     revealTourNarration();
     audio.currentTime = 0;
+    if (scoreAudio) scoreAudio.currentTime = 0;
     startWithEstablishingShot(true);
-    audio.play().catch(() => {});
+    playBothStems();
   });
 
   progressEl.addEventListener('input', () => {
+    cancelEndDilemmaTimer();
     const t = Number(progressEl.value);
     audio.currentTime = t;
+    if (scoreAudio) {
+      scoreAudio.currentTime = Math.min(scoreAudio.duration || t, t);
+    }
     if (t > 0) revealTourNarration();
     syncBeatToTime(t);
+    syncOvertureTitleCards(t);
   });
 
   chapterBtns.forEach((btn) => {
@@ -1152,6 +1986,8 @@ export function openSourceTour(tourId) {
     if (isCleanedUp) return;
     isCleanedUp = true;
     cancelIntroHold();
+    cancelEndDilemmaTimer();
+    stopDuckLoop();
     clearChromeIdleTimer();
     if (stageResizeObserver) {
       try {
@@ -1159,17 +1995,29 @@ export function openSourceTour(tourId) {
       } catch (_) {}
       stageResizeObserver = null;
     }
-    if (activeCamAnim) {
-      try {
-        activeCamAnim.cancel();
-      } catch (_) {}
-      activeCamAnim = null;
-    }
+    [primaryImgEl, secondaryImgEl].forEach((el) => {
+      if (!el) return;
+      const a = layerAnims.get(el);
+      if (a) {
+        try {
+          a.cancel();
+        } catch (_) {}
+        layerAnims.delete(el);
+      }
+    });
+    activeCamAnim = null;
     try {
       audio.pause();
       audio.src = '';
     } catch (_) {}
+    if (scoreAudio) {
+      try {
+        scoreAudio.pause();
+        scoreAudio.src = '';
+      } catch (_) {}
+    }
     if (activeTourAudioEl === audio) activeTourAudioEl = null;
+    if (activeTourScoreAudioEl === scoreAudio) activeTourScoreAudioEl = null;
     if (window.__hrhActiveTourAudio === audio) window.__hrhActiveTourAudio = null;
     document.removeEventListener('keydown', onKeyDown);
     document.removeEventListener('fullscreenchange', updateFullscreenIcon);
@@ -1184,7 +2032,13 @@ export function openSourceTour(tourId) {
     modal.remove();
   };
 
-  startWithEstablishingShot(false);
+  if (isOverture) {
+    revealTourNarration();
+    startWithEstablishingShot(true);
+    playBothStems();
+  } else {
+    startWithEstablishingShot(false);
+  }
   updatePlayButton();
 }
 

@@ -377,8 +377,9 @@ export function initEventDelegation() {
 
       case 'open-source-tour': {
         if (
-          target.classList.contains('lesson-hero') &&
-          e.target.closest('button:not([data-action="open-source-tour"]), a, select, input, details, summary, .btn-banner-gallery')
+          (target.classList.contains('lesson-hero') ||
+            target.classList.contains('unit-home-hero')) &&
+          e.target.closest('button:not([data-action="open-source-tour"]), a, select, input, details, summary, .btn-banner-gallery, .hero-curricular-launchpad, .spec-anchor-btn')
         ) {
           break;
         }
@@ -393,6 +394,7 @@ export function initEventDelegation() {
       case 'open-modal': {
         if (
           (target.classList.contains('lesson-hero') ||
+            target.classList.contains('unit-home-hero') ||
             target.classList.contains('hero-container')) &&
           e.target.closest(
             'button, a, select, input, details, summary, .hero-curricular-launchpad, .spec-anchor-btn, .lesson-hero-cameo, .btn-banner-gallery',

@@ -1,5 +1,6 @@
 {
   "unitId": "industrialisation_and_empire",
+  "preserveExisting": true,
   "tours": [
     {
       "id": "iae_l1_banner",

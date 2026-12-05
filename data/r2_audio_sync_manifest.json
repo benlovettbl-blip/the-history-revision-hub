@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-04T23:46:15.316Z",
+  "updatedAt": "2026-12-05T00:26:53.497Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -56620,11 +56620,11 @@
       "uploadedAt": "2026-12-04T23:43:21.325Z"
     },
     "audio/visual_sheets/usa/l16_cinema.mp3": {
-      "sha256": "c004840c37167746554e0fd0265ccda1f28fc4cbdf9fdad4ff9d857d9e8aeaec",
-      "md5": "f844e80474792e14f28c8a188eb99abd",
-      "bytes": 1684844,
-      "mtimeMs": 1796427799050,
-      "uploadedAt": "2026-12-04T23:43:21.532Z"
+      "sha256": "1cf0e0d141e035f79a0cfc1e1b141f625071d9501189ac5a7d07e83ae739e60c",
+      "md5": "975a491464d656c414272acfda06e15c",
+      "bytes": 1684268,
+      "mtimeMs": 1796429714273,
+      "uploadedAt": "2026-12-05T00:15:16.394Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l02_cinema.mp3": {
       "sha256": "56c558f8b4ca281f6b1e519185e9a69ea18adb0a8e46f6fa3e3885cc3c5aa4ee",
@@ -56634,11 +56634,11 @@
       "uploadedAt": "2026-12-04T20:31:04.405Z"
     },
     "audio/visual_sheets/usa/l09_cinema.mp3": {
-      "sha256": "d161f5a91c85c638e3d7a090f66d6ff9f8783518ae804996368d9dff316aa1a5",
-      "md5": "68b950a93400c4e87d1f7cf9fdfc76d6",
-      "bytes": 1628588,
-      "mtimeMs": 1796427762821,
-      "uploadedAt": "2026-12-04T23:43:21.400Z"
+      "sha256": "c0203b6b967744cda97f2c44ebe9544167f5073edd6f737ce14531c3b6e75c40",
+      "md5": "2c052ba95d2343369a661bb0b6bfa72d",
+      "bytes": 1620332,
+      "mtimeMs": 1796429702201,
+      "uploadedAt": "2026-12-05T00:15:16.463Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l04_cinema.mp3": {
       "sha256": "3daec757640f7a3555a9390308dedf6677c742b5036c1d8a619da4baf07a82cb",
@@ -56655,18 +56655,18 @@
       "uploadedAt": "2026-12-04T20:31:04.604Z"
     },
     "audio/visual_sheets/usa/l15_cinema.mp3": {
-      "sha256": "e1d6776c8f79635620658142ecdfde5ff65d86fb4028b20e5b574bf66c952776",
-      "md5": "893ba974301c508a192a8bfb4a4ae486",
-      "bytes": 1746860,
-      "mtimeMs": 1796427794535,
-      "uploadedAt": "2026-12-04T23:43:21.560Z"
+      "sha256": "51b8f5f55542342bc0324fe298df703634109abfbfe83a56b200851f5a6de597",
+      "md5": "76a14353a1bd93d52d781d6fa7404768",
+      "bytes": 1743788,
+      "mtimeMs": 1796429710352,
+      "uploadedAt": "2026-12-05T00:15:16.294Z"
     },
     "audio/visual_sheets/usa/l12_cinema.mp3": {
-      "sha256": "12daa3ae1345847a5d88f8bc77cf2bd695c305ab2df0e929f26a3a9031200966",
-      "md5": "e6f71c838ff89b18e60e068033f636b4",
-      "bytes": 1690028,
-      "mtimeMs": 1796427778436,
-      "uploadedAt": "2026-12-04T23:43:21.864Z"
+      "sha256": "026ca09f53e4dbc8c3dc392e78e09ac9362eb2a1182f610b7cb665423bac7748",
+      "md5": "f92f2ee7fc317986af2ffbdfdc31be81",
+      "bytes": 1688492,
+      "mtimeMs": 1796429706412,
+      "uploadedAt": "2026-12-05T00:15:16.309Z"
     },
     "audio/visual_sheets/weimar_nazi_germany/l08_cinema.mp3": {
       "sha256": "d941dd523fc5636a8a9e277742f7ade9af01c30575a6be61175beff890f2f453",
@@ -64103,18 +64103,18 @@
       "uploadedAt": "2026-12-04T22:19:19.624Z"
     },
     "audio/source_tours/iae_unit_cover_voice.mp3": {
-      "sha256": "80d775f89304ab248f2183d92e06208fb0faadee7e66f8ed020ca85db573ab9e",
-      "md5": "9283e8b287007e09587232636c3f7d67",
-      "bytes": 739628,
-      "mtimeMs": 1796427407723,
-      "uploadedAt": "2026-12-04T23:39:47.430Z"
+      "sha256": "6126131b353c2ed86fdb95a8baca9364b7b8ff65b33b92583926b0fb9052f77a",
+      "md5": "7980b4a198a03ee0a77bfdb5df6f7040",
+      "bytes": 757292,
+      "mtimeMs": 1796430391081,
+      "uploadedAt": "2026-12-05T00:26:53.495Z"
     },
     "audio/source_tours/iae_unit_cover_score.mp3": {
-      "sha256": "525ba2f0a9ef5f414dba76406920dd4d85ee9b8c9cf723f7e0d9391435746da3",
-      "md5": "caa7084d02756f1da52de90c9a672ae7",
-      "bytes": 1109412,
-      "mtimeMs": 1796427415310,
-      "uploadedAt": "2026-12-04T23:39:47.430Z"
+      "sha256": "37b07dd24abec5b13ad06a2e99d63b695d9c4b1bd1ddac7929449aca5512a336",
+      "md5": "011ea477deac9e8c5fb94a5c8881dc51",
+      "bytes": 1135743,
+      "mtimeMs": 1796430405664,
+      "uploadedAt": "2026-12-05T00:26:53.497Z"
     }
   }
 }

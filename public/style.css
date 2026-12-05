@@ -17330,3 +17330,238 @@ blockquote {
     padding-left: 10px;
   }
 }
+
+/* =========================================================================
+   Split-Hero Unit Home Banner (Editorial Left Panel + Faded-In Right Artwork)
+   ========================================================================= */
+.unit-home-hero.unit-home-hero-split {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  min-height: 236px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-radius: var(--border-radius-md, 12px) var(--border-radius-md, 12px) 0 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.unit-home-hero.unit-home-hero-split.is-ks2-unit-hero {
+  min-height: 242px;
+}
+
+.unit-home-hero.unit-home-hero-split .unit-home-hero-content {
+  position: relative;
+  flex: 0 0 54%;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  gap: 6px;
+  padding: 1.5rem 2rem;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.unit-home-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  background: rgba(59, 130, 246, 0.18);
+  border: 1px solid rgba(147, 197, 253, 0.35);
+  color: #bfdbfe;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.unit-home-hero-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.42rem, 2.8vw, 2.05rem);
+  line-height: 1.2;
+  color: #ffffff !important;
+  margin: 2px 0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  hyphens: none;
+  -webkit-hyphens: none;
+  word-break: normal;
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.unit-home-hero-subtitle {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(0.92rem, 1.6vw, 1.04rem);
+  color: #cbd5e1 !important;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.38;
+}
+
+.unit-home-hero.unit-home-hero-split .unit-home-hero-media {
+  position: relative;
+  flex: 1 1 46%;
+  min-height: 236px;
+  overflow: hidden;
+  background: #0b1120;
+  padding: 0 !important;
+}
+
+.unit-home-hero.unit-home-hero-split .unit-home-hero-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    90deg,
+    #1b2638 0%,
+    rgba(27, 38, 56, 0.54) 14%,
+    rgba(27, 38, 56, 0) 34%
+  );
+  pointer-events: none;
+}
+
+.unit-home-hero.unit-home-hero-split .unit-home-hero-media .unit-home-hero-bg-img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  display: block !important;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.unit-home-hero-tools {
+  position: absolute;
+  bottom: 12px;
+  right: 14px;
+  z-index: 9;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.btn-unit-cover-source {
+  background: rgba(15, 23, 42, 0.76);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.btn-unit-cover-source i {
+  font-size: 0.72rem;
+  color: #93c5fd;
+}
+
+.btn-unit-cover-source:hover {
+  background: rgba(15, 23, 42, 0.94);
+  border-color: rgba(255, 255, 255, 0.52);
+  transform: translateY(-1px);
+}
+
+.btn-unit-overture-cta {
+  background: rgba(15, 23, 42, 0.86);
+  color: #fef3c7;
+  border: 1.5px solid rgba(251, 191, 36, 0.72);
+  border-radius: 999px;
+  padding: 5px 13px 5px 6px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45), 0 0 14px rgba(245, 158, 11, 0.2);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+}
+
+.btn-unit-overture-cta .overture-play-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f59e0b;
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.64rem;
+  padding-left: 1px;
+  flex-shrink: 0;
+}
+
+.btn-unit-overture-cta:hover {
+  background: rgba(15, 23, 42, 0.96);
+  border-color: #fbbf24;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.52), 0 0 20px rgba(245, 158, 11, 0.35);
+}
+
+@media (hover: hover) {
+  .unit-home-hero.unit-home-hero-split:hover:not(:has(.hero-curricular-launchpad:hover)) .lesson-banner-tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .unit-home-hero.unit-home-hero-split {
+    flex-direction: column-reverse !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  .unit-home-hero.unit-home-hero-split .unit-home-hero-media {
+    flex: none !important;
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 190px !important;
+  }
+
+  .unit-home-hero.unit-home-hero-split .unit-home-hero-media::before {
+    background: linear-gradient(
+      to top,
+      #141e30 0%,
+      rgba(20, 30, 48, 0.35) 22%,
+      rgba(20, 30, 48, 0) 46%
+    );
+  }
+
+  .unit-home-hero.unit-home-hero-split .unit-home-hero-content {
+    flex: none !important;
+    width: 100% !important;
+    padding: 1rem 1.15rem 1.15rem 1.15rem !important;
+  }
+
+  .unit-home-hero-tools {
+    bottom: 8px;
+    right: 10px;
+  }
+}

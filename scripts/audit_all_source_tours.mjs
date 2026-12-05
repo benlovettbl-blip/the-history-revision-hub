@@ -41,11 +41,17 @@ function matchesTour(tours, imgUrl = '', srcId = '') {
       if (t.matchSourceIds?.some((id) => id.toLowerCase() === nId)) return t;
     }
   }
-  if (nId.endsWith('_banner') || nId.endsWith('_cameo')) return null;
+  if (nId.endsWith('_banner') || nId.endsWith('_cameo') || nId.endsWith('_unit_cover')) return null;
   const isPlateSlot = /_plate_\d+$/.test(nId);
   if (nUrl) {
     for (const t of all) {
-      if (t.mode === 'banner_intro' || t.mode === 'cameo_intro') continue;
+      if (
+        t.mode === 'banner_intro' ||
+        t.mode === 'cameo_intro' ||
+        t.mode === 'unit_cover_intro'
+      ) {
+        continue;
+      }
       if (
         isPlateSlot &&
         t.matchSourceIds?.length > 0 &&
@@ -108,11 +114,27 @@ async function main() {
           console.error(`❌ [${u}:${tid}] Missing image: ${t.image}`);
           totalErrors++;
         }
+        for (const b of t.beats || []) {
+          if (b.image) {
+            const bImgDisk = path.join(ROOT, 'public', String(b.image).replace(/^\/+/, ''));
+            if (!fs.existsSync(bImgDisk)) {
+              console.error(`❌ [${u}:${tid}:${b.id}] Missing beat image: ${b.image}`);
+              totalErrors++;
+            }
+          }
+        }
       }
       const mp3Disk = path.join(ROOT, 'public', String(t.audio || '').replace(/^\/+/, ''));
       if (!fs.existsSync(mp3Disk) || fs.statSync(mp3Disk).size < 8000) {
         console.error(`❌ [${u}:${tid}] Missing or corrupt MP3: ${t.audio}`);
         totalErrors++;
+      }
+      if (t.scoreAudio) {
+        const scoreDisk = path.join(ROOT, 'public', String(t.scoreAudio).replace(/^\/+/, ''));
+        if (!fs.existsSync(scoreDisk) || fs.statSync(scoreDisk).size < 8000) {
+          console.error(`❌ [${u}:${tid}] Missing or corrupt score MP3: ${t.scoreAudio}`);
+          totalErrors++;
+        }
       }
 
       const allText = (t.beats || []).map((b) => b.subtitle || '').join(' ');

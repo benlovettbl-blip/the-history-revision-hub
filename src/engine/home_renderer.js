@@ -8,6 +8,12 @@ import {
   renderStickyUnitResourceBar,
 } from './hero_launchpad.js';
 import { renderUnitVideoLibraryHTML } from './video_utils.js';
+import {
+  getSourceTourForAsset,
+  isSolemnTour,
+  isUnitSourceToursLoaded,
+  preloadUnitSourceTours,
+} from './source_tour_engine.js';
 
 /**
  * Single Canonical Hero Focal-Point Registry (shared across SPA desktop & legacy unit views).
@@ -27,6 +33,7 @@ export const HERO_POSITION_FALLBACKS = {
   ks2_local_history_detective: 'center 42%',
   monarchy_religion_power: 'center 12%',
   first_british_empire: 'center 35%',
+  industrialisation_and_empire: 'center 52%',
   eee: 'center 10%',
   crime_punishment: 'center 25%',
   edexcel_medicine: 'center 32%',
@@ -72,12 +79,92 @@ function resolveHeroImageUrl(data) {
   return '';
 }
 
+function resolveUnitHeroEyebrow(unitId, data) {
+  const idStr = String(unitId || data?.id || '');
+  const isKs2 = idStr.startsWith('ks2_') || Boolean(data?.is_ks2);
+  const isGcse =
+    Boolean(data?.exam_board) ||
+    data?.level === 'GCSE' ||
+    /^(crime_punishment|edexcel_medicine|weimar_nazi_germany|eee|aqa_|migrants_britain|henry_viii_ministers|anglo_saxon_norman|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
+      idStr,
+    );
+  const stageLabel = isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
+  let period = String(data?.period || '').trim();
+  if (!period && data?.title) {
+    const m = String(data.title).match(/\(([^)]*\d{3,4}[^)]*)\)/);
+    if (m) period = m[1].trim();
+  }
+  return period ? `${stageLabel} &bull; ${period}` : stageLabel;
+}
+
+function buildUnitCoverToolsHTML({ unitCoverTour, isSolemnCover, heroImageUrl, safeUnitCoverCap, hasCoverCaption }) {
+  const btnHtml = unitCoverTour
+    ? unitCoverTour.isOverture && !isSolemnCover
+      ? `<button type="button" class="btn-unit-overture-cta unit-cover-listen-btn" data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" title="Watch the Two-Voice Documentary Unit Trailer">
+          <span class="overture-play-dot"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+          <span>${unitCoverTour.ctaLabel || 'Unit Trailer · The Big Story'}</span>
+        </button>`
+      : `<button type="button" class="btn-banner-listen unit-cover-listen-btn" data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" title="${isSolemnCover ? 'Listen to archival context for this cover artwork' : 'Listen to whole-unit audio introduction for this cover artwork'}">
+          <i class="fas fa-headphones" aria-hidden="true"></i>
+          <span>${isSolemnCover ? 'Archival Context' : 'Listen'}</span>
+        </button>`
+    : hasCoverCaption
+      ? `<button type="button" class="btn-unit-cover-source" data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" title="${safeUnitCoverCap}" aria-label="View cover image source and caption">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Cover Source</span>
+        </button>`
+      : '';
+  const tooltipHtml = safeUnitCoverCap
+    ? `<div class="lesson-banner-tooltip" role="tooltip">${safeUnitCoverCap}</div>`
+    : '';
+  return `${btnHtml}${tooltipHtml}`;
+}
+
+export function hydrateUnitHomeCoverTour(unitId, containerEl = document) {
+  const key = String(unitId || '').trim();
+  if (!key || typeof document === 'undefined') return;
+  const root = containerEl || document;
+
+  const applyHydration = () => {
+    const heroEl = root.querySelector(`.unit-home-hero-split[data-unit-id="${key}"]`);
+    if (!heroEl) return;
+    const tour = getSourceTourForAsset(heroEl.dataset.src || '', `${key}_unit_cover`);
+    if (!tour || heroEl.dataset.tourId === tour.id) return;
+
+    const isSolemnCover = isSolemnTour(tour, key);
+    heroEl.dataset.action = 'open-source-tour';
+    heroEl.dataset.tourId = tour.id;
+    heroEl.style.cursor = 'pointer';
+
+    const toolsEl = heroEl.querySelector('.unit-home-hero-tools');
+    if (toolsEl) {
+      const tooltipEl = toolsEl.querySelector('.lesson-banner-tooltip');
+      const existingTooltip = tooltipEl ? tooltipEl.outerHTML : '';
+      toolsEl.innerHTML = `${buildUnitCoverToolsHTML({
+        unitCoverTour: tour,
+        isSolemnCover,
+        heroImageUrl: heroEl.dataset.src || '',
+        safeUnitCoverCap: '',
+        hasCoverCaption: false,
+      })}${existingTooltip}`;
+    }
+  };
+
+  if (isUnitSourceToursLoaded(key)) {
+    applyHydration();
+  } else {
+    preloadUnitSourceTours(key).then((loaded) => {
+      if (loaded) applyHydration();
+    });
+  }
+}
+
 /**
  * Uniform Unit Home Tab Engine — single source of truth used by both desktop SPA (`src/views.js`)
  * and `renderHomepage()` (`src/core_app.js`).
  *
  * Layout Stack:
- *   1. Clean Photographic Hero (Enquiry Question + Unit Title + subtle on-click image info badge)
+ *   1. Split-Hero Photographic Header (Unit Eyebrow + Enquiry Question + Unit Title | Faded-in Artwork + optional Cover Tour Listen pill)
  *   2. Sticky Unit Resource Bar (Resume, KT jump pills, Booklets, Infographics, Practice, Exam)
  *   3. Uniform Concise Unit Overview Card (2-sentence hook <= 46w + Key Milestone tags)
  *   4. Optional Unit Video Library
@@ -145,34 +232,40 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
         String(activeUnitId).startsWith('ks2_') ||
         String(data.id || '').startsWith('ks2_') ||
         Boolean(data.is_ks2);
-      const heroOverlayGradient = isKs2Hero
-        ? 'linear-gradient(rgba(15, 23, 42, 0.44), rgba(15, 23, 42, 0.76))'
-        : 'linear-gradient(rgba(15, 23, 42, 0.62), rgba(15, 23, 42, 0.85))';
       const safeUnitCoverCap = sanitizeCoverCaption(
         data.cover_caption || data.banner_caption || data.title,
       );
       const hasCoverCaption = Boolean(data.cover_caption || data.banner_caption);
+      const unitCoverTour = getSourceTourForAsset(heroImageUrl, `${activeUnitId}_unit_cover`);
+      const isSolemnCover = unitCoverTour ? isSolemnTour(unitCoverTour, activeUnitId) : false;
+      const eyebrowText = resolveUnitHeroEyebrow(activeUnitId, data);
+      const heroActionAttrs = unitCoverTour
+        ? `data-action="open-source-tour" data-tour-id="${unitCoverTour.id}" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="cursor: pointer;"`
+        : `data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="cursor: zoom-in;"`;
+      const toolsInnerHTML = buildUnitCoverToolsHTML({
+        unitCoverTour,
+        isSolemnCover,
+        heroImageUrl,
+        safeUnitCoverCap,
+        hasCoverCaption,
+      });
 
       headerHtml = `
-        <div class="unit-home-hero" data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" style="position: relative; text-align: center; padding: 34px 24px 28px 24px; background-image: url('${heroImageUrl}'); background-size: cover; background-position: ${heroBgPos}; border-radius: 0; cursor: zoom-in;">
-          <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: ${heroOverlayGradient}; pointer-events: none;"></div>
-          <div style="position: relative; z-index: 1; max-width: 1080px; margin: 0 auto;">
-            <h1 class="enquiry-title" style="font-family: 'Playfair Display', serif; font-size: clamp(1.45rem, 3.8vw, 2.25rem); line-height: 1.22; color: #ffffff; margin: 0 0 8px 0; text-shadow: 0 2px 6px rgba(0,0,0,0.55); hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; text-wrap: balance;">
+        <div class="unit-home-hero unit-home-hero-split${isKs2Hero ? ' is-ks2-unit-hero' : ''}" data-unit-id="${activeUnitId}" ${heroActionAttrs}>
+          <div class="unit-home-hero-content">
+            <div class="unit-home-hero-eyebrow">${eyebrowText}</div>
+            <h1 class="enquiry-title unit-home-hero-title">
               ${data.enquiry_question || data.enquiry || 'Unit Enquiry'}
             </h1>
-            <h2 style="font-size: clamp(0.95rem, 2.3vw, 1.12rem); color: #e2e8f0; font-weight: 500; margin: 0; text-shadow: 0 1px 3px rgba(0,0,0,0.55);">
+            <h2 class="unit-home-hero-subtitle">
               ${data.title || ''}
             </h2>
             ${launchpadHTML}
           </div>
-          ${
-            hasCoverCaption
-              ? `<button type="button" class="no-print" data-action="open-modal" data-src="${heroImageUrl}" data-caption="${safeUnitCoverCap}" title="${safeUnitCoverCap}" aria-label="View cover image source and caption" style="position: absolute; bottom: 10px; right: 12px; z-index: 2; background: rgba(15, 23, 42, 0.72); color: #e2e8f0; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 999px; padding: 3px 10px; font-family: 'Inter', system-ui, sans-serif; font-size: 0.7rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; backdrop-filter: blur(4px);">
-                  <i class="fa-solid fa-circle-info" style="font-size: 0.72rem; color: #93c5fd;"></i>
-                  <span>Cover Source</span>
-                </button>`
-              : ''
-          }
+          <div class="unit-home-hero-media">
+            <img class="unit-home-hero-bg-img" src="${heroImageUrl}" alt="" aria-hidden="true" fetchpriority="high" decoding="async" style="object-position: ${heroBgPos};" />
+            ${toolsInnerHTML ? `<div class="unit-home-hero-tools no-print">${toolsInnerHTML}</div>` : ''}
+          </div>
         </div>
         ${renderCoverSourcesHTML(data, true) ? `<div style="padding: 16px 26px 0 26px; background: white;">${renderCoverSourcesHTML(data, true)}</div>` : ''}
       `;
@@ -218,6 +311,7 @@ export function renderHomepage() {
     window.currentUnitId || appStore.state.currentUnitId || appStore.state.activeUnitData?.id;
 
   contentArea.innerHTML = renderUnitHomeTabHTML(unitData, activeUnitId);
+  hydrateUnitHomeCoverTour(activeUnitId, contentArea);
 
   // Add click listeners to cards
   const cards = contentArea.querySelectorAll('.homepage-lesson-card');
